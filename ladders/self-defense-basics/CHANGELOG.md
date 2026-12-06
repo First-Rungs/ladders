@@ -1,0 +1,6 @@
+# Changelog — Self-Defense Basics
+
+## 1.0.0
+
+- First version, five named rungs: First Classes, Awareness and Boundaries; Voice, Distance and Getting Help; Safe Falling and First Releases; Pad Strikes and a Set of Escapes; Scenario Practice Under an Instructor. 29 can-dos. Drafted with AI; status draft until a qualified self-defense or martial arts instructor with experience teaching children reviews it. Counts toward Martial Arts rung 25: every can-do of field rungs 0, 5, 10, 15, 20 and 25 is met by a can-do here (see the dossier). The top rung sits under the Martial Arts rung 25 Safety Gate (applied to pressure-tested scenarios; no separate gate). No weapons, no strikes except on pads, no legal advice and no treatment; each rung says where a parent or caregiver turns for help.
+- Independent Review: the scenario Safety Gate now says the role-player's resistance is matched to the learner so each scenario ends with the learner getting free and getting away, and that a mouth guard is worn in every scenario; rung 2 example names "a person" rather than "a man" and checks first with "a parent or caregiver"; rung 4 example no longer has the learner step in toward the pad holder. No IDs changed.

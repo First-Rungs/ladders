@@ -1,0 +1,347 @@
+id: ballet
+name: Ballet
+kind: reference
+size: skill
+status: draft
+version: 0.1.0
+icon: dance
+summary: >
+  Classical ballet technique as the leading ballet examination syllabi measure
+  it, from first classes to the advanced vocational exams and awards that
+  come before a professional career. The levels belong to the syllabi; First
+  Rungs only places them side by side on five named rungs and shows where
+  each sits against the Dance field ladder.
+why_it_matters: >
+  Ballet is the technical base many dance schools, companies and college
+  programs build on, and its graded syllabi give learners and families a
+  shared, step-by-step path that is recognised in many countries. A clear
+  side-by-side view helps a learner who changes school or syllabus see where
+  they stand.
+scope: >
+  Ballet technique as examined by the Royal Academy of Dance (RAD), the
+  Imperial Society of Teachers of Dancing (ISTD: Imperial Classical Ballet
+  and Cecchetti Classical Ballet), American Ballet Theatre's National
+  Training Curriculum (ABT NTC) and the Cecchetti Council of America (CCA).
+  Every level is placed by its name and its order in the syllabus only;
+  First Rungs never copies or rewords syllabus content, and the placements
+  are proposals until each issuer or a maintainer confirms them. Ballet exams
+  measure the technique strand of one style; choreography, other styles,
+  dance history and analysis, and teaching belong to the Dance field ladder,
+  which this ladder counts toward. Each named rung shows the Dance rung its
+  ballet technique sits near; reaching that Dance rung also needs the other
+  strands. Ballet teacher qualifications and the separate Discovering
+  Repertoire, class exam and solo performance award tracks are not mapped
+  here. Exams are entered through a teacher registered with, or certified
+  by, the issuing body; every syllabus is learned from a qualified teacher.
+  Pointe work starts only when a qualified ballet teacher has assessed the
+  dancer's readiness, usually after years of training, and never because of
+  a birthday or a class moving up. Beyond the top rung (a note, not a rung):
+  a place in a professional company or a pre-professional company program.
+rungs:
+  - slug: first-ballet-classes
+    name: First Ballet Classes
+  - slug: early-graded-ballet
+    name: Early Graded Ballet
+  - slug: upper-graded-ballet
+    name: Upper Graded Ballet
+  - slug: vocational-ballet
+    name: Vocational Ballet
+  - slug: advanced-ballet
+    name: Advanced Ballet
+counts_toward:
+  - ladder: dance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [dance]
+entry_prerequisites: []
+external_standard:
+  - name: Royal Academy of Dance graded and vocational graded examinations, and the Solo Seal Award
+    publisher: Royal Academy of Dance
+    url: https://www.royalacademyofdance.org/
+    note: >
+      Graded exams run from Pre-Primary in Dance and Primary in Dance through
+      Grades 1 to 8; vocational graded exams run from Intermediate Foundation
+      to Advanced 2, and the Solo Seal Award follows Advanced 2. Level names
+      and order are taken from RAD's 2023 Specifications. Placed by level
+      name; each Dance rung named in a note is for ballet technique only, in
+      step with the Dance ladder's credential crosswalk. Mapped by level
+      name; proposal until the issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Pre-Primary in Dance
+        rung: 1
+        note: ballet technique near Dance rung 10. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Primary in Dance
+        rung: 1
+        note: ballet technique near Dance rung 10. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 1
+        rung: 2
+        note: ballet technique near Dance rung 20. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 2
+        rung: 2
+        note: ballet technique near Dance rung 20. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 3
+        rung: 2
+        note: ballet technique near Dance rung 20. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 4
+        rung: 3
+        note: ballet technique near Dance rung 30. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 5
+        rung: 3
+        note: ballet technique near Dance rung 30. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 6
+        rung: 3
+        note: ballet technique near Dance rung 40. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 7
+        rung: 3
+        note: ballet technique near Dance rung 40. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 8
+        rung: 3
+        note: ballet technique near Dance rung 40. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Intermediate Foundation
+        rung: 4
+        url: https://www.royalacademyofdance.org/app/uploads/2023/11/RAD-Specifications-2023-161123.pdf
+        note: ballet technique near Dance rung 50. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Intermediate
+        rung: 4
+        url: https://www.royalacademyofdance.org/app/uploads/2023/11/RAD-Specifications-2023-161123.pdf
+        note: ballet technique near Dance rung 60, as in the Dance crosswalk. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Advanced Foundation
+        rung: 4
+        url: https://www.royalacademyofdance.org/app/uploads/2023/11/RAD-Specifications-2023-161123.pdf
+        note: ballet technique near Dance rung 60. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Advanced 1
+        rung: 5
+        url: https://www.royalacademyofdance.org/app/uploads/2023/11/RAD-Specifications-2023-161123.pdf
+        note: ballet technique near Dance rung 70. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Advanced 2
+        rung: 5
+        url: https://www.royalacademyofdance.org/app/uploads/2023/11/RAD-Specifications-2023-161123.pdf
+        note: ballet technique near Dance rung 80, as in the Dance crosswalk. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Solo Seal Award
+        rung: 5
+        url: https://www.royalacademyofdance.org/app/uploads/2023/11/RAD-Specifications-2023-161123.pdf
+        note: >
+          the top of the RAD scale, open only after Advanced 2 with Distinction; ballet
+          technique near Dance rung 90, as in the Dance crosswalk. Mapped by
+          level name; proposal until the issuer or a maintainer confirms.
+  - name: ISTD Imperial Classical Ballet examinations
+    publisher: Imperial Society of Teachers of Dancing (ISTD)
+    url: https://www.istd.org/dance/dance-genres/imperial-classical-ballet/imperial-classical-ballet-exams-and-qualifications/
+    note: >
+      Class exams from Pre-Primary, graded exams from Primary to Grade 6, and
+      vocational exams from Intermediate Foundation to Advanced 2.
+      ISTD's graded scale has six grades where RAD's has eight, so the
+      placements spread them over the same Dance rungs; the class exams
+      beyond Primary are a parallel route and are not mapped. Mapped by level
+      name; proposal until the issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Pre-Primary
+        rung: 1
+        note: ballet technique near Dance rung 10. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Primary
+        rung: 1
+        note: ballet technique near Dance rung 10. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 1
+        rung: 2
+        note: ballet technique near Dance rung 20. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 2
+        rung: 2
+        note: ballet technique near Dance rung 20. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 3
+        rung: 3
+        note: ballet technique near Dance rung 30. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 4
+        rung: 3
+        note: ballet technique near Dance rung 30. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 5
+        rung: 3
+        note: ballet technique near Dance rung 40. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 6
+        rung: 3
+        note: ballet technique near Dance rung 40. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Intermediate Foundation
+        rung: 4
+        note: ballet technique near Dance rung 50. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Intermediate
+        rung: 4
+        note: ballet technique near Dance rung 60. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Advanced 1
+        rung: 5
+        note: ballet technique near Dance rung 70. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Advanced 2
+        rung: 5
+        note: ballet technique near Dance rung 80. Mapped by level name; proposal until the issuer or a maintainer confirms.
+  - name: ISTD Cecchetti Classical Ballet examinations
+    publisher: Imperial Society of Teachers of Dancing (ISTD)
+    url: https://www.istd.org/documents/cecchetti-grades-vocational-class-examinations-and-cecchetti/istd-cecchetti-specification-v2.0.pdf
+    note: >
+      Class examinations (Pre-Primary, Primary, Standards 1 to 6), graded
+      examinations (Grades 1 to 6) and vocational graded examinations
+      (Intermediate Foundation to Advanced 2), as listed in ISTD's Cecchetti
+      specification. Placed in step with ISTD's Imperial Classical Ballet;
+      the Standards are a parallel class exam route and are not mapped.
+      Mapped by level name; proposal until the issuer or a maintainer
+      confirms.
+    level_mapping:
+      - external_level: Pre-Primary
+        rung: 1
+        note: ballet technique near Dance rung 10. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Primary
+        rung: 1
+        note: ballet technique near Dance rung 10. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 1
+        rung: 2
+        note: ballet technique near Dance rung 20. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 2
+        rung: 2
+        note: ballet technique near Dance rung 20. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 3
+        rung: 3
+        note: ballet technique near Dance rung 30. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 4
+        rung: 3
+        note: ballet technique near Dance rung 30. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 5
+        rung: 3
+        note: ballet technique near Dance rung 40. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade 6
+        rung: 3
+        note: ballet technique near Dance rung 40. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Intermediate Foundation
+        rung: 4
+        note: ballet technique near Dance rung 50. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Intermediate
+        rung: 4
+        note: ballet technique near Dance rung 60. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Advanced 1
+        rung: 5
+        note: ballet technique near Dance rung 70. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Advanced 2
+        rung: 5
+        note: ballet technique near Dance rung 80. Mapped by level name; proposal until the issuer or a maintainer confirms.
+  - name: American Ballet Theatre National Training Curriculum (ABT NTC) student examinations
+    publisher: American Ballet Theatre
+    url: https://www.abt.org/faq/national-training-curriculum/
+    note: >
+      Pre-Primary, the Primary levels, then Levels 1 to 7, with a separate
+      Partnering curriculum at the top. ABT names Levels 6 and 7 its highest
+      levels. Only ABT Certified Teachers present candidates, and only up to
+      the level they are certified in. ABT states no equivalence with other
+      syllabi; each placement is First Rungs'. Mapped by level name; proposal
+      until the issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Pre-Primary
+        rung: 1
+        note: ballet technique near Dance rung 10. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Primary levels
+        rung: 1
+        note: ballet technique near Dance rung 10. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Level 1
+        rung: 2
+        note: ballet technique near Dance rung 20. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Level 2
+        rung: 2
+        note: ballet technique near Dance rung 20. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Level 3
+        rung: 3
+        note: ballet technique near Dance rung 30. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Level 4
+        rung: 3
+        note: ballet technique near Dance rung 40. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Level 5
+        rung: 4
+        note: ballet technique near Dance rung 50. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Level 6
+        rung: 4
+        url: https://www.abt.org/training/teacher-training/national-training-curriculum/abt-student-examinations/
+        note: ballet technique near Dance rung 60. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Level 7
+        rung: 5
+        url: https://www.abt.org/training/teacher-training/national-training-curriculum/abt-student-examinations/
+        note: the top of the ABT NTC scale; ballet technique near Dance rung 70. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Partnering
+        rung: 5
+        note: >
+          a separate curriculum taught beside the top levels; ballet
+          technique near Dance rung 70. Mapped by level name; proposal until
+          the issuer or a maintainer confirms.
+  - name: Cecchetti Council of America student examinations
+    publisher: Cecchetti Council of America
+    url: https://www.cecchetti.org/students/syllabus-overview/
+    note: >
+      Graded levels Primary One to Primary Three and Grades I to IV, then
+      the professional levels Elementary, Intermediate, Advanced and Diploma.
+      The CCA names Elementary the start of the professional track. Placed in
+      step with the Dance ladder's crosswalk (Grade IV near 40, Elementary
+      50, Intermediate 60, Advanced 70, Diploma 90). Mapped by level name;
+      proposal until the issuer or a maintainer confirms.
+    level_mapping:
+      - external_level: Primary One
+        rung: 1
+        note: ballet technique near Dance rung 10. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Primary Two
+        rung: 1
+        note: ballet technique near Dance rung 10. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Primary Three
+        rung: 1
+        note: ballet technique near Dance rung 10. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade I
+        rung: 2
+        note: ballet technique near Dance rung 20. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade II
+        rung: 2
+        note: ballet technique near Dance rung 20. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade III
+        rung: 3
+        note: ballet technique near Dance rung 30. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Grade IV
+        rung: 3
+        note: ballet technique near Dance rung 40, as in the Dance crosswalk. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Elementary
+        rung: 4
+        note: the start of the professional track; ballet technique near Dance rung 50, as in the Dance crosswalk. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Intermediate
+        rung: 4
+        note: ballet technique near Dance rung 60, as in the Dance crosswalk. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Advanced
+        rung: 5
+        note: ballet technique near Dance rung 70, as in the Dance crosswalk. Mapped by level name; proposal until the issuer or a maintainer confirms.
+      - external_level: Diploma
+        rung: 5
+        note: the top of the CCA student scale; ballet technique near Dance rung 90, as in the Dance crosswalk. Mapped by level name; proposal until the issuer or a maintainer confirms.
+credential_crosswalk: []
+sources:
+  - title: Specifications (graded and vocational graded examinations, Solo Seal Award), 2023
+    publisher: Royal Academy of Dance
+    url: https://www.royalacademyofdance.org/app/uploads/2023/11/RAD-Specifications-2023-161123.pdf
+    used_for: RAD level names and order only (Pre-Primary in Dance to Grade 8, Intermediate Foundation to Advanced 2, Solo Seal Award); reused from the Dance ladder
+  - title: Imperial Classical Ballet exams and qualifications
+    publisher: Imperial Society of Teachers of Dancing
+    url: https://www.istd.org/dance/dance-genres/imperial-classical-ballet/imperial-classical-ballet-exams-and-qualifications/
+    used_for: ISTD Imperial Classical Ballet level names and order only (class exams from Pre-Primary, graded exams Primary to Grade 6, vocational Intermediate Foundation to Advanced 2)
+  - title: Cecchetti Classical Ballet specification (class, graded and vocational graded examinations)
+    publisher: Imperial Society of Teachers of Dancing
+    url: https://www.istd.org/documents/cecchetti-grades-vocational-class-examinations-and-cecchetti/istd-cecchetti-specification-v2.0.pdf
+    used_for: ISTD Cecchetti level names and order only
+  - title: National Training Curriculum, frequently asked questions
+    publisher: American Ballet Theatre
+    url: https://www.abt.org/faq/national-training-curriculum/
+    used_for: ABT NTC level names and order only, and that only ABT Certified Teachers present candidates
+  - title: ABT Student Examinations
+    publisher: American Ballet Theatre
+    url: https://www.abt.org/training/teacher-training/national-training-curriculum/abt-student-examinations/
+    used_for: Levels 6 and 7 as the highest NTC levels; exams requested by ABT Certified Teachers
+  - title: Student syllabus overview
+    publisher: Cecchetti Council of America
+    url: https://www.cecchetti.org/students/syllabus-overview/
+    used_for: CCA level names and order only (Primary One to Diploma; Elementary as the start of the professional track); reused from the Dance ladder
+  - title: Guidelines for initiating pointe training (resource paper)
+    publisher: International Association for Dance Medicine and Science
+    url: https://pubmed.ncbi.nlm.nih.gov/19754985/
+    used_for: the pointe safety note (readiness assessed by the teacher, not set by a calendar); reused from the Dance ladder
+license: CC-BY-4.0

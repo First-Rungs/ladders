@@ -1,0 +1,124 @@
+id: engineering-design-process
+name: Engineering Design Process
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Running the engineering design process from start to finish: defining a
+  problem with the people who have it, setting criteria and constraints,
+  researching, brainstorming, choosing with a decision matrix, drawing and
+  planning, building and testing prototypes, improving them more than once,
+  keeping an engineering notebook and presenting the result.
+why_it_matters: >
+  The design process is the method every branch of engineering shares. A
+  young person who can take a real problem through it, honestly and on
+  paper, has a way of working that carries into any engineering field and
+  most other kinds of work.
+scope: >
+  The process itself, practised on small problems a family or class can
+  build with cardboard, tape, wood scraps, construction-set parts and hand
+  tools: problem statements, criteria and constraints, user interviews,
+  research, brainstorming, sketching, decision matrices, materials choice,
+  dimensioned drawings and simple CAD models, build plans, prototypes, fair
+  tests, iteration, engineering notebooks, critiques and presentations. The
+  content a design draws on belongs to the field ladders: forces, mechanisms
+  and machines to Mechanical Engineering and its skill ladders (Simple
+  Machines, Brick Building and Construction Sets, Chain-Reaction Machines,
+  Catapults and Trebuchets, RC Cars); structures, land and water to Civil
+  Engineering and Model Bridge Building; circuits to Electrical Engineering;
+  invention and patents to Inventing; CAD in depth to CAD and Drafting.
+  Power tools, hot tools, soldering and lithium battery charging are not
+  part of this ladder; they wait for the rung 35 Safety Gate on Mechanical
+  Engineering. Finishing this ladder counts toward Mechanical Engineering
+  rung 30 and Civil Engineering rung 30 (both about the design process
+  itself). Field rungs build on each other, so the top rung lists
+  Mechanical Engineering rung 25 and Civil Engineering rung 25 as
+  prerequisites. They are alternatives, not a pair: the learner needs the
+  one for the field being claimed, with a project of that field's kind (a
+  mechanical device, or a local civil problem); counting toward both takes
+  both, and a project of each kind. This ladder teaches the process, and
+  the lower field rungs supply the machines or the structures and land the
+  process is applied to. Rungs 1 to 4 are open to any learner.
+rungs:
+  - slug: defining-the-problem
+    name: Defining the Problem
+  - slug: research-and-ideas
+    name: Research and Ideas
+  - slug: choosing-and-planning
+    name: Choosing and Planning
+  - slug: prototype-test-improve
+    name: Prototype, Test and Improve
+  - slug: problem-to-presentation
+    name: From Problem to Presentation
+counts_toward:
+  - ladder: mechanical-engineering
+    rung: 30
+  - ladder: civil-engineering
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - simple-machines
+    - brick-building
+    - chain-reaction-machines
+    - bridge-building
+    - scientific-investigation
+  feeds:
+    - mechanical-engineering
+    - civil-engineering
+    - electrical-engineering
+    - aerospace-engineering
+    - industrial-design
+    - inventing
+    - cad-and-drafting
+    - robotics-competitions
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Engineering merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/engineering/
+    note: Cited as a credential near the top rung (field rung 30), not as this ladder's title; a proposal until the issuer or a maintainer confirms it.
+sources:
+  - title: Engineering Design Process (steps, from defining the problem to communicating results)
+    publisher: Science Buddies
+    url: https://www.sciencebuddies.org/science-fair-projects/engineering-design-process/engineering-design-process-steps
+    used_for: the order of the steps (problem, research, requirements, brainstorm, choose, develop, prototype, test and redesign, communicate) that shapes the five rungs; cited, never copied
+  - title: The Engineering Design Process, Design Notebook
+    publisher: Science Buddies
+    url: https://www.sciencebuddies.org/science-fair-projects/engineering-design-process/engineering-design-notebook
+    used_for: what an engineering notebook records (research, user interviews, sketches, requirements, open questions) so a reviewer can follow the path to the final design (rungs 1, 4 and 5)
+  - title: Engineering Design Process, popular topic
+    publisher: TeachEngineering (University of Colorado Boulder and partners)
+    url: https://www.teachengineering.org/populartopics/designprocess
+    used_for: the seven-step K-12 cycle (ask, research, imagine, plan, create, test, improve), which anchors rung 1's vocabulary and the cycle at the top rung
+  - title: Next Generation Science Standards, Middle School Engineering Design (MS-ETS1-1 to MS-ETS1-4)
+    publisher: NGSS Lead States, Achieve
+    url: https://www.nextgenscience.org/topic-arrangement/msengineering-design
+    used_for: precise criteria and constraints (rung 1), a systematic comparison of solutions (rung 3, the decision matrix), combining the best features of tested designs and testing a model for repeated revision (rung 4)
+  - title: Future City Competition
+    publisher: DiscoverE (National Engineers Week Future City Competition)
+    url: https://futurecity.org/
+    used_for: a youth program, middle and high school, that joins the engineering design process with project management on a citywide sustainability problem; shapes the build plan (rung 3) and the civil reading of the top rung; cited as an example program, not an endorsement
+  - title: An Educator's Guide to the Engineering Design Process, Grades 6-8 (NASA's BEST, Beginning Engineering, Science and Technology)
+    publisher: NASA
+    url: https://www.nasa.gov/pdf/630754main_NASAsBESTActivityGuide6-8.pdf
+    used_for: NASA's six-step design cycle for middle school (ask, imagine, plan, create, test, improve), a second youth framing beside TeachEngineering's for rung 1 and the cycle at the top rung; cited, never copied
+  - title: Engineering in the Classroom, Middle School (NGSS-aligned engineering lessons)
+    publisher: NASA Jet Propulsion Laboratory, JPL Education
+    url: https://jpl.nasa.gov/edu/resources/collection/engineering-in-the-classroom/ngss-engineering-middle-school
+    used_for: free design challenges organized by the NGSS engineering practices (defining the problem, developing solutions, optimizing), offered as a way to learn on rung 2
+  - title: Engineering merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/engineering/
+    used_for: placing a full design project with notes and a presentation near field rung 30; cited as a credential, never as this ladder's title
+  - title: Mechanical Engineering ladder, rungs 20 to 35; Civil Engineering ladder, rungs 25 to 35
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders
+    used_for: the rung 30 can-dos this ladder must meet, and the cumulative reading of field rungs
+license: CC-BY-4.0

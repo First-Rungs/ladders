@@ -1,0 +1,180 @@
+id: amateur-radio
+name: Amateur Radio
+kind: reference
+size: skill
+status: draft
+version: 0.1.0
+summary: >
+  Operating a licensed amateur radio station, from first contacts made as a
+  guest beside a licensed operator, through the government licence classes,
+  to examining new operators as an accredited volunteer examiner. The levels
+  are the national licences and their exams; First Rungs only places them
+  side by side on five named rungs.
+why_it_matters: >
+  Amateur radio is one of the few places where a young learner may build,
+  test and run a real radio station and talk across the world without a phone
+  network. It teaches electronics, radio rules and clear speech on the air,
+  and licensed operators help their communities with emergency communication
+  when other networks fail.
+scope: >
+  Amateur radio operation as licensed by national regulators and examined by
+  their exam systems: in the United States, the Federal Communications
+  Commission's Technician, General and Amateur Extra licences, examined by
+  teams of accredited volunteer examiners under a Volunteer Examiner
+  Coordinator such as the ARRL VEC, from question pools the National
+  Conference of Volunteer Examiner Coordinators (NCVEC) maintains; in the
+  United Kingdom, Ofcom's Foundation, Intermediate and Full licences, with
+  exams run through the RSGB. First Rungs writes no can-dos and copies no
+  question pool: every skill is learned from the pools, licence manuals,
+  clubs and classes, and judged by the licence exam. The FCC sets no lower
+  limit on how young a licensee may be, so this ladder is open to young learners, with
+  a parent or guardian involved in every step (rung pages say how).
+  Safety, on every rung: antennas, masts and wires go up only under a
+  qualified adult and never near power lines; the learner never climbs a
+  tower (tower work belongs to trained climbers with fall protection); every
+  station is checked against the regulator's RF exposure rules (in the
+  United States, the station evaluation the FCC requires of every licensee);
+  mains power supplies and station wiring are an adult's job. The general
+  circuit theory belongs to the Electronics ladder, Morse code to the Morse
+  Code ladder, and broadcast radio and podcasts to Broadcasting and
+  Podcasting. Other countries' licences (for example Canada's Basic, Basic
+  with Honours and Advanced qualifications from ISED) are not mapped yet.
+rungs:
+  - slug: guest-operator
+    name: Guest Operator
+  - slug: first-licence
+    name: First Licence
+  - slug: upgraded-licence
+    name: Upgraded Licence
+  - slug: full-licence
+    name: Full Licence
+  - slug: volunteer-examiner
+    name: Volunteer Examiner
+counts_toward:
+  - ladder: electronics
+    rung: 30
+  - ladder: broadcasting-and-podcasting
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [basic-circuits, morse-code]
+  feeds: [electronics, broadcasting-and-podcasting, emergency-management]
+entry_prerequisites: []
+external_standard:
+  - name: FCC Amateur Radio Service operator licences, with the NCVEC question pools and volunteer examiner exams
+    publisher: Federal Communications Commission (licences); NCVEC (question pools); ARRL VEC and other Volunteer Examiner Coordinators (exams)
+    url: https://www.arrl.org/getting-licensed
+    note: >
+      Three licence classes, each a written exam taken in order: Technician
+      (35 questions), General (35 questions, after Technician) and Amateur
+      Extra (50 questions, after General), drawn from public question pools
+      that NCVEC revises on a set cycle. Exams are given by teams of at least three
+      accredited volunteer examiners. The FCC sets no lower limit on how young a licensee may be. Accredited
+      volunteer examiners hold a General licence or higher. Placements are
+      First Rungs' own.
+    level_mapping:
+      - external_level: Unlicensed operation under a licensed control operator
+        rung: 1
+        url: https://www.arrl.org/youth
+        note: >
+          not a licence or a level; FCC rules let an unlicensed person speak
+          on the air from a licensed station with its licensed control
+          operator present. Club stations, school stations and youth events
+          use it.
+      - external_level: Technician
+        rung: 2
+        url: https://www.arrl.org/getting-your-technician-license
+      - external_level: General
+        rung: 3
+        url: https://www.arrl.org/upgrading-to-a-general-license
+      - external_level: Amateur Extra
+        rung: 4
+        url: https://www.arrl.org/upgrading-to-an-extra-license
+      - external_level: ARRL VEC accredited Volunteer Examiner
+        rung: 5
+        url: https://www.arrl.org/become-an-arrl-ve
+        note: >
+          a service role on top of a General licence or higher; the exams a
+          volunteer examiner may give depend on their own licence class, so
+          an Amateur Extra holder can serve at every exam. Other VECs accredit
+          their own volunteer examiners.
+  - name: UK amateur radio licences (Foundation, Intermediate, Full)
+    publisher: Ofcom (licences); RSGB (exams and training)
+    url: https://www.ofcom.org.uk/amateur-radio
+    note: >
+      Three licence levels, each with its own exam, under the licence
+      framework Ofcom brought in from February 2024. RSGB runs the course and
+      exam finder and the exam pages. Placements are First Rungs' own, in
+      step with the US classes.
+    level_mapping:
+      - external_level: Foundation
+        rung: 2
+        url: https://rsgb.org/main/clubs-training/for-students/foundation/
+      - external_level: Intermediate
+        rung: 3
+        url: https://rsgb.org/main/operating/licensing-novs-visitors/uk-licensing/
+      - external_level: Full
+        rung: 4
+        url: https://rsgb.org/main/operating/licensing-novs-visitors/uk-licensing/
+  - name: Scouting America Radio merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/radio/
+    note: >
+      A youth award about radio, not a licence; cited, never copied. Listed
+      as one of the usual ways a young learner first gets on the air with a
+      licensed operator.
+    level_mapping:
+      - external_level: Radio merit badge
+        rung: 1
+credential_crosswalk:
+  - credential: FCC Technician licence
+    issuer: Federal Communications Commission
+    rung: 2
+    url: https://www.arrl.org/getting-your-technician-license
+    note: The first US licence; its holder meets the amateur radio part of Broadcasting and Podcasting rung 30. Proposal until a maintainer confirms.
+  - credential: FCC Amateur Extra licence
+    issuer: Federal Communications Commission
+    rung: 4
+    url: https://www.arrl.org/upgrading-to-an-extra-license
+    note: The highest US licence; its pool covers the transistor, integrated-circuit and digital-logic theory Electronics rung 30 asks the learner to explain. Proposal until a maintainer confirms.
+sources:
+  - title: Getting licensed
+    publisher: ARRL, the national association for amateur radio
+    url: https://www.arrl.org/getting-licensed
+    used_for: the three US licence classes, their question counts and order, and that the FCC sets no lower limit on how young a licensee may be
+  - title: National Conference of Volunteer Examiner Coordinators
+    publisher: NCVEC
+    url: https://www.ncvec.org/
+    used_for: who maintains the question pools, and the current Technician, General and Extra pool cycles
+  - title: Volunteer Examiners
+    publisher: ARRL VEC
+    url: https://www.arrl.org/volunteer-examiners
+    used_for: rung 5 (General or higher, accreditation, teams of at least three examiners)
+  - title: UK Amateur Licensing
+    publisher: RSGB
+    url: https://rsgb.org/main/operating/licensing-novs-visitors/uk-licensing/
+    used_for: the three UK licence levels, Ofcom as regulator and the 2024 licence framework
+  - title: Foundation licence
+    publisher: RSGB
+    url: https://rsgb.org/main/clubs-training/for-students/foundation/
+    used_for: the UK entry level (rung 2)
+  - title: Amateur Radio Service
+    publisher: Federal Communications Commission
+    url: https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service
+    used_for: the regulator's own page for the licences (link not opened; the FCC site refuses scripted fetches)
+  - title: Title 47, Part 97, Amateur Radio Service
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97
+    used_for: the rules behind the safety notes (station RF exposure evaluation), the control operator rule at rung 1, and the volunteer examiner rules at rung 5 (section 97.509 opened in review; the rest not opened)
+  - title: Youth
+    publisher: ARRL
+    url: https://www.arrl.org/youth
+    used_for: youth programs and the Youth Licensing Grant Program (rungs 1 and 2); cited, never copied
+  - title: Radio merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/radio/
+    used_for: the youth path onto the air (rung 1); cited, never copied
+license: CC-BY-4.0

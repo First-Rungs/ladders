@@ -1,0 +1,230 @@
+id: welding
+name: Welding
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: welding
+summary: >
+  Joining and cutting metal with heat, safely and to a standard: from
+  watching a weld from behind a screen, to welding plate and pipe in every
+  position to a code, to developing and qualifying procedures, solving the
+  problems others cannot and training the welders who come next.
+why_it_matters: >
+  Bridges, pipelines, ships, buildings, farm equipment and power plants are
+  held together by welds, and much of that work happens in the field, where
+  robots cannot reach. Robots and software now run many repeat shop welds, so
+  the welders who climb are the ones who can weld what machines cannot, judge
+  machine-made welds and keep a crew safe.
+who_masters:
+  summary: >
+    People who master welding tend to run every safety check before striking
+    an arc, measure and judge each weld against a standard, and cut out a
+    bad weld rather than hide it. The work is hands-on and physical, set by
+    drawings, procedures and codes, and it rewards an employer that backs
+    its welders and good working ties with the rest of the crew. These
+    habits are built on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner follows a shop's rules exactly, at rung 35 says the pre-arc checks aloud and refuses to weld when one fails, and at rung 90 corrects an unsafe act on the spot.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 40 the learner gauges each weld and builds a project to a tolerance set before starting, and at rung 80 judges their own welds against a code book's acceptance criteria.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 40 the learner cuts out and redoes a bad weld instead of hiding it, and at rung 60 reports a doubtful weld before it is covered up or painted.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 45 the learner stays on fire watch for as long as the shop requires, and at rung 50 shows up on time, dressed and ready, through a whole course or contest.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 20 the learner redoes a drawing until someone else could build from it, and at rung 100 works through a hard welding problem and proves the fix with tests.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-4121.00, 51-4122.00, 47-2221.00, 51-2041.00, 47-2152.00, 51-4041.00]
+workforce_entry:
+  rung: 50
+  roles: ["apprentice welder", "welder helper"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the level at which a learner is ready to apply for a welding program or apprenticeship, which is where a first welding job as an apprentice or helper begins. Welding to a procedure as an entry-level welder or first-year apprentice is rung 60."
+scope: >
+  Arc welding (stick, MIG, flux-core and TIG), oxy-fuel and plasma cutting,
+  metal preparation and fit-up, drawings and welding symbols, metals and
+  distortion, inspection and testing, welding codes and procedures, welder
+  qualification, fume, fire and shock safety, and leading welding crews.
+  Welding Basics (skill ladder) counts toward its lower rungs once drafted.
+  Brazing and soldering of copper belong mostly to Plumbing; blacksmithing
+  and art metalwork, machining, and welding engineering as a degree field
+  are their own ladders; this ladder touches each only as far as a working
+  welder needs it. Rungs 0 to 30 involve no welding: watching, cold
+  metalwork, hazards, drawings and set-up. Three finer rungs are Safety
+  Gates: power tools for metal preparation (25), first arc welding beside a
+  qualified welding instructor in a school or training shop (35), and
+  oxy-fuel and plasma cutting (45). While the learner is a minor there is no
+  welding or cutting at home; it happens only in a school or training shop
+  with a qualified welding instructor there. Federal youth-labor rules on
+  power-driven machinery, metal-forming machines, power saws and abrasive
+  cutting discs are noted on every rung where that work appears.
+  Beyond 100 (a note, not a rung): AWS Senior Certified Welding Inspector,
+  Certified Welding Engineer, a welding engineering degree, running a
+  fabrication shop or a company's welding program, and qualification across
+  many codes and alloys.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Welding merit badge
+    issuer: Scouting America
+    rung: 35
+    url: https://www.scouting.org/merit-badges/welding/
+    note: About this rung (hazards and first aid, protective gear, how welding works, cutting methods, set-up, beads and fillet and butt joints inspected by the counselor, careers), when the welding is done in a school or training shop with a qualified welding instructor beside the learner, as the rung 35 gate asks. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AWS SENSE Level I certificates of completion (Entry Welder)
+    issuer: American Welding Society
+    rung: 50
+    url: https://www.aws.org/educators/sense/
+    note: About this rung when the learner holds the stick, MIG, flux-core and TIG modules with thermal cutting; a single process module is about rung 40. AWS says a SENSE certificate is not the same as AWS Certified Welder. Proposal until the issuer or a maintainer confirms.
+  - credential: NCCER Welding Level 1
+    issuer: NCCER
+    rung: 50
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/welding
+    note: About this rung (safety, oxy-fuel, plasma and air-carbon arc cutting, base metal preparation, weld quality, stick welding on plate through open-root grooves). Proposal until the issuer or a maintainer confirms.
+  - credential: SkillsUSA Welding or Welding Fabrication contest (state or national competitor)
+    issuer: SkillsUSA
+    rung: 50
+    url: https://www.skillsusa.org/
+    note: About this rung for a competitor; a medal-level state or national showing shows rung 60 skill on plate but not paid shop work. Proposal until a maintainer confirms.
+  - credential: OSHA 10-Hour General Industry or Construction card
+    issuer: U.S. Department of Labor, OSHA
+    rung: 50
+    url: https://www.osha.gov/training/outreach
+    note: About this rung for safety awareness. OSHA says outreach training is not a certification. Proposal until a maintainer confirms.
+  - credential: NCCER Welding Level 2
+    issuer: NCCER
+    rung: 60
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/welding
+    note: About this rung (welding symbols, detail drawings, metals, preheat, MIG, flux-core and TIG on plate). Proposal until the issuer or a maintainer confirms.
+  - credential: AWS Certified Welder (plate, to a code or specification)
+    issuer: American Welding Society
+    rung: 60
+    url: https://www.aws.org/certification-and-education/professional-certification/certified-welder-program/
+    note: About this rung for a plate test in the vertical and overhead positions, taken at an AWS Accredited Test Facility and kept current by continuity records; pipe tests in fixed positions are about rung 80. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered apprenticeship in a welding trade (first year)
+    issuer: U.S. Department of Labor and state apprenticeship agencies
+    rung: 60
+    url: https://www.apprenticeship.gov/
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: AWS SENSE Level II certificates of completion (Advanced Welder)
+    issuer: American Welding Society
+    rung: 70
+    url: https://www.aws.org/educators/sense/
+    note: About this rung (trade math, metallurgy, inspection and testing, governing documents, plate and pipe in four processes, fabrication). Proposal until the issuer or a maintainer confirms.
+  - credential: NCCER Welding Levels 3 and 4
+    issuer: NCCER
+    rung: 70
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/welding
+    note: About this rung (pipe welding in four processes, stainless steel, aluminum plate and pipe). Proposal until the issuer or a maintainer confirms.
+  - credential: Registered apprenticeship in a welding trade, completed (journeyperson), such as UA pipefitter or welder, ironworker or boilermaker
+    issuer: U.S. Department of Labor and state apprenticeship agencies; United Association, Ironworkers and Boilermakers training programs
+    rung: 80
+    url: https://www.apprenticeship.gov/
+    note: About this rung on completion, with current pipe or structural qualifications. Proposal until a maintainer confirms.
+  - credential: UA apprenticeship, completed
+    issuer: United Association
+    rung: 80
+    url: https://ua.org/training/
+    note: About this rung on completion. Proposal until a maintainer confirms.
+  - credential: AWS Certified Associate Welding Inspector (CAWI)
+    issuer: American Welding Society
+    rung: 90
+    url: https://www.aws.org/certification-and-education/professional-certification/certified-associate-welding-inspector/
+    note: About this rung for inspection knowledge, alongside lead work. AWS asks for two years of work experience with a high school diploma (less with welding or technical study), a vision test and the same three exams as CWI, so it can be held well before rung 90 and is a supporting sign, not the marker of the rung. Proposal until the issuer or a maintainer confirms.
+  - credential: AWS Certified Welding Supervisor (CWS)
+    issuer: American Welding Society
+    rung: 90
+    url: https://www.aws.org/certification-and-education/professional-certification/certified-welding-supervisor/
+    note: About this rung for leading welding work. AWS asks for three years of practical welding experience (teaching can count for part of it) and an exam; formal training is recommended, not required. Proposal until the issuer or a maintainer confirms.
+  - credential: OSHA 30-Hour General Industry or Construction card
+    issuer: U.S. Department of Labor, OSHA
+    rung: 90
+    url: https://www.osha.gov/training/outreach
+    note: About this rung for safety knowledge (aimed at workers with some safety responsibility). Proposal until a maintainer confirms.
+  - credential: Fundamentals of Crew Leadership
+    issuer: NCCER
+    rung: 90
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/fundamentals-of-crew-leadership
+    note: About this rung (for new crew leaders and foremen). Proposal until a maintainer confirms.
+  - credential: AWS Certified Welding Inspector (CWI)
+    issuer: American Welding Society
+    rung: 100
+    url: https://www.aws.org/certification-and-education/professional-certification/certified-welding-inspector/
+    note: About this rung. AWS requires welding-based work experience on top of education (five years with a high school diploma, four with trade courses), a vision test and a three-part exam, so a welder who starts welding work straight after high school can hold it by the master-level age the scale assumes, but only just. CWI tests inspection, not welding skill, so the rung may be met in skill before the credential (as with the master licenses in Plumbing and Electrical Trade), and holding CWI alone does not show rung 100. Proposal until the issuer or a maintainer confirms.
+  - credential: AWS Certified Welding Educator (CWE)
+    issuer: American Welding Society
+    rung: 100
+    url: https://www.aws.org/certification-and-education/professional-certification/certified-welding-educator/
+    note: About this rung for teaching, alongside master welding skill. AWS asks for a high school diploma, a welding training program or equal education, five years in a role tied to welding codes or standards, and two of the three CWI exams (not the code book exam), so like CWI it may come just after the rung is met in skill. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Welding merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/welding/
+    used_for: rungs 15 to 35 (hazards and first aid, protective gear and equipment care, how welding makes heat, cutting methods, set-up approved by a counselor, first beads and joints); no wording reused
+  - title: SENSE welding education standards, Levels I and II
+    publisher: American Welding Society
+    url: https://www.aws.org/educators/sense/
+    used_for: rungs 30 to 70 (Level I entry-welder modules at 50, Level II advanced modules at 70)
+  - title: Certification and education
+    publisher: American Welding Society
+    url: https://www.aws.org/certification-and-education/
+    used_for: the AWS certification list (CW, CAWI, CWI, SCWI, CWS, CWE, CWENG) for rungs 60 to 100 and Beyond 100
+  - title: Education resources (Careers in Welding, apprenticeship, SkillsUSA and WorldSkills competitions)
+    publisher: American Welding Society
+    url: https://www.aws.org/certification-and-education/education/
+    used_for: youth and student pathways at rungs 5 to 50
+  - title: Certified Welder Program
+    publisher: American Welding Society
+    url: https://www.aws.org/certification-and-education/professional-certification/certified-welder-program/
+    used_for: rung 60 (performance test to a procedure at an Accredited Test Facility, judged by a CWI, kept current by continuity records)
+  - title: Certified Welding Inspector
+    publisher: American Welding Society
+    url: https://www.aws.org/certification-and-education/professional-certification/certified-welding-inspector/
+    used_for: rungs 90 and 100 (experience requirement by education, vision test, three-part exam)
+  - title: Welding curriculum, Levels 1 to 4
+    publisher: NCCER
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/welding
+    used_for: rungs 45 to 70 (module topics by level); module names cited only
+  - title: Welders, Cutters, Solderers, and Brazers (51-4121.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/51-4121.00
+    used_for: "rungs 50 to 80 (core tasks: safe practice, inspecting and measuring work, welding in all positions, choosing filler and settings)"
+  - title: Welders, Cutters, Solderers, and Brazers, Occupational Outlook Handbook
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/production/welders-cutters-solderers-and-brazers.htm
+    used_for: rungs 50 to 80 (training routes, certification and licensing, hazards of fumes, arc light, confined spaces and height)
+  - title: Welding, Cutting and Brazing safety topic
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/welding-cutting-brazing
+    used_for: Safety entries (fumes and gases, confined-space fires, the standards for general industry, maritime and construction)
+  - title: Jobs off limits for minors (hazardous occupations)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth-labor notes in Safety (power-driven metal-forming, punching and shearing machines; power saws including abrasive cutting discs; student-learner exemptions)
+  - title: "29 CFR 570.33, occupations closed to younger minors (Child Labor Regulation No. 3)"
+    publisher: U.S. Government Publishing Office, eCFR
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.33
+    used_for: youth-labor notes in Safety (manufacturing and processing work, power-driven machinery)
+  - title: Careers in Welding
+    publisher: American Welding Society Foundation
+    url: https://careersinwelding.com/
+    used_for: career exploration at rungs 0 to 20
+license: CC-BY-4.0

@@ -31,6 +31,7 @@ next:
 safety:
 - can_do: smoothie-making-4-hands-2
   why: A qualified adult (a parent, teacher or youth leader who knows the blender rules and has collected the group's allergies beforehand) is present for any group session; with several people, allergies and a running blender need a second pair of eyes.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

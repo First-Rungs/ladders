@@ -1,0 +1,173 @@
+id: ceramics
+name: Ceramics and Pottery
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: ceramics
+summary: >
+  Making things from clay and fire: from first pinch pots and coils, to sound
+  functional ware glazed and fired with an adult, to work on the wheel, glaze
+  testing and safe firing, to a mature body of functional or sculptural work
+  at the depth of an MFA in ceramics or a master potter who commands clay,
+  glaze and kiln from raw material to finished piece.
+why_it_matters: >
+  Clay is one of the oldest ways people make useful and meaningful things, and
+  it teaches patience, judgment and respect for materials. Factories, 3D clay
+  printers and AI tools now make forms and glazes on demand, so the potters who
+  matter know their materials and firings, judge what machines and AI produce,
+  make ware that is safe to eat from, and carry the craft on.
+who_masters:
+  summary: >
+    People who master ceramics tend to try new forms and glazes, ask why a
+    firing turned out as it did, and keep going when the kiln undoes a week of
+    work. The day is largely hands-on making with clay, glaze and fire, and the
+    work rewards achievement and the freedom to run one's own studio. These
+    habits are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 40 the learner fires a set of test tiles and chooses a glaze from the results, and at rung 80 formulates clay bodies and develops a body of work of their own.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 40 the learner explains what each main part of a glaze does, and at rung 60 calculates and adjusts a glaze with a unity formula.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 15 the learner accepts a piece that came out differently and names what to try next, and at rung 30 traces a crack, warp or run to its likely cause and changes one thing on the next piece.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner judges a piece by a fair judge's checks, such as a level base, a clean foot and even glaze, and at rung 70 makes a production run of one form to a consistent size and finish.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: At rung 50 the learner keeps a regular studio routine for months without a class or assignment.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-1012.00, 51-9195.05, 27-1013.00, 25-1121.00, 27-1021.00, 17-2131.00]
+workforce_entry:
+  rung: 70
+  roles: ["pottery studio assistant", "apprentice potter"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is where the learner can work as a studio assistant or apprentice, mixing clay, maintaining wheels and kilns and making consistent production ware. Developing clays, glazes and a resolved body of work is rung 80."
+scope: >
+  Ceramics and pottery as studio craft and art: hand-building (pinch, coil and
+  slab), wheel throwing and trimming, clay bodies, drying and reclaiming,
+  surface and glazing, kiln firing (electric first, then gas, raku, soda, salt
+  and wood), molds and slip casting, studio health and safety, food-safe ware,
+  functional and sculptural work, and showing, selling and teaching. The
+  potter's wheel is covered in more detail by the Wheel Throwing skill ladder,
+  which counts toward this one. Industrial and technical ceramics (refractories,
+  engineered ceramics, ceramic engineering) are named only as a pointer to
+  Materials Engineering; glass belongs to Glassworking; figurative and
+  mixed-material sculpture to Sculpture; polymer clay, which is baked rather
+  than fired, to Polymer Clay; the study of ceramics in the past to Art History
+  and Archaeology.
+  Beyond 100 (a note, not a rung): long-term residencies such as the Archie
+  Bray Foundation's, years of solo exhibitions and work in museum collections,
+  NCECA fellowships and honors, teaching ceramics at college level, and
+  decades of training apprentices in a working pottery.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Ceramics project exhibit, judged at a county fair
+    issuer: 4-H (Cooperative Extension; example, Colorado State University Extension)
+    rung: 20
+    url: https://co4h.colostate.edu/4h-project/4-h-ceramics-project
+    note: About rungs 15 to 30, depending on the unit (hand-building and underglazes sit lower; glazing, wheel and molds higher) and the judging. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Pottery merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/pottery
+    note: About this rung (safe use of tools and materials, pottery terms from greenware to cone, decorated and glazed pieces, a pottery career), placed just past the rung 25 Safety Gate; the badge does not itself require the wheel, so it may be earned from about rung 20. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Scholastic Art & Writing Awards, Ceramics & Glass (regional Gold Key)
+    issuer: Alliance for Young Artists & Writers
+    rung: 60
+    url: https://www.artandwriting.org/awards/how-to-enter/categories/
+    note: About rungs 55 to 65; a national medal reads closer to 70. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: YoungArts award in Visual Arts (ceramic work)
+    issuer: National YoungArts Foundation
+    rung: 70
+    url: https://youngarts.org/discipline/visual-arts/
+    note: About this rung, the same placement as on Drawing and Painting. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Selection for the NCECA Juried Student Exhibition
+    issuer: National Council on Education for the Ceramic Arts (NCECA)
+    rung: 80
+    url: https://nceca.net/about-us
+    note: About this rung (a national juried show of student ceramic work, most often from BFA and MFA students). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: MFA in ceramics
+    issuer: Accredited art schools and universities (examples, Alfred University and the New York State College of Ceramics; Cranbrook Academy of Art)
+    rung: 100
+    url: https://alfred.edu/academics/graduate-programs/ceramic-art.cfm
+    note: About this rung (a two-year studio degree ending in a thesis exhibition and a defense of the work). Proposal until a maintainer confirms.
+sources:
+  - title: MFA in Ceramic Art
+    publisher: Alfred University, School of Art and Design and New York State College of Ceramics
+    url: https://alfred.edu/academics/graduate-programs/ceramic-art.cfm
+    used_for: defining rung 100 (a two-year funded studio MFA across functional pottery to installation, ending in a thesis exhibition and an articulated defense of the work's premise)
+  - title: MFA in Ceramics
+    publisher: Cranbrook Academy of Art
+    url: https://cranbrookart.edu/programs/ceramics/
+    used_for: rungs 80 to 100 (rigorous studio practice, weekly critique, shared upkeep of kilns and clay, a materials lab for clay and glaze formulation, digital tools beside gas and electric kilns)
+  - title: Ceramics studio
+    publisher: Penn State School of Visual Arts
+    url: https://arts.psu.edu/facilities/sova-ceramics-studio
+    used_for: rungs 40 to 90 (the range of electric, gas, wood and salt kilns, glaze room and spray booth a university program uses; kilns built by faculty and students)
+  - title: About NCECA
+    publisher: National Council on Education for the Ceramic Arts
+    url: https://nceca.net/about-us
+    used_for: rungs 80 to 100 and Beyond 100 (the professional body; annual conference, Juried Student Exhibition, fellowships)
+  - title: Long-term residencies
+    publisher: Archie Bray Foundation for the Ceramic Arts
+    url: https://archiebray.org/residencies/long-term-residencies/
+    used_for: rung 90 and Beyond 100 (one- to two-year fellowships to produce and exhibit a substantial body of work in a ceramics community)
+  - title: Clay studio
+    publisher: Penland School of Craft
+    url: https://penland.org/about/studios/clay-studio
+    used_for: rungs 50 to 90 (craft-school workshops; wood, soda, salt, gas, raku and electric kilns)
+  - title: Student Craft Institute, Haystack Mountain School of Crafts
+    publisher: Maine Arts Commission
+    url: https://mainearts.maine.gov/postings/blogs/detail/Maine-Students-from-Sixty-Four-High-Schools-Attend-2025-Student-Craft-Institute
+    used_for: rung 60 (a residential craft program for high school students)
+  - title: Pottery merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/pottery
+    used_for: placing the badge at rung 30 (tool and material safety, terms from greenware to pyrometric cone, decorating and glazing, a pottery career); cited, never copied
+  - title: 4-H Ceramics project
+    publisher: Colorado State University Extension
+    url: https://co4h.colostate.edu/4h-project/4-h-ceramics-project
+    used_for: rungs 0 to 30 (hand-building, underglazes, glazes, then sculpture, wheel and molds; fair judging criteria; food-safe glaze choice)
+  - title: 4-H Visual Arts, Clay project
+    publisher: University of Illinois Extension
+    url: https://4h.extension.illinois.edu/ways-participate/projects/visual-arts-clay
+    used_for: rungs 0 to 30 (pinch and coil at beginner, clay types and underglaze at intermediate, the wheel and sgraffito at advanced)
+  - title: Silica safety, pottery and ceramics
+    publisher: Asbestos and Silica Safety and Eradication Agency (Australia)
+    url: https://www.asbestossafety.gov.au/silicasafety/about-silica/practical-guidance/pottery-and-ceramics
+    used_for: rungs 0 to 25 (no dry sanding or sweeping, damp sponging, slaking dry scraps, wet mopping, studio clothing and laundry, clean smocks in schools)
+  - title: Arts safety, ceramics
+    publisher: University of Utah, Environmental Health and Safety
+    url: https://www.ehs.utah.edu/guidelines/arts-safety-ceramics/
+    used_for: rungs 25 to 90 (silica and kaolin dust, toxic glaze materials, lead-free glazes, infrared eye protection, kiln fumes, raku outdoors, wheel strain)
+  - title: Respirable crystalline silica
+    publisher: Occupational Safety and Health Administration
+    url: https://www.osha.gov/silica-crystalline
+    used_for: rungs 25 and 70 (silica's health effects; workplace silica standards)
+  - title: Questions and answers on lead-glazed traditional pottery
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/environmental-contaminants-food/questions-and-answers-lead-glazed-traditional-pottery
+    used_for: rungs 25, 30 and 70 (lead leaching from glazes, testing, "not for food use" labels)
+  - title: Digitalfire Reference Library
+    publisher: Tony Hansen, Digitalfire
+    url: https://digitalfire.com/
+    used_for: rungs 40 to 80 (glaze chemistry, unity formulas, materials and test methods)
+license: CC-BY-4.0

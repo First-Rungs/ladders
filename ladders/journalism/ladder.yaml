@@ -1,0 +1,148 @@
+id: journalism
+name: Journalism
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: journalism
+summary: >
+  Finding out what is true and telling the public about it: from telling who,
+  what and where about something that happened, to quoting people exactly and
+  writing a short news story, to reporting on deadline and covering a beat for
+  student media, to editing and investigating, reporting for professional
+  newsrooms, and leading investigations and newsrooms at master level.
+why_it_matters: >
+  People need accurate, fair information to run their families, towns and
+  countries. Anyone can now publish, and AI tools can produce convincing text,
+  images and video in seconds, so the people who matter are the ones who can
+  go and find out, check what is real, treat the people in a story fairly and
+  stand behind what they publish.
+who_masters:
+  summary: >
+    People who master journalism tend to look for new angles on a story,
+    reach out to many kinds of people, start reporting before anyone assigns
+    it, and check each fact before it is published. The work rewards
+    independence and achievement and fills the day with asking questions,
+    finding records, writing on deadline and deciding what the public needs
+    to know. These habits are built on the rungs through practice, not given
+    at the start.
+  habits:
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: The learner asks a family member three questions at rung 5, interviews a neighbour for an exact quote at rung 15, and builds a source list on a beat at rung 40.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 25 the learner tells a story as a feature and a news photo, at rung 30 helps make an audio, video or photo story, and by rung 80 reports across text, audio, video and data.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: From rung 40 the learner covers a beat and produces regular stories, and at rung 50 digs into documents and public records for an in-depth story.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 30 the learner checks whether a viral post is real before reporting it, and at rung 70 reports breaking news as facts arrive, filing clean copy on deadline.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner checks one fact with a second source at rung 20, checks quotes against a recording at rung 40, and edits others' stories for accuracy and style at rung 50.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-3023.00, 27-3041.00, 27-3011.00, 27-4021.00, 27-3031.00, 27-2012.00]
+workforce_entry:
+  rung: 80
+  roles: ["reporter", "news assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 80, Works as an entry-level journalist, is the level of a new reporter on a professional staff, reporting across formats at the level of an accredited journalism graduate. Daily reporting under an editor for a college or community outlet is rung 70, and leading investigations and editing others is rung 90."
+scope: >
+  Reporting and writing the news across print, web, audio and video: asking
+  questions and interviewing, facts and opinions, leads, quotes and
+  attribution, news, features and captions, verification of online claims,
+  ethics (truth, minimising harm, independence, accountability), beats and
+  sources, house style, documents, data and public records, editing,
+  corrections, press law (libel, privacy, recording, open records, student
+  press rights), newsroom leadership, the business of news and the responsible
+  use of AI tools. Writing well in general belongs to Writing; producing
+  audio and podcasts belongs to Broadcasting and Podcasting; news photography
+  belongs to Photography and a later Photojournalism ladder; interviewing is
+  also its own skill ladder, Interviewing, which counts toward rungs here.
+  Beyond 100 (a note, not a rung): a long career of work that changes public
+  understanding, leadership of whole newsrooms, and recognition through the
+  field's highest honours.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [writing]
+  feeds: [interviewing, broadcasting-and-podcasting, oral-history, photojournalism]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Journalism merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/journalism/
+    note: About this rung (news literacy, writing a news story and a feature, a broadcast or photo story, a newsroom visit or talk, careers). The Writing ladder places the same badge at 50 on its own scale, where it measures general writing; here it measures the start of reporting. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Quill and Scroll Writing, Visual, Multimedia Contest, placing (first to third place)
+    issuer: Quill and Scroll
+    rung: 60
+    url: https://quillandscroll.org/writing-visual-multimedia-contest
+    note: About this rung; an annual contest for published student work in writing, photo and multimedia, entered by the school's adviser, with middle school categories. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: NSPA Individual Awards (such as Story of the Year), placing
+    issuer: National Scholastic Press Association
+    rung: 60
+    url: https://studentpress.org/nspa/awards/
+    note: About this rung; matches the top of high school student media. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in journalism from an ACEJMC-accredited program
+    issuer: Accredited colleges and universities
+    rung: 80
+    url: https://journalism.ku.edu/acejmc-accreditation
+    note: About this rung for a strong graduate with clips, matching the professional bachelor's placement on Photography and Broadcasting and Podcasting. Proposal until a maintainer confirms.
+  - credential: Master of Science in journalism
+    issuer: Columbia Journalism School (one example of many)
+    rung: 90
+    url: https://journalism.columbia.edu/ms-degree
+    note: About this rung for a strong graduate; rung 100 adds years of practice, a body of work and leadership. Proposal until a maintainer confirms.
+sources:
+  - title: SPJ Code of Ethics
+    publisher: Society of Professional Journalists
+    url: https://www.spj.org/ethicscode.asp
+    used_for: the ethics strand (seek truth and report it, minimise harm, act independently, be accountable and transparent) from rung 25 to 100 (cited, never copied)
+  - title: ACEJMC accreditation, professional values and competencies
+    publisher: University of Kansas, William Allen White School of Journalism and Mass Communications
+    url: https://journalism.ku.edu/acejmc-accreditation
+    used_for: defining rung 80 (law, ethics, diversity, research, writing, data, critical evaluation and technology at the level of an accredited bachelor's program)
+  - title: Master of Science degree
+    publisher: Columbia Journalism School
+    url: https://journalism.columbia.edu/ms-degree
+    used_for: defining rungs 90 and 100 (reporting, investigative techniques and the master's project)
+  - title: Journalism merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/journalism/
+    used_for: placing the badge at rung 30 and shaping rungs 15 to 30
+  - title: National Scholastic Press Association awards
+    publisher: National Scholastic Press Association
+    url: https://studentpress.org/nspa/awards/
+    used_for: the student media award level at rung 60
+  - title: Writing, Visual, Multimedia Contest
+    publisher: Quill and Scroll
+    url: https://quillandscroll.org/writing-visual-multimedia-contest
+    used_for: the student contest level at rung 60
+  - title: Libel and invasion of privacy, and knowledge base
+    publisher: Student Press Law Center
+    url: https://splc.org/libel-privacy-invasion/
+    used_for: press law for student journalists at rungs 40 and 50
+  - title: Reporter's Recording Guide
+    publisher: Reporters Committee for Freedom of the Press
+    url: https://www.rcfp.org/reporters-recording-guide/
+    used_for: consent to record at rung 40
+  - title: Checkology
+    publisher: News Literacy Project
+    url: https://www.checkology.org/
+    used_for: fact, opinion and advertising, and verification, at rungs 10 to 30
+  - title: Journalism Education Association
+    publisher: Journalism Education Association
+    url: https://jea.org/
+    used_for: student media practice and advisers at rungs 20 to 60
+license: CC-BY-4.0

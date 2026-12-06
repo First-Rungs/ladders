@@ -1,0 +1,63 @@
+id: fly-fishing
+name: Fly Fishing
+kind: authored
+size: skill
+status: draft
+version: 1.0.1
+icon: fly-fishing
+summary: >
+  Fly fishing from a first look at a fly outfit, through casting to a target, reading water and insects, tying a simple fly, wading with a partner and releasing a catch, to planning and fishing a whole fly day with a second method. A second skill ladder toward Fishing and Angling, after the Fishing skill ladder.
+why_it_matters: >
+  Fly fishing teaches a learner to watch water, insects and fish closely, and to handle every catch with care. It is a pastime for a lifetime and a door into stream conservation.
+scope: >
+  Fly fishing for trout and panfish in fresh water with a single-hand fly outfit, as taught in a club or program clinic and a fly fishing merit badge: the parts of the outfit, overhead and roll casts as outcomes the instructor teaches, reading water and matching the hatch, tying a simple fly, wading shallow slow water with a partner, catch and release, and planning a day with a fly outfit and a second method. Rungs 1 to 3 are open to any learner with an adult or instructor; rung 4 and the top need the top rung of the Fishing skill ladder (Fish a Local Water), which brings the first catch, local fish, rules and the hook and knife gates. Finished together, the two skill ladders fully meet Fishing and Angling rung 20. The top rung also meets each can-do of Fishing and Angling rung 30, which the learner holds once they add the rung 25 boat or ice day with an adult. Saltwater, two-hand rods, boat and ice fishing, and guiding belong to the Fishing and Angling field ladder. Swimming and water competence belong to Swimming and Aquatics. Rescue skills are never taught here; they are learned in certified courses.
+rungs:
+- slug: fly-outfit
+  name: Meet the Fly Outfit
+- slug: cast-to-a-target
+  name: Cast to a Target
+- slug: read-the-water-and-hatch
+  name: Read the Water and the Hatch
+- slug: wade-and-release
+  name: Wade Safely and Release the Catch
+- slug: plan-a-fly-day
+  name: Plan and Fish a Fly Day
+counts_toward:
+- ladder: fishing-and-angling
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - fishing
+  feeds: []
+entry_prerequisites:
+- ladder: fishing
+  rung: fish-a-local-water
+external_standard: null
+credential_crosswalk:
+- credential: Fly Fishing merit badge
+  issuer: Scouting America
+  rung: 3
+  url: https://www.scouting.org/merit-badges/fly-fishing/
+  note: "Calibration: this ladder counts toward Fishing and Angling 20, below the 30 at which that ladder lists the badge, because the field rungs are cumulative and rung 25 (a boat or ice day) is not part of this fly fishing ladder; the badge itself has no boat or ice requirement. Opened in drafting and review. The badge covers safety and first aid for cuts, cold and heat, a balanced rod, line and leader, five rigging knots, the kinds of fly and tying at least two, overhead and roll casts for distance and accuracy, watching fish feed and matching the hatch, Leave No Trace and catch and release, local regulations, sportsmanship, catching and identifying a fish, and cleaning and cooking one where the rules allow. It covers rungs 1 to 3 and the catch, release and rules of rungs 4 and 5. It does not cover wading, the written plan, the log or the second method, so a mentor signs those off. Its requirement to explain removing a hook lodged in the arm is not a can-do here (the learner never removes a hook from a person). A proposal until Scouting America or a maintainer confirms it."
+sources:
+- title: Fly Fishing merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/fly-fishing/
+  used_for: the topics of rungs 1 to 5 (tackle, casting, flies and tying, insects, catch and release, rules and ethics; topics cited, never copied)
+- title: Youth education and youth fly fishing programs
+  publisher: Fly Fishers International
+  url: https://www.flyfishersinternational.org/Learn-About-Fly-Fishing/Youth-Education
+  used_for: loaner-gear and youth programs behind rung 1, and the youth topic links on reading water, basic casting, handling fish and knots (link titles only)
+- title: Casting education
+  publisher: Fly Fishers International
+  url: https://flyfishersinternational.org/Fly-Casting-Education/Casting-Education
+  used_for: instructor-led casting lessons and the certified Casting Instructor levels, cited as the place casting is taught at rung 2
+- title: Headwaters Youth Program
+  publisher: Trout Unlimited
+  url: https://www.tu.org/conservation/outreach-education/headwaters-youth-program/explore-watersheds
+  used_for: the stream and watershed programs that lead to rungs 3 and 4 (program names only)
+license: CC-BY-4.0

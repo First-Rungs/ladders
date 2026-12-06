@@ -1,0 +1,189 @@
+id: civics-and-government
+name: Civics and Government
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: civics-and-government
+summary: >
+  Understanding how people govern themselves and taking part well: from
+  knowing that groups make rules and vote on them, to explaining the branches
+  and levels of government, attending public meetings and checking facts, to
+  arguing from evidence in civic programs, taking part as an adult citizen,
+  and, at master level, analyzing policy and leading public work the way a
+  top graduate in public policy or public administration does.
+why_it_matters: >
+  Self-government only works when people understand it, can find the facts
+  and can disagree without contempt. AI tools can now produce convincing
+  claims and summaries in seconds, so a young person who can check sources,
+  weigh every side fairly and take part lawfully is needed in every community.
+who_masters:
+  summary: >
+    People who master civics and government tend to dig into how institutions
+    really work, take the lead in public work, reason calmly when the evidence
+    is incomplete and deal honestly with facts and with people of every view.
+    The work blends investigation with persuading, organizing and serving the
+    public, and it rewards achievement and independent judgment. These habits
+    grow through practice on the rungs, not as gifts.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 15 the learner helps run a fair vote in a class or club, and from rung 80 plans and runs a public engagement process and, at rung 90, leads a policy project across parties to a decision.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 20 the learner finds the answer to a question about government in a founding document, and at rung 40 traces an online claim to its original source and checks it.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 80 the learner evaluates a public program and names what else could explain the change, and at rung 100 says how confident the findings of a policy analysis are.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 30 the learner writes to an elected official's office and serves a local charity, and at rung 80 reaches people who are usually not heard in a public process.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 50 the learner corrects their own factual mistake in front of others, and at rung 90 never misstates data, even under pressure.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [11-1031.00, 19-3094.00, 23-1011.00, 11-9151.00, 27-3031.00, 19-3011.00]
+workforce_entry:
+  rung: 70
+  roles: ["legislative aide", "policy assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is entry-level public-service work at the level of a political science or public policy graduate, or an intern or junior staff member in a legislature or agency. The core work of a policy analyst or public administrator is rung 80."
+scope: >
+  How government and public institutions work and how people take part in
+  them: rules and laws, rights and responsibilities, the branches and levels
+  of government, founding documents, elections and voting, legislatures,
+  agencies, budgets and regulations, courts as institutions, public meetings
+  and public comment, volunteering and nonpartisan civic roles, news and
+  source checking about public questions, civil discourse, comparative
+  government and international institutions, policy analysis and public
+  administration. United States government comes first, because this is a
+  US-centred standard; learners elsewhere use their own country's
+  constitution, institutions and civic programs at the same rungs.
+  Strict political neutrality: no can-do favours any party, candidate,
+  ideology or position, and no rung asks the learner to hold or share a
+  particular view. Mentors judge accuracy, fairness, reasoning and conduct,
+  never the side taken, and never ask how anyone votes.
+  Neighbouring ladders: Leadership (leading groups), Debate and Rhetoric
+  (competitive argument), Journalism (reporting the news), History (the
+  past), Law (legal practice), Running a Meeting and Citizenship (skill
+  ladders that count toward this one).
+  Beyond 100 (a note, not a rung): senior public leadership built over
+  years, such as directing an agency or legislative staff, leading major
+  reforms, or advising governments across countries.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [citizenship, running-a-meeting, leadership, debate-and-rhetoric, journalism, history]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Citizenship in the Community merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/citizenship-in-the-community/
+    note: About this rung (public meeting, a local issue, work with a local charity). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Citizenship in the Nation merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/citizenship-in-the-nation/
+    note: About this rung (Constitution, branches, founding documents, writing to a member of Congress). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Naturalization civics test (practice, passed in full)
+    issuer: U.S. Citizenship and Immigration Services
+    rung: 30
+    url: https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test
+    note: Knowledge only (head can-dos at rungs 10 to 30); not a credential issued to learners. Proposal until a maintainer confirms.
+  - credential: Citizenship in the World merit badge
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/citizenship-in-the-world/
+    note: About this rung (government types, international organizations, diplomacy). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP United States Government and Politics exam (passing score)
+    issuer: College Board
+    rung: 50
+    url: https://apcentral.collegeboard.org/courses/ap-united-states-government-and-politics
+    note: Head can-dos at rung 50. Proposal until the issuer or a maintainer confirms.
+  - credential: We the People simulated congressional hearing (high school level)
+    issuer: Center for Civic Education
+    rung: 50
+    url: https://www.civiced.org/we-the-people
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: The Congressional Award (medal levels)
+    issuer: The Congressional Award
+    rung: 60
+    url: https://www.congressionalaward.org/
+    note: Signals sustained voluntary public service, one strand of rungs 30 to 60; it does not test knowledge of government. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in political science, public policy or public administration
+    issuer: Accredited universities
+    rung: 70
+    url: https://www.naspaa.org/accreditation/standards-and-guidance
+    note: Knowledge depth for rung 70; the rung also needs the practice on its page. Proposal until a maintainer confirms.
+  - credential: Master of Public Administration (MPA) or Master of Public Policy (MPP), NASPAA-accredited program
+    issuer: Accredited universities (standards by NASPAA)
+    rung: 100
+    url: https://www.naspaa.org/accreditation/standards-and-guidance
+    note: About this rung for knowledge depth; rung 100 also needs the demonstrated practice on its page. Proposal until a maintainer confirms.
+sources:
+  - title: NASPAA Accreditation Standards (2024), universal required competencies
+    publisher: Network of Schools of Public Policy, Affairs, and Administration (NASPAA)
+    url: https://www.naspaa.org/doc/2024-standards
+    used_for: defining rung 100 (leading and managing in public governance, the policy process, analysis and evidence, a public service perspective, communicating with a diverse public); no wording reused
+  - title: Official standards and policies
+    publisher: NASPAA
+    url: https://www.naspaa.org/accreditation/standards-and-guidance/official-standards-policy
+    used_for: rungs 70 to 100 (accredited MPA and MPP programs as the master-level anchor)
+  - title: AP United States Government and Politics, course page
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-united-states-government-and-politics
+    used_for: rung 50 (units on foundations, branches, civil liberties and rights, beliefs, participation; skills of applying concepts and court decisions, data and source analysis, argument)
+  - title: Citizenship in the Community merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/citizenship-in-the-community/
+    used_for: rungs 25 and 30 (public meetings, a local issue, working with a local charity)
+  - title: Citizenship in the Nation merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/citizenship-in-the-nation/
+    used_for: rungs 20 and 30 (Constitution, branches, founding documents, contacting a representative)
+  - title: Citizenship in the World merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/citizenship-in-the-world/
+    used_for: rung 40 (government types, international organizations, diplomacy)
+  - title: Study for the test (naturalization civics test)
+    publisher: U.S. Citizenship and Immigration Services
+    url: https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test
+    used_for: rungs 10 to 30 (the civic knowledge expected of a new citizen)
+  - title: We the People, The Citizen and the Constitution
+    publisher: Center for Civic Education
+    url: https://www.civiced.org/we-the-people
+    used_for: rungs 15 and 50 (constitutional learning at three school levels; simulated hearings)
+  - title: iCivics
+    publisher: iCivics
+    url: https://www.icivics.org/
+    used_for: bottom rungs (nonpartisan civics games and lessons)
+  - title: CIRCLE, Center for Information and Research on Civic Learning and Engagement
+    publisher: Tufts University, Jonathan M. Tisch College of Civic Life
+    url: https://circle.tufts.edu/
+    used_for: background on young people's civic learning, voting and engagement (rungs 30 to 60, rung 80 engagement)
+  - title: Find and contact elected officials
+    publisher: USA.gov
+    url: https://www.usa.gov/elected-officials
+    used_for: rungs 20 and 30 (finding and contacting representatives at each level)
+  - title: Vote.gov
+    publisher: U.S. government
+    url: https://vote.gov/
+    used_for: rung 60 (registering and voting once eligible)
+  - title: The Congressional Award
+    publisher: The Congressional Award
+    url: https://www.congressionalaward.org/
+    used_for: rungs 30 to 60 (voluntary public service as a youth credential)
+  - title: Close Up Foundation
+    publisher: Close Up Foundation
+    url: https://www.closeup.org/
+    used_for: rung 50 (in-person civic programs in Washington, D.C.)
+license: CC-BY-4.0

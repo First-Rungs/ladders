@@ -1,0 +1,77 @@
+id: improv
+name: Improv
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: improv
+summary: >
+  Improvised theater without a script: listening and accepting a partner's
+  offers, setting up who, what and where from nothing, playing status and
+  short-form games, building a two-person scene with a beginning, middle and
+  end, performing for an audience, and thinking on one's feet when speaking.
+why_it_matters: >
+  Improv trains a young person to listen closely, accept other people's ideas
+  and build on them, recover from mistakes in public and speak clearly
+  without notes. These carry into acting, public speaking, teamwork and any
+  job where the plan changes in the middle of the work.
+scope: >
+  Improvised theater for live audiences, from warm-up games to short-form
+  games and two-person scenes, plus the use of improv skills when speaking
+  (taking questions, speaking on the spot). Scripted roles, memorizing lines,
+  stage areas and auditions belong to Theater Acting; prepared talks and
+  speeches belong to Public Speaking and Giving a Speech; one teller telling a
+  story belongs to Storytelling; long-form improv shows and teaching improv
+  sit past the top of this skill. Physical contact stays to simple touch
+  agreed by both partners before the scene; no slaps, pushes, lifts, falls or
+  play fighting.
+rungs:
+  - slug: yes-and
+    name: Yes, And
+  - slug: who-what-where
+    name: Who, What and Where
+  - slug: build-a-scene
+    name: Build a Scene
+  - slug: perform-and-think-on-your-feet
+    name: Perform and Think on Your Feet
+counts_toward:
+  - ladder: theater-acting
+    rung: 10
+  - ladder: public-speaking
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [theater-acting, public-speaking, storytelling]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Improvisation for the Theater (Viola Spolin)
+    publisher: Northwestern University Press (record on Open Library)
+    url: https://openlibrary.org/works/OL33003W
+    used_for: the theater-game approach behind rungs 1 to 3 (listening games, object work, the who, what and where of a scene, the ensemble acting as one); cited, never copied
+  - title: "Impro: Improvisation and the Theatre (Keith Johnstone, 1979)"
+    publisher: Open Library record
+    url: https://openlibrary.org/works/OL29969W
+    used_for: accepting and blocking offers (rung 1), status (rung 2) and building a scene from a partner's offers (rung 3); cited, never copied
+  - title: ComedySportz High School League
+    publisher: CSz Worldwide
+    url: https://www.cszworldwide.com/high-school-league
+    used_for: rung 4 (school teams play improv games for audiences, each school with an adult professional coach for the year, student leaders, returning players teaching new ones)
+  - title: High School Ensemble (ages 14 to 18), The Second City Training Center, Chicago
+    publisher: The Second City
+    url: https://secondcity.com/classes/chicago/improv/teen-ensemble-ages-14-18-chi
+    used_for: rungs 3 and 4 (ensemble work, scene building and performance-level improv games, ending in a performance for an audience)
+  - title: What is Applied Improvisation?
+    publisher: Applied Improvisation Network
+    url: https://www.appliedimprovisationnetwork.org/what-is-applied-improvisation
+    used_for: rung 4's use of improv skills outside the theater (the network defines applied improvisation as improv theater's principles, tools and mindsets used in non-theatrical settings)
+  - title: Theater Acting rungs 10 and 20, and Public Speaking rungs 10 and 20 (First Rungs)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/theater-acting/
+    used_for: calibrating counts_toward (every can-do of Theater Acting 10 and Public Speaking 10 is met; rung 20 of each asks for scripts, lines or a factual report, which this ladder does not test)
+license: CC-BY-4.0

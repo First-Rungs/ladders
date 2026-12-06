@@ -1,0 +1,130 @@
+id: singing-basics
+name: Singing Basics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: voice-singing
+summary: >
+  Singing alone as a solo voice: posture and breath, matching pitch, finding
+  a comfortable range, clear words, a first song sung in tune from memory,
+  reading the staff and simple sight-singing, singing with a piano, guitar
+  or backing track, and, at the top, performing a song for others while
+  looking after the voice.
+why_it_matters: >
+  The voice is the one instrument every person carries, and a song sung in
+  tune is often the first music a young person makes. Apps can now show a
+  singer's pitch on a screen, generate a backing track or correct a recorded
+  note, so the singers who matter are the ones who hear and judge their own
+  pitch, tell a song's story to people in a room, and keep their voice
+  healthy.
+scope: >
+  Solo singing at the start: how the voice works and the signs of strain;
+  posture and a low, quiet breath; telling high from low and matching a
+  note or a short pattern; a comfortable range for now and keys that fit
+  it; a changing voice; clear diction; rhythms and a first song from
+  memory on the beat; the staff in the singer's clef, a major scale on
+  numbers or solfège and sight-singing a short melody from a starting note;
+  a made-up sung answer; a song's form and its entries; planned breaths;
+  songs in more than one style with a piano, guitar or backing track;
+  holding a melody in a round or against a second part; judging one's own
+  recordings, with a pitch-tracking app as a tool the learner directs; and
+  performing a prepared song from memory for a small audience, with a
+  microphone where the adult in charge has set one up. Singing in a choir
+  or vocal ensemble (blend, following a director, holding a harmony part
+  in a section, concert conduct as a member of a group) belongs to Choir
+  Singing; acting, dancing and singing in a show to Musical Theater;
+  graded voice study beyond the first grades to the Voice and Singing
+  field ladder, which this ladder counts toward, and instrument-neutral
+  performing to Music Performance. Writing songs belongs to Songwriting.
+  Running a sound system belongs to Audio and Music Production (its rung 35
+  live sound Safety Gate). Medical care of the voice is not taught here.
+  Safety: vocal care on every rung, written after the National Institute
+  on Deafness and Other Communication Disorders' voice care guidance (water,
+  rest, no singing over noise or while hoarse, a doctor for hoarseness),
+  with a gentle warm-up shown by a teacher and stopping to tell a teacher
+  when singing hurts; range is never forced and a changing voice
+  is treated as normal, after an open voice pedagogy textbook; safe
+  listening with headphones and backing tracks (WHO guidance). While a
+  minor, the learner sings for an audience only at a school, family, youth or
+  community event with a responsible adult in charge, who, or
+  someone signed off at Audio and Music Production rung 35, sets up any
+  microphone and sound system and its level limit; the learner runs a
+  sound system only after their own rung 35 sign-off. No separate Safety
+  Gate.
+rungs:
+  - slug: posture-breath-and-pitch
+    name: Posture, Breath and Matching Pitch
+  - slug: range-diction-and-a-first-song
+    name: Comfortable Range, Clear Words and a First Song
+  - slug: reading-and-sight-singing
+    name: Reading the Staff and Sight-Singing
+  - slug: singing-with-accompaniment
+    name: Singing with Accompaniment and Holding a Part
+  - slug: performing-a-song
+    name: Performing a Song for Others
+counts_toward:
+  - ladder: voice-singing
+    rung: 20
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [voice-singing, music-performance, choir-singing, musical-theater]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Voice and Singing (reference field ladder), scope and rungs 10 to 30, and its review
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/voice-singing
+    used_for: choosing counts_toward (rung 20, where RCM Levels 1 and 2 and Grades 1 and 2 of ABRSM Singing, Trinity Singing, Trinity Rock & Pop and RSL sit), read by its rung summary through one route, as in the Guitar Chords, Bass Guitar and Drum Kit Basics reviews; the vocal care, range and changing-voice wording
+  - title: Music Performance (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: checking that the ladder meets every can-do of rungs 0, 10 and 20 whole, and that rung 30 is not met
+  - title: Choir Singing (skill ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/choir-singing
+    used_for: drawing the line between solo and ensemble singing so the two ladders do not overlap
+  - title: New Singing syllabus
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/singing/new-singing-syllabus
+    used_for: the range of the Trinity Singing grades (Initial to Grade 8) and their song styles (classical, musical theater, film, folk and contemporary songs), behind the two-styles can-do on rung 4, and Grade 1 for the rung 5 credential (the page lists repertoire only, not the other tests); grade names only, no syllabus text used
+  - title: Rock & Pop
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/rock-and-pop
+    used_for: Rock & Pop vocals (listed on this page) as a parallel route at the same grades, as on Voice and Singing; the page does not itself describe the backing tracks
+  - title: Voice Syllabus, 2025 edition
+    publisher: The Royal Conservatory of Music
+    url: https://rcmusic-kentico-cdn.s3.amazonaws.com/rcm/media/main/documents/examinations/syllabi/rcm-voice-syllabus-2025-edition.pdf
+    used_for: the RCM Voice Syllabus (2025 edition); Level 1's exam (three songs, technical tests, ear tests and sight-singing) checked for the rung 5 credential, and linked for learners
+  - title: Taking Care of Your Voice
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://www.nidcd.nih.gov/health/taking-care-your-voice
+    used_for: the vocal care notes (water, rest, not singing when hoarse or tired, not talking or singing over noise, supporting the voice with breath, seeing a doctor about hoarseness); the warm-up note is general teaching practice, not from this page
+  - title: Vocal Techniques for the Instrumentalist, chapter 9, Adolescent Singers (Amy Rosine, edited by Sandra Mosteller; open textbook, CC BY-NC 4.0)
+    publisher: New Prairie Press, Kansas State University Libraries
+    url: https://kstatelibraries.pressbooks.pub/vocal-techniques/?p=32
+    used_for: the range and changing-voice notes (voice change in every young singer is normal; a comfortable range and moderate volume; range widened only once basics are steady; no forced belting); summarized in First Rungs' own words
+  - title: Find a Teacher
+    publisher: National Association of Teachers of Singing (NATS)
+    url: https://www.nats.org/cgi/page.cgi/find_teacher.html
+    used_for: a public directory of member singing teachers, listed under ways to learn
+  - title: WHO global standard for safe listening venues and events (news release)
+    publisher: World Health Organization
+    url: https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss
+    used_for: safe listening with backing tracks and headphones, and the level limit the adult in charge sets for any sound system (as on Bass Guitar)
+  - title: Audio and Music Production (field ladder), rung 35
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/audio-production
+    used_for: the live sound Safety Gate that governs any microphone and sound system the learner sings through
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: a youth program a learner may use while climbing (cited as Scouting America's; not a title of this ladder); Voice and Singing places it at rung 30, above this ladder's top
+license: CC-BY-4.0

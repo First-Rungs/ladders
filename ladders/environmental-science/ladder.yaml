@@ -1,0 +1,206 @@
+id: environmental-science
+name: Environmental Science
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: environmental-science
+summary: >
+  Understanding and measuring how air, water, soil, climate and people affect
+  one another, from noticing clean and dirty water, to testing water and air
+  with standard protocols, investigating local pollution and reading the
+  evidence for climate change, to carrying out and defending original
+  environmental research and weighing risk and policy evidence at the depth of
+  a master's degree in environmental science.
+why_it_matters: >
+  Clean air and water, safe soil and a stable climate decide how healthy and
+  secure a young person's community will be. Sensors, satellites and AI tools
+  now produce more environmental data than anyone can read; the environmental
+  scientists who matter are the ones who measure carefully, judge whether a
+  sensor, model or summary can be trusted, and explain risk honestly to the
+  people who live with it.
+who_masters:
+  summary: >
+    People who master environmental science tend to try new ways to measure a
+    problem, dig into how air, water, soil and people affect one another, and
+    weigh evidence that is often incomplete. The work moves between field
+    sites, the lab and the data, and it rewards achievement and work that
+    changes from one site and season to the next. These habits are built on the
+    rungs, from a schoolyard litter count to defending original environmental
+    research, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner plans a several-week investigation comparing two or more sites, and at rung 50 designs an original investigation with comparison sites or controls.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 30 the learner checks a claim about pollution or climate against an agency, museum or university source, and at rung 50 checks an AI-written explanation line by line and says what it left out.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 20 the learner points out a reading that looks wrong and suggests what might explain it without deleting it, and at rung 50 explains how confident scientists are in each expected effect of climate change.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 20 the learner follows a published monitoring protocol with repeat readings, and at rung 60 runs field and lab measurements with blanks, duplicates and calibration.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 25 the learner plans each sampling trip with their adult or leader and stops sampling when the water is fast, high or rising or when thunder is heard.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-2041.00, 19-4042.00, 17-2081.00, 19-2043.00, 19-1031.00]
+workforce_entry:
+  rung: 70
+  roles: ["environmental science technician", "environmental field technician"]
+  basis:
+    method: job-data
+    note: "Environmental science technicians, who sample and test air, water and soil under a scientist's direction, usually hold at least a two-year degree in an environmental or public health subject, so a first job in the field starts at rung 70, the upper years of the degree with supervised internship work. The role of environmental scientist asks for the full bachelor's degree at rung 80."
+    sources:
+      - title: "Environmental Science and Protection Technicians: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/life-physical-and-social-science/environmental-science-and-protection-technicians.htm#tab-4
+      - title: "Environmental Scientists and Specialists: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/life-physical-and-social-science/environmental-scientists-and-specialists.htm#tab-4
+scope: >
+  Environmental systems science. Five strands run through every rung:
+  measuring the environment (air, water and soil quality, community science
+  protocols, test kits, sensors and quality control), pollution and human
+  impact (sources, pathways and exposure; waste, water, energy and land use),
+  climate change science (the greenhouse effect, the lines of evidence,
+  projections and their confidence), data and maps (graphs, statistics, GIS
+  and remote sensing, code) and risk, justice and policy evidence (who bears
+  environmental burdens, how standards and laws use evidence, risk assessment,
+  ethics and honest communication). Neighbouring ladders: Conservation and
+  Natural Resources owns managing soil, water, rangeland, fish and wildlife
+  and stewardship work; Forestry owns forests; Ecology and Wildlife Biology
+  owns wildlife and ecological research; Meteorology owns the atmosphere,
+  forecasting and the physical basics of climate; Earth Science and Geology
+  owns the solid Earth and climate in deep time; Chemistry and Biology own
+  their sciences, which this ladder uses (listed under builds_on). The
+  Sustainability Practices skill ladder covers household measurement; its
+  five rungs together cover the can-dos of rung 10 here, but its top rung
+  alone does not, so it does not count toward this ladder. Scientific
+  Investigation feeds the investigation can-dos. The ladder takes no side in political debates; it
+  asks for evidence, fair statement of each side and honest uncertainty.
+  Rungs 0 to 30 have finer rungs at 5, 15 and 25 because most learners are
+  there. Rung 25 is a Safety Gate before the learner handles reagent test kits
+  themselves or samples with a monitoring group without a parent beside them
+  (Chemistry 25 and Swimming and Aquatics patterns). At no rung does the
+  learner enter or sample a contaminated site (a dump, spill, abandoned mine,
+  industrial outfall or posted area), wade into fast, deep, cold or flood
+  water, use lab chemicals or reagent kits at home while a minor, or pick up
+  needles, broken glass or other sharp or dirty litter. Hazardous waste site
+  work is for trained adults only (rungs 70 and above).
+  Beyond 100 (a note, not a rung): the Qualified Environmental Professional
+  credential of the Board for Global EHS Credentialing (a qualifying degree,
+  at least five years of professional environmental practice, the General
+  Environmental Science and QEP exams, and references), doctoral research
+  that opens a new question, and leading an agency program, a consultancy
+  practice or a research group.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [chemistry, biology, earth-science-and-geology, meteorology, mathematics]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Sustainability merit badge
+    issuer: Scouting America
+    rung: 10
+    url: https://www.scouting.org/merit-badges/sustainability/
+    note: About this rung (household water, energy, food and waste measured and explained). Matches where the Sustainability Practices skill ladder places it (it counts toward rung 10 of Conservation and Natural Resources). Page opened in review (topics only, such as water, food waste, community, energy, belongings and waste, careers); cited only, never copied, and not used as a rung or ladder name. A proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Environmental Science merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/environmental-science/
+    note: About this rung (pollution, observing and comparing places over time, simple experiments), the same rung Biology gives it. Not opened in this draft; cited only, never copied, and not used as a rung or ladder name. A proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Envirothon, state or provincial competition team
+    issuer: National Conservation Foundation
+    rung: 50
+    url: https://envirothon.org/
+    note: Teams work on aquatic ecology, forestry, soils and land use, wildlife and a current environmental issue, with an oral presentation. The same rung Conservation and Natural Resources and Ecology and Wildlife Biology give it. Cited from live ladders, not reopened. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: AP Environmental Science, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-environmental-science
+    note: A college-level course of nine units (ecosystems, biodiversity, populations, earth systems and resources, land and water use, energy, atmospheric pollution, aquatic and terrestrial pollution, global change) with science practices weighted toward environmental solutions and mathematical routines, taught with lab and field work (course page opened). Matches AP Biology and AP Chemistry at 60. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: NCF-Envirothon annual (international) competition team
+    issuer: National Conservation Foundation
+    rung: 60
+    url: https://envirothon.org/
+    note: The same rung Conservation and Natural Resources gives it. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in environmental science
+    issuer: Accredited universities
+    rung: 80
+    url: https://www.onetonline.org/link/summary/19-2041.00
+    note: With a capstone or senior thesis. Matches the bachelor's at 80 on Physics, Chemistry, Biology, Meteorology and Earth Science and Geology. The O*NET occupation page for environmental scientists and specialists (opened in review) places the work in Job Zone Four, where most jobs ask for a four-year bachelor's degree. A proposal until a maintainer confirms.
+  - credential: Environmental Professional In-Training (EPI), passing the General Environmental Science exam
+    issuer: Board for Global EHS Credentialing
+    rung: 80
+    url: https://gobgc.org/?p=30521
+    note: Open to seniors in, and graduates of, bachelor's programs in the physical, earth or natural sciences, engineering or mathematics with under five years of professional experience, with three references such as professors (page opened). It is the first step toward the Qualified Environmental Professional credential, which sits beyond 100. A proposal until a maintainer confirms.
+  - credential: Master's degree in environmental science (example learning outcomes, Iowa State University)
+    issuer: Accredited universities
+    rung: 100
+    url: https://www.enscigrad.iastate.edu/academics/ms-environmental-science
+    note: One example of master's outcomes (opened; identify and develop research problems, review the literature critically, analyse and interpret a wide range of environmental data, communicate to scientific and lay audiences; thesis research and a public presentation). Reaches 100 with demonstrated independent research. A proposal until a maintainer confirms.
+  - credential: Master's degree in environmental sciences and management (example learning objectives, Cal Poly)
+    issuer: Accredited universities
+    rung: 100
+    url: https://catalog.calpoly.edu/collegesandprograms/collegeofagriculturefoodenvironmentalsciences/naturalresourcesmanagementenvironmentalsciences/msenvironmentalsciencesmanagement
+    note: A second example (opened; research methods, a plan for a knowledge gap carried to completion as a thesis or professional project, applying science to managing environmental problems, ethical reasoning, and how environmental, economic and social systems interact). A proposal until a maintainer confirms.
+sources:
+  - title: M.S. in Environmental Science
+    publisher: Iowa State University, Environmental Science Graduate Program
+    url: https://www.enscigrad.iastate.edu/academics/ms-environmental-science
+    used_for: rungs 90 and 100, as one worked example of master's outcomes; cited, never copied
+  - title: MS in Environmental Sciences and Management, program learning objectives
+    publisher: California Polytechnic State University, San Luis Obispo
+    url: https://catalog.calpoly.edu/collegesandprograms/collegeofagriculturefoodenvironmentalsciences/naturalresourcesmanagementenvironmentalsciences/msenvironmentalsciencesmanagement
+    used_for: rungs 90 and 100, as a second worked example (ethics, applying science to management, social and economic systems)
+  - title: Applying for the Qualified Environmental Professional (QEP) credential
+    publisher: Board for Global EHS Credentialing
+    url: https://gobgc.org/applicants_qep
+    used_for: the Beyond 100 note (degree, five years of practice, General Environmental Science and QEP exams, references)
+  - title: Requirements to be eligible for the EPI
+    publisher: Board for Global EHS Credentialing
+    url: https://gobgc.org/?p=30521
+    used_for: rung 80 (the General Environmental Science exam for seniors and recent graduates)
+  - title: AP Environmental Science
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-environmental-science
+    used_for: rungs 40 to 60 (the nine units and the science practices, weighted toward environmental solutions and mathematical routines)
+  - title: HS-ESS3 Earth and Human Activity
+    publisher: Next Generation Science Standards (NGSS Lead States)
+    url: https://www.nextgenscience.org/dci-arrangement/hs-ess3-earth-and-human-activity
+    used_for: rungs 40 and 50 (resources and hazards shaping human life, energy and mineral designs weighed by costs and benefits, technologies that reduce human impact, climate data and models, Earth systems changed by human activity)
+  - title: Air Quality Index basics
+    publisher: AirNow (US Environmental Protection Agency and partners)
+    url: https://www.airnow.gov/aqi/aqi-basics/
+    used_for: rung 15 (the colour categories, the five pollutants and sensitive groups)
+  - title: Evidence of climate change
+    publisher: NASA Science
+    url: https://science.nasa.gov/climate-change/evidence/
+    used_for: rung 30 (the lines of evidence for current warming)
+  - title: Hazardous waste
+    publisher: Occupational Safety and Health Administration
+    url: https://www.osha.gov/hazardous-waste
+    used_for: safety entries at rungs 70 and 80 (hazardous waste work is covered by OSHA standards for general industry and construction)
+  - title: GLOBE Program
+    publisher: NASA and NOAA, with NSF
+    url: https://www.globe.gov/
+    used_for: rungs 15 to 25 (published hydrosphere and atmosphere protocols and community data); cited from live ladders, not reopened
+  - title: Environmental Science merit badge and Sustainability merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/environmental-science/
+    used_for: cross-check of the topics youth programs expect around rungs 10 to 30; not opened in this draft; cited only, never copied, and not used as a rung or ladder name
+  - title: Sustainability Practices (skill ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/sustainability-practices/
+    used_for: rung 10 restates household measurement can-dos from that skill ladder's five rungs (mapping in the dossier); its top rung alone does not meet rung 10, so it does not count toward this ladder
+license: CC-BY-4.0

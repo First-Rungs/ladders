@@ -1,0 +1,105 @@
+id: telescope-observing
+name: Telescope Observing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: astronomy
+summary: >
+  Observing the night sky with the eyes, binoculars and a small telescope,
+  from finding the Moon's phases and the first star patterns to setting up an
+  instrument, star-hopping with a chart to the Moon's craters, a planet and a
+  star cluster, keeping an honest observing log and following solar safety
+  every time.
+why_it_matters: >
+  The night sky is free, close to home and full of things a young person can
+  find with patience and a chart, and careful observing trains the habits of
+  every science: look closely, record honestly and explain what was seen.
+  Apps and go-to mounts can now point at any target; the observer who can
+  find it, judge what is really in the eyepiece and keep everyone safe from
+  the Sun is the one astronomy still needs.
+scope: >
+  Naked-eye, binocular and small-telescope observing of the night sky: Moon
+  phases and the turning sky explained with a Sun, Earth and Moon model;
+  constellations, bright stars and planets found with a planisphere, printed
+  star chart or planetarium app; dark adaptation and red light; setting up and
+  caring for binoculars and a small telescope (finder, eyepieces, lowest power
+  first, focus); star-hopping; an observing log with sketches; light pollution
+  and judging the darkness of one's own sky; star party manners; and solar
+  safety. It is the natural first step of the Astronomy field ladder and its
+  top rung meets every can-do of Astronomy rung 20. Observing the Sun through
+  a filtered telescope is not part of this ladder: it waits for the Astronomy
+  rung 35 Safety Gate. The Sun is never viewed through any optics here; it is
+  watched only with ISO 12312-2 eclipse glasses for the eyes alone or by
+  pinhole projection, with an adult. Astrophotography and image processing,
+  deep-sky observing programs, sky coordinates and the physics of stars belong
+  to Astronomy rungs 25 to 40 and to Photography.
+rungs:
+  - slug: naked-eye-sky
+    name: Naked-Eye Sky
+  - slug: binoculars-and-star-charts
+    name: Binoculars and Star Charts
+  - slug: setting-up-a-small-telescope
+    name: Setting Up a Small Telescope
+  - slug: observing-log-and-dark-skies
+    name: Observing Log and Dark Skies
+counts_toward:
+  - ladder: astronomy
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [astronomy]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Sky Puppy observing program (the League's introductory program for young observers)
+    issuer: Astronomical League
+    rung: 4
+    url: https://www.astroleague.org/sky-puppy-observing-program/
+    note: Open only to young observers (the program sets its own eligibility; League membership not required). Constellations found and drawn without aids, a set of binocular objects, the Milky Way and a guide star, a log with date, time and sky conditions, and a sketch of Jupiter's moons or a lunar crater, signed by a mentor or club officer. Matches the observing can-dos of the top rung, as Astronomy places it at rung 20; it does not show the explanation or light-pollution can-dos. A proposal until a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Sky Puppy observing program
+    publisher: Astronomical League
+    url: https://www.astroleague.org/sky-puppy-observing-program/
+    used_for: rungs 1, 2 and 4 (constellations without aids, binocular objects, an observing log with date, time and conditions, simple sketches, mentor sign-off)
+  - title: Observing programs
+    publisher: Astronomical League
+    url: https://www.astroleague.org/?p=8474
+    used_for: the range of naked-eye and binocular beginner programs (Constellation Hunter, Binocular Messier, Lunar) beyond the top rung
+  - title: Constellation Hunter, northern skies
+    publisher: Astronomical League
+    url: https://www.astroleague.org/constellation-hunter-program-northern-sky-observing/
+    used_for: rung 4 (a list of the constellations north of the ecliptic, which the observer can draw up with a planisphere)
+  - title: Universe Sampler observing program
+    publisher: Astronomical League
+    url: https://www.astroleague.org/files/obsclubs/UnivSampler/univsamp_print.pdf
+    used_for: rungs 3 and 4 (star-hopping without go-to locating; log elements); cited from the live Astronomy ladder, not reopened
+  - title: 'Binoculars: A Great First Telescope'
+    publisher: NASA Night Sky Network (NASA Science)
+    url: https://science.nasa.gov/solar-system/skywatching/night-sky-network/binoculars-a-great-first-telescope/
+    used_for: rung 2 (binoculars first, what the two numbers mean, steadying on a tripod, first targets such as the Moon's craters and the Pleiades)
+  - title: Skywatching
+    publisher: NASA Science
+    url: https://science.nasa.gov/skywatching/
+    used_for: rungs 1 to 4 (monthly What's Up guide, beginner tips, binocular and telescope pages, joining a club)
+  - title: Night Sky Network
+    publisher: NASA (managed by the Astronomical Society of the Pacific)
+    url: https://science.nasa.gov/skywatching/night-sky-network/
+    used_for: rungs 3 and 4 (clubs and public star parties as the place to try telescopes with experienced observers)
+  - title: Solar eclipse eye safety
+    publisher: American Astronomical Society
+    url: https://eclipse.aas.org/eye-safety
+    used_for: solar safety on every rung (ISO 12312-2 viewers for the eyes alone, never with optics; pinhole projection); cited from the live Astronomy ladder
+  - title: How to conduct a night sky quality survey
+    publisher: DarkSky International
+    url: https://darksky.org/resources/how-to-conduct-a-night-sky-quality-survey/
+    used_for: rung 4 (judging sky darkness); cited from the live Astronomy ladder
+  - title: Astronomy merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/astronomy/
+    used_for: cross-check of the youth range of observing topics; cited only, never copied, not used as a ladder or rung name and kept off the crosswalk (cited from the live Astronomy ladder, not reopened)
+license: CC-BY-4.0

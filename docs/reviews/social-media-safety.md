@@ -1,0 +1,45 @@
+# Review: Social Media Safety 1.0.0 (skill ladder)
+
+Reviewed by the Independent Review (did not write the draft). Pull request #320, branch `parallel-10/social-media-safety`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm test` (0 failures), `npm run check` (240 ladders, all checks passed) and `node site/build.mjs` (240 ladders, 1930 rung pages) pass before and after the fixes. `api/_ladders.js` is unchanged.
+2. **Format.** Four named rungs (Share with Care → Strangers and Settings → Kind and Balanced → Help Others Stay Safe); 16 can-dos (4 on each rung), head, hands and heart on every rung. IDs use the rung order (`social-media-safety-2-head-2`). Every can-do starts with "Can", is a yes/no observable act and has a mentor check. No ages, percentages, points, "kid(s)", Patrol Family idiom or hype words; the standard says "the learner". Required headings present. `icon: digital-content-creation` reuses the parent field's icon.
+3. **Rung logic.** Sharing and private details → contact, settings and warning signs → attention, checking what is real and standing up for others → teaching others. Each is a real step, and the top is an Explore-zone taster that fits the 0 to 100 scale.
+4. **Sources.** Six pages opened. NetSmartz: real, NCMEC's online safety education program, with lessons on social media, online enticement, sextortion and cyberbullying for young learners and families. NCMEC sextortion page: real; titled "Sextortion" (fixed); its advice and warning signs are checked below. Take It Down: real, run by NCMEC, for nude or sexual images taken of someone while a minor; it shares digital fingerprints with participating platforms so they can stop the spread, rather than removing images itself (wording fixed). Surgeon General "Social Media and Youth Mental Health": real; the landing page covers family media plans, tech-free zones and balancing online and offline time, not design features or sleep (source note fixed; the full advisory document was not opened, so its detail is unverified here). APA "Health advisory on social media use in adolescence": real; covers likes, recommended content and endless scrolling, sleep and use near bedtime, adult monitoring and coaching in early adolescence, cyberbullying and social media literacy (source note made specific). StopBullying.gov "What Is Cyberbullying": real; defines cyberbullying, where it happens and why it lasts, but gives no advice on saving evidence or supporting a target (source note fixed; that advice rests on Common Sense Education). Common Sense Education, Be Internet Awesome and Free Music Archive are already live in other ladders and were not reopened (unverified here).
+5. **Originality.** No outside text is copied or closely reworded. Rung 4 heart-1 repeats Digital Content Creation 10 heart-1 on purpose, which is reuse of the standard's own wording.
+6. **Automation check.** Sound. Platforms now filter comments and flag suspicious messages; the ladder asks the learner to judge warning signs and decide to tell an adult, and to check whether an image may be AI-made.
+
+## Points checked hardest
+- **counts_toward Digital Content Creation 10: met after one fix.** DCC 10 asks that sharing travels and lasts (rung 1 head-1, met), a short piece planned on paper with what happens first, next and last, then made (rung 4 hands-1 asked only to "plan on paper", and allowed a poster, which has no sequence; fixed: it now plans first, next and last for a short guide or video), music and images used only with permission (rung 4 hands-1, met) and full name, school, address and face kept out of anything shared beyond the family (rung 4 heart-1, met word for word). `next` to DCC 15 is right.
+- **Overlap with Cyber Hygiene: reduced to a stated boundary (fixed).** Cyber Hygiene's Strong Sign-ins rung asks the learner to check an account's privacy settings and limit who sees profile, posts and location, and its scope names privacy settings. The draft's rung 1 hands-1 (set the account to friends or family only) and rung 2 hands-1 (turn off location sharing) duplicated it. Rung 1 hands-1 now has the learner go through their own profile and recent posts with a parent, remove private details and choose who sees each new post; rung 2 hands-1 now sets who can message, tag or add them. The scope says general account privacy settings belong to Cyber Hygiene and this ladder keeps to the social side. Passwords appear only in the list of private details; phishing and devices are not covered. Rung 4 hands-2 (helping someone review social settings) differs from Cyber Hygiene's rung 4 (passphrases, second sign-in step, updates).
+- **Grooming and sextortion against NCMEC guidance: accurate, made fuller (fixed).** The warning signs in rung 2 head-2 (flattery, gifts, requests for secrets or photos, a push to move to a private app) match NCMEC's list (building trust, quick requests for images, moving to another platform). The safety text said "keeps the messages" and "does not pay", which matches; it now also follows NCMEC in blocking the account without deleting the messages or the learner's profile, and in saying the learner is not to blame even after a choice they regret. Take It Down wording now matches what the service does. The text names no sexual content beyond "photos" and "images", and the sample-message mentor check is suitable for young learners; the mentor should choose mild samples.
+- **Wellbeing rung does not diagnose: confirmed, one addition.** Rung 3 builds habits, says it is not a check of anyone's mental health, and sends the learner to a trusted adult. WAVE-2.md asks wellbeing-adjacent rungs to say where a parent or caregiver goes for professional help; the safety text now names the learner's doctor or a school counsellor. 988 Suicide & Crisis Lifeline by call or text at 988 is correct for the United States.
+- **Account rules against Digital Content Creation 20 Safety: aligned (fixed).** DCC 20 requires an account made within the platform's sign-up rules, a parent-managed account below the minimum, and in every case a parent setting privacy, comment, message and spending controls. The draft left out comment controls and read as if the controls applied only to parent-managed accounts. Rungs 1 and 4 now carry the DCC 20 wording, and rung 2, whose hands can-do is shown on the learner's own account, now carries it too. No new Safety Gate: the ladder does not publish to the public, and publishing stays under the DCC 20 gate already held for Jordan.
+
+## Findings, ranked
+1. **Top rung did not fully meet DCC 10** (no first, next and last plan; a poster allowed). Fixed.
+2. **Overlap with Cyber Hygiene on privacy and location settings.** Fixed by reframing rung 1 hands-1 and rung 2 hands-1 and stating the boundary in the scope.
+3. **Account rule weaker than DCC 20** (comment controls; "in every case"; missing on rung 2). Fixed.
+4. **Sextortion safety text short of NCMEC's advice** (block but keep messages and profile; not the learner's fault). Fixed.
+5. **Rung 3 safety did not say where a parent goes for professional help** (WAVE-2.md note 8). Fixed.
+6. **Source titles and notes** (NCMEC sextortion page title; Take It Down does not remove images itself; Surgeon General page and StopBullying.gov page do not cover what the notes claimed). Fixed.
+7. **Spelling (minor, not changed).** "licence", "rumours", "counsellor"; no house rule yet.
+
+## Fixes made
+- `ladders/social-media-safety/rungs/share-with-care.md`: hands-1 reframed to a profile and post check; account rule aligned with DCC 20; summary, example and evidence updated; Be Internet Awesome title.
+- `ladders/social-media-safety/rungs/strangers-and-settings.md`: hands-1 sets who can message, tag or add the learner; sextortion safety text follows NCMEC; account rule added as a safety entry and in the Safety section; source titles; summary and evidence updated.
+- `ladders/social-media-safety/rungs/kind-and-balanced.md`: safety text names the learner's doctor or a school counsellor.
+- `ladders/social-media-safety/rungs/help-others-stay-safe.md`: hands-1 plans first, next and last for a guide or video; account rule aligned with DCC 20; Be Internet Awesome title.
+- `ladders/social-media-safety/ladder.yaml`: scope boundary with Cyber Hygiene; source title and notes corrected.
+- `ladders/social-media-safety/CHANGELOG.md`, `docs/dossiers/social-media-safety.md`: updated to match.
+
+## Follow-ups
+- Held for Jordan: no new gate. Publishing stays under the Digital Content Creation publishing-while-a-minor gate already held in `ops/parallel-200/wave2-batch-10.md`.
+- Consolidation pass: `feeds` back-link to `social-media-safety` on Digital Content Creation; ICON-MAP row `social-media-safety,digital-content-creation`.
+- Cyber Hygiene (another batch's ladder): its scope could name Social Media Safety as the home for contact, tagging and posting choices, so the boundary reads the same from both sides.
+
+## Ready to merge
+Yes, as a Draft, with the fixes above.

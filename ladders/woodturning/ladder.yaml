@@ -1,0 +1,89 @@
+id: woodturning
+name: Woodturning
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: woodturning
+summary: >
+  Shaping wood on a lathe safely and well: getting ready and checking the
+  lathe before every start, turning spindles such as tool handles, sharpening
+  gouges, turning a first bowl and a lidded box, and designing and turning a
+  piece of the learner's own that holds up to a turner's critique.
+why_it_matters: >
+  Turning teaches a young person to read wood, keep tools sharp and respect a
+  machine, and it turns a rough log into a bowl or a chair leg in an
+  afternoon. It is a first rung toward furniture making, and turning clubs
+  welcome beginners and pair them with experienced turners.
+scope: >
+  Wood lathe work at home, at school or in a turning club: lathe parts and
+  safety, the start-up check, spindle turning (beads, coves, tenons, handles,
+  pens), sharpening on a grinder with a jig, bowls on a faceplate or chuck,
+  end-grain lidded boxes, glue-ups and waste blocks, wood movement and drying,
+  finishing and dust control, and a self-designed piece. Every lathe can-do
+  sits behind the same Safety Gate as the lathe on Cabinetmaking and Furniture
+  rung 35, and bowl work is signed off on its own. Hollow forms, large or
+  green bowl blanks, off-center and segmented turning, metal spinning and
+  copy or CNC lathes are later work for the field ladder. Measuring, hand
+  sawing and joinery at the bench belong to Woodworking Basics; knife carving
+  to Wood Carving; casework and furniture to Cabinetmaking and Furniture.
+rungs:
+- slug: safe-at-the-lathe
+  name: Safe at the Lathe
+- slug: spindles
+  name: 'Spindles: Beads, Coves and Handles'
+- slug: sharpening-and-a-first-bowl
+  name: Sharpening and a First Bowl
+- slug: a-lidded-box
+  name: A Lidded Box and Glue-Ups
+- slug: your-own-design
+  name: A Turned Piece of Your Own Design
+counts_toward:
+- ladder: cabinetmaking-and-furniture
+  rung: 10
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - woodworking-basics
+  feeds:
+  - cabinetmaking-and-furniture
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Safety When Instructing
+  publisher: American Association of Woodturners
+  url: https://www.woodturner.org/common/Uploaded%20files/Safety/20200730Safey%20When%20Instructing.pdf
+  used_for: the Safe at the Lathe rung and every safety entry (face shield, no gloves or loose clothing, start-up checks, speeds, tool rest removed for sanding, the line of fire); cited, never copied
+- title: Woodturning Safety
+  publisher: American Association of Woodturners
+  url: https://www.woodturner.org/Woodturner/Resources/SAfety-MAterials/Safety.aspx
+  used_for: learning lathe procedures from an instructor, the manual and warning labels before turning
+- title: 'Students and Teachers: Turning to the Future'
+  publisher: American Association of Woodturners
+  url: https://www.woodturner.org/Woodturner/Students-and-Teachers/Students-and-Teachers.aspx
+  used_for: the youth and school pathway (teaching guides, student projects, safety resources, Woodturning FUNdamentals)
+- title: Getting Started
+  publisher: American Association of Woodturners
+  url: https://www.woodturner.org/Woodturner/Gregory/DiscoverWTGetStarted.aspx
+  used_for: the beginner order (lathe anatomy, then spindles) and the advice to learn from a local chapter
+- title: Chapters and Events
+  publisher: American Association of Woodturners
+  url: https://www.woodturner.org/Woodturner/LearningPortals/DiscoverWTChapterEve.aspx
+  used_for: local chapters as the place to find demonstrations, mentors and critique (top rung)
+- title: Woodcraft Continues Support as AAW Youth Program Returns After Two-Year Break
+  publisher: Woodcraft
+  url: https://www.woodcraft.com/blogs/press-releases/woodcraft-supports-aaw-youth-program
+  used_for: the first projects youth turners make with an instructor (honey dipper, pen, scoop, candlestick, a small box) and face shields with adults nearby
+- title: Cabinetmaking and Furniture field ladder, rungs 0 to 45
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/cabinetmaking-and-furniture/
+  used_for: the counts_toward placement and the lathe Safety Gate, matched to rung 35
+- title: What jobs are off-limits for youth workers
+  publisher: US Department of Labor, Wage and Hour Division
+  url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+  used_for: federal youth-labor note (power-driven woodworking machines in paid work)
+license: CC-BY-4.0

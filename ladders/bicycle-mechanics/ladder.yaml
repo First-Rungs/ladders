@@ -1,0 +1,187 @@
+id: bicycle-mechanics
+name: Bicycle Mechanics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: bicycle-mechanics
+summary: >
+  Keeping bicycles safe and working as a trade: from handing an adult the
+  right tool and pumping a tire, through flats, brakes, gears and a first
+  tune-up, to overhauls, wheel building, e-bikes and suspension, to master
+  mechanic skill: diagnosing and repairing any bike, running a service
+  department and training the mechanics who come next.
+why_it_matters: >
+  Every rider trusts their life to someone's brake adjustment and torque
+  wrench, and bike shops, community bike shops and race teams all need
+  mechanics they can rely on. Diagnostic apps and electronic systems now
+  report many faults, so the mechanics who climb are the ones who can judge
+  that information, do the careful hands-on work and teach it.
+who_masters:
+  summary: >
+    People who master bicycle mechanics tend to find the cause of a fault
+    before replacing parts, check every safety-critical bolt and adjustment,
+    and tell riders the truth about their bikes. The work is hands-on, with
+    steady, orderly checking, and it rewards room to work on one's own and
+    the satisfaction of a bike that rides right. These habits are built on
+    the rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 15 the learner finds what caused a flat before fitting a new tube, and at rung 80 checks a maker's app or an AI assistant against what the bike shows on the stand.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 25 the learner makes one adjustment at a time and torques bolts to the maker's mark, and at rung 50 assembles a whole bike with every bolt torqued and a written final check.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 15 the learner keeps going calmly when a tire is tight or a patch does not hold, and at rung 40 tracks down a creak step by step, explaining what was tested before any part is replaced.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 10 the learner asks an adult to check a quick release or seatpost before anyone rides, and at rung 35 stops and asks when unsure on a customer's bike.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 20 the learner tells a rider plainly when a bike is not safe to ride, and at rung 70 says so about a frame, fork or battery even when it costs the sale.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [49-3091.00, 49-3053.00, 49-3052.00, 17-2141.00, 27-1021.00, 41-2022.00]
+workforce_entry:
+  rung: 50
+  roles: ["bike assembler", "apprentice bicycle mechanic"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the level of a learner ready for a first shop job, building wheels and whole bikes and serving e-bikes safely. Working a professional repair stand as a shop mechanic is rung 60."
+scope: >
+  The bicycle mechanic's trade: tools and shop safety, inspection and safety
+  checks, tires and wheels, brakes, drivetrains and shifting (mechanical,
+  hydraulic and electronic), bearings, complete builds, wheel building,
+  e-bike drive systems, suspension service, frame and fork inspection,
+  customer service, estimates and work orders, running a service department
+  and teaching. Riding skill, traffic safety, fitness, racing and touring
+  belong to the Cycling field ladder, whose rungs include the maintenance a
+  rider needs; this ladder is the mechanic's side, and its test rides follow
+  Cycling's road-riding gate at Cycling rung 35. The Bike Repair skill ladder
+  counts toward the lower rungs here once drafted. Opening, repairing or
+  rebuilding e-bike battery packs and motor housings is outside every rung;
+  so are nitrogen-charged suspension dampers and anything a maker restricts
+  to its own service centers. Rungs 0 to 30 are home and practice-bike work,
+  with every brake, steering and wheel job checked by an adult before the
+  bike is ridden; rung 35 is the Safety Gate for working on other people's
+  bikes in a shop, with shop machines and solvents; e-bike batteries are gated
+  at rung 50 and pressurized suspension at rung 70. Federal youth-labor rules
+  for paid shop work are noted from rung 35. Frame building as a craft sits
+  past 100 except as frame preparation and alignment.
+  Beyond 100 (a note, not a rung): head mechanic for a professional team at
+  the top international races, building frames to order, owning a group of
+  shops, and training the instructors who teach mechanics.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [cycling]
+  feeds: [bike-repair]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Cycling merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/cycling/
+    note: "Calibration: Cycling places this badge at its rung 30 because there it also covers bike laws and riding skills; here only its safety check and repair requirements count, which sit at about rung 20. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: Earn-a-Bike course completed (example, Bike New York Earn-A-Bike Program)
+    issuer: Community bike shops and youth bike programs (example, Bike New York)
+    rung: 30
+    url: https://www.bike.nyc/earn-a-bike-program/
+    note: About this rung for a course where the learner overhauls a donated bike under a mechanic and keeps it. Programs vary; Bike New York's six-week course also covers wheel building and hydraulic brake bleeding, which are rung 40 and 50 can-dos, so a learner may show those there too. Proposal until the issuer or a maintainer confirms.
+  - credential: UCI World Cycling Centre mechanics course, Level 1 (built on Shimano S-TEC)
+    issuer: UCI World Cycling Centre with Shimano
+    rung: 50
+    url: https://cyclingindustry.news/shimano-t-e-c-courses-adopted-by-uci-mechanics-programme/
+    note: About this rung (a three-day introductory course, available online; it shows readiness for this rung's work more than all of it). Proposal until the issuer or a maintainer confirms.
+  - credential: PBMA Mechanic Certification (first level)
+    issuer: Professional Bicycle Mechanics Association
+    rung: 50
+    url: https://bicycleretailer.com/retail-news/2018/02/14/pbma-launches-mechanic-certification
+    note: About this rung. As launched in 2018, a basic level (a 50-question online exam on safe assembly and brake and drivetrain adjustment, then a hands-on test, with 20 hours of continuing education to stay certified), which the PBMA planned to open to high school students through a bike-tech program; that content is rung 50 work, not the professional stand of rung 60. Whether the certification still runs is unverified (the PBMA's own site could not be opened). Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Wheel Builder (UBI and DT Swiss seminar)
+    issuer: United Bicycle Institute
+    rung: 50
+    url: https://bikeschool.com/wp-content/uploads/2025-UBI-Brochure-for-web_20250328.pdf
+    note: "For the wheel can-dos of this rung only, to an advanced standard: a two-day seminar whose written exam and the wheels the mechanic builds are judged. It covers nothing else on rungs 60 or 70, so it is not mapped there; race-quality wheels are part of rung 100. Proposal until the issuer or a maintainer confirms."
+  - credential: Certified Bicycle Technician
+    issuer: United Bicycle Institute
+    rung: 60
+    url: https://bikeschool.com/classes/certification/
+    note: "Calibration: Cycling places this at its rung 70, the top of a riding ladder's mechanic strand; on this trade ladder the two-week Professional Repair and Shop Operation course and its written exam make a new professional shop mechanic, rung 60, and experience with suspension and e-bike diagnosis is what lifts a mechanic to 70. Proposal until the issuer or a maintainer confirms."
+  - credential: UCI World Cycling Centre mechanics course, Level 2
+    issuer: UCI World Cycling Centre with Shimano
+    rung: 60
+    url: https://cyclingindustry.news/shimano-t-e-c-courses-adopted-by-uci-mechanics-programme/
+    note: About this rung (a two-week in-person course for developing mechanics). Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Suspension Technician
+    issuer: United Bicycle Institute
+    rung: 70
+    url: https://bikeschool.com/wp-content/uploads/2025-UBI-Brochure-for-web_20250328.pdf
+    note: "Calibration: Cycling places UBI's advanced certificates at its rung 90 for a rider's mechanic strand (its own suspension can-do sits at 80); on this trade ladder suspension service is rung 70 work. A written exam after a three-day seminar (damper and spring service and tuning, linkages, safety and liability). Proposal until the issuer or a maintainer confirms."
+  - credential: UCI World Cycling Centre mechanics course, Level 3
+    issuer: UCI World Cycling Centre with Shimano
+    rung: 80
+    url: https://cyclingindustry.news/shimano-t-e-c-courses-adopted-by-uci-mechanics-programme/
+    note: About this rung (a two-week in-person course for experienced mechanics working for teams or national federations). Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Bicycle Repairers (49-3091.00)
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/49-3091.00
+    used_for: scope of the occupation (adjusting gears and brakes, tires, assembling new bikes, estimates and service tickets; mechanical and customer-service knowledge; Job Zone 1 to 2, on-the-job training up to a year), rungs 50 to 70
+  - title: Certification (Certificate of Completion, Certified Bicycle Technician, advanced certificates)
+    publisher: United Bicycle Institute
+    url: https://bikeschool.com/classes/certification/
+    used_for: rung 60 (Certified Bicycle Technician by a testing procedure), rung 70 (suspension certificate) and rung 50 (wheel builder certificate)
+  - title: 2025 course brochure
+    publisher: United Bicycle Institute
+    url: https://bikeschool.com/wp-content/uploads/2025-UBI-Brochure-for-web_20250328.pdf
+    used_for: rungs 50 to 70 (Professional Repair and Shop Operation, ten days, from torque and threads to e-bikes, wheel building and service department operations; wheel building and suspension seminars and their exams)
+  - title: PBMA launches mechanic certification
+    publisher: Bicycle Retailer and Industry News
+    url: https://bicycleretailer.com/retail-news/2018/02/14/pbma-launches-mechanic-certification
+    used_for: rung 50 (a baseline certification built around safe assembly and brake and drivetrain adjustment; continuing education)
+  - title: Internationally recognised mechanic certification becomes a reality for the PBMA
+    publisher: Cycling Industry News
+    url: https://cyclingindustry.news/internationally-recognised-mechanic-certification-becomes-a-reality-for-the-pbma
+    used_for: rung 50 (PBMA partner schools; a basic level used by a high school bike-tech program)
+  - title: Shimano T.E.C. courses adopted by UCI mechanics programme
+    publisher: Cycling Industry News
+    url: https://cyclingindustry.news/shimano-t-e-c-courses-adopted-by-uci-mechanics-programme/
+    used_for: rungs 50, 60 and 80 (UCI World Cycling Centre mechanic course Levels 1 to 3 on Shimano S-TEC content; bike and wheel building, race preparation)
+  - title: Earn-A-Bike Program (Youth)
+    publisher: Bike New York
+    url: https://www.bike.nyc/earn-a-bike-program/
+    used_for: rungs 20 to 40 (a weekly youth repair course from tools and brakes to overhauls, ending with a bike the learner keeps)
+  - title: Youth programs (Earn-a-Bike, community drop-ins)
+    publisher: Bike Works (Seattle)
+    url: https://bikeworks.org/youth-programs/
+    used_for: rungs 30 to 40 (overhauling donated bikes for a giveaway; older youth moving on to teaching and mentoring)
+  - title: Cycling merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/cycling/
+    used_for: rungs 15 and 20 (the safety check and repair requirements); no wording reused
+  - title: Bicycle Repair Training 1 (CTE course standards)
+    publisher: Utah State Board of Education
+    url: https://www.schools.utah.gov/cte/_cte/endorsements/competency/BicycleRepairTrainingSpec.pdf
+    used_for: rungs 20 to 50 (a school course from tools and shop safety through wheels, drivetrain, bearings, brakes and e-bikes)
+  - title: Park Tool School and Repair Help
+    publisher: Park Tool
+    url: https://www.parktool.com/en-us/park-tool-school
+    used_for: rungs 10 to 40 (shop-taught clinics; repair order from flats to overhauls)
+  - title: E-Scooter and E-Bike Injuries Soar (charging and battery safety)
+    publisher: U.S. Consumer Product Safety Commission
+    url: https://www.cpsc.gov/Newsroom/News-Releases/2024/E-Scooter-and-E-Bike-Injuries-Soar-2022-Injuries-Increased-Nearly-21
+    used_for: e-bike safety entries at rungs 50 to 90 (present while charging, only the supplied charger, no packs reworked by unqualified people, recycling not trash)
+  - title: Jobs off limits for youth and rules for younger teens (YouthRules)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth-labor notes from rung 35 (power-driven abrasive cutting discs and metal-forming machines, driving on the job; more limits for younger teens)
+license: CC-BY-4.0

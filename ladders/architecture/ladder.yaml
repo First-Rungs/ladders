@@ -1,0 +1,115 @@
+id: architecture
+name: Architecture
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: Designing buildings and places for people, from noticing how rooms and streets feel and drawing a floor plan to models, design studios, building systems and codes, licensure and leading original work at master level.
+why_it_matters: Architecture shapes where people live, learn, work and gather, and how much energy and money buildings use for decades. AI and software now generate options and drawings quickly, so the field rewards people who can understand a place and its people, judge designs against needs, safety and codes, and take responsibility for what gets built.
+who_masters:
+  summary: >
+    People who master architecture tend to test many ideas for a place before
+    settling on one, check drawings and measurements with care, and stand behind
+    what they sign. The work joins hands-on drawing and model making with
+    problem solving and orderly documents, and it rewards independence and
+    seeing a design through to a finished building. These habits are built on
+    the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 25 the learner develops a concept through several sketch and model studies before choosing one, and by rung 100 produces original work that peers see as advancing the field.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 70 the learner runs a project phase and coordinates consultants and the client, and at rung 90 leads a team through the design and delivery of a significant building.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 15 the learner checks measurements twice and owns a mistake when the plan does not match the room, and at rung 30 draws plans, sections and elevations to scale.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 60 the learner puts the public's health, safety and welfare ahead of a client's preference, and at rung 80 stamps only drawings they have checked and stands behind them.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 50 the learner manages studio workload and deadlines without giving up health or honesty, and at rung 70 answers contractors' site questions accurately.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-1011.00, 17-3011.00, 17-1012.00, 27-1025.00, 11-9021.00, 17-2051.00]
+workforce_entry:
+  rung: 60
+  roles: ["architectural designer", "junior designer"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is where the learner completes an accredited professional degree and starts practice in a firm under a licensed architect, recording experience toward licensure. Running phases of real projects is rung 70, and the license itself is rung 80."
+scope: 'Architectural design of buildings and places: observing and analysing spaces, drawing and modelling, design studio process, site and climate, structure, materials, building systems and sustainability, accessibility and codes, history and theory, professional practice, licensure and leading projects. Drafting standards belong to CAD and Drafting; building structures to Civil Engineering; construction to Construction Management; interiors in depth to Interior Design. Skill ladders that count toward rungs here: Floor Plan Drawing, Architectural Models and Room Design.'
+rungs:
+- 0
+- 5
+- 10
+- 15
+- 20
+- 25
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - cad-and-drafting
+  - sandbox-world-building
+  feeds:
+  - civil-engineering
+  - construction-management
+  - industrial-design
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Architecture merit badge
+  issuer: Scouting America
+  rung: 15
+  url: https://scouting.org/merit-badges/architecture
+  note: About this rung (touring and sketching buildings, green building ideas, meeting an architect or visiting a site with one, a room measured and drawn to scale, careers). It asks for no building design of the learner's own, so it sits below rung 20. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+- credential: ACE Mentor Program completion
+  issuer: ACE Mentor Program of America
+  rung: 30
+  url: https://www.acementor.org/
+  note: About this rung for a team design project with professional mentors. Proposal until a maintainer confirms.
+- credential: NAAB-accredited professional degree (B.Arch or M.Arch)
+  issuer: Accredited universities (accreditation by the National Architectural Accrediting Board; example, Cornell University)
+  rung: 60
+  url: https://www.aap.cornell.edu/academics/architecture/about/naab
+  note: The B.Arch near 60 to 70; the M.Arch's depth reaches toward 100 with practice. Proposal until a maintainer confirms.
+- credential: Architect license (after the Architectural Experience Program and the Architect Registration Examination)
+  issuer: State architectural licensing boards, through NCARB
+  rung: 80
+  url: https://www.aia.org/getting-licensed
+  note: The base license, after an accredited degree, recorded experience and the exam, in most states. Proposal until a maintainer confirms.
+sources:
+- title: Architecture merit badge
+  publisher: Scouting America
+  url: https://scouting.org/merit-badges/architecture
+  used_for: the youth bar for observing and sketching buildings, a measured floor plan to scale and careers (rungs 10 to 20; cited, never copied)
+- title: ACE Mentor Program
+  publisher: ACE Mentor Program of America
+  url: https://www.acementor.org/
+  used_for: high school teams designing a project with architects, engineers and builders (rungs 25 and 30)
+- title: Getting licensed
+  publisher: American Institute of Architects
+  url: https://www.aia.org/getting-licensed
+  used_for: the path of education, experience (AXP) and examination (ARE) to licensure (rungs 60 to 80)
+- title: NAAB accreditation (example program page)
+  publisher: Cornell University College of Architecture, Art, and Planning
+  url: https://www.aap.cornell.edu/academics/architecture/about/naab
+  used_for: what an accredited professional degree is and why licensure needs one (rungs 50 to 70)
+- title: Architects, Except Landscape and Naval (17-1011.00)
+  publisher: O*NET OnLine, U.S. Department of Labor
+  url: https://www.onetonline.org/link/summary/17-1011.00
+  used_for: the tasks of professional practice at rungs 70 to 100
+license: CC-BY-4.0

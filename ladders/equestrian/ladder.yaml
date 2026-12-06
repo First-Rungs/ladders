@@ -1,0 +1,293 @@
+id: equestrian
+name: Equestrian
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: equestrian
+summary: >
+  Caring for, handling, riding and training horses: from staying safe near a
+  horse and a first ride on a lead line, through walk, trot and canter in
+  lessons and a first horse project, to competing, training horses and
+  teaching riders as a certified instructor and, at master level, a trainer
+  and coach of national and international standard with master's-depth
+  equine science who leads an equine business or program.
+why_it_matters: >
+  Horses carry people in sport, therapy, ranch work and recreation, and their
+  welfare depends on the skill and judgment of the people around them.
+  Reading a horse, riding it well and teaching others to do the same stays
+  human work, and it starts with a young person who learns to walk up to a
+  horse safely.
+who_masters:
+  summary: >
+    People who master riding and horse care tend to stay calm and positive
+    when a ride or a show goes wrong, keep going through the slow work of
+    training a horse, and turn up for a horse's care every day. The work is
+    physical and outdoors, much of it with horses and the riders who learn
+    from them, and it rewards close working relationships and visible
+    progress. These habits are built on the rungs, not given.
+  habits:
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: At rung 30 the learner accepts the judge's placing and thanks the people who helped, and at rung 50 takes a trainer's correction without excuses and helps newer riders.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 60 the learner schools a green horse over several months under a professional's eye, and at rung 100 keeps horses and riders improving over several seasons.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: From rung 0 the learner stays calm and quiet around horses, and at rung 40 stops a ride when the horse is tired, sore or upset, even when it means not winning.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: The learner practises an emergency dismount at rung 25, learns what to do after a kick, fall or loose horse at rung 35, and rides a planned test or course in regional competition at rung 50.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner comes to the barn on schedule and does the agreed chores without reminders, and at rung 50 works a full season as a stable hand.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [39-2011.00, 39-2021.00, 27-2021.00, 27-2022.00, 29-1131.00, 45-2093.00]
+workforce_entry:
+  rung: 50
+  roles: ["stable hand", "groom"]
+  basis:
+    method: rung-text
+    note: "Rung 50 includes a full season as a stable hand or working student under a trainer, the usual first paid job with horses. Schooling green horses and assisting with teaching is rung 60."
+scope: >
+  Horse care and stable management, ground handling, riding across
+  disciplines and seats (English and Western, including dressage, hunters and
+  jumpers, eventing, reining, ranch riding and trail riding), training
+  horses, competition, teaching riding, and the equine business. Neighbouring
+  ladders: Veterinary Medicine holds diagnosis, treatment, drugs, doses,
+  sedation and surgery for horses (no rung here teaches a procedure,
+  restraint method, drug or dose); farriery (shoeing) is a trade outside this
+  ladder; Animal Training and Care holds companion and working animals;
+  Livestock and Ranching holds cattle and other farm animals, while riding
+  horses for ranch work belongs here. Rungs 0 to 35 are fine-grained (0, 5,
+  10, 15, 20, 25, 30, 35) because most learners start here: ground work and
+  care at 0 and 5, first rides on a lead line at 10 (a Safety Gate), walk at
+  15, trot at 20, canter at 25 and a first horse project at 30. The
+  Horseback Riding skill ladder counts toward about rung 25. Rung 35 is a
+  Safety Gate before the learner handles horses at the barn without an adult
+  beside them, following the Animal Training and Care rung 35 pattern.
+  Mounted work beyond the walk stays in lessons with a certified instructor
+  through rung 35. Master level: rung 100 is a trainer and coach who brings
+  horses and riders to national and international level over several
+  seasons, has equine science at master's depth (for example an MSc in
+  equine science with a dissertation) and leads an equine business or
+  program. There is no license in this field; the base professional
+  credential, a recognized instructor credential such as the USHJA
+  Credentialed Instructor or CHA Level 3, sits at 70. Beyond 100 (a note,
+  not a rung): the Fellowship of the British Horse Society, instructor
+  certifier and examiner roles, Olympic and championship coaching, and
+  doctoral equine research.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [animal-training-and-care]
+  feeds: [veterinary-medicine, entrepreneurship]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: USPC D-1 certification
+    issuer: United States Pony Clubs
+    rung: 10
+    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
+    note: Local level, horse management and riding, tested in the member's club; D-1 is a no-fail test. About this rung. US Pony Clubs levels map across the ladder as listed below; proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: USPC D-2 certification
+    issuer: United States Pony Clubs
+    rung: 20
+    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
+    note: Local level. About this rung. Proposal until a maintainer confirms.
+  - credential: 4-H horsemanship advancement levels (state programs)
+    issuer: Land-grant university Extension (4-H)
+    rung: 20
+    url: https://4h.unl.edu/horsemanship-advancement
+    note: Many states run horsemanship advancement levels (Nebraska runs Levels I to IV, some needed before state show classes). The first level is about rung 20 and the higher levels reach toward 40 to 50; levels vary by state. Proposal until a maintainer confirms.
+  - credential: USPC D-3 certification
+    issuer: United States Pony Clubs
+    rung: 25
+    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
+    note: Local level, including canter. About this rung. Proposal until a maintainer confirms.
+  - credential: BHS Stage 1
+    issuer: The British Horse Society
+    rung: 25
+    url: https://bhs.org.uk/bhs-professional-qualifications-careers/bhs-qualifications-and-stages
+    note: International reference. The BHS's starting care and riding stage. About this rung. Proposal until a maintainer confirms.
+  - credential: USPC C-1 certification
+    issuer: United States Pony Clubs
+    rung: 30
+    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
+    note: Local level. About this rung. Proposal until a maintainer confirms.
+  - credential: 4-H horse project, first full year with a county show
+    issuer: National 4-H Council and land-grant university Extension
+    rung: 30
+    url: https://4-h.org/
+    note: A full project year with a record book and a show class. Projects run by county and vary by state. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: BHS Stage 2
+    issuer: The British Horse Society
+    rung: 30
+    url: https://bhs.org.uk/bhs-professional-qualifications-careers/bhs-qualifications-and-stages
+    note: International reference. About this rung to rung 40. Proposal until a maintainer confirms.
+  - credential: USPC C-2 certification
+    issuer: United States Pony Clubs
+    rung: 40
+    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
+    note: The highest local level. About this rung. Proposal until a maintainer confirms.
+  - credential: USPC C-3 (riding) and H-B (horse management)
+    issuer: United States Pony Clubs
+    rung: 50
+    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
+    note: The first national levels, tested by national examiners. About this rung. Proposal until a maintainer confirms.
+  - credential: CHA Assistant Instructor (English or Western)
+    issuer: Certified Horsemanship Association
+    rung: 50
+    url: https://cha.horse/cha-certifications-2/
+    note: Assists in lessons or on trail rides under a certified instructor. The issuer sets a minimum age, so a learner may meet the skills before they can hold it. About this rung.
+  - credential: FFA Horse Evaluation CDE, state-level placing
+    issuer: National FFA Organization
+    rung: 50
+    url: https://www.ffa.org/participate/cdes/horse-evaluation/
+    note: About this rung's evaluation can-do (placing horses for a purpose and defending the placing). The riding and work can-dos need their own evidence. Proposal until a maintainer confirms.
+  - credential: USPC B certification
+    issuer: United States Pony Clubs
+    rung: 60
+    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
+    note: National level; requires both H-B and C-3. About this rung. Proposal until a maintainer confirms.
+  - credential: CHA English/Western Instructor, Level 1 or Level 2
+    issuer: Certified Horsemanship Association
+    rung: 60
+    url: https://cha.horse/cha-certifications-2/
+    note: Level 1 teaches beginners at walk and trot with a focus on safety and group control; Level 2 adds canter. Adult minimum. About this rung. Proposal until a maintainer confirms.
+  - credential: BHS Stage 3, including the coaching modules
+    issuer: The British Horse Society
+    rung: 60
+    url: https://bhs.org.uk/careers-recreational-awards/become-a-coach
+    note: International reference. About this rung. Proposal until a maintainer confirms.
+  - credential: USHJA Credentialed Instructor
+    issuer: United States Hunter Jumper Association
+    rung: 70
+    url: https://www.ushja.org/education/instructor-credential
+    note: The base professional credential for hunter-jumper instructors. Online courses (including Safe Sport and concussion awareness), at least 40 documented teaching hours, a background check, and a workshop and live teaching exam (a beginner flat lesson and a novice over-fences lesson). Adult minimum. About this rung.
+  - credential: CHA English/Western Instructor, Level 3
+    issuer: Certified Horsemanship Association
+    rung: 70
+    url: https://cha.horse/cha-certifications-2/
+    note: Teaches riders through canter in groups, school figures and optional basic jumping. About this rung. Proposal until a maintainer confirms.
+  - credential: USPC H-A certification
+    issuer: United States Pony Clubs
+    rung: 70
+    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
+    note: The national horse management top level; requires H-B. About this rung for horse care and management. Proposal until a maintainer confirms.
+  - credential: USPC A certification
+    issuer: United States Pony Clubs
+    rung: 80
+    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
+    note: The top national riding level of US Pony Clubs. About this rung for riding and training; the business and staff can-dos need their own evidence. Proposal until a maintainer confirms.
+  - credential: BHS Stage 4 Senior Coach
+    issuer: The British Horse Society
+    rung: 80
+    url: https://bhs.org.uk/careers-recreational-awards/become-a-coach
+    note: International reference. About this rung. Proposal until a maintainer confirms.
+  - credential: CHA Level 4 and Master Instructor
+    issuer: Certified Horsemanship Association
+    rung: 80
+    url: https://cha.horse/cha-certifications-2/
+    note: Level 4 teaches advanced riders; Master Instructor is Level 4 in both English and Western. About this rung. Proposal until a maintainer confirms.
+  - credential: ARIA Certified Riding Instructor, Level III
+    issuer: American Riding Instructors Association
+    rung: 80
+    url: https://www.onetonline.org/link/certinfo/2021-B
+    note: Instructor of riders from beginner through advanced, as listed by O*NET's certification finder. About this rung. Proposal until a maintainer confirms.
+  - credential: CHA Equine Facility Manager
+    issuer: Certified Horsemanship Association
+    rung: 80
+    url: https://cha.horse/cha-certifications-2/
+    note: Facility management certification (Levels 1 to 4). About this rung's stable management can-dos. Proposal until a maintainer confirms.
+  - credential: BHSI (British Horse Society Instructor)
+    issuer: The British Horse Society
+    rung: 90
+    url: https://bhs.org.uk/careers-recreational-awards/become-a-coach
+    note: International reference. Working toward it is rung 90; holding it, with master's-depth equine science and results, meets rung 100. The Fellowship of the BHS sits past 100.
+  - credential: Master's degree in equine science (for example the University of Edinburgh MSc Equine Science)
+    issuer: Universities
+    rung: 100
+    url: https://vet.ed.ac.uk/education/postgraduate/taught/msc-equine-science
+    note: The knowledge depth of rung 100, with a dissertation. A degree alone does not show the training and coaching can-dos. One example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: Chart of learning (certification levels)
+    publisher: United States Pony Clubs
+    url: https://files.ponyclub.org/resources/19/CHART_OF_LEARNING
+    used_for: mapping the USPC levels (D-1 to C-2 local, C-3, B and A riding and H-B and H-A horse management national) across rungs 10 to 80; cited, never copied
+  - title: CHA certifications
+    publisher: Certified Horsemanship Association
+    url: https://cha.horse/cha-certifications-2/
+    used_for: the instructor ladder (Assistant, Levels 1 to 4, Master Instructor) at rungs 50 to 80, the safety focus of first lessons at rungs 10 to 25, and the Equine Facility Manager at 80
+  - title: USHJA Instructor Credential
+    publisher: United States Hunter Jumper Association
+    url: https://www.ushja.org/education/instructor-credential
+    used_for: the base professional instructor credential at rung 70 (coursework, teaching hours, Safe Sport, live teaching exam)
+  - title: BHS qualifications and stages
+    publisher: The British Horse Society
+    url: https://bhs.org.uk/bhs-professional-qualifications-careers/bhs-qualifications-and-stages
+    used_for: international reference for Stages 1 and 2 (rungs 25 and 30)
+  - title: Become a coach (coaching pathway)
+    publisher: The British Horse Society
+    url: https://bhs.org.uk/careers-recreational-awards/become-a-coach
+    used_for: international reference for Stage 3, Stage 4 Senior Coach, BHSI and the Fellowship (rungs 60 to 100 and past 100)
+  - title: Certified Riding Instructor, Level III (certification record)
+    publisher: O*NET OnLine (US Department of Labor), listing the American Riding Instructors Association
+    url: https://www.onetonline.org/link/certinfo/2021-B
+    used_for: placing the ARIA Level III instructor certification at rung 80
+  - title: MSc Equine Science (online)
+    publisher: University of Edinburgh, Royal (Dick) School of Veterinary Studies
+    url: https://vet.ed.ac.uk/education/postgraduate/taught/msc-equine-science
+    used_for: defining the master's depth of rung 100 (nutrition, behavior, welfare, equitation science, exercise physiology, reproduction, research methods and a dissertation); one example, not the standard
+  - title: Horsemanship Advancement
+    publisher: Nebraska 4-H (University of Nebraska-Lincoln Extension)
+    url: https://4h.unl.edu/horsemanship-advancement
+    used_for: 4-H horse advancement levels across rungs 20 to 50
+  - title: 4-H Horse Project
+    publisher: Montana State University Extension
+    url: https://montana.edu/extension/4h/projects/animal_science/horse.html
+    used_for: youth horse project content at rungs 0 to 30; cited, never copied
+  - title: How Hard Is Your Head?
+    publisher: Penn State Extension
+    url: https://extension.psu.edu/how-hard-is-your-head
+    used_for: the helmet rule at rung 10 and after (riding helmets certified to ASTM/SEI, fit, replacement after a fall)
+  - title: Why young riders should wear helmets that meet safety standards
+    publisher: US Equestrian
+    url: https://usef.org/media/equestrian-weekly/why-young-riders-should-wear-helmets-that-meet
+    used_for: the helmet rule at rung 10 (pointer for parents and caregivers)
+  - title: Equine activity liability statutes, state compilation
+    publisher: National Agricultural Law Center
+    url: https://nationalaglawcenter.org/state-compilations/equineactivity/
+    used_for: pointing out at rungs 35 and 80 that many states have equine activity liability acts with warning-sign rules; no legal advice
+  - title: Understanding Minnesota's horse liability statute
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/horse-ownership/understanding-minnesotas-horse-liability-statute
+    used_for: one state's example of an equine liability statute (rung 80); no legal advice
+  - title: "Fact Sheet #40: Child Labor Provisions for Agricultural Occupations"
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/40-child-labor-farms
+    used_for: the stud horse kept for breeding item at rungs 35 and 50; described without ages
+  - title: Horse Evaluation Career Development Event
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cdes/horse-evaluation/
+    used_for: placing horse evaluation at rung 50
+  - title: Animal Trainers (39-2011.00)
+    publisher: O*NET OnLine (US Department of Labor)
+    url: https://www.onetonline.org/link/summary/39-2011.00
+    used_for: horse trainer tasks at rungs 50 to 90
+  - title: Animal Training and Care field ladder, rung 35
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/animal-training-and-care/
+    used_for: the Safety Gate pattern for handling animals reused at rungs 10 and 35
+  - title: Horsemanship merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/horsemanship/
+    used_for: source only, for youth horse care and riding topics at rungs 0 to 30; no wording reused, title never used as a ladder or rung name
+license: CC-BY-4.0

@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: skiing-5-hands-1
   why: 'trees, powder and steeps: a parent or instructor confirms them. Backcountry is beyond this ladder and needs avalanche training.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

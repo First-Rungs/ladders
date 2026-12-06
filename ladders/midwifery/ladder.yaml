@@ -1,0 +1,204 @@
+id: midwifery
+name: Midwifery
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Caring for people through pregnancy, birth and the weeks after, and for
+  their newborns: from knowing how a baby grows and helping with a baby at
+  home, through certified first aid, childbirth education knowledge and an
+  accredited midwifery program's supervised clinical placement, to licensed
+  practice and master's-level midwifery with full-scope care, research and
+  leadership.
+why_it_matters: >
+  Every person alive was born, and midwives are the health professionals
+  who care for most births around the world. Good midwifery care keeps
+  mothers, birthing people and babies safe and respects each family's
+  choices, and young people can start learning the body knowledge and the
+  respect it rests on long before any license.
+who_masters:
+  summary: >
+    People who master midwifery tend to notice what each client and family
+    needs, say plainly what is happening and what the choices are, and stay
+    steady through long and sometimes frightening hours. The work is social
+    and hands-on, built on close relationships with families and colleagues
+    and on the independence to practise on one's own license. These habits
+    are built on the rungs, from being gentle near a baby to leading a team
+    through an ethical conflict, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 15 the learner tries calm steps with a crying baby and hands the baby back when frustrated, and at rung 80 gives care shaped by each family's culture and history.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 50 the learner explains informed consent in a role-play where the client chooses differently, and at rung 70 says plainly when a situation is beyond their scope.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 65 the learner stays calm with a frightened family and debriefs afterwards, and at rung 80 leads the team's first response in emergency drills.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 40 the learner teaches peers a health topic, and at rungs 90 and 100 leads a quality project and guides a team through an ethical conflict.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 25 the learner names the warning signs that mean a call to the midwife, and at rung 60 explains the findings that mean a midwife consults, refers or transfers care.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [29-1161.00, 25-1072.00]
+workforce_entry:
+  rung: 70
+  roles: ["certified nurse-midwife", "certified professional midwife"]
+  basis:
+    method: rung-text
+    note: "Midwifery has no paid hands-on role before licensure on its own ladder, so the first job is the base license at rung 70, Licensed midwife, entry to practice. Practising with confidence across a full caseload is rung 80."
+scope: >
+  Midwifery as practised by certified nurse-midwives, certified midwives,
+  certified professional midwives and registered midwives: health literacy
+  about the body and reproduction, childbirth education knowledge, prenatal,
+  birth, postpartum and newborn care, consultation and transfer, sexual and
+  reproductive health care, and midwifery education, research and
+  leadership. This ladder says what a learner can do and points to the
+  accredited programs and regulators that teach and govern the work; it
+  never teaches a clinical procedure. Rungs 0 to 60 hold body and health
+  literacy, infant care at home with an adult present, certified first aid,
+  childbirth education knowledge, non-clinical volunteering and the skills
+  lab. No learner attends or assists a birth before rung 65, the supervised
+  clinical placement of an accredited or approved midwifery program; birth
+  doula work, which also involves attending births, is not a step on this
+  ladder before that rung. Base license (ruled 4 Dec 2026 for licensed
+  fields): an entry-level midwifery credential with the right to practise
+  sits at 70 (the Certified Professional Midwife with a state license, or
+  registration with the Nursing and Midwifery Council after an approved
+  degree); rung 100 is master's-level midwifery, a graduate degree from an
+  ACME-accredited program with AMCB certification as a certified
+  nurse-midwife or certified midwife, or an equivalent master's-level
+  qualification. On the United States CNM and CM routes the first
+  midwifery credential is AMCB certification at the end of the graduate
+  program: a newly certified midwife meets rung 70's credential can-do and
+  climbs 80 and 90 through practice before the rest of 100. The nurse-midwife route passes through the Nursing
+  ladder's registered nurse license (Nursing 70), which places advanced
+  practice beyond its own 100. Obstetrics as a medical specialty belongs to
+  Medicine; general nursing to Nursing; bystander first aid to First Aid;
+  babysitting to Babysitting. Beyond 100 (a note, not a rung): a doctorate
+  in midwifery or nursing practice, directing a midwifery service or
+  education program, and national policy and research leadership.
+icon: midwifery
+rungs: [0, 10, 15, 20, 25, 30, 40, 50, 60, 65, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid, babysitting, nursing]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Health Care Professions merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/health-care-professions
+    note: A career-awareness badge across the health professions. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Adult and Pediatric First Aid/CPR/AED certificate
+    issuer: American Red Cross
+    rung: 20
+    url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+    note: Either this or the AHA Heartsaver card meets the rung's certificate can-do, if it covers infants and children.
+  - credential: Heartsaver First Aid CPR AED course completion card
+    issuer: American Heart Association
+    rung: 20
+    url: https://cpr.heart.org/en/cpr-courses-and-kits/heartsaver/heartsaver-first-aid-cpr-aed-training
+    note: Either this or the Red Cross certificate meets the rung's certificate can-do, if it covers infants and children.
+  - credential: BLS Provider course completion card
+    issuer: American Heart Association
+    rung: 50
+    url: https://cpr.heart.org/en/cpr-courses-and-kits/healthcare-professional/basic-life-support-bls-training
+    note: The professional CPR and AED card midwifery and nursing programs expect. About this rung.
+  - credential: Neonatal Resuscitation Program (NRP) provider
+    issuer: American Academy of Pediatrics
+    rung: 60
+    url: https://www.aap.org/en/learning/neonatal-resuscitation-program/provider/
+    note: Blended course for health professionals who care for newborns at birth, with hands-on simulation; usually taken inside the midwifery program. Kept current from here on.
+  - credential: Certified Professional Midwife (CPM)
+    issuer: North American Registry of Midwives (NARM)
+    rung: 70
+    url: https://narm.org/certification/
+    note: Routes include graduation from a MEAC-accredited school or NARM's Portfolio Evaluation Process, then NARM's written and skills examinations. Many but not all states license CPMs; practise only where the law allows. Required at this rung for the direct-entry route in the United States.
+  - credential: Registered midwife
+    issuer: Nursing and Midwifery Council (United Kingdom)
+    rung: 70
+    url: https://nmc.org.uk/standards/standards-for-midwives/standards-of-proficiency-for-midwives/
+    note: Registration after an NMC-approved midwifery degree meeting the Standards of proficiency for midwives. One example of national registration at this rung.
+  - credential: Certified Nurse-Midwife (CNM) or Certified Midwife (CM)
+    issuer: American Midwifery Certification Board (AMCB)
+    rung: 100
+    url: https://amcbmidwife.org/amcb-certification
+    note: Needs graduation from an ACME-accredited program with a graduate degree; CNM candidates also hold an active registered nurse license. Licensure follows state law. Required at this rung on the United States route, or an equivalent master's-level midwifery qualification with registration elsewhere.
+sources:
+  - title: Essential Competencies for Midwifery Practice (2024 edition)
+    publisher: International Confederation of Midwives
+    url: https://internationalmidwives.org/resources/essential-competencies-for-midwifery-practice/
+    used_for: the scope of midwifery practice across its five categories, anchoring rungs 60 to 100; cited, never copied
+  - title: Core Competencies for Basic Midwifery Practice
+    publisher: American College of Nurse-Midwives
+    url: https://midwife.org/Core-Competencies-for-Basic-Midwifery-Practice
+    used_for: what a new graduate of an ACME-accredited program does (rungs 70 and 100), including primary care and the childbearing family; the current revision is March 2020, while the page at this address still shows the 2007-08 text, so only points common to both are used; cited, never copied
+  - title: Competencies for Master's Education in Midwifery (revised 2022)
+    publisher: American College of Nurse-Midwives
+    url: https://midwife.org/wp-content/uploads/2024/10/Competencies-for-Masters-Education-in-Midwifery.pdf
+    used_for: the master's-level evidence, policy, quality, equity and leadership work at rungs 90 and 100; cited, never copied
+  - title: Certification examination
+    publisher: American Midwifery Certification Board
+    url: https://amcbmidwife.org/amcb-certification
+    used_for: CNM and CM eligibility (ACME-accredited program, graduate degree, RN license for CNM) anchoring rung 100
+  - title: Certification
+    publisher: North American Registry of Midwives
+    url: https://narm.org/certification/
+    used_for: CPM routes (MEAC graduate, Portfolio Evaluation Process, state license, CNM or CM, UK registration) and the written and skills exams anchoring rung 70; no birth counts are used
+  - title: Standards of proficiency for midwives
+    publisher: Nursing and Midwifery Council
+    url: https://nmc.org.uk/standards/standards-for-midwives/standards-of-proficiency-for-midwives/
+    used_for: the six domains of a newly registered midwife, anchoring rung 70 and the leadership and scholarship at 90; cited, never copied
+  - title: Neonatal Resuscitation Program provider course
+    publisher: American Academy of Pediatrics
+    url: https://www.aap.org/en/learning/neonatal-resuscitation-program/provider/
+    used_for: newborn resuscitation training at rung 60
+  - title: Nursing (First Rungs field ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/nursing/
+    used_for: calibration (RN license at 70, clinical rotations at 65 as the clinical-practice gate, master's at 100)
+  - title: Emergency Medical Services (First Rungs field ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/emergency-medical-services/
+    used_for: calibration of the patient-care gate and the base license at 70
+  - title: First Aid (First Rungs skill ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/first-aid/
+    used_for: certified first aid at rung 20 (builds_on)
+  - title: Babysitting (First Rungs skill ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/babysitting/
+    used_for: infant care at home with an adult present at rung 15 (builds_on)
+  - title: A parent's guide to safe sleep
+    publisher: HealthyChildren.org (American Academy of Pediatrics)
+    url: https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/A-Parents-Guide-to-Safe-Sleep.aspx
+    used_for: safe sleep basics at rung 15
+  - title: Health Care Professions merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/health-care-professions
+    used_for: career awareness across the health professions (rung 30); cited, never copied
+  - title: HOSA-Future Health Professionals
+    publisher: HOSA
+    url: https://hosa.org/
+    used_for: health science student organisation (rungs 25 and 40)
+  - title: Health Care Career Exploring
+    publisher: Exploring
+    url: https://www.exploring.org/health-care/
+    used_for: youth health career programs led by professionals (rungs 30 and 40)
+  - title: Maternal-Newborn Nursing
+    publisher: OpenStax, Rice University
+    url: https://openstax.org/books/maternal-newborn-nursing/pages/index
+    used_for: free textbook on pregnancy, birth and the newborn (rungs 25 to 70)
+license: CC-BY-4.0

@@ -1,11 +1,15 @@
 // Vercel serverless function for the website contribution forms (suggest a
-// change, nominate an expert, propose a new ladder, map a credential), so no one
+// change, nominate an expert, propose a new ladder, map a credential, tell us
+// you have adopted First Rungs), so no one
 // needs a GitHub account. Each submission becomes a public issue on
 // First-Rungs/ladders; anything private (email, a nominee's name and contact)
 // goes only to the private intake repo, linked to the public issue.
-// Env: GITHUB_TOKEN, INTAKE_REPO (default First-Rungs/intake).
+// Env: GITHUB_TOKEN, INTAKE_REPO (default First-Rungs/intake); the thank-you email's settings are in api/_thanks.js.
 // Limits: api/_guard.js (per-visitor rate limit, site-wide cap, ladder-ID allowlist). Apache-2.0.
 import { FORMS, COMMON } from './_forms.js';
+import { sendThanks } from './_thanks.js';
+import { peopleEnabled, recordPending } from './_people.js';
+import { defaultStore } from './_people-store.js';
 import { isKnownLadder, visitorWait, siteWideWait, tooMany, waitText } from './_guard.js';
 
 const PUBLIC_REPO = 'First-Rungs/ladders';
@@ -64,7 +68,7 @@ export default async function handler(req, res) {
   const credit = Boolean(name) && d.credit !== false;
   const ladderName = titleSafe(d.ladderName || values.ladder || '', 80);
 
-  const publicParts = [`**From:** ${credit ? safe(name, 120) : 'A contributor (not named)'}`];
+  const publicParts = [`**From:** ${credit ? safe(name, 120) : 'Someone (not named)'}`];
   const privateParts = [];
   for (const [key, f] of Object.entries(form.fields)) {
     const v = values[key];
@@ -109,5 +113,13 @@ export default async function handler(req, res) {
       }
     }
   }
+  // Email-verified credit (docs/PEOPLE.md), off unless PEOPLE_ENABLED=1.
+  let confirmUrl = null;
+  if (email && peopleEnabled()) {
+    const r = await recordPending(defaultStore(), { email, name, credit, kind: d.kind, ladder: values.ladder, issue: issue.number, units: 1, text: Object.values(values).join('\n') });
+    confirmUrl = r.confirmUrl;
+    if (r.flagged) { try { await gh('POST', `/repos/${PUBLIC_REPO}/issues/${issue.number}/labels`, { labels: ['check-originality'] }); } catch (e) { console.error('label failed', e.message); } }
+  }
+  if (email) await sendThanks({ email, kind: d.kind, issueUrl: issue.html_url, issueNumber: issue.number, confirmUrl });
   return res.status(200).json({ ok: true, url: issue.html_url });
 }

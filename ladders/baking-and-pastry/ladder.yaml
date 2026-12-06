@@ -14,6 +14,40 @@ why_it_matters: >
   family, a fundraiser or a whole town. Machines already mix, sheet and bake at
   scale, so the bakers who climb are the ones who can judge, design, fix and
   teach.
+who_masters:
+  summary: >
+    People who master baking and pastry tend to try new ways with a formula,
+    start the next job without being asked, measure and check with care,
+    deliver on time batch after batch and, in time, lead a team. The work is
+    hands-on and practical, and it rewards independence, steady relationships
+    within a kitchen team and the achievement of a product made right every
+    time. These habits are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 80 the learner develops a new bread or pastry from first test to a written formula, and adapts formulas for a new flour, a high altitude or an allergen-free version.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: At rung 10 the learner cleans the bench, bowls and floor without being reminded, and at rung 50 remakes what falls short of the standard without being told.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner measures flour by spooning and levelling it, and at rung 50 reads, scales and corrects a bread or pastry formula by weight.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 40 the learner has every item for an event or sale ready on time, and at rung 60 produces a day's quota to the shop's standard, batch after batch.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 80 the learner teaches a technique such as lamination to a new cook until they get it right, and at rung 90 runs pastry production for a shift.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-3011.00, 35-1011.00, 35-2014.00, 35-1012.00, 11-9051.00, 19-1012.00]
+workforce_entry:
+  rung: 50
+  roles: ["baker's assistant", "pastry assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the set of foundations a bakery or pastry kitchen expects of a new cook, so a typical first bakery job starts here. Holding the bread or pastry station through a full production day is rung 60."
 scope: >
   Baking and pastry at home and in bakeries, pastry kitchens and restaurants:
   oven, mixer and knife safety, food safety and allergens, breads and

@@ -1,0 +1,188 @@
+id: earth-science-and-geology
+name: Earth Science and Geology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: earth-science-and-geology
+summary: >
+  Understanding and investigating the solid Earth, from noticing that rocks
+  differ, to identifying rocks and minerals, reading rock layers, maps and
+  earthquake data, and mapping real ground, to designing, carrying out and
+  defending original geoscience research at the depth of a master's degree in
+  geology or geoscience.
+why_it_matters: >
+  Geology tells a young person how the ground beneath them formed, where water,
+  minerals and energy come from, and which places are safe to build on, and it
+  trains careful field observation and reasoning about deep time. As
+  satellites, sensors and AI tools take over routine mapping and data
+  processing, the geoscientists who matter are the ones who read real rock,
+  judge whether a model or map can be trusted and explain risk honestly.
+who_masters:
+  summary: >
+    People who master earth science and geology tend to dig into how the
+    ground beneath them formed, work calmly with evidence that is never
+    complete, and record what they find in the field with care. The work is
+    investigative and hands-on, outdoors at outcrops and in the lab, and it
+    rewards achievement and the independence of planning one's own field work.
+    These habits are built on the rungs, from sorting pebbles to defending
+    original geoscience research, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: From rung 10 the learner reads rock layers and fossils for what they show about the past, and at rung 50 reconstructs the history of an unfamiliar region from its geologic map and cross-section.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 30 the learner explains why hazard forecasts give likelihoods rather than certainties, and at rung 80 explains geologic risk to the public or a client, saying what is known and what is uncertain.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 20 the learner labels every specimen with its name, type, place and date, and at rung 40 keeps a field notebook with sketches to scale, rock descriptions and measured layers.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 35 the learner names the hazards of field work, wears safety glasses around a rock hammer and turns back when a slope or the weather makes a site unsafe, and at rung 90 writes the safety plan for a field or lab campaign.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 90 the learner plans and leads a small field or lab campaign and teaches a lab or field section to undergraduates clearly, fairly and safely.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-2042.00, 19-4043.00, 19-2043.00, 17-2151.00, 19-2041.00, 17-2081.00]
+workforce_entry:
+  rung: 80
+  roles: ["geologist-in-training", "staff geologist"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the end of a strong bachelor's degree in geology with the Fundamentals of Geology exam, and a bachelor's degree is the most common requirement for a new geoscientist. Graduate research is rung 90."
+    sources:
+      - title: "Geoscientists, Except Hydrologists and Geographers (19-2042.00)"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/19-2042.00
+scope: >
+  Five strands run through every rung: Earth materials (rocks, minerals and
+  soils), Earth processes (plate tectonics, earthquakes, volcanoes, weathering,
+  erosion and water on and under the land), Earth history (deep time, rock
+  layers and fossils), maps and data (topographic and geologic maps, field
+  notebooks, earthquake and stream data, GIS and code) and judgement and care
+  (field safety, collecting law, resources and hazards, checking claims and tool
+  output). Physics and Chemistry own their sciences, which this ladder uses
+  (they are listed under builds_on). Meteorology owns weather and the
+  atmosphere, and Environmental Science owns environmental systems, pollution
+  and policy; this ladder touches climate only through the rock record and the
+  carbon cycle over deep time (rung 50). Astronomy owns the planets and the
+  solar system; planetary geology is touched only lightly. Oceanography,
+  soil science and paleontology are touched where geology needs them.
+  Rungs 0 to 30 have finer rungs at 5, 15 and 25 because most learners are
+  there. Rung 20 is built so that the Rock and Mineral Identification skill
+  ladder can count toward it: its top rung must include all six rung 20
+  can-dos (the rock cycle; minerals versus rocks and the identifying
+  properties; testing and keying at least ten common minerals; identifying
+  common local rocks by type and origin; a numbered, catalogued collection;
+  and collecting rules and field safety). A finer rung, 35, is a Safety Gate
+  before the learner uses a rock hammer and chisel without an adult beside
+  them, runs dilute acid tests in a school lab, or joins field trips to
+  quarries and outcrops. At no rung does the learner enter an abandoned mine,
+  tunnel or shaft, stand beneath a cliff or quarry face, use lab acid at home
+  while a minor, or collect in a national park.
+  Beyond 100 (a note, not a rung): licensure as a Professional Geologist,
+  which needs the Practice of Geology exam and years of supervised experience
+  set by each state board; doctoral research that opens a new question; and
+  leading a survey, a hazard program or a research group.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [physics, chemistry, mathematics]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Science Olympiad Rocks and Minerals (Division B), placing at a regional tournament
+    issuer: Science Olympiad
+    rung: 40
+    url: https://www.soinc.org/rocks-and-minerals-b
+    note: A team event in which students identify and classify rocks and minerals and relate them to geologic processes, Earth history and resource use, with an official specimen list. Placing at a regional tournament matches Division B placings at 40 on Physics and Botany and Plant Science. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Science Olympiad Earth science event (Division C, such as Dynamic Planet or Rocks and Minerals when on the slate), placing at a regional or state tournament
+    issuer: Science Olympiad
+    rung: 50
+    url: https://www.soinc.org/sites/default/files/uploaded_files/Updated_2026_Event_Slate.pdf
+    note: The Earth science events on the Division C slate change from year to year. Matches Division C placings at 50 on Chemistry, Physics, Biology and Astronomy. The slate was not opened in this draft (cited from live ladders). A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: USA Earth Science Olympiad National Open Exam, completed
+    issuer: United States Earth Science Organization
+    rung: 50
+    url: https://useso.org/?p=296
+    note: Open to any middle or high school student, taken online in spring with a teacher proctoring. Taking the exam is readiness for 50; a score that earns a camp invitation sits at 60. A proposal until a maintainer confirms.
+  - credential: Invitation to the USESO Training Camp
+    issuer: United States Earth Science Organization
+    rung: 60
+    url: https://useso.org/?p=296
+    note: Up to forty high school students who live in the United States, the top sixteen Open Exam scorers and others chosen by a selection committee, work on field and presentation projects at a university camp. Matches the USAPhO and National Astronomy Competition invitations at 60. A proposal until a maintainer confirms.
+  - credential: Member of the US Earth Science Team at the International Earth Science Olympiad
+    issuer: United States Earth Science Organization
+    rung: 70
+    url: https://useso.org/?p=296
+    note: Eight students (four official competitors and four guest competitors) chosen from the camp on exam results, a research investigation and presentation, and teamwork. Matches the US Physics Team camp at Physics 70 and the USAAAO training round at Astronomy 70. Problem-solving and field strands only. A proposal until a maintainer confirms.
+  - credential: Passing the Fundamentals of Geology (FG) exam (Geologist-in-Training in states that grant it)
+    issuer: National Association of State Boards of Geology (ASBOG), through state boards
+    rung: 80
+    url: https://testing.asbog.org/exam.php
+    note: A national multiple-choice exam of about four hours on the knowledge gained in a geology degree, aimed at graduating seniors and recent graduates; state boards set eligibility and decide what title a pass carries. The Practice of Geology exam and the Professional Geologist license need years of professional experience and sit beyond 100. A proposal until a maintainer confirms.
+  - credential: Bachelor's degree in geology or geoscience
+    issuer: Accredited universities
+    rung: 80
+    url: https://www.americangeosciences.org/
+    note: With field camp and a senior thesis or capstone. Matches the bachelor's at 80 on Physics, Chemistry, Biology and Astronomy. The AGI page was not opened in this draft. A proposal until a maintainer confirms.
+  - credential: Master's degree in geology with a thesis (example outcomes, Western Washington University)
+    issuer: Accredited universities
+    rung: 100
+    url: https://geology.wwu.edu/geology-ms-program-outcomes
+    note: One example of master's outcomes (critically assess geological theory, plan and carry out rigorous research, analyze and interpret data, communicate to varied audiences; thesis proposal and thesis assessed by a committee). Reaches 100 with demonstrated independent research. A proposal until a maintainer confirms.
+  - credential: Master's degree in geology (example learning outcomes, Indiana University Indianapolis)
+    issuer: Accredited universities
+    rung: 100
+    url: https://bulletins.iu.edu/iupui/2023-2024/schools/purdue-science/graduate/student_learning_outcomes/geology.shtml
+    note: A second example (assessing current research from original papers; a research proposal with a testable hypothesis; field, lab, analytical or computational work; presenting and defending results). A proposal until a maintainer confirms.
+sources:
+  - title: MS-ESS2 Earth's Systems
+    publisher: Next Generation Science Standards (NGSS Lead States)
+    url: https://www.nextgenscience.org/dci-arrangement/ms-ess2-earths-systems
+    used_for: rungs 15 to 30 (cycling of Earth materials, processes that reshape the surface at many scales, evidence of plate motion; the water cycle and weather parts are left to Meteorology); cited, never copied
+  - title: MS-ESS1 Earth's Place in the Universe
+    publisher: Next Generation Science Standards (NGSS Lead States)
+    url: https://www.nextgenscience.org/dci-arrangement/ms-ess1-earths-place-universe
+    used_for: rung 25 (rock strata and the geologic time scale); cited from the live Astronomy ladder, not reopened
+  - title: Rocks and Minerals event
+    publisher: Science Olympiad
+    url: https://www.soinc.org/rocks-and-minerals-b
+    used_for: rungs 20 and 40 (identifying and classifying rocks and minerals and relating them to processes, Earth history and resources; specimen list)
+  - title: Frequently asked questions
+    publisher: United States Earth Science Organization (USA Earth Science Olympiad)
+    url: https://useso.org/?p=296
+    used_for: rungs 50 to 70 (National Open Exam, Training Camp, US Earth Science Team at the International Earth Science Olympiad)
+  - title: National geology examinations
+    publisher: National Association of State Boards of Geology (ASBOG)
+    url: https://testing.asbog.org/exam.php
+    used_for: rung 80 and the Beyond 100 note (Fundamentals of Geology for graduating seniors; Practice of Geology after work experience; state boards set eligibility)
+  - title: Geology M.S. program outcomes
+    publisher: Western Washington University
+    url: https://geology.wwu.edu/geology-ms-program-outcomes
+    used_for: rungs 90 and 100, as one worked example
+  - title: Geology graduate student learning outcomes
+    publisher: Indiana University Indianapolis, Purdue School of Science
+    url: https://bulletins.iu.edu/iupui/2023-2024/schools/purdue-science/graduate/student_learning_outcomes/geology.shtml
+    used_for: rungs 90 and 100, as a second worked example (proposal with testable hypothesis, research methods, presenting and defending)
+  - title: Permits (Geology)
+    publisher: US National Park Service
+    url: https://www.nps.gov/subjects/geology/permits.htm
+    used_for: collecting rules on rungs 10, 20 and 35 (collecting rocks, minerals and fossils is generally prohibited in national park units; research permits)
+  - title: Can I Keep This? A guide to collecting on public lands
+    publisher: Bureau of Land Management
+    url: https://www.blm.gov/sites/default/files/docs/2021-10/Can%20I%20Keep%20This%202021%20-%20508%20Final%20Version.pdf
+    used_for: collecting rules on rungs 20 and 35 (reasonable amounts for personal use, claims, vertebrate fossils and cultural objects need permits, caves protected)
+  - title: Geology merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/geology/
+    used_for: cross-check of the topics youth geology programs expect around rungs 15 to 30; not opened in this draft; cited only, never copied, and not used as a rung or ladder name
+license: CC-BY-4.0

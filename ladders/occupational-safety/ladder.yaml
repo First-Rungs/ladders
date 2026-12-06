@@ -1,0 +1,190 @@
+id: occupational-safety
+name: Occupational Safety
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: occupational-safety
+summary: >
+  Keeping people safe and healthy where they live, learn and work: from
+  noticing a danger and telling an adult, to inspecting a workshop and
+  knowing a young worker's rights, to running a site's safety program and,
+  at master level, leading safety and health practice across a company with
+  the depth of a strong master's graduate in occupational safety.
+why_it_matters: >
+  Every workplace needs people who can see hazards before someone is hurt and
+  get them fixed. Cameras, sensors and AI tools now flag some hazards and draft
+  hazard analyses, so the people who climb are the ones who can judge that
+  work, earn workers' trust and lead the changes that prevent injuries.
+who_masters:
+  summary: >
+    People who master occupational safety tend to think before acting, take the
+    lead when other people's safety is at stake, report honestly what they
+    find, check every detail and follow through until a hazard is fixed. The
+    work mixes hands-on inspection with investigation and careful records, and
+    it rewards a workplace that backs its people, independence and good working
+    relationships. Each of these habits is practised on the rungs, from a walk-
+    through at home to leading a site's hazard assessment.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: From rung 0 the learner points out a spill or broken object without touching it, at rung 25 asks a supervisor before a task they have not been trained for, and at rung 45 steps back from a hazard on a job site.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 20 the learner leads a practice of an evacuation plan, at rung 50 leads a short safety talk, and at rung 70 leads a site's hazard assessment with the people who do the work.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: From rung 0 the learner tells an adult about a danger even when they caused it, and at rung 70 keeps to the profession's code of ethics when production pressure pushes the other way.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner walks through a home with a checklist and writes down every hazard, and at rung 40 inspects a school shop and ranks each finding by risk.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner checks later that a reported hazard was dealt with, and at rung 70 checks that the fixes from an incident investigation worked.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-5011.00, 19-5012.00, 17-2111.00, 47-4011.00, 33-2021.00, 11-9161.00]
+workforce_entry:
+  rung: 50
+  roles: ["safety technician", "safety assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 50, Works as a safety technician in training, is where the learner is ready for a first job as a safety technician or assistant, working with a supervisor. Running core safety programs under a safety professional is rung 60."
+scope: >
+  Workplace and community safety as a profession: finding and reporting
+  hazards, protective gear, the order of controls (after NIOSH's hierarchy of
+  controls), emergency plans, young workers' rights and the rules that protect
+  them, inspections, job hazard analysis, incident investigation, written
+  safety programs, exposure measurement, safety and health management systems,
+  safety training, and leading safety across sites. The ladder mostly
+  observes, plans, measures and advises; it does not teach hazardous work.
+  From rung 45, visits to working sites are observe-only beside the site's
+  safety person (a Safety Gate), and no rung teaches entry into confined
+  spaces, trenches, work at height or energy control, which belong to trained,
+  authorized workers under their employer's program. Neighbours: first aid
+  procedures belong to First Aid; fire prevention and response to Fire Safety;
+  driving to Safe Driving; home and community disaster readiness to Emergency
+  Preparedness, and emergency management as a profession to Emergency
+  Management; trade-specific safety stays on each trade ladder (Carpentry,
+  Electrical Trade, Plumbing, Welding). Skill ladders such as Safe Driving and
+  the Workplace Safety Card (OSHA 10) reference ladder count toward rungs here
+  once they are drafted. Federal youth-labor rules are noted wherever paid
+  work or work-site visits appear.
+  Beyond 100 (a note, not a rung): the Certified Safety Professional (CSP),
+  which BCSP grants after a bachelor's degree, a qualified credential and four
+  years of professional safety experience; the Certified Industrial
+  Hygienist (CIH, ABIH); authorization as an OSHA Outreach trainer, which needs
+  years of safety experience on top of the trainer courses; a doctorate in
+  occupational safety or industrial hygiene; and leading safety for a large
+  company or a public agency.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid, emergency-preparedness]
+  feeds: [emergency-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: "Youth@Work: Talking Safety (a completed course)"
+    issuer: NIOSH (Centers for Disease Control and Prevention) and partners, taught by schools and job programs
+    rung: 25
+    url: https://www.cdc.gov/niosh/talkingsafety/
+    note: About this rung (hazards and controls, Safety Data Sheets, emergencies, young workers' legal protections, speaking up). A free curriculum, not a credential; completion is evidence. Proposal until the issuer or a maintainer confirms.
+  - credential: Safety merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/safety/
+    note: About this rung (home hazard inspection, emergency plans for outings with hazard analysis, a safety project, safety careers). Its earlier requirements match rungs 10 to 20. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: OSHA 10-hour Outreach card (General Industry or Construction)
+    issuer: U.S. Department of Labor, OSHA (through authorized trainers)
+    rung: 30
+    url: https://www.osha.gov/training/outreach
+    note: About this rung. OSHA aims the 10-hour course at entry-level workers as awareness of common job hazards, calls the Outreach Training Program voluntary, says it does not meet the training requirements of OSHA standards and that none of its courses is a certification; the card shows completion. Proposal until a maintainer confirms.
+  - credential: OSHA 30-hour Outreach card (General Industry or Construction)
+    issuer: U.S. Department of Labor, OSHA (through authorized trainers)
+    rung: 50
+    url: https://www.osha.gov/training/outreach
+    note: About this rung. OSHA aims the 30-hour course at workers with some safety responsibility; like the 10-hour course it is voluntary and not a certification. Proposal until a maintainer confirms.
+  - credential: SkillsUSA Occupational Health and Safety competition (strong state or national showing)
+    issuer: SkillsUSA
+    rung: 50
+    url: https://skillsusa.org/competitions/skillsusa-championships/categories-and-descriptions
+    note: About this rung for a medal-level showing. The categories page lists the competition (as "Occupation Health and Safety") in the occupationally related category; its contest description was not opened, so the mapping rests on the name. Proposal until the issuer or a maintainer confirms.
+  - credential: Graduate Safety Practitioner (GSP)
+    issuer: Board of Certified Safety Professionals
+    rung: 70
+    url: https://www.bcsp.org/GSP
+    note: About this rung for a bachelor's graduate of a BCSP Qualified Academic Program; a master's graduate of such a program sits higher on the strength of the degree. The GSP meets the qualified-credential step toward the CSP, and the CSP exam must be passed within six years. Proposal until the issuer or a maintainer confirms.
+  - credential: Associate Safety Professional (ASP)
+    issuer: Board of Certified Safety Professionals
+    rung: 80
+    url: https://www.bcsp.org/asp
+    note: About this rung. BCSP asks for a bachelor's degree (or an associate degree in safety, health or environment) and one year of professional-level safety experience, then an exam. Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in occupational safety, industrial hygiene or a related field (from an accredited or BCSP-qualified program)
+    issuer: Universities
+    rung: 100
+    url: https://www.bcsp.org/GSP
+    note: About this rung for a strong graduate who also holds the ASP or GSP and has professional practice. The CSP needs four years of experience after the bachelor's and usually comes after 100. Proposal until a maintainer confirms.
+sources:
+  - title: Safety merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/safety/
+    used_for: rungs 10 to 30 (home hazard inspection, emergency and evacuation plans, outing plans with hazard analysis, a safety project, safety careers); no wording reused
+  - title: "Youth@Work: Talking Safety curriculum"
+    publisher: NIOSH (Centers for Disease Control and Prevention)
+    url: https://www.cdc.gov/niosh/talkingsafety/
+    used_for: rungs 15 to 25 (injuries as predictable and preventable, hazard kinds, Safety Data Sheets, controls, emergencies, young workers' legal protections, speaking up)
+  - title: YouthRules!
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/youthrules
+    used_for: rung 25 and the youth-labor notes (dangerous jobs, hours, the stricter of state and federal rules)
+  - title: Jobs off limits for minors (hazardous occupations)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth-labor notes in Safety (reused from reviewed live ladders)
+  - title: About Hierarchy of Controls
+    publisher: NIOSH (Centers for Disease Control and Prevention)
+    url: https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html
+    used_for: the order of controls at rungs 15, 20, 40 and 50
+  - title: Outreach Training Program
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/training/outreach
+    used_for: the 10-hour course as awareness training; the program is voluntary, does not meet the training requirements of OSHA standards, and none of its courses is a certification
+  - title: Outreach Training Program overview
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/training/outreach/overview
+    used_for: placing the 10-hour card at 30 (intended mainly for entry-level workers) and the 30-hour card at 50 (workers with some safety responsibility); completion cards
+  - title: How to Become an Authorized Trainer
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/training/outreach/authorized
+    used_for: the Beyond 100 note (courses 510/511 and 500/501, five years of safety experience with a safety degree, CSP or CIH counting for two)
+  - title: Graduate Safety Practitioner (GSP) program overview
+    publisher: Board of Certified Safety Professionals
+    url: https://www.bcsp.org/GSP
+    used_for: rung 70 (qualified academic program graduates) and rung 100
+  - title: Associate Safety Professional (ASP)
+    publisher: Board of Certified Safety Professionals
+    url: https://www.bcsp.org/asp
+    used_for: rung 80 (degree, one year of professional safety experience)
+  - title: Certified Safety Professional (CSP)
+    publisher: Board of Certified Safety Professionals
+    url: https://www.bcsp.org/csp
+    used_for: placing the CSP past 100 (bachelor's degree, four years of experience, a qualified credential)
+  - title: Occupational Health and Safety Specialists (19-5011.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/19-5011.00
+    used_for: rungs 50 to 100 (inspections, investigations, hygiene programs and sampling, training, incident data, emergency plans; Job Zone Four; BCSP as a credentialing body)
+  - title: ANSI/ASSP Z10.0-2019 overview
+    publisher: American National Standards Institute (blog)
+    url: https://blog.ansi.org/2019/09/ansi-assp-z10-2019-occupational-health-safety/
+    used_for: rungs 70 to 100 (management system elements and the plan-do-check-act cycle); the standard itself is cited, not copied
+  - title: SkillsUSA Championships categories and descriptions
+    publisher: SkillsUSA
+    url: https://skillsusa.org/competitions/skillsusa-championships/categories-and-descriptions
+    used_for: the Occupational Health and Safety competition at rung 50
+license: CC-BY-4.0

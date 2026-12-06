@@ -1,0 +1,146 @@
+id: livestock-showing
+name: Showing Livestock
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: livestock-showing
+summary: >
+  Preparing and exhibiting a project animal (a steer or heifer, a pig, a
+  lamb, a goat, poultry or rabbits), from watching a livestock show and
+  learning how it works, through choosing a project animal, halter training,
+  daily conditioning and grooming, to fitting and showmanship in the ring,
+  quality assurance and drug withdrawal, an honest record book, a judge's
+  interview and sale day.
+why_it_matters: >
+  A fair or junior livestock show is where many young people first carry an
+  animal from arrival to the ring, with a judge, a buyer and the public
+  watching. Showing teaches daily routine, patience with a large animal,
+  honest records, food safety, sportsmanship and the hard truth that market
+  animals become food, and it is a common first step into animal science and
+  livestock careers.
+scope: >
+  Showing a project animal at a county or state fair, a 4-H or FFA show, or a
+  junior breed association show: how a show and its classes work (market and
+  breeding classes, showmanship, the ring steward and judge), choosing a
+  project animal against the fair's rules and the family's space, time and
+  budget, halter training or driving, setting up and walking the animal,
+  feeding and conditioning toward a target weight with weigh-ins and average
+  daily gain, washing, brushing and grooming, fitting within the show's rules,
+  showmanship in the ring (keeping the animal between the learner and the
+  judge, watching the judge, safe spacing, answering questions), fair
+  biosecurity and heat stress, Youth for the Quality Care of Animals (YQCA)
+  training, drug withdrawal times and treatment records, the National Code
+  of Show Ring Ethics, the record book, interviews with judges, sale day and
+  thanking buyers. Raising the animals day to day belongs to Livestock and
+  Ranching and to skill ladders such as Raising Goats and Raising Poultry;
+  horse shows belong to the Equestrian ladder; dog shows to their own ladder.
+  Diagnosis, medicine, vaccines, castration, dehorning and slaughter belong to
+  the veterinarian or an experienced adult; the learner never gives medicine
+  or decides a treatment. Large project animals (cattle and grown pigs)
+  follow the Livestock and Ranching rung 35 pattern: calm, halter-trained or
+  driven animals only, with an experienced adult beside the learner until the
+  learner has met that rung; adults start halter breaking a green calf; and
+  breeding bulls, boars, rams and bucks are shown only where the program
+  allows it and with an adult beside the learner. Electric clippers, blowers
+  and fans are used under an adult. Rung 1 needs no animal of the learner's
+  own: any learner can visit a fair barn and a show ring. Rungs 2 to 5 need
+  a project animal the family, a 4-H club or an FFA chapter keeps, with an
+  adult responsible for it. Field ladders: the top rung fully meets
+  Livestock and Ranching rung 30 (raising and showing a first project with
+  records, withdrawal times, showmanship and fair rules) and Animal Science
+  rung 20 (digestion, nutrient classes and feed tags, a growth record with
+  average daily gain, honest records). Animal Science rung 25 (genetics,
+  pedigrees and judging a class with reasons) and Livestock and Ranching rung
+  35 (the large-animal handling Safety Gate) are the next steps.
+rungs:
+  - slug: at-the-livestock-show
+    name: At the Livestock Show
+  - slug: choosing-a-project-animal
+    name: Choosing a Project Animal
+  - slug: training-and-conditioning
+    name: Training and Conditioning
+  - slug: fitting-and-showmanship
+    name: Fitting and Showmanship
+  - slug: show-day-records-and-sale
+    name: Show Day, Records and Sale
+counts_toward:
+  - ladder: livestock-and-ranching
+    rung: 30
+  - ladder: animal-science
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [goat-raising, raising-poultry]
+  feeds: [livestock-and-ranching, animal-science]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Youth for the Quality Care of Animals (YQCA) certification
+    issuer: Youth for the Quality Care of Animals (national program delivered by Extension and agricultural educators)
+    rung: 4
+    url: https://yqcaprogram.org/local/overview_background.php
+    note: About this rung's quality assurance, biosecurity and welfare can-dos. A yearly training for youth livestock exhibitors in food safety, animal well-being and character; many fairs require it before entry. The learner takes it before the show season and uses it again at rung 5 for withdrawal times and treatment records. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H livestock project shown at a county or state fair
+    issuer: National 4-H Council and land-grant university Extension
+    rung: 5
+    url: https://4-h.org/
+    note: About this rung for a member who raises, records, shows and sells or keeps a project animal for a full season. Projects run by county and vary by state. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Supervised Agricultural Experience (SAE), a livestock project kept for a full year
+    issuer: National FFA Organization
+    rung: 5
+    url: https://www.ffa.org/sae/
+    note: About this rung for a first-year livestock SAE with complete records and a show season. Proposal until a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Livestock and Ranching (field ladder), rungs 0 to 40
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/livestock-and-ranching/
+    used_for: counts_toward placement (rung 30 met; rung 35 large-animal Safety Gate reused, not taught) and the hygiene, no-medicine and breeding-male rules kept in step
+  - title: Animal Science (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/animal-science/
+    used_for: counts_toward placement (rung 20 met; rung 25 genetics and judging left as the next step)
+  - title: Beef Showmanship
+    publisher: Oklahoma State University Extension
+    url: https://extension.okstate.edu/fact-sheets/beef-showmanship
+    used_for: halter training, leading on the animal's left, setting feet with a show stick, spacing between animals in line, watching the judge and keeping the halter strap off the hand (rungs 3 and 4); cited, never copied
+  - title: Swine Showmanship
+    publisher: NC State Extension
+    url: https://content.ces.ncsu.edu/publication/swine-showmanship
+    used_for: driving a pig with a cane or whip on the front of the body, keeping the pig between the exhibitor and the judge, eye contact with the judge, practice at home and leather boots around pigs (rungs 3 and 4); cited, never copied
+  - title: National Code of Show Ring Ethics (International Association of Fairs and Expositions), as printed in a county fair premium list
+    publisher: Nebraska Extension, Boone and Nance Counties
+    url: https://extension.unl.edu/statewide/boone-nance/boone-county-premium-list-2026/live-animals/national-code-show-ring-ethics/
+    used_for: the exhibitor ethics at rungs 4 and 5 (honesty about ownership; animals for food free of violative residues and open to testing; no procedures or substances that alter conformation or appearance; no striking or electrical devices; respect for judges and officials; penalties); cited, never copied
+  - title: Overview and background
+    publisher: Youth for the Quality Care of Animals
+    url: https://yqcaprogram.org/local/overview_background.php
+    used_for: rung 4 crosswalk and the quality assurance can-dos (yearly youth training in food safety, animal well-being and character); opened when Livestock and Ranching was drafted
+  - title: Food Animal Residue Avoidance Databank (FARAD)
+    publisher: USDA National Institute of Food and Agriculture
+    url: https://www.nifa.usda.gov/grants/programs/food-animal-residue-avoidance-databank-farad
+    used_for: withdrawal times set by the FDA and residue avoidance help for producers and veterinarians (rungs 4 and 5); cited, never copied
+  - title: National Junior Swine Association
+    publisher: National Swine Registry
+    url: https://nationalswine.com/njsa/njsa-main.php
+    used_for: junior breed associations as a youth program with national and regional junior shows and leadership programs (rungs 1 and 5); cited as a program, never copied
+  - title: Tips for Staying Healthy at Animal Exhibits
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/healthy-pets/about/staying-healthy-at-animal-exhibits.html
+    used_for: hygiene at the fair on every rung (hand washing, no food or drink in animal areas, extra care for young children); opened when Livestock and Ranching was drafted
+  - title: "Animal welfare at the fair: Heat stress"
+    publisher: Michigan State University Extension
+    url: https://www.canr.msu.edu/news/animal-welfare-at-the-fair-heat-stress
+    used_for: heat stress at the fair (signs such as panting, drooling and going off feed; shade, water, airflow, short sessions in cooler hours) at rungs 3 and 4; added by Independent Review; cited, never copied
+  - title: Supervised Agricultural Experience resources
+    publisher: National FFA Organization
+    url: https://www.ffa.org/sae/
+    used_for: FFA SAE as a youth program for a livestock project with records (rungs 2 and 5)
+  - title: Understanding Flight Zone and Point of Balance for Low Stress Handling of Cattle, Sheep, and Pigs
+    publisher: Temple Grandin (Colorado State University)
+    url: https://grandin.com/behaviour/principles/flight.zone.html
+    used_for: flight zone, point of balance and blind spot at rung 3; opened when Livestock and Ranching was drafted; no wording reused
+license: CC-BY-4.0

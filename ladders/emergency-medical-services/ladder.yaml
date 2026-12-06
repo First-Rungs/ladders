@@ -16,6 +16,41 @@ why_it_matters: >
   training to reach them are usually an ambulance crew. The habits that make a
   good one start early: look for danger first, bring help fast, stay calm and
   treat everyone with respect.
+who_masters:
+  summary: >
+    People who master emergency medical services tend to stay steady under
+    pressure, keep their composure after hard calls, and notice what each
+    patient and family needs. The work is hands-on and social, done with a
+    crew in unpredictable places, and it rewards close teamwork and the
+    achievement of helping someone through a crisis. These habits are built on
+    the rungs, from knowing who comes to help to leading a critical care team,
+    not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 10 the learner stays with a scared friend after a small injury and speaks kindly, and at rung 80 talks with families in the hardest moments, such as a death at home, honestly and with care.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 30 the learner keeps going calmly in a practice emergency with fake blood, a crying patient or a noisy crowd, and at rung 80 leads on the most serious calls, such as cardiac arrest and major trauma.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 65 the learner notices signs of stress in themselves and their partner after a hard call and uses peer support, and at rung 70 takes the preceptor's feedback after each internship call and uses it on the next.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 20 the learner takes the job an adult gives them at an injury, at rung 50 gives the arriving crew a short, clear hand-over, and at rung 65 works in an assigned role at a multi-patient drill or incident.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 40 the learner sizes up a practice scene before going in, and at rung 90 leads a crew through complex calls, stopping a call when the scene turns unsafe.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [29-2042.00, 29-2043.00, 33-2011.00, 29-1141.00, 29-1071.00, 29-1215.00]
+workforce_entry:
+  rung: 60
+  roles: ["emergency medical technician"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is the EMT certification and state license, the base qualification for paid ambulance work under protocols and a medical director. Rung 50, emergency medical responder, is often a volunteer role, and the paramedic license is rung 70."
 scope: >
   Emergency care outside the hospital as EMS clinicians give it: scene safety,
   protection from bloodborne and airborne germs, patient assessment, emergency

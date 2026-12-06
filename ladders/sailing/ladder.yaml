@@ -1,0 +1,247 @@
+id: sailing
+name: Sailing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Sailing boats safely and well, from a first supervised sail on calm water,
+  through small-boat and daysailing keelboat skills, coastal cruising and a
+  captain's license, to skippering offshore passages and training the
+  instructors who teach everyone else.
+why_it_matters: >
+  Sailing teaches judgement about wind, weather and water, calm leadership of a
+  crew and care for other people afloat. A young person who learns it in order,
+  with certified instructors, gains a lifelong sport, a first job teaching or
+  crewing, and a path to a captain's license.
+who_masters:
+  summary: >
+    People who master sailing tend to take charge of a crew, change the plan
+    as wind and weather change, and stay steady when something goes wrong on
+    the water. The work is outdoors and hands-on, often far from help, and
+    it rewards independence, a crew that trusts one another and the sense of
+    a passage well made. These habits are built on the rungs, not given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 35 the learner briefs a crew calmly and shares the jobs, at rung 40 skippers a keelboat on a day trip, and at rung 80 builds a crew that trusts each other on a coastal passage.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: From rung 25 the learner reduces sail and heads in as the wind builds, at rung 30 changes the race plan for shifts and puffs, and at rung 90 changes the plan on honest feedback from crew.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: The learner learns what to do in a capsize at rung 15 and practises a person-overboard drill at rung 35, and at rung 70 holds passengers' trust in bad conditions by saying no when it is not safe.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner ties each knot right and leaves every line coiled, and at rung 50 keeps the log and plots positions on a coastal cruise.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner keeps working at a knot until it is right, and at rung 15 tries a move again after a mistake.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [53-5011.00, 53-5021.00, 17-2121.00, 39-7012.00, 27-2022.00, 53-5022.00]
+workforce_entry:
+  rung: 60
+  roles: ["assistant sailing instructor", "sailing instructor"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is where a sailor starts teaching beginners as a sailing assistant or entry instructor, the usual first paid job in sailing. Working as a licensed captain or an instructor of intermediate sailors is rung 70."
+scope: >
+  Sailing small boats and keelboats, from a first lesson to instructor training,
+  captain licensing, offshore passage making and elite racing and passage
+  leadership. Rungs 0 to 30 are where most learners will be: a first sail with an
+  instructor (5), lines and the basic sailor's knots (10), sailing with an
+  instructor beside the learner after a swimmer test (15), sailing a small boat
+  single-handed in light wind under watch (20), day trips and breezy days with a group (25) and
+  confident small-boat sailing and racing (30). The Small-boat Sailing skill
+  ladder (coming next) meets rung 20; the Knots and Lashings skill ladder (coming
+  next) meets rung 10, which needs no time under sail. Swimming, lifeguarding and
+  rescue belong to the Swimming, Aquatics and Lifesaving ladders. Paddling and
+  rowing belong to Paddlesports; powerboats and towed sports to Seamanship and
+  Boating. Capsize drills, overboard recovery, heavy-weather handling and
+  offshore safety are never taught here: each is learned in a certifying course
+  (US Sailing, a sailing school, the Royal Yachting Association or another
+  recognised agency) and judged by its instructor.
+  Beyond 100 (a note, not a rung): campaigns at the highest level of racing,
+  record passages, US Sailing Master Instructor Trainer after years as an
+  Instructor Trainer, and writing national or international standards.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [swimming, aquatics]
+  feeds: []
+entry_prerequisites:
+  - ladder: swimming
+    rung: water-competent
+external_standard: null
+credential_crosswalk:
+  - credential: Small-Boat Sailing merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/small-boat-sailing/
+    note: Opened in drafting. Needs the swimmer test first and covers Safety Afloat, boat parts, points of sail, tacking and jibing, capsize and overboard procedures, knots and boat care. A proposal until Scouting America or a maintainer confirms it.
+  - credential: Swimmer classification (Scouting America swimmer test)
+    issuer: Scouting America
+    rung: 15
+    url: https://www.scouting.org/cub-scout-activities/swimmers-test
+    note: Reused unchanged from the live Swimming ladder. A proposal until Scouting America or a maintainer confirms it.
+  - credential: Basic Keelboat certification
+    issuer: US Sailing
+    rung: 35
+    url: https://ussailing.org/education/adult/certification-courses-endorsements/basic-keelboat
+    note: Opened in drafting. Skipper and crew a simple daysailing keelboat in familiar waters; no prerequisite at most schools. A proposal until US Sailing or a maintainer confirms it.
+  - credential: Basic Cruising certification
+    issuer: US Sailing
+    rung: 40
+    url: https://www.ussailing.org/education/adult/certification-courses-endorsements/basic-cruising/
+    note: Opened in review. Needs Basic Keelboat; skipper and crew an auxiliary-powered cruising sailboat of moderate size in daylight, within sight of land, in moderate wind and sea. Moved from 50 to 40 in review, because it matches a skippered day trip and has no overnight sailing. A proposal until US Sailing or a maintainer confirms it.
+  - credential: Coastal Navigation certification
+    issuer: US Sailing
+    rung: 50
+    url: https://www.ussailing.org/education/adult/certification-courses-endorsements/coastal-navigation/
+    note: Opened in review. A written examination on traditional navigation (plotting, charts, tides and currents) and on using electronic tools within a navigation plan; no prerequisite. It is a prerequisite of Coastal Passage Making. A proposal until US Sailing or a maintainer confirms it.
+  - credential: Bareboat Cruising certification
+    issuer: US Sailing
+    rung: 60
+    url: https://ussailing.org/education/adult/certification-courses-endorsements/bareboat-cruising
+    note: Opened in drafting. Skipper and crew an inboard auxiliary cruising sailboat within sight of land, in daylight; needs Basic Cruising; no days or miles stated. A proposal until US Sailing or a maintainer confirms it.
+  - credential: Small Boat Level 1 Instructor
+    issuer: US Sailing
+    rung: 60
+    url: https://www.ussailing.org/education/instructor/small-boat-instructor-programs/level-1-instructor/
+    note: Opened in drafting. Entry teaching certificate; the page lists membership, a swim check, a boating-safety certificate and first aid and CPR, and the issuer sets minimum ages. A proposal until US Sailing or a maintainer confirms it.
+  - credential: Operator of Uninspected Passenger Vessel (OUPV) officer endorsement
+    issuer: U.S. Coast Guard
+    rung: 70
+    url: https://www.dco.uscg.mil/nmc/charter_boat_captain/
+    note: Reused unchanged from the live Fishing and Angling ladder, where review opened it. The National Maritime Center names OUPV for uninspected vessels carrying six or fewer passengers for hire, and Master endorsements for inspected small passenger vessels carrying more. The base license, as in Fishing and Angling. OUPV sea service was not opened (unverified). A proposal until the Coast Guard or a maintainer confirms it.
+  - credential: Small Boat Level 2 Instructor
+    issuer: US Sailing
+    rung: 70
+    url: https://www.ussailing.org/education/instructor/small-boat-instructor-programs/level-2-instructor/
+    note: Opened in review. Needs a current Level 1 certificate held for some months, dinghy or keelboat experience, powerboat experience and first aid and CPR; covers sail theory, sail controls, spinnaker and trapeze teaching and emergency powerboat handling. A proposal until US Sailing or a maintainer confirms it.
+  - credential: Master endorsement, near-coastal, less than 100 GRT, with sail or auxiliary sail endorsement
+    issuer: U.S. Coast Guard
+    rung: 80
+    url: https://www.dco.uscg.mil/Portals/9/NMC/pdfs/checklists/mcp_fm_nmc5_15_web.pdf
+    note: Opened in review (National Maritime Center checklist for 46 CFR 11.428). Two years of deck service on ocean, near-coastal or Great Lakes waters, part of which may be inland, with recent service; the optional sail or auxiliary sail endorsement adds a year of service on sail vessels and an auxiliary sail examination or approved course. Moved from 70 to 80 in review, above the OUPV base license. A proposal until the Coast Guard or a maintainer confirms it.
+  - credential: Coastal Passage Making certification
+    issuer: US Sailing
+    rung: 80
+    url: https://www.ussailing.org/education/adult/certification-courses-endorsements/coastal-passage-making/
+    note: Opened in review. Needs Bareboat Cruising and Coastal Navigation; skipper and crew an inboard auxiliary cruising sailboat on coastal passages at all hours, including an overnight passage, in all weather with wind of fifteen knots or more. A proposal until US Sailing or a maintainer confirms it.
+  - credential: Small Boat Level 3 Coach and Level 3 Head Instructor
+    issuer: US Sailing
+    rung: 80
+    url: https://www.ussailing.org/education/instructor/small-boat-instructor-programs/level-3-coach/
+    note: Level 3 Coach page opened in review. Needs a current Level 2 Instructor certificate and coaching experience; covers performance boat handling, racing rules, race and team management. Head Instructor is the program-management branch (programs page only). A proposal until US Sailing or a maintainer confirms it.
+  - credential: Yachtmaster Offshore Certificate of Competence
+    issuer: Royal Yachting Association
+    rung: 80
+    url: https://www.rya.org.uk/training/certificates-of-competence/yachtmaster-offshore
+    note: Side reference, opened in review. Skipper a cruising yacht on passages up to 150 miles from harbour, by day and night; needs logged sea days, distance and passages including overnight and skippered ones, a marine radio certificate and first aid. A proposal until the RYA or a maintainer confirms it.
+  - credential: Offshore Passage Making certification
+    issuer: US Sailing
+    rung: 90
+    url: https://ussailing.org/education/adult/certification-courses-endorsements/offshore-passage-making
+    note: Opened in drafting. Needs Coastal Passage Making and first aid and CPR; a passage of at least 600 nautical miles with at least 250 sailed at least 50 miles offshore and 100 as skipper, in 15 knots or more. A proposal until US Sailing or a maintainer confirms it.
+  - credential: Yachtmaster Ocean Certificate of Competence
+    issuer: Royal Yachting Association
+    rung: 90
+    url: https://www.rya.org.uk/training/certificates-of-competence/yachtmaster-ocean
+    note: Side reference, opened in drafting. Needs Yachtmaster Offshore and a qualifying passage of at least 600 miles (200 more than 50 miles from land) lasting at least 96 hours, as skipper or sole watch leader, with an astro navigation sight. A proposal until the RYA or a maintainer confirms it.
+  - credential: Level 1 Instructor Trainer and Keelboat Instructor Trainer
+    issuer: US Sailing
+    rung: 90
+    url: https://www.ussailing.org/education/instructor/keelboat-instructor-programs/
+    note: Opened in drafting and review. Instructor Trainers certify instructors; the Small Boat Instructor Trainer programs take candidates who hold the matching instructor certificate through a resume and application, and the issuer sets a minimum age. A proposal until US Sailing or a maintainer confirms it.
+  - credential: Offshore Passage Making Instructor
+    issuer: US Sailing
+    rung: 100
+    url: https://www.ussailing.org/education/instructor/keelboat-instructor-programs/
+    note: Opened in drafting. Needs documentation of an unbroken ocean passage of more than 700 nautical miles and a passage plan for an assigned route. A proposal until US Sailing or a maintainer confirms it.
+  - credential: Small Boat Instructor Trainer at Level 2, Level 3 Coach or Level 3 Head Instructor
+    issuer: US Sailing
+    rung: 100
+    url: https://ussailing.org/education/instructor/small-boat-instructor-programs/
+    note: Opened in review (programs page). These trainer courses run only every few years and need the matching instructor certificate. A proposal until US Sailing or a maintainer confirms it.
+  - credential: Master Instructor Trainer, at the top edge of this rung and often beyond it
+    issuer: US Sailing
+    rung: 100
+    url: https://www.ussailing.org/education/instructor/small-boat-instructor-programs/master-instructor-trainer/
+    note: Opened in review. Certifies Instructor Trainers; needs years as an Instructor Trainer in good standing, many instructor courses taught at several venues and service to the training program, so most sailors reach it beyond 100. A proposal until US Sailing or a maintainer confirms it.
+sources:
+  - title: Small Boat Instructor Programs
+    publisher: US Sailing
+    url: https://ussailing.org/education/instructor/small-boat-instructor-programs/
+    used_for: defining rungs 60 to 100 (instructor levels, Level 3, Instructor Trainer, Master Instructor Trainer; cited, never copied)
+  - title: Small Boat Level 1 Instructor
+    publisher: US Sailing
+    url: https://www.ussailing.org/education/instructor/small-boat-instructor-programs/level-1-instructor/
+    used_for: rung 60 (entry instructor prerequisites; cited, never copied)
+  - title: Keelboat Instructor Programs
+    publisher: US Sailing
+    url: https://www.ussailing.org/education/instructor/keelboat-instructor-programs/
+    used_for: rungs 90 and 100 (keelboat instructor, Instructor Trainer, Offshore Passage Making Instructor)
+  - title: Sailing Certification Courses and Endorsements
+    publisher: US Sailing
+    url: https://www.ussailing.org/education/adult/certification-courses-endorsements/
+    used_for: the main crosswalk, rungs 35 to 90 (the keelboat certification system)
+  - title: Basic Keelboat, Bareboat Cruising and Offshore Passage Making course pages
+    publisher: US Sailing
+    url: https://ussailing.org/education/adult/certification-courses-endorsements/offshore-passage-making
+    used_for: rungs 35, 60 and 90 (what each certification covers and its prerequisites)
+  - title: Yachtmaster Ocean
+    publisher: Royal Yachting Association
+    url: https://www.rya.org.uk/training/certificates-of-competence/yachtmaster-ocean
+    used_for: side reference for rungs 80 to 100 (ocean passage requirements)
+  - title: Master endorsement, near-coastal (46 CFR 11.428)
+    publisher: U.S. Coast Guard (Legal Information Institute copy)
+    url: https://www.law.cornell.edu/cfr/text/46/11.428
+    used_for: rung 80 (sea service for a near-coastal Master endorsement)
+  - title: Small-Boat Sailing merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/small-boat-sailing/
+    used_for: rungs 10 to 20 (topics only; cited, never copied)
+  - title: Youth programs (Learn to Sail, Reach)
+    publisher: US Sailing
+    url: https://ussailing.org/education/youth/
+    used_for: rungs 0 to 25 (youth learn-to-sail and the Reach program; opened in review)
+  - title: Learn to sail on keelboats
+    publisher: US Sailing
+    url: https://www.ussailing.org/education/youth/learn-to-sail/sail-keelboats/
+    used_for: rungs 35 to 50 (the keelboat certification pathway, aimed at adults; opened in review)
+  - title: Basic Cruising, Coastal Navigation and Coastal Passage Making course pages
+    publisher: US Sailing
+    url: https://www.ussailing.org/education/adult/certification-courses-endorsements/coastal-passage-making/
+    used_for: rungs 40, 50 and 80 (opened in review)
+  - title: Small Boat Level 2 Instructor, Level 3 Coach and Master Instructor Trainer pages
+    publisher: US Sailing
+    url: https://www.ussailing.org/education/instructor/small-boat-instructor-programs/master-instructor-trainer/
+    used_for: rungs 70, 80 and 100 (opened in review)
+  - title: Yachtmaster Offshore
+    publisher: Royal Yachting Association
+    url: https://www.rya.org.uk/training/certificates-of-competence/yachtmaster-offshore
+    used_for: side reference for rung 80 (opened in review)
+  - title: Checklist, Master of Self-Propelled and/or Auxiliary Sail Vessels of Less Than 100 GRT Upon Near Coastal Waters
+    publisher: U.S. Coast Guard National Maritime Center
+    url: https://www.dco.uscg.mil/Portals/9/NMC/pdfs/checklists/mcp_fm_nmc5_15_web.pdf
+    used_for: rung 80 (sea service and sail endorsement; opened in review)
+  - title: Navigation Rules and Regulations Handbook, International and Inland
+    publisher: U.S. Coast Guard
+    url: https://navcen.uscg.gov/sites/default/files/pdf/navRules/Nav%20Rules%20Handbook_27OCT2022_85%20FR%2058268.pdf
+    used_for: ways to learn at rungs 35 to 70 (opened in review)
+  - title: Sea Scouts
+    publisher: Scouting America
+    url: https://www.seascout.org/
+    used_for: rungs 25 and 30 (a youth program to learn in; not mapped as a credential)
+  - title: Wearing your life jacket
+    publisher: U.S. Coast Guard Boating Safety
+    url: https://www.uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php
+    used_for: the life jacket line on every rung (reused unchanged from the live Paddlesports ladder)
+license: CC-BY-4.0

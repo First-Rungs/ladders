@@ -1,0 +1,187 @@
+id: meteorology
+name: Meteorology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: meteorology
+summary: >
+  Understanding, observing and forecasting the atmosphere, from noticing the
+  day's weather, to measuring it with instruments, reading weather maps,
+  radar and satellite images, and making and checking forecasts, to carrying
+  out and defending original atmospheric research at the depth of a master's
+  degree in meteorology or atmospheric science.
+why_it_matters: >
+  Weather shapes every day of a young person's life, and knowing it well keeps
+  people safe from lightning, floods, heat and storms. As forecast models,
+  machine-learning weather models and AI tools take over routine forecasting,
+  the meteorologists who matter are the ones who know the physics, judge when
+  a model is wrong, and explain risk clearly to the people who must act.
+who_masters:
+  summary: >
+    People who master meteorology tend to dig into what drives the weather,
+    state a forecast together with its uncertainty, and observe and record
+    with steady care. The work is investigative, built on instruments, maps,
+    models and code, and it rewards achievement and the independence of making
+    one's own forecast. These habits are built on the rungs, from a first
+    weather chart to defending original atmospheric research, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 20 the learner explains how uneven heating by the Sun, air pressure and the water cycle drive wind, clouds and precipitation, and at rung 30 checks a weather or climate claim against the National Weather Service, NOAA or NASA.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 50 the learner carries out an original investigation with real weather or climate data, and at rung 100 designs the verification that shows where models and AI tools go wrong.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 40 the learner explains a forecast and its uncertainty honestly and says what would change it, and at rung 70 writes a forecast discussion that sets out the reasoning and the uncertainty.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 35 the learner stops observing and shelters at once when thunder is heard, a warning is issued or water starts rising, and at rung 40 makes a new forecast each day for several days in a row from the latest maps and model output.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 10 the learner reads a shaded thermometer and a rain gauge and records the readings, and at rung 30 compares a month of their own observations with a nearby official station and explains the differences.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-2021.00, 19-2041.00, 19-2043.00, 15-2041.00, 53-2021.00, 19-2099.01]
+workforce_entry:
+  rung: 80
+  roles: ["meteorologist", "weather forecaster"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the knowledge and skill of a strong graduate of a bachelor's program in meteorology, the degree most entry forecasting jobs ask for, so a typical first hire starts here. Graduate study and research are rung 90."
+    sources:
+      - title: "Atmospheric and Space Scientists (19-2021.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/19-2021.00
+scope: >
+  Five strands run through every rung: observing (instruments, clouds, logs
+  and community science), understanding (the physics and dynamics of the
+  atmosphere, weather systems and climate basics), forecasting (maps, radar,
+  satellites, models and verification), data and methods (graphs, station
+  records, soundings, code and statistics) and judgement and care (severe
+  weather safety, checking claims and tool output, honest risk communication).
+  Physics and Mathematics own their fields, which this ladder uses (listed
+  under builds_on). Earth Science and Geology owns the solid Earth and the
+  climate of deep time. Environmental Science owns environmental systems,
+  pollution, climate policy and climate solutions; this ladder owns the
+  atmosphere, forecasting and the science basics of climate (the energy
+  budget, the greenhouse effect, climate data and the evidence for change).
+  Oceanography and hydrology are touched where weather needs them.
+  Rungs 0 to 30 have finer rungs at 5, 15 and 25 because most learners are
+  there. Rung 20 is built so that the Weather Observing skill ladder can
+  count toward it: its top rung must include all six rung 20 can-dos (how
+  heating, pressure and the water cycle make weather, and what highs, lows
+  and fronts bring; reading a forecast and a surface weather map; siting and
+  reading a thermometer, rain gauge, barometer, anemometer or wind estimate,
+  and hygrometer; at least seven of the ten main cloud types, including
+  cumulonimbus; a daily log of several weeks compared with the forecast and
+  submitted to CoCoRaHS or GLOBE; and severe weather safety for lightning,
+  tornadoes, floods and heat). A finer rung, 35, is a Safety Gate before the
+  learner reports severe weather as a trained spotter or helps at a weather
+  balloon launch. At no rung does the learner chase storms while a minor,
+  stay outdoors while thunder can be heard, enter flood water, climb onto a
+  roof or mast to place instruments, or fill or launch a weather balloon
+  outside an organized program that follows the Federal Aviation
+  Administration's rules.
+  Beyond 100 (a note, not a rung): the American Meteorological Society's
+  Certified Consulting Meteorologist (a degree or meteorology coursework,
+  years of professional experience, written and oral exams and references)
+  and Certified Broadcast Meteorologist, doctoral research that opens a new
+  question, and leading a forecast office, a field campaign or a research
+  group.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [physics, mathematics]
+  feeds: [weather-observing]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: SKYWARN storm spotter training (basic class), attended
+    issuer: National Weather Service
+    rung: 35
+    url: https://www.weather.gov/skywarn/
+    note: A free class of about ninety minutes to two hours (Green Bay office FAQ and the SKYWARN home page, both opened in review) on storm features, positioning, safety and reporting, open to people of all ages; some National Weather Service offices ask that spotters who send reports be older teens or adults (Green Bay office FAQ, opened). Attending matches the storm-feature can-do of the rung 35 gate, not the whole rung. A minor attends with a parent or caregiver. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Science Olympiad Meteorology (Division B), placing at a regional tournament
+    issuer: Science Olympiad
+    rung: 40
+    url: https://www.soinc.org/meteorology-b
+    note: A middle school team event that stresses interpreting weather data, graphs, maps, charts and images; topics rotate (severe weather and storms for the coming season; everyday weather and world climate in earlier seasons). Placing at a regional tournament matches Division B placings at 40 on Physics and Earth Science and Geology. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: USA Earth Science Olympiad National Open Exam, completed
+    issuer: United States Earth Science Organization
+    rung: 50
+    url: https://useso.org/?p=296
+    note: The exam covers the atmosphere along with the rest of Earth science. Matches its placement at 50 on Earth Science and Geology; atmosphere strand only. The page was not opened in this draft (cited from a live ladder). A proposal until a maintainer confirms.
+  - credential: Invitation to the USESO Training Camp
+    issuer: United States Earth Science Organization
+    rung: 60
+    url: https://useso.org/?p=296
+    note: Matches its placement at 60 on Earth Science and Geology and the USAPhO invitation at Physics 60. Atmosphere strand only. A proposal until a maintainer confirms.
+  - credential: Member of the US Earth Science Team at the International Earth Science Olympiad
+    issuer: United States Earth Science Organization
+    rung: 70
+    url: https://useso.org/?p=296
+    note: Matches its placement at 70 on Earth Science and Geology. Problem-solving strand only; mentored research usually sits about here. A proposal until a maintainer confirms.
+  - credential: Bachelor's degree in meteorology or atmospheric science
+    issuer: Accredited universities
+    rung: 80
+    url: https://www.ametsoc.org/ams/about-ams/ams-statements/statements-of-the-ams-in-force/bachelors-degree-in-atmospheric-science/pdf/
+    note: A degree that also meets the US federal basic education requirement for the Meteorology Series 1340 (at least twenty-four semester hours of meteorology or atmospheric science, including dynamics and thermodynamics, analysis and prediction, physical meteorology and remote sensing or instruments, plus physics with a laboratory, differential equations, calculus and further physical science; OPM standard opened). With a senior thesis or capstone. Matches the bachelor's at 80 on Physics, Earth Science and Geology and Astronomy. The AMS statement was not opened in this draft. A proposal until a maintainer confirms.
+  - credential: Master's degree in meteorology or atmospheric science (example learning outcomes, Penn State)
+    issuer: Accredited universities
+    rung: 100
+    url: https://bulletins.psu.edu/graduate/programs/majors/meteorology-atmospheric-science/
+    note: One example of master's outcomes (graduate bulletin page, opened in review; outcomes cover mastery of a core area, investigation of an unanswered problem, thesis writing and presentation, and professional practice). Reaches 100 with demonstrated independent research and a defended thesis. A proposal until a maintainer confirms.
+  - credential: Master's degree in atmospheric sciences (example outcomes, University of Arizona)
+    issuer: Accredited universities
+    rung: 100
+    url: https://has.arizona.edu/outcomes-master-science-atmospheric-sciences
+    note: A second example of master's outcomes (opened in review; outcomes cover dynamic and physical meteorology, a focal sub-discipline, communication and research tools). A proposal until a maintainer confirms.
+sources:
+  - title: Meteorology Series 1340, qualification standard
+    publisher: US Office of Personnel Management
+    url: https://www.opm.gov/policy-data-oversight/classification-qualifications/general-schedule-qualification-standards/1300/meteorology-series-1340/
+    used_for: rungs 60 to 100 (the federal basic education requirement for meteorologists, used to set the bachelor's core at 80); cited, never copied
+  - title: Certified Consulting Meteorologist program
+    publisher: American Meteorological Society
+    url: https://www.ametsoc.org/ams/education-careers/careers/ams-professional-certification-programs/certified-consulting-meteorologist-program-ccm/
+    used_for: rung 100 and the Beyond 100 note (education, five years of professional experience, written and oral exams, references and professional conduct)
+  - title: SKYWARN frequently asked questions (Green Bay office)
+    publisher: National Weather Service
+    url: https://weather.gov/grb/skywarn_faq
+    used_for: rungs 25 and 35 (classes open to all; older-teen threshold for reporting at that office; what a class covers; spotters do not chase)
+  - title: CoCoRaHS (Chicago office page)
+    publisher: National Weather Service
+    url: https://www.weather.gov/lot/cocorahs
+    used_for: rungs 15 and 20 (a standard four-inch gauge, a daily morning report including zero, use of the reports by the National Weather Service)
+  - title: Meteorology (Division B)
+    publisher: Science Olympiad
+    url: https://www.soinc.org/meteorology-b
+    used_for: rungs 30 and 40 (interpreting weather data, maps, charts and images; rotating topics)
+  - title: MS-ESS2 Earth's Systems
+    publisher: Next Generation Science Standards (NGSS Lead States)
+    url: https://www.nextgenscience.org/dci-arrangement/ms-ess2-earths-systems
+    used_for: rungs 20 to 30 (the water cycle, air masses and weather, unequal heating and rotation in global circulation); not opened in this draft (cited from live ladders); cited, never copied
+  - title: Weather merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/weather/
+    used_for: cross-check of the topics expected around rungs 10 to 20 (opened in review; topics are safety, instruments and a log, clouds, fronts and pressure, the water cycle and climate, careers); cited only, never copied, and not used as a rung or ladder name
+  - title: Lightning safety
+    publisher: National Weather Service
+    url: https://www.weather.gov/safety/lightning
+    used_for: safety entries at rungs 0 to 35; a hub page of lightning safety resources (opened in review)
+  - title: Backcountry lightning risk reduction
+    publisher: National Weather Service
+    url: https://www.weather.gov/media/owlie/backcountry_lightning.pdf
+    used_for: rung 35 safety; cited from live ladders, not opened in this draft
+  - title: Rules for unmanned free balloons, 14 CFR part 101
+    publisher: eCFR (US Government)
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-101
+    used_for: rung 35 safety (balloon launches only through organized programs that follow these rules); not opened in this draft
+license: CC-BY-4.0

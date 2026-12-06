@@ -1,0 +1,208 @@
+id: animal-science
+name: Animal Science
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: animal-science
+summary: >
+  The science of the animals people keep: how their bodies are built and work,
+  what they need to eat, how traits pass from parents to offspring, how they
+  reproduce and grow, how they make milk, meat, eggs and fibre, and how
+  welfare and behaviour are measured, from a first look at an animal's body to
+  original research at the depth of a thesis master's in animal science and
+  the practice of a professional animal scientist.
+why_it_matters: >
+  Every glass of milk, egg and wool sweater depends on knowing how animals
+  grow, eat and stay well, and animal welfare improves only as fast as its
+  science. Sensors, cameras and software now record much of what animals do;
+  the animal scientists who can ask the right question, design a fair study and
+  judge what the data and the tools say are the ones the field needs.
+who_masters:
+  summary: >
+    People who master animal science tend to dig into how and why animals
+    work, try new ways to answer a question, keep honest and careful records
+    and think before they act around animals and in the lab. The work is
+    hands-on and investigative, and it rewards independence and the
+    achievement of a question answered well. These habits are built on the
+    rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 5 the learner asks how and why questions about an animal and looks for the answer, and at rung 80 reviews the published research on a question and finds where studies disagree.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 40 the learner designs a small study with a control group and changes the plan to lower stress on the animals, and at rung 100 completes original thesis research.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 20 the learner writes down a missed feeding, a weight loss or a mistake rather than leaving it out, and at rung 50 follows the approved protocol exactly when no one is watching.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 15 the learner weighs a small animal and graphs its growth, and at rung 35 collects weights, body condition scores and feed records from calm, handled animals.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 15 the learner ends a handling session when an animal struggles, and at rung 35 refuses a task that feels unsafe and reports a bite, spill or exposure at once.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1011.00, 29-1131.00, 29-2056.00, 11-9013.00, 19-4012.00, 25-1041.00]
+workforce_entry:
+  rung: 50
+  roles: ["research farm assistant", "livestock research assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where the learner works a season as an assistant on a research team at a university farm or research station, collecting data to a written protocol, the work of a typical first hire in animal science. Applying ration formulation, quantitative genetics and statistics is rung 60."
+scope: >
+  The science behind kept animals (farm animals first, with companion,
+  laboratory and working animals where the science is shared): anatomy and
+  physiology, nutrition and feed formulation, genetics and breeding,
+  reproduction, growth and the products animals give (meat, milk, eggs and
+  fibre), animal welfare science, animal behaviour science and research methods
+  (study design, statistics, lab analysis and research ethics). Neighbouring
+  ladders: Livestock and Ranching (husbandry, stockmanship and running a
+  livestock operation; this ladder studies the animals, that one raises and
+  manages them), Veterinary Medicine (diagnosis, treatment, drugs, doses and
+  surgery; no rung here teaches a procedure, restraint method, drug or dose),
+  Animal Training and Care (companion animals, their behaviour and training)
+  and Biology (general biology across all living things). Rungs 0 to 30 are
+  fine-grained (0, 5, 10, 15, 20, 25, 30) because most learners start here;
+  the skill ladders Rabbits and Small Pets, Raising Goats and Showing Livestock
+  count toward about rungs 15 to 30. Rung 35 is a Safety Gate before the
+  learner collects data from animals or works at an animal science lab bench
+  without an adult beside them, following the Livestock and Ranching and
+  Animal Training and Care rung 35 patterns for animals and the Biology rung 35
+  pattern for labs. Studies with live vertebrate animals need written approval
+  and a named supervisor from rung 40 on, as science fair and institutional
+  rules require. Master level: rung 100 is an animal scientist at thesis
+  master's depth who practises at the standard of a Professional Animal
+  Scientist. There is no license in this field; the Professional Animal
+  Scientist credential sits at 90, as on Livestock and Ranching. Beyond 100 (a
+  note, not a rung): doctoral research, leading an independent research
+  program, and board certification in a discipline through the American
+  College of Animal Sciences.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [biology]
+  feeds: [livestock-and-ranching, veterinary-medicine]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H animal project (small animal, poultry or rabbit) with records
+    issuer: National 4-H Council and land-grant university Extension
+    rung: 20
+    url: https://4-h.org/
+    note: About this rung for a member who keeps feed and growth records on a project animal for several weeks; a full season's project with a record book shows rung 30. Projects run by county and vary by state. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Supervised Agricultural Experience (animal project or research SAE)
+    issuer: National FFA Organization
+    rung: 30
+    url: https://www.ffa.org/sae/
+    note: About rung 30 for a first-year animal project with complete records; a research-type SAE in animal systems with an approved study shows rung 40. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Agriscience Fair, Animal Systems category
+    issuer: National FFA Organization
+    rung: 40
+    url: https://www.ffa.org/participate/awards/agriscience-fair/
+    note: About rung 40 for a local or state entry (a research study in animal systems with a written report, display and judges' interview); a national finalist shows the research can-dos of rung 50. Studies with live vertebrate animals still need the approval the rung requires. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Veterinary Science CDE (state-level placing)
+    issuer: National FFA Organization
+    rung: 50
+    url: https://www.ffa.org/participate/cdes/veterinary-science/
+    note: About this rung's anatomy and physiology knowledge (the event tests small and large animal anatomy and physiology, animal identification, health and safety, terminology and veterinary math, with a team scenario). Clinical procedures in the event belong to Veterinary Medicine; the research can-dos need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Livestock Evaluation CDE (state-level placing)
+    issuer: National FFA Organization
+    rung: 50
+    url: https://www.ffa.org/participate/cdes/livestock-evaluation/
+    note: About the evaluation knowledge behind rungs 25 to 50 (evaluating and selecting market and breeding animals and defending the decisions), as on Livestock and Ranching 50. The research can-dos need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Regeneron International Science and Engineering Fair, Animal Sciences category (finalist)
+    issuer: Society for Science
+    rung: 60
+    url: https://www.societyforscience.org/isef/animal-sciences/
+    note: About this rung's research and analysis can-dos for a finalist with an approved animal sciences project; the ration and genetics can-dos need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Professional Animal Scientist (PAS)
+    issuer: American Registry of Professional Animal Scientists (ARPAS)
+    rung: 90
+    url: https://www.arpas.org/Becoming-a-Member/Membership-Information
+    note: About this rung's professional practice and ethics can-dos. PAS asks for an animal science or related degree with experience, a proctored exam in a species or discipline area, a code of ethics and yearly continuing education; the experience requirement means many holders earn it later than the 100 anchor describes. Placed by scope of practice, as on Livestock and Ranching; it is not a research credential, so it does not show rung 100. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Science in animal sciences, thesis plan (example, Colorado State University)
+    issuer: Accredited universities (example, Colorado State University)
+    rung: 100
+    url: https://catalog.colostate.edu/general-catalog/colleges/agricultural-sciences/animal-sciences/plan-a-ms
+    note: About this rung's knowledge and research can-dos (an original research thesis, its defence and an expected peer-reviewed paper), when paired with evidence of leading a research, Extension or industry program. Colorado State's thesis plan is one example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: M.S. in Animal Sciences, thesis plan (Plan A)
+    publisher: Colorado State University
+    url: https://catalog.colostate.edu/general-catalog/colleges/agricultural-sciences/animal-sciences/plan-a-ms
+    used_for: one worked example, not the standard, of a thesis master's used to define rung 100 (original research thesis and defence, an expected paper, discipline areas from nutrition and genetics to behaviour and welfare); no wording reused
+  - title: Membership information (Professional Animal Scientist)
+    publisher: American Registry of Professional Animal Scientists
+    url: https://www.arpas.org/Becoming-a-Member/Membership-Information
+    used_for: placing PAS at 90 and ACAS board certification beyond 100, as on Livestock and Ranching
+  - title: About the American Society of Animal Science
+    publisher: American Society of Animal Science
+    url: https://asas.org/about
+    used_for: the scope of the discipline (nutrition, breeding, management and production; animals for food, fibre, companionship, recreation and human aid; teaching and extension) and the scientific meeting at rung 80
+  - title: Guide for the Care and Use of Agricultural Animals in Research and Teaching
+    publisher: American Society of Animal Science and partner societies
+    url: https://www.asas.org/services/ag-guide
+    used_for: the animal care and use protocol at rung 70 and research ethics at 80 (the page announces the fourth edition and links the PDF and EPUB)
+  - title: Vertebrate Animal Rules
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/international-rules/vertebrate-animals/
+    used_for: rungs 30, 35 and 40 (prior approval by a review committee or an institutional animal care and use committee, a qualified supervisor, daily checks and weekly weights, no studies causing more than momentary or slight pain or distress, no student euthanasia, observation-only studies exempt); described in First Rungs' own words, no ages
+  - title: Agriscience Fair
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/awards/agriscience-fair/
+    used_for: rung 40 and 50 crosswalk (research by experiment and data analysis, local to national levels)
+  - title: Agriscience Fair CDE (Animal Systems category description)
+    publisher: Oklahoma State University, Oklahoma FFA
+    url: https://agriculture.okstate.edu/students/ffa/cde/agriscience-fair-cde.html
+    used_for: the Animal Systems category (life processes, health, nutrition, genetics, management and processing of animals; report, display and interview) behind the rung 40 crosswalk
+  - title: Veterinary Science Career Development Event
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cdes/veterinary-science/
+    used_for: rung 50 crosswalk (anatomy and physiology of small and large animals, identification, health and safety, terminology and math, team scenario)
+  - title: Meats Evaluation and Technology Career Development Event
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cdes/meats-evaluation-and-technology/
+    used_for: rung 50 ways to learn (evaluating meat products, product quality)
+  - title: Livestock Evaluation Career Development Event
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cdes/livestock-evaluation/
+    used_for: rungs 25 and 50 (evaluating animals for a purpose and defending decisions)
+  - title: Supervised Agricultural Experience resources
+    publisher: National FFA Organization
+    url: https://www.ffa.org/sae/
+    used_for: rungs 30 and 40 (animal project and research SAE)
+  - title: Tips for Staying Healthy at Animal Exhibits
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/healthy-pets/about/staying-healthy-at-animal-exhibits.html
+    used_for: hygiene and zoonoses at rungs 0, 30 and 35 (handwashing, no food in animal areas, the youngest learners not touching poultry, reptiles and amphibians)
+  - title: Understanding Flight Zone and Point of Balance for Low Stress Handling of Cattle, Sheep, and Pigs
+    publisher: Temple Grandin (Colorado State University)
+    url: https://grandin.com/behaviour/principles/flight.zone.html
+    used_for: low-stress handling behind the rung 35 data collection gate; no wording reused
+  - title: Livestock and Ranching field ladder, rung 35
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/livestock-and-ranching/
+    used_for: the Safety Gate pattern for large livestock reused at rung 35, the youth labor note referred to at rung 50, and the boundary between husbandry and animal science
+  - title: Animal Training and Care field ladder, rung 35
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/animal-training-and-care/
+    used_for: the Safety Gate pattern for handling animals reused at rung 35
+  - title: Biology field ladder, rung 35
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/biology/
+    used_for: the lab Safety Gate pattern reused at rung 35
+  - title: Animal Scientists (19-1011.00)
+    publisher: O*NET (US Department of Labor)
+    url: https://www.onetonline.org/link/summary/19-1011.00
+    used_for: the animal scientist tasks behind rungs 50 to 90 (research on nutrition, breeding, growth and products; advising producers); catalog reference
+  - title: Animal Science merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/animal-science/
+    used_for: source only, for youth-level topics (breeds, digestion, breeding, careers) at rungs 10 to 30; the merit badge title is not used as a rung name and no wording is reused
+license: CC-BY-4.0

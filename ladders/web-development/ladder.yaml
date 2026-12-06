@@ -3,7 +3,7 @@ name: Web Development
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.1.0
 icon: web-development
 summary: >
   Building the websites and web apps people use in a browser, from changing a
@@ -16,6 +16,40 @@ why_it_matters: >
   ones who can decide what a site must do, make it work for everyone on any
   device, keep it fast and safe, and judge whether generated work is fit to
   ship.
+who_masters:
+  summary: >
+    People who master web development tend to look for better ways to build a
+    page, find out how browsers and servers really work, and check every page
+    with care for the people who use it. The work is investigative and
+    orderly, building and testing real sites, and it rewards steady, secure
+    conditions and seeing work in use. These habits are practised and built on
+    the rungs; they are not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 30 the learner compares hand-built and generated sites, and at rung 90 moves large front ends to new frameworks without losing speed or accessibility."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 20 the learner learns how a browser gets a page from a server and uses the developer tools to find and fix styling, and at rung 40 learns how data arrives from an API."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 10 the learner adds alt text so everyone can follow the images, and at rung 60 audits accessibility against the international standard."
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: "At rung 80 the learner watches the live site and looks in real data for the people having the worst experience."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 50 the learner learns the common browser attacks, and at rung 80 models threats and sets defenses."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [15-1254.00, 15-1255.00, 15-1252.00, 15-1253.00, 15-1212.00, 15-1242.00]
+workforce_entry:
+  rung: 60
+  roles: ["junior web developer", "apprentice web developer"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is the level of readiness for a first web developer job or apprenticeship. Shipping production web features as a professional on a team is rung 70."
 scope: >
   Building for the web platform: HTML, CSS and JavaScript in the browser, how
   the web works (HTTP, browsers, servers), responsive layout, front-end
@@ -27,11 +61,14 @@ scope: >
   source practice, back-end services and operations, incident response, and
   software engineering at large; this ladder does not repeat those can-dos
   and points to them as prerequisites (Software Development rung 30 before
-  rung 40 here, rung 40 before rung 60 here). Visual and interface design
-  belong to Graphic Design, user research to UX Design, attack and defence as
-  a profession to Cybersecurity, and building AI systems to Artificial
-  Intelligence. The skill ladder Web Page Building will count toward the
-  lower rungs of this ladder.
+  rung 40 here, rung 40 before rung 60 here, rung 60 before rung 70 here).
+  From rung 60 up, this ladder's can-dos cover only what a web specialist
+  does; general shipping, mentoring, migration and system ownership stay on
+  Software Development. Visual and interface design belong to Graphic
+  Design, user research to UX Design, attack and defence as a profession
+  to Cybersecurity, and building AI systems to Artificial Intelligence. The
+  skill ladder Web Page Building will count toward the lower rungs of this
+  ladder.
   Beyond 100 (a note, not a rung): staff and principal web engineering built
   over years, such as setting web architecture across a company, shaping web
   standards in W3C or WHATWG working groups, building browser engines, and
@@ -100,7 +137,7 @@ sources:
   - title: Web Content Accessibility Guidelines (WCAG) 2.2
     publisher: W3C
     url: https://www.w3.org/TR/WCAG22/
-    used_for: accessibility strand (alt text at 10, keyboard at 30, screen reader at 40, level A and AA audit at 60, conformance evaluation at 80)
+    used_for: accessibility strand (alt text at 10, keyboard at 30, screen reader at 40, level A and AA audit at 60, review against named criteria at 70, conformance evaluation at 80, published targets at 100)
   - title: Website Accessibility Conformance Evaluation Methodology (WCAG-EM)
     publisher: W3C Web Accessibility Initiative
     url: https://www.w3.org/WAI/test-evaluate/conformance/wcag-em/
@@ -112,7 +149,7 @@ sources:
   - title: Web Vitals
     publisher: web.dev (Google)
     url: https://web.dev/articles/vitals
-    used_for: performance strand (loading, responsiveness and layout stability measured in the lab and from real visits at 60 and 80)
+    used_for: performance strand (loading, responsiveness and layout stability measured in the lab and from real visits at 60 and 80; release checks at 70; migration and budgets at 90; published targets and judging changes at 100)
   - title: MDN Curriculum
     publisher: Mozilla (MDN Web Docs)
     url: https://developer.mozilla.org/en-US/curriculum/

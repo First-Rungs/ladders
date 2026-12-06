@@ -1,0 +1,222 @@
+id: forestry
+name: Forestry
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: forestry
+summary: >
+  Knowing, measuring and managing forests and the trees of towns and cities,
+  from naming the trees on a street and planting a seedling, to cruising
+  timber and helping write a woodland plan, to practising as a licensed
+  forester and leading forest management at the depth of a strong Master of
+  Forestry graduate.
+why_it_matters: >
+  Forests hold soil and water, house wildlife, store carbon and supply wood,
+  and towns depend on healthy street and park trees. LiDAR, satellites,
+  growth models and AI species identification now do much of the routine
+  measuring and mapping; foresters who check those tools against the ground,
+  write plans that fit owners and the land, keep crews safe and bring people
+  to a decision are the ones forests need.
+who_masters:
+  summary: >
+    People who master forestry tend to lead crews and bring people with
+    different goals to a shared plan, think through the risks before a saw
+    starts, and keep measuring through long field seasons. The work joins
+    hands-on outdoor work with measurement and planning, and it rewards
+    independence and close working ties with crews and landowners. These
+    habits are built on the rungs, not given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 90 the learner leads and trains a crew or junior foresters through a full season, and at rung 100 mentors new foresters.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: The learner spots the warning signs of a hazard tree at rung 30, stops work and speaks up at rung 35, and explains a safe felling plan before any saw is started at rung 60.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner keeps a planted tree alive through its first season, and at rung 60 meets a protocol's quality checks through a full field season.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 40 the learner records plots that do not fit what was expected and redoes a doubtful measurement, and at rung 80 follows a professional code of ethics under a client's or employer's pressure.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: From rung 35 the learner works to a crew's standard and spacing, at rung 50 builds a woodland plan around the landowner's goals, and at rung 90 brings groups with different goals to a decision.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1032.00, 45-4011.00, 19-4071.00, 33-2022.00, 37-3013.00, 19-1031.00]
+workforce_entry:
+  rung: 60
+  roles: ["forestry technician", "forestry aide"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is work as a member of a forestry crew collecting data and marking timber under qualified leads, the usual first job in forestry. Working as a skilled forest or urban forestry technician is rung 70."
+scope: >
+  Forest science as practised (tree identification, tree growth and forest
+  change), forest measurement and timber cruising, silviculture and forest
+  management planning, timber sales, forest health (insects, diseases and
+  invasive plants), urban and community forestry, wildland fire and fuels
+  as forest management, forest law, policy and ethics, and the safety of
+  forest work. Neighbouring ladders: Conservation and Natural Resources
+  (soil, water, rangeland, fish and wildlife management and general habitat
+  conservation); Ecology and Wildlife Biology (research on wild species);
+  Botany and Plant Science (plant science as research); Horticulture and
+  Gardening (growing plants, including nursery trees); Wilderness Skills
+  (travel and living outdoors); Biology. The Tree Identification skill
+  ladder is written to count toward rung 15. Rungs 0 to 30 have finer rungs
+  at 5, 15 and 25 because most learners are there. A finer rung, 35, is a
+  Safety Gate before tree-planting and stewardship crew work with hand
+  tools. Rung 60 sets the rule for chainsaws, felling, climbing with ropes
+  and fire: adults only, trained, under a qualified faller, climber or fire
+  lead. Logging as a trade (running harvest machines) and wood products
+  manufacturing are outside this ladder. Beyond 100 (a note, not a rung): a
+  doctorate in forest science, leading a state or national forest agency
+  program, or setting forest policy.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [biology, wilderness-skills, map-and-compass, horticulture-and-gardening, conservation-and-natural-resources]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Forestry merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/forestry/
+    note: About this rung (identifying trees and shrubs, forest benefits, multiple use and silvicultural systems, damage and threats, hazard trees, wildfire, a managed-forest visit and careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Forestry project, county level
+    issuer: National 4-H Council and land-grant university Extension (example, Texas A&M AgriLife Extension)
+    rung: 30
+    url: https://texas4-h.tamu.edu/projects/forestry/
+    note: About this rung for a member who completes a project year (tree identification and measurement, forest evaluation, map and compass, insects and diseases); projects vary by state. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Forestry contest, state placing
+    issuer: National 4-H Council and land-grant university Extension (example, Texas A&M AgriLife Extension)
+    rung: 40
+    url: https://texas4-h.tamu.edu/projects/forestry/
+    note: About this rung's knowledge and measurement can-dos. State 4-H programs run their own forestry contests; the cited page describes the project and the national invitational, not a state contest. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: National 4-H Forestry Invitational, state team member
+    issuer: National 4-H Council and land-grant university Extension (example, Texas A&M AgriLife Extension)
+    rung: 50
+    url: https://texas4-h.tamu.edu/projects/forestry/
+    note: About this rung for the knowledge can-dos (tree identification and measurement, forest evaluation, compass and topographic maps, insects and diseases, a forestry bowl and a written exam). The planning and inventory can-dos need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Forestry Career Development Event, state-level placing
+    issuer: National FFA Organization
+    rung: 50
+    url: https://www.ffa.org/participate/cdes/forestry/
+    note: About this rung (tree species, forest disorders, forest inventory, silvicultural practices, tools and safety, marketing). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Forestry Career Development Event, national event team member
+    issuer: National FFA Organization
+    rung: 60
+    url: https://www.ffa.org/participate/cdes/forestry/
+    note: About this rung for knowledge only; the crew can-dos are adult work and need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Firefighter Type 2 (Crewmember), FFT2
+    issuer: National Wildfire Coordinating Group
+    rung: 60
+    url: https://www.nwcg.gov/positions/firefighter-type-2-crewmember/qualification-requirements
+    note: About this rung's fire can-do only; an entry crew position with the arduous fitness level, for adults on agency or contractor crews. Conservation and Natural Resources places it at 70, where fire is a side role; here it is a core crew job. Proposal until a maintainer confirms.
+  - credential: ISA Certified Arborist
+    issuer: International Society of Arboriculture
+    rung: 70
+    url: https://www.isa-arbor.com/Credentials/Types-of-Credentials/ISA-Certified-Arborist
+    note: About this rung's urban tree can-do; an exam-based credential for people trained in all areas of tree care; the experience and education it asks for and its renewal rules are in ISA's program guide and still to be confirmed. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Licensed Intern Forester (Maine example)
+    issuer: Maine Board of Licensure for Foresters
+    rung: 70
+    url: https://www.maine.gov/pfr/professionallicensing/professions/board-licensure-foresters/examinations
+    note: About this rung; the supervised step before a state license. States differ; Maine is one example. Proposal until a maintainer confirms.
+  - credential: Licensed or registered forester (state base license; Maine example)
+    issuer: State forester licensing boards (example, Maine Board of Licensure for Foresters)
+    rung: 80
+    url: https://www.maine.gov/pfr/professionallicensing/professions/board-licensure-foresters/examinations
+    note: About this rung, the base license for practice. Maine's board uses a state law exam and the SAF Certified Forester exam, with a shorter route for graduates of SAF-accredited programs. Not every state licenses or registers foresters. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in forestry from an SAF-accredited program
+    issuer: Society of American Foresters accredited universities
+    rung: 80
+    url: https://www.onetonline.org/link/summary/19-1032.00
+    note: About this rung for the knowledge can-dos when paired with field seasons; most employers of foresters ask for a bachelor's degree. A degree alone does not show the plan and sale can-dos. Proposal until a maintainer confirms.
+  - credential: Certified Forester (CF)
+    issuer: Society of American Foresters
+    rung: 90
+    url: https://onetonline.org/link/certinfo/1087-A
+    note: About this rung; the profession's national certification, asking for education and years of forestry work, renewed with continuing education. Placed at 90, above the state base license, because it adds experience and national standing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Master of Forestry from an SAF-accredited program (example, Yale School of the Environment)
+    issuer: Accredited universities (example, Yale School of the Environment)
+    rung: 100
+    url: https://environment.yale.edu/academics/masters/mf
+    note: About this rung when paired with real practice (field seasons, a management plan defended before professionals, original analysis); a course-only degree without practice sits lower. Yale's program is one example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: Master of Forestry
+    publisher: Yale School of the Environment
+    url: https://environment.yale.edu/academics/masters/mf
+    used_for: one worked example, not the standard, of SAF-accredited Master of Forestry outcomes used to define rung 100 (management plans for clients, silviculture and economics, measurement and spatial analysis, policy and stakeholder work, field research, ethics); no wording reused
+  - title: Foresters (19-1032.00) summary
+    publisher: O*NET (US Department of Labor)
+    url: https://www.onetonline.org/link/summary/19-1032.00
+    used_for: rungs 60 to 90 (management plans, timber sales and contracts, inspections, forest simulators, GIS and inventory software, usual education)
+  - title: Certified Forester (CF) listing
+    publisher: O*NET (US Department of Labor), for the Society of American Foresters
+    url: https://onetonline.org/link/certinfo/1087-A
+    used_for: placing SAF Certified Forester at 90 (education and work experience after high school, renewal by continuing education)
+  - title: Licensed forester examinations
+    publisher: Maine Board of Licensure for Foresters
+    url: https://www.maine.gov/pfr/professionallicensing/professions/board-licensure-foresters/examinations
+    used_for: placing the licensed intern forester at 70 and the state base license at 80 (two-part exam, SAF Certified Forester questions, shorter route for SAF-accredited graduates)
+  - title: ISA Certified Arborist
+    publisher: International Society of Arboriculture
+    url: https://www.isa-arbor.com/Credentials/Types-of-Credentials/ISA-Certified-Arborist
+    used_for: placing ISA Certified Arborist at 70 and the rule that climbing with ropes is under a certified arborist (rungs 60 and 70)
+  - title: Firefighter Type 2 (Crewmember) qualification requirements
+    publisher: National Wildfire Coordinating Group
+    url: https://www.nwcg.gov/positions/firefighter-type-2-crewmember/qualification-requirements
+    used_for: rung 60 fire can-do, Safety Gate and crosswalk (entry crew position, arduous fitness level)
+  - title: Forestry merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/forestry/
+    used_for: rungs 15 to 30 (tree identification, forest benefits, management systems, damage and threats, hazard trees, wildfire, careers); no wording reused
+  - title: Forestry Career Development Event
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cdes/forestry/
+    used_for: rungs 40 to 60 (tree species, forest disorders, inventory, silviculture, tools and safety, marketing)
+  - title: 4-H Forestry project and National 4-H Forestry Invitational
+    publisher: Texas A&M AgriLife Extension (Texas 4-H)
+    url: https://texas4-h.tamu.edu/projects/forestry/
+    used_for: rungs 15 to 50 (tree identification and measurement, forest evaluation, compass and topographic maps, insects and diseases, invitational events)
+  - title: Project Learning Tree
+    publisher: Sustainable Forestry Initiative
+    url: https://www.plt.org/
+    used_for: rungs 0 to 20 (tree and forest activities for young children and families, curriculum through the grades)
+  - title: Dendrology factsheets
+    publisher: Virginia Tech
+    url: https://dendro.cnre.vt.edu/dendrology/factsheets.cfm
+    used_for: rungs 15 to 50 (tree identification features and keys)
+  - title: "29 CFR 570.54: logging and sawmilling occupations"
+    publisher: US Government (Electronic Code of Federal Regulations)
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.54
+    used_for: rungs 35, 40, 60 and 80 safety (logging, sawmilling, timber tract work, forestry services including reforestation and cruising, and fire fighting listed as hazardous for hired teens, with narrow exceptions)
+  - title: "29 CFR 570.33: occupations that minors 14 and 15 years of age may not be employed in"
+    publisher: US Government (Electronic Code of Federal Regulations)
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.33
+    used_for: rung 35 safety (younger hired teens may not run power-driven machinery)
+  - title: "Fact Sheet #43: Child Labor Provisions for Nonagricultural Occupations"
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
+    used_for: rung 35 safety (youth employment rules in plain words)
+  - title: Heat and Outdoor Workers
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/heat-health/risk-factors/heat-and-outdoor-workers.html
+    used_for: rung 35 and 60 heat safety
+  - title: Backcountry lightning risk reduction
+    publisher: National Weather Service
+    url: https://www.weather.gov/media/owlie/backcountry_lightning.pdf
+    used_for: rung 35 lightning safety
+  - title: Campfire safety
+    publisher: Smokey Bear (USDA Forest Service and partners)
+    url: https://smokeybear.com/campfire-safety
+    used_for: rungs 5 and 20 (wildfire prevention; only adults make fires)
+license: CC-BY-4.0

@@ -1,0 +1,5 @@
+# Changelog — Gerontology
+
+## 1.0.0
+
+- First version, a field ladder with rungs 0 to 100 and finer rungs at 5, 15 and 25. Drafted with AI by parallel drafting thread 04 (wave three, data row 34 of catalog/coverage/new-ladders.csv, line 4 of ops/parallel-200/wave3-batch-04.md); status draft until a gerontologist or aging-services professional reviews it. Credential crosswalk: Dementia Friend (30), associate degree in gerontology (60), bachelor's degree (70), nursing home administrator license (80), NAB HSE qualification (90), master's degree in gerontology (100). Who masters this field written from catalog/field-traits.csv (O*NET 31.0, six careers with data; field interests SIC). Safety notes on rungs 0 to 40 (no personal care, lifting or medical tasks; care-home visits only through the facility's own program; no personal or health information collected; family keeps interview recordings), the Psychology rung 25 research gate reused at 40, and a Safety Gate at 50 for first work with older adults outside the family, including home visits through an agency.

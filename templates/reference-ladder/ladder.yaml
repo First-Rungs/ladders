@@ -16,9 +16,28 @@ why_it_matters: >
   One or two sentences.
 scope: >
   Which part of the field this standard covers.
+who_masters:                   # field ladders only. docs/WHO-MASTERS.md. Habits that grow with practice, never fixed gifts.
+  summary: >
+    Two or three sentences: what people who master this field tend to be like, drawn from
+    catalog/field-traits.csv, and that the rungs build each habit.
+  habits:                      # 3 to 5, strongest first
+    - habit: Attention to detail     # plain name (catalog/work-styles.csv)
+      work_style: 1.D.3.b            # optional: the O*NET Work Styles element
+      how_it_grows: One sentence on how the learner practises it on this ladder, naming the rungs where it shows.
+  basis:
+    method: onet-careers       # onet-careers (from catalog/field-traits.csv) | authored (no honest O*NET match)
+    onet_release: "0.0"        # copy from catalog/field-traits.csv (the onet_release column)
+    careers: [00-0000.00]      # the O*NET-SOC codes it averaged, copied from catalog/field-traits.csv
+workforce_entry:               # optional, field ladders only. docs/FIRST-JOB.md. Where a typical entry-level hire stands.
+  rung: 60                     # one of the rungs below
+  roles: [entry-level job title]   # 1 to 4 plain job titles, lower case, singular
+  basis:
+    method: rung-text          # rung-text (the rung already names the role) | credential | job-data (both need sources)
+    note: One or two sentences, in our own words, on why the first job sits at this rung.
+    sources: []                # [{title: ..., publisher: ..., url: https://...}] cited, never copied
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 maintainers: []                # people who look after this ladder: [{name: ..., github: ...}]
-contributors_and_reviewers:    # everyone who drafted or reviewed it, with their role
+contributors_and_reviewers:    # everyone who drafted or reviewed it, with their role; a role with "expert", "review" or "maintain" counts as an expert contributor
   - name: Your Name
     role: drafted
 related_ladders:

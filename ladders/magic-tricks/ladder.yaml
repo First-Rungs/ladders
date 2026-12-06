@@ -1,0 +1,80 @@
+id: magic-tricks
+name: Magic Tricks
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Close-up and stage magic as performance: self-working card and coin tricks,
+  a first sleight practiced in a mirror, misdirection and timing, patter and a
+  magician character, handling a volunteer with respect, and a short routine
+  with a strong finish, performed for a small audience while keeping the
+  secrets and the ethics of magic.
+why_it_matters: >
+  Magic trains a young person to practice a hard move until it is clean, to
+  speak and hold attention in front of others, to treat a volunteer with care
+  and to keep a confidence. It is an early taste of performing, and it shows
+  plainly how attention can be guided, which helps a young person notice when
+  someone is guiding theirs.
+scope: >
+  Performance magic with cards, coins, rope, paper and other small everyday
+  objects, for a small audience of family, friends, a class or a club. Rung
+  pages describe skills, never trick methods; learners take methods from
+  books, clubs and teachers. Out of scope at every rung: fire, flash paper,
+  knives, needles, swallowing anything, escapes, restraints, anything placed
+  in the mouth, and any illusion that risks a fall or injury; these need
+  qualified adults. Magic is presented as skill, never as real powers, and is
+  never used to cheat at games or take money. Scripted plays and stage
+  terms belong to Theater Acting; prepared factual talks belong to Public
+  Speaking; mentalism, large stage illusions and professional shows sit past
+  the top of this skill.
+rungs:
+  - slug: self-working-tricks
+    name: Self-Working Tricks
+  - slug: a-first-sleight
+    name: A First Sleight
+  - slug: patter-character-and-the-volunteer
+    name: Patter, Character and the Volunteer
+  - slug: a-short-routine
+    name: A Short Routine
+counts_toward:
+  - ladder: theater-acting
+    rung: 10
+  - ladder: public-speaking
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [theater-acting, public-speaking]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Mark Wilson's Complete Course in Magic (Mark Wilson)
+    publisher: Courage Books (record on Open Library)
+    url: https://openlibrary.org/works/OL4993153W
+    used_for: the order of the ladder (self-working tricks before sleights, then presentation and routines) and the kinds of small-object magic in scope; cited, never copied, and no trick method reproduced
+  - title: S.A.M. Assembly Handbook
+    publisher: Society of American Magicians
+    url: https://cdn.ymaws.com/www.magicsam.com/resource/resmgr/Docs/Assembly-Handbook.pdf
+    used_for: the Society's oath and code of ethics (referred to, not reproduced), its rule that public assembly websites do not expose secrets, its campaigns against using magic principles for fraud, and youth assemblies (Society of Young Magicians) sponsored by adult assemblies; supports the ethics can-do at rung 4, which is written in First Rungs' own words
+  - title: Society of American Magicians (encyclopedia article)
+    publisher: Wikipedia
+    url: https://en.wikipedia.org/wiki/Society_of_American_Magicians
+    used_for: the youth program's span (members up to the age of adult membership, nearly a hundred local assemblies, commonly linked with an adult assembly), its rename to SAMY, and the Society's aim to keep ethical standards in magic
+  - title: Join the I.B.M. (youth membership)
+    publisher: International Brotherhood of Magicians
+    url: https://www.magician.org/join-the-ibm
+    used_for: a youth membership offering mentorship, resources and events (rungs 2 to 4)
+  - title: The Young Magicians Club
+    publisher: The Magic Circle
+    url: https://themagiccircle.co.uk/join-us/the-young-magicians-club
+    used_for: a youth club with a members' magazine and contact with experienced magicians, as a way to learn (all rungs)
+  - title: Theater Acting rungs 10 and 20, and Public Speaking rungs 10 and 20 (First Rungs)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/theater-acting/
+    used_for: calibrating counts_toward (every can-do of Theater Acting 0 and 10 and Public Speaking 0 and 10 is met; rung 20 of each asks for scripts and cues or a factual report, which this ladder does not test)
+license: CC-BY-4.0

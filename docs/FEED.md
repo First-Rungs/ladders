@@ -1,6 +1,6 @@
 # The First Rungs ladder feed
 
-First Rungs is open ladders for every field, checked by mentors you trust. It has three pillars: **ladders** (what mastery takes), **Mentor Checks** (someone you trust confirms it) and **portable records** (the family keeps it, in any app). This feed serves the first and underpins the other two: Mentor Check requests and records name can-dos by the IDs published here. First Rungs holds no data about children.
+First Rungs is open ladders for every field, checked by mentors you trust. It has three pillars: **ladders** (what mastery takes), **Mentor Checks** (someone you trust confirms it) and **portable records** (the family keeps it, in any app). This feed serves the first and underpins the other two: Mentor Check requests and records name can-dos by the IDs published here. First Rungs holds nothing that identifies a child.
 
 Apps, programs and other adopters can keep their copy of First Rungs ladders in sync automatically. The feed is static JSON, rebuilt every time a change merges, and free to use under the ladders' license (CC BY 4.0: credit First Rungs and link firstrungs.org).
 
@@ -12,8 +12,8 @@ The key words MUST, MUST NOT, SHOULD, SHOULD NOT and MAY in this document are to
 
 | URL | What it holds |
 |---|---|
-| `https://firstrungs.org/feed/v1/index.json` | Every published ladder: `id`, `name`, `size`, `kind`, `status`, `version`, `can_do_count`, `icon_url`, `page_url`, `json_url`, `content_hash` |
-| `https://firstrungs.org/feed/v1/ladders/<id>.json` | One whole ladder: `ladder` (the header from `ladder.yaml`), `rungs` (every rung's front matter: can-dos with IDs, facets, text and mentor checks; prerequisites, next, safety, credentials, ways to learn; plus `sections`: summary, what it looks like, evidence, not yet), `icon_url`, `page_url`, `rescale_map`, `changelog` |
+| `https://firstrungs.org/feed/v1/index.json` | Every published ladder: `id`, `name`, `size`, `kind`, `status`, `version`, `family` (category; skill ladders with no category show "More ladders"), `breadth` (field ladders, 0–100: how broadly the field applies to people; see `catalog/BREADTH.md`), `can_do_count`, `icon_url`, `page_url`, `json_url`, `content_hash` |
+| `https://firstrungs.org/feed/v1/ladders/<id>.json` | One whole ladder: `ladder` (the header from `ladder.yaml`), `rungs` (every rung's front matter: can-dos with IDs, facets, text and mentor checks; prerequisites, next, safety (each entry `{ can_do, why, tier }`, where `tier` is `gate` for a Safety Gate or `note` for a parent note; a missing tier means `gate`; see MENTOR-CHECKS.md section 8), credentials, ways to learn; plus `sections`: summary, what it looks like, evidence, not yet), `icon_url`, `page_url`, `rescale_map`, `changelog` |
 
 Responses allow cross-origin requests and MAY be cached for five minutes.
 
@@ -40,7 +40,14 @@ Every ladder follows semantic versioning. Can-do IDs MUST NOT change within a ma
 
 ## Stability
 
-The `v1` path will not change shape in a way that breaks a reader. New fields MAY be added; a reader SHOULD read the fields it needs and MUST ignore fields it does not recognise. A breaking change would ship as `/feed/v2/` alongside `v1`.
+The `v1` path will not change shape in a way that breaks a reader. New fields MAY be added, after notice (see below); a reader SHOULD read the fields it needs and MUST ignore fields it does not recognise. A breaking change would ship as `/feed/v2/` alongside `v1`.
+
+## Changes to the feed format
+
+The feed's format is its endpoints, the fields it carries and what each field means. Ladder content changes (new ladders, new versions, withdrawn ladders) are not format changes; they follow the version contract above.
+
+- **30 days' notice.** First Rungs MUST announce every change to the feed format at least 30 days before it reaches the live feed, whether the change adds a field or ships a new path. The notice is a public issue in this repository whose title starts "Feed format:"; it says what changes and the date it takes effect.
+- **Reasons in public.** Until at least two members of the steering group have no tie to any app built on First Rungs, the founder explains every feed-format decision in that issue. This is part of First Rungs' disclosure and adopter rule; see [GOVERNANCE.md](../GOVERNANCE.md).
 
 ## Mentor Checks
 

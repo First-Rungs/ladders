@@ -1,0 +1,199 @@
+id: astronomy
+name: Astronomy
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: astronomy
+summary: >
+  Understanding and observing the sky and the universe, from noticing the
+  Moon's changing shape, to finding stars, planets and galaxies with charts,
+  binoculars and telescopes, to analyzing telescope and survey data and
+  carrying out and defending original research at the depth of a master's
+  degree in astronomy or astrophysics.
+why_it_matters: >
+  Astronomy shows a young person how science learns about things no one can
+  touch, using only light, patience and careful reasoning, and it trains the
+  physics, coding and data skills that many fields need. As robotic
+  telescopes, survey pipelines and AI tools take over routine observing and
+  analysis, the astronomers who matter are the ones who ask the right
+  question, design the test that exposes an error and judge whether a result
+  can be trusted.
+who_masters:
+  summary: >
+    People who master astronomy tend to dig into why the sky behaves as it
+    does, try new ways to test an idea, and keep working when the answer is
+    not yet clear. The work is mostly investigation, with long stretches of
+    careful observing, coding and data analysis, and it rewards hard results
+    earned by sound method. Each of these habits is built on the rungs, from a
+    first drawing of the Moon to an original thesis, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: From rung 30 the learner checks claims about space against NASA or another reliable source, and by rung 90 reads journal articles critically and says where they could be wrong.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 50 the learner carries out an original investigation with real data, and at rung 100 designs new tests, such as injecting and recovering known signals, that expose errors in pipelines and AI tools.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 70 the learner carries out a first research project with an adviser and estimates what an observation can show, and how long it needs, before the data arrive, and at rung 100 says what is known, what is open and what their own work adds.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 20 the learner keeps an observing log with date, time, place, sky conditions and instrument, and at rung 60 takes calibration frames and uses them to reduce the data.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 40 the learner keeps what they saw apart from what came from other sources, and from rung 50 reports data that did not fit and credits every source, tool and person who helped.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-2011.00, 19-2012.00, 17-2011.00, 19-2021.00, 25-1054.00, 19-2099.01]
+workforce_entry:
+  rung: 80
+  roles: ["observatory assistant", "research assistant"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the depth of a graduating astronomy or astrophysics major; a bachelor's degree in astronomy can lead to work as an observatory assistant, and one in physics to research assistant posts, while research astronomer posts need a doctorate. A first research project with an adviser is rung 70."
+    sources:
+      - title: "Physicists and Astronomers: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+        url: https://www.bls.gov/ooh/life-physical-and-social-science/physicists-and-astronomers.htm#tab-4
+scope: >
+  Four strands run through every rung: the sky (finding and observing objects
+  with the eye, charts, binoculars and telescopes), the universe (the solar
+  system, stars, galaxies and cosmology), data and methods (logs, images,
+  spectra, coordinates, coding and statistics) and judgement and care
+  (checking claims and tool output, honest reporting, solar and night safety,
+  dark skies). Physics owns mechanics, relativity and the physics core this
+  ladder uses (Physics feeds Astronomy); Mathematics owns mathematics as a
+  field. Space exploration (rockets, spacecraft and space flight) is touched only
+  where spacecraft and space telescopes gather data (rung 25); Model Rocketry
+  and any future space engineering ladder own the rest. Earth science and
+  geology own Earth's own history and rocks.
+  Rungs 0 to 30 have finer rungs at 5, 15 and 25 because most learners are
+  there. Rung 20 is built so that the Telescope Observing skill ladder can
+  count toward it: its top rung must include all six rung 20 can-dos (the
+  Sun, Earth and Moon model, phases, the turning sky and moving planets;
+  light pollution and judging sky darkness; finding constellations, bright
+  stars and planets with a chart or planetarium app and star-hopping; setting
+  up and using binoculars or a small telescope on the Moon, a planet and a
+  cluster; an observing log; and solar safety). A finer rung, 35, is a Safety
+  Gate before observing the Sun through a filtered telescope and running
+  shared club or school telescopes. At no rung does the learner look at the
+  Sun through any optics without a certified full-aperture solar filter, and
+  while a minor, night observing away from home is with an adult or at an
+  event with adults in charge.
+  Beyond 100 (a note, not a rung): doctoral research that opens a new
+  question, leading a survey team, an instrument or an observatory program,
+  and setting the direction of a subfield.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [physics, mathematics]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Sky Puppy observing program (the League's introductory program for young observers)
+    issuer: Astronomical League
+    rung: 20
+    url: https://www.astroleague.org/sky-puppy-observing-program/
+    note: Open only to young observers (the program sets its own eligibility). Drawing and then finding constellations in the sky without aids, a set of binocular objects, the Milky Way and a guide star, a log with date, time and sky conditions, and a sketch of Jupiter's moons or a lunar crater, signed off by a mentor or club officer. Matches the observing can-dos of this rung, not its explanation or light-pollution can-dos. Moved from 15 by Independent Review after the program page was opened. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Universe Sampler observing program certificate
+    issuer: Astronomical League
+    rung: 25
+    url: https://www.astroleague.org/files/obsclubs/UnivSampler/univsamp_print.pdf
+    note: A teaching program for the beginning observer, with a naked-eye list and a telescope or binocular list, found by star-hopping (no go-to locating), logged with date, time, place, seeing, instrument and description, and checked by a club officer. Matches the observing can-do of this rung. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Lunar observing program certificate
+    issuer: Astronomical League
+    rung: 30
+    url: https://www.astroleague.org/lunar-observing-program/
+    note: One hundred lunar features, split across naked-eye, binocular and telescopic lists, submitted to the program coordinator; League membership required. Observing strand only; it does not show the data and explanation can-dos of this rung. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Messier observing program certificate (Silver or Gold level)
+    issuer: Astronomical League
+    rung: 40
+    url: https://www.astroleague.org/messier-observing-program/
+    note: Silver for seventy Messier objects, Gold for all of them, found without automated locating (no go-to, digital setting circles or phone apps), logged with time, place, sky conditions, aperture, power and a description, and confirmed by a club officer or other qualified second party; League membership required. Matches the deep-sky can-do of this rung. Observing strand only. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Astronomy event (Division C), placing at a regional or state tournament
+    issuer: Science Olympiad
+    rung: 50
+    url: https://www.soinc.org/astronomy-c
+    note: A high school team event; the current topic is stellar evolution in normal and starburst galaxies, with resources on color and brightness diagrams, variable stars and spectroscopy. Matches Chemistry, Biology and Physics placing Division C events at 50. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Invitation to the National Astronomy Competition (second round)
+    issuer: USA Astronomy and Astrophysics Olympiad
+    rung: 60
+    url: https://usaaao.org/about/selection-process/
+    note: Students above a cutoff on the First Round (about thirty multiple-choice questions in about 75 minutes) are invited to a free-response exam of about two and a half hours. Problem-solving strand only. Matches the USAPhO invitation at Physics 60 and the AIME invitation at Mathematics 60. A proposal until a maintainer confirms.
+  - credential: Invitation to the online training program and Third Round
+    issuer: USA Astronomy and Astrophysics Olympiad
+    rung: 70
+    url: https://usaaao.org/about/selection-process/
+    note: The top fifteen US citizens or permanent residents from the National Astronomy Competition train online with past team members and professional astronomers and sit a theory and practical round; the top five (ten when the host allows) represent the USA at the International Olympiad on Astronomy and Astrophysics. Problem-solving strand only; research and observing usually sit about here. Matches the US Physics Team camp at Physics 70. A proposal until a maintainer confirms.
+  - credential: Bachelor's degree in astronomy or astrophysics, or in physics with astronomy course work
+    issuer: Accredited universities
+    rung: 80
+    url: https://aas.org/learn/planning-your-education
+    note: The American Astronomical Society advises a strong physics and mathematics foundation (electricity and magnetism, atomic and nuclear physics, thermodynamics, statistical mechanics, quantum theory), computing and writing. Reaches 80 with a senior research project presented at a meeting. A proposal until a maintainer confirms.
+  - credential: Master's degree in astronomy or astrophysics with a thesis (example, San Francisco State University)
+    issuer: Accredited universities
+    rung: 100
+    url: https://bulletin.sfsu.edu/colleges/science-engineering/physics-astronomy/ms-astronomy-astrophysics/
+    note: One example of master's outcomes and core (radiative processes, galaxies and cosmology, observational techniques, classical mechanics, research, and an independent original thesis with an oral defense). Reaches 100 with demonstrated independent research. A proposal until a maintainer confirms.
+  - credential: Master's degree in astronomy and astrophysics (example learning outcomes, Penn State)
+    issuer: Accredited universities
+    rung: 100
+    url: https://bulletins.psu.edu/graduate/programs/majors/astronomy-astrophysics/astronomy-astrophysics_learningoutcomestext.pdf
+    note: A second example (observational techniques and data analysis, physics, mathematics and statistics applied to astrophysics problems, defending conclusions orally and in writing, critical reading of journal articles, research ethics). A proposal until a maintainer confirms.
+sources:
+  - title: MS-ESS1 Earth's Place in the Universe
+    publisher: Next Generation Science Standards (NGSS Lead States)
+    url: https://www.nextgenscience.org/dci-arrangement/ms-ess1-earths-place-universe
+    used_for: rungs 20 to 30 (Earth, Sun and Moon model for phases, eclipses and seasons; gravity in the solar system and galaxy; scale properties of solar system objects from data); cited, never copied
+  - title: Observing programs
+    publisher: Astronomical League
+    url: https://www.astroleague.org/?p=8474
+    used_for: rungs 20 to 40 (programs grouped by naked eye, binocular, telescopic and imaging; Sky Puppy, Universe Sampler, Lunar, Messier; program pages opened in review)
+  - title: Universe Sampler observing program
+    publisher: Astronomical League
+    url: https://www.astroleague.org/files/obsclubs/UnivSampler/univsamp_print.pdf
+    used_for: rungs 20 and 25 (star-hopping without go-to locating; the elements of an observing log; club officer verification)
+  - title: Night Sky Network, frequently asked questions
+    publisher: NASA (managed by the Astronomical Society of the Pacific)
+    url: https://science.nasa.gov/skywatching/night-sky-network/faq
+    used_for: rungs 0 to 35 (amateur astronomy clubs and public events as the place young observers start)
+  - title: Solar eclipse eye safety
+    publisher: American Astronomical Society
+    url: https://eclipse.aas.org/eye-safety
+    used_for: rungs 0, 20 and 35 safety (ISO 12312-2 viewers for the eyes alone, never with optics; secure front-mounted filters for optics; projection; reputable vendors; inspection before use)
+  - title: How to conduct a night sky quality survey
+    publisher: DarkSky International
+    url: https://darksky.org/resources/how-to-conduct-a-night-sky-quality-survey/
+    used_for: rungs 20 and 25 (judging sky darkness; Bortle classes; meter readings; Globe at Night)
+  - title: Astronomy merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/astronomy/
+    used_for: cross-check of the topics expected around rungs 15 to 25; the requirement text did not load in the page that was opened; cited only, never copied, and not used as a rung or ladder name
+  - title: Astronomy (Division C)
+    publisher: Science Olympiad
+    url: https://www.soinc.org/astronomy-c
+    used_for: rungs 40 and 50 (stellar evolution, color and brightness diagrams, variable stars, spectroscopy, image tools)
+  - title: Selection process
+    publisher: USA Astronomy and Astrophysics Olympiad
+    url: https://usaaao.org/about/selection-process/
+    used_for: rungs 50 to 70 (First Round, National Astronomy Competition, online training and Third Round, IOAA team)
+  - title: Planning your education
+    publisher: American Astronomical Society
+    url: https://aas.org/learn/planning-your-education
+    used_for: rungs 50 to 90 (high school preparation, the physics and mathematics core of an astronomy major, computing, graduate study)
+  - title: MS in Astronomy and Astrophysics
+    publisher: San Francisco State University
+    url: https://bulletin.sfsu.edu/colleges/science-engineering/physics-astronomy/ms-astronomy-astrophysics/
+    used_for: rungs 90 and 100 (program outcomes, graduate core and thesis with oral defense), as one worked example
+  - title: Astronomy and Astrophysics graduate learning outcomes
+    publisher: Penn State
+    url: https://bulletins.psu.edu/graduate/programs/majors/astronomy-astrophysics/astronomy-astrophysics_learningoutcomestext.pdf
+    used_for: rungs 90 and 100 (know, apply, communicate, think and professional practice outcomes for the MS), as a second worked example
+license: CC-BY-4.0

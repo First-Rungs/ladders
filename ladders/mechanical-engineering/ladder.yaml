@@ -1,0 +1,189 @@
+id: mechanical-engineering
+name: Mechanical Engineering
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Designing, analyzing, building and testing machines and mechanical systems,
+  from finding the simple machines in a kitchen, through building and tuning
+  mechanisms and leading a subsystem on a competition team, to master-level
+  design of machines proven by analysis and test.
+why_it_matters: >
+  Almost everything that moves, from a bicycle to a power plant, was shaped
+  by mechanical engineers. Software and AI now run many of the calculations,
+  so the engineers who climb are the ones who understand forces, energy and
+  materials well enough to set the problem, judge the answer and keep people
+  safe.
+who_masters:
+  summary: >
+    People who master mechanical engineering tend to look for better ways to
+    make a machine do its job, measure and analyse how it behaves, and hold
+    their work to a high standard. The work is hands-on and investigative,
+    building, measuring and analysing real machines, and it rewards steady,
+    well-supported work and the chance to work independently. Each of these
+    habits grows with practice on the rungs, from the first simple machine on.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 5 the learner changes one part of a model to make it do something new, and at rung 30 takes an original device from a stated problem to a tested, improved prototype."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 20 the learner measures a throwing machine one variable at a time to explain how it behaves, and at rung 25 takes apart, repairs and tunes a real small machine."
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: "From rung 50 the learner shows the calculation behind each component choice, and at rung 80 takes a subsystem through to a verified product."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 25 the learner logs each change to a machine, at rung 30 keeps a notebook another person can follow, and at rung 60 checks analysis software with hand calculations."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At the Safety Gate of rung 35 the learner shows a mentor safe use of each tool and switches machines off before reaching in, and at rung 80 gets test plans approved before testing."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-2141.00, 17-3027.00, 17-2011.00, 17-2199.08, 17-2112.00, 17-3013.00]
+workforce_entry:
+  rung: 70
+  roles: ["junior mechanical engineer", "design engineer", "engineer in training"]
+  basis:
+    method: job-data
+    note: "Rung 70 is the depth of an accredited bachelor's degree in mechanical engineering, the degree that entry engineering jobs most often ask for, so a typical first hire starts here. Leading a subsystem through to a verified product is rung 80."
+    sources:
+      - title: "Mechanical Engineers (17-2141.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/17-2141.00
+scope: >
+  The engineering of machines and mechanical systems: simple machines and
+  mechanisms, statics and dynamics, mechanics of materials, machine design,
+  thermodynamics, fluid mechanics and heat transfer, vibration and control,
+  materials and manufacturing, CAD and drawing, and design, build and test.
+  The bottom rungs use construction sets, chain-reaction machines, throwing
+  machines and small vehicles; the middle rungs use student competitions
+  (FIRST Tech Challenge, VEX competitions, the FIRST Robotics Competition);
+  the top rungs follow accredited mechanical engineering degrees, university
+  design competitions such as Formula SAE, and a master's in mechanical
+  engineering. Robots as whole systems belong to Robotics; aircraft and
+  spacecraft to Aerospace Engineering; circuits to Electronics; vehicles as a
+  trade to Automotive Technology; the physics itself to Physics; product
+  form and use to Industrial Design.
+  Skill ladders that count toward this field once drafted: Simple Machines
+  (about rung 10), Brick Building and Construction Sets (about rungs 10 to
+  15), Chain-Reaction Machines (about rung 15), Catapults and Trebuchets
+  (about rung 20), RC Cars (about rung 25) and Engineering Design Process
+  (about rung 30). Finer rungs 5, 15, 25 and 35 split the early steps, where
+  most learners are.
+  Safety Gate: rung 35 for power tools, hot tools and lithium batteries (the
+  Robotics rung 35 pattern). Hand tools appear from rung 20 with an adult
+  showing each one; launchers throw only soft objects and are never aimed at
+  anyone; RC vehicles run away from streets; shop machines such as lathes and
+  mills wait for a shop's own training at rung 60.
+  Placement: mechanical engineering is not licensed for most work; the
+  accredited bachelor's degree and the Fundamentals of Engineering exam sit
+  at 70, and 100 is a highly capable master's graduate in mechanical
+  engineering.
+  Beyond 100 (a note, not a rung): the Professional Engineer license after
+  years of supervised experience, doctoral research that sets a specialty's
+  direction, chief engineer of a product line, and writing the codes and
+  standards others design to.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [physics, mathematics, simple-machines, brick-building, chain-reaction-machines, catapults-and-trebuchets, rc-cars, engineering-design-process]
+  feeds: [robotics, aerospace-engineering, automotive-technology, industrial-design, 3d-fabrication]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Engineering merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/engineering/
+    note: About this rung (engineering fundamentals, motion and properties of materials, design with planning, testing and iteration, engineering achievements and careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: FIRST Robotics Competition, team member who leads a subsystem
+    issuer: FIRST
+    rung: 50
+    url: https://www.firstinspires.org/robotics/frc
+    note: About this rung, as Robotics places the competition. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in mechanical engineering (ABET-accredited)
+    issuer: Accredited universities (accreditation by ABET)
+    rung: 70
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    note: About this rung (ABET student outcomes and the program criteria for mechanical engineering, which ask for both thermal and mechanical systems and depth in one). Proposal until a maintainer confirms.
+  - credential: Fundamentals of Engineering (FE) exam, Mechanical
+    issuer: NCEES
+    rung: 70
+    url: https://ncees.org/exams/fe-exam/
+    note: About this rung; the first step toward the Professional Engineer license, which sits beyond 100. Proposal until a maintainer confirms.
+  - credential: Formula SAE, competing team member
+    issuer: SAE International
+    rung: 70
+    url: https://www.fsaeonline.com/
+    note: About this rung; a subsystem lead on a competing team sits nearer 80. Proposal until a maintainer confirms.
+  - credential: Formula SAE, subsystem lead on a competing team
+    issuer: SAE International
+    rung: 80
+    url: https://www.fsaeonline.com/
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Master's degree in mechanical engineering (for example, M.S. in Mechanical Engineering)
+    issuer: Accredited universities (example, Georgia Institute of Technology)
+    rung: 100
+    url: https://catalog.gatech.edu/programs/mechanical-engineering-ms/
+    note: About this rung for knowledge depth (a major area, a minor and mathematics, with a thesis option); rung 100 also asks for leading a team through design and test. Proposal until a maintainer confirms.
+sources:
+  - title: Engineering merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/engineering/
+    used_for: placing rung 30 (engineering fundamentals, motion and material properties, design with planning, testing and iteration, achievements and careers); cited, not copied
+  - title: 4-H STEM programs (engineering and technology)
+    publisher: National 4-H Council
+    url: https://4-h.org/programs/stem/
+    used_for: rungs 0 to 30 (hands-on engineering and technology projects)
+  - title: TeachEngineering
+    publisher: University of Colorado Boulder and partner institutions
+    url: https://www.teachengineering.org/
+    used_for: rungs 5 to 30 (the six simple machines in the early grades; the engineering design process taught formally in high school)
+  - title: Balancing Act simulation
+    publisher: PhET Interactive Simulations, University of Colorado Boulder
+    url: https://phet.colorado.edu/en/simulations/balancing-act
+    used_for: ways to learn at rungs 10 and 15 (levers and torque)
+  - title: FIRST Tech Challenge
+    publisher: FIRST
+    url: https://www.firstinspires.org/robotics/ftc
+    used_for: rung 40 (team-built machines to competition rules, documented engineering process)
+  - title: FIRST Robotics Competition
+    publisher: FIRST
+    url: https://www.firstinspires.org/robotics/frc
+    used_for: rung 50 (high school teams with adult mentors designing and building industrial-sized robots)
+  - title: Battery Safety
+    publisher: Worcester Polytechnic Institute, Environmental Health and Safety
+    url: https://www.wpi.edu/offices/environmental-health-safety/fire-safety/battery-safety
+    used_for: rung 25 safety note and the rung 35 Safety Gate (fire-safe charging and storage, damaged packs)
+  - title: Design and Manufacturing I (2.007)
+    publisher: MIT OpenCourseWare
+    url: https://ocw.mit.edu/courses/2-007-design-and-manufacturing-i-spring-2009/
+    used_for: rungs 60 to 80 (introductory mechanical design with a build-and-compete project)
+  - title: Criteria for Accrediting Engineering Programs, 2025-2026
+    publisher: ABET
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    used_for: rung 70 (seven student outcomes; mechanical program criteria naming thermal and mechanical systems, multivariate calculus and differential equations, and depth in one area)
+  - title: FE exam
+    publisher: NCEES
+    url: https://ncees.org/exams/fe-exam/
+    used_for: rung 70 crosswalk and the Beyond 100 note
+  - title: Formula SAE
+    publisher: SAE International
+    url: https://www.fsaeonline.com/
+    used_for: rungs 70 and 80 (student teams design, build and race a small formula-style car, judged in static and dynamic events)
+  - title: Mechanical Engineers, 17-2141.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/details/17-2141.00
+    used_for: rungs 60 to 100 (reading drawings, designing and evaluating systems, specifying components, investigating failures, recommending design changes)
+  - title: Master of Science in Mechanical Engineering
+    publisher: Georgia Institute of Technology
+    url: https://catalog.gatech.edu/programs/mechanical-engineering-ms/
+    used_for: defining rungs 90 and 100 (major area, minor and mathematics; thesis option with faculty-mentored research)
+license: CC-BY-4.0

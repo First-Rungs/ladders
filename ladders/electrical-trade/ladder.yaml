@@ -16,6 +16,41 @@ why_it_matters: >
   and keeps safe. Software and robots now help with layout, estimating and
   code lookup, so the electricians who climb are the ones who can judge that
   work, solve problems on site and lead a crew.
+who_masters:
+  summary: >
+    People who master the electrical trade tend to treat a circuit as live
+    until it is proven dead, work a fault step by step until it is found,
+    and do work that passes inspection the first time. The work is hands-on
+    and practical, governed by codes and careful procedure, and it rewards
+    an employer that backs its electricians with training and fair
+    treatment, and room to work on one's own. These habits are built on the
+    rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: From rung 0 the learner leaves a sparking outlet alone and tells an adult, at rung 40 says no to touching building power, and at rung 45 stops work whenever something seems energized or unclear.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner gets a battery circuit working after a fix, and at rung 70 narrows a fault down step by step from symptoms, drawings and readings.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 60 the learner owns a mistake as soon as it is found, at rung 80 refuses a shortcut that breaks the code, and at rung 100 treats the license as a public trust.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner makes solder joints that are shiny and solid, at rung 50 roughs in a training wall with correct box fill and support, and at rung 80 passes inspection without corrections.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 50 the learner shows up on time with tools and fixes work after correction, and at rung 60 roughs in a house ready for inspection under a journeyperson.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [47-2111.00, 49-9051.00, 47-2231.00, 49-2098.00, 47-4011.00, 49-9081.00]
+workforce_entry:
+  rung: 50
+  roles: ["apprentice electrician"]
+  basis:
+    method: rung-text
+    note: "Rung 50 holds the knowledge and hand skills of a strong pre-apprenticeship student ready to apply to an apprenticeship, which is where an electrical apprenticeship begins. Working as an early apprentice on real jobs is rung 60."
 scope: >
   Building wiring for homes and commercial buildings: electrical theory,
   safety, the National Electrical Code, plans, wiring methods, services and

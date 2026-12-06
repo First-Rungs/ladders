@@ -1,0 +1,37 @@
+# Apps built on First Rungs, shown on firstrungs.org/apps/. The First Rungs app
+# itself is drawn by site/build.mjs from docs/FAMILY-APP.md; this file holds
+# everyone else's. This repository is public, so add an app only after its
+# maker has agreed to the entry and First Rungs leadership has reviewed it
+# against the criteria on /apps/.
+#
+# Fields
+#   name      (required) the app's name, as its maker wants it shown
+#   maker     (required) who makes it
+#   url       (required) its public page
+#   tagline   (optional) its own one-line tagline
+#   banner    (optional) a 3:1 banner in its own brand, site/public/orgs/<file>
+#   banner_alt (optional) the banner's alternative text
+#   platforms (optional) where it runs, for example [iPhone, Android, Web]
+#   uses      (required) which parts of First Rungs it uses, any of:
+#             feed (the ladder feed), learner-record, mentor-checks, climb-card
+#   data      (required) one plain sentence: where the family's data is kept
+#   relation  (optional) any tie to First Rungs a reader should know, for
+#             example "Founding supporter of First Rungs." (disclosed on the card)
+#   status    (required) listed or under-review
+#   consent   (required) true only once the maker has agreed to this entry
+#
+# A listing is credit only. It does not mean First Rungs has endorsed the app,
+# and every app's maker is responsible for its own privacy duties.
+#
+# The founding supporter: listed by Jordan's rulings of 6 Dec 2026 as a featured
+# app, with its own branding on the card banner. tests/check.test.mjs keeps its
+# name to the name, maker and url fields here.
+apps:
+  - name: Patrol Family
+    maker: Patrol Family
+    url: https://patrolfamily.com
+    relation: Founding supporter of First Rungs.
+    uses: [feed]
+    data: Run by its maker as a service, under its own privacy policy.
+    status: listed
+    consent: true

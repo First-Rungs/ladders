@@ -1,0 +1,183 @@
+id: family-life
+name: Family Life and Home Management
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: family-life
+summary: >
+  Running a household well and helping other households run theirs: from
+  putting one's own things away, to cooking, cleaning, laundry, shopping and
+  caring for others at home, to running a home's time, money and upkeep alone,
+  to teaching, leading and evaluating family and consumer sciences programs at
+  master level.
+why_it_matters: >
+  Every young person will run a home of some kind, and the skills of keeping
+  people fed, safe, clean and cared for are wanted in every community. Apps
+  and AI tools now draft meal plans, budgets and chore charts, so the people
+  who climb are the ones who can judge that work, care for people and teach
+  others to do the same.
+who_masters:
+  summary: >
+    People who master family life tend to notice what others need, speak
+    plainly, work well with the people they share a home with, reach out to
+    households beyond their own and follow through on the daily jobs that keep
+    a home running. The work is mostly helping, teaching and caring for people,
+    and it rewards service to others and good relations with the people
+    alongside. These habits are built through practice on the rungs, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 25 the learner cares for a younger child or an older person with patience and tells the adult in charge when something seems wrong, and at rung 70 adapts a lesson so it does not assume one kind of family.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 30 the learner keeps their own record of the household jobs they did, and at rung 40 runs a home for several days and hands back a clear account.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: From rung 5 the learner shares a job with others until it is done, and at rung 30 leads a short household meeting where everyone has a say and talks through a disagreement calmly.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 50 the learner teaches a household skill to peers in a club or class, and at rung 90 builds partnerships to reach households a program has missed.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner finishes an agreed chore instead of leaving part of it for someone else, and at rung 50 runs a household's meals, cleaning, laundry, bills and upkeep for a month with no adult directing.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [25-9021.00, 21-1021.00, 21-1013.00, 39-9011.00, 29-1031.00, 21-1094.00]
+workforce_entry:
+  rung: 80
+  roles: ["family and consumer sciences teacher", "family life educator"]
+  basis:
+    method: rung-text
+    note: "Rung 80 is a new professional with a bachelor's degree in family and consumer sciences who teaches or runs a program, which is where a first job in the field starts. Rung 70 is supervised student teaching or an internship."
+scope: >
+  The work of running a household, whatever its form: chores and routines,
+  cleaning and laundry, home care and upkeep, food at home (planning, shopping,
+  simple cooking and food safety), the household's budget for food and
+  supplies, caring for younger, older or unwell members with an adult in
+  charge, home safety and emergency plans, household meetings and shared work,
+  and managing a home's time, money and maintenance; and, from rung 60, family
+  and consumer sciences as a profession (family resource management, human
+  development, family life education, extension and FCS teaching), anchored on
+  AAFCS, NCFR and the national standards for FCS education. A household here
+  is any group of people who share a home. The ladder never says what a family
+  should be, never prescribes a culture, faith or family form, and no evidence
+  asks a learner to share private details about the people they live with: a
+  club, a group's shared space or a sample household always stands in.
+  Neighbours: a household's wider money (banking, credit, investing, taxes) is
+  Personal Finance; nutrition science and diet advice are Nutrition; cooking
+  technique is Culinary Arts; caring for children while parents are away is
+  Babysitting, and childcare as a career is Early Childhood and Childcare;
+  first aid procedures belong to First Aid; repairs beyond simple home care
+  belong to Home Repairs and the trade ladders. Skill ladders such as Home
+  Repairs, Fire Safety, Meal Planning, Budgeting, Emergency Preparedness and
+  Babysitting count toward rungs here once they are drafted. Household
+  products, laundry and the stove are gated at rung 15 (after the Culinary
+  Arts rung 15 gate); mains electricity, gas and tall ladders are outside the
+  ladder.
+  Beyond 100 (a note, not a rung): a doctorate in family science or human
+  sciences, leading a state extension or FCS education system, and shaping
+  national standards and policy for families.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [personal-finance]
+  feeds: [nutrition, early-childhood-and-childcare]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Family and Consumer Science project (a completed project year)
+    issuer: 4-H (Oregon State University Extension example)
+    rung: 20
+    url: https://extension.oregonstate.edu/4h/family-consumer-science-projects
+    note: About this rung for a first project year in foods and nutrition, clothing or designing spaces. Projects differ by state and by year; later years may reach rung 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Family Life merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/family-life/
+    note: About this rung (what a family is and why it matters, months of regular chores with a record, a home project, a project with the whole family, family meetings, the roles of parents and guardians). First Rungs evidence never requires private family topics; a club or sample household can stand in. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: FCCLA national program project (for example Families First, Financial Fitness or FACTS)
+    issuer: Family, Career and Community Leaders of America
+    rung: 40
+    url: https://fcclainc.org/
+    note: About this rung for a completed chapter or individual project; membership alone is not a rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Pre-PAC Broad Field Family and Consumer Sciences
+    issuer: American Association of Family & Consumer Sciences
+    rung: 50
+    url: https://www.aafcs.org/credentialing/pre-pac/portfolio/broad-field
+    note: About this rung for the knowledge can-dos (relationships, lifespan development, family well-being, careers, family and consumer resources, nutrition and wellness); it is a test for people without a bachelor's degree and does not show the month of running a household. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified in Family and Consumer Sciences (CFCS)
+    issuer: American Association of Family & Consumer Sciences
+    rung: 80
+    url: https://aafcs.org/credentialing/cfcs
+    note: About this rung (a competency exam across the areas of FCS plus a bachelor's degree; renewed with professional development). Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Family Life Educator, Provisional
+    issuer: National Council on Family Relations
+    rung: 80
+    url: https://www.ncfr.org/cfle-certification
+    note: About this rung (a graduate of an approved program or a passed exam, before the work experience needed for full status). Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Family Life Educator (CFLE), full
+    issuer: National Council on Family Relations
+    rung: 90
+    url: https://www.ncfr.org/cfle-certification
+    note: About this rung (full status after experience in family life education). Rung 100 asks for master's-depth work on top. Proposal until the issuer or a maintainer confirms.
+  - credential: M.S. in Family and Consumer Sciences Education and Extension (Utah State University, example)
+    issuer: Utah State University
+    rung: 100
+    url: https://www.usu.edu/online/degrees/masters/family-and-consumer-science-and-extension.php
+    note: About this rung on completion together with experience leading programs; any comparable master's in FCS, family science or extension education fits. Proposal until a maintainer confirms.
+sources:
+  - title: Family Life merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/family-life/
+    used_for: rungs 10 to 30 (regular chores over months with a record, a home project, a project with the household, meetings, roles in a family); no wording reused
+  - title: 4-H Family and Consumer Science projects
+    publisher: Oregon State University Extension Service
+    url: https://extension.oregonstate.edu/4h/family-consumer-science-projects
+    used_for: rungs 5 to 30 (foods and nutrition, clothing and sewing, designing spaces and food preservation as youth project areas; child development is a county project there, not a state one)
+  - title: 4-H Home Environment and Interior Design projects
+    publisher: K-State Research and Extension
+    url: https://4-h.ksu.edu/projects/consumer-family-sciences/home-environment.html
+    used_for: confirming home environment as a 4-H family and consumer sciences project area
+  - title: Family, Career and Community Leaders of America
+    publisher: FCCLA
+    url: https://fcclainc.org/
+    used_for: rungs 40 to 80 (the career and technical student organization for FCS students through grade 12; national programs and competitive events)
+  - title: Pre-PAC Broad Field Family and Consumer Sciences
+    publisher: American Association of Family & Consumer Sciences
+    url: https://www.aafcs.org/credentialing/pre-pac/portfolio/broad-field
+    used_for: rung 50 (content areas tested for people without a bachelor's degree)
+  - title: "CFCS: Certified in Family and Consumer Sciences"
+    publisher: American Association of Family & Consumer Sciences
+    url: https://aafcs.org/credentialing/cfcs
+    used_for: rung 80 (competency exam across the areas of FCS, bachelor's degree, code of ethics, renewal)
+  - title: Certified Family Life Educator
+    publisher: National Council on Family Relations
+    url: https://www.ncfr.org/cfle-certification
+    used_for: rungs 70 to 90 (settings of family life education; bachelor's minimum, many with advanced degrees)
+  - title: Certified Family Life Education
+    publisher: University of Georgia, Department of Human Development and Family Science
+    url: https://fcs.uga.edu/hdfs/certified-family-life-education
+    used_for: rungs 70 to 90 (family life education content areas, approved-program route, Provisional to full CFLE after two years of experience)
+  - title: Farm and Home Management Educators (25-9021.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/25-9021.00
+    used_for: rungs 80 to 100 (tasks such as advising families on budgeting, meals and time, teaching and demonstrating, assessing community needs, organizing 4-H; Job Zone Five, most new hires need a master's degree)
+  - title: M.S. in Family and Consumer Sciences Education and Extension
+    publisher: Utah State University
+    url: https://www.usu.edu/online/degrees/masters/family-and-consumer-science-and-extension.php
+    used_for: rung 100 (master's coursework in family studies, housing, textiles, nutrition, resource management, research methods, adult and extension education)
+  - title: How to make a home fire escape plan
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/education-and-research/home-fire-safety/escape-planning
+    used_for: rungs 10 and 30 (two ways out of each room, smoke alarms on the plan)
+  - title: Jobs off limits for minors (hazardous occupations)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: the youth-labor note on paid household, cleaning and kitchen work (rung 50); not opened in this draft, reused from the Carpentry ladder
+license: CC-BY-4.0

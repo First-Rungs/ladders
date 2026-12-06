@@ -1,0 +1,213 @@
+id: crop-farming
+name: Crop Farming
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: crop-farming
+summary: >
+  Growing field crops, grains, vegetables and fruit at farm scale, from
+  naming the crops at a meal, to running a first crop project, to managing
+  a farm's crop production and advising growers, to running a crop business
+  or agronomy practice and advancing crop science at the depth of a strong
+  agronomy or crop science master's graduate.
+why_it_matters: >
+  Every meal starts in a field, and farms need people who understand soil,
+  crops, pests, money and safety together. GPS guidance, autosteer, drones
+  and decision software now do much of the routine work; the farmers and
+  agronomists who can direct those tools, check them against the field and
+  run a sound business are the ones who keep land productive and healthy.
+who_masters:
+  summary: >
+    People who master crop farming tend to make sound calls without a full
+    answer, stick with a crop through a whole season, try new ways to farm the
+    land, think before acting around machines and chemicals and keep careful
+    records. The work is outdoors and hands-on, and it rewards independence
+    and the achievement of a crop brought in well. These habits are built on
+    the rungs, not given.
+  habits:
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 50 the learner decides from scouting counts and an Extension threshold whether a pest is worth treating, and at rung 80 diagnoses a field problem from scouting, tests and field history.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner keeps caring for a row through the season without being reminded, and at rung 30 carries a crop project through the full year, including what went wrong.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 60 the learner writes a conservation plan built on soil health principles, and at rung 90 designs replicated on-farm trials and analyses the results.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 35 the learner reads a pesticide label before any use and refuses to run or ride a machine with a missing shield or an unfastened belt.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 25 the learner keeps an accurate farm notebook for a month, and at rung 50 calibrates a sprayer with water and checks a planter's seed drop.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [11-9013.00, 45-2092.00, 19-4012.01, 19-1013.00, 45-2091.00, 13-1021.00]
+workforce_entry:
+  rung: 50
+  roles: ["farmworker", "crop scout"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is a full crop season of field work on a farm under a supervisor, scouting crops and helping with equipment and harvest, which is where a first farm job sits. Running a crop as a business is rung 60."
+scope: >
+  Crop farming and agronomy at farm scale: field crops and grains, and
+  vegetables and fruit grown as farm crops. Covers soils and fertility, crop
+  planning and rotation, planting and plant stands, irrigation and water,
+  integrated pest management, harvest and storage, farm records and
+  economics, marketing and risk, conservation and soil health, precision
+  agriculture (directing and judging GPS guidance, variable-rate
+  prescriptions, drone and satellite imagery and farm data rather than doing
+  that work by hand), farm safety and advising growers. Neighbouring
+  ladders: Horticulture and Gardening (home and market gardens, orchards,
+  nurseries and greenhouses, and the walk-behind tiller and mower gate at its
+  rung 35), Botany and Plant Science (plant science as research), Biology,
+  Livestock and Ranching (animals and pasture), Farm Mechanics and
+  Diesel and Heavy Equipment Mechanics (repairing machines), Drone
+  Operations (flying), Conservation and Natural Resources, and
+  Entrepreneurship. The skill ladders Beekeeping (pollination) and Farm
+  Mechanics count toward the lower rungs. A finer rung, 35, is a Safety Gate
+  for tractors, machinery and farm chemical labels, following the
+  Horticulture and Gardening rung 35 pattern. Grain bins, silos, manure
+  pits and grain wagons are outside every gate for young learners; learners
+  never handle restricted use pesticides or products labelled Danger or
+  Warning. Beyond 100 (a note, not a rung): doctoral crop science research,
+  directing a large farming company, or setting a region's practice as an
+  Extension agronomy specialist.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [horticulture-and-gardening, biology]
+  feeds: [botany-and-plant-science, entrepreneurship]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H crop or agriculture project, county or state fair exhibit
+    issuer: National 4-H Council and land-grant university Extension
+    rung: 30
+    url: https://4-h.org/
+    note: About this rung for a member who plans, grows and keeps records for a full project year; projects run by county and vary by state. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Supervised Agricultural Experience (SAE), a crop project kept for a full year
+    issuer: National FFA Organization
+    rung: 30
+    url: https://www.ffa.org/sae/
+    note: About this rung for a first-year crop SAE with complete records; larger SAEs kept over several years show the record and business can-dos of rungs 50 to 60. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: National Safe Tractor and Machinery Operation Program certificate
+    issuer: Penn State Extension (national program; tested by high school agriculture teachers and county Extension educators)
+    rung: 35
+    url: https://extension.psu.edu/national-safe-tractor-and-machinery-operation-program
+    note: About this rung. The program recommends about 24 hours of instruction and tests by a written exam, an operating skills test and a driving test; the certificate is what federal hazardous farm task rules ask of hired younger teens who drive tractors off the family farm. Proposal until a maintainer confirms.
+  - credential: FFA Agronomy CDE (state-level placing)
+    issuer: National FFA Organization
+    rung: 50
+    url: https://www.ffa.org/participate/cdes/agronomy/
+    note: About this rung for identification (crops, weeds, seeds, soils, insects, diseases, nutrient disorders) and a team plan for an agronomy scenario. The field can-dos still need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Agronomy CDE national event team member
+    issuer: National FFA Organization
+    rung: 60
+    url: https://www.ffa.org/participate/cdes/agronomy/
+    note: About this rung for knowledge at a state champion team's depth. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Certified private pesticide applicator
+    issuer: State, territorial or tribal lead agency under US EPA certification standards
+    rung: 70
+    url: https://www.epa.gov/pesticide-worker-safety/certification-standards-pesticide-applicators
+    note: About this rung's pesticide program can-do only; certification is for adults. Not needed on farms that use no restricted use pesticides. Proposal until a maintainer confirms.
+  - credential: Produce Safety Alliance Grower Training
+    issuer: Produce Safety Alliance (Cornell University)
+    rung: 70
+    url: https://cals.cornell.edu/produce-safety-alliance/training
+    note: About this rung's produce safety can-do only, for farms growing vegetables or fruit. Proposal until a maintainer confirms.
+  - credential: Certified Crop Adviser (CCA)
+    issuer: American Society of Agronomy
+    rung: 80
+    url: https://www.sciencesocieties.org/certified-crop-adviser/get-certified
+    note: About this rung; the base professional credential of the field. An international exam and a local board exam, at least two years of experience with an agronomy-related bachelor's degree (more without one), employer or client references, a code of ethics and continuing education every two years. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Professional Agronomist (CPAg)
+    issuer: American Society of Agronomy
+    rung: 90
+    url: https://www.sciencesocieties.org/certified-crop-adviser/already-certified/cpag
+    note: About this rung's advising and practice can-dos; the advanced credential beyond the CCA. Applicants hold a current CCA, an agronomy-related degree and several years of professional experience (more with a bachelor's than with a master's or doctorate), five references and the code of ethics, with an added professional development requirement in continuing education. The experience requirement means most holders earn it later than the 100 anchor describes; it is placed by scope of practice, not by time. It is not a research credential, so it does not show rung 100. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Science in crop sciences or agronomy (example, University of Illinois Urbana-Champaign)
+    issuer: Accredited universities (example, University of Illinois Urbana-Champaign)
+    rung: 100
+    url: https://catalog.illinois.edu/graduate/aces/crop-sciences-ms
+    note: About this rung for the knowledge and research can-dos of a thesis master's, when paired with several seasons of real farm or advising practice; a degree alone does not show the operation can-dos. Illinois' published outcomes are one example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: Crop Sciences MS, learning outcomes and requirements
+    publisher: University of Illinois Urbana-Champaign
+    url: https://catalog.illinois.edu/graduate/aces/crop-sciences-ms
+    used_for: one worked example, not the standard, of thesis master's outcomes used to define rung 100 (primary literature, owning a research project, scientific writing, diagnosing agronomic problems, working across disciplines); no wording reused
+  - title: Certified Crop Adviser, get certified
+    publisher: American Society of Agronomy (Science Societies)
+    url: https://www.sciencesocieties.org/certified-crop-adviser/get-certified
+    used_for: placing the CCA at 80 (two exams, experience by degree, code of ethics, continuing education)
+  - title: Certified Professional Agronomist (CPAg)
+    publisher: American Society of Agronomy (Science Societies)
+    url: https://www.sciencesocieties.org/certified-crop-adviser/already-certified/cpag
+    used_for: placing the CPAg at 90 (current CCA, degree and experience, references, ethics, professional development credits)
+  - title: Certified Crop Advisor (CCA) listing
+    publisher: O*NET (US Department of Labor), for the American Society of Agronomy
+    url: https://onetonline.org/link/certinfo/1963-A
+    used_for: confirming the CCA's experience, exam and renewal requirements
+  - title: Precision Agriculture Technicians (19-4012.01)
+    publisher: O*NET (US Department of Labor)
+    url: https://www.onetonline.org/link/summary/19-4012.01
+    used_for: the precision agriculture strand at 60 to 80 (field data and maps, sampling grids and zones, GPS guidance and variable-rate equipment, drone imagery), reframed toward directing and judging that work
+  - title: National Safe Tractor and Machinery Operation Program
+    publisher: Penn State Extension
+    url: https://extension.psu.edu/national-safe-tractor-and-machinery-operation-program
+    used_for: the rung 35 Safety Gate and crosswalk (who needs the certificate, recommended instruction, written, skills and driving tests, who may test)
+  - title: Grain Handling
+    publisher: US Occupational Safety and Health Administration
+    url: https://www.osha.gov/grain-handling
+    used_for: grain bin safety at rungs 15, 35, 50 and 70 (engulfment and entrapment, augers, dust, lockout, no walking down grain, permits, lifelines, observer)
+  - title: Agronomy Career Development Event
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cdes/agronomy/
+    used_for: rungs 25, 50 and 60 (identification of crops, weeds, seeds, soils, insects, diseases and nutrient disorders; team plan for an agronomy scenario)
+  - title: Supervised Agricultural Experience resources
+    publisher: National FFA Organization
+    url: https://www.ffa.org/sae/
+    used_for: rung 30 (FFA SAE as the youth program for a first crop project)
+  - title: Soil Health on Cropland
+    publisher: USDA Natural Resources Conservation Service
+    url: https://www.nrcs.usda.gov/conservation-basics/soil/soil-health/soil-health-on-cropland
+    used_for: conservation can-dos at 40 and 60 (the four soil health principles; reduced tillage, cover crops, diverse rotations)
+  - title: "Fact Sheet #40: Child Labor Provisions for Agricultural Occupations"
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/40-child-labor-farms
+    used_for: rungs 35, 40 and 70 safety (hazardous farm tasks barred to hired youth, parent-owned farm exemption, 4-H and vocational training exemptions)
+  - title: Agricultural Worker Protection Standard, frequently asked questions
+    publisher: US Environmental Protection Agency
+    url: https://www.epa.gov/sites/default/files/2016-04/documents/wps-faq.pdf
+    used_for: rungs 35 and 70 safety (handlers must be adults; the immediate family exemption)
+  - title: Certification Standards for Pesticide Applicators
+    publisher: US Environmental Protection Agency
+    url: https://www.epa.gov/pesticide-worker-safety/certification-standards-pesticide-applicators
+    used_for: rungs 35, 50 and 70 safety and the applicator crosswalk
+  - title: "EPA Explains: How to Read a Pesticide Product Label"
+    publisher: US Environmental Protection Agency
+    url: https://epa.gov/earthday/epa-explainshow-read-pesticide-product-label
+    used_for: rung 35 (the label is the law; read the whole label; protective equipment)
+  - title: Heat and Outdoor Workers
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/heat-health/risk-factors/heat-and-outdoor-workers.html
+    used_for: heat safety at rungs 10, 15 and 50
+  - title: Produce Safety Alliance Training
+    publisher: Cornell University
+    url: https://cals.cornell.edu/produce-safety-alliance/training
+    used_for: rung 70 produce safety can-do and crosswalk
+  - title: Horticulture and Gardening field ladder, rung 35
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/horticulture-and-gardening/
+    used_for: the Safety Gate pattern reused at rung 35 and the boundary with home and market gardening
+  - title: Farm Mechanics merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/farm-mechanics/
+    used_for: source only, for the machinery care and safety can-dos at 25 and 35 and room for the Farm Mechanics skill ladder; no wording reused
+license: CC-BY-4.0

@@ -1,0 +1,202 @@
+id: martial-arts
+name: Martial Arts
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: martial-arts
+summary: >
+  Training, competing and teaching in the martial arts and combat sports, such
+  as karate, taekwondo, judo and wrestling: from a first class and safe falling,
+  through controlled partner work, live practice and ranks, to competing at
+  national-team or professional level and teaching as a senior instructor,
+  elite coach or senior official.
+why_it_matters: >
+  The martial arts teach young people self-control, respect for partners and
+  rules, and how to train hard without hurting anyone. Judging when a student
+  is ready, keeping live practice safe and coaching an athlete through a
+  career stay human work.
+who_masters:
+  summary: >
+    People who master the martial arts tend to keep their composure under
+    contact and pressure, take the lead for newer students, stick with long
+    years of training, stay steady in competition and hold to fair play. The
+    work is physical and taught face to face, and it rewards close
+    relationships with teachers and students and the achievement of each new
+    rank. These habits are built on the rungs, not given.
+  habits:
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 25 the learner keeps control when a round gets hard, with no anger and no extra force after a stop, and at rung 30 walks away from a challenge outside class.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 40 the learner runs a segment of a beginners' class, and at rung 90 mentors assistant instructors so the program stays safe and kind without the head instructor in the room.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: From rung 10 the learner passes rank tests one after another, and at rung 60 keeps training steady through injuries, losses and school demands.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 30 the learner competes or demonstrates in front of others, and at rung 60 competes at a national-level event in their art and division.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 30 the learner wins, loses or is corrected with respect, and at rung 80 follows anti-doping rules and models fair play on and off the mat.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2021.00, 27-2022.00, 39-9031.00, 33-3051.00, 33-9032.00, 29-9091.00]
+workforce_entry:
+  rung: 50
+  roles: ["assistant martial arts instructor"]
+  basis:
+    method: rung-text
+    note: "Rung 50, First black belt or equivalent, assistant instructor and entry official, is where a school would first take the learner on to help teach classes under its instructor. Holding an entry coaching certification is rung 60."
+scope: >
+  Striking arts (karate, taekwondo), grappling arts and sports (judo,
+  wrestling) and self-defense, with competition, rank, coaching and
+  officiating paths. First Rungs never teaches technique; every throw, fall,
+  strike, choke, joint lock and live drill is learned from and checked by a
+  qualified instructor. Rank names (belt colors, kyu, gup, dan, poom) and
+  governing-body level names are labels set by each school or body; First
+  Rungs uses them only as examples and does not award or certify any rank.
+  The finer rung 25 holds the Safety Gate for live practice (sparring,
+  randori, live wrestling). No rung sets a weight or body-shape target, and
+  weight cutting is never part of the ladder. Skill ladders for single arts
+  (Karate, Taekwondo, Judo, Wrestling, Self-Defense Basics) are expected to
+  count toward rungs 10 to 30 here. General fitness belongs to Fitness and
+  Strength; coaching as a career across sports to a Coaching ladder; dance
+  forms of martial movement to Dance. Professional combat sport is for adults
+  only, under a state athletic commission. Rung 100 is a highly capable
+  athlete or instructor at the start of a working life: a national-team or
+  professional competitor with senior international results, and/or a senior
+  instructor (around third dan) running an established program and coaching
+  at the elite level. Beyond 100 (a note, not a rung): Olympic and world
+  medals, high dan ranks that take decades, national-team head coach roles
+  and international referee licenses.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [fitness-and-strength, first-aid]
+  feeds: [teaching]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: First Aid (online or classroom)
+    issuer: American Red Cross
+    rung: 40
+    url: https://www.redcross.org/take-a-class/first-aid/first-aid-training/first-aid-online
+    note: About this rung. Other recognized first aid providers count equally. Proposal until a maintainer confirms.
+  - credential: Heartsaver First Aid CPR AED
+    issuer: American Heart Association
+    rung: 50
+    url: https://cpr.heart.org/en/cpr-courses-and-kits/heartsaver/heartsaver-first-aid-cpr-aed-training
+    note: About this rung, where the learner first assists with classes. USA Karate asks Level 1 coaches for current CPR and first aid. Proposal until a maintainer confirms.
+  - credential: First dan (shodan, or first dan or poom in taekwondo)
+    issuer: School, federation or governing body of the art (USA Judo recognizes USJA and USJF dan ranks through sandan)
+    rung: 50
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/bltc98e14ddf052257d/68b7209cc6107997cbd8867f/4-12-2023_-_USA_Judo_Rank_Promotion_Revised_Policy_-_FINAL_2.pdf
+    note: A label, not a single standard; what a first dan asks for varies by art and school. Second dan sits about 60, third dan about 100 for a senior instructor. Higher dan ranks sit past 100. Proposal until a maintainer confirms.
+  - credential: Copper certification
+    issuer: USA Wrestling
+    rung: 50
+    url: https://themat.com/how-to-become-a-coach
+    note: About this rung. Short online course USA Wrestling recommends for coaching its youngest age groups; Leader Membership, which needs SafeSport training and a background check, comes first. Copper and Bronze are chosen by the age of the wrestlers coached, not taken in order. Proposal until a maintainer confirms.
+  - credential: Kata Judge C or Kumite Judge B (regional license)
+    issuer: USA Karate
+    rung: 50
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt32a6c2ddfbee1eb9/64887a93e6669951ff2e9bba/2023-03-19_Licensing_Requirements.pdf
+    note: About this rung. Entry regional officials' licenses (brown belt and an online exam). Proposal until a maintainer confirms.
+  - credential: Bronze certification
+    issuer: USA Wrestling
+    rung: 60
+    url: https://themat.com/how-to-become-a-coach
+    note: About this rung. Longer online course USA Wrestling recommends for coaching teen and older wrestlers in participation and performance settings; a parallel entry certification to Copper, placed one rung higher because it covers older athletes. Proposal until a maintainer confirms.
+  - credential: Coach Level 1 (Regional)
+    issuer: USA Karate
+    rung: 60
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt71b8e46e8f23849a/689243673af4c7903ffc8f2d/Coaching_Certification_Program_Presentation_2.pdf
+    note: About this rung (membership, SafeSport, background check, CPR and first aid, a positive-coaching course, the Level 1 workshop and an entry judge license). Proposal until a maintainer confirms.
+  - credential: Level 1 coach, Introducing Sport Taekwondo
+    issuer: USA Taekwondo
+    rung: 60
+    url: https://usatkd.org/v2-coaching/coach-education-program/level-1-seminar
+    note: About this rung. Seminar after the Associate Coach step; qualifies a coach for cadet and black-belt divisions at national championships and team trials; kept current by an annual seminar. Proposal until a maintainer confirms.
+  - credential: Kumite Referee B or Kata Judge A (regional license)
+    issuer: USA Karate
+    rung: 60
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt32a6c2ddfbee1eb9/64887a93e6669951ff2e9bba/2023-03-19_Licensing_Requirements.pdf
+    note: About this rung (black belt and a higher exam standard). Proposal until a maintainer confirms.
+  - credential: Coach Level 2 (National)
+    issuer: USA Karate
+    rung: 70
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt71b8e46e8f23849a/689243673af4c7903ffc8f2d/Coaching_Certification_Program_Presentation_2.pdf
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: National Kata Judge or National Kumite Referee license
+    issuer: USA Karate
+    rung: 70
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt32a6c2ddfbee1eb9/64887a93e6669951ff2e9bba/2023-03-19_Licensing_Requirements.pdf
+    note: About this rung. Adult licenses; national kata judge and kumite referee licenses are earned at signature events with written and practical exams, and the top grades need committee approval. Proposal until a maintainer confirms.
+  - credential: Silver and Gold certification
+    issuer: USA Wrestling
+    rung: 70
+    url: https://themat.com/how-to-become-a-coach
+    note: About rungs 70 to 100; the advanced levels of the National Coaches Education Program. The coach page opened names them but gives no requirements, so this placement is unverified. Proposal until a maintainer confirms.
+  - credential: Coach classification (Coach Development and Education Program)
+    issuer: USA Judo
+    rung: 70
+    url: https://www.usajudo.com/coaches-and-clubs/coach-development-and-education-program
+    note: About rungs 70 to 100, by classification level; coaches meet service and education criteria and are reclassified each year. Proposal until a maintainer confirms.
+  - credential: Coach Level 3 (Elite)
+    issuer: USA Karate
+    rung: 80
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt71b8e46e8f23849a/689243673af4c7903ffc8f2d/Coaching_Certification_Program_Presentation_2.pdf
+    note: About this rung (adds technical training, international rules training, a written exam and a dan certification). Proposal until a maintainer confirms.
+  - credential: Coach Level 4 (International)
+    issuer: USA Karate
+    rung: 90
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt71b8e46e8f23849a/689243673af4c7903ffc8f2d/Coaching_Certification_Program_Presentation_2.pdf
+    note: About rungs 90 to 100 (adds a WKF accredited coach license and national-team training camps). Level 5 (National Teams) sits past 100. Proposal until a maintainer confirms.
+sources:
+  - title: Martial arts (parent guidance handout)
+    publisher: American Academy of Pediatrics
+    url: https://www.aap.org/globalassets/publications/coya/martial-arts.1.0.pdf
+    used_for: Safety Gate at 25 and safety entries throughout (head contact discouraged, fitted gear for sparring, mouth guards, concussion return only after a doctor, instruction suited to the child)
+  - title: USA Judo (national governing body home page)
+    publisher: USA Judo
+    url: https://usajudo.com/
+    used_for: rungs 0 to 30 (getting started, club finder)
+  - title: Coach Development and Education Program
+    publisher: USA Judo
+    url: https://www.usajudo.com/coaches-and-clubs/coach-development-and-education-program
+    used_for: coaching path at 60 to 100
+  - title: USA Judo rank promotion recognition policy
+    publisher: USA Judo
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/bltc98e14ddf052257d/68b7209cc6107997cbd8867f/4-12-2023_-_USA_Judo_Rank_Promotion_Revised_Policy_-_FINAL_2.pdf
+    used_for: dan ranks as labels at 50 and 100 (recognition of other federations' ranks through sandan)
+  - title: How to become a coach
+    publisher: USA Wrestling
+    url: https://themat.com/how-to-become-a-coach
+    used_for: wrestling coach path (Copper, Bronze, Silver, Gold) at 50 to 100; SafeSport and background screening
+  - title: Level 1, Introducing Sport Taekwondo
+    publisher: USA Taekwondo
+    url: https://usatkd.org/v2-coaching/coach-education-program/level-1-seminar
+    used_for: taekwondo coach path at 60
+  - title: Coach Education Program
+    publisher: USA Taekwondo
+    url: https://www.usatkd.org/v2-coaching/coach-education-program
+    used_for: coaching path at 70 to 100 (course catalog, SafeSport)
+  - title: Coaching Certification Program (Levels 1 to 5)
+    publisher: USA Karate
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt71b8e46e8f23849a/689243673af4c7903ffc8f2d/Coaching_Certification_Program_Presentation_2.pdf
+    used_for: defining rung 100 and the coaching strand from 60 to 100
+  - title: Officials licensing requirements
+    publisher: USA Karate
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt32a6c2ddfbee1eb9/64887a93e6669951ff2e9bba/2023-03-19_Licensing_Requirements.pdf
+    used_for: officiating strand at 50 to 70 (regional and national judge and referee licenses)
+  - title: Necessary protocol to reduce skin infections in wrestling
+    publisher: National Federation of State High School Associations
+    url: https://nfhs.org/stories/necessary-protocol-to-reduce-skin-infections-in-wrestling
+    used_for: hygiene and skin-check can-do and safety entry at 15
+license: CC-BY-4.0

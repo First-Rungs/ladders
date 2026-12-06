@@ -1,0 +1,271 @@
+id: animal-training-and-care
+name: Animal Training and Care
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Caring for companion and working animals and teaching them, humanely, to
+  live and work well with people: from gentle care of a family pet, through
+  training a dog with rewards, volunteering and supervised work, to a
+  certified professional trainer and, at master level, an animal behavior
+  professional with master's-depth knowledge who leads complex behavior cases
+  with veterinarians and sets humane standards for a whole program.
+why_it_matters: >
+  Millions of animals share homes, shelters and workplaces with people, and
+  how well they live depends on people who understand them. Training and care
+  work joins science, patient hands and kindness, and it starts with a young
+  person who greets a dog safely and keeps a pet's water fresh.
+who_masters:
+  summary: >
+    People who master animal training and care tend to notice what an animal
+    or its owner needs, ask for help when a case is beyond them, and keep up
+    the daily care they have promised. The work is mostly hands-on, with
+    animals and the people who live with them, and it rewards good working
+    relationships. These habits are built on the rungs, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: From rung 5 the learner reads an animal's body signs for space, by rung 25 ends a training session at the first sign of stress, and at rung 60 coaches an owner until the owner can do an exercise at home.
+    - habit: Learning from others
+      work_style: 1.D.2.a
+      how_it_grows: At rung 30 the learner says when a problem is beyond them and asks for a qualified trainer or veterinarian, and from rung 60 refers cases outside their skill and explains why.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner keeps up a pet's daily care with an adult checking at rung 15, takes full charge of it at rung 20, and works regular supervised shifts in animal care at rung 50.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 35 the learner turns down an unsure task and explains it calmly, and at rung 40 stays calm and kind with a frightened shelter animal.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 20 the learner keeps a care record and acts on it, and at rung 40 checks a dog's coat, skin, ears, eyes and nails and reports what is found.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [39-2011.00, 39-2021.00, 29-2056.00, 31-9096.00, 33-9011.00, 19-1023.00]
+workforce_entry:
+  rung: 50
+  roles: ["kennel attendant", "animal care attendant"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where the learner works regular supervised shifts in animal care and handles animals calmly, the work a kennel or shelter expects of a new hire. Working with clients as an assistant trainer under a certified trainer is rung 60."
+scope: >
+  The care, handling, behavior and training of companion and working animals:
+  dogs, cats and small pets at home; bite prevention and hygiene; reward-based
+  training; shelter, kennel, daycare, grooming and pet-sitting work; assistance,
+  detection and other working-dog training; professional trainers and behavior
+  consultants. It follows humane, reward-based training as the veterinary
+  behavior organizations advise, and it never asks a learner to use pain, fear
+  or force. Diagnosis and treatment of illness belong to Veterinary Medicine,
+  which this ladder sits beside: no rung teaches a restraint method, medical
+  procedure, drug or dose. Horses and riding belong to the Equestrian ladder,
+  farm animals to Livestock and Ranching, and wild animals to the ecology and
+  wildlife ladders; zoo and aquarium training appears only as a specialty at
+  rung 80 and above. Rungs 0 to 30 are fine-grained (0, 5, 10, 15, 20, 25, 30)
+  because most learners start here; Pet Care counts toward about rung 15 to 20
+  and Dog Care and Training toward about rung 25 to 30. Rung 35 is a Safety
+  Gate before the learner cares for animals that are not their own. Master
+  level: rung 100 is an animal behavior professional at master's depth (for
+  example an MSc in applied animal behaviour and welfare) who leads complex
+  behavior cases with veterinarians to the standard of a behavior consulting
+  credential (CCPDT CBCC-KA or IAABC certification) and leads an
+  organization's training or behavior program. There is no license in this
+  field; the base professional credential, a professional dog trainer
+  credential such as the CCPDT CPDT-KA or a completed registered animal
+  trainer apprenticeship, sits at 70. Beyond 100 (a note, not a rung): the
+  Animal Behavior Society's Associate Certified Applied Animal Behaviorist
+  (a master's with a thesis plus two years of professional experience), the
+  Certified Applied Animal Behaviorist (a doctorate), and veterinary behavior
+  specialists.
+icon: animal-training-and-care
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [veterinary-medicine]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Pets merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/pets/
+    note: Care of a pet over months and knowing its needs. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Dog Care merit badge
+    issuer: Scouting America
+    rung: 25
+    url: https://www.scouting.org/merit-badges/dog-care/
+    note: Care, health and basic training of a dog. About this rung; Veterinary Medicine places it at its rung 20. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AKC S.T.A.R. Puppy
+    issuer: American Kennel Club
+    rung: 25
+    url: https://www.akc.org/products-services/training-programs/canine-good-citizen/akc-star-puppy/test-items-pledge/
+    note: Earned by a puppy with its handler after a puppy class; shows the handler can teach first manners. About this rung. Readiness, not requirement.
+  - credential: 4-H Dog Project or 4-H Companion Animals project
+    issuer: 4-H (Cooperative Extension)
+    rung: 30
+    url: https://extension.umn.edu/4-h-projects/4-h-dog-project
+    note: County and state dog, cat and small pet projects (care, obedience, showmanship, records). Levels vary by state; the first full project year is about this rung and advanced levels reach toward 40. Proposal until a maintainer confirms.
+  - credential: AKC Canine Good Citizen
+    issuer: American Kennel Club
+    rung: 40
+    url: https://www.akc.org/dog-owners/training/canine-good-citizen/
+    note: Earned by the dog with its handler, on a ten-item test of manners in public. About this rung when the learner trained and handled the dog. Readiness, not requirement.
+  - credential: Fear Free Shelters program, completed
+    issuer: Fear Free
+    rung: 50
+    url: https://fearfreeshelters.com/
+    note: Free program for shelter staff and volunteers on lowering fear, anxiety and stress. About this rung. Proposal until a maintainer confirms.
+  - credential: Fear Free certification for pet professionals
+    issuer: Fear Free
+    rung: 60
+    url: https://www.fearfree.com/
+    note: Certification tracks for trainers, groomers and pet care professionals. About this rung. Proposal until a maintainer confirms.
+  - credential: Certified Professional Dog Trainer, Knowledge Assessed (CPDT-KA)
+    issuer: Certification Council for Professional Dog Trainers (CCPDT)
+    rung: 70
+    url: https://www.ccpdt.org/certification/dog-trainer-certification/
+    note: The field's base professional credential. At least 300 hours of dog training in the last three years, a signed attestation from a certificant, veterinarian or other approved professional, agreement to the Standards of Practice and Code of Ethics, and a multiple-choice exam. The issuer sets an adult minimum, so a learner may meet the rung's skills before they can hold the credential.
+  - credential: Animal Trainer registered apprenticeship, completed
+    issuer: U.S. Department of Labor registered apprenticeship sponsors
+    rung: 70
+    url: https://www.onetonline.org/link/summary/39-2011.00
+    note: O*NET (39-2011.00) lists Animal Trainer as a title approved by the U.S. Department of Labor for registered apprenticeship; the catalog's RAPIDS code (0871) and the program's term are not yet confirmed. About this rung. The England level 4 Animal trainer apprenticeship standard (Skills England, ST0398) is the international comparator. Proposal until a maintainer confirms.
+  - credential: Certified Professional Dog Trainer, Knowledge and Skills Assessed (CPDT-KSA)
+    issuer: Certification Council for Professional Dog Trainers (CCPDT)
+    rung: 80
+    url: https://www.ccpdt.org/certification/dog-trainer-certification/
+    note: Requires a current CPDT-KA; a hands-on assessment of recorded training exercises. About this rung.
+  - credential: Certified Behavior Consultant Canine, Knowledge Assessed (CBCC-KA)
+    issuer: Certification Council for Professional Dog Trainers (CCPDT)
+    rung: 90
+    url: https://www.ccpdt.org/wp-content/uploads/2025/11/CBCC-KA-Handbook-2026.pdf
+    note: Behavior consulting credential (experience requirements and exam in the candidate handbook). Working toward it is rung 90; holding it, with master's depth, meets rung 100.
+  - credential: IAABC certified behavior consultant credential
+    issuer: International Association of Animal Behavior Consultants (IAABC)
+    rung: 100
+    url: https://iaabc.org/certified-credentials
+    note: Suggested minimums of four years and 500 hours of behavior consulting and 400 hours of coursework, seminars and mentorship, with detailed case studies. Work to this standard, not necessarily the credential, meets rung 100.
+  - credential: Master's degree in applied animal behaviour and animal welfare (for example the University of Edinburgh MSc)
+    issuer: Universities
+    rung: 100
+    url: https://vet.ed.ac.uk/education/postgraduate/taught/applied-animal-behaviour-welfare
+    note: The knowledge depth of rung 100. A master's with a research thesis is also the degree route toward the Animal Behavior Society's ACAAB, which needs two years of professional experience and sits past 100.
+sources:
+  - title: Dog trainer certification (CPDT-KA and CPDT-KSA)
+    publisher: Certification Council for Professional Dog Trainers (CCPDT)
+    url: https://www.ccpdt.org/certification/dog-trainer-certification/
+    used_for: the base professional credential at rung 70 and the skills assessment at 80; cited, never copied
+  - title: CPDT-KA candidate handbook
+    publisher: CCPDT
+    url: https://www.ccpdt.org/wp-content/uploads/2024/12/CPDT-KA-Handbook-2025.pdf
+    used_for: the knowledge areas of a professional trainer (rungs 60 and 70)
+  - title: CBCC-KA candidate handbook
+    publisher: CCPDT
+    url: https://www.ccpdt.org/wp-content/uploads/2025/11/CBCC-KA-Handbook-2026.pdf
+    used_for: the behavior consulting credential (rungs 90 and 100)
+  - title: Certified credentials
+    publisher: International Association of Animal Behavior Consultants (IAABC)
+    url: https://iaabc.org/certified-credentials
+    used_for: defining rung 100 (experience, coursework and full case studies expected of a certified behavior consultant)
+  - title: Accredited credentials
+    publisher: IAABC
+    url: https://iaabc.org/accredited-credentials
+    used_for: the step below certification (rung 80)
+  - title: Certified Applied Animal Behaviorist program (ACAAB and CAAB requirements)
+    publisher: Animal Behavior Society
+    url: https://www.animalbehaviorsociety.org/web/committees-applied-behavior-caab.php
+    used_for: defining rung 100 and what sits past it (master's with thesis plus two years of experience for ACAAB; doctorate for CAAB)
+  - title: MSc Applied Animal Behaviour and Animal Welfare
+    publisher: University of Edinburgh, Royal (Dick) School of Veterinary Studies
+    url: https://vet.ed.ac.uk/education/postgraduate/taught/applied-animal-behaviour-welfare
+    used_for: master's depth at rung 100
+  - title: MSc Clinical Animal Behaviour (online)
+    publisher: University of Edinburgh
+    url: https://vet.ed.ac.uk/education/postgraduate/taught/clinical-animal-behaviour
+    used_for: graduate study in behavior consulting (rung 90)
+  - title: Position statements and handouts for the public
+    publisher: American Veterinary Society of Animal Behavior (AVSAB)
+    url: https://avsab.org/resources/position-statements/
+    used_for: humane, reward-based training as the standard across the ladder (rungs 25 to 100); cited, never copied
+  - title: AVSAB Humane Dog Training Position Statement (summary page)
+    publisher: Purdue University Center for Canine Welfare
+    url: https://caninewelfare.centers.purdue.edu/resource/humane-dog-training-position-statement/
+    used_for: why trainers avoid pain, fear and startle (rungs 30 and 60)
+  - title: How to select a behavior consultant
+    publisher: AVSAB
+    url: https://avsab.org/wp-content/uploads/2024/12/AVSAB-Selecting-a-behavior-consultant-final-5.11.20.pdf
+    used_for: the roles of trainers, behavior consultants and veterinary behaviorists (rungs 60 to 100)
+  - title: How to find a behavior expert
+    publisher: Purdue University Center for Canine Welfare
+    url: https://caninewelfare.centers.purdue.edu/resource/how-to-find-a-behavior-expert
+    used_for: when trainers refer cases on (rungs 60 and 90)
+  - title: Certification for animal training and behavior professionals
+    publisher: Cooperative Extension, Companion Animals community
+    url: https://companion-animals.extension.org/certification-for-animal-training-behavior-professionals
+    used_for: overview of the credential landscape (rungs 50 to 100)
+  - title: Fear Free and Fear Free Shelters
+    publisher: Fear Free
+    url: https://www.fearfree.com/
+    used_for: low-stress handling credentials (rungs 50 and 60)
+  - title: Fear Free Shelters
+    publisher: Fear Free
+    url: https://fearfreeshelters.com/
+    used_for: free program for shelter staff and volunteers (rungs 35 to 50)
+  - title: Animal Trainers (39-2011.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/39-2011.00
+    used_for: the occupation and its tasks (rungs 50 to 80); the catalog's occupational code
+  - title: Animal Caretakers (39-2021.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/39-2021.00
+    used_for: kennel, grooming, shelter and pet-sitting work (rungs 40 and 50)
+  - title: Animal trainer apprenticeship standard, level 4 (ST0398)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeship-standards/st0398-v1-0
+    used_for: international comparator for the apprenticeship route at rung 70
+  - title: Canine Good Citizen and S.T.A.R. Puppy
+    publisher: American Kennel Club
+    url: https://www.akc.org/dog-owners/training/canine-good-citizen/
+    used_for: recognized good-manners tests a learner can train a dog for (rungs 25 and 40)
+  - title: 4-H Dog Project
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/4-h-projects/4-h-dog-project
+    used_for: youth dog projects at rungs 25 to 40; cited, never copied
+  - title: 4-H Companion Animals
+    publisher: Utah State University Extension
+    url: https://extension.usu.edu/utah4h/programs/companion-animals.php
+    used_for: youth companion animal projects (rungs 10 to 30)
+  - title: 4-H dog project manual
+    publisher: American Kennel Club
+    url: https://www.akc.org/wp-content/uploads/2022/03/4-H-manual-FINAL-jan18-2022.pdf
+    used_for: youth dog care and obedience (rungs 25 and 30)
+  - title: Pets and Dog Care merit badges
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/pets/
+    used_for: youth credentials at rungs 20 and 25; cited, never copied, titles never used as rung names
+  - title: Healthy Pets, Healthy People
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/healthy-pets/
+    used_for: zoonoses and hygiene (rungs 0 to 35)
+  - title: Rabies
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/rabies/
+    used_for: bites, strays and wildlife (rungs 0, 5 and 35)
+  - title: Animal welfare (Five Freedoms)
+    publisher: World Organisation for Animal Health
+    url: https://www.woah.org/en/what-we-do/animal-health-and-welfare/animal-welfare/
+    used_for: what an animal needs to live well (rung 20)
+  - title: What jobs are off-limits for youth
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth labor rules for paid animal care work (rung 50)
+  - title: 29 CFR 570.33, occupations that are prohibited to minors 14 and 15 years of age
+    publisher: Legal Information Institute, Cornell Law School (text of the U.S. Code of Federal Regulations)
+    url: https://www.law.cornell.edu/cfr/text/29/570.33
+    used_for: the power-driven machinery rule for hired younger teens in non-farm jobs, such as grooming clippers and dryers (rung 50)
+license: CC-BY-4.0

@@ -1,0 +1,107 @@
+id: leave-no-trace
+name: Low-Impact Outdoor Ethics
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: leave-no-trace
+summary: >
+  Caring for wild places while using them: from carrying trash home and staying
+  on the trail on a first walk, through low-impact day hiking and camping, to
+  adapting minimum-impact practice to new settings, speaking up for the land and
+  teaching younger learners.
+why_it_matters: >
+  Every visit to a park, trail or campsite leaves a mark, and popular places are
+  worn down by many small choices. A young person who chooses well, and helps
+  others choose well, keeps those places open, healthy and worth visiting for the
+  next people and the animals that live there.
+scope: >
+  Minimum-impact practice on trails and at camp: planning ahead and knowing the
+  rules, travelling and camping on durable surfaces, trash, dishwater and human
+  waste, leaving natural and cultural objects in place, campfire impact (rules
+  and choices only), wildlife, and other visitors. It follows the Seven
+  Principles published by the Leave No Trace Center for Outdoor Ethics, cited and
+  not copied, and uses Tread Lightly! guidance for wheeled and water recreation.
+  Building, lighting and putting out fires are not taught here; any fire-building
+  skill ladder carries its own Safety Gate. Hiking, camping, navigation and trip
+  leading belong to the Wilderness Skills field ladder and its skill ladders;
+  conservation science and land management to Conservation and Natural
+  Resources. Operating off-highway vehicles or boats is out of scope. Teaching
+  minimum-impact courses for adults (instructor certification) sits beyond the
+  top rung, at about Wilderness Skills rung 50.
+rungs:
+  - slug: cares-for-the-trail
+    name: Cares for the Trail
+  - slug: low-impact-day-hiker
+    name: Low-Impact Day Hiker
+  - slug: low-impact-camper
+    name: Low-Impact Camper
+  - slug: speaks-up-and-teaches
+    name: Speaks Up and Teaches
+counts_toward:
+  - ladder: wilderness-skills
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [wilderness-skills, conservation-and-natural-resources]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: PEAK Online course certificate (completing a course, not a credential)
+    issuer: Leave No Trace Center for Outdoor Ethics
+    rung: 1
+    url: https://lnt.org/?p=51314
+    note: The Center's online course on its Seven Principles for younger learners ends with a downloadable certificate. About this rung. A proposal until a maintainer confirms it.
+  - credential: Outdoor Ethics Awareness Award (Scouts BSA)
+    issuer: Scouting America
+    rung: 2
+    url: https://www.scouting.org/outdoor-programs/outdoor-ethics/awards/boy-scout
+    note: About this rung (the Outdoor Code, the Center's and Tread Lightly!'s online courses, and an outdoor ethics training). A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+  - credential: Camping merit badge (outdoor ethics requirements only)
+    issuer: Scouting America
+    rung: 3
+    url: https://www.scouting.org/merit-badges/camping/
+    note: Only the badge's outdoor ethics part sits here; the whole badge, with its many nights of camping, sits at Wilderness Skills rung 40. A proposal until the issuer or a maintainer confirms it.
+  - credential: Outdoor Ethics Action Award (Scouts BSA)
+    issuer: Scouting America
+    rung: 4
+    url: https://www.scouting.org/outdoor-programs/outdoor-ethics/awards/boy-scout
+    note: About this rung (teaching a skill to other Scouts, practising the principles on several outings with a written reflection, and a recreation-impact service project approved by the land manager). A proposal until the issuer or a maintainer confirms it. Readiness, not requirement.
+sources:
+  - title: The 7 Principles
+    publisher: Leave No Trace Center for Outdoor Ethics
+    url: https://lnt.org/7-principles
+    used_for: the leading source and the backbone of every rung (the seven topics, cited by topic and never copied); the name Leave No Trace is the Center's, so this ladder uses its own name
+  - title: Leave No Trace Seven Principles
+    publisher: National Park Service
+    url: https://www.nps.gov/articles/leave-no-trace-seven-principles.htm
+    used_for: campsite distance from water, cathole depth and distance, dishwater, durable surfaces, popular versus pristine areas, campfire choices (rungs 2 and 3)
+  - title: PEAK program
+    publisher: Leave No Trace Center for Outdoor Ethics
+    url: https://lnt.org/?p=51314
+    used_for: youth activity modules and the PEAK Online certificate (rungs 1 and 4, teaching younger learners)
+  - title: Scouts BSA Outdoor Ethics Awards
+    publisher: Scouting America
+    url: https://www.scouting.org/outdoor-programs/outdoor-ethics/awards/boy-scout
+    used_for: calibrating rungs 2 and 4 (awareness, then teaching, repeated practice with reflection, and a land-manager-approved service project)
+  - title: Camping merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/camping/
+    used_for: rung 3 (outdoor ethics at camp), cited by topic only
+  - title: 7 Ways to Safely Watch Wildlife
+    publisher: National Park Service
+    url: https://www.nps.gov/subjects/watchingwildlife/7ways.htm
+    used_for: wildlife distance and the "if it reacts, you are too close" check (rungs 1 and 2, safety entries)
+  - title: Tread Lightly! learning pages and T.R.E.A.D. principles
+    publisher: Tread Lightly!
+    url: https://www.treadlightly.org/learn/
+    used_for: rung 4 (motorised, mechanised and water settings), cited by topic only
+  - title: Leave No Trace in the Outdoors (Jeffrey L. Marion)
+    publisher: Stackpole Books; record at U.S. Geological Survey Publications Warehouse
+    url: https://pubs.usgs.gov/publication/70117801
+    used_for: the research reasons behind the practices (trampling, campsite spread, wildlife habituation) used in head can-dos
+license: CC-BY-4.0

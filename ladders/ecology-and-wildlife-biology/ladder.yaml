@@ -1,0 +1,225 @@
+id: ecology-and-wildlife-biology
+name: Ecology and Wildlife Biology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: ecology-and-wildlife-biology
+summary: >
+  Understanding wild animals in their habitats and the ecosystems they live in,
+  from noticing a squirrel bury an acorn, to identifying, surveying and
+  studying wildlife in the field, to designing, running and defending original
+  wildlife research that guides management decisions, at the depth of a strong
+  research master's graduate in wildlife ecology.
+why_it_matters: >
+  Wild animals, and the habitats that feed and shelter them, are changing
+  faster than ever. AI now identifies species from photos and sounds and
+  drafts the analysis code; the people who design honest field studies, judge
+  those results, work safely and ethically with animals and help landowners
+  and agencies decide what to do are the ones the field needs.
+who_masters:
+  summary: >
+    People who master ecology and wildlife biology tend to dig into how
+    animals live in their habitats, try new ways to study them, and keep at
+    field work reliably through long seasons. The work is investigative and
+    largely outdoors, and it rewards achievement and the independence of
+    studying wild places. These habits are built on the rungs, from a first
+    wildlife journal to research that guides management, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 15 the learner explains why some animals are seen only in some seasons, and at rung 90 reviews the literature on a question to show where knowledge is missing.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner plans and carries out a field study of a question, and at rung 50 designs a study with a testable hypothesis, replicates and controls.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: From rung 10 the learner writes "not sure" instead of guessing a name, and at rung 40 reports survey results honestly, including zero counts and uncertain identifications.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 60 the learner gives a season of volunteer work and is relied on to show up and follow protocols, and at rung 70 carries out a full season of field work as a technician on a permitted project.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: From rung 30 the learner chooses study methods that do not harm or stress the animals, and at rung 50 gets approval before any study that involves backboned animals.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1023.00, 19-1031.00, 19-2041.00, 33-3031.00, 19-4021.00, 19-1029.04]
+workforce_entry:
+  rung: 70
+  roles: ["wildlife technician", "field technician"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is the level at which an employer hires a seasonal field technician to follow survey protocols under a crew lead, the usual first job in wildlife work. Graduating ready for the profession is rung 80."
+scope: >
+  Wild animals and their ecology: identification and natural history of animal
+  groups, habitat, food webs and seasons, community science, field survey
+  methods, population and community ecology, habitat evaluation and wildlife
+  management planning, wildlife law and permits, field and animal safety, the
+  ethics of disturbance and handling, quantitative ecology and the practice
+  of wildlife research. Biology owns cells, genetics, lab biology and the
+  general practice of experimental science; Environmental Science owns
+  pollution, earth systems and environmental policy as a whole; Conservation
+  and Natural Resources and Forestry own land and timber management; Wilderness
+  Skills owns camping, navigation and backcountry travel; Veterinary Medicine
+  owns the clinical care of animals. Rungs 0 to 30 have finer rungs at 5, 15
+  and 25 because most learners are there. Rung 20 is built so that a skill
+  ladder that studies one animal group in depth (Birding, Insect Study, Mammal
+  Study and Tracking, Reptiles and Amphibians) can count toward it: its top
+  rung must include identifying and recording that group's local species with
+  a field guide, its habitat needs and place in a local food web, its seasons,
+  community science records and watching without disturbing. A finer rung, 35,
+  is a Safety Gate before any capture, handling or marking of wild animals,
+  which happens only within a licensed project under the permit holder.
+  Beyond 100 (a note, not a rung): the years of professional experience that
+  certification as a Certified Wildlife Biologist asks for, a doctorate,
+  leading a research or management program and setting policy.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [biology]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Bird Study merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/bird-study/
+    note: About this rung for one group of animals (birds). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Mammal Study merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/mammal-study/
+    note: About this rung for one group of animals (mammals). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Reptile and Amphibian Study merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/reptile-and-amphibian-study/
+    note: About this rung for one group of animals (reptiles and amphibians); its option of keeping an animal follows its own rules and is not needed here. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Fish and Wildlife Management merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/fish-wildlife-management/
+    note: About this rung (habitat evaluation and a management project). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Wildlife Habitat Education Program, junior division contest
+    issuer: National 4-H (through state Extension)
+    rung: 30
+    url: https://extension.msstate.edu/whep
+    note: About this rung (wildlife identification, habitat needs, management practices). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Wildlife Habitat Education Program, senior division, state contest placing
+    issuer: National 4-H (through state Extension)
+    rung: 40
+    url: https://extension.msstate.edu/whep
+    note: About this rung for knowledge and habitat evaluation; the survey can-dos need their own evidence. Proposal until a maintainer confirms.
+  - credential: 4-H Wildlife Habitat Education Program, national invitational team
+    issuer: National 4-H (through state Extension)
+    rung: 50
+    url: https://extension.msstate.edu/whep
+    note: About this rung for the written wildlife management plan and habitat evaluation; the study design can-do needs its own evidence. Proposal until a maintainer confirms.
+  - credential: Envirothon, state or provincial competition team
+    issuer: National Conservation Foundation
+    rung: 50
+    url: https://envirothon.org/
+    note: About this rung (wildlife, aquatic ecology, forestry, soils and a current issue, with an oral presentation). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Regeneron ISEF-affiliated fair award, Animal Sciences or Earth and Environmental Sciences
+    issuer: Society for Science
+    rung: 50
+    url: https://www.societyforscience.org/isef/
+    note: About this rung for a student-designed, review-approved field study, matching Biology 50. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: NCF-Envirothon annual (international) competition team
+    issuer: National Conservation Foundation
+    rung: 60
+    url: https://envirothon.org/
+    note: About this rung for knowledge across natural resource areas; the data analysis and volunteer can-dos need their own evidence. Proposal until a maintainer confirms.
+  - credential: Regeneron ISEF finalist, Animal Sciences or Earth and Environmental Sciences
+    issuer: Society for Science
+    rung: 70
+    url: https://www.societyforscience.org/isef/
+    note: About this rung, matching Biology 70; the field season can-do needs its own evidence. Proposal until a maintainer confirms.
+  - credential: Associate Wildlife Biologist
+    issuer: The Wildlife Society
+    rung: 80
+    url: https://wildlife.org/tws-certifications/
+    note: About this rung. The Wildlife Society grants it on education across its required coursework categories and professional ethics, before the years of experience that full certification asks for. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in wildlife biology, ecology or a related field
+    issuer: Accredited universities
+    rung: 80
+    url: https://wildlife.org/tws-certifications/
+    note: About this rung when it includes an independent research project or senior thesis; the link is The Wildlife Society's certification page, whose coursework categories many programs align to. Proposal until a maintainer confirms.
+  - credential: Master of Science in wildlife ecology (example, University of Wisconsin-Madison)
+    issuer: Accredited universities (example, University of Wisconsin-Madison)
+    rung: 100
+    url: https://guide.wisc.edu/graduate/forest-wildlife-ecology/wildlife-ecology-ms
+    note: About this rung for a research (thesis) master's; the Wisconsin program's published outcomes are one example, not the standard. Proposal until a maintainer confirms.
+  - credential: Certified Wildlife Biologist
+    issuer: The Wildlife Society
+    rung: 100
+    url: https://wildlife.org/tws-certifications/
+    note: At or beyond this rung. Certification asks for the coursework plus five years of professional experience after the degree (a master's thesis can count for up to one of them), so most holders are past 100; holding it is strong evidence for every can-do here. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Certification programs (Associate Wildlife Biologist, Certified Wildlife Biologist)
+    publisher: The Wildlife Society
+    url: https://wildlife.org/tws-certifications/
+    used_for: placing rung 80 (Associate Wildlife Biologist on education and ethics) and rung 100 and Beyond 100 (Certified Wildlife Biologist adds five years of professional experience, a master's thesis counting for up to one); no wording reused
+  - title: Certification Programs overview
+    publisher: The Wildlife Society
+    url: https://wildlife.org/certification-programs/
+    used_for: the certification path from Associate to Certified Wildlife Biologist and renewal through continuing education
+  - title: Wildlife Ecology MS (program learning outcomes and requirements)
+    publisher: University of Wisconsin-Madison
+    url: https://guide.wisc.edu/graduate/forest-wildlife-ecology/wildlife-ecology-ms
+    used_for: one worked example, not the standard, of research master's outcomes used to check rungs 90 and 100 (critique and build on theory and methods, gather evidence, historical and social context, synthesis, communication, choosing methods; thesis defense; biostatistics)
+  - title: Professional certification
+    publisher: Ecological Society of America
+    url: https://esa.org/certification/
+    used_for: confirming that ecologists are certified on education and experience; levels not mapped in this draft because the level details were not opened
+  - title: SEEDS
+    publisher: Ecological Society of America
+    url: https://www.esa.org/seeds/
+    used_for: ways to learn at rung 60 (hands-on ecology for undergraduates)
+  - title: Wildlife Habitat Education Program (4-H)
+    publisher: Mississippi State University Extension
+    url: https://extension.msstate.edu/whep
+    used_for: rungs 25 to 50 (wildlife identification, habitat needs, management practices, written management plans; junior and senior divisions)
+  - title: NCF-Envirothon
+    publisher: National Conservation Foundation
+    url: https://envirothon.org/
+    used_for: placing Envirothon at 50 (state or provincial) and 60 (annual competition); its wildlife and aquatic ecology areas and oral presentation
+  - title: Reptile and Amphibian Study merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/reptile-and-amphibian-study/
+    used_for: rung 20 (identifying one group, habitats, ecological roles, protected species and collecting licenses, venomous species awareness); cited, never copied; badge titles not used as rung names
+  - title: Bird Study, Mammal Study and Fish and Wildlife Management merit badges
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/bird-study/
+    used_for: placing the one-group badges at 20 and Fish and Wildlife Management at 30; cited from their public pages, never copied
+  - title: Preventing rabies from bats
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/rabies/prevention/bats.html
+    used_for: safety entries at rungs 0, 20 and 35 (never touch bats; wash a bite or scratch and seek medical care; call animal control or the health department)
+  - title: Migratory bird permits
+    publisher: US Fish and Wildlife Service
+    url: https://www.fws.gov/program/migratory-bird-permit
+    used_for: rungs 15 and 35 (feathers, nests and eggs are protected; scientific collecting, salvage and education need permits)
+  - title: Bird Banding Laboratory
+    publisher: US Geological Survey
+    url: https://www.usgs.gov/labs/bird-banding-laboratory
+    used_for: rung 35 (banding needs a federal permit under the Migratory Bird Treaty Act)
+  - title: Vertebrate Animal rules
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/international-rules/vertebrate-animals/
+    used_for: rungs 30 and 50 (prior review for student studies of backboned animals), following Biology
+  - title: Field Research Safety
+    publisher: Cornell University Environment, Health and Safety
+    url: https://ehs.cornell.edu/research-safety/general-laboratory-safety/field-research-safety
+    used_for: rungs 35 and 80 (field safety plans with contacts, check-ins, hazards, permits), following Biology
+  - title: National Ecological Observatory Network
+    publisher: National Science Foundation (operated by Battelle)
+    url: https://www.neonscience.org/
+    used_for: rungs 50 to 70 (open ecological data and data skills resources)
+license: CC-BY-4.0

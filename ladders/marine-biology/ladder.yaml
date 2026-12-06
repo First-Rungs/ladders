@@ -1,0 +1,186 @@
+id: marine-biology
+name: Marine Biology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: marine-biology
+summary: >
+  Understanding life in the sea and the ocean that shapes it, from noticing a
+  crab on the beach, to studying a shore or reef, caring for aquatic animals
+  and surveying marine life with standard methods, to designing, running and
+  defending original marine research that guides ocean decisions, at the
+  depth of a strong research master's graduate in marine biology.
+why_it_matters: >
+  The ocean feeds billions of people, steadies the climate and is changing
+  fast. AI now sorts plankton images, identifies fish in video and drafts
+  analysis code; the people who design honest studies, judge those results,
+  work safely at sea and with animals, and help fisheries, managers and coastal
+  communities decide what to do are the ones the field needs.
+who_masters:
+  summary: >
+    People who master marine biology tend to dig into how life in the sea
+    works, try new ways to study it, and learn readily from the people they
+    work beside, from specialists to crew. Days are split between shores, boats
+    and the lab, mostly investigating, and the work rewards achievement and the
+    recognition that sound research earns. These habits are built on the rungs,
+    from a first ocean journal to research that guides ocean decisions, not
+    given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 25 the learner explains what drives ocean currents and why seawater is salty, and at rung 50 reads a short research paper and summarizes its question, methods, main result and limits.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner plans and carries out a first marine investigation, and at rung 50 designs an original study with a written plan approved by a qualified mentor.
+    - habit: Learning from others
+      work_style: 1.D.2.a
+      how_it_grows: From rung 35 the learner works in the role a permit holder assigns, and at rung 40 checks app or AI identifications against expert keys or specialists and flags doubtful ones.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 15 the learner cares for aquatic animals on a schedule, at rung 40 volunteers reliably for a season, and at rung 70 works as a dependable crew member through a full field season.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 50 the learner reports results honestly, including results that did not support their idea, and credits everyone who helped.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1023.00]
+workforce_entry:
+  rung: 70
+  roles: ["marine field technician", "research technician"]
+  basis:
+    method: rung-text
+    note: "Rung 70, Works as a marine field and lab technician, is the first paid place on a research team: running a field season to protocol and keeping research animals and seawater systems. A bachelor's-level command of marine science is rung 80."
+scope: >
+  Marine and coastal life and the ocean conditions that shape it: identifying
+  marine organisms and knowing their natural history, tides, currents, seawater
+  chemistry and light, coastal and ocean habitats and food webs, keeping aquatic
+  animals and their water, community science, marine survey methods,
+  population, community and fisheries ideas, marine law and permits, shore,
+  boat and in-water field safety, the ethics of disturbance, collecting and
+  handling, quantitative marine ecology and the practice of marine research.
+  Ecology and Wildlife Biology owns land and freshwater wildlife and general
+  field ecology; Environmental Science owns pollution, earth systems and
+  environmental policy as a whole; Biology owns cells, genetics and lab
+  biology; Swimming and Swimming and Aquatics own swimming, water safety and
+  snorkel technique; Seamanship and Boating owns boat handling; Fishing and
+  Angling owns recreational fishing; Marine Engineering and Naval Architecture
+  owns vessels and ocean technology. Rungs 0 to 30 have finer rungs at 5, 15
+  and 25 because most learners are there. Rung 15 is built so that the
+  Aquarium Keeping skill ladder can count toward it (water needs and the
+  nitrogen cycle, water testing, animal care, never releasing pets, responsible
+  sourcing). Rung 20 is built so that the Tide Pooling and Snorkeling skill
+  ladders can count toward it: one shore or ocean habitat studied from shore or
+  in the water, its conditions and zones, food web, identification with a
+  field guide, community science, visits planned with tide tables or forecasts
+  and leave-in-place ethics. In-water work needs the Swimming ladder's
+  Deep-Water Swimmer rung or Swimming and Aquatics rung 20 first. A finer rung,
+  35, is a Safety Gate before boat work, in-water field work and any
+  collecting or handling of marine animals, which happens only within a
+  permitted project. Scientific diving appears at 70 as an optional adult
+  credential; no rung requires scuba. Beyond 100 (a note, not a rung): a
+  doctorate, years as a research scientist at a university, marine lab or
+  national ocean agency such as NOAA, leading research programs and setting
+  ocean policy.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [biology, ecology-and-wildlife-biology]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Oceanography merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/oceanography/
+    note: About this rung (seawater properties, currents, waves, the seafloor, marine life and plankton, and how the ocean is studied). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: National Ocean Sciences Bowl, regional competition team
+    issuer: Center for Ocean Leadership (UCAR)
+    rung: 50
+    url: https://nosb.org/
+    note: About this rung for ocean science knowledge across biology, chemistry, physics and geology; the original study can-dos need their own evidence. Proposal until a maintainer confirms.
+  - credential: Regeneron ISEF-affiliated fair award, Animal Sciences or Earth and Environmental Sciences
+    issuer: Society for Science
+    rung: 50
+    url: https://www.societyforscience.org/isef/
+    note: About this rung for a student-designed, review-approved marine study, matching Biology 50 and Ecology and Wildlife Biology 50. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: National Ocean Sciences Bowl, National Finals team
+    issuer: Center for Ocean Leadership (UCAR)
+    rung: 60
+    url: https://nosb.org/
+    note: About this rung for knowledge; the data analysis and field course can-dos need their own evidence. The National Finals format changes from year to year. Proposal until a maintainer confirms.
+  - credential: Regeneron ISEF finalist, Animal Sciences or Earth and Environmental Sciences
+    issuer: Society for Science
+    rung: 70
+    url: https://www.societyforscience.org/isef/
+    note: About this rung, matching Biology 70 and Ecology and Wildlife Biology 70; the field season can-do needs its own evidence. Proposal until a maintainer confirms.
+  - credential: Scientific Diver (to American Academy of Underwater Sciences standards)
+    issuer: An AAUS organizational member's diving control board (example, Moss Landing Marine Laboratories)
+    rung: 70
+    url: https://mlml.sjsu.edu/diving/certification/
+    note: Optional, for learners whose work is underwater; no rung requires it. It needs entry-level scuba certification from a recognised agency, a diving medical, a watermanship test, about a hundred hours of training and supervised open-water dives, and is earned by adults inside a university or lab program. It shows the in-water methods of this rung, not the rest of it. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in marine biology, marine science or a related field
+    issuer: Accredited universities
+    rung: 80
+    note: About this rung when it includes an independent research project or senior thesis. Proposal until a maintainer confirms.
+  - credential: Master of Science in marine biology (example, University of New Hampshire)
+    issuer: Accredited universities (example, University of New Hampshire)
+    rung: 100
+    url: https://catalog.unh.edu/graduate/programs-study/biological-sciences/marine-biology-ms/
+    note: About this rung for a research (thesis) master's; the New Hampshire program's published outcomes are one example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: Marine Biology (M.S.), program learning outcomes and degree requirements
+    publisher: University of New Hampshire
+    url: https://catalog.unh.edu/graduate/programs-study/biological-sciences/marine-biology-ms/
+    used_for: one worked example, not the standard, of research master's outcomes used to check rungs 90 and 100 (advanced knowledge of a subfield, critical evaluation of research, a project that fills a gap, communication to specialists, stakeholders and the public, ethical research; first-year proposal, thesis defense, quantitative methods, a field requirement); no wording reused
+  - title: Standards for Scientific Diving (2016 edition, as posted by Florida State University Coastal and Marine Laboratory)
+    publisher: American Academy of Underwater Sciences
+    url: https://marinelab.fsu.edu/media/1821/aaus-standards-2016.pdf
+    used_for: placing Scientific Diver at 70 as an optional adult credential (entry-level scuba certification first, medical, watermanship test, cumulative training time, supervised open-water dives, certification by the diving control board)
+  - title: Becoming an AAUS diver
+    publisher: Moss Landing Marine Laboratories (San Jose State University)
+    url: https://mlml.sjsu.edu/diving/certification/
+    used_for: how a university program applies the AAUS standards (scuba cards, diving medical, first aid, CPR and oxygen, a timed swim, pool and open-water checkouts)
+  - title: National Ocean Sciences Bowl
+    publisher: Center for Ocean Leadership, UCAR
+    url: https://nosb.org/
+    used_for: placing NOSB regional teams at 50 and National Finals at 60 (high school teams, regional bowls hosted by universities, labs and aquariums, national finals)
+  - title: Oceanography merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/oceanography/
+    used_for: placing the badge at 30 (seawater properties, currents and waves, the seafloor, marine life and plankton, methods); cited, never copied; its title is not used as a rung name
+  - title: Teen Conservation Leaders
+    publisher: Monterey Bay Aquarium
+    url: https://www.montereybayaquarium.org/learning-programs/teen-programs/teen-conservation-leaders
+    used_for: rungs 25 and 40 (a summer teen volunteer program with guest interpretation, animal care of near-shore invertebrates and science communication tracks)
+  - title: Ocean literacy
+    publisher: NOAA Ocean Service
+    url: https://oceanservice.noaa.gov/education/literacy.html
+    used_for: the ideas behind rungs 0 to 30 (the ocean literacy framework developed by the National Marine Educators Association with NOAA)
+  - title: Tides and Currents
+    publisher: NOAA Center for Operational Oceanographic Products and Services
+    url: https://tidesandcurrents.noaa.gov/
+    used_for: rungs 20 and 30 (official tide predictions for planning visits; public data for graphs)
+  - title: Marine life viewing guidelines
+    publisher: NOAA Fisheries
+    url: https://www.fisheries.noaa.gov/topic/marine-life-viewing-guidelines
+    used_for: rungs 20 and 35 (marine mammals and sea turtles protected by federal law, viewing distances, no touching or feeding, do not touch or stand on coral, signs of stress, reporting stranded animals)
+  - title: Habitattitude
+    publisher: US Fish and Wildlife Service, NOAA and Pet Advocacy Network
+    url: https://www.habitattitude.net/
+    used_for: rung 15 (never releasing aquarium animals and plants; invasive species)
+  - title: Field Research Safety
+    publisher: Cornell University Environment, Health and Safety
+    url: https://ehs.cornell.edu/research-safety/general-laboratory-safety/field-research-safety
+    used_for: rungs 35, 70 and 80 (field safety plans with contacts, check-ins, hazards and permits), following Ecology and Wildlife Biology
+  - title: Vertebrate Animal rules
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/international-rules/vertebrate-animals/
+    used_for: rungs 30 and 50 (prior review for student studies of backboned animals), following Biology
+license: CC-BY-4.0

@@ -1,0 +1,206 @@
+id: sales
+name: Sales
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: sales
+summary: >
+  Selling as a profession: from telling the truth about something one likes
+  and helping at a stand, to selling for a cause, listening before
+  suggesting, working a sales counter, making researched sales calls, running
+  a pipeline, managing key accounts, leading a sales team and designing a
+  sales organization, always honestly and within consumer-protection law.
+why_it_matters: >
+  Every product, cause and company depends on people who understand what a
+  buyer needs and help them decide well. As AI drafts outreach and scores
+  leads, the human work that matters is building trust, judging fit and
+  owning the relationship, and young people can start practising it early.
+who_masters:
+  summary: >
+    People who master sales tend to reach out to people readily, stay positive
+    after a refusal, keep working toward a goal through many attempts and trust
+    the skills they have practised. The work is mostly persuading people and
+    keeping careful records, and it rewards achievement, independence and
+    service to customers. These habits are built on the rungs through practice,
+    not given.
+  habits:
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: From rung 15 the learner sells at a community fair by asking each buyer what they want, and at rung 70 works with several decision makers on a major account.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: From rung 5 the learner accepts a "no, thank you" politely and turns to greet the next person, and at rung 20 reviews a sales drive and names one thing to keep and one to change.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 40 the learner takes feedback on a role-play and shows the change in the next one, and at rung 60 meets an agreed plan of activity and results over several months.
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: At rung 30 the learner asks for the sale after showing suitable options, and at rung 40 answers objections in a timed role-play and agrees a clear next step.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: From rung 10 the learner delivers every order as promised, and at rung 60 keeps a promise to a customer even when it costs a commission.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [41-3091.00, 41-4012.00, 11-2022.00, 41-9031.00, 41-3021.00, 41-9022.00]
+workforce_entry:
+  rung: 30
+  roles: ["retail sales associate"]
+  basis:
+    method: rung-text
+    note: "Rung 30 is the level of a real sales role such as a part-time retail job, serving customers from greeting to payment, which is where paid selling begins. Carrying a territory as a new sales professional is rung 60."
+scope: >
+  Selling to households and to businesses as a skill and a career: knowing
+  the product, understanding a customer's needs, prospecting and qualifying,
+  presenting, answering objections, asking for a commitment, follow-up and
+  service, account management, sales leadership, sales operations and
+  forecasting, honest claims and consumer-protection law (truth in
+  advertising, the cooling-off rule, commercial email and telemarketing
+  rules), no pressure tactics, and the automation check (AI drafts outreach
+  and scores leads; the person builds trust, judges fit and owns the
+  relationship). Youth rungs cover lemonade stands, school, 4-H, Girl Scout
+  and Junior Achievement fundraisers and selling one's own crafts, with
+  door-to-door, money, online selling and youth employment safety. The
+  Selling skill ladder is the short, person-to-person first step and feeds
+  this ladder; Negotiation is a skill ladder that counts toward it. Running
+  a venture of one's own (pricing for profit, permits, the venture's books)
+  is Entrepreneurship and Starting a Small Business; brand, advertising and
+  market research as whole fields are Marketing; household money is
+  Personal Finance. Food for sale follows the Food Safety and Handling
+  ladder. No rung sets a sales or income target, and the ladder never
+  recommends a product, platform or company.
+  Beyond 100 (a note, not a rung): leading a national or global sales
+  organization through other leaders, serving as chief sales or revenue
+  officer, doctoral research and teaching in professional selling, and
+  decades of developing sales leaders.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [selling, entrepreneurship, public-speaking, personal-finance]
+  feeds: [marketing, management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Girl Scout Cookie Program (taking part)
+    issuer: Girl Scouts of the USA
+    rung: 10
+    url: https://my.girlscouts.org/content/getyourgirlpower/en/cookies/five-skills.html
+    note: About this rung (goal setting, decisions, money, people skills and business ethics in a sale for a cause, with adults). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Salesmanship merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/salesmanship
+    note: About this rung (a sales plan, a presentation and a real sales project with records). Matches the Selling skill ladder's fourth rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: DECA Professional Selling event (competed)
+    issuer: DECA
+    rung: 40
+    url: https://www.decaplus.org/competitive-events/professional-selling
+    note: About this rung (a researched sales presentation to a judge playing the buyer, backed by an exam). Calibration, the Selling skill ladder lists it as readiness above its top rung, which sits near rung 20 here. Proposal until the issuer or a maintainer confirms.
+  - credential: USCA Certified Sales Student designation
+    issuer: University Sales Center Alliance member programs (example, Elon University)
+    rung: 50
+    url: https://www.elon.edu/u/academics/business/chandler-center/?p=1713
+    note: About this rung (several university sales courses plus verified practice such as an internship and a competition, matching a full sales cycle in an internship or course); it does not show months in a paid sales role, which rung 60 asks for. Requirements vary by member school. Proposal until a maintainer confirms.
+  - credential: National Collegiate Sales Competition (competed)
+    issuer: Kennesaw State University, Center for Professional Selling
+    rung: 50
+    url: https://campus.kennesaw.edu/colleges-departments/coles/news/stories/ncsc-turns-20.php
+    note: About this rung (judged role-plays with corporate buyers through a full sales call, a step above the high-school role-play at rung 40); it does not show a pipeline carried over months, which rung 60 asks for. Proposal until a maintainer confirms.
+  - credential: SMEI Certified Professional Salesperson (SCPS)
+    issuer: Sales and Marketing Executives International
+    rung: 70
+    url: https://smei.org/about_smei_certification/
+    note: About this rung for knowledge; an exam with education and experience requirements, not proof of accounts managed. Proposal until the issuer or a maintainer confirms.
+  - credential: SMEI Certified Sales Executive (CSE)
+    issuer: Sales and Marketing Executives International
+    rung: 80
+    url: https://smei.org/about_smei_certification/
+    note: About this rung; for sales managers and executives with work experience (O*NET lists more than two years), renewed yearly. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Science in sales leadership (or an MBA with a sales concentration)
+    issuer: Accredited universities (example, University of Houston, C. T. Bauer College of Business)
+    rung: 100
+    url: https://bauer.uh.edu/ms-sales-leadership/curriculum/
+    note: About this rung for knowledge depth (relationship management, digital and inside sales, sales leadership, analytics, operations and a capstone on a real sales problem); rung 100 also needs the leadership on its page. Proposal until a maintainer confirms.
+sources:
+  - title: MS in Sales Leadership, curriculum overview
+    publisher: University of Houston, C. T. Bauer College of Business
+    url: https://bauer.uh.edu/ms-sales-leadership/curriculum/
+    used_for: defining rungs 80 to 100 (customer relationship management, digital and inside sales, sales leadership, sales analytics, sales operations, a capstone on a real sales problem)
+  - title: What is the University Sales Center Alliance (USCA)?
+    publisher: Elon University, Chandler Family Professional Sales Center
+    url: https://www.elon.edu/u/academics/business/chandler-center/?p=1713
+    used_for: rungs 50 and 60 (university professional sales programs; the Certified Sales Student designation's coursework and verified practice)
+  - title: UW achieves full membership status with University Sales Center Alliance
+    publisher: University of Wyoming
+    url: https://www.uwyo.edu/news/2024/01/uw-achieves-full-membership-status-with-university-sales-center-alliance.html
+    used_for: rungs 50 to 100 (full USCA members help set and monitor standards for university sales programs)
+  - title: National Collegiate Sales Competition turns 20
+    publisher: Kennesaw State University, Coles College of Business
+    url: https://campus.kennesaw.edu/colleges-departments/coles/news/stories/ncsc-turns-20.php
+    used_for: rungs 40 and 50 (judged sales role-plays from opening to commitment)
+  - title: What is professional sales and marketing certification?
+    publisher: Sales and Marketing Executives International (SMEI)
+    url: https://smei.org/about_smei_certification/
+    used_for: rungs 70 and 80 (salesperson and sales executive certifications)
+  - title: "Certification: SMEI Certified Sales Executive (CSE)"
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/certinfo/13575-B
+    used_for: rung 80 (experience requirement, proctored exam, yearly renewal)
+  - title: Wholesale and manufacturing sales representatives, Occupational Outlook Handbook
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/sales/wholesale-and-manufacturing-sales-representatives.htm
+    used_for: rungs 40 to 70 (what business-to-business sellers do, inside and outside sales, entry training, technical sales)
+  - title: Professional Selling (competitive event)
+    publisher: DECA
+    url: https://www.decaplus.org/competitive-events/professional-selling
+    used_for: rung 40 (a researched sales presentation to a judge playing the buyer)
+  - title: Salesmanship merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/salesmanship
+    used_for: youth source for rungs 10 to 30 (knowing the product, a sales plan, a fundraiser or retail project with records, follow-up); no wording or structure reused, never used as this ladder's title
+  - title: Five skills (Girl Scout Cookie Program)
+    publisher: Girl Scouts of the USA
+    url: https://my.girlscouts.org/content/getyourgirlpower/en/cookies/five-skills.html
+    used_for: rungs 5 to 20 (goal setting, decision making, money management, people skills and business ethics in a youth sale)
+  - title: JA Company Program
+    publisher: Junior Achievement USA
+    url: https://jausa.ja.org/programs/ja-company-program
+    used_for: rungs 10 to 30 (selling in a student-run company with volunteer mentors)
+  - title: Lemonade Day
+    publisher: Lemonade Day
+    url: https://lemonadeday.org/
+    used_for: rung 5 (a youth-run stand)
+  - title: "Fact Sheet #75: Child labor provisions for youth peddlers and door-to-door sales"
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/75-child-labor-peddling
+    used_for: rungs 10, 20 and 25 safety (a federal minimum for paid door-to-door and street selling; labels such as contractor or volunteer do not avoid it; unpaid charity and school fundraising is outside it); point only, restated in First Rungs' own words
+  - title: Truth In Advertising
+    publisher: Federal Trade Commission
+    url: https://www.ftc.gov/news-events/topics/truth-advertising
+    used_for: rungs 10, 20 and 30 (honest, substantiated claims); point only
+  - title: "Buyer's Remorse: The FTC's Cooling-Off Rule May Help"
+    publisher: Federal Trade Commission
+    url: https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help
+    used_for: rung 20 (some sales at a buyer's home can be cancelled within a few days); point only, no thresholds restated
+  - title: Selling stuff online? Here's how to avoid a scam
+    publisher: Federal Trade Commission
+    url: https://consumer.ftc.gov/consumer-alerts/2022/07/selling-stuff-online-heres-how-avoid-scam
+    used_for: rung 25 (scams aimed at online sellers); point only
+  - title: Complying with the Telemarketing Sales Rule
+    publisher: Federal Trade Commission
+    url: https://www.ftc.gov/business-guidance/resources/complying-telemarketing-sales-rule
+    used_for: rung 50 (the National Do Not Call Registry for sales calls to consumers; most business-to-business calls are exempt); point only
+  - title: "CAN-SPAM Act: A Compliance Guide for Business"
+    publisher: Federal Trade Commission
+    url: https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business
+    used_for: rungs 50 and 90 (honest headers and subject lines, a postal address, a working opt-out, responsibility for vendors); point only
+  - title: The Power of Selling (open textbook)
+    publisher: Saylor Academy
+    url: https://saylordotorg.github.io/text_the-power-of-selling/
+    used_for: checking that rungs 30 to 70 cover the selling process (prospecting, preparation, approach, presentation, objections, closing, follow-up, ethics); no wording reused
+license: CC-BY-4.0

@@ -1,0 +1,203 @@
+id: livestock-and-ranching
+name: Livestock and Ranching
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: livestock-and-ranching
+summary: >
+  Raising cattle, sheep, goats, pigs, poultry and other farm animals, from
+  naming the animals and what they give people, to raising and showing a
+  first project animal, to managing a herd or ranch and advising producers,
+  to running a livestock business and advancing animal science at the depth
+  of a strong animal science master's graduate.
+why_it_matters: >
+  Farm animals turn grass and feed into milk, meat, eggs and fibre, and their
+  welfare depends on the skill and care of the people who keep them. Ear tag
+  readers, sensors, automated feeders and milking systems now do much of the
+  routine watching; the stockpeople who can read animals, direct those tools
+  and run a sound business are the ones every operation needs.
+who_masters:
+  summary: >
+    People who master livestock and ranching tend to stick with the work
+    through every season and weather, follow through on daily care, make sound
+    calls without a full answer, think before acting around large animals and
+    keep honest records. The work is outdoors and hands-on, and it rewards
+    independence and the achievement of healthy animals and land. These habits
+    are built on the rungs, not given.
+  habits:
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner does chores on the agreed days in rain or cold as well as sunshine, and at rung 40 runs a small herd or flock through a full year with an adult owner.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner finishes chores before play and arranges a substitute when away, and at rung 50 works as part of a crew through a full season.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 40 the learner calls the adult and the veterinarian early for a struggling birth or a sick animal, and at rung 70 writes a grazing and drought plan that matches stocking rate to forage.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 15 the learner learns where to stand to move a calm animal, and at rung 35 refuses to enter a pen or do a task with an animal they feel unsure about.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 30 the learner writes down every treatment and its withdrawal time, and at rung 50 follows welfare and safety rules when no one is watching and reports rough handling.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [11-9013.00, 45-2093.00, 19-1011.00, 29-1131.00, 29-2056.00, 45-2091.00]
+workforce_entry:
+  rung: 50
+  roles: ["ranch hand", "farmhand"]
+  basis:
+    method: rung-text
+    note: "Rung 50, Works a season on a livestock operation, describes a full season as part of a crew, handling animals with low-stress methods, which is the work of a new ranch or farm hand. Running one livestock enterprise as a business is rung 60."
+scope: >
+  Farm animal husbandry and the business of producing them: cattle (beef and
+  dairy), sheep, goats, pigs, poultry, rabbits and other farm animals. Covers
+  husbandry and daily care, low-stress handling and stockmanship, feeding and
+  nutrition, health and biosecurity (prevention and records, with diagnosis
+  and treatment left to the veterinarian), breeding and genetics, pasture and
+  range management, facilities and fencing, animal welfare, records and
+  quality assurance, marketing, the ranch business and precision livestock
+  technology (directing and judging electronic identification, sensors,
+  automated feeding and milking and herd software rather than doing that
+  watching by hand). Neighbouring ladders: Veterinary Medicine (diagnosis,
+  treatment, drugs, doses and surgery; no rung here teaches a procedure,
+  restraint method, drug or dose), Animal Training and Care (companion and
+  working animals), the Equestrian ladder (horses and riding, including ranch
+  riding), Crop Farming (field crops, and the tractor and machinery Safety Gate
+  at its rung 35, which this ladder reuses), Beekeeping, Farm Mechanics,
+  Biology, Conservation and Natural Resources, and Entrepreneurship. Meat
+  processing and aquaculture are outside this ladder. Rungs 0 to 30 are
+  fine-grained (0, 5, 10, 15, 20, 25, 30) because most learners start here;
+  the skill ladder Raising Poultry counts toward about rung 20. Rung 35 is a
+  Safety Gate before the learner works in pens with large livestock without
+  an adult beside them, following the Animal Training and Care rung 35
+  pattern. Breeding bulls, boars, rams and bucks, sows with piglets and cows
+  with newborn calves stay with trained adults throughout the lower rungs;
+  manure pits, silos and grain bins are outside every gate for young
+  learners. Master level: rung 100 is a livestock producer and animal
+  scientist at thesis master's depth with several seasons of running an
+  operation. There is no license in this field; Professional Animal Scientist
+  status sits at 90. Beyond 100 (a note, not a rung): doctoral animal science
+  research, ACAS board certification in a discipline, directing a large
+  livestock company, or setting a region's practice as an Extension
+  livestock specialist.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [animal-training-and-care, biology]
+  feeds: [veterinary-medicine, entrepreneurship]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Youth for the Quality Care of Animals (YQCA) certification
+    issuer: Youth for the Quality Care of Animals (national program delivered by Extension and agricultural educators)
+    rung: 30
+    url: https://yqcaprogram.org/local/overview_background.php
+    note: About this rung's food safety and welfare can-dos for a project animal. A yearly training in food safety, animal well-being and character for youth livestock exhibitors (pigs, beef and dairy cattle, sheep, goats, rabbits and poultry), taken online, with an instructor or by a test-out, depending on the state; many fairs require it. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H livestock or small animal project, county or state fair exhibit
+    issuer: National 4-H Council and land-grant university Extension
+    rung: 30
+    url: https://4-h.org/
+    note: About this rung for a member who raises, records and shows a project animal for a full season; projects run by county and vary by state. Small animal projects kept for several weeks with records show rung 20. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Supervised Agricultural Experience (SAE), a livestock project kept for a full year
+    issuer: National FFA Organization
+    rung: 30
+    url: https://www.ffa.org/sae/
+    note: About this rung for a first-year livestock SAE with complete records; larger SAEs kept over several years show the enterprise can-dos of rungs 40 to 60. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Beef Quality Assurance (BQA) certification
+    issuer: Beef Quality Assurance program (Beef Checkoff), delivered online and by state coordinators
+    rung: 40
+    url: https://www.bqa.org/
+    note: About this rung's records, handling and herd health calendar can-dos, for learners running cattle. A short producer training (online modules and an exam, or an in-person session) on treatment records, injection practices and low-stress handling. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Livestock Evaluation CDE (state-level placing)
+    issuer: National FFA Organization
+    rung: 50
+    url: https://www.ffa.org/participate/cdes/livestock-evaluation/
+    note: About this rung's evaluation can-do (evaluating beef cattle, pigs, sheep and meat goats for market and breeding, keeping or culling and defending the decisions). The handling and pasture can-dos still need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Livestock Evaluation CDE national event team member
+    issuer: National FFA Organization
+    rung: 60
+    url: https://www.ffa.org/participate/cdes/livestock-evaluation/
+    note: About this rung for evaluation and selection knowledge at a state champion team's depth. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Professional Animal Scientist (PAS)
+    issuer: American Registry of Professional Animal Scientists (ARPAS)
+    rung: 90
+    url: https://www.arpas.org/Becoming-a-Member/Membership-Information
+    note: About this rung's professional and ethics can-dos. Full PAS status asks for an animal science or related degree with experience (four years after a bachelor's, two after a master's, one after a doctorate), a proctored exam in a species area, a code of ethics and yearly continuing education. The experience requirement means many holders earn it later than the 100 anchor describes; it is placed by scope of practice, not time, and is not a research credential, so it does not show rung 100. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Science in animal sciences (example, Colorado State University)
+    issuer: Accredited universities (example, Colorado State University)
+    rung: 100
+    url: https://catalog.colostate.edu/general-catalog/colleges/agricultural-sciences/animal-sciences/plan-a-ms
+    note: About this rung for the knowledge and research can-dos of a thesis master's (original research thesis, defence and an expected peer-reviewed paper), when paired with several seasons of running or leading a livestock operation; a degree alone does not show the operation can-dos. Colorado State's thesis plan is one example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: M.S. in Animal Sciences, thesis plan (Plan A)
+    publisher: Colorado State University
+    url: https://catalog.colostate.edu/general-catalog/colleges/agricultural-sciences/animal-sciences/plan-a-ms
+    used_for: one worked example, not the standard, of a thesis master's used to define rung 100 (original research thesis and defence, an expected peer-reviewed paper, graduate seminar, discipline areas from nutrition and genetics to behavior, welfare and production systems); no wording reused
+  - title: Membership information (Professional Animal Scientist)
+    publisher: American Registry of Professional Animal Scientists
+    url: https://www.arpas.org/Becoming-a-Member/Membership-Information
+    used_for: placing PAS at 90 (degree with experience, species exam, code of ethics, yearly continuing education) and ACAS board certification beyond 100
+  - title: Youth for the Quality Care of Animals (YQCA)
+    publisher: Virginia Cooperative Extension
+    url: https://ext.vt.edu/4h-youth/youth-livestock/yqca.html
+    used_for: rung 30 (yearly youth quality assurance training in food safety, animal well-being and character; species covered)
+  - title: Overview and background
+    publisher: Youth for the Quality Care of Animals
+    url: https://yqcaprogram.org/local/overview_background.php
+    used_for: rung 30 crosswalk (national yearly program; online, instructor-led or test-out routes; species covered)
+  - title: Understanding Flight Zone and Point of Balance for Low Stress Handling of Cattle, Sheep, and Pigs
+    publisher: Temple Grandin (Colorado State University)
+    url: https://grandin.com/behaviour/principles/flight.zone.html
+    used_for: flight zone, point of balance and blind spot at rungs 5, 15 and 35; no wording reused
+  - title: Beef Quality Assurance
+    publisher: Beef Quality Assurance (Beef Checkoff)
+    url: https://www.bqa.org/
+    used_for: BQA at 40 (online or in-person certification)
+  - title: Why Should You Become BQA Certified?
+    publisher: University of Nebraska-Lincoln, BeefWatch
+    url: https://beef.unl.edu/beefwatch/2021/why-should-you-become-bqa-certified
+    used_for: placing BQA at 40 and the records, withdrawal and low-stress handling can-dos at 30 to 70
+  - title: "Fact Sheet #40: Child Labor Provisions for Agricultural Occupations"
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/40-child-labor-farms
+    used_for: rungs 35, 50 and 70 safety (the hazardous farm task covering pens with breeding bulls, boars and stud horses, sows with suckling pigs and cows with newborn calves; the parent-owned farm exemption; certificates covering equipment only); described without ages
+  - title: Tips for Staying Healthy at Animal Exhibits
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/healthy-pets/about/staying-healthy-at-animal-exhibits.html
+    used_for: hygiene and zoonoses safety at rungs 0, 10 and 30 (handwashing, no food in animal areas, germs such as E. coli, Salmonella and Cryptosporidium, young children and poultry)
+  - title: Livestock Evaluation Career Development Event
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cdes/livestock-evaluation/
+    used_for: placing the CDE at 50 and 60 (evaluating and selecting beef cattle, pigs, sheep and meat goats as keep or cull, and defending the decisions)
+  - title: Supervised Agricultural Experience resources
+    publisher: National FFA Organization
+    url: https://www.ffa.org/sae/
+    used_for: rungs 30 and 60 (FFA SAE as the youth program for a livestock project and a first enterprise)
+  - title: Crop Farming field ladder, rung 35
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/crop-farming/
+    used_for: the tractor and machinery Safety Gate reused for machinery at rung 35, and the grain bin and manure pit rule
+  - title: Animal Training and Care field ladder, rung 35
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/animal-training-and-care/
+    used_for: the Safety Gate pattern for handling animals reused at rung 35
+  - title: Farmworkers, Farm, Ranch, and Aquacultural Animals (45-2093.00)
+    publisher: O*NET (US Department of Labor)
+    url: https://www.onetonline.org/link/summary/45-2093.00
+    used_for: the farmworker tasks behind rungs 15 to 50 (feeding, watering, moving, checking and recording animals); catalog reference
+  - title: Farmers, Ranchers, and Other Agricultural Managers (11-9013.00)
+    publisher: O*NET (US Department of Labor)
+    url: https://www.onetonline.org/link/summary/11-9013.00
+    used_for: the manager tasks behind rungs 60 to 90 (planning production, staff, budgets, marketing, records); catalog reference
+  - title: Animal Science merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/animal-science/
+    used_for: source only, for youth-level animal science topics at rungs 10 to 30; no wording reused
+license: CC-BY-4.0

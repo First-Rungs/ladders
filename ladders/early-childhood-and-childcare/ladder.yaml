@@ -16,6 +16,40 @@ why_it_matters: >
   their lives, and the adults who care for them in those years are some of the
   most important people a family has. The skills start at home with a younger
   brother or sister, long before any degree.
+who_masters:
+  summary: >
+    People who master early childhood care and teaching tend to notice what
+    each child needs, stay positive through hard moments, and build warm
+    partnerships with families and colleagues. The work is social above all,
+    filled with play, routines and conversation, and it rewards close
+    relationships with children and families. These habits are built on the
+    rungs, from being gentle with a baby to leading a program, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 40 the learner watches a child at play and writes a factual note of what the child did and said, and at rung 60 adapts activities so a child with a disability or delay, or a child learning English, takes a full part.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: At rung 0 the learner stays gentle and patient when a younger child grabs, cries or knocks something over, and at rung 40 guides behavior positively, naming feelings and redirecting with no shaming or threats.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 50 the learner greets every family by name and shares something real about their child each week, and at rung 70 holds a family conference that listens to the family's view and agrees on next steps together.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 70 the learner works with a team on a support plan for a child, at rung 80 directs an assistant teacher with shared plans and clear roles, and at rung 90 helps a struggling colleague without taking over.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner follows a parent's rules even when the child begs for something else, and at rung 20 runs a whole evening with several children, keeping everyone safe from dinner to bedtime.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [39-9011.00, 25-2011.00, 11-9031.00, 25-2012.00, 25-9042.00, 21-1021.00]
+workforce_entry:
+  rung: 40
+  roles: ["childcare aide", "teacher aide"]
+  basis:
+    method: rung-text
+    note: "Rung 40 is work as a junior aide in a program for young children, observing children and leading small-group activities under a teacher, which is where a first childcare job sits. Working as an assistant teacher to the CDA Credential standard is rung 50."
 scope: >
   Caring for and teaching children from birth to about the early grades in families,
   childcare centers, family childcare homes, Head Start and pre-K: development,

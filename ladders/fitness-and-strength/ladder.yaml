@@ -1,0 +1,159 @@
+id: fitness-and-strength
+name: Fitness and Strength Training
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: fitness-and-strength
+summary: >
+  Moving well, getting stronger and recovering, from first active play and
+  warm-ups, through bodyweight and light-load strength work, a personal plan
+  and coached barbell lifting, to coaching others as a certified trainer and
+  strength and conditioning specialist, and designing, leading and evaluating
+  training at the depth of a master's program in exercise science,
+  kinesiology or strength and conditioning.
+why_it_matters: >
+  Strength and fitness let a young person play, work and help others with
+  energy for a lifetime, and the habits of training (a plan, patience, rest,
+  honest effort) carry into every field. Watching a person move, judging what
+  they are ready for and keeping them safe stays human work, whatever an app
+  or a watch reports.
+who_masters:
+  summary: >
+    People who master fitness and strength training tend to notice what others
+    need, speak plainly about effort and progress, work well with training
+    partners, keep to good form and follow a plan through. The work is active
+    and centred on helping people, and it rewards close relationships with
+    clients and athletes and the achievement of seeing them grow stronger.
+    These habits are built on the rungs, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 30 the learner adjusts a session so a family member or friend can join in safely, and at rung 60 keeps a client going through a setback with goals the client chose.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 20 the learner records in a training log what was really done and how it felt, and at rung 60 explains where a trainer's work ends and refers a client to a doctor or physical therapist when a need falls outside it.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: From rung 15 the learner gives a partner one clear cue and takes one without arguing, and at rung 35 spots a partner on the bench press and squat as the coach teaches.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 15 the learner holds the form points of each basic movement, and at rung 35 passes a coach's technique check before lifting a loaded barbell.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner picks the plan up again after a missed day, and at rung 30 follows a plan of their own for several weeks and shows the progress.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [39-9031.00, 29-9091.00, 29-1128.00, 29-1123.00, 27-2022.00, 31-2021.00]
+workforce_entry:
+  rung: 60
+  roles: ["personal trainer", "group fitness instructor"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is the level of a certified personal trainer or group fitness instructor, the entry-level fitness professional. Coaching athletes with degree-level knowledge is rung 70."
+scope: >
+  General fitness and strength and conditioning: active play, warm-ups and
+  cool-downs, the movement patterns, endurance, flexibility, bodyweight and
+  free-weight strength training, planning and logging training, coached
+  barbell lifting, speed and jump training for sport, recovery, coaching and
+  personal training, exercise science and program leadership. Health is
+  framed as capability (move well, get stronger, recover, help others):
+  no rung sets a weight, body-measurement, calorie or appearance goal, and
+  supplements and performance-enhancing drugs appear only to say no and why.
+  Food questions go to a doctor or registered dietitian (Nutrition ladder);
+  injury care goes to health professionals (First Aid for first response).
+  First Rungs never teaches lifting technique; every loaded lift is learned
+  from and checked by a qualified coach, and the barbell Safety Gate sits on
+  its own finer rung (35). Sport-specific training belongs to each sport's
+  ladder (Cycling, Climbing, Swimming and others); competitive weightlifting
+  and powerlifting are an optional path from 60. A Strength Training skill
+  ladder should count toward rung 25 here. Beyond 100 (a note, not a rung):
+  doctoral research in exercise science, head of performance for a national
+  team, senior coaching levels of a national governing body, and clinical
+  exercise physiology.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Personal Fitness merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/personal-fitness/
+    note: About this rung (fitness parts, baseline tests, a multi-week plan approved by counselor and parent, retests, careers). The badge also covers health exams, food logs and weight; First Rungs leaves those parts to the badge and to health professionals and does not use them as can-dos. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Adult and Pediatric First Aid/CPR/AED certificate
+    issuer: American Red Cross
+    rung: 50
+    url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+    note: Needed from rung 50, where the learner leads sessions for others; any recognized provider counts equally. Every certification from 60 up also asks for current CPR and AED.
+  - credential: Certified Personal Trainer (NCCA-accredited exam pathway)
+    issuer: American Council on Exercise
+    rung: 60
+    url: https://www.acefitness.org/certifications/personal-trainer/
+    note: About this rung. Other NCCA-accredited personal trainer certifications (for example from the National Academy of Sports Medicine or the American College of Sports Medicine, both listed by O*NET as certifying bodies for this occupation) count equally. Proposal until a maintainer confirms.
+  - credential: Level 1 Coaching Certification
+    issuer: USA Weightlifting
+    rung: 60
+    url: https://www.usaweightlifting.org/coaching-education
+    note: About this rung for the coaching path (teaching progressions for the main strength exercises, beginner programming, technique correction). Proposal until a maintainer confirms.
+  - credential: Level 2 Coaching Certification
+    issuer: USA Weightlifting
+    rung: 70
+    url: https://www.usaweightlifting.org/coaching-education
+    note: About this rung (biomechanics, coaching at competitions, programming for advanced athletes). USA Weightlifting's higher coach ranks, earned through athletes' results, sit at 90 to past 100. Proposal until a maintainer confirms.
+  - credential: ACSM Certified Exercise Physiologist (ACSM-EP)
+    issuer: American College of Sports Medicine
+    rung: 70
+    url: https://acsm.org/certification/get-certified/exercise-physiologist/
+    note: About this rung. Requires at least a bachelor's degree in exercise science, exercise physiology or kinesiology and adult CPR and AED (ACSM has announced that first aid certification will also be required); covers fitness assessment and exercise plans for healthy people and those with medically controlled conditions. Held at 100. Proposal until a maintainer confirms.
+  - credential: Certified Strength and Conditioning Specialist (CSCS)
+    issuer: National Strength and Conditioning Association
+    rung: 80
+    url: https://www.nsca.com/certification/cscs/cscs-exam-prerequisites/
+    note: About this rung, and held at 100. Requires a bachelor's degree (or college senior status) from an accredited institution and current CPR and AED; the NSCA has announced that a degree from a CASCE-accredited strength and conditioning program will be required in future. Proposal until a maintainer confirms.
+sources:
+  - title: Personal Fitness merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/personal-fitness/
+    used_for: rungs 10 to 30 (parts of fitness, baseline self-checks, a multi-week plan approved by a mentor and parent, retesting, careers), and the crosswalk at 30
+  - title: Physical Activity Guidelines for School-Aged Children and Adolescents
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/physical-activity-education/guidelines/
+    used_for: rungs 0 to 20 (daily activity, aerobic, muscle-strengthening and bone-strengthening activity on several days each week; varied and enjoyable activity)
+  - title: Guidance on Resistance Training for Children (news summary of the clinical report Resistance Training for Children and Adolescents)
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/news/Pages/Guidance-on-Resistance-Training-for-Children.aspx
+    used_for: rungs 15 to 40 and the Safety Gate at 35 (supervision and technique, readiness by experience rather than a birthday, medical clearance for named conditions, dynamic warm-up, fluids and recovery, checking illness, injury and overuse before resuming)
+  - title: Certified Strength and Conditioning Specialist, exam prerequisites
+    publisher: National Strength and Conditioning Association
+    url: https://www.nsca.com/certification/cscs/cscs-exam-prerequisites/
+    used_for: rung 80 and defining rung 100; named as an example of the qualified coach at the Safety Gate (35)
+  - title: ACSM Certified Exercise Physiologist
+    publisher: American College of Sports Medicine
+    url: https://acsm.org/certification/get-certified/exercise-physiologist/
+    used_for: rungs 70 and 100 (assessment and exercise plans for healthy people and those with medically controlled conditions; bachelor's degree entry)
+  - title: Coaching education (Level 1 and Level 2 coaching certifications)
+    publisher: USA Weightlifting
+    url: https://www.usaweightlifting.org/coaching-education
+    used_for: rungs 35, 60 and 70 (teaching progressions, beginner programming, technique correction; biomechanics, competition coaching and advanced programming)
+  - title: Certified Personal Trainer
+    publisher: American Council on Exercise
+    url: https://www.acefitness.org/certifications/personal-trainer/
+    used_for: rung 60 (an NCCA-accredited personal trainer pathway)
+  - title: Exercise Trainers and Group Fitness Instructors (39-9031.00)
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/39-9031.00
+    used_for: rungs 50 and 60 (observing and correcting participants, adjusting classes for different levels, assessing abilities and designing programs, monitoring progress; certifying bodies)
+  - title: Adult and Pediatric First Aid/CPR/AED
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+    used_for: rung 50 (first aid, CPR and AED before leading sessions for others)
+license: CC-BY-4.0

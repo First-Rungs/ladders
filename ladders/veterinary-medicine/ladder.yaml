@@ -16,6 +16,41 @@ why_it_matters: >
   work joins science, skilled hands and care for both the animal and its
   owner, and it starts with a young person who is kind to a pet and tells an
   adult when something is wrong.
+who_masters:
+  summary: >
+    People who master veterinary medicine tend to dig into what is wrong when
+    a patient cannot say, speak plainly with owners, and learn readily from
+    the team around them. The work is hands-on and investigative, done with
+    animals and the people who care for them, and it rewards good working
+    relationships and the independence of making one's own clinical
+    judgements. These habits are built on the rungs, from gentle care of a
+    family pet to readiness as a new veterinarian, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 20 the learner names common signs that a pet may be sick or in pain, and at rung 90 turns history and examination findings into a ranked list of likely causes and a plan.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 80 the learner talks with an owner about a hard subject, such as cost or a poor outlook, and at rung 100 explains every option honestly, including a humane end of life.
+    - habit: Learning from others
+      work_style: 1.D.2.a
+      how_it_grows: At rung 40 the learner shadows a veterinarian for several days and writes up how the team worked and what questions it raised, and at rung 70 carries out the veterinarian's orders, asks when one seems wrong and owns mistakes at once.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 0 the learner touches a pet only after an adult says it is safe, and at rung 50 explains how bites, scratches, zoonoses, sharps, drugs and radiation put people at risk in a clinic.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner keeps a written care and health record for an animal over several months, and at rung 70 checks a lab analyzer result or an automated flag against the animal and raises anything that does not fit.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [29-1131.00, 29-2056.00, 31-9096.00, 19-1011.00, 19-1042.00, 39-2021.00]
+workforce_entry:
+  rung: 50
+  roles: ["veterinary assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the first hands-on work in a veterinary practice as a trained veterinary assistant under a veterinarian, the usual first paid role before any credential. Credentialed veterinary technician work is rung 70."
 scope: >
   The health and welfare of animals as veterinarians and their teams care for
   it: everyday pet care, how animal bodies work and fail, disease shared

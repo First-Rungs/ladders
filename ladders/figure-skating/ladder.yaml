@@ -1,0 +1,323 @@
+id: figure-skating
+name: Skating
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: figure-skating
+summary: >
+  Skating on ice, from a first step onto the ice in rental skates to the
+  skating of a senior-level figure skater who has passed the top U.S. Figure
+  Skating tests. The levels are set by Learn to Skate USA and U.S. Figure
+  Skating; First Rungs only places them on one 0 to 100 scale, side by side.
+why_it_matters: >
+  Skating builds balance, strength and the confidence to keep going after a
+  fall, and it opens figure skating, ice dance, synchronized skating, hockey
+  and speed skating, which all start from the same first lessons. Skating is
+  done by a person's own body, so no machine can do it for the learner; what
+  matters is careful practice, good coaching and the judgment to train
+  safely.
+who_masters:
+  summary: >
+    People who master figure skating tend to stay positive after falls, trust
+    elements they have built step by step, stick with hard skills for months,
+    stay steady in front of judges and keep to a demanding training schedule.
+    The sport is physical and expressive, and it rewards achievement, close
+    work with a coach and the chance to perform. These habits are built on the
+    rungs, not given.
+  habits:
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: From rung 5 the learner falls and gets up again, and at rung 10 practises safe falls, a habit that carries into the first jumps at rung 25 and the single jumps of rung 30.
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: At rung 25 the learner tries first jumps and spins only as a coach builds them up in order, and at rung 40 skates a short program of them with flow.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: From rung 25 the learner works on each jump and spin with a coach over many sessions, and by rung 70 has worked through to double jumps and harder spins.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 30 the learner skates a first test in front of judges, and from rung 60 skates in the qualifying competitions where many skaters first compete.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 50 the learner trains several sessions a week with a coach, and keeps that schedule through each test up to rung 100.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2021.00, 27-2022.00, 27-2032.00, 27-2031.00, 39-9031.00, 29-9091.00]
+scope: >
+  Skating on ice as the leading United States programs teach and test it.
+  Rungs 0 to 25 follow Learn to Skate USA, the shared beginner program
+  endorsed by U.S. Figure Skating, USA Hockey and US Speedskating: a first
+  visit to the ice, the Snowplow Sam levels, Basic 1 to 6, Pre-Free Skate and
+  the first Free Skate levels. These are the rungs most learners climb, and
+  the Ice Skating skill ladder counts toward them. From rung 30 the scale
+  follows the U.S. Figure Skating test structure (skating skills and singles,
+  from Pre-Preliminary to Gold, with pairs and free dance beside them), and
+  shows the adult test track as a separate column. Hockey skating, speed
+  skating, synchronized skating, theatre on ice and roller and inline
+  skating belong to their own ladders; coaching skaters belongs to Coaching,
+  and the coach ratings below are listed for reference only. Learn to Skate
+  USA places a helmet in its first equipment check; a helmet is wise for
+  every beginner. Jumps, spins, pairs lifts and throws are learned only from
+  a qualified coach, on a supervised session. Beyond 100 (a note, not a
+  rung): international senior competition, national and world championship
+  results, and a career in shows or coaching.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard:
+  - name: Learn to Skate USA curriculum
+    publisher: Learn to Skate USA (endorsed by U.S. Figure Skating, USA Hockey and US Speedskating)
+    url: https://learntoskateusa.com/node/4
+    note: >
+      The shared beginner program for figure skating, hockey and speed
+      skating. Snowplow Sam is the track for the youngest skaters; Basic 1 to
+      6 are the core lessons every skater takes, grouped by the program into
+      two introductory levels and four fundamentals levels; Pre-Free Skate
+      and Free Skate 1 to 6 follow for figure skaters. The Basic levels are
+      placed two to a rung from 10 to 20 so the first lessons each have a
+      rung of their own. Every placement is First Rungs', not the program's.
+      Hockey, speed skating, dance, synchronized and adaptive tracks are not
+      mapped here.
+    level_mapping:
+      - external_level: Snowplow Sam
+        rung: 5
+        url: https://learntoskateusa.com/node/4
+        note: the track for the youngest beginners; it leads into Basic 1
+      - external_level: Basic 1
+        rung: 10
+        url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+      - external_level: Basic 2
+        rung: 10
+        url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+      - external_level: Basic 3
+        rung: 15
+        url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+      - external_level: Basic 4
+        rung: 15
+        url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+      - external_level: Basic 5
+        rung: 20
+        url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+      - external_level: Basic 6
+        rung: 20
+        url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+        note: the end of the shared Basic levels; the program says skaters move on from here to a chosen discipline
+      - external_level: Pre-Free Skate
+        rung: 25
+        url: https://learntoskateusa.com/curriculum-detail-free-skate
+      - external_level: Free Skate 1
+        rung: 25
+        url: https://learntoskateusa.com/curriculum-detail-free-skate
+      - external_level: Free Skate 2
+        rung: 25
+        url: https://learntoskateusa.com/curriculum-detail-free-skate
+      - external_level: Free Skate 3
+        rung: 30
+        url: https://learntoskateusa.com/curriculum-detail-free-skate
+      - external_level: Free Skate 4
+        rung: 30
+        url: https://learntoskateusa.com/curriculum-detail-free-skate
+        note: placed beside the Pre-Preliminary tests (First Rungs' placement; the program states no test equivalent)
+      - external_level: Free Skate 5
+        rung: 40
+        url: https://learntoskateusa.com/curriculum-detail-free-skate
+      - external_level: Free Skate 6
+        rung: 40
+        url: https://learntoskateusa.com/curriculum-detail-free-skate
+        note: the top of the Learn to Skate USA free skate levels; placed beside the Preliminary tests (First Rungs' placement)
+  - name: U.S. Figure Skating tests, standard track (skating skills and singles)
+    publisher: U.S. Figure Skating
+    url: https://www.usfigureskating.org/skate/test-structure
+    note: >
+      The spine of this ladder from rung 30. Skating skills (formerly moves
+      in the field) and singles (formerly free skate) share eight levels,
+      renamed by U.S. Figure Skating; the former names are given in each
+      note because competition levels and many clubs still use them (the
+      test structure page itself still speaks of juvenile to senior levels).
+      U.S. Figure Skating's test structure page confirms the renaming and the
+      Gold Medalist title, but its own chart of names could not be read; the
+      names and former names below come from two clubs' notices (Skate
+      Louisville and the Washington Figure Skating Club), which agree, and
+      are unverified against U.S. Figure Skating's own text. A skater
+      passing the final test in a pathway becomes a U.S. Figure Skating Gold
+      Medalist. A skater can be a level higher in one discipline than the
+      other; place each on its own. The placements are First Rungs', not U.S.
+      Figure Skating's.
+    level_mapping:
+      - external_level: Pre-Preliminary
+        rung: 30
+        note: the first test in each discipline
+      - external_level: Preliminary
+        rung: 40
+      - external_level: Pre-Bronze
+        rung: 50
+        note: formerly Pre-Juvenile
+      - external_level: Bronze
+        rung: 60
+        note: formerly Juvenile
+      - external_level: Pre-Silver
+        rung: 70
+        note: formerly Intermediate
+      - external_level: Silver
+        rung: 80
+        note: formerly Novice
+      - external_level: Pre-Gold
+        rung: 90
+        note: formerly Junior
+      - external_level: Gold
+        rung: 100
+        note: formerly Senior; the final test, which makes the skater a Gold Medalist in that discipline and opens senior-level competition
+  - name: U.S. Figure Skating tests, pairs and free dance
+    publisher: U.S. Figure Skating
+    url: https://www.usfigureskating.org/skate/test-structure
+    note: >
+      The partnered tests use the same metal names from Bronze up and are
+      placed at the same rungs as the singles tests of the same name. These
+      names are unverified: one club notice lists pairs and free dance as
+      renamed from Pre-Juvenile to Senior into Pre-Bronze to Gold, but the
+      same notice also says dance and pairs test names are not changing, and
+      U.S. Figure Skating's own chart could not be read. Pattern dance tests
+      and the first pairs test (Pre-Bronze Pairs, formerly Pre-Juvenile
+      Pairs, per that notice) are not mapped in this draft (see the
+      dossier). Pairs lifts, throws and twists are taught only by a
+      qualified pairs coach.
+    level_mapping:
+      - external_level: Bronze Pairs
+        rung: 60
+        note: formerly Juvenile Pairs
+      - external_level: Pre-Silver Pairs
+        rung: 70
+        note: formerly Intermediate Pairs
+      - external_level: Silver Pairs
+        rung: 80
+        note: formerly Novice Pairs
+      - external_level: Pre-Gold Pairs
+        rung: 90
+        note: formerly Junior Pairs
+      - external_level: Gold Pairs
+        rung: 100
+        note: formerly Senior Pairs
+      - external_level: Bronze Free Dance
+        rung: 60
+        note: formerly Juvenile Free Dance; partnered or solo
+      - external_level: Pre-Silver Free Dance
+        rung: 70
+        note: formerly Intermediate Free Dance
+      - external_level: Silver Free Dance
+        rung: 80
+        note: formerly Novice Free Dance
+      - external_level: Pre-Gold Free Dance
+        rung: 90
+        note: formerly Junior Free Dance
+      - external_level: Gold Free Dance
+        rung: 100
+        note: formerly Senior Free Dance
+  - name: U.S. Figure Skating adult tests (skating skills and free skate)
+    publisher: U.S. Figure Skating
+    url: https://www.usfigureskating.org/skate/test-structure
+    note: >
+      A separate track for adult skaters, with its own levels: Pre-Bronze,
+      Bronze, Silver and Gold, then the Intermediate, Novice, Junior and
+      Senior levels above them. The adult levels share some names with the
+      standard track but are not the same tests; an adult Bronze is not a
+      standard Bronze. The order is confirmed by an adult-skater guide and a
+      club notice that says the adult names did not change in the renaming,
+      not by U.S. Figure Skating's own text. Placed by their order in the
+      adult track only, and the
+      least certain column here; proposal until the issuer or a maintainer
+      confirms.
+    level_mapping:
+      - external_level: Adult Pre-Bronze
+        rung: 30
+      - external_level: Adult Bronze
+        rung: 40
+      - external_level: Adult Silver
+        rung: 40
+      - external_level: Adult Gold
+        rung: 50
+      - external_level: Adult Intermediate
+        rung: 50
+      - external_level: Adult Novice
+        rung: 60
+      - external_level: Adult Junior
+        rung: 60
+      - external_level: Adult Senior
+        rung: 70
+        note: the top of the adult track (First Rungs' placement)
+credential_crosswalk:
+  - credential: U.S. Figure Skating Gold Medalist (skating skills or singles)
+    issuer: U.S. Figure Skating
+    rung: 100
+    url: https://www.usfigureskating.org/skate/test-structure
+    note: The title for passing the final test in a pathway. About this rung; the skater is ready for senior-level competition. Proposal until a maintainer confirms.
+  - credential: U.S. Figure Skating coach compliance
+    issuer: U.S. Figure Skating
+    rung: 50
+    note: Listed for reference. A requirement to coach at U.S. Figure Skating events (safeguarding training under the U.S. Center for SafeSport, a background screen, and the other items U.S. Figure Skating sets), not a skating level; placed beside the first teaching credential on Alpine Skiing. The compliance page was not opened in the draft or the review, so its contents are unverified. Proposal until the issuer or a maintainer confirms.
+  - credential: PSA Registered rating
+    issuer: Professional Skaters Association (PSA)
+    rung: 60
+    note: Listed for reference; coaching belongs to Coaching. The first rating level in a PSA discipline. The four rating names and their order (Registered, Certified, Senior, Master, taken in order after a basic accreditation exam) are confirmed on a member club's page (St. Louis Skating Club), not on the PSA's own site, which was not opened; every PSA placement is First Rungs' proposal until the issuer or a maintainer confirms.
+  - credential: PSA Certified rating
+    issuer: Professional Skaters Association (PSA)
+    rung: 70
+    note: Listed for reference. Proposal until the issuer or a maintainer confirms.
+  - credential: PSA Senior rating
+    issuer: Professional Skaters Association (PSA)
+    rung: 90
+    note: Listed for reference. Proposal until the issuer or a maintainer confirms.
+  - credential: PSA Master rating
+    issuer: Professional Skaters Association (PSA)
+    rung: 100
+    note: Listed for reference. The deepest PSA rating in a discipline, near or beyond this rung in coaching depth. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Test structure
+    publisher: U.S. Figure Skating
+    url: https://www.usfigureskating.org/skate/test-structure
+    used_for: the test tracks (skating skills, singles, pairs, ice dance, adult), tests as the gate to competition, and the Gold Medalist title for the final test in a pathway
+  - title: Test chart with new names
+    publisher: Skate Louisville (skatelouisville.org), a local skating program
+    url: https://www.skatelouisville.org/assets/docs/parent-resources/2023-test-chart-new-names.pdf
+    used_for: the former and new level names of the standard, pairs and free dance tests, and the adult and adaptive level names; unverified against U.S. Figure Skating's own chart, which could not be read; confirm before promotion
+  - title: New test names
+    publisher: Washington Figure Skating Club, a member club
+    url: https://www.washingtonfsc.org/new-test-names/
+    used_for: a second club's list of the renamed skating skills and singles levels (agreeing with the Skate Louisville chart), the note that adult test names did not change, and the unclear pairs and dance names
+  - title: U.S. Figure Skating tests for adults, how the levels work
+    publisher: Adults Skate Too
+    url: https://adultsskatetoo.com/pages/understanding-usfs-testing-levels
+    used_for: the order of the adult track (Pre-Bronze, Bronze, Silver, Gold, then Intermediate to Senior) and that an adult test is not the same as the standard test of the same name
+  - title: Professional Skaters Association
+    publisher: St. Louis Skating Club, a member club
+    url: https://stlouisskatingclub.org/professional-skaters-association/
+    used_for: the PSA rating names and their order, and the PSA as U.S. Figure Skating's coaching education program
+  - title: Learn to Skate
+    publisher: U.S. Figure Skating
+    url: https://www.usfigureskating.org/skate/learn-to-skate
+    used_for: Learn to Skate USA as the standardized curriculum endorsed by U.S. Figure Skating, USA Hockey and US Speedskating
+  - title: Ice skating lessons (curriculum tracks)
+    publisher: Learn to Skate USA
+    url: https://learntoskateusa.com/node/4
+    used_for: the Learn to Skate USA tracks (Snowplow Sam, Basic Skills, Free Skate, Ice Dance, Hockey, Speed Skating and others)
+  - title: Basic Skills curriculum
+    publisher: Learn to Skate USA
+    url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+    used_for: Basic 1 to 6 and their two groups; the helmet in the first equipment check (the helmet note in the scope and on rungs 5 to 25)
+  - title: Free Skate curriculum
+    publisher: Learn to Skate USA
+    url: https://learntoskateusa.com/curriculum-detail-free-skate
+    used_for: the Free Skate levels and the route from them into U.S. Figure Skating membership
+  - title: Free Skate update
+    publisher: Learn to Skate USA
+    url: https://www.learntoskateusa.com/media/1266/free-skate-update-7-2-19.pdf
+    used_for: the Free Skate level names (Pre-Free Skate, Free Skate 1 to 6)
+license: CC-BY-4.0

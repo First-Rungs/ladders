@@ -16,6 +16,44 @@ why_it_matters: >
   those choices start early. People who can run their own money well have room
   to choose their work, care for their families and help the people around
   them through hard times.
+who_masters:
+  summary: >
+    People who master personal finance tend to be honest and careful with
+    money, to talk openly with the people their money decisions affect, to
+    check the figures before they trust them and to keep their commitments over
+    years. The work mixes orderly records with helping people, and it rewards
+    service to others and the independence to plan one's own course. These
+    habits grow on the rungs through practice, not as a gift.
+  habits:
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 90 the learner refers a client onward when a question goes beyond what they are qualified to answer, and at rung 100 puts a client's interests first and says so plainly when pay or a product points another way.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 60 the learner talks openly about money with a partner or roommate, at rung 80 listens without judgment to someone stressed about money, and at rung 90 counsels a household over several meetings.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: From rung 30 the learner waits before deciding when an ad or a friend pushes a purchase, and at rung 60 reads a lease or loan and gets answers before signing.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 40 the learner matches their own record against an account statement each month, and at rung 50 checks a tax return before it is filed.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: From rung 10 the learner saves toward a chosen goal until it is reached, and at rung 70 reviews a multi-year household plan each year.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [13-2052.00, 13-2071.00, 13-2072.00, 13-2082.00, 13-2053.00, 11-3031.00]
+workforce_entry:
+  rung: 70
+  roles: ["tax preparer"]
+  basis:
+    method: job-data
+    note: "Rung 70 is where the learner understands household income tax and prepares returns for others after certification as a volunteer preparer, and paid entry tax preparation most often asks for a high school diploma with training, so a typical first hire as a tax preparer starts here. Counseling another household through its money is rung 80 and above."
+    sources:
+      - title: "Tax Preparers (13-2082.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/13-2082.00
 scope: >
   A household's own money: earning income and reading pay, spending and
   budgeting, saving, investing as a household decision, credit and debt,

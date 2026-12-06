@@ -37,12 +37,12 @@ next:
 - ladder: early-childhood-and-childcare
   rung: 20
 safety:
-- can_do: babysitting-4-head-1
-  why: Pediatric first aid and CPR are taught and judged only by a certified instructor in a recognised course and practised on manikins. The certificate must be current before the sitter is alone with a baby.
 - can_do: babysitting-4-hands-1
   why: 'Safe sleep as the American Academy of Pediatrics sets out: always on the back, on a firm flat surface in a crib, bassinet or play yard, with nothing soft in it; a baby who falls asleep in a car seat, swing or stroller is moved to a safe sleep space; the sitter never falls asleep holding a baby on a couch or chair. The first time with each baby, a parent watches a feed and a lay-down before leaving.'
+  tier: gate
 - can_do: babysitting-4-hands-2
   why: 'Never more children than the sitter can watch at once. Baths only if the parent agreed, one child at a time, with the sitter within arm''s reach and the others safe and occupied; a baby is never left on a high surface or in water, even for a second. Pools and open water only if the parent agreed and a lifeguard or another qualified adult is there. Medicine only with the parent''s written instructions.'
+  tier: gate
 credentials:
 - credential: Adult and Pediatric First Aid/CPR/AED certificate
   issuer: American Red Cross

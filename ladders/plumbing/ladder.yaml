@@ -1,0 +1,220 @@
+id: plumbing
+name: Plumbing and Pipefitting
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: plumbing
+summary: >
+  Bringing clean water into buildings and taking waste safely away, to code:
+  from knowing where a home's water comes from and goes, through cutting,
+  joining and soldering pipe behind two Safety Gates, a licensed-trade gate
+  and an apprenticeship, to master plumber skill: designing and reviewing
+  systems, answering for jobs as the responsible master and training the
+  people who lead the next crews.
+why_it_matters: >
+  Safe drinking water and sanitary drains protect public health more than
+  almost any other building system, and every home, school and hospital needs
+  plumbers to keep them working. Software, prefabrication and smart sensors
+  now help with layout, sizing and leak finding, so the plumbers who climb are
+  the ones who can judge that work, solve problems in real buildings and lead
+  a crew.
+who_masters:
+  summary: >
+    People who master plumbing tend to stop and check before any torch,
+    trench or gas line, speak up about a joint that does not look right, and
+    keep at a leak or a failed test until the cause is found. The work is
+    hands-on and practical, shaped by codes and inspection, and it rewards
+    an employer that stands behind its workers, the freedom to run one's own
+    jobs and steady, well-paid work. These habits are built on the rungs,
+    not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 0 the learner knows to leave a home that smells of gas, at rung 35 refuses to light a torch where it has not been made safe, and at rung 45 stops work before entering a trench or crawl space.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 25 the learner asks about a joint that does not look right instead of hiding it, at rung 60 keeps an honest daily record, and at rung 80 refuses a shortcut that puts drinking water at risk.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 40 the learner redoes work after a failed test without excuses, at rung 70 tracks down service problems to their cause, and at rung 100 solves a failed test with no clear cause.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 25 the learner checks each PEX crimp with a go/no-go gauge, and at rung 40 slopes drains correctly and allows for each fitting when working out pipe lengths.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 90 the learner leads a small crew through rough-in, top-out and trim and teaches apprentices step by step, and at rung 100 grows journeypersons into people who lead.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [47-2152.00, 49-9021.00, 47-4011.00, 11-9021.00, 51-8031.00]
+workforce_entry:
+  rung: 50
+  roles: ["apprentice plumber", "plumber's helper"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the level of a pre-apprenticeship student ready to apply to a plumbing apprenticeship, which is where a first plumbing job begins. Working as a registered apprentice on residential jobs under a journeyperson is rung 60."
+scope: >
+  Plumbing in homes and commercial buildings: water supply and drain, waste
+  and vent systems, pipe materials and joining, fixtures, water heaters,
+  backflow protection, fuel gas piping as plumbers install it, service and
+  troubleshooting, the plumbing codes (Uniform Plumbing Code or International
+  Plumbing Code, whichever the area adopts), licensing and leading a crew.
+  Pipefitting, steamfitting and sprinklerfitting share the foundations to
+  about rung 70 (steel pipe, hydronic heating, pumps), and their completed
+  apprenticeships sit with the plumber's at 80; their specialist upper work,
+  pipe welding (Welding), heating and cooling equipment (HVAC and
+  Refrigeration) and running a construction company (Construction
+  Management) are their own field ladders. Plumbing Basics and Home Repairs
+  count toward the lower rungs once their links are set. Rungs 0 to 20 stay
+  with fixtures, sketches and the water meter; rung 25 (cutting and cold
+  joining) and rung 35 (torch soldering) are Safety Gates with a qualified
+  adult beside the learner, on practice pieces only; rung 45 is the
+  licensed-trade and job-site Safety Gate. Fuel gas piping, gas appliances
+  and water heaters are touched only under a licensed plumber or gas fitter in
+  charge until the learner is licensed for that work; no rung teaches gas
+  leak testing or entry into trenches or confined spaces. Federal and state
+  youth-labor rules apply on every rung that involves a job site.
+  Placement (maintainer ruling on licensed fields, 4 Dec 2026): the
+  apprenticeship fills 50 to 80, the journeyman license and completed
+  apprenticeship sit at 80, 90 is a journeyperson leading installs on the way
+  to master, and 100 is master plumber skill with the master license as its
+  credential, matching Electrical Trade and Carpentry. On the fastest lawful
+  routes (Texas: 8,000 hours for the journeyman exam, then one year as a
+  journeyman with a completed registered apprenticeship for the master exam)
+  a highly capable learner can hold the master license at 100; many states ask
+  for more years, so 100 may be met in skill before the license.
+  Beyond 100 (a note, not a rung): a plumbing contractor license where states
+  require one, owning a plumbing company, plumbing inspection and plan review,
+  and plumbing system engineering.
+rungs: [0, 10, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [welding, hvac-refrigeration, construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Plumbing merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/plumbing/
+    note: About this rung (how plumbing protects health, supply and drain systems, tools, terms, pipe types, hands-on work under adult supervision, careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: OSHA 10-Hour Construction card
+    issuer: U.S. Department of Labor, OSHA Outreach Training Program
+    rung: 45
+    url: https://www.osha.gov/training/outreach
+    note: Part of the licensed-trade and job-site Safety Gate; the card alone does not open the gate. Proposal until a maintainer confirms.
+  - credential: NCCER Core and Plumbing Level 1
+    issuer: NCCER
+    rung: 50
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/plumbing
+    note: About this rung. Level 2 maps to rung 60, Level 3 to rung 70 and Level 4 to rung 80 alongside the license. Proposal until the issuer or a maintainer confirms.
+  - credential: SkillsUSA Plumbing (state or national competitor)
+    issuer: SkillsUSA
+    rung: 50
+    url: https://www.skillsusa.org/
+    note: About this rung for a competitor (a timed bathroom rough-in in copper, PVC and cast iron); the contest tests shop skill, not site work. Proposal until the issuer or a maintainer confirms.
+  - credential: PHCC Academy plumbing pre-apprentice course
+    issuer: PHCC Educational Foundation
+    rung: 50
+    url: https://phccfoundation.org/
+    note: About this rung when finished with shop practice. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered plumbing apprentice (examples, Texas Plumber's Apprentice registration; Massachusetts plumber apprenticeship)
+    issuer: State licensing or apprenticeship agency
+    rung: 60
+    url: https://tsbpe.texas.gov/license-types/
+    note: Entry to the apprenticeship sits at about 50 to 60; the rungs from 60 to 80 follow its years. Proposal until a maintainer confirms.
+  - credential: Journeyman plumber license
+    issuer: State licensing agency (example, Texas State Board of Plumbing Examiners)
+    rung: 80
+    url: https://tsbpe.texas.gov/license-types/journeyman
+    note: About this rung; Texas asks for 8,000 hours in the trade and either a 48-hour approved course or a DOL-registered apprenticeship program, then an exam. Hours, schooling and exams differ by state. Proposal until a maintainer confirms.
+  - credential: Certificate of completion, registered plumber or pipefitter apprenticeship
+    issuer: Program sponsor (examples, United Association local programs; Massachusetts Division of Apprentice Standards) with the DOL Office of Apprenticeship or a state apprenticeship agency
+    rung: 80
+    url: https://www.mass.gov/info-details/plumber-apprenticeship
+    note: About this rung on completion (Massachusetts example, 8,000 on-the-job hours and 150 classroom hours a year). Proposal until a maintainer confirms.
+  - credential: OSHA 30-Hour Construction card
+    issuer: U.S. Department of Labor, OSHA Outreach Training Program
+    rung: 90
+    url: https://www.osha.gov/training/outreach
+    note: About this rung for safety knowledge. Proposal until a maintainer confirms.
+  - credential: Fundamentals of Crew Leadership
+    issuer: NCCER
+    rung: 90
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/fundamentals-of-crew-leadership
+    note: About this rung (for new crew leaders and foremen). Proposal until a maintainer confirms.
+  - credential: Medical Gas Piping Installation or Water Supply Protection Specialist endorsement
+    issuer: State licensing agency (example, Texas State Board of Plumbing Examiners)
+    rung: 90
+    url: https://tsbpe.texas.gov/license-types/
+    note: Endorsements on a journeyman or master license; about this rung, optional. Proposal until a maintainer confirms.
+  - credential: UA Medical Gas Technician or UA/ASSE Backflow certification
+    issuer: United Association
+    rung: 90
+    url: https://ua.org/training/
+    note: Optional specialty certifications; about this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Master plumber license
+    issuer: State licensing agency (example, Texas State Board of Plumbing Examiners)
+    rung: 100
+    url: https://tsbpe.texas.gov/license-types/master
+    note: About this rung. Texas lets a journeyman who holds the license for one year and has completed a DOL-approved apprenticeship program sit the master exam (two years without one); many states ask for more years, so the rung may be met in skill before the license. Proposal until a maintainer confirms.
+sources:
+  - title: Plumbing merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/plumbing/
+    used_for: rungs 0 to 30 (health role of plumbing, supply and drain systems, tools, terms, pipe types, supervised hands-on work); cited, not copied
+  - title: Plumbing craft details (Levels 1 to 4)
+    publisher: NCCER
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/plumbing
+    used_for: rungs 50 to 80 (module topics by level; fuel gas and water heaters at Level 2, sizing, venting and backflow at Level 3, codes, leadership and medical gas at Level 4); module names cited only
+  - title: Plumbers, Pipefitters, and Steamfitters 47-2152.00
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/details/47-2152.00
+    used_for: "rungs 60 to 100 (core tasks: layout from blueprints, cutting, threading and joining, testing for leaks, selecting pipe sizes)"
+  - title: Plumbers, Pipefitters, and Steamfitters, Occupational Outlook Handbook
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm
+    used_for: rungs 50 to 100 (four- to five-year apprenticeships, journey and master licensing, separate gas licenses in some states, specialties, hazards)
+  - title: License types, Journeyman Plumber and Master Plumber pages
+    publisher: Texas State Board of Plumbing Examiners
+    url: https://tsbpe.texas.gov/license-types/
+    used_for: rungs 60, 80, 90 and 100 (apprentice registration, journeyman and master eligibility, endorsements; checked 5 Dec 2026)
+  - title: Plumber apprenticeship
+    publisher: Commonwealth of Massachusetts, Division of Apprentice Standards
+    url: https://www.mass.gov/info-details/plumber-apprenticeship
+    used_for: rungs 60 to 80 (8,000 hours over about four years, 150 classroom hours a year, work processes)
+  - title: Apprenticeship and training
+    publisher: United Association
+    url: https://ua.org/training/
+    used_for: rungs 60 to 90 (registered apprenticeships across plumbing, pipefitting and fire protection; medical gas, backflow and welder certifications)
+  - title: PHCC Educational Foundation
+    publisher: Plumbing-Heating-Cooling Contractors Association Educational Foundation
+    url: https://phccfoundation.org/
+    used_for: rungs 45 to 60 (pre-apprentice and apprentice courses, SkillsUSA partnership)
+  - title: SkillsUSA national plumbing competition report
+    publisher: Contractor magazine
+    url: https://www.contractormag.com/industry-event-news/news/55383723/skillsusa-national-plumbing-competition-showcases-next-generation-of-plumbing-talent
+    used_for: "rung 50 (contest task: a timed bathroom rough-in in copper, PVC and cast iron)"
+  - title: Uniform Plumbing Code
+    publisher: IAPMO
+    url: https://www.iapmo.org/
+    used_for: code strand at rungs 40 to 100; cited by name only, never quoted
+  - title: International Plumbing Code and International Fuel Gas Code
+    publisher: International Code Council
+    url: https://www.iccsafe.org/
+    used_for: code strand at rungs 40 to 100; cited by name only, never quoted
+  - title: Jobs off limits for minors (hazardous occupations)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth-labor notes at rungs 25 and 45 to 90 (trenching, power saws and abrasive discs, roofing, hoists, driving)
+  - title: Protect your family from sources of lead
+    publisher: U.S. Environmental Protection Agency
+    url: https://www.epa.gov/lead/protect-your-family-exposures-lead
+    used_for: lead-pipe and old-solder safety notes at rungs 20 and 45
+license: CC-BY-4.0

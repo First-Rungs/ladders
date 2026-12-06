@@ -29,10 +29,9 @@ next:
 - ladder: first-aid
   rung: everyday-first-aid
 safety:
-- can_do: first-aid-1-hands-1
-  why: Practice calls are role-plays only. Never dial the real emergency number to practise; a prank or test call can delay help for someone else and is against the law in many places.
 - can_do: first-aid-1-hands-2
   why: An adult is beside the learner for any care at this rung, and is told about every injury, however small.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

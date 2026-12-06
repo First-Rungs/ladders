@@ -1,0 +1,57 @@
+id: speech-giving
+name: Giving a Speech
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: public-speaking
+summary: Planning and giving a speech to a live audience, from a short self-introduction to a persuasive talk with questions afterwards and a speech made off the cuff or for an occasion.
+why_it_matters: A young person who can stand up and speak clearly is heard in class, in clubs and in the community, and is trusted with more. Speaking well is also one of the skills machines do least for a person, because the audience is in the room.
+scope: 'Prepared and impromptu speeches by one speaker to a live audience: planning, structure, delivery (voice, eyes, stance, gesture), notes and visual aids, handling nerves, answering questions, and speeches for occasions. Debating against an opponent belongs to Debate and to Debate and Rhetoric; reading a text aloud belongs to Reading Aloud; telling stories belongs to Storytelling; leading a group belongs to Leadership.'
+rungs:
+- slug: first-words
+  name: First Words to a Group
+- slug: prepared-talk
+  name: A Prepared Talk
+- slug: persuade-and-answer
+  name: Persuade and Answer Questions
+- slug: off-the-cuff-and-occasions
+  name: Off the Cuff and on the Occasion
+counts_toward:
+- ladder: public-speaking
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - public-speaking
+  - debate-basics
+  - leadership
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Public Speaking merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/public-speaking/
+  used_for: the youth range of the skill (a self-introduction, a short prepared talk with visual aids, an impromptu talk and a longer researched speech); cited as a youth program, never copied, and its title is not used as a rung name
+- title: Youth Leadership Program
+  publisher: Toastmasters International
+  url: https://toastmasters.org/education/youth-leadership-program
+  used_for: a youth workshop run by Toastmasters clubs, covering prepared and impromptu speaking, voice and gesture, and evaluation (rungs 2 to 4)
+- title: 4-H Presentations
+  publisher: Washington State University Extension (Jefferson County 4-H)
+  url: https://extension.wsu.edu/jefferson/4-h/presentations-2/
+  used_for: demonstrations and illustrated talks as a youth speaking format (rung 2)
+- title: High School Competition Events Guide
+  publisher: National Speech & Debate Association
+  url: https://www.speechanddebate.org/wp-content/uploads/High-School-Competition-Events-Guide.pdf
+  used_for: the forms of speech at the top rung (informative, original oratory, extemporaneous and impromptu speaking)
+- title: College and Career Readiness Anchor Standards for Speaking and Listening (Common Core, as adopted by California)
+  publisher: California Department of Education
+  url: https://www.cde.ca.gov/be/st/SS/elaanchorstandards.asp
+  used_for: presenting information so listeners can follow the reasoning, and adapting speech to the task and audience (cited, never copied)
+license: CC-BY-4.0

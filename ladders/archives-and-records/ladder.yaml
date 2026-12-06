@@ -1,0 +1,129 @@
+id: archives-and-records
+name: Archives and Records
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: archives-and-records
+summary: >
+  Keeping the records of people and organisations so they can be found,
+  trusted and used for generations: from keeping special things safe and
+  labelling them, to inventorying a family box, digitising it and using an
+  archive, to arranging and describing collections, volunteering and working
+  in archives, and running an archive or a major archival program at master level.
+why_it_matters: >
+  Records prove who people are, what they own and what happened. More is
+  created every day than ever before, most of it digital and easily lost or
+  altered, so people who can decide what to keep, keep it trustworthy and make
+  it findable protect families, communities and the public record.
+who_masters:
+  summary: >
+    People who master archives and records tend to check every item and
+    label closely, ask where records came from and what they can show, handle
+    them with care before acting, and keep the trust of donors, researchers
+    and the public. The work rewards orderly, conventional tasks done well
+    and fills the day with sorting, describing, preserving and helping
+    people find what they need. These habits are built on the rungs through
+    practice, not given at the start.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner inventories a family box item by item without changing its order at rung 20, names files so they sort and can be found at rung 25, and cites archive, collection, box and folder at rung 30.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 20 the learner asks a relative what items are and notes who said so, at rung 40 learns why provenance and original order matter, and at rung 70 weighs how appraisal choices shape whose history survives.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: The learner asks before touching a family paper at rung 0, asks before sharing scans of living people at rung 25, and sets aside items with personal details about living people at rung 40.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: From rung 50 the learner keeps to access restrictions when a visitor pushes, at rung 60 applies a code of ethics to a donor's request to remove records, and at rung 100 keeps records that tell uncomfortable truths open to all.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 50 the learner answers a visitor's research question from the finding aids at hand, and at rung 100 sets an archive's direction through technological and funding changes no one can fully foresee.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [25-4011.00, 25-4022.00, 25-4012.00, 25-4013.00, 19-3093.00, 15-1242.00]
+workforce_entry:
+  rung: 70
+  roles: ["archives technician", "archives assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is where the learner works as an archives technician or assistant, processing collections and giving reference service in a paid or internship role. Practising as a newly qualified archivist with a master's degree is rung 80."
+scope: >
+  Personal, family, community and institutional records in paper and digital
+  form: handling and storage, inventories, digitisation and file naming, using
+  archives and finding aids, provenance and original order, arrangement and
+  description to standards, rehousing, privacy and access restrictions, donor
+  agreements and accessioning, records management and retention, digital
+  preservation, appraisal, reference, outreach, ethics and archival leadership.
+  Hands-on care of damaged photos and documents goes deeper in the Photo and
+  Document Preservation skill ladder; searching records for people belongs to
+  Record Research; museum objects belong to Museum Curation and Conservation;
+  historical argument belongs to History.
+  Beyond 100 (a note, not a rung): directing a large archive over many
+  years, national leadership of archives, major
+  contributions to archival theory and standards, and recognition by the
+  profession's highest honours.
+rungs: [0, 10, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [photo-and-document-preservation, record-research, family-history, history, museum-curation]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Master's degree in archival studies or library science with an archives concentration
+    issuer: Programs following the Society of American Archivists' Guidelines for a Graduate Program in Archival Studies
+    rung: 80
+    url: https://www2.archivists.org/groups/education-committee/guidelines-for-a-graduate-program-in-archival-studies
+    note: About this rung for a strong graduate with practicum experience. Proposal until a maintainer confirms.
+  - credential: Certified Archivist
+    issuer: Academy of Certified Archivists
+    rung: 90
+    url: https://www.certifiedarchivists.org/
+    note: About this rung. Certification is by examination, which since the 2026 examination has no education or work prerequisites, with recertification every five years; rung 100 adds running a program and contributions to the profession. The History ladder maps the same credential at its rung 100 for its archival strand. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Digital Archives Specialist certificate
+    issuer: Society of American Archivists
+    rung: 90
+    url: https://www2.archivists.org/prof-education/das
+    note: About the digital preservation strand of rungs 70 to 90. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Guidelines for a Graduate Program in Archival Studies
+    publisher: Society of American Archivists
+    url: https://www2.archivists.org/groups/education-committee/guidelines-for-a-graduate-program-in-archival-studies
+    used_for: defining rung 80 and the knowledge areas named there (cited, never copied)
+  - title: SAA Core Values Statement and Code of Ethics
+    publisher: Society of American Archivists
+    url: https://www2.archivists.org/statements/saa-core-values-statement-and-code-of-ethics
+    used_for: the ethics strand from rung 50 to 100
+  - title: Academy of Certified Archivists
+    publisher: Academy of Certified Archivists
+    url: https://www.certifiedarchivists.org/
+    used_for: placing the Certified Archivist credential at rung 90
+  - title: Digital Archives Specialist curriculum and certificate
+    publisher: Society of American Archivists
+    url: https://www2.archivists.org/prof-education/das
+    used_for: the digital preservation strand at rungs 50 to 90
+  - title: Personal digital archiving
+    publisher: Library of Congress
+    url: https://digitalpreservation.gov/personalarchiving/
+    used_for: digitising, naming and keeping copies at rungs 10 to 25
+  - title: Care, handling and storage of collections
+    publisher: Library of Congress
+    url: https://www.loc.gov/preservation/care/
+    used_for: handling and storage at rungs 0 to 40
+  - title: Preservation leaflets
+    publisher: Northeast Document Conservation Center
+    url: https://www.nedcc.org/free-resources/preservation-leaflets/overview
+    used_for: rehousing and environment at rungs 20 to 50
+  - title: National History Day contest
+    publisher: National History Day
+    url: https://www.nhd.org/contest/
+    used_for: a first archive visit for a project at rung 30
+license: CC-BY-4.0

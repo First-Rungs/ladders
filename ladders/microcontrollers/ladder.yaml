@@ -1,0 +1,104 @@
+id: microcontrollers
+name: Microcontroller Projects
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Programming small single-chip computers to sense and act, from a first
+  blinking light through buttons, breadboards and sensors to controlling the
+  speed and direction of motors through a driver with their own battery.
+why_it_matters: >
+  Microcontrollers sit inside toys, appliances, cars, medical devices and
+  robots. A young person who can wire one, program it and test it learns how
+  code meets the physical world, and why the person who checks the wiring and
+  the code matters more as AI writes more of the code.
+scope: >
+  Hobby and classroom microcontroller boards powered from a computer's USB
+  port or a small battery pack: block and text programming, uploading, digital
+  and analog inputs, breadboard circuits, sensors, pulse-width modulation,
+  servos and small DC motors through a motor driver. Boards are named only as
+  examples (for instance a micro:bit, an Arduino Uno or a Raspberry Pi Pico);
+  no brand is the subject of this ladder. Nothing connects to the wall supply
+  (mains voltage is never part of this ladder). Soldering, charging lithium
+  packs, circuit boards and designing a whole project from requirements belong
+  to Soldering, Electronics, Electrical Engineering and Robot Building; full
+  robots belong to Robot Building and Robotics; motors in depth belong to
+  Electric Motors. Counts toward Electrical Engineering rung 25 (Controls
+  motors and sensors with a microcontroller): the top rung meets every rung 25
+  can-do, and because field rungs are cumulative it lists Electrical
+  Engineering rung 20 as a prerequisite (the electromagnets, generators,
+  power measurement and solar and wind work of field rungs 5 to 20 are not
+  taught here); rungs 1 to 3 are open without it. Counts toward Electronics
+  rung 15 (Measures, calculates and draws a circuit): rungs 1 and 2 cover
+  Electronics rungs 0 to 15 in full. Electronics rung 25 is not claimed,
+  because it rests on soldering (rung 20) and on the learner charging lithium
+  packs, which this ladder leaves to an adult.
+rungs:
+  - slug: first-programs
+    name: First Programs
+  - slug: breadboard-circuits
+    name: Lights, Buttons and Breadboards
+  - slug: reading-sensors
+    name: Reading Sensors
+  - slug: motors-and-moving-parts
+    name: Motors and Moving Parts
+counts_toward:
+  - ladder: electrical-engineering
+    rung: 25
+  - ladder: electronics
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - basic-circuits
+    - coding-basics
+    - block-coding
+  feeds:
+    - electrical-engineering
+    - electronics
+    - electric-motors
+    - robot-building
+    - robotics
+    - soldering
+    - inventing
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Electrical Engineering field ladder, rungs 0 to 35
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/electrical-engineering/
+    used_for: calibrating the top rung to field rung 25, the rung 20 prerequisite, and keeping lithium charging with an adult until field rung 35
+  - title: Electronics field ladder, rungs 0 to 25
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/electronics/
+    used_for: calibrating rungs 1 and 2 to Electronics rungs 0 to 15, and the reasons rung 25 is not claimed
+  - title: Arduino documentation, Learn section
+    publisher: Arduino
+    url: https://docs.arduino.cc/learn/
+    used_for: the topics a beginner meets (digital pins, analog input, pulse-width modulation, transistor motor control, servo motors, multimeters) behind rungs 2 to 4 (cited, never copied)
+  - title: Make it, code it (projects for the BBC micro:bit)
+    publisher: Micro:bit Educational Foundation
+    url: https://microbit.org/projects/
+    used_for: the block-based first programs and built-in inputs of rung 1
+  - title: Pulse Width Modulation
+    publisher: SparkFun Electronics
+    url: https://learn.sparkfun.com/tutorials/pulse-width-modulation
+    used_for: dimming an LED and positioning a servo with pulse-width modulation (rungs 3 and 4)
+  - title: Battery Safety
+    publisher: Worcester Polytechnic Institute, Environmental Health and Safety
+    url: https://www.wpi.edu/offices/environmental-health-safety/fire-safety/battery-safety
+    used_for: the battery notes on rungs 1 and 4 (lithium packs charged by an adult)
+  - title: Electronics merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/electronics/
+    used_for: a youth program a learner can pair with rungs 2 and 3 (cited as a program, not mapped as a credential)
+  - title: FIRST Tech Challenge
+    publisher: FIRST
+    url: https://www.firstinspires.org/robotics/ftc
+    used_for: where motor control with a microcontroller leads next (rung 4)
+license: CC-BY-4.0

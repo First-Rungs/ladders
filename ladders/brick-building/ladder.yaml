@@ -1,0 +1,83 @@
+id: brick-building
+name: Brick Building and Construction Sets
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: brick-building
+summary: >
+  Building with interlocking bricks and other construction sets, from
+  following picture instructions, through original models, sturdy tested
+  structures and levers and pulleys, to gears and mechanisms that pass
+  motion along.
+why_it_matters: >
+  Construction sets are where many young people first design, build, test
+  and rebuild. A learner who can plan an original model, make it strong and
+  make it move has taken the first steps of mechanical engineering.
+scope: >
+  Interlocking plastic bricks, beam-and-peg technical sets, connector-and-rod
+  sets, magnetic tiles and wooden blocks, of any maker. First Rungs names no
+  brand as the subject of this ladder and endorses none; where a program or
+  tool carries a brand in its own name, it is cited only as an example.
+  Covered: building from instructions, original builds, sturdy structures,
+  levers, pulleys and a ramp test built from set parts, and gears, cranks,
+  cams and ball-passing chain reactions. Simple machines explored with
+  household materials belong to Simple Machines; chain-reaction machines
+  from household objects to Chain-Reaction Machines; programmed robots to
+  Robotics and Robot Building; model buildings to Architectural Models.
+  Finishing this ladder counts toward Mechanical Engineering rung 15: the
+  top rung meets every rung 15 can-do, and the rungs below it meet rungs 5
+  and 10 in set parts, so no sibling ladder is needed. The field's rung 0
+  take-apart of an old mechanical object is still done on Mechanical
+  Engineering.
+rungs:
+  - slug: builds-from-instructions
+    name: Builds from Instructions
+  - slug: original-builds
+    name: Original Builds
+  - slug: strong-structures
+    name: Strong Structures
+  - slug: levers-and-pulleys
+    name: Levers, Pulleys and Ramps
+  - slug: gears-and-mechanisms
+    name: Gears and Mechanisms
+counts_toward:
+  - ladder: mechanical-engineering
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - mechanical-engineering
+    - chain-reaction-machines
+    - robotics
+    - civil-engineering
+    - architectural-models
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Physics, section 9.3, Simple Machines
+    publisher: OpenStax, Rice University
+    url: https://openstax.org/books/physics/pages/9-3-simple-machines
+    used_for: trading force for distance, which grounds the lever, pulley, gear-ratio and crank can-dos (rungs 4 and 5; cited, never copied)
+  - title: TeachEngineering
+    publisher: University of Colorado Boulder and partner institutions
+    url: https://www.teachengineering.org/
+    used_for: placing structure testing (triangles, bracing, load tests), simple machines and design-to-a-brief in the early grades (rungs 2 to 4)
+  - title: FIRST LEGO League
+    publisher: FIRST
+    url: https://www.firstinspires.org/robotics/fll
+    used_for: the youth team program that uses construction sets for building and mechanisms in the early grades (rungs 1, 2 and 5); cited as an example, not an endorsement
+  - title: Magnets, safety education center
+    publisher: U.S. Consumer Product Safety Commission
+    url: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Magnets
+    used_for: safety notes on small magnets and magnetic construction toys (rung 1)
+  - title: LDraw, an open standard for virtual brick models
+    publisher: LDraw community
+    url: https://www.ldraw.org/
+    used_for: planning an original build digitally (rung 2)
+license: CC-BY-4.0
