@@ -40,7 +40,10 @@ scope: >
   lip and embouchure strain, hearing in loud bands (World Health Organization
   and NIOSH safe listening guidance, as on Drums and Percussion) and carrying
   heavy instruments; the hygiene notes follow the Louisiana Department of
-  Health's guidance on infection control and musical instruments. This
+  Health's guidance on infection control and musical instruments, checked
+  against Cal Poly University Bands' current instrument hygiene page, and the
+  lip and embouchure notes were checked against a review of lip and soft
+  tissue problems in woodwind and brass players. This
   reference ladder authors no can-dos, so it has no Safety Gate. Beyond 100 (a
   note, not a rung): orchestral and military band positions, prizes at
   international wind and brass competitions, a solo or chamber career, an
@@ -169,7 +172,8 @@ external_standard:
     note: >
       Trinity's woodwind syllabus examines flute, clarinet and recorder from
       Initial to Grade 8 and oboe, bassoon and saxophone from Grade 1 to Grade
-      8. Its brass syllabus examines trumpet, cornet and flugelhorn, euphonium
+      8 (woodwind page above). Its brass syllabus (on the brass page that
+      the brass credentials link to) examines trumpet, cornet and flugelhorn, euphonium
       and baritone, and trombone from Initial to Grade 8; horn, tenor horn and
       tuba from Grade 1; and soprano cornet and bass trombone at Grades 6 to 8.
       Both syllabi place Initial at RQF Entry Level 3, Grades 1 to 3 at Level
@@ -259,6 +263,10 @@ sources:
     publisher: Trinity College London
     url: https://www.trinitycollege.com/resource?id=8403
     used_for: the Trinity brass instruments and ranges (Initial for trumpet, euphonium and trombone), the RQF levels, and the diplomas named as the next step
+  - title: Brass graded exams
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams/brass
+    used_for: the Trinity brass exams page the brass credentials link to (soprano cornet, trumpet, cornet, flugelhorn, tenor horn, French horn, trombone, bass trombone, euphonium, baritone, tuba and basses), linking the brass syllabus
   - title: Music merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/music/
@@ -270,7 +278,15 @@ sources:
   - title: Infection Control and Musical Instruments
     publisher: Louisiana Department of Health, Office of Public Health, Infectious Disease Epidemiology Section
     url: https://ldh.la.gov/assets/oph/Center-PHCH/Center-CH/infectious-epi/EpiManual/ICMusicalInstruments.pdf
-    used_for: the hygiene notes on every rung (own mouthpiece and reed, no sharing, cleaning a shared instrument before it passes on, not playing with an active cold sore or respiratory infection)
+    used_for: the hygiene notes on every rung (own mouthpiece and reed, no sharing, cleaning a shared instrument before it passes on, not playing with an active cold sore or respiratory infection); an older document, so checked against the current Cal Poly page below
+  - title: Instrument Hygiene (Band Handbook)
+    publisher: Cal Poly University Bands
+    url: https://mband.calpoly.edu/handbook/instrument_hygiene.html
+    used_for: a current check of the hygiene notes (own mouthpiece where possible, reeds never shared, mouthpieces swabbed and dried after playing, shared instruments disinfected before another player uses them)
+  - title: Soft Tissue Issues and Considerations in Woodwind and Brass Musicians (Fiona Collins)
+    publisher: Colgate Oral Health Network
+    url: https://www.colgateoralhealthnetwork.com/?p=40378
+    used_for: checking the lip and embouchure notes (mouthpiece force on the lips, lip pain and fatigue in brass players, lip sores and cold sores set off by playing, referral for problems that persist)
   - title: WHO global standard for safe listening venues and events (news release)
     publisher: World Health Organization
     url: https://www.who.int/news/item/02-03-2022-who-releases-new-standard-to-tackle-rising-threat-of-hearing-loss
