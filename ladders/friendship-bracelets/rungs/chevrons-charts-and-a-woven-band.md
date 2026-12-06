@@ -18,8 +18,8 @@ can_dos:
   mentor_check: Look at both bracelets beside their charts and check that the colors, the mirror and the repeats match.
 - id: friendship-bracelets-3-hands-2
   facet: hands
-  text: Can weave a bracelet band on a cardboard loom, take it off the loom and tie or braid the ends so it holds together and fits a wrist.
-  mentor_check: Look at the band off the loom and check that it holds its shape, the edges stay fairly straight and the ends are tied.
+  text: Can weave a bracelet band on a notched cardboard loom, passing the weft over and under the warp, take it off the loom and tie or braid the ends so it holds together and fits a wrist.
+  mentor_check: Look at the band off the loom and check that it is woven over and under the warp (not knotted or braided), holds its shape, the edges stay fairly straight and the ends are tied.
 - id: friendship-bracelets-3-heart-1
   facet: heart
   text: Can keep a bracelet going over more than one sitting, count knots or rows at the end of each section, and go back to fix a mistake instead of hiding it.
@@ -67,7 +67,7 @@ Needs someone to read every row aloud; the two halves of the chevron do not meet
 - `friendship-bracelets-3-head-1`: Point to two rows of a chart the learner has not tied before and ask them to say in plain words which knots each row asks for.
 - `friendship-bracelets-3-head-2`: Point to a strand on the learner's loom and ask whether it is warp or weft, then watch whether their second row starts the opposite way to the first.
 - `friendship-bracelets-3-hands-1`: Look at both bracelets beside their charts and check that the colors, the mirror and the repeats match.
-- `friendship-bracelets-3-hands-2`: Look at the band off the loom and check that it holds its shape, the edges stay fairly straight and the ends are tied.
+- `friendship-bracelets-3-hands-2`: Look at the band off the loom and check that it is woven over and under the warp (not knotted or braided), holds its shape, the edges stay fairly straight and the ends are tied.
 - `friendship-bracelets-3-heart-1`: Ask a parent whether the work was put down and picked up again, and ask the learner to show where they last found and fixed a mistake.
 
 ## Safety

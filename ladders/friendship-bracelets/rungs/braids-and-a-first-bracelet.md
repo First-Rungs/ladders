@@ -60,7 +60,7 @@ Cuts strands far too short to tie; the braid is loose in one place and tight in 
 - `friendship-bracelets-1-heart-1`: Ask a parent whether the bracelet was finished and shown or given, and watch how the learner hands over scissors and packs up.
 
 ## Safety
-None for this rung. Scissors have rounded tips; a safety pin is pinned through cloth, never through skin, and closed when put away. Bracelets are tied loosely enough for a finger to slide under them, and cut off with scissors if a wrist swells, the bracelet gets tight, or a sport, school or medical rule asks for it. Cords are never tied around the neck, and long cords, pins and small parts are kept out of reach of younger children. This is ordinary care, not a Safety Gate.
+None for this rung. Scissors have rounded tips; a safety pin is pinned through cloth, never through skin, and closed when put away. Bracelets are tied loosely enough for a finger to slide under them, and cut off with scissors if a wrist swells, the bracelet gets tight, or a sport, school or medical rule asks for it. Cords are never tied around the neck, and long cords, pins and small parts are kept out of reach of younger children. Bracelets and cords are never given to or tied on a baby or toddler, who can chew off a piece and choke or catch a cord and be strangled; the US Food and Drug Administration warns of both with jewelry worn by infants. This is ordinary care, not a Safety Gate.
 
 ## Credentials
 None at this rung.
