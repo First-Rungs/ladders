@@ -1,0 +1,146 @@
+id: fashion-design
+name: Fashion Design
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: fashion-design
+summary: >
+  Designing clothes and collections: from noticing what clothes do and putting
+  looks together, to sketching, restyling and sewing simple designs, to
+  researched, draped and patterned collections for real customers, to leading a
+  collection with an original voice at the depth of an MFA or MA in fashion
+  design.
+why_it_matters: >
+  Clothes shape how people work, move and see themselves, and how they are
+  designed decides how long they last and how fairly they are made. AI image
+  tools, trend data and 3D simulation now produce design options on request, so
+  the designers who climb are the ones who research, judge and fit those options
+  against real bodies, real makers and a clear ethic.
+scope: >
+  Fashion design as a design discipline: research, trend and concept; sketching
+  and fashion illustration; fabric, fiber and color; pattern-making and draping
+  as design tools; fit and fittings; collections, portfolios and tech packs;
+  sustainability and the ethics of labor, models, cultural borrowing and
+  copying; the fashion business (costing, pricing, range planning, a label);
+  and the automation check on AI design tools, trend forecasting and 3D garment
+  simulation. Garment construction is shared: this ladder asks for enough
+  sewing to make designs real, and the depth of construction, alteration and
+  tailoring belongs to Sewing Basics and Tailoring and Sewing. Knitting,
+  weaving, quilting and dyeing as art and craft belong to Fiber Arts; stage
+  costume to a costume ladder not yet drafted; drawing and painting beyond fashion illustration
+  to Drawing and Painting. Fashion Sketching, Tie-Dye and Fabric Dyeing and
+  Cosplay are skill ladders that count toward this one.
+  Beyond 100 (a note, not a rung): many seasons running a label or leading a
+  house as creative director, major prizes such as the LVMH Prize or the CFDA
+  awards, collections shown at the main fashion weeks, work held in museum
+  collections, and years of teaching fashion design at college level.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [sewing-basics, tailoring-and-sewing, drawing-and-painting]
+  feeds: [entrepreneurship]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Sewing project, beginner level
+    issuer: 4-H (Wisconsin 4-H example)
+    rung: 20
+    url: https://4h.extension.wisc.edu/projects/family-home-health/sewing-project/
+    note: About this rung for machine work; the same placement as on Tailoring and Sewing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Fashion Revue, constructed category, county winner showing at a state revue
+    issuer: 4-H (Cooperative Extension; example, Missouri 4-H)
+    rung: 30
+    url: https://extension.missouri.edu/programs/missouri-4-h/4-h-projects-opportunities/4-h-opportunities/4-h-fashion-revue
+    note: About rungs 30 to 40 (a made outfit, explaining and defending clothing choices and cost, poise); a purchased-outfit entry reads closer to 15. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Fashion Design STAR Event (Level 2 or 3)
+    issuer: FCCLA
+    rung: 40
+    url: https://fcclainc.org/compete/competitive-events/star-events
+    note: About rungs 40 to 50 (Level 2 is grades 9 and 10, Level 3 grades 11 and 12; a label, audience research, a first collection of two or four pieces, one sample garment, pricing and an oral presentation); a strong state or national showing reads closer to 50. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Scholastic Art & Writing Awards, Fashion category (regional Gold Key)
+    issuer: Alliance for Young Artists & Writers
+    rung: 60
+    url: https://www.artandwriting.org/awards/how-to-enter/categories/
+    note: About rungs 55 to 65; a national medal reads closer to 70. The category takes sketches, tech packs, garments and accessories. The same placement as Comic Art on Comics and Cartooning. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in fashion design (BFA), with a senior thesis collection
+    issuer: Accredited art and design schools (example, Fashion Institute of Technology)
+    rung: 80
+    url: https://catalog.fitnyc.edu/undergraduate/majors/baccalaureatedegreeprograms/fashiondesignsportswear/
+    note: About this rung (collections for diverse markets, hand and digital rendering, design technology, sustainable and inclusive design, senior thesis and internship). Proposal until a maintainer confirms.
+  - credential: CFDA Scholarship Fund award
+    issuer: Council of Fashion Designers of America
+    rung: 80
+    url: https://cfda.com/programs/students/cfda-scholarship-fund/
+    note: About rungs 75 to 85 (open to undergraduate juniors and first-year graduate students, judged on a cohesive portfolio, a written statement and a short video). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: MFA or MA in fashion design, with a final collection shown to industry
+    issuer: Accredited art and design schools (examples, Parsons School of Design; Central Saint Martins)
+    rung: 100
+    url: https://www.newschool.edu/parsons/academics-home/graduate-home/fashion-design-and-society-mfa-home/
+    note: About this rung on completion (Parsons MFA Fashion Design and Society, two years, a final collection presented to an industry panel; Central Saint Martins MA Fashion, a research-led collection shown at London Fashion Week). Proposal until a maintainer confirms.
+sources:
+  - title: MFA Fashion Design and Society
+    publisher: Parsons School of Design, The New School
+    url: https://www.newschool.edu/parsons/academics-home/graduate-home/fashion-design-and-society-mfa-home/
+    used_for: defining rung 100 (independent design practice, critical research through studio projects, a final collection before an industry panel, professional practice and launching a label)
+  - title: MA Fashion
+    publisher: Central Saint Martins, University of the Arts London
+    url: https://www.arts.ac.uk/csm/courses/postgraduate/ma-fashion/
+    used_for: rungs 90 and 100 (research through every unit, industry-led briefs, a design development portfolio, fittings, a major collection shown at London Fashion Week; entry from a fashion degree or practice)
+  - title: Fashion Design BFA, Sportswear
+    publisher: Fashion Institute of Technology (SUNY)
+    url: https://catalog.fitnyc.edu/undergraduate/majors/baccalaureatedegreeprograms/fashiondesignsportswear/
+    used_for: defining rung 80 and rungs 60 to 70 (collections for diverse markets, hand and digital rendering, 3D garment visualization, sustainable and inclusive design, senior portfolio, thesis and internship)
+  - title: CFDA Scholarship Fund
+    publisher: Council of Fashion Designers of America
+    url: https://cfda.com/programs/students/cfda-scholarship-fund/
+    used_for: placing a CFDA scholarship at rung 80 (juniors and first-year graduate students; portfolio, statement and video)
+  - title: Fashion Designers (27-1022.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/27-1022.00
+    used_for: rungs 70 and 90 (sketching and specifications, examining samples on models, selecting materials, directing patternmakers and sample makers; design software); Holland code for the questionnaire row
+  - title: Fashion Design STAR Event summary
+    publisher: FCCLA
+    url: https://fcclainc.org/sites/default/files/Fashion%20Design_1.pdf
+    used_for: rung 40 (a label, audience research, a two- or four-piece first collection, one sample garment, pricing, oral presentation; grade levels)
+  - title: 4-H Fashion Revue
+    publisher: University of Missouri Extension, Missouri 4-H
+    url: https://extension.missouri.edu/programs/missouri-4-h/4-h-projects-opportunities/4-h-opportunities/4-h-fashion-revue
+    used_for: rungs 5 to 30 (constructed, purchased, knit and crochet and costume categories; defending clothing choices, financial decisions, personal style and poise)
+  - title: Sewing project (beginner, intermediate and advanced levels)
+    publisher: Wisconsin 4-H, University of Wisconsin-Madison Division of Extension
+    url: https://4h.extension.wisc.edu/projects/family-home-health/sewing-project/
+    used_for: rungs 15 to 50 (the construction a young designer needs, aligned with Sewing Basics and Tailoring and Sewing)
+  - title: Art & Writing Awards categories (Fashion)
+    publisher: Alliance for Young Artists & Writers
+    url: https://www.artandwriting.org/awards/how-to-enter/categories/
+    used_for: placing a regional Gold Key in Fashion at rung 60 (sketches, tech packs, garments and accessories; copyright care with found materials)
+  - title: "What You Can Do: Circular Actions for Fashion Designers"
+    publisher: Ellen MacArthur Foundation
+    url: https://content.ellenmacarthurfoundation.org/m/349be6601dd99805/original/Campus-Circular-Actions-Fashion-Designers-A-11-25.pdf
+    used_for: rungs 15, 50, 70 and 100 (designing for longevity and repair, separable components, less cutting waste, safer materials)
+  - title: "Fashion's Data Doubles: how AI is reshaping modeling work"
+    publisher: Cornell University ILR School, Worker Institute
+    url: https://www.ilr.cornell.edu/public-impact/report-summary/fashions-data-doubles-how-ai-reshaping-modeling-work
+    used_for: automation check and rungs 80 to 100 (consent for digital replicas under the New York Fashion Workers Act; models' images and measurements as data)
+  - title: Fashion History Timeline
+    publisher: Fashion Institute of Technology, History of Art Department
+    url: https://fashionhistory.fitnyc.edu/about-timeline/
+    used_for: ways to learn on rungs 5 to 50 and fashion history at rungs 40 and 60
+  - title: Copyright and Artificial Intelligence
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/ai/
+    used_for: automation check at rungs 60 and 100 (human authorship and AI-generated material); background, not legal advice
+  - title: Sewing Basics and Tailoring and Sewing (skill and field ladders)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/tailoring-and-sewing
+    used_for: scope boundary and the machine and iron gate at rung 20 and the fitting rule at rung 25
+  - title: Fiber Arts (field ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/fiber-arts
+    used_for: scope boundary and the rotary cutter and dye rules at rung 25
+license: CC-BY-4.0
