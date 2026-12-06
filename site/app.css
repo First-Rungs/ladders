@@ -98,3 +98,28 @@ dialog h2{display:flex;gap:var(--space-2);align-items:center;margin:0 0 var(--sp
 .progress b{font-size:var(--font-size-xl)}
 .progress span{color:var(--text-muted);font-size:var(--font-size-sm)}
 [data-theme=dark] .fieldrow .tile img,[data-theme=dark] .lhead .tile img{filter:invert(1) hue-rotate(180deg)}
+/* Home: each child, each field's progress and next step, requests waiting on a mentor */
+.kid{margin:var(--space-6) 0 0}
+.kidhead{margin:0 0 var(--space-3);font-size:var(--font-size-xl)}
+.kidhead a{display:inline-flex;align-items:center;gap:var(--space-3);color:var(--text);text-decoration:none}
+.kidhead .avatar{display:inline-flex;align-items:center;justify-content:center;width:var(--size-tile-sm);height:var(--size-tile-sm);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--link);font-weight:var(--font-weight-bold)}
+.fieldsum{display:flex;align-items:center;gap:var(--space-3);padding:var(--space-3) var(--space-4)}
+.fieldsum>span:nth-child(2){flex:1;min-width:0}
+.fieldsum b{display:block;font-size:var(--font-size-lg);line-height:var(--font-line-height-snug)}
+.fieldsum small{display:block;color:var(--text-muted);font-size:var(--font-size-xs)}
+.fieldsum small.next{color:var(--text);font-size:var(--font-size-sm);margin-top:var(--space-1)}
+.fieldsum .tile{margin:0;flex-shrink:0;width:var(--size-tile-sm);height:var(--size-tile-sm)}
+.fieldsum .tile img{width:var(--size-icon-lg);height:var(--size-icon-lg)}
+.fieldsum progress,.progress progress{display:block;width:100%;height:var(--space-1-5);margin:var(--space-1-5) 0 0;appearance:none;border:0;border-radius:var(--radius-pill);background:var(--border);overflow:hidden;accent-color:var(--link)}
+.fieldsum progress::-webkit-progress-bar{background:var(--border);border-radius:var(--radius-pill)}
+.fieldsum progress::-webkit-progress-value{background:var(--link);border-radius:var(--radius-pill)}
+.fieldsum progress::-moz-progress-bar{background:var(--link);border-radius:var(--radius-pill)}
+.reqrow{padding:var(--space-3) var(--space-4)}
+.reqrow p{margin:0}
+.reqrow b{display:block;font-size:var(--font-size-lg);color:var(--text)}
+.reqrow small{display:block;color:var(--text-muted);font-size:var(--font-size-xs)}
+.reqrow .acts{margin-top:var(--space-3)}
+.askcta{margin:var(--space-4) 0;padding:var(--space-4);border:var(--border-hairline) solid var(--border);border-radius:var(--card-radius);background:var(--surface)}
+.askcta p{margin:0 0 var(--space-3)}
+.askcta p:last-child{margin:0}
+.askcta .btn svg{width:var(--size-icon-sm);height:var(--size-icon-sm)}
