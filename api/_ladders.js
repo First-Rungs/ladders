@@ -544,6 +544,7 @@ export const LADDER_IDS = new Set([
   'strength-training',
   'string-orchestra',
   'student-government',
+  'stunt-and-circus-performance',
   'supply-chain-and-logistics',
   'surveying',
   'sustainability-practices',
