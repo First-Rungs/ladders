@@ -1,0 +1,46 @@
+# Review: Lawn Care 1.0.0 (skill ladder, new draft)
+
+Reviewed by the Independent Review (did not write the draft). Branch `parallel-09/lawn-care`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm test` (168 pass, 0 fail), `npm run check` (all 374 ladders pass), `node site/build.mjs` (374 ladders built), before and after fixes. `api/_ladders.js` unchanged. Only `ladders/lawn-care/`, `docs/dossiers/lawn-care.md` and this review are touched; no new icon (`icon: landscaping`, which exists).
+2. **Format.** Five named rungs, 30 can-dos, 6 per rung, head, hands and heart on every rung. IDs follow `lawn-care-<n>-<facet>-<n>`. Every can-do starts with "Can" and has a Mentor Check; the "How a mentor checks it" lists match the front matter. Prerequisite and next chains are unbroken; the top rung's `next` is Landscaping 15. `counts_toward` names a field ladder only (landscaping, earlier in this batch), as WAVE-2 requires; `feeds: [landscaping]`.
+3. **Sources (5 WebFetch fetches; curl is refused by the proxy).**
+   - AAP HealthyChildren lawn mower safety: walk-behind and riding-mower minimums stated; younger children indoors or at a safe distance; eye and hearing protection and sturdy closed-toe shoes, not sandals or sneakers; across slopes for walk-behind; no pulling backward unless absolutely necessary (the ladder, like Landscaping 25, says never, which is stricter); no mowing in storms or on wet grass; start and refuel outdoors, engine cool; blade adjustments by an adult with the plug removed; stop and inspect after hitting an object. Every rung 1 and rung 3 claim matches. Confirmed.
+   - University of Minnesota Extension, mowing: one-third rule, taller mowing, raising height in mid-summer, sharp blades, clippings left on the lawn, and clippings from herbicide-treated lawns kept on the lawn and out of mulch and compost. Confirmed; rung 5 clippings wording tightened to match (finding 3).
+   - Clemson HGIC watering: about an inch a week, rain gauge, deep and infrequent, early morning, cans across a zone for 15 minutes, rain sensors. Confirmed (rungs 2 and 5).
+   - UNH Extension soil test kits: kits give a rough pH and nutrient picture; a lab gives accurate results with lime and fertilizer recommendations. Confirmed (rung 4).
+   - Wisconsin 4-H Small Engines: Level 1 covers safety labels, Level 2 starting a business; the page does not mention mowers. The `used_for` line said "mower engines"; reworded (finding 4).
+   - **Unverified by this review:** University of Minnesota Extension lawn renovation page (the drafter reports it opened), 29 CFR 570.33 (opened by the Landscaping review), Utah State Yard and Garden, Junior Master Gardener (Texas 4-H), Minnesota 4-H Horticulture, UC ANR and This Old House YouTube channels, NIDCD Noisy Planet, CDC heat, NIOSH ticks, iNaturalist, SARE, American Red Cross first aid, EPA label page. All but the renovation page are reused unchanged from the reviewed Landscaping, Horticulture and Gardening or Gardening ladders.
+4. **Originality.** Extension and 4-H pages are pointed to and described in First Rungs' own words; no phrasing from the AAP page, extension guides, 4-H curricula or merit badges is reused. Junior Master Gardener and the 4-H projects appear only in ways to learn; no merit badge title is used as the ladder's own.
+5. **Calibration.** Rungs 1 to 5 track Landscaping 0 to 30 step for step (helper, plant and water care, the mower gate, soil and edging, a season of a neighbour's lawn). Breadth on rungs 0 to 30 (WAVE-2 note 3): met; the top rung sits at the level of Landscaping 30 on the lawn strand and nowhere reaches beyond it.
+6. **Safety.** See points checked hardest.
+7. **Voice.** "The learner" throughout; no kid/kids, Patrol Family words, hype, ages, percentages or points in rung text; no data about children; no dated plans. "Younger teens" in the youth-labor note follows the parent. The 570.33 source title carries the regulation's own wording, as in Landscaping.
+8. **Automation check.** Sound: rung 2 measures a sprinkler instead of trusting the setting, rung 4 judges a home kit against a lab report, rung 5 judges a controller, app or robotic-mower schedule against the week's weather. Mowing stays hands-on.
+9. **Wave-two notes 1 to 8.** Note 3 met (five rungs, counts toward field rung 10, top rung at the field's 30 level). Note 7: no brand is a subject. Notes 4, 5, 6 and 8 do not apply; 1 and 2 are drafting rules.
+
+## Points checked hardest
+- **counts_toward (kept at Landscaping 10, after fixes).** ops/PACKET.md sets no "part of a rung" rule, and ops/parallel-200/README.md says a skill counts toward "the field rung their top rung fully meets", so the strict cumulative rule applies: every can-do of Landscaping 0 to N. Checked can-do by can-do. As drafted, rung 0 and rung 5 were not met whole: `landscaping-00-head-1` names pruners (missing from 1-head-1); `landscaping-00-heart-1` asks the learner to wait for a go-ahead before touching a tool (missing); `landscaping-05-hands-3` carries any sharp-edged tool down and away from people (only the rake was covered); `landscaping-05-heart-1` puts every tool back where it lives (only the rake). `landscaping-10-hands-2` asks for depth and spacing; plugs had depth only. All five closed by wording (finding 1), so 0, 5 and 10 are now met whole. Rung 15 fails on `landscaping-15-hands-1` (pruning with pruners and loppers), which is not lawn care, so 15 and above cannot be claimed strictly even though rung 3 meets 25 whole. The drafter's suggestion that 25 might be claimed under a looser reading is not adopted; the hand-off follow-up now says so.
+- **Walk-behind mower gate, rung 3.** The `lawn-care-3-hands-1` Safety Gate entry is the Landscaping 25 entry word for word, plus "a learner signed off there has met it". The six can-dos mirror `landscaping-25-*` in lawn terms. The `hands-2` and `hands-3` entries keep the parent's wording and add AAP points the parent lacks (no storms or poor light, an adult checks the mower after it hits something, blade work only by an adult, height levers only with the engine off): stricter, never looser. Riding, zero-turn and stand-on mowers are out of the gate (rung 3) and out of scope until Landscaping 60. Handheld power equipment (string trimmers, power edgers, blowers, hedge trimmers) appears only as something an adult runs or something that waits for Landscaping 35 (rungs 1, 5, scope). The learner never mixes, loads or applies any product, weed-and-feed and organic products included (rung 4 label reading only, rungs 4 and 5 safety, scope). Powered aerators, dethatchers, sod cutters and seeders are adult-run at every rung (rung 4); the scope said "spreaders" where the rung says "seeders" (finding 2). This is stricter than Landscaping 40, which lets a mentor clear sod cutters; that is right for a skill ladder that stops at the field's 30. Matches docs/reviews/landscaping.md.
+- **Youth-labor note.** Rungs 3 and 5 carry the parent's text unchanged: in non-farm jobs hired younger teens may not run any power-driven mower, trimmer, edger or cutter (570.33), every hired minor is barred from chain saws and wood chippers (570.65) with narrow apprentice and student-learner exemptions, farm rules differ and states can be stricter. No ages. Accurate per the Landscaping review's reading of both sections.
+- **Customer safety, rung 5.** A parent knows and agrees to every customer and address, takes part in pricing and knows when the learner is due home; no entering customers' houses or cars. Sound.
+
+## Findings, ranked
+1. **counts_toward 10 not fully met as drafted (fixed).** Pruners, waiting for a go-ahead, carrying edged tools, putting tools back and plug spacing added to `lawn-care-1-head-1`, `1-heart-1` (and its Mentor Check), `1-hands-2` and `4-hands-2`. Placement stays at 10.
+2. **Scope listed "spreaders" as learner-excluded powered machines (fixed).** Now "seeders", matching rung 4; spreaders loaded with products are already adult-only on rung 4.
+3. **Treated clippings (fixed).** `lawn-care-5-hands-2` now leaves clippings from a lawn treated with weed killer on that lawn and never uses them as mulch or compost, as the Minnesota page advises.
+4. **Wisconsin 4-H source overstated (fixed).** `used_for` now says small engines like a mower's, safety labels at Level 1 and business at Level 2, and that the page does not name mowers.
+5. **Unverified links (open, minor).** Listed above; the site's link check will cover them.
+
+## Fixes made
+- `ladders/lawn-care/rungs/lawn-helper.md`: `1-head-1`, `1-hands-2`, `1-heart-1` and its Mentor Check.
+- `ladders/lawn-care/rungs/soil-seed-and-edges.md`: `4-hands-2` plug spacing.
+- `ladders/lawn-care/rungs/a-neighbours-lawn.md`: `5-hands-2` treated clippings.
+- `ladders/lawn-care/ladder.yaml`: scope "seeders"; Wisconsin 4-H `used_for`.
+- `docs/dossiers/lawn-care.md`: counts_toward mapping and the dropped "part of a rung" option; Wisconsin note.
+- `/home/user/frtools/w2/fol02.md`: counts_toward follow-up reworded (10 kept, no partial-rung claim). `held02.md` unchanged; the gate is unchanged.
+
+## Ready to merge
+Yes, as a Draft. The rung 3 gate is the Landscaping 25 gate and goes to Jordan with it under "Held for Jordan"; it does not block merging a draft.

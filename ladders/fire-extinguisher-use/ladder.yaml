@@ -1,0 +1,90 @@
+id: fire-extinguisher-use
+name: Fire Extinguisher Use
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Knowing portable fire extinguishers well enough to choose, check and judge
+  them: the classes of fire and the labels that match them, reading the gauge
+  and inspection tag, the fire safety features of a building, deciding when to
+  fight a small fire and when to get out, and the PASS steps practised on a
+  water-only training extinguisher or a simulator with a trainer in charge.
+why_it_matters: >
+  A portable extinguisher can stop a small fire before it grows, but only in
+  the right hands, on the right fire, with a way out. A young person who knows
+  when not to use one, keeps the household's extinguishers ready and has
+  practised safely takes a real first step toward the fire service and
+  workplace safety.
+scope: >
+  Fire classes A, B, C, D and K; extinguisher types (water, multipurpose dry
+  chemical, carbon dioxide, wet chemical, clean agent) and their rating labels;
+  how each one breaks the fire triangle or tetrahedron; the pan-fire response
+  at a cold stove; the monthly visual check, the inspection tag, the gauge, pin
+  and tamper seal, and yearly maintenance by a service technician (NFPA 10 and,
+  at work, OSHA 29 CFR 1910.157); extinguisher placement and the other fire
+  safety features of a home, school or public building; the fight-or-leave
+  decision (everyone alerted, the fire department called, a small fire that is
+  not spreading, the right extinguisher, little smoke, a clear way out at the
+  learner's back); the PASS steps; and what happens after an extinguisher is
+  used. The learner never fights a real fire for this ladder. Discharge
+  practice happens only on a water-only training extinguisher or a digital or
+  laser simulator, with a fire department member or a qualified fire safety
+  trainer in charge; dry-chemical and carbon dioxide units are never discharged
+  for practice, and no live-fire or burn-pan prop is part of this ladder (certified programs that use one run it under their own rules). Counts
+  toward Firefighting rung 25. Field rungs are read cumulatively: the top rung
+  lists Firefighting rung 15 (fire science, smoke alarms, the escape plan and
+  drills, which belong to the Fire Safety and Home Fire Escape Planning skill
+  ladders) as a prerequisite, and this ladder's own rungs meet every can-do on
+  Firefighting rungs 20 and 25 (mapping in docs/dossiers/fire-extinguisher-use.md).
+  Escape planning in depth belongs to Home Fire Escape Planning, household fire
+  prevention to Fire Safety, campfires to Fire Building, burns to First Aid,
+  and workplace fire programs to Occupational Safety.
+rungs:
+  - slug: fire-classes-and-labels
+    name: Fire Classes and Extinguisher Labels
+  - slug: checking-extinguishers
+    name: Checking Extinguishers and Building Safety
+  - slug: fight-or-leave
+    name: Fight or Leave
+  - slug: pass-on-a-trainer
+    name: PASS on a Trainer, and After Use
+counts_toward:
+  - ladder: firefighting
+    rung: 25
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [fire-safety, home-escape-planning]
+  feeds: [firefighting, occupational-safety, emergency-preparedness]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Choosing and Using Fire Extinguishers
+    publisher: US Fire Administration (FEMA)
+    url: https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/
+    used_for: the five fire classes and multipurpose labels, the fight-or-leave checklist (rung 3), the PASS steps and the home checks of gauge, parts and access (rungs 2 and 4); cited, never copied
+  - title: Home fire extinguishers
+    publisher: National Fire Protection Association (NFPA)
+    url: https://www.nfpa.org/education-and-research/home-fire-safety/home-fire-extinguishers
+    used_for: the purpose of a home extinguisher (a small fire put out or held until the fire department arrives); only the page summary could be read, so its body is unverified. NFPA 10, Standard for Portable Fire Extinguishers, is named in prose as the installation and maintenance standard and not linked
+  - title: 1910.157, Portable fire extinguishers
+    publisher: Occupational Safety and Health Administration (OSHA)
+    url: https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.157
+    used_for: monthly visual inspection, yearly maintenance with a record, hydrostatic testing by trained people, and employee education on extinguisher principles and the hazards of fighting early-stage fires (rungs 2 and 3); workplace rules, not household ones
+  - title: Evacuation Plans and Procedures eTool, Portable Fire Extinguishers and Fire Extinguisher Use
+    publisher: Occupational Safety and Health Administration (OSHA)
+    url: https://www.osha.gov/etools/evacuation-plans-procedures/emergency-standards/portable-extinguishers
+    used_for: the employer's choice of who fights and who evacuates (rung 3), PASS with the pin breaking the tamper seal, aiming within the unit's effective range, keeping the escape path clear of fire and smoke, backing away and watching for a flare-up, and leaving when the unit is empty (rung 4)
+  - title: Firefighting (field ladder, rungs 0 to 30)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/firefighting/
+    used_for: the counts_toward placement (rung 25) and the cumulative prerequisite (rung 15); drafted earlier in the same batch and in review
+  - title: Fire Safety (skill ladder)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/fire-safety/
+    used_for: calibration and the shared training-extinguisher Safety Gate (its rung 4)
+license: CC-BY-4.0

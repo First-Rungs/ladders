@@ -13,7 +13,7 @@ import crypto from 'node:crypto';
 import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
-import { contributorNames, expertContributorNames, loadPeople, domainMaintainers, nameKey } from '../tools/contributors.mjs';
+import { contributorNames, expertContributorNames, loadPeople, domainMaintainers, nameKey, reviewsFor } from '../tools/contributors.mjs';
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -231,8 +231,9 @@ const people = loadPeople(root);
 // Contributions: lines changed per person from git history (tools/contributions.mjs).
 // Consented people only, most to least; the top 10% get a star.
 const contributions = loadContributions(root);
-const ranked = people.map((p) => ({ ...p, ...contributionsFor(p, contributions.people) }))
-  .sort((a, b) => b.lines - a.lines || a.name.localeCompare(b.name));
+// Reviews (can_dos_reviewed on a ladder credit) show beside lines changed and break ties.
+const ranked = people.map((p) => ({ ...p, ...contributionsFor(p, contributions.people), ...reviewsFor(p, ladders) }))
+  .sort((a, b) => b.lines - a.lines || b.reviewed - a.reviewed || a.name.localeCompare(b.name));
 const topSet = topTenPercent(ranked);
 const contributorCount = contributorNames([...ladders, { maintainers: people.map((p) => p.name) }]).length;
 const maintainers = domainMaintainers(ladders);
@@ -470,9 +471,13 @@ ${FOUNDER_FIGURE}</section>`;
 const initials = (name) => String(name).split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join('').toUpperCase();
 const avatarOf = (p) => (p.photo ? `<img class="avatar" src="/people/${esc(p.photo)}" alt="Photo of ${esc(p.name)}" width="56" height="56" loading="lazy" decoding="async">` : `<span class="avatar" aria-hidden="true">${esc(initials(p.name))}</span>`);
 const STAR = `<span class="pstar" title="Top 10% of contributors">${ui('star', 16)}</span>`;
-const personCard = (p, extra = '', { lines, attrs = '' } = {}) => {
+const statLine = (lines, reviewed) => {
+  const parts = [lines ? `${n(lines)} ${lines === 1 ? 'line' : 'lines'} changed` : '', reviewed ? `${n(reviewed)} ${reviewed === 1 ? 'can-do' : 'can-dos'} reviewed` : ''].filter(Boolean);
+  return parts.length ? `<span class="pstat">${parts.join(' · ')}</span>` : '';
+};
+const personCard = (p, extra = '', { lines, reviewed, attrs = '' } = {}) => {
   const top = topSet.has(nameKey(p.name));
-  return `<li class="pcard"${attrs}><span class="avwrap">${avatarOf(p)}${top ? STAR : ''}</span><b class="pname">${esc(p.name)}</b>${top ? `<span class="vh">Top 10% of contributors</span>` : ''}${lines ? `<span class="pstat">${n(lines)} ${lines === 1 ? 'line' : 'lines'} changed</span>` : ''}${p.headline ? `<span class="phead">${esc(p.headline)}</span>` : ''}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
+  return `<li class="pcard"${attrs}><span class="avwrap">${avatarOf(p)}${top ? STAR : ''}</span><b class="pname">${esc(p.name)}</b>${top ? `<span class="vh">Top 10% of contributors</span>` : ''}${statLine(lines, reviewed)}${p.headline ? `<span class="phead">${esc(p.headline)}</span>` : ''}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
 };
 const joinCard = `<li class="pcard join"><span class="avatar" aria-hidden="true">+</span><b class="pname">Join them</b><p>Know a field well? Review a ladder rung by rung and be credited by name.</p><a class="plink" href="/contribute/nominate/">Help review a ladder</a></li>`;
 const peopleStrip = () => `<div class="pstrip" role="region" aria-label="Contributors" tabindex="0"><ul>${ranked.map((p) => personCard(p)).join('')}${joinCard}</ul></div>
@@ -642,12 +647,12 @@ const tellSection = (l, r) => {
 // Contributors on one ladder: consented people with line changes in its files or credited on it, most to least.
 const ladderContributors = (l) => {
   const credited = new Set(contributorNames([l], { founders: [] }).map(nameKey));
-  const list = ranked.map((p) => ({ p, here: p.ladders[l.id] || 0 }))
-    .filter(({ p, here }) => here > 0 || credited.has(nameKey(p.name)))
-    .sort((a, b) => b.here - a.here || a.p.name.localeCompare(b.p.name));
+  const list = ranked.map((p) => ({ p, here: p.ladders[l.id] || 0, rev: p.reviewedOn[l.id] || 0 }))
+    .filter(({ p, here, rev }) => here > 0 || rev > 0 || credited.has(nameKey(p.name)))
+    .sort((a, b) => b.here - a.here || b.rev - a.rev || a.p.name.localeCompare(b.p.name));
   return list.length ? `<h2 id="contributors">Contributors</h2>
-<p class="hint">Ordered by lines changed in this ladder's files. A star marks the top 10% of all contributors. <a href="/contributors/">All contributors</a></p>
-<ul class="pgrid">${list.map(({ p, here }) => personCard(p, '', { lines: here })).join('')}</ul>` : '';
+<p class="hint">Ordered by lines changed in this ladder's files, then by can-dos reviewed. A star marks the top 10% of all contributors. <a href="/contributors/">All contributors</a></p>
+<ul class="pgrid">${list.map(({ p, here, rev }) => personCard(p, '', { lines: here, reviewed: rev })).join('')}</ul>` : '';
 };
 const credsList = (creds) => `<ul class="creds">${creds.map((x) => `<li>${inline(x)} ${PROPOSAL_TAG}</li>`).join('')}</ul>`;
 for (const l of ladders) {
@@ -1110,9 +1115,9 @@ ${codeBlock('versions')}
 const contribText = (p) => esc([p.name, p.headline, p.summary].filter(Boolean).join(' ').toLowerCase());
 write('contributors', page({ title: 'Contributors', desc: 'The people who build First Rungs, ordered by how much they have changed.', crumbs: '<a href="/">Home</a>', body: `
 <h1>Contributors</h1><p class="lede">First Rungs is built in the open by its contributors.</p>
-<p>They are listed from most to least active, measured by lines changed in the <a href="${REPO}">First Rungs repository</a>. A star marks the top 10%. Only people who agreed to be listed appear here. <a href="/contribute/">Become a contributor</a></p>
+<p>They are listed from most to least active, measured by lines changed in the <a href="${REPO}">First Rungs repository</a> and then by can-dos reviewed. A star marks the top 10%. Only people who agreed to be listed appear here. <a href="/contribute/">Become a contributor</a></p>
 ${searchBox({ mode: 'all', scope: 'contrib-list', empty: 'contrib-empty', status: 'contrib-status', label: 'Search contributors', action: '/contributors/', placeholder: 'Search by name or role', noun: ['contributor matches', 'contributors match'] })}
-<ul class="pgrid" id="contrib-list">${ranked.map((p) => personCard(p, '', { lines: p.lines, attrs: ` data-item data-text="${contribText(p)}"` })).join('')}</ul>
+<ul class="pgrid" id="contrib-list">${ranked.map((p) => personCard(p, '', { lines: p.lines, reviewed: p.reviewed, attrs: ` data-item data-text="${contribText(p)}"` })).join('')}</ul>
 <p class="hint" id="contrib-empty" hidden>No contributor matches that. <a href="/contribute/">Become one</a>.</p>
 <script>${SEARCH_JS}</script>` }));
 
@@ -1265,7 +1270,7 @@ write('terms', page({ title: 'Terms of use', desc: 'First Rungs is information, 
 <h2>Adopters run their own programs</h2><p>Schools, clubs, companies, apps and anyone else who uses a ladder are responsible for their own programs, activities, staff, safety rules, insurance and claims. Using a ladder does not mean First Rungs has reviewed, approved or endorsed you, and you may not say that it has.</p>
 <h2>Links to others</h2><p>We point to institutions, books, videos, courses and tools that we don't control. Their content and terms are their own. Naming an institution is not an endorsement by it, or of it.</p>
 <h2>Using the ladders</h2><p>Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: you may copy, adapt and share them if you credit First Rungs and link to firstrungs.org. Code and schemas are <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>.</p>
-<h2>No accounts, nothing that identifies a child</h2><p>No account is needed to use this site, and it holds nothing that identifies a child. If you choose to share parent questionnaire answers for research, they are kept without names; see <a href="/privacy/#questionnaire">Privacy</a>. If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by maintainers.</p>
+<h2>No accounts, nothing that identifies a child</h2><p>No account is needed to use this site, and it holds nothing that identifies a child. If you choose to share parent questionnaire answers for research, they are kept without names; see <a href="/privacy/#questionnaire">Privacy</a>. If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by maintainers. If you give an email, the site may send you one thank-you message through its email service, Resend, and adds you to no mailing list.</p>
 <h2 id="privacy">Privacy and analytics</h2><p>To see which pages people find useful, First Rungs counts visits with <a href="https://plausible.io/data-policy">Plausible Analytics</a>. Plausible uses no cookies and collects no personal data: it doesn't identify you, follow you to other sites, or store your IP address. We see only totals, such as how many people opened a page and which site sent them.</p>
 <ul><li><strong>Climb Card pages are never tracked.</strong> Pages under /card/ load no analytics and no other outside script, so a child's card link is never recorded.</li>
 <li><strong>The site holds nothing that identifies a child.</strong> Mentor Checks and Climb Cards stay with the family and their apps, never with First Rungs. Parent questionnaire answers stay in your browser unless you choose to share them for research, without names (<a href="/privacy/#questionnaire">Privacy</a>).</li></ul>` }));

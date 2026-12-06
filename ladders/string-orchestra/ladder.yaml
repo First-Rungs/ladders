@@ -1,0 +1,135 @@
+id: string-orchestra
+name: String Orchestra Playing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: violin-and-strings
+summary: >
+  Playing violin, viola, cello or double bass in a string orchestra, from
+  holding the instrument and bow and drawing a clear sound on the open
+  strings, through the first finger patterns, reading a part in the
+  instrument's clef and bowing with a section under a conductor, to playing a
+  full part in a school or youth orchestra concert.
+why_it_matters: >
+  A school or community string orchestra is where many young people first
+  play a bowed string instrument, and it teaches listening, timing and
+  responsibility to a group from the first lesson. Tuners and play-along
+  apps can now check a pitch or play a part back, so the players who matter
+  are the ones who listen, tune and bow with a section and follow a
+  conductor in a room.
+scope: >
+  Violin, viola, cello and double bass in a beginning or intermediate string
+  orchestra, school string class or youth orchestra: the parts of the
+  instrument and bow; rest and playing position and the bow hold; open
+  strings, pizzicato and arco; the first finger patterns and first scales;
+  reading rhythms, and reading a part in the instrument's clef (treble for
+  violin, alto for viola, bass for cello and double bass) with its bowing
+  marks; tuning with the fine tuners (the machine heads on a double bass); following a conductor's gestures;
+  section bowings and unison; holding a part while other sections play
+  something different; rehearsal manners and stand sharing; tuning with the
+  section; playing a part through a concert; and caring for the instrument.
+  Shifting, vibrato, solo repertoire and graded exam preparation belong to
+  the Violin and Strings field ladder, which this ladder counts toward.
+  Instrument-neutral performance as a whole belongs to Music Performance,
+  which this ladder also counts toward; singing in a choir belongs to Choir
+  Singing; leading an orchestra belongs to Conducting; fiddle styles,
+  instrument making and repair belong to their own ladders. Tuners and
+  play-along apps appear only as tools the learner checks against the ear.
+  Safety: posture and a relaxed hold with rests and stopping when playing
+  hurts (Eastman School of Music guidance for string players), as on Violin
+  and Strings; strings under tension, with the fine tuners (or a double
+  bass's geared machine heads) only until a teacher has shown the learner
+  the pegs and string changes; carrying a cello or double bass in its case
+  with help where heavy. Concerts are school, youth or community orchestra
+  concerts with a responsible adult in charge, played acoustically. No
+  can-do needs a qualified adult beyond the learner's own teacher, so there
+  is no Safety Gate.
+rungs:
+  - slug: instrument-and-bow
+    name: The Instrument, the Bow and Open Strings
+  - slug: first-finger-patterns
+    name: First Finger Patterns and Unison Tunes
+  - slug: reading-the-part
+    name: Reading a Part in the Clef
+  - slug: in-the-section
+    name: Following the Conductor in a Section
+  - slug: orchestra-concert
+    name: Playing a Part in an Orchestra Concert
+counts_toward:
+  - ladder: violin-and-strings
+    rung: 20
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [violin-and-strings, music-performance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Violin and Strings (reference ladder), scope and rungs 10 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/violin-and-strings
+    used_for: choosing counts_toward (rung 20, where ABRSM, RCM and Trinity Grades or Levels 1 and 2 sit and a seat in a beginning string orchestra is named as evidence), the safety wording, and the icon
+  - title: Music Performance (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: checking that the ladder meets every can-do of rungs 0, 10 and 20 whole, and that rung 30 is not met
+  - title: Choir Singing (skill ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/choir-singing
+    used_for: the shape of an ensemble skill ladder (unison, holding a part, following a director, rehearsal manners, concert) as a neighbour
+  - title: Bowed Strings Practical Grades Syllabus from 2024
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-09/bowed-strings-2024-practical-syllabus-20230606.pdf
+    used_for: the four bowed string instruments and the grade names placed at Violin and Strings 20, listed as a credential about the top rung; level names only, never copied
+  - title: Learn Strings
+    publisher: American String Teachers Association (ASTA)
+    url: https://www.astastrings.org/site/learn-strings
+    used_for: the professional body for string teachers in the United States; its student resources and directory of string camps, listed under ways to learn
+  - title: ASTA Certificate Advancement Program (ASTACAP)
+    publisher: American String Teachers Association (ASTA)
+    url: https://www.astastrings.org/site/astacap
+    used_for: a non-competitive assessment program for bowed strings and harp, from Foundation to Level 10; listed under ways to learn on the top rung; its levels are not mapped (Violin and Strings does not map them either)
+  - title: 2014 Music Standards, Ensemble Strand
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/wp-content/uploads/2023/04/2014-Music-Standards-Ensemble-Strand.pdf
+    used_for: calibrating rungs 4 and 5 against the Novice and Intermediate ensemble performance standards (as cited on Choir Singing)
+  - title: Link Up
+    publisher: Carnegie Hall, Weill Music Institute
+    url: https://carnegiehall.org/Education/Programs/Link-Up
+    used_for: an orchestra program for elementary classrooms with free play-along materials, listed under ways to learn
+  - title: "The Orchestral String Section: An Introduction (film)"
+    publisher: Philharmonia Orchestra
+    url: https://philharmonia.co.uk/the-orchestral-string-section-an-introduction
+    used_for: a video on how the violins, violas, cellos and basses combine into one string sound and whom the players follow, listed under ways to learn
+  - title: "Teddy Abrams: Basics of Conducting (Inside Louisville)"
+    publisher: PBS (KET)
+    url: https://www.pbs.org/video/teddy-abrams-basics-of-conducting-c8gho7
+    used_for: a short video on a conductor's basic gestures, listed under rung 4
+  - title: String Players and Health (Polyphonic archive)
+    publisher: Eastman School of Music, Institute for Music Leadership
+    url: https://iml.esm.rochester.edu/polyphonic-archive/article/string-players-and-health/index.html
+    used_for: the posture, rest and pain notes in the safety entries (as cited on Violin and Strings)
+  - title: Suzuki Association of the Americas
+    publisher: Suzuki Association of the Americas
+    url: https://suzukiassociation.org/
+    used_for: teachers and early lessons, listed under rung 1 (as on Violin and Strings)
+  - title: Music Theory Lessons and Exercises
+    publisher: musictheory.net
+    url: https://www.musictheory.net/
+    used_for: free lessons and drills on rhythm and on the treble, alto and bass clefs (reused from live ladders)
+  - title: IMSLP Petrucci Music Library
+    publisher: Project Petrucci
+    url: https://imslp.org/
+    used_for: free public-domain scores and parts for practice (reused from live ladders)
+  - title: Fundamentals of Music Theory
+    publisher: University of Edinburgh (Coursera)
+    url: https://www.coursera.org/learn/edinburgh-music-theory
+    used_for: a free-to-enroll course on reading notation (reused from Violin and Strings)
+license: CC-BY-4.0
