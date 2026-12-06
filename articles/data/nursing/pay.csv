@@ -1,6 +1,6 @@
-label,value,highlight,low10,high10,soc,source
-"Nurse anesthetists, midwives and practitioners",134920,1,102190,224490,29-1151;29-1161;29-1171,BLS OOH Nurse Anesthetists Nurse Midwives and Nurse Practitioners (Pay; May 2025)
-Registered nurses,97550,1,68940,137470,29-1141,BLS OOH Registered Nurses (Pay; May 2025)
-Licensed practical and vocational nurses,64400,1,49740,83440,29-2061,BLS OOH Licensed Practical and Licensed Vocational Nurses (Pay; May 2025)
-Nursing assistants,42260,1,33940,51980,31-1131,BLS OOH Nursing Assistants and Orderlies (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS OOH Healthcare Occupations home (May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+"Nurse anesthetists, midwives and practitioners",134920,1,102190,224490,29-1151;29-1161;29-1171,29-1151.00;29-1161.00;29-1171.00,BLS OOH Nurse Anesthetists Nurse Midwives and Nurse Practitioners (Pay; May 2025)
+Registered nurses,97550,1,68940,137470,29-1141,29-1141.00,BLS OOH Registered Nurses (Pay; May 2025)
+Licensed practical and vocational nurses,64400,1,49740,83440,29-2061,29-2061.00,BLS OOH Licensed Practical and Licensed Vocational Nurses (Pay; May 2025)
+Nursing assistants,42260,1,33940,51980,31-1131,31-1131.00,BLS OOH Nursing Assistants and Orderlies (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS OOH Healthcare Occupations home (May 2025)

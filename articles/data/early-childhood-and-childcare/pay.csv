@@ -1,5 +1,5 @@
-label,value,highlight,low10,high10,soc,source
-Preschool and childcare center directors,59300,1,38580,98240,11-9031,BLS OOH Preschool and Childcare Center Directors (Pay; May 2025)
-Preschool teachers,38140,1,28990,61390,25-2011,BLS OOH Preschool Teachers (Pay; May 2025)
-Childcare workers,34980,1,,,39-9011,BLS OOH Childcare Workers (Pay; May 2025; percentiles given hourly: under $11.66 and over $22.12)
-All jobs in the US,50980,0,,,,BLS OOH Healthcare Occupations home (May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Preschool and childcare center directors,59300,1,38580,98240,11-9031,11-9031.00,BLS OOH Preschool and Childcare Center Directors (Pay; May 2025)
+Preschool teachers,38140,1,28990,61390,25-2011,25-2011.00,BLS OOH Preschool Teachers (Pay; May 2025)
+Childcare workers,34980,1,,,39-9011,39-9011.00,BLS OOH Childcare Workers (Pay; May 2025; percentiles given hourly: under $11.66 and over $22.12)
+All jobs in the US,50980,0,,,,,BLS OOH Healthcare Occupations home (May 2025)
