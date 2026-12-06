@@ -28,9 +28,7 @@ prerequisites: []
 next:
   - ladder: bread-baking
     rung: quick-breads
-safety:
-  - can_do: bread-baking-1-hands-2
-    why: "Ovens and hot pans cause burns. On this rung an adult preheats the oven and puts the pan in and takes it out; the learner meets the Baking and Pastry rung 15 Safety Gate on the next rung before handling the oven."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

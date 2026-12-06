@@ -35,14 +35,12 @@ next:
 - ladder: figure-skating
   rung: 20
 safety:
-- can_do: ice-skating-4-head-1
-  why: Outdoor ice only after an adult has checked it against the land manager's or state agency's posted guidance, and only with that adult present. Never alone. Thickness guidance varies by agency and by ice type; the learner does not judge it alone.
-- can_do: ice-skating-4-head-2
-  why: The learner never goes onto the ice to help. Reaching and throwing from shore are shown on land; ice rescue is taught only in a certified course.
 - can_do: ice-skating-4-hands-1
   why: Backward crossovers and turns are learned in a lesson or on an uncrowded session, helmet on.
+  tier: gate
 - can_do: ice-skating-4-hands-2
   why: A game on the ice has an adult in charge, no body contact, and space between players; a routine uses no jumps or spins unless a qualified coach has taught them.
+  tier: gate
 credentials:
 - credential: Learn to Skate USA Basic 4 (two-foot spin excepted)
   issuer: Learn to Skate USA

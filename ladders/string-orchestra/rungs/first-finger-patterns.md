@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: string-orchestra-2-hands-1
     why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, keeps shoulders, wrists and thumb relaxed, takes short breaks, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players)."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

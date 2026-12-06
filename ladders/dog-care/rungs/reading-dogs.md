@@ -31,10 +31,13 @@ next:
 safety:
   - can_do: dog-care-1-hands-1
     why: "Only with the owner's agreement and the learner's own adult beside them. Dogs that are tied up, behind a fence or gate, in a car, eating or with no owner present are never greeted. No hugging, kissing or putting a face close to any dog's face."
+    tier: gate
   - can_do: dog-care-1-hands-2
     why: "Practised as a drill with an adult, never by going toward a loose dog. The learner tells an adult about every loose or stray dog."
+    tier: gate
   - can_do: dog-care-1-heart-1
     why: "Any bite or scratch that breaks the skin is washed with soap and running water and told to an adult at once. The adult decides on medical care and on any report to animal control, because rabies must be ruled out in time."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

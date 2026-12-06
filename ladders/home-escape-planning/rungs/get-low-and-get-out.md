@@ -28,11 +28,7 @@ prerequisites: []
 next:
 - ladder: home-escape-planning
   rung: alarms-and-the-fire-triangle
-safety:
-- can_do: home-escape-planning-1-hands-1
-  why: Pretend smoke is a sheet, a blanket or a strip of tape on the wall, never real smoke, a smoke machine, a candle or anything burning. Stop, drop and roll is practised on a clear, soft floor.
-- can_do: home-escape-planning-1-hands-2
-  why: Practice calls are role-plays without dialling, as on First Aid rung 1 and Fire Safety rung 2. The real emergency number is called only in a real emergency, from outside the home.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: tool

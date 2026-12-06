@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: first-aid-3-hands-1
   why: CPR and AED skills are taught and judged only by a certified instructor in a recognised course, and practised only on manikins and training AEDs. The certificate must be kept current.
+  tier: note
 - can_do: first-aid-3-hands-2
   why: Scenarios are practice. In a real emergency a certified learner still calls emergency services and gets an adult first, and gives only the care their course covers.
+  tier: note
 credentials:
 - credential: Adult and Pediatric First Aid/CPR/AED certificate
   issuer: American Red Cross

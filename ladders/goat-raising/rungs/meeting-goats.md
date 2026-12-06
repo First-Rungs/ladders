@@ -31,10 +31,13 @@ next:
 safety:
   - can_do: goat-raising-1-hands-1
     why: "Only calm, tame goats the owner chooses, with an adult beside the learner. Horned goats can hurt with a sudden head swing, so the learner keeps their face away from the goat's head. Goats that butt or jump on people are handled by adults."
+    tier: gate
   - can_do: goat-raising-1-hands-2
     why: "Goats can carry germs such as E. coli, Salmonella and Cryptosporidium while looking healthy, and orf (sore mouth) spreads from the sores on a goat's lips and mouth, or from shared equipment, to cuts and scrapes on people's hands, as the CDC explains. As the CDC advises for animal exhibits, the youngest learners are supervised around goats and at the sink, and nobody eats or drinks in animal areas. A goat with crusty sores on its lips is not touched."
+    tier: note
   - can_do: goat-raising-1-heart-1
     why: "Bucks, especially in the breeding season, and does protecting newborn young can charge or butt hard; they stay with adults, as on Livestock and Ranching rung 35."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

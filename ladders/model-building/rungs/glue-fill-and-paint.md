@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: model-building-2-hands-1
   why: "Solvent cement and cyanoacrylate (CA) glue give off fumes and bond skin: an adult is present for the first gluing sessions, the room is ventilated, caps go back on at once, and the learner knows to wash skin and never pull bonded fingers apart."
+  tier: gate
 - can_do: model-building-2-hands-2
   why: "Paints and primers vary in hazard: the learner starts with water-based paints that carry the ACMI AP seal; brush-on enamels, lacquers and thinners are used only with an adult present and good ventilation, and spray cans only outdoors or in a vented booth."
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: book

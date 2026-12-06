@@ -37,8 +37,7 @@ next:
 safety:
   - can_do: taekwondo-4-hands-3
     why: "Breaking happens only in class or at a grading, under the instructor, after the learner has shown the same technique with control on a pad, and a parent or guardian knows when a break is planned. The instructor chooses the board (a rebreakable training board or a thin board made for breaking), the technique and the number of boards, and holds the board or chooses a trained adult to hold it. The learner never breaks anything at home or with friends, and never breaks bricks, tiles, concrete or stacks of boards. A learner with pain in the hand or foot after a break stops, and a parent or caregiver has it checked by a doctor."
-  - can_do: taekwondo-4-head-2
-    why: "A learner with signs of a concussion stops training at once, and a parent or caregiver takes the learner to a doctor. The learner does not return to class until the doctor clears them."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

@@ -29,8 +29,10 @@ next: [{ladder: bookkeeping, rung: sorts-the-ledger-and-reports-profit}]
 safety:
   - can_do: bookkeeping-2-hands-3
     why: 'Cash: an adult takes part in every count and holds the money between sales days; cash is counted out of sight of the public and never carried alone to a bank or a meeting.'
+    tier: note
   - can_do: bookkeeping-2-hands-2
     why: 'Customer contact: invoices and reminders go only to customers a parent knows about, through a channel a parent can see, and the learner never goes alone to collect a payment.'
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

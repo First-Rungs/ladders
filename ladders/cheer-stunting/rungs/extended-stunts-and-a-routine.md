@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: cheer-stunting-5-hands-1
     why: "Safety Gate: this is the first rung above prep level. Extended stunts and pyramids happen only under a coach who holds current cheer safety certification (such as the Cheer and Dance Safety Certification from the NFHS with USA Cheer, the USA Cheer Risk Management Course, or the USASF coach credential for building at the team's level). That coach teaches each skill through progressions, decides when the group is ready and signs off; a parent's word is not enough. Every extended stunt has a back spot and the extra spotters the rules require, and pyramid height stays within what the rules allow for the level. Stunting happens only on mats or another surface the rules allow, never on a hard court, concrete or a bare stage. Only skills the governing rules allow at the team's level are practised: NFHS and USA Cheer rules for school teams, USASF rules for all star teams. Anyone with signs of a concussion stops and does not return until a health professional clears them, following the program's concussion protocol. A parent or guardian knows when extended stunting begins and can watch."
+    tier: gate
   - can_do: cheer-stunting-5-hands-2
     why: "Competition stunts are only those the event's rules allow at the team's level, performed on the event's mats after the coach has seen them hit safely in practice. The Safety Gate on this rung applies."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: course

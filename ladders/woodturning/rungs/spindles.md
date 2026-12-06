@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: woodturning-2-hands-1
   why: Hand saws cut fingers. The blank is clamped, the free hand stays behind the saw, and an adult is within reach until the learner clamps every time without being reminded, as on Cabinetmaking and Furniture rung 10.
+  tier: gate
 - can_do: woodturning-2-hands-2
   why: 'The rung 1 Safety Gate applies to all spindle work: a qualified adult beside the learner until a mentor has signed off set-up, stance and cuts, and a face shield every time. The skew chisel catches easily; the learner practises it with the mentor beside them before using it on a project piece.'
+  tier: gate
 - can_do: woodturning-2-hands-3
   why: Sandpaper and cloths are held flat in the open hand under the work, never wrapped around fingers, so they can be pulled away if they catch. Sanding dust needs a dust mask, and some woods irritate the skin and lungs.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: video

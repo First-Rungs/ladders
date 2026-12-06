@@ -37,12 +37,10 @@ next:
 safety:
   - can_do: kitchen-science-3-hands-1
     why: "Stovetops and ovens cause burns, scalds and fires. This reuses the Culinary Arts rung 15 gate (stove and knives) and the Baking and Pastry rung 15 gate (oven), as Food Science rung 15 does: an adult is in the kitchen until a mentor or qualified adult has watched the learner run heated experiments safely several times and signs off. Hot oil and cooked sugar are not part of the learner's experiments at this rung."
-  - can_do: kitchen-science-3-head-2
-    why: "Sugar syrup for rock candy is cooked far hotter than boiling water and sticks to skin, so an adult cooks and pours it, as on Baking and Pastry rung 70; the learner grows crystals from the cooled syrup or from salt water left to evaporate."
-  - can_do: kitchen-science-3-hands-2
-    why: Raw dough and batter are not eaten, because raw flour and raw eggs can carry harmful bacteria. Bottles are left open under the balloon; nothing is sealed tight, so pressure cannot build up.
+    tier: gate
   - can_do: kitchen-science-3-heart-1
     why: Food allergies can cause severe reactions. Before anyone tastes, the learner or their adult confirms the taster's allergies with the taster or the taster's adult, and keeps allergen-free samples and tools apart.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

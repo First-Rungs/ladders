@@ -25,6 +25,7 @@ next: [{ladder: starting-a-small-business, rung: runs-a-one-day-stand}]
 safety:
   - can_do: starting-a-small-business-1-hands-1
     why: 'Talking with possible customers: family, neighbors a parent knows, and classmates are fine; anyone else in a public place or with a parent nearby, and online only through accounts and channels a parent approves.'
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

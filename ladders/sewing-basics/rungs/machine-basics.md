@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: sewing-basics-3-heart-1
   why: Safety Gate. A parent or mentor watches the learner sew at the machine (speed they control, fingers to the side of the presser foot, foot off the pedal when not sewing) and press with a hot iron (iron stood on its heel, cord out of the way, unplugged by the plug after) before the learner uses either alone.
+  tier: gate
 - can_do: sewing-basics-3-hands-1
   why: The machine is switched off, and unplugged for anything more than threading, before hands go near the needle or bobbin area, so a bumped pedal can't run the needle.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

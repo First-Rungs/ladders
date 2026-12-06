@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: calligraphy-and-lettering-4-heart-1
   why: Making a piece for someone outside the family. When the card, sign or certificate is for a club, school or neighbor, a parent or mentor knows who it is for and agrees to the job while the learner is a minor.
+  tier: note
 credentials:
 - credential: Certificate of Calligraphy
   issuer: Calligraphy and Lettering Arts Society (CLAS)

@@ -43,8 +43,10 @@ next:
 safety:
   - can_do: cooking-basics-5-hands-1
     why: "Two or three dishes at once split attention between burners and the oven. The Culinary Arts rung 15 gate applies, and an adult is in the home for the first full meals."
+    tier: gate
   - can_do: cooking-basics-5-heart-2
     why: "For a household member with a serious food allergy, an adult checks every label and the plan with the learner, and the allergy-safe food is made first with clean tools."
+    tier: note
 credentials:
   - credential: 4-H Cooking 201
     issuer: Wisconsin 4-H (UW–Madison Extension)

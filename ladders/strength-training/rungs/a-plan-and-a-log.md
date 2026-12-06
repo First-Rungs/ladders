@@ -37,10 +37,7 @@ next:
 safety:
   - can_do: strength-training-3-head-1
     why: "A qualified adult (a PE teacher, coach or certified trainer) and a parent or guardian look over the plan before it starts. Strength work stays at bodyweight and light loads with a qualified adult present."
-  - can_do: strength-training-3-heart-1
-    why: "Doubling up to make up missed work is a common cause of overuse injury. Soreness that lasts, or pain in one spot, is a reason to rest and tell an adult."
-  - can_do: strength-training-3-heart-2
-    why: "The log records what the learner can do. It never includes weighing, body measurements, calories or photographs of the body, and it is not shared to rank anyone."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

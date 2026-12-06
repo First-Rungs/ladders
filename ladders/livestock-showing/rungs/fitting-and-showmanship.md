@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: livestock-showing-4-hands-1
     why: "Electric clippers, blowers and blocking chutes are run by an adult, or by the learner only with an adult beside them who has shown them the tool. The animal is tied or held by an adult with a quick-release knot, never left tied alone. Clipping is done in a dry place, away from water."
+    tier: gate
   - can_do: livestock-showing-4-hands-2
     why: "Large animals (steers, heifers and grown pigs) go into the ring calm and trained, with an experienced adult close by at the ring gate, until the learner meets Livestock and Ranching rung 35. Breeding bulls, boars, rams and bucks are shown by a learner only where the show's rules allow it and with an adult beside them. If a large animal bolts, the learner lets go of the lead rather than be dragged, and calls for help. Leather boots are worn in the pig ring, and the learner never steps between fighting pigs."
+    tier: gate
   - can_do: livestock-showing-4-hands-3
     why: "Heat illness threatens both the learner and the animal at summer fairs: water, shade, rest and cooler hours. Fans are hung and wired by an adult. Hands are washed often and food stays out of the barns, as the CDC advises for animal exhibits; a sick animal is reported to the adult and the fair's veterinarian."
+    tier: gate
 credentials:
   - credential: "Youth for the Quality Care of Animals (YQCA) certification"
     issuer: "Youth for the Quality Care of Animals"

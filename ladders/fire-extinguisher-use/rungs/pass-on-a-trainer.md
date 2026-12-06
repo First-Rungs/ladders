@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: fire-extinguisher-use-4-hands-1
   why: 'Safety Gate. Discharge practice happens only on a water-only training extinguisher or a digital or laser simulator run by a fire department or a qualified fire safety trainer, who stays in charge; never at a real fire. No live-fire or burn-pan prop is part of this ladder; programs that use one run it under their own certified rules and instructors. Dry-chemical and carbon dioxide extinguishers are not discharged for practice: the powder irritates eyes and lungs and the carbon dioxide horn gets cold enough to freeze skin. Same gate as Fire Safety rung 4 and Firefighting rung 25.'
+  tier: gate
 - can_do: fire-extinguisher-use-4-hands-2
   why: Part of the same trainer-run session, with the trainer in charge; nothing is lit.
+  tier: gate
 credentials:
 - credential: Fire Safety merit badge
   issuer: Scouting America
