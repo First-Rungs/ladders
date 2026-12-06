@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 09 (resumed, Job 6): Community Volunteering 1.0.0 (branch parallel-09/community-volunteering, PR #736)
+- Draft skill ladder, four rungs, 17 can-dos; counts toward Leadership 20. Safety Gates at rungs 2 and 3 (adults outside the family at an organization) held for Jordan.
+- needs review: #736 (no separate Independent Review subagent in this run; not merged). Web use: about 8 fetches, curl link checks.
+
 ## Sun 6 Dec 2026 — Coordinator: unpaid callings approved; Family & home category (PR #525, branch catalog/unpaid-callings)
 - Jordan's rulings (6 Dec 2026): build all 50 callings (8a: B); for adult callings, 100 is a master practitioner who trains others, at any age (8b: A, now in ops/PACKET.md and catalog/coverage/UNPAID-CALLINGS.md); a Family & home category (8c: A).
 - Family & home added to the catalog: family-life moves in from Leadership & service; questionnaire FAMILIES list and docs say seventeen categories; new family icon. The proposal's twelve family and home rows now carry the Family & home category.
