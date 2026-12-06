@@ -3,7 +3,7 @@
 // (catalog/coverage/soc-coverage.csv).
 // Each page shows a career's primary field ladder with its first job, decisive target bands on
 // supporting and foundation ladders computed from O*NET importance ratings, and ways to build
-// experience before anyone hires the learner. Career pages are noindex and linked from nowhere else.
+// experience before anyone hires the learner. Public since 6 Dec 2026 (Jordan): indexed, in the sitemap, and in the main navigation.
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseCsv } from './questionnaire.mjs';
@@ -24,7 +24,7 @@ export const careerSlug = (t) => t.toLowerCase().replace(/&/g, ' and ').replace(
 // Singular job title from an O*NET title where the change is mechanical ("Electrical Engineers" to
 // "Electrical Engineer", "Accountants and Auditors" to "Accountant or Auditor"); otherwise the title as O*NET gives it.
 const NOT_PLURAL = /(ss|us|is)$|^(sales|arts|sciences|services|operations|relations|communications|systems|goods|products|materials|parts|records|sports|games|foods|grounds|funds|customs|logistics|athletics|economics|physics|mathematics|graphics|electronics|robotics|mechatronics|genetics|news|mass|gas|promotions|benefits|activities|resources|utilities|industries|studies|humanities|technologies|forces|arms|lands|waters|wetlands|grounds|weights|means|series|species)$/i;
-const one = (w) => {
+export const one = (w) => {
   if (NOT_PLURAL.test(w) || !/s$/.test(w)) return null;
   if (/wives$/i.test(w)) return w.slice(0, -3) + 'fe';
   if (/[^aeiou]ies$/i.test(w)) return w.slice(0, -3) + 'y';
@@ -32,7 +32,7 @@ const one = (w) => {
   return w.slice(0, -1);
 };
 // An earlier part of "X and Y Workers" is a job of its own only when it names people ("Hunters and Trappers").
-const PERSON = /(ers|ors|ists|ysts|ants|ents|ians|ives|aries|mechanics|eons|chefs|cooks|clerks|pilots|guards|aides|judges|coaches|nurses|models|athletes|architects|paralegals|postmasters|superintendents)$/i;
+export const PERSON = /(ers|ors|ists|ysts|ants|ents|ians|ives|aries|mechanics|eons|chefs|cooks|clerks|pilots|guards|aides|judges|coaches|nurses|models|athletes|architects|paralegals|postmasters|superintendents)$/i;
 const singularTitle = (t) => {
   if (/--/.test(t) || /,\s*(and|or)\s|\ball other\b/i.test(t)) return t;
   let [head, ...rest] = t.split(', ');
@@ -53,6 +53,9 @@ const singularTitle = (t) => {
   const job = parts.map((p, i) => one(last(p)) !== null && (i === parts.length - 1 || PERSON.test(last(p))));
   return [parts.map((p, i) => (i ? (job[i] && job[i - 1] ? ' or ' : ' and ') : '') + (job[i] ? sing(p) : p)).join('') + tail, ...rest].join(', ');
 };
+
+// The skill ladders a career page lists under its main field ladder (at most eight, by name). Shared with site/needs-contributors.mjs.
+export const skillLaddersFor = (byId, fieldId) => Object.values(byId).filter((x) => x.size === 'skill' && (x.counts_toward || []).some((t) => t.ladder === fieldId)).sort((a, b) => a.name.localeCompare(b.name)).slice(0, 8);
 
 // One computation per build: the home page (Field of the week), /contribute/ (needs ranking) and the career pages share it.
 const PROFILES = new WeakMap();
@@ -126,7 +129,6 @@ export function careerPages(ctx) {
   const csv = (f) => { const p = path.join(root, 'catalog', f); return fs.existsSync(p) ? parseCsv(fs.readFileSync(p, 'utf8')) : []; };
   const by = (rows) => Object.fromEntries(rows.map((r) => [r.onet_soc, r]));
   const facts = by(csv('career-data.csv')), traits = by(csv('career-traits.csv')), auto = by(csv('automation-exposure.csv'));
-  const NOINDEX = '\n<meta name="robots" content="noindex, nofollow">';
   const rungAt = (l, n) => l.rungsData.find((r) => r.rung === n) || [...l.rungsData].reverse().find((r) => r.rung < n);
   const rungLink = (l, n) => { const r = l.rungsData.find((x) => x.rung === n); return r ? `<a href="/ladders/${l.id}/${r.key}/">rung ${n}</a>` : `rung ${n}`; };
   const css = `
@@ -164,7 +166,7 @@ export function careerPages(ctx) {
 .vlad .vnote{margin:var(--space-1) 0 0 calc(var(--size-num-min) + var(--space-3));font-size:var(--font-size-sm);color:var(--text-muted)}
 .cp-kind{font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--eyebrow);text-transform:uppercase;letter-spacing:var(--font-letter-spacing-wide)}`;
   const CAREER_CSS_ALL = `\nbody{--accent:var(--career-accent);--accent-soft:var(--career-accent-soft);--accent-border:var(--career-accent-border);--accent-icon:var(--career-accent);--link:var(--career-accent);--link-hover:var(--career-accent);--eyebrow:var(--career-accent);--focus-ring:var(--career-accent);--track-fill:var(--career-accent);--rung-track-fill:var(--career-accent);--field-card-accent:var(--career-accent);--skill-chip-border-hover:var(--career-accent);--card-border-hover:var(--career-accent);--zone-commit:var(--career-accent-border);--rung-track-zone-commit:var(--career-accent-border);--zone-master:var(--career-accent);--rung-track-zone-master:var(--career-accent);--field-ladder-bg:var(--career-accent-soft);--field-ladder-border:var(--career-accent-border);--field-ladder-accent:var(--career-accent)}`;
-  const skillsFor = (f) => Object.values(byId).filter((x) => x.size === 'skill' && (x.counts_toward || []).some((t) => t.ladder === f.id)).sort((a, b) => a.name.localeCompare(b.name)).slice(0, 8);
+  const skillsFor = (f) => skillLaddersFor(byId, f.id);
   // Vertical ladder of the main field ladder, master level at the top; markers for first job, entry and job ready.
   const vLadder = (l, fj, entry, jr) => {
     const marks = (n) => [fj && fj.rung === n ? 'First job' : '', entry && entry.rung === n ? `Entry as ${entry.roles[0]}` : '', jr && jr.rung === n ? 'Definitely job ready' : ''].filter(Boolean);
@@ -240,6 +242,7 @@ ${t.values ? `<li><b>What the work rewards</b>${esc(t.values.split(';').join(', 
 ${payTile(f, c.onet_soc)}
 ${outlookTile(f)}${blsGroup(c.onet_soc) && (f.wage_median || f.outlook_pct) ? `\n<li><b>About these figures</b>Figures are for the BLS group &ldquo;${esc(blsGroup(c.onet_soc))}&rdquo;, which includes this job.</li>` : ''}
 </ul>
+<p class="actions"><a class="btn secondary" href="/compare/?kind=careers&amp;c=${c.slug}">Compare with other careers</a></p>
 <h2 id="ladders">These field and skill ladders best prepare you for this career</h2>
 <p class="cp-what">Climb these. They are the same ladders every young person in the field climbs; the career is where they can lead.</p>
 <ul class="chips cp-loose cp-prep">${[[l, 'Field ladder that prepares you most'], ...c.foundations.map((e) => [byId[e.ladder], `Foundations and Life Skills · aim for ${e.band[0]}–${e.band[1]}`]), ...c.supporting.map((e) => [byId[e.ladder], `Supporting · aim for ${e.band[0]}–${e.band[1]}`])].map(([x, m]) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-field', 14)}${esc(m)}</small></span></a></li>`).join('')}${skillsFor(l).map((x) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-skill', 14)}Skill ladder · counts toward ${esc(l.name)}</small></span></a></li>`).join('')}</ul>
@@ -259,7 +262,7 @@ ${c.experience.length ? `<p>Ways to earn real experience before anyone hires you
 <h2 id="method">How the targets are set</h2>
 <p>O*NET rates how important each skill and knowledge area is to this career on a 0 to 100 scale. First Rungs maps each one to a ladder and turns the highest rating into a 10-rung band: 70 and above sets 50–60; 60–69 sets 40–50; 50–59 sets 30–40; 40–49 sets 20–30; below 40 sets 10–20. Supporting ladders appear only when rated 50 or more. <a href="/careers/#method">Full method</a></p>
 <p class="cp-basis">${ONET_CREDIT(c.onet_soc)}${BLS_CREDIT(f)} Automation bands: First Rungs' method (ae1) from published research.</p>`;
-    write(`careers/${c.slug}`, page({ title: `${c.name} (${c.generated ? 'draft' : 'pilot'})`, desc: c.role ? `The First Rungs ladders that best prepare a young person to work as ${c.role}, and ways to build experience before the first job.` : `${c.name}: the First Rungs ladders that best prepare a young person for this career, and how far up each to climb.`, crumbs: '<a href="/">Home</a> / <a href="/careers/">Careers</a>', head: NOINDEX, css: css + CAREER_CSS_ALL, body }));
+    write(`careers/${c.slug}`, page({ title: `${c.name} (${c.generated ? 'draft' : 'pilot'})`, desc: c.role ? `The First Rungs ladders that best prepare a young person to work as ${c.role}, and ways to build experience before the first job.` : `${c.name}: the First Rungs ladders that best prepare a young person for this career, and how far up each to climb.`, crumbs: '<a href="/">Home</a> / <a href="/careers/">Careers</a>', css: css + CAREER_CSS_ALL, body }));
   }
 
   // ---------- /careers/: the index, laid out like /ladders/ ----------
@@ -308,6 +311,7 @@ body{--accent:var(--career-accent);--accent-hover:var(--career-accent);--accent-
   const idx = `<h1>Careers</h1>
 <p class="lede">${n(totalCareers)} careers from O*NET. Careers are destinations, not ladders: young people climb field and skill ladders, then choose where to take what they have mastered. Each career sits under the field ladder that best prepares for it, and its page shows which other field and skill ladders help, how far up each, and how to build experience before the first job.</p>
 <div class="banner">${ui('status-draft', 20)}<p><strong>Preview.</strong> ${n(data.careers.length)} career pages, all drafts for review: five hand-written pilot pages and one built from O*NET ratings for every other career a field ladder prepares for. Careers with no field ladder yet link to O*NET OnLine.</p></div>
+<p class="actions"><a class="btn" href="/compare/?kind=careers">Compare careers side by side</a></p>
 <form class="search" role="search" data-career-search action="/careers/" method="get"><label for="q-careers">Search the careers</label><div class="sbox"><input id="q-careers" type="search" name="q" autocomplete="off" placeholder="Try nurse, electrician, designer, pilot"><button type="submit">Search</button></div>
 <fieldset class="kindfilter" hidden><legend class="vh">Show</legend>${FILTERS.map(([v, t], i) => `<label><input type="radio" name="ckind" value="${v}"${i ? '' : ' checked'}><span>${t}</span></label>`).join('')}</fieldset><p class="hint" id="c-status" role="status" aria-live="polite"></p></form>
 <nav class="famjump" aria-label="Categories">${fams.map((f) => `<a href="#${f.slug}">${familyImg({ slug: f.slug }, 24)}${esc(f.name)}</a>`).join('')}<a href="#waiting">${ui('first-job', 24)}No ladder yet</a></nav>
@@ -327,6 +331,6 @@ body{--accent:var(--career-accent);--accent-hover:var(--career-accent);--accent-
 </ol>
 <p class="cp-basis">Career list and ratings from the <a href="https://www.onetcenter.org/database.html">O*NET&reg; Database</a> by USDOL/ETA, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. First Rungs grouped the careers under its ladders; USDOL/ETA has not approved, endorsed or tested these changes. O*NET&reg; is a trademark of USDOL/ETA.</p>
 <script>${CAREER_JS}</script>`;
-  write('careers', page({ wide: true, title: 'Careers (preview)', desc: 'Careers grouped under the First Rungs field ladder each one climbs, each with a draft career page.', crumbs: '<a href="/">Home</a>', head: NOINDEX, css: css + CAREER_CSS + '\n.cp-loose{grid-template-columns:repeat(auto-fill,minmax(var(--size-grid-chip),1fr))}', body: idx }));
+  write('careers', page({ wide: true, title: 'Careers (preview)', desc: 'Careers grouped under the First Rungs field ladder each one climbs, each with a draft career page.', crumbs: '<a href="/">Home</a>', css: css + CAREER_CSS + '\n.cp-loose{grid-template-columns:repeat(auto-fill,minmax(var(--size-grid-chip),1fr))}', body: idx }));
   return data.careers.length;
 }
