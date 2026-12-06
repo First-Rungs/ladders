@@ -1,0 +1,201 @@
+id: piano-first-steps
+name: Piano First Steps
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: piano
+summary: >
+  A first taste of the piano: the bench set to fit and a rounded hand on
+  the keys, finding the way round the keyboard by the black keys, five-finger
+  patterns and tunes by memory and by ear, reading the grand staff with the
+  first scales, hands together with the tune above the accompaniment, the
+  damper pedal used cleanly, and a first recital piece, a duet part and a
+  few bars sight-read.
+why_it_matters: >
+  The piano is the instrument most musicians use to learn how music works,
+  since it shows melody and harmony under two hands at once, and it is the
+  instrument young people most often begin with in private lessons. Its
+  first steps teach listening, reading two staves at once, steady daily
+  practice and the nerve to play for others. Apps can now mark a note right
+  or wrong and play a score back, so what counts is a player who hears the
+  tone, balance and pedal for themselves and plays a piece through for an
+  audience.
+scope: >
+  The piano, acoustic or a digital piano with a full-size weighted keyboard
+  and a sustain pedal, from the first lesson to a first recital piece at
+  about the level of an ABRSM, RCM or Trinity Grade or Level 1: how the
+  piano makes and stops a sound; the keyboard by the groups of black keys;
+  bench height and distance, posture and the rounded hand; finger numbers
+  and five-finger patterns; tunes by memory and by ear; the grand staff
+  from the C below middle C to the C above it, simple time signatures,
+  finger numbers, slur and staccato marks and the G major key signature;
+  C and G major scales hands separately with the thumb crossings; legato
+  and staccato; hands together with the tune above the accompaniment; the
+  damper pedal changed with the harmony, and the other pedals named;
+  dynamics; a made-up answer to a phrase; practice to a plan; a duet part
+  with a partner; a few bars sight-read; and a first recital piece. Scales
+  hands together, more keys and the styles and graded exams beyond Grade 1
+  belong to Piano, which this ladder counts toward; reading on any
+  instrument is Music Reading; chord charts, pop and jazz keyboard,
+  composing and piano tuning belong to their own ladders. Instrument-neutral
+  performance as a whole belongs to Music Performance. Leading institutions
+  are cited, never copied: The Royal Conservatory of Music, ABRSM, Trinity
+  College London, the Suzuki Association of the Americas, the Music Teachers
+  National Association, the National Federation of Music Clubs and the
+  National Association for Music Education. Safety: the bench at a height
+  where the elbows are about level with the keys, feet supported, short
+  sessions and stopping when the hands, wrists or arms hurt (Baylor Piano
+  Basics on set-up); the key cover lowered gently, a grand lid handled only
+  by an adult, a heavy piano never moved, tipped or climbed on by the
+  learner, and a volume limit an adult sets for headphones on a digital
+  piano; performances only at lessons, studio recitals, festivals and
+  school or community concerts with a responsible adult in charge;
+  recordings kept in the family or shared through a parent-managed account.
+  No can-do needs a qualified adult beyond the learner's own teacher, so
+  there is no Safety Gate.
+rungs:
+  - slug: bench-hands-and-keyboard
+    name: The Bench, the Hands and the Keyboard
+  - slug: first-pieces-by-ear-and-memory
+    name: First Pieces by Ear and from Memory
+  - slug: reading-the-grand-staff
+    name: Reading the Grand Staff
+  - slug: hands-together-and-pedal
+    name: Hands Together and the Damper Pedal
+  - slug: a-first-recital-piece
+    name: A First Recital Piece
+counts_toward:
+  - ladder: piano
+    rung: 20
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [piano, music-performance, music-reading]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: RCM Preparatory A or B (Piano)
+    issuer: The Royal Conservatory of Music
+    rung: 3
+    url: https://www.rcmusic.com/learning/examinations
+    note: >
+      Mapped by level name only. Piano places RCM Preparatory A and B at its
+      rung 10, which this ladder passes by rung 3. The assessment also has
+      set pieces and other tests that this ladder does not teach in full, so
+      a pass is read alongside a mentor's check. A proposal until a
+      maintainer confirms.
+  - credential: ABRSM Initial Grade (Piano)
+    issuer: ABRSM
+    rung: 3
+    url: https://www.abrsm.org/sites/default/files/2023-10/00-performance-grades-qual-spec-generic-parts-230728.pdf
+    note: >
+      Mapped by level name only, as for RCM Preparatory above; Piano places
+      ABRSM Initial Grade at its rung 10. Read alongside a mentor's check. A
+      proposal until a maintainer confirms.
+  - credential: Trinity College London Initial (Piano)
+    issuer: Trinity College London
+    rung: 3
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams
+    note: >
+      Mapped by level name only; Piano places Trinity Initial at its rung 10.
+      Read alongside a mentor's check. A proposal until a maintainer
+      confirms.
+  - credential: RCM Level 1 (Piano)
+    issuer: The Royal Conservatory of Music
+    rung: 5
+    url: https://www.rcmusic.com/learning/examinations
+    note: >
+      Mapped by level name only. Piano places RCM Levels 1 and 2 at its rung
+      20, the rung this ladder counts toward; this ladder reaches about the
+      first of the two, so Level 2 is left to Piano. The exam also asks for
+      technique, ear and sight-reading tests that this ladder does not teach
+      in full, so a pass is read alongside a mentor's check of the top rung.
+      A proposal until a maintainer confirms.
+  - credential: ABRSM Grade 1 (Piano)
+    issuer: ABRSM
+    rung: 5
+    url: https://www.abrsm.org/sites/default/files/2023-10/00-performance-grades-qual-spec-generic-parts-230728.pdf
+    note: >
+      Mapped by level name only, as for RCM Level 1 above; Piano places ABRSM
+      Grades 1 and 2 at its rung 20. Read alongside a mentor's check. A
+      proposal until a maintainer confirms.
+  - credential: Trinity College London Grade 1 (Piano)
+    issuer: Trinity College London
+    rung: 5
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams
+    note: >
+      Mapped by level name only; Piano places Trinity Grades 1 and 2 at its
+      rung 20. Read alongside a mentor's check. A proposal until a maintainer
+      confirms.
+sources:
+  - title: Piano (reference field ladder), rungs 0 to 30, level mappings and scope
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/piano
+    used_for: choosing counts_toward (rung 20, short pieces read from the staff with both hands, first scales and simple sight-reading, where RCM Levels 1 and 2 and Grades 1 and 2 sit; rung 10 for RCM Preparatory A and B, ABRSM Initial and Trinity Initial), showing why rung 30 (hands doing different things with more independence, more keys and styles, longer sight-reading) is not met, and the icon
+  - title: Music Performance (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: checking that the ladder meets every can-do of rungs 0, 10 and 20 whole, and that rung 30 is not met
+  - title: Music Reading (skill ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-reading
+    used_for: the boundary with instrument-neutral reading (Music Reading counts toward Music Performance 10 and readies a learner for Piano 20 on the reading side); this ladder adds the playing
+  - title: Violin, Cello, Flute, Clarinet and Trumpet (skill ladders) and their reviews
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/violin
+    used_for: the shape, depth and calibration of a first-instrument skill ladder and the review fixes to avoid
+  - title: RCM USA Guide to Examinations and the Certificate Program examinations
+    publisher: The Royal Conservatory of Music
+    url: https://www.rcmusic.com/learning/examinations
+    used_for: RCM Preparatory A and B and Levels 1 and 2 for piano (as recorded on Piano); level names only
+  - title: Qualification Specification, Music Performance Grades
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2023-10/00-performance-grades-qual-spec-generic-parts-230728.pdf
+    used_for: ABRSM Initial Grade and Grade 1 (as recorded on Piano); level names only
+  - title: Classical and Jazz grade exams
+    publisher: Trinity College London
+    url: https://www.trinitycollege.com/qualifications/music/grade-exams
+    used_for: Trinity Initial and Grade 1 for piano (as recorded on Piano); level names only
+  - title: "Baylor Piano Basics: posture and set-up (Michael Clark)"
+    publisher: Baylor University Libraries, open books
+    url: https://openbooks.library.baylor.edu/pianobasics/?p=709
+    used_for: checking the set-up (elbows about level with the key surface, sitting tall with relaxed shoulders, distance found by reaching the fallboard); all rights reserved, free to read, no text used
+  - title: Parent and Student Resources
+    publisher: Music Teachers National Association (MTNA)
+    url: https://www.mtna.org/Parent_and_Student_Resources.html
+    used_for: choosing a teacher, a find-a-teacher search and state and division competitions, listed under rungs 2 and 5
+  - title: Suzuki Association of the Americas
+    publisher: Suzuki Association of the Americas
+    url: https://suzukiassociation.org/
+    used_for: Suzuki piano teachers, group classes and early lessons, listed under rung 1
+  - title: Junior Festivals and competitions
+    publisher: National Federation of Music Clubs
+    url: https://www.nfmc-music.org/
+    used_for: festivals where young pianists perform for a rating, listed under rung 5 (as on Piano)
+  - title: Hoffman Academy
+    publisher: Hoffman Academy
+    url: https://www.hoffmanacademy.com/
+    used_for: video piano lessons for beginners (as on Piano), listed under rungs 1 and 4; many lessons free, a paid membership for more
+  - title: Faber piano method books
+    publisher: Faber Piano (Nancy and Randall Faber)
+    url: https://pianoadventures.com/
+    used_for: a widely used beginning method (paid books), listed under rung 2 (as on Piano)
+  - title: Music Theory Lessons and Exercises
+    publisher: musictheory.net
+    url: https://www.musictheory.net/
+    used_for: free lessons and drills on rhythm, the grand staff and the keyboard (reused from live ladders)
+  - title: IMSLP Petrucci Music Library
+    publisher: Project Petrucci
+    url: https://imslp.org/
+    used_for: free public-domain scores for practice (reused from live ladders)
+  - title: Fundamentals of Music Theory
+    publisher: University of Edinburgh (Coursera)
+    url: https://www.coursera.org/learn/edinburgh-music-theory
+    used_for: a free-to-enroll course on reading notation (reused from Piano)
+license: CC-BY-4.0
