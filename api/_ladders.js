@@ -569,6 +569,7 @@ export const LADDER_IDS = new Set([
   'tutoring',
   'ukulele',
   'upholstery',
+  'urban-and-regional-planning',
   'using-ai-tools',
   'ux-design',
   'veterinary-medicine',
