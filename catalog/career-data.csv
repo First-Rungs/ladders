@@ -1,468 +1,1017 @@
-onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,wage_p90,wage_year,wage_hourly,outlook_pct,outlook_period,openings,values
-11-1011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Independence
-11-1021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Good working conditions
-11-1031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-11-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Good working conditions
-11-2021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement
-11-2022.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions
-11-2032.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,
-11-3013.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,
-11-3021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;A supportive employer
-11-3031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence
-11-3031.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement
-11-3051.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Achievement
-11-3071.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence
-11-3121.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Recognition
-11-9013.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement
-11-9021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence
-11-9031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-11-9032.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others
-11-9041.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Achievement
-11-9051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
-11-9072.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,
-11-9111.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence
-11-9131.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
-11-9151.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence
-11-9161.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Working with others
-11-9199.00,,,,,,,,,,,,,,
-13-1011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence
-13-1021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions
-13-1022.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence
-13-1041.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence
-13-1082.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,
-13-1111.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-13-1151.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-13-1161.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions
-13-1161.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions
-13-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence
-13-2041.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Recognition
-13-2051.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,
-13-2052.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement
-13-2053.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Working with others
-13-2054.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,
-13-2061.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Working with others
-13-2071.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-13-2072.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence
-13-2082.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence
-15-1211.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Recognition
-15-1212.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence
-15-1221.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Achievement
-15-1231.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;A supportive employer
-15-1232.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Good working conditions
-15-1241.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions
-15-1242.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;A supportive employer
-15-1243.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions
-15-1244.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Good working conditions;A supportive employer
-15-1251.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions
-15-1252.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,
-15-1253.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement
-15-1254.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Good working conditions
-15-1255.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,
-15-1255.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence
-15-1299.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence
-15-1299.04,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,
-15-1299.05,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,
-15-1299.06,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,
-15-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement
-15-2021.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Recognition
-15-2031.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
-15-2041.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Achievement
-15-2051.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,
-15-2051.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions
-15-2051.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;A supportive employer
-15-2099.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence
-17-1011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Recognition
-17-1012.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions
-17-1022.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence
-17-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Recognition
-17-2021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence
-17-2031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions
-17-2041.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Good working conditions
-17-2051.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions
-17-2061.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement
-17-2071.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions
-17-2072.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Good working conditions
-17-2081.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Good working conditions
-17-2111.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;A supportive employer
-17-2112.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Independence
-17-2121.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Recognition
-17-2131.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Good working conditions
-17-2141.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Achievement
-17-2141.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions
-17-2151.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;A supportive employer
-17-2161.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Achievement
-17-2199.08,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence
-17-2199.11,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions
-17-3011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions
-17-3012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions
-17-3013.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions
-17-3021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions
-17-3022.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-17-3023.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions
-17-3024.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer
-17-3024.01,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions
-17-3027.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions
-17-3027.01,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Good working conditions
-17-3028.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,
-17-3031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-19-1011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement
-19-1012.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;A supportive employer
-19-1013.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
-19-1022.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Achievement
-19-1023.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Recognition
-19-1029.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Recognition
-19-1029.02,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Good working conditions
-19-1029.03,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement
-19-1029.04,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Recognition
-19-1031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Good working conditions
-19-1031.03,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Good working conditions
-19-1032.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions
-19-1042.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement
-19-2011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Recognition
-19-2012.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Good working conditions
-19-2021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions
-19-2031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence
-19-2032.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Recognition
-19-2041.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Achievement
-19-2041.03,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
-19-2042.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Recognition
-19-2043.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions
-19-2099.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Recognition
-19-3011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Independence
-19-3022.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Recognition
-19-3032.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Working with others
-19-3033.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Independence
-19-3034.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Independence
-19-3041.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
-19-3051.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Good working conditions
-19-3091.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
-19-3092.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement
-19-3093.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement
-19-3094.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Achievement
-19-3099.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,
-19-3099.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence
-19-4012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer
-19-4012.01,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Good working conditions;Independence
-19-4013.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others
-19-4021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;A supportive employer
-19-4031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others
-19-4042.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;A supportive employer
-19-4043.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Independence
-19-4061.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions
-19-4071.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Good working conditions
-19-4092.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Recognition
-19-5011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Good working conditions
-19-5012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer
-21-1012.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
-21-1013.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Independence
-21-1014.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
-21-1015.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
-21-1021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-21-1022.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
-21-1091.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence
-21-1092.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Working with others
-21-1093.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;A supportive employer
-21-1094.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-23-1011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Good working conditions
-23-1022.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
-25-1021.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
-25-1022.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
-25-1032.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement
-25-1041.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Recognition
-25-1042.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Recognition
-25-1051.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
-25-1054.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Good working conditions
-25-1061.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Good working conditions
-25-1063.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
-25-1064.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Recognition
-25-1065.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Recognition
-25-1066.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Recognition
-25-1071.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Recognition
-25-1072.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Good working conditions
-25-1111.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Good working conditions
-25-1121.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others
-25-1122.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
-25-1123.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Good working conditions
-25-1124.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others
-25-1125.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
-25-2011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Achievement
-25-2012.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-25-2021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-25-2022.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence
-25-2031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-25-2057.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Good working conditions
-25-2058.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-25-3011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-25-3041.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence
-25-4011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Achievement
-25-4012.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Achievement
-25-4013.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Working with others
-25-4022.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Good working conditions
-25-9021.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Independence
-25-9031.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others
-25-9042.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,
-27-1011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement
-27-1012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence
-27-1013.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence
-27-1014.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement
-27-1021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Working with others
-27-1022.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Good working conditions
-27-1024.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence
-27-1025.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence
-27-1026.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence
-27-1027.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
-27-2011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Achievement
-27-2012.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Recognition
-27-2012.03,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Achievement
-27-2012.04,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Working with others
-27-2021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Recognition
-27-2022.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence
-27-2023.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Independence
-27-2031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Working with others
-27-2032.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence
-27-2041.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence
-27-2042.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-27-2099.00,,,,,,,,,,,,,,
-27-3011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Recognition
-27-3023.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Recognition
-27-3031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence
-27-3041.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement
-27-3042.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence
-27-3043.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;A supportive employer
-27-3043.05,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence
-27-3091.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Good working conditions
-27-4011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer
-27-4012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Achievement
-27-4014.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Working with others
-27-4015.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,
-27-4021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Working with others
-27-4031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-27-4032.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Recognition
-29-1011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others
-29-1021.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Achievement
-29-1022.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Recognition
-29-1023.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Recognition
-29-1031.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Independence
-29-1041.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Recognition
-29-1051.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;A supportive employer
-29-1071.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Good working conditions
-29-1122.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
-29-1123.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Recognition
-29-1125.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-29-1126.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer
-29-1127.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
-29-1128.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-29-1129.00,,,,,,,,,,,,,,
-29-1129.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
-29-1129.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
-29-1131.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
-29-1141.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;A supportive employer
-29-1141.04,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,A supportive employer;Achievement
-29-1151.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,A supportive employer;Working with others
-29-1161.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
-29-1171.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
-29-1181.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
-29-1215.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Recognition
-29-1216.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement
-29-1218.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement
-29-1221.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement
-29-1241.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
-29-1291.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
-29-1292.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer
-29-1299.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
-29-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Independence
-29-2012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others
-29-2031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others
-29-2042.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,
-29-2043.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,
-29-2051.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others
-29-2055.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others
-29-2056.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer
-29-2057.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer
-29-2061.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer
-29-2072.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,
-29-2081.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Working with others
-29-2091.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others
-29-2092.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Good working conditions
-29-9021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,
-29-9091.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Working with others
-29-9099.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,
-31-2021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Good working conditions
-31-9011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence
-31-9091.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer
-31-9092.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others
-31-9093.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-31-9096.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
-33-1011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-33-1021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer
-33-1091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,
-33-2011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-33-2021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence
-33-2022.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence
-33-3012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-33-3021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Good working conditions;Achievement
-33-3021.06,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions
-33-3031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer
-33-3051.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence
-33-9011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Working with others
-33-9031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
-33-9032.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-33-9092.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
-33-9093.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-33-9099.02,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Good working conditions
-35-1011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Recognition
-35-1012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence
-35-2014.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-37-1011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
-37-1012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Working with others
-37-2012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
-37-3011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Good working conditions
-37-3012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-37-3013.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-39-1013.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence
-39-1014.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,
-39-1022.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence
-39-2011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Working with others
-39-2021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence
-39-3011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-39-3031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
-39-3091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
-39-3092.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
-39-5091.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Good working conditions
-39-7011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer
-39-7012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Working with others
-39-9011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence
-39-9031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Achievement
-39-9032.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence
-39-9099.00,,,,,,,,,,,,,,
-41-2022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence
-41-2031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
-41-3011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Good working conditions
-41-3021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Working with others
-41-3031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement
-41-3041.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Recognition
-41-3091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,
-41-4012.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Good working conditions
-41-9022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Independence
-41-9031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions
-43-1011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-43-3031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others
-43-4051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
-43-5021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-43-5031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-43-5051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-43-5052.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-43-5053.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-43-6013.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
-45-2011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Independence
-45-2091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-45-2092.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-45-2093.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-45-3031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Working with others
-45-4011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Working with others
-47-1011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Working with others
-47-2031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-47-2041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
-47-2042.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-47-2043.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-47-2081.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-47-2111.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer
-47-2131.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-47-2132.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-47-2141.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-47-2152.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Working with others
-47-2152.04,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Achievement
-47-2221.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-47-2231.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;A supportive employer
-47-4011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-47-4041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-47-4071.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-47-4099.03,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-49-1011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,
-49-2022.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-49-2091.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others
-49-2094.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions
-49-2098.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others
-49-3011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions
-49-3021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-49-3023.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer
-49-3031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others
-49-3041.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-49-3042.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-49-3051.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-49-3052.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer
-49-3053.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
-49-3091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Achievement
-49-9021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-49-9051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-49-9061.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Achievement
-49-9062.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-49-9063.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence
-49-9064.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Good working conditions
-49-9069.00,,,,,,,,,,,,,,
-49-9081.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Achievement
-49-9094.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Good working conditions
-51-1011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer
-51-2041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions
-51-3011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Independence
-51-4022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-51-4041.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions
-51-4052.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-51-4061.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions
-51-4071.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-51-4072.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-51-4111.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions
-51-4121.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions
-51-4122.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-51-4191.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-51-4193.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-51-5111.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-51-5112.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Achievement
-51-6011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
-51-6021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
-51-6031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-51-6041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Achievement
-51-6051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
-51-6052.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Independence
-51-6061.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-51-6062.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-51-6063.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-51-6064.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-51-6091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-51-6092.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others
-51-7011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
-51-7021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-51-7042.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-51-8031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-51-9012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions
-51-9061.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-51-9071.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Good working conditions;Achievement
-51-9071.06,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-51-9081.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-51-9082.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
-51-9083.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-51-9111.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-51-9123.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Recognition
-51-9151.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
-51-9161.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-51-9162.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-51-9195.05,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Working with others
-51-9196.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-53-1042.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
-53-1044.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,
-53-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;A supportive employer
-53-2012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-53-2021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions
-53-2022.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
-53-2031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
-53-3033.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
-53-5011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Achievement
-53-5021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer
-53-5022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
-53-5031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer
-53-6032.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,
-53-6041.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer
-53-6051.01,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,
-53-6051.07,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions
-53-7062.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
-53-7081.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
+onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,wage_p90,wage_year,wage_hourly,outlook_pct,outlook_period,openings,values,wage_topcoded,satisfaction_band,satisfaction_scope,satisfaction_pct,satisfaction_n,satisfaction_years
+11-1011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Independence,,higher,career,72,94,2010-2024
+11-1011.03,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,72,94,2010-2024
+11-1021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Good working conditions,,typical,career,48,121,2010-2024
+11-1031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,group,58,217,2010-2024
+11-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Good working conditions,,typical,group,51,121,2010-2024
+11-2021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement,,typical,career,53,101,2010-2024
+11-2022.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions,,typical,career,53,101,2010-2024
+11-2032.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,group,51,121,2010-2024
+11-2033.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,group,51,121,2010-2024
+11-3012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence,,typical,group,50,331,2010-2024
+11-3013.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,typical,group,50,331,2010-2024
+11-3013.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,group,50,331,2010-2024
+11-3021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;A supportive employer,,typical,career,46,63,2010-2024
+11-3031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence,,typical,career,44,131,2010-2024
+11-3031.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement,,typical,career,44,131,2010-2024
+11-3031.03,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Recognition,,typical,career,44,131,2010-2024
+11-3051.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions,,typical,career,59,34,2010-2024
+11-3051.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Achievement,,typical,career,59,34,2010-2024
+11-3051.02,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Recognition;Good working conditions,,typical,career,59,34,2010-2024
+11-3051.03,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Recognition,,typical,career,59,34,2010-2024
+11-3051.04,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Recognition,,typical,career,59,34,2010-2024
+11-3051.06,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Good working conditions;Achievement,,typical,career,59,34,2010-2024
+11-3061.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;A supportive employer,,typical,group,50,331,2010-2024
+11-3071.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence,,typical,group,50,331,2010-2024
+11-3071.04,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions,,typical,group,50,331,2010-2024
+11-3111.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Good working conditions,,typical,group,50,331,2010-2024
+11-3121.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Recognition,,typical,career,50,30,2010-2024
+11-3131.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Good working conditions,,typical,group,50,331,2010-2024
+11-9013.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement,,higher,career,64,50,2010-2024
+11-9021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence,,higher,career,62,96,2010-2024
+11-9031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,typical,career,56,103,2010-2024
+11-9032.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others,,typical,career,56,103,2010-2024
+11-9033.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Achievement,,typical,career,56,103,2010-2024
+11-9039.00,,,,,,,,,,,,,,,,typical,career,56,103,2010-2024
+11-9041.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Achievement,,higher,group,51,862,2010-2024
+11-9041.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,higher,group,51,862,2010-2024
+11-9051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,lower,career,24,72,2010-2024
+11-9071.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Working with others,,higher,group,51,862,2010-2024
+11-9072.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,higher,group,51,862,2010-2024
+11-9081.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence,,higher,group,51,862,2010-2024
+11-9111.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence,,typical,career,55,72,2010-2024
+11-9121.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Good working conditions,,higher,group,51,862,2010-2024
+11-9121.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions,,higher,group,51,862,2010-2024
+11-9121.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,higher,group,51,862,2010-2024
+11-9131.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,higher,group,51,862,2010-2024
+11-9141.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement,,typical,career,51,72,2010-2024
+11-9151.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence,,typical,career,56,43,2010-2024
+11-9161.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Working with others,,higher,group,51,862,2010-2024
+11-9171.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Achievement,,higher,group,51,862,2010-2024
+11-9179.00,,,,,,,,,,,,,,,,higher,group,51,862,2010-2024
+11-9179.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Working with others,,higher,group,51,862,2010-2024
+11-9179.02,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Working with others,,higher,group,51,862,2010-2024
+11-9199.00,,,,,,,,,,,,,,,,typical,career,50,313,2010-2024
+11-9199.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,typical,career,50,313,2010-2024
+11-9199.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;A supportive employer,,typical,career,50,313,2010-2024
+11-9199.08,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,typical,career,50,313,2010-2024
+11-9199.09,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Good working conditions,,typical,career,50,313,2010-2024
+11-9199.10,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,typical,career,50,313,2010-2024
+11-9199.11,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Working with others,,typical,career,50,313,2010-2024
+13-1011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,typical,group,49,455,2010-2024
+13-1021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions,,typical,group,49,455,2010-2024
+13-1022.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence,,typical,group,49,455,2010-2024
+13-1023.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence,,typical,group,49,455,2010-2024
+13-1031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Independence,,lower,career,28,38,2010-2024
+13-1032.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,lower,career,28,38,2010-2024
+13-1041.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence,,typical,career,59,30,2010-2024
+13-1041.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,typical,career,59,30,2010-2024
+13-1041.03,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,typical,career,59,30,2010-2024
+13-1041.04,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,career,59,30,2010-2024
+13-1041.06,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Achievement,,typical,career,59,30,2010-2024
+13-1041.07,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence,,typical,career,59,30,2010-2024
+13-1041.08,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence,,typical,career,59,30,2010-2024
+13-1051.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Working with others,,typical,group,49,455,2010-2024
+13-1071.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;A supportive employer,,typical,career,54,79,2010-2024
+13-1074.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,typical,career,54,79,2010-2024
+13-1075.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Working with others,,typical,career,54,79,2010-2024
+13-1081.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement,,typical,group,49,455,2010-2024
+13-1081.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Good working conditions,,typical,group,49,455,2010-2024
+13-1081.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,typical,group,49,455,2010-2024
+13-1082.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,group,49,455,2010-2024
+13-1111.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,typical,career,49,93,2010-2024
+13-1121.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence,,typical,group,49,455,2010-2024
+13-1131.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Working with others,,typical,group,49,455,2010-2024
+13-1141.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,49,455,2010-2024
+13-1151.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,typical,group,49,455,2010-2024
+13-1161.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,typical,career,46,32,2010-2024
+13-1161.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,typical,career,46,32,2010-2024
+13-1199.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,career,52,40,2010-2024
+13-1199.04,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,typical,career,52,40,2010-2024
+13-1199.05,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,typical,career,52,40,2010-2024
+13-1199.06,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement,,typical,career,52,40,2010-2024
+13-1199.07,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,career,52,40,2010-2024
+13-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,higher,career,56,179,2010-2024
+13-2022.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,higher,group,54,329,2010-2024
+13-2023.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;A supportive employer,,higher,group,54,329,2010-2024
+13-2031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;A supportive employer,,higher,group,54,329,2010-2024
+13-2041.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Recognition,,higher,group,54,329,2010-2024
+13-2051.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,higher,group,54,329,2010-2024
+13-2052.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement,,higher,career,69,35,2010-2024
+13-2053.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Working with others,,higher,group,54,329,2010-2024
+13-2054.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,higher,group,54,329,2010-2024
+13-2061.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Working with others,,higher,group,54,329,2010-2024
+13-2071.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,group,54,329,2010-2024
+13-2072.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence,,higher,group,54,329,2010-2024
+13-2081.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;A supportive employer,,higher,group,54,329,2010-2024
+13-2082.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence,,higher,group,54,329,2010-2024
+13-2099.00,,,,,,,,,,,,,,,,higher,group,54,329,2010-2024
+13-2099.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Recognition,,higher,group,54,329,2010-2024
+13-2099.04,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions,,higher,group,54,329,2010-2024
+15-1211.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Recognition,,typical,career,41,64,2010-2024
+15-1211.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,typical,career,41,64,2010-2024
+15-1212.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence,,typical,group,43,439,2010-2024
+15-1221.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Achievement,,typical,group,43,439,2010-2024
+15-1231.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;A supportive employer,,typical,career,42,59,2010-2024
+15-1232.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Good working conditions,,typical,career,42,59,2010-2024
+15-1241.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,typical,group,43,439,2010-2024
+15-1241.01,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;A supportive employer,,typical,group,43,439,2010-2024
+15-1242.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;A supportive employer,,typical,group,43,439,2010-2024
+15-1243.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,typical,group,43,439,2010-2024
+15-1243.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,typical,group,43,439,2010-2024
+15-1244.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Good working conditions;A supportive employer,,typical,group,43,439,2010-2024
+15-1251.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,lower,career,18,31,2010-2024
+15-1252.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,career,45,159,2010-2024
+15-1253.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement,,typical,career,45,159,2010-2024
+15-1254.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Good working conditions,,typical,group,43,439,2010-2024
+15-1255.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,group,43,439,2010-2024
+15-1255.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,typical,group,43,439,2010-2024
+15-1299.00,,,,,,,,,,,,,,,,typical,career,42,51,2010-2024
+15-1299.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement,,typical,career,42,51,2010-2024
+15-1299.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,typical,career,42,51,2010-2024
+15-1299.03,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;A supportive employer,,typical,career,42,51,2010-2024
+15-1299.04,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,career,42,51,2010-2024
+15-1299.05,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,career,42,51,2010-2024
+15-1299.06,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,career,42,51,2010-2024
+15-1299.07,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,career,42,51,2010-2024
+15-1299.08,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Recognition;Achievement,,typical,career,42,51,2010-2024
+15-1299.09,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,typical,career,42,51,2010-2024
+15-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement,,typical,group,46,30,2010-2024
+15-2021.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Recognition,,typical,group,46,30,2010-2024
+15-2031.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,typical,group,46,30,2010-2024
+15-2041.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Achievement,,typical,group,46,30,2010-2024
+15-2041.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,typical,group,46,30,2010-2024
+15-2051.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,group,46,30,2010-2024
+15-2051.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,typical,group,46,30,2010-2024
+15-2051.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;A supportive employer,,typical,group,46,30,2010-2024
+15-2099.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,group,46,30,2010-2024
+15-2099.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence,,typical,group,46,30,2010-2024
+17-1011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Recognition,,higher,career,71,34,2010-2024
+17-1012.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions,,higher,career,71,34,2010-2024
+17-1021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,higher,group,70,38,2010-2024
+17-1022.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence,,higher,group,70,38,2010-2024
+17-1022.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,higher,group,70,38,2010-2024
+17-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Recognition,,higher,group,56,206,2010-2024
+17-2021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence,,higher,group,56,206,2010-2024
+17-2031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions,,higher,group,56,206,2010-2024
+17-2041.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Good working conditions,,higher,group,56,206,2010-2024
+17-2051.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions,,typical,career,60,47,2010-2024
+17-2051.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Achievement,,typical,career,60,47,2010-2024
+17-2051.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,typical,career,60,47,2010-2024
+17-2061.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement,,higher,group,56,206,2010-2024
+17-2071.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,higher,group,56,206,2010-2024
+17-2072.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Good working conditions,,higher,group,56,206,2010-2024
+17-2072.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;A supportive employer,,higher,group,56,206,2010-2024
+17-2081.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Good working conditions,,higher,group,56,206,2010-2024
+17-2111.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;A supportive employer,,typical,career,62,30,2010-2024
+17-2111.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,typical,career,62,30,2010-2024
+17-2112.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Independence,,typical,career,62,30,2010-2024
+17-2112.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Good working conditions,,typical,career,62,30,2010-2024
+17-2112.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement,,typical,career,62,30,2010-2024
+17-2112.03,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;A supportive employer,,typical,career,62,30,2010-2024
+17-2121.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Recognition,,higher,group,56,206,2010-2024
+17-2131.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Good working conditions,,higher,group,56,206,2010-2024
+17-2141.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Achievement,,typical,career,55,34,2010-2024
+17-2141.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,typical,career,55,34,2010-2024
+17-2141.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,typical,career,55,34,2010-2024
+17-2151.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;A supportive employer,,higher,group,56,206,2010-2024
+17-2161.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Achievement,,higher,group,56,206,2010-2024
+17-2171.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence,,higher,group,56,206,2010-2024
+17-2199.00,,,,,,,,,,,,,,,,higher,group,56,206,2010-2024
+17-2199.03,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement,,higher,group,56,206,2010-2024
+17-2199.05,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Achievement,,higher,group,56,206,2010-2024
+17-2199.06,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Achievement,,higher,group,56,206,2010-2024
+17-2199.07,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,higher,group,56,206,2010-2024
+17-2199.08,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence,,higher,group,56,206,2010-2024
+17-2199.09,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Good working conditions,,higher,group,56,206,2010-2024
+17-2199.10,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,higher,group,56,206,2010-2024
+17-2199.11,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,higher,group,56,206,2010-2024
+17-3011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,45,64,2010-2024
+17-3012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,45,64,2010-2024
+17-3013.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,45,64,2010-2024
+17-3019.00,,,,,,,,,,,,,,,,typical,group,45,64,2010-2024
+17-3021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,career,48,51,2010-2024
+17-3022.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,career,48,51,2010-2024
+17-3023.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,career,48,51,2010-2024
+17-3024.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,career,48,51,2010-2024
+17-3024.01,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,career,48,51,2010-2024
+17-3025.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Good working conditions,,typical,career,48,51,2010-2024
+17-3026.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Achievement,,typical,career,48,51,2010-2024
+17-3026.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;A supportive employer,,typical,career,48,51,2010-2024
+17-3027.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,career,48,51,2010-2024
+17-3027.01,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Good working conditions,,typical,career,48,51,2010-2024
+17-3028.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,typical,career,48,51,2010-2024
+17-3029.00,,,,,,,,,,,,,,,,typical,career,48,51,2010-2024
+17-3029.01,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,career,48,51,2010-2024
+17-3029.08,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;A supportive employer,,typical,career,48,51,2010-2024
+17-3031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,45,64,2010-2024
+19-1011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement,,typical,group,46,56,2010-2024
+19-1012.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;A supportive employer,,typical,group,46,56,2010-2024
+19-1013.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,typical,group,46,56,2010-2024
+19-1021.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Good working conditions,,typical,group,46,56,2010-2024
+19-1022.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Achievement,,typical,group,46,56,2010-2024
+19-1023.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Recognition,,typical,group,46,56,2010-2024
+19-1029.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,,,typical,group,46,56,2010-2024
+19-1029.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Recognition,,typical,group,46,56,2010-2024
+19-1029.02,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Good working conditions,,typical,group,46,56,2010-2024
+19-1029.03,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement,,typical,group,46,56,2010-2024
+19-1029.04,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Recognition,,typical,group,46,56,2010-2024
+19-1031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Good working conditions,,typical,group,46,56,2010-2024
+19-1031.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence,,typical,group,46,56,2010-2024
+19-1031.03,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Good working conditions,,typical,group,46,56,2010-2024
+19-1032.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions,,typical,group,46,56,2010-2024
+19-1041.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Recognition,,typical,group,46,56,2010-2024
+19-1042.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement,,typical,group,46,56,2010-2024
+19-1099.00,,,,,,,,,,,,,,,,typical,group,46,56,2010-2024
+19-2011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Recognition,,typical,group,53,64,2010-2024
+19-2012.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Good working conditions,,typical,group,53,64,2010-2024
+19-2021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,typical,group,53,64,2010-2024
+19-2031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,typical,group,53,64,2010-2024
+19-2032.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Recognition,,typical,group,53,64,2010-2024
+19-2041.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Achievement,,typical,group,53,64,2010-2024
+19-2041.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,typical,group,53,64,2010-2024
+19-2041.02,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,typical,group,53,64,2010-2024
+19-2041.03,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,typical,group,53,64,2010-2024
+19-2042.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Recognition,,typical,group,53,64,2010-2024
+19-2043.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,typical,group,53,64,2010-2024
+19-2099.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,career,58,30,2010-2024
+19-2099.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Recognition,,typical,career,58,30,2010-2024
+19-3011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Independence,,typical,group,55,44,2010-2024
+19-3011.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,typical,group,55,44,2010-2024
+19-3022.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Recognition,,typical,group,55,44,2010-2024
+19-3032.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Working with others,,typical,group,55,44,2010-2024
+19-3033.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Independence,,typical,group,55,44,2010-2024
+19-3034.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Independence,,typical,group,55,44,2010-2024
+19-3039.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,,,typical,group,55,44,2010-2024
+19-3039.02,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,,,typical,group,55,44,2010-2024
+19-3039.03,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,,,typical,group,55,44,2010-2024
+19-3041.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,typical,group,55,44,2010-2024
+19-3051.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Good working conditions,,typical,group,55,44,2010-2024
+19-3091.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,typical,group,55,44,2010-2024
+19-3092.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement,,typical,group,55,44,2010-2024
+19-3093.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement,,typical,group,55,44,2010-2024
+19-3094.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Achievement,,typical,group,55,44,2010-2024
+19-3099.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,group,55,44,2010-2024
+19-3099.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,typical,group,55,44,2010-2024
+19-4012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,group,47,37,2010-2024
+19-4012.01,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Good working conditions;Independence,,typical,group,47,37,2010-2024
+19-4013.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,group,47,37,2010-2024
+19-4021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;A supportive employer,,typical,group,47,37,2010-2024
+19-4031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,group,47,37,2010-2024
+19-4042.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;A supportive employer,,typical,group,47,37,2010-2024
+19-4043.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Independence,,typical,group,47,37,2010-2024
+19-4044.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,typical,group,47,37,2010-2024
+19-4051.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,47,37,2010-2024
+19-4051.02,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,group,47,37,2010-2024
+19-4061.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions,,typical,group,47,37,2010-2024
+19-4071.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Good working conditions,,typical,group,47,37,2010-2024
+19-4092.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Recognition,,typical,group,47,37,2010-2024
+19-4099.00,,,,,,,,,,,,,,,,typical,group,47,37,2010-2024
+19-4099.01,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,47,37,2010-2024
+19-4099.03,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,47,37,2010-2024
+19-5011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Good working conditions,,,,,,
+19-5012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,,,,,
+21-1011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,typical,career,46,105,2010-2024
+21-1012.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,typical,career,46,105,2010-2024
+21-1013.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Independence,,typical,career,46,105,2010-2024
+21-1014.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,typical,career,46,105,2010-2024
+21-1015.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,typical,career,46,105,2010-2024
+21-1019.00,,,,,,,,,,,,,,,,typical,career,46,105,2010-2024
+21-1021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,typical,career,41,108,2010-2024
+21-1022.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,typical,career,41,108,2010-2024
+21-1023.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Working with others,,typical,career,41,108,2010-2024
+21-1029.00,,,,,,,,,,,,,,,,typical,career,41,108,2010-2024
+21-1091.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence,,typical,group,45,261,2010-2024
+21-1092.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,45,261,2010-2024
+21-1093.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,45,261,2010-2024
+21-1094.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,typical,group,45,261,2010-2024
+21-1099.00,,,,,,,,,,,,,,,,typical,group,45,261,2010-2024
+21-2011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,88,37,2010-2024
+21-2021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,group,90,50,2010-2024
+21-2099.00,,,,,,,,,,,,,,,,higher,group,90,50,2010-2024
+23-1011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Good working conditions,,typical,career,52,95,2010-2024
+23-1012.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Good working conditions,,typical,group,52,107,2010-2024
+23-1021.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement,,typical,group,52,107,2010-2024
+23-1022.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,typical,group,52,107,2010-2024
+23-1023.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others,,typical,group,52,107,2010-2024
+23-2011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Good working conditions,,typical,career,61,41,2010-2024
+23-2093.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,typical,career,41,32,2010-2024
+23-2099.00,,,,,,,,,,,,,,,,typical,career,41,32,2010-2024
+25-1011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,66,170,2010-2024
+25-1021.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,66,170,2010-2024
+25-1022.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,66,170,2010-2024
+25-1031.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,66,170,2010-2024
+25-1032.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement,,higher,career,66,170,2010-2024
+25-1041.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Recognition,,higher,career,66,170,2010-2024
+25-1042.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Recognition,,higher,career,66,170,2010-2024
+25-1043.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Achievement,,higher,career,66,170,2010-2024
+25-1051.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,66,170,2010-2024
+25-1052.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Good working conditions,,higher,career,66,170,2010-2024
+25-1053.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Recognition,,higher,career,66,170,2010-2024
+25-1054.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Good working conditions,,higher,career,66,170,2010-2024
+25-1061.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Good working conditions,,higher,career,66,170,2010-2024
+25-1062.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,66,170,2010-2024
+25-1063.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,66,170,2010-2024
+25-1064.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Recognition,,higher,career,66,170,2010-2024
+25-1065.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Recognition,,higher,career,66,170,2010-2024
+25-1066.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Recognition,,higher,career,66,170,2010-2024
+25-1067.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,66,170,2010-2024
+25-1069.00,,,,,,,,,,,,,,,,higher,career,66,170,2010-2024
+25-1071.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Recognition,,higher,career,66,170,2010-2024
+25-1072.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Good working conditions,,higher,career,66,170,2010-2024
+25-1081.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others,,higher,career,66,170,2010-2024
+25-1082.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,66,170,2010-2024
+25-1111.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Good working conditions,,higher,career,66,170,2010-2024
+25-1112.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Achievement,,higher,career,66,170,2010-2024
+25-1113.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,higher,career,66,170,2010-2024
+25-1121.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others,,higher,career,66,170,2010-2024
+25-1122.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,higher,career,66,170,2010-2024
+25-1123.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Good working conditions,,higher,career,66,170,2010-2024
+25-1124.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others,,higher,career,66,170,2010-2024
+25-1125.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,66,170,2010-2024
+25-1126.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,66,170,2010-2024
+25-1192.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,66,170,2010-2024
+25-1193.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,higher,career,66,170,2010-2024
+25-1194.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence,,higher,career,66,170,2010-2024
+25-1199.00,,,,,,,,,,,,,,,,higher,career,66,170,2010-2024
+25-2011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Achievement,,typical,career,48,86,2010-2024
+25-2012.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,typical,career,48,86,2010-2024
+25-2021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,career,62,310,2010-2024
+25-2022.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence,,higher,career,62,310,2010-2024
+25-2023.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,career,62,310,2010-2024
+25-2031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,career,69,150,2010-2024
+25-2032.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,career,69,150,2010-2024
+25-2051.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,career,64,42,2010-2024
+25-2055.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,higher,career,64,42,2010-2024
+25-2056.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,higher,career,64,42,2010-2024
+25-2057.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Good working conditions,,higher,career,64,42,2010-2024
+25-2058.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,career,64,42,2010-2024
+25-2059.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,higher,career,64,42,2010-2024
+25-2059.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,career,64,42,2010-2024
+25-3011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,career,65,97,2010-2024
+25-3021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence,,higher,career,65,97,2010-2024
+25-3031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,higher,career,65,97,2010-2024
+25-3041.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence,,higher,career,65,97,2010-2024
+25-3099.00,,,,,,,,,,,,,,,,higher,career,65,97,2010-2024
+25-4011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Achievement,,higher,group,68,44,2010-2024
+25-4012.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Achievement,,higher,group,68,44,2010-2024
+25-4013.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Working with others,,higher,group,68,44,2010-2024
+25-4022.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Good working conditions,,higher,group,68,44,2010-2024
+25-4031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,higher,group,68,44,2010-2024
+25-9021.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Independence,,typical,group,50,110,2010-2024
+25-9031.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others,,typical,group,50,110,2010-2024
+25-9042.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,typical,career,51,95,2010-2024
+25-9043.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,typical,career,51,95,2010-2024
+25-9044.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,typical,career,51,95,2010-2024
+25-9049.00,,,,,,,,,,,,,,,,typical,career,51,95,2010-2024
+25-9099.00,,,,,,,,,,,,,,,,typical,group,50,110,2010-2024
+27-1011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement,,typical,group,41,126,2010-2024
+27-1012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence,,typical,group,41,126,2010-2024
+27-1013.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence,,typical,group,41,126,2010-2024
+27-1014.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement,,typical,group,41,126,2010-2024
+27-1019.00,,,,,,,,,,,,,,,,typical,group,41,126,2010-2024
+27-1021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Working with others,,typical,career,43,97,2010-2024
+27-1022.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Good working conditions,,typical,career,43,97,2010-2024
+27-1023.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Independence,,typical,career,43,97,2010-2024
+27-1024.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,typical,career,43,97,2010-2024
+27-1025.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,typical,career,43,97,2010-2024
+27-1026.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence,,typical,career,43,97,2010-2024
+27-1027.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,typical,career,43,97,2010-2024
+27-1029.00,,,,,,,,,,,,,,,,typical,career,43,97,2010-2024
+27-2011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Achievement,,higher,group,63,87,2010-2024
+27-2012.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Recognition,,higher,group,63,87,2010-2024
+27-2012.03,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Achievement,,higher,group,63,87,2010-2024
+27-2012.04,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Working with others,,higher,group,63,87,2010-2024
+27-2012.05,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;A supportive employer,,higher,group,63,87,2010-2024
+27-2021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Recognition,,higher,group,63,87,2010-2024
+27-2022.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,higher,group,63,87,2010-2024
+27-2023.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Independence,,higher,group,63,87,2010-2024
+27-2031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Working with others,,higher,group,63,87,2010-2024
+27-2032.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence,,higher,group,63,87,2010-2024
+27-2041.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,higher,group,63,87,2010-2024
+27-2042.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,group,63,87,2010-2024
+27-2091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,,,higher,group,63,87,2010-2024
+27-2099.00,,,,,,,,,,,,,,,,higher,group,63,87,2010-2024
+27-3011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Recognition,,higher,group,58,106,2010-2024
+27-3023.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Recognition,,higher,group,58,106,2010-2024
+27-3031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,higher,group,58,106,2010-2024
+27-3041.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement,,higher,group,58,106,2010-2024
+27-3042.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence,,higher,group,58,106,2010-2024
+27-3043.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;A supportive employer,,higher,group,58,106,2010-2024
+27-3043.05,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,higher,group,58,106,2010-2024
+27-3091.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Good working conditions,,higher,group,58,106,2010-2024
+27-3092.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Achievement,,higher,group,58,106,2010-2024
+27-3099.00,,,,,,,,,,,,,,,,higher,group,58,106,2010-2024
+27-4011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,typical,group,61,42,2010-2024
+27-4012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Achievement,,typical,group,61,42,2010-2024
+27-4014.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Working with others,,typical,group,61,42,2010-2024
+27-4015.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,typical,group,61,42,2010-2024
+27-4021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Working with others,,typical,group,61,42,2010-2024
+27-4031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,61,42,2010-2024
+27-4032.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Recognition,,typical,group,61,42,2010-2024
+27-4099.00,,,,,,,,,,,,,,,,typical,group,61,42,2010-2024
+29-1011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others,,higher,group,56,592,2010-2024
+29-1021.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Achievement,,higher,group,56,592,2010-2024
+29-1022.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Recognition,,higher,group,56,592,2010-2024
+29-1023.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Recognition,,higher,group,56,592,2010-2024
+29-1024.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others,,higher,group,56,592,2010-2024
+29-1029.00,,,,,,,,,,,,,,,,higher,group,56,592,2010-2024
+29-1031.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Independence,,higher,group,56,592,2010-2024
+29-1041.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Recognition,,higher,group,56,592,2010-2024
+29-1051.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;A supportive employer,,higher,group,56,592,2010-2024
+29-1071.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Good working conditions,,higher,group,56,592,2010-2024
+29-1071.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,A supportive employer;Working with others,,higher,group,56,592,2010-2024
+29-1081.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,group,56,592,2010-2024
+29-1122.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,higher,group,56,592,2010-2024
+29-1122.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,higher,group,56,592,2010-2024
+29-1123.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Recognition,,higher,group,56,592,2010-2024
+29-1124.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,higher,group,56,592,2010-2024
+29-1125.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,group,56,592,2010-2024
+29-1126.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,higher,group,56,592,2010-2024
+29-1127.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,higher,group,56,592,2010-2024
+29-1128.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,group,56,592,2010-2024
+29-1129.00,,,,,,,,,,,,,,,,higher,group,56,592,2010-2024
+29-1129.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,higher,group,56,592,2010-2024
+29-1129.02,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,group,56,592,2010-2024
+29-1131.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,group,56,592,2010-2024
+29-1141.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;A supportive employer,,higher,career,55,298,2010-2024
+29-1141.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement,,higher,career,55,298,2010-2024
+29-1141.02,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Good working conditions,,higher,career,55,298,2010-2024
+29-1141.03,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;A supportive employer,,higher,career,55,298,2010-2024
+29-1141.04,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,A supportive employer;Achievement,,higher,career,55,298,2010-2024
+29-1151.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,A supportive employer;Working with others,,higher,group,56,592,2010-2024
+29-1161.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,higher,group,56,592,2010-2024
+29-1171.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,higher,group,56,592,2010-2024
+29-1181.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,higher,group,56,592,2010-2024
+29-1211.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,60,73,2010-2024
+29-1212.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,,,higher,career,60,73,2010-2024
+29-1213.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Recognition,,higher,career,60,73,2010-2024
+29-1214.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,,,higher,career,60,73,2010-2024
+29-1215.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Recognition,,higher,career,60,73,2010-2024
+29-1216.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement,,higher,career,60,73,2010-2024
+29-1217.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement,,higher,career,60,73,2010-2024
+29-1218.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement,,higher,career,60,73,2010-2024
+29-1221.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement,,higher,career,60,73,2010-2024
+29-1222.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,60,73,2010-2024
+29-1223.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement,,higher,career,60,73,2010-2024
+29-1224.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Recognition,,higher,career,60,73,2010-2024
+29-1229.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,,,higher,career,60,73,2010-2024
+29-1229.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Independence,,higher,career,60,73,2010-2024
+29-1229.02,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Recognition,,higher,career,60,73,2010-2024
+29-1229.03,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement,,higher,career,60,73,2010-2024
+29-1229.04,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement,,higher,career,60,73,2010-2024
+29-1229.05,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement,,higher,career,60,73,2010-2024
+29-1229.06,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement,,higher,career,60,73,2010-2024
+29-1241.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,career,60,73,2010-2024
+29-1242.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,,,higher,career,60,73,2010-2024
+29-1243.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,,,higher,career,60,73,2010-2024
+29-1249.00,,,,,,,,,,,,,,,,higher,career,60,73,2010-2024
+29-1291.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence,,higher,group,56,592,2010-2024
+29-1292.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,higher,group,56,592,2010-2024
+29-1299.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,,,higher,group,56,592,2010-2024
+29-1299.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,higher,group,56,592,2010-2024
+29-1299.02,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Good working conditions,,higher,group,56,592,2010-2024
+29-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Independence,,higher,career,63,42,2010-2024
+29-2011.01,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence,,higher,career,63,42,2010-2024
+29-2011.02,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Recognition,,higher,career,63,42,2010-2024
+29-2011.04,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,higher,career,63,42,2010-2024
+29-2012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,higher,career,63,42,2010-2024
+29-2012.01,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,higher,career,63,42,2010-2024
+29-2031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,career,37,41,2010-2024
+29-2032.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,career,37,41,2010-2024
+29-2033.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,career,37,41,2010-2024
+29-2034.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,career,37,41,2010-2024
+29-2035.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Good working conditions,,typical,career,37,41,2010-2024
+29-2036.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,typical,career,37,41,2010-2024
+29-2042.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,typical,group,50,268,2010-2024
+29-2043.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,typical,group,50,268,2010-2024
+29-2051.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,career,47,73,2010-2024
+29-2052.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,career,47,73,2010-2024
+29-2053.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,career,47,73,2010-2024
+29-2055.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,career,47,73,2010-2024
+29-2056.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,career,47,73,2010-2024
+29-2057.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,career,47,73,2010-2024
+29-2061.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,higher,career,61,58,2010-2024
+29-2072.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,typical,group,50,268,2010-2024
+29-2081.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Working with others,,typical,group,50,268,2010-2024
+29-2091.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others,,typical,group,50,268,2010-2024
+29-2092.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Good working conditions,,typical,group,50,268,2010-2024
+29-2099.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,typical,group,50,268,2010-2024
+29-2099.01,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,group,50,268,2010-2024
+29-2099.05,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Working with others,,typical,group,50,268,2010-2024
+29-2099.08,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Achievement,,typical,group,50,268,2010-2024
+29-9021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,,,,,
+29-9091.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Working with others,,,,,,
+29-9092.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Recognition,,,,,,
+29-9093.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Achievement,,,,,,
+29-9099.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,,,,,,,
+29-9099.01,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,,,,,
+31-1121.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,career,42,329,2010-2024
+31-1122.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Achievement,,typical,career,53,155,2010-2024
+31-1131.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,career,42,329,2010-2024
+31-1132.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,career,42,329,2010-2024
+31-1133.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,career,42,329,2010-2024
+31-2011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Achievement,,,,,,
+31-2012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+31-2021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Good working conditions,,,,,,
+31-2022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Achievement,,,,,,
+31-9011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence,,typical,group,47,166,2010-2024
+31-9091.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,career,53,40,2010-2024
+31-9092.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,career,38,48,2010-2024
+31-9093.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,47,166,2010-2024
+31-9094.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,group,47,166,2010-2024
+31-9095.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,47,166,2010-2024
+31-9096.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,47,166,2010-2024
+31-9097.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Achievement,,typical,group,47,166,2010-2024
+31-9099.00,,,,,,,,,,,,,,,,typical,group,47,166,2010-2024
+31-9099.01,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,group,47,166,2010-2024
+31-9099.02,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,47,166,2010-2024
+33-1011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,,,,,
+33-1012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Recognition,,,,,,
+33-1021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,,,,,
+33-1091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,,,,,,,
+33-1099.00,,,,,,,,,,,,,,,,,,,,
+33-2011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,higher,group,76,30,2010-2024
+33-2021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence,,higher,group,76,30,2010-2024
+33-2022.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence,,higher,group,76,30,2010-2024
+33-3011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,career,40,30,2010-2024
+33-3012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,career,40,30,2010-2024
+33-3021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Good working conditions;Achievement,,typical,group,52,127,2010-2024
+33-3021.02,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,group,52,127,2010-2024
+33-3021.06,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,typical,group,52,127,2010-2024
+33-3031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,typical,group,52,127,2010-2024
+33-3041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,52,127,2010-2024
+33-3051.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence,,typical,career,56,81,2010-2024
+33-3051.04,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,career,56,81,2010-2024
+33-3052.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,typical,group,52,127,2010-2024
+33-9011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Working with others,,typical,group,39,107,2010-2024
+33-9021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence,,typical,group,39,107,2010-2024
+33-9031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,typical,career,41,81,2010-2024
+33-9032.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,career,41,81,2010-2024
+33-9091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,typical,group,39,107,2010-2024
+33-9092.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,39,107,2010-2024
+33-9093.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,39,107,2010-2024
+33-9094.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,,,typical,group,39,107,2010-2024
+33-9099.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,,,typical,group,39,107,2010-2024
+33-9099.02,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Good working conditions,,typical,group,39,107,2010-2024
+35-1011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Recognition,,typical,career,47,56,2010-2024
+35-1012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,lower,career,18,68,2010-2024
+35-2011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,career,33,195,2010-2024
+35-2012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,career,33,195,2010-2024
+35-2013.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Achievement,,lower,career,33,195,2010-2024
+35-2014.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,career,33,195,2010-2024
+35-2015.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,lower,career,33,195,2010-2024
+35-2019.00,,,,,,,,,,,,,,,,lower,career,33,195,2010-2024
+35-2021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,career,24,87,2010-2024
+35-3011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,typical,career,47,55,2010-2024
+35-3023.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,career,26,96,2010-2024
+35-3023.01,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,career,26,96,2010-2024
+35-3031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,career,28,198,2010-2024
+35-3041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,31,368,2010-2024
+35-9011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,group,30,59,2010-2024
+35-9021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,group,30,59,2010-2024
+35-9031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,group,30,59,2010-2024
+35-9099.00,,,,,,,,,,,,,,,,lower,group,30,59,2010-2024
+37-1011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,typical,career,43,32,2010-2024
+37-1012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Working with others,,typical,group,50,54,2010-2024
+37-2011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,career,41,278,2010-2024
+37-2012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,career,37,222,2010-2024
+37-2019.00,,,,,,,,,,,,,,,,typical,career,41,278,2010-2024
+37-2021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,lower,group,40,509,2010-2024
+37-3011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Good working conditions,,lower,career,36,120,2010-2024
+37-3012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,lower,career,36,120,2010-2024
+37-3013.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,career,36,120,2010-2024
+37-3019.00,,,,,,,,,,,,,,,,lower,career,36,120,2010-2024
+39-1013.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,,,,,
+39-1014.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,,,,,,,
+39-1022.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence,,,,,,
+39-2011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Working with others,,,,,,
+39-2021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,,,,,
+39-3011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+39-3012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+39-3019.00,,,,,,,,,,,,,,,,,,,,
+39-3021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Achievement,,,,,,
+39-3031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,,,,,
+39-3091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,,,,,
+39-3092.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,,,,,
+39-3093.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,,,,,
+39-3099.00,,,,,,,,,,,,,,,,,,,,
+39-4011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,,,,,
+39-4012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,,,,,,,
+39-4021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,,,,,
+39-4031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence,,,,,,
+39-5011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Achievement,,higher,group,67,126,2010-2024
+39-5012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence,,higher,career,75,90,2010-2024
+39-5091.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Good working conditions,,higher,group,67,126,2010-2024
+39-5092.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,higher,group,67,126,2010-2024
+39-5093.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,higher,group,67,126,2010-2024
+39-5094.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Working with others,,higher,group,67,126,2010-2024
+39-6011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,,,,,
+39-6012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,,,,,
+39-7011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,,,,,
+39-7012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Working with others,,,,,,
+39-9011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,typical,career,53,151,2010-2024
+39-9011.01,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,typical,career,53,151,2010-2024
+39-9031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Achievement,,higher,career,79,47,2010-2024
+39-9032.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence,,higher,career,79,47,2010-2024
+39-9041.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Independence,,higher,group,59,208,2010-2024
+39-9099.00,,,,,,,,,,,,,,,,higher,group,59,208,2010-2024
+41-1011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Working with others,,typical,career,45,269,2010-2024
+41-1012.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions,,typical,career,41,82,2010-2024
+41-2011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,career,28,237,2010-2024
+41-2012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,career,28,237,2010-2024
+41-2021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,group,31,581,2010-2024
+41-2022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,lower,group,31,581,2010-2024
+41-2031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,career,33,317,2010-2024
+41-3011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Good working conditions,,typical,group,49,176,2010-2024
+41-3021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Working with others,,typical,career,57,71,2010-2024
+41-3031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement,,typical,group,49,176,2010-2024
+41-3041.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;Recognition,,typical,group,49,176,2010-2024
+41-3091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,,,typical,career,43,53,2010-2024
+41-4011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions,,typical,career,38,111,2010-2024
+41-4011.07,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence,,typical,career,38,111,2010-2024
+41-4012.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Good working conditions,,typical,career,38,111,2010-2024
+41-9011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,typical,group,45,176,2010-2024
+41-9012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Recognition,,typical,group,45,176,2010-2024
+41-9021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Achievement,,typical,career,45,100,2010-2024
+41-9022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Independence,,typical,career,45,100,2010-2024
+41-9031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Good working conditions,,typical,group,45,176,2010-2024
+41-9041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,45,176,2010-2024
+41-9091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Achievement,,typical,group,45,176,2010-2024
+41-9099.00,,,,,,,,,,,,,,,,typical,career,48,43,2010-2024
+43-1011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,career,44,164,2010-2024
+43-2011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,,,,,
+43-2021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,,,,,
+43-2099.00,,,,,,,,,,,,,,,,,,,,
+43-3011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,49,246,2010-2024
+43-3021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,career,41,47,2010-2024
+43-3031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,career,53,112,2010-2024
+43-3041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,49,246,2010-2024
+43-3051.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,group,49,246,2010-2024
+43-3061.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Working with others,,typical,group,49,246,2010-2024
+43-3071.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,career,40,37,2010-2024
+43-3099.00,,,,,,,,,,,,,,,,typical,group,49,246,2010-2024
+43-4011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,group,43,570,2010-2024
+43-4021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,typical,group,43,570,2010-2024
+43-4031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,typical,group,43,570,2010-2024
+43-4041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,43,570,2010-2024
+43-4051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,career,40,298,2010-2024
+43-4061.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,group,43,570,2010-2024
+43-4071.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,43,570,2010-2024
+43-4081.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,43,570,2010-2024
+43-4111.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,group,43,570,2010-2024
+43-4121.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,43,570,2010-2024
+43-4131.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,group,43,570,2010-2024
+43-4141.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,group,43,570,2010-2024
+43-4151.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,group,43,570,2010-2024
+43-4161.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,group,43,570,2010-2024
+43-4171.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,career,40,122,2010-2024
+43-4181.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,typical,group,43,570,2010-2024
+43-4199.00,,,,,,,,,,,,,,,,typical,group,43,570,2010-2024
+43-5011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,46,240,2010-2024
+43-5011.01,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,46,240,2010-2024
+43-5021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,career,20,65,2010-2024
+43-5031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,higher,career,71,31,2010-2024
+43-5032.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,higher,career,71,31,2010-2024
+43-5041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Good working conditions;Independence,,typical,group,46,240,2010-2024
+43-5051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,46,240,2010-2024
+43-5052.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,career,43,37,2010-2024
+43-5053.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,46,240,2010-2024
+43-5061.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,higher,career,69,31,2010-2024
+43-5071.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,career,47,46,2010-2024
+43-5111.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,46,240,2010-2024
+43-6011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Working with others;A supportive employer,,typical,career,51,284,2010-2024
+43-6012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,career,51,284,2010-2024
+43-6013.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,career,51,284,2010-2024
+43-6014.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,career,51,284,2010-2024
+43-9021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,47,319,2010-2024
+43-9022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,47,319,2010-2024
+43-9031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;A supportive employer,,typical,group,47,319,2010-2024
+43-9041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,career,53,45,2010-2024
+43-9051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,47,319,2010-2024
+43-9061.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,career,51,152,2010-2024
+43-9071.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,47,319,2010-2024
+43-9081.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Recognition,,typical,group,47,319,2010-2024
+43-9111.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,47,319,2010-2024
+43-9199.00,,,,,,,,,,,,,,,,typical,career,49,77,2010-2024
+45-1011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,,,,,
+45-2011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Independence,,typical,group,55,72,2010-2024
+45-2021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Good working conditions,,typical,group,55,72,2010-2024
+45-2041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,55,72,2010-2024
+45-2091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,career,53,61,2010-2024
+45-2092.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,career,53,61,2010-2024
+45-2093.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,career,53,61,2010-2024
+45-2099.00,,,,,,,,,,,,,,,,typical,career,53,61,2010-2024
+45-3031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Working with others,,,,,,
+45-4011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Working with others,,,,,,
+45-4021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,,,,,
+45-4022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,,,,,
+45-4023.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,,,,,
+45-4029.00,,,,,,,,,,,,,,,,,,,,
+47-1011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Working with others,,higher,career,67,57,2010-2024
+47-1011.03,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence,,higher,career,67,57,2010-2024
+47-2011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,higher,group,54,584,2010-2024
+47-2021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,higher,group,54,584,2010-2024
+47-2022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,higher,group,54,584,2010-2024
+47-2031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,career,55,107,2010-2024
+47-2041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,higher,group,54,584,2010-2024
+47-2042.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,higher,group,54,584,2010-2024
+47-2043.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,higher,group,54,584,2010-2024
+47-2044.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,higher,group,54,584,2010-2024
+47-2051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,higher,group,54,584,2010-2024
+47-2053.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,higher,group,54,584,2010-2024
+47-2061.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,career,51,183,2010-2024
+47-2071.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,higher,group,54,584,2010-2024
+47-2072.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,higher,group,54,584,2010-2024
+47-2073.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,career,61,38,2010-2024
+47-2081.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,higher,group,54,584,2010-2024
+47-2082.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,higher,group,54,584,2010-2024
+47-2111.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,typical,career,58,62,2010-2024
+47-2121.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Good working conditions;Working with others,,higher,group,54,584,2010-2024
+47-2131.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,higher,group,54,584,2010-2024
+47-2132.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,higher,group,54,584,2010-2024
+47-2141.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,career,43,46,2010-2024
+47-2142.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,higher,group,54,584,2010-2024
+47-2151.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,career,57,48,2010-2024
+47-2152.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Working with others,,typical,career,57,48,2010-2024
+47-2152.04,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Achievement,,typical,career,57,48,2010-2024
+47-2161.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Working with others,,higher,group,54,584,2010-2024
+47-2171.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,higher,group,54,584,2010-2024
+47-2181.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,higher,group,54,584,2010-2024
+47-2211.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,higher,group,54,584,2010-2024
+47-2221.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,higher,group,54,584,2010-2024
+47-2231.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;A supportive employer,,higher,group,54,584,2010-2024
+47-3011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+47-3012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,,,,,
+47-3013.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+47-3014.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+47-3015.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+47-3016.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,,,,,
+47-3019.00,,,,,,,,,,,,,,,,,,,,
+47-4011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,54,35,2010-2024
+47-4011.01,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,typical,group,54,35,2010-2024
+47-4021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,54,35,2010-2024
+47-4031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,54,35,2010-2024
+47-4041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,group,54,35,2010-2024
+47-4051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,54,35,2010-2024
+47-4061.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,54,35,2010-2024
+47-4071.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,54,35,2010-2024
+47-4091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,54,35,2010-2024
+47-4099.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,,,typical,group,54,35,2010-2024
+47-4099.03,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,54,35,2010-2024
+47-5011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+47-5012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+47-5013.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+47-5022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,,,,,
+47-5023.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,,,,,
+47-5032.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,,,,,
+47-5041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+47-5043.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+47-5044.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,,,,,
+47-5049.00,,,,,,,,,,,,,,,,,,,,
+47-5051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+47-5071.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+47-5081.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,,,,,
+47-5099.00,,,,,,,,,,,,,,,,,,,,
+49-1011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Good working conditions,,,,,,
+49-2011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,group,55,55,2010-2024
+49-2021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;A supportive employer,,typical,group,55,55,2010-2024
+49-2022.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,55,55,2010-2024
+49-2091.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,group,55,55,2010-2024
+49-2092.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,group,55,55,2010-2024
+49-2093.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,55,55,2010-2024
+49-2094.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,55,55,2010-2024
+49-2095.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,55,55,2010-2024
+49-2096.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,55,55,2010-2024
+49-2097.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,group,55,55,2010-2024
+49-2098.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,group,55,55,2010-2024
+49-3011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,42,177,2010-2024
+49-3021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,42,177,2010-2024
+49-3022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,42,177,2010-2024
+49-3023.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,typical,career,44,80,2010-2024
+49-3031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,group,42,177,2010-2024
+49-3041.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,42,177,2010-2024
+49-3042.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,42,177,2010-2024
+49-3043.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,42,177,2010-2024
+49-3051.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,42,177,2010-2024
+49-3052.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,typical,group,42,177,2010-2024
+49-3053.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,typical,group,42,177,2010-2024
+49-3091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Achievement,,typical,group,42,177,2010-2024
+49-3092.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,group,42,177,2010-2024
+49-3093.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,42,177,2010-2024
+49-9011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,typical,group,50,150,2010-2024
+49-9012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,50,150,2010-2024
+49-9021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,career,46,33,2010-2024
+49-9031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,typical,group,50,150,2010-2024
+49-9041.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,50,150,2010-2024
+49-9043.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,50,150,2010-2024
+49-9044.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,group,50,150,2010-2024
+49-9045.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,group,50,150,2010-2024
+49-9051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,group,50,150,2010-2024
+49-9052.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,50,150,2010-2024
+49-9061.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Achievement,,typical,group,50,150,2010-2024
+49-9062.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,50,150,2010-2024
+49-9063.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence,,typical,group,50,150,2010-2024
+49-9064.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;Good working conditions,,typical,group,50,150,2010-2024
+49-9069.00,,,,,,,,,,,,,,,,typical,group,50,150,2010-2024
+49-9071.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,career,54,30,2010-2024
+49-9081.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Achievement,,typical,group,50,150,2010-2024
+49-9091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Working with others,,typical,group,50,150,2010-2024
+49-9092.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,50,150,2010-2024
+49-9094.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Good working conditions,,typical,group,50,150,2010-2024
+49-9095.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,50,150,2010-2024
+49-9096.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,50,150,2010-2024
+49-9097.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,50,150,2010-2024
+49-9098.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,50,150,2010-2024
+49-9099.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,,,typical,group,50,150,2010-2024
+49-9099.01,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;A supportive employer,,typical,group,50,150,2010-2024
+51-1011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,typical,career,51,54,2010-2024
+51-2011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,33,103,2010-2024
+51-2021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,lower,group,33,103,2010-2024
+51-2022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,33,103,2010-2024
+51-2023.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,33,103,2010-2024
+51-2031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,33,103,2010-2024
+51-2041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,lower,group,33,103,2010-2024
+51-2051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,career,29,80,2010-2024
+51-2061.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,lower,career,29,80,2010-2024
+51-2092.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,career,29,80,2010-2024
+51-2099.00,,,,,,,,,,,,,,,,lower,career,29,80,2010-2024
+51-3011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Independence,,lower,group,28,70,2010-2024
+51-3021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,lower,group,28,70,2010-2024
+51-3022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,28,70,2010-2024
+51-3023.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,28,70,2010-2024
+51-3091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,28,70,2010-2024
+51-3092.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,28,70,2010-2024
+51-3093.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,28,70,2010-2024
+51-3099.00,,,,,,,,,,,,,,,,lower,group,28,70,2010-2024
+51-4021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,39,134,2010-2024
+51-4022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,39,134,2010-2024
+51-4023.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,39,134,2010-2024
+51-4031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,39,134,2010-2024
+51-4032.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,39,134,2010-2024
+51-4033.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,group,39,134,2010-2024
+51-4034.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Achievement,,typical,group,39,134,2010-2024
+51-4035.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,39,134,2010-2024
+51-4041.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,39,134,2010-2024
+51-4051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,group,39,134,2010-2024
+51-4052.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,39,134,2010-2024
+51-4061.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,39,134,2010-2024
+51-4062.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,39,134,2010-2024
+51-4071.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,group,39,134,2010-2024
+51-4072.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,39,134,2010-2024
+51-4081.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,39,134,2010-2024
+51-4111.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,39,134,2010-2024
+51-4121.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,typical,career,48,48,2010-2024
+51-4122.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,career,48,48,2010-2024
+51-4191.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,39,134,2010-2024
+51-4192.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,39,134,2010-2024
+51-4193.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,39,134,2010-2024
+51-4194.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,group,39,134,2010-2024
+51-4199.00,,,,,,,,,,,,,,,,typical,group,39,134,2010-2024
+51-5111.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,,,,,
+51-5112.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Achievement,,,,,,
+51-5113.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,,,,,
+51-6011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,50,70,2010-2024
+51-6021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,50,70,2010-2024
+51-6031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,50,70,2010-2024
+51-6041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Achievement,,typical,group,50,70,2010-2024
+51-6042.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,50,70,2010-2024
+51-6051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,typical,group,50,70,2010-2024
+51-6052.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Independence,,typical,group,50,70,2010-2024
+51-6061.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,50,70,2010-2024
+51-6062.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,50,70,2010-2024
+51-6063.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,50,70,2010-2024
+51-6064.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,50,70,2010-2024
+51-6091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,50,70,2010-2024
+51-6092.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,group,50,70,2010-2024
+51-6093.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,50,70,2010-2024
+51-6099.00,,,,,,,,,,,,,,,,typical,group,50,70,2010-2024
+51-7011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,,,,,
+51-7021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+51-7031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,,,,,
+51-7032.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+51-7041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,,,,,
+51-7042.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,,,,,
+51-7099.00,,,,,,,,,,,,,,,,,,,,
+51-8011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,59,32,2010-2024
+51-8012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,59,32,2010-2024
+51-8013.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,group,59,32,2010-2024
+51-8013.03,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Good working conditions;A supportive employer,,typical,group,59,32,2010-2024
+51-8013.04,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Good working conditions;Achievement,,typical,group,59,32,2010-2024
+51-8021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others,,typical,group,59,32,2010-2024
+51-8031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,group,59,32,2010-2024
+51-8091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,59,32,2010-2024
+51-8092.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,group,59,32,2010-2024
+51-8093.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,59,32,2010-2024
+51-8099.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,,,typical,group,59,32,2010-2024
+51-8099.01,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,59,32,2010-2024
+51-9011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,lower,group,36,342,2010-2024
+51-9012.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,lower,group,36,342,2010-2024
+51-9021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,36,342,2010-2024
+51-9022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,36,342,2010-2024
+51-9023.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,36,342,2010-2024
+51-9031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,36,342,2010-2024
+51-9032.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,lower,group,36,342,2010-2024
+51-9041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,lower,group,36,342,2010-2024
+51-9051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,lower,group,36,342,2010-2024
+51-9061.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,career,44,72,2010-2024
+51-9071.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Good working conditions;Achievement,,lower,group,36,342,2010-2024
+51-9071.06,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,lower,group,36,342,2010-2024
+51-9081.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,lower,group,36,342,2010-2024
+51-9082.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,group,36,342,2010-2024
+51-9083.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,lower,group,36,342,2010-2024
+51-9111.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,career,31,37,2010-2024
+51-9123.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Recognition,,lower,group,36,342,2010-2024
+51-9124.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,36,342,2010-2024
+51-9141.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,36,342,2010-2024
+51-9151.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,lower,group,36,342,2010-2024
+51-9161.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,lower,group,36,342,2010-2024
+51-9162.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,lower,group,36,342,2010-2024
+51-9191.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,36,342,2010-2024
+51-9192.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,group,36,342,2010-2024
+51-9193.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,lower,group,36,342,2010-2024
+51-9194.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,lower,group,36,342,2010-2024
+51-9195.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,36,342,2010-2024
+51-9195.03,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Achievement,,lower,group,36,342,2010-2024
+51-9195.04,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,36,342,2010-2024
+51-9195.05,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Working with others,,lower,group,36,342,2010-2024
+51-9196.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,36,342,2010-2024
+51-9197.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,36,342,2010-2024
+51-9198.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,36,342,2010-2024
+51-9199.00,,,,,,,,,,,,,,,,lower,career,30,144,2010-2024
+53-1041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,,,,,
+53-1042.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,,,,,
+53-1042.01,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Recognition,,,,,,
+53-1043.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,,,,,
+53-1044.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,,,,,
+53-1049.00,,,,,,,,,,,,,,,,,,,,
+53-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;A supportive employer,,typical,group,63,33,2010-2024
+53-2012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,63,33,2010-2024
+53-2021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions,,typical,group,63,33,2010-2024
+53-2022.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,typical,group,63,33,2010-2024
+53-2031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,63,33,2010-2024
+53-3011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,typical,group,45,396,2010-2024
+53-3031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,career,45,284,2010-2024
+53-3032.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,career,45,284,2010-2024
+53-3033.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,typical,career,45,284,2010-2024
+53-3051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,,,typical,career,54,60,2010-2024
+53-3052.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,typical,career,54,60,2010-2024
+53-3053.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,,,typical,career,38,47,2010-2024
+53-3054.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,,,typical,career,38,47,2010-2024
+53-3099.00,,,,,,,,,,,,,,,,typical,group,45,396,2010-2024
+53-4011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,,,,,
+53-4013.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+53-4022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+53-4031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,,,,,
+53-4041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+53-4099.00,,,,,,,,,,,,,,,,,,,,
+53-5011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Achievement,,,,,,
+53-5021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,,,,,
+53-5022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,,,,,
+53-5031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,,,,,
+53-6011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+53-6021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;Independence,,,,,,
+53-6031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,,,,,
+53-6032.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,,,,,,,
+53-6041.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,,,,,
+53-6051.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,A supportive employer;Good working conditions,,,,,,
+53-6051.01,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer,,,,,,
+53-6051.07,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,,,,,
+53-6061.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,,,,,
+53-6099.00,,,,,,,,,,,,,,,,,,,,
+53-7011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,28,514,2010-2024
+53-7021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,lower,group,28,514,2010-2024
+53-7031.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,28,514,2010-2024
+53-7041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,lower,group,28,514,2010-2024
+53-7051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,career,22,47,2010-2024
+53-7061.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,career,25,38,2010-2024
+53-7062.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,career,29,216,2010-2024
+53-7062.04,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions,,lower,career,29,216,2010-2024
+53-7063.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,28,514,2010-2024
+53-7064.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,career,28,48,2010-2024
+53-7065.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer,,lower,career,29,125,2010-2024
+53-7071.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,lower,group,28,514,2010-2024
+53-7072.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,lower,group,28,514,2010-2024
+53-7073.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,28,514,2010-2024
+53-7081.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,28,514,2010-2024
+53-7121.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence,,lower,group,28,514,2010-2024
+53-7199.00,,,,,,,,,,,,,,,,lower,group,28,514,2010-2024
+55-1011.00,,,,,,,,,,,,,,,,,,,,
+55-1012.00,,,,,,,,,,,,,,,,,,,,
+55-1013.00,,,,,,,,,,,,,,,,,,,,
+55-1014.00,,,,,,,,,,,,,,,,,,,,
+55-1015.00,,,,,,,,,,,,,,,,,,,,
+55-1016.00,,,,,,,,,,,,,,,,,,,,
+55-1017.00,,,,,,,,,,,,,,,,,,,,
+55-1019.00,,,,,,,,,,,,,,,,,,,,
+55-2011.00,,,,,,,,,,,,,,,,,,,,
+55-2012.00,,,,,,,,,,,,,,,,,,,,
+55-2013.00,,,,,,,,,,,,,,,,,,,,
+55-3011.00,,,,,,,,,,,,,,,,,,,,
+55-3012.00,,,,,,,,,,,,,,,,,,,,
+55-3013.00,,,,,,,,,,,,,,,,,,,,
+55-3014.00,,,,,,,,,,,,,,,,,,,,
+55-3015.00,,,,,,,,,,,,,,,,,,,,
+55-3016.00,,,,,,,,,,,,,,,,,,,,
+55-3018.00,,,,,,,,,,,,,,,,,,,,
+55-3019.00,,,,,,,,,,,,,,,,,,,,
