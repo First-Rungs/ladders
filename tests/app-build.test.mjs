@@ -8,11 +8,12 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { mkTmp } from './tmpdir.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const publish = JSON.parse(fs.readFileSync(path.join(ROOT, 'site', 'app.json'), 'utf8')).publish === true;
 const build = (env) => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-app-'));
+  const dir = mkTmp('fr-app-');
   execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, FR_SITE_OUT: dir, PLAUSIBLE_SCRIPT_ID: 'testID_123', VERCEL_ENV: env }, stdio: 'pipe' });
   return dir;
 };
