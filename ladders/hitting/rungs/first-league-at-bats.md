@@ -14,7 +14,7 @@ can_dos:
   mentor_check: "Watch at-bats in a league game."
 - id: hitting-3-hands-2
   facet: hands
-  text: "Can wait in the on-deck spot the league uses, helmet on, and step into the box only when the umpire or coach is ready."
+  text: "Can wait where the league's rules place the next batter (an on-deck spot, or the dugout in leagues that allow no on-deck batter), helmet on, and step into the box only when the umpire or coach is ready."
   mentor_check: "Watch the learner's routine before an at-bat in a game."
 - id: hitting-3-heart-1
   facet: heart
@@ -58,13 +58,13 @@ ways_to_learn:
 The learner bats in a first season of league games against coach pitch or machine pitch. The learner knows the count, puts the ball in play, runs hard through first base and handles an out calmly.
 
 ## What it looks like
-In a machine-pitch game the learner waits in the on-deck spot with a helmet on, steps in when the umpire nods, hits a ground ball to shortstop, drops the bat and runs through first base. After a strikeout in the next inning the learner hangs up the helmet and cheers the next batter.
+In a machine-pitch game the learner waits in the dugout with a helmet on until it is the learner's turn, steps in when the umpire nods, hits a ground ball to shortstop, drops the bat and runs through first base. After a strikeout in the next inning the learner hangs up the helmet and cheers the next batter.
 
 ## Evidence
 A coach's note on several league games (mentor-attested).
 
 ## Not yet
-Does not know how many strikes make an out; jogs to first; swings in the on-deck spot near teammates; throws the helmet after a strikeout.
+Does not know how many strikes make an out; jogs to first; swings a bat while waiting near teammates; throws the helmet after a strikeout.
 
 ## How a mentor checks it
 - `hitting-3-head-1`: Ask the learner to explain each term and a count such as two balls and one strike, then show where the rules are.
