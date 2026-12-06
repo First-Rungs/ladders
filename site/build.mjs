@@ -625,6 +625,29 @@ const masteryBlock = (l) => {
 <p class="mtitle"><a href="/ladders/${l.id}/${top.key}/">${esc(top.title)}</a></p><p>${esc(summaryOf(top))}</p>
 ${l.article ? `<p class="mopen">${ui('next', 20)}<span><a href="/ladders/${l.id}/opportunities/"><b>What reaching 100 opens up</b></a>: jobs, pay, growth and how AI is changing the first rungs, with every number cited.</span></p>` : ''}</section>`;
 };
+// Field ladder pages: the habits people who master the field tend to share (ladder.yaml who_masters, docs/WHO-MASTERS.md).
+// Work Values come from an older O*NET release than the rest (catalog/field-traits.csv values_release), so the credit names both.
+const valuesRelease = (() => {
+  const f = path.join(root, 'catalog', 'field-traits.csv');
+  if (!fs.existsSync(f)) return {};
+  const [head, ...rows] = fs.readFileSync(f, 'utf8').trim().split(/\r?\n/);
+  const cols = splitCsvRow(head); const iId = cols.indexOf('id'); const iV = cols.indexOf('values_release');
+  return iV < 0 ? {} : Object.fromEntries(rows.filter(Boolean).map((r) => { const v = splitCsvRow(r); return [v[iId], v[iV]]; }));
+})();
+const whoMastersBlock = (l) => {
+  const w = l.size === 'field' ? l.who_masters : null;
+  if (!w || !Array.isArray(w.habits) || !w.habits.length) return '';
+  const rel = String(w.basis?.onet_release || '');
+  const vrel = valuesRelease[l.id] && valuesRelease[l.id] !== rel ? valuesRelease[l.id] : '';
+  // O*NET's attribution terms (onetcenter.org/license_db.html), short form: release, USDOL/ETA, CC BY 4.0, trademark, modification note.
+  const credit = w.basis?.method === 'onet-careers' && rel
+    ? `Based on the <a href="https://www.onetcenter.org/database.html">O*NET&reg; ${esc(rel)} Database</a>${vrel ? ` (Work Values from ${esc(vrel)})` : ''} by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. First Rungs averaged the careers this field leads to and wrote the results in its own words; USDOL/ETA has not approved, endorsed or tested these changes. O*NET&reg; is a trademark of USDOL/ETA.`
+    : 'Written by First Rungs from the habits this ladder\'s own rungs ask for, because no set of careers describes the field well.';
+  return `<section class="whomasters" aria-labelledby="who-h"><h2 id="who-h">Who masters this field</h2>
+<p>${esc(String(w.summary).trim())}</p>
+<ul class="habits">${w.habits.map((h) => `<li><b>${esc(h.habit)}.</b> ${esc(h.how_it_grows)}</li>`).join('')}</ul>
+<p class="hint">${credit} <a href="${REPO}/blob/main/docs/WHO-MASTERS.md">How this is written</a></p></section>`;
+};
 // Rung-page pieces, shared with /design-system/ so its examples are the real markup.
 const rungNav = (l, r, prev, next) => {
   const sameKey = (ref, x) => x && ref.ladder === l.id && (String(ref.rung) === x.key || ref.rung === x.rung);
@@ -687,7 +710,7 @@ ${l.size === 'skill' ? `<p class="skillof">${ui('next', 20)}<span>${ct ? `Counts
 ${gatedRungs.length ? `<p class="safety-line">${ui('safety', 20)}<span>Rungs marked ${ui('safety-gate', 16)}${vh('with the Safety Gate icon')} have a Safety Gate: a can-do a qualified adult confirms first. <a href="/safety/">About Safety Gates</a></span></p>` : ''}
 ${rungList(l)}
 ${hasCreds ? `<p class="hint">${ui('credentials', 16)}Credentials named on the rungs are proposals until the issuer or a maintainer confirms them.</p>` : ''}</section>
-${l.size === 'field' ? rungTrack(l) : ''}${masteryBlock(l)}${refNote}${standardsTable(l)}
+${l.size === 'field' ? rungTrack(l) : ''}${masteryBlock(l)}${whoMastersBlock(l)}${refNote}${standardsTable(l)}
 ${l.article && l.size === 'skill' ? `<p><a href="/ladders/${l.id}/opportunities/"><strong>What finishing this ladder opens up</strong></a>: jobs, pay, growth and how AI is changing the first rungs, with every number cited.</p>` : ''}
 ${l.size === 'skill' && ladderWays(l).length ? accordion('ways', 'ways-to-learn', 'Ways to learn', `<p class="hint">Gathered from every rung of this ladder. Each rung page lists the ones for that rung.</p>${waysList(ladderWays(l))}`, plural(ladderWays(l).length, 'link', 'links')) : ''}
 <h2>About this ladder</h2>
@@ -1491,7 +1514,7 @@ self.addEventListener('fetch', (e) => {
   const { body } = designSystemBody({
     esc, inline, md, table, ui, svgIcon, root, iconDir, ladders, byId, families, groupedUnder, ZONES, zoneOf, TAGLINE, DESCRIPTOR,
     demoLadder, demoRung, kindChip, refChip, draftChip, draftBanner, rungBar, rungTrack, fieldCard, fieldGroup, skillChip, familyTiles,
-    rungNav, rungHead, rungList, accordion, canDosSection, tellSection, credsList, credentialItems, bodySections, waysList, gateBadge, searchBox, resultItem, field, FORMS, COMMON,
+    rungNav, rungHead, rungList, accordion, whoMastersBlock, canDosSection, tellSection, credsList, credentialItems, bodySections, waysList, gateBadge, searchBox, resultItem, field, FORMS, COMMON,
     citation, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
     cardExample: readExample('climb-card.example.json'), cardMismatched: readExample('climb-card.mismatched.example.json'),
   });
