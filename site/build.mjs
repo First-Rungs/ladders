@@ -1595,7 +1595,7 @@ self.addEventListener('fetch', (e) => {
 // ---------- /careers/: pilot career pages (site/careers.mjs, docs/CAREER-PAGES.md); noindex, linked from nowhere else ----------
 {
   const { careerPages } = await import('./careers.mjs');
-  careerPages({ root, byId, esc, page, write, rungTrack, firstJob, orList, withArticle, iconImg, ui, draftChip, pct, ZONES });
+  careerPages({ root, byId, esc, page, write, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct });
 }
 
 const count = ladders.reduce((n, l) => n + l.rungsData.length, 0);
