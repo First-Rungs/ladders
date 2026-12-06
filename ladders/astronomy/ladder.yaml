@@ -47,6 +47,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [19-2011.00, 19-2012.00, 17-2011.00, 19-2021.00, 25-1054.00, 19-2099.01]
+workforce_entry:
+  rung: 80
+  roles: ["observatory assistant", "research assistant"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the depth of a graduating astronomy or astrophysics major; a bachelor's degree in astronomy can lead to work as an observatory assistant, and one in physics to research assistant posts, while research astronomer posts need a doctorate. A first research project with an adviser is rung 70."
+    sources:
+      - title: "Physicists and Astronomers: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+        url: https://www.bls.gov/ooh/life-physical-and-social-science/physicists-and-astronomers.htm#tab-4
 scope: >
   Four strands run through every rung: the sky (finding and observing objects
   with the eye, charts, binoculars and telescopes), the universe (the solar

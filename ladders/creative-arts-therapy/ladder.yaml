@@ -48,6 +48,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [29-1129.01, 29-1129.02, 29-1125.00, 21-1094.00, 25-1071.00, 11-9111.00]
+workforce_entry:
+  rung: 70
+  roles: ["recreational therapist", "music therapist"]
+  basis:
+    method: credential
+    note: "Rung 70 is where music and recreational therapists finish a bachelor's internship and earn their entry credential, the earliest point at which the field hires therapists. Art, dance/movement and drama therapists enter at master's level, near the top of the ladder."
+    sources:
+      - title: "Recreational Therapists (29-1125.00)"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/29-1125.00
 scope: >
   The creative arts therapies as health professions: art therapy, music
   therapy, dance/movement therapy, drama therapy (including psychodrama as

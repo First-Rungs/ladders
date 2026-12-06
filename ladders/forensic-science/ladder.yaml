@@ -51,6 +51,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [19-4092.00]
+workforce_entry:
+  rung: 80
+  roles: ["forensic science technician", "crime laboratory technician"]
+  basis:
+    method: job-data
+    note: "Most forensic science technician posts ask for at least a bachelor's degree in a natural or forensic science, with casework learned on the job under supervision, so a first crime laboratory job starts at rung 80, the completed bachelor's degree."
+    sources:
+      - title: "Forensic Science Technicians: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/life-physical-and-social-science/forensic-science-technicians.htm#tab-4
 scope: >
   Five strands run through every rung: observation and records (describing,
   photographing, sketching, notes and chain of custody), the sciences applied
