@@ -111,3 +111,16 @@ Next candidates for the fourth pass: automotive-technology, 3d-fabrication, astr
 - Dance stays in Arts; esports stays in Technology.
 - Counts now: Trades & making 57, Technology 54, Arts 50, Outdoors 43, Language & communication 38, Sciences & math 36, Athletics 26, Business & money 26, Leadership & service 26, Heritage & history 21, Health & care 20, Food & farming 19 (416 rows).
 - Icons: `icons/family-athletics.svg` (a medal) is new; `family-outdoors-and-movement.svg` became `family-outdoors.svg`, redrawn as a sunrise over a trail so the runner no longer suggests sport.
+
+## Fifth pass (6 Dec 2026): sixteen families
+
+**Four new categories (approved by Jordan, 6 Dec 2026).** Education, Hospitality & tourism, Transportation & logistics and Public safety & law were the largest career areas without a category of their own. They follow the national Career Clusters framework from Advance CTE as a coverage check, without copying its names or groupings. 38 rows moved:
+
+- **Education (7):** teaching, early-childhood-and-childcare, library-science, and the skills tutoring, teaching-a-skill, disability-awareness, babysitting.
+- **Hospitality & tourism (4):** hospitality-management, event-planning, tourism-recreation-and-sport-management, gaming-and-recreation-operations.
+- **Transportation & logistics (8):** supply-chain-and-logistics, aviation-piloting, air-transport-operations, aviation-maintenance, postal-and-courier-services, and the skills ground-transportation-operations, ground-school, safe-driving.
+- **Public safety & law (19):** firefighting, wildland-fire, law-enforcement, emergency-management, military-service, law, mediation, security-management, criminal-justice-and-corrections, emergency-communications, occupational-safety, and the skills osha-10, fire-extinguisher-use, home-escape-planning, mock-trial, know-your-rights, emergency-preparedness, personal-safety, search-and-rescue-basics.
+
+**Kept where they were:** culinary-arts and baking-and-pastry stay in Food & farming, emergency-medical-services stays in Health & care, drone-operations stays in Technology, and seamanship and sailing stay in Outdoors. On the site a skill ladder shows under the first field ladder it counts toward, so ground-transportation-operations still shows under Occupational Safety until its ladder also counts toward a transportation field. The Trades & making split is held for a later pass.
+
+**Fixed:** the fisheries-and-aquaculture row had an unquoted comma in its notes, which gave it 14 columns.
