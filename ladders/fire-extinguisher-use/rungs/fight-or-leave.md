@@ -33,8 +33,7 @@ next:
 safety:
 - can_do: fire-extinguisher-use-3-hands-1
   why: The pin stays in and nothing is discharged at this rung; a mentor is present and a heavy unit is held low over the floor. Discharge practice waits for the next rung and a trainer.
-- can_do: fire-extinguisher-use-3-head-2
-  why: In a real fire the learner gets out, warns others, stays out and calls the emergency number. This ladder never asks the learner to fight a real fire.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

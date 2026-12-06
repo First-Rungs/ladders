@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: competitive-programming-2-hands-1
   why: Contest and practice sites need accounts and have forums where strangers post. A parent or caregiver approves each site within its own sign-up rules, the profile carries no personal details, and contact with strangers stays on the site's public forums, with no private messages or off-site chats.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

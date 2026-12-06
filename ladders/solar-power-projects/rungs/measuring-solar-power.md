@@ -29,6 +29,7 @@ next:
 safety:
   - can_do: solar-power-projects-3-hands-1
     why: "The multimeter measures the panel only, never a wall outlet. To measure current the meter goes in series on the correct jack and setting, or its fuse can blow. The panel is tilted by watching its shadow, never by looking toward the sun."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: course

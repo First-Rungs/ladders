@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: cookie-baking-2-hands-1
     why: "Ovens, hot racks and hot baking sheets cause burns. This is the oven part of the Baking and Pastry rung 15 Safety Gate: a qualified adult is in the kitchen until a mentor has watched the learner preheat, load, turn and unload the oven safely several times. A learner who has already passed that gate shows it once more here."
+    tier: gate
   - can_do: cookie-baking-2-hands-2
     why: "Mixer beaters can catch fingers, hair and loose sleeves. This is the mixer part of the Baking and Pastry rung 15 Safety Gate: a qualified adult is beside the learner until a mentor has watched them start on low, keep hands and tools out of the running bowl, and unplug before scraping or changing beaters, several times. Home and counter-top mixers only."
+    tier: gate
   - can_do: cookie-baking-2-hands-3
     why: "Knives cause cuts. This is the knife part of the Baking and Pastry rung 15 Safety Gate: a qualified adult is beside the learner until a mentor has seen them cut safely on several different foods."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

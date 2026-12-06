@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: karate-2-hands-1
     why: "Falls are taught by a qualified instructor on proper mats. Sweeps, takedowns or being knocked off balance by a partner wait until the instructor says the learner falls safely."
+    tier: gate
   - can_do: karate-2-hands-2
     why: "Pad and target work is held and watched by the instructor or an assistant the instructor has trained. Breaking boards or other objects is not part of this ladder."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

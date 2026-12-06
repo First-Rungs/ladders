@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: knitting-and-crochet-4-hands-3
   why: Blocking with steam from an iron or a steamer follows the iron rule of the Sewing Basics Machine Basics gate (a parent or mentor watches hot-iron use before the learner uses it alone, the iron is stood on its heel and unplugged by the plug). Wet and spray blocking need no adult beside the learner. Blocking pins are kept in a closed container and counted back in.
+  tier: gate
 - can_do: knitting-and-crochet-4-heart-1
   why: Giving to a charity drive or selling while a minor happens with a parent or guardian's agreement, through a group the family knows, without posting the learner's full name, school or address online.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

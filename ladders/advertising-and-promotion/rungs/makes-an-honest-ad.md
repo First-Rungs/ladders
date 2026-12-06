@@ -29,8 +29,10 @@ next: [{ladder: advertising-and-promotion, rung: runs-a-promotion}]
 safety:
   - can_do: advertising-and-promotion-3-hands-2
     why: Posters and flyers go up only where the person who runs the space allows, such as a school office for school boards or a shop owner for a window, with a parent or teacher asking first. Flyers are handed out at school only through the school's own process, never left on cars or in mailboxes.
+    tier: note
   - can_do: advertising-and-promotion-3-hands-3
     why: People appear in a recording only if they agree, and other children only with their parent's agreement as well. A recorded ad is shared online only under Digital Content Creation rung 20 (a parent-managed, supervised or school or club account, a parent or adviser approves it first, no personal details such as full names, school or location shown).
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

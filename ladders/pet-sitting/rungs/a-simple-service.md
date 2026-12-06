@@ -33,10 +33,7 @@ next:
 safety:
   - can_do: pet-sitting-4-hands-1
     why: "Safety Gate (held for a ruling): entering another family's home while the owner is away. A parent knows where, for whom and when, agrees to each new owner, and signs each agreement (Entrepreneurship rung 20). Owners are people the family already knows. The parent holds the keys or door codes between visits and returns them with the learner. The learner goes in only at the times the agreement sets. If a door is open that should be shut, anything looks broken or disturbed, or anyone unexpected is in the home, the learner does not go in, leaves and calls their parent. Inside, the learner uses only the rooms and supplies the instructions name and brings no friends. Visits happen in daylight unless a parent comes along, the learner tells their parent when they arrive and when they leave, and there are no overnight stays alone. These rules apply to every visit without an adult beside the learner, from rung 3 on."
-  - can_do: pet-sitting-4-hands-2
-    why: "Paid work by a minor follows federal and state rules; the U.S. Department of Labor's YouthRules site is where families check them. A parent helps keep the money and any account."
-  - can_do: pet-sitting-4-head-2
-    why: "The limits on the service sheet are safety limits from the Animal Training and Care rung 35 Safety Gate and Dog Care and Training: one calm dog at a time, never a dog strong enough to pull the learner over, no medicine, no animals that have bitten, guard things or fear people, and no overnight stays alone in another family's home."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: book

@@ -35,8 +35,10 @@ next: []
 safety:
 - can_do: small-boat-sailing-4-hands-1
   why: Life jacket fastened and worn the whole time afloat; the learner never sails unwatched, and single-handed means alone in the boat, never alone on the water; a qualified instructor or adult in charge. Single-handed sailing only inside a marked area with an instructor or safety boat in sight; capsize recovery is never taught here and is practised only inside a certified course with an instructor. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
+  tier: gate
 - can_do: small-boat-sailing-4-hands-2
   why: Stop and tow signals are learned from the instructor; the learner never leaves a boat in trouble to swim to shore.
+  tier: gate
 credentials:
 - credential: Small-Boat Sailing merit badge
   issuer: Scouting America

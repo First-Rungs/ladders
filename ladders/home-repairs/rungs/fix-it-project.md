@@ -37,12 +37,10 @@ next:
 safety:
 - can_do: home-repairs-5-hands-2
   why: 'Safety Gate. Sanders throw fine dust and can catch fingers. Eye, ear and dust protection go on every time, and an adult is in the room until a mentor signs off, as on Carpentry rung 15. Old furniture can carry lead paint: an adult has any painted piece tested or treats it as lead-based, and the learner does not sand it, as the US EPA advises. Strippers and solvent finishes, and the rags from oil finishes, are handled by an adult. Federal youth-labor rules name sanders among the power-driven woodworking machines minors may not run in paid work; they do not cover repairs at home, where this gate still applies.'
+  tier: gate
 - can_do: home-repairs-5-hands-3
   why: Hand saws cut fingers. The board is always clamped, the free hand stays behind the saw, and an adult is within reach until the learner clamps every time without being reminded, as on Carpentry rung 10.
-- can_do: home-repairs-5-head-2
-  why: 'A plan that touches wiring, breakers, gas, a roof, a tall ladder or a supply pipe is not a project for this ladder: the adult responsible approves every plan first, and those steps go to a licensed professional or the trade ladders. Paid repair work for other households falls under federal youth-labor rules.'
-- can_do: home-repairs-5-heart-1
-  why: The learner teaches only hand-tool jobs they have met themselves, with an adult in the room, and never supervises a younger child on a power tool or a ladder.
+  tier: gate
 credentials:
 - credential: Home Repairs merit badge
   issuer: Scouting America

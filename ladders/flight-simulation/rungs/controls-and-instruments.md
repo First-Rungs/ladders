@@ -29,8 +29,10 @@ next: [{ladder: flight-simulation, rung: climbs-turns-and-checklists}]
 safety:
   - can_do: flight-simulation-1-hands-1
     why: A parent or caregiver chooses the simulator, the controls and any purchases or add-ons. Cables and stands are set up so no one trips. A virtual reality headset is used only within its maker's guidance for young users and health, in a clear space, and stopped at the first sign of dizziness or nausea.
+    tier: note
   - can_do: flight-simulation-1-heart-1
     why: Screen time is set by a parent or caregiver; long sessions without breaks strain eyes, neck and wrists.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

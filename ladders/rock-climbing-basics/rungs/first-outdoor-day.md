@@ -35,8 +35,10 @@ next:
 safety:
   - can_do: rock-climbing-basics-5-hands-2
     why: "Outdoor roped climbing and rappelling at this rung happen only in a group run by a certified instructor or guide (for example an AMGA Single Pitch Instructor, or in Scouting units a qualified instructor under Scouting America's Climb On Safely). A supervising adult and someone trained in first aid and CPR are present. While the learner is a minor, a qualified adult is on site for all outdoor climbing, bouldering included: an adult who holds a matching instructor certification or has passed the same checks for the climbing being done. The instructor builds, checks and supervises every anchor, belay and rappel; the learner never builds or adjusts an anchor and never rappels without the instructor running it. Helmets stay on at the base and on the rock. A learner who belays outdoors does so only with the instructor's say and a backup, as at rung 4."
+    tier: gate
   - can_do: rock-climbing-basics-5-head-2
     why: "Learn the signs of a coming storm and leave the crag before lightning reaches it. The instructor decides whether the group climbs."
+    tier: gate
 credentials:
   - credential: "Climbing merit badge"
     issuer: "Scouting America"

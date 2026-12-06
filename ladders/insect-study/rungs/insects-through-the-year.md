@@ -37,12 +37,9 @@ next:
 - ladder: biology
   rung: 35
 safety:
-- can_do: insect-study-4-hands-1
-  why: Outdoors with an adult who knows where the learner is. Stinging insects, venomous spiders and stinging caterpillars are recognised and left alone, and a learner with a known sting allergy has their epinephrine plan in place. Ticks are checked for after walks in long grass, and an adult stays close near water.
 - can_do: insect-study-4-hands-2
   why: Community science accounts are set up by a parent within the service's own rules, and records do not share the learner's home location; a record from home is entered with a general location or by the parent.
-- can_do: insect-study-4-hands-3
-  why: Home tests use common insects such as mealworms, not stinging species. Hands are washed after handling. Shop-bought insects are not released outdoors; local insects go back where they were found.
+  tier: note
 credentials:
 - credential: Insect Study merit badge
   issuer: Scouting America

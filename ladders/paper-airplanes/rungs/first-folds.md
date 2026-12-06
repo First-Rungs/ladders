@@ -28,11 +28,7 @@ prerequisites: []
 next:
   - ladder: paper-airplanes
     rung: four-forces
-safety:
-  - can_do: paper-airplanes-1-hands-2
-    why: "A paper plane's point can hurt an eye. Planes are thrown only across open space where no one can be hit, with an adult close by for young learners."
-  - can_do: paper-airplanes-1-heart-1
-    why: "No launching near roads or parking areas. A plane that lands in a road, on a roof or in a tree is left there or fetched by an adult; the learner never runs after it. A plane on or near a power line is never touched or fetched; an adult calls the electric utility if it needs removing."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

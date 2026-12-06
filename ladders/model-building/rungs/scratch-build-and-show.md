@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: model-building-4-hands-1
   why: "Scratch-building uses razor saws, rotary tools, resin and putties: power tools are used with eye protection and an adult present until signed off, sanding resin or filler is done wet or with a dust mask rated for fine particles, and two-part resins are mixed with gloves and ventilation as the label directs."
+  tier: gate
 credentials:
 - credential: Model Design and Building merit badge (its original-design project covers part of this rung)
   issuer: Scouting America

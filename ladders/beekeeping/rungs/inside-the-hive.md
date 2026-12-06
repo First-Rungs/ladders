@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: beekeeping-3-hands-3
   why: Safety Gate. Before the learner goes to an open hive, the family has talked with the learner's doctor about stings; if the doctor has prescribed epinephrine, it comes to the apiary and the adult present knows how to use it. An experienced adult beekeeper is at every open hive the learner works on, for the whole of this ladder, with a phone to call for emergency help. A mentor watches the learner suit up, light and handle the smoker and hold frames at several inspections before the learner handles frames without the beekeeper's hands beside theirs. Only calm colonies; defensive colonies, swarms and colonies in buildings stay with adults. No medical advice is given here.
+  tier: gate
 - can_do: beekeeping-3-hands-2
   why: A smoker is a small fire. It is lit and used only with the adult beekeeper present, never in dry grass or on a day with a burn ban, with water at hand, set down on bare ground or a non-burning surface, and fully put out before it is carried in a vehicle or stored.
+  tier: gate
 - can_do: beekeeping-3-hands-1
   why: Gear lowers stings but does not stop them all. Stingers are scraped out at once, and any sign of a serious reaction away from the sting means emergency help.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: leathercraft-4-hands-1
   why: Cutting, punching and the swivel knife follow the rung 2 Safety Gate. Snaps and rivets are set with a setter and mallet on an anvil or slab, fingers clear of the setter's head. Glues and dyes follow rung 3 (water-based by default; spirit dyes and solvent contact cement only with an adult's agreement and strong airflow). For a sheath, a mentor supplies and handles the knife; the learner shapes the sheath around a wooden or card blank of the same shape, and a mentor seats the knife for the final fit.
+  tier: gate
 - can_do: leathercraft-4-heart-1
   why: Giving or selling leather goods while a minor happens with a parent or guardian's agreement, through a fair, club or shop the family knows, without posting the learner's full name, school or address online. A knife sheath is given only to an adult or with the family's agreement.
+  tier: note
 credentials:
 - credential: Leatherwork merit badge (about this rung)
   issuer: Scouting America

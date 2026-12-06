@@ -34,11 +34,7 @@ prerequisites:
 next:
 - ladder: plumbing-basics
   rung: mapping-the-system
-safety:
-- can_do: plumbing-basics-2-head-3
-  why: "Old lead pipe, lead solder and old pipe insulation that may hold asbestos are not cut, scraped or disturbed. The learner points them out to an adult, who decides what happens next (US EPA guidance on lead)."
-- can_do: plumbing-basics-2-hands-2
-  why: "The trap kit is a bench exercise and is not fitted to a home's sink at this rung. Nothing is cut: the parts come ready to length or are cut later under the gate in Cut and Join on a Practice Board."
+safety: []
 credentials: []
 ways_to_learn:
 - kind: book

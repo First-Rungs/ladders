@@ -37,8 +37,7 @@ next:
 safety:
 - can_do: fly-fishing-3-hands-2
   why: "Hooks, vise jaws, scissors and bodkins are sharp. The learner ties at a table with an adult nearby and eye protection on, keeps loose hooks in their box, and never removes a hook from skin; they stop and tell the adult."
-- can_do: fly-fishing-3-hands-1
-  why: "Insects are looked at from the bank or the stream edge with the instructor beside the learner. The learner does not wade at this rung; wading waits for the rung 4 gate."
+  tier: gate
 credentials:
 - credential: Fly Fishing merit badge
   issuer: Scouting America

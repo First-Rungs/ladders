@@ -25,10 +25,9 @@ next:
 - ladder: rock-and-mineral-identification
   rung: scratch-streak-and-shine
 safety:
-- can_do: rock-and-mineral-identification-1-heart-1
-  why: Field visits are made with a parent, caregiver or other trusted adult, or on a school, club or museum trip with adults in charge, while the learner is a minor. The learner picks up loose pieces only, stays back from cliffs, steep slopes and water, and washes hands after handling rocks and soil.
 - can_do: rock-and-mineral-identification-1-hands-2
   why: 'Collecting is done only where it is allowed: with the landowner''s permission on private land, within the posted limits on other public land, and never in a national park, where collecting rocks, minerals and fossils is generally against the law.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: video

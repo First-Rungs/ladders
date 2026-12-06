@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: hockey-skills-4-hands-2
   why: Shots from the point travel hard toward players in front of the net. They are taken only in organized games and coach-run drills with every player in full gear, a HECC-certified helmet and full facemask and a neck laceration protector, and kept low when teammates or opponents are in the shooting lane.
+  tier: gate
 - can_do: hockey-skills-4-heart-1
   why: A learner who helps a newer player does so only in a drill the coach runs and stays under the coach's eye; the learner is never counted as the supervising adult.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

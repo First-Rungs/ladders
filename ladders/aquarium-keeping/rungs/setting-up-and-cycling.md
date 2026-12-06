@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: aquarium-keeping-2-hands-1
   why: "An adult sets up and plugs in the heater, filter, air pump and light, on an outlet protected by a ground-fault circuit interrupter (GFCI) that the adult checks, with a drip loop in every cord so water cannot run down to the plug. Everything is unplugged before hands go in the tank, plugs are handled only with dry hands, and the learner never opens, wires or repairs aquarium equipment. Water is heavy: an adult chooses the stand and the place, checks the floor can carry the filled tank, and moves or tips any tank that has water in it. Glass is lifted and carried by an adult."
+  tier: gate
 - can_do: aquarium-keeping-2-hands-2
   why: "Only a thermometer and dip test strips (no liquid reagents) are used at home while a minor, and only with an adult present, following the Environmental Science rule. Liquid reagent kits, if the family has one, are stored and used by an adult. The learner never tastes test strips, water conditioners or treatments, and washes hands afterwards."
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: book

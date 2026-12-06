@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: bread-baking-2-hands-1
     why: "Ovens, hot racks and hot pans cause burns. This is the oven part of the Baking and Pastry rung 15 Safety Gate: a qualified adult is in the kitchen until a mentor has watched the learner preheat, load and unload the oven safely several times. A learner who has already passed that gate shows it once more here."
+    tier: gate
   - can_do: bread-baking-2-hands-3
     why: "Bread and paring knives cause cuts. This is the knife part of the Baking and Pastry rung 15 Safety Gate: a qualified adult is beside the learner until a mentor has seen them cut safely several times."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: archaeology-fieldwork-4-hands-1
   why: Survey crosses rough and sometimes remote ground; the learner works with a buddy in sight of the crew and digs shovel tests only where the supervisor directs.
+  tier: gate
 - can_do: archaeology-fieldwork-4-heart-1
   why: Fieldwork means long days in heat, sun and remote places, with snakes, insects and uneven ground; the learner follows the program's safety plan, carries water, and tells the supervisor at once when unwell.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: course

@@ -33,8 +33,7 @@ next: [{ladder: folk-and-social-dance, rung: partners-and-the-floor}]
 safety:
   - can_do: folk-and-social-dance-2-hands-1
     why: "A swing uses a hold both partners agree on and a speed either can slow or stop; no one is pulled off balance or lifted off the floor."
-  - can_do: folk-and-social-dance-2-hands-3
-    why: "Hops belong on a wooden or sprung floor, not on concrete or tile over concrete; keep hopping on hard floors short."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

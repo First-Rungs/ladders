@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: telescope-observing-3-hands-1
   why: Telescopes are pointed only at night targets at this rung, and capped or put away in daylight; the finder is lined up at night, never on anything near the Sun. Large telescopes on heavy mounts are set up and carried with an adult. Night sessions are with a trusted adult or at a club or school event with adults in charge.
+  tier: note
 - can_do: telescope-observing-3-heart-1
   why: The Sun is never viewed through any telescope in this ladder. Filtered solar telescope viewing waits for Astronomy rung 35, or happens only at a club, school or observatory session where a qualified adult has fitted and checked a full-aperture solar filter.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

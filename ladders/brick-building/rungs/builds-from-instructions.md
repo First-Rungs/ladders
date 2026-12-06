@@ -31,6 +31,7 @@ next:
 safety:
   - can_do: brick-building-1-heart-1
     why: Small parts can choke younger children. Small, strong magnets from magnetic sets are dangerous if swallowed, because they can pull together inside the body; a loose or broken magnet goes straight to an adult, and a swallowed one means immediate medical care.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

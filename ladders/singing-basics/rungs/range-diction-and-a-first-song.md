@@ -34,9 +34,7 @@ prerequisites:
 next:
   - ladder: singing-basics
     rung: reading-and-sight-singing
-safety:
-  - can_do: singing-basics-2-head-1
-    why: "Range is never forced. The learner sings at a comfortable pitch and a moderate volume, songs are chosen or moved to a key that fits, and a teacher widens the range slowly once the basics are steady; straining for high or low notes, or shouting or pushing a belt to be heard, is a sign to stop. Every young singer's voice changes while growing up: it may crack, break between registers, lose notes for a while or sound husky. This is normal (Vocal Techniques for the Instrumentalist, chapter on adolescent singers). The learner keeps singing gently in whatever range is comfortable now, and a teacher adjusts songs and keys until the voice settles."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: book

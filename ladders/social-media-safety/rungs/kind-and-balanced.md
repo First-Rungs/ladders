@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: social-media-safety-3-hands-1
   why: This rung builds habits and is not a check of anyone's mental health. If the learner or a friend feels low, scared or unsafe for more than a short while, or mentions self-harm, they tell a trusted adult right away. A parent or caregiver who is worried can talk with the learner's doctor or a school counsellor for professional help. In the United States, the 988 Suicide & Crisis Lifeline answers calls and texts at 988.
+  tier: note
 - can_do: social-media-safety-3-heart-1
   why: This rung builds habits and is not a check of anyone's mental health. If the learner or a friend feels low, scared or unsafe for more than a short while, or mentions self-harm, they tell a trusted adult right away. A parent or caregiver who is worried can talk with the learner's doctor or a school counsellor for professional help. In the United States, the 988 Suicide & Crisis Lifeline answers calls and texts at 988.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

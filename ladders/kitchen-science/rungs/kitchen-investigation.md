@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: kitchen-science-4-hands-1
     why: The investigation uses food-grade materials only and follows the rung 3 safety rules (the Culinary Arts and Baking and Pastry rung 15 gates for heat, an adult for any cooked sugar). A science fair's own rules also apply; a plan that needs lab chemicals, culturing microbes or any hazardous activity is not done at home and waits for a supervised lab (Food Science rung 35).
+    tier: gate
   - can_do: kitchen-science-4-heart-1
     why: "Taste tests with family members follow the house rules: every taster's allergies confirmed with them or their adult, the allergen ingredients listed, and no tasters' names written down. Any investigation entered in a science fair that has other people taste, rate or answer questions counts as research with people under the Society for Science human participants rules: the plan is reviewed and approved by an Institutional Review Board (IRB) set up by the school or fair before anyone is asked to take part, with assent from each young participant and a parent's written permission."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

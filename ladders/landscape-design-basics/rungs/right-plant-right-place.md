@@ -34,11 +34,7 @@ prerequisites:
 next:
   - ladder: landscape-design-basics
     rung: planting-plan-and-client
-safety:
-  - can_do: landscape-design-basics-3-head-4
-    why: Learners never mix, load or apply fertilizers, pesticides or herbicides, including weed-and-feed products and organic ones; reading a label is not permission to use the product, and the container stays sealed. Every product is used only by an adult.
-  - can_do: landscape-design-basics-3-hands-1
-    why: Some common landscape plants are poisonous to eat or irritate skin. Unknown plants are handled with gloves, nothing is tasted, and a plant that is toxic to pets or young children is left out of a bed where they play.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: tool

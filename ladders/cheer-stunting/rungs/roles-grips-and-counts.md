@@ -31,6 +31,7 @@ next:
 safety:
   - can_do: cheer-stunting-1-hands-2
     why: "Load-in drills happen only at coached practice, with the coach present and leading, on mats, with the back spot in place. The flyer does not leave the floor until the coach moves the group on."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

@@ -35,6 +35,7 @@ next:
 safety:
   - can_do: magic-tricks-4-hands-1
     why: "The learner performs for strangers (a fair, a library, a paid party) only with a parent's agreement and an adult present, and never collects money for themselves without a parent's say. Props stay to cards and small everyday objects: no fire, flash paper, knives, needles, escapes or restraints, which need qualified adults and are out of scope. Any recording is shared only through a parent-managed account, within each platform's own sign-up rules, with privacy and contact settings set by a parent and no personal details shown."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

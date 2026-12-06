@@ -27,8 +27,10 @@ next:
 safety:
   - can_do: soldering-1-hands-1
     why: A soldering iron tip is hot enough to burn skin through to a scar and to start a fire, and rosin flux fume can irritate the airways and cause asthma. An adult is present for every soldering session at this rung, with fresh air or a fume extractor, safety glasses and a stand for the iron (the Robotics rung 35 and Electronics rung 20 pattern). Lead-free solder is preferred for beginners.
+    tier: gate
   - can_do: soldering-1-heart-1
     why: Leaded solder leaves lead on the fingers, and any solder can carry flux residue. Hands are washed after every session and no food or drink is kept on the bench.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article
