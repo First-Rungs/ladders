@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [~] `special-education` Special Education (field, authored; Education; new-ladders row 3; licensed field: the initial special education teaching license near 70; **likely Safety Gate:** working with children with disabilities, including physical assistance, under a licensed teacher)
+1. [!] `special-education` Special Education (field, authored; Education; new-ladders row 3; licensed field: the initial special education teaching license near 70; **likely Safety Gate:** working with children with disabilities, including physical assistance, under a licensed teacher) · PR https://github.com/First-Rungs/ladders/pull/717 · needs review: #717 (no reviewer subagent in this run)
 2. [ ] `health-informatics` Health Informatics (field, authored; Technology; new-ladders row 13; health information management, medical coding and clinical informatics; sits beside health-administration; **likely Safety Gate:** none expected; patient privacy rules as notes)
 3. [ ] `soil-science` Soil Science (field, authored; Food & farming; new-ladders row 23; soil science and agronomy; **likely Safety Gate:** soil pits and trenches, field equipment, lab chemicals)
 4. [ ] `intelligence-and-national-security` Intelligence and National Security (field, authored; Public safety & law; new-ladders row 33; analysis from open sources only below adult rungs; **likely Safety Gate:** none expected; legal limits on collecting information about people)
@@ -30,3 +30,5 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 - `special-education`: ICON-MAP row `special-education,special-education`; `feeds: [special-education]` back-links on teaching and disability-awareness (consider disability-awareness `counts_toward` special-education rung 20); institutions: Council for Exceptional Children, CEEDAR Center, National Center on Intensive Intervention, BACB, NBPTS, Special Olympics, Best Buddies; expert check of the rung 50 restraint wording against current federal guidance.
 
 ## Log
+
+- `special-education`: PR #717, needs review, field ladder, 14 rungs, 58 can-dos, gates at 25, 30, 40, 50 and 60
