@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (6 Dec 2026)
+- Scope note: records the ruling of 6 Dec 2026 on where 100 sits in Medicine, Veterinary Medicine and Dentistry (100 is the graduating doctor, school entry at 70, the full license past 100). No change to rungs or can-dos.
+
 ## 1.0.0 (5 Dec 2026)
 - First draft, written on the master scale with the licensed-fields ruling of 4 Dec 2026 in mind: 100 is a highly capable graduating medical student, ready for residency: an MD or DO conferred or in its final term, passes on USMLE Step 1 and Step 2 CK (or COMLEX-USA Level 1 and Level 2-CE), and the AAMC Core Entrustable Professional Activities judged by faculty in a sub-internship. The full physician license, residency (ACGME Milestones), Step 3 and board certification sit past 100. Because no physician license can be earned near 70 to 80, the placement of 100 is raised as a ruling in ops/FOR-JORDAN.md.
 - Eleven rungs, 0 to 100 by tens, 56 can-dos. Rung titles: 0 Knows what doctors do; 10 Knows how the body stays well; 20 Everyday health sense; 30 Explores the health professions; 40 Sees medicine up close; 50 Certified for first patient contact; 60 Builds the premed foundation; 70 Enters medical school; 80 Finishes the foundational sciences; 90 Works on clinical teams; 100 Ready for residency.

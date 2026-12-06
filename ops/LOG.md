@@ -4,6 +4,30 @@
 - Draft skill ladder, four rungs, 17 can-dos; counts toward Leadership 20. Safety Gates at rungs 2 and 3 (adults outside the family at an organization) held for Jordan.
 - needs review: #736 (no separate Independent Review subagent in this run; not merged). Web use: about 8 fetches, curl link checks.
 
+## Sun 6 Dec 2026, 3:49 AM Mountain — Jordan's rulings (branch coordinator/rulings-6dec-0349)
+- needs review: #730, #115, #741, #525 (Job 11 had no Agent tool for a separate Independent Review, so it opened or refreshed them and did not merge; the next run that can start a review subagent reviews and lands them).
+- **Where 100 sits for Medicine, Veterinary Medicine and Dentistry: A.** 100 is the graduating doctor (a graduating medical student ready for residency, a graduating veterinarian, a graduating dentist); entry to the doctoral school sits at 70; the full license sits past 100. Written into the licensed-fields rule in ops/PACKET.md as the one exception; the three scope notes now say so (Medicine, Veterinary Medicine and Dentistry 1.0.1, no change to rungs or can-dos).
+- **Reference ladder rung pages: B,** the light rung page, as live. Recorded in ops/PACKET.md.
+- **Reading vs Literature: A.** A minor version of Reading trims its scope to reading for meaning, reading widely and the first steps of literary study, and its rungs 70 to 100 name Literature as the fuller ladder for advanced literary study; every rung, can-do ID and credential placement stays (separate PR).
+- **Gunsmithing: A,** host it as drafted (its rung 35 gate was already approved, instructor only).
+- **New Safety Gates since the 6 Dec approval: A, approved as written.** Skills-wave batch 02 (high and triple jump landings, shot put and discus, outdoor bouldering) and the nine Aviation Maintenance gates; 12 rows appended to ops/ratified/held-safety-gates-2026-12-06.csv.
+- **First Rungs app: name A, "First Rungs".** Jordan is not sure First Rungs needs a mobile app at all: app store builds are on hold; whether to publish the minimal web reference app is an open question in ops/FOR-JORDAN.md.
+- **Careers accent: blue (A).**
+- **Unpaid callings:** build all 50 (8a: B); for adult callings, 100 is a master practitioner who trains others, at any age (8b: A); add a "Family & home" category (8c: A). Applied in PR #525.
+- **Questionnaire scoring:** all six proposed fixes approved (built by another job).
+- **Approved and merging (Job 1):** UX Design 2.0.0 (#625), the maintainer path (#124), the disclosure and adopter rule (#699), the videos with the new tagline (#695). The roadmap (#114) was removed by Jordan and closed. conduct@firstrungs.org: done.
+- **Mentor video:** the 3:50 script; drop the *10 to 25* cover and show the book's title as text; no permission request.
+- **Done by Jordan:** the intake token (Contents: Read and write on First-Rungs/intake) and Facebook's Scrape Again for firstrungs.org.
+- **Later:** social accounts. **Removed, never remind:** the expert-contact ladder links (Jordan sends them himself).
+- **Not now (parked in ops/FOR-JORDAN.md, not raised in digests):** legal review, USPTO trademark search, the GitHub repo description, a bot account.
+
+## Sun 6 Dec 2026 — Job 12: questionnaire scoring fixes q2 (branch questionnaire/scoring-fixes)
+- Six fixes approved by Jordan (6 Dec): O*NET 31.0 six-score profile per field (catalog/field-riasec.csv, tools/field-riasec.mjs; 28 fields derived from listed careers, noted), correlation matching, ties by answer hash not alphabet, related-field cap (at most three closely related together), confidence level, parent adjustments, optional teen version (sends nothing), one "why" line naming the answers. Fields that can reach a top ten (199 fields): 154 before over 20,000 random answer sets, 198 after, and all 199 with answers shaped to each field.
+- needs review: #743. This run had no Agent tool, so no separate Independent Review subagent could run; not merged. Review brief: scoring logic, O*NET data sourcing, privacy (no new requests, teen version and adjustments never sent), phone at 375 px.
+
+## Sun 6 Dec 2026 — Skills wave: Hurdles 1.0.0 draft (branch skills-wave/hurdles)
+- Four-rung authored skill ladder, counts toward Running and Track and Field 10; no Safety Gate (notes only). Dossier docs/dossiers/hurdles.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
+
 ## Sun 6 Dec 2026 — Skills wave: Hockey Goaltending 1.0.0 draft (branch skills-wave/hockey-goaltending)
 - Four-rung authored skill ladder, counts toward Ice Hockey 30 (goaltender route of the puck-skills strand); 5 Safety Gate entries held for Jordan. Dossier docs/dossiers/hockey-goaltending.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
 
@@ -648,6 +672,12 @@
 - 6 Dec 2026: Jordan ruled the Safety Gate tiers, option (a): adopt the tiers and the list as proposed (PR #516). Ladders merged since the audit keep untiered entries, which count as gates, until a follow-up sweep tiers them.
 - 6 Dec 2026: Independent review of PR #625 (User Experience Design 2.0.0): PASS (docs/reviews/ux-design-2-0-0.md). Major bump, IDs, CHANGELOG, "Not yet" line and head, hands and heart on every rung confirmed.
 - 6 Dec 2026: Jordan approved every held Safety Gate and ruling as recommended in one decision (274 items: 249 approved, 25 settled by the Safety Gate tiers; 55 of them set new precedent). Record: ops/ratified/held-safety-gates-2026-12-06.csv. FOR-JORDAN Safety Gates cleared; batch files' held sections marked ruled.
+- 6 Dec 2026: Fielding and Catching drafted (parallel wave 2 batch 01, job 3 resume), PR #739. needs review: #739 (no reviewer subagent in this run). New Safety Gates held for Jordan.
+- 6 Dec 2026: Independent Review of Fielding and Catching, PR #739: PASS WITH FIXES (brand Fielding icon used); lands after Baseball and Softball (#701), gates held for Jordan.
+- 6 Dec 2026: Pitching drafted (parallel wave 2 batch 01, job 3 resume), PR #738. needs review: #738 (no reviewer subagent in this run). New Safety Gates held for Jordan.
+- 6 Dec 2026: Independent Review of Pitching, PR #738: PASS WITH FIXES (Pitch Smart wording checked against the guidelines page; brand Pitching icon used); lands after Baseball and Softball (#701), gates held for Jordan.
+- 6 Dec 2026: Hitting drafted (parallel wave 2 batch 01, job 3 resume), PR #737. needs review: #737 (no reviewer subagent in this run). New Safety Gates held for Jordan.
+- 6 Dec 2026: Independent Review of Hitting, PR #737: PASS WITH FIXES (on-deck wording follows the league's rules); lands after Baseball and Softball (#701), gates held for Jordan.
 - 6 Dec 2026: Opportunities articles arts-4 (Guitar, Piano, Violin and Strings, Voice and Singing) merged as PR #716, and language-3 (Japanese, Korean, Mandarin Chinese, Spanish) as PR #734, both after their independent reviews.
 - 6 Dec 2026: Opportunities articles for the six service field ladders (Civics and Government, Emergency Management, Family Life and Home Management, Firefighting, Occupational Safety, Teaching and Tutoring) drafted in PR #724; held until a separate Independent Review checks every number.
 
