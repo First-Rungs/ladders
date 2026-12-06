@@ -832,3 +832,8 @@
 - 6 Dec 2026: Compare page reviewed (PASS WITH FIXES): type-ahead search, singular career names, Compare careers from /careers/, empty rows removed; PR #766.
 - 6 Dec 2026: Decided (coordinator, option A; easy to undo; Jordan named Scouting America as a partner at 9:33 AM): /mentor-programs/ keeps both Scouting America entries (merit badge counselors, Exploring); brand/VOICE.md now allows Scouting America as a listed mentor program. Moved from FOR-JORDAN.md. PR #774.
 - 6 Dec 2026: Independent review of #774 (Find a mentor program pages): PASS WITH FIXES (Educators Rising ages), docs/reviews/mentor-programs-site.md. Still held for Jordan; not merged.
+
+- 6 Dec 2026: Mentor Checks Draft v0.2, organization-issued mentor credentials (branch protocol/org-credentials): docs/MENTOR-CHECKS.md section 18, draft schema, signed example, tests, Draft note on /developers/mentor-checks/; v0.1 unchanged. Held for Jordan, preview https://ladders-git-protocol-org-credentials-jordan-clives-projects.vercel.app/developers/mentor-checks/#org-credentials. Web use: 4 spec fetches. needs review: #773 (no reviewer subagent in this run).
+- 6 Dec 2026: Compare page (/compare/, fields and careers side by side), PR #766. needs review: #766 (new page, held for Jordan).
+- 6 Dec 2026: Compare page reviewed (PASS WITH FIXES): type-ahead search, singular career names, Compare careers from /careers/, empty rows removed; PR #766.
+- 6 Dec 2026: Independent review of #773 (Mentor Checks Draft v0.2, org credentials): PASS WITH FIXES (status list proof and three-year cap added to 18.6), docs/reviews/mentor-org-credentials.md. Still held for Jordan; not merged.
