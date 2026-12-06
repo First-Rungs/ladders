@@ -615,6 +615,7 @@ export const LADDER_IDS = new Set([
   'wind-and-brass',
   'wind-turbine-technology',
   'wood-carving',
+  'wood-products-manufacturing',
   'woodturning',
   'woodworking-basics',
   'word-games',
