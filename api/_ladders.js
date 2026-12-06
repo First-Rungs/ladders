@@ -176,6 +176,7 @@ export const LADDER_IDS = new Set([
   'electrical-trade',
   'electronics',
   'embroidery',
+  'emergency-communications',
   'emergency-management',
   'emergency-medical-services',
   'emergency-preparedness',
