@@ -1,5 +1,5 @@
-label,value,highlight,low10,high10,soc,source
-Animal trainers,39990,1,29600,75490,39-2011,BLS OOH Animal Care and Service Workers (Pay; May 2025)
-"Farmworkers, farm and ranch animals",36670,1,,,45-2093,BLS OOH Agricultural Workers (Pay; May 2025; percentiles given only for the whole group)
-Animal caretakers,35360,1,27250,50060,39-2021,BLS OOH Animal Care and Service Workers (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS OOH Forest and Conservation Workers (Pay; all occupations; May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Animal trainers,39990,1,29600,75490,39-2011,39-2011.00,BLS OOH Animal Care and Service Workers (Pay; May 2025)
+"Farmworkers, farm and ranch animals",36670,1,,,45-2093,45-2093.00,BLS OOH Agricultural Workers (Pay; May 2025; percentiles given only for the whole group)
+Animal caretakers,35360,1,27250,50060,39-2021,39-2021.00,BLS OOH Animal Care and Service Workers (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS OOH Forest and Conservation Workers (Pay; all occupations; May 2025)
