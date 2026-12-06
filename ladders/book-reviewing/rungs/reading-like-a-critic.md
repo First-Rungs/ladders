@@ -14,8 +14,8 @@ can_dos:
   mentor_check: Read the review and ask about the book.
 - id: book-reviewing-3-hands-2
   facet: hands
-  text: Can read a nonfiction book to answer a question of their own and review how well it answered it.
-  mentor_check: Ask what they wanted to know and what they learned.
+  text: Can read a nonfiction book to answer a question of their own and review how well it answered it, saying what they learned.
+  mentor_check: Ask what they wanted to know, what they read and what they learned.
 - id: book-reviewing-3-heart-1
   facet: heart
   text: Can recommend a book that suits a particular friend, and the friend finishes it.
@@ -23,6 +23,8 @@ can_dos:
 prerequisites:
 - ladder: book-reviewing
   rung: reviews-with-reasons
+- ladder: reading
+  rung: 30
 next:
 - ladder: book-reviewing
   rung: publishing-reviews
@@ -49,7 +51,7 @@ ways_to_learn:
 
 ## Summary
 
-The learner reads long books and nonfiction with a critic's eye, explains characters' choices, and matches books to readers.
+The learner reads long books and nonfiction with a critic's eye, explains characters' choices, and matches books to readers. This rung asks for Reading rung 30 first, because finishing it counts toward Reading rung 40, and field rungs build on the ones below.
 
 ## What it looks like
 

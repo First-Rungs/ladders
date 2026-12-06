@@ -18,8 +18,8 @@ can_dos:
   mentor_check: Read the three reviews.
 - id: book-reviewing-2-heart-1
   facet: heart
-  text: Can describe fairly what others like about a book they did not like.
-  mentor_check: Ask about a book they disliked and why others enjoy it.
+  text: Can describe fairly the view of a book they disagree with, or what others like in a book they did not like, before saying where they differ.
+  mentor_check: Ask them to state the book's view or its fans' case as those readers would, then ask where they differ.
 prerequisites:
 - ladder: book-reviewing
   rung: tell-about-a-book
@@ -30,8 +30,8 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: article
-  title: So What Do You Think? Writing a Review (ReadWriteThink lesson)
-  url: https://readwritethink.org/classroom-resources/lesson-plans/what-think-writing-review
+  title: 'Two Thumbs Up: writing and publishing book reviews (ReadWriteThink lesson)'
+  url: https://readwritethink.org/classroom-resources/lesson-plans/thumbs-students-writing-publishing
   sponsor: false
 - kind: website
   title: Book Reviews (Purdue Online Writing Lab)

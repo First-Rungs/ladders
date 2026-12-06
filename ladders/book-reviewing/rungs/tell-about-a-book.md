@@ -15,7 +15,7 @@ can_dos:
 - id: book-reviewing-1-heart-1
   facet: heart
   text: Can tell a friend or family member about a book they loved, and ask what they are reading.
-  mentor_check: Ask about a book talk they had.
+  mentor_check: Ask about a recent talk with someone about a book, and what that person is reading.
 prerequisites: []
 next:
 - ladder: book-reviewing
@@ -24,8 +24,8 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: article
-  title: So What Do You Think? Writing a Review (ReadWriteThink lesson)
-  url: https://readwritethink.org/classroom-resources/lesson-plans/what-think-writing-review
+  title: 'Two Thumbs Up: writing and publishing book reviews (ReadWriteThink lesson)'
+  url: https://readwritethink.org/classroom-resources/lesson-plans/thumbs-students-writing-publishing
   sponsor: false
 - kind: website
   title: Spaghetti Book Club (book reviews by students)

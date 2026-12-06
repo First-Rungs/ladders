@@ -18,8 +18,8 @@ can_dos:
   mentor_check: Watch the talk and ask listeners.
 - id: book-reviewing-4-heart-1
   facet: heart
-  text: Can be honest and kind together, and say when they got a book free or know the author.
-  mentor_check: Ask how they handled a book they had mixed feelings about.
+  text: Can write an honest review of a book they had mixed feelings about without mocking the author, and say in the review when they got the book free or know the author.
+  mentor_check: Read a mixed review and ask how they handled it, and whether any review needed a note about a free copy or knowing the author.
 prerequisites:
 - ladder: book-reviewing
   rung: reading-like-a-critic
@@ -28,12 +28,12 @@ next:
   rung: 50
 safety:
 - can_do: book-reviewing-4-hands-1
-  why: 'Reviews shared beyond the family go first to a class, school paper, library program or school-run blog. Posting online follows the Digital Content Creation rung 20 rules: a site or account within its own sign-up rules, or a parent-managed account below its minimum; a parent agrees to each review before it goes public; no personal details; comments off or moderated by a parent or teacher, with no private messages.'
+  why: 'Reviews shared beyond the family go first to a class, school paper, library program or school-run blog. Posting online follows the Digital Content Creation rung 20 rules: an account made within the site''s own sign-up rules, or a parent-managed account below its minimum sign-up requirement; a parent sets privacy, comment and message controls and agrees to each review before it goes public; no personal details (full name, school, address, location); comments off or going to a parent or teacher, with no private messages or off-site chats; and the learner never meets anyone from online in person.'
 credentials: []
 ways_to_learn:
 - kind: article
-  title: 'Two Thumbs Up: writing and publishing book reviews (ReadWriteThink lesson)'
-  url: https://readwritethink.org/classroom-resources/lesson-plans/thumbs-students-writing-publishing
+  title: 'So What Do You Think? Writing a Review (ReadWriteThink lesson, comparing a review with published ones)'
+  url: https://readwritethink.org/classroom-resources/lesson-plans/what-think-writing-review
   sponsor: false
 - kind: website
   title: Book Reviews (Purdue Online Writing Lab)
@@ -67,4 +67,4 @@ Writes only for themself; hides that a book was a gift from the author.
 
 ## Safety
 
-Reviews shared beyond the family go first to a class, school paper, library program or school-run blog. Posting online follows the Digital Content Creation rung 20 rules: a site or account within its own sign-up rules, or a parent-managed account below its minimum; a parent agrees to each review before it goes public; no personal details; comments off or moderated by a parent or teacher, with no private messages.
+Reviews shared beyond the family go first to a class, school paper, library program or school-run blog. Posting online follows the Digital Content Creation rung 20 rules: an account made within the site's own sign-up rules, or a parent-managed account below its minimum sign-up requirement; a parent sets privacy, comment and message controls and agrees to each review before it goes public; no personal details (full name, school, address, location); comments off or going to a parent or teacher, with no private messages or off-site chats; and the learner never meets anyone from online in person.

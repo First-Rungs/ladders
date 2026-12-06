@@ -7,7 +7,7 @@ version: 1.0.0
 icon: reading
 summary: Telling others what a book is like and whether to read it, from a short spoiler-free review with a rated reason, to full reviews backed by evidence across kinds of books, to reading like a critic and matching books to readers, to publishing reviews and giving book talks.
 why_it_matters: Reviewing makes a reader read more closely, decide what they think and back it up. It turns private reading into something to share, helps friends find books they will love, and builds the habits of fair and honest judgement.
-scope: 'Reviewing books for other readers: spoiler-free summaries, ratings with reasons, the parts of a review, evidence from the text, judging different kinds of books, fairness to books they dislike, characters'' choices, long books and nonfiction, recommendations, published reviews, book talks and honesty. Reading itself belongs to Reading; essays about literature to Essay Writing and Literature; film and game reviews to their own ladders. Finishing this ladder counts toward Reading rung 40.'
+scope: 'Reviewing books for other readers: spoiler-free summaries, ratings with reasons, the parts of a review, evidence from the text, judging different kinds of books, fairness to books they dislike, characters'' choices, long books and nonfiction, recommendations, published reviews, book talks and honesty. Reading itself belongs to Reading; essays about literature to Essay Writing and Literature; film and game reviews to their own ladders. Finishing this ladder counts toward Reading rung 40; rung 3 asks for Reading rung 30 first.'
 rungs:
 - slug: tell-about-a-book
   name: Tell About a Book
@@ -40,9 +40,9 @@ sources:
 - title: 'Two Thumbs Up! Get Students Writing and Publishing Book Reviews'
   publisher: ReadWriteThink
   url: https://readwritethink.org/classroom-resources/lesson-plans/thumbs-students-writing-publishing
-  used_for: writing and publishing reviews (rung 4)
+  used_for: a first review and the parts of a review, from a lesson for early grades (rungs 1 and 2)
 - title: 'So What Do You Think? Writing a Review'
   publisher: ReadWriteThink
   url: https://readwritethink.org/classroom-resources/lesson-plans/what-think-writing-review
-  used_for: the parts of a review (rungs 1 and 2)
+  used_for: comparing a review with published reviews, from a lesson for high school (rung 4)
 license: CC-BY-4.0
