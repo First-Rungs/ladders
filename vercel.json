@@ -120,6 +120,21 @@
       "permanent": false
     },
     {
+      "source": "/video/contributor.mp4",
+      "destination": "/video/reviewer.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/video/contributor.jpg",
+      "destination": "/video/reviewer.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/video/contributor.vtt",
+      "destination": "/video/reviewer.vtt",
+      "permanent": true
+    },
+    {
       "source": "/ladders/rube-goldberg-machines/:path*",
       "destination": "/ladders/chain-reaction-machines/:path*",
       "permanent": true
