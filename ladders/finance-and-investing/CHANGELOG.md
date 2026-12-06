@@ -1,5 +1,9 @@
 # Changelog — Finance and Investing
 
+## 1.0.1 (6 Dec 2026)
+
+- Wording only: the scope no longer calls the Saving and Investing skill ladder a "taster" (ruled 6 Dec 2026, brand/VOICE.md). No can-do changed.
+
 ## 1.0.0 — 5 Dec 2026
 
 - First version, a field ladder on the master scale: 0 to 100 with a rung every 10 and one finer rung, 25 (Reads a company's annual report), between the practice portfolio at 20 and risk, return and time at 30. 59 can-dos. Drafted with AI; status draft until a finance professional or finance educator reviews it.

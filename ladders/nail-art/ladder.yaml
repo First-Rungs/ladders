@@ -1,0 +1,132 @@
+id: nail-art
+name: Nail Art
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: nail-art
+summary: >
+  Caring for one's own nails and painting small designs on them: clean,
+  short, filed nails with the cuticles left alone, water-based polish first,
+  then dotting, striping, stamping and freehand designs, a planned set and a
+  portfolio, a clean station and a short consultation, and a friend's or
+  family member's nails painted with agreement, with solvents handled under
+  the rules and gel, acrylic and curing lamps left to licensed settings.
+why_it_matters: >
+  Nail art is a small canvas for color, line and pattern, and it starts with
+  healthy hands. Apps now generate nail designs on request, so the nail
+  artist who matters is the one who can judge whether a design can be
+  painted by hand at nail size, paint it cleanly, keep tools and hands
+  clean, and look after the person whose hands they hold.
+scope: >
+  Nail care and nail art at home, in a club or in a class, on the learner's
+  own fingernails, practice nails (plastic tips or a practice hand) and, with
+  agreement, a family member's or friend's nails: nail parts and nail
+  hygiene; washing and scrubbing under the nails; filing with an emery board
+  and trimming one's own nails with clippers; leaving cuticles alone, never
+  cut or forcefully pushed back, as the American Academy of Dermatology and
+  the CDC advise; spotting a nail or the skin around it that swells, hurts or
+  changes and telling an adult; reading polish and remover labels;
+  water-based and peel-off polishes first, then solvent polish and removers
+  under the solvent rules; base coat, thin coats and top coat; dotting,
+  striping, stamping and freehand designs; color schemes and design planning
+  on paper nail templates; a themed set and a portfolio; a clean nail
+  station; and a short consultation. Solvent polish, acetone and non-acetone
+  removers follow the Drawing and Painting rung 25 solvents and sprays rule
+  and the Chemistry rung 25 pattern as Fiber Arts rung 25 applies it to dyes
+  (adult-chosen products, labels read together, airflow, no flames or hot
+  tools). Painting a friend's or anyone else's nails follows the consent and
+  touch parts and the blood exposure procedure of the Cosmetology and
+  Barbering rung 25 Safety Gate, which ties to the Fashion Design rung 25
+  fitting rule and the Cosplay rung 5 consent rule. Posting photos of nail
+  work follows the online part of the Comics and Cartooning rung 25 Safety
+  Gate, and photos of other people's hands the Fashion Design rung 25 photo
+  rule. Gel polish, builder gel, acrylic liquid and powder, dip powder,
+  UV or LED curing lamps, electric nail files and drills, nail glue,
+  cuticle nippers and pedicures on other people are not part of this ladder
+  while the learner is a minor; they wait for a licensed nail technology
+  program and belong to Cosmetology and Barbering. Nail services for pay
+  are not part of this ladder: US states license manicurists or nail
+  technicians through their boards, and the learner and a parent check their
+  own state board; nothing here is legal advice. Selling nail art designs or
+  goods while a minor follows the Jewelry Making rung 50 selling note and
+  Entrepreneurship. Brand names, where any appear, are examples only and
+  never an endorsement. Drawing and painting on paper belong to Drawing and
+  Painting; no rung of it is claimed here, because its low rungs ask for
+  pictures, mixing paint and filling a page, which nail art does not teach.
+  Finishing counts toward Cosmetology and Barbering rung 20 (Runs a clean
+  station and a short consultation) as its nail part, using the "part of a
+  rung" reading, which is still an open question for the Coordinator: the
+  station, disinfecting and consultation can-dos of that rung are met and
+  every unmet can-do of field rungs 0 to 20, which are written for hair, is
+  listed by ID on the last rung. The rung 25 Safety Gate is neither taught in
+  full nor claimed.
+rungs:
+  - slug: nail-care-and-hygiene
+    name: Nail Care and Hygiene
+  - slug: polish-application
+    name: Polish Application, Water-Based First
+  - slug: dotting-striping-stamping-and-freehand
+    name: Dotting, Striping, Stamping and Freehand
+  - slug: design-sets-portfolio-and-nails-for-others
+    name: Design Sets, a Portfolio and Nails for Others
+counts_toward:
+  - ladder: cosmetology
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - cosmetology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Cosmetology and Barbering field ladder, rungs 0 to 25
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/cosmetology
+    used_for: the counts_toward placement, the can-do by can-do match on the last rung, and the rung 25 Safety Gate this ladder points to for working on other people, sanitation and the blood exposure procedure
+  - title: 11 dermatologists' tips for healthy nails
+    publisher: American Academy of Dermatology
+    url: https://www.aad.org/public/everyday-care/nail-care-secrets/basics/healthy-nail-tips
+    used_for: rung 1 (filing with an emery board, not removing the cuticle, and seeing a dermatologist when nails change, swell or hurt)
+  - title: Manicure and pedicure safety
+    publisher: American Academy of Dermatology
+    url: https://www.aad.org/public/parents-kids/healthy-habits/parents/kids/nail-salon-safety
+    used_for: rungs 1 and 4 (never cutting or forcefully pushing back cuticles, asking how tools are cleaned, one's own tools, hands washed between people, a licensed technician where one is required, telling a doctor about a reaction to artificial nail products)
+  - title: Gel manicures, tips for healthy nails
+    publisher: American Academy of Dermatology
+    url: https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/gel-manicures
+    used_for: the gel and curing lamp limit on rungs 2 and 4 (repeated UV exposure from curing lamps and the risk of skin cancer and skin aging on the hands, sunscreen or fingertip-free gloves, removal by acetone soaks, no picking or peeling, never letting anyone push or cut cuticles)
+  - title: Nail care products
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/cosmetics/cosmetic-products/nail-care-products
+    used_for: rungs 2 to 4 (reading labels and following warnings, good ventilation, some nail products can catch fire from a pilot light, a cigarette or a curling iron, keeping products out of the eyes, traces of methacrylate monomers in artificial nails that can cause redness, swelling and pain in people who become sensitized, avoiding skin contact, reporting reactions)
+  - title: Health hazards in nail salons, chemical hazards
+    publisher: U.S. Occupational Safety and Health Administration
+    url: https://www.osha.gov/nail-salons/chemical-hazards
+    used_for: rungs 2 to 4 (acetone headaches, dizziness and irritation; methacrylate liquids and asthma; ventilation and fresh air; caps closed, only the product needed at the table, soaked cotton in a metal bin with a lid, no chemicals down the drain; no food or drink at the work table; gloves suited to acetone)
+  - title: Healthy habits, nail hygiene
+    publisher: U.S. Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/hygiene/about/nail-hygiene.html
+    used_for: rung 1 and the infection rule on rung 4 (nails kept short and clean, scrubbed underneath, not bitten, cuticles not cut, tools cleaned before use, shared tools sterilized, hangnails clipped with a clean trimmer, and swelling, pain or a thickened nail as signs to see a doctor)
+  - title: Manicurist license
+    publisher: Tennessee Cosmetology and Barber Examiners Board
+    url: https://www.tn.gov/commerce/regboards/cosmo/license/individual/manicurist.html
+    used_for: one state's example for the pay note on rung 4 (a manicurist manicures or pedicures nails or performs nail artistry; the license asks for hours of manicuring instruction at a school of cosmetology, a written and a practical exam, and sets its own minimum age); not legal advice
+  - title: Milady's Standard Nail Technology (Alisha Rimando Botero et al.)
+    publisher: Open Library record
+    url: https://openlibrary.org/isbn/9781435497689
+    used_for: ways to learn on rungs 2 to 4 (the standard school textbook for nail technology)
+  - title: Clean hands, when and how to wash your hands
+    publisher: U.S. Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/clean-hands/prevention/index.html
+    used_for: rung 1 (hands washed with soap before and after nail work)
+  - title: Drawing and Painting, Fiber Arts, Fashion Design, Cosplay, Comics and Cartooning and Jewelry Making (ladders)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/drawing-and-painting
+    used_for: the gates and rules this ladder ties to (the Drawing and Painting 25 solvents and sprays rule, the Chemistry 25 pattern as Fiber Arts 25 applies it, the Fashion Design 25 fitting and photo rules, the Cosplay rung 5 consent rule, the online part of Comics and Cartooning 25, and the Jewelry Making 50 selling note)
+license: CC-BY-4.0
