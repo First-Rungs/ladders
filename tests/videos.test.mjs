@@ -34,6 +34,8 @@ test('videos are placed on the homepage, Contribute and Become a maintainer, and
   assert.match(home, /src="\/video\/contributor\.mp4"/);
   assert.match(home, /src="\/video\/visitor\.mp4"/, 'the visitor orientation is on the homepage');
   assert.ok(home.indexOf('/video/visitor.mp4') < home.indexOf('/video/contributor.mp4'), 'the visitor video comes first');
+  assert.ok(home.indexOf('id="why-h"') < home.indexOf('/video/visitor.mp4'), 'the visitor video sits below Why mastery, why now');
+  assert.match(home, /<figure class="vid full"><video[^>]*poster="\/video\/visitor\.jpg"/, 'the visitor video spans the full body width');
   assert.match(contribute, /src="\/video\/contributor\.mp4"/);
   assert.match(contribute, /href="\/contribute\/maintain\/"/);
   assert.match(maintain, /src="\/video\/maintainer\.mp4"/);
