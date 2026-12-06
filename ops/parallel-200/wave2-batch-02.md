@@ -17,11 +17,11 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 5. [x] `martial-arts` Martial Arts (field, authored; Athletics; parent of: karate, taekwondo, judo, wrestling, self-defense-basics; **likely Safety Gate:** sparring and contact; protective gear) · PR https://github.com/First-Rungs/ladders/pull/316 · review: PASS WITH FIXES
 6. [x] `karate` Karate (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** sparring) · PR https://github.com/First-Rungs/ladders/pull/363 · review: PASS WITH FIXES
 7. [x] `taekwondo` Taekwondo (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** sparring) · PR https://github.com/First-Rungs/ladders/pull/385 · review: PASS WITH FIXES
-8. [ ] `judo` Judo (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** throws and falls; chokes and locks age limits)
+8. [x] `judo` Judo (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** throws and falls; chokes and locks age limits) · PR https://github.com/First-Rungs/ladders/pull/407 · review: PASS WITH FIXES
 9. [ ] `wrestling` Wrestling (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** weight cutting never; skin infections)
 10. [ ] `self-defense-basics` Self-Defense Basics (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** partner drills and strikes)
 11. [x] `ice-hockey` Ice Hockey (field, authored; Athletics; parent of: hockey-skills; **likely Safety Gate:** body checking age rules (USA Hockey), full gear) · PR https://github.com/First-Rungs/ladders/pull/388 · review: PASS WITH FIXES
-12. [ ] `hockey-skills` Hockey Stickhandling and Shooting (skill, authored; Athletics; counts toward: ice-hockey (this batch); **likely Safety Gate:** helmet with cage)
+12. [x] `hockey-skills` Hockey Stickhandling and Shooting (skill, authored; Athletics; counts toward: ice-hockey (this batch); **likely Safety Gate:** helmet with cage) · PR https://github.com/First-Rungs/ladders/pull/412 · review: PASS WITH FIXES
 13. [ ] `skateboarding` Skateboarding and Wheel Sports (field, authored; Athletics; parent of: roller-skating, bmx-riding; **likely Safety Gate:** helmet and pads; traffic; skatepark rules)
 14. [ ] `roller-skating` Roller and Inline Skating (skill, authored; Athletics; counts toward: skateboarding (this batch); **likely Safety Gate:** helmet and pads)
 15. [ ] `bmx-riding` BMX Riding (skill, authored; Athletics; counts toward: cycling, skateboarding (this batch); **likely Safety Gate:** helmet; jumps only in a park)
@@ -44,6 +44,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 - **Ice Hockey (draft, field ladder, PR #388): rung 40, body checking.** Pattern: the Climbing belay-check pattern, as in the held Martial Arts rung 25 gate. As written: body checking only in classifications where the current rules of the governing body or league allow it (USA Hockey, NFHS or Hockey Canada); never in USA Hockey girls' and women's play or the younger youth classifications, and a local body may bar it anywhere. A coach with current certification teaches it in practice first, step by step, with players matched by size and experience; that coach decides readiness and signs off; a parent's word is not enough. Full gear: HECC-certified helmet and full facemask, mouth guard, neck laceration protector (all required of youth and high school players by USA Hockey and NFHS rules). Hits from behind, to the head or on a defenseless player are never allowed. A player with signs of concussion returns only after a licensed health professional clears it. A parent knows when checking begins. The gear line and on-ice supervision apply from rung 0; shots only in coach-run drills (rungs 10, 15); outdoor ice only when maintained or checked by an adult (rung 10). Options: (a) approve as written; (b) name the classification where checking starts (15U) once an expert confirms it; (c) also require a parent to watch one checking practice. Recommendation: (a) now, then (b) after confirmation. (Independent Review agrees; 15U could not be confirmed from any USA Hockey page opened.)
 
 - **Parkour (draft, skill ladder 1.0.0, PR #402, rung 4 and every rung): ground level only; wall run-up; outdoor practice.** Pattern: the Gymnastics rung 0 pattern on every rung, the Skiing/Snowboarding jumps pattern (a qualified adult decides readiness) for the wall run-up, and the Fitness and Strength Training rung 10 "an adult along near roads or water" line for outdoor practice. As written: training in a coached gym or class first; a parent may ask about the coaches' certification and safeguarding training. Nothing the learner jumps from, lands on or balances on is higher than their own knee. Heights, rooftops, ledges, scaffolding and drops are never part of it; flips and spins are outside the ladder. Nothing is learned from video alone. The wall run-up happens only on a padded gym wall under a coach who decides readiness; the learner climbs up to sit, then climbs or steps down and never jumps down. Outdoor practice only for coach-cleared skills, at ground level, with a parent or coach present, on public ground where the place's rules allow it or with the owner's permission, away from traffic and water. Return after a head blow needs a health professional's clearance. Options: (a) approve as written; (b) drop outdoor practice entirely; (c) require the coach to hold a named parkour certification. Recommendation: (a). (Independent Review agrees with (a) as amended: sit-only top of the wall, rules of the place respected, pattern citation corrected.)
+
+- **Ruling: Judo (draft, skill ladder, PR #407), rung 5 First Randori: mouth guard.** Randori is covered by the held Martial Arts rung 25 gate, made judo-specific (mats with no gaps, groundwork randori before standing, controlled throws keeping the sleeve, no head-first diving, never throwing a partner who cannot breakfall, no throws the youth rules bar, chokes only from Juvenile (U15) and armlocks only from Cadet as in USA Judo youth events, randori only in class). One departure from the field gate: a mouth guard is worn where the club or event asks, not "at all times", because USA Judo's youth event rules set no mouth guard rule. Options: (a) accept the judo reading; (b) require a mouth guard in all randori, as the field gate does. Recommendation: (a). (Independent Review: USA Judo limits confirmed from the Youth Nationals packet; no separate gate needed.)
 
 ## Follow-ups
 
@@ -69,6 +71,10 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `parkour`: add `parkour` to `feeds` on gymnastics and fitness-and-strength; ICON-MAP row `parkour,parkour`; institutions.csv rows for USA Parkour (insurer and instructor certifier, not a governing body), Parkour Earth and Parkour Generations (ADAPT).
 
+- `judo`: add `judo` to `feeds` on martial-arts; ICON-MAP row `judo,judo`; institutions.csv rows for USJF, USA Judo, the IJF and British Judo if missing; at the Martial Arts gate's next revision consider "a mouth guard where the art's rules or the instructor require one" and naming each art's youth limits.
+
+- `hockey-skills`: add `hockey-skills` to `feeds` on ice-hockey; ICON-MAP row `hockey-skills,ice-hockey`; a hockey coach to confirm the stick-fit rule of thumb; a Goaltending skill ladder is an option for a later wave.
+
 ## Log
 
 - `gymnastics`: PR #311, PASS WITH FIXES, reference field 0.1.0; Safety Gate held
@@ -90,3 +96,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `ice-hockey`: PR #388, PASS WITH FIXES, authored field 1.0.0, 72 can-dos; Safety Gate held
 
 - `parkour`: PR #402, PASS WITH FIXES, skill, 23 can-dos, counts toward gymnastics 5 and fitness-and-strength 10; Safety Gate held
+
+- `judo`: PR #407, PASS WITH FIXES, skill, 30 can-dos, counts toward martial-arts 25; mouth guard ruling held
+
+- `hockey-skills`: PR #412, PASS WITH FIXES, skill, 23 can-dos, counts toward ice-hockey 30 (puck-skills strand, skaters)

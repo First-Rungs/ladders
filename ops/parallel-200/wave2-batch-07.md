@@ -24,8 +24,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 9. [x] `electric-motors` Electric Motors (skill, authored; Technology; counts toward: electrical-engineering (this batch); **likely Safety Gate:** batteries and moving parts (Robotics 35 pattern)) — merged: [#357](https://github.com/First-Rungs/ladders/pull/357), review PASS WITH FIXES
 10. [x] `solar-power-projects` Solar Power Projects (skill, authored; Technology; counts toward: electrical-engineering (this batch); **likely Safety Gate:** batteries; never look at the sun) — merged: [#367](https://github.com/First-Rungs/ladders/pull/367), review PASS WITH FIXES
 11. [x] `civil-engineering` Civil Engineering (field, authored; Technology; parent of: bridge-building, engineering-design-process; youth sources: 4-H: Engineering) — merged: [#393](https://github.com/First-Rungs/ladders/pull/393), review PASS WITH FIXES
-12. [ ] `bridge-building` Model Bridge Building (skill, authored; Technology; counts toward: civil-engineering (this batch); **likely Safety Gate:** hot glue, cutting tools)
-13. [ ] `engineering-design-process` Engineering Design Process (skill, authored; Technology; counts toward: mechanical-engineering (this batch), civil-engineering (this batch))
+12. [x] `bridge-building` Model Bridge Building (skill, authored; Technology; counts toward: civil-engineering (this batch); **likely Safety Gate:** hot glue, cutting tools) — merged: [#400](https://github.com/First-Rungs/ladders/pull/400), review PASS WITH FIXES
+13. [x] `engineering-design-process` Engineering Design Process (skill, authored; Technology; counts toward: mechanical-engineering (this batch), civil-engineering (this batch)) — merged: [#404](https://github.com/First-Rungs/ladders/pull/404), review PASS WITH FIXES
 14. [ ] `aviation-piloting` Aviation (Piloting) (field, reference; Technology; parent of: paper-airplanes, flight-simulation; reference: map FAA Airman Certification Standards side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Aviation; **likely Safety Gate:** flight with certificated instructors only; age minimums set by the FAA)
 15. [ ] `paper-airplanes` Paper Airplanes (skill, authored; Technology; counts toward: aviation-piloting (this batch), aerospace-engineering)
 16. [ ] `kite-making-and-flying` Kite Making and Flying (skill, authored; Technology; counts toward: aerospace-engineering; **likely Safety Gate:** power lines, storms, airports)
@@ -75,6 +75,11 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - ICON-MAP row: `civil-engineering,civil-engineering`.
 - institutions.csv: consider NCEES, ABET, ACE Mentor Program of America, American Institute of Steel Construction, Future City (DiscoverE), ASCE.
 - `feeds` back-links on surveying, environmental-engineering, construction-management and architecture once they exist.
+- ICON-MAP row: `bridge-building,bridge-building`.
+- Consider a `feeds` back-link to bridge-building from civil-engineering.
+- ICON-MAP row: `engineering-design-process,engineering-design-process`.
+- Add `engineering-design-process` back-links on mechanical-engineering and civil-engineering.
+- institutions.csv: DiscoverE (Future City), if missing.
 
 ## Log
 - mechanical-engineering: drafted (15 rungs, 0 to 100 with 5, 15, 25, 35), Independent Review PASS WITH FIXES (rung 35 band saw contradiction, RECF title, FE discipline confirmed), merged as #300.
@@ -89,3 +94,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - electric-motors: drafted (4 rungs, counts toward electrical-engineering 10), Independent Review PASS WITH FIXES (bare-shaft stall test replaced, overlap with Microcontroller Projects removed, field rung 0 coverage added), merged as #357.
 - solar-power-projects: drafted (4 rungs, counts toward electrical-engineering 20 with EE 15 as a prerequisite), Independent Review PASS WITH FIXES (home-wiring wording, fair solar-oven control, DOE source scope, capacitor and ESFI wording), merged as #367. The first review stopped when the disk filled; a second reviewer verified and applied its findings.
 - civil-engineering: drafted (15 rungs, 0 to 100 with 5, 15, 25, 35), Independent Review PASS WITH FIXES (FE Civil spec updated to the July 2020 edition, child-labor line made exact, site visits need a parent's permission), merged as #393. The first drafter stopped when the disk filled; a second drafter reused its research.
+- bridge-building (Model Bridge Building): drafted (5 rungs, counts toward civil-engineering 20, covering civil 0 to 15 in bridge terms), Independent Review PASS WITH FIXES (water tower added for civil rung 0, wire-mesh cut-end safety), merged as #400.
+- engineering-design-process: drafted (5 rungs, counts toward mechanical-engineering 30 and civil-engineering 30, with ME 25 or CE 25 as alternative prerequisites), Independent Review PASS WITH FIXES (alternative prerequisites made explicit, NASA citations replaced with pages that load, rung 3 tool rule), merged as #404.
