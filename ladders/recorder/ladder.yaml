@@ -1,0 +1,155 @@
+id: recorder
+name: Recorder
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: wind-and-brass
+summary: >
+  Playing the descant (soprano) recorder: holding it with the left hand on
+  top and covering the holes cleanly, gentle breath and tonguing, the first
+  notes B, A and G, then a full octave and the first upper notes, reading
+  the treble clef staff, simple tunes and rounds, slurs, staccato and
+  dynamics shaped within the recorder's narrow range of loudness, playing
+  with others in a class or consort, and keeping the recorder clean and
+  one's own.
+why_it_matters: >
+  The recorder is the first wind instrument many young people meet in a
+  school music room. It is small, cheap and quick to sound, and the breath,
+  tonguing, finger work and staff reading it builds carry over to the flute,
+  the clarinet, the saxophone and every other woodwind and brass instrument.
+scope: >
+  The descant (soprano) recorder in C with baroque (English) fingering;
+  German fingering is mentioned only so the learner can recognize it. The
+  parts of the recorder; posture, the left hand on top and covering the
+  holes with the pads of the fingers; the thumb hole and pinching it for the
+  upper notes; gentle breath and tonguing; the first notes B, A and G, then
+  low E and D, the full octave from low C to the C above, F sharp and B
+  flat, and the upper notes to about the G above that; reading the treble
+  clef staff and simple rhythms; simple tunes by memory, by ear and from
+  notation; rounds and two-part pieces; slurs, staccato and legato tonguing,
+  and how a recorder player shows loud and soft without going out of tune;
+  playing with others in a class, a recorder group or consort and for a
+  school or family audience; care and hygiene (one's own recorder, never
+  shared; the head joint washed and the recorder dried as the maker and the
+  American Recorder Society advise). The treble (alto), tenor and bass
+  recorders, recorder exams beyond the first grades, baroque ornamentation
+  and solo recital work belong to Wind and Brass Instruments, which this
+  ladder counts toward, and to Music Performance. Tuner and fingering-chart
+  apps appear as tools the learner checks by ear. Safety: hygiene notes on
+  every rung, from the hygiene sources of Wind and Brass Instruments
+  (Louisiana Department of Health and Cal Poly University Bands); playing
+  for an audience only acoustically, at a school, family, youth or community
+  event with a responsible adult present and in charge. No microphone is
+  needed; if an event uses one, the Audio and Music Production rung 35 terms
+  used on Singing Basics apply. No new Safety Gate.
+rungs:
+  - slug: holding-and-first-notes
+    name: Holding, Breath and the First Notes
+  - slug: first-tunes
+    name: First Tunes by Memory and by Ear
+  - slug: full-octave-and-the-staff
+    name: A Full Octave and Reading the Staff
+  - slug: articulation-and-dynamics
+    name: Articulation, Dynamics and the Upper Notes
+  - slug: rounds-and-playing-with-others
+    name: Rounds and Playing with Others
+counts_toward:
+  - ladder: wind-and-brass
+    rung: 20
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [wind-and-brass, music-performance, music-reading]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Trinity College London Initial (Recorder)
+    issuer: Trinity College London
+    rung: 3
+    url: https://trinitycollege.com/qualifications/music/grade-exams/woodwind
+    note: >
+      Mapped by level name only. Wind and Brass Instruments places Trinity
+      Initial at its rung 10, which this ladder passes by rung 3. The exam
+      also has technical work and supporting tests that this ladder does not
+      teach in full, so a pass is read alongside a mentor's check. A proposal
+      until a maintainer confirms.
+  - credential: ABRSM Grade 1 (Descant Recorder)
+    issuer: ABRSM
+    rung: 5
+    url: https://www.abrsm.org/sites/default/files/2025-06/ABRSM%20Woodwind%20Practical%20Grades%20Qualification%20Specification%20from%202026.pdf
+    note: >
+      Mapped by level name only. Wind and Brass Instruments places ABRSM
+      Grade 1 at its rung 20, the rung this ladder counts toward; ABRSM
+      examines descant recorder from Grade 1 to Grade 5 and has no Initial
+      Grade for woodwind. The exam also asks for set scales, sight-reading
+      and aural tests that this ladder does not teach in full, so a pass is
+      read alongside a mentor's check of the top rung. A proposal until a
+      maintainer confirms.
+  - credential: Trinity College London Grade 1 (Recorder)
+    issuer: Trinity College London
+    rung: 5
+    url: https://trinitycollege.com/qualifications/music/grade-exams/woodwind
+    note: >
+      Mapped by level name only, as for ABRSM Grade 1 above; Wind and Brass
+      Instruments places Trinity Grade 1 at its rung 20. Read alongside a
+      mentor's check. A proposal until a maintainer confirms.
+sources:
+  - title: Wind and Brass Instruments (reference field ladder), scope, rungs 0 to 30, sources and review
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/wind-and-brass
+    used_for: choosing counts_toward (rung 20, where ABRSM and Trinity Grades 1 and 2 and RCM Levels 1 and 2 sit; its summary asks for short pieces in a few keys and a modest range, clean tonguing and slurs, a steady pulse and a clear tone, read from notation), read by the rung summary through the recorder route that ABRSM and Trinity both examine, as in the Guitar Chords, Drum Kit Basics and Singing Basics reviews; showing why rung 30 is not met; the hygiene, breath and lip notes
+  - title: Music Performance (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: checking that the ladder meets every can-do of rungs 0, 10 and 20 whole, and that rung 30 is not met
+  - title: Ukulele, Singing Basics and Bugling (skill ladders) and their reviews
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/bugling
+    used_for: structure, calibration against sibling first-instrument ladders, and the audience-play wording
+  - title: Practical Music Grades, Woodwind Qualification Specification from 2026
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2025-06/ABRSM%20Woodwind%20Practical%20Grades%20Qualification%20Specification%20from%202026.pdf
+    used_for: descant recorder examined at Grades 1 to 5 and no Initial Grade for woodwind (as recorded on Wind and Brass Instruments and its review); level names only, no syllabus text used
+  - title: Woodwind graded exams
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/grade-exams/woodwind
+    used_for: recorder examined from Initial to Grade 8 (as recorded on Wind and Brass Instruments and its review); level names only, no syllabus text used
+  - title: FREE Online Recorder Classes for Beginners
+    publisher: American Recorder Society
+    url: https://americanrecorder.org/free_online_recorder_lessons_f.php
+    used_for: a free beginner class of four sessions on Zoom taught by professional ARS teachers, for soprano and tenor or for alto, open to non-members; listed under ways to learn
+  - title: ARS Instructional Videos
+    publisher: American Recorder Society
+    url: https://www.americanrecorder.org/ars_instructional_videos.php
+    used_for: two beginner video series by Vicki Boeckman (How to Play the Recorder; How to Play Simple Songs on the Recorder), five videos each, and John Tyson's Recorder Power for classroom teachers; listed under ways to learn (the page states no price)
+  - title: Learning Resources for Recorder Players
+    publisher: American Recorder Society
+    url: https://americanrecorder.org/learning_resources_for_recorde.php
+    used_for: the society's index of fingering charts, technique tip videos, a teacher directory and groups that visit schools; listed for parents and teachers
+  - title: Care of Your Plastic Recorder
+    publisher: American Recorder Society
+    url: https://www.americanrecorder.org/care_of_your_plastic_recorder.php
+    used_for: the care notes (warm the head joint before playing to slow clogging; wash the head joint in warm soapy water only when needed, rinse and air-dry; no solvents; petroleum jelly sparingly on joints), summarized in First Rungs' own words
+  - title: Infection Control and Musical Instruments
+    publisher: Louisiana Department of Health, Office of Public Health
+    url: https://ldh.la.gov/assets/oph/Center-PHCH/Center-CH/infectious-epi/EpiManual/ICMusicalInstruments.pdf
+    used_for: the hygiene notes (one's own instrument, not shared; a shared school instrument cleaned and disinfected by an adult before another player uses it; no playing with an active cold sore or a chest or throat infection), reused from Wind and Brass Instruments, not re-opened
+  - title: Instrument Hygiene (Band Handbook)
+    publisher: Cal Poly University Bands
+    url: https://mband.calpoly.edu/handbook/instrument_hygiene.html
+    used_for: a current check of the hygiene notes, reused from Wind and Brass Instruments, not re-opened
+  - title: Audio and Music Production (field ladder), rung 35
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/audio-production
+    used_for: the live sound Safety Gate that would govern a microphone, if an event used one (as on Singing Basics)
+  - title: Music merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/music/
+    used_for: a youth program a learner may use while climbing (cited as Scouting America's; not a title of this ladder); Wind and Brass Instruments places it at rung 30, above this ladder's top
+license: CC-BY-4.0
