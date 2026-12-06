@@ -29,7 +29,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 17. [x] `room-design` Room Design (skill, authored; Arts; counts toward: architecture (this batch)) · merged: [#413](https://github.com/First-Rungs/ladders/pull/413) · review: PASS WITH FIXES
 18. [x] `project-management` Project Management (field, authored; Business & money; parent of: planning-an-event, time-management) · merged: [#428](https://github.com/First-Rungs/ladders/pull/428) · review: PASS WITH FIXES
 19. [x] `planning-an-event` Planning an Event (skill, authored; Business & money; counts toward: project-management (this batch)) · merged: [#446](https://github.com/First-Rungs/ladders/pull/446) · review: PASS WITH FIXES
-20. [ ] `time-management` Time Management (skill, authored; Business & money; counts toward: project-management (this batch))
+20. [x] `time-management` Time Management (skill, authored; Business & money; counts toward: project-management (this batch)) · merged: [#460](https://github.com/First-Rungs/ladders/pull/460) · review: PASS WITH FIXES
 
 ## Held for Jordan
 
@@ -56,6 +56,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `room-design`: Room Design: add to Interior Design feeds and reconsider counts_toward when that field is drafted; confirm Painting a Room back-link when it merges.
 - `project-management`: Project Management: own icon (ICON-MAP row; borrows planning-a-service-project); feeds construction-management not yet a ladder.
 - `planning-an-event`: Planning an Event: add planning-an-event and time-management to project-management related_ladders; ICON-MAP rows for planning-an-event (and time-management) sharing planning-a-service-project; Event Plan copies PM 20 wording, keep in step.
+- `time-management`: Time Management: back-link from project-management related_ladders and rung 10; ICON-MAP row sharing planning-a-service-project.
 
 ## Log
 - `computer-science`: [#297](https://github.com/First-Rungs/ladders/pull/297), review PASS WITH FIXES, 7 web fetches.
@@ -77,3 +78,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `room-design`: [#413](https://github.com/First-Rungs/ladders/pull/413), review PASS WITH FIXES, 4 web fetches.
 - `project-management`: [#428](https://github.com/First-Rungs/ladders/pull/428), review PASS WITH FIXES, 5 web fetches.
 - `planning-an-event`: [#446](https://github.com/First-Rungs/ladders/pull/446), review PASS WITH FIXES, 4 web fetches.
+- `time-management`: [#460](https://github.com/First-Rungs/ladders/pull/460), review PASS WITH FIXES, 4 web fetches.
