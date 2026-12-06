@@ -44,6 +44,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [29-1141.00, 29-2061.00, 29-1171.00, 29-1151.00, 29-1161.00, 29-1141.04]
+workforce_entry:
+  rung: 50
+  roles: ["certified nursing assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 50, Certified nursing assistant, is the first paid nursing role open before licensure, giving daily care under a licensed nurse. The registered nurse license is rung 70."
 scope: >
   Caring for people's health as nurses do: noticing illness, comfort and daily
   care, infection prevention, medicine safety, clinical judgment, patient

@@ -45,6 +45,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [29-1215.00, 29-1216.00, 29-1221.00, 29-1241.00, 19-1042.00, 29-1071.00]
+workforce_entry:
+  rung: 100
+  roles: ["resident physician"]
+  basis:
+    method: rung-text
+    note: "Rung 100, Ready for residency, is the point at which a new medical graduate is first hired into paid, supervised physician work as a first-year resident. Certified patient care at rung 50 is core work for nursing, not for medicine."
 scope: >
   The knowledge, skills and character of a physician in training: the body in
   health and disease, clinical reasoning, evidence, communication, patient

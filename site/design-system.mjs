@@ -14,6 +14,7 @@ const SECTIONS = [
   ['color', 'Color'],
   ['typography', 'Typography'],
   ['layout', 'Layout'],
+  ['rules', 'Rules: focus, accessibility, theme, motion, print, messages'],
   ['spacing', 'Spacing and sizes'],
   ['radius', 'Radius'],
   ['elevation', 'Elevation and borders'],
@@ -219,6 +220,14 @@ ${wrapTable(['Pair', 'Minimum', 'Light', 'Dark'], contrastRows)}
 <h3>Sizes</h3><p class="hint">Icons, tiles, touch targets and layout sizes. Bars at full size.</p>${wrapTable(['Token', 'Value', 'Scale'], barRows('size.'))}
 <h3>Max widths</h3><p class="hint">Bars at a quarter of full size.</p>${wrapTable(['Token', 'Value', 'Scale (÷4)'], barRows('max-width.', 4))}`;
 
+  // ---------- rules ----------
+  // From brand/DESIGN-RULES.md, one h3 per "## " section.
+  const RULES = fs.readFileSync(path.join(root, 'brand', 'DESIGN-RULES.md'), 'utf8');
+  const ruleHeads = [...RULES.matchAll(/^## (.+)$/gm)].map((m) => m[1].trim());
+  const rules = `
+<p class="ds-src">From <code>brand/DESIGN-RULES.md</code>. Change the rules there, not here.</p>
+${ruleHeads.map((t) => `<h3>${esc(t)}</h3>${md(mdSection(RULES, t), 2)}`).join('\n')}`;
+
   // ---------- layout ----------
   // One standard for every page: the values come from component.layout in brand/tokens.json.
   const lay = (k) => resolve(tk.component.get(`layout-${k}`), tk, 'light');
@@ -363,7 +372,7 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
       row('Can give a researched talk of about ten minutes that holds a group\'s attention.', 'hands', `<span class="state mentor">${appIcon('mentor-check')}Mentor-checked by Ms. Okafor</span>`),
       row('Can go on with a talk even when anxious.', 'heart', `<span class="state notyet">${appIcon('not-yet')}Not yet</span>`),
     ].join('')}</ul>`, 'Parent checks and mentor checks never look the same (docs/LEARNER-RECORD.md section 5).');
-    comp('c-app-child', 'App: child card', 'site/app.css .kidcard', `<ul class="stack"><li><a class="card kidcard" href="#c-app-child"><span class="avatar" aria-hidden="true">W</span><span><b>Wren</b><small>Public Speaking, Robotics, Piano</small></span>${appIcon('chevron-right')}</a></li></ul>`, 'A nickname only, never a real name or photo.');
+    comp('c-app-child', 'App: child card', 'site/app.css .childcard', `<ul class="stack"><li><a class="card childcard" href="#c-app-child"><span class="avatar" aria-hidden="true">W</span><span><b>Wren</b><small>Public Speaking, Robotics, Piano</small></span>${appIcon('chevron-right')}</a></li></ul>`, 'A nickname only, never a real name or photo.');
     comp('c-app-handoff', 'App: hand-off panel', 'site/app.css .handoff', '<div class="handoff"><p><b>Rung 40: Speaks prepared and off the cuff</b><br><span class="hint">6 can-dos · open until 19 Dec 2026</span></p><p class="acts"><button class="btn primary" type="button">Share the link</button><button class="btn secondary" type="button">Copy</button><button class="btn secondary" type="button">Save as a file</button></p></div>', 'How a request goes to a mentor, and a record comes back, with no server in between.');
     comp('c-app-tabs', 'App: tab bar', 'site/app.css .tabs', `<nav class="tabs" aria-label="App demo"><a href="#c-app-tabs" aria-current="page">${appIcon('can-dos')}<span>Children</span></a><a href="#c-app-tabs">${appIcon('evidence')}<span>Inbox <b class="count">1</b></span></a><a href="#c-app-tabs">${appIcon('mentor-check')}<span>Mentors</span></a><a href="#c-app-tabs">${appIcon('menu')}<span>Settings</span></a></nav>`, 'Fixed to the bottom of the screen in the app.');
   }
@@ -383,7 +392,7 @@ ${COMPONENTS.map(([id, title, src, html, note]) => `<section class="ds-comp" id=
 <h3>Defined terms</h3>${md(mdSection(VOICE, 'Defined terms'), 2)}
 <h3>Other rules</h3>${md(mdSection(VOICE, 'Other rules'), 2)}`;
 
-  const BODY = { principles, layout, color, typography, spacing, radius, elevation, motion, breakpoints, icons, components, voice };
+  const BODY = { principles, layout, rules, color, typography, spacing, radius, elevation, motion, breakpoints, icons, components, voice };
   const body = `<div class="ds">
 <nav class="ds-nav" aria-label="Design system sections"><p class="ds-navtitle">Design system</p><ol>${SECTIONS.map(([id, t]) => `<li><a href="#${id}">${esc(t)}</a></li>`).join('')}</ol></nav>
 <div class="ds-main">

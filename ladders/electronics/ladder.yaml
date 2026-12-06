@@ -42,6 +42,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [17-2072.00, 17-3023.00, 49-2094.00, 17-2061.00, 49-2022.00, 17-3024.00]
+workforce_entry:
+  rung: 50
+  roles: ["trainee electronics technician"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the level of a trainee electronics technician who troubleshoots boards to the failed part and reworks parts, so a first technician job starts here. Building and testing to industry workmanship standards as a certified technician is rung 60."
 scope: >
   Low-voltage electronics: circuits and components, measurement and test
   gear, soldering and assembly, microcontrollers and digital logic, analog
