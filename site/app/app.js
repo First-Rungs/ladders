@@ -136,10 +136,10 @@ const view = (html) => { app.innerHTML = html; };
 // ---------- welcome ----------
 function welcome() {
   chrome(null);
-  view(`<section class="welcome"><p class="eyebrow">The First Rungs app</p><h1>Climb the first rungs early.</h1>
-<p class="lede">Check off what your child can do in any field, up to rung 30. Above that, a mentor you trust checks it.</p>
+  view(`<section class="welcome"><p class="eyebrow">The First Rungs app</p><h1>Past the first rungs before the first job.</h1>
+<p class="lede">Follow your child's climb in the field they choose, past the first rungs. You check rungs up to 30; a mentor you trust checks the rest.</p>
 <div class="choices">
-<button class="choice" type="button" data-act="start" data-side="parent">${icon('can-dos')}<b>I'm a parent or caregiver</b><span>Follow each child's climb and check the lower rungs yourself.</span></button>
+<button class="choice" type="button" data-act="start" data-side="parent">${icon('can-dos')}<b>I'm a parent or caregiver</b><span>Follow each child's climb in their field. You check the early rungs; mentors check the rest.</span></button>
 <button class="choice" type="button" data-act="start" data-side="mentor">${icon('mentor-check')}<b>I'm a mentor</b><span>Check can-dos in one or two fields you have mastered, when a family asks.</span></button>
 </div>
 <p class="hint">You can turn on the other side later in Settings. Free, no account, no ads. Everything stays on this device. <a href="${SITE}/mentor-checks/">How Mentor Checks work</a></p></section>`);
@@ -188,8 +188,8 @@ async function children() {
     const fields = idx ? (c.exploring || []).map((id) => idx.ladders.find((l) => l.id === id)).filter(Boolean) : [];
     const rows = (await Promise.all(fields.map((e) => fieldSummary(c, e)))).join('');
     return `<section class="kid"><h2 class="kidhead"><a href="#/child/${h(lid)}"><span class="avatar" aria-hidden="true">${h([...c.learner.nickname][0].toUpperCase())}</span>${h(c.learner.nickname)}</a></h2>
-${rows ? `<ul class="stack">${rows}</ul>` : `<p class="hint">${(c.exploring || []).length ? `Exploring ${(c.exploring || []).length} ${(c.exploring || []).length === 1 ? 'field' : 'fields'}. Open once online to see progress.` : 'No fields yet.'}</p>`}
-<p><a class="btn secondary sm" href="#/child/${h(lid)}/explore">Explore a field</a></p></section>`;
+${rows ? `<ul class="stack">${rows}</ul>` : `<p class="hint">${(c.exploring || []).length ? `Climbing ${(c.exploring || []).length} ${(c.exploring || []).length === 1 ? 'field' : 'fields'}. Open once online to see progress.` : 'No fields yet.'}</p>`}
+<p><a class="btn secondary sm" href="#/child/${h(lid)}/explore">Add a field</a></p></section>`;
   }));
   const needs = [
     st.inbox.length ? `<li><a class="card fieldrow" href="#/inbox"><span class="avatar" aria-hidden="true">${icon('evidence')}</span><span><b>${st.inbox.length === 1 ? 'One check from a mentor' : `${st.inbox.length} checks from mentors`} to review</b><small>Accept them to add them to the climb.</small></span>${icon('chevron-right')}</a></li>` : '',
@@ -218,8 +218,8 @@ async function childView(lid) {
   const waiting = (await Promise.all(openRequests(c).map((x) => requestRow(c, x)))).join('');
   view(`<p class="crumbs"><a href="#/">Home</a></p><h1>${h(c.learner.nickname)}</h1>
 ${waiting ? `<h2 class="subhead">Waiting on a mentor</h2><ul class="stack">${waiting}</ul>` : ''}
-${(c.exploring || []).length ? `<h2 class="subhead">Fields being explored</h2><ul class="stack">${list}</ul>` : `<p class="lede">Explore every field, master one. Start with a few fields ${h(c.learner.nickname)} loves.</p>`}
-<p><a class="btn primary" href="#/child/${h(lid)}/explore">Explore a field</a></p>`);
+${(c.exploring || []).length ? `<h2 class="subhead">Fields being climbed</h2><ul class="stack">${list}</ul>` : `<p class="lede">Choose the field ${h(c.learner.nickname)} loves most, and climb it past entry level.</p>`}
+<p><a class="btn primary" href="#/child/${h(lid)}/explore">Choose a field</a></p>`);
 }
 // Explore: category tiles first, as on the homepage; then one category's ladders in the site's order.
 // Search covers every ladder from either step.
@@ -237,7 +237,7 @@ async function explore(lid, slug) {
   if (fam) {
     const az = (a, b) => a.name.localeCompare(b.name);
     const fields = fam.list.filter((e) => e.size === 'field').sort(az), skills = fam.list.filter((e) => e.size !== 'field').sort(az);
-    return view(`<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a> / <a href="#/child/${h(lid)}/explore">Explore</a></p><h1>${h(fam.name)}</h1>${search}
+    return view(`<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a> / <a href="#/child/${h(lid)}/explore">Fields</a></p><h1>${h(fam.name)}</h1>${search}
 <div data-browse>${fields.length ? `<h2 class="subhead">Field ladders</h2><ul class="stack">${fields.map((e) => ladderRow(lid, e, c)).join('')}</ul>` : ''}${skills.length ? `<h2 class="subhead">Skill ladders</h2><ul class="stack">${skills.map((e) => ladderRow(lid, e, c)).join('')}</ul>` : ''}</div>${all}`);
   }
   const tiles = `<ul class="famgrid">${fams.map((f) => { const nf = f.list.filter((e) => e.size === 'field').length, ns = f.list.length - nf; return `<li><a class="fam" href="#/child/${h(lid)}/explore/${h(f.slug)}">${f.icon}<span class="ft"><b>${h(f.name)}</b><span class="fc" aria-hidden="true">${[nf ? `${nf} field` : '', ns ? `${ns} skill` : ''].filter(Boolean).join(' · ')}</span><span class="vh">${[nf ? `${nf} field ${nf === 1 ? 'ladder' : 'ladders'}` : '', ns ? `${ns} skill ${ns === 1 ? 'ladder' : 'ladders'}` : ''].filter(Boolean).join(' and ')}</span></span></a></li>`; }).join('')}</ul>`;

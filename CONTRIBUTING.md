@@ -1,6 +1,6 @@
 # Contributing to First Rungs
 
-Thank you for helping young people find their first rungs. You do not need to be a developer to help.
+Thank you for helping young people climb past the first rungs of a field before they start work. You do not need to be a developer to help.
 
 ## How to help (no account needed)
 

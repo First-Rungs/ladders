@@ -123,8 +123,8 @@ export function buildQuestionnaire(ctx) {
   const stepHead = (n, title, sub) => `<p class="qstep">Step ${n} of ${total}</p><h2>${title}</h2>${sub ? `<p class="hint">${sub}</p>` : ''}`;
   const childOpts = Array.from({ length: 9 }, (_, i) => `<option value="${i + 1}">Child ${i + 1}</option>`).join('');
   const body = `
-<h1>Find your child's top ten fields</h1>
-<p class="lede">Answer 24 short questions about what your child chooses to do. You get ten fields worth exploring first and a free one-page report. About five minutes. No names.</p>
+<h1>Find the field that fits your child</h1>
+<p class="lede">Answer 24 short questions about what your child chooses to do. You get ten fields that fit, to choose the one your child will climb, and a free one-page report. About five minutes. No names.</p>
 <noscript><div class="banner"><p>The questionnaire runs in your browser and needs JavaScript. You can still <a href="/ladders/">browse every ladder</a>.</p></div></noscript>
 <form class="qz" id="qz" novalidate hidden>
 <section class="qpane" data-step="0">${stepHead(1, 'Which child is this for?', 'Use a number, not a name. The number is only for you and stays on this device, so you can come back to each child\'s list.')}
@@ -144,9 +144,9 @@ ${s.items.map(item).join('\n')}</section>`).join('\n')}
 </form>
 <section class="qresults" id="qresults" hidden aria-live="polite"></section>
 <div class="qsaved" id="qsaved" hidden></div>
-<p class="hint mt-l">A starting point for exploring, not a test. <a href="/questionnaire/method/">How the matching works and its sources</a> · <a href="/privacy/#questionnaire">Privacy</a></p>
+<p class="hint mt-l">A starting point for choosing a field, not a test. <a href="/questionnaire/method/">How the matching works and its sources</a> · <a href="/privacy/#questionnaire">Privacy</a></p>
 <script type="module" src="/js/questionnaire.js"></script>`;
-  write('questionnaire', page({ title: 'Find your child\'s top ten fields', desc: 'Answer 24 short questions about what your child chooses to do and get ten fields worth exploring first, with a free one-page report. No names.', crumbs: '<a href="/">Home</a>', body }));
+  write('questionnaire', page({ title: 'Find the field that fits your child', desc: 'Answer 24 short questions about what your child chooses to do and get ten fields that fit, to choose the one your child will climb past entry level. Free one-page report. No names.', crumbs: '<a href="/">Home</a>', body }));
 
   // ---------- /questionnaire/method/ ----------
   const doc = fs.readFileSync(path.join(root, 'docs', 'QUESTIONNAIRE.md'), 'utf8').replace(/^# .*\n/, '')

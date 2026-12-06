@@ -120,12 +120,12 @@ export function ladderSvg(l, { iconSvg, kindLabel, line, tagline, descriptor, ru
     const dots = Array.from({ length: n }, (_, i) => `<circle cx="${textX + 14 + i * 40}" cy="${sy + 14}" r="12" fill="none" stroke="${C.green}" stroke-width="3"/>`).join('');
     scale = `${dots}<text x="${textX + 14 + n * 40}" y="${sy + 24}" font-size="26" fill="${C.muted}">${n} named rungs</text>`;
   } else {
-    // 0–100 bar: Explore 0–50, Commit 50–80, Master 90–100 (80–90 left open, as on the site).
+    // 0–100 bar: Foundations 0–50, Commit 50–80, Master 90–100 (80–90 left open, as on the site).
     const bw = maxW; const px = (v) => textX + Math.round((v / 100) * bw);
     const seg = (a, b, fill, op) => `<rect x="${px(a)}" y="${sy}" width="${px(b) - px(a) - 4}" height="20" rx="10" fill="${fill}" ${op ? `opacity="${op}"` : ''}/>`;
     const lab = (a, t, end) => `<text x="${end ? px(100) - 4 : px(a)}" y="${sy + 56}" font-size="24" fill="${C.muted}"${end ? ' text-anchor="end"' : ''}>${esc(t)}</text>`;
     scale = `${seg(0, 50, C.green, '.35')}${seg(50, 80, C.green, '.7')}${seg(80, 90, C.rule)}${seg(90, 100, C.green)}`
-      + `${lab(0, 'Explore 0–50')}${lab(50, 'Commit 50–80')}${lab(90, 'Master 90–100', true)}`;
+      + `${lab(0, 'Foundations 0–50')}${lab(50, 'Commit 50–80')}${lab(90, 'Master 90–100', true)}`;
   }
   return svgDoc(`${wordmark(x, 64)}
 <text x="${OG_W - 80}" y="100" text-anchor="end" font-size="26" fill="${C.muted}">${esc(meta)}</text>

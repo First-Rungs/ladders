@@ -1,5 +1,9 @@
 # Changelog — Management
 
+## 1.0.1 (6 Dec 2026)
+
+- Wording only: rungs 0 to 50 are now the Foundations zone (renamed from Explore, ruled 6 Dec 2026). No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Management field ladder: fourteen rungs (0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100), 59 can-dos, with finer rungs 5, 15 and 25 for the early climb. 0 to 30 run from doing a share of shared work and a fair job chart, through planning who does what for repeating work, keeping a small team on track and running a shift at a stand or school store, to delegating through a club meeting and giving feedback and handling conflict. 40 is managing volunteers for a school event (a first high school business course, DECA and FBLA principles events, a JA Company officer role); 50 is managing an ongoing operation (DECA and FBLA management events); 60 supervises people at work; 70 a bachelor's degree with SHRM-CP for human resources; 80 a working manager (AMA-CPM, and PMP for the project part); 90 manages managers and leads change (SHRM-SCP); 100 a top graduate of a master's program in management (one worked example, Bowling Green State University).

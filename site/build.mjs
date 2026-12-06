@@ -24,17 +24,20 @@ const out = process.env.FR_SITE_OUT ? path.resolve(process.env.FR_SITE_OUT) : pa
 const REPO = 'https://github.com/First-Rungs/ladders';
 const SITE_URL = 'https://firstrungs.org';
 // The one-line description of First Rungs (also the GitHub repo description): the homepage and the site share image.
-const SITE_LINE = 'Open capability ladders from 0 to 100 in every field, checked by mentors families trust.';
+const SITE_LINE = 'Open capability ladders from 0 to 100, so young people start work already past the first rungs of the field they choose.';
+// The purpose line (Jordan, 6 Dec 2026): used word for word wherever copy says why First Rungs exists.
+const PURPOSE = 'AI is taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.';
 // Keep the forms' ladder-ID allowlist (api/_ladders.js) in step with the catalog and ladders/.
 writeLadderIds(root);
 const FEATURED = ['skiing', 'snowboarding'];
 // The ruled lockup (brand/VOICE.md): tagline and descriptor travel together, word for word.
-const TAGLINE = 'Climb the first rungs early.';
-const DESCRIPTOR = 'Explore every field, master one.';
-// Zones on every 0–100 field track (Jordan, 4 Dec 2026): explore many fields, commit to one, climb to master level.
-const ZONES = [['explore', 'Explore', 0, 50], ['commit', 'Commit', 50, 80], ['master', 'Master', 90, 100]];
-const zoneOf = (n) => (n >= 90 ? 'Master' : n >= 50 ? 'Commit' : 'Explore');
-const ZONE_TEXT = 'Zones: explore from 0 to 50, commit from 50 to 80, master from 90 to 100.';
+const TAGLINE = 'Past the first rungs before the first job.';
+const DESCRIPTOR = 'Choose a field. Climb past entry level.';
+// Zones on every 0–100 field track (Jordan, 4 Dec 2026; Explore renamed Foundations, 6 Dec 2026): build the foundations of the chosen field,
+// commit to it, climb to master level. The key 'explore' stays as the CSS and token name.
+const ZONES = [['explore', 'Foundations', 0, 50], ['commit', 'Commit', 50, 80], ['master', 'Master', 90, 100]];
+const zoneOf = (n) => (n >= 90 ? 'Master' : n >= 50 ? 'Commit' : 'Foundations');
+const ZONE_TEXT = 'Zones: foundations from 0 to 50, commit from 50 to 80, master from 90 to 100.';
 
 // ---------- helpers ----------
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -265,12 +268,12 @@ const HOME = '<a href="/">Home</a>';
 const shareText = (s) => { const t = String(s).replace(/\s+/g, ' ').trim(); return t.length <= 200 ? t : `${t.slice(0, 197).replace(/\s+\S*$/, '').replace(/[,;:.]+$/, '')}…`; };
 function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title ? `${title} · First Rungs` : 'First Rungs · Climb the first rungs early')}</title>
-<meta name="description" content="${esc(desc || DESCRIPTOR)}">
+<title>${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE.replace(/\.$/, '')}`)}</title>
+<meta name="description" content="${esc(desc || SITE_LINE)}">
 <meta property="og:site_name" content="First Rungs"><meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE}`)}">
-<meta property="og:description" content="${esc(shareText(desc || DESCRIPTOR))}">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE}`)}"><meta name="twitter:description" content="${esc(shareText(desc || DESCRIPTOR))}">${SOCIAL_MARK}
+<meta property="og:description" content="${esc(shareText(desc || SITE_LINE))}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : `First Rungs · ${TAGLINE}`)}"><meta name="twitter:description" content="${esc(shareText(desc || SITE_LINE))}">${SOCIAL_MARK}
 <meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
 <script>${THEME_HEAD_JS}</script>
 <link rel="icon" href="${FAVICON}">
@@ -332,7 +335,7 @@ const rungTrack = (l, current) => {
   const ns = fieldRungs(l);
   const feeders = feedersOf(l);
   const feedRungs = new Set(feeders.flatMap((s) => (s.counts_toward || []).filter((c) => c.ladder === l.id).map((c) => c.rung)));
-  return `<${current === undefined ? 'section' : 'div'} class="track${current === undefined ? '' : ' in-nav'}"${current === undefined ? '' : ' role="group"'} aria-label="${esc(l.name)} rungs, 0 to 100">${current === undefined ? `<p class="tlabel"><b>0 to 100</b><span>Explore it, then master it · ${ns.length} rungs</span></p>` : ''}
+  return `<${current === undefined ? 'section' : 'div'} class="track${current === undefined ? '' : ' in-nav'}"${current === undefined ? '' : ' role="group"'} aria-label="${esc(l.name)} rungs, 0 to 100">${current === undefined ? `<p class="tlabel"><b>0 to 100</b><span>From knowing nothing, past entry level, to master level · ${ns.length} rungs</span></p>` : ''}
 ${zoneLabels()}<p class="vh">${ZONE_TEXT}</p><ol${current !== undefined ? ` style="--fill:${pct(current)}"` : ''}>${ns.map((n) => { const r = l.rungsData.find((x) => x.rung === n); const cls = [n === current ? 'on' : '', feedRungs.has(n) ? 'feed' : '', n % 10 ? 'minor' : '', n % 20 && n % 50 ? 'mid' : ''].filter(Boolean).join(' '); return `<li${cls ? ` class="${cls}"` : ''} style="--at:${pct(n)}">${r ? `<a href="/ladders/${l.id}/${r.key}/" aria-label="Rung ${n}: ${esc(r.title)}"${n === current ? ' aria-current="page"' : ''}></a>` : ''}<span aria-hidden="true">${n}</span></li>`; }).join('')}</ol>
 ${feeders.length && current === undefined ? `<div class="feeds">${feeders.map((s) => skillChip(s)).join('')}</div>` : ''}</${current === undefined ? 'section' : 'div'}>`;
 };
@@ -381,13 +384,13 @@ fs.rmSync(out, { recursive: true, force: true });
   fs.mkdirSync(ogDir, { recursive: true });
   const crypto = await import('node:crypto');
   const save = (key, file, png, alt) => { fs.writeFileSync(file, png); ogImages.set(key, { alt, v: crypto.createHash('sha256').update(png).digest('hex').slice(0, 10) }); };
-  save('default', path.join(out, 'og', 'default.png'), renderPng(siteSvg({ tagline: TAGLINE, descriptor: DESCRIPTOR, line: SITE_LINE })), `First Rungs. ${TAGLINE} ${DESCRIPTOR}`);
+  save('default', path.join(out, 'og', 'default.png'), renderPng(siteSvg({ tagline: TAGLINE, descriptor: DESCRIPTOR, line: SITE_LINE })), `First Rungs. ${TAGLINE} ${SITE_LINE}`);
   for (const l of ladders) {
     const kind = `${l.kind === 'reference' ? 'reference ' : ''}${l.size === 'skill' ? 'skill' : 'field'} ladder`;
     const kindLabel = `${kind.charAt(0).toUpperCase()}${kind.slice(1)}${l.size === 'skill' ? '' : ' · 0 to 100'}`;
     const iconSvg = fs.readFileSync(path.join(iconDir, `${iconFor(l)}.svg`), 'utf8');
     save(l.id, path.join(ogDir, `${l.id}.png`), renderPng(ladderSvg(l, { iconSvg, kindLabel, line: plainLine(l), tagline: TAGLINE, descriptor: DESCRIPTOR, rungCount: l.rungsData.length })),
-      `${l.name}: a First Rungs ${kind}${l.status === 'draft' ? ' (Draft)' : ''}. ${TAGLINE} ${DESCRIPTOR}`);
+      `${l.name}: a First Rungs ${kind}${l.status === 'draft' ? ' (Draft)' : ''}, from knowing nothing to master level.`);
   }
 }
 
@@ -440,17 +443,17 @@ const CHECK_STEPS = [
 const checkSteps = () => `<ol class="made checksteps">${CHECK_STEPS.map(([icon, label, line]) => `<li>${ui(icon, 32)}<span><b>${label}</b><small>${line}</small></span></li>`).join('')}</ol>`;
 // Who it's for: one card per audience (messaging ruled 4 Dec 2026).
 const AUDIENCES = [
-  ['facet-heart', 'Parents and caregivers', 'Help your child explore widely, find the field worth mastering, and ask someone you trust to confirm each step.', '/how-it-works/#parents'],
+  ['facet-heart', 'Parents and caregivers', 'Help your child choose a field early, climb past its first rungs before their first job, and ask someone you trust to confirm each step.', '/how-it-works/#parents'],
   ['ladder-skill', 'Children and teens', 'A clear picture of each field, rung by rung, and a record of every rung a mentor has confirmed, kept by the family.', '/ladders/'],
   ['mentor-check', 'Mentors', 'A clear rubric for every step. Mentor Checks matter most on the climb to mastery: watch, ask, then record yes or not yet.', '/how-it-works/#mentors'],
   ['feed', 'Schools and programs', 'One open standard for ladders and Mentor Checks, free to adopt, cite and build on. Records stay with the family.', '/how-it-works/#programs'],
 ];
 
-// Why mastery, why now.
+// Why First Rungs (Jordan, 6 Dec 2026): the aim is to start work already past the first rungs.
 const WHY_POINTS = [
   ['AI and robots are taking the first rungs.', 'The beginner work that used to teach a trade or a profession is going first.'],
   ['The work left rewards real mastery.', 'Judging, directing and improving what machines do takes deep skill, not a first try.'],
-  ['Young people who explore early and commit get there sooner.', 'Trying many fields and choosing the one worth mastering brings master level years earlier.'],
+  ['The aim is to start work already past the first rungs.', 'A young person who chooses a field early and climbs it with mentors gets there.'],
 ];
 
 const FOUNDER_QUOTE = 'The first rungs of many careers are disappearing, and children can\'t wait until their twenties to start climbing toward mastery.';
@@ -504,18 +507,18 @@ ${madeLine()}
 ${STAT_LINE}
 ${peopleStrip()}</section>`;
 
-write('', page({ wide: true, desc: `${SITE_LINE} ${DESCRIPTOR}`, body: `
+write('', page({ wide: true, desc: SITE_LINE, body: `
 <section class="hero2"><div>
 <p class="tagline">${TAGLINE.replace(/\.$/, '')}</p>
 <h1>What was your child born to do?</h1>
 <p class="descriptor">${DESCRIPTOR}</p>
-<p class="lede">Open ladders describe what mastery takes in every field, and mentors you trust confirm each step. Free to use.</p>
+<p class="lede">AI is taking over entry-level work. First Rungs helps your child climb past the first rungs of the field they choose, before their first job. Mentors you trust confirm each step. Free to use.</p>
 <ul class="pchips">${PILLARS.map(([icon, name, , href]) => `<li><a href="${href}">${ui(icon, 20)}${name}</a></li>`).join('')}</ul>
-<p class="actions"><a class="btn primary" href="/questionnaire/">Find your child's top ten fields</a> <a class="btn secondary" href="#browse">Find a ladder</a></p>
-<p class="hint">Free. About five minutes. No names. <a href="/how-it-works/#explore-commit-master">Explore, commit, master</a></p>
+<p class="actions"><a class="btn primary" href="/questionnaire/">Find the field that fits your child</a> <a class="btn secondary" href="#browse">Find a ladder</a></p>
+<p class="hint">Free. About five minutes. No names. <a href="/how-it-works/#zones">Foundations, commit, master</a></p>
 </div><div class="hero-art" aria-hidden="true">${HERO_ICONS.map((id) => `<span class="tile">${iconImg(byId[id], 32)}</span>`).join('')}</div></section>
 
-<section class="hsec" aria-labelledby="why-h"><h2 id="why-h">Why mastery, why now</h2>
+<section class="hsec" aria-labelledby="why-h"><h2 id="why-h">Why First Rungs</h2>
 <ol class="whynow">${WHY_POINTS.map(([head, text]) => `<li><b>${head}</b><span>${text}</span></li>`).join('')}</ol>
 </section>
 ${VIDEOS.visitor ? `<section class="hsec" aria-labelledby="welcome-h"><h2 id="welcome-h">New here? Start with this</h2>
@@ -540,7 +543,7 @@ ${madeBand()}
 
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>Ladders</h1>
 <p class="lede">${ladders.length} ladders in ${families.length} categories so far, and hundreds more catalogued.</p>
-<p class="legend">${kindChip({ size: 'field' })} Explore it, then master it: 0, knowing nothing, to 100, master level. ${kindChip({ size: 'skill' })} A taste of the field — counts toward its path to mastery.</p>
+<p class="legend">${kindChip({ size: 'field' })} From knowing nothing, past entry level, to master level: 0 to 100. ${kindChip({ size: 'skill' })} One skill within a field. Counts toward a rung of its field ladder.</p>
 ${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/' })}
 <nav class="famjump" aria-label="Categories">${families.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
 <p class="hint" id="all-empty" hidden>No ladder matches that yet. <a href="/contribute/new-ladder/">Propose a new one</a>.</p>
@@ -834,7 +837,7 @@ ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-t
   }).join('');
   write(`ladders/${l.id}/review`, page({ title: `Review ${l.name}`, desc: `Review the ${l.name} ladder, rung by rung.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 <h1>Review ${esc(l.name)}</h1>
-<p class="lede">Know ${esc(l.name.toLowerCase())} well? Go through the ladder rung by rung. ${l.kind === 'reference' ? 'Tell us whether each rung is placed right against the standards it maps, and what\'s missing.' : 'For each can-do, choose keep, change or remove, and tell us what\'s missing. Nothing is chosen for you.'} Rungs are placed by what the learner can do, never by age: see <a href="/glossary/#rungs-not-ages">rungs, not ages</a>. It takes about ${Math.max(10, rs.length * 4)} minutes, and you don't need any account.</p>
+<p class="lede">Know ${esc(l.name.toLowerCase())} well? Young people use this ladder to get past the first rungs of ${esc(l.name.toLowerCase())} before their first job. Go through it rung by rung. ${l.kind === 'reference' ? 'Tell us whether each rung is placed right against the standards it maps, and what\'s missing.' : 'For each can-do, choose keep, change or remove, and tell us what\'s missing. Nothing is chosen for you.'} Rungs are placed by what the learner can do, never by age: see <a href="/glossary/#rungs-not-ages">rungs, not ages</a>. It takes about ${Math.max(10, rs.length * 4)} minutes, and you don't need any account.</p>
 <form id="rv" data-ladder="${esc(l.id)}" data-name="${esc(l.name)}">
 <label class="f" for="rv-name">Your name</label><input id="rv-name" type="text" name="name" required maxlength="120" autocomplete="name">
 <label class="f" for="rv-exp">Your experience in ${esc(l.name.toLowerCase())}</label><p class="hint">Work, training, credentials, years teaching or doing it. Plain words are fine. This is shown with your review.</p><textarea id="rv-exp" name="expertise" required maxlength="3000" rows="3"></textarea>
@@ -848,8 +851,8 @@ ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-t
 <script>${REVIEW_JS}</script>` }));
 }
 
-// Explore, commit, master: a diagram drawn from tokens (classes in site/styles.css), wide and narrow versions.
-const ZONE_DIAGRAM_LABEL = 'A 0 to 100 field ladder in three zones. From 0 to 50 the learner explores many fields, climbing a little way up several. From 50 to 80 they commit to one. From 90 to 100 they reach master level in it.';
+// Foundations, commit, master: a diagram drawn from tokens (classes in site/styles.css), wide and narrow versions.
+const ZONE_DIAGRAM_LABEL = 'A 0 to 100 field ladder in three zones. From 0 to 50 the learner builds the foundations of the field they chose. From 50 to 80 they commit to it and climb past entry level. From 90 to 100 they reach master level in it.';
 const zoneSvg = (cls, W, x0, x1, id) => {
   const x = (v) => Math.round(x0 + ((x1 - x0) * v) / 100);
   const band = (a, b, c) => `<rect class="dz-${c}" x="${x(a)}" y="16" width="${x(b) - x(a)}" height="104"/>`;
@@ -861,29 +864,30 @@ ${band(0, 50, 'explore')}${band(50, 80, 'commit')}<rect x="${x(80)}" y="16" widt
 ${field(58, 30)}${field(80, 45)}${field(102, 20)}
 <path class="dz-mine" d="M${x(0)} 36H${x(100)}"/><circle class="dz-top" cx="${x(100)}" cy="36" r="7"/>
 ${tick(0, 'start')}${tick(50)}${tick(80)}${W > 500 ? tick(90) : ''}${tick(100, 'end')}
-<text class="dz-z" x="${x(0)}" y="164">Explore</text><text class="dz-z" x="${x(50) + 6}" y="164">Commit</text><text class="dz-z dz-zm" x="${x(100)}" y="164" text-anchor="end">Master</text></svg>`;
+<text class="dz-z" x="${x(0)}" y="164">Foundations</text><text class="dz-z" x="${x(50) + 6}" y="164">Commit</text><text class="dz-z dz-zm" x="${x(100)}" y="164" text-anchor="end">Master</text></svg>`;
 };
 const ZONE_DIAGRAM = `<figure class="diagram zonediagram">${zoneSvg('dg-wide', 760, 24, 736, 'dz-g-w')}${zoneSvg('dg-narrow', 360, 14, 346, 'dz-g-n')}
-<figcaption>${ZONE_DIAGRAM_LABEL} The green line is the field worth mastering; the grey lines are fields tried along the way.</figcaption></figure>`;
+<figcaption>${ZONE_DIAGRAM_LABEL} The green line is one young person's climb in the field they chose.</figcaption></figure>`;
 
 write('how-it-works', page({ title: 'How it works', crumbs: '<a href="/">Home</a>', body: `
-<h1>How First Rungs works</h1><p class="lede">First Rungs has three parts: ladders that describe what mastery takes, Mentor Checks so that someone you trust can confirm each step, and records the family keeps in any app.</p>
+<h1>How First Rungs works</h1><p class="lede">${PURPOSE}</p>
+<p>First Rungs has three parts: ladders that describe what mastery takes, Mentor Checks so that someone you trust can confirm each step, and records the family keeps in any app.</p>
 <p>Terms such as rung, can-do and Safety Gate are defined in the <a href="/glossary/">glossary</a>.</p>
 ${pillarList()}
 <h2 id="for">Who it is for</h2>
 <ul class="paths">${AUDIENCES.map(([icon, who, line, href]) => `<li><a class="path" href="${href}">${ui(icon, 28)}<b>${who}</b><span>${line}</span></a></li>`).join('')}</ul>
-<h2 id="explore-commit-master"><span id="zones"></span>Explore, commit, master</h2><p>AI and robots are taking the first rungs of the job market, and the work that is left rewards real mastery. So every field ladder runs all the way to master level, and its 0 to 100 track has three zones.</p>
+<h2 id="explore-commit-master"><span id="zones"></span>Foundations, commit, master</h2><p>AI and robots are taking the first rungs of the job market, and the work that is left rewards real mastery. The aim is for a young person to start work already past the first rungs of the field they choose. So every field ladder runs all the way to master level, and its 0 to 100 track has three zones.</p>
 ${ZONE_DIAGRAM}
-<ul class="zonelist"><li><b>Explore, 0 to 50.</b> Try many fields. Climbing the first rungs of several is how a young person finds the one worth mastering.</li>
-<li><b>Commit, 50 to 80.</b> Choose one field and go deep, with mentors you trust checking each step.</li>
+<ul class="zonelist"><li><b>Foundations, 0 to 50.</b> The knowledge and habits the chosen field rests on.</li>
+<li><b>Commit, 50 to 80.</b> Go deep in that field and climb past entry level, with mentors you trust checking each step.</li>
 <li><b>Master, 90 to 100.</b> Master level: what a highly capable 24-year-old professional can do. Starting early means getting there sooner.</li></ul>
-<p><strong>Skill ladders are tasters.</strong> A skill ladder is a short taste of a field, about the size of a single badge or course, and each one counts toward a rung on that field's ladder, so the climb toward mastery never starts over.</p>
+<p><strong>Skill ladders are steps.</strong> A skill ladder covers one skill within a field, about the size of a single badge or course, and each one counts toward a rung on that field's ladder, so the climb toward mastery never starts over.</p>
 <h2 id="ladders">Ladders</h2><p>Every ladder makes two choices, and every rung is written so an observer can answer yes or no.</p>
 <table><tr><th></th><th>Authored</th><th>Reference</th></tr>
 <tr><th>Field ladder</th><td>First Rungs writes it, 0 to 100</td><td>A leading institution's standard, mapped to 0 to 100</td></tr>
 <tr><th>Skill ladder</th><td>First Rungs writes it, 3 to 5 named rungs</td><td>An existing short credential, mapped to a field rung</td></tr></table>
 <h2 id="sizes">Field ladders and skill ladders</h2><p><strong>Field ladders</strong> are the size of a working life. They always run from 0, knowing nothing, to 100, master level: what a highly capable 24-year-old can do, with master's-degree depth in knowledge fields or master-craftsperson skill in the trades. A 70 means the same depth of mastery in every field.</p>
-<p><strong>Skill ladders</strong> are the size of a single badge or course: a taste of the field, in a few named rungs, like skiing the whole mountain. Each counts toward a rung of a field ladder, its path to mastery, so nothing is climbed twice.</p>
+<p><strong>Skill ladders</strong> are the size of a single badge or course: one skill within the field, in a few named rungs, like skiing the whole mountain. Each counts toward a rung of a field ladder, its path to mastery, so nothing is climbed twice.</p>
 <h2 id="kinds">Authored and reference</h2><p>Where no one has defined a field well, First Rungs writes the ladder. Where a leading institution already has a strong standard, we map our scale to theirs and point to them. We never rewrite or copy their work. See <a href="/institutions/">every institution our ladders point to</a>.</p>
 <h2 id="facets">Head · Hands · Heart</h2><p>Every rung has three to six can-dos covering what a learner knows, what they can do, and how they carry it: character, judgment and care for others.</p>
 <ul class="legendlist">${['head', 'hands', 'heart'].map((f) => `<li>${ui(`facet-${f}`, 28)}<span><b>${FACET[f]}</b> ${FACET_LONG[f]}</span></li>`).join('')}</ul>
@@ -891,7 +895,7 @@ ${ZONE_DIAGRAM}
 <h2 id="mentor-checks">Mentor Checks</h2><p>Every can-do comes with a one-line \u201chow a mentor checks it\u201d. With a Mentor Check, a parent asks a coach, teacher, neighbour or relative they trust to use those lines: watch, ask, then say yes or not yet. The parent chooses the mentor; First Rungs never matches mentors with children and never carries messages between them.</p>
 ${checkSteps()}
 <h2 id="records">Portable records</h2><p>A Mentor Check comes back as a signed record that belongs to the family. It lives in the family's own app, can move to any other app that follows the standard, and can be deleted at any time. First Rungs never holds it. <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
-<h2 id="parents">For parents and caregivers</h2><p>Help your child explore widely, find the field worth mastering, and ask someone you trust to confirm each step. Pick a ladder that fits what your child already loves, read a few rungs together, agree on the one they're on, and aim at the next. Every rung lists free and low-cost ways to learn.</p>
+<h2 id="parents">For parents and caregivers</h2><p>Help your child choose a field early, climb past its first rungs before their first job, and ask someone you trust to confirm each step. Pick a ladder that fits what your child already loves, read a few rungs together, agree on the one they're on, and aim at the next. Every rung lists free and low-cost ways to learn.</p><p>You are your child's first mentor. Ask a master in the field once your child is moving on their own: a master's time is a significant favor, and most masters are glad to give it to a young person who is self-driven and persistent.</p>
 <h2 id="mentors">For mentors and teachers</h2><p>A clear rubric for every step. Your checks matter most on the climb to mastery: watch, ask, then record yes or not yet. There are no feeds and no strangers. A learner who can say "I'm on this rung; help me reach the next" hands you a ready plan, and each can-do's one-line check tells you what to look for. When a family asks you for a <a href="/mentor-checks/">Mentor Check</a>, you open their link in a simple mentor app; nothing to sign up for.</p>
 <h2 id="programs">For schools and programs</h2><p>First Rungs is a free, open standard. A school, college, apprenticeship, club or training program may use any ladder as a shared measuring stick without asking permission.</p>
 <ul class="forprog"><li><strong>Adopt.</strong> Use a ladder as published, or adapt it, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: credit First Rungs and link to firstrungs.org. Adopting a ladder does not mean First Rungs has reviewed or endorsed a program.</li>
@@ -1010,7 +1014,8 @@ write('developers', page({ title: 'Developers', crumbs: '<a href="/">Home</a>', 
 <p><a href="${REPO}">The repository</a> · <a href="${REPO}/blob/main/ladders/README.md">File format</a> · <a href="${REPO}/tree/main/schema">Schemas</a> · <a href="/contribute/guide/">Contributing guide</a></p>` }));
 
 write('mentor-checks', page({ title: 'Mentor Checks', desc: 'Someone you trust confirms each step: how a mentor a parent chooses checks a child\'s can-dos, with the signed result kept by the family.', crumbs: '<a href="/">Home</a> / <a href="/how-it-works/">How it works</a>', body: `
-<h1>Mentor Checks</h1><p class="lede">Someone you trust confirms each step, and the family keeps the record.</p>
+<h1>Mentor Checks</h1><p class="lede">Someone you trust confirms each step, and the family keeps the record. Checked rungs give a young person a record of real skill when they start work.</p>
+<p>The parent is the first mentor and checks the early rungs. Ask a master in the field once your child is moving on their own: a master's time is a significant favor, and most masters are glad to give it to a young person who is self-driven and persistent.</p>
 <p class="notice ok"><strong>Protocol Draft v0.1.</strong> The core choices are decided; the details are open for comment. <a href="/contribute/suggest/">Suggest a change</a>.</p>
 <h2>What a Mentor Check is</h2><p>Every can-do has a one-line “how a mentor checks it”. In a Mentor Check, a coach, teacher, neighbour, relative or another parent, chosen by the child's parent, uses that line to watch or ask, then says <strong>yes</strong> or <strong>not yet</strong>. The result is a mentor-attested record that belongs to the family.</p>
 <h2>How a rung gets checked</h2>
@@ -1145,6 +1150,7 @@ write('maintainers', page({ title: 'Maintainers', crumbs: '<a href="/">Home</a> 
 
 write('about', page({ title: 'About', crumbs: '<a href="/">Home</a>', body: `
 <h1>About First Rungs</h1><p class="lede">Find what you were born to do.</p>
+<h2 id="why">Why First Rungs</h2><p>For generations, people learned a trade or a profession in entry-level work: the first rungs of a career. AI and robots now do much of that work, and employers hire fewer beginners to learn on the job. First Rungs exists so that young people do not depend on those rungs. Each ladder shows what a field takes, from knowing nothing to master level. A young person chooses a field, climbs it with mentors the family trusts, and starts work already past the first rungs.</p>
 <p>AI and robots are taking the first rungs of more careers every year, and climbing higher as they grow more capable. First Rungs is an open source project that defines clear, checkable capability ladders for every field, from knowing nothing to master level, for children and teens, their parents and caregivers, and their mentors. Any school, college, apprenticeship or training program can use them as a measuring stick.</p>
 <p>It stands on three pillars: <strong>ladders</strong> that show what mastery takes; <strong>Mentor Checks</strong>, an open way for someone a parent trusts to confirm each step; and <strong>portable records</strong> the family keeps, in any app. First Rungs holds nothing that identifies a child: checks travel between the family's app and the mentor's app, never through us. <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
 <p>We point to the leading institutions in every field and never take their credit. Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. No accounts, and nothing that identifies a child, are collected on this site. We count visits with cookieless <a href="/terms/#privacy">Plausible Analytics</a>, which collects no personal data, and never on Climb Card pages.</p>
@@ -1223,7 +1229,7 @@ let instRowHtml, instThead;
   instThead = `<thead><tr><th scope="col" data-key="rank" data-num="1" aria-sort="ascending">#</th><th scope="col" data-key="name">Institution</th><th scope="col" data-key="credentials" data-num="1">Credentials pointed to</th><th scope="col" data-key="ladders" data-num="1">Ladders</th><th scope="col" data-key="founded" data-num="1">Founded</th><th scope="col" data-key="hq">Headquarters</th><th scope="col" data-key="type">Type</th></tr></thead>`;
   write('institutions', page({ title: 'Institutions our ladders point to', desc: `The ${institutions.length} institutions that issue the credentials First Rungs ladders point to, ranked by how many credentials we point to.`, crumbs: '<a href="/">Home</a>', wide: true, body: `
 <h1>Institutions our ladders point to</h1>
-<p class="lede">Leading institutions already set the bar in their fields. Our ladders point to ${n(totalCreds)} credentials from ${n(institutions.length)} of them: badges, certificates, exams and awards a young person can earn along the climb.</p>
+<p class="lede">Leading institutions already set the bar in their fields. Our ladders point to ${n(totalCreds)} credentials from ${n(institutions.length)} of them: badges, certificates, exams and awards a young person can earn on the way past entry level in their field.</p>
 <p class="hint">We point to these institutions; they have not reviewed, approved or endorsed First Rungs.</p>
 <form class="search" role="search" action="/institutions/" method="get"><label for="inst-q">Search the institutions</label><div class="sbox"><input id="inst-q" type="search" name="q" autocomplete="off" placeholder="Try Scouting, chess, Utah, university"><button type="submit">Search</button></div><p class="hint" id="inst-status" role="status" aria-live="polite"></p></form>
 <div class="insttable"><table id="inst-table"><caption class="vh">Institutions ranked by credentials pointed to. Select a column heading to sort.</caption>
@@ -1238,15 +1244,16 @@ ${instThead}
 
 // ---------- /glossary/: the defined terms, used the same way everywhere ----------
 const GLOSSARY = [
+  ['first-rungs', 'First rungs', 'The entry-level work through which people used to learn a trade or a profession, and which AI and robots increasingly do. First Rungs aims for young people to be past these rungs in the field they choose by the time they enter the workforce.'],
   ['ladder', 'Ladder', 'A sequence of rungs that describes what a person can do in one field or skill, from the first step to mastery. Every ladder is a <a href="#field-ladder">field ladder</a> or a <a href="#skill-ladder">skill ladder</a>, and is authored or a <a href="#reference-ladder">reference ladder</a>.'],
   ['rung', 'Rung', 'One step on a ladder. On a field ladder a rung is a number from 0 to 100; on a skill ladder it is a named step. Each rung has its own page with a summary, its <a href="#can-do">can-dos</a>, evidence, what it looks like, signs of "not yet", safety notes, credentials and ways to learn.'],
   ['can-do', 'Can-do', 'One observable statement of what the learner can do at a rung. Every can-do begins with "Can", can be answered yes or no by watching or asking, and carries a permanent ID (for example <code>leadership-50-hands-2</code>) and a one-line description of how a mentor checks it.'],
   ['facet', 'Facet: Head, Hands, Heart', 'The three aspects every rung covers. <strong>Head</strong>: what the learner knows. <strong>Hands</strong>: what the learner can do. <strong>Heart</strong>: how the learner carries it, meaning character, judgment and care for others. Every rung has at least one can-do in each facet.'],
   ['field-ladder', 'Field ladder', 'A ladder the size of a working life. It always runs from 0 (knows nothing) to 100 (<a href="#mastery">master level</a>), with a rung at least every 10 and finer rungs where a step is too large.'],
-  ['skill-ladder', 'Skill ladder', 'A short ladder of three to five named rungs: a taste of a field. Each skill ladder counts toward a rung of a field ladder, so the climb toward mastery never starts over.'],
+  ['skill-ladder', 'Skill ladder', 'A short ladder of three to five named rungs: one skill within a field. Each skill ladder counts toward a rung of a field ladder, so the climb toward mastery never starts over.'],
   ['reference-ladder', 'Reference ladder', 'A ladder that places a leading institution\'s own standard on the 0 to 100 scale. First Rungs writes no can-dos for it and never copies the institution\'s text; the level names link to the publisher. A ladder that First Rungs writes itself is an <em>authored</em> ladder.'],
   ['mastery', 'Mastery (master level)', 'Rung 100 on a field ladder: what a highly capable 24-year-old can do, with master\'s-degree depth in a knowledge field or master-craftsperson skill in a trade. In licensed fields, 100 is master-level practice and the base license sits at about 70 to 80. A learner may climb past 100.'],
-  ['zones', 'Explore, Commit and Master zones', 'The three zones of every field ladder\'s 0 to 100 track. <strong>Explore</strong> (0 to 50): try many fields. <strong>Commit</strong> (50 to 80): choose one field and go deep. <strong>Master</strong> (90 to 100): master level in that field.'],
+  ['zones', 'Foundations, Commit and Master zones', 'The three zones of every field ladder\'s 0 to 100 track. <strong>Foundations</strong> (0 to 50): the knowledge and habits the field rests on. <strong>Commit</strong> (50 to 80): go deep in the chosen field and climb past entry level. <strong>Master</strong> (90 to 100): master level in that field.'],
   ['evidence', 'Evidence levels', 'How a rung was confirmed: <strong>parent-attested</strong> (a parent saw it), <strong>mentor-attested</strong> (a mentor confirmed it in a <a href="#mentor-check">Mentor Check</a>) or <strong>credentialed</strong> (an issuing institution certified it). Adopters show which applies.'],
   ['mentor-check', 'Mentor Check', 'A check in which a trusted adult, chosen by a parent, watches or asks and then records <strong>yes</strong> or <strong>not yet</strong> for specific can-dos. The result is a signed record that belongs to the family. First Rungs never holds it. <a href="/mentor-checks/">How Mentor Checks work</a>.'],
   ['safety-gate', 'Safety Gate', 'A mark on a can-do that carries real risk. A parent, certified instructor or other qualified adult teaches the skill, watches it done and confirms it before the learner does it alone. Each gate states why it is there. A Safety Gate is a reminder, not a safety plan. <a href="/safety/">About Safety Gates</a>.'],
@@ -1328,7 +1335,7 @@ buildQuestionnaire({ page, write, esc, md, ladders, plainLine, summaryOf, root, 
   const SPEC = `${REPO}/blob/main/docs/MENTOR-CHECKS.md#12-climb-card-portable-display`;
   const scriptTag = '<script src="/js/climb-card.js"></script>';
   write('card', page({ title: 'Climb Card', desc: 'A child\'s mentor-checked rungs, shared by their parent and checked in your browser.', crumbs: cardCrumbs, head: cardHead, body: `
-<h1>Climb Card</h1><p class="lede">A child's mentor-checked rungs, shared by their parent and checked in your browser.</p>
+<h1>Climb Card</h1><p class="lede">A child's mentor-checked rungs, shared by their parent and checked in your browser. It shows a program, apprenticeship or first employer what a young person can already do.</p>
 <div id="climb-card" hidden></div>
 <div id="card-intro"><p>There's no card in this link. A parent's app makes a Climb Card from the Mentor Checks the family keeps, and shares it as a link or a file.</p>
 <p><input class="vh" id="card-file" type="file" accept=".json,application/json"><label class="btn secondary filepick" for="card-file">Open a card file</label> <a href="/card/demo/">See a demo card</a></p>
@@ -1362,7 +1369,7 @@ ${scriptTag}<script>FirstRungs.renderClimbCard(document.getElementById('climb-ca
   fs.writeFileSync(jsFile, js);
 }
 // No analytics on the 404 page: a mistyped /card/ link would land here.
-fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<h1>That page isn\'t here.</h1><p><a href="/">Back to First Rungs</a></p>' }).replace(SOCIAL_MARK, '').replace('summary_large_image', 'summary').replace(ANALYTICS_MARK, ''));
+fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: `<h1>That page isn't here.</h1><p>${PURPOSE}</p><p><a href="/">Back to First Rungs</a></p>` }).replace(SOCIAL_MARK, '').replace('summary_large_image', 'summary').replace(ANALYTICS_MARK, ''));
 // ---------- ladder feed for adopters (apps, programs): /feed/v1/ ----------
 // Adopters poll index.json, compare version + content_hash, and fetch changed ladders.
 // Contract (docs/FEED.md): can-do IDs never change within a major version; a major
@@ -1441,7 +1448,7 @@ if (APP_PUBLISH || process.env.VERCEL_ENV !== 'production') {
   const markSvg = (size, pad) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><rect width="${size}" height="${size}" fill="${WHITE}"/><g transform="translate(${(size - (size - 2 * pad) * 0.8) / 2} ${pad}) scale(${(size - 2 * pad) / 40})">${MARK_SVG.replace(/<svg[^>]*>/, '').replace('</svg>', '')}</g></svg>`;
   for (const [n, size, pad] of [['icon-192.png', 192, 36], ['icon-512.png', 512, 96], ['apple-touch-icon.png', 180, 30]]) fs.writeFileSync(path.join(appDir, n), new Resvg(markSvg(size, pad)).render().asPng());
   fs.writeFileSync(path.join(appDir, 'manifest.webmanifest'), JSON.stringify({
-    name: 'First Rungs', short_name: 'First Rungs', description: 'Check off what your child can do in any field, up to rung 30. Above that, a mentor you trust checks it.',
+    name: 'First Rungs', short_name: 'First Rungs', description: "Follow your child's climb in the field they choose, past the first rungs. You check rungs up to 30; a mentor you trust checks the rest.",
     id: '/app/', start_url: '/app/', scope: '/app/', display: 'standalone', background_color: WHITE, theme_color: WHITE,
     icons: [{ src: '/app/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/app/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }],
   }, null, 2));
@@ -1450,10 +1457,10 @@ if (APP_PUBLISH || process.env.VERCEL_ENV !== 'production') {
   const CSP = `default-src 'self'; script-src 'self' ${cspHash(THEME_HEAD_JS)} ${cspHash(THEME_JS)}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'`;
   const head = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="${CSP}">
-<title>First Rungs app</title><meta name="description" content="Check off what your child can do in any field, up to rung 30. Above that, a mentor you trust checks it.">
+<title>First Rungs app</title><meta name="description" content="Follow your child's climb in the field they choose, past the first rungs. You check rungs up to 30; a mentor you trust checks the rest.">
 <meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer"><meta name="color-scheme" content="light dark">
-<meta property="og:site_name" content="First Rungs"><meta property="og:type" content="website"><meta property="og:title" content="First Rungs app"><meta property="og:description" content="Check off what your child can do in any field, up to rung 30. Above that, a mentor you trust checks it.">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="First Rungs app"><meta name="twitter:description" content="Check off what your child can do in any field, up to rung 30. Above that, a mentor you trust checks it.">${SOCIAL_MARK}
+<meta property="og:site_name" content="First Rungs"><meta property="og:type" content="website"><meta property="og:title" content="First Rungs app"><meta property="og:description" content="Follow your child's climb in the field they choose, past the first rungs. You check rungs up to 30; a mentor you trust checks the rest.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="First Rungs app"><meta name="twitter:description" content="Follow your child's climb in the field they choose, past the first rungs. You check rungs up to 30; a mentor you trust checks the rest.">${SOCIAL_MARK}
 <link rel="manifest" href="/app/manifest.webmanifest"><link rel="apple-touch-icon" href="/app/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="First Rungs">
 <script>${THEME_HEAD_JS}</script><link rel="icon" href="${FAVICON}"><style>${CSS}${appCss}</style></head>`;
   const html = `${head}<body class="app"><a class="skip" href="#app">Skip to content</a>
