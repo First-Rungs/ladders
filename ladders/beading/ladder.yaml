@@ -1,0 +1,124 @@
+id: beading
+name: Beading
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: beading
+summary: >
+  Making jewelry and small pieces from beads by hand: sorting and stringing
+  beads in planned patterns, finishing pieces with crimps, clasps, jump rings
+  and ear wires, shaping simple and wrapped wire loops, weaving seed beads
+  with a needle in peyote stitch and on a bead loom, designing an original
+  piece, and labelling materials and crediting traditions honestly.
+why_it_matters: >
+  Beading trains careful hands, counting, color sense and the habit of
+  finishing a piece well enough to wear and give. Apps now turn a photo into a
+  bead chart in seconds, so the beader who can read a chart, judge it, fix it
+  and build it with sound findings keeps the craft, and its choices, in their
+  own hands.
+scope: >
+  Beading at home, in a club, at camp or in a class: glass, wooden, acrylic,
+  metal, stone and shell beads, pony beads and seed beads; stretch cord,
+  beading thread and nylon-coated beading wire; sorting, planning and
+  stringing patterns; findings (crimp beads, jump rings, clasps, ear wires,
+  head pins and eye pins) closed with flat-nose, chain-nose and crimping
+  pliers; simple and wrapped wire loops and jump rings coiled on a dowel;
+  peyote stitch with a beading needle; a bracelet band on a bead loom; reading
+  and correcting bead charts, including charts made by an app or AI tool; an
+  original design; honest labels for glass, plated metal and dyed or imitation
+  stone; and beadwork traditions, especially those of Native nations of North
+  America, named and credited with respect. Knotted thread bracelets belong to
+  Friendship Bracelets and Fiber Arts; beaded embroidery on cloth to
+  Embroidery; sawing, soldering, stamping, riveting and stone setting to
+  Jewelry Making; making glass beads at a torch (lampworking), fired metal
+  clay and enamel are out of scope here and follow the Jewelry Making rung 25
+  Safety Gate and the Ceramics rung 25 kiln and dust rules; plastic fuse-bead
+  designs that are ironed or baked are left out, because they need heat and no
+  stringing. Tools are beads, cord, thread, beading needles, a loom, small
+  scissors, pliers and flush cutters, used with ordinary care; no rung needs a
+  Safety Gate. The small-parts rule is the one in Jewelry Making rungs 0 and 5,
+  and the cutter and eye protection rule the one in rungs 10 and 15.
+  Finishing counts toward Jewelry Making rung 15 (Shapes wire and makes cold
+  connections) as that rung's beading part, the "part of a rung" reading used
+  across batch 05 since Knitting and Crochet
+  (docs/reviews/knitting-and-crochet.md), still an open question for the
+  Coordinator. Met: every can-do of Jewelry
+  Making rungs 0, 5 and 10, and jewelry-making-15-head-1, -15-hands-1 and
+  -15-heart-1. Not taught here, and climbed on the field ladder:
+  jewelry-making-15-hands-2 (texturing and stamping a metal blank and joining
+  two pieces with a rivet or eyelet). Rung 20 is not claimed, although this
+  ladder also meets jewelry-making-20-heart-1 for a mentor's later use.
+rungs:
+  - slug: beads-patterns-and-a-stretch-bracelet
+    name: Beads, Patterns and a Stretch Bracelet
+  - slug: findings-crimps-and-earrings
+    name: Findings, Crimps and Earrings
+  - slug: wire-loops-and-bead-weaving
+    name: Wire Loops and Bead Weaving
+  - slug: loom-design-and-honest-labels
+    name: Loom Work, Design and Honest Labels
+counts_toward:
+  - ladder: jewelry-making
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - jewelry-making
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Jewelry Making field ladder, rungs 0 to 25
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/jewelry-making
+    used_for: the counts_toward placement, the can-do by can-do match, the small-parts and cutter rules (rungs 0 to 15) and the rung 25 Safety Gate this ladder points to
+  - title: 4-H Craft Beading Club (Discover 4-H Clubs series)
+    publisher: Utah State University Extension, Utah 4-H
+    url: https://extension.usu.edu/sanpete/files/CraftBeadingCurriculum.pdf
+    used_for: the youth club setting of rung 1 (wooden and pony beads, stringing on cord and wire, open-ended patterns, making pieces as gifts or to donate) and the reason fuse-bead designs that need heat are left out
+  - title: Visual Arts Metal project
+    publisher: University of Illinois Extension, Illinois 4-H
+    url: https://4h.extension.illinois.edu/ways-participate/projects/visual-arts-metal
+    used_for: rungs 2 and 3 (bent wire and wire-woven pieces at beginner and intermediate levels)
+  - title: Loom beading lesson (grades 5 to 7)
+    publisher: Illinois State Museum
+    url: https://www.museum.state.il.us/ismdepts/anthro/beads/pdfs/Loombeadinglesson.pdf
+    used_for: rung 4 (warp threads one more than the beads in a row, rows passed under and back over the warp, a design charted first on graph paper, ends finished; glass trade beads from the 1600s and beadwork made for later markets; student work described as inspired by, not as, Native American work)
+  - title: Context, Henderson Beadwork Collection
+    publisher: William and Mary, Department of Anthropology
+    url: https://wm.edu/as/anthropology/research/collections/beadwork/context
+    used_for: rung 4 (shell, stone, bone, antler, copper and dyed porcupine quills before glass beads; trade glass beads adopted into each nation's own designs; designs that differ by nation, some sacred and deliberately hidden)
+  - title: All About Peyote Stitch (video tutorial with instructions)
+    publisher: Fire Mountain Gems and Beads (a bead retailer; not a sponsor)
+    url: https://www.firemountaingems.com/learn/categories/essential-resources/how-tos/822W-video-tutorial-with-instructions.html
+    used_for: rung 3 (even-count peyote with larger seed beads to learn, an optional stop bead, the first rows as the hardest part, a beading needle, weaving tails through beads rather than over them)
+  - title: Creative Bead Weaving, a contemporary guide to classic off-loom stitches (Carol Wilcox Wells)
+    publisher: Open Library record
+    url: https://openlibrary.org/works/OL822102W
+    used_for: ways to learn on rungs 3 and 4 (off-loom stitches)
+  - title: The Complete Metalsmith (Tim McCreight)
+    publisher: Open Library record
+    url: https://openlibrary.org/works/OL2179874W
+    used_for: ways to learn on rung 3 (wire gauge and work-hardening)
+  - title: Nickel allergy
+    publisher: American Academy of Pediatrics, HealthyChildren.org
+    url: https://www.healthychildren.org/English/health-issues/conditions/allergies-asthma/Pages/nickel-allergy.aspx
+    used_for: rung 2 (nickel-free, surgical stainless steel or sterling ear wires)
+  - title: Magnets information center
+    publisher: U.S. Consumer Product Safety Commission
+    url: https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Magnets
+    used_for: the small-parts rule on every rung (small strong magnets, such as magnetic clasps, are dangerous if swallowed)
+  - title: Button battery ingestion
+    publisher: National Capital Poison Center (Poison Control)
+    url: https://www.poison.org/battery
+    used_for: the small-parts rule (a swallowed button battery needs medical help at once)
+  - title: Safely Soothing Teething Pain in Infants and Children
+    publisher: US Food and Drug Administration
+    url: https://www.fda.gov/consumers/consumer-updates/safely-soothing-teething-pain-infants-and-children
+    used_for: the rule on rungs 1 and 4 that bead jewelry is never given to or worn by a baby or toddler (reports of deaths and serious injuries, including choking and strangulation, from teething jewelry worn by infants and children)
+license: CC-BY-4.0

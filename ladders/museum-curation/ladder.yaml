@@ -45,6 +45,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [25-4012.00, 25-4013.00, 25-4011.00, 19-3093.00, 39-7011.00]
+workforce_entry:
+  rung: 70
+  roles: ["museum technician", "collections assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 70, Works as a museum technician or collections assistant, is the first paid museum role, managing loans and moves and writing exhibition texts under curators. Working as a newly qualified curator or conservator is rung 80."
 scope: >
   Collecting and collections care (coins, stamps and other hobby collections
   through museum collections), cataloguing and databases, handling, storage and

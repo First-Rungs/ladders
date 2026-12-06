@@ -44,6 +44,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [33-9092.00, 27-2022.00, 27-2021.00, 39-9031.00, 39-7012.00, 29-9091.00]
+workforce_entry:
+  rung: 50
+  roles: ["ski instructor"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is where a skier starts to teach and can take beginners through a first day to the entry standard for certified instructors, which is the work of a new ski school instructor. Teaching children and adults as a Level 2 certified instructor is rung 70."
 scope: >
   Downhill (alpine) skiing at ski areas and, from rung 60, in avalanche terrain
   with trained partners: technique and terrain, teaching, coaching, ski patrol
