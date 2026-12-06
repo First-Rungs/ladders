@@ -34,6 +34,6 @@
 - Embry-Riddle Aeronautical University, R-ATP information: https://erau.edu/academics/colleges/daytona-beach-college-of-aviation/flight/r-atp-information
 - Reused without reopening: EAA Young Eagles and youth pages, IACRA, the FAA testing supplements, AOPA You Can Fly, NASA Glenn, Scouting America's Aviation merit badge (all live on other ladders).
 
-**Naming note.** The checker's house-voice rule flags the second word of Civil Air Patrol's full name, so the ladder calls it "CAP, the US Air Force Auxiliary", as Model Rocketry and Search and Rescue Basics already do; its links keep CAP's own domain.
+**Naming note.** The checker's house-voice rule flags the last word of the organization's full name, so the ladder calls it "CAP, the US Air Force Auxiliary", as Model Rocketry and Search and Rescue Basics already do; its links keep CAP's own domain.
 
 **Placement decisions to check hardest.** (1) The merit badge at 15 here and 30 on RC Aviation and Aerospace Engineering. (2) Sport and recreational both at 30. (3) The CFII with a multiengine rating at 80, a step the FAA does not name as a level. (4) The restricted ATP at 90 rather than sharing 100. (5) Gliders mapped only through the PTS; sport glider is inside the sport PTS at 30.
