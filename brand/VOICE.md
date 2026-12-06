@@ -78,7 +78,7 @@ Specifications (docs/MENTOR-CHECKS.md, docs/FEED.md) use MUST, MUST NOT, SHOULD,
 | Ask a parent or instructor how the kid handles a scary moment. | Ask a parent or instructor how the learner handles a scary moment. |
 | A clear rubric for every step — and your checks matter most on the climb to mastery. Watch, ask, tap yes. | A clear rubric for every step. Mentor Checks matter most on the climb to mastery: watch, ask, then record yes or not yet. |
 | Kids: Your climb. Your record. | Children and teens: a clear picture of each field, rung by rung, and a record of every rung a mentor has confirmed, kept by the family. |
-| First Rungs holds no kid data. | First Rungs holds no data about children. |
+| First Rungs holds no kid data. | First Rungs holds nothing that identifies a child. |
 | It teaches a kid to stay calm, plan for emergencies... | It teaches a young person to stay calm, plan for emergencies... |
 | CS 1, specialist certificate for teaching kids | Children's Specialist 1 (CS 1) |
 | Can lead extended expeditions in at least three kinds of terrain and season. | Can lead extended backcountry trips in at least three kinds of terrain and season. |
