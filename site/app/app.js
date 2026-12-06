@@ -7,6 +7,7 @@ import * as S from './store.js';
 
 const ICONS = /*@ICONS*/{};
 const SITE = /*@SITE*/'https://firstrungs.org';
+const FAMILIES = /*@FAMILIES*/[];
 const app = document.getElementById('app');
 const nav = document.getElementById('tabs');
 const sideSwitch = document.getElementById('side');
@@ -55,12 +56,16 @@ async function family() { if (!st.family) { st.family = await P.newKeys(); await
 
 // ---------- feed (same origin, cached by the service worker for offline use) ----------
 let indexP; const ladderP = new Map();
-const feedIndex = () => (indexP = indexP || fetch('/feed/v1/index.json', { credentials: 'omit' }).then((r) => { if (!r.ok) throw new Error('feed'); return r.json(); }).catch((e) => { indexP = null; throw e; }));
-const feedLadder = (id) => { if (!ladderP.has(id)) ladderP.set(id, fetch(`/feed/v1/ladders/${encodeURIComponent(id)}.json`, { credentials: 'omit' }).then((r) => { if (!r.ok) throw new Error('feed'); return r.json(); }).catch((e) => { ladderP.delete(id); throw e; })); return ladderP.get(id); };
+// Same-origin requests only, so sending this site's own cookies is safe; a protected preview needs them.
+let feedProblem = null;
+const feedJson = (r) => { if (!r.ok) { feedProblem = r.status; throw new Error('feed'); } feedProblem = null; return r.json(); };
+const feedIndex = () => (indexP = indexP || fetch('/feed/v1/index.json', { credentials: 'same-origin' }).then(feedJson, (e) => { feedProblem = null; throw e; }).catch((e) => { indexP = null; throw e; }));
+const feedLadder = (id) => { if (!ladderP.has(id)) ladderP.set(id, fetch(`/feed/v1/ladders/${encodeURIComponent(id)}.json`, { credentials: 'same-origin' }).then(feedJson, (e) => { feedProblem = null; throw e; }).catch((e) => { ladderP.delete(id); throw e; })); return ladderP.get(id); };
 const entryOf = async (id) => (await feedIndex()).ladders.find((l) => l.id === id);
 const iconSrc = (e) => { try { return new URL(e.icon_url).pathname; } catch { return '/icons/ladder.svg'; } };
 const tile = (e) => `<span class="tile"><img src="${h(iconSrc(e))}" alt="" width="28" height="28"></span>`;
-const offline = '<div class="notice err"><p>The ladders could not be loaded. Connect to the internet once, and the app keeps the ladders you open for offline use.</p></div>';
+const OFFLINE = '<div class="notice err"><p>The ladders could not be loaded. Connect to the internet once, and the app keeps the ladders you open for offline use.</p></div>';
+const offlineView = () => feedProblem ? `<div class="notice err"><p>The ladders could not be loaded: the server answered ${h(feedProblem)}. Reload the page; if it keeps happening, the site may be down for a moment.</p></div>` : OFFLINE;
 
 // ---------- chrome: side switch and tabs ----------
 function chrome(side) {
@@ -106,7 +111,7 @@ async function render() {
     if (parts[0] === 'mentors') return mentors();
     if (parts[0] === 'add') return addChild();
     if (parts[0] === 'child' && child(parts[1])) {
-      if (parts[2] === 'explore') return explore(parts[1]);
+      if (parts[2] === 'explore') return explore(parts[1], parts[3]);
       if (parts[2] === 'ladder') return ladderView(parts[1], parts[3]);
       if (parts[2] === 'ask') return askDone(parts[1]);
       return childView(parts[1]);
@@ -163,28 +168,40 @@ async function childView(lid) {
       return `<li><a class="card fieldrow" href="#/child/${h(lid)}/ladder/${h(id)}">${tile(e)}<span><b>${h(e.name)}</b><small>${h(meta)}</small></span>${icon('chevron-right')}</a></li>`;
     }));
     list = items.join('');
-  } catch { list = offline; }
+  } catch { list = offlineView(); }
   const open = c.requests.filter((e) => e.status === 'open').length;
   view(`<p class="crumbs"><a href="#/">Children</a></p><h1>${h(c.learner.nickname)}</h1>
 ${(c.exploring || []).length ? `<h2 class="subhead">Fields being explored</h2><ul class="stack">${list}</ul>` : `<p class="lede">Explore every field, master one. Start with a few fields ${h(c.learner.nickname)} loves.</p>`}
 <p><a class="btn primary" href="#/child/${h(lid)}/explore">Explore a field</a></p>
 ${open ? `<p class="hint">${open} mentor ${open === 1 ? 'request is' : 'requests are'} waiting for an answer.</p>` : ''}`);
 }
-async function explore(lid) {
-  let idx; try { idx = await feedIndex(); } catch { return view(offline); }
+// Explore: category tiles first, as on the homepage; then one category's ladders in the site's order.
+// Search covers every ladder from either step.
+const ladderRow = (lid, e, c) => `<li data-item data-text="${h((e.name + ' ' + (e.family || '')).toLowerCase())}"><a class="card fieldrow" href="#/child/${h(lid)}/ladder/${h(e.id)}">${tile(e)}<span><b>${h(e.name)}</b><small>${e.size === 'field' ? 'Field ladder, 0 to 100' : 'Skill ladder'}${e.kind === 'reference' ? ' · maps outside standards' : ''}${(c.exploring || []).includes(e.id) ? ' · exploring' : ''}</small></span>${icon('chevron-right')}</a></li>`;
+async function explore(lid, slug) {
+  let idx; try { idx = await feedIndex(); } catch { return view(offlineView()); }
   const c = child(lid);
-  const fams = {};
-  for (const l of idx.ladders) (fams[l.family || 'Other'] = fams[l.family || 'Other'] || []).push(l);
-  const order = Object.keys(fams).sort();
+  const byId = new Map(idx.ladders.map((l) => [l.id, l]));
+  const fams = FAMILIES.map((f) => ({ ...f, list: f.ids.map((id) => byId.get(id)).filter(Boolean) })).filter((f) => f.list.length);
+  // Ladders the build did not place (newer in the feed than this app) go under their family, after the rest.
+  for (const l of idx.ladders) if (!fams.some((f) => f.ids.includes(l.id))) { const name = l.family || 'Other'; let f = fams.find((x) => x.name === name); if (!f) fams.push(f = { name, slug: name.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), icon: '', ids: [], list: [] }); f.list.push(l); }
+  const fam = slug && fams.find((f) => f.slug === slug);
+  const all = `<div class="searchall" data-group hidden><ul class="stack">${idx.ladders.slice().sort((a, b) => a.name.localeCompare(b.name)).map((e) => ladderRow(lid, e, c)).join('')}</ul></div>`;
+  const search = `<label class="vh" for="q">Search every ladder</label><input id="q" class="search" type="search" placeholder="Search every ladder" data-search-all autocomplete="off">`;
+  if (fam) {
+    const fields = fam.list.filter((e) => e.size === 'field'), skills = fam.list.filter((e) => e.size !== 'field');
+    return view(`<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a> / <a href="#/child/${h(lid)}/explore">Explore</a></p><h1>${h(fam.name)}</h1>${search}
+<div data-browse>${fields.length ? `<h2 class="subhead">Field ladders</h2><ul class="stack">${fields.map((e) => ladderRow(lid, e, c)).join('')}</ul>` : ''}${skills.length ? `<h2 class="subhead">Skill ladders</h2><ul class="stack">${skills.map((e) => ladderRow(lid, e, c)).join('')}</ul>` : ''}</div>${all}`);
+  }
+  const tiles = `<ul class="famgrid">${fams.map((f) => { const nf = f.list.filter((e) => e.size === 'field').length, ns = f.list.length - nf; return `<li><a class="fam" href="#/child/${h(lid)}/explore/${h(f.slug)}">${f.icon}<span class="ft"><b>${h(f.name)}</b><span class="fc" aria-hidden="true">${[nf ? `${nf} field` : '', ns ? `${ns} skill` : ''].filter(Boolean).join(' · ')}</span><span class="vh">${[nf ? `${nf} field ${nf === 1 ? 'ladder' : 'ladders'}` : '', ns ? `${ns} skill ${ns === 1 ? 'ladder' : 'ladders'}` : ''].filter(Boolean).join(' and ')}</span></span></a></li>`; }).join('')}</ul>`;
   view(`<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a></p><h1>Explore a field</h1>
-<label class="vh" for="q">Search the ladders</label><input id="q" class="search" type="search" placeholder="Search the ladders" data-filter autocomplete="off">
-${order.map((f) => `<section class="famgrp" data-group><h2 class="subhead">${h(f)}</h2><ul class="stack">${fams[f].sort((a, b) => (a.size === b.size ? a.name.localeCompare(b.name) : a.size === 'field' ? -1 : 1)).map((e) => `<li data-item data-text="${h((e.name + ' ' + f).toLowerCase())}"><a class="card fieldrow" href="#/child/${h(lid)}/ladder/${h(e.id)}" data-act="explore-add" data-id="${h(e.id)}">${tile(e)}<span><b>${h(e.name)}</b><small>${e.size === 'field' ? 'Field ladder, 0 to 100' : 'Skill ladder'}${e.kind === 'reference' ? ' · maps outside standards' : ''}${(c.exploring || []).includes(e.id) ? ' · exploring' : ''}</small></span>${icon('chevron-right')}</a></li>`).join('')}</ul></section>`).join('')}`);
+<p class="lede">Choose a category, or search every ladder.</p>${search}<div data-browse>${tiles}</div>${all}`);
 }
 
 // ---------- parent: a ladder for one child ----------
 async function ladderView(lid, id) {
   const c = child(lid);
-  let L, e; try { [L, e] = await Promise.all([feedLadder(id), entryOf(id)]); } catch { return view(offline); }
+  let L, e; try { [L, e] = await Promise.all([feedLadder(id), entryOf(id)]); } catch { return view(offlineView()); }
   if (!(c.exploring || []).includes(id)) { c.exploring = [...(c.exploring || []), id]; await saveChildren(); }
   const back = `<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a></p>`;
   const head = `<div class="lhead">${tile(e)}<div><h1>${h(L.ladder.name)}</h1><p class="hint">${L.ladder.size === 'field' ? 'Field ladder' : 'Skill ladder'} · ${h(L.ladder.status === 'draft' ? 'Draft' : L.ladder.status)} · <a href="${h(e.page_url)}">Ladder page</a></p></div></div>`;
@@ -198,13 +215,13 @@ async function ladderView(lid, id) {
     const pend = c.requests.filter((x) => x.status === 'open' && x.request.ladder.id === id && x.request.can_do_ids.some((cid) => r.can_dos.some((cd) => cd.id === cid))).length;
     const rows = r.can_dos.map((cd) => {
       const s = p.state[cd.id] || { parent: null, mentors: [] };
-      const gated = P.isGated(L, cd.id);
+      const gated = P.isGated(L, cd.id), high = gated && P.isHighRisk(L, cd.id);
       const status = s.mentors.length ? `<span class="state mentor">${icon('mentor-check')}Mentor-checked by ${h(s.mentors.join(', '))}</span>`
         : s.parent === 'yes' ? `<span class="state parent">${icon('can-dos')}Checked by you${mine ? '' : ' (a mentor checks this rung)'}</span>`
         : s.parent === 'not-yet' ? `<span class="state notyet">${icon('not-yet')}Not yet</span>` : '';
       const actions = mine && !s.mentors.length && s.parent !== 'yes'
-        ? `<div class="acts"><button class="btn primary sm" type="button" data-act="pcheck" data-r="yes" data-cd="${h(cd.id)}"${gated ? ' data-gated="1"' : ''}>Yes, I've seen this</button><button class="btn secondary sm" type="button" data-act="pcheck" data-r="not-yet" data-cd="${h(cd.id)}">Not yet</button></div>` : '';
-      return `<li class="checkrow"><p class="cdtext"><span class="facet ${h(cd.facet)}">${icon(`facet-${cd.facet}`)}<span class="vh">${FACET[cd.facet]}: </span></span>${h(cd.text)}</p>${gated ? `<p class="gate">${icon('safety-gate')}Safety Gate: ${h(P.gateWhy(L, cd.id))}</p>` : ''}${status}${actions}</li>`;
+        ? `<div class="acts"><button class="btn primary sm" type="button" data-act="pcheck" data-r="yes" data-cd="${h(cd.id)}"${gated ? ' data-gated="1"' : ''}>${gated ? 'Yes, I saw it done safely' : 'Yes, I\'ve seen this'}</button><button class="btn secondary sm" type="button" data-act="pcheck" data-r="not-yet" data-cd="${h(cd.id)}">Not yet</button></div>` : '';
+      return `<li class="checkrow"><p class="cdtext"><span class="facet ${h(cd.facet)}">${icon(`facet-${cd.facet}`)}<span class="vh">${FACET[cd.facet]}: </span></span>${h(cd.text)}</p>${gated ? `<p class="gate">${icon('safety-gate')}<span><b>${high ? 'High-risk Safety Gate' : 'Safety Gate'}.</b> ${h(P.gateWhy(L, cd.id))}</span></p>` : P.noteOf(L, cd.id) ? `<p class="how">${icon('safety')}<span><b>Note for parents.</b> ${h(P.noteOf(L, cd.id))}</span></p>` : ''}${status}${actions}</li>`;
     }).join('');
     const reached = p.reached === r;
     return `<details class="rungbox"${r === firstOpen ? ' open' : ''}><summary><span class="rnum">${h(L.ladder.size === 'skill' ? r.order : r.rung)}</span><span class="rt"><b>${h(r.title || '')}</b><small>${mine ? 'You can check this rung' : 'A mentor checks this rung'}${reached ? ' · highest rung reached' : ''}${pend ? ` · ${pend} request open` : ''}</small></span></summary>
@@ -215,26 +232,35 @@ async function ladderView(lid, id) {
 <p class="hint">You check rungs up to 30 yourself. Above 30, an adult who has mastered ${h(L.ladder.name.toLowerCase())} checks them.</p>
 <div class="rungs" data-lid="${h(lid)}" data-ladder="${h(id)}">${rungs}</div>`);
 }
-async function parentCheck(lid, id, cdId, result, gated) {
+async function parentCheck(lid, id, cdId, result, gated, btn) {
   const c = child(lid);
   const [L, e] = await Promise.all([feedLadder(id), entryOf(id)]);
   let safety_gate;
   if (gated && result === 'yes') {
     const why = P.gateWhy(L, cdId);
-    const ok = await confirmGate(why);
-    if (!ok) return;
-    safety_gate = { affirmed: true, statement: `I meet this Safety Gate's qualified-adult condition: ${why}`.slice(0, 280) };
+    if (P.isHighRisk(L, cdId)) { if (!(await confirmGate(why))) return; }
+    else if (!(st.settings.gate_ok || []).includes(`${id}@${e.content_hash}`)) return gateAsk(btn, cdId);
+    safety_gate = { affirmed: true, statement: P.gateStatement(why) };
   }
   const pc = await P.makeParentCheck({ family: await family(), learner: c.learner, ladderEntry: e, ladder: L, results: [{ can_do_id: cdId, result, ...(safety_gate ? { safety_gate } : {}) }] });
   c.parent_checks.push(pc); await saveChildren();
   const y = window.scrollY; await render(); window.scrollTo(0, y);
 }
+// Standard gates: asked once per ladder, inline in the row, never as a pop-up.
+function gateAsk(btn, cdId) {
+  const acts = btn && btn.closest('.acts');
+  if (!acts) return;
+  acts.outerHTML = `<div class="gateask" role="group" aria-label="Safety Gate"><p>Marking this yes also confirms its Safety Gate: you meet the condition above and saw it done safely. On this ladder you are asked once; after this, one tap covers both.</p>
+<p class="acts"><button class="btn primary sm" type="button" data-act="gate-ok" data-cd="${h(cdId)}">Confirm and check</button><button class="btn secondary sm" type="button" data-act="gate-cancel">Cancel</button></p></div>`;
+  const b = document.querySelector(`.gateask [data-cd="${CSS.escape(cdId)}"]`); if (b) b.focus();
+}
+// High-risk gates (physical danger): confirmed every time.
 function confirmGate(why) {
   return new Promise((res) => {
     const d = document.getElementById('dialog');
-    d.innerHTML = `<form method="dialog"><h2>${icon('safety-gate')}Safety Gate</h2><p>${h(why)}</p><p>A qualified adult teaches this, watches it done and confirms it before the learner tries it alone.</p>
-<label class="tick"><input type="checkbox" required name="ok"> I meet this condition, and I saw it done safely.</label>
-<p class="acts"><button class="btn primary" value="yes">Confirm</button><button class="btn secondary" value="no" formnovalidate>Cancel</button></p></form>`;
+    d.innerHTML = `<form method="dialog"><h2>${icon('safety-gate')}High-risk Safety Gate</h2><p>${h(why)}</p><p>Mark this yes only if you meet this condition and saw it done safely.</p>
+<p class="acts"><button class="btn primary" value="yes">I meet it and saw it done safely</button><button class="btn secondary" value="no">Cancel</button></p></form>`;
+    d.returnValue = '';
     d.onclose = () => res(d.returnValue === 'yes');
     d.showModal();
   });
@@ -381,7 +407,7 @@ async function importFile() {
 
 // ---------- mentor side ----------
 async function mentorSetup() {
-  let idx; try { idx = await feedIndex(); } catch { return view(offline); }
+  let idx; try { idx = await feedIndex(); } catch { return view(offlineView()); }
   const m = st.mentor || { display_name: '', fields: [] };
   const fields = idx.ladders.filter((l) => l.size === 'field' && l.kind !== 'reference').sort((a, b) => a.name.localeCompare(b.name));
   view(`<h1>${st.mentor ? 'My fields' : 'Set up the mentor side'}</h1>
@@ -419,7 +445,7 @@ async function mentorCheck() {
   const bad = await P.checkRequest(req);
   if (bad) return view(`<h1>Check a learner</h1><div class="notice err"><p>${h(bad)}</p></div><p><a class="btn secondary" href="#/m">Back</a></p>`);
   if (st.family && P.sameKey(req.issuer_app.public_key, st.family.jwk)) return view(`<h1>Check a learner</h1><div class="notice warn"><p>This request comes from your own parent side. Checks above rung 30 for your own children come from another adult you trust.</p></div><p><a class="btn secondary" href="#/m">Back</a></p>`);
-  let L, e; try { [L, e] = await Promise.all([feedLadder(req.ladder.id), entryOf(req.ladder.id)]); } catch { return view(offline); }
+  let L, e; try { [L, e] = await Promise.all([feedLadder(req.ladder.id), entryOf(req.ladder.id)]); } catch { return view(offlineView()); }
   if (!L) return view(`<div class="notice err"><p>This ladder is no longer published.</p></div>`);
   if (!P.inMentorFields(L, st.mentor.fields)) return view(`<h1>Check a learner</h1><div class="notice warn"><p>This request is for ${h(L.ladder.name)}, which is not one of your fields. You check only the fields you have mastered. Tell the parent, so they can ask someone else.</p></div><p><a class="btn secondary" href="#/m/fields">My fields</a></p>`);
   const changed = e && e.content_hash !== req.ladder.content_hash;
@@ -427,17 +453,17 @@ async function mentorCheck() {
   const rows = req.can_do_ids.map((cid) => {
     const rung = P.rungOf(L, cid); const cd = rung && rung.can_dos.find((x) => x.id === cid);
     if (!cd) return `<li class="checkrow"><p class="cdtext">${h(cid)}</p><p class="hint">No longer on this ladder.</p></li>`;
-    const gated = P.isGated(L, cid);
+    const gated = P.isGated(L, cid), high = gated && P.isHighRisk(L, cid);
     return `<li class="checkrow" data-cd="${h(cid)}"><p class="cdtext"><span class="facet ${h(cd.facet)}">${icon(`facet-${cd.facet}`)}<span class="vh">${FACET[cd.facet]}: </span></span>${h(cd.text)}</p>
 ${cd.mentor_check ? `<p class="how">${icon('mentor-check')}How to check: ${h(cd.mentor_check)}</p>` : ''}
-${gated ? `<p class="gate">${icon('safety-gate')}Safety Gate: ${h(P.gateWhy(L, cid))}</p><label class="tick"><input type="checkbox" name="gate-${h(cid)}"> I meet this Safety Gate's qualified-adult condition.</label>` : ''}
+${gated ? `<p class="gate">${icon('safety-gate')}<span><b>${high ? 'High-risk Safety Gate' : 'Safety Gate'}.</b> ${h(P.gateWhy(L, cid))}</span></p>${high ? `<label class="tick"><input type="checkbox" name="gate-${h(cid)}"> I meet this condition and saw it done safely.</label>` : ''}` : P.noteOf(L, cid) ? `<p class="how">${icon('safety')}<span><b>Safety note.</b> ${h(P.noteOf(L, cid))}</span></p>` : ''}
 <div class="seg" role="radiogroup" aria-label="Result"><label><input type="radio" name="r-${h(cid)}" value="yes"> Yes</label><label><input type="radio" name="r-${h(cid)}" value="not-yet"> Not yet</label><label><input type="radio" name="r-${h(cid)}" value="" checked> Did not see it</label></div>
 <details class="notebox"><summary>Add a note</summary><label class="vh" for="n-${h(cid)}">Note for the parent</label><textarea id="n-${h(cid)}" name="n-${h(cid)}" maxlength="280" rows="2"></textarea></details></li>`;
   }).join('');
   view(`<p class="eyebrow">Mentor Check</p><h1>${h(req.kid_nickname)} · ${h(L.ladder.name)}</h1>
 <p class="hint">Asked by a parent using ${h(req.issuer_app.name)} · open until ${h(fmtDate(req.expires_at))}</p>
 ${major ? '<div class="notice warn"><p>This ladder has had a major update since the request was made. Ask the parent to send a new request.</p></div>' : changed ? '<div class="notice"><p>The ladder\'s wording has been updated since this request was made. The meaning of each can-do is the same.</p></div>' : ''}
-<form data-form="mentor-check" class="form"><ul class="checklist">${rows}</ul>
+<form data-form="mentor-check" class="form">${req.can_do_ids.some((cid) => P.isGated(L, cid) && !P.isHighRisk(L, cid)) ? `<label class="tick gateall"><input type="checkbox" name="gate-all"> For each can-do I mark yes that has a standard Safety Gate, I meet its condition and saw it done safely.</label>` : ''}<ul class="checklist">${rows}</ul>
 <p class="hint">Notes go to the parent. Leave out the child's name, school and any place.</p>
 <p><button class="btn primary" type="submit">Sign and hand back</button></p></form>`);
 }
@@ -452,8 +478,9 @@ async function signRecord(form) {
     const note = (form.querySelector(`[name="n-${CSS.escape(cid)}"]`) || {}).value;
     if (note && note.trim()) r.note = note.trim().slice(0, 280);
     if (P.isGated(L, cid) && v === 'yes') {
-      if (!form.querySelector(`[name="gate-${CSS.escape(cid)}"]`).checked) return flash('Affirm the Safety Gate before marking a gated can-do yes.', 'err');
-      r.safety_gate = { affirmed: true, statement: `I meet this Safety Gate's qualified-adult condition: ${P.gateWhy(L, cid)}`.slice(0, 280) };
+      const box = P.isHighRisk(L, cid) ? form.querySelector(`[name="gate-${CSS.escape(cid)}"]`) : form.querySelector('[name="gate-all"]');
+      if (!box || !box.checked) return flash('Confirm the Safety Gate before marking a gated can-do yes.', 'err');
+      r.safety_gate = { affirmed: true, statement: P.gateStatement(P.gateWhy(L, cid)) };
     }
     results.push(r);
   }
@@ -484,7 +511,9 @@ document.addEventListener('click', async (ev) => {
   try {
     if (act === 'start') { st.settings = { sides: [t.dataset.side], side: t.dataset.side }; await saveSettings(); return go(t.dataset.side === 'mentor' ? '#/m/setup' : '#/'); }
     if (act === 'side') { st.settings.side = t.dataset.side; await saveSettings(); return go(t.dataset.side === 'mentor' ? '#/m' : '#/'); }
-    if (act === 'pcheck') return parentCheck(box.dataset.lid, box.dataset.ladder, t.dataset.cd, t.dataset.r, !!t.dataset.gated);
+    if (act === 'pcheck') return parentCheck(box.dataset.lid, box.dataset.ladder, t.dataset.cd, t.dataset.r, !!t.dataset.gated, t);
+    if (act === 'gate-ok') { const e = await entryOf(box.dataset.ladder); st.settings.gate_ok = [...new Set([...(st.settings.gate_ok || []), `${box.dataset.ladder}@${e.content_hash}`])]; await saveSettings(); return parentCheck(box.dataset.lid, box.dataset.ladder, t.dataset.cd, 'yes', true, t); }
+    if (act === 'gate-cancel') { const y = window.scrollY; await render(); return window.scrollTo(0, y); }
     if (act === 'ask') return ask(box.dataset.lid, box.dataset.ladder, t.dataset.rung);
     if (act === 'share') return share(t.dataset.text, t.dataset.url);
     if (act === 'copy') return copy(t.dataset.url);
@@ -500,7 +529,6 @@ document.addEventListener('click', async (ev) => {
     if (act === 'import') return importFile();
     if (act === 'delete-child') { const c = child(t.dataset.lid); if (!confirm(`Delete ${c.learner.nickname} and every check on this device? Save a file first if you want to keep it.`)) return; st.children = st.children.filter((k) => k !== c); await saveChildren(); return render(); }
     if (act === 'wipe') { if (!confirm('Delete everything in the First Rungs app on this device? This cannot be undone.')) return; await S.wipe(); Object.assign(st, { settings: null, family: null, mentor: null, children: [], inbox: [] }); return go('#/'); }
-    if (act === 'explore-add') return; // the link navigates; the ladder view adds the field
   } catch (e) { console.error(e); flash(e.message || 'Something went wrong.', 'err'); }
 });
 document.addEventListener('change', async (ev) => {
@@ -520,7 +548,14 @@ document.addEventListener('change', async (ev) => {
   }
 });
 document.addEventListener('input', (ev) => {
-  const t = ev.target; if (!t.matches('[data-filter]')) return;
+  const t = ev.target;
+  if (t.matches('[data-search-all]')) {
+    const q = t.value.trim().toLowerCase(), browse = app.querySelector('[data-browse]'), all = app.querySelector('.searchall');
+    browse.hidden = !!q; all.hidden = !q;
+    for (const el of all.querySelectorAll('[data-item]')) el.hidden = !!q && !el.dataset.text.includes(q);
+    return;
+  }
+  if (!t.matches('[data-filter]')) return;
   const q = t.value.trim().toLowerCase();
   for (const el of app.querySelectorAll('[data-item]')) el.hidden = !!q && !el.dataset.text.includes(q);
   for (const g of app.querySelectorAll('[data-group]')) g.hidden = ![...g.querySelectorAll('[data-item]')].some((x) => !x.hidden);

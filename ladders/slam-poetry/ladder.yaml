@@ -1,0 +1,54 @@
+id: slam-poetry
+name: Spoken Word Poetry
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: poetry
+summary: Writing poems to be heard and performing them, from a first poem with a refrain read to a familiar group, to writing for the ear and revising aloud, to performing a memorised poem at a youth slam or open mic, to a built set, group pieces and workshop feedback.
+why_it_matters: Spoken word joins writing and public speaking. A learner who writes for the ear chooses every word for a listener, and a learner who performs it learns to stand still, be heard and keep going after a slip. Youth slams and workshops also give a place to say something true in their own voice and to hear others do the same.
+scope: 'Writing and performing original poems for an audience: what makes a poem for the ear, refrains and sound devices, writing from experience, revising aloud, memorising, voice and gesture, slam and open mic formats, scores, sets, group pieces and workshop feedback. Poems on the page, forms and recitation of published poems belong to Poetry; talks, debate and speeches belong to Public Speaking; acting belongs to Theater and Acting. Livestreaming is outside this ladder.'
+rungs:
+- slug: first-spoken-poems
+  name: First Spoken Poems
+- slug: writing-for-the-ear
+  name: Writing for the Ear
+- slug: taking-the-stage
+  name: Taking the Stage
+- slug: a-voice-of-their-own
+  name: A Voice of Their Own
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - public-speaking
+  - poetry
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: A Brief Guide to Slam Poetry
+  publisher: Academy of American Poets
+  url: https://poets.org/text/brief-guide-slam-poetry
+  used_for: what a slam is and where it began (rungs 1 to 4)
+- title: Youth Speaks
+  publisher: Youth Speaks
+  url: https://youthspeaks.org/
+  used_for: youth writing and performance workshops, teen slam and Brave New Voices (rungs 3 and 4)
+- title: Crossing Boundaries Through Bilingual, Spoken-Word Poetry
+  publisher: ReadWriteThink
+  url: https://www.readwritethink.org/classroom-resources/lesson-plans/crossing-boundaries-through-bilingual
+  used_for: a school lesson ending in a class or community slam (rungs 1 and 3)
+- title: If I should have a daughter
+  publisher: TED
+  url: https://www.ted.com/talks/sarah_kay_if_i_should_have_a_daughter
+  used_for: a spoken word performance and talk about teaching it (rungs 1 to 4)
+- title: Poetry Out Loud
+  publisher: National Endowment for the Arts and Poetry Foundation
+  url: https://www.poetryoutloud.org/
+  used_for: how a recitation contest differs from a slam (rung 3)
+license: CC-BY-4.0

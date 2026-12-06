@@ -17,6 +17,33 @@ why_it_matters: >
   and AI tools now write patterns, so the makers who matter judge and correct
   that work, command their materials from fiber to finish, and carry living
   traditions forward with credit.
+who_masters:
+  summary: >
+    People who master fiber arts tend to try new patterns and structures once
+    the basics hold, work with close care, stitch by stitch and row by row, and
+    finish what they start. The work is largely hands-on making, often alone,
+    and it rewards independence and the achievement of a finished piece. These
+    habits are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner plans and finishes a project in a second technique beyond the first, and at rung 60 designs an original pattern, chart or draft and corrects it from test-makers' reports.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner counts stitches at the end of each section and fixes a mistake instead of hiding it, and at rung 50 makes technical swatches with even tension to a guild standard.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner keeps a piece going over more than one sitting and finishes it, and at rung 30 finishes a piece for another person to the standard promised.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 15 the learner tries the fix again when a stitch drops before giving up, and at rung 40 makes a fitted piece by measuring, swatching and adjusting.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: At rung 50 the learner keeps a regular studio routine and a journal of samples and dye recipes over a season.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-1012.00, 51-6052.00, 27-1022.00, 27-1013.00, 25-4013.00, 51-6051.00]
 scope: >
   Knitting, crochet, weaving, spinning, felting, embroidery and other
   needlework, quilting, and dyeing, made as art and craft: technique, materials
