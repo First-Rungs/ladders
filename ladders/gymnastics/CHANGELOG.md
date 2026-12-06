@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (6 Dec 2026)
+- Rung titles, as ruled by Jordan on 6 Dec 2026: rung 0 "Not started" is now "Before the first classes". Titles only; no IDs, can-dos or placements change.
+
 ## 0.1.0
 - First draft. A reference field ladder built to the same structure as Skating, Piano and French: it maps the USA Gymnastics programs side by side onto 0 to 100 and authors no can-dos. The level names are USA Gymnastics' own; every placement is First Rungs'.
 - The women's Development Program (Level 1 to Level 10) is the spine, one level to a rung, with finer rungs 5, 15 and 25 so the first compulsory levels each have a rung; rung 5 is a first recreational class, before any level.

@@ -63,6 +63,9 @@ export default async function handler(req, res) {
   const expertise = clean(d.expertise, 3000);
   const email = clean(d.email, 200);
   const credit = d.credit !== false;
+  // Who referred them: private, like the email. Never in the public issue; a maintainer adds it
+  // to community/contributors.yaml (referred_by) only once both people have consented to be named.
+  const referredBy = clean(d.referredBy, 120).replace(/\s+/g, ' ');
   if (!name || !expertise) return res.status(400).json({ ok: false, error: 'Please add your name and your experience in this field.' });
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return res.status(400).json({ ok: false, error: 'That email address looks incomplete.' });
 
@@ -118,11 +121,11 @@ export default async function handler(req, res) {
       body,
       labels: ['review', 'from-website', `ladder:${ladder}`],
     });
-    if (email || !credit) {
+    if (email || !credit || referredBy) {
       try {
         await gh(`/repos/${INTAKE_REPO}/issues`, {
           title: `Contact: review of ${ladderName} (#${issue.number})`,
-          body: `Public review: ${issue.html_url}\n\nName: ${clean(name, 120)}\nEmail: ${email || '(none given)'}\nCredit by name: ${credit ? 'yes' : 'no'}`,
+          body: `Public review: ${issue.html_url}\n\nName: ${clean(name, 120)}\nEmail: ${email || '(none given)'}\nCredit by name: ${credit ? 'yes' : 'no'}\nReferred by: ${referredBy || '(none given)'}`,
           labels: ['contact', 'review'],
         });
       } catch (e) { console.error('intake failed', e.message); }
@@ -130,7 +133,7 @@ export default async function handler(req, res) {
     // Email-verified credit (docs/PEOPLE.md), off unless PEOPLE_ENABLED=1. A review's units are the can-dos it reviewed.
     let confirmUrl = null;
     if (email && peopleEnabled()) {
-      const r = await recordPending(defaultStore(), { email, name, credit, kind: 'review', ladder, issue: issue.number, units: kept + changed + removed, text: [expertise, ...written, overall].join('\n') });
+      const r = await recordPending(defaultStore(), { email, name, credit, referredBy, kind: 'review', ladder, issue: issue.number, units: kept + changed + removed, text: [expertise, ...written, overall].join('\n') });
       confirmUrl = r.confirmUrl;
       if (r.flagged) { try { await gh(`/repos/${PUBLIC_REPO}/issues/${issue.number}/labels`, { labels: ['check-originality'] }); } catch (e) { console.error('label failed', e.message); } }
     }
