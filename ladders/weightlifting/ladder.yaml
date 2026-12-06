@@ -1,0 +1,96 @@
+id: weightlifting
+name: Olympic Weightlifting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: fitness-and-strength
+summary: >
+  Olympic weightlifting, the snatch and the clean and jerk, from the first
+  session with a dowel to a first local meet: platform rules and bumper
+  plates, grips and dowel positions, the lifts with an empty bar and how to
+  miss safely, loaded lifts at the coach's planned steps, a training block
+  with a self-check, and competing with the coach choosing the attempts.
+why_it_matters: >
+  Weightlifting asks for speed, timing and mobility as much as strength,
+  and it rewards patience: loads rise only as technique holds. Choosing not
+  to add a plate, stopping on pain and refusing to cut weight are judgments
+  the lifter makes every week.
+scope: >
+  The snatch and the clean and jerk, learned at a club, school or gym
+  program under a qualified coach, after the learner has finished the
+  Strength Training skill ladder (the entry prerequisite), which covers
+  bodyweight and light-load training, a plan and a log, supplements and
+  stopping on pain. This ladder covers the platform and its rules, bumper
+  plates and collars, the hook grip and the grips for each lift, front and
+  overhead squats with a dowel, the stages of the lifts, missing safely,
+  empty-bar technique to the coach's sign-off, loaded lifts and squats in a
+  rack, a training block with a self-check, weight classes without weight
+  cutting, how a local meet runs, anti-doping rules, and a first meet.
+  Powerlifting, the bench press, bodybuilding, national-level competition,
+  coaching others and refereeing are outside it; the general barbell lifts
+  and spotting belong to the Fitness and Strength Training field ladder at
+  rung 35. First Rungs teaches no technique: can-dos say what the learner
+  can do and who shows them. USA Weightlifting's coach courses and
+  competition pathway, the NSCA's youth position statements and the
+  American Academy of Pediatrics' guidance on resistance training are used
+  as labels and pointers only; competition rules are never restated. Counts
+  toward Fitness and Strength Training rung 30, with the entry prerequisite
+  carrying rungs 0 to 25. Safety: the approved Fitness and Strength
+  Training rung 35 barbell gate applied to the Olympic lifts (watched
+  sessions and a sign-off with a dowel and an empty bar before any load, a
+  qualified coach present at every barbell session, bumper plates and a
+  platform, never maxed alone or lifted alone), meets only with the coach
+  choosing attempts, and no weight-cutting or body-shape goals.
+rungs:
+  - slug: dowel-positions-and-platform-rules
+    name: Dowel Positions and Platform Rules
+  - slug: empty-bar-snatch-and-clean-and-jerk
+    name: Empty-Bar Snatch and Clean and Jerk
+  - slug: first-loaded-lifts
+    name: First Loaded Lifts on the Platform
+  - slug: a-training-block-and-a-self-check
+    name: A Training Block and a Self-Check
+  - slug: first-local-meet
+    name: First Local Meet
+counts_toward:
+  - ladder: fitness-and-strength
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [strength-training]
+  feeds: [fitness-and-strength]
+entry_prerequisites:
+  - ladder: strength-training
+    rung: trains-on-a-plan-and-coaches-a-partner
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Coaching education
+    publisher: USA Weightlifting
+    url: https://www.usaweightlifting.org/coaching-education
+    used_for: the Level 1 and Level 2 coach certification courses named as one kind of qualified coach in the barbell gates at rungs 2 to 5
+  - title: Weightlifting 101
+    publisher: USA Weightlifting
+    url: https://usaweightlifting.org/weightlifting-101
+    used_for: an index to the lifts, weight classes, age groups, safety, SafeSport and anti-doping pages, pointed to at rungs 1, 4 and 5 (the linked pages were not opened)
+  - title: How to compete (PDF)
+    publisher: USA Weightlifting
+    url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt15cf5dea2f0c18d0/677da583704a102e43413279/USAW_HowtoCompete.pdf
+    used_for: membership before competing, local meets as the first step, a coach recommended at a first meet, and the total, at rung 5 (no text copied)
+  - title: Position statements
+    publisher: National Strength and Conditioning Association
+    url: https://www.nsca.com/about-us/position-statements
+    used_for: the youth resistance training and long-term athletic development position statements, free to read, behind qualified supervision, technique first and gradual progression at rungs 2 to 4
+  - title: Guidance on resistance training for children
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/news/Pages/Guidance-on-Resistance-Training-for-Children.aspx
+    used_for: supervised resistance training with proper technique at rungs 1, 3 and 4
+  - title: CSCS exam prerequisites
+    publisher: National Strength and Conditioning Association
+    url: https://www.nsca.com/certification/cscs/cscs-exam-prerequisites/
+    used_for: the NSCA Certified Strength and Conditioning Specialist named as a qualified coach (cited by the live Fitness and Strength Training ladder; not reopened)
+license: CC-BY-4.0
