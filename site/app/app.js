@@ -184,7 +184,7 @@ async function explore(lid, slug) {
   const byId = new Map(idx.ladders.map((l) => [l.id, l]));
   const fams = FAMILIES.map((f) => ({ ...f, list: f.ids.map((id) => byId.get(id)).filter(Boolean) })).filter((f) => f.list.length);
   // Ladders the build did not place (newer in the feed than this app) go under their family, after the rest.
-  for (const l of idx.ladders) if (!fams.some((f) => f.ids.includes(l.id))) { let f = fams.find((x) => x.name === l.family); if (!f) fams.push(f = { name: l.family || 'Other', slug: (l.family || 'other').toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), icon: '', ids: [], list: [] }); f.list.push(l); }
+  for (const l of idx.ladders) if (!fams.some((f) => f.ids.includes(l.id))) { const name = l.family || 'Other'; let f = fams.find((x) => x.name === name); if (!f) fams.push(f = { name, slug: name.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), icon: '', ids: [], list: [] }); f.list.push(l); }
   const fam = slug && fams.find((f) => f.slug === slug);
   const all = `<div class="searchall" data-group hidden><ul class="stack">${idx.ladders.slice().sort((a, b) => a.name.localeCompare(b.name)).map((e) => ladderRow(lid, e, c)).join('')}</ul></div>`;
   const search = `<label class="vh" for="q">Search every ladder</label><input id="q" class="search" type="search" placeholder="Search every ladder" data-search-all autocomplete="off">`;
@@ -193,7 +193,7 @@ async function explore(lid, slug) {
     return view(`<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a> / <a href="#/child/${h(lid)}/explore">Explore</a></p><h1>${h(fam.name)}</h1>${search}
 <div data-browse>${fields.length ? `<h2 class="subhead">Field ladders</h2><ul class="stack">${fields.map((e) => ladderRow(lid, e, c)).join('')}</ul>` : ''}${skills.length ? `<h2 class="subhead">Skill ladders</h2><ul class="stack">${skills.map((e) => ladderRow(lid, e, c)).join('')}</ul>` : ''}</div>${all}`);
   }
-  const tiles = `<ul class="famgrid">${fams.map((f) => { const nf = f.list.filter((e) => e.size === 'field').length, ns = f.list.length - nf; return `<li><a class="fam" href="#/child/${h(lid)}/explore/${h(f.slug)}">${f.icon}<span class="ft"><b>${h(f.name)}</b><span class="fc">${[nf ? `${nf} field` : '', ns ? `${ns} skill` : ''].filter(Boolean).join(' · ')}</span></span></a></li>`; }).join('')}</ul>`;
+  const tiles = `<ul class="famgrid">${fams.map((f) => { const nf = f.list.filter((e) => e.size === 'field').length, ns = f.list.length - nf; return `<li><a class="fam" href="#/child/${h(lid)}/explore/${h(f.slug)}">${f.icon}<span class="ft"><b>${h(f.name)}</b><span class="fc" aria-hidden="true">${[nf ? `${nf} field` : '', ns ? `${ns} skill` : ''].filter(Boolean).join(' · ')}</span><span class="vh">${[nf ? `${nf} field ${nf === 1 ? 'ladder' : 'ladders'}` : '', ns ? `${ns} skill ${ns === 1 ? 'ladder' : 'ladders'}` : ''].filter(Boolean).join(' and ')}</span></span></a></li>`; }).join('')}</ul>`;
   view(`<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a></p><h1>Explore a field</h1>
 <p class="lede">Choose a category, or search every ladder.</p>${search}<div data-browse>${tiles}</div>${all}`);
 }
@@ -517,7 +517,6 @@ document.addEventListener('click', async (ev) => {
     if (act === 'import') return importFile();
     if (act === 'delete-child') { const c = child(t.dataset.lid); if (!confirm(`Delete ${c.learner.nickname} and every check on this device? Save a file first if you want to keep it.`)) return; st.children = st.children.filter((k) => k !== c); await saveChildren(); return render(); }
     if (act === 'wipe') { if (!confirm('Delete everything in the First Rungs app on this device? This cannot be undone.')) return; await S.wipe(); Object.assign(st, { settings: null, family: null, mentor: null, children: [], inbox: [] }); return go('#/'); }
-    if (act === 'explore-add') return; // the link navigates; the ladder view adds the field
   } catch (e) { console.error(e); flash(e.message || 'Something went wrong.', 'err'); }
 });
 document.addEventListener('change', async (ev) => {
