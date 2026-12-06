@@ -337,7 +337,15 @@ ${THEME_TOGGLE}
 <script>${THEME_JS}</script>
 </body></html>`;
 }
-const draftBanner = (l) => l.status === 'draft' ? `<div class="banner">${ui('status-draft', 20)}<p><strong>Draft.</strong> Written and checked, but not yet reviewed by named experts in ${esc(l.name.toLowerCase())}. <a href="/how-it-works/#status">What Draft means</a></p></div>` : '';
+// Minutes a review takes: about 4 a rung, never under 10 (also on the review page), shown as a friendly phrase
+// ("about an hour" for 45–75 minutes) so it does not read as oddly precise (coordinator, 6 Dec 2026).
+// A ladder name in running text: lowercase, but acronyms (CPR, AED, CAD) kept.
+const lcName = (s) => String(s).split(' ').map((w) => (/^[A-Z0-9&]{2,}$/.test(w) ? w : w.toLowerCase())).join(' ');
+const reviewMinutes = (l) => Math.max(10, l.rungsData.length * 4);
+const reviewTime = (l) => { const m = reviewMinutes(l); if (m < 13) return 'about 10 minutes'; if (m < 18) return 'about 15 minutes'; if (m < 25) return 'about 20 minutes'; if (m < 38) return 'about 30 minutes'; if (m < 45) return 'about 40 minutes'; if (m <= 75) return 'about an hour'; if (m <= 105) return 'about an hour and a half'; return `about ${Math.round(m / 60)} hours`; };
+// Draft ladder pages: a call to action for experts under the expert-reviewer count (Jordan, 6 Dec 2026).
+const expertCta = (l) => l.status === 'draft' ? `<section class="xcta" aria-label="Expert review"><p class="xcta-q">Are you an expert in ${esc(lcName(l.name))}?</p><p>Offer a review of this ladder. It takes ${reviewTime(l)}. No account is needed.</p><p class="actions"><a class="btn primary" href="/ladders/${l.id}/review/">Review this ladder</a></p></section>` : '';
+const draftBanner = (l) => l.status === 'draft' ? `<div class="banner">${ui('status-draft', 20)}<p><strong>Draft.</strong> Written and checked, but not yet reviewed by named experts in ${esc(lcName(l.name))}. <a href="/how-it-works/#status">What Draft means</a></p></div>` : '';
 const tags = (l) => `<span class="chiprow">${kindChip(l)}${refChip(l)}</span>`;
 const rungLabel = (l, r) => l.size === 'skill' ? `${r.order}` : `${r.rung}`;
 const summaryOf = (r) => { const m = String(r.body).match(/## Summary\s+([\s\S]*?)(?=\n## |$)/); return m ? m[1].trim().split('\n')[0] : ''; };
@@ -368,13 +376,13 @@ const countsTowardText = (s, { links = false } = {}) => (s.counts_toward || []).
 }).join(' and ');
 const skillMeta = (s) => { const ct = countsTowardText(s); return ct ? `Counts toward ${ct}` : `Skill ladder · ${s.rungsData.length} rungs`; };
 const zoneLabels = (cls = 'zones') => `<span class="${cls}" aria-hidden="true">${ZONES.map(([k, name, a, b]) => `<span class="z-${k}">${name}<small> ${a}–${b}</small></span>`).join('')}</span>`;
-const rungBar = (f) => { const feeds = new Set(feedersOf(f).flatMap((s) => (s.counts_toward || []).filter((c) => c.ladder === f.id).map((c) => c.rung))); return `<span class="rbar" aria-hidden="true">${fieldRungs(f).map((n) => `<i${feeds.has(n) ? ' class="feed"' : ''} style="--at:${pct(n)}"></i>`).join('')}${zoneLabels('zones zl')}</span>`; };
+const rungBar = (f) => { const feeds = new Set(feedersOf(f).flatMap((s) => (s.counts_toward || []).filter((c) => c.ladder === f.id).map((c) => c.rung))); return `<span class="rbar" aria-hidden="true">${fieldRungs(f).map((n) => `<i${feeds.has(n) ? ' class="feed"' : ''} style="--at:${pct(n)}"></i>`).join('')}</span>`; };
 const skillChip = (s, attrs = '') => `<a class="chip" href="/ladders/${s.id}/" data-text="${searchText(s)}" data-kind="skill"${attrs}>${iconImg(s, 28)}<span><b>${esc(s.name)}</b><small>${ui('ladder-skill', 14)}${vh('Skill ladder. ')}${skillMeta(s)}</small></span></a>`;
 const fieldCard = (f) => {
   const feeders = feedersOf(f);
   return `<a class="fcard" href="/ladders/${f.id}/" data-text="${searchText(f)}" data-kind="field" data-item><span class="ftop"><span class="tile">${iconImg(f, 44)}</span><span>${kindChip(f, { link: false })}<span class="fname">${esc(f.name)}</span></span></span>
-<span class="fline" title="${esc(plainLine(f))}">${esc(plainLine(f))}</span>${rungBar(f)}
-<span class="fmeta"><span><b>${fieldRungs(f).length}</b> rungs</span>${feeders.length ? `<span><b>${feeders.length}</b> ${feeders.length === 1 ? 'skill ladder counts' : 'skill ladders count'} toward it</span>` : ''}${f.kind === 'reference' ? '<span>Reference</span>' : ''}</span></a>`;
+<span class="fline" title="${esc(plainLine(f))}">${esc(plainLine(f))}</span>
+<span class="fmeta"><span><b>${fieldRungs(f).length}</b> rungs</span>${feeders.length ? `<span><b>${feeders.length}</b> ${feeders.length === 1 ? 'skill ladder counts' : 'skill ladders count'} toward it</span>` : ''}${f.kind === 'reference' ? '<span>Reference</span>' : ''}</span>${rungBar(f)}</a>`;
 };
 const fieldGroup = (f) => { const skills = groupedUnder(f); return `<li class="fgroup" data-fgroup>${fieldCard(f)}${skills.length ? `<ul class="chips" aria-label="Skill ladders that count toward ${esc(f.name)}">${skills.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul>` : ''}</li>`; };
 const foundationPart = (title, list) => { const fl = list.filter((l) => l.size === 'field'); const sk = list.filter((l) => l.size === 'skill'); return `<div data-group data-dup><p class="subhead">${title}</p>${fl.length ? `<ul class="fgroups">${fl.map((x) => `<li class="fgroup" data-fgroup>${fieldCard(x)}</li>`).join('')}</ul>` : ''}${sk.length ? `<div data-fgroup><ul class="chips loose">${sk.map((x) => `<li data-item>${skillChip(x)}</li>`).join('')}</ul></div>` : ''}</div>`; };
@@ -822,8 +830,8 @@ for (const l of ladders) {
   const updated = lastUpdated(l);
   write(`ladders/${l.id}`, page({ title: l.name, desc: l.summary, crumbs: `${HOME} / <a href="/ladders/">Ladders</a>`, body: `
 ${draftBanner(l)}<div class="lhead ${l.size === 'skill' ? 'skill' : 'field'}"><span class="tile big">${iconImg(l, l.size === 'skill' ? 40 : 56)}</span><div>${tags(l)}<h1>${esc(l.name)}</h1></div></div>
-<p class="xcount">${ui('nominate', 20)}<span><b>${n(experts)}</b> expert ${experts === 1 ? 'reviewer' : 'reviewers'} · <a href="/ladders/${l.id}/review/">Review this ladder</a></span></p>
-${l.size === 'skill' ? `<p class="skillof">${ui('next', 20)}<span>${ct ? `Counts toward ${ct}` : `${rs.length} named rungs`}</span></p>` : ''}<p class="lede">${esc(l.summary)}</p>
+<p class="xcount">${ui('nominate', 20)}<span><b>${n(experts)}</b> expert ${experts === 1 ? 'reviewer' : 'reviewers'}${l.status === 'draft' ? '' : ` · <a href="/ladders/${l.id}/review/">Review this ladder</a>`}</span></p>
+${expertCta(l)}${l.size === 'skill' ? `<p class="skillof">${ui('next', 20)}<span>${ct ? `Counts toward ${ct}` : `${rs.length} named rungs`}</span></p>` : ''}<p class="lede">${esc(l.summary)}</p>
 <p class="hint lver">Version ${esc(l.version)}${updated ? ` · Last updated ${esc(updated)}` : ''} · <a href="#cite">Cite this ladder</a></p>
 <section class="rungs-sec" aria-labelledby="rungs-h"><h2 id="rungs-h">The rungs</h2>
 <p class="rungs-intro">${l.size === 'skill' ? `${rs.length} named rungs, in order.` : `${rs.length} rungs from 0 to 100.`} Open a rung to see ${l.kind === 'reference' ? `the standards placed there${ladderWays(l).length ? ' and ways to learn' : ''}` : (ladderWays(l).length ? 'its can-dos, how a mentor checks each one and ways to learn' : 'its can-dos and how a mentor checks each one')}.</p>
@@ -859,7 +867,7 @@ ${ladderPeople(l)}
     const html = md(text, 0).replace(/<p>@@FIG(\d+)@@<\/p>/g, (m, n) => figs[n]).replace(/<table>/g, '<div class="tablewrap"><table>').replace(/<\/table>/g, '</table></div>');
     const title = l.article.data.title || `What ${l.name} opens up`;
     write(`ladders/${l.id}/opportunities`, page({ title, desc: `Jobs, pay, growth and how AI is changing the first rungs: what the ${l.name} ladder opens up.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
-${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</strong> Numbers as of ${esc(l.article.data.numbers_as_of || '')}. Not yet reviewed by named experts. Work in this field? <a href="/contribute/nominate/?ladder=${l.id}">Offer to review it</a>. <a href="${REPO}/blob/main/articles/${l.id}.md">Source and data</a>.</div>` : ''}<h1>${esc(title)}</h1><p class="lede">Jobs, pay, growth and how AI is changing the first rungs: what the ${esc(l.name)} ladder opens up.</p><div class="article">${html}</div>
+${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</strong> Numbers as of ${esc(l.article.data.numbers_as_of || '')}. Not yet reviewed by named experts. Work in this field? <a href="/contribute/nominate/?ladder=${l.id}">Offer to review it</a>.</div>` : ''}<h1>${esc(title)}</h1><p class="lede">Jobs, pay, growth and how AI is changing the first rungs: what the ${esc(l.name)} ladder opens up.</p><div class="article">${html}</div>
 <p class="hint"><a href="/ladders/${l.id}/">Back to the ${esc(l.name)} ladder</a> · <a href="${REPO}/tree/main/articles/data/${l.id}">Chart data (CSV)</a></p>` }));
   }
 
@@ -1018,7 +1026,7 @@ ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-t
   }).join('');
   write(`ladders/${l.id}/review`, page({ title: `Review ${l.name}`, desc: `Review the ${l.name} ladder, rung by rung.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 <h1>Review ${esc(l.name)}</h1>
-<p class="lede">Know ${esc(l.name.toLowerCase())} well? Young people use this ladder to get past the first rungs of ${esc(l.name.toLowerCase())} before their first job. Go through it rung by rung. ${l.kind === 'reference' ? 'Tell us whether each rung is placed right against the standards it maps, and what\'s missing.' : 'For each can-do, choose keep, change or remove, and tell us what\'s missing. Nothing is chosen for you.'} Rungs are placed by what the learner can do, never by age: see <a href="/glossary/#rungs-not-ages">rungs, not ages</a>. It takes about ${Math.max(10, rs.length * 4)} minutes, and you don't need any account.</p>
+<p class="lede">Know ${esc(l.name.toLowerCase())} well? Young people use this ladder to get past the first rungs of ${esc(l.name.toLowerCase())} before their first job. Go through it rung by rung. ${l.kind === 'reference' ? 'Tell us whether each rung is placed right against the standards it maps, and what\'s missing.' : 'For each can-do, choose keep, change or remove, and tell us what\'s missing. Nothing is chosen for you.'} Rungs are placed by what the learner can do, never by age: see <a href="/glossary/#rungs-not-ages">rungs, not ages</a>. It takes ${reviewTime(l)}, and you don't need any account.</p>
 <form id="rv" data-ladder="${esc(l.id)}" data-name="${esc(l.name)}">
 <label class="f" for="rv-name">Your name</label><input id="rv-name" type="text" name="name" required maxlength="120" autocomplete="name">
 <label class="f" for="rv-exp">Your experience in ${esc(l.name.toLowerCase())}</label><p class="hint">Work, training, credentials, years teaching or doing it. Plain words are fine. This is shown with your review.</p><textarea id="rv-exp" name="expertise" required maxlength="3000" rows="3"></textarea>
