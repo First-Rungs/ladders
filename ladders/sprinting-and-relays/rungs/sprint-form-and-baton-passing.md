@@ -6,7 +6,7 @@ title: "Sprint Form and Baton Passing"
 can_dos:
   - id: sprinting-and-relays-3-head-1
     facet: head
-    text: "Can describe in their own words what the coach wants to see in fast, relaxed sprinting (posture, arm action, where the feet land), as the coach teaches it."
+    text: "Can explain, using the coach's own cues, what fast and relaxed sprinting looks like (posture, arm swing, where the feet strike the ground)."
     mentor_check: "Ask the learner to explain and show the coach's main sprinting cues."
   - id: sprinting-and-relays-3-head-2
     facet: head
@@ -33,8 +33,7 @@ next:
 safety:
   - can_do: sprinting-and-relays-3-hands-1
     why: "Sprints and starts are run on a track, a marked grass lane or a flat, clear path the coach has checked, in lanes or with space between runners, after the coach's warm-up. Starting blocks, if used, are set and checked by the coach. Spikes are worn only on a surface where the meet or facility allows them, are carried in a bag between races and are never worn on hard floors or pavement. A learner who falls, collides or hits the head stops and tells the coach; signs of a concussion mean the learner sits out and returns only after a licensed health professional clears it (CDC HEADS UP: when in doubt, sit them out). Lasting pain, such as a tight or sore hamstring, is reported, not run through."
-  - can_do: sprinting-and-relays-3-hands-2
-    why: "Relays are run in lanes the coach assigns. Runners who have finished their leg step off the track inside their own lane and leave it only when the lane is clear, so no one is run into. The baton is never thrown or swung at another person."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: video
@@ -50,7 +49,7 @@ ways_to_learn:
     url: https://worldathletics.org/kids-athletics/teaching-athletics/sprinting-running-relay
     sponsor: false
   - kind: course
-    title: "HEADS UP to Youth Sports, free online concussion training (CDC; for parents and coaches)"
+    title: "HEADS UP to Youth Sports, free online concussion training (CDC; written for coaches)"
     url: https://www.cdc.gov/heads-up/training/youth-sports.html
     sponsor: false
 ---

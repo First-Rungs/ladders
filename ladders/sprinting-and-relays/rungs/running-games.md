@@ -6,7 +6,7 @@ title: "Running Games"
 can_dos:
   - id: sprinting-and-relays-1-head-1
     facet: head
-    text: "Can show a run, a jump and a throw of a soft ball when an adult asks, say which is which, and point out which of the games played was a sprint."
+    text: "Can show an adult a run, a jump and a soft-ball throw, name each one, and say which of the session's games was a sprint."
     mentor_check: "Ask the learner to show each movement and name it, then ask which game was the fastest running."
   - id: sprinting-and-relays-1-head-2
     facet: head
@@ -14,25 +14,21 @@ can_dos:
     mentor_check: "Before a session, ask why the warm-up and water come first and what the learner does if dizzy or hurt."
   - id: sprinting-and-relays-1-hands-1
     facet: hands
-    text: "Can run, hop and jump in a chasing or tag game on soft ground, dodge without bumping others, and stop when the adult calls."
+    text: "Can run, hop and jump in tag and chasing games on soft ground, swerve past others without bumping them, and pull up when the adult calls stop."
     mentor_check: "Call stop a few times during a chasing game and watch whether the learner stops and keeps clear of others."
   - id: sprinting-and-relays-1-hands-2
     facet: hands
-    text: "Can toss a soft ball toward a target at a games station while the other players stand behind the thrower."
+    text: "Can throw a soft ball at a target at the games station between races, with the rest of the group waiting behind the thrower."
     mentor_check: "Watch a turn at a soft-ball station and see where the learner waits and throws."
   - id: sprinting-and-relays-1-heart-1
     facet: heart
-    text: "Can keep playing after a fall or a lost race, ask to try again, and cheer for the others who finish."
+    text: "Can get up after a stumble or a lost race, ask for another go, and cheer the other runners home as they finish."
     mentor_check: "Ask a parent or the coach how the learner reacts to losing a race or a stumble."
 prerequisites: []
 next:
   - ladder: sprinting-and-relays
     rung: starts-lanes-and-first-relays
-safety:
-  - can_do: sprinting-and-relays-1-hands-1
-    why: "Running games take place on soft, open ground or a track, away from roads, water and parking lots, with an adult watching all the time. Only soft balls and similar soft toys are thrown, and everyone else stands behind the thrower."
-  - can_do: sprinting-and-relays-1-head-2
-    why: "Heat and tiredness are handled by an adult: shade, water and rest, and an adult decides when running stops. On hot or humid days the program follows its own heat guidance (the Korey Stringer Institute publishes guidance on heat and sport). A learner who feels dizzy, sick, confused or very hot stops and tells an adult at once; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: video

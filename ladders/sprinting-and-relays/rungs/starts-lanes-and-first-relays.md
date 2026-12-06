@@ -6,11 +6,11 @@ title: "Starts, Lanes and First Relays"
 can_dos:
   - id: sprinting-and-relays-2-head-1
     facet: head
-    text: "Can name the main event groups of track and field (sprints, distance, hurdles, relays, jumps and throws) and give one example of each, saying which races count as sprints."
+    text: "Can name the six event groups of track and field (sprints, distance, hurdles, relays, jumps and throws) with one event in each, and say which races on the program's schedule are sprints."
     mentor_check: "Ask the learner to sort a few event names into groups and pick out the sprints."
   - id: sprinting-and-relays-2-head-2
     facet: head
-    text: "Can explain in their own words the race rules the program uses: waiting still for the start signal, staying in one's own lane, and passing the baton inside the marked zone."
+    text: "Can talk through the race rules the program uses, in their own words: holding still until the start signal, keeping to one's own lane, and handing over the baton only inside the marked zone."
     mentor_check: "Ask the learner to talk through a short race and a relay handoff as the program runs them."
   - id: sprinting-and-relays-2-hands-1
     facet: hands
@@ -22,7 +22,7 @@ can_dos:
     mentor_check: "Watch two or three relay games and see whether the baton changes hands in the lane."
   - id: sprinting-and-relays-2-hands-3
     facet: hands
-    text: "Can try a standing jump, a running jump into a soft landing area and a throw of a foam ball or light implement at the stations the coach sets up."
+    text: "Can have a go at each jump and throw station the coach sets on station day: a standing jump, a short running jump into the sand and a foam-ball or light-implement throw."
     mentor_check: "On a station day, watch one turn at each station."
   - id: sprinting-and-relays-2-heart-1
     facet: heart
@@ -37,12 +37,10 @@ next:
 safety:
   - can_do: sprinting-and-relays-2-hands-1
     why: "Sprints and starts are run on a track, a marked grass lane or a flat, clear path the coach has checked, in lanes or with space between runners, after the coach's warm-up. Starting blocks, if used, are set and checked by the coach. Spikes are worn only on a surface where the meet or facility allows them, are carried in a bag between races and are never worn on hard floors or pavement. A learner who falls, collides or hits the head stops and tells the coach; signs of a concussion mean the learner sits out and returns only after a licensed health professional clears it (CDC HEADS UP: when in doubt, sit them out). Lasting pain, such as a tight or sore hamstring, is reported, not run through."
-  - can_do: sprinting-and-relays-2-hands-2
-    why: "Relays are run in lanes the coach assigns. Runners who have finished their leg step off the track inside their own lane and leave it only when the lane is clear, so no one is run into. The baton is never thrown or swung at another person."
+    tier: note
   - can_do: sprinting-and-relays-2-hands-3
     why: "Jumps use a soft landing area the coach has checked. Only foam balls and light training implements are thrown, one thrower at a time, with every other person behind the thrower. Metal shot, discus, javelin and hammer are not part of this ladder; they wait for the Safety Gate at Running and Track and Field rung 20."
-  - can_do: sprinting-and-relays-2-heart-1
-    why: "Heat and tiredness are handled by an adult: shade, water and rest, and an adult decides when running stops. On hot or humid days the program follows its own heat guidance (the Korey Stringer Institute publishes guidance on heat and sport). A learner who feels dizzy, sick, confused or very hot stops and tells an adult at once; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: video

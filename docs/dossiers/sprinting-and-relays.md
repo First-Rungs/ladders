@@ -37,6 +37,8 @@ The jump and throw stations at rung 2 are in because the field ladder's rung 10 
 2. Field 15 hands-1 ("at least two kinds of event") is met by a sprint and one other event of the learner's choosing; a sprint and a relay alone would not count.
 3. Four rungs rather than five: the sprint and relay content does not split honestly into five below field rung 20.
 
+**Independent Review.** Kept counts_toward 15 (docs/reviews/sprinting-and-relays.md). Field can-dos copied closely were reworded for sprinters; safety entries tiered under the 6 Dec 2026 ruling; the meet can-do carries the gate; the Pacific Association page is labelled as an older explainer.
+
 ## Sources opened
 - World Athletics, "Kids' Athletics", Sprinting, running and relay: https://worldathletics.org/kids-athletics/teaching-athletics/sprinting-running-relay (film and activity cards; three program levels; no safety text on the page)
 - USA Track & Field, RunJumpThrow, About us: https://usatf.org/runjumpthrow-new/home/about-us (introductory running, jumping and throwing, built with SHAPE America)
