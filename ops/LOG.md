@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 09 (resumed, Job 6): Personal Safety and Crime Prevention 1.0.0 (branch parallel-09/personal-safety, PR #731)
+- Draft skill ladder, five rungs, 24 can-dos; counts toward Security Management 15 (catalog's Family Life not met; follow-up filed). Parent notes only, no Safety Gate.
+- needs review: #731 (no separate Independent Review subagent in this run; not merged). Web use: about 6 fetches, curl link checks.
+
 ## Sun 6 Dec 2026 — Opportunity Research: Cosmetology and Barbering article (PR #742)
 - articles/cosmetology.md with pay and growth charts (articles/data/cosmetology/). Sources: the BLS Handbook (barbers, hairstylists and cosmetologists; skincare specialists; manicurists and pedicurists; May 2025 wages, 2025–35 projections), Texas TDLR as one state licensing example, and AI exposure bands from catalog/automation-exposure.csv. This was the only unclaimed field ladder without an article. Independent Review: PASS WITH FIXES (docs/reviews/cosmetology-article.md; an uncited apps claim was removed, the rung 50 entry role and a BLS competition point were reworded, and the all-jobs pay source was clarified). Web use: 4 searches and 6 fetches by the drafter, plus 5 fetches by the reviewer. A blank in the site build to note: cosmetology has no catalog/field-interests.csv row yet, so the questionnaire leaves it out.
 
