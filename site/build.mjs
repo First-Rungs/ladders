@@ -1,6 +1,7 @@
 // Builds firstrungs.org as static HTML from the ladder files in ../ladders.
 // Usage: node site/build.mjs  → writes site/dist/
 // Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
+import { ladderNeeds, needsTable, needsFilters, NEEDS_JS, NEEDS_PAGE_SIZE } from './needs-contributors.mjs';
 import { creditSection, CREDIT_LINE, MAINTAIN_CREDIT } from './credit.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -33,6 +34,7 @@ const FEATURED = ['skiing', 'snowboarding'];
 // The ruled lockup (brand/VOICE.md): tagline and descriptor travel together, word for word.
 const TAGLINE = 'Automation is taking out the first career rungs.';
 const DESCRIPTOR = 'Prepare your young ones early to go beyond them.';
+const HERO_DESCRIPTOR = 'Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery.';
 // The homepage hero eyebrow (ruled 6 Dec).
 const HERO_EYEBROW = 'Get past the first rungs before the first job';
 // The homepage and share-preview title (ruled 6 Dec).
@@ -250,6 +252,24 @@ const foundations = (() => {
 const shownFamilies = foundations.fields.length ? [foundations, ...families] : families;
 const familyIcon = (f) => fs.existsSync(path.join(iconDir, `family-${f.slug}.svg`)) ? `family-${f.slug}` : 'ladder';
 const familyImg = (f, size) => svgIcon(`${familyIcon(f)}.svg`, size);
+// Mentor programs (catalog/mentor-programs.csv; Draft, held for the maintainer, 6 Dec 2026): established programs that
+// screen their own adults, by category. First Rungs links to programs; it never matches, vets or endorses anyone.
+const mentorPrograms = (() => {
+  const f = path.join(root, 'catalog', 'mentor-programs.csv');
+  if (!fs.existsSync(f)) return [];
+  const [head, ...rows] = fs.readFileSync(f, 'utf8').trim().split(/\r?\n/);
+  const cols = splitCsvRow(head);
+  const known = new Set(families.map((x) => x.slug));
+  return rows.filter(Boolean).map((r) => {
+    const o = Object.fromEntries(splitCsvRow(r).map((v, i) => [cols[i], v]));
+    o.cats = o.categories.split(';').map((c) => c.trim()).filter(Boolean);
+    for (const c of o.cats) if (c !== 'all' && !known.has(c)) throw new Error(`catalog/mentor-programs.csv: ${o.id}: unknown category ${c}`);
+    if (!/^https:\/\//.test(o.url)) throw new Error(`catalog/mentor-programs.csv: ${o.id}: url must be https`);
+    return o;
+  }).sort((a, b) => a.name.localeCompare(b.name));
+})();
+const programsFor = (slug) => ({ own: mentorPrograms.filter((m) => m.cats.includes(slug)), every: mentorPrograms.filter((m) => m.cats.includes('all')) });
+const programsHref = (slug) => `/mentor-programs/${slug}/`;
 // One plain line from a ladder's summary: the part before ", from …" or ": …".
 const plainLine = (l) => {
   const s = String(l.summary || '').trim().replace(/\s+/g, ' ');
@@ -621,8 +641,8 @@ write('', page({ wide: true, desc: SITE_LINE, body: `
 <section class="hero2"><div>
 <p class="eyebrow">${HERO_EYEBROW}</p>
 <h1>What was your child born to do?</h1>
-<p class="descriptor">${DESCRIPTOR}</p>
-<p class="lede">AI and robotics are taking over entry-level work. First Rungs helps your child climb past the first rungs of the field they choose, before their first job. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">a mobile app</a>. Free to use.</p>
+<p class="descriptor">${HERO_DESCRIPTOR}</p>
+<p class="lede">AI and robotics are taking over entry-level work. Children need more assistance on an earlier timeline to experiment with fields and then commit to the right one. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">a mobile app</a>. Free to use.</p>
 <ul class="pchips">${PILLARS.map(([icon, name, , href]) => `<li><a href="${href}">${ui(icon, 20)}${name}</a></li>`).join('')}</ul>
 <p class="actions"><a class="btn primary" href="/questionnaire/">Find the field that fits your child</a> <a class="btn secondary" href="#browse">Find a ladder</a></p>
 <p class="hint">Free. About five minutes. No names.</p>
@@ -830,6 +850,14 @@ const ladderPeople = (l) => {
 ${ms.length ? `<h3 class="subhead">Ladder Maintainers</h3><ul class="pgrid">${ms.map(({ p, here, rev }) => personCard(p, '', { lines: here, reviewed: rev })).join('')}</ul>` : ''}
 ${rs.length ? `<h3 class="subhead">Expert reviewers</h3><ul class="rvlist">${rs.map(({ p, here, rev }) => reviewerItem(p, { lines: here, reviewed: rev })).join('')}</ul>` : ''}`;
 };
+const mentorProgramsBlock = (l) => {
+  const fam = families.find((f) => f.name === l.family);
+  if (!fam || !mentorPrograms.length) return '';
+  const { own, every } = programsFor(fam.slug);
+  return `<section class="mprog-sec" aria-labelledby="mprog-h"><h2 id="mprog-h">${ui('mentor-check', 24)}Find a mentor program</h2>
+<p>The parent is the first mentor. When your child is ready for more, established programs that screen their own adults can help: ${plural(own.length, 'program works', 'programs work')} in ${esc(fam.name.toLowerCase())}, and ${plural(every.length, 'program serves', 'programs serve')} every field. <a href="${programsHref(fam.slug)}">See the ${esc(fam.name)} programs</a>.</p>
+<p class="hint">First Rungs links to programs. It never matches, screens or endorses any person.</p></section>`;
+};
 const credsList = (creds) => `<ul class="creds">${creds.map((x) => `<li>${inline(x)} ${PROPOSAL_TAG}</li>`).join('')}</ul>`;
 for (const l of ladders) {
   const rs = l.rungsData;
@@ -853,6 +881,7 @@ ${rungJump(l)}${rungList(l)}
 ${hasGuide(l) ? `<p class="hint">${ui('mentor-check', 16)}Mentors: <a href="/ladders/${l.id}/mentor-guide/">the mentor guide</a> puts every can-do and its check on one printable page.</p>` : ''}
 ${hasCreds ? `<p class="hint">${ui('credentials', 16)}Credentials named on the rungs are proposals until the issuer or a Ladder Maintainer confirms them.</p>` : ''}</section>
 ${l.size === 'field' ? rungTrack(l) : ''}${masteryBlock(l)}${whoMastersBlock(l)}${refNote}${standardsTable(l)}
+${l.size === 'field' && l.kind !== 'reference' ? mentorProgramsBlock(l) : ''}
 ${l.article && l.size === 'skill' ? `<p><a href="/ladders/${l.id}/opportunities/"><strong>What finishing this ladder opens up</strong></a>: jobs, pay, growth and how AI is changing the first rungs, with every number cited.</p>` : ''}
 ${l.size === 'skill' && ladderWays(l).length ? accordion('ways', 'ways-to-learn', 'Ways to learn', `<p class="hint">Gathered from every rung of this ladder. Each rung page lists the ones for that rung.</p>${waysList(ladderWays(l))}`, plural(ladderWays(l).length, 'link', 'links')) : ''}
 <h2>About this ladder</h2>
@@ -881,7 +910,7 @@ ${ladderPeople(l)}
     const title = l.article.data.title || `What ${l.name} opens up`;
     write(`ladders/${l.id}/opportunities`, page({ title, desc: `Jobs, pay, growth and how AI is changing the first rungs: what the ${l.name} ladder opens up.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 ${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</strong> Numbers as of ${esc(l.article.data.numbers_as_of || '')}. Not yet reviewed by named experts. Work in this field? <a href="/contribute/nominate/?ladder=${l.id}">Offer to review it</a>.</div>` : ''}<h1>${esc(title)}</h1><p class="lede">Jobs, pay, growth and how AI is changing the first rungs: what the ${esc(l.name)} ladder opens up.</p><div class="article">${html}</div>
-<p class="hint"><a href="/ladders/${l.id}/">Back to the ${esc(l.name)} ladder</a> · <a href="${REPO}/tree/main/articles/data/${l.id}">Chart data (CSV)</a></p>` }));
+${l.size === 'field' ? `<p class="actions"><a class="btn secondary" href="/compare/?l=${l.id}">Compare ${esc(l.name)} with other fields</a></p>\n` : ''}<p class="hint"><a href="/ladders/${l.id}/">Back to the ${esc(l.name)} ladder</a> · <a href="${REPO}/tree/main/articles/data/${l.id}">Chart data (CSV)</a></p>` }));
   }
 
   rs.forEach((r, i) => {
@@ -1210,6 +1239,20 @@ write(FORMS.app.page, page({ title: 'Submit an app', desc: 'For app makers: how 
 <h2 id="submit">${ui('contribute', 24)}${esc(FORMS.app.title)}</h2><p>${esc(FORMS.app.lede)} Your submission becomes a public issue in the <a href="${REPO}">First Rungs repository</a>; your email stays private.</p>
 ${formHtml('app', FORMS.app)}` }));
 
+// Ladders needing contributors (site/needs-contributors.mjs): ranked by career pages that list them; top ten on /contribute/.
+const NEEDS = ladderNeeds({ root, ladders, byId });
+const NEEDS_PATH = '/contribute/ladders-needing-contributors/';
+const needsHow = 'A ladder is listed when it is not yet Expert reviewed, has no named Ladder Maintainer, or both. Ladders are ranked by how many career pages list them, as the main field ladder, a Foundations or Life Skills ladder, a supporting ladder, or a skill ladder that counts toward the main field ladder. Ties are ordered by category, then by name.';
+write('contribute/ladders-needing-contributors', page({ title: 'Ladders needing contributors', desc: 'Every First Rungs ladder that needs an expert review or a Ladder Maintainer, ranked by how many career pages list it.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
+<h1>Ladders needing contributors</h1><p class="lede">${n(NEEDS.length)} of ${n(ladders.length)} ladders need an expert review, a Ladder Maintainer, or both. The ladders listed on the most career pages come first.</p>
+<p>${needsHow} An expert review goes through the ladder rung by rung; a Ladder Maintainer looks after it afterwards (<a href="/contribute/maintain/">how reviewers become Ladder Maintainers</a>).</p>
+${needsFilters(NEEDS, { esc })}
+${needsTable(NEEDS, { esc, ui, caption: 'Ladders needing contributors, ranked by career pages', id: 'needs-table' })}
+<p class="hint" id="needs-empty" hidden>No ladder matches that. Try a shorter word or another category.</p>
+<p class="needs-more"><button type="button" class="btn secondary" id="needs-more" hidden>Show ${NEEDS_PAGE_SIZE} more</button></p>
+<p>Not sure where to start? <a href="/contribute/#review">Review a ladder</a> in a field you know, or <a href="/contribute/nominate/">nominate an expert</a>.</p>
+<script>${NEEDS_JS}</script>` }));
+
 const PICK_JS = `(function(){var f=document.getElementById('pick');if(!f)return;f.hidden=false;f.addEventListener('submit',function(e){e.preventDefault();var v=f.elements.ladder.value;if(v)location.href='/ladders/'+v+'/review/';else f.elements.ladder.focus()})})();`;
 write('contribute', page({ title: 'Contribute', crumbs: HOME, body: `
 <h1>Help build First Rungs</h1><p class="lede">Everything is public and open, every reviewer is credited by name, and you don't need an account for any of it.</p>
@@ -1217,6 +1260,9 @@ write('contribute', page({ title: 'Contribute', crumbs: HOME, body: `
 ${videoBlock('reviewer', 'Review a ladder: a short orientation')}
 <form id="pick" class="pick" hidden><label class="f" for="pick-ladder">Pick a ladder to review</label><div class="sbox"><select class="f" id="pick-ladder" name="ladder"><option value="">Choose a ladder</option>${ladderOpts}</select><button type="submit">Start review</button></div></form>
 <details class="about"><summary>All ${ladders.length} ladders</summary><ul class="picklist">${ladders.slice().sort(byName).map((l) => `<li><a href="/ladders/${l.id}/review/">${esc(l.name)}</a> <span class="hint">${l.rungsData.length} rungs · about ${Math.max(10, l.rungsData.length * 4)} min</span></li>`).join('')}</ul></details>
+<h2 id="needs">${ui('nominate', 24)}Ladders needing contributors</h2><p>These ten ladders are listed on the most career pages, and each needs an expert review, a Ladder Maintainer, or both.</p>
+${needsTable(NEEDS.slice(0, 10), { esc, ui, caption: 'Top ten ladders needing contributors' })}
+<p><a href="${NEEDS_PATH}">All ${n(NEEDS.length)} ladders needing contributors</a></p>
 <h2>More ways to help</h2>
 <ul class="waysto">
 <li id="nominate">${ui('nominate', 28)}<span><a href="/contribute/nominate/"><b>Nominate an expert</b></a> Someone who should review or maintain a ladder, or yourself. Ladder Maintainers make the invitation.</span></li>
@@ -1279,13 +1325,38 @@ write('mentor-checks', page({ title: 'Mentor Checks', desc: 'Someone you trust c
 ${checkSteps()}
 <h2 id="records">The record stays with the family</h2><p>The result comes back signed, so anyone can tell it hasn't been changed. It lives in <a href="/apps/">a mobile app</a> the family chooses, can move to any other app that follows the standard, and can be deleted at any time.</p>
 <h2>What First Rungs never does</h2>
-<ul><li>Find, list or vet mentors. <strong>Parents choose who mentors their child, and are responsible for that choice.</strong></li>
+<ul><li>Find, match or vet mentors. <strong>Parents choose who mentors their child, and are responsible for that choice.</strong> To look for a mentor, start with <a href="/mentor-programs/">established programs that screen their own adults</a>.</li>
 <li>Let mentors and children message each other. Everything goes through the parent.</li>
 <li>Hold any data about children. Checks travel between the family's app and the mentor's app, never through First Rungs.</li>
 <li>Replace a Safety Gate. A gated can-do still needs a qualified adult, and the mentor must confirm they are one. <a href="/safety/">About Safety Gates</a>.</li></ul>
 <h2 id="climb-card">Show your climb</h2><p>A parent can turn the checks the family keeps into a Climb Card: one link that shows the rungs a child has reached, checked in the browser of whoever opens it. It's off until the parent makes one, and the parent picks what goes on it and who gets the link. <a href="/card/demo/">See a demo card</a> · <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md#12-climb-card-portable-display">Spec</a></p>
 <h2>For app makers</h2><p>One open standard for ladders and Mentor Checks, free to use. Build it into your app; records stay with the family. Requests and records name can-dos by their permanent IDs in the <a href="/developers/">ladder feed</a>, are signed on the device, and carry only a nickname the parent chooses. First Rungs will also publish a free, simple mentor app that works offline, so mentors never need to learn your app.</p>
 <p class="helprow"><a href="/developers/mentor-checks/">${ui('next', 20)}Adopt Mentor Checks in your product</a><a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">${ui('summary', 20)}Read the spec</a></p>` }));
+
+// ---------- /mentor-programs/: established programs that screen their own mentors, by category (Draft) ----------
+const MP_NOTE = '<p class="notice ok"><strong>First Rungs links to programs. It never matches, screens or endorses individuals.</strong> Each program screens its adults by its own policy and is responsible for that screening. Ask the local chapter how it screens and trains the adults your child will work with. A listing here does not mean the program uses or endorses First Rungs.</p>';
+const mpAges = (a) => !a || a === 'see program' ? '' : /^(grades|high school)/.test(a) ? a[0].toUpperCase() + a.slice(1) : `Ages ${a}`;
+const mpItem = (m) => `<li class="mprog"><p class="mprog-name">${extLink(m.url, esc(m.name))}</p><p class="mprog-meta"><span class="tag">${esc(m.kind)}</span>${mpAges(m.ages) ? `<span class="tag">${esc(mpAges(m.ages))}</span>` : ''}</p><p>${esc(m.notes)}</p></li>`;
+const mpList = (list) => `<ul class="mprogs">${list.map(mpItem).join('')}</ul>`;
+const MP_DRAFT = `<div class="banner">${ui('status-draft', 20)}<p><strong>Draft.</strong> This list is new and not yet reviewed. Every link was checked on 6 Dec 2026. <a href="/contribute/suggest/">Suggest a program</a></p></div>`;
+const MP_HOW = '<p>The parent is your child\'s first mentor and checks the early rungs. When your child is moving on their own, a mentor from an established program can help with the higher rungs. Any adult your child works with can then give a <a href="/mentor-checks/">Mentor Check</a>.</p>';
+if (mentorPrograms.length) {
+  write('mentor-programs', page({ title: 'Find a mentor program', desc: 'Established programs that screen their own mentors, listed by category. First Rungs links to programs and never matches, screens or endorses individuals.', crumbs: HOME, body: `
+${MP_DRAFT}<h1>Find a mentor program</h1><p class="lede">Established programs already screen the adults who mentor young people. Find the ones that work in your child's field.</p>
+${MP_HOW}${MP_NOTE}
+<h2>By category</h2>${familyTiles('/mentor-programs/', families).replace(/href="\/mentor-programs\/#([a-z0-9-]+)"/g, 'href="/mentor-programs/$1/"')}
+<h2>Programs for every field</h2>${mpList(programsFor('all').every)}` }));
+  for (const f of families) {
+    const { own, every } = programsFor(f.slug);
+    write(`mentor-programs/${f.slug}`, page({ title: `Find a mentor program: ${f.name}`, desc: `Established programs that screen their own mentors for ${f.name.toLowerCase()}. First Rungs links to programs and never matches, screens or endorses individuals.`, crumbs: `${HOME} / <a href="/mentor-programs/">Find a mentor program</a>`, body: `
+${MP_DRAFT}<div class="lhead field"><span class="tile big">${familyImg(f, 56)}</span><div><h1>${esc(f.name)}: find a mentor program</h1></div></div>
+<p class="lede">Programs that screen their own adults and work in ${esc(f.name.toLowerCase())}.</p>
+${MP_HOW}${MP_NOTE}
+${own.length ? `<h2>Programs in ${esc(f.name.toLowerCase())}</h2>${mpList(own)}` : `<p>No program is listed for ${esc(f.name.toLowerCase())} yet. <a href="/contribute/suggest/">Suggest one</a>.</p>`}
+<h2>Programs for every field</h2>${mpList(every)}
+<p class="hint mt-l">Ladders in this category: <a href="/ladders/#${f.slug}">${esc(f.name)}</a>. Data: <a href="${REPO}/blob/main/catalog/mentor-programs.csv">catalog/mentor-programs.csv</a>.</p>` }));
+  }
+}
 
 // ---------- /developers/mentor-checks/: the adoption guide for engineers ----------
 // Code comes from docs/examples/mentor-check-quickstart.mjs (run by tests/mentor-check-quickstart.test.mjs), region by region.
@@ -1386,6 +1457,10 @@ ${codeBlock('versions')}
 <ul><li><a href="${REPO}/blob/main/docs/examples/mentor-check-request.example.json">Signed example request</a> and <a href="${REPO}/blob/main/docs/examples/mentor-check-record.example.json">the record that answers it</a>, really signed with throwaway keys. Your <code>sha256(canon(request))</code> must equal the record's <code>request_hash</code>.</li>
 <li><a href="${REPO}/blob/main/schema/mentor-check-request.schema.json">Request schema</a> and <a href="${REPO}/blob/main/schema/mentor-check-record.schema.json">record schema</a> (JSON Schema 2020-12, Apache 2.0).</li>
 <li><a href="${REPO}/blob/main/tests/mentor-check-quickstart.test.mjs">The tests</a> that run this guide's code.</li></ul>
+<h2 id="org-credentials">Draft v0.2: organization-issued mentor credentials</h2>
+<div class="banner">${ui('status-draft', 20)}<p><strong>Draft, not final.</strong> Proposed 6 Dec 2026 for protocol v0.2. Nothing here changes v0.1, and you need none of it to conform to v0.1.</p></div>
+<p>An organization that already screens its adults (a youth program, a mentoring nonprofit, a school, an employer or a family app) can sign an "approved mentor" credential for one mentor's key: an Open Badges 3.0 credential, which is a W3C Verifiable Credential, with the organization's key published at its own domain, a scope of ladders or categories, an expiry date and a revocation list. It carries the mentor's display name and nothing else personal. Each v0.2 record then says which path applied, <code>parent-vouched</code> or <code>org-credentialed</code>, and your app shows "approved by" the organization only when the credential verifies. First Rungs runs no sign-up, matching or screening and keeps no list of organizations: the organization stands behind its approval, and the parent stands behind their own choice.</p>
+<p class="helprow"><a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md#18-draft-v02-organization-issued-mentor-credentials">${ui('summary', 20)}Read the draft (section 18)</a><a href="${REPO}/blob/main/schema/mentor-credential.schema.json">${ui('feed', 20)}Draft schema</a><a href="${REPO}/blob/main/docs/examples/mentor-credential.example.json">${ui('evidence', 20)}Signed example</a></p>
 <h2 id="versions">Versions and feedback</h2>
 <p>The protocol version is in every document's <code>protocol</code> field. Version 0.x may change in ways that break; from v1.0, breaking changes ship as a new protocol version alongside the old one. Version 0.2 aims to express records as W3C Verifiable Credentials and Open Badges 3.0. Ladder versions follow the <a href="${REPO}/blob/main/docs/FEED.md#the-version-contract">feed's version contract</a>.</p>
 <p class="helprow"><a href="/contribute/suggest/">${ui('contribute', 20)}Suggest a change</a><a href="${REPO}/issues">${ui('feed', 20)}Open an issue on GitHub</a><a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">${ui('summary', 20)}Read the full spec</a></p>` }));
@@ -1774,6 +1849,13 @@ self.addEventListener('fetch', (e) => {
 {
   const { careerPages } = await import('./careers.mjs');
   careerPages({ root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct });
+}
+
+// ---------- /compare/: field ladders and careers side by side (site/compare.mjs, site/public/js/compare.js) ----------
+{
+  const { careerProfiles } = await import('./careers.mjs');
+  const { comparePage } = await import('./compare.mjs');
+  comparePage({ root, byId, careers: careerProfiles({ root, byId })?.careers || [], page, write, out });
 }
 
 // ---------- /sitemap.xml: every built page that search engines may index (no noindex), careers included ----------
