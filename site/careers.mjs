@@ -97,7 +97,17 @@ export const experienceSection = (c, l, { esc, expItem }) => (c.experience?.leng
 // The skill ladders a career page lists under its main field ladder (at most eight, by name). Shared with site/needs-contributors.mjs.
 export const skillLaddersFor = (byId, fieldId) => Object.values(byId).filter((x) => x.size === 'skill' && (x.counts_toward || []).some((t) => t.ladder === fieldId)).sort((a, b) => a.name.localeCompare(b.name)).slice(0, 8);
 
+// One computation per build: the home page (Field of the week), /contribute/ (needs ranking) and the career pages share it.
+const PROFILES = new WeakMap();
 export function careerProfiles({ root, byId }) {
+  const key = PROFILES.get(byId);
+  if (key && key.root === root) return key.data;
+  const data = careerProfilesOnce({ root, byId });
+  PROFILES.set(byId, { root, data });
+  return data;
+}
+
+function careerProfilesOnce({ root, byId }) {
   const dir = path.join(root, 'catalog', 'career-profiles');
   if (!fs.existsSync(path.join(dir, 'pilot.json'))) return null;
   const pilot = JSON.parse(fs.readFileSync(path.join(dir, 'pilot.json'), 'utf8'));
@@ -333,8 +343,7 @@ body{--accent:var(--career-accent);--accent-hover:var(--career-accent);--accent-
 --chip-field-bg:var(--career-accent);--kind-chip-field-bg:var(--career-accent-soft);--kind-chip-field-border:var(--career-accent-border);--button-primary-bg:var(--career-accent);--button-primary-bg-hover:var(--career-accent);--button-secondary-text:var(--career-accent);--button-border:var(--career-accent);--card-border-hover:var(--career-accent);--input-border-focus:var(--career-accent);--theme-toggle-hover-border:var(--career-accent);--tile-bg:var(--career-accent-soft);--rung-head-bg:var(--career-accent);--rung-badge-rail-hover:var(--career-accent)}
 .chip.dest{border-left:var(--border-rail) solid var(--career-accent-border);background:var(--surface)}.chip.dest svg{flex-shrink:0}.chip.ready{border-color:var(--career-accent);border-left-color:var(--career-accent)}`;
   const idx = `<h1>Careers</h1>
-<p class="lede">${n(totalCareers)} careers from O*NET. Careers are destinations, not ladders: young people climb field and skill ladders, then choose where to take what they have mastered. Each career sits under the field ladder that best prepares for it, and its page shows which other field and skill ladders help, how far up each, and how to build experience before the first job.</p>
-<div class="banner">${ui('status-draft', 20)}<p><strong>Preview.</strong> ${n(data.careers.length)} career pages, all drafts for review: five hand-written pilot pages and one built from O*NET ratings for every other career a field ladder prepares for. Careers with no field ladder yet link to O*NET OnLine.</p></div>
+<p class="lede">Where each field ladder can take your child, with pay and outlook from BLS.</p>
 <p class="actions"><a class="btn" href="/compare/?kind=careers">Compare careers side by side</a></p>
 <form class="search" role="search" data-career-search action="/careers/" method="get"><label for="q-careers">Search the careers</label><div class="sbox"><input id="q-careers" type="search" name="q" autocomplete="off" placeholder="Try nurse, electrician, designer, pilot"><button type="submit">Search</button></div>
 <fieldset class="kindfilter" hidden><legend class="vh">Show</legend>${FILTERS.map(([v, t], i) => `<label><input type="radio" name="ckind" value="${v}"${i ? '' : ' checked'}><span>${t}</span></label>`).join('')}</fieldset><p class="hint" id="c-status" role="status" aria-live="polite"></p></form>
@@ -355,6 +364,6 @@ body{--accent:var(--career-accent);--accent-hover:var(--career-accent);--accent-
 </ol>
 <p class="cp-basis">Career list and ratings from the <a href="https://www.onetcenter.org/database.html">O*NET&reg; Database</a> by USDOL/ETA, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. First Rungs grouped the careers under its ladders; USDOL/ETA has not approved, endorsed or tested these changes. O*NET&reg; is a trademark of USDOL/ETA.</p>
 <script>${CAREER_JS}</script>${REQUEST_JS ? `<script>${REQUEST_JS}</script>` : ''}`;
-  write('careers', page({ wide: true, title: 'Careers (preview)', desc: 'Careers grouped under the First Rungs field ladder each one climbs, each with a draft career page.', crumbs: '<a href="/">Home</a>', css: css + CAREER_CSS + '\n.cp-loose{grid-template-columns:repeat(auto-fill,minmax(var(--size-grid-chip),1fr))}', body: idx }));
+  write('careers', page({ wide: true, title: 'Careers', desc: 'Careers grouped under the First Rungs field ladder that best prepares for each one, with pay and outlook from BLS.', crumbs: '<a href="/">Home</a>', css: css + CAREER_CSS + '\n.cp-loose{grid-template-columns:repeat(auto-fill,minmax(var(--size-grid-chip),1fr))}', body: idx }));
   return data.careers.length;
 }

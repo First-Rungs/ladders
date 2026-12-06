@@ -8,7 +8,8 @@
   var input = document.getElementById('cmp-q'), box = document.getElementById('cmp-list'), label = form.querySelector('label'), status = document.getElementById('cmp-status');
   var wrap = document.querySelector('[data-compare-table]'), empty = document.querySelector('[data-compare-empty]'), actions = document.querySelector('[data-compare-actions]');
   var D = null, items = [], opts = [], shown = [], active = -1;
-  // ?kind=careers (the link on /careers/): the search puts careers first.
+  // ?kind=careers (the link on /careers/): the search puts careers first. ?kind=ladders (the link on /ladders/),
+  // like no kind, puts field ladders first.
   var careersFirst = new URLSearchParams(location.search).get('kind') === 'careers';
 
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
@@ -57,7 +58,7 @@
 
   var GROUPS = [
     ['Field', [
-      { label: 'Field ladder', cell: function (c) { return '<a href="/ladders/' + esc(c.fid) + '/">' + esc(c.F.n) + '</a>' + (c.F.st === 'draft' ? ' <span class="cmp-sub">Draft</span>' : ''); } },
+      { label: 'Field ladder', cell: function (c) { return '<a href="/ladders/' + esc(c.fid) + '/">' + esc(c.F.n) + '</a>'; } },
       { label: 'Category', cell: function (c) { return c.F.f ? esc(c.F.f) : np('No category in the catalog.'); } },
       { label: 'Rungs', cell: function (c) { return esc(c.F.r) + ' rungs, 0 to 100'; } },
       { label: 'First job', cell: function (c) { var f = c.F.fj; return f ? '<a href="/ladders/' + esc(c.fid) + '/' + esc(f[0]) + '/">Rung ' + esc(f[0]) + '</a>' + (f[1].length ? ', as ' + esc(f[1].join(' or ')) : '') : np('The ladder does not mark a first job rung yet.'); } },
