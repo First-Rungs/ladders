@@ -1,0 +1,102 @@
+id: mindfulness
+name: Mindfulness and Focus
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Noticing where attention goes and bringing it back on purpose: slow breathing and
+  grounding, a body scan, noticing and naming emotions, knowing what stress does in the
+  body, focus habits such as single-tasking, phone and notification habits and study
+  blocks, sleep and daily routine, kindness to oneself and others, knowing when to ask a
+  trusted adult for help, and leading a short practice for a group.
+why_it_matters: >
+  Attention is limited, and phones, notifications and worry compete for it all day. A
+  young person who notices where their attention has gone, can settle their body before a
+  test or a game, and sets up their own study time and devices on purpose learns better,
+  sleeps better and knows when to bring in a trusted adult. As apps and devices are built to
+  hold attention, judging when they help and when they hurt is a skill worth having early.
+scope: >
+  Secular, everyday attention and self-regulation skills, from a first minute of noticing
+  breath and sounds to keeping a focus log and leading a short practice for a group:
+  attention and what pulls it away; task switching; slow breathing, grounding with the
+  senses and a body scan; naming a range of emotions; the stress response in body and
+  thoughts; single-tasking, study blocks, phone and notification habits; sleep and routine
+  basics; kindness to self and others; trusted adults and when to go to them; deciding
+  when apps and devices help or hurt focus. The top rung meets every can-do of Psychology
+  rung 10 (see the dossier). The science of attention, emotion and memory in depth, and
+  mental health as knowledge, belong to the Psychology field ladder; study techniques
+  belong to Memory Techniques; yoga and movement practices belong to their own ladders.
+  This ladder is not therapy and no practice in it has any religious framing. Wellbeing
+  rule: no rung diagnoses, treats or gives clinical advice; every practice is optional and
+  the learner may stop at any time. Each rung carries a safety entry worded like Psychology
+  rung 10's: persistent distress, panic, thoughts of self-harm or the effects of a
+  frightening experience go to the child's pediatrician or family doctor, the school
+  counselor or a licensed mental health professional; in the US, 988 by call or text, and
+  911 in an emergency.
+rungs:
+  - slug: noticing-and-breathing
+    name: Noticing and Breathing
+  - slug: body-feelings-and-stress
+    name: Body, Feelings and Stress
+  - slug: focus-habits
+    name: Focus Habits and Routines
+  - slug: steady-focus
+    name: Steady Focus and Leading a Practice
+counts_toward:
+  - ladder: psychology
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - psychology
+    - memory-techniques
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Mindfulness Defined
+    publisher: Greater Good Science Center, University of California, Berkeley
+    url: https://greatergood.berkeley.edu/topic/mindfulness/definition
+    used_for: a secular definition of mindfulness (present-moment awareness of thoughts, feelings, body and surroundings, held kindly) and practices such as mindful breathing, the body scan, walking and kindness practices (rungs 1, 2 and 4)
+  - title: 'Meditation and Mindfulness: Effectiveness and Safety'
+    publisher: National Center for Complementary and Integrative Health (NIH)
+    url: https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety
+    used_for: what the evidence does and does not show (stress, sleep, attention), that a minority of people have a negative experience, and that practice never replaces or delays care (the safety entries on every rung)
+  - title: Things to know about mind and body practices for children and teens
+    publisher: National Center for Complementary and Integrative Health (NIH)
+    url: https://nccih.nih.gov/health/tips/things-to-know-about-mind-and-body-practices-for-children-and-teens
+    used_for: parent guidance on mind and body practices for young people; reused from Psychology rung 10
+  - title: Stress effects on the body
+    publisher: American Psychological Association
+    url: https://www.apa.org/topics/stress/body
+    used_for: short-term and long-lasting stress, and how stress shows up in muscles, breathing, heart and stomach (rungs 2 and 4)
+  - title: What Is SEL? (the CASEL 5)
+    publisher: CASEL (Collaborative for Academic, Social, and Emotional Learning)
+    url: https://casel.org/fundamentals-of-sel/what-is-the-casel-framework/
+    used_for: self-awareness, self-management, social awareness and relationship skills as the social-emotional frame for naming feelings, settling, kindness and asking for help (rungs 1 to 4)
+  - title: How Much Sleep Do I Need?
+    publisher: Nemours TeensHealth
+    url: https://kidshealth.org/en/teens/how-much-sleep.html
+    used_for: sleep need, a regular bedtime and wake time, and screens off before bed (rung 3)
+  - title: Mindfulness in Schools Project (.b and Paws b curricula)
+    publisher: Mindfulness in Schools Project
+    url: https://mindfulnessinschools.org/
+    used_for: school mindfulness curricula taught by trained teachers, as an example of youth programs (cited, not endorsed)
+  - title: Mindful Schools
+    publisher: Mindful Schools
+    url: https://www.mindfulschools.org/
+    used_for: mindfulness courses and a K-12 curriculum for educators, mostly paid, as an example (cited, not endorsed; opened by the review)
+  - title: Health advisory on social media use in adolescence
+    publisher: American Psychological Association
+    url: https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use
+    used_for: devices and social media competing with sleep and attention (rungs 3 and 4); reused from live ladders
+  - title: Psychology field ladder, rung 10
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/psychology/
+    used_for: the five can-dos this ladder's top rung meets in full
+license: CC-BY-4.0

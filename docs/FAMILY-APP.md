@@ -84,7 +84,7 @@ The app is free: no price, no in-app purchases, no ads, no subscriptions.
 - **Checks:** Mentor Checks ([MENTOR-CHECKS.md](MENTOR-CHECKS.md)) and parent checks ([LEARNER-RECORD.md](LEARNER-RECORD.md)), with JSON Schemas in `schema/`.
 - **The child's whole record:** the learner record file. Any app can import it, verify everything in it, merge it and export it again. The First Rungs app imports and exports it, so a family can move to any conforming app and back.
 - **Showing progress:** the Climb Card and its widget.
-- **Code:** the app's protocol code is a small, dependency-free JavaScript module (`site/public/app/protocol.js`) that other apps can read or copy under Apache 2.0.
+- **Code:** the app's protocol code is a small, dependency-free JavaScript module (`site/app/protocol.js`) that other apps can read or copy under Apache 2.0.
 
 ## 8. How it is built
 

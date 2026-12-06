@@ -441,6 +441,9 @@ pre.code code{font-size:inherit}
 .pcard .pname{font-size:var(--font-size-lg)}.pcard .phead{font-size:var(--font-size-sm);font-weight:var(--font-weight-bold);color:var(--eyebrow)}
 .pcard .pmaint{font-size:var(--font-size-sm)}.pcard .plink{margin-top:auto;font-size:var(--font-size-sm)}
 .pcard img.avatar{object-fit:cover;background:var(--surface-sunken)}
+.avwrap{position:relative;display:inline-flex;align-self:flex-start}
+.pstar{position:absolute;right:calc(var(--space-1) * -1);bottom:calc(var(--space-1) * -1);display:inline-flex;align-items:center;justify-content:center;padding:var(--space-1);border-radius:var(--radius-pill);background:var(--surface);border:var(--border-hairline) solid var(--accent)}.pstar svg{color:var(--accent-icon)}
+.pcard .pstat{font-size:var(--font-size-xs);color:var(--text-muted)}
 .pcard.join{border-style:dashed;background:transparent}
 
 /* Orientation videos (contribute, home, become a maintainer) */

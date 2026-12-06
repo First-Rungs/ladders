@@ -2,6 +2,11 @@
 
 Only five kinds of items belong here: rulings; promotion beyond Draft; anything sent in his name; money and accounts; Safety Gates. Each is a concrete question with options and a recommendation. When Jordan answers, move the item to `ops/LOG.md` with the date and his answer.
 
+## Replies to website contributors
+Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) post as written; (b) edit the wording; (c) don't reply.
+
+- **Hiking review by Samantha Clive (#418, https://github.com/First-Rungs/ladders/issues/418).** She asked for an age prerequisite. Draft reply: "Thank you, Samantha, for reviewing Hiking and for the years of leading groups behind it. You raised an important question. First Rungs deliberately sets no ages on its ladders: a rung describes what the learner can do, and young people reach it at very different ages. Readiness is left to the adults around the learner, every hike on this ladder has an adult along, and any minimum age a program, park or law sets always applies. We have now written this down where reviewers will see it: https://firstrungs.org/glossary/#rungs-not-ages. If there is a point on the ladder where you would want a stronger readiness check, for example before a learner leads peers on the last rung, please tell us which can-do and we will look at it." Recommendation: (a), once the "Rungs, not ages" note is live.
+
 ## Rulings
 - **What a reference ladder's rung page holds** (raised 4 Dec 2026 by the Mandarin Chinese draft). You ruled that a reference ladder maps every major standard side by side with no can-dos; the rung page itself was never defined. Options:
   A. No rung pages: the ladder page shows only the side-by-side table of standards.
