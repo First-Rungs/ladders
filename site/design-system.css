@@ -68,7 +68,7 @@
 .ds-one{grid-template-columns:minmax(0,var(--size-grid-group))}
 .ds-label{display:block;margin:var(--space-8) 0 var(--space-2);font-size:var(--font-size-3xs);font-weight:var(--font-weight-bold);letter-spacing:var(--font-letter-spacing-wide);text-transform:uppercase;color:var(--text-muted)}
 .ds-label:first-child{margin-top:0}
-.ds-form{max-width:var(--max-width-prose)}
+.ds-form{max-width:var(--layout-measure)}
 .ds-climb{margin:0 0 var(--space-4)}
 @media (max-width: token(breakpoint.lg)){
   .ds{grid-template-columns:1fr;gap:0}
