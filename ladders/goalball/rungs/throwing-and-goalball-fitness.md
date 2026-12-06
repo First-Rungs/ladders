@@ -49,7 +49,7 @@ ways_to_learn:
     url: https://www.usaba.org/
     sponsor: false
   - kind: book
-    title: "Goalball, Chros McDougall (library and catalog record)"
+    title: "Goalball, Chrös McDougall (library and catalog record)"
     url: https://openlibrary.org/works/OL37861957W
     sponsor: false
 ---

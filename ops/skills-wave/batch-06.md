@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 1. [x] `open-water-swimming` Open-Water Swimming (skill, authored; Athletics; counts toward: aquatics 20, entry prerequisite swimming deep-water-swimmer) · PR https://github.com/First-Rungs/ladders/pull/754 · review: PASS WITH FIXES, docs/reviews/open-water-swimming.md
 2. [x] `para-swimming` Para Swimming (skill, authored; Athletics; counts toward: aquatics 10, entry prerequisite swimming water-competent as the instructor adapts it) · PR https://github.com/First-Rungs/ladders/pull/755 · review: PASS, docs/reviews/para-swimming.md
-3. [~] `goalball` Goalball (skill, authored; Athletics; counts toward: fitness-and-strength 10) · PR https://github.com/First-Rungs/ladders/pull/757 · review: needed
+3. [x] `goalball` Goalball (skill, authored; Athletics; counts toward: fitness-and-strength 10) · PR https://github.com/First-Rungs/ladders/pull/757 · review: PASS WITH FIXES, docs/reviews/goalball.md
 
 ## Held for Jordan
 
