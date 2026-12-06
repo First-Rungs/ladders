@@ -73,4 +73,4 @@ Plans only the day itself; no budget; surprised by obvious problems; cannot acco
 - `planning-an-event-4-heart-1`: Ask what the review found.
 
 ## Safety
-Events are planned and carried out with an adult who approves the plan and the place and oversees food handling, allergies and money. The learner does not hold more than small sums alone, and an adult counts takings with them. Online payments or ticket sites are set up and run by an adult.
+Events are planned and carried out with an adult who approves the plan and the place and oversees food handling, allergies and money. The learner does not hold more than small sums alone, and an adult counts takings with them. Online payments or ticket sites are set up and run by an adult; the learner does not enter card or bank details. Food at the event follows the Small Gathering rung: guests' allergies are asked about before the day and an adult oversees food handling.

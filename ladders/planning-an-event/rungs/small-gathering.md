@@ -34,8 +34,8 @@ safety:
 credentials: []
 ways_to_learn:
 - kind: article
-  title: Parties (FARE, Food Allergy Research and Education)
-  url: https://www.foodallergy.org/resources/parties
+  title: 'Food Allergies: What You Need to Know (U.S. Food and Drug Administration)'
+  url: https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know
   sponsor: false
 - kind: website
   title: Serving Safe Buffets (U.S. Food and Drug Administration)

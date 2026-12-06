@@ -64,4 +64,4 @@ Starts planning the day before; does every job alone; panics when something goes
 - `planning-an-event-3-heart-1`: Ask about a problem on the day and what they did.
 
 ## Safety
-An adult leader is responsible for the event, the place and the guests. Exits stay clear and the adult knows how many people the room holds. Food follows the safety of the Small Gathering rung.
+An adult leader is responsible for the event, the place and the guests. Exits stay clear and the adult knows how many people the room holds and keeps the guest count under it. An adult handles candles, hot food and any cooking equipment. Food follows the safety of the Small Gathering rung.

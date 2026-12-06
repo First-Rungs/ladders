@@ -4,7 +4,7 @@
 
 **Counts toward.** Project Management rung 20. Event Plan carries that rung's four can-dos word for word and adds a money record. Its top rung does not reach Project Management 25 (stakeholder analysis, work breakdown with dependencies, meeting records).
 
-**Sources.** UF/IFAS Extension's 4-H risk management guide (listing risks, judging likelihood and harm, deciding what to do, reviewing after), the PMI Educational Foundation's free materials, FARE's party guidance on food allergies, FDA's Serving Safe Buffets, and 4-H clubs as the programme route.
+**Sources.** UF/IFAS Extension's 4-H risk management guide (listing risks, judging likelihood and harm, deciding what to do, reviewing after), the PMI Educational Foundation's free materials, FDA's Food Allergies: What You Need to Know (replacing FARE's Parties page at review, which is written for adult guests and covers alcohol), FDA's Serving Safe Buffets, and 4-H clubs as the programme route.
 
 **Boundaries.** Project Management, Planning a Service Project, Time Management, cooking ladders.
 
@@ -16,4 +16,5 @@
 
 ## Sources opened
 - Drafting: UF/IFAS 4H299, PMIEF educational materials (opened for Project Management). Search results only: FARE Parties, FDA Serving Safe Buffets.
+- Review: FDA Serving Safe Buffets and FDA Food Allergies: What You Need to Know opened and confirmed; FARE Parties opened and replaced.
 - Not opened: 4-H programs page, Google Sheets.

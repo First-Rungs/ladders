@@ -24,7 +24,9 @@ prerequisites: []
 next:
 - ladder: planning-an-event
   rung: small-gathering
-safety: []
+safety:
+- can_do: planning-an-event-1-hands-2
+  why: Setting up can mean lit candles, hot food, sharp tools and heavy tables or chairs; an adult handles these and moves heavy furniture with the learner.
 credentials: []
 ways_to_learn:
 - kind: website
@@ -32,8 +34,8 @@ ways_to_learn:
   url: https://www.pmi.org/pmi-educational-foundation/library
   sponsor: false
 - kind: article
-  title: Parties (FARE, Food Allergy Research and Education)
-  url: https://www.foodallergy.org/resources/parties
+  title: 'Food Allergies: What You Need to Know (U.S. Food and Drug Administration)'
+  url: https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know
   sponsor: false
 - kind: tool
   title: A paper checklist, or a shared list made with an adult in a spreadsheet such as Google Sheets
