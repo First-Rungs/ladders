@@ -5,7 +5,7 @@ Independent Review (did not write the draft). Pull request #650, branch `skills-
 **Verdict: PASS WITH FIXES**
 
 ## Checks
-1. **Build and tests.** `origin/main` (with the Safety tiers ruling, #645) merged into the branch with a normal merge. After the fixes `npm test` passes, `node site/build.mjs` builds, and `npm run check` reports no problem in this ladder. `npm run check` still fails on main's own `ladders/origami/` (three safety entries without a tier, merged in #636 before #645 made a missing tier an error); that ladder is outside this PR and was not touched. The branch changes only `ladders/futsal/`, `docs/dossiers/futsal.md` and this review.
+1. **Build and tests.** `origin/main` (with the Safety tiers ruling, #645) merged into the branch with a normal merge. After the fixes `npm test` passes, `node site/build.mjs` builds, and `npm run check` passes after main (with its Origami tier fix) was merged in again. The branch changes only `ladders/futsal/`, `docs/dossiers/futsal.md` and this review.
 2. **Format.** Four named rungs, 20 can-dos (5 per rung), Head, Hands and Heart on every rung, IDs by rung order, every can-do starts with "Can" and is yes/no observable, one mentor check per can-do, required headings present, three or more kinds of ways to learn on every rung.
 3. **Voice.** "The learner" throughout; no kid or kids, ages, age-group labels, percentages, points, exclamation marks, hype or Patrol Family words.
 4. **Sources.** The proxy refuses `curl` to outside hosts (403, policy), so pages were opened with WebFetch instead and status codes were not seen directly.
