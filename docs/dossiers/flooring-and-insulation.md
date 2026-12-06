@@ -8,7 +8,7 @@
 
 **The rungs below.** 0 to 30 are warm and cold, floor types and care, a fair insulation test, a tissue-paper draft hunt with an adult, area and ordering, scale plans and weatherstripping. 40 is a small floating floor and air sealing with an adult; 50 pre-apprentice crew work with the OSHA 10 card; 60 an apprentice who reads envelope details, installs under a journeyworker, stops work for lead or asbestos and holds EPA lead-safe renovator certification.
 
-**Credentials.** EPA Lead-Safe Certified Renovator (a one-day course) at 60; BPI Retrofit Installer Technician at 70 and Crew Leader at 80, both with experience prerequisites set out in BPI's handbooks (not opened here). The heat and frost insulator apprenticeship (about four years, 5,840 on-the-job hours and 400 hours of related instruction, in Wisconsin's listing) is the main route from 50 to 70. CFI flooring certification is a learning route at 70 (its site was not opened).
+**Credentials.** EPA Lead-Safe Certified Renovator (training from an EPA-accredited provider; the rule covers firms working in pre-1978 homes, child care facilities and kindergartens) at 60; BPI Retrofit Installer Technician at 70 and Crew Leader at 80, both with experience prerequisites set out in BPI's handbooks (not opened here). The heat and frost insulator apprenticeship (about four years, 5,840 on-the-job hours and 400 hours of related instruction, in Wisconsin's listing) is the main route from 50 to 70. CFI flooring certification is a learning route at 70 (its site was not opened).
 
 **Automation check.** Blowing machines, laser levels and sensors help, but every old building hides different problems; the rungs ask for preparation, testing results, spotting hazards and judging moisture.
 
@@ -24,3 +24,8 @@
 - Searches confirmed the EPA lead RRP rules page and the EPA asbestos page. Energy Saver, the Home Repairs and Energy merit badges, SkillsUSA and Khan Academy are live in other ladders; the OSHA 10 link is First Rungs' own ladder. ENERGY STAR, the two BLS pages, CFI and the Open Library book link were not opened.
 
 Web use: eight searches and two pages opened while drafting.
+
+## Independent Review (1.0.0)
+- Opened: CFI (a non-profit division of the World Floor Covering Association offering carpet, resilient, hardwood, laminate and ceramic installation courses and certification), ENERGY STAR Seal and Insulate, BLS insulation workers (floor, ceiling and wall insulators mostly learn on the job; mechanical insulators usually serve a four- to five-year apprenticeship), EPA lead RRP rules and EPA asbestos guidance. The BLS flooring installers page refused the fetch (unverified, not dead). The Open Library search link was not opened (unverified).
+- Catalog row: CIP 46.0413 (Carpet, Floor, and Tile Worker) and 46.0414 (Insulator) added; the new-ladders.csv row gave none. `tools/who-masters.mjs` rerun in a scratch copy reproduces the numbers above (no distinctive styles; weatherization installers have no data).
+- Safety Gate: adds "several times", names asbestos flooring backing, says EPA's lead rules govern paid work rather than citing them as a ban, and names federal youth employment limits for paid crews.
