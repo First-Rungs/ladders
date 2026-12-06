@@ -32,21 +32,31 @@ related_ladders:
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
+- credential: BHI Level 3 Diploma in Clock and Watch Servicing
+  issuer: British Horological Institute
+  rung: 60
+  url: https://bhi.co.uk/training-education/diplomas/
+  note: Basic servicing of clocks and quartz watches. Proposal until a maintainer confirms.
 - credential: Certified Calibration Technician (CCT)
   issuer: ASQ
-  rung: 60
+  rung: 70
   url: https://www.asq.org/cert/calibration-technician
-  note: For calibration technicians, with work experience required. Proposal until a maintainer confirms. Readiness, not requirement.
+  note: For calibration technicians; asks for several years of full-time paid work in the field, fewer with a diploma or degree. Proposal until a maintainer confirms. Readiness, not requirement.
 - credential: Certified Watchmaker of the 21st Century (CW21)
   issuer: American Watchmakers-Clockmakers Institute (AWCI)
   rung: 70
   url: https://www.awci.com/education/cw21/
   note: The AWCI's full watchmaker certification. Proposal until a maintainer confirms.
-- credential: BHI Diploma in horology
+- credential: BHI Level 4 Diploma in the Servicing and Repair of Clocks or Watches
   issuer: British Horological Institute
   rung: 70
   url: https://bhi.co.uk/training-education/diplomas/
-  note: UK qualifications for clock and watch repairers. Proposal until a maintainer confirms.
+  note: Skilled clockmaker or watchmaker. Proposal until a maintainer confirms.
+- credential: BHI Level 5 Diploma in the Repair, Restoration and Conservation of Clocks or Watches
+  issuer: British Horological Institute
+  rung: 80
+  url: https://bhi.co.uk/training-education/diplomas/
+  note: Conservator or restorer. Proposal until a maintainer confirms.
 sources:
 - title: Watchmaker Certification, CW21
   publisher: American Watchmakers-Clockmakers Institute
@@ -55,15 +65,19 @@ sources:
 - title: Education
   publisher: National Association of Watch and Clock Collectors (NAWCC)
   url: https://www.nawcc.org/education/
-  used_for: beginner and intermediate horology classes and mentorship (rungs 20 to 60)
+  used_for: School of Horology workshops and online videos (rungs 20 to 90)
 - title: Training and education
   publisher: British Horological Institute
   url: https://bhi.co.uk/training-education/getting-started/
   used_for: distance learning and the UK path into horology (rungs 40 to 70)
+- title: Qualifications (diplomas at Levels 3, 4 and 5)
+  publisher: British Horological Institute
+  url: https://bhi.co.uk/training-education/diplomas/
+  used_for: placing the BHI diplomas (rungs 60 to 80)
 - title: Calibration Technician Certification (CCT)
   publisher: ASQ
   url: https://www.asq.org/cert/calibration-technician
-  used_for: the calibration technician's bar (rungs 50 to 70)
+  used_for: the calibration technician's bar and its work-experience requirement (rung 70)
 - title: Watches with luminous paint (radium)
   publisher: German Federal Office for Radiation Protection (BfS)
   url: https://www.bfs.de/EN/topics/ion/daily-life/watches/watches_node.html
@@ -78,13 +92,13 @@ who_masters:
   habits:
   - habit: Thinking before acting
     work_style: 1.D.3.a
-    how_it_grows: The learner keeps button batteries and small parts safe at rung 0, lets down a mainspring only with the right tool and a mentor at rung 40 and plans each step of a service before opening a movement at rungs 50 and 60.
+    how_it_grows: The learner keeps button batteries and small parts safe at rung 0, asks for help instead of forcing a part at rung 20, lets down a mainspring only with the right tool and a mentor at rung 40, explains the service steps before opening a movement at rung 50 and diagnoses a fault before choosing a repair at rung 60.
   - habit: Attention to detail
     work_style: 1.D.3.b
     how_it_grows: The learner photographs each step of a disassembly at rung 20, measures with calipers and a micrometer at rung 30 and checks a serviced movement on a timing machine against its specification at rung 50.
   - habit: Following through
     work_style: 1.D.3.c
-    how_it_grows: The learner finishes reassembling a clock they took apart at rung 20, returns customer work on the promised date at rung 60 and keeps calibration records complete at rung 70.
+    how_it_grows: The learner finishes reassembling a clock they took apart at rung 20, returns customer work on the promised date at rung 60 and keeps service and calibration records complete at rung 70.
   basis:
     method: onet-careers
     onet_release: '31.0'
