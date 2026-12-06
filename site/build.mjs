@@ -1,6 +1,7 @@
 // Builds firstrungs.org as static HTML from the ladder files in ../ladders.
 // Usage: node site/build.mjs  → writes site/dist/
 // Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
+import { ladderNeeds, needsTable } from './needs-contributors.mjs';
 import { creditSection, CREDIT_LINE, MAINTAIN_CREDIT } from './credit.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -1210,6 +1211,16 @@ write(FORMS.app.page, page({ title: 'Submit an app', desc: 'For app makers: how 
 <h2 id="submit">${ui('contribute', 24)}${esc(FORMS.app.title)}</h2><p>${esc(FORMS.app.lede)} Your submission becomes a public issue in the <a href="${REPO}">First Rungs repository</a>; your email stays private.</p>
 ${formHtml('app', FORMS.app)}` }));
 
+// Ladders needing contributors (site/needs-contributors.mjs): ranked by career pages that list them; top ten on /contribute/.
+const NEEDS = ladderNeeds({ root, ladders, byId });
+const NEEDS_PATH = '/contribute/ladders-needing-contributors/';
+const needsHow = 'A ladder is listed when it is not yet Expert reviewed, has no named Ladder Maintainer, or both. Ladders are ranked by how many career pages list them, as the main field ladder, a Foundations or Life Skills ladder, or a supporting ladder. Ties are ordered by category, then by name.';
+write('contribute/ladders-needing-contributors', page({ title: 'Ladders needing contributors', desc: 'Every First Rungs ladder that needs an expert review or a Ladder Maintainer, ranked by how many career pages list it.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
+<h1>Ladders needing contributors</h1><p class="lede">${n(NEEDS.length)} of ${n(ladders.length)} ladders need an expert review, a Ladder Maintainer, or both. The ladders listed on the most career pages come first.</p>
+<p>${needsHow} An expert review goes through the ladder rung by rung; a Ladder Maintainer looks after it afterwards (<a href="/contribute/maintain/">how reviewers become Ladder Maintainers</a>).</p>
+${needsTable(NEEDS, { esc, ui, caption: 'Ladders needing contributors, ranked by career pages' })}
+<p>Not sure where to start? <a href="/contribute/#review">Review a ladder</a> in a field you know, or <a href="/contribute/nominate/">nominate an expert</a>.</p>` }));
+
 const PICK_JS = `(function(){var f=document.getElementById('pick');if(!f)return;f.hidden=false;f.addEventListener('submit',function(e){e.preventDefault();var v=f.elements.ladder.value;if(v)location.href='/ladders/'+v+'/review/';else f.elements.ladder.focus()})})();`;
 write('contribute', page({ title: 'Contribute', crumbs: HOME, body: `
 <h1>Help build First Rungs</h1><p class="lede">Everything is public and open, every reviewer is credited by name, and you don't need an account for any of it.</p>
@@ -1217,6 +1228,9 @@ write('contribute', page({ title: 'Contribute', crumbs: HOME, body: `
 ${videoBlock('reviewer', 'Review a ladder: a short orientation')}
 <form id="pick" class="pick" hidden><label class="f" for="pick-ladder">Pick a ladder to review</label><div class="sbox"><select class="f" id="pick-ladder" name="ladder"><option value="">Choose a ladder</option>${ladderOpts}</select><button type="submit">Start review</button></div></form>
 <details class="about"><summary>All ${ladders.length} ladders</summary><ul class="picklist">${ladders.slice().sort(byName).map((l) => `<li><a href="/ladders/${l.id}/review/">${esc(l.name)}</a> <span class="hint">${l.rungsData.length} rungs · about ${Math.max(10, l.rungsData.length * 4)} min</span></li>`).join('')}</ul></details>
+<h2 id="needs">${ui('nominate', 24)}Ladders needing contributors</h2><p>These ten ladders are listed on the most career pages, and each needs an expert review, a Ladder Maintainer, or both. ${needsHow}</p>
+${needsTable(NEEDS.slice(0, 10), { esc, ui, caption: 'Top ten ladders needing contributors' })}
+<p><a href="${NEEDS_PATH}">All ${n(NEEDS.length)} ladders needing contributors</a></p>
 <h2>More ways to help</h2>
 <ul class="waysto">
 <li id="nominate">${ui('nominate', 28)}<span><a href="/contribute/nominate/"><b>Nominate an expert</b></a> Someone who should review or maintain a ladder, or yourself. Ladder Maintainers make the invitation.</span></li>

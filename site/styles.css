@@ -613,3 +613,8 @@ nav.top a::before,.brand::before,.crumbs a::before,a.kchip::before,.sortbtn::bef
 .term-tip::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:calc(var(--space-1-5) + var(--border-hairline))}
 .term:hover .term-tip,.term:focus-within .term-tip,.term.open .term-tip{visibility:visible;opacity:1}
 .term.shut .term-tip{visibility:hidden;opacity:0}
+/* Ladders needing contributors (/contribute/ and /contribute/ladders-needing-contributors/) */
+.needs{margin:var(--space-3) 0 var(--space-4)}
+.needs thead th{border-bottom:var(--border-thick) solid var(--border-strong);white-space:nowrap;font-size:var(--font-size-xs);color:var(--text-muted)}
+.needs tbody th{font-weight:var(--font-weight-bold)}.needs td.num{text-align:right;font-variant-numeric:tabular-nums}
+.needs-b .kchip{margin:0 var(--space-1) var(--space-1) 0}
