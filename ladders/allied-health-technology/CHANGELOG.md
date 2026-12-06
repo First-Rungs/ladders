@@ -6,3 +6,4 @@
 - Accredited program and clinical rotation at 60; the registry credential of one discipline (such as RRT, CST, RCIS, RPSGT, R. EEG T. or RHIT) with a state license where required at 70; experienced practice at 80; advanced specialty credential and section leadership at 90; master's-level practice, department leadership and teaching at 100.
 - No clinical procedure is taught anywhere. Rungs 40 to 100 name the federal hazardous occupations orders on ionizing radiation and power-driven hoisting equipment.
 - Includes the Who masters this field block (O*NET careers basis).
+- Independent Review fixes: power-driven patient lifts named under HO 7 with the Wage and Hour Division's enforcement policy; chest electrodes on manikins only at rung 40; rung 50 credential and task can-dos now open to the health information strand; sharps wording aligned with the rung 50 gate; Learning from others habit now names rung 40.

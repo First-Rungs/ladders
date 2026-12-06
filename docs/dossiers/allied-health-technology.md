@@ -19,10 +19,10 @@
 
 **Safety.**
 - Every rung page: First Rungs never runs activities or teaches a clinical procedure; patient care, patient equipment and used instruments only inside an accredited or state-approved program, under a licensed or credentialed supervisor, or under the learner's own credential or license.
-- Rungs 0 to 30 carry a home line: own body, manikin, model, or a classmate or family member who agrees, with an adult nearby; readings never decide whether someone needs care; call emergency services in an emergency. Rung 5: stop exercise and tell an adult about dizziness or chest pain. Rung 10: an adult cuts the bottle. Rung 25: never pick up a found needle below 50; latex-free gloves.
-- Rung 40: beginner skills only on manikins and classmates who agree in a class led by a health professional or certified instructor; shadowing is watching only under the hospital's rules, minimum ages and a parent or guardian's signature, the patient free to refuse an observer, and out of the room during X-ray or fluoroscopy.
+- Rungs 0 to 30 carry a home line: own body, manikin, model, or a classmate or family member who agrees, with an adult nearby; readings never decide whether someone needs care; call emergency services in an emergency. Rung 5: stop exercise and tell an adult about dizziness or chest pain. Rung 10: an adult cuts the bottle. Rung 25: never pick up a found needle below 50 (from 50 only under the employer's sharps procedures); latex-free gloves.
+- Rung 40: beginner skills only on manikins and classmates who agree (chest electrodes on manikins only) in a class led by a health professional or certified instructor; shadowing is watching only under the hospital's rules, minimum ages and a parent or guardian's signature, the patient free to refuse an observer, and out of the room during X-ray or fluoroscopy.
 - Rung 50 is the Safety Gate (Nursing, EMS and Medicine rung 50 pattern): formal training for an entry role, its credential as the issuer allows, BLS card, the employer's bloodborne pathogens training (29 CFR 1910.1030), work only within that role under a supervisor, and the exposure plan after any needlestick. States and employers set ages; the ladder states none.
-- Youth labor: rungs 40 to 100 name the US Department of Labor hazardous occupations orders that bar workers under 18 from exposure to radioactive substances and ionizing radiation (HO 6; relevant to catheterization labs and operating rooms with fluoroscopy) and from operating most power-driven hoisting apparatus (HO 7). Fact Sheet 43 does not mention powered patient lifts, so the ladder says the employer decides whether a patient lift falls under HO 7 rather than claiming it does.
+- Youth labor: rungs 40 to 100 name the US Department of Labor hazardous occupations orders that bar workers under 18 from exposure to radioactive substances and ionizing radiation (HO 6; relevant to catheterization labs and operating rooms with fluoroscopy) and from operating most power-driven hoisting apparatus (HO 7). Fact Sheet 43 does not mention patient lifts, but the Wage and Hour Division's Field Assistance Bulletin 2011-3 counts power-driven patient lifts as hoisting apparatus under HO 7 and limits its enforcement policy to minors who have finished nurse aide training and assist as junior members of an adult-led team; the rungs say so (added by Independent Review, which opened the bulletin).
 - Sterile processing chemicals (for example sterilant gases) and lasers in the operating room are left to the employer's training and are not described on any rung.
 
 **Automation check.** ECG machines print automated interpretations, ventilators and monitors raise alarms, sleep and EEG software scores recordings, and speech recognition and AI now draft much of what medical transcriptionists once typed. The ladder reframes these toward judgment: rung 15 checks a home device by hand; rung 60 explains why a person checks every automated interpretation; rung 80 judges automated reports and alarms; rung 90 evaluates new tools, including AI, before adoption; rung 100 decides when a tool may be used, how it is checked and who signs off. Transcription appears only as part of the health information strand, where the skill is checking and correcting documentation rather than typing it.
@@ -47,6 +47,7 @@
 - ABRET, home (did not list credentials; names used as labels only): https://www.abret.org/
 - BRPT, home: https://www.brpt.org/
 - HSPA, home and Become certified: https://myhspa.org/certification/become-certified/
+- US DOL Wage and Hour Division, Field Assistance Bulletin 2011-3 (opened by Independent Review): https://www.dol.gov/whd/FieldBulletins/fab2011_3.htm
 - US DOL Wage and Hour Division, Fact Sheet 43: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
 - ABCP, home (did not state eligibility; CCP and its two exams named from its links): https://www.abcp.org/
 - AHIMA, Certifications overview: https://www.ahima.org/certification-careers/certifications-overview/
@@ -58,5 +59,4 @@ Not opened (named as labels only): CoARC, ABHES, CAHIIM, AC-PE, ABRET credential
 
 ## Open questions
 - Whether Jordan wants respiratory therapy and surgical technology split into their own field ladders later, with this ladder kept for the shared base.
-- Whether a powered patient lift falls under HO 7 for health care employers (not confirmed in Fact Sheet 43).
 - A `catalog/breadth.csv` row and a `catalog/field-interests.csv` row for this field are needed (not added here; the brief limits catalog changes to the catalog row).

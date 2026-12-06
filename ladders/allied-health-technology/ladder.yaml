@@ -75,7 +75,7 @@ who_masters:
       how_it_grows: The learner keeps family health matters private at rung 5, owns up to breaking a clean area at 25, keeps patient details out of shadowing notes at 40 and reports findings and exposures exactly as they happened from 50 on.
     - habit: Learning from others
       work_style: 1.D.2.a
-      how_it_grows: Passing a worrying reading to an adult at rung 15, taking a preceptor's correction mid-procedure at 60 and opening their own decisions to review at 90 grow the habit.
+      how_it_grows: Sending any unusual rhythm strip to a qualified person at rung 40, taking a preceptor's correction mid-procedure at 60 and opening their own decisions to review at 90 grow the habit.
   basis:
     method: onet-careers
     onet_release: "31.0"
@@ -246,6 +246,10 @@ sources:
     publisher: Legal Information Institute, Cornell Law School
     url: https://www.law.cornell.edu/cfr/text/29/1910.1030
     used_for: employer bloodborne pathogens training at the rung 50 gate
+  - title: Field Assistance Bulletin 2011-3, child labor enforcement policy for power-driven patient lifts
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/whd/FieldBulletins/fab2011_3.htm
+    used_for: power-driven patient lifts under HO 7 and the narrow enforcement policy for trained minors, named on rungs 40 to 100
   - title: Health information privacy
     publisher: US Department of Health and Human Services
     url: https://www.hhs.gov/hipaa/index.html
