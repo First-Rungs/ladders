@@ -20,16 +20,19 @@ why_it_matters: >
   human work that no machine does for them.
 who_masters:
   summary: >
-    People who master basketball tend to keep working on the same weakness
-    long after it stops being fun, to make the team's play better rather
-    than chase their own numbers, and to stay calm at the free-throw line
-    or after a bad call. They usually seek out coaching and film review and
-    change what they do because of it. The rungs build each of these habits
-    from the first session onward.
+    People who master basketball tend to set targets a little past their
+    current level, keep working on the same weakness long after it stops
+    being fun, and stay calm at the free-throw line or after a bad call.
+    They usually make the team's play better rather than chase their own
+    numbers. None of this is fixed: the rungs build each habit from the
+    first session onward.
   habits:
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: The learner keeps a free-throw record over a season at 25, writes an off-season plan with measured targets at 35, and holds the learner's own film to a higher standard from 40 onward.
     - habit: Sticking with hard problems
       work_style: 1.D.1.h
-      how_it_grows: The learner returns to a weak hand, a broken shot or a lost matchup with one change at a time, from the weaker-hand layup at 20 to the written off-season plan at 35.
+      how_it_grows: The learner returns to a weak hand, a broken shot or a lost matchup with one change at a time, from the walking dribble with the weaker hand at 5 to the weaker-hand layup at game speed at 20.
     - habit: Working well with others
       work_style: 1.D.2.d
       how_it_grows: The learner passes to a teammate who has not scored at 10, spaces the floor and cuts at 15, screens and helps on defense at 20 and 25, and plays a role the coach changes at 30.
@@ -39,9 +42,6 @@ who_masters:
     - habit: Keeping composure
       work_style: 1.D.4.b
       how_it_grows: The learner accepts calls and trips to the bench without arguing at 20, treats young officials with respect at 30, and models it for young players at 100.
-    - habit: Learning from others
-      work_style: 1.D.2.a
-      how_it_grows: The learner reports knocks and pain honestly at 15 and 25, and turns film and coaching feedback into changes from 40 onward.
   basis: {method: authored}
 scope: >
   Basketball as played in recreational, school, club, college, professional
@@ -65,17 +65,19 @@ scope: >
   role in a top league or the senior national team at FIBA five-on-five or
   3x3 events at 100. The NFHS rules, college rules and FIBA rules are
   pointed to, never copied or restated as fact; the learner finds the
-  current edition the league uses. Coaching sits beside the playing path:
-  helping beside an adult at 30, helping a licensed coach at 50, and
-  coaching a team with the USA Basketball Coach License or the school's
-  required coaching certification at 60 (the license's requirements,
-  minimum ages and any levels are set by USA Basketball and were not shown
-  on the pages opened; FIBA coaching requirements for international work
-  sit past 100). Officiating is optional at every rung, so no player is
-  blocked by it: officials' training with a local association at 30 as one
-  way to help, youth and middle school games at 50, high school games after
-  state association registration at 60, college officiating around 80, and
-  professional or FIBA international officiating past 100. Court shoes, a
+  current edition the league uses. Giving back sits beside the playing path, and
+  coaching and officiating are both optional, so no player is blocked by
+  either. At 30 the learner helps at younger players' sessions beside an
+  adult. At 50 and 60 the learner chooses one of three routes: coaching
+  (helping a coach at 50; leading a youth team at 60 with whatever license
+  or certification the club, league or school asks for, the USA Basketball
+  Coach License among them, placed there as a proposal; its requirements
+  were not shown on the pages opened, so none are stated), officiating
+  (officials' training as one way to help at 30, youth and middle school
+  games at 50, school games once registered at 60, college officiating
+  around 80, professional or FIBA international officiating past 100), or
+  mentoring younger players in practice, which meets those rungs as fully
+  as the other two. Court shoes, a
   clear court, anchored hoops and no hanging on rims start at rung 0;
   concussion recognition ("when in doubt, sit them out", CDC HEADS UP),
   heat guidance (Korey Stringer Institute), rest per the youth guidelines,
@@ -104,17 +106,17 @@ credential_crosswalk:
     issuer: "NFHS"
     rung: 50
     url: https://nfhs.org/sports/basketball/courses
-    note: "Optional: one way to meet the rung 50 can-do on giving back, beside helping a licensed coach. The NFHS courses page opened lists Officiating Basketball, Officiating Basketball: Pre-Game and Officiating Basketball: Crew of Three. Which games a new official may work, registration and minimum ages are set by the state association and the local officials' association. A proposal until the issuer or a maintainer confirms it."
+    note: "Optional: one of three ways to meet the rung 50 can-do on giving back, beside helping a coach and mentoring younger players in practice. The NFHS courses page opened lists Officiating Basketball, Officiating Basketball: Pre-Game and Officiating Basketball: Crew of Three. Which games a new official may work, registration and minimum ages are set by the state association and the local officials' association. A proposal until the issuer or a maintainer confirms it."
   - credential: "HEADS UP to Youth Sports online concussion training (certificate of completion)"
     issuer: "CDC"
     rung: 50
     url: https://www.cdc.gov/heads-up/training/youth-sports.html
-    note: "Concussion training for youth sports coaches; many leagues ask coaches and helpers to complete it or an equal course. A proposal until a maintainer confirms it."
+    note: "Concussion training for youth sports coaches; a league may ask coaches and helpers to complete it or an equal course. A proposal until a maintainer confirms it."
   - credential: "USA Basketball Coach License"
     issuer: "USA Basketball"
     rung: 60
     url: https://www.usab.com/coaching/coach-license
-    note: "About this rung, where the learner first coaches a youth team through a season. One of two ways to meet the rung 60 coaching can-do (the other is the coaching certification a school requires). The pages opened name the license and say it educates coaches and supports the safety of the players they work with; they did not show its requirements, minimum age or any levels, which USA Basketball sets. Ready for: the FIBA coaching requirements for international work, past 100. A proposal until the issuer or a maintainer confirms it."
+    note: "Placement is a proposal: about rung 60, where a learner who chooses the coaching route first leads a youth team through a season. Coaching is one of three ways to meet the rung 60 giving-back can-do (the others are officiating school games and mentoring younger players in practice), and this license is one of the licenses or certifications a club, league or school may ask for. The pages opened (usab.com and jr.nba.com) name the license, say it educates coaches and supports the safety of the people they work with, and say it was created with the NBA and NCAA; they did not show its requirements or whether it has levels, so First Rungs states none. A proposal until USA Basketball or a maintainer confirms it."
   - credential: "First Aid (online or classroom)"
     issuer: "American Red Cross"
     rung: 40
@@ -124,11 +126,11 @@ sources:
   - title: Youth Basketball Guidelines (participation, rest, player segmentation, rules and standards)
     publisher: NBA and USA Basketball
     url: https://youthguidelines.nba.com
-    used_for: rest and load at 25 and 40, player groups and lowered baskets at 0 to 15 (pointed to, never restated)
+    used_for: rest and load at 25 and 40, player groups and basket height at 0 to 15 (pointed to, never restated)
   - title: USA Basketball Coach License
     publisher: USA Basketball
     url: https://www.usab.com/coaching/coach-license
-    used_for: the coaching strand at 50 to 60 and the crosswalk
+    used_for: the optional coaching route at 60 and the crosswalk (the license's name and purpose only; no requirements were shown)
   - title: What is USA Basketball (national governing body, Youth Development, Coach License and Organizational Accreditation)
     publisher: Jr. NBA
     url: https://jr.nba.com/what-is-usa-basketball
@@ -152,7 +154,7 @@ sources:
   - title: Goalsetter recalls wall-mounted basketball goals (detach and fall hazard)
     publisher: U.S. Consumer Product Safety Commission
     url: https://www.cpsc.gov/Recalls/2023/Goalsetter-Recalls-Wall-Mounted-Basketball-Goals-Due-to-Serious-Impact-Injury-Hazard-and-Risk-of-Death-One-Fatality-Reported
-    used_for: the anchored-hoops and no-hanging line at 0
+    used_for: the falling-hoop hazard example at 0 (the notice describes wall-mounted goals that detached and fell; it says nothing about hanging on rims, so the no-hanging line is First Rungs' own precaution)
   - title: 3x3 basketball
     publisher: FIBA
     url: https://about.fiba.basketball/en/our-sport/3x3-basketball
