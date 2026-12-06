@@ -78,22 +78,22 @@ credential_crosswalk:
     issuer: Scouting America
     rung: 30
     url: https://www.scouting.org/merit-badges/metalwork/
-    note: About this rung for the Silversmith option (two copper pieces with soldered joints, one sawn, cleaned and polished) and the Founder option (lead-free pewter cast in molds); Machining places the badge at 20 because it asks for no machine tools, and here sawing and soldering sit after the rung 25 Safety Gate. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung for the Silversmith option (two copper pieces, both with a soldered joint, one with a sawn part and one with a sunken part, cleaned and polished; requirements updated 2025; the badge also asks every Scout to temper a steel center punch, which belongs to Blacksmithing and Metalsmithing, not this ladder) and the Founder option (lead-free pewter cast in molds); Machining places the badge at 20 because it asks for no machine tools, and here sawing and soldering sit after the rung 25 Safety Gate. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: JA Certified Beginner Bench Jeweler (CBBJ)
     issuer: Jewelers of America
     rung: 60
     url: https://www.jewelers.org/jewelry-careers/ja-certification/bench-certification
-    note: About this rung (about a year as an entry-level bench generalist; an online written exam passed before eight practical projects at the candidate's bench under a proctor). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung (about a year's bench experience; an online, open-book written exam and eight practical projects done at the candidate's bench or another chosen place under a proctor). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Graduate Jeweler diploma
     issuer: GIA (Gemological Institute of America)
-    rung: 70
+    rung: 60
     url: https://www.gia.edu/graduate-jeweler-program
-    note: About this rung on completion (full-time, on campus; soldering, fabrication in base and precious metals, sawing and filing, stone setting in several styles, polishing and finishes, repair, metallurgy and quality control). Proposal until the issuer or a maintainer confirms.
+    note: About this rung on completion (a full-time, on-campus program that starts a bench career; fabrication of findings and finished pieces in base and precious metals, soldering, stone setting, laser welding, chain making, texture, polish and plated finishes, common repairs, safe tool use and metallurgy). Placed with the JA CBBJ, not above it, because it is an early-career diploma. Proposal until the issuer or a maintainer confirms.
   - credential: JA Certified Bench Jeweler (CBJ)
     issuer: Jewelers of America
     rung: 80
     url: https://www.jewelers.org/jewelry-careers/ja-certification/bench-certification
-    note: About this rung (two or more years as a bench generalist; written exam and seven practical projects). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung (two or more years' experience; the same written exam and seven practical projects). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Bachelor's degree in metals or jewelry (BFA), with a thesis body of work
     issuer: Accredited art schools
     rung: 80
@@ -108,7 +108,7 @@ credential_crosswalk:
     issuer: Jewelers of America
     rung: 100
     url: https://www.jewelers.org/jewelry-careers/ja-certification/bench-certification
-    note: About this rung for bench mastery (written exam and six practical projects showing mastery at all skill levels); the research and original-voice can-dos are met by MFA-depth work. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung for bench mastery (the same written exam and six practical projects showing mastery at all skill levels); the research and original-voice can-dos are met by MFA-depth work. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: MFA in metals or jewelry
     issuer: Accredited art schools (examples, Cranbrook Academy of Art Metalsmithing; SUNY New Paltz Metal)
     rung: 100
@@ -118,7 +118,7 @@ sources:
   - title: Metalsmithing (MFA)
     publisher: Cranbrook Academy of Art
     url: https://cranbrookart.edu/programs/metalsmithing/
-    used_for: defining rung 100 (two years of full-time study centered on critique, work from the body to architectural scale, a graduate degree exhibition)
+    used_for: defining rung 100 (two years of full-time study centered on critique, work from handheld to architectural scale, a graduate degree exhibition)
   - title: MFA, Metal
     publisher: SUNY New Paltz, School of Fine and Performing Arts
     url: https://terminal.newpaltz.edu/fpa/mfa/areas-of-study/metal/
@@ -130,7 +130,7 @@ sources:
   - title: Graduate Jeweler program
     publisher: GIA (Gemological Institute of America)
     url: https://www.gia.edu/graduate-jeweler-program
-    used_for: rungs 30 to 70 (soldering, fabrication, sawing and filing, stone setting, polishing and finishes, repair, metallurgy and quality control; careers from bench jeweler to stone setter)
+    used_for: rungs 30 to 60 and the crosswalk at 60 (a full-time, on-campus program; fabrication in base and precious metals, soldering, stone setting, finishes, common repairs, safe tool use and metallurgy; careers from bench jeweler to stone setter)
   - title: Graduate Gemologist program
     publisher: GIA (Gemological Institute of America)
     url: https://www.gia.edu/graduate-gemologist
@@ -154,7 +154,7 @@ sources:
   - title: Nickel allergy
     publisher: American Academy of Pediatrics, HealthyChildren.org
     url: https://www.healthychildren.org/English/health-issues/conditions/allergies-asthma/Pages/nickel-allergy.aspx
-    used_for: rung 10 (nickel allergy is common in children; jewelry and ear piercing posts are leading sources; nickel-free, surgical stainless, gold, silver or platinum are safer choices)
+    used_for: rung 10 (nickel allergy causes an itchy rash where metal touches the skin, including newly pierced ears; look for nickel-free labels; surgical-grade stainless steel, gold, silver or platinum are safer choices)
   - title: Metals workshops
     publisher: Penland School of Craft
     url: https://penland.org/?p=1724
