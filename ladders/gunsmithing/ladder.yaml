@@ -1,0 +1,169 @@
+id: gunsmithing
+name: Gunsmithing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: gunsmithing
+summary: >
+  The trade of cleaning, repairing, fitting, refinishing and building firearms
+  as precision work in metal and wood, under the law and the safety rules: from
+  learning the four safety rules, measuring, filing and finishing practice
+  pieces with no firearm at all, through supervised firearm handling in a
+  certified instructor's course and formal training in an accredited programme
+  or licensed shop, to a master gunsmith who runs a licensed shop and trains
+  others.
+why_it_matters: >
+  Every firearm used for sport, hunting, collecting, law enforcement or
+  defence needs someone to keep it safe and working, and the trade joins
+  machining, woodworking and finishing with exact knowledge of mechanisms and
+  the law. Machines now make most parts, so the gunsmiths who climb are the
+  ones who can diagnose, fit, judge machine and software output, keep a shop
+  lawful and teach.
+who_masters:
+  summary: >
+    People who master gunsmithing tend to think through every step before
+    acting, work to very small tolerances with patience, and hold to the law
+    and the safety rules when no one is watching. The work is hands-on problem
+    solving in metal and wood, done for customers who trust the shop with
+    something that must never fail. These habits are built on the rungs, not
+    given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 0 the learner learns the four safety rules, at rung 35 checks every firearm empty by sight and touch inside a certified instructor's course, and at rung 60 refuses to return a firearm that fails a gauge check.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 5 the learner reads a caliper to the thousandth, at rung 25 files a key to fit a slot with no light showing, and at rung 70 beds an action so it sits without stress.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 30 the learner refuses to work on a firearm outside a supervised programme, at rung 50 logs every firearm in and out, and at rung 90 keeps the shop's records ready for inspection and owns any error in them.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 20 the learner works out a household mechanism from its diagram, and at rung 60 traces a malfunction to its cause instead of swapping parts until it goes away.
+    - habit: Learning from others
+      work_style: 1.D.2.a
+      how_it_grows: At rung 35 the learner follows every range command and correction, at rung 50 works under an instructor's sign-off, and at rung 100 trains the gunsmiths who come next.
+  basis:
+    method: authored
+scope: >
+  Gunsmithing as a precision metal and wood trade with its law and safety:
+  measuring, hand tools, fitting, wood and metal finishing, reading mechanisms,
+  the history and law of the trade, safe handling inside certified courses,
+  machining practice, cleaning, inspection, diagnosis and repair, stockwork,
+  metal refinishing, barrel and custom work, restoration, running a licensed
+  shop and training others. Rungs 0 to 30 involve no firearm at all. From rung
+  35 a real firearm is handled only inside a certified instructor's course
+  (NRA, 4-H Shooting Sports or a Scouting America range programme) and never
+  alone; cleaning for the rung only under that instructor. From rung 50 work on real firearms happens only in an
+  accredited gunsmithing programme or under a licensed gunsmith (a federal
+  firearms licence holder under ATF rules), at the ages federal and state law
+  set; federal law restricts handguns for minors. The ladder never gives
+  instructions for modifying firearms: no conversions, no making firearms at
+  home, no 3D-printed firearms and no ammunition reloading. Shooting itself,
+  marksmanship and range coaching belong to Shooting Sports and Archery (a
+  catalogued field ladder not yet live); general woodworking to Carpentry and
+  Cabinetmaking and Furniture; metal joining to Welding; machining as a whole
+  would be its own ladder. This ladder touches each only as far as a working
+  gunsmith needs it. Federal youth-labor rules are noted on the rungs with
+  machines and shop work.
+  Beyond 100 (a note, not a rung): manufacturing firearms as a business under
+  a manufacturer's licence, firearms engineering, master engraving as its own
+  art, and teaching gunsmithing as programme faculty.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [carpentry, cabinetmaking-and-furniture, welding]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Rifle Shooting merit badge
+    issuer: Scouting America
+    rung: 35
+    url: https://www.scouting.org/merit-badges/rifle-shooting
+    note: About this rung for safe handling, parts and supervised cleaning, done with a certified rifle instructor and range safety officer. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Shooting Sports project year
+    issuer: National 4-H Council and state extension services
+    rung: 35
+    url: https://4-h.org/programs/
+    note: About this rung when done with a 4-H certified instructor. Proposal until a maintainer confirms.
+  - credential: NRA summer gunsmithing short courses
+    issuer: Host colleges with NRA (example, Trinidad State College)
+    rung: 50
+    url: https://trinidadstate.edu/gunsmithing/nra_summer.html
+    note: Short courses at host colleges; one or more fit the start of formal training. Proposal until a maintainer confirms.
+  - credential: AGI Certified Professional Gunsmith (home study)
+    issuer: American Gunsmithing Institute
+    rung: 60
+    url: https://www.americangunsmith.com/our-story/
+    note: Home-study video course; knowledge about this rung, with hands-on skill shown under a licensed gunsmith. Proposal until a maintainer confirms.
+  - credential: Associate degree in gunsmithing from an accredited school
+    issuer: Accredited gunsmithing schools (example, Colorado School of Trades, ACCSC)
+    rung: 70
+    url: https://schooloftrades.edu
+    note: About this rung on completion. Proposal until a maintainer confirms.
+  - credential: Federal firearms licence, Type 01 (dealer, which includes gunsmiths)
+    issuer: Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF)
+    rung: 80
+    url: https://atf.gov/node/26386
+    note: A business licence, not a skill credential; it fits a gunsmith opening a shop at journey level. The licence's own eligibility rules apply. Proposal until a maintainer confirms.
+  - credential: Professional member, American Custom Gunmakers Guild
+    issuer: American Custom Gunmakers Guild
+    rung: 90
+    url: https://gundigest.com/more/how-to/gunsmithing/american-custom-gunmakers-guild
+    note: Work samples juried by professional members; about rung 90 for custom work, with rung 100 adding shop leadership and training. Proposal until a maintainer confirms.
+sources:
+  - title: Is a license needed to engage in the business of engraving, customizing, refinishing or repairing firearms?
+    publisher: Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF)
+    url: https://atf.gov/node/26386
+    used_for: rungs 30, 50 and 80 to 100 (a gunsmith is a dealer under federal law and needs a licence)
+  - title: Federal firearms and explosives license types
+    publisher: Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF)
+    url: https://www.atf.gov/resource-center/fact-sheet/federal-firearms-and-explosives-licenses-types
+    used_for: the Type 01 dealer licence at rung 80 and the manufacturer licence in the Beyond 100 note
+  - title: Youth Handgun Safety Act notice
+    publisher: Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF)
+    url: https://atf.gov/firearms/docs/guide/atf-i-53002-%E2%80%94-youth-handgun-safety-act-notice
+    used_for: the federal restriction on handguns and minors named at rungs 30, 35 and 50 to 80
+  - title: Rifle Shooting merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/rifle-shooting
+    used_for: rungs 0, 30 and 35 (safety rules, laws, parts and supervised cleaning with a certified instructor); no wording reused
+  - title: The Four Rules of Firearm Safety
+    publisher: Shooting Illustrated
+    url: https://www.shootingillustrated.com/content/the-four-rules-of-firearm-safety
+    used_for: rung 0 (the four universal rules, stated in First Rungs' own words)
+  - title: NRA summer gunsmithing program
+    publisher: Trinidad State College
+    url: https://trinidadstate.edu/gunsmithing/nra_summer.html
+    used_for: rung 50 (NRA short courses at host colleges)
+  - title: Gunsmithing, Associate of Occupational Studies
+    publisher: Colorado School of Trades
+    url: https://schooloftrades.edu
+    used_for: rungs 50 to 70 (accredited programme, project rifle, armorer courses, coatings)
+  - title: Lack of accredited gunsmithing programs
+    publisher: Black River Technical College
+    url: https://blackrivertech.edu/academics/technical-programs/gunsmithing/the-need-for-gunsmiths/lack-of-accredited-programs
+    used_for: the small number of accredited programmes (dossier)
+  - title: Our story
+    publisher: American Gunsmithing Institute
+    url: https://www.americangunsmith.com/our-story/
+    used_for: rung 60 (home-study courses and certifications)
+  - title: Custom and engraved guns with the ACGG
+    publisher: Gun Digest
+    url: https://gundigest.com/more/how-to/gunsmithing/american-custom-gunmakers-guild
+    used_for: rungs 90 and 100 (juried professional membership as a master-work signal)
+  - title: Jobs off limits for minors (hazardous occupations)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth-labor notes at rungs 40, 60 and above
+  - title: 4-H Woodworking project
+    publisher: Colorado State University Extension 4-H
+    url: https://co4h.colostate.edu/4h-project/4-h-woodworking-project
+    used_for: rungs 5 to 15 (measuring and hand-tool order)
+license: CC-BY-4.0

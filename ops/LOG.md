@@ -1,5 +1,21 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: interest profiles for 32 field ladders (branch site/field-interest-rows)
+- Main's questionnaire test failed: 34 of 168 field ladders had no row in catalog/field-interests.csv. Added rows for the 32 still missing. Careers: the ladder's own catalog O*NET codes, topped up to six by judgment where it listed fewer (basis `authored`), every code checked against O*NET 31.0. Holland codes computed from O*NET 31.0 Career Interest Types (OI scores averaged over the six careers, top three). 64 new careers added to catalog/careers.csv and catalog/career-data.csv.
+
+## Sun 6 Dec 2026 — Opportunities backfill: wave 1 (40 articles)
+- Six batches drafted and independently reviewed in parallel: athletics-1 (#564), language-1 (#565), trades-1 (#589), health (#590), technology-1 (#591), business (#592). No article rejected. Main review fixes: subject-specific college teacher forecasts, hedged BLS wording restored, crosswalk rungs aligned to ladder.yaml, exposure bands for broad job groups. Every article carries the approved automation exposure bands (docs/AUTOMATION-EXPOSURE.md). Brief updated with these lessons. Web use: about 60 searches and 330 fetches across drafting and review, throttled by the shared 100-an-hour fetch limit.
+
+## Sun 6 Dec 2026 — First job markers: schema and site (PR #575), 91 field ladders from rung text
+- Ruling 5 of the site messaging plan. PR #575 (merged): optional workforce_entry on field ladders, check 11, "First job" tick on the track, rung list, rung page, share image and glossary; docs/FIRST-JOB.md. Independent review PASS WITH FIXES (a/an rule, tick spacing, doc wording), fixed before merge.
+- 91 more field ladders filled from their own rung text by four drafters, each batch checked by a separate reviewer (docs/reviews/first-job-rung-text.md): PASS WITH FIXES in all four (welding 60 to 50, medicine to 100 as resident physician, digital content creation 50 to 70, earth science moved to research, role and note fixes).
+- Next: the remaining field ladders in researched batches, each with its own reviewer. Fields with no paid entry role (some sports, languages, hobby arts) go to Jordan as one ruling. Web use: none.
+
+## Sun 6 Dec 2026 — Site & Repo: design-system audit, invisible fixes (branch site/ds-invisible-fixes)
+- From the design-system audit (Jordan, 6 Dec): fixed sideways scroll on phones (home 399px, /design-system/ 412px; the `.vh` label was unanchored), added a reduced-motion rule, removed three components' own focus outlines so one ring applies everywhere, renamed the app's `kid`/`kidhead`/`kidcard` classes to `child`/`childhead`/`childcard`. New brand/DESIGN-RULES.md (focus, accessibility, dark mode, motion, print, banner vs notice vs pop-up) renders as a Rules section on /design-system/; a test keeps the CSS to the checkable rules. Six look changes from the audit wait on Jordan.
+- Independent Review (docs/reviews/ds-invisible-fixes.md): PASS WITH FIXES (file-picker scroll with the anchored `.vh`; two wording corrections in DESIGN-RULES.md); all applied.
+- Web use: none.
+
 ## Sun 6 Dec 2026 — Site & Repo: one layout standard for every page (branch site/layout-standard)
 - Jordan: header and body widths differed from page to page. New `component.layout` tokens (container 1120px, content 880px, measure 680px, gutter 20px / 18px at sm) and a Layout section on /design-system/ with the rule. Every page, the app included, now puts its header, body and footer in one container; page bodies sit in a left-aligned content column; grid pages (home, Ladders, Institutions, design system) use the whole container. Phone menu pads by the gutter. New test holds every built page to one container.
 - Independent Review (docs/reviews/layout-standard.md): PASS WITH FIXES (unclosed `.col` div; fixed, with a div-balance test).
