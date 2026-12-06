@@ -1,0 +1,95 @@
+id: jumping-events
+name: Long, Triple and High Jump
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: running-and-athletics
+summary: >
+  The horizontal and vertical jumps of track and field as a beginner learns
+  them: landing safely, standing and running jumps into sand, a measured
+  long jump approach, the hop, step and jump rhythm of the triple jump, a
+  scissors high jump onto a proper landing system, and two jumps at a fun or
+  club meet.
+why_it_matters: >
+  Jumping well builds the speed, balance and spring that almost every sport
+  draws on. Judging a run-up, owning a foul and waiting until the landing
+  area is safe are habits the jumper carries alone on the runway.
+scope: >
+  Long jump, triple jump and high jump as they are learned in a recreational
+  or club program, with jumping games below them. Pole vault is out of this
+  ladder: it belongs to the Running and Track and Field field ladder's rung
+  40 Safety Gate. Full-approach triple jump, back-first high jump as a
+  regular technique, and event training plans belong to the field ladder at
+  rung 20 and above. A back-first high jump landing appears only where the
+  coach has cleared the learner under this ladder's Safety Gate at rung 4.
+  A short run and relay game, the race rules and the foam-ball throw are in
+  because every multi-event beginner program mixes them in and the field
+  ladder's early rungs ask for them. Counts toward Running and Track and
+  Field rung 10: together the four rungs fully meet every can-do of rungs 0,
+  5 and 10, with no entry prerequisite. Rung 15 is not met, because it asks
+  for a relay leg at a meet, which belongs to the Sprinting and Relays
+  ladder. USA Track & Field's RunJumpThrow and youth programs, World
+  Athletics "Kids' Athletics" and the NFHS track and field rules are used as
+  labels and for the order of skills only; First Rungs copies none of their
+  text, and the rules themselves are pointed to, never restated. No rung
+  gives marks, heights, diets or body targets. Heat follows the Korey
+  Stringer Institute's guidance and concussion recognition follows CDC
+  HEADS UP.
+rungs:
+  - slug: jumping-games
+    name: Jumping Games
+  - slug: standing-and-running-jumps
+    name: Standing and Running Jumps
+  - slug: long-and-triple-jump
+    name: Long Jump and Triple Jump Rhythm
+  - slug: high-jump-and-a-jumps-meet
+    name: High Jump and a Jumps Meet
+counts_toward:
+  - ladder: running-and-athletics
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - running-and-athletics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Hop, step, jump (activity card)
+    publisher: World Athletics
+    url: https://worldathletics.org/kids-athletics/teaching-athletics/hop-step-jump
+    used_for: hop, step and jump as an early rhythm game (rungs 1 and 3)
+  - title: Scissor high jump (activity card)
+    publisher: World Athletics
+    url: https://worldathletics.org/kids-athletics/teaching-athletics/scissor-high-jump
+    used_for: the scissors technique over a rising barrier as the first high jump (rung 4)
+  - title: Long and triple jump, activity guidelines
+    publisher: Queensland Department of Education
+    url: https://education.qld.gov.au/curriculum/stages-of-schooling/CARA/activity-guidelines/long-triple-jump
+    used_for: pit, runway, rake and supervision safety lines at rungs 2 to 4, and take-off points that let a beginner reach the sand in triple jump (paraphrased, never copied)
+  - title: USATF RunJumpThrow, about the program
+    publisher: USA Track & Field
+    url: https://usatf.org/runjumpthrow-new/home/about-us
+    used_for: the introductory running, jumping and throwing program behind rungs 1 and 2
+  - title: Youth programs
+    publisher: USA Track & Field
+    url: https://www.usatf.org/youth
+    used_for: local clubs and youth meets as the place rung 4 is met
+  - title: Track and field and cross country rules changes
+    publisher: NFHS
+    url: https://www.nfhs.org/resources/sports/track-and-field-cross-country-rules-changes
+    used_for: runway direction and pit length rules as the reason the ladder points to the rule book (pointed to, never restated)
+  - title: Korey Stringer Institute
+    publisher: University of Connecticut
+    url: https://koreystringer.institute.uconn.edu/
+    used_for: heat safety lines at rungs 1, 2 and 4 (cited by the live Running and Track and Field ladder; not reopened)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: 'the "when in doubt, sit them out" line in the high jump Safety Gate (cited by the live Soccer Ball Skills ladder; not reopened)'
+license: CC-BY-4.0
