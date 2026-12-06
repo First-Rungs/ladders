@@ -6,7 +6,7 @@ title: Making and Competing
 can_dos:
 - id: word-games-4-head-1
   facet: head
-  text: Can explain the usual rules for building a crossword grid, such as symmetry, every letter in two words and no words shorter than three letters.
+  text: Can explain the usual rules for building an American-style crossword grid, such as a pattern of black squares that looks the same turned upside down, every letter in both an across and a down word, and no words shorter than three letters.
   mentor_check: Ask them to check a grid against the rules.
 - id: word-games-4-hands-1
   facet: hands
@@ -30,7 +30,7 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: article
-  title: How to construct crosswords and word searches (Adafruit Learning System)
+  title: How to Construct Crosswords and Word Searches, with online puzzle builders (Adafruit Learning System)
   url: https://learn.adafruit.com/diy-crosswords-word-searches
   sponsor: false
 - kind: website
@@ -42,7 +42,7 @@ ways_to_learn:
   url: https://crosswordtournament.com/
   sponsor: false
 - kind: program
-  title: NASPA Youth word game clubs and tournaments (NASPA Games)
+  title: NASPA Youth, youth clubs, tournaments and a school championship (NASPA Games)
   url: https://scrabbleplayers.org/w/NASPA_Youth_SCRABBLE
   sponsor: false
 ---
@@ -53,7 +53,7 @@ The learner understands crossword construction, makes original puzzles with fair
 
 ## What it looks like
 
-The learner builds a symmetric seven-by-seven crossword about their school, writes all the clues, fixes two that a friend found unfair, and enters the school club's team in a regional word-game tournament.
+The learner builds a seven-by-seven crossword with a symmetric grid about their school, writes all the clues, fixes two that a friend found unfair, and enters the school club's team in a regional word-game tournament.
 
 ## Evidence
 

@@ -15,6 +15,9 @@
 **Icon.** Shares the Reading icon.
 
 ## Sources opened
-- Searches confirmed the Reading Rockets pages, the American Crossword Puzzle Tournament site, NASPA's youth pages and the Adafruit construction guide. Planet Word and Wikipedia's Crossword article were not opened.
+- Searches confirmed the Reading Rockets pages, the American Crossword Puzzle Tournament site, NASPA's youth pages and the Adafruit construction guide. Planet Word and Wikipedia's Crossword article were not opened while drafting.
+- Opened by the Independent Review: Planet Word (a language museum in Washington, D.C., with a word-puzzle gallery); Wikipedia's Crossword article (American-style grids have 180-degree rotational symmetry, every letter checked and no two-letter words; British grids are freer; clue types include straight definitions, fill-in-the-blank, "Abbr." and "Var." clues, question-mark wordplay and themes); the Adafruit guide (it builds puzzles with online and desktop puzzle builders, so rung 4 asks for the learner's own clues and fixes on top of any builder); NASPA Youth (clubs, tournaments, a school championship and youth awards for one tile word game; open to learners who have not finished high school); the American Crossword Puzzle Tournament (its home page names no youth division; solving by mail or online is offered); Reading Rockets Six Games for Reading.
 
-Web use: three searches while drafting.
+**Word examples checked.** COLD to WARM works one letter at a time (COLD, CORD, CARD, WARD, WARM). "Qi" and "za" are accepted two-letter words in the main North American tile-game word list (reviewer knowledge; not checked on the web).
+
+Web use: three searches while drafting; six pages opened in review.

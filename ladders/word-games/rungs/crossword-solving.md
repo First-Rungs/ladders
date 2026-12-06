@@ -38,7 +38,7 @@ ways_to_learn:
   url: https://www.merriam-webster.com/
   sponsor: false
 - kind: program
-  title: NASPA Youth word game clubs and tournaments (NASPA Games)
+  title: NASPA Youth, youth clubs, tournaments and a school championship (NASPA Games)
   url: https://scrabbleplayers.org/w/NASPA_Youth_SCRABBLE
   sponsor: false
 - kind: program
