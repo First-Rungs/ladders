@@ -124,70 +124,84 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
   }
 
   // ---------- pages 2 to 11: one field-summary page per field ----------
+  // Layout (Jordan, 6 Dec 2026): first rungs as number and title only, the easiest credentials to
+  // start with, where to meet people, then the careers: how hard to get in, pay, outlook, training.
+  const money = (n, hourly) => (!Number.isFinite(n) ? null : hourly ? `$${n.toFixed(2)}/hr` : `$${Math.round(n / 1000)}k`);
+  const payLine = (pay) => { const lo = money(pay.p10, pay.hourly); const hi = money(pay.p90, pay.hourly); const mid = money(pay.median, pay.hourly); if (!mid) return null; return lo && hi ? `Pay: ${lo} to ${hi}, middle ${mid}` : `Pay: middle ${mid}`; };
+  const ZONE = ['', 'little or no preparation', 'some preparation', 'medium preparation', 'considerable preparation', 'extensive preparation'];
   if (full) picks.forEach((pk, i) => {
     const f = pk.field;
     const p = doc.addPage([W, H]);
     header(p, `${childLabel} · field ${i + 1} of ${picks.length}`);
-    let y = H - M - 56;
+    let y = H - M - 52;
     text(p, `${f.family.toUpperCase()} · FIELD LADDER${f.status === 'draft' ? ' · DRAFT' : ''}`, M, y, { size: 8, font: bold, color: C.muted });
-    y -= 28;
-    text(p, f.name, M, y, { size: 26, font: bold });
-    y -= 22;
-    y = para(p, f.summary, M, y, { size: 10.5, max: 5 });
-    y -= 12;
-    text(p, 'Why it is on the list', M, y, { size: 11, font: bold });
-    y -= 14;
-    y = para(p, pk.why, M, y, { size: 10, max: 3 });
-    y -= 22;
-
-    // Explore, commit, master: the 0 to 100 track with this ladder's rungs.
-    const tx = M; const tw = INNER; const th = 10;
-    const at = (n) => tx + tw * (n / 100);
-    text(p, 'Explore 0–50', at(0), y + 4, { size: 8, font: bold, color: C.muted });
-    text(p, 'Commit 50–80', at(50) + 2, y + 4, { size: 8, font: bold, color: C.muted });
-    right(p, 'Master 90–100', at(100), y + 4, { size: 8, font: bold, color: C.muted });
-    y -= th;
-    p.drawRectangle({ x: at(0), y, width: at(50) - at(0), height: th, color: C.explore });
-    p.drawRectangle({ x: at(50), y, width: at(90) - at(50), height: th, color: C.commit });
-    p.drawRectangle({ x: at(90), y, width: at(100) - at(90), height: th, color: C.master });
-    for (const n of f.rungs) {
-      p.drawLine({ start: { x: at(n), y: y - 3 }, end: { x: at(n), y: y + th }, thickness: 0.75, color: C.text });
-      const s = String(n); const w = reg.widthOfTextAtSize(s, 7);
-      text(p, s, Math.min(Math.max(at(n) - w / 2, tx), tx + tw - w), y - 12, { size: 7, color: C.muted });
-    }
-    y -= 34;
-
-    text(p, 'First rungs to try', M, y, { size: 12, font: bold });
+    y -= 24;
+    text(p, f.name, M, y, { size: 22, font: bold });
     y -= 16;
-    for (const r of f.first) {
-      text(p, `Rung ${r.rung}`, M, y, { size: 9.5, font: bold, color: C.accent });
-      text(p, r.title, M + 48, y, { size: 9.5, font: bold });
-      y -= 12;
-      if (r.summary) y = para(p, r.summary, M + 48, y, { size: 9, color: C.muted, width: INNER - 48, max: 2 });
-      y -= 6;
-    }
-    y = para(p, `Try these with your child. Every can-do, and how a mentor checks it, is at ${site}/ladders/${f.id}/`, M, y - 2, { size: 9 });
-    y -= 18;
+    y = para(p, f.summary, M, y, { size: 9.5, max: 2 });
+    y -= 4;
+    y = para(p, pk.why, M, y, { size: 9, color: C.muted, max: 2 });
+    y -= 14;
 
-    text(p, 'Careers this field leads to', M, y, { size: 12, font: bold });
-    y -= 6;
-    for (const c of f.careers) {
-      y -= 15;
-      p.drawLine({ start: { x: M, y: y + 11 }, end: { x: W - M, y: y + 11 }, thickness: 0.5, color: C.border });
-      const lines = clip(wrap(c.title, reg, 10, INNER - 80), 2);
-      lines.forEach((ln, k) => text(p, ln, M, y - k * 12, { size: 10 }));
-      right(p, c.code, W - M, y, { size: 9, color: C.muted });
-      y -= (lines.length - 1) * 12;
+    // Left column: first rungs. Right column: credentials and where to meet people.
+    const colW = (INNER - 20) / 2; const xr = M + colW + 20; const top = y;
+    text(p, 'First rungs to try', M, y, { size: 10.5, font: bold });
+    y -= 14;
+    for (const r of f.first || []) {
+      text(p, String(r.rung), M, y, { size: 9, font: bold, color: C.accent });
+      y = para(p, r.title, M + 22, y, { size: 9, width: colW - 22, max: 1 });
+      y -= 3;
     }
-    y -= 18;
-    y = para(p, 'For pay, outlook and the training each career takes, search its code at onetonline.org.', M, y, { size: 9, color: C.muted });
-    if (f.article) { y -= 4; y = para(p, `What reaching 100 in ${f.name.toLowerCase()} opens up: ${site}/ladders/${f.id}/opportunities/`, M, y, { size: 9, color: C.muted }); }
-    // Climbing further: the same box sits at the foot of every field page.
-    const boxH = 62; const boxY = 74;
-    if (y - 14 > boxY + boxH) {
-      p.drawRectangle({ x: M, y: boxY, width: INNER, height: boxH, color: C.sunken, borderColor: C.border, borderWidth: 0.5 });
-      text(p, 'Climbing further', M + 12, boxY + boxH - 16, { size: 10, font: bold });
-      para(p, 'Rungs 0 to 50 are for exploring many fields. From 50 to 80 a young person commits to one, and 90 to 100 is master level. A mentor you trust, who knows the field well, confirms each can-do with a Mentor Check.', M + 12, boxY + boxH - 30, { size: 9, width: INNER - 24 });
+    let yr = top;
+    text(p, 'Easiest credentials to aim for', xr, yr, { size: 10.5, font: bold });
+    yr -= 14;
+    if (f.credentials && f.credentials.length) {
+      for (const c of f.credentials) {
+        yr = para(p, c.name, xr, yr, { size: 9, font: bold, width: colW, max: 2, lead: 1.25 });
+        yr = para(p, `${c.issuer ? `${c.issuer} · ` : ''}about rung ${c.rung}`, xr, yr, { size: 8, color: C.muted, width: colW, max: 1 }) - 3;
+      }
+    } else yr = para(p, 'None listed yet. Start with the first rungs.', xr, yr, { size: 9, color: C.muted, width: colW }) - 3;
+    yr -= 6;
+    text(p, 'Where to meet people in this field', xr, yr, { size: 10.5, font: bold });
+    yr -= 14;
+    if (f.meet && f.meet.length) for (const m of f.meet) yr = para(p, m.title.replace(/\s*\([^)]*\)/g, ''), xr, yr, { size: 9, width: colW, max: 2, lead: 1.25 }) - 2;
+    else yr = para(p, 'Clubs, classes and teams near you. The ladder page lists more.', xr, yr, { size: 9, color: C.muted, width: colW });
+    y = Math.min(y, yr) - 14;
+
+    // Careers: two columns of cards when facts are available, else a plain list of titles.
+    text(p, 'Careers this field leads to', M, y, { size: 12, font: bold });
+    y -= 8;
+    const cards = f.careers.slice(0, 6);
+    const hasData = cards.some((c) => c.zone || c.pay || c.outlook || (c.styles && c.styles.length));
+    if (!hasData) {
+      for (const c of cards) {
+        y -= 15;
+        p.drawLine({ start: { x: M, y: y + 11 }, end: { x: W - M, y: y + 11 }, thickness: 0.5, color: C.border });
+        text(p, c.title, M, y, { size: 10 });
+      }
+      y -= 16;
+      para(p, 'For pay, outlook and the training each career takes, see O*NET OnLine (onetonline.org).', M, y, { size: 8.5, color: C.muted });
+    } else {
+      // A full card needs about 88 pt (a two-line title about 98). When the sections above run long, show four careers, not six.
+      const rows = (y - 84) / 3 - 8 >= 88 ? 3 : 2;
+      const cardH = Math.max(60, Math.min(rows === 3 ? 104 : 118, (y - 84) / rows - 8));
+      cards.slice(0, rows * 2).forEach((c, k) => {
+        const cx = k % 2 ? xr : M; const cy = y - Math.floor(k / 2) * (cardH + 8) - 4;
+        p.drawRectangle({ x: cx, y: cy - cardH, width: colW, height: cardH, color: C.sunken, borderColor: C.border, borderWidth: 0.5 });
+        let ty = cy - 14; const tx = cx + 8; const tw = colW - 16;
+        const fits = () => ty > cy - cardH + 6; // the last lines (rewards first) give way on a short card
+        ty = para(p, c.title, tx, ty, { size: 9.5, font: bold, width: tw, max: 2, lead: 1.2 }) - 2;
+        if (ZONE[c.zone]) {
+          text(p, `How hard to get in: ${c.zone} of 5, ${ZONE[c.zone]}`, tx, ty, { size: 8, font: bold }); ty -= 10;
+          if (c.zoneNote) ty = para(p, c.zoneNote, tx, ty, { size: 7.5, color: C.muted, width: tw, max: 1, lead: 1.25 });
+        }
+        if (c.pay && payLine(c.pay)) { text(p, payLine(c.pay), tx, ty - 1, { size: 8, font: bold }); ty -= 11; }
+        if (c.outlook && Number.isFinite(c.outlook.pct) && fits()) { text(p, `Outlook ${c.outlook.period}: ${c.outlook.pct > 0 ? '+' : ''}${c.outlook.pct}%${c.outlook.openings ? `, about ${Math.round(c.outlook.openings).toLocaleString('en-US')} openings a year` : ''}`, tx, ty, { size: 8 }); ty -= 10; }
+        if (c.styles && c.styles.length && fits()) ty = para(p, `People who do well: ${c.styles.slice(0, 2).join(', ').toLowerCase()}`, tx, ty, { size: 8, width: tw, max: 1, lead: 1.25 });
+        if (c.values && c.values.length && fits()) { text(p, `Rewards: ${c.values.slice(0, 2).join(', ').toLowerCase()}`, tx, ty, { size: 8 }); ty -= 10; }
+      });
+      y = y - rows * (cardH + 8) - 6;
+      para(p, 'Pay: lowest tenth to highest tenth of U.S. workers, and the middle (median), from BLS OEWS. Outlook: BLS Employment Projections. How hard to get in: O*NET Job Zone. People who do well: O*NET Work Styles. Rewards: O*NET Work Values.', M, y, { size: 6.5, color: C.muted, lead: 1.25 });
     }
     footer(p, `${site}/ladders/${f.id}/`, i + 2, total);
   });
