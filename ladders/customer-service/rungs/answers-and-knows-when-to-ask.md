@@ -29,8 +29,10 @@ next: [{ladder: customer-service, rung: handles-a-complaint-calmly}]
 safety:
   - can_do: customer-service-2-hands-2
     why: 'On the phone the learner never says they are alone, never gives a home address, school or schedule, and passes any call that feels wrong, asks for personal details or asks to meet to the adult in charge at once. The message slip goes straight to the adult; the learner keeps no copy and no list of callers.'
+    tier: note
   - can_do: customer-service-2-hands-3
     why: 'Written customer messages follow Digital Content Creation rung 20: they go through an account the adult in charge or a parent manages, within the platform''s own sign-up rules; the adult approves each reply; the learner shares no personal details, moves no conversation to a private channel and never arranges to meet anyone.'
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

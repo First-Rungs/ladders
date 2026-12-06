@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: small-engine-basics-3-hands-1
   why: 'Safety Gate. A mentor or qualified adult watches the learner make a machine safe, tip a mower and refuel outdoors several times before the learner does routine care (rungs 10 to 20) without an adult beside them; an adult stays at home or in the shop within call. Starting and running an engine still needs an adult beside the learner until rung 25. This gate covers the family''s own machines; work for others follows rung 35. This is the Small Engine Repair rung 15 gate, and the rung numbers in it are that ladder''s: routine care is rungs 2 to 4 here, starting and running an engine is rung 5 here, and work for others lies beyond this ladder. A learner signed off on either ladder has met it.'
+  tier: gate
 - can_do: small-engine-basics-3-hands-2
   why: Hands stay away from the blade while the mower is tipped; removing or touching the blade is adult work until rung 5 here (Small Engine Repair rung 25), and from then until the Small Engine Repair rung 35 shop gate it is done only with an adult beside the learner.
+  tier: gate
 - can_do: small-engine-basics-3-hands-3
   why: Gasoline vapour catches fire easily and is heavier than air. Fuelling is done outdoors with an adult present, the can is filled on the ground, never in a vehicle or truck bed, and the learner does not store or carry fuel alone.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

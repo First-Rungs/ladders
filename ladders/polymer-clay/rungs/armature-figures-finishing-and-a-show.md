@@ -37,10 +37,10 @@ next:
 safety:
 - can_do: polymer-clay-4-hands-1
   why: 'Wire follows the Sculpture rung 20 rule: only soft craft wire bent by hand or with blunt-nosed pliers, cut ends pointed down or curled over, eye protection when cutting or bending wire near the face, and wire cutters used with an adult watching until they have seen the learner use them safely. Curing a thick figure follows rung 3 of this ladder, at the package temperature and time with the oven checked by a thermometer.'
+  tier: note
 - can_do: polymer-clay-4-hands-2
   why: 'Finishes: sanding is done wet, under water or with wet sandpaper, so no dust rises, as in the dust habits of the Sculpture rung 25 Safety Gate. Water-based finishes made for polymer clay, chosen by an adult and AP-sealed for younger learners, are the default. Solvent varnishes, sprays, resin and liquid clay used as a glue stay with an adult while the learner is a minor; sprays follow the Drawing and Painting rung 25 solvents and sprays rule. No finish makes a piece safe for food or drink.'
-- can_do: polymer-clay-4-heart-2
-  why: 'Showing work at a school or library show is ordinary care. Selling while a minor follows the selling note on Jewelry Making rung 50, and at events open to the public the events part of the Comics and Cartooning rung 25 Safety Gate; posting photos online follows the online part of that gate. Image generators are used within each tool''s own sign-up rules with a parent''s agreement, as the Using AI Tools ladder says; head-1 can be met with no account by judging a sketch or a picture in a book.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

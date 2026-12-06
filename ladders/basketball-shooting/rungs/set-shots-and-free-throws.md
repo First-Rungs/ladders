@@ -26,13 +26,7 @@ prerequisites:
 next:
   - ladder: basketball-shooting
     rung: shooting-off-the-dribble-and-pass
-safety:
-  - can_do: basketball-shooting-3-hands-1
-    why: "Shooting happens in drills the coach sets up. Players waiting for a turn stand behind the line the coach marks, out of the path of balls coming off the rim, and nobody walks under the basket to fetch a ball while others are still shooting at it."
-  - can_do: basketball-shooting-3-hands-2
-    why: "Practices and games are run by the program's coaches, with a parent or guardian nearby. The learner wears court or athletic shoes with laces tied and any gear the league's current rules require (the learner and a parent check those rules); jewelry comes off unless the rules allow it, and glasses are sports glasses or come off. The floor under and around the basket is dry and clear of loose balls before shooting starts."
-  - can_do: basketball-shooting-3-heart-1
-    why: "Shooting at a home, driveway or park hoop is never required. It happens only at a hoop a parent agrees to, away from the street and parked cars, with an adult at home or nearby; a ball that rolls toward the street is left for an adult to fetch."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: book

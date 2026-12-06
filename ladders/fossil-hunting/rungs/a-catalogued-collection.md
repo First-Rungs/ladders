@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: fossil-hunting-4-hands-2
   why: The learner picks up loose pieces from the surface only; a rock hammer or chisel is used only with a qualified adult beside them and safety glasses on everyone nearby. Hammer work without that adult beside them waits for the Paleontology rung 35 Safety Gate. Fossils are cleaned with water and a soft brush only; acids, solvents and power tools are not used.
+  tier: note
 - can_do: fossil-hunting-4-heart-1
   why: "While a minor, fossil hunting is done with a parent, caregiver or other trusted adult, or on a school, club or museum trip with adults in charge. Cliffs, quarry faces and steep banks are seen from a safe distance, never climbed or stood beneath; beaches below cliffs are visited only on a falling tide with the return time set by the adult; abandoned mines, tunnels and shafts are never entered; trips to active quarries wait for the Paleontology rung 35 Safety Gate. Collecting is done only where it is allowed: with the landowner's permission on private land, within the land manager's rules on other public land, and never in a national park. On US federal land, fossils of animals with backbones need a permit under the Paleontological Resources Preservation Act, so the learner leaves them in place and reports them."
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

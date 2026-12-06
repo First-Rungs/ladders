@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: go-kart-building-2-hands-1
   why: 'A drill/driver follows the Carpentry rung 15 pattern: a qualified adult stays beside the learner until a mentor has watched them clamp the work, tie back loose hair and sleeves and change bits with the power off, several times. Power saws (circular, miter, jig and table saws) and angle grinders stay with the adult on this rung. Any welding on the frame follows the Welding ladder''s gates and is not a new rule here: grinding and metal preparation follow Welding rung 25, and arc welding follows Welding rung 35 (in a school or training shop with a qualified welding instructor beside the learner); torch or plasma cutting follows Welding rung 45. Until the learner has met those gates on the Welding ladder, a qualified adult welds and the learner watches from behind a screen, or the frame is bolted.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program
