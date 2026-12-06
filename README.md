@@ -1,7 +1,7 @@
 # first rungs
 
-**Past the first rungs before the first job.**
-Experiment and then choose a field. Climb past entry level job-readiness.
+**Automation is taking out the first career rungs.**
+Prepare your young ones early to go beyond them.
 
 ---
 
