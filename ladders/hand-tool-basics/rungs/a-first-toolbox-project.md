@@ -43,7 +43,7 @@ safety:
     tier: gate
   - can_do: hand-tool-basics-4-hands-3
     why: Used knife blades go straight into a closed blade container or a taped-up can kept by an adult, never loose in the bin. Sharp tools are stored with edges covered and points away from where hands reach, out of reach of younger children.
-    tier: note
+    tier: gate
 credentials:
   - credential: 4-H Woodworking, Measuring Up (Level 1)
     issuer: 4-H (Colorado State University Extension example)

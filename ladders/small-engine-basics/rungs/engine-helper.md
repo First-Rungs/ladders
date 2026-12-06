@@ -31,7 +31,7 @@ next:
 safety:
 - can_do: small-engine-basics-1-hands-2
   why: An adult pulls the spark plug wire and checks the engine is cool before the learner cleans it. The learner keeps hands away from the blade and the underside of the deck, which stay adult work until rung 5 (and even then are done only with an adult beside the learner), and never handles fuel.
-  tier: note
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

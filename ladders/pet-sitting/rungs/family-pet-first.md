@@ -38,7 +38,7 @@ safety:
     tier: note
   - can_do: pet-sitting-1-hands-2
     why: "Only family pets that know the learner and that an adult says are calm to handle. Rabbits and small rodents are held low over a soft surface, because a fall can break their backs or legs."
-    tier: note
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

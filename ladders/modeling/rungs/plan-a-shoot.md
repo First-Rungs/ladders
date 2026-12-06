@@ -29,7 +29,7 @@ next:
 safety:
 - can_do: modeling-3-hands-1
   why: A parent is present at every shoot, which takes place in a public or family place, with people the family knows; no shoot involves swimwear, underwear, revealing outfits or adult-style poses, and the learner can refuse any outfit, pose, makeup or location.
-  tier: note
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

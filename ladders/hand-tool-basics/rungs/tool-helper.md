@@ -35,7 +35,7 @@ next:
 safety:
   - can_do: hand-tool-basics-1-hands-1
     why: Even helping, a learner stays out of the line of a saw blade and a swinging hammer. An adult does all cutting and stays beside them. This is the Carpentry rung 0 entry, word for word.
-    tier: note
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: book

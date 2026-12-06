@@ -30,7 +30,13 @@ prerequisites:
 next:
   - ladder: basketball
     rung: 20
-safety: []
+safety:
+  - can_do: basketball-shooting-5-hands-1
+    why: "Practices and games are run by the program's coaches, with a parent or guardian nearby. The learner wears court or athletic shoes with laces tied and any gear the league's current rules require (the learner and a parent check those rules); jewelry comes off unless the rules allow it, and glasses are sports glasses or come off. The floor under and around the basket is dry and clear of loose balls before shooting starts. A player who shows any sign of a possible concussion after a blow to the head or body, a fall to the floor or a collision stops playing for the day and tells the coach or a parent at once: when in doubt, sit them out (CDC HEADS UP). The player returns to basketball only after a licensed health professional clears it and through the step-by-step return the program sets."
+    tier: gate
+  - can_do: basketball-shooting-5-hands-2
+    why: "Guarding a shooter is learned in coach-run games, as the coach teaches it, within the league's current rules; First Rungs teaches no technique for it. The defender keeps hands off the shooter's body and arms and never steps or reaches under a player who is in the air. No can-do on this ladder asks the learner to draw a charge or take any deliberate fall or collision: that stays with the Basketball field ladder, where a coach decides readiness and a parent may ask that it wait. A mouth guard is worn where the league requires one or a dentist advises it, and the coach stops play after any hard fall to check the players."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

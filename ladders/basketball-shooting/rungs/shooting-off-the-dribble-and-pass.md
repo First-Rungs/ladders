@@ -30,7 +30,10 @@ prerequisites:
 next:
   - ladder: basketball-shooting
     rung: game-shooting-and-shot-selection
-safety: []
+safety:
+  - can_do: basketball-shooting-4-hands-2
+    why: "Practices and games are run by the program's coaches, with a parent or guardian nearby. The learner wears court or athletic shoes with laces tied and any gear the league's current rules require (the learner and a parent check those rules); jewelry comes off unless the rules allow it, and glasses are sports glasses or come off. The floor under and around the basket is dry and clear of loose balls before shooting starts."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: course
