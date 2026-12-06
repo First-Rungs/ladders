@@ -22,11 +22,11 @@ why_it_matters: >
 who_masters:
   summary: >
     People who master agricultural and biosystems engineering tend to try new
-    ways of doing a job, dig into why a system behaves as it does, and take
-    the lead on projects that mix machines, water and living things. The work
-    is hands-on and investigative at once, rewards independent problem
-    solving, and asks for comfort with answers that change with the weather
-    and the season. The rungs grow each of these habits through practice,
+    ways of doing a job, dig into why a system behaves as it does, stay
+    steady when answers change with the weather and the season, and take the
+    lead on projects that mix machines, water and living things. The work is
+    hands-on and investigative at once and rewards independent problem
+    solving. The rungs grow each of these habits through practice,
     from a bottle drip waterer to a master's thesis.
   habits:
     - habit: Trying new ways
@@ -35,16 +35,16 @@ who_masters:
     - habit: Digging deeper
       work_style: 1.D.1.c
       how_it_grows: The learner asks why three spots soak up water at different speeds at 10, finds out why a soil-moisture sensor drifts at 25 and explains why living materials vary more than steel at 60.
-    - habit: Taking the lead
-      work_style: 1.D.1.i
-      how_it_grows: The learner shows a model machine to a club at 20, leads a team's review after an FFA event at 40 and leads a project across specialties at 90.
     - habit: Working without a full answer
       work_style: 1.D.1.d
       how_it_grows: The learner says what a field map cannot show at 50, designs trials that hold up through variable seasons at 80 and explains results that held in some years and not others at 100.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: The learner shows a model machine to a club at 20, leads a team's review after an FFA event at 40 and leads a project across specialties at 90.
     - habit: Thinking before acting
       work_style: 1.D.3.a
       how_it_grows: The learner stays back from running machines at 0, locks out every machine before reaching in at 35 and checks how an automated farm system could fail at 80.
-  basis: {method: onet-careers, onet_release: "31.0", careers: [17-2021.00, 19-4012.01, 11-9041.00, 25-1032.00]}
+  basis: {method: onet-careers, onet_release: "31.0", careers: [17-2021.00, 19-4012.01, 11-9041.00, 25-1032.00, 17-2031.00, 19-4012.00]}
 scope: >
   Agricultural and biosystems engineering as a field: farm machinery and
   power (tractors, implements, off-road equipment, automation and robotics on
@@ -91,7 +91,7 @@ scope: >
   biological engineering.
   Beyond 100 (a note, not a rung): the Professional Engineer license through
   the NCEES PE Agricultural and Biological Engineering exam (computer-based,
-  given once a year in October, taken after the qualifying engineering
+  given once a year, taken after the qualifying engineering
   experience a state board requires), doctoral research, and writing the
   standards others design to.
 rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
@@ -144,7 +144,7 @@ sources:
   - title: Licensure for agricultural and biological engineers, and PE exam resources
     publisher: American Society of Agricultural and Biological Engineers
     url: https://asabe.org/ABELicensure
-    used_for: the Beyond 100 note (the PE Agricultural and Biological Engineering exam is computer-based and given once a year in October; its areas are common systems, natural resources and environmental systems, processing systems, facilities and structures, and machine systems, per https://asabe.org/Careers/Draft-PE-Pages/PE-Exam-Resources)
+    used_for: the Beyond 100 note (the PE Agricultural and Biological Engineering exam is computer-based and given once a year; its areas are common systems, natural resources and environmental systems, processing systems, facilities and structures, and machine systems, per https://asabe.org/Careers/Draft-PE-Pages/PE-Exam-Resources)
   - title: FE exam
     publisher: NCEES
     url: https://ncees.org/exams/fe-exam/
@@ -200,11 +200,11 @@ sources:
   - title: Agricultural Engineers, Occupational Outlook Handbook
     publisher: U.S. Bureau of Labor Statistics
     url: https://www.bls.gov/ooh/architecture-and-engineering/agricultural-engineers.htm
-    used_for: calibration of rungs 70 to 100 (not opened while drafting; found by search)
+    used_for: calibration of rungs 70 to 100 (bachelor's degree for entry; the FE exam makes a graduate an engineer in training, as at rung 80; the PE license after experience, beyond 100); opened at review
   - title: Agricultural Engineers, 17-2021.00
     publisher: O*NET OnLine
     url: https://www.onetonline.org/link/details/17-2021.00
-    used_for: the main catalog career and who_masters (through catalog/field-traits.csv); not opened while drafting
+    used_for: the main catalog career and who_masters (through catalog/field-traits.csv); Job Zone Four and core tasks checked at review
   - title: Farm Shop and Machinery skill ladder
     publisher: First Rungs
     url: https://firstrungs.org/ladders/farm-mechanics/
@@ -216,5 +216,5 @@ sources:
   - title: "merit badge: Soil and Water Conservation"
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/soil-and-water-conservation/
-    used_for: a youth program touching rungs 10 to 30, cited as a source only (not opened while drafting)
+    used_for: a youth program touching rungs 10 to 30 (soil, erosion, watersheds and soil surveys), cited as a source only, never as a title here; opened at review
 license: CC-BY-4.0
