@@ -360,6 +360,7 @@ export const LADDER_IDS = new Set([
   'microbiology',
   'microcontrollers',
   'microscopy',
+  'midwifery',
   'military-service',
   'mindfulness',
   'mining-engineering',

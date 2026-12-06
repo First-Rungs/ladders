@@ -1,0 +1,9 @@
+# Changelog — Midwifery
+
+## 1.0.0
+
+- First version, a field ladder with rungs 0 to 100 and finer rungs 15, 25 and 65. Drafted with AI by parallel drafting thread 07 (wave three, from catalog/coverage/new-ladders.csv); status draft until a midwife and a midwifery educator review it.
+- Lower rungs hold body and health literacy (0, 10, 20), infant care at home with an adult present (15), childbirth education knowledge (25), non-clinical volunteering and career exploration (30), health science on classmates and manikins (40) and program readiness (50). Rung 60 is the program's skills lab on simulators.
+- Safety Gate at rung 65: no learner attends or assists a birth before an accredited or approved midwifery program's supervised clinical placement, with a qualified preceptor present and the client's consent (the Nursing 65 pattern).
+- Base license at 70 (CPM with a state license, or NMC registration); master's-level midwifery at 100 (ACME-accredited graduate degree with AMCB certification as CNM or CM, or equivalent).
+- Who masters this field from catalog/field-traits.csv (O*NET 31.0: nurse midwives and nursing instructors).
