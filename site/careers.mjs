@@ -10,6 +10,7 @@ import { parseCsv } from './questionnaire.mjs';
 export const BANDS = [[70, 50, 60], [60, 40, 50], [50, 30, 40], [40, 20, 30], [0, 10, 20]];
 export const bandFor = (imp) => { const b = BANDS.find(([min]) => imp >= min); return [b[1], b[2]]; };
 export const FOUNDATIONS = ['Leadership', 'Communication', 'Reading', 'Entrepreneurship', 'Money'];
+const FOUNDATION_MIN = 40; // list a foundation only when its band starts at 40 or above
 const SUPPORT_MIN = 50; // supporting ladders need an element rated 50 or more
 const GAP_MIN = 60; // elements rated 60 or more with no ladder are listed as gaps
 const MAX_SUPPORT = 6;
@@ -48,7 +49,8 @@ export function careerProfiles({ root, byId }) {
     });
     const supporting = all.filter((e) => !e.foundation && e.top >= SUPPORT_MIN).sort((a, b) => b.top - a.top).slice(0, MAX_SUPPORT);
     const gaps = rows.filter((r) => !mapped.has(`${r.domain}|${r.element}`) && r.importance >= GAP_MIN && !(r.domain === 'skill' && r.element === 'Programming')).sort((a, b) => b.importance - a.importance);
-    return { ...c, rows, foundations, supporting, gaps };
+    // Foundations and Life Skills ladders appear only when the career needs them at rung 40 or above (Jordan, 6 Dec 2026).
+    return { ...c, rows, foundations: foundations.filter((e) => e.band[0] >= FOUNDATION_MIN), supporting, gaps };
   });
   return { ...pilot, careers };
 }
@@ -148,13 +150,13 @@ ${t.values ? `<li><b>What the work rewards</b>${esc(t.values.split(';').join(', 
 </ul>
 <h2 id="ladders">These field and skill ladders best prepare you for this career</h2>
 <p class="cp-what">Climb these. They are the same ladders every young person in the field climbs; the career is where they can lead.</p>
-<ul class="chips cp-loose cp-prep">${[[l, 'Field ladder that prepares you most'], ...c.foundations.map((e) => [byId[e.ladder], `Foundation · aim for ${e.band[0]}–${e.band[1]}`]), ...c.supporting.map((e) => [byId[e.ladder], `Supporting · aim for ${e.band[0]}–${e.band[1]}`])].map(([x, m]) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-field', 14)}${esc(m)}</small></span></a></li>`).join('')}${skillsFor(l).map((x) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-skill', 14)}Skill ladder · counts toward ${esc(l.name)}</small></span></a></li>`).join('')}</ul>
+<ul class="chips cp-loose cp-prep">${[[l, 'Field ladder that prepares you most'], ...c.foundations.map((e) => [byId[e.ladder], `Foundations and Life Skills · aim for ${e.band[0]}–${e.band[1]}`]), ...c.supporting.map((e) => [byId[e.ladder], `Supporting · aim for ${e.band[0]}–${e.band[1]}`])].map(([x, m]) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-field', 14)}${esc(m)}</small></span></a></li>`).join('')}${skillsFor(l).map((x) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-skill', 14)}Skill ladder · counts toward ${esc(l.name)}</small></span></a></li>`).join('')}</ul>
 <h2 id="main-ladder">1. The main field ladder: ${esc(l.name)}</h2>
 ${vLadder(l, fj, entry, jr)}
 ${l.who_masters?.summary ? `<p class="cp-what"><b>Who masters it.</b> ${esc(String(l.who_masters.summary).trim())} <a href="/ladders/${l.id}/#who-masters">More</a></p>` : ''}
-<h2 id="foundations">2. Foundation ladders</h2>
-<p>Field ladders every career draws on. These are the target bands for this one.</p>
-<ul class="cp-list">${c.foundations.map((e) => targetItem(e, { group: true })).join('')}</ul>
+<h2 id="foundations">2. Foundations and Life Skills ladders</h2>
+<p>Ladders every young person benefits from. Only those this career needs at rung 40 or above are listed.</p>
+${c.foundations.length ? `<ul class="cp-list">${c.foundations.map((e) => targetItem(e, { group: true })).join('')}</ul>` : '<p class="cp-what">This career needs none of them at rung 40 or above.</p>'}
 <h2 id="supporting">3. Supporting field ladders</h2>
 <p>Other field ladders that build what this career rates as important, highest first.</p>
 <ul class="cp-list">${c.supporting.map((e) => targetItem(e)).join('') || '<li>None rated 50 or more.</li>'}</ul>
@@ -228,7 +230,7 @@ body{--accent:var(--career-accent);--accent-hover:var(--career-accent);--accent-
 <li><b>Ratings.</b> O*NET rates how important each of its skills and knowledge areas is to each career, 0 to 100. The pilot uses O*NET 31.0 ratings as shown on O*NET OnLine.</li>
 <li><b>Mapping.</b> First Rungs maps each rated element to the ladder that builds it, for example Speaking to Public Speaking, Reading Comprehension to Reading, Writing and English Language to Writing, Coordination and Management of Personnel Resources to Leadership, Persuasion and Management of Financial Resources to Entrepreneurship. Elements the career's main ladder already covers are not repeated.</li>
 <li><b>Bands.</b> A ladder's band comes from the highest-rated element mapped to it: 70 and above sets rungs 50–60, the commit line, which is the ceiling; 60–69 sets 40–50; 50–59 sets 30–40; 40–49 sets 20–30; below 40 sets 10–20. Every band is 10 rungs wide.</li>
-<li><b>What appears.</b> The five foundations (Leadership; Communication, as Public Speaking and Writing; Reading; Entrepreneurship; Money, as Personal Finance) always appear. Up to six supporting ladders appear when rated 50 or more. Elements rated 60 or more with no ladder yet are listed as gaps.</li>
+<li><b>What appears.</b> Foundations and Life Skills ladders (in the pilot: Leadership; Communication, as Public Speaking and Writing; Reading; Entrepreneurship; Money, as Personal Finance) appear only when the career needs them at rung 40 or above. Up to six supporting ladders appear when rated 50 or more. Elements rated 60 or more with no ladder yet are listed as gaps.</li>
 <li><b>Limits.</b> Importance says how much an element matters, not how much of it a new hire has. The bands are a guide that the full data pass and expert review will refine.</li>
 </ol>
 <p class="cp-basis">Career list and ratings from the <a href="https://www.onetcenter.org/database.html">O*NET&reg; Database</a> by USDOL/ETA, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. First Rungs grouped the careers under its ladders; USDOL/ETA has not approved, endorsed or tested these changes. O*NET&reg; is a trademark of USDOL/ETA.</p>
