@@ -1,0 +1,298 @@
+id: german
+name: German
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: german
+summary: >
+  Using German, from a first greeting to the German a top graduate of a
+  master's program in German translation and interpretation brings to work.
+  The levels are set by the leading language standards; First Rungs only places
+  them on one 0 to 100 scale, side by side.
+why_it_matters: >
+  German is the most widely spoken first language in the European Union and is
+  spoken across Germany, Austria, Switzerland, Liechtenstein, Luxembourg and
+  beyond; it carries a long tradition in science, engineering, philosophy and
+  music. Machines now translate everyday text well, so the people who matter
+  most are the ones who can judge, correct and carry meaning live between
+  languages.
+who_masters:
+  summary: >
+    People who master German tend to seek out German speakers to talk
+    with, keep listening and reading when they do not catch every word, and
+    keep practising through long words, cases and word order until they come
+    naturally. At the top rungs the ladder turns to translating and
+    interpreting, carrying meaning live between German and another language
+    and fitting it to any audience, in whichever variety of German it meets;
+    the work rewards working with and for other people. These habits are
+    built on the rungs through practice, not given at the start.
+  habits:
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: From rung 20 the learner trades short exchanges with help from the listener, and by rung 40 takes part in ordinary conversation in German on familiar topics.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 40 the learner reads plain texts without stopping at every line, and at rung 60 reads articles written for native readers and follows classes, with effort, filling gaps from context.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: The learner meets the sounds and spelling of German at rung 10 and keeps building, one rung at a time, to the paragraphs of rung 60 and the university-level German of rung 80.
+    - habit: Fitting speech to the listener
+      work_style: 1.D.2.c
+      how_it_grows: At rung 100 the learner shapes German precisely and flexibly for any audience, live and on the page.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 90 the learner translates and interprets in specialist fields, and at rung 100 carries meaning live between German and another language.
+  basis:
+    method: authored
+scope: >
+  Listening, speaking, reading and writing German, in any of its standard
+  varieties (from Germany, Austria, Switzerland and elsewhere), plus
+  translating and interpreting at the top rungs. German literature as a field
+  of study, regional dialects such as Swiss German, and related languages such
+  as Yiddish, Luxembourgish and Pennsylvania Dutch belong to their own
+  ladders. Children who grow up speaking German at home can place higher in
+  listening and speaking than in reading and writing; place each skill on its
+  own, as the standards do.
+  Beyond 100 (a note, not a rung): German that educated native speakers would take
+  for their own across every setting, such as the top of the US government ILR
+  scale (https://www.govtilr.org/Skills/ILRscale2.htm).
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [reading, writing]
+entry_prerequisites: []
+external_standard:
+  - name: Goethe-Zertifikat (Goethe-Institut German exams)
+    publisher: Goethe-Institut
+    url: https://www.goethe.de/en/spr/kup/prf/prf.html
+    note: >
+      One exam for each CEFR level, A1 to C2, named for the level it
+      certifies: Start Deutsch 1 (A1), the Goethe-Zertifikat A2, B1, B2 and C1,
+      and the Großes Deutsches Sprachdiplom (C2). Fit in Deutsch 1 (A1) and Fit
+      in Deutsch (A2) are the versions for young learners, and B1 and B2 also
+      come in a version for young people. From B1 up the parts (listening,
+      reading, writing, speaking) can be taken and certified on their own. An
+      exam shows its level, not which half of it; B1 and B2 each span two
+      rungs (First Rungs' placement, not the Goethe-Institut's).
+    level_mapping:
+      - external_level: Goethe-Zertifikat A1 (Start Deutsch 1; Fit in Deutsch 1)
+        rung: 20
+      - external_level: Goethe-Zertifikat A2 (also Fit in Deutsch)
+        rung: 30
+      - external_level: Goethe-Zertifikat B1
+        rung: 40
+        note: lower B1 (First Rungs' split; a certificate shows the level, not which half)
+      - external_level: Goethe-Zertifikat B1
+        rung: 50
+        note: upper B1 (First Rungs' split; a certificate shows the level, not which half)
+      - external_level: Goethe-Zertifikat B2
+        rung: 60
+        note: lower B2 (First Rungs' split; a certificate shows the level, not which half)
+      - external_level: Goethe-Zertifikat B2
+        rung: 70
+        note: upper B2 (First Rungs' split; a certificate shows the level, not which half)
+      - external_level: Goethe-Zertifikat C1
+        rung: 80
+      - external_level: 'Goethe-Zertifikat C2: Großes Deutsches Sprachdiplom'
+        rung: 90
+      - external_level: 'Goethe-Zertifikat C2: Großes Deutsches Sprachdiplom'
+        rung: 100
+        note: top of the Goethe scale; it names nothing above C2
+  - name: DSD (German Language Diploma of the Standing Conference of the Ministers of Education)
+    publisher: Standing Conference of the Ministers of Education and Cultural Affairs (KMK), Germany, with the Central Agency for Schools Abroad
+    url: https://www.kmk.org/en/kultusministerkonferenz/uebergreifende-themen/german-language-diploma.html
+    note: >
+      A school diploma taken by students abroad at the end of several years of
+      German at school. The first level (DSD I, and DSD I PRO at vocational
+      schools) certifies B1; the second level (DSD II) certifies B2 or C1.
+      Placed where those CEFR levels sit.
+    level_mapping:
+      - external_level: DSD I (B1)
+        rung: 40
+        note: lower B1 (First Rungs' split; the diploma shows the level, not which half)
+      - external_level: DSD I (B1)
+        rung: 50
+        note: upper B1 (First Rungs' split; the diploma shows the level, not which half)
+      - external_level: DSD II (B2)
+        rung: 60
+        note: lower B2 (First Rungs' split)
+      - external_level: DSD II (B2)
+        rung: 70
+        note: upper B2 (First Rungs' split)
+      - external_level: DSD II (C1)
+        rung: 80
+  - name: TestDaF (Test of German as a Foreign Language)
+    publisher: g.a.s.t. (TestDaF-Institut)
+    url: https://www.testdaf.de/
+    note: >
+      A test for university entry in Germany: each of the four skills gets a
+      TestDaF level, TDN 3, 4 or 5 (or below TDN 3). The Goethe-Institut, which
+      runs the test in many countries, places it across CEFR B2 to C1. Placing
+      TDN 3 at lower B2, TDN 4 at upper B2 and TDN 5 at C1 is First Rungs'
+      placement within that span.
+    level_mapping:
+      - external_level: TDN 3
+        rung: 60
+        note: lower B2 (First Rungs' placement)
+      - external_level: TDN 4
+        rung: 70
+        note: upper B2 (First Rungs' placement)
+      - external_level: TDN 5
+        rung: 80
+        note: C1; top of the TestDaF scale
+  - name: CEFR
+    publisher: Council of Europe
+    url: https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions
+    note: >
+      Placed through ACTFL's published one-way correspondence for speaking and
+      writing tests, which puts the lowest Novice levels below A1 and splits
+      B1 and B2 in two. For listening and reading tests ACTFL's correspondence
+      sits lower (Superior is C1 there and Distinguished C2), so a learner's
+      CEFR rating can differ by skill. Same placement as the French, Spanish
+      and Mandarin Chinese ladders.
+    level_mapping:
+      - external_level: A1
+        rung: 20
+      - external_level: A2
+        rung: 30
+      - external_level: B1
+        rung: 40
+        note: lower B1
+      - external_level: B1
+        rung: 50
+        note: upper B1
+      - external_level: B2
+        rung: 60
+        note: lower B2
+      - external_level: B2
+        rung: 70
+        note: upper B2
+      - external_level: C1
+        rung: 80
+      - external_level: C2
+        rung: 90
+      - external_level: C2
+        rung: 100
+        note: top of the CEFR; it names nothing above C2
+  - name: ACTFL Proficiency Guidelines 2024
+    publisher: ACTFL (American Council on the Teaching of Foreign Languages)
+    url: https://www.actfl.org/educator-resources/actfl-proficiency-guidelines
+    note: >
+      The spine of this ladder. One sublevel per rung from Novice High up;
+      Novice Low and Novice Mid share rung 10; Distinguished is rung 100 (First
+      Rungs' placement). ACTFL rates listening, speaking, reading and writing
+      separately.
+    level_mapping:
+      - external_level: Novice Low
+        rung: 10
+      - external_level: Novice Mid
+        rung: 10
+      - external_level: Novice High
+        rung: 20
+      - external_level: Intermediate Low
+        rung: 30
+      - external_level: Intermediate Mid
+        rung: 40
+      - external_level: Intermediate High
+        rung: 50
+      - external_level: Advanced Low
+        rung: 60
+      - external_level: Advanced Mid
+        rung: 70
+      - external_level: Advanced High
+        rung: 80
+      - external_level: Superior
+        rung: 90
+      - external_level: Distinguished
+        rung: 100
+credential_crosswalk:
+  - credential: Fit in Deutsch 1 and Fit in Deutsch (A1 and A2, for young learners)
+    issuer: Goethe-Institut
+    rung: 20
+    url: https://www.goethe.de/en/spr/kup/prf/prf.html
+    note: The Goethe-Institut's exams for young learners, placed where their level sits; listed here at A1 (rung 20). A2 sits at 30.
+  - credential: Seal of Biliteracy
+    issuer: Awarded by a US school, district or state
+    rung: 40
+    url: https://sealofbiliteracy.org/
+    note: Each state or district sets its own bar, so the rung varies; it may sit about here. Proposal until a maintainer confirms.
+  - credential: DSD I (German Language Diploma, first level)
+    issuer: Standing Conference of the Ministers of Education and Cultural Affairs (KMK), Germany
+    rung: 40
+    url: https://www.kmk.org/en/kultusministerkonferenz/uebergreifende-themen/german-language-diploma.html
+    note: Certifies B1, rungs 40 to 50; listed here at the lower rung.
+  - credential: AP German Language and Culture exam
+    issuer: College Board
+    rung: 60
+    url: https://apstudents.collegeboard.org/courses/ap-german-language-and-culture
+    note: >
+      About this rung for a strong score. The College Board's course and exam
+      description places the course in ACTFL's Intermediate to Advanced range
+      and calls it about equal to an upper-intermediate college course; a
+      strong score is read where that range reaches Advanced (Advanced Low).
+      The same placement as AP French, AP Italian and AP Spanish Language.
+      Proposal until the issuer or a maintainer confirms. Readiness, not
+      requirement.
+  - credential: DSD II (German Language Diploma, second level)
+    issuer: Standing Conference of the Ministers of Education and Cultural Affairs (KMK), Germany
+    rung: 60
+    url: https://www.kmk.org/en/kultusministerkonferenz/uebergreifende-themen/german-language-diploma.html
+    note: Certifies B2 or C1, rungs 60 to 80; listed here at the lower rung. It is accepted as proof of German for university study in Germany.
+  - credential: ACTFL Oral Proficiency Interview (OPI)
+    issuer: ACTFL, through Language Testing International
+    rung: 60
+    url: https://www.languagetesting.com/oral-proficiency-interview-opi
+    note: Rates speaking from Novice Low to Superior (rungs 10 to 90); it does not rate Distinguished. Listed here at its Advanced Low rating. The rating shows the rung for speaking only. Proposal until a maintainer confirms.
+  - credential: MA in Translation and Interpretation (German)
+    issuer: Middlebury Institute of International Studies at Monterey
+    rung: 100
+    url: https://www.middlebury.edu/institute/academics/degree-programs/translation-interpretation/overview/german
+    note: About this rung for a graduate working into and out of German. Proposal until a maintainer confirms.
+sources:
+  - title: Goethe-Zertifikat exams (German exams by level)
+    publisher: Goethe-Institut
+    url: https://www.goethe.de/en/spr/kup/prf/prf.html
+    used_for: the Goethe exams A1 to C2, their versions for young learners and their modules
+  - title: German Language Diploma (DSD)
+    publisher: Standing Conference of the Ministers of Education and Cultural Affairs (KMK)
+    url: https://www.kmk.org/en/kultusministerkonferenz/uebergreifende-themen/german-language-diploma.html
+    used_for: DSD I (B1), DSD I PRO (B1) and DSD II (B2 or C1)
+  - title: TestDaF
+    publisher: g.a.s.t. (TestDaF-Institut)
+    url: https://www.testdaf.de/
+    used_for: the TestDaF and its publisher
+  - title: TestDaF levels (TDN 3 to 5), English
+    publisher: g.a.s.t. (TestDaF-Institut)
+    url: https://www.testdaf.de/fileadmin/testdaf/downloads/TestDaF-Niveaus_verschiedene_Sprachen/TestDaF_levels_englisch.pdf
+    used_for: the three TestDaF levels, reported for each skill
+  - title: TestDaF
+    publisher: Goethe-Institut London
+    url: https://www.goethe.de/ins/gb/en/spr/prf/testdaf.html
+    used_for: the TestDaF spanning CEFR B2 to C1
+  - title: AP German Language and Culture Course and Exam Description
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/media/pdf/ap-german-language-and-culture-course-and-exam-description.pdf
+    used_for: placing the AP German exam (the course's stated ACTFL range, Intermediate to Advanced, and its upper-intermediate college equivalent)
+  - title: Assigning CEFR Ratings to ACTFL Assessments
+    publisher: ACTFL
+    url: https://www.actfl.org/uploads/files/general/Assigning_CEFR_Ratings_To_ACTFL_Assessments.pdf
+    used_for: placing the CEFR against ACTFL (one-way correspondence, by skill)
+  - title: ACTFL Proficiency Guidelines
+    publisher: ACTFL
+    url: https://www.actfl.org/educator-resources/actfl-proficiency-guidelines
+    used_for: the ACTFL levels and four skills; terms of use (link, never copy)
+  - title: CEFR level descriptions
+    publisher: Council of Europe
+    url: https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions
+    used_for: the CEFR level names (A1 to C2)
+  - title: German, Translation and Interpretation
+    publisher: Middlebury Institute of International Studies at Monterey
+    url: https://www.middlebury.edu/institute/academics/degree-programs/translation-interpretation/overview/german
+    used_for: defining rung 100 (the German track of the program the French, Spanish and Mandarin rung 100 are set against)
+license: CC-BY-4.0

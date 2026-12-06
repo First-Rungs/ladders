@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.2 (6 Dec 2026)
+- Rung titles, as ruled by Jordan on 6 Dec 2026: rung 0 "Not started" is now "Before the first games". Titles only; no IDs, can-dos or placements change.
+
 ## 0.1.1 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 

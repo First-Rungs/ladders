@@ -1,6 +1,6 @@
 # Career pages: how far to climb which ladders, and how to get there before the first job
 
-Status: Draft, for Jordan's review. Five hand-written pilot pages plus one generated page for every other O*NET career that a live field ladder prepares for. Not linked from the site; pages are noindex.
+Status: Draft, for Jordan's review. Five hand-written pilot pages plus one generated page for every other O*NET career that a live field ladder prepares for. Public since 6 Dec 2026 (Jordan): indexed, listed in /sitemap.xml, and linked as "Careers" in the main navigation.
 
 ## What a career page answers
 
@@ -17,7 +17,7 @@ Status: Draft, for Jordan's review. Five hand-written pilot pages plus one gener
 | `catalog/career-profiles/element-map.csv` | `domain,element,ladder,foundation`: which First Rungs ladder builds each O*NET element. One element may feed more than one ladder. The `foundation` column is a note only; `catalog/foundations.csv` decides which ladders are Foundations and Life Skills. |
 | `catalog/career-profiles/pilot.json` | Per career: O*NET-SOC code, slug, title, role, primary ladder, optional `entry` (`rung`, `roles`) when the career starts above the field's first job (Registered Nurses: rung 70, above the CNA first job at 50), per-career mapping overrides (`"domain|element": "<ladder>"`, or `""` when the main ladder already covers it), and the experience items. |
 | `catalog/coverage/soc-coverage.csv` | Every O*NET career and the live ladders that prepare for it. A career gets a generated page when one of them is a field ladder (the first listed is its main ladder). |
-| `catalog/career-data.csv` | Job zone, pay (BLS OEWS) and outlook (BLS Employment Projections). Pay is the median only until the OEWS workbook adds the lowest and highest tenths. Where BLS publishes no figure for a career, its tile says "Coming". |
+| `catalog/career-data.csv` | Job zone, pay (BLS OEWS) and outlook (BLS Employment Projections). Pay is the median only until the OEWS workbook adds the lowest and highest tenths. Where BLS publishes the outlook only for an aggregate (21-1018 covers 21-1011 and 21-1014), `EP_AGGREGATE` in `site/careers.mjs` joins it and the page names the BLS group. Where BLS projects nothing for the career (legislators; military occupations, 55-), the tile says BLS does not publish a job outlook for it. Where the figure exists upstream but is not yet joined, the tile says "Coming", as do pay tiles still waiting for the OEWS data. |
 | `site/careers.mjs` | Computes the bands at build time and writes `/careers/` and `/careers/<slug>/`. |
 
 ## How a band is set
@@ -55,7 +55,7 @@ Every career in `catalog/coverage/soc-coverage.csv` whose live ladders include a
 
 - Its title is the O*NET title made singular where that is mechanical ("Electrical Engineers" becomes "Electrical Engineer", "Accountants and Auditors" becomes "Accountant or Auditor"). Titles that are lists or catch-alls ("Claims Adjusters, Examiners, and Investigators", "Engineers, All Other") keep O*NET's wording. It names no single role.
 - It has no "definitely job ready" rung and no separate entry rung; those are set by hand per career in pilot.json.
-- Its experience section says "Coming" and points to the main ladder's rung pages, until experience items are written. Write them per field rather than per career where careers share a field.
+- It has no experience section until experience items are written: a public page shows no empty section (Coordinator, 6 Dec 2026), and the lede mentions experience only when the section is there. Write them per field rather than per career where careers share a field.
 - Careers O*NET has not rated for skills and knowledge say so, and set no targets.
 
 To give a career hand-written content, add it to pilot.json; that entry replaces its generated page. Careers with no field ladder yet keep linking to O*NET OnLine from /careers/.

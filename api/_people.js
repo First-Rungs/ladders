@@ -124,7 +124,7 @@ export const manageUrl = (token) => `${SITE}/api/manage/?t=${encodeURIComponent(
 // repeat of one sent from another address. Never throws: a failure here must never fail
 // the contribution itself.
 // `sentAt` and `bulk` are for tools/people.mjs migrate only: the original date, and no daily limit.
-export async function recordPending(store, { email, name, credit, kind, ladder, issue, units = 1, text = '', sentAt = null, bulk = false }, now = Date.now(), deadlineMs = 4000) {
+export async function recordPending(store, { email, name, credit, referredBy = '', kind, ladder, issue, units = 1, text = '', sentAt = null, bulk = false }, now = Date.now(), deadlineMs = 4000) {
   const none = { confirmUrl: null, flagged: false };
   try {
     const addr = normEmail(email);
@@ -150,6 +150,7 @@ export async function recordPending(store, { email, name, credit, kind, ladder, 
         units: Math.max(1, Math.min(MAX_UNITS, Math.floor(Number(units) || 1))),
         name: String(name || '').replace(/\s+/g, ' ').trim().slice(0, 120),
         credit: Boolean(credit) && Boolean(String(name || '').trim()),
+        ...(String(referredBy || '').trim() ? { referred_by: String(referredBy).replace(/\s+/g, ' ').trim().slice(0, 120) } : {}),
         fp, flagged,
         status: 'pending', created_at: new Date(Date.parse(sentAt) || now).toISOString(), recorded_at: new Date(now).toISOString(), confirmed_at: null,
       };
