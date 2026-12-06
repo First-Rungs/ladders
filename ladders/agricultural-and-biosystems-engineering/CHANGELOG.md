@@ -1,0 +1,5 @@
+# Changelog — Agricultural and Biosystems Engineering
+
+## 1.0.0
+
+- First version, a field ladder with rungs 0 to 100 and finer rungs at 5, 15, 25 and 35. Drafted with AI by parallel drafting thread 04 (wave three, data row 24 of catalog/coverage/new-ladders.csv); status draft until an agricultural or biological engineer reviews it. Low rungs: rain gauge and bottle drip waterer (5), soil infiltration and jar tests (10), model greenhouse with sensors (15), simple machines and a model farm machine through 4-H (20), a microcontroller soil-moisture sensor (25), a small drip irrigation system (30). Rung 35 is a Safety Gate that reuses the Robotics rung 35, Farm Shop and Machinery rung 4 (and rung 5 for tractor drivers), Horticulture and Gardening rung 35 and Chemistry rung 25 gates. Credential crosswalk: 4-H engineering, robotics or small engines project (20), FFA Agricultural Technology and Mechanical Systems event (40), ABET-accredited bachelor's degree and the FE exam (70), a master's degree (100); the PE in Agricultural and Biological Engineering sits beyond 100. Who masters this field written from catalog/field-traits.csv (O*NET 31.0, four careers). New icon.
