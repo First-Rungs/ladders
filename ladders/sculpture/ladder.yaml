@@ -95,7 +95,7 @@ credential_crosswalk:
     issuer: Scouting America
     rung: 30
     url: https://www.scouting.org/merit-badges/sculpture
-    note: About this rung (tool and material safety; two of a small model of an animal or person with a life-size head in clay, a plaster mold and cast of a fruit or vegetable, or a visit to a museum, gallery or studio; and a career or hobby study), placed just past the rung 25 Safety Gate because the plaster option needs it. The life-size head is fully met at rung 40. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: About this rung (tool and material safety; two of a life-size head in clay with a small model of an animal or person, a plaster mold and cast of a fruit or vegetable, or a visit to a museum, gallery or studio; and a career study), placed just past the rung 25 Safety Gate because the plaster option needs it. The life-size head is fully met at rung 40. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: AP 3-D Art and Design portfolio exam
     issuer: College Board
     rung: 50
@@ -114,8 +114,8 @@ credential_crosswalk:
   - credential: Outstanding Student Achievement in Contemporary Sculpture Award
     issuer: International Sculpture Center
     rung: 80
-    url: https://bustler.net/competitions/9902/2025-outstanding-student-achievement-in-contemporary-sculpture-awards
-    note: About this rung (a national award for students nominated through member universities, with work featured in Sculpture magazine and a group exhibition); the link is a published call, as the center's own page was not opened. Proposal until a maintainer confirms. Readiness, not requirement.
+    url: https://sculpture.org/news/679726/-ISC-Announces-2024-Outstanding-Student-Achievement-in-Contemporary-Sculpture-Award-Recipients.htm
+    note: About this rung (an annual award, given since 1994, for students nominated by participating university, college and art school sculpture programs; a juried panel chooses the recipients, whose work is shown in a group exhibition and featured in Sculpture magazine). Proposal until a maintainer confirms. Readiness, not requirement.
   - credential: BFA in sculpture, with a degree project and thesis
     issuer: Accredited art schools (example, Rhode Island School of Design)
     rung: 80
@@ -175,10 +175,10 @@ sources:
     publisher: U.S. Bureau of Labor Statistics, Occupational Outlook Handbook
     url: https://www.bls.gov/ooh/arts-and-design/craft-and-fine-artists.htm
     used_for: rungs 70 and 90 (what sculptors do; a bachelor's degree is common; learning on the job from experienced artists; portfolios; studio dust and fumes)
-  - title: Outstanding Student Achievement in Contemporary Sculpture Awards (call)
-    publisher: Bustler, for the International Sculpture Center
-    url: https://bustler.net/competitions/9902/2025-outstanding-student-achievement-in-contemporary-sculpture-awards
-    used_for: the crosswalk at 80 (nomination through member universities; Sculpture magazine feature and exhibition)
+  - title: ISC announces 2024 Outstanding Student Achievement in Contemporary Sculpture Award recipients
+    publisher: International Sculpture Center
+    url: https://sculpture.org/news/679726/-ISC-Announces-2024-Outstanding-Student-Achievement-in-Contemporary-Sculpture-Award-Recipients.htm
+    used_for: the crosswalk at 80 (nomination by participating sculpture programs; juried selection; Sculpture magazine feature and group exhibition)
   - title: Scholastic Art & Writing Awards categories
     publisher: Alliance for Young Artists & Writers
     url: https://www.artandwriting.org/awards/how-to-enter/categories/
