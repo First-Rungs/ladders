@@ -1,7 +1,7 @@
-label,value,highlight,low10,high10,soc,source
-Architectural and engineering managers,171270,1,120810,262760,11-9041,BLS OOH Architectural and Engineering Managers (Pay; May 2025)
-Computer hardware engineers,161740,1,92940,225330,17-2061,BLS OOH Computer Hardware Engineers (Pay; May 2025)
-"Electronics engineers, except computer",130220,1,81840,206960,17-2072,BLS OOH Electrical and Electronics Engineers (Pay; May 2025)
-Electrical engineers,120630,1,76550,184300,17-2071,BLS OOH Electrical and Electronics Engineers (Pay; May 2025)
-Electrical and electronic engineering technologists and technicians,78190,1,49510,115700,17-3023,BLS OOH Electrical and Electronic Engineering Technologists and Technicians (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS OOH Electrical and Electronic Engineering Technologists and Technicians (Pay; May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Architectural and engineering managers,171270,1,120810,262760,11-9041,11-9041.00,BLS OOH Architectural and Engineering Managers (Pay; May 2025)
+Computer hardware engineers,161740,1,92940,225330,17-2061,17-2061.00,BLS OOH Computer Hardware Engineers (Pay; May 2025)
+"Electronics engineers, except computer",130220,1,81840,206960,17-2072,17-2072.00,BLS OOH Electrical and Electronics Engineers (Pay; May 2025)
+Electrical engineers,120630,1,76550,184300,17-2071,17-2071.00,BLS OOH Electrical and Electronics Engineers (Pay; May 2025)
+Electrical and electronic engineering technologists and technicians,78190,1,49510,115700,17-3023,17-3023.00,BLS OOH Electrical and Electronic Engineering Technologists and Technicians (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS OOH Electrical and Electronic Engineering Technologists and Technicians (Pay; May 2025)
