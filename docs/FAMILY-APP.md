@@ -1,6 +1,6 @@
 # The First Rungs app: for parents and mentors (Draft v0.1)
 
-**Status: Draft v0.1.** Product spec for First Rungs' free reference app, decided in outline by the maintainer on 5 Dec 2026. It replaces the "reference mentor app" planned in [MENTOR-CHECKS.md section 14](MENTOR-CHECKS.md#14-what-first-rungs-will-ship-later) with one app that has two sides. The data it keeps and the way other apps use it are specified in [LEARNER-RECORD.md](LEARNER-RECORD.md) and [MENTOR-CHECKS.md](MENTOR-CHECKS.md). Items marked **(to rule)** wait on the maintainer and are listed in `ops/FOR-JORDAN.md`.
+**Status: Draft v0.1.** Product spec for First Rungs' free reference app, decided in outline by the maintainer on 5 Dec 2026 and recorded as a **minimal reference app** on 6 Dec 2026 (section 1). It replaces the "reference mentor app" planned in [MENTOR-CHECKS.md section 14](MENTOR-CHECKS.md#14-what-first-rungs-will-ship-later) with one app that has two sides. The data it keeps and the way other apps use it are specified in [LEARNER-RECORD.md](LEARNER-RECORD.md) and [MENTOR-CHECKS.md](MENTOR-CHECKS.md). Items marked **(to rule)** wait on the maintainer and are listed in `ops/FOR-JORDAN.md`.
 
 ## 1. What it is
 
@@ -12,6 +12,8 @@ One free app with two sides:
 A parent can turn on the mentor side for themselves in the same app and switch between the two. The child is the centre of everything the parent side holds: each child is one learner record (LEARNER-RECORD.md section 6).
 
 The app is free: no price, no in-app purchases, no ads, no subscriptions.
+
+**A minimal reference app (ruled by the maintainer, 6 Dec 2026).** The app exists to show the open protocols working end to end: the feed, parent checks, Mentor Checks, the learner record and the Climb Card. It has both sides because a Mentor Check needs both. Features beyond the protocols (such as planning, reminders, cloud sync or anything social) are left to apps built on First Rungs.
 
 ## 2. Principles
 
@@ -106,7 +108,7 @@ The app uses the site's tokens (`brand/tokens.json`), type, icons and components
 
 ## 10. Order of work
 
-Priorities, in order:
+Priorities, in order. Each step is held to the minimal scope in section 1.
 
 1. This spec, LEARNER-RECORD.md, the schemas and signed examples, with tests.
 2. The parent side: children, ladders from the feed, parent checks up to rung 30, export and import.
