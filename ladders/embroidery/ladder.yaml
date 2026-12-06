@@ -1,0 +1,116 @@
+id: embroidery
+name: Embroidery and Cross-Stitch
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: embroidery
+summary: >
+  Decorating cloth with a needle and thread by hand: hoops, needles, floss and
+  fabric, threading and starting without knots, the basic outline, fill and
+  detached stitches, counted cross-stitch from a chart, transferring a design,
+  color and texture, washing, pressing, mounting and framing, visible mending
+  on clothing, an original design, and the world's embroidery traditions named
+  and credited with respect.
+why_it_matters: >
+  Embroidery trains patient hands, careful counting and an eye for color and
+  line, and it turns a plain or worn garment into something kept and worn
+  again. Machines and apps now stitch logos and turn photos into charts in
+  seconds, so the young person who can judge a chart, fix it and stitch it
+  well keeps the craft, and the choices in it, in their own hands.
+scope: >
+  Hand embroidery and counted cross-stitch at home, in a club or in a class:
+  embroidery hoops; sharp embroidery (crewel) needles and blunt tapestry
+  needles; six-strand cotton floss, perle cotton and wool; Aida, evenweave
+  linen and plain-weave cotton; winding, cutting, separating and threading;
+  a knot at first, then the waste knot, loop start and weaving under stitches
+  to start and end without knots; running, back, split, stem, satin and chain
+  stitch, French knots and lazy daisy; transferring a design by tracing or a
+  wash-away stabilizer; reading a cross-stitch chart and key, fabric count and
+  stitching over two threads on linen; color and texture; washing, pressing
+  face down, mounting in a hoop, lacing over board and framing; visible
+  mending on clothing with patches, running stitch and darning; judging and
+  correcting a chart made by an app or AI tool; an original pattern; and
+  traditions named and credited with respect (samplers, Japanese sashiko and
+  boro, English crewel work and others the learner researches). Needlepoint on
+  canvas, goldwork and silk shading, machine embroidery, embroidery as an art
+  practice, and the guild master programs belong to the Fiber Arts field
+  ladder (rungs 30 and above). Garment sewing belongs to Sewing Basics;
+  knitting, crochet, weaving, felting, dyeing and quilting belong to Fiber
+  Arts or their own skill ladders. The tools are needles and small scissors,
+  used with ordinary care; no rung needs a Safety Gate. Pressing finished work
+  with a hot iron follows the Sewing Basics Machine Basics iron gate, or an
+  adult presses it.
+  Finishing counts toward Fiber Arts rung 20 (Follows a simple pattern) as
+  that rung's embroidery part, the "part of a rung" reading used by Knitting
+  and Crochet, Quilting and Basketry. Every embroidery can-do of Fiber Arts
+  rungs 0 to 20 is met, with the general can-dos beside them: all of rung 0
+  (fiber-arts-00-head-1, -00-hands-1, -00-hands-2, -00-heart-1),
+  fiber-arts-05-heart-1, fiber-arts-10-hands-2, fiber-arts-10-heart-1,
+  fiber-arts-15-hands-2, fiber-arts-15-heart-1, fiber-arts-20-hands-2 and
+  fiber-arts-20-heart-1. Not taught here, and climbed on the field ladder:
+  weaving and finger knitting (fiber-arts-05-head-1, -05-hands-1, -05-hands-2,
+  -10-head-1, -10-hands-1), yarn labels, knitting and crochet
+  (fiber-arts-15-head-1, -15-hands-1, -20-head-1, -20-head-2, -20-hands-1) and
+  wet felting (fiber-arts-20-hands-3). Fiber Arts rung 25 (rotary cutters,
+  needle felting, dyeing) is not touched, so rung 30 is not claimed, although
+  rung 4 also meets fiber-arts-30-head-2, -30-hands-1 (an embroidered panel,
+  a second technique only if the learner has a first on the field ladder),
+  -30-hands-2 and -30-heart-1, for a mentor's later use.
+rungs:
+  - slug: first-stitches
+    name: Threads, Hoops and First Stitches
+  - slug: outline-and-fill-stitches
+    name: Outline, Fill and Knot Stitches
+  - slug: cross-stitch-from-a-chart
+    name: Cross-Stitch from a Chart
+  - slug: finished-mended-and-original
+    name: Finished, Mended and Original
+counts_toward:
+  - ladder: fiber-arts
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - fiber-arts
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Fiber Arts field ladder, rungs 0 to 30, and the Knitting and Crochet, Quilting and Tie-Dye reviews
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/fiber-arts
+    used_for: the counts_toward placement and the can-do by can-do match on the embroidery strand
+  - title: 4-H Cross Stitch I and Advanced, project guide (400.C-6)
+    publisher: New Mexico State University Cooperative Extension Service, New Mexico 4-H
+    url: https://4hprojects.nmsu.edu/documents/cross-stitch-greentop-fixed.pdf
+    used_for: the order of rungs 1 to 4 (needles, hoop, thimble and embroidery scissors used correctly, separating and recombining strands, starting and ending, a stamped design first; evenweave fabric, reading a counted chart and finishing for display next; charting from a picture or an original design, waste canvas, Assisi work and backing, matting and framing last); cited, never copied
+  - title: Needle Arts project sheet
+    publisher: Utah State University Extension, Utah 4-H
+    url: https://extension.usu.edu/utah4h/files/needlework-project-shet.pdf
+    used_for: the youth project frame for rungs 3 and 4 (reading patterns, color and design, caring for finished pieces, designing one's own pattern, the history of the craft, teaching it and displaying work)
+  - title: 4-H Needle Arts project
+    publisher: University of Minnesota Extension, Minnesota 4-H
+    url: https://extension.umn.edu/4-h-projects/4-h-needle-arts-project
+    used_for: youth project setting and the fair exhibit named on rung 4
+  - title: 4-H Fiber and Textile Arts project
+    publisher: University of Wisconsin–Madison Extension, Wisconsin 4-H
+    url: https://4h.extension.wisc.edu/opportunities/projects/expressive-arts/fiber-and-textile-arts
+    used_for: youth project setting; embroidery named among the advanced fiber skills, which this ladder starts earlier on its own strand
+  - title: RSN Stitch Bank (about)
+    publisher: Royal School of Needlework
+    url: https://rsnstitchbank.org/about
+    used_for: stitch videos, written steps and illustrations used as a way to learn on rungs 1 to 4, and the RSN's aim of recording the world's embroidery stitches
+  - title: Everything you have ever wanted to know about EGA's Master Craftsman programs
+    publisher: The Embroiderers' Guild of America (EGA)
+    url: https://egausa.org/everything-master-craftsman-programs/
+    used_for: calibration only (eight disciplines including counted thread, crewel, surface embroidery and design; six steps taking at least three years; not meant for beginners), which places the guild programs well above this ladder, near Fiber Arts rung 50 and up
+  - title: Embroidery techniques from around the world, Sashiko
+    publisher: The Embroiderers' Guild of America (EGA)
+    url: https://egausa.org/embroidery-techniques-from-around-the-world-sashiko/
+    used_for: rung 4 (sashiko as running-stitch reinforcement and mending, rooted in Japan's Edo period among women in fishing and farming communities, boro patchwork held together by it, traditional geometric and nature motifs), credited as a tradition and not presented as the learner's invention
+license: CC-BY-4.0

@@ -1,0 +1,156 @@
+id: forensic-science
+name: Forensic Science
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: forensic-science
+summary: >
+  Applying chemistry, biology, physics and careful reasoning to questions that
+  matter to courts and the public, from noticing and describing what is there,
+  to recording and comparing prints and marks, working mock scenes and
+  analysing simulated evidence in a school lab, to examining evidence in an
+  accredited laboratory, reporting what the results can and cannot show, and
+  defending original forensic research at the depth of a master's degree in
+  forensic science.
+why_it_matters: >
+  Forensic results can free the innocent or convict the guilty, so the field
+  needs people who measure carefully, report honestly and say plainly where a
+  method stops. Wrongful convictions linked to weak methods and overstated
+  testimony have pushed the field toward validated methods, written standards,
+  accreditation and certification. As instruments, software and AI take over
+  routine searching, matching and calculation, the forensic scientists who
+  matter are the ones who design and validate the work, check automated
+  results, resist bias and explain the evidence fairly in court.
+who_masters:
+  summary: >
+    People who master forensic science tend to be scrupulously honest about
+    what their results show, curious about how a method works and where it
+    fails, and calm and careful when the stakes are high. The work rewards
+    investigating with the hands and the head, keeping exact records and
+    working within a well-run, supportive laboratory, more than public
+    recognition. Each of these is a habit the rungs below build through
+    practice.
+  habits:
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner says "consistent with" rather than "proved" at rung 15, keeps results that do not fit the story at rung 30, reports a mistake in the lab at rung 40, and at rungs 80 to 100 writes reports and gives testimony that state the limits of each result.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: Asking how a test works and how often it is wrong grows from comparing prints at rung 20, through an original investigation at rung 50 and method validation at rung 90, to a thesis that answers an open question at rung 100.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: The learner works blind to the expected answer at rung 40, holds to the data when others push for a result at rung 70, and answers hard cross-examination calmly in moot court at rungs 80 and 100.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: From rung 25 the learner reads labels and safety data sheets and follows the mock-scene rules, at rung 30 plans a scene before touching anything, and at rung 90 writes a validation plan and a safety plan before any work starts.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: Sketches with measurements at rung 15, ten-print cards at rung 20, chain-of-custody forms at rung 30 and controls, blanks and calibration records at rungs 60 to 100 all ask the learner to check every entry before calling the work done.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-4092.00]
+scope: >
+  Five strands run through every rung: observation and records (describing,
+  photographing, sketching, notes and chain of custody), the sciences applied
+  to evidence (chemistry, biology, physics and the forensic disciplines:
+  pattern evidence such as fingerprints and impressions, trace and materials,
+  drugs and toxicology, forensic biology and DNA, and an introduction to
+  anthropology, entomology and questioned documents), reasoning and statistics
+  (class and individual characteristics, the weight of evidence, error rates,
+  bias), quality and the law (controls, validation, written standards,
+  accreditation, expert testimony) and judgement and care (honesty, privacy
+  and consent, safety). Learners work only mock scenes and simulated evidence
+  set up by a teacher or program; no rung sends a learner to a real crime
+  scene or asks them to handle real evidence, which is police and laboratory
+  work under the law. Chemistry and Biology own their sciences in depth and
+  are listed under builds_on; the lab gate here follows Chemistry rung 25 and
+  Biology rung 35. Digital Forensics owns evidence from computers and phones;
+  Law Enforcement owns policing, crime prevention and investigation of suspects;
+  forensic pathology, psychiatry and odontology are medical and dental
+  specialties reached through those degrees. The Fingerprinting skill ladder is
+  built to count toward rung 20 here. Rungs 0 to 30 have finer rungs at 5, 15
+  and 25 because most learners are there; rung 25 is a Safety Gate before the
+  learner uses lab chemicals, fingerprint powders or reagents, or works a mock
+  scene in a school or program lab. At no rung does the learner enter a real
+  crime scene, collect or keep real evidence, take fingerprints, hair, saliva
+  or other samples from anyone without that person's consent (and a parent's
+  for a child), handle blood or body fluids from other people at home, or
+  handle firearms while a minor. No rung page gives a procedure for a
+  hazardous test: the how belongs to the learner's teacher, course or lab and
+  its written, approved procedures. Beyond 100 (a note, not a rung):
+  certification by the American Board of Criminalistics or another forensic
+  board after the required casework experience, leading a laboratory section
+  or its quality system, doctoral research, and writing the standards others
+  follow.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [chemistry, biology]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Science Olympiad Forensics (Division C), placing at a regional or state tournament
+    issuer: Science Olympiad
+    rung: 50
+    url: https://www.soinc.org/forensics-c
+    note: A high school team event in which students run a series of tests on supplied materials and use the results with other clues to reason about a mock case. Matches Chem Lab (Division C) at 50 on Chemistry and Division C life science placings at 50 on Biology. The event page lists resources for the 2027 season (checked in review). A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in forensic science from a FEPAC-accredited program, or in chemistry or biology with forensic coursework
+    issuer: Accredited universities (program accreditation by the Forensic Science Education Programs Accreditation Commission)
+    rung: 80
+    url: https://www.aafs.org/careers-forensic-science/find-school
+    note: FEPAC's undergraduate standards ask for a science-heavy degree (biology, physics, general and organic chemistry with labs, calculus and statistics, advanced science and forensic courses). Matches the bachelor's at 80 on Chemistry and Biology. A proposal until a maintainer confirms.
+  - credential: Master's degree in forensic science from a FEPAC-accredited graduate program, with a thesis or capstone
+    issuer: Accredited universities (program accreditation by the Forensic Science Education Programs Accreditation Commission)
+    rung: 100
+    url: https://aafs.org/sites/default/files/media/documents/2024%200929%20FEPAC%20ACCREDITATION%20STANDARDS.pdf
+    note: FEPAC's graduate standards set the core (crime scene, law and science, ethics, quality assurance, instrumental chemistry, drugs and toxicology, microscopy and materials, forensic biology, pattern evidence), expert-witness training with moot court, and an independent research or capstone project defended in public. Reaches 100 with demonstrated independent work. A proposal until a maintainer confirms.
+  - credential: Diplomate of the American Board of Criminalistics (D-ABC)
+    issuer: American Board of Criminalistics
+    rung: 100
+    url: https://www.onetonline.org/link/certinfo/8127-B
+    note: Needs a natural science degree, about two years of forensic laboratory or teaching experience and a passed ABC examination, so most people earn it shortly after reaching 100; listed here as the first professional certification at master level. Readiness, not requirement. A proposal until a maintainer confirms.
+sources:
+  - title: FEPAC Accreditation Standards (2024)
+    publisher: Forensic Science Education Programs Accreditation Commission (American Academy of Forensic Sciences)
+    url: https://aafs.org/sites/default/files/media/documents/2024%200929%20FEPAC%20ACCREDITATION%20STANDARDS.pdf
+    used_for: defining rungs 80 to 100 (graduate core topics, ethics, bias and human factors, expert-witness training and moot court, capstone or thesis with committee and public defense; undergraduate science requirements at 60 to 80)
+  - title: Careers in Forensic Science
+    publisher: American Academy of Forensic Sciences
+    url: https://www.aafs.org/careers-forensic-science
+    used_for: the disciplines named in the scope and at rungs 40 and 70, and pointers to FEPAC-accredited programs
+  - title: Organization of Scientific Area Committees (OSAC) for Forensic Science
+    publisher: National Institute of Standards and Technology
+    url: https://www.nist.gov/organization-scientific-area-committees-forensic-science
+    used_for: written standards and the OSAC Registry at rungs 60 to 100
+  - title: Strengthening Forensic Science in the United States, A Path Forward (2009)
+    publisher: National Research Council, The National Academies Press
+    url: https://www.nationalacademies.org/projects/STLP-Q-06-03-A/publication/12589
+    used_for: the quality, standards, accreditation and certification strand and the honesty and limits can-dos from rung 50 up
+  - title: Forensics event (Division C)
+    publisher: Science Olympiad
+    url: https://www.soinc.org/forensics-c
+    used_for: rungs 30 to 50 (tests on supplied materials, fingerprints, polymers, reasoning to a mock case) and the rung 50 credential
+  - title: "Certification: Diplomate of the American Board of Criminalistics (D-ABC)"
+    publisher: CareerOneStop and O*NET OnLine (US Department of Labor)
+    url: https://www.onetonline.org/link/certinfo/8127-B
+    used_for: the D-ABC credential at 100 and the Beyond 100 note (degree, experience and examination)
+  - title: Fingerprinting merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/fingerprinting/
+    used_for: a youth on-ramp for rungs 10 to 20; cited, not opened, never copied
+  - title: Crime Prevention merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/crime-prevention/
+    used_for: a youth on-ramp near rungs 0 to 25 (personal safety and reporting); cited, not opened, never copied
+  - title: Safety and sustainability guidance for middle and high school chemistry
+    publisher: American Chemical Society
+    url: https://www.acs.org/education/policies/middle-and-high-school-chemistry/safety.html
+    used_for: the rung 25 lab gate; cited from the live Chemistry ladder, not reopened
+license: CC-BY-4.0

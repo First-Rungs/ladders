@@ -1,0 +1,109 @@
+id: home-escape-planning
+name: Home Fire Escape Planning
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Getting everyone out of a home fire alive: knowing why smoke is the first
+  danger, keeping the smoke alarms working, drawing a floor plan with two ways
+  out of every room and a meeting place, sleeping with doors closed and
+  checking a door before opening it, practising by day and at night, and
+  leading a household plan that includes everyone who needs help to get out.
+why_it_matters: >
+  A home fire can leave only a few minutes to escape, often in the dark and in
+  smoke. A young person who has drawn, practised and improved the plan gives
+  the whole household a better chance, and takes a first, real step toward the
+  fire service and community safety work.
+scope: >
+  Escape from a home fire, in depth: why smoke and heat kill and how they move
+  through a house; getting low and getting out; smoke alarms (testing with an
+  adult, reporting chirps; batteries and step stools stay with an adult);
+  a hazard and route walk-through with an adult; a floor plan with two ways
+  out of every room, the alarms and an outside meeting place; windows,
+  security bars with quick-release devices, and escape ladders for upper
+  floors, which adults choose, store and set up; closed-door sleeping; checking
+  a door with the back of the hand and choosing the second way out; what to do
+  if trapped; day and night drills started by the alarm's test button; calling
+  the emergency number from outside (role-played, never dialled for
+  practice); planning with adults for babies, older relatives, people with
+  disabilities and anyone who may not wake to an alarm; and plans for
+  apartments, relatives' homes and sleepovers. No can-do uses real smoke, a
+  smoke machine or fire, and no learner climbs from an upper-floor window in
+  practice: an escape ladder is set up in practice only by an adult, or used
+  by the learner from a ground-floor window. How this differs from the live
+  Fire Safety skill ladder: Fire Safety covers prevention broadly (home
+  hazards, lithium-ion batteries, cooking, extinguishers, public buildings,
+  camp and wildfire) and gives the escape plan one rung, counting toward
+  Family Life and Home Management. This ladder takes escape as its whole
+  subject, goes further on doors, windows and escape ladders, night drills,
+  people who need help and leading the household plan, and counts toward
+  Firefighting 15. A learner can climb both; the overlap at the first rungs
+  is deliberate. Extinguishers belong to Fire Extinguisher Use and Fire
+  Safety; campfires to Fire Building; household emergency kits and out-of-area
+  contacts to Emergency Preparedness; burns to First Aid. Field rungs are read
+  cumulatively: rungs 1 to 5 here together meet every can-do of Firefighting
+  rungs 0, 5, 10 and 15 (mapping in docs/dossiers/home-escape-planning.md).
+rungs:
+- slug: get-low-and-get-out
+  name: Get Low and Get Out
+- slug: alarms-and-the-fire-triangle
+  name: Smoke Alarms and the Fire Triangle
+- slug: two-ways-out
+  name: Two Ways Out
+- slug: closed-doors-and-night-drills
+  name: Closed Doors and Night Drills
+- slug: leading-the-household-plan
+  name: Leading the Household Plan
+counts_toward:
+- ladder: firefighting
+  rung: 15
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - firefighting
+  - fire-safety
+  - fire-extinguisher-use
+  - emergency-preparedness
+  - family-life
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Firefighting (field ladder), rungs 0 to 20
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/firefighting/
+  used_for: the counts_toward placement (rung 15) and the cumulative mapping of field rungs 0, 5, 10 and 15; drafted earlier in the same batch (branch parallel-07/firefighting)
+- title: Fire Safety (skill ladder)
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/fire-safety/
+  used_for: avoiding duplication and matching its role-played calls; the alarm rule follows the stricter Firefighting rung 10 (the learner stays on the floor, adults handle step stools and batteries)
+- title: Escape planning
+  publisher: National Fire Protection Association (NFPA)
+  url: https://www.nfpa.org/education-and-research/home-fire-safety/escape-planning
+  used_for: the floor plan with two ways out of every room and the alarms marked; NFPA also runs Fire Prevention Week, whose themes have often centred on escape planning (named in prose only); cited, never copied
+- title: Sparky.org (My Home Fire Escape Plan storybook and activities)
+  publisher: National Fire Protection Association (NFPA)
+  url: https://www.sparky.org/
+  used_for: youth escape-plan activities at the first rungs
+- title: Home fires
+  publisher: US Fire Administration (FEMA)
+  url: https://www.usfa.fema.gov/prevention/home-fires/
+  used_for: the topic areas (fire and smoke, smoke alarms and escape planning, at-risk audiences including people with disabilities and older adults)
+- title: Home fire preparedness
+  publisher: American Red Cross
+  url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/fire.html
+  used_for: the short time to escape and practising the plan twice a year
+- title: Fire safety page for children and families
+  publisher: American Red Cross
+  url: https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/fire/fire-safety-for-kids.html
+  used_for: drills at different times of day including waking to the alarm, crawling low, get out and stay out, quick-release devices on security bars and escape ladders for upper floors
+- title: Close Your Door (Close Before You Doze)
+  publisher: Fire Safety Research Institute, UL Research Institutes
+  url: https://closeyourdoor.org/
+  used_for: closed-door sleeping and why a closed door slows heat and smoke (rung 4)
+license: CC-BY-4.0

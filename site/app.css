@@ -37,7 +37,6 @@ body.app #app:focus{outline:none}
 .kidcard .avatar,.fieldrow .avatar{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:var(--size-tile-sm);height:var(--size-tile-sm);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--link);font-weight:var(--font-weight-bold);font-size:var(--font-size-xl)}
 .fieldrow .tile,.lhead .tile{margin:0;flex-shrink:0;width:var(--size-tile-sm);height:var(--size-tile-sm)}
 .fieldrow .tile img,.lhead .tile img{width:var(--size-icon-lg);height:var(--size-icon-lg)}
-.famgrp{margin:0 0 var(--space-4)}
 input.search{width:100%;font:inherit;font-size:var(--input-font-size);background:var(--input-bg);color:var(--input-text);border:var(--border-hairline) solid var(--input-border);border-radius:var(--input-radius);padding:var(--space-3) var(--space-4);margin:0 0 var(--space-3)}
 
 /* A ladder for one child: rungs and check rows */
@@ -54,6 +53,9 @@ input.search{width:100%;font:inherit;font-size:var(--input-font-size);background
 .checkrow .facet svg{width:var(--size-icon-sm);height:var(--size-icon-sm)}
 .checkrow .how,.checkrow .gate{display:flex;gap:var(--space-2);align-items:flex-start;margin:var(--space-2) 0 0;font-size:var(--font-size-sm);color:var(--text-muted)}
 .checkrow .gate{background:var(--safety-gate-bg);border:var(--border-hairline) solid var(--safety-gate-border);color:var(--safety-gate-text);border-radius:var(--safety-gate-radius);padding:var(--space-2) var(--space-3)}
+.checkrow .gateask{margin:var(--space-2) 0 0;padding:var(--space-3);border:var(--border-hairline) solid var(--safety-gate-border);border-radius:var(--safety-gate-radius)}
+.checkrow .gateask p{margin:0 0 var(--space-2)}
+.form .gateall{margin:0 0 var(--space-4)}
 .checkrow .how svg,.checkrow .gate svg{width:var(--size-icon-sm);height:var(--size-icon-sm);margin-top:var(--space-0-5)}
 .checkrow .note{margin:var(--space-2) 0 0;padding:var(--space-2) var(--space-3);border-left:var(--border-rail) solid var(--accent-border);color:var(--text-muted);font-size:var(--font-size-sm)}
 .state{display:inline-flex;align-items:center;gap:var(--space-1-5);margin:var(--space-2) 0 0;padding:var(--space-1) var(--space-3);border-radius:var(--radius-pill);font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);border:var(--border-hairline) solid var(--border)}
@@ -96,3 +98,29 @@ dialog h2{display:flex;gap:var(--space-2);align-items:center;margin:0 0 var(--sp
 .progress b{font-size:var(--font-size-xl)}
 .progress span{color:var(--text-muted);font-size:var(--font-size-sm)}
 [data-theme=dark] .fieldrow .tile img,[data-theme=dark] .lhead .tile img{filter:invert(1) hue-rotate(180deg)}
+.fieldrow .badge{display:inline-block;margin-top:var(--space-1);max-width:100%;overflow:hidden;text-overflow:ellipsis;vertical-align:top;padding:var(--space-0-5) var(--space-2);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--link);font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);white-space:nowrap}
+/* Home: each child, each field's progress and next step, requests waiting on a mentor */
+.kid{margin:var(--space-6) 0 0}
+.kidhead{margin:0 0 var(--space-3);font-size:var(--font-size-xl)}
+.kidhead a{display:inline-flex;align-items:center;gap:var(--space-3);color:var(--text);text-decoration:none}
+.kidhead .avatar{display:inline-flex;align-items:center;justify-content:center;width:var(--size-tile-sm);height:var(--size-tile-sm);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--link);font-weight:var(--font-weight-bold)}
+.fieldsum{display:flex;align-items:center;gap:var(--space-3);padding:var(--space-3) var(--space-4)}
+.fieldsum>span:nth-child(2){flex:1;min-width:0}
+.fieldsum b{display:block;font-size:var(--font-size-lg);line-height:var(--font-line-height-snug)}
+.fieldsum small{display:block;color:var(--text-muted);font-size:var(--font-size-xs)}
+.fieldsum small.next{color:var(--text);font-size:var(--font-size-sm);margin-top:var(--space-1)}
+.fieldsum .tile{margin:0;flex-shrink:0;width:var(--size-tile-sm);height:var(--size-tile-sm)}
+.fieldsum .tile img{width:var(--size-icon-lg);height:var(--size-icon-lg)}
+.fieldsum progress,.progress progress{display:block;width:100%;height:var(--space-1-5);margin:var(--space-1-5) 0 0;appearance:none;border:0;border-radius:var(--radius-pill);background:var(--border);overflow:hidden;accent-color:var(--link)}
+.fieldsum progress::-webkit-progress-bar{background:var(--border);border-radius:var(--radius-pill)}
+.fieldsum progress::-webkit-progress-value{background:var(--link);border-radius:var(--radius-pill)}
+.fieldsum progress::-moz-progress-bar{background:var(--link);border-radius:var(--radius-pill)}
+.reqrow{padding:var(--space-3) var(--space-4)}
+.reqrow p{margin:0}
+.reqrow b{display:block;font-size:var(--font-size-lg);color:var(--text)}
+.reqrow small{display:block;color:var(--text-muted);font-size:var(--font-size-xs)}
+.reqrow .acts{margin-top:var(--space-3)}
+.askcta{margin:var(--space-4) 0;padding:var(--space-4);border:var(--border-hairline) solid var(--border);border-radius:var(--card-radius);background:var(--surface)}
+.askcta p{margin:0 0 var(--space-3)}
+.askcta p:last-child{margin:0}
+.askcta .btn svg{width:var(--size-icon-sm);height:var(--size-icon-sm)}
