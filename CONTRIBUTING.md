@@ -58,6 +58,10 @@ Every pull request runs `npm run check`. It checks the file format, that field l
 - **Lazy consensus for small fixes:** a small fix (a typo, a broken link, a wording fix) with no objection after **7 days** may be merged by any Ladder Maintainer.
 - **Disputes** that Ladder Maintainers cannot settle go to the steering group (see [GOVERNANCE.md](GOVERNANCE.md)), whose decision is final.
 
+## Becoming a maintainer
+
+Contributors who work at the top of a field can become its maintainers. The criteria, steps, consent to be listed and duties are in [docs/MAINTAINERS.md](docs/MAINTAINERS.md).
+
 ## Credit
 
 Everyone who helps can be listed by name in the ladder's `contributors_and_reviewers`. The site shows Ladder Maintainers and expert reviewers apart. The homepage counts expert reviewers: each person credited on any ladder with a role that names expert review, once, leaving out Ladder Maintainers and the founder, who appear in the Ladder Maintainers row. The project's own credit for work drafted with AI is not counted. Reviewers who agree can also appear on the homepage by name, with an optional short professional summary and link to their LinkedIn profile: see [community/contributors.yaml](community/contributors.yaml). Nobody is listed there without their consent. On [/reviewers/](https://firstrungs.org/reviewers/) and at the bottom of each ladder page, Ladder Maintainers are listed first, then expert reviewers. Credit goes to the people who submit the forms (reviews, suggested changes, nominations) and are credited on the ladder, never to the account that merges a change. They are ordered by can-dos reviewed, then by lines changed by hand in the repository: a commit counts for its author and for anyone named in a `Co-authored-by:` line, and a commit drafted with an AI assistant or by a bot counts for nobody, whoever merged it. An expert reviewer's credit can carry `can_dos_reviewed`, the number of can-dos they checked on that ladder. Sponsors are credited and labelled, and never control content.
