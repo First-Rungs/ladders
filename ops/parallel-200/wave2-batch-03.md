@@ -28,8 +28,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 16. [x] `logic-puzzles` Logic Puzzles (skill, authored; Sciences & math; counts toward: mathematics) — [#628](https://github.com/First-Rungs/ladders/pull/628), review PASS WITH FIXES
 17. [x] `board-game-strategy` Board Game Strategy (skill, authored; Sciences & math; counts toward: mathematics) — [#654](https://github.com/First-Rungs/ladders/pull/654), review PASS WITH FIXES
 18. [x] `math-competitions` Math Competitions (skill, authored; Sciences & math; counts toward: mathematics) — [#662](https://github.com/First-Rungs/ladders/pull/662), review PASS WITH FIXES
-19. [ ] `chess-tactics` Chess Tactics (skill, authored; Sciences & math; counts toward: chess)
-20. [ ] `science-fair-projects` Science Fair Projects (skill, authored; Sciences & math; counts toward: biology, chemistry, physics; **likely Safety Gate:** chemicals, animals and people in projects follow fair rules)
+19. [x] `chess-tactics` Chess Tactics (skill, authored; Sciences & math; counts toward: chess) — [#681](https://github.com/First-Rungs/ladders/pull/681), review PASS WITH FIXES
+20. [x] `science-fair-projects` Science Fair Projects (skill, authored; Sciences & math; counts toward: biology, chemistry, physics; **likely Safety Gate:** chemicals, animals and people in projects follow fair rules) — [#700](https://github.com/First-Rungs/ladders/pull/700), review PASS WITH FIXES
 
 ## Held for Jordan
 
@@ -48,6 +48,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 - **Safety Gate: Paleontology 35 (digs, field tools, prep lab).** Should a minor use a rock hammer and splitting tools, and clean fossils with hand tools in a prep lab, without the supervising adult beside them, once that adult has watched several sessions and signed off? (a) Approve as written: power tools, acids and solvents stay preparator-only while a minor and never at home; shore sites below cliffs only on a falling tide; abandoned mines never entered. (b) As (a), but all prep-lab work with the preparator beside a minor. (c) As (a), but hammer work always with an adult within arm's reach. Recommend (a), following the Geology 35 pattern; the Independent Review agrees.
 
 - **Safety Gate: Forensic Science 25 (forensic lab and mock scenes).** Should a minor use fingerprint powders, solvents and reagents, and work staged mock scenes in a school lab after a teacher signs off (fuming only in a closed chamber or fume hood the teacher sets up and runs)? Real crime scenes, real evidence and other people's body fluids stay ruled out at every rung, and anyone's prints or samples need their consent. (a) Approve as written. (b) Commercial powders and fuming wait until rung 40. (c) While a minor, the learner uses only their own prints. Recommend (a), following the Chemistry 25 / Biology 35 lab gate; the Independent Review agrees.
+
+- **Safety Gate: Science Fair Projects (rungs 3 and 4).** Should fair projects that need the fair's prior review be gated on this ladder, and how? (A) Gate the two can-dos that carry out the project (science-fair-projects-3-hands-3, -4-hands-1): work starts only after the required approvals (IRB for people; SRC or the institution's committee for vertebrate animals and biological agents; a signed risk assessment for hazardous chemicals, activities or devices) and under the adults the forms name; lab work follows the Chemistry 25 / Biology 35 gate and research with people the Psychology 25 gate. (B) Parent notes only. (C) Household projects only. Recommend (A); the Independent Review agrees.
 
 ## Follow-ups
 
@@ -87,6 +89,10 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - board-game-strategy: ICON-MAP row `board-game-strategy,board-game-strategy`; feeds back-links on mathematics and game-design-basics; consider an American Go Association institutions row; rung 3 heart-1 bundles three things (possible split).
 - math-competitions: ICON-MAP row `math-competitions,mathematics`; feeds back-links on mental-math and mathematics; consider institutions rows for UKMT, IMO and Art of Problem Solving.
 
+- chess-tactics: add `chess-tactics` to chess-play (and possibly chess) `feeds`; ICON-MAP row `chess-tactics,chess`; consider institutions rows for the English Chess Federation and the World Federation for Chess Composition; rung 5 heart-1 bundles three things.
+
+- science-fair-projects: ICON-MAP row `science-fair-projects,science-fair-projects`; add `science-fair-projects` to scientific-investigation `feeds` (and consider kitchen-science); two rung 1–2 can-dos repeat Scientific Investigation (trim at expert review). Ruling: counts_toward [] under the strict rule, same as the partial-mapping ruling held in wave one.
+
 ## Log
 
 - `psychology`: [#401](https://github.com/First-Rungs/ladders/pull/401), PASS WITH FIXES; rung 25 human-participants Safety Gate held; 21 web calls (12 draft, 9 review)
@@ -122,3 +128,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `board-game-strategy`: [#654](https://github.com/First-Rungs/ladders/pull/654), board-game-strategy drafted (6 web calls) and independently reviewed (5); counts_toward [] under the strict rule, partial overlap named in scope; no gate
 - `math-competitions`: [#662](https://github.com/First-Rungs/ladders/pull/662), math-competitions drafted (6 web calls) and independently reviewed (6); counts_toward [] under the strict rule (every Mathematics rung includes curriculum), individually met can-dos named in scope; no gate
+
+- `chess-tactics`: [#681](https://github.com/First-Rungs/ladders/pull/681), chess-tactics drafted (6 web calls) and independently reviewed (6); counts toward Chess 30; no gate
+
+- `science-fair-projects`: [#700](https://github.com/First-Rungs/ladders/pull/700), science-fair-projects drafted (6 web calls) and independently reviewed (6); counts_toward [] under the strict rule; Safety Gate on rungs 3–4 held

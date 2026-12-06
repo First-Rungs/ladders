@@ -35,7 +35,7 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 
 ## Print
 
-- Rung and ladder pages are meant to be printed and used as checklists.
+- Rung and ladder pages are meant to be printed and used as checklists. Each authored ladder also has a mentor guide (`/ladders/<id>/mentor-guide/`): every can-do with its check, ID and Safety Gate on one page, a tick box beside each, and a Print button that appears only when JavaScript runs.
 - Print hides the header, footer, skip link, theme toggle, copy buttons, the helpline and back and next links, opens every expandable section, and keeps each can-do on one page.
 
 ## Messages: banner, notice or pop-up
