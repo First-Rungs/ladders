@@ -1,5 +1,10 @@
 # Operations log (newest first)
 
+## Sat 5 Dec 2026 — Ladder Factory: Machining and CNC 1.0.0, PASS WITH FIXES
+- Queue empty of unclaimed ladders, so took the next catalog priority-2 ladder (machining) as queue item 65. Authored field ladder, rungs 0–100 by tens plus Safety Gates at 25 (drill press, band saw, bench grinder beside a qualified instructor) and 35 (manual lathe and mill); 68 can-dos. 40 first CNC run on a proven program; 50 NIMS Level I; 80 completed machinist apprenticeship; 100 master machinist and CNC programmer (GDTP Senior). Senior rungs reframed toward judging CAM, probing, AI-suggested programs and unattended runs. Icon `icons/machining.svg` (existing). field-interests row RCI; three career titles added.
+- Independent Review (docs/reviews/machining.md): PASS WITH FIXES ("hand-cranked drill" at 20; home-use claim corrected in dossier and FOR-JORDAN). Follow-ups: SME CMfgT at 90 is too high (entry-level cert); Tool and Die mapping vs machinist hours; GDTP Technologist listed at 80 but crosswalked at 70; 100 heart-1 mentor check; icon reads as hardware. Safety Gate (rungs 25, 35) added to FOR-JORDAN.
+- Web use: drafting 7 searches + 12 fetches (3 refused), review 2 fetches; plus curl link checks (no dead links; dol.gov, mass.gov, youthrules.gov, skillsusa.org block scripts).
+
 ## Sun 6 Dec 2026 — Site & Repo: automation exposure and work styles on career cards (branch site/automation-line)
 - Career cards now show "AI and robots: higher/some/lower exposure" (Jordan's ruling, 6 Dec 2026; wording from the automation exposure thread); "People who do well" was already on main. The Job Zone 1 to 2 note was shortened to fit one line (catalog/career-data.csv rebuilt). The source line is measured first so cards never run into it.
 
