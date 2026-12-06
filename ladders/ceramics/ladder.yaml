@@ -44,6 +44,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-1012.00, 51-9195.05, 27-1013.00, 25-1121.00, 27-1021.00, 17-2131.00]
+workforce_entry:
+  rung: 70
+  roles: ["pottery studio assistant", "apprentice potter"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is where the learner can work as a studio assistant or apprentice, mixing clay, maintaining wheels and kilns and making consistent production ware. Developing clays, glazes and a resolved body of work is rung 80."
 scope: >
   Ceramics and pottery as studio craft and art: hand-building (pinch, coil and
   slab), wheel throwing and trimming, clay bodies, drying and reclaiming,

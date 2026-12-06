@@ -44,6 +44,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [13-2011.00, 43-3031.00, 13-2082.00, 11-3031.01, 13-2061.00, 13-2041.00]
+workforce_entry:
+  rung: 70
+  roles: ["staff accountant", "junior accountant"]
+  basis:
+    method: rung-text
+    note: "Rung 70 marks the end of a bachelor's degree in accounting and supervised work in an internship or first role, such as audit testing or a month-end close, so a typical first professional hire starts here. Passing the CPA Exam and carrying one's own area of work under review is rung 80."
 scope: >
   Recording transactions, the accounting equation and double entry, the
   accounting cycle and financial statements, managerial and cost accounting,

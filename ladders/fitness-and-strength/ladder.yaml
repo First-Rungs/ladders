@@ -46,6 +46,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [39-9031.00, 29-9091.00, 29-1128.00, 29-1123.00, 27-2022.00, 31-2021.00]
+workforce_entry:
+  rung: 60
+  roles: ["personal trainer", "group fitness instructor"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is the level of a certified personal trainer or group fitness instructor, the entry-level fitness professional. Coaching athletes with degree-level knowledge is rung 70."
 scope: >
   General fitness and strength and conditioning: active play, warm-ups and
   cool-downs, the movement patterns, endurance, flexibility, bodyweight and

@@ -43,6 +43,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [39-7012.00, 39-9032.00, 33-9092.00, 19-1031.03, 33-3031.00, 27-2022.00]
+workforce_entry:
+  rung: 60
+  roles: ["assistant guide", "assistant outdoor instructor"]
+  basis:
+    method: rung-text
+    note: "Rung 60, Works as an assistant guide or instructor, is the first rung that names a guiding role: working multi-day trips under a lead guide or instructor. Leading trips as the person in charge is rung 70."
 scope: >
   The work of leading trips for others in any outdoor discipline: participant
   and client care, group facilitation and debriefing, youth protection and

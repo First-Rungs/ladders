@@ -45,6 +45,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [19-1029.01, 15-2099.01, 19-1042.00, 15-2051.00, 15-2041.00, 19-1029.03]
+workforce_entry:
+  rung: 80
+  roles: ["bioinformatics technician", "bioinformatics analyst"]
+  basis:
+    method: rung-text
+    note: "Rung 80 is the level of a strong bachelor's graduate, ready for entry work as a bioinformatics technician or analyst. Rung 70 is contributing to research analysis as an undergraduate or student researcher."
 scope: >
   Sequence and structure analysis, public biological databases, sequencing
   data workflows (read quality, mapping, variant calling, gene expression),

@@ -38,6 +38,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [33-9092.00, 39-7012.00, 39-9032.00, 27-2022.00, 27-2021.00, 19-1031.03]
+workforce_entry:
+  rung: 60
+  roles: ["paddling instructor", "kayak instructor"]
+  basis:
+    method: rung-text
+    note: "Rung 60, Teaches beginners and leads sheltered-water trips, is where the learner holds an entry instructor certificate, which is what outfitters and programs ask of a new paid instructor. Instructing on moving and open water is rung 70."
 scope: >
   Canoeing, kayaking, rowing and whitewater paddling, from first lessons to
   instructor training and trip leadership. Rungs 0 to 35 are where most learners

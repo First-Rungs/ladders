@@ -45,6 +45,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-2012.00, 27-4031.00, 27-4032.00, 27-1014.00, 27-4014.00, 27-3043.00]
+workforce_entry:
+  rung: 70
+  roles: ["production assistant", "camera assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is working on other people's sets and holding one department role well under a department head, which is the work of a first crew job. Leading a crew on a polished short is rung 80."
 scope: >
   Fiction and documentary filmmaking across five strands: story and writing,
   camera and light, sound, editing, and directing and leading a crew, plus the
