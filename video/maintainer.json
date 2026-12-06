@@ -1,0 +1,83 @@
+{
+  "title": "Become a maintainer: an orientation for contributors",
+  "voice": "af_heart",
+  "page": "maintainer.html",
+  "poster": "path",
+  "scenes": [
+    {
+      "id": "thanks",
+      "lines": [
+        "You have reviewed a First Rungs ladder. Thank you.",
+        "If you practice your field at master's level, there is one more step you can take."
+      ]
+    },
+    {
+      "id": "maintained",
+      "lines": [
+        "A ladder is Expert reviewed once named experts have reviewed it, rung by rung.",
+        "It is Expert maintained once named experts look after it and keep it current as the field changes."
+      ]
+    },
+    {
+      "id": "duties",
+      "lines": [
+        "Maintainers approve changes to the ladders of one field.",
+        "They keep its Safety Gates in place, and check every rung, link and credential once a year.",
+        "They welcome new contributors.",
+        "Each field has two or three maintainers, who are peers."
+      ]
+    },
+    {
+      "id": "worth",
+      "lines": [
+        "Maintaining a field ladder and its skill ladders can take as little as five minutes a month.",
+        "It makes a real difference to young people and their parents.",
+        "They need to know that experts in the field stand behind the ladder.",
+        "It is also public, credited work on an open standard, which can show leadership in your field."
+      ]
+    },
+    {
+      "id": "who",
+      "lines": [
+        {
+          "text": "A maintainer works, or has worked, at the top of the ladder: rung 80 or above.",
+          "say": "A maintainer works, or has worked, at the top of the ladder: rung eighty or above."
+        },
+        "They have reviewed a ladder in the field, and accept the code of conduct and the open license.",
+        "They declare any interest that could bias a decision."
+      ]
+    },
+    {
+      "id": "path",
+      "lines": [
+        "First, nominate yourself.",
+        "The field's maintainers, or the steering group, check your public professional record.",
+        "A full review of the ladder serves as your trial review.",
+        "The field's maintainers then vote, or the steering group decides where a field has none.",
+        "A person, never an automated process, sends the invitation.",
+        "Maintainers are named on their field ladder's page and cannot be anonymous, so you agree to this in writing before you are listed."
+      ]
+    },
+    {
+      "id": "never",
+      "lines": [
+        "Maintainers never use the role to sell their services.",
+        "They never collect data about learners, and never arrange mentoring through First Rungs."
+      ]
+    },
+    {
+      "id": "cta",
+      "lines": [
+        "If you want to keep your field's ladder accurate and safe, nominate yourself.",
+        {
+          "text": "Go to firstrungs.org/nominate.",
+          "say": "Go to first rungs dot org, slash nominate."
+        },
+        "Thank you for helping young people see what mastery takes."
+      ]
+    }
+  ],
+  "pronounce": {
+    "can-dos": "can-do's"
+  }
+}
