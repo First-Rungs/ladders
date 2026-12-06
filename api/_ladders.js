@@ -198,6 +198,7 @@ export const LADDER_IDS = new Set([
   'farm-mechanics',
   'fashion-design',
   'fashion-sketching',
+  'fermentation-and-brewing',
   'fiber-arts',
   'fielding',
   'figure-skating',
