@@ -3,6 +3,9 @@
 ## Sun 6 Dec 2026 — Skills wave: Rhythmic Gymnastics 1.0.0 draft (branch skills-wave/rhythmic-gymnastics)
 - Four-rung authored skill ladder, counts toward Gymnastics 5 (the reference ladder maps no rhythmic levels yet); no Safety Gate (notes only). Dossier docs/dossiers/rhythmic-gymnastics.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
 
+## Sun 6 Dec 2026 — Parallel 03 (wave three): Soil Science 1.0.0 draft (branch parallel-03/soil-science)
+- Field ladder, 14 rungs, 52 can-dos, first job at 50 (soil or agricultural technician), APSS route at 70, CCA at 80, master's practice at 100. Gates held for Jordan at 25, 40 and 50. needs review: no reviewer subagent in this run. Web: about 50 URL checks.
+
 ## Sun 6 Dec 2026 — Parallel 03 (wave three): Health Informatics 1.0.0 draft (branch parallel-03/health-informatics)
 - Field ladder, 14 rungs, 52 can-dos, first job at 50 (medical records specialist, medical coder), RHIT/RHIA/CCS at 70, master's practice at 100. One gate held for Jordan (rung 50, real patient records). needs review: no reviewer subagent in this run. Web: about 65 URL checks, 2 page reads.
 
