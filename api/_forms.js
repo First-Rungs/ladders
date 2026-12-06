@@ -93,7 +93,7 @@ export const FORMS = {
   },
   app: {
     path: 'app',
-    page: 'apps',
+    page: 'apps/submit',
     title: 'Submit your app for review',
     lede: 'Built an app on the ladder feed, learner records or Mentor Checks? Submit it, and First Rungs leadership reviews it against the criteria above before it is listed.',
     issueTitle: (d) => `[App] ${d.app_name}`,

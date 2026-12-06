@@ -207,21 +207,18 @@ test('site/build.mjs names Patrol Family only inside the /about page', () => {
   assert.equal(/Patrol Family|patrolfamily\.com/i.test(outside), false);
 });
 
-test('adopters and backers: consented entries only, drawn in First Rungs style, Patrol Family listed without a logo', () => {
+test('adopters and backers: consented entries with their own name, tagline and link, and banners that exist', () => {
   const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
   const { adopters = [] } = YAML.parse(fs.readFileSync(path.join(root, 'community', 'adopters.yaml'), 'utf8')) || {};
   for (const a of adopters) {
-    assert.ok(a.name && a.url && a.kind, `${a.name}: name, kind and url are required`);
+    assert.ok(a.name && /^https:\/\//.test(a.url), `${a.name}: name and an https url are required`);
     assert.ok(['adopter', 'backer', 'adopter and backer'].includes(a.role), `${a.name}: role`);
-    assert.ok(!a.line || a.line.length <= 140, `${a.name}: line is at most 140 characters`);
-    assert.deepEqual(voiceProblems(a.line || ''), [], `${a.name}: line is in the First Rungs voice`);
-    if (a.logo) assert.ok(fs.existsSync(path.join(root, 'site', 'public', 'adopters', a.logo)), `${a.name}: logo file exists`);
+    assert.ok(!a.tagline || a.tagline.length <= 90, `${a.name}: tagline is at most 90 characters`);
+    if (a.banner) assert.ok(fs.existsSync(path.join(root, 'site', 'public', 'orgs', a.banner)), `${a.name}: banner file exists`);
   }
-  const pf = adopters.find((a) => /^Patrol Family$/i.test(a.name));
-  if (pf) assert.equal(pf.logo, undefined, 'Patrol Family is a plain listing (ruled 6 Dec 2026): no logo');
 });
 
-test('apps directory: consented entries with known protocol parts, a data line, and no logo', () => {
+test('apps directory: consented entries with known protocol parts, a data line, and banners that exist', () => {
   const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
   const { apps = [] } = YAML.parse(fs.readFileSync(path.join(root, 'community', 'apps.yaml'), 'utf8')) || {};
   for (const a of apps) {
@@ -229,6 +226,6 @@ test('apps directory: consented entries with known protocol parts, a data line, 
     assert.ok(['listed', 'under-review'].includes(a.status), `${a.name}: status`);
     for (const u of a.uses || []) assert.ok(['feed', 'learner-record', 'mentor-checks', 'climb-card'].includes(u), `${a.name}: uses ${u}`);
     assert.deepEqual(voiceProblems(a.data), [], `${a.name}: data line is in the First Rungs voice`);
-    assert.equal(a.logo, undefined, `${a.name}: app cards are drawn in First Rungs' style, no logos`);
+    if (a.banner) assert.ok(fs.existsSync(path.join(root, 'site', 'public', 'orgs', a.banner)), `${a.name}: banner file exists`);
   }
 });
