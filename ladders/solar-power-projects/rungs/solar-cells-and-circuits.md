@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: solar-power-projects-2-hands-2
     why: "The multimeter measures the solar cell and battery circuits only; its probes never go near a wall outlet (the Electrical Engineering rung 15 pattern)."
+    tier: note
   - can_do: solar-power-projects-2-hands-1
     why: "Circuits use small solar cells, or common alkaline cells for indoor tests; never lithium packs, button cells or anything that plugs into the wall. If a wire or cell gets warm, the learner unhooks it at once."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

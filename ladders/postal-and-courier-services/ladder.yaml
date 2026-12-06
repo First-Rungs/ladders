@@ -20,6 +20,16 @@ why_it_matters: >
   Sorting machines and routing software now do much of the planning, so what
   counts is reliability, care with other people's things, safe driving and
   judgement on the route and in running a unit fairly.
+workforce_entry:
+  rung: 50
+  roles: ["package handler", "mail processing clerk"]
+  basis:
+    method: job-data
+    note: "Rung 50 is where the learner can work accurately as a clerk or package handler, scanning and sorting parcels; the Postal Service hires for this work without a formal credential, after a written exam and a short period of training on the job. Delivering a full route as a carrier or courier is rung 60."
+    sources:
+      - title: "Postal Service Workers: How to Become a Postal Service Worker"
+        publisher: "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+        url: https://www.bls.gov/ooh/office-and-administrative-support/postal-service-workers.htm#tab-4
 scope: >
   Postal and courier work: mail and parcels, addresses and postal codes,
   privacy of mail, maps and routes, sorting, packing and labelling, shipping

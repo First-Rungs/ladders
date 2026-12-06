@@ -39,8 +39,10 @@ next:
 safety:
 - can_do: parkour-4-hands-1
   why: The wall run-up is a Safety Gate. It is learned only on a gym wall built for it, with mats at the base, under a qualified coach who teaches the progression and decides readiness; the learner climbs or steps down and never jumps down from the top. Never on a building, fence or outdoor wall.
+  tier: gate
 - can_do: parkour-4-head-1
   why: Outdoor practice is a Safety Gate. It is only for skills the coach has cleared, at ground level, with a parent or coach present, on public ground where the place's rules allow it or with the owner's permission, and away from traffic and water. Rooftops, ledges, scaffolding and closed or private property are never allowed.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

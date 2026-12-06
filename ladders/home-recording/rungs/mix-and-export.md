@@ -33,6 +33,7 @@ next: [{ladder: audio-production, rung: 35}]
 safety:
   - can_do: home-recording-5-hands-1
     why: "Mains-powered gear can shock or start a fire. An adult checks cords, plugs, power adapters and power strips before use; the learner keeps drinks away from gear, never opens equipment, never uses a damaged cable or plug, and never chains power strips together. Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (NIDCD Noisy Planet and NIOSH safe listening guidance). Monitor speakers stay at a moderate level, and the learner checks the mix at low volume as well as high. Before the finished piece is shared, everyone heard in it agrees, and while the learner is a minor a parent or guardian approves where it is posted."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

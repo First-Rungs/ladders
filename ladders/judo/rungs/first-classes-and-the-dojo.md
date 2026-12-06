@@ -35,8 +35,10 @@ next:
 safety:
   - can_do: judo-1-hands-2
     why: "Classes are run by a qualified judo instructor. A parent or guardian signs the club's forms, tells the instructor about any health condition and stays in the building or nearby for the first classes. Rolls happen only on judo mats when the instructor leads them."
+    tier: gate
   - can_do: judo-1-hands-1
     why: "Grappling on shared mats can spread skin infections. The learner keeps skin, nails and judogi clean, washes the judogi after every session, and stays off the mat with any rash or open sore until an adult or doctor says it is safe."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

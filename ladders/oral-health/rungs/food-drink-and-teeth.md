@@ -26,9 +26,7 @@ prerequisites:
 next:
   - ladder: oral-health
     rung: ready-for-a-dental-visit
-safety:
-  - can_do: oral-health-2-hands-1
-    why: "The record is about teeth, not weight or body shape. It is kept only by the learner and their family, records no weighing or calories, and is not shared to compare anyone."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: article

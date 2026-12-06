@@ -37,10 +37,10 @@ next:
 safety:
   - can_do: composting-3-hands-1
     why: Sturdy closed shoes and gloves go on to turn a pile; the fork is carried tines down and laid flat or hung up after. Dry, dusty or mouldy compost is wetted before turning, and the learner keeps their face back from it; a learner with asthma, allergies or a weakened immune system asks a parent or doctor first and may wear a dust mask or leave turning to others. Hands are washed after.
-  - can_do: composting-3-head-3
-    why: The learner never touches droppings, nests or dead animals and never reaches into a burrow; they tell an adult, who cleans up with gloves and decides whether the bin needs a closed lid or a wire floor. A wasp or bee nest is left alone and reported. A learner with a known sting allergy carries their prescribed medicine and works with an adult nearby.
+    tier: note
   - can_do: composting-3-heart-1
     why: Turning is heavy work. In hot weather it is done early or late in the day with water and rests, following the CDC's advice on heat for people who work outdoors.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

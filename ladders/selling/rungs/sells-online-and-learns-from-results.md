@@ -29,8 +29,7 @@ next: [{ladder: entrepreneurship, rung: 20}]
 safety:
   - can_do: selling-5-hands-1
     why: 'Online selling: a parent or guardian holds any marketplace, payment or messaging account and approves each listing and message; the listing shows no name, address, school or photo of the learner. Buyers are met only in a public place, such as a police station''s exchange spot, with a parent or guardian present, never at home and never alone. The learner never ships an item before a parent confirms the payment has arrived, never refunds a claimed overpayment, and never reads a verification code to a buyer: these are common scams against online sellers.'
-  - can_do: selling-5-head-2
-    why: A parent or guardian approves any AI tool used for listings or sales copy, and the learner enters no personal or family details into it.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

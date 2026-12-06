@@ -30,9 +30,7 @@ can_dos:
     mentor_check: "Ask the teacher how they behave in class across several weeks, and ask the learner what they do if something hurts."
 prerequisites: [{ladder: hip-hop-dance, rung: groove-and-bounce}]
 next: [{ladder: hip-hop-dance, rung: foundations-and-their-creators}]
-safety:
-  - can_do: hip-hop-dance-2-hands-2
-    why: "Hops and jumps belong on a floor with some give (a sprung or floating dance floor, or wood), not on concrete or tile over concrete. Classes are run by a trained teacher."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: program

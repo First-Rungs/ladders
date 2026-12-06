@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: engineering-design-process-2-hands-2
     why: Online searches and AI tools are used within each service's own sign-up rules, on an account a parent has set up with privacy controls; the learner shares no personal details. An idea found online is never built if it uses flames, mains power, chemicals or tools beyond Mechanical Engineering rung 20 without the qualified adult those require.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

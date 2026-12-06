@@ -31,14 +31,12 @@ next:
 - ladder: herping
   rung: surveys-and-safe-searching
 safety:
-- can_do: herping-2-head-1
-  why: Snakes are identified from photos, guides and a safe distance, never by getting close. The learner never handles a venomous snake, alive or dead, and never handles any snake at this rung.
-- can_do: herping-2-head-2
-  why: This is knowledge for an emergency, not treatment. After a bite from a snake that may be venomous, an adult calls emergency services straight away; the learner does not try to catch, kill or photograph the snake up close.
 - can_do: herping-2-hands-1
   why: Listening at a wetland in the evening is done with an adult, on public or permitted land, away from traffic, wearing light or reflective clothing and carrying a light, with an adult within reach near water.
+  tier: note
 - can_do: herping-2-hands-2
   why: Any app account is set up by a parent within the service's own rules, and saved observations do not show the learner's home location.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

@@ -29,8 +29,10 @@ next: [{ladder: starting-a-small-business, rung: decides-what-comes-next}]
 safety:
   - can_do: starting-a-small-business-4-hands-2
     why: 'Working for customers: a parent knows where, for whom and when, and agrees to each new customer before the first job; work at someone''s home needs that agreement every time. Jobs with tools, machines, animals or cooking follow that activity''s own ladder and an adult''s okay.'
+    tier: gate
   - can_do: starting-a-small-business-4-hands-3
     why: 'Online selling and payments: a parent or guardian holds any marketplace, payment app or bank account the business uses and signs any agreement or contract, since a minor often cannot be held to one; the learner never meets an online buyer alone and meets only in a public place with an adult.'
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

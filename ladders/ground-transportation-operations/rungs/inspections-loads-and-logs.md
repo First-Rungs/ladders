@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: ground-transportation-operations-3-hands-1
     why: "The learner observes only. The vehicle is parked on level ground with the engine off, the parking brake set, the wheels chocked and the key held by the adult; forks are fully lowered. The learner never goes under a vehicle, between a tractor and trailer, onto a load or near a running engine, and any check that needs the engine running or the brakes applied is shown by the licensed driver or instructor, not done by the learner. A school, depot or company rule that keeps visitors further back wins."
+    tier: note
   - can_do: ground-transportation-operations-3-hands-3
     why: "Manual hand trucks and carts only, with a load the learner can see over and control, under an adult's eye at first. Powered pallet jacks, forklifts and other powered handling equipment are not part of this rung; federal youth-labor rules close forklifts and other power-driven hoisting to minors at work with no student or apprentice exception."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

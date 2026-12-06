@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: trampoline-1-hands-1
   why: Jumping onto or off a trampoline and landing on the frame or the floor are common causes of injury; the coach shows the safe way on and off.
+  tier: gate
 - can_do: trampoline-1-hands-2
   why: Bouncing is learned in a class led by a qualified coach or trained instructor, one person on the bed at a time, with control before height; never on a home or backyard trampoline.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

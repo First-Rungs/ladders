@@ -35,10 +35,13 @@ next:
 safety:
   - can_do: pet-care-1-hands-1
     why: "An adult is beside the learner whenever they touch an animal. The learner never approaches a dog that is tied up, behind a fence, in a car or without its owner, and never touches a stray, a wild animal (even a baby one) or a bat, because these can bite and may carry rabies. Young children do not touch reptiles, amphibians or anything inside their habitats, because public health advice warns of Salmonella; an adult decides when the learner is ready."
+    tier: gate
   - can_do: pet-care-1-hands-3
     why: "Practised only as a drill with an adult, never by going toward a loose dog. The learner tells an adult about any loose dog."
+    tier: gate
   - can_do: pet-care-1-heart-1
     why: "A bite or scratch that breaks the skin is washed at once with soap and running water and told to an adult, even if the animal looks healthy. The adult decides whether medical care is needed and whether the bite must be reported."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

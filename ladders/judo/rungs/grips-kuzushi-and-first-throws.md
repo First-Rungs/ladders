@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: judo-3-hands-2
     why: "Throws are learned only from a qualified instructor, on judo mats, with a cooperative partner of similar size, and only once both partners can breakfall. Tori keeps hold of uke's sleeve and never dives head first or lands on uke. First throws are ones the instructor picks as safe for beginners; throws that drop straight to the knees, sacrifice throws (where tori falls first), reverse or double-sleeve throws, and grips or throws with an arm around the neck wait until the instructor and the youth rules of the club or event allow them, because they can drive uke onto the head or neck."
+    tier: gate
   - can_do: judo-3-hands-3
     why: "The learner is thrown only after the instructor has seen safe breakfalls from standing. Any fall that hurts the head or neck ends practice and is told to a parent."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

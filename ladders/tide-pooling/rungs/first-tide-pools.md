@@ -27,10 +27,13 @@ next:
 safety:
 - can_do: tide-pooling-1-hands-1
   why: Shore visits happen with an adult present, in sturdy closed-toe shoes with good grip that can get wet, never flip-flops or bare feet. The learner never turns their back on the sea, watches for sneaker waves and an incoming tide that can cut off a path, stays off wet, weedy rock edges, moves slowly and does not jump from rock to rock. No rung asks the learner to go into the water.
+  tier: gate
 - can_do: tide-pooling-1-heart-1
   why: Jellyfish, some anemones and other stinging or spiny animals are looked at, not touched; hands are washed after a visit. Barnacles and mussel shells are sharp, so hands and knees stay off them.
+  tier: note
 - can_do: tide-pooling-1-heart-2
   why: Seals, sea lions and sea turtles are protected by federal law and can bite; a stranded or resting animal is left alone and reported by an adult to the number on the park's or NOAA Fisheries' signs.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

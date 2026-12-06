@@ -32,11 +32,7 @@ prerequisites: []
 next:
   - ladder: jump-rope
     rung: counting-and-pacing
-safety:
-  - can_do: jump-rope-1-hands-2
-    why: "Jumping is learned with a PE teacher, coach or parent or caregiver nearby. Hard concrete, gravel, wet or uneven ground and bare feet or loose sandals raise the risk of slips and sore shins; a gym floor, mat, wood or packed dirt is kinder. Ropes are never put around anyone's neck, are not used to tie or pull anyone, and are put away after use where babies and toddlers cannot reach them."
-  - can_do: jump-rope-1-heart-1
-    why: "Sharp pain, pain in a shin, ankle, knee or foot, or pain that does not ease with rest means stop and tell an adult; if it comes back, a parent or caregiver takes the learner to their doctor. Anyone with a health condition (for example asthma, a heart condition, diabetes or a seizure disorder) or a recent injury asks a health professional which activities fit, and keeps any needed medicine, such as an inhaler, close by."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: article

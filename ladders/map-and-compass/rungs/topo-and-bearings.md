@@ -39,6 +39,7 @@ next:
 safety:
 - can_do: map-and-compass-3-hands-3
   why: Orange courses leave the trails, so the learner runs them with a buddy or with an adult on the course, inside the event's boundaries, carries a whistle and checks in at the finish by the time limit. Stop and stay put if lost.
+  tier: gate
 credentials:
 - credential: First Class rank (navigation requirements)
   issuer: Scouting America

@@ -37,6 +37,7 @@ next:
 safety:
 - can_do: ice-skating-2-hands-3
   why: Backward skating is first practised in a lesson or a quiet corner of the rink, with an adult or instructor nearby, because the skater cannot see where they are going. Helmet on.
+  tier: gate
 credentials:
 - credential: Learn to Skate USA Basic 1 and Basic 2
   issuer: Learn to Skate USA

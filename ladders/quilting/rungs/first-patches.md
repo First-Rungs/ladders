@@ -35,6 +35,7 @@ next:
 safety:
 - can_do: quilting-1-hands-2
   why: Pins and sharp needles live in a pincushion or needle book, never in the mouth, and are counted back in. Pressing with a hot iron follows the iron rule of the Sewing Basics Machine Basics gate (a parent or mentor watches hot-iron use before the learner presses alone, the iron is stood on its heel and unplugged by the plug); until then an adult presses or finger-pressing is used.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

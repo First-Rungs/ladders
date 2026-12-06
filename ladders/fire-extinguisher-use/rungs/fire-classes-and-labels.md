@@ -31,8 +31,7 @@ next:
 safety:
 - can_do: fire-extinguisher-use-1-hands-2
   why: Shown at a cold stove with an unlit pan; nothing is set alight (Culinary Arts 15 pattern). Real cooking follows the Culinary Arts gates.
-- can_do: fire-extinguisher-use-1-heart-1
-  why: Labels are read where the extinguisher hangs or from photos; the learner does not unhook, carry or discharge an extinguisher at this rung.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

@@ -34,11 +34,7 @@ prerequisites:
 next:
 - ladder: cosplay
   rung: alter-and-sew
-safety:
-- can_do: cosplay-2-head-2
-  why: Thrift-shop and online buying is done with a parent, who holds the money or card; second-hand garments are washed before they are worn or worked on.
-- can_do: cosplay-2-heart-1
-  why: 'Not legal advice. Wearing a personal costume of a character is common practice, but the character, its name and logos belong to its creators, and selling copies of them can infringe their rights. First Rungs asks the learner not to sell fan costumes, props or prints while on this ladder; a family with a question about copyright or trademarks reads the U.S. Copyright Office pages or asks a lawyer.'
+safety: []
 credentials: []
 ways_to_learn:
 - kind: program

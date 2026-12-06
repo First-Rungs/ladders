@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: outdoor-cooking-2-hands-1
   why: 'Safety Gate. Camp stoves and fuel cause burns, fires and carbon monoxide poisoning. A qualified adult stands beside the learner at the stove until a mentor has watched them set up, light, cook and shut down safely several times; after sign-off an adult is still in camp. Until signed off, an adult connects propane cylinders and canisters and fills, pumps and primes liquid-fuel stoves. Stoves are used only where and when the local fire rules of the day allow them, outdoors and never in or near a tent, vestibule, camper or car.'
+  tier: gate
 - can_do: outdoor-cooking-2-hands-2
   why: Boiling water and hot pans scald. Keep the stove low and stable, and know first aid for a small burn (cool running water) and when it needs an adult or a doctor, as at Culinary Arts rung 15.
+  tier: gate
 - can_do: outdoor-cooking-2-hands-3
   why: Dishwater is hot and holds food scraps that draw animals. Let it cool before handling, and dispose of it well away from lakes and streams, as the site's rules say.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

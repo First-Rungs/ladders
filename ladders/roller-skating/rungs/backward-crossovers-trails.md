@@ -37,10 +37,10 @@ next:
 safety:
   - can_do: roller-skating-3-hands-3
     why: Gentle slopes only, on car-free paths, with no road or crossing at the bottom and an adult watching. The American Academy of Pediatrics advises adding speed only as technique improves.
-  - can_do: roller-skating-3-head-2
-    why: Trail skating is by daylight, with an adult, on paths where skating is allowed.
+    tier: gate
   - can_do: roller-skating-3-hands-1
     why: Backward skating and fast stops are first learned in a lesson or on an uncrowded part of the floor, away from other skaters and walls, helmet on.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program
