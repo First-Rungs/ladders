@@ -13,7 +13,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 1. [x] `soccer` Soccer (field, authored; Athletics; parent of: soccer-skills, goalkeeping, sports-officiating; **likely Safety Gate:** heading the ball (age limits set by US Soccer)) · PR #438 · review: PASS WITH FIXES
 2. [x] `soccer-skills` Soccer Ball Skills (skill, authored; Athletics; counts toward: soccer (this batch)) · PR #466 · review: PASS WITH FIXES
 3. [x] `goalkeeping` Goalkeeping (skill, authored; Athletics; counts toward: soccer (this batch); **likely Safety Gate:** diving, collisions) · PR #486 · review: PASS WITH FIXES
-4. [ ] `basketball` Basketball (field, authored; Athletics; parent of: basketball-shooting, ball-handling, sports-officiating)
+4. [~] `basketball` Basketball (field, authored; Athletics; parent of: basketball-shooting, ball-handling, sports-officiating)
 5. [ ] `basketball-shooting` Basketball Shooting (skill, authored; Athletics; counts toward: basketball (this batch))
 6. [ ] `ball-handling` Dribbling and Ball Handling (skill, authored; Athletics; counts toward: basketball (this batch))
 7. [ ] `baseball-and-softball` Baseball and Softball (field, authored; Athletics; parent of: hitting, pitching, fielding, throwing-and-catching; **likely Safety Gate:** pitch counts and rest (Pitch Smart), batting helmets)
@@ -46,9 +46,11 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `soccer-skills`: ICON-MAP row `soccer-skills,soccer` (shares the Soccer icon); `feeds` back-link on soccer (already listed above).
 - `soccer`: needs a row in `catalog/field-interests.csv` (the site build warns that soccer has no interest profile and leaves it out of the questionnaire matches).
 - `goalkeeping`: ICON-MAP row `goalkeeping,goalkeeping` (own icon: goal frame and glove); `feeds` back-link on soccer (already listed above); `builds_on: soccer-skills` is set within the ladder.
+- `basketball`: ICON-MAP row `basketball,basketball` (own icon: ball with seams); add `basketball-shooting`, `ball-handling` and `sports-officiating` to `feeds` on basketball once they merge; a row in `catalog/field-interests.csv` (the site build warns basketball has no interest profile); institutions.csv rows for USA Basketball, NFHS, FIBA, the Korey Stringer Institute and CDC (HEADS UP) if missing; confirm the USA Basketball Coach License requirements and minimum age (the usab.com pages did not render them); a `catalog/field-traits.csv` row so `who_masters` can move from `authored` to `onet-careers` if wanted.
 
 ## Log
 
 - soccer · PR #438 · PASS WITH FIXES · 13 web fetches (plus 8 searches)
 - soccer-skills · PR #466 · PASS WITH FIXES · 6 web fetches (plus 4 searches)
 - goalkeeping · PR #486 · PASS WITH FIXES · 4 web fetches (plus 3 searches)
+- basketball · PR #TBD · review pending · 12 web fetches (plus 6 searches and 1 redirect)

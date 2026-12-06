@@ -1,0 +1,160 @@
+id: basketball
+name: Basketball
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: basketball
+summary: >
+  Playing, coaching and officiating basketball: from a first session in
+  court shoes bouncing a ball at a lowered hoop, through small-sided games,
+  full-court play under the league's rules, team offense and defense and a
+  season with a school or club team, to playing a key role in a top
+  professional league or on a senior national team and helping develop the
+  next generation.
+why_it_matters: >
+  Basketball is one of the sports young people play most, at school, in
+  clubs and on neighborhood courts, and it teaches them to share the ball,
+  read a game quickly and respect officials and opponents. Reading a game
+  in the moment, officiating it fairly and coaching young players stay
+  human work that no machine does for them.
+who_masters:
+  summary: >
+    People who master basketball tend to keep working on the same weakness
+    long after it stops being fun, to make the team's play better rather
+    than chase their own numbers, and to stay calm at the free-throw line
+    or after a bad call. They usually seek out coaching and film review and
+    change what they do because of it. The rungs build each of these habits
+    from the first session onward.
+  habits:
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: The learner returns to a weak hand, a broken shot or a lost matchup with one change at a time, from the weaker-hand layup at 20 to the written off-season plan at 35.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: The learner passes to a teammate who has not scored at 10, spaces the floor and cuts at 15, screens and helps on defense at 20 and 25, and plays a role the coach changes at 30.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: The learner practises a free-throw routine at 15, handles full-court pressure at 25 and carries out the coach's plan in the last minutes of close games at 40.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: The learner accepts calls and trips to the bench without arguing at 20, treats young officials with respect at 30, and models it for young players at 100.
+    - habit: Learning from others
+      work_style: 1.D.2.a
+      how_it_grows: The learner reports knocks and pain honestly at 15 and 25, and turns film and coaching feedback into changes from 40 onward.
+  basis: {method: authored}
+scope: >
+  Basketball as played in recreational, school, club, college, professional
+  and national-team basketball, five-on-five and 3x3, with the coaching and
+  officiating paths beside it. Rungs 0 to 30 carry most of the detail,
+  because most learners climb there. Their can-dos fall into five strands:
+  ball handling, shooting and finishing, rules and game sense, team play and
+  defense, and conduct and care. The ball-handling strand (0 hands-1, 5
+  hands-1, 10 hands-1, 15 hands-1, 20 hands-1) and the shooting strand (0
+  hands-2, 5 hands-2, 10 hands-2, 15 hands-2, 20 hands-2) are written so
+  that a shooting skill ladder and a dribbling and ball-handling skill
+  ladder can each count toward rungs 10 to 20. The youth pathway is used as
+  labels only: recreational and school programs and free clinics (Jr. NBA
+  among them) around rungs 0 to 15, where the NBA and USA Basketball Youth
+  Basketball Guidelines set player groups, rest and playing standards;
+  middle school, competitive club and travel play at 20 to 30; high school
+  basketball under the state association and NFHS rules at 30 to 50,
+  with national club circuits and USA Basketball youth events near 50;
+  college basketball (NCAA, NAIA, junior college) at 60 to 70; professional
+  basketball in developmental, overseas and top leagues at 70 to 90; a key
+  role in a top league or the senior national team at FIBA five-on-five or
+  3x3 events at 100. The NFHS rules, college rules and FIBA rules are
+  pointed to, never copied or restated as fact; the learner finds the
+  current edition the league uses. Coaching sits beside the playing path:
+  helping beside an adult at 30, helping a licensed coach at 50, and
+  coaching a team with the USA Basketball Coach License or the school's
+  required coaching certification at 60 (the license's requirements,
+  minimum ages and any levels are set by USA Basketball and were not shown
+  on the pages opened; FIBA coaching requirements for international work
+  sit past 100). Officiating is optional at every rung, so no player is
+  blocked by it: officials' training with a local association at 30 as one
+  way to help, youth and middle school games at 50, high school games after
+  state association registration at 60, college officiating around 80, and
+  professional or FIBA international officiating past 100. Court shoes, a
+  clear court, anchored hoops and no hanging on rims start at rung 0;
+  concussion recognition ("when in doubt, sit them out", CDC HEADS UP),
+  heat guidance (Korey Stringer Institute), rest per the youth guidelines,
+  contact learned in coach-run practice, and safeguarding when helping with
+  younger players run through the ladder. General fitness belongs to
+  Fitness and Strength, wheelchair basketball may share these rungs where
+  a coach confirms the fit, and coaching as a career across sports belongs
+  to Teaching or a coaching ladder. Rung 100 is a highly capable
+  professional or national-team player at the start of a working life.
+  Beyond 100 (a note, not a rung): Olympic and World Cup medals, long
+  top-league careers, professional or national-team head coaching, and
+  officiating at the professional or FIBA level.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [fitness-and-strength, first-aid]
+  feeds: [teaching]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: "Officiating Basketball (NFHS Learning Center course)"
+    issuer: "NFHS"
+    rung: 50
+    url: https://nfhs.org/sports/basketball/courses
+    note: "Optional: one way to meet the rung 50 can-do on giving back, beside helping a licensed coach. The NFHS courses page opened lists Officiating Basketball, Officiating Basketball: Pre-Game and Officiating Basketball: Crew of Three. Which games a new official may work, registration and minimum ages are set by the state association and the local officials' association. A proposal until the issuer or a maintainer confirms it."
+  - credential: "HEADS UP to Youth Sports online concussion training (certificate of completion)"
+    issuer: "CDC"
+    rung: 50
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    note: "Concussion training for youth sports coaches; many leagues ask coaches and helpers to complete it or an equal course. A proposal until a maintainer confirms it."
+  - credential: "USA Basketball Coach License"
+    issuer: "USA Basketball"
+    rung: 60
+    url: https://www.usab.com/coaching/coach-license
+    note: "About this rung, where the learner first coaches a youth team through a season. One of two ways to meet the rung 60 coaching can-do (the other is the coaching certification a school requires). The pages opened name the license and say it educates coaches and supports the safety of the players they work with; they did not show its requirements, minimum age or any levels, which USA Basketball sets. Ready for: the FIBA coaching requirements for international work, past 100. A proposal until the issuer or a maintainer confirms it."
+  - credential: "First Aid (online or classroom)"
+    issuer: "American Red Cross"
+    rung: 40
+    url: https://www.redcross.org/take-a-class/first-aid/first-aid-training/first-aid-online
+    note: "About this rung, beside the first aid and emergency action plan can-do. Other recognized first aid providers count equally. A proposal until a maintainer confirms it."
+sources:
+  - title: Youth Basketball Guidelines (participation, rest, player segmentation, rules and standards)
+    publisher: NBA and USA Basketball
+    url: https://youthguidelines.nba.com
+    used_for: rest and load at 25 and 40, player groups and lowered baskets at 0 to 15 (pointed to, never restated)
+  - title: USA Basketball Coach License
+    publisher: USA Basketball
+    url: https://www.usab.com/coaching/coach-license
+    used_for: the coaching strand at 50 to 60 and the crosswalk
+  - title: What is USA Basketball (national governing body, Youth Development, Coach License and Organizational Accreditation)
+    publisher: Jr. NBA
+    url: https://jr.nba.com/what-is-usa-basketball
+    used_for: USA Basketball's role and youth programs, used as labels in the scope
+  - title: Basketball resources (rules interpretations, points of emphasis, signal chart, court diagram, NCAA and NFHS rules differences)
+    publisher: NFHS
+    url: https://nfhs.org/sports/basketball/resources
+    used_for: rules knowledge at 10 to 30 (pointed to, never copied)
+  - title: Basketball courses (Officiating Basketball, Pre-Game, Crew of Three)
+    publisher: NFHS Learning Center
+    url: https://nfhs.org/sports/basketball/courses
+    used_for: the optional officiating route at 30, 50 and 60
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: 'the "when in doubt, sit them out" line at 15, and the coaching help at 50'
+  - title: Heat acclimatization
+    publisher: Korey Stringer Institute
+    url: https://koreystringer.institute.uconn.edu/heat-acclimatization/
+    used_for: heat and hydration at 5 and 15
+  - title: Goalsetter recalls wall-mounted basketball goals (detach and fall hazard)
+    publisher: U.S. Consumer Product Safety Commission
+    url: https://www.cpsc.gov/Recalls/2023/Goalsetter-Recalls-Wall-Mounted-Basketball-Goals-Due-to-Serious-Impact-Injury-Hazard-and-Risk-of-Death-One-Fatality-Reported
+    used_for: the anchored-hoops and no-hanging line at 0
+  - title: 3x3 basketball
+    publisher: FIBA
+    url: https://about.fiba.basketball/en/our-sport/3x3-basketball
+    used_for: 3x3 play at 35 and the international labels at 90 and 100
+license: CC-BY-4.0
