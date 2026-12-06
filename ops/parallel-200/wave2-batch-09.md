@@ -26,7 +26,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 14. [x] `mock-trial` Mock Trial (skill, authored; Leadership & service; counts toward: law (this batch)) — PR #677, review PASS WITH FIXES
 15. [x] `know-your-rights` Knowing Your Rights (skill, authored; Leadership & service; counts toward: law (this batch), civics-and-government) — PR #685, review PASS WITH FIXES
 16. [x] `model-un` Model United Nations (skill, authored; Leadership & service; counts toward: civics-and-government, debate-and-rhetoric; **wording:** name the activity generically; cite organizers) — PR #703, review PASS WITH FIXES
-17. [ ] `student-government` Student Government (skill, authored; Leadership & service; counts toward: civics-and-government, leadership)
+17. [!] needs review: #714 `student-government` Student Government (skill, authored; Leadership & service; counts toward: civics-and-government, leadership) — PR #714, drafted 6 Dec 2026 (resumed run); this run could not start a separate Independent Review subagent, so it is not merged
 18. [ ] `law-enforcement` Law Enforcement (field, authored; Leadership & service; youth sources: merit badge: Crime Prevention; **likely Safety Gate:** ride-alongs and Explorer posts; no weapons)
 19. [ ] `personal-safety` Personal Safety and Crime Prevention (skill, authored; Leadership & service; counts toward: family-life; youth sources: merit badge: Crime Prevention)
 20. [ ] `community-volunteering` Community Volunteering (skill, authored; Leadership & service; counts toward: leadership; **likely Safety Gate:** supervision by unfamiliar adults)
@@ -157,6 +157,10 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Model United Nations: overnight conferences settled in review. Rungs 3 and 5 now carry the ratified Civics and Government rung 50 Safety Gate word for word (`tier: gate`), with a sentence that a sign-off there counts and the parent note on consent forms, travel and rooming; no new gate. Mock Trial still uses a parent note for tournament travel; the coordinator may align it to the same Civics 50 gate at consolidation.
 - Model United Nations: the Independent Review opened nmun.org (confirmed: university level, conferences in New York, Washington, Barcelona and Wellington, position paper guidance, chair applications); un.org Main Bodies (client error) and unausa.org (robots refused) still could not be opened, and hmun.org was not retried. The UN facts in rung 1 are standard Charter facts; the link check will cover the URLs.
 
+- Student Government: brand/ICON-MAP.csv row `student-government,student-government` (new icon icons/student-government.svg, a ballot box with a green ballot and check).
+- Student Government: add `student-government` to `related_ladders.feeds` on the live Civics and Government and Leadership ladders (counts toward Civics and Government 15 and Leadership 30; mapping in docs/dossiers/student-government.md).
+- Student Government: institutions.csv candidates National Association of Student Councils (now under the National Principals Association), The American Legion (Boys State), American Legion Auxiliary (Girls State), YMCA Youth and Government.
+
 ## Log
 
 - landscaping: PR #459, PASS WITH FIXES, 12 drafting fetches, 8 review fetches.
@@ -190,3 +194,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - know-your-rights: PR #685, PASS WITH FIXES, Fetched: ACLU stop page, LSC legal-help finder, iCivics, National Archives Bill of Rights, FTC Cooling-Off Rule.
 
 - model-un: PR #703, PASS WITH FIXES, Fetched: NMUN, Best Delegate (UN Main Bodies and UNA-USA refused; reused links marked unverified).
+
+- student-government: PR #714, needs review (no reviewer subagent in this run), Fetched: NASC about page, Boys State, YMCA Youth and Government, Robert's Rules; link checks by curl.
