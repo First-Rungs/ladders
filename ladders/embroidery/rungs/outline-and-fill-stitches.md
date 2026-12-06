@@ -39,7 +39,7 @@ credentials: []
 ways_to_learn:
 - kind: video
   title: Backstitch, stem, split, satin, chain, French knot and detached chain videos (RSN Stitch Bank, Royal School of Needlework)
-  url: https://rsnstitchbank.org/about
+  url: https://rsnstitchbank.org/wall
   sponsor: false
 - kind: program
   title: 4-H Needle Arts project (University of Minnesota Extension)

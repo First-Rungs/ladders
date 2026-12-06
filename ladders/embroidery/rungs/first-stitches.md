@@ -37,7 +37,7 @@ ways_to_learn:
   sponsor: false
 - kind: video
   title: Stitch videos and illustrated steps (RSN Stitch Bank, Royal School of Needlework)
-  url: https://rsnstitchbank.org/about
+  url: https://rsnstitchbank.org/wall
   sponsor: false
 - kind: website
   title: Basic Sewing Supplies (Utah State University Extension)

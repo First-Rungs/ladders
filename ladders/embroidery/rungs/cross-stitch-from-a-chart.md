@@ -38,12 +38,12 @@ ways_to_learn:
   url: https://4hprojects.nmsu.edu/documents/cross-stitch-greentop-fixed.pdf
   sponsor: false
 - kind: program
-  title: Needlework project sheet (Utah State University Extension, Utah 4-H)
+  title: Needle Arts project sheet (Utah State University Extension, Utah 4-H)
   url: https://extension.usu.edu/utah4h/files/needlework-project-shet.pdf
   sponsor: false
 - kind: video
   title: Cross stitch and counted work videos (RSN Stitch Bank, Royal School of Needlework)
-  url: https://rsnstitchbank.org/about
+  url: https://rsnstitchbank.org/wall
   sponsor: false
 - kind: website
   title: Master Craftsman programs, including Counted Thread (The Embroiderers' Guild of America)
