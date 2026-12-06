@@ -35,14 +35,12 @@ next:
   - ladder: ball-handling
     rung: handling-in-games
 safety:
-  - can_do: ball-handling-4-head-1
-    why: "A player who shows any sign of a possible concussion after a blow to the head or body, a fall to the floor or a collision stops playing for the day and tells the coach or a parent at once: when in doubt, sit them out (CDC HEADS UP). The player returns to basketball only after a licensed health professional clears it and through the step-by-step return the program sets. Heat illness is prevented by the adults who run the session: water breaks, shade or a cool gym, and stopping play when it is too hot, following the program's heat policy and the Korey Stringer Institute's heat guidance. The learner drinks at every break and tells an adult at once about dizziness, headache, nausea or cramps."
   - can_do: ball-handling-4-hands-2
     why: "Keep-away, one-on-one and guarding drills are run by the coach, as the coach teaches them, within the current rules of the league or school association; First Rungs teaches no technique for them. Players play the ball, not the body: no grabbing, holding, pushing or swinging elbows, and nobody steps or reaches under a player who is in the air. No can-do on this ladder asks the learner to draw a charge or take any deliberate fall or collision; that stays with the Basketball field ladder, where a coach decides readiness and a parent may ask that it wait. A mouth guard is worn where the league requires one or a dentist advises it, and the coach stops play after any hard fall to check the players."
+    tier: gate
   - can_do: ball-handling-4-hands-4
     why: "Keep-away, one-on-one and guarding drills are run by the coach, as the coach teaches them, within the current rules of the league or school association; First Rungs teaches no technique for them. Players play the ball, not the body: no grabbing, holding, pushing or swinging elbows, and nobody steps or reaches under a player who is in the air. No can-do on this ladder asks the learner to draw a charge or take any deliberate fall or collision; that stays with the Basketball field ladder, where a coach decides readiness and a parent may ask that it wait. A mouth guard is worn where the league requires one or a dentist advises it, and the coach stops play after any hard fall to check the players."
-  - can_do: ball-handling-4-heart-1
-    why: "A player who shows any sign of a possible concussion after a blow to the head or body, a fall to the floor or a collision stops playing for the day and tells the coach or a parent at once: when in doubt, sit them out (CDC HEADS UP). The player returns to basketball only after a licensed health professional clears it and through the step-by-step return the program sets."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: video

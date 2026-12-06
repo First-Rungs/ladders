@@ -33,12 +33,9 @@ next:
   - ladder: ball-handling
     rung: dribbling-on-the-move
 safety:
-  - can_do: ball-handling-1-head-1
-    why: "Practices and games are run by the program's coaches, with a parent or guardian nearby. The learner wears court or athletic shoes with laces tied and any gear the league's current rules require (the learner and a parent check those rules); jewelry comes off unless the rules allow it, and glasses are sports glasses or come off. The floor is dry and clear of bags and loose balls before dribbling starts, and each dribbler keeps to the lane or space the coach marks so players do not run into one another."
-  - can_do: ball-handling-1-head-2
-    why: "Adults put up every hoop following the maker's instructions: a portable hoop's base is weighted or anchored as the maker says, and a wall or pole hoop is mounted by an adult who checks it. Hoops can fall, as the CPSC recall notice linked below shows for wall-mounted goals. No one hangs on a rim, net or backboard, climbs the pole or sits on the base; that rule is First Rungs' own precaution, not a line from the notice."
   - can_do: ball-handling-1-hands-2
     why: "Dribbling practice at home is never required. It happens only where a parent agrees: indoors only where a parent allows bouncing a ball, and outdoors on a driveway, court or playground away from the street and parked cars, with an adult at home or nearby. A ball that rolls toward the street is left for an adult to fetch."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: video

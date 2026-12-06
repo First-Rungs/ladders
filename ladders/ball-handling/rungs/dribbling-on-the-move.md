@@ -31,12 +31,9 @@ next:
   - ladder: ball-handling
     rung: changes-of-direction-and-pace
 safety:
-  - can_do: ball-handling-2-head-1
-    why: "Practices and games are run by the program's coaches, with a parent or guardian nearby. The learner wears court or athletic shoes with laces tied and any gear the league's current rules require (the learner and a parent check those rules); jewelry comes off unless the rules allow it, and glasses are sports glasses or come off. The floor is dry and clear of bags and loose balls before dribbling starts, and each dribbler keeps to the lane or space the coach marks so players do not run into one another."
   - can_do: ball-handling-2-hands-1
     why: "Dribbling practice at home is never required. It happens only where a parent agrees: indoors only where a parent allows bouncing a ball, and outdoors on a driveway, court or playground away from the street and parked cars, with an adult at home or nearby. A ball that rolls toward the street is left for an adult to fetch."
-  - can_do: ball-handling-2-heart-1
-    why: "Heat illness is prevented by the adults who run the session: water breaks, shade or a cool gym, and stopping play when it is too hot, following the program's heat policy and the Korey Stringer Institute's heat guidance. The learner drinks at every break and tells an adult at once about dizziness, headache, nausea or cramps."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: video
