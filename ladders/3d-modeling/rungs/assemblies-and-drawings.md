@@ -31,6 +31,7 @@ next: []
 safety:
 - can_do: 3d-modeling-4-hands-3
   why: The part is made on a 3D printer, laser cutter or CNC machine, which is run by a trained adult or makerspace staff member; the learner prepares the file and handles the part only once it is cool and finished.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

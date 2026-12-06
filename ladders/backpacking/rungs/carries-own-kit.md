@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: backpacking-2-hands-2
     why: 'Every overnight trip at this rung has a qualified adult along who answers for the group (a registered, trained leader in a youth program, or a parent with the skills and first aid training for that trip). The adult checks the forecast, the plan and the gear before the group leaves.'
+    tier: gate
   - can_do: backpacking-2-hands-3
     why: 'Untreated water can carry germs that cause serious illness. Follow the treatment product''s instructions; boiling, filtering and chemical treatment each stop different things (see the CDC guide).'
+    tier: gate
   - can_do: backpacking-2-hands-4
     why: 'In bear country, follow the park''s storage rules exactly, store food well away from the tents, and never store food in a tent or a backpack (National Park Service guidance).'
+    tier: gate
 credentials:
   - credential: Tenderfoot and Second Class ranks (camping requirements)
     issuer: Scouting America

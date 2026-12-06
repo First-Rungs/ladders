@@ -35,10 +35,13 @@ next:
 safety:
 - can_do: rc-aircraft-building-3-hands-2
   why: Lithium polymer packs can catch fire if charged wrongly, damaged or shorted. A parent or mentor watches the learner charge and store packs several times, with a fire-safe bag or box and a clear, non-flammable surface ready, before the learner charges alone (the Robotics rung 35 and Electronics rung 25 pattern).
+  tier: gate
 - can_do: rc-aircraft-building-3-heart-1
   why: A spinning propeller cuts and can throw pieces. Run-ups happen only with the model held by a second person or restrained, eye protection on, and no one in line with the propeller, until a mentor has seen the learner do this every time.
+  tier: gate
 - can_do: rc-aircraft-building-3-hands-1
   why: The first flight of a new model is made by an experienced pilot or under a club instructor on a buddy box (RC Airplane Flying), after the mentor's airworthiness check, at a field where model flying is allowed.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: rock-and-mineral-identification-2-hands-1
   why: 'Hardness tests use small samples and the learner''s own simple tools, with eye protection where a sample can chip; glass test plates have smooth or taped edges and lie flat on a table, never held in the hand. At home the fizz test uses household vinegar only. Dilute hydrochloric acid is a lab chemical: in this skill only a teacher uses it, in a school lab, and no lab acid is used at home at any rung while a minor.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: esports-3-hands-1
   why: Team voice chat puts the learner in live contact with other players; team play happens in a club, a school team or with players the family knows, using the controls set at Safe Online Teammate.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: blogging-2-hands-2
   why: 'While a minor, the learner publishes under the same rules as Digital Content Creation rung 20 (a Safety Gate held for a ruling). Posts go out only through a class, school, parent-managed or supervised blog made within the platform''s own sign-up rules; below the platform''s minimum sign-up requirement, only through a class, school or parent-managed blog. An adult sets privacy, comment, message and spending controls, and a parent or the adult running the blog agrees to each post before it goes public. No personal details (full name, school, address, location, phone number, and face where the family chooses) appear in posts, photos or the profile. Another minor is named or shown only with their own parent''s agreement. Comments are off or go to an adult to approve; talk with readers stays in public comments, with no private messages or off-platform chats. The learner never meets anyone from online in person.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

@@ -27,6 +27,7 @@ next:
 safety:
 - can_do: rc-aircraft-building-1-hands-1
   why: Hobby knives cut deeply and glue guns burn. An adult is present for early builds, the learner cuts on a cutting mat against a steel rule with fresh blades, and starts with a low-temperature glue gun, until a mentor has watched them work safely (the Robotics rung 35 pattern for hand tools).
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: video

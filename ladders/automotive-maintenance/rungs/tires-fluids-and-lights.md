@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: automotive-maintenance-2-hands-2
     why: "Coolant in a hot engine is under pressure and can spray and scald. The learner reads levels only with the engine off and cool and never opens a radiator or coolant cap; an adult tops up coolant and brake fluid at this rung. Brake fluid harms eyes and paint. Coolant is poisonous and tastes sweet, so spills are wiped up and containers are closed and kept away from children and pets. Engine off, key out, parking brake set; orange high-voltage cables and parts are never touched."
+    tier: gate
   - can_do: automotive-maintenance-2-hands-3
     why: "Light checks happen with the car parked, the parking brake set and an adult in the driver's seat. The learner stays beside the car, never directly in front of or behind it while the engine runs. Bulbs are changed with the lights off and the bulb cool; headlight units that need tools or parts removed are left to an adult."
+    tier: gate
   - can_do: automotive-maintenance-2-hands-1
     why: "Tires are checked on a parked car, away from traffic, with the engine off, and filled only to the label pressure."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

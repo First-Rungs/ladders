@@ -33,6 +33,7 @@ next: [{ladder: stop-motion-animation, rung: steady-rig}]
 safety:
   - can_do: stop-motion-animation-1-hands-2
     why: A parent sets up the tablet or phone, chooses the app and its settings and stays nearby. Nothing the learner makes is posted online at this rung.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

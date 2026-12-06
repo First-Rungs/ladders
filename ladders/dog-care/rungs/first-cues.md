@@ -33,8 +33,7 @@ next:
 safety:
   - can_do: dog-care-3-hands-1
     why: "Only the family's own dog, and only a dog with no history of guarding food or toys, snapping or biting, with an adult present. The learner offers treats from a flat hand or drops them on the floor. A dog that guards, growls or snaps is worked with by an adult and a qualified trainer, not by the learner."
-  - can_do: dog-care-3-heart-1
-    why: "The learner never uses pain, fear or force, and never uses shock, prong or choke collars or a leash correction, as veterinary behavior organizations advise."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

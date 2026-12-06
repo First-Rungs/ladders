@@ -39,8 +39,10 @@ next:
 safety:
 - can_do: kayaking-2-hands-1
   why: Launching and landing happen on calm, shallow, warm water with a qualified adult or certified instructor in charge and an instructor or rescue boat within reach. Life jackets stay fastened. No kayak goes out alone. Capsize practice is not part of this rung. A spray skirt is not worn at this rung.
+  tier: gate
 - can_do: kayaking-2-hands-2
   why: The paddle stays inside the marked calm-water area, in sight of the instructor, life jackets fastened, never alone. Wind and cold water can turn a pleasant paddle into an emergency, so the adult in charge sets the limits. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

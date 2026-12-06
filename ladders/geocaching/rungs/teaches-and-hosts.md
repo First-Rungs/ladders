@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: geocaching-5-hands-1
   why: Any event the learner runs for younger children has a responsible adult present who answers for the group, and follows the host organization's own rules for working with children. The site is daylight, bounded and away from roads, cliffs and water, and every participant's parent knows where they are.
+  tier: gate
 - can_do: geocaching-5-hands-2
   why: Coaching a younger beginner happens with the beginner's own adult present. Caching events listed online are open to adults the learner does not know. While a minor, the learner goes to a public event only with a parent, and keeps contact with other cachers to public logs and the event itself.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

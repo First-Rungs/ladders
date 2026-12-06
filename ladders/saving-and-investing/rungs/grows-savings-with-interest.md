@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: saving-and-investing-2-hands-2
     why: A minor's account is opened and held with a parent or guardian, who sees the statements; the learner keeps account numbers, PINs and passwords private and never shares them with an app, message or person the parent has not checked.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

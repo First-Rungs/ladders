@@ -33,10 +33,13 @@ next:
 safety:
 - can_do: herping-3-hands-1
   why: Night surveys are done with an adult, never alone, on public land or with the landowner's permission. Roadside stops are made only where a car can pull fully off the road, with reflective vests and lights; the learner stays off the road. An adult is within reach near deep water and banks.
+  tier: gate
 - can_do: herping-3-hands-2
   why: Only an adult lifts cover objects, tipping them toward themselves so anything under them faces away. Where venomous snakes may live, only an adult who knows the local venomous species lifts cover, and the learner stands well back until the adult says what is there. The learner keeps hands out of places they cannot see, does not catch or touch what is found, and the cover is put back exactly, because the animals depend on the space beneath it. Hands are washed afterward (Salmonella).
+  tier: gate
 - can_do: herping-3-heart-1
   why: Gear is cleaned by the adult or with the adult's help, following the cleaning method the state agency or a herp disease guide recommends; cleaning products are handled only as their labels say. Sick or dead animals are reported, never picked up.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

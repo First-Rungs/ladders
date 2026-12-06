@@ -121,7 +121,7 @@ export function designSystemBody(h) {
   const credit = mdSection(VOICE, 'Register').split('\n').filter((l) => /^- \*\*Generous with credit/.test(l));
   const register = mdSection(VOICE, 'Register');
   const look = mdSection(VOICE, 'Look, in one line');
-  const zonesTable = wrapTable(['Zone', 'From', 'To', 'Meaning'], h.ZONES.map(([k, name, a, b]) => `<tr><th scope="row">${esc(name)}</th><td>${a}</td><td>${b}</td><td>${k === 'explore' ? 'Try many fields.' : k === 'commit' ? 'Choose one field and go deep.' : 'Master level in that field.'}</td></tr>`));
+  const zonesTable = wrapTable(['Zone', 'From', 'To', 'Meaning'], h.ZONES.map(([k, name, a, b]) => `<tr><th scope="row">${esc(name)}</th><td>${a}</td><td>${b}</td><td>${k === 'explore' ? 'The knowledge and habits the chosen field rests on.' : k === 'commit' ? 'Choose one field and go deep.' : 'Master level in that field.'}</td></tr>`));
   const demoField = h.demoLadder;
   const principles = `
 <p class="ds-src">From <code>ops/PACKET.md</code>, <code>brand/VOICE.md</code> and the site's own constants in <code>site/build.mjs</code>.</p>
@@ -320,7 +320,7 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   const reference = ladders.find((l) => l.kind === 'reference');
   const fr = demoField.rungsData;
   const dr = h.demoRung, di = fr.indexOf(dr);
-  const gated = ladders.flatMap((l) => l.rungsData.map((r) => ({ l, r }))).find(({ r }) => (r.safety || []).length);
+  const gated = ladders.flatMap((l) => l.rungsData.map((r) => ({ l, r }))).find(({ r }) => (r.safety || []).some((s) => (s.tier || 'gate') === 'gate'));
   const credRung = ladders.flatMap((l) => l.rungsData.map((r) => ({ l, r, items: l.kind === 'reference' ? [] : h.credentialItems((h.bodySections(r.body).find((x) => x.title === 'Credentials') || {}).text) }))).find((x) => x.items.length);
   const waysRung = fr.find((r) => (r.ways_to_learn || []).length) || dr;
   const sr = skill.rungsData, si = Math.min(1, sr.length - 1);
@@ -329,7 +329,7 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   const pick = (t) => formFields.find(([, f]) => f.type === t);
   const COMPONENTS = [];
   const comp = (id, title, src, html, note = '') => COMPONENTS.push([id, title, src, html, note]);
-  comp('c-buttons', 'Buttons', '.btn.primary · .btn.secondary · button.send · .showall', `<p class="actions"><a class="btn primary" href="#c-buttons">Find a ladder</a> <a class="btn secondary" href="#c-buttons">Explore, commit, master</a></p><p><button class="send" type="button">Send</button> <button class="send" type="button" disabled>Sending</button></p><p><button type="button" class="showall" aria-pressed="false">${ui('mentor-check', 20)}<span>Show all mentor checks</span></button></p>`);
+  comp('c-buttons', 'Buttons', '.btn.primary · .btn.secondary · button.send · .showall', `<p class="actions"><a class="btn primary" href="#c-buttons">Find a ladder</a> <a class="btn secondary" href="#c-buttons">Foundations, commit, master</a></p><p><button class="send" type="button">Send</button> <button class="send" type="button" disabled>Sending</button></p><p><button type="button" class="showall" aria-pressed="false">${ui('mentor-check', 20)}<span>Show all mentor checks</span></button></p>`);
   comp('c-controls', 'Control row: field and button', '.sbox · .sharerow · tokens control.height, control.radius, control.padding-x', `<form class="search" onsubmit="return false"><label for="ds-q">Search the ladders</label><div class="sbox"><input id="ds-q" type="search" placeholder="Try skiing, cooking, robots, writing"><button type="button">Search</button></div></form><form class="pick" onsubmit="return false"><label class="f" for="ds-pick">Pick a ladder to review</label><div class="sbox"><select class="f" id="ds-pick"><option value="">Choose a ladder</option>${ladders.slice(0, 5).map((l) => `<option>${esc(l.name)}</option>`).join('')}</select><button type="button">Start review</button></div></form><p class="sharerow"><button type="button" class="btn secondary">Copy the link</button><a class="btn secondary" href="#c-controls">Share on LinkedIn</a><a class="btn secondary" href="#c-controls">Email it</a></p>`, 'Standards: every control in a field-and-button row (.sbox) or a button row (.sharerow) is control.height tall, and no button wraps its label onto a second line. A field and its button sit level in an .sbox: the field takes the room, the button keeps its width. Fields and buttons in a row share control.radius; standalone call-to-action buttons (.btn) stay pills. Labels sit above their field, never beside it. Buttons in a row are spaced by space.2.');
   comp('c-header', 'Header', 'page() in site/build.mjs', `<div class="ds-frame">${h.HEADER_HTML}</div>`, 'The site header, cut from the page template. Below 700 px the links fold into the Menu.');
   comp('c-theme', 'Theme toggle', 'THEME_TOGGLE', `<p>${h.THEME_TOGGLE}</p>`, 'Works here as everywhere: it switches this whole page.');
@@ -338,13 +338,20 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   comp('c-fgroup', 'Field ladder with its skill ladders', `fieldGroup(byId['${fieldWithSkills.id}'])`, `<ul class="fgroups ds-one">${h.fieldGroup(fieldWithSkills)}</ul>`);
   comp('c-chip', 'Skill ladder chip', `skillChip(byId['${skill.id}'])`, `<div class="ds-narrow">${h.skillChip(skill)}</div>`);
   comp('c-kinds', 'Kind and status chips', 'kindChip() · refChip() · draftChip()', `<p class="chiprow">${h.kindChip({ size: 'field' })}${h.kindChip({ size: 'skill' })}${reference ? h.refChip(reference) : ''}${h.draftChip({ status: 'draft', name: demoField.name })}${h.draftChip({ status: 'under-review', name: demoField.name })}${h.draftChip({ status: 'expert-reviewed', name: demoField.name })}</p><p class="chiprow">${h.kindChip({ size: 'field' }, { link: false, short: true })}${h.kindChip({ size: 'skill' }, { link: false, short: true })} <span class="tag">tag</span><span class="tag prop">proposal</span></p>`);
-  comp('c-track', 'Rung bar and track', `rungBar() · rungTrack(byId['${demoField.id}']) · rungTrack(l, ${dr.rung})`, `<div class="ds-narrow"><span class="ds-label">Card bar</span>${h.rungBar(demoField)}</div><span class="ds-label">Ladder page track</span>${h.rungTrack(demoField)}<span class="ds-label">Track with the current rung lit (rung ${dr.rung})</span><div class="rnav">${h.rungTrack(demoField, dr.rung)}</div>`, 'Zones: Explore 0 to 50, Commit 50 to 80, Master 90 to 100. Larger dots are rungs a skill ladder counts toward.');
+  comp('c-track', 'Rung bar and track', `rungBar() · rungTrack(byId['${demoField.id}']) · rungTrack(l, ${dr.rung})`, `<div class="ds-narrow"><span class="ds-label">Card bar</span>${h.rungBar(demoField)}</div><span class="ds-label">Ladder page track</span>${h.rungTrack(demoField)}<span class="ds-label">Track with the current rung lit (rung ${dr.rung})</span><div class="rnav">${h.rungTrack(demoField, dr.rung)}</div>`, 'Zones: Foundations 0 to 50, Commit 50 to 80, Master 90 to 100. Larger dots are rungs a skill ladder counts toward.');
   comp('c-rnav', 'Rung navigator', `rungNav(byId['${demoField.id}'], rung ${dr.rung}) · rungNav(byId['${skill.id}'], rung ${sr[si].order})`, `${h.rungNav(demoField, dr, fr[di - 1], fr[di + 1])}${h.rungNav(skill, sr[si], sr[si - 1], sr[si + 1])}`);
   comp('c-candos', 'Can-do cards with Head, Hands and Heart blocks', `canDosSection(${demoField.id} rung ${dr.rung})`, h.canDosSection(dr), 'Each card holds its mentor-check disclosure. The # copies the can-do ID.');
   comp('c-check', 'Mentor-check disclosure', 'details.check', `<div class="cando"><p class="cdtext">${inline((dr.can_dos || [])[0]?.text || '')}</p><details class="check" open><summary>${ui('mentor-check', 20)}How a mentor checks it</summary><p>${inline((dr.can_dos || [])[0]?.mentor_check || '')}</p></details></div>`);
   if (gated) comp('c-gate', 'Safety Gate badge', `gateBadge() from ${gated.l.id}, ${gated.l.size === 'skill' ? `rung ${gated.r.order}` : `rung ${gated.r.rung}`}`, `<div class="cando">${h.gateBadge(gated.r.safety[0].why)}</div><p class="safety-line">${ui('safety-gate', 20)}<span>One can-do here has a Safety Gate, marked above: a qualified adult confirms it first.</span></p>`);
   comp('c-rhead', 'Rung page heading with the big rung number', `rungHead(byId['${demoField.id}'], rung ${dr.rung}) · rungHead(byId['${skill.id}'], rung ${sr[si].order})`, `${h.rungHead(demoField, dr, 'p')}${h.rungHead(skill, sr[si], 'p')}`, 'The number leads the page so the reader always knows which rung they are on. Shown here with a paragraph in place of the page h1.');
   comp('c-rlist', 'Rung list on a ladder page', `rungList(byId['${skill.id}'])`, h.rungList(skill), 'The first section after the ladder heading. Each rung is one link card: title, one-line summary, chevron.');
+  {
+    const onet = [demoField, ...ladders].find((l) => l.size === 'field' && l.who_masters?.basis?.method === 'onet-careers');
+    const authored = ladders.find((l) => l.size === 'field' && l.who_masters?.basis?.method === 'authored');
+    // The demo keeps its own heading id so the page has no duplicate IDs.
+    const demo = (l, n) => h.whoMastersBlock(l).replace(/who-h/g, `ds-who-h${n}`);
+    if (onet) comp('c-who', 'Who masters this field', `whoMastersBlock(byId['${onet.id}'])${authored ? ` · whoMastersBlock(byId['${authored.id}'])` : ''}`, `<span class="ds-label">Drawn from O*NET careers, with the credit line</span>${demo(onet, 1)}${authored ? `<span class="ds-label">Authored from the ladder's own rungs</span>${demo(authored, 2)}` : ''}`, 'Field ladder pages only, after the track and the mastery block. Habits that grow on the rungs, never gifts (docs/WHO-MASTERS.md).');
+  }
   comp('c-acc', 'Section accordion', "accordion(id, icon, title, body, meta)", h.accordion('ds-acc', 'ways-to-learn', 'Ways to learn', h.waysList(waysRung.ways_to_learn || []), `${(waysRung.ways_to_learn || []).length} links`), 'Secondary rung-page sections (How to tell, Safety, Credentials, Ways to learn) fold under their headings. A link to a section anchor opens it.');
   comp('c-tell', 'How-to-tell rows', `tellSection(${demoField.id} rung ${dr.rung})`, h.tellSection(demoField, dr));
   comp('c-ways', 'Ways to learn', `waysList(${demoField.id} rung ${waysRung.rung})`, h.waysList(waysRung.ways_to_learn || []));
@@ -359,7 +366,7 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   comp('c-quote', 'Founder quote', 'FOUNDER_FIGURE', h.FOUNDER_FIGURE);
   comp('c-trust', 'Trust band', 'trustBand()', h.trustBand());
   comp('c-made', 'Made band', 'madeBand()', h.madeBand());
-  comp('c-people', 'Contributor strip', 'peopleStrip()', h.peopleStrip());
+  comp('c-people', 'Maintainers and expert reviewers', 'peopleStrip()', h.peopleStrip());
   comp('c-stats', 'Stats strip', 'STAT_LINE', h.STAT_LINE);
   comp('c-steps', 'Step strips', 'madeLine() · checkSteps()', `${h.madeLine()}${h.checkSteps()}`);
   {

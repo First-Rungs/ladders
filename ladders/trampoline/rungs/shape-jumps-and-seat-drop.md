@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: trampoline-2-hands-1
   why: 'Shape jumps are learned from a low, controlled bounce under a qualified coach; height comes only when the coach says the learner is ready.'
+  tier: gate
 - can_do: trampoline-2-hands-2
   why: 'Drops are learned low and in the middle of the bed under a qualified coach, never on a home or backyard trampoline.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

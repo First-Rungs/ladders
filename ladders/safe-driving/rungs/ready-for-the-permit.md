@@ -37,8 +37,7 @@ next:
 safety:
   - can_do: safe-driving-3-hands-2
     why: "The check is done on a parked car with the engine off and the parking brake set; the adult keeps the key. This rung includes no driving: driving starts at the next rung, only on a learner's permit and with a licensed supervising adult."
-  - can_do: safe-driving-3-head-2
-    why: "Licensing rules differ by state and change over time. The learner and their parent or caregiver follow the state motor vehicle agency's current rules, not a summary on this page or in any other guide."
+    tier: note
 credentials:
   - credential: "Driver education course, classroom or online part (state-approved provider)"
     issuer: The learner's state motor vehicle agency or its approved driver education providers

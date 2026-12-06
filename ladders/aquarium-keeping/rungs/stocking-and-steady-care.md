@@ -31,12 +31,12 @@ next:
 - ladder: aquarium-keeping
   rung: tank-keeper
 safety:
-- can_do: aquarium-keeping-3-head-2
-  why: "The learner never adds medicine, salt treatments or other chemicals to a tank on their own: an adult decides, with advice from an aquatic veterinarian or an experienced keeper, and follows the label."
 - can_do: aquarium-keeping-3-hands-1
   why: "An adult sets up and plugs in the heater, filter, air pump and light, on an outlet protected by a ground-fault circuit interrupter (GFCI) that the adult checks, with a drip loop in every cord so water cannot run down to the plug. Everything is unplugged before hands go in the tank, plugs are handled only with dry hands, and the learner never opens, wires or repairs aquarium equipment."
+  tier: note
 - can_do: aquarium-keeping-3-hands-2
   why: "Fish and tank water can carry germs that make people sick, including Salmonella and the skin infection called fish tank granuloma. Hands are washed with soap and water after any tank work, gloves are worn when cleaning the tank or when the learner has a cut or scratch, and tank water is emptied into a toilet, bathtub or laundry sink that is cleaned afterwards, never into the kitchen sink or a storm drain. A cut that turns red, swollen or painful after tank work is shown to a doctor, who is told about the fish. Buckets of water are heavy, so large changes are done with an adult, and a siphon is started with a squeeze bulb or by filling it under water, never by mouth."
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: book

@@ -35,12 +35,9 @@ next:
   - ladder: goat-raising
     rung: health-checks-and-hoof-care
 safety:
-  - can_do: goat-raising-3-head-2
-    why: "Too much grain at once, a sudden change of feed or a goat breaking into the feed bin can cause bloat or a deadly gut illness. Feed bins stay latched, and a goat that has broken into grain, has a swollen left side or stops eating is reported to an adult at once."
-  - can_do: goat-raising-3-head-3
-    why: "Minerals and feed for goats are kept where sheep cannot reach them. The adult chooses mineral and feed products and reads their labels; the learner does not add supplements on their own."
   - can_do: goat-raising-3-hands-1
     why: "A trained adult or a second person holds the goat while it is weighed or taped. Hands are washed afterwards."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

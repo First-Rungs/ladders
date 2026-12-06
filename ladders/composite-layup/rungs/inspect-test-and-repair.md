@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: composite-layup-5-hands-1
   why: 'Grinding and sanding out damage makes the most dust of any task here, often from parts whose resin is unknown. Dust capture or wet methods, a particulate respirator, eye protection and gloves, with a qualified adult until signed off. Repairs to certified, full-size aircraft are not part of this ladder; they need an FAA mechanic certificate and approved data.'
+  tier: gate
 - can_do: composite-layup-5-hands-2
   why: 'A part that fails under load can snap and throw pieces. Tests go no further than the planned load, eye protection is worn, nobody stands over or under the weights, and a qualified adult approves the test plan first.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

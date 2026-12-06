@@ -29,8 +29,10 @@ next:
 safety:
   - can_do: rock-climbing-basics-4-hands-1
     why: "Safety Gate: this is the first rung where the learner holds the rope for another climber. Before belaying anyone, the learner passes a top-rope belay check given by a certified instructor (for example a Climbing Wall Association or AMGA Climbing Wall Instructor), by gym staff trained to give it, or by a qualified instructor under the program's own rules (in Scouting units, Scouting America's Climb On Safely). While the learner is a minor or new to belaying, a trained adult stays beside them and backs up the brake rope until the gym or program clears the learner to belay alone. Gyms set their own minimum rules for who may belay, and those rules come first. The check is repeated at each new gym and after a long break. The learner never belays without a passed belay check, and never climbs on a rope held by someone who has not passed one."
+    tier: gate
   - can_do: rock-climbing-basics-4-hands-2
     why: "Learn each device from an instructor; never switch to a new device without being checked on it."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program

@@ -34,9 +34,7 @@ prerequisites:
 next:
   - ladder: karate
     rung: controlled-kumite
-safety:
-  - can_do: karate-4-head-2
-    why: "A learner with signs of a concussion stops training at once, and a parent or caregiver takes the learner to a doctor. The learner does not return to class until the doctor clears them."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: article

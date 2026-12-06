@@ -35,6 +35,7 @@ next:
 safety:
   - can_do: taekwondo-1-hands-2
     why: "Classes are run by the instructor. A parent or guardian signs the school's forms, tells the instructor about any health condition and stays in the building or nearby for the first classes. Stretches stay within comfort, and rolls happen only on proper mats when the instructor leads them."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: snowboarding-5-hands-1
   why: 'trees, powder and steeps: a parent or instructor confirms them. Backcountry needs avalanche training.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

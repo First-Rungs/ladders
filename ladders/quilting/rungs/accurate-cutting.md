@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: quilting-2-hands-1
   why: 'Safety Gate. This is the rotary cutter part of the Fiber Arts rung 25 Safety Gate: a mentor or qualified adult shows safe cutting first and watches several sessions on different days before the learner cuts without an adult beside them. The cutter is used only on a cutting mat, pushed away from the body with the free hand flat on the ruler and away from its edge, and closed every time it is put down. A cut-resistant glove on the ruler hand is a good choice for beginners.'
+  tier: gate
 - can_do: quilting-2-hands-2
   why: Blades are changed only by an adult or with an adult watching, and old blades go into a closed container before they are thrown away. Cutters are stored closed and out of reach of younger children.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

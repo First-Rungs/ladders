@@ -29,10 +29,13 @@ next: [{ladder: marketing, rung: 25}]
 safety:
   - can_do: advertising-and-promotion-4-hands-1
     why: The plan is approved by the teacher, club adviser or parent in charge of the event before any ad goes out. Posters follow rung 3 (permission of whoever runs the space); any online post follows Digital Content Creation rung 20; no paid ads, sponsorships or gifts are arranged by the learner. Selling at the event follows Sales rung 10 and Entrepreneurship rung 10, with an adult in charge of the money; food for sale follows the Food Safety and Handling ladder.
+    tier: note
   - can_do: advertising-and-promotion-4-hands-2
     why: Counts are counts of things, never of named people. The learner writes down no names, contact details, photos or answers about anyone, runs no survey or sign-up sheet, and collects nothing about other children; surveys belong to Marketing rung 25 and its Safety Gate.
+    tier: note
   - can_do: advertising-and-promotion-4-head-2
     why: AI tools are used only within their own sign-up rules and with a parent's or teacher's agreement, and no personal details go into them.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book
