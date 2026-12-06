@@ -8,7 +8,7 @@ Every field ladder describes the habits that people who master the field tend to
 - **`catalog/field-traits.csv`**: for each field, the careers it leads to with their O*NET Work Styles, Interests and Work Values averaged. Writers start here.
 - **`catalog/career-traits.csv`**: the same per career. The fields-to-explore report reads its `styles` column for each listed career.
 - **`catalog/work-styles.csv`**: First Rungs' plain name for each O*NET work style and a short phrase on how it is practised. Our words, not O*NET's definitions.
-- **`tools/who-masters.mjs`** rebuilds both CSV files from the O*NET database text release saved unchanged under `data/onet/<release>/`.
+- **`tools/who-masters.mjs`** rebuilds both CSV files from the O*NET database text release saved unchanged under `data/onet/<release>/`, committed to the repository with a README giving the release and download date (a data-only workflow fetches it; nothing in it is published on the site). It needs `Occupation Data.txt`, `Work Styles.txt` and the interests file (`Career Interest Types.txt` from release 30.3, `Interests.txt` before it). O*NET stopped publishing Work Values with 30.3 and says to keep using the 30.2 file, so save the 30.2 release beside the newer one (`data/onet/30.2/Work Values.txt`); the script reads it from there and names that release in the `values_release` column.
 
 ## Method
 
@@ -24,16 +24,16 @@ The standard measures readiness, not ages or gifts. These descriptions follow th
 
 - Describe tendencies ("tend to", "usually"), never requirements. A child who does not show a habit yet is not ruled out.
 - Each habit says how it grows on the rungs. The ladder is where it is practised.
-- No fixed-gift words: "gifted", "innate", "natural talent", "born leader", "talent" (check 10 in `tools/check.mjs`). The brand line "Find what you were born to do" is about finding a field, not about fixed traits, and stays out of these blocks.
+- No fixed-gift words: "gifted", "innate", "natural talent", "a natural", "born leader", "born to", "a gift for", "prodigy", "talent" (check 10 in `tools/check.mjs`). The brand line "Find what you were born to do" is about finding a field, not about fixed traits, and stays out of these blocks.
 - Research supports the framing: personality traits keep changing through adolescence and adulthood (Roberts, Walton and Viechtbauer, "Patterns of mean-level change in personality traits across the life course," *Psychological Bulletin*, 2006), and they can change through deliberate intervention (Roberts and others, "A systematic review of personality trait change through intervention," *Psychological Bulletin*, 2017).
 
 ## Credit
 
-This uses information from the [O*NET database](https://www.onetcenter.org/database.html) by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. O*NET® is a trademark of USDOL/ETA. First Rungs has modified the information by averaging occupations into fields and describing the results in its own words. USDOL/ETA has not approved, endorsed or tested these modifications.
+This uses information from the [O*NET 30.3 Database](https://www.onetcenter.org/database.html) (Work Values from the O*NET 30.2 Database) by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. O*NET® is a trademark of USDOL/ETA. First Rungs has modified the information by averaging occupations into fields and describing the results in its own words. USDOL/ETA has not approved, endorsed, or tested these modifications. When the data is rebuilt from a newer release, change the release numbers here to match the `onet_release` and `values_release` columns.
 
 Point to O*NET OnLine for any career's full profile; never copy O*NET's element definitions into ladders.
 
-## On the site
+## On the site (planned)
 
 The ladder page shows the block as "Who masters this field" after the rungs and the 0 to 100 track, beside the mastery block, with a one-line credit to O*NET and a link to this page. The fields-to-explore report prints the top two work styles for each listed career from `catalog/career-traits.csv`.
 

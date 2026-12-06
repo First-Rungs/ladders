@@ -40,6 +40,8 @@
           "type": "object",
           "additionalProperties": false,
           "required": ["method"],
+          "if": { "properties": { "method": { "const": "onet-careers" } } },
+          "then": { "required": ["onet_release", "careers"], "properties": { "careers": { "minItems": 1 } } },
           "properties": {
             "method": { "enum": ["onet-careers", "authored"], "description": "onet-careers: drawn from catalog/field-traits.csv. authored: no honest O*NET match; written from the field's own sources." },
             "onet_release": { "type": "string", "pattern": "^\\d+\\.\\d+$" },

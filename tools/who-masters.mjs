@@ -6,6 +6,8 @@
 // default) and writes two files:
 //   catalog/career-traits.csv  one row per career in catalog/field-interests.csv or catalog/catalog.csv
 //   catalog/field-traits.csv   one row per field ladder: the careers' scores averaged
+// From 30.3 the interests file is "Career Interest Types.txt" and Work Values is no longer published; the script
+// then reads Work Values.txt from the newest older release folder beside it (30.2) and names it in values_release.
 // The ladder's own `who_masters` block (ladder.yaml) is written by people from field-traits.csv in First Rungs'
 // own words. This script never writes ladder files. Method and credit: docs/WHO-MASTERS.md.
 //
@@ -49,11 +51,31 @@ export function readOnetTable(file) {
   return lines.map((l) => Object.fromEntries(l.split('\t').map((v, i) => [cols[i], v])));
 }
 
+const RELEASE_RE = /^\d+\.\d+$/;
+export const compareReleases = (a, b) => a.split('.').map(Number).reduce((s, x, i) => s || x - b.split('.').map(Number)[i], 0);
+const releases = (dir) => (fs.existsSync(dir) ? fs.readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory() && RELEASE_RE.test(d.name)).map((d) => d.name).sort(compareReleases) : []);
+
 export function newestRelease(dir = path.join(root, 'data', 'onet')) {
-  if (!fs.existsSync(dir)) return null;
-  const rel = fs.readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory() && /^\d+\.\d+$/.test(d.name))
-    .map((d) => d.name).sort((a, b) => a.split('.').map(Number).reduce((s, x, i) => s || x - b.split('.').map(Number)[i], 0));
+  const rel = releases(dir);
   return rel.length ? path.join(dir, rel[rel.length - 1]) : null;
+}
+
+// File names moved between releases. 30.3 renamed "Interests" to "Career Interest Types" and dropped "Work Values";
+// O*NET says to keep using the 30.2 Work Values file, so it is read from the newest older release saved beside this one.
+export const INTEREST_FILES = ['Career Interest Types.txt', 'Interests.txt'];
+export function onetFiles(onetDir) {
+  const interests = INTEREST_FILES.map((n) => path.join(onetDir, n)).find((f) => fs.existsSync(f)) || null;
+  let values = path.join(onetDir, 'Work Values.txt');
+  let valuesRelease = path.basename(onetDir);
+  if (!fs.existsSync(values)) {
+    values = null; valuesRelease = '';
+    const parent = path.dirname(onetDir); const here = path.basename(onetDir);
+    for (const r of releases(parent).reverse()) {
+      if (RELEASE_RE.test(here) && compareReleases(r, here) >= 0) continue;
+      if (fs.existsSync(path.join(parent, r, 'Work Values.txt'))) { values = path.join(parent, r, 'Work Values.txt'); valuesRelease = r; break; }
+    }
+  }
+  return { interests, values, valuesRelease };
 }
 
 // ---------- per career ----------
@@ -70,10 +92,11 @@ export function careerTraits(onetDir) {
     if (r['Scale ID'] === 'WI') c.styles[r['Element Name']] = { id: r['Element ID'], v };
     if (r['Scale ID'] === 'DR') c.distinct[r['Element Name']] = v;
   }
-  for (const r of readOnetTable(path.join(onetDir, 'Interests.txt'))) {
+  const files = onetFiles(onetDir);
+  for (const r of files.interests ? readOnetTable(files.interests) : []) {
     if (r['Scale ID'] === 'OI' && INTEREST_KEYS[r['Element Name']]) get(r['O*NET-SOC Code']).interests[INTEREST_KEYS[r['Element Name']]] = Number(r['Data Value']);
   }
-  for (const r of readOnetTable(path.join(onetDir, 'Work Values.txt'))) {
+  for (const r of files.values ? readOnetTable(files.values) : []) {
     if (r['Scale ID'] === 'EX' && VALUE_NAMES.includes(r['Element Name'])) get(r['O*NET-SOC Code']).values[r['Element Name']] = Number(r['Data Value']);
   }
   return careers;
@@ -131,34 +154,38 @@ export function run({ onetDir = newestRelease(), root_ = root, write = true } = 
     throw new Error('O*NET text files not found. Save the release unchanged under data/onet/<release>/ (see docs/WHO-MASTERS.md).');
   }
   const release = path.basename(onetDir);
+  const { interests: interestsFile, valuesRelease } = onetFiles(onetDir);
+  if (!interestsFile) throw new Error(`No Career Interest Types.txt or Interests.txt in ${onetDir}.`);
   const careers = careerTraits(onetDir);
+  // Interest scores run 1 to 7; a career or field with none is left blank, never written as zeros.
+  const riasec = (m) => (Object.keys(m).length ? Object.values(INTEREST_KEYS).map((k) => `${k}:${round(m[k] ?? 0)}`).join(';') : '');
   const fields = fieldCareers(root_);
   const wanted = new Set([...fields.values()].flat());
   const careerRows = [...wanted].sort().map((code) => {
     const c = careers.get(code);
-    if (!hasData(c)) return { onet_soc: code, title: c?.title || '', onet_release: release, styles: '', interests: '', values: '', note: 'no Work Styles data for this code in this release' };
+    if (!hasData(c)) return { onet_soc: code, title: c?.title || '', onet_release: release, values_release: valuesRelease, styles: '', interests: '', values: '', note: 'no Work Styles data for this code in this release' };
     return {
-      onet_soc: code, title: c.title, onet_release: release,
+      onet_soc: code, title: c.title, onet_release: release, values_release: valuesRelease,
       styles: rankStyles(c.styles, c.distinct).slice(0, 5).map(([n]) => n).join(';'),
-      interests: Object.values(INTEREST_KEYS).map((k) => `${k}:${round(c.interests[k] ?? 0)}`).join(';'),
+      interests: riasec(c.interests),
       values: Object.entries(c.values).sort(([, x], [, y]) => y - x).slice(0, 3).map(([n]) => n).join(';'),
       note: '',
     };
   });
   const fieldRows = [...fields.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([id, codes]) => {
     const t = fieldTraits(codes, careers);
-    if (!t) return { id, onet_release: release, careers: '', styles: '', interests: '', values: '', note: 'no O*NET career data: write who_masters with basis.method authored' };
+    if (!t) return { id, onet_release: release, values_release: valuesRelease, careers: '', styles: '', interests: '', values: '', note: 'no O*NET career data: write who_masters with basis.method authored' };
     return {
-      id, onet_release: release, careers: t.used.join(';'),
+      id, onet_release: release, values_release: valuesRelease, careers: t.used.join(';'),
       styles: t.styles.slice(0, 7).map((s) => `${s.id} ${s.name}:${s.v}`).join(';'),
-      interests: Object.values(INTEREST_KEYS).map((k) => `${k}:${round(t.interests[k] ?? 0)}`).join(';'),
+      interests: riasec(t.interests),
       values: t.values.slice(0, 3).map((v) => `${v.name}:${v.v}`).join(';'),
       note: t.used.length < codes.length ? `${codes.length - t.used.length} listed career(s) have no data in this release` : '',
     };
   });
   if (write) {
-    fs.writeFileSync(path.join(root_, 'catalog', 'career-traits.csv'), toCsv(['onet_soc', 'title', 'onet_release', 'styles', 'interests', 'values', 'note'], careerRows));
-    fs.writeFileSync(path.join(root_, 'catalog', 'field-traits.csv'), toCsv(['id', 'onet_release', 'careers', 'styles', 'interests', 'values', 'note'], fieldRows));
+    fs.writeFileSync(path.join(root_, 'catalog', 'career-traits.csv'), toCsv(['onet_soc', 'title', 'onet_release', 'values_release', 'styles', 'interests', 'values', 'note'], careerRows));
+    fs.writeFileSync(path.join(root_, 'catalog', 'field-traits.csv'), toCsv(['id', 'onet_release', 'values_release', 'careers', 'styles', 'interests', 'values', 'note'], fieldRows));
   }
   return { release, careerRows, fieldRows };
 }

@@ -6,7 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
-import { careerTraits, fieldTraits, rankStyles, run, parseCsv } from '../tools/who-masters.mjs';
+import { careerTraits, fieldTraits, rankStyles, run, parseCsv, newestRelease, onetFiles } from '../tools/who-masters.mjs';
 import { runChecks, fixedTraitProblems } from '../tools/check.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -42,17 +42,38 @@ test('run() writes field-traits.csv and career-traits.csv with a release column'
   const fields = parseCsv(fs.readFileSync(path.join(dir, 'catalog', 'field-traits.csv'), 'utf8'));
   assert.deepEqual(fields.map((r) => r.id), ['alpha', 'lonely']);
   assert.equal(fields[0].onet_release, '30.3');
+  assert.equal(fields[0].values_release, '30.2');
+  assert.match(fields[0].values, /^Independence:/);
   assert.match(fields[0].styles, /^1\.D\.3\.b Attention to Detail:2;/);
   assert.match(fields[1].note, /authored/);
   const careers = parseCsv(fs.readFileSync(path.join(dir, 'catalog', 'career-traits.csv'), 'utf8'));
   assert.equal(careers.find((r) => r.onet_soc === '22-2222.00').styles.split(';')[0], 'Innovation');
 });
 
+test('O*NET releases: numeric order, 30.3 file names, Work Values read from the older release', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-onet-'));
+  for (const r of ['30.2', '30.3', '30.10', 'notes']) fs.mkdirSync(path.join(dir, r));
+  assert.equal(path.basename(newestRelease(dir)), '30.10');
+  assert.equal(newestRelease(path.join(dir, 'missing')), null);
+  const f = onetFiles(ONET);
+  assert.equal(path.basename(f.interests), 'Career Interest Types.txt');
+  assert.equal(f.valuesRelease, '30.2');
+  // An older release keeps the old file names and its own Work Values.
+  const old = path.join(dir, '30.2');
+  fs.copyFileSync(path.join(ONET, 'Career Interest Types.txt'), path.join(old, 'Interests.txt'));
+  fs.copyFileSync(path.join(ONET, '..', '30.2', 'Work Values.txt'), path.join(old, 'Work Values.txt'));
+  assert.equal(path.basename(onetFiles(old).interests), 'Interests.txt');
+  assert.equal(onetFiles(old).valuesRelease, '30.2');
+  assert.equal(onetFiles(path.join(dir, '30.3')).values, path.join(old, 'Work Values.txt'));
+});
+
 test('check 10 flags fixed-gift wording and passes habit wording', () => {
-  for (const s of ['Gifted learners do well.', 'It takes natural talent.', 'They are born leaders.', 'Innate patience helps.', 'A talent for numbers.']) {
+  for (const s of ['Gifted learners do well.', 'It takes natural talent.', 'They are born leaders.', 'Innate patience helps.', 'A talent for numbers.',
+    'Some are a natural at it.', 'Find what you were born to do.', 'They have a gift for numbers.', 'A child prodigy.']) {
     assert.ok(fixedTraitProblems(s).length, s);
   }
-  for (const s of ['People who master it tend to check their work closely.', 'Patience grows with practice from rung 20.']) {
+  for (const s of ['People who master it tend to check their work closely.', 'Patience grows with practice from rung 20.',
+    'They read natural history and mix natural earth pigments.', 'Work in natural light.', 'Field notes on Natural Resources.']) {
     assert.deepEqual(fixedTraitProblems(s), [], s);
   }
 });
