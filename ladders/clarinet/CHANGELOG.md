@@ -1,0 +1,5 @@
+# Changelog — Clarinet
+
+## 1.0.0
+
+- First version, five named rungs: Fit, Care and the First Sounds; First Notes and Tunes by Ear; Reading the Staff and the First Scales; Tone, Articulation and Crossing the Break; Playing in a Beginning Band or Ensemble. Drafted with AI by First Rungs (skills wave, batch 01); status draft until a clarinet teacher or band director reviews it. No entry prerequisite. Counts toward Wind and Brass Instruments rung 20, by the rung summary on an instrument the parent maps, and toward Music Performance rung 20, met whole (proposals). Hand fit and thumb strain, posture, breath and rest, one's own mouthpiece and reeds, hearing protection in band, adult-run acoustic performances and family-kept recordings are safety entries on the can-dos they govern; no Safety Gate. Shares the Wind and Brass Instruments icon.
