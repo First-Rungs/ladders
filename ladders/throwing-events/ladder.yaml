@@ -1,0 +1,90 @@
+id: throwing-events
+name: Shot Put and Discus
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: running-and-athletics
+summary: >
+  The shot put and the discus as a beginner learns them: throwing games
+  with soft implements, a station day, a standing put and a standing
+  discus throw with light implements, and beginner-weight implements in a
+  sector and cage under a coach, ending with both throws at a fun or club
+  meet.
+why_it_matters: >
+  Throwing gives young people whose strength is power, rather than speed, a
+  place in track and field. Throws are also where the sport's safety habits
+  matter most, and waiting for the clear call is a judgment each thrower
+  makes for everyone else on the field.
+scope: >
+  Shot put and discus, with throwing games and a multi-event station day
+  below them. Javelin and hammer are outside this ladder: javelin is used
+  only after the coach's sign-off under the Running and Track and Field
+  field ladder's rung 20 Safety Gate, and hammer under its rung 40 Safety
+  Gate. Glide and rotational shot technique, discus turns as a regular
+  technique and event training plans belong to the field ladder at rung 20
+  and above; a discus turn appears here only where the coach clears the
+  learner for it. An easy warm-up run, a throw-and-run relay, the race
+  rules and the jump stations are in because every multi-event beginner
+  program mixes them in and the field ladder's rungs 0 to 10 ask for them;
+  they stay on rungs 1 and 2, and rungs 3 and 4 are throws only. Counts toward Running and
+  Track and Field rung 10: together the four rungs fully meet every can-do
+  of rungs 0, 5 and 10, with no entry prerequisite. Rung 15 is not met,
+  because it asks for a relay leg at a meet, which belongs to the Sprinting
+  and Relays ladder. Rung 4 meets the field ladder's rung 20 throwing
+  can-do and uses its Safety Gate word for word in its key lines. USA Track
+  & Field's RunJumpThrow and youth programs, World Athletics "Kids'
+  Athletics" and the NFHS track and field rules are used as labels and for
+  the order of skills only; First Rungs copies none of their text, and the
+  rules themselves are pointed to, never restated. No rung gives marks,
+  weights, diets or body targets. Heat follows the Korey Stringer
+  Institute's guidance.
+rungs:
+  - slug: throwing-games
+    name: Throwing Games
+  - slug: station-day-with-soft-implements
+    name: Station Day with Soft Implements
+  - slug: put-and-sling-with-light-implements
+    name: Put and Sling with Light Implements
+  - slug: shot-and-discus-in-the-sector
+    name: Shot and Discus in the Sector
+counts_toward:
+  - ladder: running-and-athletics
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - running-and-athletics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Rotational throw (teaching athletics film and activity cards)
+    publisher: World Athletics
+    url: https://worldathletics.org/kids-athletics/teaching-athletics/rotational-throw
+    used_for: throwing for distance with a turning movement as an early skill across the three program levels (rungs 1 and 3)
+  - title: Field event safety tips for shot put, discus and javelin officiating
+    publisher: NFHS
+    url: https://nfhs.org/stories/field-event-safety-tips-for-shot-put-discus-and-javelin-officiating
+    used_for: restricted areas, supervised warm-up throws and retrieving only on the signal, in the meet safety line at rung 4 (paraphrased, never copied)
+  - title: Athletics throws, physical activity safety checklist
+    publisher: Manitoba Education
+    url: https://www.edu.gov.mb.ca/k12/cur/physhlth/out_of_class/checklists/athletics_throws.pdf
+    used_for: supervision, inspecting the circle and cage, a clear and bounded area, and weather checks (rungs 2 to 4)
+  - title: USATF RunJumpThrow, about the program
+    publisher: USA Track & Field
+    url: https://usatf.org/runjumpthrow-new/home/about-us
+    used_for: the introductory running, jumping and throwing program behind rungs 1 and 2
+  - title: Youth programs
+    publisher: USA Track & Field
+    url: https://www.usatf.org/youth
+    used_for: local clubs and youth meets as the place rung 4 is met
+  - title: Korey Stringer Institute
+    publisher: University of Connecticut
+    url: https://koreystringer.institute.uconn.edu/
+    used_for: heat safety lines at rungs 1 to 4 (cited by the live Running and Track and Field ladder; not reopened)
+license: CC-BY-4.0
