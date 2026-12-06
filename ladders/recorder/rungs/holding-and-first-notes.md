@@ -32,7 +32,7 @@ ways_to_learn:
     url: https://www.americanrecorder.org/ars_instructional_videos.php
     sponsor: false
   - kind: course
-    title: American Recorder Society free online beginner classes, four sessions on Zoom with a professional teacher (a parent arranges registration)
+    title: American Recorder Society free online beginner classes, four sessions on Zoom with a professional teacher, open to anyone and not written for children; check that the class uses a soprano recorder (a parent arranges registration and sits in)
     url: https://americanrecorder.org/free_online_recorder_lessons_f.php
     sponsor: false
   - kind: website

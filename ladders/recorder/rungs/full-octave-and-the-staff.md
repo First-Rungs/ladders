@@ -6,23 +6,23 @@ title: A Full Octave and Reading the Staff
 can_dos:
   - id: recorder-3-head-1
     facet: head
-    text: Can name the notes on the treble clef staff from middle C to the D above the staff, find each one on the recorder, and count rhythms that use dotted half notes, dotted quarter notes, eighth notes and rests.
+    text: Can name the notes on the treble clef staff from middle C, on the ledger line below the staff, to the D on its fourth line, find each one on the recorder, and count rhythms that use dotted half notes, dotted quarter notes, eighth notes and rests.
     mentor_check: Point to ten notes on a staff for the learner to name and finger, then show a two-bar rhythm with dotted notes and rests to count and clap.
   - id: recorder-3-hands-1
     facet: hands
     text: Can play the full octave from low C to the C above, up and down, with every low note sounding clearly, and play F sharp and B flat when a piece calls for them.
-    mentor_check: Ask for the C major scale slowly up and down, listening to low C and D for a clean note with no squeal, then ask for a G major and an F major tune or scale.
+    mentor_check: Ask for the C major scale slowly up and down, listening to low C and D for a clean note with no squeal, then ask for a short tune in G major that uses F sharp and one in F major that uses B flat.
   - id: recorder-3-hands-2
     facet: hands
-    text: Can play a short piece of eight to sixteen bars not learned by heart from notation at a steady tempo with only a few slips.
+    text: Can read and play from the page a piece of eight to sixteen bars they have not memorized, holding a steady tempo with only a few slips.
     mentor_check: Give the learner a short piece they have practiced from the page, listen with a slow metronome, and count the slips.
   - id: recorder-3-hands-3
     facet: hands
-    text: Can make up a short answer of a few notes on the recorder to a phrase a mentor plays.
+    text: Can reply on the recorder to a short phrase a mentor plays with a phrase of their own a few notes long, in the same beat, ending on a note that sounds finished.
     mentor_check: Play two short phrases on B, A and G and listen to the learner answer each with a phrase of their own.
   - id: recorder-3-heart-1
     facet: heart
-    text: Can practice alone with a simple plan of a warm-up of long notes, the hard spot in a piece and then the whole piece, and say what got better.
+    text: Can follow a practice plan on their own (long notes to warm up, the hardest bars slowly, then the whole piece) and tell a mentor at the end of a week what improved.
     mentor_check: Ask the learner to describe or show a practice session, and ask what improved this week and what they will practice next.
 prerequisites:
   - ladder: recorder
@@ -55,7 +55,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner fills out the octave and reads it from the page. They name and finger the notes of the treble clef from middle C to the D above the staff, play the octave with clean low notes, add F sharp and B flat, and play a short piece from notation. They answer a phrase with one of their own and practice with a plan.
+The learner fills out the octave and reads it from the page. They name and finger the notes of the treble clef from middle C to the D on the fourth line, play the octave with clean low notes, add F sharp and B flat, and play a short piece from notation. They answer a phrase with one of their own and practice with a plan.
 
 ## What it looks like
 A learner plays a C major scale slowly, easing her breath for low D and C and pressing each finger flat so no air leaks. She reads a sixteen-bar piece in G major from her book, playing F sharp where the key signature asks, at a steady speed with one slip. Her teacher plays a short phrase and she answers it with three notes of her own, ending on G. Each day she warms up with long notes, works on the two bars that trip her, and then plays the whole piece.

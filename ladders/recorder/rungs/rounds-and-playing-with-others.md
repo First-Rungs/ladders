@@ -34,7 +34,7 @@ next:
     rung: 30
 safety:
   - can_do: recorder-5-hands-2
-    why: "While a minor, the learner plays for an audience only acoustically, at a school, family, youth or community event with a responsible adult present and in charge, and never at an adult venue or an event where alcohol is served. No microphone or sound system is needed. If an event does use one, the adult in charge, or someone signed off at Audio and Music Production rung 35, sets it up and sets its level limit, as on Singing Basics; the learner plays only into the microphone that person gives them and does not plug in or change the system. Any recording of the performance is shared only by a parent or guardian, through a parent-managed account and with no personal details. Any paid booking while a minor needs the agreement of a parent or guardian and follows local youth-employment rules."
+    why: "While a minor, the learner plays for an audience only acoustically, at a school, family, youth or community event with a responsible adult present and in charge, and never at an adult venue or an event where alcohol is served. No microphone or sound system is needed. If an event does use one, the adult in charge, or someone signed off at Audio and Music Production rung 35, sets it up with its power, speaker and cable positions and its level limit, as on Singing Basics; the learner plays only into the microphone that person gives them, does not plug in or change settings, and sets up or runs a sound system only after their own sign-off at that rung. Any recording of the performance is shared only by a parent or guardian, through a parent-managed account and with no personal details. Any paid booking while a minor needs the agreement of a parent or guardian and follows local youth-employment rules."
 credentials:
   - credential: ABRSM Grade 1 (Descant Recorder), about this rung
     issuer: ABRSM
@@ -52,7 +52,7 @@ ways_to_learn:
     url: https://trinitycollege.com/qualifications/music/grade-exams/woodwind
     sponsor: false
   - kind: program
-    title: Music merit badge (Scouting America), which a learner may work on with any instrument
+    title: Music merit badge (Scouting America), whose requirements ask the learner to play or sing rather than naming an instrument
     url: https://www.scouting.org/merit-badges/music/
     sponsor: false
   - kind: book
@@ -74,6 +74,6 @@ A mentor, teacher or group leader hears the learner hold a part in a round or tw
 Loses their place when the other part comes in and drifts onto it; comes in late after rests; plays louder than the group to be heard; stops and restarts after a slip in front of an audience; lends or borrows a recorder in rehearsal.
 
 ## Safety
-- `recorder-5-hands-2`: While a minor, the learner plays for an audience only acoustically, at a school, family, youth or community event with a responsible adult present and in charge, and never at an adult venue or an event where alcohol is served. No microphone or sound system is needed. If an event does use one, the adult in charge, or someone signed off at Audio and Music Production rung 35, sets it up and sets its level limit, as on Singing Basics; the learner plays only into the microphone that person gives them and does not plug in or change the system. Any recording of the performance is shared only by a parent or guardian, through a parent-managed account and with no personal details. Any paid booking while a minor needs the agreement of a parent or guardian and follows local youth-employment rules.
+- `recorder-5-hands-2`: While a minor, the learner plays for an audience only acoustically, at a school, family, youth or community event with a responsible adult present and in charge, and never at an adult venue or an event where alcohol is served. No microphone or sound system is needed. If an event does use one, the adult in charge, or someone signed off at Audio and Music Production rung 35, sets it up with its power, speaker and cable positions and its level limit, as on Singing Basics; the learner plays only into the microphone that person gives them, does not plug in or change settings, and sets up or runs a sound system only after their own sign-off at that rung. Any recording of the performance is shared only by a parent or guardian, through a parent-managed account and with no personal details. Any paid booking while a minor needs the agreement of a parent or guardian and follows local youth-employment rules.
 
 The hygiene notes of the first rung continue, and matter more in a group: every player keeps their own recorder, no one tries another's, and shared group recorders are cleaned and disinfected by an adult before they pass on. A room of recorders and other instruments can get loud at close range; the learner takes quiet breaks and tells a teacher if their ears ring.

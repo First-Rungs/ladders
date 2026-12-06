@@ -6,7 +6,7 @@ title: First Tunes by Memory and by Ear
 can_dos:
   - id: recorder-2-head-1
     facet: head
-    text: Can read and clap a simple rhythm of whole, half and quarter notes and quarter rests while counting aloud, and say whether a passage of music is loud or soft, fast or slow, high or low.
+    text: Can clap and count aloud a two-bar rhythm of whole, half and quarter notes with quarter rests, and tell, after hearing two short pieces, which one is louder, which is faster and which is higher.
     mentor_check: Show two bars of simple rhythm to clap and count, then play two contrasting clips and ask which is louder, faster and higher.
   - id: recorder-2-hands-1
     facet: hands
@@ -22,7 +22,7 @@ can_dos:
     mentor_check: Ask for a tune of two or more phrases and watch where the learner breathes and whether any note cracks or goes sharp.
   - id: recorder-2-heart-1
     facet: heart
-    text: Can listen to a short piece played on the recorder all the way through, say one thing they noticed about it, and choose with a mentor the next tune to learn.
+    text: Can hear out a short recorder piece or recorder consort recording without stopping it, name one thing they heard in it, such as a tune they knew or a change from smooth to short notes, and agree with a mentor on the next tune to learn.
     mentor_check: Play a short recorder recording, ask what the learner noticed, and ask which tune they want to learn next and why.
 prerequisites:
   - ladder: recorder
@@ -42,7 +42,7 @@ ways_to_learn:
     url: https://www.musictheory.net/
     sponsor: false
   - kind: course
-    title: American Recorder Society free online beginner classes, four sessions on Zoom (a parent arranges registration)
+    title: American Recorder Society free online beginner classes, four sessions on Zoom with a professional teacher, open to anyone and not written for children; check that the class uses a soprano recorder (a parent arranges registration and sits in)
     url: https://americanrecorder.org/free_online_recorder_lessons_f.php
     sponsor: false
 ---
