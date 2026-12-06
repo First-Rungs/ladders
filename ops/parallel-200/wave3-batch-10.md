@@ -9,7 +9,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 1. [x] `tourism-recreation-and-sport-management` Tourism, Recreation and Sport Management (field; Business & money) · [#499](https://github.com/First-Rungs/ladders/pull/499), PASS WITH FIXES
 2. [x] `arts-and-entertainment-management` Arts and Entertainment Management (field; Business & money) · [#522](https://github.com/First-Rungs/ladders/pull/522), PASS WITH FIXES
 3. [x] `prosthetics-and-orthotics` Prosthetics and Orthotics (field; Health & care) · [#532](https://github.com/First-Rungs/ladders/pull/532), PASS WITH FIXES
-4. [ ] `quality-and-inspection` Quality Assurance, Inspection and Testing (field; Trades & making)
+4. [~] `quality-and-inspection` Quality Assurance, Inspection and Testing (field; Trades & making)
 5. [ ] `flooring-and-insulation` Flooring, Insulation and Building Envelope (field; Trades & making)
 6. [ ] `postal-and-courier-services` Postal and Courier Services (field; Leadership & service)
 7. [ ] `emergency-communications` Emergency Communications and Dispatch (field; Leadership & service)

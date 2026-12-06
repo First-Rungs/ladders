@@ -437,6 +437,7 @@ export const LADDER_IDS = new Set([
   'public-health',
   'public-speaking',
   'python-basics',
+  'quality-and-inspection',
   'quilting',
   'railroading',
   'raising-poultry',

@@ -1,0 +1,109 @@
+id: quality-and-inspection
+name: Quality Assurance, Inspection and Testing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: quality-and-inspection
+summary: >
+  Making sure products and processes meet their requirements: from noticing
+  same and different and measuring against a target, to checking to a list,
+  testing fairly against a specification, precise measurement and inspection
+  reports, process charts and root-cause analysis, quality systems and
+  nondestructive testing, certified inspection, measurement and capability
+  studies, risk-based quality planning, and leading a quality improvement at
+  the level of a highly capable young professional with a master's in quality
+  or industrial engineering.
+why_it_matters: >
+  Aircraft, medicines, car seats and food are safe because people check them
+  and the processes that make them. Inspection catches a bad part; quality
+  work stops the next one being made. Automated gauges and vision systems now
+  do much of the routine measuring, so what counts is knowing whether a
+  measurement can be trusted, finding the cause of a problem, and the
+  integrity to stop a shipment when it is wrong.
+scope: >
+  Quality assurance, inspection and testing of products and processes:
+  comparison and sorting, measurement and units, checklists and recalls, fair
+  tests and specifications, tolerance, accuracy and precision, calipers and
+  micrometers, inspection reports, variation and control charts, root-cause
+  analysis, quality management systems, nondestructive testing methods,
+  procedures, drawings with geometric tolerancing, calibration, holds,
+  measurement system and capability studies, sampling plans, corrective
+  action, risk analysis, designed experiments, audits and improvement
+  projects. Siblings with their own ladders: Building Inspection (buildings
+  and codes), Manufacturing Technology, Machining and CNC, and Welding
+  (making the parts this ladder checks). This ladder does not repeat their
+  can-dos.
+  Beyond 100 (a note, not a rung): ASQ Certified Quality Engineer (eight years
+  of experience, up to five waived for degrees), ASNT NDT Level III, and
+  directing quality for a company.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - manufacturing-technology
+  - building-inspection
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Certified Quality Inspector
+  issuer: American Society for Quality
+  rung: 70
+  url: https://www.asq.org/cert/quality-inspector
+- credential: ASNT NDT Level II
+  issuer: American Society for Nondestructive Testing
+  rung: 70
+  url: https://certification.asnt.org/certification/asnt-ndt-level-ii
+who_masters:
+  summary: >
+    People who master this field tend to notice small differences, think
+    before they act and hold to the truth of a measurement when others want a
+    different answer. They usually enjoy hands-on, orderly work and digging
+    into why things go wrong. The rungs build each habit, from sorting bricks
+    to stopping a shipment.
+  habits:
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Checklists at rung 20, caliper readings at 40 and records an auditor can follow at 70 train the learner to see the small things.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: Measuring twice before calling a part bad at rung 40, following procedure when rushed at 60 and risk analysis at 90 build careful judgement.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: Reporting their own faults at rung 20, judging to the spec at 30 and holding nonconforming product at 70 make honesty the core of the job.
+  - habit: Digging deeper
+    work_style: 1.D.1.c
+    how_it_grows: Root-cause analysis at rung 50, gauge studies at 80 and designed experiments at 90 ask the learner to find why, not only what.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 51-9061.00
+    - 17-3028.00
+    - 11-3051.01
+    - 53-6051.07
+    - 45-2011.00
+    - 17-2112.00
+sources:
+- title: Certified Quality Inspector
+  publisher: American Society for Quality
+  url: https://www.asq.org/cert/quality-inspector
+  used_for: three years of experience, with up to two waived for a diploma or degree, and an open-book exam (rung 70)
+- title: ASNT NDT Level II
+  publisher: American Society for Nondestructive Testing
+  url: https://certification.asnt.org/certification/asnt-ndt-level-ii
+  used_for: training days, supervised experience by method, and general and method exams (rung 70)
+- title: ISO 9001 explained
+  publisher: International Organization for Standardization
+  url: https://www.iso.org/home/insights-news/resources/iso-9001-explained.html
+  used_for: quality management systems (rungs 50 to 100)
+- title: Recalls
+  publisher: National Highway Traffic Safety Administration
+  url: https://www.nhtsa.gov/recalls
+  used_for: recall lookups (rung 20)
+license: CC-BY-4.0
