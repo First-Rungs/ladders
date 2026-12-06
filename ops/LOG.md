@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 01 (wave two): Throwing and Catching 1.0.0 draft (branch parallel-01/throwing-and-catching, PR #748)
+- Skill ladder, 5 rungs, 19 can-dos, counts toward Baseball and Softball 20 and Football (flag and tackle) 20 for the throwing and catching strand (mapped to each field's real 00 to 20 hands-1 can-dos). Safety Gates held for Jordan (playing catch, rungs 2 to 5; hard throwing, rungs 4 and 5; both reuse approved text). needs review: #748 (no reviewer subagent in this run; not merged). Web: about 7 fetches and 1 search.
+
 ## Sun 6 Dec 2026 — Parallel 03 (wave three): Health Informatics 1.0.0 draft (branch parallel-03/health-informatics)
 - Field ladder, 14 rungs, 52 can-dos, first job at 50 (medical records specialist, medical coder), RHIT/RHIA/CCS at 70, master's practice at 100. One gate held for Jordan (rung 50, real patient records). needs review: no reviewer subagent in this run. Web: about 65 URL checks, 2 page reads.
 
