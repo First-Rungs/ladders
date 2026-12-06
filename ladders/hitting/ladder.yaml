@@ -1,0 +1,100 @@
+id: hitting
+name: Hitting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: baseball-and-softball
+summary: >
+  Batting in baseball and fast-pitch softball: hitting off a tee in a
+  helmet, hitting a softly tossed ball and running it out, putting a
+  coach-pitched or machine-pitched ball in play in a league game, standing
+  in against another player's pitching, and taking game at-bats with a
+  full swing or a bunt as the coach signals.
+why_it_matters: >
+  Hitting is the part of the game young players want most, and the hardest:
+  even the best hitters fail more often than they succeed. Learning to stay
+  in the box, judge a pitch and come back after a strikeout builds the
+  patience the whole game asks for. Pitch-tracking tools show what
+  happened; choosing what to swing at stays the batter's own judgment.
+scope: >
+  Batting in recreational, school and club baseball and fast-pitch softball,
+  learned with a coach in practice and league games. Each can-do applies to
+  either sport; where they differ (pitch speed and distance, bats and the
+  batter's box), the learner finds the difference in the current rulebook
+  the league uses (the league's own, Little League, USA Softball or the NFHS
+  rules). Counts toward Baseball and Softball rung 20 for the hitting strand
+  only: each rung fully meets one hitting can-do of the field ladder (rung 1
+  meets 0 hands-2, rung 2 meets 5 hands-2, rung 3 meets 10 hands-2, rung 4
+  meets 15 hands-2 and rung 5 meets 20 hands-2). Throwing, fielding,
+  pitching, base running beyond running out a hit, and the field's other
+  head and heart can-dos are met on the Baseball and Softball field ladder or
+  its other skill ladders. Hitting competitive club and school pitching,
+  adjusting to off-speed pitches and situational hitting belong to the field
+  ladder from rung 25. Slow-pitch softball shares these rungs where a coach
+  confirms the fit. Drill names from Little League University (content
+  provided by USA Baseball) are used as labels only; First Rungs teaches no
+  swing, copies no drill text and restates no rule.
+rungs:
+  - slug: tee-hitting-and-the-bat-rule
+    name: Tee Hitting and the Bat Rule
+  - slug: hitting-a-tossed-ball
+    name: Hitting a Tossed Ball
+  - slug: first-league-at-bats
+    name: First League At-Bats
+  - slug: facing-live-pitching
+    name: Facing Live Pitching
+  - slug: game-at-bats
+    name: Game At-Bats
+counts_toward:
+  - ladder: baseball-and-softball
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - baseball-and-softball
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Safety Code for Little League (Little League Rulebook, Appendix B)
+    publisher: Little League
+    url: https://www.littleleague.org/playing-rules/appendices/appendix-b/
+    used_for: batting helmets, pitching machines run by adults and on-deck and dugout habits behind the gates at rungs 1 to 5 (pointed to, never restated)
+  - title: Hitting Drill Progression (content provided by USA Baseball)
+    publisher: Little League University
+    url: https://www.littleleague.org/university/articles/hitting-drill-progression/
+    used_for: the order of hitting work from the tee to soft toss to live pitching at rungs 1 to 4 (labels only; no text copied)
+  - title: Tee Ball Drills, Week 6, Tee Hitting (video)
+    publisher: Little League
+    url: https://www.littleleague.org/videos/tee-ball-drills-week-6-tee-hitting/
+    used_for: what a first tee-hitting station looks like at rung 1
+  - title: Hitting inside pitch, middle pitch, away pitch reaction drill
+    publisher: Little League University
+    url: https://www.littleleague.org/university/articles/hitting-inside-pitch-middle-pitch-away-pitch-reaction-drill/
+    used_for: pitch location as a hitter's idea at rungs 4 and 5 (labels only)
+  - title: Softball hitting drills, sacrifice bunt target drill
+    publisher: Little League University
+    url: https://www.littleleague.org/university/articles/softball-hitting-drills-sac-bunt-target-drill/
+    used_for: the bunt as a coach-taught skill at rung 5 (labels only)
+  - title: Little League Rule 6.00, the batter
+    publisher: Little League University
+    url: https://www.littleleague.org/university/articles/little-league-rule-6-00-the-batter/
+    used_for: where the batter's rules are found at rung 3 (pointed to, never restated)
+  - title: Baseball rules publications and Softball rules publications
+    publisher: NFHS
+    url: https://nfhs.org/sports/baseball/rules
+    used_for: where school-ball batting rules are found (pointed to, never restated; the softball page is https://nfhs.org/sports/softball/rules)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: the "when in doubt, sit them out" line at rungs 4 and 5
+  - title: Heat acclimatization
+    publisher: Korey Stringer Institute
+    url: https://koreystringer.institute.uconn.edu/heat-acclimatization/
+    used_for: heat and hydration at rung 2
+license: CC-BY-4.0
