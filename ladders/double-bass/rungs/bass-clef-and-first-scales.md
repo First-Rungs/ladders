@@ -7,7 +7,7 @@ can_dos:
   - id: double-bass-3-head-1
     facet: head
     text: "Can read the bass clef notes they play, from the open E on the first ledger line below the staff to the B just above the top line, count dotted rhythms and rests, and explain that every written note sounds an octave lower on the bass."
-    mentor_check: "Choose notes across a bass part for the learner to name with string and finger, have one dotted line counted aloud, and ask which octave the bass actually sounds in."
+    mentor_check: "Pick a bar of a bass part and have the learner say for each note the letter name, the string and the finger; then ask them to count a dotted rhythm and say how far below the page the bass sounds."
   - id: double-bass-3-head-2
     facet: head
     text: "Can tell from the sharps on an orchestra bass part whether it is in G or D major, name the notes those sharps raise, and say what each pizz., arco, down-bow and up-bow mark tells the bassist to do."
@@ -22,7 +22,7 @@ can_dos:
     mentor_check: "Ask for a passage that changes between arco and pizz. several times and listen for the beat holding steady through each change."
   - id: double-bass-3-heart-1
     facet: heart
-    text: "Can practice to a plan they wrote (long open-string bows, one hard bar slowly, then the piece) and keep a short log of what got better and what still needs work."
+    text: "Can open each session with long bows on the E and A strings, work the hardest shift or crossing of the week at half speed, finish with a run of the whole part, and record in a notebook or app which of those three went better than last time."
     mentor_check: "Look over a week of the practice log with the learner and ask what they will work on next."
 prerequisites:
   - ladder: double-bass
@@ -76,7 +76,7 @@ A teacher or mentor hears the scale, the arco and pizzicato changes and a new pi
 Reads bass clef notes as treble clef; puts the bow down on the stand at every pizz. and misses the next entry; forgets the C sharp in D major; plays only by memory; cannot say why the bass part looks higher than it sounds.
 
 ## How a mentor checks it
-- `double-bass-3-head-1`: Choose notes across a bass part for the learner to name with string and finger, have one dotted line counted aloud, and ask which octave the bass actually sounds in.
+- `double-bass-3-head-1`: Pick a bar of a bass part and have the learner say for each note the letter name, the string and the finger; then ask them to count a dotted rhythm and say how far below the page the bass sounds.
 - `double-bass-3-head-2`: Give the learner a bass part in G and one in D, ask which notes are sharpened, and have them read out every pizz., arco and bow mark in order.
 - `double-bass-3-hands-1`: Ask for the scale and watch the move from half to first position, then set an unseen short part on the stand and listen after a short look.
 - `double-bass-3-hands-2`: Ask for a passage that changes between arco and pizz. several times and listen for the beat holding steady through each change.

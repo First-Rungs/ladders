@@ -24,7 +24,7 @@
 - Rung 30 not met whole: playing back a melody by ear after a few hearings, writing a piece of one's own and getting music legally are not taught.
 
 ## Originality
-Every can-do and mentor check was written for the bass and compared by a string-similarity script with every can-do and mentor check on main. The first pass found mentor checks at 0.8 to 0.97 against Trumpet, Cello, Violin and String Orchestra Playing (echo, care, bowings, set-up, performance, rehearsal readiness, tuning); all were rewritten in bass terms, as were two can-dos at 0.71 to 0.73. The highest match now is 0.69.
+Every can-do and mentor check was written for the bass and compared by a string-similarity script with every can-do and mentor check on main. The first pass found mentor checks at 0.8 to 0.97 against Trumpet, Cello, Violin and String Orchestra Playing (echo, care, bowings, set-up, performance, rehearsal readiness, tuning); all were rewritten in bass terms, as were two can-dos at 0.71 to 0.73. A second pass against the other four ladders of batch 03 rewrote nine more can-dos and checks that echoed Viola, Saxophone or Trombone (0.70 to 0.81). The highest match now is under 0.7.
 
 ## Music accuracy (checked)
 - Strings E, A, D, G tuned in fourths; written an octave above the sound.

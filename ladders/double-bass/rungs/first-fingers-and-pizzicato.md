@@ -6,8 +6,8 @@ title: "First Fingers, Pizzicato and Tunes by Ear"
 can_dos:
   - id: double-bass-2-head-1
     facet: head
-    text: "Can say, after hearing two short pieces, which one is louder, faster or deeper, and count and clap a written line of whole, half and quarter notes and rests."
-    mentor_check: "Play a soft, slow, deep excerpt and a loud, quick, higher one, and ask how they differ; then hand over a rhythm card to count aloud and clap."
+    text: "Can describe, in the words loud or soft, fast or slow and high or low, how two short pieces they hear differ, and tap a written bass rhythm of long and short notes and rests on the body of the bass or with the hands while counting."
+    mentor_check: "Let the learner hear a quiet bass melody and a busy, loud orchestral passage and choose the right words for each, then give a short written rhythm to tap and count."
   - id: double-bass-2-hands-1
     facet: hands
     text: "Can put the left hand in first position on the D and G strings with the first, second and fourth fingers spread so the first and fourth are a whole step apart and the thumb sits behind the second finger, and play E, F sharp, A and B in tune with the bow and pizzicato."
@@ -15,7 +15,7 @@ can_dos:
   - id: double-bass-2-hands-2
     facet: hands
     text: "Can play from memory a simple tune or the bass line of a familiar song, plucked or bowed, keeping a steady beat from start to finish."
-    mentor_check: "Ask for the memorized tune or line and keep a quiet beat alongside, noting any place where the pulse drifts."
+    mentor_check: "Have the learner pluck the remembered line while you clap two and four, and note whether the line and the claps stay locked together."
   - id: double-bass-2-hands-3
     facet: hands
     text: "Can pluck back, straight after hearing it, a short pattern on the open D and A strings and the first-position notes, or a rhythm on one note."
@@ -63,9 +63,9 @@ A teacher or mentor hears the first-position notes, the line from memory and the
 Squeezes the fingers together so F sharp and B are flat; uses the third finger alone where the first-position frame calls for the fourth; clamps the thumb so the hand cannot move; loses the beat in a line from memory; cannot pick out the bass in a recording.
 
 ## How a mentor checks it
-- `double-bass-2-head-1`: Play a soft, slow, deep excerpt and a loud, quick, higher one, and ask how they differ; then hand over a rhythm card to count aloud and clap.
+- `double-bass-2-head-1`: Let the learner hear a quiet bass melody and a busy, loud orchestral passage and choose the right words for each, then give a short written rhythm to tap and count.
 - `double-bass-2-hands-1`: Ask for the four notes with the bow and then plucked, listening for tuning against the open strings and watching the hand frame.
-- `double-bass-2-hands-2`: Ask for the memorized tune or line and keep a quiet beat alongside, noting any place where the pulse drifts.
+- `double-bass-2-hands-2`: Have the learner pluck the remembered line while you clap two and four, and note whether the line and the claps stay locked together.
 - `double-bass-2-hands-3`: Pluck three short patterns in turn on the D and A strings and check that each one comes back on the right strings and fingers, in time.
 - `double-bass-2-heart-1`: After a short recording with a clear bass part, ask the learner to describe what the bass was doing and how they could tell.
 

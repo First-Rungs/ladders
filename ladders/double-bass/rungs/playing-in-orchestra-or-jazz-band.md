@@ -10,7 +10,7 @@ can_dos:
     mentor_check: "Choose one orchestra piece and one jazz tune and ask the learner what the bass does in each and which players they follow to keep it together."
   - id: double-bass-5-hands-1
     facet: hands
-    text: "Can tune the bass with the machine heads to the group's given note before the rehearsal, listening first and checking with a tuner, and retune a string that slips between pieces."
+    text: "Can turn the machine heads to bring each string to the note the group gives, by ear first and a tuner second, and catch and fix a string that has dropped by the next piece."
     mentor_check: "Watch which way the learner turns each machine head while tuning, and ask for the four open strings again after the first piece."
   - id: double-bass-5-hands-2
     facet: hands
@@ -23,7 +23,7 @@ can_dos:
   - id: double-bass-5-heart-1
     facet: heart
     text: "Can turn up to rehearsals with the hard bars of the part already worked out, take a share in carrying and setting up the basses with others, and point a newer bassist to the bar the group has reached or the finger a note needs."
-    mentor_check: "Ask the director how ready the learner's part is at each rehearsal and whether they help carry basses and guide newer bassists."
+    mentor_check: "Check with the orchestra or jazz band director that the learner's part is in hand by the second rehearsal of a piece and that they pitch in with moving basses and showing a beginner the way."
 prerequisites:
   - ladder: double-bass
     rung: bowing-tone-and-walking-lines
@@ -88,7 +88,7 @@ Stops the line after a slip so the group loses the beat; plays louder than the c
 - `double-bass-5-hands-1`: Watch which way the learner turns each machine head while tuning, and ask for the four open strings again after the first piece.
 - `double-bass-5-hands-2`: From the audience or a run-through, follow the bass line for steady time, a clean start and finish on the conductor's sign or the count-off, and no gap after a slip.
 - `double-bass-5-hands-3`: At a dress rehearsal, check the sightline from the stool or standing spot to the conductor, where the bass is between pieces, and the counting through one long rest.
-- `double-bass-5-heart-1`: Ask the director how ready the learner's part is at each rehearsal and whether they help carry basses and guide newer bassists.
+- `double-bass-5-heart-1`: Check with the orchestra or jazz band director that the learner's part is in hand by the second rehearsal of a piece and that they pitch in with moving basses and showing a beginner the way.
 
 ## Safety
 - `double-bass-5-hands-2`: Performances on this rung are lessons, group classes, recitals and school, youth or community orchestra and jazz band concerts with a teacher, director or other responsible adult in charge; any pickup, amplifier or sound system is set up and run by adults. On long rehearsal and concert days the learner rests the arms and hands between run-throughs, drinks water, and stops and tells the teacher if playing starts to hurt. A jazz band with drums and brass is loud at close range: Loud sound can damage hearing for good, and a full band is loud at close range, most of all in front of the brass and percussion. The learner wears musicians' earplugs or other hearing protection in loud rehearsals, takes quiet breaks, and keeps headphones at a comfortable volume when playing along to tracks, with an adult setting the volume limit for a younger learner; a teacher or mentor shows how to fit earplugs and checks that they are worn (NIDCD, NIOSH and World Health Organization safe listening guidance, as on Wind and Brass Instruments and Marching Band).
