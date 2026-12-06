@@ -109,7 +109,7 @@ export function careerProfiles({ root, byId }) {
 }
 
 export function careerPages(ctx) {
-  const { root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct } = ctx;
+  const { videoAsk = () => '', root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct } = ctx;
   const n = (x) => x.toLocaleString('en-US');
   const data = careerProfiles(ctx);
   if (!data) return 0;
@@ -246,6 +246,7 @@ ${c.gaps.length ? `<p class="cp-basis"><b>Rated important but not yet on a ladde
 <h2 id="experience">4. Build experience before the job</h2>
 ${c.experience.length ? `<p>Ways to earn real experience before anyone hires you, and the rungs each one shows. Programs are run by the organizations named; check their age rules and requirements.</p>
 <ul class="cp-list">${c.experience.map(expItem).join('')}</ul>` : `<p class="cp-what">Coming. Experience ideas for this career, each tied to the rungs it shows, are still being written. Until then, the rung pages of the <a href="/ladders/${l.id}/">${esc(l.name)}</a> ladder list credentials and ways to learn.</p>`}
+${videoAsk('career', c.slug, c.name)}
 <h2 id="method">How the targets are set</h2>
 <p>O*NET rates how important each skill and knowledge area is to this career on a 0 to 100 scale. First Rungs maps each one to a ladder and turns the highest rating into a 10-rung band: 70 and above sets 50–60; 60–69 sets 40–50; 50–59 sets 30–40; 40–49 sets 20–30; below 40 sets 10–20. Supporting ladders appear only when rated 50 or more. <a href="/careers/#method">Full method</a></p>
 <p class="cp-basis">${ONET_CREDIT(c.onet_soc)}${BLS_CREDIT(f)} Automation bands: First Rungs' method (ae1) from published research.</p>`;

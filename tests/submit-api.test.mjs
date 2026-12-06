@@ -87,3 +87,57 @@ test('app form: files a public [App] issue for review and reserves no shared fie
   assert.equal((await call({ ...b, messaging: 'Maybe' })).code, 400);
   assert.equal((await call({ ...b, privacy_url: 'no' })).code, 400);
 });
+test('interview video sign-up: closed until VIDEO_SIGNUP_OPEN=1, then private only, never public', async () => {
+  const { FORMS } = await import('../api/_forms.js');
+  const f = FORMS['video-join'];
+  for (const k of ['kind', 'website', 'name', 'email', 'credit', 'elapsedSeconds', 'ladderName']) assert.ok(!Object.hasOwn(f.fields, k), `video sign-up must not use "${k}"`);
+  for (const k of Object.keys(f.fields)) assert.ok(!/child_name|birth|photo|school|town|phone|address/.test(k), `no child details: ${k}`);
+  assert.ok(Object.values(f.fields).every((x) => x.private), 'every field is private');
+  const b = { kind: 'video-join', elapsedSeconds: 30, parent_name: 'Pat Parent', parent_email: 'pat@example.org', track: f.fields.track.options[0], age_band: '8 to 10', interests: 'Astronomy', availability: 'Saturday mornings', guardian: f.fields.guardian.options[0] };
+  delete process.env.VIDEO_SIGNUP_OPEN;
+  const closed = await call(b);
+  assert.equal(closed.code, 503);
+  assert.equal(closed.calls.length, 0);
+  process.env.VIDEO_SIGNUP_OPEN = '1';
+  try {
+    const r = await call(b);
+    assert.equal(r.j.ok, true);
+    assert.equal(r.calls.length, 1, 'one issue only');
+    assert.match(r.calls[0].url, /First-Rungs\/intake/);
+    assert.ok(!r.calls.some((c) => c.url.includes('/ladders/')), 'nothing filed in the public repo');
+    assert.match(r.calls[0].body.body, /Retention: delete this issue after the season/);
+    assert.equal(r.j.url, undefined);
+    assert.equal((await call({ ...b, age_band: '17 to 18' })).code, 400, 'age band must fit the track');
+    assert.equal((await call({ ...b, parent_email: 'nope' })).code, 400);
+    assert.equal((await call({ ...b, guardian: '' })).code, 400);
+  } finally { delete process.env.VIDEO_SIGNUP_OPEN; }
+});
+test('per-page video sign-up: email and age band only, keyed by page, newsletter only if ticked and only with Kit set', async () => {
+  const { FORMS } = await import('../api/_forms.js');
+  const f = FORMS['video-page'];
+  assert.deepEqual(Object.keys(f.fields).sort(), ['age_band', 'newsletter', 'page_id', 'parent_email']);
+  const b = { kind: 'video-page', elapsedSeconds: 30, page_id: 'career:carpenters', parent_email: 'pat@example.org', age_band: '11 to 12' };
+  delete process.env.VIDEO_SIGNUP_OPEN;
+  assert.equal((await call(b)).code, 503, 'closed until VIDEO_SIGNUP_OPEN=1');
+  process.env.VIDEO_SIGNUP_OPEN = '1';
+  delete process.env.KIT_API_KEY; delete process.env.KIT_FORM_ID;
+  try {
+    const r = await call(b);
+    assert.equal(r.j.ok, true);
+    assert.equal(r.calls.length, 1);
+    assert.match(r.calls[0].url, /First-Rungs\/intake/);
+    assert.equal(r.calls[0].body.title, '[Video interest] career:carpenters · 11 to 12');
+    assert.deepEqual(r.calls[0].body.labels, ['video-interest', 'page:career:carpenters', 'age:11-12']);
+    assert.match(r.calls[0].body.body, /newsletter:\*\* no/);
+    const t = await call({ ...b, newsletter: true });
+    assert.match(t.calls[0].body.body, /newsletter:\*\* yes/);
+    assert.equal(t.calls.length, 1, 'no Kit call while KIT_API_KEY and KIT_FORM_ID are absent');
+    process.env.KIT_API_KEY = 'k'; process.env.KIT_FORM_ID = '1';
+    const k = await call({ ...b, newsletter: true });
+    assert.ok(k.calls.some((c) => c.url.startsWith('https://api.kit.com/')), 'the hook runs once Kit is configured');
+    assert.ok(!(await call({ ...b, newsletter: 'yes' })).calls.some((c) => c.url.includes('kit.com')), 'only a real tick counts');
+    assert.equal((await call({ ...b, page_id: 'ladder:not-a-ladder' })).code, 400);
+    assert.equal((await call({ ...b, page_id: '../x' })).code, 400);
+    assert.equal((await call({ ...b, age_band: '1990-01-01' })).code, 400);
+  } finally { delete process.env.VIDEO_SIGNUP_OPEN; delete process.env.KIT_API_KEY; delete process.env.KIT_FORM_ID; }
+});

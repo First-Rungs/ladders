@@ -17,6 +17,11 @@ export const COMMON = {
   email: { label: 'Your email', type: 'email', max: 200, private: true, recommended: true, hint: 'Never published. Only so we can thank you and ask a follow-up question.' },
 };
 
+// The five age bands of the interview video tracks (docs/VIDEOS.md). An age band, never a birthdate.
+export const AGE_BANDS = ['8 to 10', '11 to 12', '13 to 14', '15 to 16', '17 to 18'];
+// The page a per-page video sign-up came from: "ladder:<id>" (a field ladder) or "career:<slug>".
+export const VIDEO_PAGE_ID = /^(ladder|career):[a-z0-9]+(-[a-z0-9]+)*$/;
+
 export const FORMS = {
   change: {
     path: 'suggest',
@@ -108,5 +113,62 @@ export const FORMS = {
       privacy_url: { label: 'Privacy policy', type: 'url', required: true, max: 500 },
       messaging: { label: 'Can mentors or other adults contact a child through the app?', type: 'select', required: true, options: ['No', 'Yes'] },
     },
+  },
+  // Interview video sign-up (docs/VIDEOS.md, Jordan 6 Dec 2026). Draft, pending legal review: the page is
+  // unlisted and noindex, and the function refuses it until VIDEO_SIGNUP_OPEN=1 is set in Vercel.
+  // privateOnly: nothing goes to the public repo; one issue in the private intake repo, no thank-you email.
+  // ownContact: the form asks for the parent's name and email itself (no "About you", no credit).
+  // It never asks for a child's name, birthdate, photo, school, town or contact details.
+  'video-join': {
+    path: 'video-join',
+    page: 'videos/join',
+    title: 'Sign up for an interview episode',
+    lede: 'For parents and legal guardians. Tell us which track fits your child, and when you could come to a filming day.',
+    issueTitle: (d) => `[Video sign-up] ${d.track}`,
+    labels: ['video-signup'],
+    privateOnly: true,
+    ownContact: true,
+    openWhen: 'VIDEO_SIGNUP_OPEN',
+    privacy: 'What you send goes only to a private First Rungs inbox, never to a public page. It is used only to arrange filming, and it is deleted after the season it was sent for, or sooner if you ask. Your answers are saved in this browser until you send them.',
+    done: 'Your sign-up is saved privately. We will write to you before any filming day, with the release form to read first.',
+    fields: {
+      parent_name: { label: 'Your name (parent or legal guardian)', type: 'text', required: true, max: 120, private: true },
+      parent_email: { label: 'Your email', type: 'email', required: true, max: 200, private: true, hint: 'Only so we can write to you about filming. Never published.' },
+      track: { label: 'Track', type: 'select', required: true, private: true, options: ['Fields (ages 8 to 10 and 11 to 12)', 'General careers (ages 11 to 12 and 13 to 14)', 'Specialized careers (ages 15 to 16 and 17 to 18)'] },
+      age_band: { label: "Your child's age band", type: 'select', required: true, private: true, options: AGE_BANDS, hint: 'An age band only. Please do not give a birthdate.' },
+      interests: { label: 'Fields or careers your child would like to ask about', type: 'textarea', required: true, max: 1000, private: true, hint: 'For example "carpentry, astronomy". Fields only: please do not include your child\'s name, school, town or anything else about them.' },
+      availability: { label: 'When you could come to a filming day', type: 'textarea', required: true, max: 1000, private: true, hint: 'Days of the week, times of day, and any dates that do not work.' },
+      guardian: { label: 'Confirmation', type: 'select', required: true, private: true, options: ['I am the parent or legal guardian, and I have read how a filming day works'] },
+    },
+    // The age band must belong to the chosen track.
+    check: (v) => {
+      const bands = { Fields: ['8 to 10', '11 to 12'], 'General careers': ['11 to 12', '13 to 14'], 'Specialized careers': ['15 to 16', '17 to 18'] };
+      const t = Object.keys(bands).find((k) => v.track.startsWith(`${k} (`));
+      return t && !bands[t].includes(v.age_band) ? `The ${t.toLowerCase()} track is for ages ${bands[t].join(' and ')}. Please choose a track that fits your child's age band.` : '';
+    },
+  },
+  // The compact sign-up on each field ladder page and career page (Jordan, 6 Dec 2026, 10:45 AM). Draft, pending
+  // legal review: drawn only where site/video-signup.json or a preview build allows (site/build.mjs), and refused
+  // by api/submit.js until VIDEO_SIGNUP_OPEN=1. Kept in the private intake repo, keyed by page id and age band.
+  // Follow-ups only about interviews for that page; the newsletter only if ticked (hook: api/_kit.js).
+  'video-page': {
+    path: 'video-page',
+    inline: true, // drawn inside field ladder and career pages, never on a page of its own
+    title: 'Interview video sign-up (per page)',
+    issueTitle: (d) => `[Video interest] ${d.page_id} · ${d.age_band}`,
+    labels: ['video-interest'],
+    keyLabels: (v) => [`page:${v.page_id}`.slice(0, 50), `age:${v.age_band.replace(/ to /, '-')}`],
+    privateOnly: true,
+    ownContact: true,
+    openWhen: 'VIDEO_SIGNUP_OPEN',
+    newsletterField: 'newsletter',
+    done: 'Your sign-up is saved privately. If your child is not picked for this interview, we may write to you about other interviews in this same field or career, and only those.',
+    fields: {
+      page_id: { label: 'Page', type: 'hidden', required: true, max: 90, private: true },
+      parent_email: { label: 'Your email (parent or legal guardian)', type: 'email', required: true, max: 200, private: true },
+      age_band: { label: "Your child's age band", type: 'select', required: true, private: true, options: AGE_BANDS },
+      newsletter: { label: 'Also send me the First Rungs newsletter', type: 'checkbox', private: true },
+    },
+    check: (v) => (VIDEO_PAGE_ID.test(v.page_id) ? '' : 'Unknown page.'),
   },
 };

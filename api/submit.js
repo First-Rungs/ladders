@@ -3,11 +3,13 @@
 // you have adopted First Rungs), so no one
 // needs a GitHub account. Each submission becomes a public issue on
 // First-Rungs/ladders; anything private (email, a nominee's name and contact)
-// goes only to the private intake repo, linked to the public issue.
+// goes only to the private intake repo, linked to the public issue. A privateOnly form (the interview video
+// sign-up) files nothing public: one issue in the intake repo only.
 // Env: GITHUB_TOKEN, INTAKE_REPO (default First-Rungs/intake); the thank-you email's settings are in api/_thanks.js.
 // Limits: api/_guard.js (per-visitor rate limit, site-wide cap, ladder-ID allowlist). Apache-2.0.
 import { FORMS, COMMON } from './_forms.js';
 import { sendThanks } from './_thanks.js';
+import { subscribeNewsletter } from './_kit.js';
 import { peopleEnabled, recordPending } from './_people.js';
 import { defaultStore } from './_people-store.js';
 import { isKnownLadder, visitorWait, siteWideWait, tooMany, waitText } from './_guard.js';
@@ -39,6 +41,30 @@ async function gh(method, path, body) {
   return r.json();
 }
 
+// A private-only form (the interview video sign-up): one issue in the private intake repo, nothing public,
+// no thank-you email and no credit record. The retention note travels with every submission.
+async function privateOnly(req, res, form, values) {
+  const wait = visitorWait(req);
+  if (wait) return tooMany(res, wait, `You have sent several forms in a short time. Your answers are saved in this browser; please try again in ${waitText(wait)}.`);
+  const busy = await siteWideWait(PUBLIC_REPO, process.env.GITHUB_TOKEN);
+  if (busy) return tooMany(res, busy, `The forms are very busy right now. Your answers are saved in this browser; please try again in ${waitText(busy)}.`);
+  const title = form.issueTitle(Object.fromEntries(Object.entries(values).map(([k, v]) => [k, titleSafe(v)])));
+  const parts = Object.entries(form.fields).filter(([k, f]) => values[k] || f.type === 'checkbox').map(([k, f]) => `**${f.label}:** ${values[k] || 'no'}`);
+  if (form.newsletterField) parts.push('Follow-ups: only about interviews for the page above, plus the newsletter only if ticked. Every email carries an unsubscribe link.');
+  parts.push('---\nRetention: delete this issue after the season it was sent for, or sooner on the parent\'s request. Never copy it into a public file.');
+  try {
+    await gh('POST', `/repos/${INTAKE_REPO}/issues`, { title: titleSafe(title, 200), body: parts.join('\n\n'), labels: [...form.labels, ...(form.keyLabels ? form.keyLabels(values) : [])] });
+  } catch (e) {
+    console.error('intake failed', e.message);
+    return res.status(502).json({ ok: false, error: 'This could not be saved just now. Please try again in a minute.' });
+  }
+  // Newsletter hook (api/_kit.js): only when ticked, skipped until KIT_API_KEY and KIT_FORM_ID exist. Never blocks the sign-up.
+  if (form.newsletterField && values[form.newsletterField] === 'yes') {
+    try { await subscribeNewsletter(values.parent_email); } catch (e) { console.error('newsletter failed', e.message); }
+  }
+  return res.status(200).json({ ok: true });
+}
+
 export default async function handler(req, res) {
   if (req.method !== 'POST') return res.status(405).json({ ok: false, error: 'Use POST.' });
   if (!process.env.GITHUB_TOKEN) return res.status(503).json({ ok: false, error: 'This form is not switched on yet. Please try again soon.' });
@@ -52,16 +78,23 @@ export default async function handler(req, res) {
 
   const form = Object.hasOwn(FORMS, str(d.kind)) ? FORMS[d.kind] : null;
   if (!form) return res.status(400).json({ ok: false, error: 'Unknown form.' });
+  // A Draft form stays closed until its switch is set in Vercel (for example VIDEO_SIGNUP_OPEN=1).
+  if (form.openWhen && process.env[form.openWhen] !== '1') return res.status(503).json({ ok: false, error: 'Sign-ups are not open yet. Thank you for your interest.' });
 
   const values = {};
   for (const [key, f] of Object.entries(form.fields)) {
+    if (f.type === 'checkbox') { values[key] = d[key] === true ? 'yes' : ''; continue; } // unticked unless sent as true
     const v = clean(d[key], f.max || 200);
     if (f.required && !v) return res.status(400).json({ ok: false, error: `Please fill in "${f.label}".` });
     if (f.type === 'ladder' && v && (!ID.test(v) || v.length > 43 || !isKnownLadder(v))) return res.status(400).json({ ok: false, error: 'Unknown ladder.' });
     if (f.type === 'select' && v && !f.options.includes(v)) return res.status(400).json({ ok: false, error: `Please choose an option for "${f.label}".` });
     if (f.type === 'url' && v && !/^https?:\/\/\S+$/.test(v)) return res.status(400).json({ ok: false, error: 'That link should start with https://' });
+    if (f.type === 'email' && v && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) return res.status(400).json({ ok: false, error: 'That email address looks incomplete.' });
     values[key] = v;
   }
+  const problem = (form.check ? form.check(values) : '') || (/^ladder:/.test(values.page_id || '') && !isKnownLadder(values.page_id.slice(7)) ? 'Unknown page.' : '');
+  if (problem) return res.status(400).json({ ok: false, error: problem });
+  if (form.privateOnly) return privateOnly(req, res, form, values);
   const name = clean(d.name, COMMON.name.max);
   const email = clean(d.email, COMMON.email.max);
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return res.status(400).json({ ok: false, error: 'That email address looks incomplete.' });

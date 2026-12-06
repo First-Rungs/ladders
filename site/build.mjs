@@ -113,6 +113,8 @@ function socialTags(rel) {
 const isCardPath = (rel) => rel === 'card' || rel.startsWith('card/');
 // /design-system/ is Jordan's own unlisted reference page: no analytics there either.
 const isDesignSystemPath = (rel) => rel === 'design-system' || rel.startsWith('design-system/');
+// /videos/join/ is the Draft interview video sign-up for parents: unlisted, noindex, no analytics.
+const isVideoJoinPath = (rel) => rel === FORMS['video-join'].page;
 // The header menu marks where the reader is: aria-current="page" on the section's own page, "true" on its sub-pages.
 const NAV_SECTIONS = ['ladders', 'careers', 'how-it-works', 'contribute', 'about'];
 const markNav = (rel, html) => {
@@ -126,7 +128,7 @@ function write(rel, html) {
   html = markNav(rel, html);
   const file = path.join(out, rel, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html.replace(SOCIAL_MARK, () => socialTags(rel)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
+  fs.writeFileSync(file, html.replace(SOCIAL_MARK, () => socialTags(rel)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) || isVideoJoinPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
 }
 const FACET = { head: 'Head', hands: 'Hands', heart: 'Heart' };
 const FACET_LONG = { head: 'what they know', hands: 'what they can do', heart: 'how they carry it' };
@@ -856,6 +858,7 @@ ${hasCreds ? `<p class="hint">${ui('credentials', 16)}Credentials named on the r
 ${l.size === 'field' ? rungTrack(l) : ''}${masteryBlock(l)}${whoMastersBlock(l)}${refNote}${standardsTable(l)}
 ${l.article && l.size === 'skill' ? `<p><a href="/ladders/${l.id}/opportunities/"><strong>What finishing this ladder opens up</strong></a>: jobs, pay, growth and how AI is changing the first rungs, with every number cited.</p>` : ''}
 ${l.size === 'skill' && ladderWays(l).length ? accordion('ways', 'ways-to-learn', 'Ways to learn', `<p class="hint">Gathered from every rung of this ladder. Each rung page lists the ones for that rung.</p>${waysList(ladderWays(l))}`, plural(ladderWays(l).length, 'link', 'links')) : ''}
+${l.size === 'field' && l.kind !== 'reference' ? videoAsk('ladder', l.id, l.name) : ''}
 <h2>About this ladder</h2>
 <details class="about"><summary>Why it matters</summary><p>${esc(l.why_it_matters)}</p></details>
 <details class="about"><summary>Scope</summary><p>${esc(l.scope)}</p></details>
@@ -1129,7 +1132,7 @@ const FORM_JS = `
     fetch('/api/submit/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
       .then(function(r){return r.json().then(function(j){return {ok:r.ok&&j.ok,j:j}})})
       .then(function(x){
-        if(x.ok){try{localStorage.removeItem(key)}catch(e){}msg.className='notice ok';msg.innerHTML='<strong>Thank you.</strong> It\\'s with the Ladder Maintainers now.'+(x.j.url?' You can follow it <a href="'+x.j.url+'">here</a> (no account needed to read it).':'');[].forEach.call(f.elements,function(e){e.disabled=true})}
+        if(x.ok){try{localStorage.removeItem(key)}catch(e){}msg.className='notice ok';if(f.dataset.done){msg.innerHTML='<strong>Thank you.</strong> ';msg.appendChild(document.createTextNode(f.dataset.done))}else msg.innerHTML='<strong>Thank you.</strong> It\\'s with the Ladder Maintainers now.'+(x.j.url?' You can follow it <a href="'+x.j.url+'">here</a> (no account needed to read it).':'');[].forEach.call(f.elements,function(e){e.disabled=true})}
         else{btn.disabled=false;msg.className='notice err';msg.textContent=(x.j&&x.j.error)||'Something went wrong. Your answers are saved in this browser; please try again.'}
       }).catch(function(){btn.disabled=false;msg.className='notice err';msg.textContent='Could not reach the server. Your answers are saved in this browser; please try again.'});
   });
@@ -1145,17 +1148,19 @@ function field(key, f) {
   else input = `<input id="${id}" type="${f.type === 'email' ? 'email' : f.type === 'url' ? 'url' : 'text'}" name="${key}" maxlength="${f.max || 200}"${req}>`;
   return `<label class="f" for="${id}">${esc(f.label)}${f.required ? '' : ` <span class="hint opt">(${f.recommended ? 'recommended' : 'optional'})</span>`}</label>${hint}${input}`;
 }
-const formHtml = (kind, form) => `<form id="cf" data-kind="${esc(kind)}">
+// ownContact forms (the interview video sign-up) ask for the parent's own name and email, offer no credit,
+// and carry their own privacy line.
+const formHtml = (kind, form) => `<form id="cf" data-kind="${esc(kind)}"${form.done ? ` data-done="${esc(form.done)}"` : ''}>
 ${Object.entries(form.fields).map(([k, f]) => field(k, f)).join('\n')}
-<h2>About you</h2>
+${form.ownContact ? '' : `<h2>About you</h2>
 ${field('name', COMMON.name)}${field('email', COMMON.email)}
-<label class="check"><input type="checkbox" name="credit" checked> Credit me by name if I left one</label>
+<label class="check"><input type="checkbox" name="credit" checked> Credit me by name if I left one</label>`}
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-<p class="hint privacy">${PRIVACY_LINE} ${CREDIT_LINE}</p>
+<p class="hint privacy">${form.privacy || `${PRIVACY_LINE} ${CREDIT_LINE}`}</p>
 <p><button class="send" type="submit">Send</button></p><div id="cf-msg" role="status"></div></form>
 <script>${FORM_JS}</script>`;
 for (const [kind, form] of Object.entries(FORMS)) {
-  if (form.page) continue; // built inside its own page (for example /adopt/)
+  if (form.page || form.inline) continue; // built inside its own page (for example /adopt/), or inside other pages
   write(`contribute/${form.path}`, page({ title: form.title, crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
 <h1>${esc(form.title)}</h1><p class="lede">${esc(form.lede)}</p>
 ${formHtml(kind, form)}` }));
@@ -1210,6 +1215,58 @@ write(FORMS.app.page, page({ title: 'Submit an app', desc: 'For app makers: how 
 <p><b>Statuses:</b> <em>Under review</em> while leadership checks a submission; <em>Listed</em> once it meets the criteria. An app that stops meeting them is removed.</p>
 <h2 id="submit">${ui('contribute', 24)}${esc(FORMS.app.title)}</h2><p>${esc(FORMS.app.lede)} Your submission becomes a public issue in the <a href="${REPO}">First Rungs repository</a>; your email stays private.</p>
 ${formHtml('app', FORMS.app)}` }));
+
+// ---------- per-page interview video sign-up (Jordan, 6 Dec 2026, 10:45 AM; docs/VIDEOS.md) ----------
+// A compact form on every field ladder page and career page. Draft, pending legal review: drawn only when
+// site/video-signup.json sets show_on_pages, or in a preview build; api/submit.js refuses it until VIDEO_SIGNUP_OPEN=1.
+// Parent email and age band only, plus the page it came from and an unticked newsletter box.
+// (A function declaration, read once on first use: ladder pages are written before this point in the file.)
+function videoAsk(kind, id, name) {
+  videoAsk.on ??= JSON.parse(fs.readFileSync(path.join(here, 'video-signup.json'), 'utf8')).show_on_pages === true || process.env.VERCEL_ENV === 'preview' || process.env.VIDEO_SIGNUP_PAGES === '1';
+  if (!videoAsk.on) return '';
+  const VP = FORMS['video-page'];
+  const fid = `va-${kind}`;
+  const js = `(function(){var f=document.getElementById('${fid}');if(!f)return;var t0=Date.now();f.addEventListener('submit',function(ev){ev.preventDefault();var m=f.querySelector('[role=status]'),b=f.querySelector('button');var body={kind:'video-page',elapsedSeconds:Math.round((Date.now()-t0)/1000),page_id:f.elements.page_id.value,parent_email:f.elements.parent_email.value,age_band:f.elements.age_band.value,newsletter:f.elements.newsletter.checked,website:f.elements.website.value};b.disabled=true;m.className='notice';m.textContent='Sending…';fetch('/api/submit/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}).then(function(r){return r.json().then(function(j){return {ok:r.ok&&j.ok,j:j}})}).then(function(x){if(x.ok){m.className='notice ok';m.innerHTML='<strong>Thank you.</strong> ';m.appendChild(document.createTextNode(f.dataset.done));[].forEach.call(f.elements,function(e){e.disabled=true})}else{b.disabled=false;m.className='notice err';m.textContent=(x.j&&x.j.error)||'Something went wrong. Please try again.'}}).catch(function(){b.disabled=false;m.className='notice err';m.textContent='Could not reach the server. Please try again.'})})})();`;
+  return `<section class="video-ask" aria-labelledby="${fid}-h"><h2 id="${fid}-h">Interview video</h2>
+<div class="banner"><strong>Draft — pending legal review.</strong> Sign-ups are not open yet.</div>
+<p>Want your child to ask the expert questions in our ${esc(lcName(name))} interview video? Leave your email and your child's age band. We do not ask for your child's name or any other details. <a href="/${FORMS['video-join'].page}/">How filming works</a>.</p>
+<form id="${fid}" data-done="${esc(VP.done)}"><input type="hidden" name="page_id" value="${esc(`${kind}:${id}`)}">
+${field('parent_email', { ...VP.fields.parent_email })}${field('age_band', VP.fields.age_band)}
+<label class="check"><input type="checkbox" name="newsletter"> ${esc(VP.fields.newsletter.label)} (optional)</label>
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="hint privacy">Kept privately, never published. We write to you only about interviews for this ${kind === 'career' ? 'career' : 'field'}, and send the newsletter only if you tick the box. Every email has an unsubscribe link. Deleted after the season, or sooner if you ask.</p>
+<p><button class="send" type="submit">Sign up</button></p><div role="status"></div></form>
+<script>${js}</script></section>`;
+}
+
+// ---------- /videos/join/: interview video sign-up for parents (Jordan, 6 Dec 2026; docs/VIDEOS.md) ----------
+// Draft, pending legal review. Nothing on the site links here; noindex, no analytics, not in the sitemap.
+// The form is refused by api/submit.js until VIDEO_SIGNUP_OPEN=1. Release draft: docs/video/parent-release-draft.md.
+{
+  const VJ = FORMS['video-join'];
+  const TRACKS = [
+    ['Fields', 'ages 8 to 10 and 11 to 12', 'What a field is like from the inside: what people in it make, fix, study or care for, and what the first rungs look like.'],
+    ['General careers', 'ages 11 to 12 and 13 to 14', 'What a career is like day to day, how people enter it, and what a young person can start on now.'],
+    ['Specialized careers', 'ages 15 to 16 and 17 to 18', 'What it takes to reach master level in a specialized career, and how to get past its first rungs before the first job.'],
+  ];
+  write(VJ.page, page({ title: 'Interview videos: sign up', desc: 'Draft, pending legal review. How parents can sign up a child to ask questions in a First Rungs interview video.',
+    head: '\n<meta name="robots" content="noindex, nofollow">', crumbs: HOME, body: `
+<div class="banner"><strong>Draft — pending legal review.</strong> This page and its form are not open yet. The filming plan and the parent release are being reviewed by a lawyer before any sign-up is accepted.</div>
+<h1>Interview videos: sign up your child</h1><p class="lede">First Rungs is making short interview videos. In each one, Jordan Clive interviews one expert in a field, and two children or teens ask the expert their own questions.</p>
+<h2 id="what">What the episodes are</h2><p>Each episode has one expert, who works at or near master level in the field. Jordan leads the interview. Two young people of neighboring age bands ask the questions they care about most: what the work is really like, how the expert started, and what someone their age can do now. The episodes are published on the First Rungs YouTube channel.</p>
+<h2 id="tracks">The three tracks</h2><ul>${TRACKS.map(([t, a, d]) => `<li><strong>${t}</strong> (${a}). ${d}</li>`).join('')}</ul>
+<h2 id="day">What a filming day looks like</h2>
+<ul><li><strong>You stay the whole time.</strong> A parent or legal guardian is present from arrival to departure, and can see and hear everything.</li>
+<li><strong>At least two adults, always.</strong> No adult is ever alone with a child, and no one on the team contacts your child privately, before or after filming.</li>
+<li><strong>A public place or a studio.</strong> Filming happens in a studio or another public, professional setting, never in a private home.</li>
+<li><strong>First names only.</strong> Your child is called by first name only, on camera and in the video's title, description and captions. School, town and other personal details are never said or shown.</li>
+<li><strong>Your child may stop at any time.</strong> There are breaks, water and snacks. Anyone may stop for any reason, and no one is asked why.</li>
+<li><strong>You decide before anything is published.</strong> You sign a release before filming. You may withdraw it at any time before the episode is published, and the footage of your child is then deleted.</li>
+<li><strong>Made for children and teens.</strong> Episodes use YouTube's Made for Kids setting where it applies, which turns off personalized ads and comments.</li></ul>
+<p class="hint">There is no payment unless it is agreed separately in writing. The release you would sign is a Draft under legal review; it is shared with you in full before any filming day.</p>
+<h2 id="sign-up">${ui('contribute', 24)}${esc(VJ.title)}</h2><p>${esc(VJ.lede)} This form asks only about you, your child's age band and interests, and your availability. It does not ask for your child's name, photo or contact details.</p>
+${formHtml('video-join', VJ)}` }));
+}
 
 const PICK_JS = `(function(){var f=document.getElementById('pick');if(!f)return;f.hidden=false;f.addEventListener('submit',function(e){e.preventDefault();var v=f.elements.ladder.value;if(v)location.href='/ladders/'+v+'/review/';else f.elements.ladder.focus()})})();`;
 write('contribute', page({ title: 'Contribute', crumbs: HOME, body: `
@@ -1774,7 +1831,7 @@ self.addEventListener('fetch', (e) => {
 // ---------- /careers/: career pages (site/careers.mjs, docs/CAREER-PAGES.md); public since 6 Dec 2026, in the main navigation ----------
 {
   const { careerPages } = await import('./careers.mjs');
-  careerPages({ root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct });
+  careerPages({ videoAsk, root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct });
 }
 
 // ---------- /compare/: field ladders and careers side by side (site/compare.mjs, site/public/js/compare.js) ----------
