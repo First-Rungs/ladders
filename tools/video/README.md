@@ -12,7 +12,7 @@ The script and storyboard for both are in [docs/VIDEOS.md](../../docs/VIDEOS.md)
 
 ## Files
 
-- `video/<name>.json`: the narration, one entry per scene, one line per caption. A line may be `{ "text", "say" }` when the spoken words differ from the caption (web addresses).
+- `video/<name>.json`: the narration, one entry per scene, one line per caption. A line may be `{ "text", "say" }` when the spoken words differ from the caption (web addresses). `"poster"` names the scene the poster comes from: its last half second, or `"poster_at"` seconds into it.
 - `video/<name>.html`, `video/stage.css`, `video/timeline.js`: the scenes, drawn at 1920x1080 in the site's look (white, ink, Rung Green, Atkinson Hyperlegible Next, the site's own icons). `data-in="@n"` brings an element in when the scene's nth line starts, so pictures follow the narration.
 - `video/assets/`: stills taken from firstrungs.org (the review form).
 - `video/<name>.timing.json`: written by the renderer; the site reads it for the transcript and running time.
