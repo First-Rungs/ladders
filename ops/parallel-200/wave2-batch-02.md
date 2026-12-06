@@ -19,11 +19,11 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 7. [x] `taekwondo` Taekwondo (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** sparring) · PR https://github.com/First-Rungs/ladders/pull/385 · review: PASS WITH FIXES
 8. [x] `judo` Judo (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** throws and falls; chokes and locks age limits) · PR https://github.com/First-Rungs/ladders/pull/407 · review: PASS WITH FIXES
 9. [x] `wrestling` Wrestling (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** weight cutting never; skin infections) · PR https://github.com/First-Rungs/ladders/pull/431 · review: PASS WITH FIXES
-10. [ ] `self-defense-basics` Self-Defense Basics (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** partner drills and strikes)
+10. [x] `self-defense-basics` Self-Defense Basics (skill, authored; Athletics; counts toward: martial-arts (this batch); **likely Safety Gate:** partner drills and strikes) · PR https://github.com/First-Rungs/ladders/pull/457 · review: PASS WITH FIXES
 11. [x] `ice-hockey` Ice Hockey (field, authored; Athletics; parent of: hockey-skills; **likely Safety Gate:** body checking age rules (USA Hockey), full gear) · PR https://github.com/First-Rungs/ladders/pull/388 · review: PASS WITH FIXES
 12. [x] `hockey-skills` Hockey Stickhandling and Shooting (skill, authored; Athletics; counts toward: ice-hockey (this batch); **likely Safety Gate:** helmet with cage) · PR https://github.com/First-Rungs/ladders/pull/412 · review: PASS WITH FIXES
 13. [x] `skateboarding` Skateboarding and Wheel Sports (field, authored; Athletics; parent of: roller-skating, bmx-riding; **likely Safety Gate:** helmet and pads; traffic; skatepark rules) · PR https://github.com/First-Rungs/ladders/pull/436 · review: PASS WITH FIXES
-14. [ ] `roller-skating` Roller and Inline Skating (skill, authored; Athletics; counts toward: skateboarding (this batch); **likely Safety Gate:** helmet and pads)
+14. [x] `roller-skating` Roller and Inline Skating (skill, authored; Athletics; counts toward: skateboarding (this batch); **likely Safety Gate:** helmet and pads) · PR https://github.com/First-Rungs/ladders/pull/458 · review: PASS WITH FIXES
 15. [ ] `bmx-riding` BMX Riding (skill, authored; Athletics; counts toward: cycling, skateboarding (this batch); **likely Safety Gate:** helmet; jumps only in a park)
 16. [x] `cheerleading` Cheerleading (field, authored; Athletics; parent of: cheer-stunting, cheer-jumps-and-motions; **likely Safety Gate:** stunting and pyramids (USA Cheer and NFHS rules), certified coach) · PR https://github.com/First-Rungs/ladders/pull/439 · review: PASS WITH FIXES
 17. [ ] `cheer-stunting` Cheer Stunting (skill, authored; Athletics; counts toward: cheerleading (this batch); **likely Safety Gate:** spotters, mats, certified coach)
@@ -87,6 +87,10 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `cheerleading`: ICON-MAP row `cheerleading,cheerleading`; `feeds` back-links once cheer-stunting and cheer-jumps-and-motions merge (consider `cheerleading` on gymnastics and dance too); institutions.csv rows for USA Cheer, USASF, NFHS, ICU and the National Athletic Trainers' Association if missing; ratify "Strands" as an optional rung-page heading in ops/PACKET.md or design a strand field in the schema; replace the ICU source URL, which has a year in its path.
 
+- `self-defense-basics`: add to `feeds` on martial-arts; ICON-MAP row `self-defense-basics,self-defense-basics`; institutions.csv rows for NCMEC, Kidpower and NCPC if missing; if the Martial Arts 25 gate's mouth guard line is relaxed toward the Judo and Wrestling wording, keep "at all times" for striking and self-defense scenarios; cross-link with `personal-safety` (wave two batch 09) once it lands.
+
+- `roller-skating`: add to `feeds` on skateboarding; ICON-MAP row `roller-skating,skateboarding`; institutions.csv row for the Roller Skating Association International; expert view on the T-stop for quad skaters and RSA Learn to Skate level names; a later ladder could carry park skating on skates past field rung 25.
+
 ## Log
 
 - `gymnastics`: PR #311, PASS WITH FIXES, reference field 0.1.0; Safety Gate held
@@ -118,3 +122,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `skateboarding`: PR #436, PASS WITH FIXES, authored field 1.0.0, 70 can-dos; Safety Gate held
 
 - `cheerleading`: PR #439, PASS WITH FIXES, authored field 1.0.0, 64 can-dos; Safety Gate held
+
+- `self-defense-basics`: PR #457, PASS WITH FIXES, skill, 29 can-dos, counts toward martial-arts 25
+
+- `roller-skating`: PR #458, PASS WITH FIXES, skill, 24 can-dos, counts toward skateboarding 20

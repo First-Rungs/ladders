@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `landscaping` Landscaping and Grounds (field, authored; Outdoors; parent of: lawn-care, composting, landscape-design-basics; **likely Safety Gate:** mowers, trimmers, chemicals)
+1. [x] `landscaping` Landscaping and Grounds (field, authored; Outdoors; parent of: lawn-care, composting, landscape-design-basics; **likely Safety Gate:** mowers, trimmers, chemicals) — PR #459, review PASS WITH FIXES
 2. [ ] `lawn-care` Lawn Care (skill, authored; Outdoors; counts toward: landscaping (this batch); **likely Safety Gate:** mowers: age rules, shoes, eye and hearing protection)
 3. [ ] `composting` Composting (skill, authored; Outdoors; counts toward: landscaping (this batch), gardening)
 4. [ ] `landscape-design-basics` Landscape Design Basics (skill, authored; Outdoors; counts toward: landscaping (this batch))
@@ -35,9 +35,18 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten wave-two batches finish.
 
+- **Landscaping and Grounds (draft, field ladder, PR #459): Safety Gates at 25 (walk-behind mower) and 35 (handheld power equipment).** Rung 25: the learner first meets the American Academy of Pediatrics minimum for walk-behind mowers; a mentor or qualified adult then watches the learner check, start, mow, stop and clear a walk-behind mower several times (lawn cleared, eye and hearing protection, closed-toe shoes or boots, long pants, across slopes, never pulled backward, engine off and plug wire or key or battery removed before hands go near the deck) before the learner mows without an adult present. Rung 35: the same pattern for string trimmers, edgers, blowers and hedge trimmers (hedge trimming from the ground only). Riding, zero-turn and stand-on mowers wait for the AAP riding-mower minimum, employer training and a supervisor's sign-off (rung 60). Chainsaws, pole saws, wood chippers, stump grinders, tree climbing and aerial lifts are adult work on every rung. Learners never mix, load or apply pesticides or herbicides of any kind; applicator certification is an adult credential (rung 70). Paid work is stricter: in non-farm jobs federal rules (29 CFR 570.33) bar hired younger teens from any power-driven mower, trimmer, edger or cutter, and 29 CFR 570.65 bars every hired minor from chain saws, wood chippers, circular saws and abrasive cut-off saws, with narrow apprentice and student-learner exemptions; farm work follows separate rules and states can be stricter. Saws that cut pavers and stone are adult work (rung 60). Powered augers stay with an adult; sod cutters and tillers follow the rung 35 mentor clearance (rung 40). Options: (a) approve as written; (b) clear the blower and edger at 25 with the mower and keep only the string trimmer and hedge trimmer at 35; (c) fold 35 into 25 as one gate. Recommendation: (a); the AAP sets no separate minimum for handheld machines, and a second watched rung after the mower keeps the step from hand tools to powered cutting small.
+
 ## Follow-ups
 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
 
+- Landscaping: ICON-MAP row `landscaping,landscaping`.
+- Landscaping: add `landscaping` to `feeds` on occupational-safety; optionally to `builds_on` on horticulture-and-gardening, forestry and entrepreneurship.
+- Landscaping: institutions.csv candidates National Association of Landscape Professionals, International Society of Arboriculture, Professional Grounds Management Society, Irrigation Association.
+- Landscaping: calibration ruling or alignment needed: ISA Certified Arborist moved to 70 in review (matches Forestry); pesticide applicator certification at 70 here vs 80 in Horticulture and Gardening; OSHA 10 at 50 (matches Carpentry, Occupational Safety has 30). Confirm NALP, ISA, IA and PGMS eligibility before promotion.
+- Landscaping: confirm NALP still offers the Landscape Industry Certified Manager credential (its main page lists only Technician).
+
 ## Log
 
+- landscaping: PR #459, PASS WITH FIXES, 12 drafting fetches, 8 review fetches.
