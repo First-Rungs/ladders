@@ -29,7 +29,7 @@ scope: >
   FAA lets glider and balloon training start younger and without a medical
   certificate. Rungs 5 to 15 are youth aviation programs, cited as low anchors
   and never as First Rungs' own titles: an EAA Young Eagles flight, cadet
-  orientation flights with CAP (the US Air Force Auxiliary) and the Scouting America Aviation merit
+  orientation flights with CAP, the US Air Force Auxiliary, and the Scouting America Aviation merit
   badge. Finer rungs 5, 15 and 25 split the early steps, and rung 25, the
   first solo, has a rung of its own because it is the field's first real
   safety step. Helicopter, powered-lift, balloon, gyroplane, weight-shift and
@@ -50,8 +50,8 @@ contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
 related_ladders:
-  builds_on: [ground-school, rc-aviation, meteorology]
-  feeds: [aerospace-engineering, remote-pilot-certificate]
+  builds_on: [ground-school, remote-pilot-certificate, rc-aviation, meteorology]
+  feeds: [aerospace-engineering]
 entry_prerequisites: []
 external_standard:
   - name: FAA pilot certificates and ratings (14 CFR part 61)
@@ -171,7 +171,7 @@ external_standard:
         rung: 70
         url: https://www.faa.gov/training_testing/testing/acs/cfi_glider_pts_8.pdf
   - name: Youth aviation programs (low anchors)
-    publisher: EAA, CAP (the US Air Force Auxiliary) and Scouting America
+    publisher: EAA; CAP, the US Air Force Auxiliary; and Scouting America
     url: https://www.eaa.org/eaa/youth/free-ye-flights
     note: >
       Programs that bring young people to aircraft before any FAA certificate.
@@ -204,7 +204,7 @@ credential_crosswalk:
     issuer: Federal Aviation Administration (through an Aviation Medical Examiner)
     rung: 25
     url: https://www.faa.gov/pilots/become/student_cert
-    note: Needed for student, recreational and private pilot privileges in powered aircraft (61.23), so in practice before a first powered solo. Not needed for gliders or balloons; sport pilots may use a U.S. driver's license under the conditions in 61.23. A requirement, not a skill level.
+    note: Needed for student, recreational and private pilot privileges in powered aircraft (61.23), so in practice before a first powered solo. Not needed for gliders or balloons; sport pilots may use a U.S. driver's license under the conditions in 61.23, and BasicMed (14 CFR part 68) is an alternative some licensed private pilots use under its own conditions. A requirement, not a skill level.
   - credential: Private Pilot Airplane airman knowledge test, passed
     issuer: Federal Aviation Administration
     rung: 30
