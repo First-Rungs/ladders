@@ -31,12 +31,12 @@ who_masters:
     a shift goes wrong. Each of these is a habit the rungs build, from a
     radio role-play to leading an operation through a disruption.
   habits:
-    - habit: Steady under pressure
-      work_style: 1.D.4.a
-      how_it_grows: The learner practises keeping clear speech in timed simulations at rung 30, works busy shifts alone at rung 70 and holds the standard through irregular operations and emergencies at rung 80.
     - habit: Thinking before acting
       work_style: 1.D.3.a
       how_it_grows: It starts with staying behind airport fences at rung 10 and naming airside hazards before a tour at rung 25, and grows into stopping unsafe work on the ramp at rung 50 and passing a problem up when it goes beyond a certificate's limits at rung 70.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: The learner practises keeping clear speech in timed simulations at rung 30, works busy shifts alone at rung 70 and holds the standard through irregular operations and emergencies at rung 80.
     - habit: Keeping composure
       work_style: 1.D.4.b
       how_it_grows: The learner stays polite through a delay at rung 5, takes a trainer's correction and uses it on the next shift at rung 60, and keeps standard words and procedures during a disruption at rung 80.
@@ -73,10 +73,11 @@ scope: >
   certificate and the flight attendant certificate of demonstrated
   proficiency), ICAO, Airports Council International (ACI) and the American
   Association of Airport Executives (AAAE) by name only; their standards and
-  course titles are their own. Licensed and certificated work: the strand's
-  base certificate or qualification sits at 70, as Jordan's ruling on
-  licensed fields asks, and 100 is a master practitioner who leads an
-  operation across strands. First Rungs runs no activity: airside areas
+  course titles are their own. Licensed and certificated work: each strand's
+  full working certificate or qualification sits at 70, as in other licensed
+  fields (the flight attendant certificate, issued at the end of an airline's
+  initial training, opens the cabin crew strand at 60), and 100 is a master
+  practitioner who leads an operation across strands. First Rungs runs no activity: airside areas
   (ramps, aprons, taxiways and runways) are never entered without the
   airport's authorization and an escort, or the learner's own airport badge
   and training, and no one transmits on an aviation radio frequency without
