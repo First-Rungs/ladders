@@ -37,10 +37,18 @@ scope: >
   belongs to 3D Modeling and CAD and Drafting. A technician on this ladder
   never works in a patient's mouth, and fits eyewear on a person only under
   supervision until licensed. Rung 70 is the base certification or license
-  (CDT, ABO and NCLE basic, a state optician license); 100 is master-level
+  (the CDT, or a state optician license; where a state has none, ABO and
+  NCLE certification with independent dispensing), with ABO and NCLE basic
+  and the Recognized Graduate one rung below at 60; 100 is master-level
   practice across several specialties with lab leadership and teaching.
   Beyond 100 (a note, not a rung): owning a lab, serving on certification
   boards, research and publication.
+workforce_entry:
+  rung: 50
+  roles: [dental laboratory trainee, optical laboratory trainee]
+  basis:
+    method: rung-text
+    note: Rung 50 describes a trainee completing routine cases in one specialty with a technician checking each case, which is how most dental and optical labs take on new hires before any certificate; a graduate producing whole cases is rung 60.
 rungs: [0, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
 maintainers: []
 contributors_and_reviewers:
@@ -62,26 +70,31 @@ credential_crosswalk:
   rung: 20
   url: https://www.scouting.org/merit-badges/dentistry/
   note: Teeth, oral health and dental careers; about this rung (Dentistry places it at its own rung 20). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
-- credential: Recognized Graduate (written Recognized Graduate exam)
+- credential: Recognized Graduate (RG)
   issuer: National Board for Certification in Dental Laboratory Technology
   rung: 60
-  url: https://nbccert.org/become-a-cdt
-  note: For graduates of accredited dental laboratory technology programs, in place of the written comprehensive exam on the way to the CDT. Proposal until a maintainer confirms.
+  url: https://nbccert.org/certificants/recognized-graduate-dental-technician
+  note: A written exam for students of an NBC-recognized accredited dental technology program, taken within a year of graduation; it stands in for the CDT's written comprehensive exam if the CDT follows within four years of graduation. Proposal until a maintainer confirms.
+- credential: ABO and NCLE Basic certification
+  issuer: American Board of Opticianry and National Contact Lens Examiners
+  rung: 60
+  url: https://www.abo-ncle.org/ABONCLE/ABONCLE/Certification/Certification-Application-Wizard/ABO-NCLE-Basic-Certification.aspx
+  note: Two separate written exams, ABO for eyeglasses and NCLE for contact lenses, open from age eighteen with a diploma and no required experience. Placed with the Recognized Graduate, one rung below the CDT and the state optician license, which add a practical exam or a license. Optometry and Vision Care maps ABO Basic at its own rung 50 because its base license (Doctor of Optometry) sits at 80. Proposal until a maintainer confirms.
 - credential: Certified Dental Technician (CDT)
   issuer: National Board for Certification in Dental Laboratory Technology
   rung: 70
   url: https://nbccert.org/become-a-cdt
   note: Written comprehensive (or Recognized Graduate), written specialty and practical exams in one of seven specialties (ceramics, complete dentures, crown and bridge, digital workflow, implants, orthodontics, partial dentures), all passed within four years. The base certification on this ladder. Proposal until a maintainer confirms.
-- credential: ABO and NCLE Basic certification
-  issuer: American Board of Opticianry and National Contact Lens Examiners
-  rung: 70
-  url: https://www.abo-ncle.org/ABONCLE/ABONCLE/Certification/Certification-Application-Wizard/ABO-NCLE-Basic-Certification.aspx
-  note: Entry certification for opticians (eyeglasses) and contact lens technicians. Optometry and Vision Care maps it at its own rung 50, because that ladder's base license is the Doctor of Optometry at 80; here it is the field's base certification and sits with the state optician license. Proposal until a maintainer confirms.
 - credential: State optician license (where a state requires one)
   issuer: State boards (for example the California State Board of Optometry)
   rung: 70
   url: https://optometry.ca.gov/optician/abo_ncle.html
-  note: Many states license opticians, often using the ABO and NCLE exams; others have no license. Proposal until a maintainer confirms.
+  note: Many states license opticians, often requiring the ABO and NCLE exams; certification alone is not a license (California registers spectacle and contact lens dispensers separately). Where a state has no license, ABO and NCLE certification with independent dispensing meets this rung. Proposal until a maintainer confirms.
+- credential: CDT Technologist
+  issuer: National Board for Certification in Dental Laboratory Technology
+  rung: 80
+  url: https://nbccert.org/enhance-your-cdt
+  note: A designation for a CDT who graduated from an accredited dental technology program and has years of practical experience (fewer with a degree). Proposal until a maintainer confirms.
 - credential: ABO and NCLE Advanced certification
   issuer: American Board of Opticianry and National Contact Lens Examiners
   rung: 80
@@ -91,7 +104,12 @@ credential_crosswalk:
   issuer: National Board for Certification in Dental Laboratory Technology
   rung: 90
   url: https://nbccert.org/enhance-your-cdt
-  note: A CDT who passes further specialty exams; several specialties with lab leadership and teaching point toward rung 100. Proposal until a maintainer confirms.
+  note: A CDT who passes the written and practical exams of a further specialty; several specialties with lab leadership and teaching point toward rung 100. Proposal until a maintainer confirms.
+- credential: Master CDT
+  issuer: National Board for Certification in Dental Laboratory Technology
+  rung: 100
+  url: https://nbccert.org/enhance-your-cdt
+  note: Certification in five of the seven CDT specialties, held by very few technicians; master-level breadth on the dental side. Proposal until a maintainer confirms.
 who_masters:
   summary: >
     People who master this field tend to notice the smallest error, think
@@ -130,15 +148,19 @@ sources:
 - title: CDT application and exam process
   publisher: National Board for Certification in Dental Laboratory Technology
   url: https://nbccert.org/become-a-cdt
-  used_for: the CDT's three exams, its seven specialties and the Recognized Graduate route (rungs 60 and 70)
+  used_for: the CDT's three exams, its seven specialties and its four-year window (rung 70)
+- title: Recognized Graduate (RGs)
+  publisher: National Board for Certification in Dental Laboratory Technology
+  url: https://nbccert.org/certificants/recognized-graduate-dental-technician
+  used_for: the Recognized Graduate exam and designation (rung 60)
 - title: Enhance your CDT
   publisher: National Board for Certification in Dental Laboratory Technology
   url: https://nbccert.org/enhance-your-cdt
-  used_for: further specialties (rungs 90 and 100)
+  used_for: further specialties, CDT Technologist and Master CDT (rungs 80 to 100)
 - title: ABO-NCLE Basic certification
   publisher: American Board of Opticianry and National Contact Lens Examiners
   url: https://www.abo-ncle.org/ABONCLE/ABONCLE/Certification/Certification-Application-Wizard/ABO-NCLE-Basic-Certification.aspx
-  used_for: the optician's base certification (rung 70)
+  used_for: the optician's entry certification (rung 60)
 - title: ABO-NCLE Advanced certification exams
   publisher: American Board of Opticianry and National Contact Lens Examiners
   url: https://www.abo-ncle.org/ABONCLE/ABONCLE/Certification/Certification-Application-Wizard/ABO-NCLE-Advanced-Certification.aspx
