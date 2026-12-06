@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import { careerTraits, fieldTraits, rankStyles, run, parseCsv, newestRelease, onetFiles } from '../tools/who-masters.mjs';
 import { runChecks, fixedTraitProblems } from '../tools/check.mjs';
+import { mkTmp } from './tmpdir.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ONET = path.join(HERE, 'fixtures', 'onet', '30.3');
@@ -35,7 +36,7 @@ test('field traits: averaged over careers with data, careers without data left o
 });
 
 test('run() writes field-traits.csv and career-traits.csv with a release column', () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-wm-'));
+  const dir = mkTmp('firstrungs-wm-');
   fs.mkdirSync(path.join(dir, 'catalog'));
   fs.writeFileSync(path.join(dir, 'catalog', 'catalog.csv'), 'id,name,size,onet_codes\nalpha,Alpha,field,11-1111.00;22-2222.00\nlonely,Lonely,field,\nbit,Bit,skill,11-1111.00\n');
   run({ onetDir: ONET, root_: dir });
@@ -51,7 +52,7 @@ test('run() writes field-traits.csv and career-traits.csv with a release column'
 });
 
 test('O*NET releases: numeric order, 30.3 file names, Work Values read from the older release', () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-onet-'));
+  const dir = mkTmp('firstrungs-onet-');
   for (const r of ['30.2', '30.3', '30.10', 'notes']) fs.mkdirSync(path.join(dir, r));
   assert.equal(path.basename(newestRelease(dir)), '30.10');
   assert.equal(newestRelease(path.join(dir, 'missing')), null);
@@ -79,7 +80,7 @@ test('check 10 flags fixed-gift wording and passes habit wording', () => {
 });
 
 test('check 10 fires on a who_masters block with fixed-gift wording, and on a skill ladder', () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-'));
+  const dir = mkTmp('firstrungs-');
   fs.cpSync(path.join(HERE, 'fixtures', 'valid'), path.join(dir, 'ladders'), { recursive: true });
   const f = path.join(dir, 'ladders', 'example-field', 'ladder.yaml');
   const h = YAML.parse(fs.readFileSync(f, 'utf8'));
@@ -95,7 +96,7 @@ test('check 10 fires on a who_masters block with fixed-gift wording, and on a sk
 });
 
 test('schema rejects a who_masters block with too few habits', () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-'));
+  const dir = mkTmp('firstrungs-');
   fs.cpSync(path.join(HERE, 'fixtures', 'valid'), path.join(dir, 'ladders'), { recursive: true });
   const f = path.join(dir, 'ladders', 'example-field', 'ladder.yaml');
   const h = YAML.parse(fs.readFileSync(f, 'utf8'));
