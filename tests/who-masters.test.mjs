@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import { careerTraits, fieldTraits, rankStyles, run, parseCsv, newestRelease, onetFiles, styleBaseline, distinctiveStyles } from '../tools/who-masters.mjs';
-import { runChecks, fixedTraitProblems } from '../tools/check.mjs';
+import { runChecks, fixedTraitProblems, missingWhoMastersMessage } from '../tools/check.mjs';
 import { mkTmp } from './tmpdir.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -144,12 +144,22 @@ test('catalog/work-styles.csv names all 21 O*NET work styles once', () => {
 });
 
 test('check 10 fires when a field ladder has no who_masters block', () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-'));
+  const dir = mkTmp('firstrungs-');
   fs.cpSync(path.join(HERE, 'fixtures', 'valid'), path.join(dir, 'ladders'), { recursive: true });
   const f = path.join(dir, 'ladders', 'example-field', 'ladder.yaml');
   const h = YAML.parse(fs.readFileSync(f, 'utf8'));
   delete h.who_masters;
   fs.writeFileSync(f, YAML.stringify(h));
   const { errors } = runChecks(path.join(dir, 'ladders'));
-  assert.ok(errors.some((e) => e.check === 10 && /needs who_masters/.test(e.msg)));
+  const e = errors.find((x) => x.check === 10 && /needs who_masters/.test(x.msg));
+  assert.ok(e, 'check 10 error for the missing block');
+  assert.match(e.msg, /catalog\/field-traits\.csv/);
+  assert.match(e.msg, /templates\/field-ladder\/ladder\.yaml/);
+  assert.match(e.msg, /method: authored/, 'example-field has no careers row, so the message points to authored');
+});
+
+test('check 10 message for a missing block names the field\'s careers when the catalog has them', () => {
+  const msg = missingWhoMastersMessage('wind-and-brass', true);
+  assert.match(msg, /templates\/reference-ladder\/ladder\.yaml/);
+  assert.match(msg, /onet_release: "31\.0", careers: \[27-2042\.00\]/);
 });
