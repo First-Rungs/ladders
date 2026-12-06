@@ -8,11 +8,12 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { mkTmp } from './tmpdir.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const publish = JSON.parse(fs.readFileSync(path.join(ROOT, 'site', 'app.json'), 'utf8')).publish === true;
 const build = (env) => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-app-'));
+  const dir = mkTmp('fr-app-');
   execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, FR_SITE_OUT: dir, PLAUSIBLE_SCRIPT_ID: 'testID_123', VERCEL_ENV: env }, stdio: 'pipe' });
   return dir;
 };
@@ -23,7 +24,7 @@ test('the app is built into previews, with its service worker and manifest', () 
   for (const f of ['index.html', 'app.js', 'protocol.js', 'store.js', 'sw.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png']) assert.ok(fs.existsSync(path.join(appDir, f)), f);
   const sw = fs.readFileSync(path.join(appDir, 'sw.js'), 'utf8');
   assert.match(sw, /fr-app-[0-9a-f]{12}/);
-  assert.doesNotMatch(fs.readFileSync(path.join(appDir, 'app.js'), 'utf8'), /\/\*@(ICONS|SITE)\*\//, 'placeholders filled');
+  assert.doesNotMatch(fs.readFileSync(path.join(appDir, 'app.js'), 'utf8'), /\/\*@(ICONS|SITE|FAMILIES)\*\//, 'placeholders filled');
 });
 
 test('the app page is noindex, no-referrer, and loads no analytics or outside code', () => {
