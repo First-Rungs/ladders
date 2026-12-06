@@ -37,12 +37,16 @@ next:
 safety:
 - can_do: snorkeling-4-hands-1
   why: Every snorkel is a surface snorkel from shore in calm, guarded water, in a snorkel vest or life jacket, with a buddy and a lifeguard or qualified adult watching. No fast breathing before a breath-hold and no breath-holding games (Swimming and Aquatics rung 50). Notes are made on shore, or on a slate with the buddy close by; the learner never stops or drifts off alone to write.
+  tier: gate
 - can_do: snorkeling-4-hands-2
   why: Community science accounts are set up by a parent within the service's own rules, and records do not share the learner's home location.
+  tier: note
 - can_do: snorkeling-4-hands-3
   why: The adult in charge makes the final call on going and on leaving the water. Boat-based or open-ocean snorkels are not part of this rung; boat and in-water field work for a project waits for the Marine Biology rung 35 Safety Gate.
+  tier: note
 - can_do: snorkeling-4-heart-1
   why: Collecting, keeping or handling marine animals waits for the Marine Biology rung 35 Safety Gate and a permitted project. Marine mammals and sea turtles are protected by federal law in the United States; stranded or resting animals are left alone and reported by an adult.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

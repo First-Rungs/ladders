@@ -46,6 +46,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [47-5011.00, 47-5012.00, 47-5013.00, 47-5023.00, 47-5032.00, 47-5041.00, 47-5043.00, 47-5044.00, 47-5051.00, 47-5071.00, 47-5081.00]
+workforce_entry:
+  rung: 50
+  roles: ["roustabout", "floor hand", "miner helper"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is an adult who has completed the mandatory safety training for new miners or a rig safety orientation and is ready to be hired, so a first job on a mine, quarry or drilling crew starts here. Working on a crew under an experienced miner or driller is rung 60."
 scope: >
   Operations work in mines, quarries, mineral processing plants and oil and gas
   fields: what is mined or drilled and why, how deposits form and are found

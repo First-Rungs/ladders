@@ -35,6 +35,7 @@ next:
 safety:
 - can_do: tie-dye-1-hands-2
   why: Hot-water prewashing is done with an adult, who runs the washer or handles any hot water. No dye or soda ash is used at this rung; the learner folds and binds clean, damp fabric.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

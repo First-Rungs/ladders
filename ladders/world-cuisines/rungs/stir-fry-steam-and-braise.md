@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: world-cuisines-3-hands-1
     why: "High-heat stir-frying is the hottest stovetop work on this ladder: oil can smoke and ignite and food spits. It follows the Culinary Arts rung 15 pattern with one more step: a qualified adult is beside the learner for high-heat stir-frying until a mentor has watched it several times, including lid on and heat off for a pan fire and never water. A round-bottomed wok sits in a ring or is replaced by a flat skillet so it cannot tip. Only a thin film of oil is used; deep-frying and shallow-frying wait for Culinary Arts rung 50."
+    tier: gate
   - can_do: world-cuisines-3-hands-2
     why: "Steam burns as badly as boiling water and a dry pot can scorch or crack. An adult is in the kitchen under the Culinary Arts rung 15 gate, and the learner lifts lids and baskets with mitts, tipping the lid away from the face."
+    tier: gate
   - can_do: world-cuisines-3-hands-3
     why: "A heavy pot of hot liquid can scald if it tips or is carried. The Culinary Arts rung 15 gate applies, and an adult carries or drains a large pot until a mentor has watched the learner do it safely."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: book

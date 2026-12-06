@@ -27,8 +27,10 @@ next:
 safety:
 - can_do: machine-learning-1-hands-1
   why: No-code tools use the webcam or microphone. A parent or caregiver agrees before the learner turns them on, and any project saved to an online account or shared by link is saved or shared with the parent's permission.
+  tier: note
 - can_do: machine-learning-1-heart-1
   why: Pictures and recordings of people are personal data. A sorter never holds pictures or recordings of other children, and an adult's face or voice is used only with that adult's clear permission. The learner's own face or voice is used only with a parent's or caregiver's permission and is deleted when the project ends.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

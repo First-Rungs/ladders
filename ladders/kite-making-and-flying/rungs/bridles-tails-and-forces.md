@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: kite-making-and-flying-4-hands-2
     why: "Kites stay low and away from aircraft. Under the FAA's rules in 14 CFR Part 101, no kite of any weight may be flown in a way that endangers people or property. A kite over five pounds also may not fly more than 500 feet up, within 500 feet of a cloud, in visibility under three miles or within five miles of an airport's boundary, and flying it unshielded above 150 feet needs notice to the nearest FAA air traffic control facility a day ahead. The learner's kites stay well under five pounds, and First Rungs applies the same airport distance, as the American Kitefliers Association advises, and the same ceiling to them. An adult agrees the most line to let out at each site, and the kite comes down if a helicopter or low aircraft approaches."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

@@ -37,10 +37,10 @@ next:
 safety:
 - can_do: plumbing-basics-3-hands-1
   why: "Meters in pits or by the street are opened by an adult, away from traffic; lids can be heavy and pits can hold insects or standing water."
+  tier: note
 - can_do: plumbing-basics-3-hands-2
   why: "The gauge goes only on an outdoor cold-water hose bib, by hand. The learner does not attach anything to a water heater, its relief valve or a pressure-reducing valve, and does not adjust any of them; an adult or a plumber deals with pressure that is too high."
-- can_do: plumbing-basics-3-head-1
-  why: "The water heater is studied from a step away, not touched: it is hot, its relief valve can discharge scalding water, and gas heaters have a burner and a vent. The learner sketches it; an adult or a plumber works on it."
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

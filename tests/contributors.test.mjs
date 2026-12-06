@@ -8,7 +8,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
-import { contributorNames, expertContributorNames, loadPeople, peopleProblems, domainMaintainers, reviewsFor } from '../tools/contributors.mjs';
+import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, peopleProblems, domainMaintainers, reviewsFor } from '../tools/contributors.mjs';
 import { mkTmp } from './tmpdir.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -24,7 +24,7 @@ test('counts the founder and each credited person once, not the organization', (
   assert.deepEqual(contributorNames([{ maintainers: ['jordan clive'] }], { founders: ['Jordan Clive'] }), ['Jordan Clive']);
 });
 
-test('expert contributors on a ladder are its maintainers and expert reviewers', () => {
+test('expert reviewers are people credited with an expert or review role, maintainers and founders included', () => {
   const l = {
     maintainers: [{ name: 'Cy Person', github: 'cy' }, 'Dee Name'],
     contributors_and_reviewers: [
@@ -34,28 +34,30 @@ test('expert contributors on a ladder are its maintainers and expert reviewers',
       { name: 'cy person', role: 'reviewer' },
     ],
   };
-  assert.deepEqual(expertContributorNames(l), ['Cy Person', 'Dee Name', 'Ada Example']);
-  assert.deepEqual(expertContributorNames({}), []);
+  assert.deepEqual(expertReviewerNames([l]), ['Ada Example', 'cy person']);
+  assert.deepEqual(maintainerNames([l]), ['Jordan Clive', 'Cy Person', 'Dee Name']);
+  assert.deepEqual(expertReviewerNames([{ contributors_and_reviewers: [{ name: 'Jordan Clive', role: 'expert reviewer' }, { name: 'Eve', role: 'maintainer' }] }]), ['Jordan Clive'], 'a maintainer or founder who reviews counts; a maintainer credit does not');
+  assert.deepEqual(expertReviewerNames([{}]), []);
 });
 
-test('the homepage shows the contributor count from the ladder files', () => {
+test('the homepage counts expert reviewers from the ladder files', () => {
   const ldir = path.join(ROOT, 'ladders');
   const ladders = fs.readdirSync(ldir).filter((id) => fs.existsSync(path.join(ldir, id, 'ladder.yaml')))
     .map((id) => YAML.parse(fs.readFileSync(path.join(ldir, id, 'ladder.yaml'), 'utf8')));
-  const count = contributorNames(ladders).length;
+  const count = expertReviewerNames(ladders).length;
   assert.ok(count >= 1);
   const dir = mkTmp('fr-contrib-');
   execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, FR_SITE_OUT: dir }, stdio: 'pipe' });
   const home = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
-  const word = count === 1 ? 'contributor' : 'contributors';
+  const word = count === 1 ? 'expert reviewer' : 'expert reviewers';
   assert.match(home, new RegExp(`<span><b>${count.toLocaleString('en-US')}</b> ${word}</span>`));
   assert.match(home, /<section class="hsec made-sec" aria-labelledby="made-h"><h2 id="made-h">How every ladder is made<\/h2>/);
   assert.match(home, /Expert maintained/);
   for (const id of fs.readdirSync(ldir).filter((x) => fs.existsSync(path.join(ldir, x, 'ladder.yaml')))) {
     const l = YAML.parse(fs.readFileSync(path.join(ldir, id, 'ladder.yaml'), 'utf8'));
-    const k = expertContributorNames(l).length;
+    const k = expertReviewerNames([l]).length;
     const page = fs.readFileSync(path.join(dir, 'ladders', id, 'index.html'), 'utf8');
-    assert.match(page, new RegExp(`<p class="xcount">.*<b>${k}</b> expert contributors?`), id);
+    assert.match(page, new RegExp(`<p class="xcount">.*<b>${k}</b> expert reviewers?`), id);
   }
   fs.rmSync(dir, { recursive: true, force: true });
 });
@@ -99,18 +101,26 @@ test('domain maintainers are grouped by person with the ladders they maintain', 
   assert.deepEqual(ms.map((m) => [m.name, m.ladders.map((l) => l.id)]), [['Ada Example', ['a', 'b']], ['Ben Sample', ['b']]]);
 });
 
-test('homepage strip shows each consented contributor; /about puts Who we are above the founder note', () => {
+test('homepage shows maintainers in the card strip and expert reviewers in lighter rows; /about puts Who we are above the founder note', () => {
   const dir = mkTmp('fr-people-site-');
   execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, FR_SITE_OUT: dir }, stdio: 'pipe' });
   const home = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
   const strip = home.match(/<div class="pstrip"[\s\S]*?<\/div>/)[0];
   for (const p of loadPeople(ROOT)) {
     if (p.photo) {
-      assert.ok(strip.includes(`src="/people/${p.photo}"`), `${p.name} photo`);
+      assert.ok(home.includes(`src="/people/${p.photo}"`), `${p.name} photo`);
       assert.ok(fs.existsSync(path.join(dir, 'people', p.photo)), `${p.photo} is copied to the site`);
     }
   }
-  for (const p of loadPeople(ROOT)) assert.ok(strip.includes(`<b class="pname">${p.name.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}</b>`), p.name);
+  const rows = home.match(/<ul class="rvlist">[\s\S]*?<\/ul>/)[0];
+  const all = fs.readdirSync(path.join(ROOT, 'ladders')).filter((id) => fs.existsSync(path.join(ROOT, 'ladders', id, 'ladder.yaml'))).map((id) => YAML.parse(fs.readFileSync(path.join(ROOT, 'ladders', id, 'ladder.yaml'), 'utf8')));
+  const revs = new Set(expertReviewerNames(all).map((x) => x.toLowerCase()));
+  const maint = new Set(maintainerNames(fs.readdirSync(path.join(ROOT, 'ladders')).filter((id) => fs.existsSync(path.join(ROOT, 'ladders', id, 'ladder.yaml'))).map((id) => YAML.parse(fs.readFileSync(path.join(ROOT, 'ladders', id, 'ladder.yaml'), 'utf8')))).map((x) => x.toLowerCase()));
+  for (const p of loadPeople(ROOT)) {
+    const nm = p.name.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    if (maint.has(p.name.toLowerCase())) assert.ok(strip.includes(`<b class="pname">${nm}</b>`), `${p.name} in the maintainers strip`);
+    else if (revs.has(p.name.toLowerCase())) assert.ok(rows.includes(`<b>${nm}</b>`) && !strip.includes(nm), `${p.name} in the reviewer rows`);
+  }
   assert.ok(home.indexOf('class="statline"') < home.indexOf('class="pstrip"'), 'stat sits above the strip');
   const about = fs.readFileSync(path.join(dir, 'about', 'index.html'), 'utf8');
   assert.ok(about.indexOf('id="who"') > -1 && about.indexOf('id="who"') < about.indexOf('id="founder"'));

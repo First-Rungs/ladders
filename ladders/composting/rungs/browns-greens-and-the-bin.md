@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: composting-2-hands-2
     why: The learner uses hand pruners only, cutting away from the body, after an adult has shown how. Wood chippers and shredders are run by an adult while the learner stays well away; federal youth-labor rules bar every hired minor from operating, helping on, setting up or cleaning a wood chipper, with narrow exemptions for registered apprentices and student-learners. Treated or painted wood stays out of the pile.
+    tier: gate
   - can_do: composting-2-hands-3
     why: Loads are kept small enough to lift without strain. Anything heavier is shared with a second person or left for an adult. The learner says at once if their back hurts.
+    tier: note
   - can_do: composting-2-hands-1
     why: Gloves go on for raking and weeding. Poison ivy or the local poisonous plant is never pulled by hand or added to the pile; an adult removes it.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

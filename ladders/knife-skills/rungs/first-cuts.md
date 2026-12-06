@@ -31,6 +31,7 @@ next:
 safety:
 - can_do: knife-skills-1-hands-2
   why: Even a table knife can slip. An adult stays beside the learner for first cuts and chooses soft food that a table knife cuts without force.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

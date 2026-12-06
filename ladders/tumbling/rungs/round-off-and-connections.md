@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: tumbling-3-hands-1
   why: The round-off is the first skill done from a run; it is learned with a qualified coach, on a tumbling strip or sprung floor with clear space around it, never on grass, a driveway or a backyard trampoline.
+  tier: gate
 - can_do: tumbling-3-hands-2
   why: The handstand forward roll needs the coach's spot until the coach says the learner is ready, because a collapse in the handstand lands on the head and neck.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

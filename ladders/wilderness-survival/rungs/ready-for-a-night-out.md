@@ -41,10 +41,10 @@ next:
 safety:
   - can_do: wilderness-survival-4-hands-1
     why: "Safety Gate. The practice night is only ever at a campsite with a qualified adult in camp nearby (a registered, trained youth program leader, or a parent with the skills and first aid training for that trip), within call or whistle range all night. A parent or guardian approves it beforehand, the adult checks the forecast and calls it off for storms, high wind or hard cold, and a pitched tent and warm sleeping bag wait nearby so the learner can move in at any time. No fire is part of this rung; any fire follows the Fire Building ladder's own Safety Gate. A night alone, away from a camp with an adult, is out of scope while the learner is a minor."
+    tier: gate
   - can_do: wilderness-survival-4-head-2
     why: At the first thunder, everyone moves off high, open ground and away from tall lone trees, and spreads out (see the National Weather Service backcountry lightning guide). Cold, wet and wind together can bring on hypothermia quickly.
-  - can_do: wilderness-survival-4-heart-2
-    why: Teaching younger learners happens with their own parent or adult leader present; the learner is never left in charge of other children (see the Outdoor Leadership and Guiding rung 50 gate).
+    tier: note
 credentials:
   - credential: Wilderness Survival merit badge (working toward)
     issuer: Scouting America

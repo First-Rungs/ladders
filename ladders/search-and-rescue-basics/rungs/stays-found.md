@@ -28,9 +28,7 @@ prerequisites: []
 next:
 - ladder: search-and-rescue-basics
   rung: how-searches-work
-safety:
-- can_do: search-and-rescue-basics-1-hands-2
-  why: Practice happens in a familiar, safe place with an adult watching, away from water, roads and cliffs, and the learner is never truly left alone.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: article

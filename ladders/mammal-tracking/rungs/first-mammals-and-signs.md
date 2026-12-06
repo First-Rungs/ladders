@@ -24,11 +24,7 @@ prerequisites: []
 next:
 - ladder: mammal-tracking
   rung: tracks-and-field-marks
-safety:
-- can_do: mammal-tracking-1-hands-1
-  why: Outdoors with an adult who knows where the learner is. Droppings, nests and dead animals are looked at, never touched or stirred; wild mammal and rodent droppings can carry germs and parasites, and dried rodent droppings can spread hantavirus when stirred up. Hands are washed after time outdoors.
-- can_do: mammal-tracking-1-heart-1
-  why: Wild mammals are never touched, fed or approached, and bats are never touched, because they can carry rabies. Any bite or scratch, or any contact with a bat, is told to an adult at once, even if no wound can be seen, so any wound can be washed with soap and water and a doctor or the local health department called.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: article

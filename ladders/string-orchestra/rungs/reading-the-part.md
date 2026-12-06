@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: string-orchestra-3-hands-2
     why: "Strings are under high tension and can snap. The learner tunes with the fine tuners only (on a double bass, the geared machine heads, turned the way the teacher showed), slowly, never past the pitch, with the face and eyes clear of the strings and bridge; a teacher or another adult turns the pegs and changes strings until the learner has been shown how and checked."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: kite-making-and-flying-2-hands-1
     why: "An adult stays nearby whenever the learner flies, even alone on the line. Strong winds are not flown: a kite that pulls the learner off balance is too big for the day."
+    tier: gate
   - can_do: kite-making-and-flying-2-heart-1
     why: "A kite line reaches up toward storm clouds, and a wet line conducts. The National Weather Service rule is to go indoors when thunder roars and wait for the storm to pass; no kite is flown in rain or before a storm."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

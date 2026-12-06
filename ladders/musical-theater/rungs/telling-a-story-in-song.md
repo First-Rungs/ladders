@@ -32,11 +32,7 @@ prerequisites: []
 next:
   - ladder: musical-theater
     rung: acting-through-song
-safety:
-  - can_do: musical-theater-1-head-2
-    why: "Vocal care on every rung, after NIDCD guidance: water, rest, no singing over noise or while hoarse or tired, and a doctor for hoarseness that does not clear. High or loud notes and belting are never forced; a changing voice is normal, and the learner sings in the range that is comfortable now. When singing hurts, the learner stops and tells the teacher or a parent."
-  - can_do: musical-theater-1-hands-1
-    why: "The warm-up is the gentle one a teacher has shown. Stretches stay easy, with no one pressing another person into a stretch, in a clear space with a floor that is not slippery."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: article

@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: machine-learning-4-hands-1
   why: Collecting data can touch other people's privacy and other owners' rights. The learner collects no personal data about other people and never any data about other children; a survey or measurement of adults runs under a responsible adult's approval with each person's consent and stays anonymous. Data taken from websites follows each site's terms and the data's licence, and a parent or mentor agrees to any automated collection before it runs. Paid compute, paid plans and API keys need a parent's agreement while the learner is a minor.
+  tier: note
 - can_do: machine-learning-4-heart-2
   why: "Publishing the model card, the model or an app built on it puts the learner's work in public. While the learner is a minor, it follows the Web Development ladder's publishing rules (rungs 20 and 40): a parent or guardian and a mentor approve it before it goes public, a parent sets up any hosting account within the service's own rules, no full names, school, home location or photos of faces appear, and the parent agrees before the app accepts any input from strangers."
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

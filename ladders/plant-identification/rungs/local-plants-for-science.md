@@ -35,14 +35,9 @@ next:
 - ladder: botany-and-plant-science
   rung: 25
 safety:
-- can_do: plant-identification-4-hands-1
-  why: Outdoors with an adult who knows where the learner is, and on private land only with the owner's permission. Plants that harm on touch are identified by sight and never handled; the learner checks for ticks afterward.
 - can_do: plant-identification-4-hands-2
   why: Community science accounts are set up by a parent within the service's own rules, and observations do not show the learner's home location; observations of rare plants are left with their locations hidden.
-- can_do: plant-identification-4-heart-1
-  why: Some plants that look like food are deadly, and identification apps make mistakes. The learner eats no wild plant on any identification at this rung; whether a wild plant is safe to eat is never decided from an app or a photo. If anyone may have eaten an unknown plant, an adult calls the poison center at once (in the United States, 1-800-222-1222).
-- can_do: plant-identification-4-heart-2
-  why: Collecting rare or protected plants, or any plant in many parks and reserves, is against the law without a permit. The learner photographs instead and takes nothing without the landowner's permission.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

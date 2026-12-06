@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: knots-and-lashings-3-hands-1
   why: Knots on a dock or boat cleat are tied only with the adult in charge present and the life jacket on, under the same dock rules as making the boat fast.
+  tier: gate
 - can_do: knots-and-lashings-3-hands-2
   why: A qualified adult is in charge of every session at the dock, and a fastened life jacket that fits is worn by the learner for all dock work beside deep water. The learner never goes onto a dock or into a boat alone and never climbs aboard a tied-up boat without the adult; this rung has no time afloat. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

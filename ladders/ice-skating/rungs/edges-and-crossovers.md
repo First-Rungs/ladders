@@ -37,8 +37,7 @@ next:
 safety:
 - can_do: ice-skating-3-hands-3
   why: Fast stops are first learned in a lesson or on an uncrowded part of the ice, away from other skaters and the boards. Helmet on while learning them.
-- can_do: ice-skating-3-head-2
-  why: Blade sharpening is done by a skate technician with the right machine; the learner does not sharpen blades with home tools.
+  tier: gate
 credentials:
 - credential: Learn to Skate USA Basic 3
   issuer: Learn to Skate USA

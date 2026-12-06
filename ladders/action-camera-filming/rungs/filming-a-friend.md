@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: action-camera-filming-3-hands-2
     why: A filmer standing in the wrong place can be hit or cause a collision. On the slope the learner stops only where visible from above and out of the way of traffic (Your Responsibility Code), never in a terrain park's features, landings or the run-in to them, and never at the edge of a skate park bowl or ramp deck where riders drop in. Filming from a fixed spot is the default. Safety Gate (pending ruling), moving follow-shots - filming a friend while the learner is also riding, skating, skiing or snowboarding - a parent or instructor (a coach, or a parent who rides that terrain well) watches the learner film one safely before the learner does it without them; only on terrain a step easier than the learner rides without a camera, keeping a gap at which they can stop or avoid the friend, with the camera mounted or held without looking at the screen; never in a terrain park, never on roads or in traffic. Until the ruling, a qualified adult is present for any moving shot. In or near water the sport's own supervision applies (a lifeguard on duty or a qualified adult present, as on Swimming), and the filmer never counts as a swimmer's lookout.
+    tier: gate
   - can_do: action-camera-filming-3-heart-1
     why: The athlete never tries a move only because the camera is there. The athlete chooses what to try, at their own level, and either person can stop the shot. A friend jumps for the camera only if they have already passed their own sport ladder's jumps gate (as on Snowboarding).
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

@@ -32,9 +32,7 @@ prerequisites: []
 next:
 - ladder: go-kart-building
   rung: gravity-kart-build
-safety:
-- can_do: go-kart-building-1-hands-1
-  why: An adult does all cutting, drilling and engine work at this rung. The learner stays well clear of any running engine and of the kart when it moves, and never handles fuel.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

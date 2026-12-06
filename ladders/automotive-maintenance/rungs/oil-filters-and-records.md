@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: automotive-maintenance-4-hands-1
     why: "Hot oil and exhaust parts burn. The learner lets a warm engine cool until the oil is warm, not hot, wears gloves and eye protection, and keeps clear of the exhaust. The rung 3 rules apply every time anyone is under a car: ramps or stands, chocks, someone nearby. Engines are never run in a closed garage, because exhaust carbon monoxide can kill."
+    tier: gate
   - can_do: automotive-maintenance-4-heart-1
     why: "Used oil contains harmful chemicals. Gloves are worn and hands washed; used oil is kept in a sealed container and never goes on the ground, in a drain or in the trash."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

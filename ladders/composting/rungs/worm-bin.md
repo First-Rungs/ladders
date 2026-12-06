@@ -31,10 +31,9 @@ next:
   - ladder: composting
     rung: finished-compost-and-a-shared-bin
 safety:
-  - can_do: composting-4-heart-1
-    why: Gloves are optional for gentle handling, but hands are always washed with soap and water after touching the bin, the bedding or the castings, and before eating. Pet and human waste never go in a worm bin.
   - can_do: composting-4-hands-1
     why: Holes are drilled by an adult, or by the learner with hand tools under an adult's eye. A bin kept in a classroom or home is placed where it cannot be knocked over and is covered so fruit flies stay in.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

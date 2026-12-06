@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: model-building-3-hands-1
   why: "Airbrushing puts fine paint mist and solvent in the air: the learner sprays only in a spray booth vented outdoors, wears a fitted respirator rated for paint (organic vapor cartridges with particulate filters), starts with water-based paints, and works with a qualified adult present until that adult signs off on setup, spraying, cleaning and storage. Solvent-based lacquers and enamels stay with an adult present at every session while the learner is a minor."
+  tier: gate
 - can_do: model-building-3-hands-2
   why: "Oil washes use mineral spirits or thinner: these are used with ventilation, gloves and an adult present at first, and rags soaked in solvent or oil are stored and thrown away as the label directs, because they can catch fire."
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

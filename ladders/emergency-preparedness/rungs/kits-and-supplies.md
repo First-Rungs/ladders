@@ -26,9 +26,7 @@ prerequisites:
 next:
 - ladder: emergency-preparedness
   rung: alerts-and-sheltering
-safety:
-- can_do: emergency-preparedness-2-hands-1
-  why: Medicines, lighters, matches and fuel in a kit are packed and stored by an adult. Candles are not used for light; flashlights and battery lanterns are.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

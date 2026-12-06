@@ -118,6 +118,51 @@
       "source": "/nominate/",
       "destination": "/contribute/nominate/",
       "permanent": false
+    },
+    {
+      "source": "/video/contributor.mp4",
+      "destination": "/video/reviewer.mp4",
+      "permanent": true
+    },
+    {
+      "source": "/video/contributor.jpg",
+      "destination": "/video/reviewer.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/video/contributor.vtt",
+      "destination": "/video/reviewer.vtt",
+      "permanent": true
+    },
+    {
+      "source": "/ladders/rube-goldberg-machines/:path*",
+      "destination": "/ladders/chain-reaction-machines/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/feed/v1/ladders/rube-goldberg-machines.json",
+      "destination": "/feed/v1/ladders/chain-reaction-machines.json",
+      "permanent": true
+    },
+    {
+      "source": "/icons/rube-goldberg-machines.svg",
+      "destination": "/icons/chain-reaction-machines.svg",
+      "permanent": true
+    },
+    {
+      "source": "/og/ladders/rube-goldberg-machines.png",
+      "destination": "/og/ladders/chain-reaction-machines.png",
+      "permanent": true
+    },
+    {
+      "source": "/contributors",
+      "destination": "/reviewers/",
+      "permanent": true
+    },
+    {
+      "source": "/contributors/",
+      "destination": "/reviewers/",
+      "permanent": true
     }
   ]
 }

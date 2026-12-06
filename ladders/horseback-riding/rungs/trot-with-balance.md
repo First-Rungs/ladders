@@ -35,14 +35,15 @@ next:
 - ladder: horseback-riding
   rung: canter-in-lessons
 safety:
-- can_do: horseback-riding-3-head-1
-  why: The learner records and reports what they see; the veterinarian diagnoses and treats. The learner does not decide or give any medicine.
 - can_do: horseback-riding-3-hands-1
   why: Trotting is ridden only in lessons with a certified instructor, on a school horse, in an enclosed arena (Equestrian rung 20).
+  tier: gate
 - can_do: horseback-riding-3-hands-2
   why: Riding without stirrups or in a half seat is done only when the instructor chooses it, on a calm school horse, for a short stretch.
+  tier: gate
 - can_do: horseback-riding-3-hands-3
   why: An adult is in the barn during chores. The learner does not go into a stall or field with a loose horse they do not know.
+  tier: gate
 credentials:
 - credential: USPC D-2 certification
   issuer: United States Pony Clubs

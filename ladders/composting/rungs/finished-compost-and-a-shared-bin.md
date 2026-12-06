@@ -37,12 +37,12 @@ next:
   - ladder: horticulture-and-gardening
     rung: 20
 safety:
-  - can_do: composting-5-head-2
-    why: A school, club or garden project runs under a named adult in charge with permission from the school or site. The learner works there with that adult or a known group, and does not collect scraps from strangers' homes. Meat, dairy and pet waste are kept out of a shared bin, and rodent problems are handled by the adult in charge.
   - can_do: composting-5-hands-1
     why: Gloves go on to screen and spread compost, dry compost is dampened first and kept away from the face, and hands are washed after. Compost made with clippings from lawns treated with weed killer is not used around vegetables or flowers; when in doubt, the learner asks the adult in charge.
+    tier: note
   - can_do: composting-5-hands-2
     why: Bagged potting mix and soil are opened away from the face, dampened before use, and hands are washed after handling them. Seeds coated with treatments are handled by an adult; the learner uses untreated seed.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

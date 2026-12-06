@@ -31,6 +31,7 @@ next:
 safety:
 - can_do: calligraphy-and-lettering-1-hands-2
   why: Sharp dip nibs and bottled ink. A parent or teacher chooses an ink that carries the AP seal, shows how to fit, wipe and store a nib without touching its point, and keeps ink away from the mouth and eyes and out of reach of younger children.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: book

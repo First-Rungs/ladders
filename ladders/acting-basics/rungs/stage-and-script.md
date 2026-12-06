@@ -29,6 +29,7 @@ next: [{ladder: acting-basics, rung: wants-and-listening}]
 safety:
   - can_do: acting-basics-2-hands-1
     why: "Blocking on a real stage brings edges, steps, platforms and dark wings. The adult responsible for the stage checks them before the learner uses them and keeps learners off fly rails, catwalks and ladders, as the Theater Acting and Technical Theater ladders require."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program

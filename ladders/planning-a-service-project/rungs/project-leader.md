@@ -33,10 +33,13 @@ next:
 safety:
   - can_do: planning-a-service-project-4-hands-1
     why: Recruiting happens through people and channels a parent or leader approves; no door-to-door canvassing alone, and no personal details of the learner or volunteers posted publicly. Minor volunteers come with their parent's permission.
+    tier: note
   - can_do: planning-a-service-project-4-hands-2
     why: The qualified adult who approved the safety plan is on site for the whole day. Tools follow their own Safety Gates (Carpentry 15 and 35, Horticulture and Gardening 35, Culinary Arts 15). Work with younger children or vulnerable people follows the host organization's youth protection rules (as in Early Childhood and Childcare 30 and 40).
+    tier: gate
   - can_do: planning-a-service-project-4-heart-2
     why: Money and donations stay with a parent or the beneficiary organization's adult, as in the Entrepreneurship entries; the learner never holds cash alone or opens an account for the project.
+    tier: note
 credentials:
   - credential: Eagle Scout service project (as project leader), supports this rung
     issuer: Scouting America

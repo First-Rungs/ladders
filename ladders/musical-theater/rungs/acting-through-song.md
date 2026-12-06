@@ -30,11 +30,7 @@ prerequisites:
 next:
   - ladder: musical-theater
     rung: learning-a-role
-safety:
-  - can_do: musical-theater-2-hands-1
-    why: "Character movement stays to walking, standing and gestures: no falls, lifts or play fighting. The adult leading the session clears the space of trip hazards first, as on Theater Acting rung 20."
-  - can_do: musical-theater-2-hands-2
-    why: "The voice carries through breath and clear words, not force: no shouting or pushing to be heard. Vocal care continues from rung 1."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: book
