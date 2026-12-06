@@ -1,0 +1,181 @@
+id: special-education
+name: Special Education
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: special-education
+summary: >
+  Teaching children and young people with disabilities: from noticing that
+  people learn in different ways and asking before helping, through supported
+  work as a paraprofessional and an initial special education teaching license,
+  to the top of the field: a master special educator who designs and evaluates
+  programs from evidence, leads teams through complex cases and mentors new
+  teachers.
+why_it_matters: >
+  About one US public school student in seven received special education
+  services under IDEA in the 2022 to 2023 school year (NCES), and each of them needs a teacher who can find what works and prove
+  it with data. The habits start early: asking before helping, breaking a task
+  into steps and including everyone.
+workforce_entry:
+  rung: 50
+  roles: ["special education paraprofessional", "registered behavior technician"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is the first paid, supervised work in the field: a paraprofessional or behavior technician who carries out a teacher's or supervisor's plan and records data. The initial teaching license is rung 70."
+scope: >
+  Special education in schools and programs from early childhood through the
+  end of secondary school and transition: the law and its process (child find,
+  evaluation, eligibility, the IEP, the least restrictive environment and
+  procedural safeguards), Section 504 and the ADA, assessment and progress
+  monitoring, explicit and specially designed instruction, positive behavior
+  support and functional behavior assessment, assistive technology and
+  communication supports, Universal Design for Learning, collaboration with
+  families, related-service providers and paraprofessionals, and transition
+  planning. The rungs follow US law and credentials; other countries have their
+  own. No rung diagnoses a disability or decides eligibility; only a qualified
+  evaluation team does. Neighbours: general classroom teaching and the basics of
+  inclusion belong to Teaching and Tutoring; Disability Awareness is a skill
+  ladder that sits near rungs 10 to 20 here; care of young children belongs to
+  Early Childhood and Childcare; diagnosis and therapy belong to psychology and
+  the health professions (speech-language pathology, occupational and physical
+  therapy); American Sign Language has its own ladder. Licensed field (ruled
+  4 Dec 2026): the initial special education teaching license sits at 70, an
+  experienced teacher managing a caseload at 80, graduate specialty study at 90,
+  and 100 is a master's degree in special education with master-level
+  practice, meeting the Council for Exceptional Children's advanced
+  preparation standards. Beyond 100 (a note, not a rung): National Board
+  certification as an Exceptional Needs Specialist, which needs several years of
+  teaching; Board Certified Behavior Analyst practice; a doctorate and research;
+  and directing special education for a district or state.
+who_masters:
+  summary: >
+    People who master special education tend to notice what each student
+    needs, stay hopeful through slow progress and work closely with a team of
+    teachers, therapists and families. They tend to enjoy helping people and
+    building relationships, and to value careful, dependable work over quick
+    results. The rungs build each of these habits by practice.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: The learner asks before helping at rung 5, adapts a game so a player takes a full part at 10, gives more than one way in at 30 and protects a student's dignity during personal care at 50.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: Praising effort through many repeats at rung 15, charting slow progress and changing the teaching at 60, and staying with a student who is not responding at 80 grow steady hope backed by data.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: The learner treats a buddy as an equal at rung 25, follows a teacher's plan exactly at 30 and 50, leads an IEP team with a mentor at 70 and coaches paraprofessionals at 80.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: Following a support plan without inventing consequences at rung 30, putting de-escalation first at 50 and staying calm and fair in a disagreement with a family at 80 build composure.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: Recording data accurately and on time at rung 30, carrying out a plan exactly at 50 and keeping every IEP and progress report on time at 80 teach the learner to finish what was promised.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [25-2051.00, 25-2055.00, 25-2056.00, 25-2057.00, 25-2058.00, 25-2059.01, 25-9043.00]
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [teaching, disability-awareness]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Disabilities Awareness merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/disabilities-awareness/
+    note: Awareness of disabilities, rights and accessibility. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ParaPro Assessment
+    issuer: ETS
+    rung: 50
+    url: https://www.ets.org/parapro.html
+    note: One way many districts confirm that a paraprofessional meets federal and state qualifications; others accept college credits or an associate degree. One route through the rung 50 credential can-do.
+  - credential: Registered Behavior Technician (RBT)
+    issuer: Behavior Analyst Certification Board
+    rung: 50
+    url: https://www.bacb.com/rbt/
+    note: Entry credential for delivering behavior-analytic services under a certified supervisor, after a training course and a competency assessment; the issuer sets its own minimum age. One route through the rung 50 credential can-do.
+  - credential: Praxis Special Education Core Knowledge and Applications
+    issuer: ETS
+    rung: 70
+    url: https://www.ets.org/praxis/site/test-takers/tests/special-education-core-knowledge-applications.html
+    note: Used by many states for the initial special education license; states set their own tests and passing scores.
+  - credential: Initial special education teaching license
+    issuer: State education agencies
+    rung: 70
+    url: https://exceptionalchildren.org/standards/initial-practice-based-professional-preparation-standards-special-educators
+    note: The base license of the field, after a state-approved preparation program (many are accredited by CAEP and aligned with CEC's initial standards) and the state's tests. The link is CEC's initial standards, which programs prepare candidates to meet.
+  - credential: Board Certified Behavior Analyst (BCBA)
+    issuer: Behavior Analyst Certification Board
+    rung: 100
+    url: https://www.bacb.com/bcba/
+    note: A neighbouring credential some special educators add; needs a graduate degree and supervised fieldwork, so it sits at or past the top of this ladder. Not required for 100.
+  - credential: National Board Certification, Exceptional Needs Specialist
+    issuer: National Board for Professional Teaching Standards
+    rung: 100
+    url: https://www.nbpts.org/certification/candidate-center/first-time-and-returning-candidates/exceptional-needs-specialist/
+    note: Needs several years of licensed teaching, so most teachers earn it past 100. Listed as the field's best-known advanced teaching certificate.
+sources:
+  - title: Initial Practice-Based Professional Preparation Standards for Special Educators
+    publisher: Council for Exceptional Children
+    url: https://exceptionalchildren.org/standards/initial-practice-based-professional-preparation-standards-special-educators
+    used_for: defining rung 70 and the head and hands can-dos from 40 to 80 (page opened; standards text read from memory of the 2020 standards, not copied)
+  - title: Professional standards (initial, advanced and specialty sets)
+    publisher: Council for Exceptional Children
+    url: https://exceptionalchildren.org/standards
+    used_for: defining rungs 90 and 100
+  - title: Ethical Principles and Professional Practice Standards for Special Educators
+    publisher: Council for Exceptional Children
+    url: https://exceptionalchildren.org/standards/ethical-principles-and-practice-standards
+    used_for: heart can-dos at 70 to 100
+  - title: High-Leverage Practices for Students with Disabilities
+    publisher: Council for Exceptional Children and the CEEDAR Center
+    url: https://highleveragepractices.org/
+    used_for: rungs 60 to 100 (collaboration, assessment, behavior and instruction practices)
+  - title: Data-based individualization
+    publisher: National Center on Intensive Intervention
+    url: https://intensiveintervention.org/data-based-individualization
+    used_for: rungs 60, 80 and 90
+  - title: ParaPro Assessment
+    publisher: ETS
+    url: https://www.ets.org/parapro.html
+    used_for: rung 50
+  - title: Registered Behavior Technician
+    publisher: Behavior Analyst Certification Board
+    url: https://www.bacb.com/rbt/
+    used_for: rung 50
+  - title: Praxis Special Education Core Knowledge and Applications
+    publisher: ETS
+    url: https://www.ets.org/praxis/site/test-takers/tests/special-education-core-knowledge-applications.html
+    used_for: rung 70
+  - title: Exceptional Needs Specialist certificate
+    publisher: National Board for Professional Teaching Standards
+    url: https://www.nbpts.org/certification/candidate-center/first-time-and-returning-candidates/exceptional-needs-specialist/
+    used_for: placing advanced certification past 100
+  - title: Unified Sports
+    publisher: Special Olympics
+    url: https://www.specialolympics.org/our-work/sports/unified-sports
+    used_for: rung 25
+  - title: Disabilities Awareness merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/disabilities-awareness/
+    used_for: rung 20 crosswalk
+  - title: IEP overview and disability categories
+    publisher: Center for Parent Information and Resources
+    url: https://www.parentcenterhub.org/iep-overview/
+    used_for: rungs 20 and 40
+  - title: UDL Guidelines
+    publisher: CAST
+    url: https://udlguidelines.cast.org/
+    used_for: rung 30
+  - title: Students With Disabilities (Condition of Education)
+    publisher: National Center for Education Statistics
+    url: https://nces.ed.gov/programs/coe/indicator/cgg
+    used_for: the share of public school students served under IDEA in why_it_matters
+license: CC-BY-4.0

@@ -4,6 +4,18 @@
 - catalog/career-data.csv for all 1,016 careers: O*NET 31.0 Job Zones, 30.2 Work Values, GSS satisfaction bands, plus BLS Employment Projections 2025-35 (change percent, openings a year; 961 careers) and the OEWS May 2025 median annual wage (955 careers) from the BLS table "Occupational projections, 2025-35, and worker characteristics, 2025" (830 line items, transcribed through WebFetch into data/bls/ep-occupational-projections-2025-35.csv on data/career-sources). Lowest and highest tenth of pay stay blank until the OEWS workbook is downloaded on Jordan's Mac. catalog/career-profiles/onet-importance.csv: 61,814 O*NET 31.0 ratings for 910 careers.
 - needs review: #720 (this run could not start a separate Independent Review subagent; the author's own spot-check of 8 rows against the BLS page matched, which does not replace the review). Not merged.
 
+## Sun 6 Dec 2026 — Site & Repo: career pages read the Foundations and Life Skills list (branch site/careers-foundations)
+- site/careers.mjs drops its hard-coded FOUNDATIONS and FALLBACK lists and reads catalog/foundations.csv, the list the homepage and Ladders page show; still only ladders the career needs at rung 30 or above. The five pilot careers list the same ladders at the same bands as before; the small label above each now reads Foundations or Life skills instead of Communication, Money and the like. docs/CAREER-PAGES.md updated.
+
+## Sun 6 Dec 2026 — Parallel 03 (wave three): Soil Science 1.0.0 draft (branch parallel-03/soil-science)
+- Field ladder, 14 rungs, 52 can-dos, first job at 50 (soil or agricultural technician), APSS route at 70, CCA at 80, master's practice at 100. Gates held for Jordan at 25, 40 and 50. needs review: no reviewer subagent in this run. Web: about 50 URL checks.
+
+## Sun 6 Dec 2026 — Parallel 03 (wave three): Health Informatics 1.0.0 draft (branch parallel-03/health-informatics)
+- Field ladder, 14 rungs, 52 can-dos, first job at 50 (medical records specialist, medical coder), RHIT/RHIA/CCS at 70, master's practice at 100. One gate held for Jordan (rung 50, real patient records). needs review: no reviewer subagent in this run. Web: about 65 URL checks, 2 page reads.
+
+## Sun 6 Dec 2026 — Parallel 03 (wave three): Special Education 1.0.0 draft (branch parallel-03/special-education)
+- Field ladder, 14 rungs, 58 can-dos, licensed-fields scale (initial license 70, master's practice 100), first job at 50. New Safety Gates held for Jordan (25 to 60). needs review: this run had no reviewer subagent, so the PR is open and unmerged. Web: about 85 URL checks, 4 page reads.
+
 ## Sun 6 Dec 2026 — Coordinator: Reading 1.2.0 trims its scope (branch ladder/reading-1-2)
 - Jordan's ruling (6 Dec 2026, Reading vs Literature, A): Reading covers reading for meaning, reading widely and the first steps of literary study; rungs 70 to 100 name Literature as the fuller ladder for advanced literary study. Every rung, can-do ID and credential placement kept. Literature 1.0.1 records the ruled boundary in its scope note. Web use: none.
 
@@ -707,3 +719,4 @@
 - 6 Dec 2026: Messaging follow-up (branch site/messaging-followup, approved by Jordan 6 Dec 3:49 AM; Independent Review PASS WITH FIXES, docs/reviews/messaging-followup.md): nine ladder summaries no longer call a skill ladder a "taster" or "first taste" (patch 1.0.1 each: Citizenship, Finance and Investing, Home Repairs, Machine Learning, Magic Tricks, Oral Health, Robot Building, Rock Climbing Basics, Welding Basics); two catalog notes and the PUSH.md repo description updated. Articles already carried current messaging. Video lines are in #695.
 - 6 Dec 2026: Football (flag and tackle) drafted (parallel wave 2 batch 01, job 3 resume), PR #740. needs review: #740 (no reviewer subagent in this run). New Safety Gates held for Jordan.
 - 6 Dec 2026: Independent Review of Football (flag and tackle), PR #740: PASS WITH FIXES (icon redraw reverted to the brand thread's icon); merged as Draft with its Safety Gates held for Jordan.
+- 6 Dec 2026: Link and wording fixes (branch fix/links-6dec, patch 1.0.1 each): dead USA Weightlifting coaching link replaced on Fitness and Strength Training and Strength Training; dead IAEM link replaced on Emergency Management; Suzuki sizing article and ASTA Learn Strings links replaced on Violin, Cello and String Orchestra Playing; Baseball and Softball pitching gate reworded to Pitch Smart's one-record-across-the-year ask (no change to what it allows); Snare Drum review corrected to CI checks passed, local run killed for memory.
