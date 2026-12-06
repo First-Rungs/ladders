@@ -10,7 +10,7 @@ can_dos:
     mentor_check: "Name five jobs and ask the learner what each person does in a day and what license, certification or training they hold."
   - id: ground-transportation-operations-2-head-2
     facet: head
-    text: "Can explain who sets the rules: the state issues a commercial driver's license under federal rules, a federal agency sets rules for truck and bus drivers, another for railroad crews and another for forklifts and work zones, and federal and state law decide how old a person must be for each job."
+    text: "Can explain who sets the rules: the state issues a commercial driver's license under federal rules, one federal agency sets rules for truck and bus drivers, another for railroad crews, another for workplace safety including forklifts, and another for the signs and flagging of work zones on roads, and federal and state law decide how old a person must be for each job."
     mentor_check: "Ask who would issue the learner a CDL one day, and which agency a forklift operator's training must satisfy."
   - id: ground-transportation-operations-2-head-3
     facet: head
