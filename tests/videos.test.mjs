@@ -8,7 +8,7 @@ import { execFileSync } from 'node:child_process';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const dist = path.join(root, 'site', 'dist');
-const NAMES = ['contributor', 'maintainer'];
+const NAMES = ['visitor', 'contributor', 'maintainer'];
 if (!fs.existsSync(path.join(dist, 'index.html'))) execFileSync('node', [path.join(root, 'site', 'build.mjs')], { stdio: 'ignore' });
 const read = (rel) => fs.readFileSync(path.join(dist, rel), 'utf8');
 const lineText = (l) => (typeof l === 'string' ? l : l.text);
@@ -32,6 +32,8 @@ for (const name of NAMES) {
 test('videos are placed on the homepage, Contribute and Become a maintainer, and load nothing until played', () => {
   const home = read('index.html'), contribute = read('contribute/index.html'), maintain = read('contribute/maintain/index.html');
   assert.match(home, /src="\/video\/contributor\.mp4"/);
+  assert.match(home, /src="\/video\/visitor\.mp4"/, 'the visitor orientation is on the homepage');
+  assert.ok(home.indexOf('/video/visitor.mp4') < home.indexOf('/video/contributor.mp4'), 'the visitor video comes first');
   assert.match(contribute, /src="\/video\/contributor\.mp4"/);
   assert.match(contribute, /href="\/contribute\/maintain\/"/);
   assert.match(maintain, /src="\/video\/maintainer\.mp4"/);

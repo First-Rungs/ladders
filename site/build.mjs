@@ -478,7 +478,7 @@ const peopleStrip = () => `<div class="pstrip" role="region" aria-label="Contrib
 // Orientation videos: video/<name>.json is the script, tools/video/render.py renders it into site/public/video/
 // (mp4, captions, poster) and writes video/<name>.timing.json, which gives the transcript and length here.
 // preload="none": nothing downloads until someone presses play. No third-party player or script.
-const VIDEOS = Object.fromEntries(['contributor', 'maintainer'].map((v) => {
+const VIDEOS = Object.fromEntries(['visitor', 'contributor', 'maintainer'].map((v) => {
   const t = path.join(root, 'video', `${v}.timing.json`);
   return [v, fs.existsSync(t) && fs.existsSync(path.join(here, 'public', 'video', `${v}.mp4`)) ? JSON.parse(fs.readFileSync(t, 'utf8')) : null];
 }));
@@ -507,6 +507,9 @@ write('', page({ wide: true, desc: `${SITE_LINE} ${DESCRIPTOR}`, body: `
 <ul class="pchips">${PILLARS.map(([icon, name, , href]) => `<li><a href="${href}">${ui(icon, 20)}${name}</a></li>`).join('')}</ul>
 <p class="actions"><a class="btn primary" href="#browse">Find a ladder</a> <a class="btn secondary" href="/how-it-works/#explore-commit-master">Explore, commit, master</a></p>
 </div><div class="hero-art" aria-hidden="true">${HERO_ICONS.map((id) => `<span class="tile">${iconImg(byId[id], 32)}</span>`).join('')}</div></section>
+${VIDEOS.visitor ? `<section class="hsec" aria-labelledby="welcome-h"><h2 id="welcome-h">New here? Start with this</h2>
+<p class="sub">What First Rungs is for, and how the site is organized.</p>
+${videoBlock('visitor', 'Welcome to First Rungs: a short orientation')}</section>` : ''}
 
 <section class="hsec" aria-labelledby="why-h"><h2 id="why-h">Why mastery, why now</h2>
 <ol class="whynow">${WHY_POINTS.map(([head, text]) => `<li><b>${head}</b><span>${text}</span></li>`).join('')}</ol>
