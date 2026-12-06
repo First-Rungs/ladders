@@ -4,6 +4,9 @@
 - Draft field ladder, 15 rungs, 68 can-dos; first job at 60 (academy recruit), base license at 70. No tactics or weapon handling below 60. Seven new Safety Gates held for Jordan (batch file and FOR-JORDAN).
 - needs review: #723 (no separate Independent Review subagent in this run; not merged). Web use: about 16 searches and fetches, curl link checks.
 
+## Sun 6 Dec 2026 — Skills wave: Hurdles 1.0.0 draft (branch skills-wave/hurdles)
+- Four-rung authored skill ladder, counts toward Running and Track and Field 10; no Safety Gate (notes only). Dossier docs/dossiers/hurdles.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
+
 ## Sun 6 Dec 2026 — Skills wave: Hockey Goaltending 1.0.0 draft (branch skills-wave/hockey-goaltending)
 - Four-rung authored skill ladder, counts toward Ice Hockey 30 (goaltender route of the puck-skills strand); 5 Safety Gate entries held for Jordan. Dossier docs/dossiers/hockey-goaltending.md. needs review: no separate Independent Review subagent could be started in this run (no Agent tool), so the PR is open and not merged. Web use: shared batch-05 research, about 6 to 9 fetches and 1 to 3 searches for this ladder.
 
@@ -648,6 +651,8 @@
 - 6 Dec 2026: Jordan ruled the Safety Gate tiers, option (a): adopt the tiers and the list as proposed (PR #516). Ladders merged since the audit keep untiered entries, which count as gates, until a follow-up sweep tiers them.
 - 6 Dec 2026: Independent review of PR #625 (User Experience Design 2.0.0): PASS (docs/reviews/ux-design-2-0-0.md). Major bump, IDs, CHANGELOG, "Not yet" line and head, hands and heart on every rung confirmed.
 - 6 Dec 2026: Jordan approved every held Safety Gate and ruling as recommended in one decision (274 items: 249 approved, 25 settled by the Safety Gate tiers; 55 of them set new precedent). Record: ops/ratified/held-safety-gates-2026-12-06.csv. FOR-JORDAN Safety Gates cleared; batch files' held sections marked ruled.
+- 6 Dec 2026: Hitting drafted (parallel wave 2 batch 01, job 3 resume), PR #737. needs review: #737 (no reviewer subagent in this run). New Safety Gates held for Jordan.
+- 6 Dec 2026: Independent Review of Hitting, PR #737: PASS WITH FIXES (on-deck wording follows the league's rules); lands after Baseball and Softball (#701), gates held for Jordan.
 - 6 Dec 2026: Opportunities articles arts-4 (Guitar, Piano, Violin and Strings, Voice and Singing) merged as PR #716, and language-3 (Japanese, Korean, Mandarin Chinese, Spanish) as PR #734, both after their independent reviews.
 - 6 Dec 2026: Opportunities articles for the six service field ladders (Civics and Government, Emergency Management, Family Life and Home Management, Firefighting, Occupational Safety, Teaching and Tutoring) drafted in PR #724; held until a separate Independent Review checks every number.
 
