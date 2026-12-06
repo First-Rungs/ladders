@@ -11,6 +11,9 @@
 
 ## Sun 6 Dec 2026 — Site: thank-you email for contributors
 - Contributors who give an email on the review or contribution forms now get one thank-you message linking their public issue and the maintainer orientation video (thumbnail with a play button, linked to /contribute/maintain/). `api/_thanks.js`, sent through Resend; off until Jordan adds the account and two Vercel settings (ops/FOR-JORDAN.md, Money and accounts). The message carries none of the sender's words, so a form cannot be used to email someone else arbitrary text. Email hints, the review form and /terms now say one thank-you is sent and there is no mailing list.
+## Sun 6 Dec 2026 — Automation exposure bands (Draft, method ae1)
+- Researched published AI and robot exposure measures and their licenses. Chosen: GPTs are GPTs (MIT), Working with AI (CC BY 4.0), Anthropic robot exposure (CC BY). Not used: Frey and Osborne, Felten AIOE, Webb, Autor and Dorn (no reuse license); ILO (ISCO coding); Acemoglu and Restrepo (proprietary data); Brookings (no derivatives).
+- Added docs/AUTOMATION-EXPOSURE.md, tools/automation-exposure.mjs and catalog/automation-exposure.csv (325 careers: 141 higher, 156 some, 27 lower, 1 unrated). Ruling on method and wording queued in FOR-JORDAN; not on the site.
 
 ## Sun 6 Dec 2026 — Ruling: a parent does not mentor their own child above rung 30
 - Jordan chose A: the First Rungs app refuses a request from its own parent side, so every check above rung 30 comes from an adult outside the family (as built). Recorded in docs/FAMILY-APP.md section 3 and docs/LEARNER-RECORD.md open question 4.
