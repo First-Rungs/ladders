@@ -9,7 +9,7 @@ summary: >
   Understanding how the stock market works: from what a share is and why a
   company sells shares, to reading a quote and seeing prices form in a
   play-money trading game, to spreading risk across an index in a practice
-  portfolio, to telling investing from speculation and gambling and checking a
+  portfolio and looking up a company's sales and profit, to telling investing from speculation and gambling and checking a
   hyped tip, a crypto claim or a fee before anyone believes it.
 why_it_matters: >
   Shares, indexes and the money they move turn up in the news, in retirement
@@ -28,7 +28,7 @@ scope: >
   incentives in markets, and scams and hype, including social media tips,
   paid promoters and crypto hype. Saving, savings accounts and a household's
   own investing choices belong to the Saving and Investing skill ladder and
-  the Personal Finance field ladder; valuing companies, reading annual reports
+  the Personal Finance field ladder; valuing companies, reading full annual reports
   and investing as a career belong to Finance and Investing; the economy as a
   whole belongs to Economics. The ladder is educational and neutral: it never
   gives investment advice, never names a share, fund, coin, broker or app to
@@ -51,6 +51,8 @@ rungs:
 counts_toward:
   - ladder: economics
     rung: 25
+  - ladder: finance-and-investing
+    rung: 20
 maintainers: []
 contributors_and_reviewers:
   - name: First Rungs
@@ -93,7 +95,7 @@ sources:
   - title: The Stock Market Game
     publisher: SIFMA Foundation
     url: https://www.stockmarketgame.org/
-    used_for: rung 3 (an example of a classroom simulation with a virtual portfolio and no real money; SIFMA is the securities industry's trade association)
+    used_for: rung 3 (an example of a classroom simulation with a virtual portfolio and no real money; the SIFMA Foundation is a nonprofit linked to SIFMA, the securities industry's trade association)
   - title: National Investment Challenge
     publisher: Council for Economic Education
     url: https://nic.councilforeconed.org/

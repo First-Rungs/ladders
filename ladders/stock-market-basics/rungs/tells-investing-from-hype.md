@@ -31,7 +31,7 @@ next:
   - ladder: economics
     rung: 30
   - ladder: finance-and-investing
-    rung: 20
+    rung: 25
 safety:
   - can_do: stock-market-basics-4-hands-1
     why: Sample posts only. The learner studies posts a mentor collects or screenshots, does not reply to, follow, join or send money or personal details to the account behind any real offer, and tells a trusted adult about any offer that reaches them directly.
@@ -80,6 +80,8 @@ Believes a tip because many people liked or shared it; treats a fast-rising coin
 
 ## Safety
 - `stock-market-basics-4-hands-1`: Sample posts only. The learner studies posts a mentor collects or screenshots, does not reply to, follow, join or send money or personal details to the account behind any real offer, and tells a trusted adult about any offer that reaches them directly.
+
+For `stock-market-basics-4-hands-2`, the answer can be one a mentor or parent gets and shares. Any AI tool or app the learner uses is used within that platform's own rules on who may use it, with a parent or guardian's approval and controls, without typing in personal or family details, and never a trading app signed in to a real account.
 
 No can-do on this ladder needs real money. Any real-money investing while the learner is a minor follows Finance and Investing rung 40: it happens only in a custodial account (UGMA or UTMA, see FINRA's page on custodial accounts) held by an adult custodian, usually a parent or guardian, who decides on each trade; the learner may propose one. While a minor: no margin or other borrowing to invest, no options, no leveraged or inverse funds, no short selling, no crypto lending or yield products, and no day-trading. Mentors teach ideas and judgment, not personal investment advice.
 
