@@ -28,7 +28,7 @@ safety:
   - can_do: kite-making-and-flying-1-hands-1
     why: "An adult is present at every flying session on this rung. The kite is small and ready-made, flown on a non-conductive line, and the learner never runs backward toward a road or a drop to keep it up."
   - can_do: kite-making-and-flying-1-heart-1
-    why: "This is the Safety Gate for kite sites. A kite line can carry electricity from an overhead power line, and a wet line or a carbon spar makes it worse. An adult checks every site for power lines, roads and nearby airports, and the learner lets go of a kite that touches or catches near a line and tells the utility or an adult; no one pulls it down or climbs for it. Flying stops at the first thunder."
+    why: "This is the Safety Gate for kite sites. A kite line can carry electricity from an overhead power line, and a wet line or a carbon spar makes it worse. At every rung of this ladder, an adult checks every site with the learner for power lines, roads and nearby airports, and the learner lets go of a kite that touches or catches near a line and tells the utility or an adult; no one pulls it down or climbs for it. Flying stops at the first thunder."
 credentials: []
 ways_to_learn:
   - kind: website
@@ -69,7 +69,7 @@ Launches without looking for wires; runs backward without looking; lets line spi
 
 ## Safety
 - `kite-making-and-flying-1-hands-1`: An adult is present at every flying session on this rung. The kite is small and ready-made, flown on a non-conductive line, and the learner never runs backward toward a road or a drop to keep it up.
-- `kite-making-and-flying-1-heart-1`: This is the Safety Gate for kite sites. A kite line can carry electricity from an overhead power line, and a wet line or a carbon spar makes it worse. An adult checks every site for power lines, roads and nearby airports, and the learner lets go of a kite that touches or catches near a line and tells the utility or an adult; no one pulls it down or climbs for it. Flying stops at the first thunder.
+- `kite-making-and-flying-1-heart-1`: This is the Safety Gate for kite sites. A kite line can carry electricity from an overhead power line, and a wet line or a carbon spar makes it worse. At every rung of this ladder, an adult checks every site with the learner for power lines, roads and nearby airports, and the learner lets go of a kite that touches or catches near a line and tells the utility or an adult; no one pulls it down or climbs for it. Flying stops at the first thunder.
 
 ## Credentials
 None mapped to this rung.
