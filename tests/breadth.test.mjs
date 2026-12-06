@@ -30,7 +30,7 @@ test('every breadth row names a catalogued field ladder', () => {
 });
 
 
-test('Leadership leads Leadership & service', () => {
+test('Leadership has the top breadth score in Leadership & service', () => {
   const fam = Object.fromEntries(catalog.map((r) => [r.id, r.family]));
   const score = (r) => Number(r.life) + Number(r.work);
   const top = breadth.filter((r) => fam[r.id] === 'Leadership & service').sort((a, b) => score(b) - score(a))[0];

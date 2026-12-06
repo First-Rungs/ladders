@@ -1,5 +1,38 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: one layout standard for every page (branch site/layout-standard)
+- Jordan: header and body widths differed from page to page. New `component.layout` tokens (container 1120px, content 880px, measure 680px, gutter 20px / 18px at sm) and a Layout section on /design-system/ with the rule. Every page, the app included, now puts its header, body and footer in one container; page bodies sit in a left-aligned content column; grid pages (home, Ladders, Institutions, design system) use the whole container. Phone menu pads by the gutter. New test holds every built page to one container.
+- Independent Review (docs/reviews/layout-standard.md): PASS WITH FIXES (unclosed `.col` div; fixed, with a div-balance test).
+- Web use: none.
+
+## Sat 5 Dec 2026 — Ladder Factory: Machining and CNC 1.0.0, PASS WITH FIXES (PR #526)
+- Queue empty of unclaimed ladders, so took the next catalog priority-2 ladder (machining) as queue item 65. Authored field ladder, rungs 0–100 by tens plus Safety Gates at 25 (drill press, band saw, bench grinder beside a qualified instructor) and 35 (manual lathe and mill); 68 can-dos. 40 first CNC run on a proven program; 50 NIMS Level I; 80 completed machinist apprenticeship; 100 master machinist and CNC programmer (GDTP Senior). Senior rungs reframed toward judging CAM, probing, AI-suggested programs and unattended runs. Icon `icons/machining.svg` (existing). field-interests row RCI; three career titles added.
+- Independent Review (docs/reviews/machining.md): PASS WITH FIXES ("hand-cranked drill" at 20; home-use claim corrected in dossier and FOR-JORDAN). Coordinator added the who_masters block (new check 10 on main) from catalog/field-traits.csv after review. Follow-ups: SME CMfgT at 90 is too high (entry-level cert); Tool and Die mapping vs machinist hours; GDTP Technologist listed at 80 but crosswalked at 70; 100 heart-1 mentor check; icon reads as hardware. Safety Gate (rungs 25, 35) added to FOR-JORDAN.
+- Web use: drafting 7 searches + 12 fetches (3 refused), review 2 fetches; plus curl link checks (no dead links; dol.gov, mass.gov, youthrules.gov, skillsusa.org block scripts).
+
+## Sun 6 Dec 2026 — Site & Repo: automation exposure and work styles on career cards (branch site/automation-line)
+- Career cards now show "AI and robots: higher/some/lower exposure" (Jordan's ruling, 6 Dec 2026; wording from the automation exposure thread); "People who do well" was already on main. The Job Zone 1 to 2 note was shortened to fit one line (catalog/career-data.csv rebuilt). The source line is measured first so cards never run into it.
+
+## Sun 6 Dec 2026 — Ruling: contributors are tied to a verified email (branch site/email-verified-contributors)
+- Founder's rulings: credit goes to the person who sends a form, tied to their email by a confirm link, with no accounts; records kept in the private intake repo (not a hosted database). Built switched off behind PEOPLE_ENABLED (docs/PEOPLE.md): confirm and manage links, private store, public export (community/form-contributions.json), credit only for maintainer-accepted contributions, weekly cap, per-address limit, throwaway-address block, copy check, revoke; "How credit works" on /contribute/, /contribute/maintain/, every form and /privacy/.
+
+## Sun 6 Dec 2026 — Opportunities backfill: claims and brief
+- Jordan asked for opportunities articles (/ladders/<id>/opportunities/) for every field ladder beyond Leadership and Reading. 138 field ladders claimed in ops/opportunities-backfill/claims.csv, in 23 batches by category; brief in ops/opportunities-backfill/BRIEF.md. One pull request per batch, each independently reviewed. The daily Opportunity Research run skips claimed ids. No web use.
+
+## Sun 6 Dec 2026 — Site & Repo: rung links lead every ladder page
+- Two prospective contributors scrolled past the rung links on ladder pages. The rung list now comes straight after the ladder heading, each rung a whole-row link card; the 0 to 100 track, mastery block and standards follow it, and "Why it matters" joins the About disclosures.
+- Rung pages open with the rung number, large, beside the title. How to tell, Safety, Credentials and Ways to learn fold into accordions (a link to #safety, #ways and so on opens its section). Ways to learn links open in a new tab and say so.
+- Skill ladder pages gain a Ways to learn accordion, gathered once each from their rungs (the links were always on the rung pages; ladder pages never showed them). New tokens: rung-card, rung-head, accordion. Design system: rung heading, rung list and accordion entries.
+- Independent Review: PASS WITH FIXES (reference-ladder intro wording, a hint when Safety notes sit inside the closed section, case-safe de-duplication, hash reveal on ladder pages), all applied. No web use.
+## Sun 6 Dec 2026 — Site & Repo: career facts for the field reports (branch site/career-facts)
+- Jordan chose a GitHub Action on a data branch. `.github/workflows/career-sources.yml` on `data/career-sources` fetched O*NET 31.0 (and 30.2 Work Values) unchanged. bls.gov refused the Action (403), so Jordan chose a one-time hand download of the BLS files on his computer.
+- `tools/career-data.mjs` builds `catalog/career-data.csv`. Career cards now show how hard each career is to get into and what the work rewards; pay and outlook follow once the BLS files land.
+## Sun 6 Dec 2026 — Automation exposure extended to every O*NET occupation
+- catalog/automation-exposure.csv now covers all 1,016 O*NET 30.0 occupations (catalog/onet-occupations.csv) plus every listed career: 1,017 codes, 422 higher, 460 some, 66 lower, 69 unrated (49 All Other and 19 military codes no source rates, plus retired code 25-9011.00). Unrated rows are marked `unrated`; pages show "not rated".
+
+## Sun 6 Dec 2026 — Jordan's ruling: automation exposure bands approved as drafted
+- Method `ae1` and wording approved for the site: card line "AI and robots: higher, some or lower exposure" plus the sentence that exposure is not job loss (docs/AUTOMATION-EXPOSURE.md). Questionnaire cards and opportunities articles may now read catalog/automation-exposure.csv.
+
 ## Sun 6 Dec 2026 — Degree coverage matrix (CIP 2020, HECoS, ISCED-F)
 - Every CIP 2020 program (2,325), HECoS subject (1,092) and ISCED-F 2013 detailed field (91) mapped to catalog ladders in catalog/coverage/. 2,291 of 2,295 real CIP programs already map to a catalogued ladder; only funeral service has none. Gaps: five ladders to broaden and 38 proposed new ladders in priority order (catalog/coverage/new-ladders.csv, shared with the occupation-coverage work). Independent review: fix-before-use, all fixes applied and HECoS remapped subject by subject. Web: NCES and HESA hosts unreachable; public GitHub copies of the official files used.
 
@@ -11,6 +44,9 @@
 
 ## Sun 6 Dec 2026 — Site: thank-you email for contributors
 - Contributors who give an email on the review or contribution forms now get one thank-you message linking their public issue and the maintainer orientation video (thumbnail with a play button, linked to /contribute/maintain/). `api/_thanks.js`, sent through Resend; off until Jordan adds the account and two Vercel settings (ops/FOR-JORDAN.md, Money and accounts). The message carries none of the sender's words, so a form cannot be used to email someone else arbitrary text. Email hints, the review form and /terms now say one thank-you is sent and there is no mailing list.
+## Sun 6 Dec 2026 — Automation exposure bands (Draft, method ae1)
+- Researched published AI and robot exposure measures and their licenses. Chosen: GPTs are GPTs (MIT), Working with AI (CC BY 4.0), Anthropic robot exposure (CC BY). Not used: Frey and Osborne, Felten AIOE, Webb, Autor and Dorn (no reuse license); ILO (ISCO coding); Acemoglu and Restrepo (proprietary data); Brookings (no derivatives).
+- Added docs/AUTOMATION-EXPOSURE.md, tools/automation-exposure.mjs and catalog/automation-exposure.csv (325 careers: 141 higher, 156 some, 27 lower, 1 unrated). Ruling on method and wording queued in FOR-JORDAN; not on the site.
 
 ## Sun 6 Dec 2026 — Ruling: a parent does not mentor their own child above rung 30
 - Jordan chose A: the First Rungs app refuses a request from its own parent side, so every check above rung 30 comes from an adult outside the family (as built). Recorded in docs/FAMILY-APP.md section 3 and docs/LEARNER-RECORD.md open question 4.

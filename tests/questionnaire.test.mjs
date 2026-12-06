@@ -184,3 +184,24 @@ test('the twelve categories match the site', () => {
   const fams = new Set(parseCsv(fs.readFileSync(path.join(root, 'catalog', 'catalog.csv'), 'utf8')).map((r) => r.family).filter(Boolean));
   for (const f of FAMILIES) assert.ok(fams.has(f), f);
 });
+
+test('career facts: every listed career has a row, zones 1 to 5, values in plain words', async () => {
+  const { loadCareerData } = await import('../site/questionnaire.mjs');
+  const data = loadCareerData(root);
+  for (const r of rows) for (const code of r.careers.split(';').filter(Boolean)) {
+    const d = data[code.trim()];
+    assert.ok(d, code);
+    if (d.zone !== null) assert.ok(d.zone >= 1 && d.zone <= 5, code);
+    for (const v of d.values) assert.match(v, /^[A-Z][a-z ]+$/, code);
+    if (d.automation !== undefined) assert.ok(['higher', 'some', 'lower', 'unrated'].includes(d.automation), code);
+  }
+});
+
+test('automation exposure: approved wording, quoted titles still get a band', async () => {
+  const { loadCareerData } = await import('../site/questionnaire.mjs');
+  const data = loadCareerData(root);
+  assert.equal(data['11-9013.00'].automation !== undefined, true);
+  const src = fs.readFileSync(path.join(root, 'site', 'public', 'js', 'report-pdf.js'), 'utf8');
+  for (const s of ["Exposure means current AI or robots can already do or speed up much of a job\\'s work, compared with other U.S. jobs. It is not a forecast of job loss: in many exposed jobs AI helps people do more, though entry-level tasks change first.",
+    'Automation exposure: First Rungs bands from OpenAI and UPenn (GPTs are GPTs), Microsoft Research (Working with AI) and Anthropic (robot exposure index); method at docs/AUTOMATION-EXPOSURE.md.']) assert.ok(src.includes(s), s);
+});
