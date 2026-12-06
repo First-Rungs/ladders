@@ -32,20 +32,18 @@ next:
     rung: shot-and-discus-in-the-sector
 safety:
   - can_do: throwing-events-3-hands-1
-    why: "Light rubber, soft or training implements only, chosen by the coach, thrown in a marked area with a clear landing zone. One thrower at a time; everyone else stands behind the thrower; the throw waits for the coach's call; implements are carried back, never thrown or rolled to anyone, and fetched only when the coach calls the area clear. No implement is thrown at home or in a yard or park without the coach."
+    why: "Safety Gate: a rubber or training shot and a training discus are heavy enough to injure, so a coach teaches the throw, watches it and confirms it. Light rubber, soft or training implements only, chosen by the coach, thrown in a marked area with a clear landing zone. One thrower at a time; everyone else stands behind the thrower; the throw waits for the coach's call; implements are carried back, never thrown or rolled to anyone, and fetched only when the coach calls the area clear. No implement is thrown at home or in a yard or park without the coach."
+    tier: gate
   - can_do: throwing-events-3-hands-2
-    why: "Light rubber, soft or training implements only, chosen by the coach, thrown in a marked area with a clear landing zone. One thrower at a time; everyone else stands behind the thrower; the throw waits for the coach's call; implements are carried back, never thrown or rolled to anyone, and fetched only when the coach calls the area clear. No implement is thrown at home or in a yard or park without the coach."
-  - can_do: throwing-events-3-hands-3
-    why: "Light rubber, soft or training implements only, chosen by the coach, thrown in a marked area with a clear landing zone. One thrower at a time; everyone else stands behind the thrower; the throw waits for the coach's call; implements are carried back, never thrown or rolled to anyone, and fetched only when the coach calls the area clear. No implement is thrown at home or in a yard or park without the coach."
-  - can_do: throwing-events-3-heart-1
-    why: "Heat and tiredness are handled by an adult: shade, water and rest, and an adult decides when the session stops. On hot or humid days the program follows its own heat guidance (the Korey Stringer Institute publishes guidance on heat and sport). A learner who feels dizzy, sick, confused or very hot stops and tells an adult at once; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling."
+    why: "Safety Gate: a rubber or training shot and a training discus are heavy enough to injure, so a coach teaches the throw, watches it and confirms it. Light rubber, soft or training implements only, chosen by the coach, thrown in a marked area with a clear landing zone. One thrower at a time; everyone else stands behind the thrower; the throw waits for the coach's call; implements are carried back, never thrown or rolled to anyone, and fetched only when the coach calls the area clear. No implement is thrown at home or in a yard or park without the coach."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: video
     title: "Rotational throw film and activity cards, World Athletics \"Kids' Athletics\""
     url: https://worldathletics.org/kids-athletics/teaching-athletics/rotational-throw
     sponsor: false
-  - kind: video
+  - kind: website
     title: "Precision discus activity card, World Athletics \"Kids' Athletics\""
     url: https://worldathletics.org/kids-athletics/teaching-athletics/precision-discus
     sponsor: false
@@ -79,8 +77,8 @@ Throws the shot like a baseball; lets the discus fly high and wobbling; throws a
 - `throwing-events-3-heart-1`: Ask the coach whether the learner speaks up about the landing area.
 
 ## Safety
-- `throwing-events-3-hands-1`: Light rubber, soft or training implements only, chosen by the coach, thrown in a marked area with a clear landing zone. One thrower at a time; everyone else stands behind the thrower; the throw waits for the coach's call; implements are carried back, never thrown or rolled to anyone, and fetched only when the coach calls the area clear. No implement is thrown at home or in a yard or park without the coach.
-- `throwing-events-3-hands-2`: Light rubber, soft or training implements only, chosen by the coach, thrown in a marked area with a clear landing zone. One thrower at a time; everyone else stands behind the thrower; the throw waits for the coach's call; implements are carried back, never thrown or rolled to anyone, and fetched only when the coach calls the area clear. No implement is thrown at home or in a yard or park without the coach.
+- `throwing-events-3-hands-1`: Safety Gate: a rubber or training shot and a training discus are heavy enough to injure, so a coach teaches the throw, watches it and confirms it. Light rubber, soft or training implements only, chosen by the coach, thrown in a marked area with a clear landing zone. One thrower at a time; everyone else stands behind the thrower; the throw waits for the coach's call; implements are carried back, never thrown or rolled to anyone, and fetched only when the coach calls the area clear. No implement is thrown at home or in a yard or park without the coach.
+- `throwing-events-3-hands-2`: Safety Gate: a rubber or training shot and a training discus are heavy enough to injure, so a coach teaches the throw, watches it and confirms it. Light rubber, soft or training implements only, chosen by the coach, thrown in a marked area with a clear landing zone. One thrower at a time; everyone else stands behind the thrower; the throw waits for the coach's call; implements are carried back, never thrown or rolled to anyone, and fetched only when the coach calls the area clear. No implement is thrown at home or in a yard or park without the coach.
 - `throwing-events-3-hands-3`: Light rubber, soft or training implements only, chosen by the coach, thrown in a marked area with a clear landing zone. One thrower at a time; everyone else stands behind the thrower; the throw waits for the coach's call; implements are carried back, never thrown or rolled to anyone, and fetched only when the coach calls the area clear. No implement is thrown at home or in a yard or park without the coach.
 - `throwing-events-3-heart-1`: Heat and tiredness are handled by an adult: shade, water and rest, and an adult decides when the session stops. On hot or humid days the program follows its own heat guidance (the Korey Stringer Institute publishes guidance on heat and sport). A learner who feels dizzy, sick, confused or very hot stops and tells an adult at once; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling.
 

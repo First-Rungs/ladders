@@ -10,7 +10,7 @@ can_dos:
     mentor_check: "At the throwing area, ask the learner to point out each part and explain a foul."
   - id: throwing-events-4-hands-1
     facet: hands
-    text: "Can put a beginner shot and throw a beginner discus chosen by the coach inside a marked sector or cage only on the coach's call, and enter the sector only when the coach says it is clear."
+    text: "Can put a beginner shot and throw a beginner discus that the coach has chosen, from the circle into a marked sector or from a cage, throwing only when the coach calls and walking into the sector only once the coach calls it clear."
     mentor_check: "Watch a throws practice from start to finish, including every fetch."
   - id: throwing-events-4-hands-2
     facet: hands
@@ -29,8 +29,10 @@ next:
 safety:
   - can_do: throwing-events-4-hands-1
     why: "Safety Gate: shot and discus are used only with a certified or experienced coach in charge, in a marked sector with a fence, cage or marked boundary suited to the implement, one thrower at a time, everyone else behind the thrower or outside the sector, no throwing while anyone is downrange, and implements retrieved only on the coach's clear call. The learner uses only the beginner-weight implements the coach chooses. Javelin and hammer are not part of this ladder: javelin waits for the coach's sign-off under Running and Track and Field rung 20, and hammer for rung 40. A discus is thrown from a cage that the coach has checked, and a turn is added only when the coach clears the learner for it. Metal implements are never thrown at home."
+    tier: gate
   - can_do: throwing-events-4-hands-2
     why: "At meets, only the athlete called and the officials are inside the restricted area. Warm-up throws happen only when the event is open and an official or the coach is supervising, and implements are fetched only on the official's signal. Spectators and teammates stay behind the barriers. Heat and tiredness are handled by an adult: shade, water and rest, and an adult decides when the session stops. On hot or humid days the program follows its own heat guidance (the Korey Stringer Institute publishes guidance on heat and sport). A learner who feels dizzy, sick, confused or very hot stops and tells an adult at once; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

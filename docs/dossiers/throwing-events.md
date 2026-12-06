@@ -14,7 +14,7 @@
 - Field 0: head-1 (show and name run, jump, throw) = 1-head-1; hands-1 (run, hop and jump in a game, stop on the call) = 1-hands-1; hands-2 (soft ball, others behind the thrower) = 1-hands-2; heart-1 (keep playing after a fall, try again) = 1-heart-2.
 - Field 5: head-1 (warm-up, water, shoes) = 1-head-1; head-2 (tell an adult when hot, dizzy or hurt, stop) = 1-heart-1; hands-1 (warm-up game, then a short run or relay game) = 1-hands-3; hands-2 (pass a ribbon or baton, stay on the path) = 1-hands-3; heart-1 (cheer others, finish at own pace) = 1-heart-2.
 - Field 10: head-1 (event groups) = 2-head-1; head-2 (start signal, lane, baton zone) = 2-head-2; hands-1 (easy continuous run) = 2-hands-1; hands-2 (standing jump, running jump into a soft landing area, light throw) = 2-hands-2; heart-1 (take turns, follow signals) = 2-heart-1.
-- Field 15 is met except hands-2 (a relay leg with a baton at a meet), left to Sprinting and Relays. Field 20 hands-2 (a beginner shot, discus or javelin in a marked sector on the coach's call) is met by 4-hands-1, but field 20's training log, three event areas and running form are not. So 10 is the honest target.
+- Field 15 is not met: hands-2 (a relay leg with a baton at a meet) is left to Sprinting and Relays, hands-1 asks for two kinds of event (rung 4 enters two throws, one kind), and head-1's full meet-day routine (check in, cool down, water) is only partly asked for (corrected by Independent Review). Field 20 hands-2 (a beginner shot, discus or javelin in a marked sector on the coach's call) is met by 4-hands-1, but field 20's training log, three event areas and running form are not. So 10 is the honest target.
 
 **Originality.** Every can-do and mentor check was written fresh. Wording of the field-mapped can-dos stays close to the field ladder's own can-dos on purpose, and the rung 4 Safety Gate keeps the field ladder's rung 20 gate word for word in its key lines so the two can be ruled together. The NFHS meet safety points (restricted area, supervised warm-up throws, retrieving on the signal) and the Manitoba checklist points (inspect the circle and cage, a bounded area, weather) are paraphrased in First Rungs' own words.
 
@@ -32,6 +32,8 @@
 1. counts_toward 10, not 15, because of the relay leg at field 15 hands-2, matching Long, Triple and High Jump.
 2. Rung 4 uses beginner-weight metal implements inside a skill ladder that counts toward rung 10. This is deliberate: the shot put and discus are not taught honestly without them, and the gate is the field's own rung 20 gate.
 3. The race rules and relay game in rungs 1 and 2 are there for the field mapping.
+
+**Independent Review.** Kept counts_toward 10 after weighing a lower claim (docs/reviews/throwing-events.md). Rung 1's relay is now a throw-and-run relay; the cross-event can-dos were reworded for throwers; safety entries tiered under the 6 Dec 2026 ruling; the Precision discus card relabelled as a website (no film).
 
 ## Sources opened
 - World Athletics, "Kids' Athletics", Rotational throw: https://worldathletics.org/kids-athletics/teaching-athletics/rotational-throw (throwing for distance with a turn, at three program levels; no safety text on the page)

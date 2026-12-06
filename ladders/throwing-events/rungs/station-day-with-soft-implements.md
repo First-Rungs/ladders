@@ -6,7 +6,7 @@ title: "Station Day with Soft Implements"
 can_dos:
   - id: throwing-events-2-head-1
     facet: head
-    text: "Can name the main event groups of track and field (sprints, distance, hurdles, relays, jumps and throws) with one example of each, and say how a shot put and a discus throw differ."
+    text: "Can sort a handful of track and field events into their groups (sprints, distance, hurdles, relays, jumps and throws), give an example from each group, and say how a shot put differs from a discus throw."
     mentor_check: "Ask the learner to sort a few event names into groups and describe the two throws."
   - id: throwing-events-2-head-2
     facet: head
@@ -14,11 +14,11 @@ can_dos:
     mentor_check: "Ask the learner to talk through a short race and a turn at a throwing station as the program runs them."
   - id: throwing-events-2-hands-1
     facet: hands
-    text: "Can run an easy continuous run with the group at a pace where talking is still possible, as part of the warm-up the coach sets."
+    text: "Can jog the coach's easy warm-up laps with the throws group at a chatting pace, without racing ahead or stopping."
     mentor_check: "Watch the warm-up run and note whether the learner keeps an easy, steady pace."
   - id: throwing-events-2-hands-2
     facet: hands
-    text: "Can try a standing jump, a running jump into a soft landing area and a throw of a foam ball or light implement at the stations the coach sets up."
+    text: "Can take a turn at the standing jump mat and at a short-approach running jump into the sand, and throw a foam ball or light implement at the throwing station, on the program's station day."
     mentor_check: "On a station day, watch one turn at each station."
   - id: throwing-events-2-heart-1
     facet: heart
@@ -32,18 +32,15 @@ next:
     rung: put-and-sling-with-light-implements
 safety:
   - can_do: throwing-events-2-hands-2
-    why: "Jumps use a soft landing area the coach has checked. Only foam balls and light training implements are thrown, one thrower at a time, with every other person behind the thrower. Metal shot, discus, javelin and hammer wait for the Safety Gate at rung 4 of this ladder and at Running and Track and Field rung 20."
-  - can_do: throwing-events-2-heart-1
-    why: "Light rubber, soft or training implements only, chosen by the coach, thrown in a marked area with a clear landing zone. One thrower at a time; everyone else stands behind the thrower; the throw waits for the coach's call; implements are carried back, never thrown or rolled to anyone, and fetched only when the coach calls the area clear. No implement is thrown at home or in a yard or park without the coach."
-  - can_do: throwing-events-2-hands-1
-    why: "Heat and tiredness are handled by an adult: shade, water and rest, and an adult decides when the session stops. On hot or humid days the program follows its own heat guidance (the Korey Stringer Institute publishes guidance on heat and sport). A learner who feels dizzy, sick, confused or very hot stops and tells an adult at once; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling."
+    why: "Jumps use a soft landing area the coach has checked. Only foam balls and light training implements are thrown, in a marked area, one thrower at a time, with every other person behind the thrower; throws and fetches wait for the coach's call, and no implement is thrown at home or in a yard or park without the coach. Metal shot, discus, javelin and hammer wait for the Safety Gate at rung 4 of this ladder and at Running and Track and Field rung 20."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program
     title: "USATF RunJumpThrow, an introductory running, jumping and throwing program (USA Track & Field with Hershey)"
     url: https://usatf.org/runjumpthrow-new/home/about-us
     sponsor: false
-  - kind: video
+  - kind: website
     title: "Precision discus activity card, World Athletics \"Kids' Athletics\""
     url: https://worldathletics.org/kids-athletics/teaching-athletics/precision-discus
     sponsor: false
@@ -77,7 +74,7 @@ Throws before the call; runs out for an implement while others are throwing; spr
 - `throwing-events-2-heart-1`: Ask the coach whether the learner waits, throws on the call and follows signals.
 
 ## Safety
-- `throwing-events-2-hands-2`: Jumps use a soft landing area the coach has checked. Only foam balls and light training implements are thrown, one thrower at a time, with every other person behind the thrower. Metal shot, discus, javelin and hammer wait for the Safety Gate at rung 4 of this ladder and at Running and Track and Field rung 20.
+- `throwing-events-2-hands-2`: Jumps use a soft landing area the coach has checked. Only foam balls and light training implements are thrown, in a marked area, one thrower at a time, with every other person behind the thrower; throws and fetches wait for the coach's call, and no implement is thrown at home or in a yard or park without the coach. Metal shot, discus, javelin and hammer wait for the Safety Gate at rung 4 of this ladder and at Running and Track and Field rung 20.
 - `throwing-events-2-heart-1`: Light rubber, soft or training implements only, chosen by the coach, thrown in a marked area with a clear landing zone. One thrower at a time; everyone else stands behind the thrower; the throw waits for the coach's call; implements are carried back, never thrown or rolled to anyone, and fetched only when the coach calls the area clear. No implement is thrown at home or in a yard or park without the coach.
 - `throwing-events-2-hands-1`: Heat and tiredness are handled by an adult: shade, water and rest, and an adult decides when the session stops. On hot or humid days the program follows its own heat guidance (the Korey Stringer Institute publishes guidance on heat and sport). A learner who feels dizzy, sick, confused or very hot stops and tells an adult at once; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling.
 

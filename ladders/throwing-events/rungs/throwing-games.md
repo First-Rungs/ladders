@@ -6,11 +6,11 @@ title: "Throwing Games"
 can_dos:
   - id: throwing-events-1-head-1
     facet: head
-    text: "Can show a run, a jump and a throw of a soft ball when an adult asks, say which is which, and say why a warm-up, a drink of water and shoes that fit come first."
+    text: "Can show an adult a run, a jump and a soft-ball throw and name each one, and say why throwers warm up, drink water and wear shoes that fit before throwing games."
     mentor_check: "Ask the learner to show and name each movement, then ask why the warm-up and water come first."
   - id: throwing-events-1-hands-1
     facet: hands
-    text: "Can run, hop and jump in a chasing or jumping game on soft ground and stop when the adult calls."
+    text: "Can chase, hop and jump in the tag and jumping games that open a throwing session on soft ground, and freeze when the adult calls stop."
     mentor_check: "Call stop a few times during a game and watch whether the learner stops."
   - id: throwing-events-1-hands-2
     facet: hands
@@ -18,11 +18,11 @@ can_dos:
     mentor_check: "Watch a turn at each throwing game and see where the others are when the learner throws."
   - id: throwing-events-1-hands-3
     facet: hands
-    text: "Can do the warm-up game the adult leads, then run a short fun run or relay game, passing a ribbon or baton to a partner and staying on the path set."
-    mentor_check: "Watch the warm-up and one relay game."
+    text: "Can take part in a throw-and-run relay after the warm-up game the adult leads: run to the line, toss a bean bag at a hoop, run back on the marked path and hand a ribbon or baton to the next partner."
+    mentor_check: "Watch the warm-up and one throw-and-run relay, including each handover."
   - id: throwing-events-1-heart-1
     facet: heart
-    text: "Can tell an adult at once when feeling too hot, dizzy or hurt, and stop."
+    text: "Can stop and tell an adult straight away on feeling overheated, dizzy or hurt during a throwing session."
     mentor_check: "Ask the learner what to do when dizzy or hurt, and ask a parent whether the learner has done it."
   - id: throwing-events-1-heart-2
     facet: heart
@@ -32,11 +32,7 @@ prerequisites: []
 next:
   - ladder: throwing-events
     rung: station-day-with-soft-implements
-safety:
-  - can_do: throwing-events-1-hands-2
-    why: "Games take place on soft, open ground away from roads, water and parking lots, with an adult watching all the time. Only soft balls, soft rings and similar soft toys are thrown, one thrower at a time, and everyone else stands behind the thrower. Nothing is thrown toward a person."
-  - can_do: throwing-events-1-heart-1
-    why: "Heat and tiredness are handled by an adult: shade, water and rest, and an adult decides when the session stops. On hot or humid days the program follows its own heat guidance (the Korey Stringer Institute publishes guidance on heat and sport). A learner who feels dizzy, sick, confused or very hot stops and tells an adult at once; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: video
@@ -54,10 +50,10 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner plays throwing and running games: soft balls at targets, pushing a soft ball from the shoulder, slinging a soft ring, and a relay game, in a park, a gym or a first running, jumping and throwing program. The learner waits behind the thrower, says when something feels wrong and keeps going after a poor throw.
+The learner plays throwing and running games: soft balls at targets, pushing a soft ball from the shoulder, slinging a soft ring, and a throw-and-run relay, in a park, a gym or a first running, jumping and throwing program. The learner waits behind the thrower, says when something feels wrong and keeps going after a poor throw.
 
 ## What it looks like
-At a first session the learner throws bean bags at hoops, pushes a soft ball from the shoulder at a line of cones and slings a foam ring flat along the grass. Between turns the learner waits behind the throwing line. After a relay game the learner asks to try the ring again.
+At a first session the learner throws bean bags at hoops, pushes a soft ball from the shoulder at a line of cones and slings a foam ring flat along the grass. Between turns the learner waits behind the throwing line. After a throw-and-run relay the learner asks to try the ring again.
 
 ## Evidence
 A parent sees one or more sessions or games (parent-attested).
@@ -69,7 +65,7 @@ Throws while someone is in front; runs out to fetch a ball while others are stil
 - `throwing-events-1-head-1`: Ask the learner to show and name each movement, then ask why the warm-up and water come first.
 - `throwing-events-1-hands-1`: Call stop a few times during a game and watch whether the learner stops.
 - `throwing-events-1-hands-2`: Watch a turn at each throwing game and see where the others are when the learner throws.
-- `throwing-events-1-hands-3`: Watch the warm-up and one relay game.
+- `throwing-events-1-hands-3`: Watch the warm-up and one throw-and-run relay, including each handover.
 - `throwing-events-1-heart-1`: Ask the learner what to do when dizzy or hurt, and ask a parent whether the learner has done it.
 - `throwing-events-1-heart-2`: Ask a parent or the coach how the learner reacts to a poor throw or a fall.
 
