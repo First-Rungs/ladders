@@ -1,0 +1,163 @@
+id: geography
+name: Geography
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: geography
+summary: >
+  Understanding where things are on the Earth and why, from first place words
+  and picture maps, through knowing the world's places, regions and features
+  and making accurate maps, to analyzing physical and human patterns with
+  fieldwork, GIS and remote sensing and defending original research at the
+  depth of a master's degree in geography or GIScience.
+why_it_matters: >
+  Geography joins the physical world and the people in it, so a young person
+  who reads maps and landscapes can make sense of floods, cities, migration and
+  trade in the news and in their own town. As GIS software and AI tools now
+  make routine maps and classify imagery on their own, the geographers who
+  matter are the ones who ask the right spatial question, check the output
+  against the ground and explain honestly what a map can and cannot show.
+who_masters:
+  summary: >
+    People who master geography tend to try new ways of seeing a place, keep
+    asking why things are where they are, and keep working when the data are
+    patchy and the answer is not yet clear. The work mixes investigation with
+    hands-on fieldwork and map-making, and it rewards independent research and
+    careful, honest results. Each of these habits is built on the rungs, from a
+    first picture map to a defended thesis, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 20 the learner chooses how to show a data set on a thematic map, at rung 50 designs an original investigation that mixes fieldwork, data and GIS, and at rung 100 designs the spatial analyses and the tests that expose errors in automated pipelines.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: From rung 0 the learner asks questions about faraway places, at rung 25 explains the processes that made a landscape, and by rung 90 reads the research papers of a subfield and places an open question within them.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 40 the learner judges whether a coarse or old layer can still answer the question, and at rungs 80 and 100 explains how error, scale and map units change a result and states that uncertainty plainly to decision makers.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner measures a real place to scale and puts a title, north arrow, scale, legend, source and date on every map, and at rung 60 measures a classification's accuracy against reference points.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 25 the learner notices where a map no longer matches the ground and checks which is right, and at rungs 70 and 90 adapts field plans to conditions, permissions and ethics review.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-3092.00]
+scope: >
+  Three strands run through every rung: physical geography (landforms,
+  climate, water, soils and ecosystems and how they are distributed), human
+  geography (population, migration, culture, economy, cities and the ties
+  between places and environments), and geographic tools (maps, globes,
+  atlases, fieldwork, GIS, remote sensing and spatial statistics), held
+  together by judgement and care (checking sources and tool output, crediting
+  data, privacy and respect when mapping people). Earth Science and Geology
+  owns rocks, minerals and Earth's history; Environmental Science owns
+  environmental monitoring and management; History, Civics and Government
+  and International Relations own the past, government and world politics;
+  GIS and Mapping and Surveying own geospatial technology and land surveying
+  as careers. Map and Compass owns navigation on foot; this ladder uses maps
+  for understanding places rather than for route-finding.
+  Rungs 0 to 30 have finer rungs at 5, 15 and 25 because most learners are
+  there. Two skill ladders count toward this ladder. World Geography should
+  count toward rung 15 (Knows the world's places, regions and features): its
+  top rung must include all six rung 15 can-dos (countries and capitals on
+  every inhabited continent; major physical features and how they affect
+  settlement; latitude, altitude and the ocean in climate, with climate zones
+  and biomes; finding places by latitude and longitude; a world sketch map
+  from memory; checking place facts and handling disputed names and borders).
+  Map Making should count toward rung 20 (Makes accurate maps of real
+  places): its top rung must include all five rung 20 can-dos (the parts of a
+  map; projections and what mapmakers choose to show; mapping a real area to
+  scale; a thematic map from data; crediting sources and keeping private
+  places off shared maps).
+  Fieldwork follows existing patterns rather than a new Safety Gate: field
+  visits with a trusted adult or on a program with adults in charge while the
+  learner is a minor, public paths, water edges only from the bank or shore,
+  surveys of people only on supervised projects with consent, and from rung
+  70 a university or program field safety plan.
+  Beyond 100 (a note, not a rung): doctoral research that opens a new
+  question, leading a GIS or remote sensing program, and setting the
+  direction of a subfield.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [map-and-compass]
+  feeds: [world-geography, map-making, gis-and-mapping, environmental-science, international-relations]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: AP Human Geography exam (passing score)
+    issuer: College Board
+    rung: 50
+    url: https://apcentral.collegeboard.org/courses/ap-human-geography
+    note: Seven units from thinking geographically through population and migration, culture, politics, agriculture, cities and development, with skills in concepts, spatial relationships, data, sources and scale. Human geography strand only; it does not show the fieldwork, GIS or physical can-dos of this rung. Matches AP Government at Civics and Government 50. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Member of Team USA at the International Geography Olympiad (chosen at the US Geography Championships, Varsity Division)
+    issuer: International Academic Competitions, for the International Geographical Union's olympiad
+    rung: 70
+    url: https://www.iacompetitions.com/international-geography-olympiad
+    note: The top four finishers in the Varsity Division national championship form the team, with two alternates. Knowledge and fieldwork-test strand; research methods and publication maps usually sit about here. Matches the US Earth Science Team at Earth Science and Geology 70 and the national olympiad training round at Astronomy 70. A proposal until a maintainer confirms.
+  - credential: Bachelor's degree in geography or GIScience, with a senior thesis or capstone
+    issuer: Accredited universities
+    rung: 80
+    url: https://www.aag.org/
+    note: As on Earth Science and Geology, Environmental Science and History, a bachelor's with a capstone sits at 80. A proposal until a maintainer confirms.
+  - credential: GISP-E (Emerging GIS Professional), after passing the PreGISP exam
+    issuer: GIS Certification Institute
+    rung: 80
+    url: https://www.gisci.org/PreGISP/Pathways-to-GISP
+    note: For recent graduates with a degree or coursework in geography, GIS or a related field who pass the PreGISP exam. The full GISP adds documented work experience, contributions to the profession, the Geospatial Core Technical Knowledge Exam and an ethics commitment, and sits beside 100 for working GIS professionals. A proposal until a maintainer confirms.
+  - credential: Master's degree in geography with a thesis (example requirements, University of Kansas)
+    issuer: Accredited universities
+    rung: 100
+    url: https://catalog.ku.edu/liberal-arts-sciences/geography/ms-geography
+    note: One example of master's outcomes (major themes and theories of geography and a subfield, methods suited to the subfield, original research, communication orally, graphically and in writing), with geostatistics, a proposal defense and an oral thesis defense. A proposal until a maintainer confirms.
+  - credential: Master's degree in cartography and GIS (example outcomes, University of Wisconsin-Madison)
+    issuer: Accredited universities
+    rung: 100
+    url: https://guide.wisc.edu/graduate/geography/cartography-geographic-information-systems-ms
+    note: A second example (critique and build on cartography and GIScience theory and methods, choose and apply methods and tools, communicate in writing, speech and visual forms, current technical skills, ethical and professional standards). A proposal until a maintainer confirms.
+sources:
+  - title: National Geography Standards
+    publisher: National Council for Geographic Education
+    url: https://ncge.org/teacher-resources/national-geography-standards/
+    used_for: rungs 0 to 50 (six essential elements from the world in spatial terms to the uses of geography, with grade-band statements through grades 4, 8 and 12); cited, never copied
+  - title: Geography resources for learners and educators
+    publisher: National Geographic Society Education
+    url: https://education.nationalgeographic.org/search/resources/
+    used_for: rungs 0 to 30 (learning resources for young learners); cited-unopened in this run
+  - title: AP Human Geography course
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-human-geography
+    used_for: rung 50 (units and skills of an introductory college human geography course)
+  - title: International Geography Olympiad, US selection
+    publisher: International Academic Competitions
+    url: https://www.iacompetitions.com/international-geography-olympiad
+    used_for: rungs 15 and 70 (US Geography Championships and Team USA selection)
+  - title: Pathways to the GISP
+    publisher: GIS Certification Institute
+    url: https://www.gisci.org/PreGISP/Pathways-to-GISP
+    used_for: rungs 80 and 100 (PreGISP exam, GISP-E and the full GISP)
+  - title: American Association of Geographers
+    publisher: American Association of Geographers
+    url: https://www.aag.org/
+    used_for: rungs 60 to 100 (the profession, meetings, journals and careers); cited-unopened in this run
+  - title: Master of Science in Geography
+    publisher: University of Kansas
+    url: https://catalog.ku.edu/liberal-arts-sciences/geography/ms-geography
+    used_for: rungs 90 and 100 (learning outcomes, geostatistics, proposal and thesis defenses), as one worked example
+  - title: Cartography and Geographic Information Systems MS
+    publisher: University of Wisconsin-Madison
+    url: https://guide.wisc.edu/graduate/geography/cartography-geographic-information-systems-ms
+    used_for: rungs 70 to 100 (learning outcomes in cartography and GIScience), as a second worked example
+  - title: Topographic Map Symbols
+    publisher: US Geological Survey
+    url: https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf
+    used_for: rungs 20 and 25 (map symbols and contours); cited-unopened in this run
+license: CC-BY-4.0
