@@ -54,6 +54,46 @@ const singularTitle = (t) => {
   return [parts.map((p, i) => (i ? (job[i] && job[i - 1] ? ' or ' : ' and ') : '') + (job[i] ? sing(p) : p)).join('') + tail, ...rest].join(', ');
 };
 
+// BLS Employment Projections publishes some occupations only as an aggregate whose code does not end in 0
+// (21-1018 covers 21-1011 and 21-1014). Each career code maps to [aggregate code, BLS title]. tools/career-data.mjs
+// joins the outlook through the same map.
+export const EP_AGGREGATE = {
+  '21-1011': ['21-1018', 'Substance abuse, behavioral disorder, and mental health counselors'],
+  '21-1014': ['21-1018', 'Substance abuse, behavioral disorder, and mental health counselors'],
+  '25-2055': ['25-2052', 'Special education teachers, kindergarten and elementary school'],
+  '25-2056': ['25-2052', 'Special education teachers, kindergarten and elementary school'],
+  '25-9042': ['25-9045', 'Teaching assistants, except postsecondary'],
+  '25-9043': ['25-9045', 'Teaching assistants, except postsecondary'],
+  '25-9049': ['25-9045', 'Teaching assistants, except postsecondary'],
+  '51-2022': ['51-2028', 'Electrical, electronic, and electromechanical assemblers, except coil winders, tapers, and finishers'],
+  '51-2023': ['51-2028', 'Electrical, electronic, and electromechanical assemblers, except coil winders, tapers, and finishers'],
+  '53-1042': ['53-1047', 'First-line supervisors of transportation and material moving workers, except aircraft cargo handling supervisors'],
+  '53-1043': ['53-1047', 'First-line supervisors of transportation and material moving workers, except aircraft cargo handling supervisors'],
+  '53-1044': ['53-1047', 'First-line supervisors of transportation and material moving workers, except aircraft cargo handling supervisors'],
+  '53-1049': ['53-1047', 'First-line supervisors of transportation and material moving workers, except aircraft cargo handling supervisors'],
+};
+// Careers BLS Employment Projections does not project at all: legislators, and military occupations (55-), since
+// the projections cover civilian employment only. Their outlook tile says so instead of "Coming".
+export const noBlsOutlook = (soc) => /^55-/.test(soc) || soc.slice(0, 7) === '11-1031';
+
+export const outlookTile = (f, soc = '') => {
+  const p = Number(f.outlook_pct);
+  if (f.outlook_pct === undefined || f.outlook_pct === '' || !Number.isFinite(p)) {
+    if (noBlsOutlook(soc)) return `<li><b>Job outlook (BLS)</b>BLS does not publish a job outlook for this job.</li>`;
+    return `<li class="cp-coming"><b>Job outlook (BLS)</b>Coming. The outlook will appear when the BLS data is added.</li>`;
+  }
+  const n = (x) => x.toLocaleString('en-US');
+  const period = f.outlook_period ? ` (BLS Employment Projections, ${String(f.outlook_period).replace('-', '–').replace(/[<>&"']/g, '')})` : ' (BLS Employment Projections)';
+  return `<li><b>Job outlook${period}</b>${p > 0 ? '+' : ''}${p}% change${f.openings ? `; about ${n(Number(f.openings))} openings a year` : ''}</li>`;
+};
+
+// "Build experience before the job": shown only when the career has experience items. A public page shows no
+// empty section (Coordinator, 6 Dec 2026); the lede mentions experience only when the section is there.
+export const experienceSection = (c, l, { esc, expItem }) => (c.experience?.length ? `<h2 id="experience">4. Build experience before the job</h2>
+<p>Ways to earn real experience before anyone hires you, and the rungs each one shows. Programs are run by the organizations named; check their age rules and requirements.</p>
+<ul class="cp-list">${c.experience.map(expItem).join('')}</ul>
+` : '');
+
 export function careerProfiles({ root, byId }) {
   const dir = path.join(root, 'catalog', 'career-profiles');
   if (!fs.existsSync(path.join(dir, 'pilot.json'))) return null;
@@ -183,8 +223,8 @@ ${bandBar(lo, hi, `${l.name}: target rungs ${lo} to ${hi} of 100`)}
   // and a blank median is a dash in the BLS table: BLS publishes no yearly median for that job.
   const epFile = path.join(root, 'data', 'bls', 'ep-occupational-projections-2025-35.csv');
   const ep = fs.existsSync(epFile) ? Object.fromEntries(parseCsv(fs.readFileSync(epFile, 'utf8').replace(/\r/g, '')).map((r) => [r.soc_code, r])) : {};
-  const EP_GROUP = { '13-1020': 'Buyers and purchasing agents', '13-2020': 'Property appraisers and assessors', '29-2010': 'Clinical laboratory technologists and technicians', '31-1120': 'Home health and personal care aides', '39-7010': 'Tour and travel guides', '47-4090': 'Miscellaneous construction and related workers', '51-2090': 'Miscellaneous assemblers and fabricators' };
-  const blsGroup = (soc) => { const s = soc.slice(0, 7), g = s.slice(0, 6) + '0'; return !ep[s] && ep[g] && EP_GROUP[g] ? EP_GROUP[g] : ''; };
+  const EP_GROUP = { ...Object.fromEntries(Object.values(EP_AGGREGATE)), '13-1020': 'Buyers and purchasing agents', '13-2020': 'Property appraisers and assessors', '29-2010': 'Clinical laboratory technologists and technicians', '31-1120': 'Home health and personal care aides', '39-7010': 'Tour and travel guides', '47-4090': 'Miscellaneous construction and related workers', '51-2090': 'Miscellaneous assemblers and fabricators' };
+  const blsGroup = (soc) => { const s = soc.slice(0, 7), g = EP_AGGREGATE[s]?.[0] || s.slice(0, 6) + '0'; return !ep[s] && ep[g] && EP_GROUP[g] ? EP_GROUP[g] : ''; };
   const noMedian = (soc) => { const r = ep[soc.slice(0, 7)]; return !!r && r.median_annual_wage_2025 === ''; };
   const money = (v, hourly) => { const x = Number(v); return v === '' || !Number.isFinite(x) ? '' : hourly ? `$${x.toFixed(2)} an hour` : `$${n(Math.round(x))} a year`; };
   const payTile = (f, soc) => {
@@ -194,11 +234,6 @@ ${bandBar(lo, hi, `${l.name}: target rungs ${lo} to ${hi} of 100`)}
     if (!mid) return `<li class="cp-coming"><b>Pay (BLS)</b>Coming. Pay figures will appear when the BLS data is added.</li>`;
     const lo = money(f.wage_p10 ?? '', hourly), hi = money(f.wage_p90 ?? '', hourly);
     return `<li><b>Pay${f.wage_year ? ` (BLS OEWS, May ${esc(f.wage_year)})` : ' (BLS OEWS)'}</b>Middle ${mid}${lo && hi ? `; lowest tenth ${lo}, highest tenth ${hi}${f.wage_topcoded === 'y' ? ' or more' : ''}` : ''}</li>`;
-  };
-  const outlookTile = (f) => {
-    const p = Number(f.outlook_pct);
-    if (f.outlook_pct === undefined || f.outlook_pct === '' || !Number.isFinite(p)) return `<li class="cp-coming"><b>Job outlook (BLS)</b>Coming. The outlook will appear when the BLS data is added.</li>`;
-    return `<li><b>Job outlook${f.outlook_period ? ` (BLS Employment Projections, ${esc(String(f.outlook_period).replace('-', '–'))})` : ' (BLS Employment Projections)'}</b>${p > 0 ? '+' : ''}${p}% change${f.openings ? `; about ${n(Number(f.openings))} openings a year` : ''}</li>`;
   };
   const BLS_CREDIT = (f) => (f.wage_median || f.outlook_pct ? ' Pay from the U.S. Bureau of Labor Statistics (BLS) Occupational Employment and Wage Statistics; outlook from BLS Employment Projections; both public domain.' : '');
 
@@ -227,7 +262,7 @@ ${a.overall_band ? `<li><b>${term('Automation Risk', AUTO_DEF)}</b>${esc(AUTO_RI
 ${t.styles ? `<li><b>Work habits O*NET rates highest</b>${esc(t.styles.split(';').join(', '))}</li>` : ''}
 ${t.values ? `<li><b>What the work rewards</b>${esc(t.values.split(';').join(', '))}</li>` : ''}
 ${payTile(f, c.onet_soc)}
-${outlookTile(f)}${blsGroup(c.onet_soc) && (f.wage_median || f.outlook_pct) ? `\n<li><b>About these figures</b>Figures are for the BLS group &ldquo;${esc(blsGroup(c.onet_soc))}&rdquo;, which includes this job.</li>` : ''}
+${outlookTile(f, c.onet_soc)}${blsGroup(c.onet_soc) && (f.wage_median || f.outlook_pct) ? `\n<li><b>About these figures</b>Figures are for the BLS group &ldquo;${esc(blsGroup(c.onet_soc))}&rdquo;, which includes this job.</li>` : ''}
 </ul>
 <h2 id="ladders">These field and skill ladders best prepare you for this career</h2>
 <p class="cp-what">Climb these. They are the same ladders every young person in the field climbs; the career is where they can lead.</p>
@@ -242,9 +277,7 @@ ${c.foundations.length ? `<ul class="cp-list">${c.foundations.map((e) => targetI
 <p>Other field ladders that build what this career rates as important, highest first.</p>
 <ul class="cp-list">${c.supporting.map((e) => targetItem(e)).join('') || `<li>${unrated ? 'Not rated by O*NET yet.' : 'None rated 50 or more.'}</li>`}</ul>
 ${c.gaps.length ? `<p class="cp-basis"><b>Rated important but not yet on a ladder:</b> ${c.gaps.slice(0, MAX_GAPS).map((r) => `${esc(r.element)} (${r.importance})`).join(', ')}${c.gaps.length > MAX_GAPS ? `, and ${c.gaps.length - MAX_GAPS} more` : ''}.</p>` : ''}
-<h2 id="experience">4. Build experience before the job</h2>
-${c.experience.length ? `<p>Ways to earn real experience before anyone hires you, and the rungs each one shows. Programs are run by the organizations named; check their age rules and requirements.</p>
-<ul class="cp-list">${c.experience.map(expItem).join('')}</ul>` : `<p class="cp-what">Coming. Experience ideas for this career, each tied to the rungs it shows, are still being written. Until then, the rung pages of the <a href="/ladders/${l.id}/">${esc(l.name)}</a> ladder list credentials and ways to learn.</p>`}
+${experienceSection(c, l, { esc, expItem })}
 <h2 id="method">How the targets are set</h2>
 <p>O*NET rates how important each skill and knowledge area is to this career on a 0 to 100 scale. First Rungs maps each one to a ladder and turns the highest rating into a 10-rung band: 70 and above sets 50–60; 60–69 sets 40–50; 50–59 sets 30–40; 40–49 sets 20–30; below 40 sets 10–20. Supporting ladders appear only when rated 50 or more. <a href="/careers/#method">Full method</a></p>
 <p class="cp-basis">${ONET_CREDIT(c.onet_soc)}${BLS_CREDIT(f)} Automation bands: First Rungs' method (ae1) from published research.</p>`;

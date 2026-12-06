@@ -271,10 +271,10 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 19-4099.03,4,Usually a bachelor's degree and a few years of related work.,,,,,62280,,2025,,4.4,2025-35,11200,A supportive employer;Good working conditions,,typical,group,47,37,2010-2024
 19-5011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,90150,,2025,,18.5,2025-35,17100,A supportive employer;Good working conditions,,,,,,
 19-5012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,61560,,2025,,19.4,2025-35,3800,Working with others;A supportive employer,,,,,,
-21-1011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,typical,career,46,105,2010-2024
+21-1011.00,5,Usually a graduate degree and years of experience.,,,,,,,,,18.4,2025-35,50500,Working with others;Achievement,,typical,career,46,105,2010-2024
 21-1012.00,5,Usually a graduate degree and years of experience.,,,,,64330,,2025,,2.9,2025-35,27800,Working with others;Achievement,,typical,career,46,105,2010-2024
 21-1013.00,5,Usually a graduate degree and years of experience.,,,,,66940,,2025,,13.5,2025-35,6900,Working with others;Independence,,typical,career,46,105,2010-2024
-21-1014.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement,,typical,career,46,105,2010-2024
+21-1014.00,5,Usually a graduate degree and years of experience.,,,,,,,,,18.4,2025-35,50500,Working with others;Achievement,,typical,career,46,105,2010-2024
 21-1015.00,5,Usually a graduate degree and years of experience.,,,,,46850,,2025,,2.2,2025-35,8200,Working with others;Achievement,,typical,career,46,105,2010-2024
 21-1019.00,,,,,,,50860,,2025,,5.9,2025-35,4300,,,typical,career,46,105,2010-2024
 21-1021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,59550,,2025,,4.4,2025-35,33900,Working with others;Achievement,,typical,career,41,108,2010-2024
@@ -342,8 +342,8 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 25-2031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,72040,,2025,,-0.2,2025-35,63500,Working with others;Achievement,,higher,career,69,150,2010-2024
 25-2032.00,4,Usually a bachelor's degree and a few years of related work.,,,,,66270,,2025,,-0.4,2025-35,6400,Working with others;Achievement,,higher,career,69,150,2010-2024
 25-2051.00,4,Usually a bachelor's degree and a few years of related work.,,,,,64830,,2025,,2.4,2025-35,2000,Working with others;Achievement,,higher,career,64,42,2010-2024
-25-2055.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,higher,career,64,42,2010-2024
-25-2056.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,,,higher,career,64,42,2010-2024
+25-2055.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,-0.4,2025-35,16400,,,higher,career,64,42,2010-2024
+25-2056.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,-0.4,2025-35,16400,,,higher,career,64,42,2010-2024
 25-2057.00,4,Usually a bachelor's degree and a few years of related work.,,,,,66810,,2025,,-0.4,2025-35,6000,Working with others;Good working conditions,,higher,career,64,42,2010-2024
 25-2058.00,4,Usually a bachelor's degree and a few years of related work.,,,,,74260,,2025,,-0.2,2025-35,10400,Working with others;Achievement,,higher,career,64,42,2010-2024
 25-2059.00,4,Usually a bachelor's degree and a few years of related work.,,,,,76580,,2025,,1.9,2025-35,2300,,,higher,career,64,42,2010-2024
@@ -360,10 +360,10 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 25-4031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,44580,,2025,,-6.4,2025-35,10800,Working with others;A supportive employer,,higher,group,68,44,2010-2024
 25-9021.00,5,Usually a graduate degree and years of experience.,,,,,60220,,2025,,-3.2,2025-35,800,Working with others;Independence,,typical,group,50,110,2010-2024
 25-9031.00,5,Usually a graduate degree and years of experience.,,,,,77440,,2025,,1.6,2025-35,23100,Independence;Working with others,,typical,group,50,110,2010-2024
-25-9042.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,typical,career,51,95,2010-2024
-25-9043.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,typical,career,51,95,2010-2024
+25-9042.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,-0.3,2025-35,176200,,,typical,career,51,95,2010-2024
+25-9043.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,-0.3,2025-35,176200,,,typical,career,51,95,2010-2024
 25-9044.00,5,Usually a graduate degree and years of experience.,,,,,42910,,2025,,2.7,2025-35,25700,Achievement;Independence,,typical,career,51,95,2010-2024
-25-9049.00,,,,,,,,,,,,,,,,typical,career,51,95,2010-2024
+25-9049.00,,,,,,,,,,,-0.3,2025-35,176200,,,typical,career,51,95,2010-2024
 25-9099.00,,,,,,,50890,,2025,,1.8,2025-35,12700,,,typical,group,50,110,2010-2024
 27-1011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,114850,,2025,,4.2,2025-35,12200,Independence;Achievement,,typical,group,41,126,2010-2024
 27-1012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,46080,,2025,,2,2025-35,1000,Achievement;Independence,,typical,group,41,126,2010-2024
@@ -828,8 +828,8 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 51-1011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,74450,,2025,,1.8,2025-35,61000,Independence;A supportive employer,,typical,career,51,54,2010-2024
 51-2011.00,2,Little or no training to start; some need a diploma.,,,,,65380,,2025,,-5.6,2025-35,3100,A supportive employer;Working with others,,lower,group,33,103,2010-2024
 51-2021.00,2,Little or no training to start; some need a diploma.,,,,,48220,,2025,,-4,2025-35,1200,A supportive employer;Good working conditions,,lower,group,33,103,2010-2024
-51-2022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,33,103,2010-2024
-51-2023.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others,,lower,group,33,103,2010-2024
+51-2022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,5,2025-35,25900,A supportive employer;Working with others,,lower,group,33,103,2010-2024
+51-2023.00,2,Little or no training to start; some need a diploma.,,,,,,,,,5,2025-35,25900,A supportive employer;Working with others,,lower,group,33,103,2010-2024
 51-2031.00,2,Little or no training to start; some need a diploma.,,,,,53710,,2025,,-17,2025-35,2100,A supportive employer;Working with others,,lower,group,33,103,2010-2024
 51-2041.00,2,Little or no training to start; some need a diploma.,,,,,51330,,2025,,-6.2,2025-35,4800,A supportive employer;Good working conditions,,lower,group,33,103,2010-2024
 51-2051.00,2,Little or no training to start; some need a diploma.,,,,,46880,,2025,,4.6,2025-35,1700,A supportive employer;Working with others,,lower,career,29,80,2010-2024
@@ -940,11 +940,11 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 51-9198.00,2,Little or no training to start; some need a diploma.,,,,,39070,,2025,,-8.2,2025-35,20900,A supportive employer;Working with others,,lower,group,36,342,2010-2024
 51-9199.00,,,,,,,40110,,2025,,0.8,2025-35,27300,,,lower,career,30,144,2010-2024
 53-1041.00,2,Little or no training to start; some need a diploma.,,,,,58170,,2025,,9.2,2025-35,900,Independence;A supportive employer,,,,,,
-53-1042.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer,,,,,,
-53-1042.01,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Recognition,,,,,,
-53-1043.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence,,,,,,
-53-1044.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,,,,,,,
-53-1049.00,,,,,,,,,,,,,,,,,,,,
+53-1042.00,2,Little or no training to start; some need a diploma.,,,,,,,,,3,2025-35,54900,Independence;A supportive employer,,,,,,
+53-1042.01,2,Little or no training to start; some need a diploma.,,,,,,,,,3,2025-35,54900,Achievement;Recognition,,,,,,
+53-1043.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,3,2025-35,54900,A supportive employer;Independence,,,,,,
+53-1044.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,3,2025-35,54900,,,,,,,
+53-1049.00,,,,,,,,,,,3,2025-35,54900,,,,,,,
 53-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,232140,,2025,,8.3,2025-35,11200,Independence;A supportive employer,,typical,group,63,33,2010-2024
 53-2012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,123220,,2025,,5.2,2025-35,5200,A supportive employer;Independence,,typical,group,63,33,2010-2024
 53-2021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,148080,,2025,,1.7,2025-35,2100,A supportive employer;Good working conditions,,typical,group,63,33,2010-2024
