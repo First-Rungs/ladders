@@ -1,0 +1,131 @@
+id: comics-and-cartooning
+name: Comics and Cartooning
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: comics-and-cartooning
+summary: >
+  Telling stories and making arguments in sequential pictures and words: from
+  following a comic and drawing a story in three boxes, to finished and printed
+  minicomics, to long-form comics, webcomics and cartoons published and sold, to
+  a mature body of authored comics work at the depth of an MFA in comics or a
+  professional cartoonist with a published body of work.
+why_it_matters: >
+  Comics are among the most widely read books for young people and a working
+  medium for news, memoir, education and health. AI image generators can now
+  produce panels on request, but the U.S. Copyright Office has found that images made from
+  prompts alone are not the user's own authorship; the cartoonists who matter write and
+  draw their own stories, judge and disclose any tools they use, and own their work.
+scope: >
+  Sequential art and cartooning, traditional and digital: comic strips, gag and
+  editorial cartoons, comic books, graphic novels, webcomics, manga and
+  minicomics or zines; writing for comics (scripts, thumbnails, pacing); penciling,
+  inking, lettering and coloring; printing and publishing; and the comics business
+  (creator-owned and work-for-hire contracts, page rates, conventions and
+  small-press fairs, crowdfunding, syndication), with the ethics of references,
+  fan art, caricature and AI image tools, and the freedom to read.
+  Illustration covers commissioned image-making broadly (books, editorial,
+  concept art, scientific illustration) and touches comics only as one market;
+  this ladder holds the sequential craft and the comics trade. Fine-art drawing
+  and painting belong to Drawing and Painting; moving images to Animation;
+  typography and layout systems to Graphic Design; prose fiction to Creative
+  Writing. Comic Making, Manga Drawing and Character Design are skill ladders
+  that count toward this one.
+  Beyond 100 (a note, not a rung): years of published books or a long-running
+  strip or webcomic, syndication, major awards such as the Eisner, Ignatz or
+  National Cartoonists Society Reuben awards (or a Pulitzer Prize for editorial
+  cartooning), work held in collections such as the Library of Congress, and
+  years of teaching comics at college level.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [drawing-and-painting, illustration]
+  feeds: [animation, journalism]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Visual Arts exhibit (comic or cartoon), judged at a county or state fair
+    issuer: 4-H (Cooperative Extension; example, Colorado State University Extension)
+    rung: 30
+    url: https://co4h.colostate.edu/4h-project/4-h-visual-arts-project
+    note: About rungs 30 to 40, depending on the judging; the same placement as on Illustration. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AP Drawing portfolio, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-drawing
+    note: About this rung when the sustained investigation is sequential work; the same placement as on Illustration and Drawing and Painting. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Scholastic Art & Writing Awards, Comic Art category (regional Gold Key)
+    issuer: Alliance for Young Artists & Writers
+    rung: 60
+    url: https://www.artandwriting.org/awards/how-to-enter/categories/
+    note: About rungs 55 to 65; a national medal reads closer to 70. The category asks for original characters and plots and up to eight images; editorial cartoons enter their own category. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: YoungArts award in Visual Arts
+    issuer: National YoungArts Foundation
+    rung: 70
+    url: https://youngarts.org/discipline/visual-arts/
+    note: About this rung for the drawing and storytelling; rung 70 also asks for outside publication and sales. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in comics or cartooning (BFA), with a professional portfolio
+    issuer: Accredited art schools (example, School of Visual Arts)
+    rung: 80
+    url: https://sva.edu/academics/undergraduate/bfa-comics/curriculum
+    note: About this rung when the graduate also has paid work. Proposal until a maintainer confirms.
+  - credential: MFA in Comics or Cartooning
+    issuer: Accredited art schools (examples, California College of the Arts; The Center for Cartoon Studies)
+    rung: 100
+    url: https://portal.cca.edu/learning/academic-programs/mfa-comics/learning-outcomes/
+    note: About this rung for authored depth; rung 100 also needs the published body of work on its page. Proposal until a maintainer confirms.
+sources:
+  - title: MFA in Comics, learning outcomes
+    publisher: California College of the Arts
+    url: https://portal.cca.edu/learning/academic-programs/mfa-comics/learning-outcomes/
+    used_for: defining rungs 90 and 100 (storytelling with words and images, critique and reflection, comics history across traditions, scripts to production drafts, career planning)
+  - title: Programs (MFA, certificates, workshops)
+    publisher: The Center for Cartoon Studies
+    url: https://www.cartoonstudies.org/programs/
+    used_for: rungs 90 and 100 (a published, reviewed and exhibited thesis; a collaborative anthology; applied cartooning)
+  - title: BFA Comics curriculum
+    publisher: School of Visual Arts
+    url: https://sva.edu/academics/undergraduate/bfa-comics/curriculum
+    used_for: defining rung 80 and rungs 30 to 70 (storytelling, inking, lettering, coloring, mini comics, producing and publishing comics, professional practice, senior thesis)
+  - title: Zarya of the Dawn, registration decision
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/docs/zarya-of-the-dawn.pdf
+    used_for: automation check and rungs 50 and 100 (text and arrangement registered; Midjourney images excluded for lack of human authorship)
+  - title: Copyright and Artificial Intelligence, Part 2, Copyrightability (announcement)
+    publisher: U.S. Copyright Office
+    url: https://copyright.gov/newsnet/2025/1060.html
+    used_for: rungs 80 and 100 (human authorship required; prompts alone are not authorship)
+  - title: Art & Writing Awards categories (Comic Art; Editorial Cartoon)
+    publisher: Alliance for Young Artists & Writers
+    url: https://www.artandwriting.org/awards/how-to-enter/categories/
+    used_for: placing a regional Gold Key in Comic Art at rung 60; original characters and plots at rung 20
+  - title: Using Graphic Novels with Children and Teens
+    publisher: Comic Book Legal Defense Fund
+    url: https://cbldf.org/using-graphic-novels/
+    used_for: rungs 0 to 10 (reading comics with young readers) and rung 100 (responding to book challenges)
+  - title: Collecting independent comics and cartoon art
+    publisher: Library of Congress
+    url: https://blogs.loc.gov/loc/2017/11/collecting-independent-comics-and-cartoon-art/
+    used_for: rungs 40 to 90 (self-published and small-press comics, the Small Press Expo, the Ignatz Award and web-archived webcomics as part of the national collection)
+  - title: How comics clubs can develop reading and writing for pleasure
+    publisher: BookTrust
+    url: https://www.booktrust.org.uk/resources/find-resources/how-comics-clubs-can-develop-reading-and-writing-for-pleasure/
+    used_for: rungs 0 to 30 (school comics clubs, comics jams, a comics fair as audience and deadline)
+  - title: Divisional Reuben Awards guidelines
+    publisher: National Cartoonists Society
+    url: https://nationalcartoonists.com/awards/guidelines/
+    used_for: the forms of cartooning at rung 40 and the Beyond 100 note
+  - title: Will Eisner Comic Industry Awards
+    publisher: Comic-Con International
+    url: https://www.comic-con.org/awards/eisner-awards/
+    used_for: the Beyond 100 note (craft categories for writing, penciling and inking, lettering, coloring and webcomics)
+  - title: Graphic Artists Guild Handbook, Pricing & Ethical Guidelines
+    publisher: Graphic Artists Guild
+    url: https://graphicartistsguild.org/product/the-graphic-artists-guild-handbook-pricing-ethical-guidelines/
+    used_for: rungs 70 to 90 (work for hire, rights, pricing, contracts); cited, never copied
+license: CC-BY-4.0
