@@ -6,6 +6,7 @@ All pages opened on 3 Dec 2026. Only short official titles and codes were taken;
 | Source | URL | Used for |
 |---|---|---|
 | O*NET-SOC 2019 Taxonomy, full occupation list (National Center for O*NET Development) | https://www.onetcenter.org/taxonomy/2019/list.html | Every O*NET code in catalog.csv (1,016 occupations parsed; codes checked by script) |
+| O*NET 31.0 Database, Career Interest Types.txt (USDOL/ETA, CC BY 4.0), saved unchanged on the data/career-sources branch | https://www.onetcenter.org/database.html | Occupational Interest scores (1 to 7) in career-interests.csv and their field means in field-riasec.csv, built by tools/field-riasec.mjs (6 Dec 2026) |
 | O*NET OnLine, Find by Career Cluster | https://www.onetonline.org/find/career?c=0 | The 14 career clusters (Advanced Manufacturing … Marketing & Sales), used to check family coverage |
 | NCES IPEDS CIP 2020, browse by family | https://nces.ed.gov/ipeds/cipcode/browse.aspx?y=56 | Every 2-digit CIP code in catalog.csv (checked by script) |
 | DOL Office of Apprenticeship, List of Officially Recognized Apprenticeable Occupations (as posted by Mass.gov) | https://www.mass.gov/doc/list-of-apprenticeable-occupations/download | Apprenticeship titles and RAPIDS codes (titles checked by script). The list is older than today's RAPIDS; refresh from apprenticeship.gov when possible |

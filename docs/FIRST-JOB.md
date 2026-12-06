@@ -35,7 +35,7 @@ workforce_entry:
 ## On the site
 
 - The 0 to 100 track on the ladder page and on every rung page shows a tick labelled "First job" at that rung.
-- The rung list marks that rung "First job".
+- The rung list on the ladder page runs from the top rung down and marks that rung "First job". A dashed marker under it reads "Job ready from about rung <N> up", and a jump link above the list goes to it.
 - That rung's page says "First job. A typical entry-level hire in <field> starts at about this rung, as a <role> or <role>." with a link to /glossary/#first-job.
 - The ladder's share image shows a "First job" tick on its 0 to 100 bar.
 - The adopter feed carries the block as written in ladder.yaml.
