@@ -1,30 +1,30 @@
 ---
-ladder: rube-goldberg-machines
+ladder: chain-reaction-machines
 slug: gears-and-cranks-as-steps
 order: 4
 title: Gears and Cranks as Steps
 can_dos:
-  - id: rube-goldberg-machines-4-head-1
+  - id: chain-reaction-machines-4-head-1
     facet: head
     text: Can explain how gears, belts, chains and cranks pass motion along, including why two meshing gears turn in opposite directions while a belt keeps the same direction.
     mentor_check: Show them two meshing gears and a belt drive and ask which way each output turns.
-  - id: rube-goldberg-machines-4-hands-1
+  - id: chain-reaction-machines-4-hands-1
     facet: hands
     text: Can build a step to their own plan that turns one kind of motion into another, such as a crank and string that lifts a gate, or a turning cam that pushes a marble off a ledge.
     mentor_check: Watch the step run and ask them to point to the part that changes the motion.
-  - id: rube-goldberg-machines-4-hands-2
+  - id: chain-reaction-machines-4-hands-2
     facet: hands
     text: Can make a step that turns the chain reaction around a corner or back on itself, such as a pivoting arm or a string over a peg, so the machine fits a small table.
     mentor_check: Watch the step pass the motion around the corner on two runs.
-  - id: rube-goldberg-machines-4-heart-1
+  - id: chain-reaction-machines-4-heart-1
     facet: heart
     text: Can keep fingers, hair and loose sleeves away from anything that turns, and stop at once when an adult says stop.
     mentor_check: Give a stop call while a crank or wheel is turning and watch the response.
 prerequisites:
-  - ladder: rube-goldberg-machines
+  - ladder: chain-reaction-machines
     rung: simple-machines-as-steps
 next:
-  - ladder: rube-goldberg-machines
+  - ladder: chain-reaction-machines
     rung: machine-that-does-a-job
 safety: []
 credentials: []
@@ -56,10 +56,10 @@ A parent or mentor watches each step run, hears which way the gears turn and why
 Uses only ramps and dominoes; cannot say why two meshing gears turn opposite ways; reaches into a turning step to free it.
 
 ## How a mentor checks it
-- `rube-goldberg-machines-4-head-1`: Show them two meshing gears and a belt drive and ask which way each output turns.
-- `rube-goldberg-machines-4-hands-1`: Watch the step run and ask them to point to the part that changes the motion.
-- `rube-goldberg-machines-4-hands-2`: Watch the step pass the motion around the corner on two runs.
-- `rube-goldberg-machines-4-heart-1`: Give a stop call while a crank or wheel is turning and watch the response.
+- `chain-reaction-machines-4-head-1`: Show them two meshing gears and a belt drive and ask which way each output turns.
+- `chain-reaction-machines-4-hands-1`: Watch the step run and ask them to point to the part that changes the motion.
+- `chain-reaction-machines-4-hands-2`: Watch the step pass the motion around the corner on two runs.
+- `chain-reaction-machines-4-heart-1`: Give a stop call while a crank or wheel is turning and watch the response.
 
 ## Safety
 No Safety Gate on this rung. Steps are turned by hand, a falling weight or a rolling ball. A small motor, if used, runs only from a set's own battery box with ordinary batteries; loose lithium packs wait for the rung 35 Safety Gate on Mechanical Engineering and Robotics.

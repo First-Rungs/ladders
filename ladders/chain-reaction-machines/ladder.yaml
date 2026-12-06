@@ -1,9 +1,9 @@
-id: rube-goldberg-machines
+id: chain-reaction-machines
 name: Chain-Reaction Machines
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 2.0.0
 summary: >
   Building chain-reaction machines, in which each step sets off the next:
   from a line of dominoes and a marble ramp, through fair ramp tests, levers,
@@ -19,22 +19,20 @@ scope: >
   Tabletop and floor chain-reaction machines built from dominoes, marbles,
   cardboard tubes, books, string, cups, toy cars, construction-set parts and
   other household objects, with simple machines, gears and cranks used as
-  steps. The ladder's id keeps its catalog slug; Rube Goldberg is a
-  registered trademark of Rube Goldberg Inc., so First Rungs calls these
-  chain-reaction machines
-  and cites the Rube Goldberg Machine Contest only as an example program,
-  not an endorsement. Simple machines tested on their own belong to Simple
-  Machines; gears and chain reactions from construction-set parts to Brick
-  Building and Construction Sets; throwing machines and hand tools to
-  Catapults and Trebuchets; programmed triggers and sensors to Robotics and
-  Robot Building; the algebra of energy to Physics. No launcher, flame,
-  chemical reaction, mains-powered device or loose lithium battery is used
-  as a step.
-  Finishing this ladder counts toward Mechanical Engineering rung 15. The
-  top rung meets the rung 15 chain-reaction can-dos, rung 4 meets its gear
-  and crank can-dos, rung 3 meets every rung 10 can-do and rungs 1 and 2
-  meet rung 5, so no sibling ladder is needed. The field's rung 0 take-apart
-  of an old mechanical object is still done on Mechanical Engineering.
+  steps. Rube Goldberg is a registered trademark of Rube Goldberg Inc.;
+  First Rungs does not use it as a name and cites the Rube Goldberg Machine
+  Contest only as an example program, not an endorsement. Simple machines
+  tested on their own belong to Simple Machines; gears and chain reactions
+  from construction-set parts to Brick Building and Construction Sets;
+  throwing machines and hand tools to Catapults and Trebuchets; programmed
+  triggers and sensors to Robotics and Robot Building; the algebra of energy
+  to Physics. No launcher, flame, chemical reaction, mains-powered device or
+  loose lithium battery is used as a step. Finishing this ladder counts
+  toward Mechanical Engineering rung 15. The top rung meets the rung 15
+  chain-reaction can-dos, rung 4 meets its gear and crank can-dos, rung 3
+  meets every rung 10 can-do and rungs 1 and 2 meet rung 5, so no sibling
+  ladder is needed. The field's rung 0 take-apart of an old mechanical
+  object is still done on Mechanical Engineering.
 rungs:
   - slug: first-chain-reactions
     name: First Chain Reactions

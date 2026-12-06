@@ -4,6 +4,8 @@ Reviewed by the Independent Review (did not write the draft). Pull request #328,
 
 **Verdict: PASS WITH FIXES**
 
+Renamed after this review: the ladder id is now `chain-reaction-machines` (version 2.0.0; `rescale-map.csv` maps the old can-do IDs). File names and IDs below are as reviewed, under the old id; this review moved from `docs/reviews/rube-goldberg-machines.md`.
+
 ## Checks
 1. **Build.** `npm test` (0 failures), `npm run check` (250 ladders, all pass) and `node site/build.mjs` (250 ladders) pass before and after fixes. `api/_ladders.js` is unchanged. The diff against origin/main touches only `ladders/rube-goldberg-machines/`, `docs/dossiers/rube-goldberg-machines.md`, `icons/rube-goldberg-machines.svg` and this review. The parent, Mechanical Engineering, was read from main (#300). Brick Building is also on main now (#313).
 2. **Sources.** curl gets no response from any outside host in this session, so the web fetch tool was used on four key pages.
@@ -34,7 +36,7 @@ Reviewed by the Independent Review (did not write the draft). Pull request #328,
    The ladder name, rung titles, can-dos, summaries and icon title all say "Chain-Reaction Machines". The catalog display name is already "Chain-Reaction Machines".
 
 ## Findings, ranked
-1. **The permanent id still carries the trademark (not fixable here; follow-up).** The `rube-goldberg-machines` slug shows in the site URL and in every can-do ID. The contests page says written permission is needed to use the RUBE GOLDBERG trademark. The id is the catalog slug, and this PR may not change `catalog/` or `api/`. It is a slug, not our name, and the ladder never presents it as one. It is still the one place the mark is attached to First Rungs' own content. Recommendation for the consolidation pass or a ruling: rename the id to `chain-reaction-machines` while the ladder is a draft and its IDs are not ratified (catalog row, `api/_ladders.js`, folder, can-do IDs and the parent's text), or record a ruling that catalog slugs are exempt. The drafting thread should note this under "Follow-ups" in its batch file.
+1. **The permanent id still carries the trademark (resolved later: renamed to `chain-reaction-machines` in 2.0.0).** The `rube-goldberg-machines` slug shows in the site URL and in every can-do ID. The contests page says written permission is needed to use the RUBE GOLDBERG trademark. The id is the catalog slug, and this PR may not change `catalog/` or `api/`. It is a slug, not our name, and the ladder never presents it as one. It is still the one place the mark is attached to First Rungs' own content. Recommendation for the consolidation pass or a ruling: rename the id to `chain-reaction-machines` while the ladder is a draft and its IDs are not ratified (catalog row, `api/_ladders.js`, folder, can-do IDs and the parent's text), or record a ruling that catalog slugs are exempt. The drafting thread should note this under "Follow-ups" in its batch file.
 2. **Contest description overstated the live contest's task (fixed).** The source page confirms a yearly set task only for the online contest. The dossier, the `used_for` line and the rung 5 ways-to-learn title now say so.
 3. **Stale branch references (fixed).** The dossier cited the Brick Building review and ladder "on branch `parallel-07/brick-building`". They are on main (#313) now.
 4. **The trademark note named no owner (fixed).** The scope now says the mark is a registered trademark of Rube Goldberg Inc., as the source page states.

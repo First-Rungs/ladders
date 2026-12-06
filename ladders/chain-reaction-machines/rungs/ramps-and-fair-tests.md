@@ -1,30 +1,30 @@
 ---
-ladder: rube-goldberg-machines
+ladder: chain-reaction-machines
 slug: ramps-and-fair-tests
 order: 2
 title: Ramps and Fair Tests
 can_dos:
-  - id: rube-goldberg-machines-2-head-1
+  - id: chain-reaction-machines-2-head-1
     facet: head
     text: "Can explain a fair test in plain words: change one thing, such as the height of a ramp, and keep everything else the same, including the ball, the start point and the floor."
     mentor_check: Ask how they would find out whether a steeper ramp makes a marble or toy car roll farther.
-  - id: rube-goldberg-machines-2-hands-1
+  - id: chain-reaction-machines-2-hands-1
     facet: hands
     text: Can roll a marble or toy car down a ramp set at several heights, measure how far it travels each time with a tape measure, and record the results in a simple table.
     mentor_check: Look at their table and watch one round of runs.
-  - id: rube-goldberg-machines-2-hands-2
+  - id: chain-reaction-machines-2-hands-2
     facet: hands
     text: Can use their table to set a ramp so a rolling marble or car stops at, or reliably hits, a chosen target, such as a cup or the first domino of a line.
     mentor_check: Name a target spot and watch them set the ramp and hit it in a few tries.
-  - id: rube-goldberg-machines-2-heart-1
+  - id: chain-reaction-machines-2-heart-1
     facet: heart
     text: Can write down every run, including the ones that miss, instead of keeping only the good results.
     mentor_check: Compare the table with the runs you watched.
 prerequisites:
-  - ladder: rube-goldberg-machines
+  - ladder: chain-reaction-machines
     rung: first-chain-reactions
 next:
-  - ladder: rube-goldberg-machines
+  - ladder: chain-reaction-machines
     rung: simple-machines-as-steps
 safety: []
 credentials: []
@@ -56,10 +56,10 @@ A parent or mentor keeps the table, watches one round of runs and watches the ra
 Changes the height and the ball in the same run; guesses distances instead of measuring; leaves misses out of the table.
 
 ## How a mentor checks it
-- `rube-goldberg-machines-2-head-1`: Ask how they would find out whether a steeper ramp makes a marble or toy car roll farther.
-- `rube-goldberg-machines-2-hands-1`: Look at their table and watch one round of runs.
-- `rube-goldberg-machines-2-hands-2`: Name a target spot and watch them set the ramp and hit it in a few tries.
-- `rube-goldberg-machines-2-heart-1`: Compare the table with the runs you watched.
+- `chain-reaction-machines-2-head-1`: Ask how they would find out whether a steeper ramp makes a marble or toy car roll farther.
+- `chain-reaction-machines-2-hands-1`: Look at their table and watch one round of runs.
+- `chain-reaction-machines-2-hands-2`: Name a target spot and watch them set the ramp and hit it in a few tries.
+- `chain-reaction-machines-2-heart-1`: Compare the table with the runs you watched.
 
 ## Safety
 No Safety Gate on this rung. Ramps stay low and on the floor or a table, with nothing heavy stacked above them.

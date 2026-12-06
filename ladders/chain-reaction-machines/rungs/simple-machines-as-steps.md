@@ -1,34 +1,34 @@
 ---
-ladder: rube-goldberg-machines
+ladder: chain-reaction-machines
 slug: simple-machines-as-steps
 order: 3
 title: Simple Machines as Steps
 can_dos:
-  - id: rube-goldberg-machines-3-head-1
+  - id: chain-reaction-machines-3-head-1
     facet: head
     text: Can name the six simple machines (lever, wheel and axle, pulley, inclined plane, wedge and screw), find an example of each at home or school, and point to the ones working inside their own chain-reaction machine.
     mentor_check: Walk through a room together, then through their machine, and ask them to find each one.
-  - id: rube-goldberg-machines-3-head-2
+  - id: chain-reaction-machines-3-head-2
     facet: head
     text: "Can explain that a simple machine trades force for distance: a longer ramp or a longer lever arm needs less push, but the push has to travel farther."
     mentor_check: Ask why a long ramp is easier to push a cart up than a short, steep one.
-  - id: rube-goldberg-machines-3-hands-1
+  - id: chain-reaction-machines-3-hands-1
     facet: hands
     text: Can balance a heavier object with a lighter one on a lever by moving the fulcrum, say where the fulcrum had to go and why, then use the lever as a step that tips when a marble lands on one end.
     mentor_check: Give them a ruler, a pencil and two unequal weights, watch them find the balance, then watch the lever step run.
-  - id: rube-goldberg-machines-3-hands-2
+  - id: chain-reaction-machines-3-hands-2
     facet: hands
     text: Can set up a fixed pulley and then a movable pulley to lift a small load, compare the pull each needs with a spring scale, and use a pulley as a step that raises a flag or a gate when a weight drops.
     mentor_check: Watch them rig both pulleys, read the scale for each, and run the pulley step.
-  - id: rube-goldberg-machines-3-heart-1
+  - id: chain-reaction-machines-3-heart-1
     facet: heart
     text: Can share parts and tools in a group build and put every part back where it belongs at the end.
     mentor_check: Watch the end of a group session.
 prerequisites:
-  - ladder: rube-goldberg-machines
+  - ladder: chain-reaction-machines
     rung: ramps-and-fair-tests
 next:
-  - ladder: rube-goldberg-machines
+  - ladder: chain-reaction-machines
     rung: gears-and-cranks-as-steps
 safety: []
 credentials: []
@@ -60,14 +60,14 @@ A parent or mentor watches the lever and pulley tests, reads the spring-scale nu
 Can list the machines but cannot find them in their own build; moves the load instead of the fulcrum and cannot say why it balances; thinks a machine makes work disappear rather than trading push for distance.
 
 ## How a mentor checks it
-- `rube-goldberg-machines-3-head-1`: Walk through a room together, then through their machine, and ask them to find each one.
-- `rube-goldberg-machines-3-head-2`: Ask why a long ramp is easier to push a cart up than a short, steep one.
-- `rube-goldberg-machines-3-hands-1`: Give them a ruler, a pencil and two unequal weights, watch them find the balance, then watch the lever step run.
-- `rube-goldberg-machines-3-hands-2`: Watch them rig both pulleys, read the scale for each, and run the pulley step.
-- `rube-goldberg-machines-3-heart-1`: Watch the end of a group session.
+- `chain-reaction-machines-3-head-1`: Walk through a room together, then through their machine, and ask them to find each one.
+- `chain-reaction-machines-3-head-2`: Ask why a long ramp is easier to push a cart up than a short, steep one.
+- `chain-reaction-machines-3-hands-1`: Give them a ruler, a pencil and two unequal weights, watch them find the balance, then watch the lever step run.
+- `chain-reaction-machines-3-hands-2`: Watch them rig both pulleys, read the scale for each, and run the pulley step.
+- `chain-reaction-machines-3-heart-1`: Watch the end of a group session.
 
 ## Safety
-- `rube-goldberg-machines-3-hands-2`: Loads and drop weights stay small and are never lifted or hung over anyone; the pulley hangs from a secure point an adult has checked. No Safety Gate on this rung.
+- `chain-reaction-machines-3-hands-2`: Loads and drop weights stay small and are never lifted or hung over anyone; the pulley hangs from a secure point an adult has checked. No Safety Gate on this rung.
 
 ## Credentials
 None mapped to this rung.
