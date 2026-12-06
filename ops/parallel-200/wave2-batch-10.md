@@ -24,8 +24,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 12. [x] `greek-and-roman-mythology` Greek and Roman Mythology (skill, authored; Language & communication; counts toward: latin-and-classical-greek (this batch)) · [#397](https://github.com/First-Rungs/ladders/pull/397), PASS WITH FIXES
 13. [x] `latin-roots` Latin and Greek Word Roots (skill, authored; Language & communication; counts toward: latin-and-classical-greek (this batch), reading) · [#409](https://github.com/First-Rungs/ladders/pull/409), PASS WITH FIXES
 14. [x] `fan-fiction` Fan Fiction (skill, authored; Language & communication; counts toward: creative-writing, writing; **likely Safety Gate:** posting online; age-rated sites) · [#416](https://github.com/First-Rungs/ladders/pull/416), PASS WITH FIXES
-15. [ ] `book-reviewing` Book Reviewing (skill, authored; Language & communication; counts toward: reading, writing)
-16. [ ] `spelling` Spelling and Spelling Bees (skill, authored; Language & communication; counts toward: reading, writing)
+15. [x] `book-reviewing` Book Reviewing (skill, authored; Language & communication; counts toward: reading, writing) · [#423](https://github.com/First-Rungs/ladders/pull/423), PASS WITH FIXES
+16. [x] `spelling` Spelling and Spelling Bees (skill, authored; Language & communication; counts toward: reading, writing) · [#434](https://github.com/First-Rungs/ladders/pull/434), PASS WITH FIXES
 17. [ ] `word-games` Crosswords and Word Games (skill, authored; Language & communication; counts toward: reading)
 18. [ ] `letter-writing` Letter Writing and Pen Pals (skill, authored; Language & communication; counts toward: writing; **likely Safety Gate:** pen pals only through vetted programs)
 19. [ ] `screenwriting` Screenwriting (skill, authored; Language & communication; counts toward: filmmaking, creative-writing)
@@ -56,6 +56,8 @@ latin-and-classical-greek: ICON-MAP row latin-and-classical-greek,latin-and-clas
 greek-and-roman-mythology: back-links on Storytelling, Literature and Latin and Classical Greek; ICON-MAP row greek-and-roman-mythology,latin-and-classical-greek; ruling to add to the pending counts_toward question: may a skill count toward a field rung its top rung meets only in part (here it honestly claims only LCG 0)?
 latin-roots: back-links on Reading and Latin and Classical Greek; ICON-MAP row latin-roots,latin-and-classical-greek; batch file asked for counts toward Reading, which it meets only in part (see pending partial-claim ruling).
 fan-fiction: back-links on Creative Writing and Writing; ICON-MAP row fan-fiction,creative-writing; batch file asked for counts toward Writing, met only in part (see pending partial-claim ruling).
+book-reviewing: back-links on Reading and Writing; ICON-MAP row book-reviewing,reading; batch file asked for counts toward Writing, met only in part (see pending partial-claim ruling).
+spelling: back-links on Writing and Reading; ICON-MAP row spelling,writing; batch file asked for counts toward Reading, met only in part (see pending partial-claim ruling).
 
 ## Log
 - digital-content-creation: drafted, Independent Review PASS WITH FIXES (safety at 20, 30, 40 raised to the Broadcasting and Podcasting 35 and Web Development 20 gates; rung 50 safety entries; rung 60 certificate can-do replaced; icon play button centred), merged; one Safety Gate held; new icon.
@@ -72,3 +74,5 @@ Latin and Classical Greek merged (#390): authored field, 14 rungs, crosswalk NLE
 Greek and Roman Mythology merged (#397): skill, 4 rungs, counts toward Latin and Classical Greek 0.
 Latin and Greek Word Roots merged (#409): skill, 4 rungs, counts toward Latin and Classical Greek 0; feeds Reading.
 Fan Fiction merged (#416): skill, 4 rungs, counts toward Creative Writing 30; feeds Writing.
+Book Reviewing merged (#423): skill, 4 rungs, counts toward Reading 40; feeds Writing.
+Spelling and Spelling Bees merged (#434): skill, 5 rungs, counts toward Writing 10; feeds Reading.

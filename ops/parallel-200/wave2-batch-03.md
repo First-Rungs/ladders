@@ -12,7 +12,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 1. [x] `psychology` Psychology (field, authored; Sciences & math; parent of: memory-techniques, mindfulness; **likely Safety Gate:** no diagnosing; research with people needs consent) — [#401](https://github.com/First-Rungs/ladders/pull/401), review PASS WITH FIXES
 2. [x] `memory-techniques` Memory Techniques (skill, authored; Sciences & math; counts toward: psychology (this batch)) — [#419](https://github.com/First-Rungs/ladders/pull/419), review PASS WITH FIXES
-3. [ ] `mindfulness` Mindfulness and Focus (skill, authored; Sciences & math; counts toward: psychology (this batch); **likely Safety Gate:** not therapy; signposting if distress)
+3. [x] `mindfulness` Mindfulness and Focus (skill, authored; Sciences & math; counts toward: psychology (this batch); **likely Safety Gate:** not therapy; signposting if distress) — [#429](https://github.com/First-Rungs/ladders/pull/429), review PASS WITH FIXES
 4. [ ] `marine-biology` Marine Biology (field, authored; Sciences & math; parent of: tide-pooling, aquarium-keeping, snorkeling; **likely Safety Gate:** shore and water safety, handling wildlife)
 5. [ ] `tide-pooling` Tide Pooling (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** tides and waves; leave animals in place)
 6. [ ] `aquarium-keeping` Aquarium Keeping (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** electricity and water)
@@ -47,8 +47,12 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `memory-techniques`: ICON-MAP row `memory-techniques,memory-techniques`; tutoring could add it to `builds_on`; add it to `related_ladders.feeds` on psychology.
 
+- `mindfulness`: ICON-MAP row `mindfulness,mindfulness`; add it to `related_ladders.feeds` on psychology. Its wellbeing pointers follow the safety-entry form (see the wellbeing ruling above).
+
 ## Log
 
 - `psychology`: [#401](https://github.com/First-Rungs/ladders/pull/401), PASS WITH FIXES; rung 25 human-participants Safety Gate held; 21 web calls (12 draft, 9 review)
 
 - `memory-techniques`: [#419](https://github.com/First-Rungs/ladders/pull/419), PASS WITH FIXES; counts toward psychology 15; wellbeing pointer as a safety entry (ruling held); 10 web calls; review interrupted by the usage limit and finished on resume
+
+- `mindfulness`: [#429](https://github.com/First-Rungs/ladders/pull/429), PASS WITH FIXES; counts toward psychology 10; wellbeing pointers as safety entries (ruling held); 12 web calls

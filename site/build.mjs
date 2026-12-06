@@ -8,6 +8,7 @@ import YAML from 'yaml';
 import matter from 'gray-matter';
 import { FORMS, COMMON } from '../api/_forms.js';
 import { tokensCss, applyPlaceholders, themeSvg } from '../tools/tokens.mjs';
+import crypto from 'node:crypto';
 import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
@@ -762,13 +763,25 @@ const REVIEW_JS = `
   function save(){try{var o={};new FormData(f).forEach(function(v,k){if(k!=='website')o[k]=v});o.credit=f.elements.credit.checked?'1':'';localStorage.setItem(key,JSON.stringify(o))}catch(e){}}
   try{var saved=JSON.parse(localStorage.getItem(key)||'null');if(saved){Object.keys(saved).forEach(function(k){var els=f.querySelectorAll('[name="'+k+'"]');els.forEach(function(el){if(el.type==='radio'){el.checked=(el.value===saved[k])}else if(el.type==='checkbox'){el.checked=!!saved[k]}else{el.value=saved[k]}})})}}catch(e){}
   f.addEventListener('input',save);f.addEventListener('change',save);
+  var warned='';
   f.addEventListener('submit',function(ev){
     ev.preventDefault();
     var fd=new FormData(f), msg=document.getElementById('rv-msg'), btn=f.querySelector('button.send');
+    var open=[].filter.call(f.querySelectorAll('.rv-cd'),function(c){return !fd.get('v-'+c.dataset.id)});
+    var noEmail=!String(fd.get('email')||'').trim();
+    var sig=open.length+'|'+noEmail;
+    if((open.length||noEmail)&&warned!==sig){
+      warned=sig;var parts=[];
+      if(open.length)parts.push(open.length+(open.length===1?' can-do has':' can-dos have')+' no answer. Choose Keep, Change or Remove for each one you have looked at; any left blank are sent as not reviewed.');
+      if(noEmail)parts.push('Without an email we cannot thank you or ask a follow-up question. It is never published.');
+      msg.className='notice err';msg.textContent=parts.join(' ')+' Press Send my review again to send as it is.';
+      msg.scrollIntoView({block:'center'});
+      return;
+    }
     var rungs=[].map.call(f.querySelectorAll('.rv-rung'),function(r){
       var k=r.dataset.key;
       return {label:r.dataset.label,title:r.dataset.title,pitch:fd.get('pitch-'+k)||'',missing:fd.get('missing-'+k)||'',
-        canDos:[].map.call(r.querySelectorAll('.rv-cd'),function(c){var id=c.dataset.id;return {id:id,text:c.dataset.text,verdict:fd.get('v-'+id)||'keep',note:fd.get('n-'+id)||''}})};
+        canDos:[].map.call(r.querySelectorAll('.rv-cd'),function(c){var id=c.dataset.id;return {id:id,text:c.dataset.text,verdict:fd.get('v-'+id)||'',note:fd.get('n-'+id)||''}})};
     });
     var body={ladder:f.dataset.ladder,ladderName:f.dataset.name,name:fd.get('name')||'',expertise:fd.get('expertise')||'',email:fd.get('email')||'',
       credit:!!fd.get('credit'),overall:fd.get('overall')||'',website:fd.get('website')||'',elapsedSeconds:Math.round((Date.now()-t0)/1000),rungs:rungs};
@@ -788,7 +801,7 @@ for (const l of ladders) {
     return `<fieldset class="rv-rung" data-key="${esc(r.key)}" data-label="${esc(label)}" data-title="${esc(r.title)}">
 <legend class="tag">${esc(label)}</legend><h3 class="mt-0">${esc(r.title)}</h3><p class="hint">${esc(summaryOf(r))} <a href="/ladders/${l.id}/${r.key}/" target="_blank" rel="noopener">See the full rung</a></p>
 ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-text="${esc(c.text)}"><span class="facet ${c.facet}">${ui(`facet-${c.facet}`, 20)}${FACET[c.facet]}</span><p>${inline(c.text)}</p>
-<div class="rv-opts">${['keep', 'change', 'remove'].map((v) => `<label><input type="radio" name="v-${esc(c.id)}" value="${v}"${v === 'keep' ? ' checked' : ''}>${v[0].toUpperCase() + v.slice(1)}</label>`).join('')}</div>
+<div class="rv-opts">${['keep', 'change', 'remove'].map((v) => `<label><input type="radio" name="v-${esc(c.id)}" value="${v}">${v[0].toUpperCase() + v.slice(1)}</label>`).join('')}</div>
 <textarea name="n-${esc(c.id)}" placeholder="Suggested wording, or why (optional)" rows="2"></textarea></div>`).join('')}
 <p class="hint mt-s"><strong>Is this rung pitched right?</strong></p>
 <div class="rv-opts">${[['easy', 'Too easy for its place'], ['right', 'About right'], ['hard', 'Too hard for its place']].map(([v, t]) => `<label><input type="radio" name="pitch-${esc(r.key)}" value="${v}">${t}</label>`).join('')}</div>
@@ -796,11 +809,11 @@ ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-t
   }).join('');
   write(`ladders/${l.id}/review`, page({ title: `Review ${l.name}`, desc: `Review the ${l.name} ladder, rung by rung.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 <h1>Review ${esc(l.name)}</h1>
-<p class="lede">Know ${esc(l.name.toLowerCase())} well? Go through the ladder rung by rung. ${l.kind === 'reference' ? 'Tell us whether each rung is placed right against the standards it maps, and what\'s missing.' : 'For each can-do, keep it, change it or remove it, and tell us what\'s missing.'} It takes about ${Math.max(10, rs.length * 4)} minutes, and you don't need any account.</p>
+<p class="lede">Know ${esc(l.name.toLowerCase())} well? Go through the ladder rung by rung. ${l.kind === 'reference' ? 'Tell us whether each rung is placed right against the standards it maps, and what\'s missing.' : 'For each can-do, choose keep, change or remove, and tell us what\'s missing. Nothing is chosen for you.'} Rungs are placed by what the learner can do, never by age: see <a href="/glossary/#rungs-not-ages">rungs, not ages</a>. It takes about ${Math.max(10, rs.length * 4)} minutes, and you don't need any account.</p>
 <form id="rv" data-ladder="${esc(l.id)}" data-name="${esc(l.name)}">
 <label class="f" for="rv-name">Your name</label><input id="rv-name" type="text" name="name" required maxlength="120" autocomplete="name">
 <label class="f" for="rv-exp">Your experience in ${esc(l.name.toLowerCase())}</label><p class="hint">Work, training, credentials, years teaching or doing it. Plain words are fine. This is shown with your review.</p><textarea id="rv-exp" name="expertise" required maxlength="3000" rows="3"></textarea>
-<label class="f" for="rv-email">Email (optional, never published)</label><input id="rv-email" type="email" name="email" maxlength="200" autocomplete="email">
+<label class="f" for="rv-email">Your email <span class="hint opt">(recommended)</span></label><p class="hint">Never published. Only so we can thank you and ask a follow-up question.</p><input id="rv-email" type="email" name="email" maxlength="200" autocomplete="email">
 <label class="check"><input type="checkbox" name="credit" value="1" checked> Credit me by name on this ladder</label>
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <h2>The rungs</h2>${rungHtml}
@@ -901,7 +914,7 @@ function field(key, f) {
   else if (f.type === 'ladder') input = `<select id="${id}" name="${key}"${req} class="f"><option value="">Choose a ladder</option>${ladderOpts}</select>`;
   else if (f.type === 'select') input = `<select id="${id}" name="${key}"${req} class="f"><option value="">Choose one</option>${f.options.map((o) => `<option>${esc(o)}</option>`).join('')}</select>`;
   else input = `<input id="${id}" type="${f.type === 'email' ? 'email' : f.type === 'url' ? 'url' : 'text'}" name="${key}" maxlength="${f.max || 200}"${req}>`;
-  return `<label class="f" for="${id}">${esc(f.label)}${f.required ? '' : ' <span class="hint opt">(optional)</span>'}</label>${hint}${input}`;
+  return `<label class="f" for="${id}">${esc(f.label)}${f.required ? '' : ` <span class="hint opt">(${f.recommended ? 'recommended' : 'optional'})</span>`}</label>${hint}${input}`;
 }
 for (const [kind, form] of Object.entries(FORMS)) {
   write(`contribute/${form.path}`, page({ title: form.title, crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
@@ -1210,6 +1223,7 @@ const GLOSSARY = [
   ['evidence', 'Evidence levels', 'How a rung was confirmed: <strong>parent-attested</strong> (a parent saw it), <strong>mentor-attested</strong> (a mentor confirmed it in a <a href="#mentor-check">Mentor Check</a>) or <strong>credentialed</strong> (an issuing institution certified it). Adopters show which applies.'],
   ['mentor-check', 'Mentor Check', 'A check in which a trusted adult, chosen by a parent, watches or asks and then records <strong>yes</strong> or <strong>not yet</strong> for specific can-dos. The result is a signed record that belongs to the family. First Rungs never holds it. <a href="/mentor-checks/">How Mentor Checks work</a>.'],
   ['safety-gate', 'Safety Gate', 'A mark on a can-do that carries real risk. A parent, certified instructor or other qualified adult teaches the skill, watches it done and confirms it before the learner does it alone. Each gate states why it is there. A Safety Gate is a reminder, not a safety plan. <a href="/safety/">About Safety Gates</a>.'],
+  ['rungs-not-ages', 'Rungs, not ages', 'First Rungs places each can-do by what the learner can do, never by age, and the standard asks no one\'s age. Young people reach the same rung at very different ages, and an age line would hold some back and push others on too early. Readiness is judged by the adults around the learner: a parent or caregiver decides what a child is ready for and who mentors them, a <a href="#safety-gate">Safety Gate</a> has a qualified adult teach and watch a risky skill before the learner does it alone, and where a course, program, employer or law sets a minimum age, that rule always applies. <a href="/safety/#rungs-not-ages">Safety and age rules</a>.'],
   ['climb-card', 'Climb Card', 'A portable display, made by a parent, of the mentor-checked rungs a child has reached, verified in the browser of whoever opens it. It is off until the parent makes one; the parent chooses what goes on it and who receives the link, and it expires. <a href="/card/demo/">See a demo</a>.'],
   ['status', 'Draft, Under review, Expert reviewed', 'The status of a ladder. <strong>Draft</strong>: written and checked by a separate reviewer, but not yet reviewed by named experts in the field; everything written with AI begins as a Draft. <strong>Under review</strong>: named experts in the field are reviewing it. <strong>Expert reviewed</strong>: named experts have reviewed it rung by rung, and the Draft label is removed.'],
   ['version', 'Version', 'Every ladder has a semantic version (for example 1.0.1). A <strong>patch</strong> changes wording without changing meaning; a <strong>minor</strong> version adds can-dos or rungs; a <strong>major</strong> version re-scales the ladder and publishes a map from old can-do IDs to new ones. Can-do IDs do not change within a major version.'],
@@ -1232,6 +1246,7 @@ write('safety', page({ title: 'Safety', desc: 'What Safety Gates are, and who is
 <li><strong>Qualified instructors teach risky skills.</strong> Where a field has certified instructors, lifeguards, guides, coaches or licensed trades people, learn from them and follow their direction.</li>
 <li><strong>Local rules come first.</strong> Follow the rules of the place you are in: the resort, the pool, the gym, the shop, the park, and the law.</li>
 <li><strong>Programs that adopt a ladder</strong> run their own activities and are responsible for their own safety rules, staff and insurance.</li></ul>
+<h2 id="rungs-not-ages">Rungs, not ages</h2><p>Ladders set no ages. A rung describes what the learner can do, and young people reach it at very different ages. Readiness is for the adults around the learner to judge: parents and caregivers decide what a child is ready for, Safety Gates bring in a qualified adult for risky skills, and any minimum age set by a course, program, employer, venue or law always applies, whatever rung the learner has reached.</p>
 <h2>Ladders with Safety Gates</h2>
 ${gated.length ? `<p>${gated.length} ladders have at least one gate. Each gate is shown on the can-do it governs.</p><div class="gatelist">${gated.map(({ l, rungs }) => `<details class="about"><summary>${ui('safety-gate', 20)}<span>${esc(l.name)} <span class="count">${l.size === 'skill' ? 'skill' : 'field'} · ${plural(rungs.reduce((m, r) => m + r.safety.length, 0), 'gate', 'gates')} on ${plural(rungs.length, 'rung', 'rungs')}</span></span></summary><ul>${rungs.map((r) => `<li><a href="/ladders/${l.id}/${r.key}/#${esc(r.safety[0].can_do)}">${esc(rungPos(l, r))}: ${esc(r.title)}</a></li>`).join('')}</ul><p class="hint"><a href="/ladders/${l.id}/">The ${esc(l.name)} ladder</a></p></details>`).join('')}</div>` : '<p>No ladder has a Safety Gate yet.</p>'}
 <h2>Something unsafe on a rung?</h2><p>Tell us right away: <a href="/contribute/suggest/">suggest a change</a> and say it is about safety. Safety fixes go first. Read the <a href="/terms/">terms of use</a> too.</p>` }));
@@ -1370,13 +1385,78 @@ fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<
   fs.writeFileSync(path.join(feedDir, 'index.json'), JSON.stringify({ feed_version: 1, generated_at: new Date().toISOString(), docs: `${REPO}/blob/main/docs/FEED.md`, license: 'Ladders CC BY 4.0 (credit First Rungs and link firstrungs.org)', ladders: index }, null, 2));
 }
 
+// ---------- /app/: the First Rungs app (docs/FAMILY-APP.md) ----------
+// Parent and mentor sides in one offline-capable web app. Everything it knows stays on the device; it loads
+// only its own files and the public feed. No analytics (it does not use page()), noindex, no referrer.
+// site/app.json gates production: until the maintainer's go-ahead, the app is built only locally and into
+// preview deployments (VERCEL_ENV other than production).
+const APP_PUBLISH = JSON.parse(fs.readFileSync(path.join(here, 'app.json'), 'utf8')).publish === true;
+if (APP_PUBLISH || process.env.VERCEL_ENV !== 'production') {
+  const { Resvg } = await import('@resvg/resvg-js');
+  const { loadTokens } = await import('../tools/tokens.mjs');
+  const appDir = path.join(out, 'app');
+  fs.mkdirSync(appDir, { recursive: true });
+  const APP_ICONS = ['can-dos', 'evidence', 'mentor-check', 'menu', 'ladder-field', 'chevron-right', 'not-yet', 'safety-gate', 'facet-head', 'facet-hands', 'facet-heart'];
+  const icons = Object.fromEntries(APP_ICONS.map((n) => [n, ui(n, 20)]));
+  const appCss = applyPlaceholders(fs.readFileSync(path.join(here, 'app.css'), 'utf8')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
+  const fill = (src, marker, value) => { if (!src.includes(marker)) throw new Error(`app.js: missing ${marker}`); return src.replace(marker, () => value); };
+  let js = fs.readFileSync(path.join(here, 'app', 'app.js'), 'utf8');
+  js = fill(js, '/*@ICONS*/{}', JSON.stringify(icons));
+  js = fill(js, "/*@SITE*/'https://firstrungs.org'", JSON.stringify(SITE_URL));
+  fs.writeFileSync(path.join(appDir, 'app.js'), js);
+  for (const f of ['protocol.js', 'store.js']) fs.copyFileSync(path.join(here, 'app', f), path.join(appDir, f));
+  // Home-screen icons: the open-ladder mark on white, drawn from the same SVG as the site's mark.
+  const WHITE = loadTokens().primitive.get('color.white');
+  const markSvg = (size, pad) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><rect width="${size}" height="${size}" fill="${WHITE}"/><g transform="translate(${(size - (size - 2 * pad) * 0.8) / 2} ${pad}) scale(${(size - 2 * pad) / 40})">${MARK_SVG.replace(/<svg[^>]*>/, '').replace('</svg>', '')}</g></svg>`;
+  for (const [n, size, pad] of [['icon-192.png', 192, 36], ['icon-512.png', 512, 96], ['apple-touch-icon.png', 180, 30]]) fs.writeFileSync(path.join(appDir, n), new Resvg(markSvg(size, pad)).render().asPng());
+  fs.writeFileSync(path.join(appDir, 'manifest.webmanifest'), JSON.stringify({
+    name: 'First Rungs', short_name: 'First Rungs', description: 'Check off what your child can do in any field, up to rung 30. Above that, a mentor you trust checks it.',
+    id: '/app/', start_url: '/app/', scope: '/app/', display: 'standalone', background_color: WHITE, theme_color: WHITE,
+    icons: [{ src: '/app/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/app/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }],
+  }, null, 2));
+  // Content Security Policy: only the app's own files and the inline theme scripts (by hash); no other origin.
+  const cspHash = (src) => `'sha256-${crypto.createHash('sha256').update(src).digest('base64')}'`;
+  const CSP = `default-src 'self'; script-src 'self' ${cspHash(THEME_HEAD_JS)} ${cspHash(THEME_JS)}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'`;
+  const head = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="${CSP}">
+<title>First Rungs app</title><meta name="description" content="Check off what your child can do in any field, up to rung 30. Above that, a mentor you trust checks it.">
+<meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer"><meta name="color-scheme" content="light dark">
+<meta property="og:site_name" content="First Rungs"><meta property="og:type" content="website"><meta property="og:title" content="First Rungs app"><meta property="og:description" content="Check off what your child can do in any field, up to rung 30. Above that, a mentor you trust checks it.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="First Rungs app"><meta name="twitter:description" content="Check off what your child can do in any field, up to rung 30. Above that, a mentor you trust checks it.">${SOCIAL_MARK}
+<link rel="manifest" href="/app/manifest.webmanifest"><link rel="apple-touch-icon" href="/app/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="First Rungs">
+<script>${THEME_HEAD_JS}</script><link rel="icon" href="${FAVICON}"><style>${CSS}${appCss}</style></head>`;
+  const html = `${head}<body class="app"><a class="skip" href="#app">Skip to content</a>
+<header class="site apphead"><div class="wrap"><a class="brand" href="/app/#/">${MARK}first rungs</a><div class="hright"><div class="sideswitch" id="side" role="group" aria-label="Side" hidden></div>${THEME_TOGGLE}</div></div></header>
+<main><div class="wrap" id="app" tabindex="-1" aria-live="polite"><noscript><p>The First Rungs app needs JavaScript.</p></noscript></div></main>
+<nav class="tabs" id="tabs" aria-label="App" hidden></nav><div class="flash" id="flash" role="status" hidden></div><dialog id="dialog"></dialog>
+<script>${THEME_JS}</script><script type="module" src="/app/app.js"></script></body></html>`;
+  write('app', html); // fills in the share tags; the app page has no analytics mark
+  // Service worker: the app shell is cached on install; the feed is network-first with the cache as fallback,
+  // so ladders a family opened stay usable offline. Feed responses live in their own cache, kept across app updates. Its version changes whenever any app file changes.
+  const shell = ['/app/', '/app/app.js', '/app/protocol.js', '/app/store.js', '/app/manifest.webmanifest', '/app/icon-192.png',
+    ...fs.readdirSync(path.join(here, 'public', 'fonts')).filter((f) => f.endsWith('.woff2')).map((f) => `/fonts/${f}`)];
+  const version = crypto.createHash('sha256').update(html + js + shell.join()).update(fs.readFileSync(path.join(here, 'app', 'protocol.js'))).update(fs.readFileSync(path.join(here, 'app', 'store.js'))).digest('hex').slice(0, 12);
+  fs.writeFileSync(path.join(appDir, 'sw.js'), `// First Rungs app service worker (generated by site/build.mjs). Caches only the app and public ladders. Apache-2.0.
+const V = 'fr-app-${version}', FEED = 'fr-feed', SHELL = ${JSON.stringify(shell)};
+self.addEventListener('install', (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
+self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('fr-app-') && k !== V && k !== FEED).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
+self.addEventListener('fetch', (e) => {
+  const u = new URL(e.request.url);
+  if (e.request.method !== 'GET' || u.origin !== location.origin) return;
+  if (u.pathname.startsWith('/feed/')) { e.respondWith(fetch(e.request).then((r) => { if (r.ok) { const c = r.clone(); caches.open(FEED).then((k) => k.put(e.request, c)); } return r; }).catch(() => caches.match(e.request, { cacheName: FEED }))); return; }
+  if (u.pathname === '/app/' || u.pathname === '/app/index.html') { e.respondWith(caches.match('/app/').then((r) => r || fetch(e.request))); return; }
+  if (u.pathname.startsWith('/app/') || u.pathname.startsWith('/fonts/') || u.pathname.startsWith('/icons/')) e.respondWith(caches.match(e.request).then((r) => r || fetch(e.request).then((n) => { if (n.ok && u.pathname.startsWith('/icons/')) { const c = n.clone(); caches.open(V).then((k) => k.put(e.request, c)); } return n; })));
+});
+`);
+}
+
 // ---------- /design-system/: unlisted reference, built from the repo's own sources (site/design-system.mjs) ----------
 // Nothing on the site links here; noindex, no analytics (write() skips it), and no sitemap lists it.
 {
   const { designSystemBody, DS_JS } = await import('./design-system.mjs');
   const readExample = (f) => JSON.parse(fs.readFileSync(path.join(root, 'docs', 'examples', f), 'utf8'));
   const HEADER_HTML = page({ body: '' }).match(/<header class="site">[\s\S]*?<\/header>/)[0];
-  const dsCss = applyPlaceholders(fs.readFileSync(path.join(here, 'design-system.css'), 'utf8')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
+  const dsCss = applyPlaceholders(fs.readFileSync(path.join(here, 'app.css'), 'utf8') + fs.readFileSync(path.join(here, 'design-system.css'), 'utf8')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
   const { body } = designSystemBody({
     esc, inline, md, table, ui, svgIcon, root, iconDir, ladders, byId, families, groupedUnder, ZONES, zoneOf, TAGLINE, DESCRIPTOR,
     demoLadder, demoRung, kindChip, refChip, draftChip, draftBanner, rungBar, rungTrack, fieldCard, fieldGroup, skillChip, familyTiles,

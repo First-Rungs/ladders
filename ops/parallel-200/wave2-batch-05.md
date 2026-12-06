@@ -11,7 +11,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `comics-and-cartooning` Comics and Cartooning (field, authored; Arts; parent of: comic-making, manga-drawing, character-design) — [PR #403](https://github.com/First-Rungs/ladders/pull/403), review: PASS WITH FIXES
-2. [ ] `comic-making` Comic Making (skill, authored; Arts; counts toward: comics-and-cartooning (this batch))
+2. [x] `comic-making` Comic Making (skill, authored; Arts; counts toward: comics-and-cartooning (this batch)) — [PR #426](https://github.com/First-Rungs/ladders/pull/426), review: PASS WITH FIXES
 3. [ ] `manga-drawing` Manga Drawing (skill, authored; Arts; counts toward: comics-and-cartooning (this batch), drawing-and-painting)
 4. [ ] `character-design` Character Design (skill, authored; Arts; counts toward: comics-and-cartooning (this batch))
 5. [ ] `fashion-design` Fashion Design (field, authored; Arts; parent of: fashion-sketching, tie-dye, cosplay; youth sources: 4-H: Sewing)
@@ -42,8 +42,11 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
 
 - comics-and-cartooning: brand/ICON-MAP.csv row `comics-and-cartooning,comics-and-cartooning` (new icons/comics-and-cartooning.svg, a speech balloon in green over two panels). Add `comics-and-cartooning` to `related_ladders.feeds` on ladders/illustration and ladders/drawing-and-painting (both are listed under this ladder's `builds_on`), and to `related_ladders.builds_on` on ladders/animation and ladders/journalism (listed under its `feeds`). Consider narrowing ladders/illustration's scope note to "comics as an illustration market; the sequential craft and comics business belong to Comics and Cartooning". institutions.csv rows to add for new issuers or sources: California College of the Arts (MFA in Comics), The Center for Cartoon Studies, Comic Book Legal Defense Fund, National Cartoonists Society, Comic-Con International (Eisner Awards), BookTrust; School of Visual Arts may need the alias "Accredited art schools (example, School of Visual Arts)".
+- comic-making: brand/ICON-MAP.csv row `comic-making,comics-and-cartooning` (shares the field icon). Add `comic-making` to `related_ladders.builds_on` on ladders/comics-and-cartooning (it lists Comic Making in its scope as a skill that counts toward it). Add `comic-making` to `related_ladders.feeds` on ladders/sketching (listed under this ladder's `builds_on`). institutions.csv rows if missing: Blambot Comic Fonts & Lettering; National Association of Comics Art Educators; School Library Journal.
 
 ## Log
 
 - comics-and-cartooning: drafted (14 rungs, 67 can-dos), rung 25 Safety Gate held for Jordan; PR opened, independent review pending.
 - comics-and-cartooning: independent review PASS WITH FIXES (Library of Congress source note corrected, why_it_matters tightened; 10 new URLs opened, 0 unverified; npm test, check and build pass); docs/reviews/comics-and-cartooning.md. Ready to merge as a Draft; rung 25 gate held for Jordan.
+- comic-making: drafted (5 rungs, 27 can-dos), counts toward Comics and Cartooning 30 as the comic-making part (field 15 character can-dos unmet, left to Character Design); dip pen, knife, online and events tie to the Comics and Cartooning 25 gate, no new gate; PR opened, independent review pending.
+- comic-making: independent review PASS WITH FIXES (rung 5 hands-2 now requires a craft knife or paper trimmer with a mentor watching, so Comics and Cartooning 25 hands-1 is met; field rung 0 happy and sad faces added to the unmet list; San Diego handout label corrected; 4 new URLs opened, 0 unverified; npm test, check and build pass); docs/reviews/comic-making.md. Ready to merge as a Draft; counts toward Comics and Cartooning 30 kept under the part-of-a-rung reading; no new gate.
