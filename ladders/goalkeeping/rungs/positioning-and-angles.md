@@ -10,8 +10,8 @@ can_dos:
     mentor_check: "Mark the ball at three spots on a whiteboard; the learner draws the goalkeeper's spot for each and says why."
   - id: goalkeeping-2-head-2
     facet: head
-    text: "Can mark on a real field the box inside which a goalkeeper's hands are allowed, and turn to the goalkeeper's handling rules in the current Laws of the Game or the league's rules."
-    mentor_check: "Walk the field with the learner, ask where handling ends, and ask the learner to open the current rules at the right page."
+    text: "Can walk a real field and show the area where a goalkeeper may use the hands, then find the goalkeeper's handling law in the current IFAB Laws or the league's own rulebook."
+    mentor_check: "On a walk round the field, the learner shows where handling ends, then opens the current rules at the matching page."
   - id: goalkeeping-2-hands-1
     facet: hands
     text: "Can move across the goal to stay in line with the ball as it is passed around the area in a coach-run drill, and be set before each shot."
@@ -19,7 +19,7 @@ can_dos:
   - id: goalkeeping-2-hands-2
     facet: hands
     text: "Can stop low shots to either side and keep the ball or push it away from the goal, going to ground only in coach-run practice on soft ground or mats as the coach brings it in."
-    mentor_check: "Watch a set of low shots to each side in coach-run practice and ask the coach whether the learner has been cleared to go to ground."
+    mentor_check: "In coach-run practice, see a set of low shots to each side, and check with the coach that the learner has been cleared to go to ground."
   - id: goalkeeping-2-heart-1
     facet: heart
     text: "Can get straight back up after letting in a goal, fetch the ball without blaming a teammate and get ready for the next attack."
@@ -71,9 +71,9 @@ Stays glued to the line; stands at one post while the ball is at the other; dive
 
 ## How a mentor checks it
 - `goalkeeping-2-head-1`: Mark the ball at three spots on a whiteboard; the learner draws the goalkeeper's spot for each and says why.
-- `goalkeeping-2-head-2`: Walk the field with the learner, ask where handling ends, and ask the learner to open the current rules at the right page.
+- `goalkeeping-2-head-2`: On a walk round the field, the learner shows where handling ends, then opens the current rules at the matching page.
 - `goalkeeping-2-hands-1`: In a drill where the ball is passed around the box, count the shots struck while the learner was still moving against those met already set.
-- `goalkeeping-2-hands-2`: Watch a set of low shots to each side in coach-run practice and ask the coach whether the learner has been cleared to go to ground.
+- `goalkeeping-2-hands-2`: In coach-run practice, see a set of low shots to each side, and check with the coach that the learner has been cleared to go to ground.
 - `goalkeeping-2-heart-1`: Watch the half-minute after a goal against in a game: whether the learner retrieves the ball, says nothing against teammates and sets for the restart.
 
 ## Safety

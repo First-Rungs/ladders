@@ -11,19 +11,19 @@ can_dos:
   - id: goalkeeping-5-head-2
     facet: head
     text: "Can explain when the goalkeeper comes off the line for a cross or a ball played over the defense and when to stay, and how the call tells teammates which it is."
-    mentor_check: "Show three crosses or through balls on a diagram or video and ask the learner to say for each whether to come or stay."
+    mentor_check: "Present three crosses or through balls on video or a diagram; for each, the learner decides between coming out and staying."
   - id: goalkeeping-5-hands-1
     facet: hands
     text: "Can deal with crosses and high balls into the area in a game, catching them or punching them clear as the coach teaches, after a clear call."
-    mentor_check: "Watch crosses in a practice game and a match and count those the learner claims, punches or leaves well."
+    mentor_check: "Tally, across a practice game and a match, crosses claimed, punched away or rightly left alone."
   - id: goalkeeping-5-hands-2
     facet: hands
     text: "Can meet a forward running through alone on goal by closing the gap, keeping the goal covered and ending the chance with a save, a claim of the ball or a shot pushed wide, as the coach teaches and without a foul."
-    mentor_check: "Watch a breakaway drill in coach-run practice and any one-on-ones in games, and ask the coach whether the learner has been cleared for them."
+    mentor_check: "Observe a breakaway drill in coach-run practice and any one-on-ones in games; confirm with the coach that the learner has been cleared for them."
   - id: goalkeeping-5-heart-1
     facet: heart
-    text: "Can stop play to flag a knock to anyone's head, the learner's own included, even if it means leaving a tight match, and go on competing hard after conceding."
-    mentor_check: "Ask a parent and the coach for a time the learner raised a head knock, and watch the next five minutes of play after a goal against."
+    text: "Can raise the alarm at once over a knock to anyone's head, the learner's own included, whatever the score, and keep competing hard after conceding a goal."
+    mentor_check: "A parent or the coach recalls a time the learner reported a head knock; separately, follow the five minutes of play after a goal against."
 prerequisites:
   - ladder: goalkeeping
     rung: organizing-the-defense
@@ -39,6 +39,10 @@ safety:
     why: "Safety Gate: diving and collisions. Goalmouth collisions are a real risk of the position. First Rungs describes no way of going down at an attacker's feet or of coming through players for a high ball; the coach teaches how, within the Laws, in coach-run practice before games. Any player who shows signs of a possible concussion after a blow to the head or body leaves play at once and does not return that day: when in doubt, sit them out, as CDC HEADS UP and U.S. Soccer's Recognize to Recover both teach. A parent or caregiver takes the learner to a doctor, and return to soccer happens only after a doctor or other licensed health professional clears it and the program's return-to-play steps are followed."
 credentials: []
 ways_to_learn:
+  - kind: video
+    title: "Video practice sessions with transcripts, including a goalkeeping session on controlling the area (U.S. Soccer)"
+    url: https://www.ussoccer.com/us-way/player-development/environment/sessions
+    sponsor: false
   - kind: course
     title: "HEADS UP to Youth Sports: online concussion training (CDC)"
     url: https://www.cdc.gov/heads-up/training/youth-sports.html
@@ -71,10 +75,10 @@ Stays on the line for every cross; comes out without calling; fouls attackers wh
 
 ## How a mentor checks it
 - `goalkeeping-5-head-1`: Act out a goalkeeper and a forward colliding at a corner, then ask the learner which signs to watch for and who decides when the player may return.
-- `goalkeeping-5-head-2`: Show three crosses or through balls on a diagram or video and ask the learner to say for each whether to come or stay.
-- `goalkeeping-5-hands-1`: Watch crosses in a practice game and a match and count those the learner claims, punches or leaves well.
-- `goalkeeping-5-hands-2`: Watch a breakaway drill in coach-run practice and any one-on-ones in games, and ask the coach whether the learner has been cleared for them.
-- `goalkeeping-5-heart-1`: Ask a parent and the coach for a time the learner raised a head knock, and watch the next five minutes of play after a goal against.
+- `goalkeeping-5-head-2`: Present three crosses or through balls on video or a diagram; for each, the learner decides between coming out and staying.
+- `goalkeeping-5-hands-1`: Tally, across a practice game and a match, crosses claimed, punched away or rightly left alone.
+- `goalkeeping-5-hands-2`: Observe a breakaway drill in coach-run practice and any one-on-ones in games; confirm with the coach that the learner has been cleared for them.
+- `goalkeeping-5-heart-1`: A parent or the coach recalls a time the learner reported a head knock; separately, follow the five minutes of play after a goal against.
 
 ## Safety
 - `goalkeeping-5-hands-2`: Safety Gate: diving and collisions. Goalmouth collisions are a real risk of the position. First Rungs describes no way of going down at an attacker's feet or of coming through players for a high ball; the coach teaches how, within the Laws, in coach-run practice before games. Any player who shows signs of a possible concussion after a blow to the head or body leaves play at once and does not return that day: when in doubt, sit them out, as CDC HEADS UP and U.S. Soccer's Recognize to Recover both teach. A parent or caregiver takes the learner to a doctor, and return to soccer happens only after a doctor or other licensed health professional clears it and the program's return-to-play steps are followed.

@@ -7,18 +7,18 @@ can_dos:
   - id: goalkeeping-4-head-1
     facet: head
     text: "Can use a diagram of the goal area to show how the back line's position decides offside, list the handling and other fouls a goalkeeper can give away and the kind of free kick each brings, say what a goalkeeper facing a penalty may do, say what earns a yellow card, and open the current Laws of the Game or league rules at each."
-    mentor_check: "Give the learner a whiteboard and the rulebook; for each of the five topics, have the learner draw or tell it and then turn to the matching law."
+    mentor_check: "With a whiteboard and the rulebook, the learner draws or tells each of the five topics and then turns to the matching law."
   - id: goalkeeping-4-hands-1
     facet: hands
     text: "Can guide teammates through a game with short, clear calls the team has agreed (who takes the ball, when to step up, when to clear it), so that defenders act on them."
-    mentor_check: "Stand near the goal during a game and note the calls the learner makes and whether defenders respond."
+    mentor_check: "From beside the goal during a game, list the learner's calls and whether defenders act on them."
   - id: goalkeeping-4-hands-2
     facet: hands
     text: "Can set up a wall for a free kick near the goal and send markers to their places at corners, as the coach planned, before the kick is taken."
-    mentor_check: "Watch the team defend free kicks and corners in a game and compare the setup with the coach's plan."
+    mentor_check: "During a game, check walls and marking at free kicks and corners against the coach's plan."
   - id: goalkeeping-4-heart-1
     facet: heart
-    text: "Can stay calm and encouraging when the team is behind, take a caution or a penalty call without dissent, and help a fallen opponent up."
+    text: "Can keep encouraging the defenders while the team is losing, take a yellow card or a penalty given against the team without arguing, and offer a hand to an opponent who has gone down."
     mentor_check: "In a match the team trails, note the learner's words to defenders, the response to any card or penalty, and what the learner does when an opponent goes down near the goal."
 prerequisites:
   - ladder: goalkeeping
@@ -66,9 +66,9 @@ Several games a coach has watched, or the club's player evaluation, with the coa
 Silent in goal; shouts at teammates instead of giving calls; does not know offside or the goalkeeper's handling offenses; argues penalty calls.
 
 ## How a mentor checks it
-- `goalkeeping-4-head-1`: Give the learner a whiteboard and the rulebook; for each of the five topics, have the learner draw or tell it and then turn to the matching law.
-- `goalkeeping-4-hands-1`: Stand near the goal during a game and note the calls the learner makes and whether defenders respond.
-- `goalkeeping-4-hands-2`: Watch the team defend free kicks and corners in a game and compare the setup with the coach's plan.
+- `goalkeeping-4-head-1`: With a whiteboard and the rulebook, the learner draws or tells each of the five topics and then turns to the matching law.
+- `goalkeeping-4-hands-1`: From beside the goal during a game, list the learner's calls and whether defenders act on them.
+- `goalkeeping-4-hands-2`: During a game, check walls and marking at free kicks and corners against the coach's plan.
 - `goalkeeping-4-heart-1`: In a match the team trails, note the learner's words to defenders, the response to any card or penalty, and what the learner does when an opponent goes down near the goal.
 
 ## Safety

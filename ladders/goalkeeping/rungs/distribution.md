@@ -7,23 +7,23 @@ can_dos:
   - id: goalkeeping-3-head-1
     facet: head
     text: "Can choose between a roll, a throw, a kick from the hands or a pass with the feet by where teammates and opponents stand, and explain the choice after the game."
-    mentor_check: "After a game, pick two of the learner's restarts and ask why each was played that way."
+    mentor_check: "Choose two restarts from a game the mentor saw; the learner explains what made each choice right."
   - id: goalkeeping-3-hands-1
     facet: hands
     text: "Can throw the ball overarm or sidearm, as the coach teaches, so that it reaches a teammate in the learner's own half, on the ground or at a height the teammate can control."
-    mentor_check: "Watch a throwing drill to moving teammates at different distances and count the throws they control."
+    mentor_check: "In a throwing drill to moving teammates near and far, count the throws they control."
   - id: goalkeeping-3-hands-2
     facet: hands
     text: "Can take goal kicks and kick the ball from the hands so that it travels the distance the coach sets for the game format and lands near the teammate the learner chose."
-    mentor_check: "Have the learner name a target teammate before each of several kicks and note where each lands."
+    mentor_check: "Before each of several kicks the learner names a target teammate; mark how close to that player the ball comes down."
   - id: goalkeeping-3-hands-3
     facet: hands
-    text: "Can take a back-pass with the feet while an opponent runs in, keep the ball out of the opponent's reach and pass it to a free teammate or clear it, without picking it up."
-    mentor_check: "Watch a back-pass drill with an active attacker and then a game; note whether the ball is kept and moved on."
+    text: "Can take a back-pass with the feet while an opponent runs in, keep the ball out of the opponent's reach and pass it to a free teammate or clear it, within the back-pass rule of the current Laws."
+    mentor_check: "Set up a back-pass drill with an active attacker, then see a game; record whether the ball is kept and moved on."
   - id: goalkeeping-3-heart-1
     facet: heart
     text: "Can look up and wait until a teammate is ready before releasing the ball, and keep trying a planned throw or kick after one goes wrong."
-    mentor_check: "Over one match, tally releases made after a look up against hurried ones, and see what the learner chooses after a poor kick."
+    mentor_check: "Across one match, count releases made after a look up and hurried ones, and see what follows a poor kick."
 prerequisites:
   - ladder: goalkeeping
     rung: positioning-and-angles
@@ -37,6 +37,10 @@ safety:
     why: "Practices and games are run by the program's coaches, with a parent or guardian nearby. The goalkeeper wears goalkeeper gloves that fit, shin guards covered by socks and the other gear the league's current rules require, in the shirt color those rules call for (the learner and a parent check the league's rules and the current Laws of the Game), with soccer shoes or flat athletic shoes and no jewelry. Extra padding is worn where the coach or program advises. Gear is refitted as the learner grows. This ladder has no heading: high balls are caught or punched clear with the hands."
 credentials: []
 ways_to_learn:
+  - kind: video
+    title: "Video practice sessions with transcripts, including a goalkeeping session on playing with the ball in possession (U.S. Soccer)"
+    url: https://www.ussoccer.com/us-way/player-development/environment/sessions
+    sponsor: false
   - kind: article
     title: "Goalkeeping topics to coach at each stage of development (U.S. Soccer, PDF)"
     url: https://documents.ussoccer.com/documents/file-496cdfb190d8bacf8b9d4692791047d52568edb5-pdf/goalkeeping-topics-for-ages-and-stages.pdf
@@ -65,14 +69,14 @@ In a 9v9 game the learner catches a corner, sees a midfielder free on the wing a
 Several games a parent or coach has watched, or the club's player evaluation (parent-attested or mentor-attested).
 
 ## Not yet
-Kicks every ball as far as possible; throws to a marked teammate; picks up a back-pass; panics when a forward chases a back-pass.
+Kicks every ball as far as possible; throws to a marked teammate; handles a back-pass against the current rules; panics when a forward chases a back-pass.
 
 ## How a mentor checks it
-- `goalkeeping-3-head-1`: After a game, pick two of the learner's restarts and ask why each was played that way.
-- `goalkeeping-3-hands-1`: Watch a throwing drill to moving teammates at different distances and count the throws they control.
-- `goalkeeping-3-hands-2`: Have the learner name a target teammate before each of several kicks and note where each lands.
-- `goalkeeping-3-hands-3`: Watch a back-pass drill with an active attacker and then a game; note whether the ball is kept and moved on.
-- `goalkeeping-3-heart-1`: Over one match, tally releases made after a look up against hurried ones, and see what the learner chooses after a poor kick.
+- `goalkeeping-3-head-1`: Choose two restarts from a game the mentor saw; the learner explains what made each choice right.
+- `goalkeeping-3-hands-1`: In a throwing drill to moving teammates near and far, count the throws they control.
+- `goalkeeping-3-hands-2`: Before each of several kicks the learner names a target teammate; mark how close to that player the ball comes down.
+- `goalkeeping-3-hands-3`: Set up a back-pass drill with an active attacker, then see a game; record whether the ball is kept and moved on.
+- `goalkeeping-3-heart-1`: Across one match, count releases made after a look up and hurried ones, and see what follows a poor kick.
 
 ## Safety
 - `goalkeeping-3-hands-3`: The goalkeeper's handling and back-pass rules are in the current Laws of the Game and the league's own rules (NFHS rules for high school soccer); the learner and a parent look them up there, and First Rungs does not restate them.
