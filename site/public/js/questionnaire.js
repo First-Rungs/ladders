@@ -220,7 +220,7 @@ function renderSaved() {
   const list = Object.entries(state.children).filter(([, c]) => c.age || Object.keys(c.answers).length);
   if (!list.length) { saved.hidden = true; saved.innerHTML = ''; return; }
   saved.hidden = false;
-  saved.innerHTML = `<h2 class="h-sm">Saved on this device</h2><ul>${list.map(([n, c]) => `<li><b>Child ${esc(n)}</b>${c.age ? `, age ${esc(ageLabel(c.age))}` : ''}: ${c.done ? `<button type="button" class="linkbtn" data-open="${esc(n)}">see the top ten</button>` : 'in progress'} · <button type="button" class="linkbtn" data-forget="${esc(n)}">forget this child</button></li>`).join('')}</ul><p class="hint">Only in this browser. Nothing here is sent to First Rungs.</p>`;
+  saved.innerHTML = `<h2>Saved on this device</h2><ul>${list.map(([n, c]) => `<li><b>Child ${esc(n)}</b>${c.age ? `, age ${esc(ageLabel(c.age))}` : ''}: ${c.done ? `<button type="button" class="linkbtn" data-open="${esc(n)}">see the top ten</button>` : 'in progress'} · <button type="button" class="linkbtn" data-forget="${esc(n)}">forget this child</button></li>`).join('')}</ul><p class="hint">Only in this browser. Nothing here is sent to First Rungs.</p>`;
 }
 saved.addEventListener('click', async (e) => {
   const b = e.target.closest('button'); if (!b) return;
