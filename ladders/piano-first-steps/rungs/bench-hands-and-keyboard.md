@@ -39,7 +39,7 @@ credentials: []
 ways_to_learn:
   - kind: article
     title: "Baylor Piano Basics: posture and set-up (Michael Clark, Baylor University open books; free to read)"
-    url: https://openbooks.library.baylor.edu/pianobasics/?p=709
+    url: https://openbooks.library.baylor.edu/pianobasics/chapter/fundamentals-of-piano-technique/
     sponsor: false
   - kind: video
     title: "Hoffman Academy video piano lessons for beginners (many free lessons; paid membership for more)"

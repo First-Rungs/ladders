@@ -46,7 +46,7 @@ No can-do needs a qualified adult beyond the learner's own teacher; no Safety Ga
 Kinds per rung: rung 1 article, video, program; rung 2 tool, website, book; rung 3 tool, tool, course, program; rung 4 tool, book, video, video; rung 5 program, website, program, video. All sponsor: false. Faber piano method books and The Musician's Way labelled paid; Hoffman Academy noted as many free lessons and a paid membership; TonalEnergy paid; medici.tv subscription; the Coursera course free to enroll with a paid certificate; Baylor Piano Basics free to read (all rights reserved).
 
 ## Sources opened (3 fetches and searches)
-- Baylor Piano Basics, posture and set-up (Michael Clark; https://openbooks.library.baylor.edu/pianobasics/?p=709): elbows about level with the key surface, sitting tall with relaxed shoulders, distance found by reaching the fallboard. Rung 1.
+- Baylor Piano Basics, posture and set-up (Michael Clark; https://openbooks.library.baylor.edu/pianobasics/chapter/fundamentals-of-piano-technique/): elbows about level with the key surface, sitting tall with relaxed shoulders, distance found by reaching the fallboard. Rung 1.
 - Music Teachers National Association, Parent and Student Resources (https://www.mtna.org/Parent_and_Student_Resources.html): choosing a teacher, find a teacher, state and division competitions, eFestival. Rungs 2 and 5.
 - Reused, not re-opened: the Piano ladder's sources (RCM examinations and Guide to Examinations, ABRSM performance grades specification, Trinity grade exams, Hoffman Academy, the Faber piano method books, National Federation of Music Clubs), Suzuki Association home, musictheory.net, IMSLP, Edinburgh Coursera course, TonalEnergy, The Musician's Way, medici.tv, The Juilliard School on YouTube.
 
