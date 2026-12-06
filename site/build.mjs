@@ -16,6 +16,7 @@ import { writeLadderIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
 import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, domainMaintainers, nameKey, reviewsFor, FOUNDERS, LEAD_MAINTAINER } from '../tools/contributors.mjs';
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
+import { rankConnectors, reviewerRecords } from '../tools/connectors.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
@@ -281,6 +282,8 @@ const rankedMaint = ranked.filter(isMaint);
 const revKeys = new Set(expertReviewerNames(ladders).map(nameKey));
 const rankedRev = ranked.filter((p) => !isMaint(p) && revKeys.has(nameKey(p.name)));
 const maintainers = domainMaintainers(ladders);
+// Connectors (ruled 6 Dec 2026): ranked by experts referred whose reviews were accepted; consented names only.
+const connectors = rankConnectors(reviewerRecords(people, ladders), { consented: people.map((p) => p.name) });
 // community/adopters.yaml: organizations that use or back First Rungs and agreed to be listed (consent: true).
 const ADOPTER_ROLES = ['adopter', 'backer', 'adopter and backer'];
 const adopters = (YAML.parse(fs.readFileSync(path.join(root, 'community', 'adopters.yaml'), 'utf8'))?.adopters || [])
@@ -575,6 +578,15 @@ const reviewerItem = (p, { reviewed, lines, attrs = '' } = {}) => {
   return `<li class="rv"${attrs}>${avatarOf(p).replace(/ alt="[^"]*"/, ' alt=""')}<span><b>${esc(p.name)}</b>${top ? `<span class="rvstar" title="Most active 10%">${ui('star', 16)}<span class="vh">Most active 10%</span></span>` : ''}${meta ? `<span class="rvmeta">${meta}</span>` : ''}${p.linkedin ? ` <a href="${esc(p.linkedin)}" rel="noopener">LinkedIn${vh(` profile of ${esc(p.name)}`)}</a>` : ''}</span></li>`;
 };
 const joinReviewer = `<li class="rv join"><span class="avatar" aria-hidden="true">+</span><span><b><a href="/contribute/nominate/">Become an expert reviewer</a></b><span class="rvmeta">Know a field well? Review a ladder rung by rung and be credited by name.</span></span></li>`;
+// Connectors: one row per connector, most experts referred first (tools/connectors.mjs).
+const expertsLine = (c) => `${n(c.count)} ${c.count === 1 ? 'expert' : 'experts'} referred whose ${c.count === 1 ? 'review was' : 'reviews were'} accepted`;
+const connectorItem = (c) => { const p = personOf(c.name) || { name: c.name }; return `<li class="rv">${avatarOf(p).replace(/ alt="[^"]*"/, ' alt=""')}<span><b>${esc(c.name)}</b><span class="rvmeta"><span>${expertsLine(c)}</span>${c.experts.length ? ` · <span>Referred ${esc(c.experts.join(', '))}</span>` : ''}</span></span></li>`; };
+const CONNECTOR_WHAT = 'A connector introduces an expert in their network to review the ladder for that expert\'s field. When the expert\'s review is accepted, the connector is credited by name.';
+const connectorsBand = () => `<section class="hsec" aria-labelledby="connectors-h"><h2 id="connectors-h">Connectors</h2>
+<p class="sub">${CONNECTOR_WHAT}</p>
+${connectors.length ? `<ol class="rvlist">${connectors.slice(0, 5).map(connectorItem).join('')}</ol>` : ''}
+<p class="actions"><a class="btn primary" href="/contribute/connectors/#how">Become a connector for First Rungs</a></p>
+<p><a href="/contribute/connectors/">See all connectors</a></p></section>`;
 const peopleStrip = () => `<h3 class="subhead">Ladder Maintainers</h3>
 <div class="pstrip" role="region" aria-label="Ladder Maintainers" tabindex="0"><ul>${rankedMaint.map((p) => personCard(p)).join('')}</ul></div>
 <h3 class="subhead">Expert reviewers</h3>
@@ -647,6 +659,7 @@ ${familyTiles('/ladders/', shownFamilies)}
 ${trustBand()}
 
 ${madeBand()}
+${connectorsBand()}
 
 ${adoptersBand()}
 <script>${SEARCH_JS}</script>` }));
@@ -1236,6 +1249,7 @@ ${videoBlock('reviewer', 'Review a ladder: a short orientation')}
 <h2 id="spread">Get the word out</h2>
 <ul class="waysto">
 <li id="host">${ui('kind-audio', 28)}<span><a href="${FOUNDER_LINKEDIN}" rel="noopener"><b>Host or write about First Rungs</b></a> Run a podcast, a YouTube channel or a publication? Host Jordan Clive, the founder, or write about First Rungs. The link opens his LinkedIn profile.</span></li>
+<li id="connect">${ui('nominate', 28)}<span><a href="/contribute/connectors/"><b>Become a connector</b></a> Introduce an expert you know to their field's ladder. You are credited when their review is accepted.</span></li>
 <li id="share">${ui('external-link', 28)}<span><b class="wtitle">Share First Rungs</b> Tell the parents, mentors and experts you know.<span class="sharerow"><button type="button" class="btn secondary" data-share-copy>Copy the link</button><a class="btn secondary" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(SITE_URL)}" rel="noopener">Share on LinkedIn</a><a class="btn secondary" href="mailto:?subject=${encodeURIComponent('First Rungs')}&amp;body=${encodeURIComponent(`${SHARE_TEXT} ${SITE_URL}`)}">Email it</a><button type="button" class="btn secondary" data-share-native hidden>More ways to share</button></span><span class="hint" role="status" data-share-status></span></span></li>
 </ul>
 <h2 id="maintain">${ui('nominate', 24)}Become a Ladder Maintainer</h2><p>Already reviewed a ladder, and practice the field at master's level? Ladder Maintainers look after the ladders of one field and keep them accurate and safe. <a href="/contribute/maintain/">How reviewers become Ladder Maintainers</a>.</p>
@@ -1243,6 +1257,21 @@ ${creditSection()}
 <h2>How it works</h2><p>Every contribution goes to the First Rungs team, and to the Ladder Maintainers of that ladder once it has them, who review it in the open. Read the <a href="/contribute/guide/">contributing guide</a>, <a href="/governance/">how First Rungs is run</a> and the <a href="/conduct/">code of conduct</a>.</p>
 <script>${PICK_JS}${SHARE_JS}</script>` }));
 
+write('contribute/connectors', page({ title: 'Connectors', desc: 'Connectors introduce experts in their network to review the ladder for their field, and are credited when the review is accepted.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
+<h1>Connectors</h1><p class="lede">${CONNECTOR_WHAT}</p>
+<p>Every ladder needs experts in its field to review it before the Draft label comes off. Many of those experts are reached through someone who knows them. Connectors are listed from most to least experts referred whose reviews were accepted. Only people who agreed to be listed appear here.</p>
+<h2 id="list">Connectors</h2>
+${connectors.length ? `<ol class="rvlist">${connectors.map(connectorItem).join('')}</ol>` : '<p>None listed yet.</p>'}
+<h2 id="how">How to become a connector</h2>
+<ol>
+<li><b>Choose an expert you know.</b> Someone who works, or has worked, near the top of a field. Browse <a href="/ladders/">the ladders</a> to find their field.</li>
+<li><b>Share the field's ladder.</b> Send them the ladder's link with a short note that you referred them. For example: "I thought of you as a reviewer for the Hiking ladder on First Rungs: ${SITE_URL}/ladders/hiking/. If you review it, you can give my name under 'Who referred you?'." Each ladder page says about how long its review takes. No account is needed.</li>
+<li><b>They name you on the review form.</b> The review form has an optional field, "Who referred you?". Your name there is kept privately with their contact details.</li>
+<li><b>You are credited when the review is accepted.</b> Once a Ladder Maintainer accepts the review, the referral counts toward your place in this list. Your name, and "Referred by" beside the expert's credit, are shown only if both of you agree to be named.</li>
+</ol>
+<p>The decision to review is the expert's own. A referral counts once for each expert, however many ladders they review.</p>
+<p class="actions"><a class="btn primary" href="/ladders/">Find a field's ladder to share</a> <a class="btn secondary" href="/contribute/nominate/">Nominate an expert instead</a></p>
+<p class="hint">Prefer not to reach out yourself? <a href="/contribute/nominate/">Nominate an expert</a>, and a Ladder Maintainer makes the invitation. Read <a href="/contribute/#credit">how credit works</a>.</p>` }));
 write('contribute/maintain', page({ title: 'Become a Ladder Maintainer', desc: 'How an expert reviewer becomes one of a field\'s Ladder Maintainers.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
 <h1>Become a Ladder Maintainer</h1><p class="lede">You have reviewed a ladder. If you practice the field at master's level, you can help look after it.</p>
 ${videoBlock('maintainer', 'Become a Ladder Maintainer: a short orientation')}

@@ -4,7 +4,15 @@
 // (community/contributors.yaml, docs/MAINTAINERS.md) are shown; everyone else is left
 // out of the public list. Apache-2.0.
 
-import { nameKey } from './contributors.mjs';
+import { nameKey, reviewsFor } from './contributors.mjs';
+
+// Reviewer records from the consented people in community/contributors.yaml (loadPeople,
+// which keeps referred_by only when the referrer consented too) and the ladder credits.
+// A review is accepted once a Ladder Maintainer credits it on the ladder: a
+// contributors_and_reviewers entry with can_dos_reviewed (tools/contributors.mjs reviewsFor).
+export function reviewerRecords(people, ladders) {
+  return (people || []).map((p) => ({ name: p.name, referred_by: p.referred_by, accepted: reviewsFor(p, ladders).reviewed > 0 }));
+}
 
 // records: reviewer records, each { name, referred_by, accepted }.
 // Returns one entry per accepted review that names who referred the reviewer.
