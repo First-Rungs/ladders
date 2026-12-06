@@ -6,7 +6,7 @@
 #   name      (required) as the person wants it shown; match the name used in
 #             ladder.yaml credits so they are counted once
 #   headline  (required) role and organization, in their own words; at most 80 characters
-#   summary   (required) a short professional summary they wrote or approved; at most 200 characters
+#   summary   (optional) a short professional summary they wrote or approved; at most 200 characters
 #   linkedin  (optional) their public profile, https://www.linkedin.com/in/<id>/
 #   photo     (optional) a square photo they supplied for the site, saved as
 #             site/public/people/<file>.webp (168 by 168 pixels); without one the
@@ -27,4 +27,9 @@ contributors:
     linkedin: https://www.linkedin.com/in/jordanclive/
     photo: jordan-clive.webp
     github: jordancclive
+    consent: true
+  # Agreed to be credited by name through the review form (issue 418). Name and
+  # role only: no summary, link or photo until she supplies and approves them.
+  - name: Samantha Clive
+    headline: Expert reviewer, Hiking
     consent: true
