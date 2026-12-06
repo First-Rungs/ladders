@@ -478,7 +478,7 @@ fieldset.qi legend{font-weight:var(--font-weight-bold);padding:0 var(--space-1)}
 @media (max-width: token(breakpoint.sm)){
   .hsec{padding-top:var(--home-section-gap-mobile)}.hsec>h2{font-size:var(--font-size-3xl)}.whynow{gap:var(--space-6)}.rungdemo{padding:var(--space-4)}.facets{gap:var(--space-5)}.fquote p{font-size:var(--font-size-lg)}
   .pillars,.paths,.made.checksteps,.whynow{grid-template-columns:1fr}.rd-track{padding:var(--space-3) var(--space-3) 0}.zones small{display:none}.diagram .dg-wide{display:none}.diagram .dg-narrow{display:block}.descriptor{font-size:var(--font-size-xl)}
-  .grid2{grid-template-columns:1fr}body{font-size:var(--page-font-size-mobile)}h1{font-size:var(--font-size-5xl)}h2{font-size:var(--font-size-2xl);margin-top:var(--space-8)}.lede{font-size:var(--font-size-lg)}main{padding:var(--space-7) 0 var(--space-12)}.wrap{padding:0 var(--layout-gutter-mobile)}.mnav nav{padding-left:var(--layout-gutter-mobile);padding-right:var(--layout-gutter-mobile)}.card,.rv-rung,.path,.pcard,.founder{padding:var(--card-padding-mobile)}.tag{font-size:var(--chip-font-size-mobile);padding:var(--space-0-5) var(--space-2)}.cando{padding:var(--space-2-5) var(--space-3)}.cando{padding-right:calc(var(--can-do-id-target) + var(--space-2))}footer{font-size:var(--footer-font-size-mobile)}
+  .grid2{grid-template-columns:1fr}body{font-size:var(--page-font-size-mobile)}h1{font-size:var(--font-size-5xl)}h2{font-size:var(--font-size-2xl);margin-top:var(--space-8)}.lede{font-size:var(--font-size-lg)}main{padding:var(--space-7) 0 var(--space-12)}.wrap{padding:0 var(--layout-gutter-mobile)}.mnav nav{padding-left:var(--layout-gutter-mobile);padding-right:var(--layout-gutter-mobile)}.card,.rv-rung,.path,.founder{padding:var(--card-padding-mobile)}.tag{font-size:var(--chip-font-size-mobile);padding:var(--space-0-5) var(--space-2)}.cando{padding:var(--space-2-5) var(--space-3)}.cando{padding-right:calc(var(--can-do-id-target) + var(--space-2))}footer{font-size:var(--footer-font-size-mobile)}
   .tile.big{width:var(--size-tile-md);height:var(--size-tile-md)}.tile.big svg{width:var(--size-icon-xl);height:var(--size-icon-xl)}
   .lhead.skill .tile.big{width:var(--size-tile-sm);height:var(--size-tile-sm)}.lhead.skill h1{font-size:var(--font-size-4xl)}
   .hero2 h1{font-size:var(--font-size-6xl)}.band>h2{font-size:var(--font-size-3xl)}.sub{font-size:var(--font-size-md)}.facets{grid-template-columns:1fr}.made{grid-template-columns:1fr}.made li{flex-direction:row;align-items:center}.rungdemo{padding:var(--space-4)}.rd-head h3{font-size:var(--font-size-2xl)}
@@ -549,6 +549,9 @@ a>svg.external-link{margin-left:var(--space-0-5);vertical-align:middle;color:cur
 .fjtag{display:inline-flex;align-items:center;gap:var(--space-1);margin-left:var(--space-1-5);vertical-align:middle;font-size:var(--font-size-2xs);font-weight:var(--font-weight-bold);color:var(--accent);white-space:nowrap}
 .firstjob{display:flex;gap:var(--space-2);align-items:flex-start;margin:var(--space-2) 0 var(--space-3);color:var(--text)}
 .firstjob .ui{flex:none;margin-top:var(--space-0-5)}
+
+/* People cards are defined after the phone block above, so their phone padding comes here. */
+@media (max-width: token(breakpoint.sm)){.pcard{padding:var(--card-padding-mobile)}}
 
 /* Tap targets: every control and standalone link answers to at least --size-touch (44px) in both directions.
    Where the visible control is smaller, an invisible ::before hit area centered on it makes up the difference,
