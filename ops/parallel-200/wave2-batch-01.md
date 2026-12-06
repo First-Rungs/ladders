@@ -16,10 +16,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 4. [x] `basketball` Basketball (field, authored; Athletics; parent of: basketball-shooting, ball-handling, sports-officiating) · PR #512 · review: PASS WITH FIXES
 5. [x] `basketball-shooting` Basketball Shooting (skill, authored; Athletics; counts toward: basketball (this batch)) · PR #536 · review: PASS WITH FIXES
 6. [x] `ball-handling` Dribbling and Ball Handling (skill, authored; Athletics; counts toward: basketball (this batch)) · PR #637 · review: PASS WITH FIXES
-7. [ ] `baseball-and-softball` Baseball and Softball (field, authored; Athletics; parent of: hitting, pitching, fielding, throwing-and-catching; **likely Safety Gate:** pitch counts and rest (Pitch Smart), batting helmets)
-8. [x] `hitting` Hitting (skill, authored; Athletics; counts toward: baseball-and-softball (this batch); **likely Safety Gate:** batting helmet, swing zones) · PR #737 · review: PASS WITH FIXES
 7. [x] `baseball-and-softball` Baseball and Softball (field, authored; Athletics; parent of: hitting, pitching, fielding, throwing-and-catching; **likely Safety Gate:** pitch counts and rest (Pitch Smart), batting helmets) · PR #701 · review: PASS WITH FIXES
-8. [ ] `hitting` Hitting (skill, authored; Athletics; counts toward: baseball-and-softball (this batch); **likely Safety Gate:** batting helmet, swing zones)
+8. [x] `hitting` Hitting (skill, authored; Athletics; counts toward: baseball-and-softball (this batch); **likely Safety Gate:** batting helmet, swing zones) · PR #737 · review: PASS WITH FIXES
 9. [ ] `pitching` Pitching (skill, authored; Athletics; counts toward: baseball-and-softball (this batch); **likely Safety Gate:** pitch counts and rest days)
 10. [ ] `fielding` Fielding and Catching (skill, authored; Athletics; counts toward: baseball-and-softball (this batch))
 11. [x] `american-football` Football (flag and tackle) (field, authored; Athletics; parent of: flag-football, throwing-and-catching; **likely Safety Gate:** tackle contact, concussion protocol, heat) · PR #740 · review: PASS WITH FIXES
