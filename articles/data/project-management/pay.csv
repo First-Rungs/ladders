@@ -1,6 +1,6 @@
-label,value,highlight,low10,high10,soc,source
-Computer and information systems managers,175140,1,107550,297510,11-3021,BLS OOH Computer and Information Systems Managers (Pay; May 2025)
-Construction managers,114990,1,69690,189440,11-9021,BLS OOH Construction Managers (Pay; May 2025)
-Project management specialists,102320,1,61580,167970,13-1082,BLS OOH Project Management Specialists (Pay; May 2025)
-Management analysts,101860,1,60640,171640,13-1111,BLS OOH Management Analysts (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS OOH Business and Financial home (May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Computer and information systems managers,175140,1,107550,297510,11-3021,11-3021.00,BLS OOH Computer and Information Systems Managers (Pay; May 2025)
+Construction managers,114990,1,69690,189440,11-9021,11-9021.00,BLS OOH Construction Managers (Pay; May 2025)
+Project management specialists,102320,1,61580,167970,13-1082,13-1082.00,BLS OOH Project Management Specialists (Pay; May 2025)
+Management analysts,101860,1,60640,171640,13-1111,13-1111.00,BLS OOH Management Analysts (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS OOH Business and Financial home (May 2025)

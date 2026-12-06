@@ -1,7 +1,7 @@
-label,value,highlight,low10,high10,soc,source
-Financial managers,166570,1,94310,323270,11-3031,BLS OOH Financial Managers (Pay; May 2025)
-Financial risk specialists,117330,1,64820,196110,13-2054,BLS OOH Financial Analysts (Pay; May 2025)
-Personal financial advisors,105070,1,50190,357020,13-2052,BLS OOH Personal Financial Advisors (Pay; May 2025)
-Financial and investment analysts,102740,1,63720,180860,13-2051,BLS OOH Financial Analysts (Pay; May 2025)
-"Securities, commodities and financial services sales agents",78660,1,48040,212880,41-3031,"BLS OOH Securities, Commodities, and Financial Services Sales Agents (Pay; May 2025)"
-All jobs in the US,50980,0,,,,BLS OOH Business and Financial home (May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Financial managers,166570,1,94310,323270,11-3031,11-3031.00,BLS OOH Financial Managers (Pay; May 2025)
+Financial risk specialists,117330,1,64820,196110,13-2054,13-2054.00,BLS OOH Financial Analysts (Pay; May 2025)
+Personal financial advisors,105070,1,50190,357020,13-2052,13-2052.00,BLS OOH Personal Financial Advisors (Pay; May 2025)
+Financial and investment analysts,102740,1,63720,180860,13-2051,13-2051.00,BLS OOH Financial Analysts (Pay; May 2025)
+"Securities, commodities and financial services sales agents",78660,1,48040,212880,41-3031,41-3031.00,"BLS OOH Securities, Commodities, and Financial Services Sales Agents (Pay; May 2025)"
+All jobs in the US,50980,0,,,,,BLS OOH Business and Financial home (May 2025)

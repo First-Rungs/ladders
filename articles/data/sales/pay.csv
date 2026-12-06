@@ -1,8 +1,8 @@
-label,value,highlight,low10,high10,soc,source
-Sales managers,148270,1,73170,290540,11-2022,BLS OOH Sales Managers (Pay; May 2025)
-Sales engineers,124900,1,73870,195270,41-9031,BLS OOH Sales Engineers (Pay; May 2025)
-"Sales reps, technical and scientific products",104920,1,52600,200440,41-4011,BLS OOH Wholesale and Manufacturing Sales Representatives (Pay; May 2025)
-"Sales reps, other wholesale and manufacturing",72080,1,39090,137550,41-4012,BLS OOH Wholesale and Manufacturing Sales Representatives (Pay; May 2025)
-Insurance sales agents,62280,1,37330,138140,41-3021,BLS OOH Insurance Sales Agents (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS OOH Sales home (May 2025)
-Retail sales workers,35560,1,,,41-2031,BLS OOH Retail Sales Workers (Pay; May 2025; all retail sales workers; SOC shown is retail salespersons)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Sales managers,148270,1,73170,290540,11-2022,11-2022.00,BLS OOH Sales Managers (Pay; May 2025)
+Sales engineers,124900,1,73870,195270,41-9031,41-9031.00,BLS OOH Sales Engineers (Pay; May 2025)
+"Sales reps, technical and scientific products",104920,1,52600,200440,41-4011,41-4011.00,BLS OOH Wholesale and Manufacturing Sales Representatives (Pay; May 2025)
+"Sales reps, other wholesale and manufacturing",72080,1,39090,137550,41-4012,41-4012.00,BLS OOH Wholesale and Manufacturing Sales Representatives (Pay; May 2025)
+Insurance sales agents,62280,1,37330,138140,41-3021,41-3021.00,BLS OOH Insurance Sales Agents (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS OOH Sales home (May 2025)
+Retail sales workers,35560,1,,,41-2031,41-2031.00,BLS OOH Retail Sales Workers (Pay; May 2025; all retail sales workers; SOC shown is retail salespersons)
