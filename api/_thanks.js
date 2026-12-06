@@ -32,6 +32,7 @@ export const WHAT = {
   credential: 'mapping a credential to a ladder',
   adopt: 'telling us how your organization uses or supports First Rungs',
   app: 'submitting your app for review',
+  youtube: 'offering to be featured on the First Rungs YouTube channel',
 };
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
