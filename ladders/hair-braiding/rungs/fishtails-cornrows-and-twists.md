@@ -18,7 +18,7 @@ can_dos:
   mentor_check: Watch some of each, then look at the finished sections from above and check that they match in size and that the hairline is not pulled.
 - id: hair-braiding-3-heart-1
   facet: heart
-  text: Can name the people and places a style comes from when sharing it, such as cornrows, worn in Africa long before they were carried across the Atlantic and kept in the Caribbean and the Americas, or Fulani braids, from the Fula people of the Sahel in West Africa, and say who taught them.
+  text: Can name the people and places a style comes from when sharing it, such as Fulani braids, from the Fula people of the Sahel in West Africa, naming the source they learned it from, and say who taught them.
   mentor_check: Ask where two styles they braid come from, how they found out, and who taught them.
 prerequisites:
 - ladder: hair-braiding
@@ -51,7 +51,7 @@ ways_to_learn:
 The learner knows how a hair strand is built and why curly and coily hair needs moisture, and reads braiding product labels. They braid a fishtail and section a practice head evenly for cornrows and two-strand twists, and they credit the peoples and places these styles come from.
 
 ## What it looks like
-The learner mists a coily practice head with water and a leave-in they have read the label of, parts four straight lines from front to back with a rattail comb, and cornrows each row, checking that every row is the same width. On the other half they part even squares and twist each one. Showing a friend, they say that cornrows have a long history in Africa, were kept alive by people of African descent in the Caribbean and the Americas, and that their aunt taught them.
+The learner mists a coily practice head with water and a leave-in they have read the label of, parts four straight lines from front to back with a rattail comb, and cornrows each row, checking that every row is the same width. On the other half they part even squares and twist each one. Showing a friend, they say where cornrows come from, name the book or museum page where they read it, and say that their aunt taught them.
 
 ## Evidence
 Photos of a fishtail braid and of the cornrowed and twisted practice head from above, the learner's notes on two product labels, and a short spoken or written note on where two styles come from with their sources (mentor-attested or parent-attested).

@@ -10,8 +10,8 @@ can_dos:
   mentor_check: Lay out the tools and ask what each is for, then show pictures of four kinds of hair and ask the learner to describe each one and what it needs.
 - id: hair-braiding-1-hands-1
   facet: hands
-  text: Can detangle their own hair gently with a wide-tooth comb or their fingers, starting at the ends and working up, and gather a practice head's hair into a ponytail held by one covered hair tie.
-  mentor_check: Watch them detangle their own hair once, starting at the ends, then hand them a practice head and a tie and watch the ponytail.
+  text: Can detangle their own hair gently with a wide-tooth comb or their fingers, starting at the ends and working up, and brush a practice head's hair and gather it into a ponytail held by one covered hair tie.
+  mentor_check: Watch them detangle their own hair once, starting at the ends, then hand them a practice head, a brush and a tie and watch them brush it and make the ponytail.
 - id: hair-braiding-1-hands-2
   facet: hands
   text: Can make a three-strand braid from start to tie on a practice head's ponytail, and put their own hair into a simple style, such as a ponytail, a puff or a single braid, without help.
@@ -63,7 +63,7 @@ Pulls a comb from the roots through a tangle; braids so tight the practice hair 
 
 ## How a mentor checks it
 - `hair-braiding-1-head-1`: Lay out the tools and ask what each is for, then show pictures of four kinds of hair and ask the learner to describe each one and what it needs.
-- `hair-braiding-1-hands-1`: Watch them detangle their own hair once, starting at the ends, then hand them a practice head and a tie and watch the ponytail.
+- `hair-braiding-1-hands-1`: Watch them detangle their own hair once, starting at the ends, then hand them a practice head, a brush and a tie and watch them brush it and make the ponytail.
 - `hair-braiding-1-hands-2`: Watch the practice-head braid from start to tie, and ask them to do their own hair in a style of their choosing.
 - `hair-braiding-1-heart-1`: Watch them wash their hands and rinse a comb after a session, and ask whose comb they would use at a sleepover and why.
 - `hair-braiding-1-heart-2`: Ask what they would say before touching a friend's braids and what they would do if the friend said no.
