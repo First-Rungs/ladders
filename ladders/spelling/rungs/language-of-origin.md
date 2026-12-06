@@ -14,7 +14,7 @@ can_dos:
   mentor_check: Give five unfamiliar words with their origins.
 - id: spelling-5-hands-2
   facet: hands
-  text: Can study harder lists from an unabridged dictionary and compete in a regional or district bee, or the equivalent level.
+  text: Can study harder lists from an unabridged dictionary and compete in a district, county or regional bee, or the equivalent level.
   mentor_check: Ask about their study and their result.
 - id: spelling-5-heart-1
   facet: heart
@@ -46,7 +46,7 @@ ways_to_learn:
   url: https://www.ankiweb.net/
   sponsor: false
 - kind: book
-  title: Words of the Champions study list (Scripps National Spelling Bee)
+  title: Words of the Champions, older printable edition (Scripps National Spelling Bee)
   url: https://spellingbee.com/sites/default/files/inline-files/Words_of_the_Champions_Printable_FINAL.pdf
   sponsor: false
 ---

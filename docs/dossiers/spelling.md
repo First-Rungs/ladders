@@ -18,3 +18,9 @@
 - Searches confirmed the Reading Rockets articles and Reading 101 module, the Scripps site, Spelling Bee 101 and the Words of the Champions list. Merriam-Webster and Etymonline are reused from other ladders.
 
 Web use: two searches while drafting.
+
+## Checked at review
+- Spelling Bee 101 (Scripps): a speller may ask for the definition, pronunciations, part of speech, language of origin and a sentence; a speller may start over but may not change the letters or their order from the first attempt; saying the word before and after is encouraged, not required. The School Spelling Bee Study List serves classroom and school bees; Words of the Champions (4,000 words, One Bee, Two Bee and Three Bee) serves regional qualifier (county or district) and regional bees. Rung 4 and rung 5 now match this.
+- spellingbee.com: classroom, school, regional qualifier, regional and national levels; current study lists are given free through Scripps' own channels.
+- Words of the Champions printable PDF: loads, but is an older edition; its words come from Merriam-Webster Unabridged. Labelled as an older edition.
+- Reading Rockets: invented spelling article (Elaine Lutz; developmental stages from sound to pattern to correct), How Spelling Supports Reading (Louisa Moats; patterns, meaning and word origins) and the Reading 101 spelling module: all load and support rungs 1 to 3.

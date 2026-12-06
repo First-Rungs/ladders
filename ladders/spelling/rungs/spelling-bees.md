@@ -6,11 +6,11 @@ title: Spelling Bees
 can_dos:
 - id: spelling-4-head-1
   facet: head
-  text: Can explain how a spelling bee works, including asking for the definition, part of speech, language of origin and a sentence, and the rules on restarting a word.
+  text: Can explain how a spelling bee works, including asking for the definition, part of speech, language of origin and a sentence, and the rule that a speller who starts over may not change the letters already said.
   mentor_check: Ask them to explain the rules.
 - id: spelling-4-hands-1
   facet: hands
-  text: Can study an official school-level word list with a plan, and spell most of it correctly in practice.
+  text: Can study a school-level bee list, such as the Scripps School Spelling Bee Study List, with a plan, and spell most of it correctly in practice.
   mentor_check: Test twenty words chosen at random.
 - id: spelling-4-hands-2
   facet: hands
@@ -38,7 +38,7 @@ ways_to_learn:
   url: https://www.spellingbee.com/sites/default/files/inline-files/Spelling%20Bee%20101.pdf
   sponsor: false
 - kind: book
-  title: Words of the Champions study list (Scripps National Spelling Bee)
+  title: Words of the Champions, older printable edition (Scripps National Spelling Bee)
   url: https://spellingbee.com/sites/default/files/inline-files/Words_of_the_Champions_Printable_FINAL.pdf
   sponsor: false
 - kind: tool
@@ -61,4 +61,4 @@ A list practice record and a classroom or school bee (mentor-attested).
 
 ## Not yet
 
-Spells without asking for help with hard words; leaves the stage upset.
+Spells a hard word without asking for its definition or origin; changes letters after starting over; leaves the stage upset.
