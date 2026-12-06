@@ -6,19 +6,28 @@ import { parseCsv, band, overall, driver, percentiles, CUTS, BANDS } from '../to
 const careers = parseCsv(readFileSync('catalog/careers.csv', 'utf8'));
 const rows = parseCsv(readFileSync('catalog/automation-exposure.csv', 'utf8'));
 
-test('every listed career has an automation exposure row, in the same order', () => {
-  assert.deepEqual(rows.map((r) => r.onet_soc), careers.map((c) => c.onet_soc));
+const occupations = parseCsv(readFileSync('catalog/onet-occupations.csv', 'utf8'));
+
+test('every O*NET occupation and every listed career has exactly one row, sorted by code', () => {
+  const codes = rows.map((r) => r.onet_soc);
+  assert.equal(new Set(codes).size, codes.length, 'no duplicate codes');
+  assert.deepEqual(codes, [...codes].sort());
+  const have = new Set(codes);
+  for (const c of [...occupations, ...careers]) assert.ok(have.has(c.onet_soc), c.onet_soc);
 });
 
 test('bands are valid and overall is the higher part', () => {
   const ok = new Set(['', ...BANDS]);
   for (const r of rows) {
-    for (const k of ['ai_band', 'robot_band', 'overall_band']) assert.ok(ok.has(r[k]), `${r.onet_soc} ${k}`);
-    assert.equal(r.overall_band, overall(r.ai_band, r.robot_band), r.onet_soc);
+    for (const k of ['ai_band', 'robot_band']) assert.ok(ok.has(r[k]), `${r.onet_soc} ${k}`);
+    assert.equal(r.overall_band, overall(r.ai_band, r.robot_band) || 'unrated', r.onet_soc);
+    if (r.overall_band === 'unrated') assert.equal(r.driver, '', r.onet_soc);
     if (r.ai_percentile) assert.equal(r.ai_band, band(Number(r.ai_percentile), CUTS.ai), r.onet_soc);
     if (r.robot_index) assert.equal(r.robot_band, band(Number(r.robot_index), CUTS.robots), r.onet_soc);
   }
-  assert.ok(rows.filter((r) => r.overall_band).length / rows.length > 0.95, 'nearly every career is rated');
+  const listed = new Set(careers.map((c) => c.onet_soc));
+  const listedRows = rows.filter((r) => listed.has(r.onet_soc));
+  assert.ok(listedRows.filter((r) => r.overall_band !== 'unrated').length / listedRows.length > 0.95, 'nearly every listed career is rated');
 });
 
 test('helpers', () => {

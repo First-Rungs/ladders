@@ -2,9 +2,13 @@
 // deleted) per person, overall and per ladder. Used to order contributors on ladder
 // pages and on /contributors/.
 //
-// A commit's lines are credited to its author and to every person named in a
-// "Co-authored-by:" trailer, in full to each. Bots and AI assistants are not people
-// and are skipped. Generated files (package-lock.json, api/_ladders.js) and binary
+// Contributors are the people who submit the forms (reviews, nominations, suggested
+// changes); those are credited in each ladder's contributors_and_reviewers, not here.
+// This file adds the lines a person changed by hand in their own commits. A commit
+// drafted with an AI assistant (any "Co-authored-by:" trailer for one, or a bot
+// author) credits nobody: the account that merges it did not write it. Other commits
+// credit their author and every person named in a "Co-authored-by:" trailer, in full
+// to each. Generated files (package-lock.json, api/_ladders.js) and binary
 // files are not counted. Lines under ladders/<id>/ or in articles/<id>.md also
 // count toward ladder <id>.
 //
@@ -24,7 +28,8 @@ const SKIP_FILES = [/^package-lock\.json$/, /^api\/_ladders\.js$/, /^site\/dist\
 // Bots and AI assistants: GitHub apps, Anthropic's Claude, the project's own automation.
 export const isBot = (name, email) => /\[bot\]/i.test(`${name} ${email}`)
   || /^(noreply@anthropic\.com|noreply@firstrungs\.org)$/i.test(String(email).trim())
-  || /^(first rungs coordinator|github|dependabot)$/i.test(String(name).trim());
+  || /^(first rungs coordinator|github|dependabot|copilot)$/i.test(String(name).trim())
+  || /\+copilot@users\.noreply\.github\.com$/i.test(String(email).trim());
 const nameKey = (s) => String(s ?? '').normalize('NFKC').replace(/\s+/g, ' ').trim().toLowerCase();
 // A GitHub login from a GitHub noreply address: 123+login@users.noreply.github.com.
 export const loginFromEmail = (email) => (String(email).match(/^(?:\d+\+)?([A-Za-z0-9-]+)@users\.noreply\.github\.com$/i) || [])[1]?.toLowerCase() || null;
@@ -65,6 +70,7 @@ export function historyContributions(root = ROOT) {
     if (!files.length) continue;
     const people = [[aName, aEmail]];
     for (const t of String(body).matchAll(/^co-authored-by:\s*(.+?)\s*<([^>]+)>\s*$/gim)) people.push([t[1], t[2]]);
+    if (people.some(([n, e]) => isBot(n, e))) continue; // drafted by AI or automation: nobody's hand-written lines
     const seen = new Set();
     for (const [n, e] of people) { const k = nameKey(n); if (seen.has(k)) continue; seen.add(k); credit(n, e, files); }
   }
@@ -97,9 +103,10 @@ export function contributionsFor(person, people) {
   return { lines: hits.reduce((s, h) => s + h.lines, 0), ladders };
 }
 
-// Top 10% by lines changed, at least one person, only people with lines above zero.
+// Top 10% of the ranked list (can-dos reviewed, then lines changed), at least one
+// person, only people with some contribution.
 export function topTenPercent(ranked) {
-  const active = ranked.filter((r) => r.lines > 0);
+  const active = ranked.filter((r) => r.lines > 0 || r.reviewed > 0);
   return new Set(active.slice(0, Math.max(1, Math.ceil(active.length * 0.1))).map((r) => nameKey(r.name)));
 }
 
