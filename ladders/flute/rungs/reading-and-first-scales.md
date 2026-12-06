@@ -32,7 +32,8 @@ next:
     rung: tone-articulation-and-expression
 safety:
   - can_do: flute-3-hands-2
-    why: "The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again."
+    why: "The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint, if the teacher advises it, for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again."
+    tier: note
 credentials:
   - credential: "Trinity College London Initial (Flute)"
     issuer: "Trinity College London"
@@ -76,7 +77,7 @@ Plays tunes only from memory and stalls at a new page; forgets the B flat after 
 - `flute-3-heart-1`: Ask to see the practice notes for a week and ask the learner what improved and what still needs work.
 
 ## Safety
-- `flute-3-hands-2`: The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again.
+- `flute-3-hands-2`: The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint, if the teacher advises it, for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again.
 
 ## Credentials
 - Trinity College London Initial (Flute) (Trinity College London), about this rung; see Evidence.

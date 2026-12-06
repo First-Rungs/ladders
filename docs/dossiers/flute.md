@@ -53,3 +53,7 @@ Kinds per rung: rung 1 website, program, article; rung 2 tool, video, website; r
 
 ## Held for Jordan
 None. No new Safety Gate; hygiene and hearing follow the approved Recorder, Marching Band and Wind and Brass Instruments notes.
+
+## Independent Review (6 Dec 2026)
+PASS WITH FIXES; see docs/reviews/flute.md. No teaching-body source for the curved head joint was found in review either (a search returned shops, makers and a flute club newsletter; the NFA Young Member Resources page does not mention it), so the note is kept as common practice and now reads as the teacher's call ("if the teacher advises it") in 1-head-2, every hold safety entry and the scope. Rung 1's example no longer holds the head joint by the lip plate or the body "by the barrel" (a flute has no barrel). The Byo textbook is labelled paid. Rung 5 can-dos that followed String Orchestra Playing's wording were reworded; 2-hands-3 and 4-hands-3 made flute-specific; safety entries tiered as notes. counts_toward unchanged: Wind and Brass Instruments 20, Music Performance 20.
+

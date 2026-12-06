@@ -18,7 +18,7 @@ can_dos:
     mentor_check: "Ask for a tune from memory and listen for a steady beat and breaths in sensible places."
   - id: flute-2-hands-3
     facet: hands
-    text: "Can play back on the flute a short rhythm or a three-note pattern right after the teacher plays it."
+    text: "Can play back on the flute, right after hearing it, a short rhythm on one note or a three-note pattern using the first notes of the method book."
     mentor_check: "Play three short patterns one at a time and listen for each one played back in time."
   - id: flute-2-heart-1
     facet: heart
@@ -32,7 +32,8 @@ next:
     rung: reading-and-first-scales
 safety:
   - can_do: flute-2-hands-1
-    why: "The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again."
+    why: "The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint, if the teacher advises it, for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool
@@ -69,7 +70,7 @@ Starts notes by puffing instead of tonguing; lifts the fingers high off the keys
 - `flute-2-heart-1`: Play a short recording and ask what the learner noticed.
 
 ## Safety
-- `flute-2-hands-1`: The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again.
+- `flute-2-hands-1`: The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint, if the teacher advises it, for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again.
 
 ## Credentials
 None for this rung.

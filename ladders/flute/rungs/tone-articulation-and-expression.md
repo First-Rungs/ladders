@@ -18,7 +18,7 @@ can_dos:
     mentor_check: "Ask for the scale and three long notes, then play a slightly flat note and ask the learner to match it and then correct it."
   - id: flute-4-hands-3
     facet: hands
-    text: "Can make up a short musical answer on the flute to a phrase the teacher plays, in the same key and beat."
+    text: "Can answer a short phrase the teacher plays with a phrase of their own on the flute, in the same key and beat, ending on the home note in the low octave."
     mentor_check: "Play two short phrases and listen for an answer that keeps the key and the beat."
   - id: flute-4-heart-1
     facet: heart
@@ -32,9 +32,11 @@ next:
     rung: playing-in-a-band
 safety:
   - can_do: flute-4-hands-1
-    why: "The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again."
+    why: "The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint, if the teacher advises it, for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again."
+    tier: note
   - can_do: flute-4-heart-1
     why: "Recordings of the learner stay with the family or are shared only through a parent-managed account."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool
@@ -50,7 +52,7 @@ ways_to_learn:
     url: https://www.medici.tv/
     sponsor: false
   - kind: book
-    title: "The Woodwinds: Perform, Understand, Teach (James L. Byo, Routledge), a textbook for woodwind teachers"
+    title: "The Woodwinds: Perform, Understand, Teach (James L. Byo, Routledge), a textbook for woodwind teachers; paid, often held by libraries"
     url: https://repository.lsu.edu/facultybooks/137
     sponsor: false
 ---
@@ -75,7 +77,7 @@ Plays every note with the same tonguing whatever the marking; goes sharp every t
 - `flute-4-heart-1`: Listen to a recording together and ask what to fix; ask when the learner trusts the ear over the app, and why.
 
 ## Safety
-- `flute-4-hands-1`: The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again.
+- `flute-4-hands-1`: The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint, if the teacher advises it, for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again.
 - `flute-4-heart-1`: Recordings of the learner stay with the family or are shared only through a parent-managed account.
 
 ## Credentials

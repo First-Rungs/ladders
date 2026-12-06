@@ -10,7 +10,7 @@ can_dos:
     mentor_check: "Point to each part and ask its name, then ask how the sound starts and how the keys change the note."
   - id: flute-1-head-2
     facet: head
-    text: "Can explain why a flute must suit the player's reach, why a learner whose arms cannot yet reach the keys comfortably may start on a flute with a curved head joint, and why many families rent through the school's program or a music shop at first."
+    text: "Can explain why a flute must suit the player's reach, why the teacher may suggest a flute with a curved head joint for a learner whose arms cannot yet reach the keys comfortably, and why many families rent through the school's program or a music shop at first."
     mentor_check: "Ask the learner to show the reach check with the teacher's help and say why the family rents or borrows."
   - id: flute-1-hands-1
     facet: hands
@@ -30,9 +30,11 @@ next:
     rung: first-notes-and-tunes
 safety:
   - can_do: flute-1-hands-1
-    why: "The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again."
+    why: "The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint, if the teacher advises it, for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again."
+    tier: note
   - can_do: flute-1-hands-2
     why: "Each player uses their own flute, cleaning rod and cloth and does not share or swap them. The learner cleans and dries the instrument after playing as the teacher shows, and does not play while they have an active cold sore or a cold or other chest or throat infection. A school or loan instrument is cleaned and its mouthpiece disinfected by an adult before it passes to another player (Louisiana Department of Health guidance on infection control and musical instruments, checked against Cal Poly University Bands' instrument hygiene page, as on Wind and Brass Instruments and Recorder)."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website
@@ -53,7 +55,7 @@ ways_to_learn:
 The learner has a flute that suits their reach, knows its parts, puts it together safely and makes a clear sound, first on the head joint and then on the first notes. This is where a school band class, a Suzuki program or private flute lessons begin.
 
 ## What it looks like
-At home the learner opens the case, holds the head joint by the lip plate end and the body by the barrel, and twists them together without touching the keys. On the head joint alone they find a low note and a high one by changing the air, then put the flute together and play the first three notes from the method book, each with a light tongue. At the end they swab the flute dry, wipe the keys and lay the pieces back in the case.
+At home the learner opens the case, holds the head joint near its open end, clear of the lip plate, and the body by its plain top end above the keys, and twists them together without touching the keys. On the head joint alone they find a low note and a high one by changing the air, then put the flute together and play the first three notes from the method book, each with a light tongue. At the end they swab the flute dry, wipe the keys and lay the pieces back in the case.
 
 ## Evidence
 A teacher or mentor watches the assembly, the hold and the first sounds, and sees the flute cleaned and packed away (mentor-attested). A parent or caregiver can confirm the practice habit and the care of the instrument at home (parent-attested).
@@ -69,7 +71,7 @@ Grips the body by the keys when assembling; tilts the head down to meet the flut
 - `flute-1-heart-1`: Ask a parent or caregiver how often practice happens, and watch the learner clean and pack the flute away.
 
 ## Safety
-- `flute-1-hands-1`: The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again.
+- `flute-1-hands-1`: The flute is held out to the right, which can strain the neck, shoulders and wrists. The learner keeps the head upright and the shoulders down, uses a flute the teacher has checked for reach (a curved head joint, if the teacher advises it, for a learner whose arms cannot yet reach the keys comfortably), takes short breaks, and stops and tells a teacher if the neck, shoulders, arms, wrists or hands hurt. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again.
 - `flute-1-hands-2`: Each player uses their own flute, cleaning rod and cloth and does not share or swap them. The learner cleans and dries the instrument after playing as the teacher shows, and does not play while they have an active cold sore or a cold or other chest or throat infection. A school or loan instrument is cleaned and its mouthpiece disinfected by an adult before it passes to another player (Louisiana Department of Health guidance on infection control and musical instruments, checked against Cal Poly University Bands' instrument hygiene page, as on Wind and Brass Instruments and Recorder).
 
 ## Credentials
