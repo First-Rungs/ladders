@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [~] `comics-and-cartooning` Comics and Cartooning (field, authored; Arts; parent of: comic-making, manga-drawing, character-design) — PR #403
+1. [x] `comics-and-cartooning` Comics and Cartooning (field, authored; Arts; parent of: comic-making, manga-drawing, character-design) — [PR #403](https://github.com/First-Rungs/ladders/pull/403), review: PASS WITH FIXES
 2. [ ] `comic-making` Comic Making (skill, authored; Arts; counts toward: comics-and-cartooning (this batch))
 3. [ ] `manga-drawing` Manga Drawing (skill, authored; Arts; counts toward: comics-and-cartooning (this batch), drawing-and-painting)
 4. [ ] `character-design` Character Design (skill, authored; Arts; counts toward: comics-and-cartooning (this batch))
