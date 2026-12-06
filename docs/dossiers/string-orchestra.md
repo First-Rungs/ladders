@@ -38,7 +38,7 @@ Concerts named are school or youth orchestra concerts, run by adults; no audienc
 Kinds per rung: rung 1 video, program, article; rung 2 tool, program, website; rung 3 tool, course, tool, article; rung 4 video, video, website, article; rung 5 program, program, video, article. All sponsor: false. Coursera course labelled free to enroll with a paid certificate.
 
 ## Sources opened (6 web fetches, plus searches)
-- ASTA, Learn Strings (https://www.astastrings.org/site/learn-strings): student resources, a directory of string camps, ASTACAP, student chapters. Used under rungs 2 and 4.
+- ASTA (https://www.astastrings.org/; its former Learn Strings page returned 404 on 6 Dec 2026): student resources, a directory of string camps, ASTACAP, student chapters. Used under rungs 2 and 4.
 - ASTA, ASTACAP (https://www.astastrings.org/site/astacap): non-competitive certificate exams for bowed strings and harp, Foundation to Level 10, scales, arpeggios, etudes and repertoire; no ensemble component named. Listed on rung 5; not mapped.
 - Carnegie Hall, Link Up (https://carnegiehall.org/Education/Programs/Link-Up): orchestra program for elementary classrooms, free Link Up Digital play-along materials. Instruments not named on the page, so the listing says only "play-along materials". Rung 2.
 - Philharmonia Orchestra, The Orchestral String Section: An Introduction (https://philharmonia.co.uk/the-orchestral-string-section-an-introduction): film on how the string section combines and whom the players follow. Rungs 1, 4, 5.
