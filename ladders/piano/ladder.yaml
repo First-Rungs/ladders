@@ -18,6 +18,34 @@ why_it_matters: >
   back any score note for note, so the pianists who matter most are the ones
   who shape a live performance, accompany and listen to other people, and
   teach.
+who_masters:
+  summary: >
+    People who master the piano tend to dig into the music they play, work at
+    the small details of tone, pedal and phrasing, and take hard passages slowly
+    until both hands are secure. Much of the work is long solo practice and
+    performance, with accompanying, chamber music and teaching as its shared
+    side, and it rewards achievement and service to students and fellow
+    musicians. These habits are built on the rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 40 the learner studies theory alongside the playing, and at rung 100 commands the piano literature well enough to teach it.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 50 the learner makes choices of tone, pedal and phrasing to shape works from different style periods, and at rung 80 brings those choices to a full recital from a broad repertoire.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 20 the learner reads both hands from the staff and sight-reads simple pieces, and at rung 50 controls tone, pedal and phrasing.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 30 the learner works until the two hands can do different things, and at rung 40 meets all major and minor scales, each built by returning to it many times.
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: At rung 60 the learner plays a memorized program at a degree audition standard, and at rung 80 gives a full recital from a broad repertoire.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2042.00, 27-2041.00, 25-1121.00, 29-1129.02, 27-4014.00, 49-9063.00]
 scope: >
   Solo piano playing in the classical tradition that the graded systems
   examine: repertoire and studies, technique (scales, chords and arpeggios),

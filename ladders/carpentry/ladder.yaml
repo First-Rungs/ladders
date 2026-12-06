@@ -15,6 +15,34 @@ why_it_matters: >
   automate on a real site. Prefab panels, lasers and estimating software are
   changing the trade, so the carpenters who climb are the ones who can judge
   that work, lead a safe crew and teach.
+who_masters:
+  summary: >
+    People who master carpentry tend to lead a crew through a phase of a
+    build, think through each cut and climb before making it, and check
+    their work for square, plumb and level. The work is hands-on and
+    physical, with a share of planning and organizing, and it rewards an
+    employer that supports its crews, room to make one's own calls and
+    steady, secure work. These habits are built on the rungs, not given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 90 the learner runs a crew of two to four through a phase and leads the shift's safety talk, and at rung 100 runs the carpentry on a whole house.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 15 the learner checks a power tool before use, at rung 35 says no to a cut that feels unsafe, and at rung 60 calls out and fixes a hazard even when it slows the day.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner keeps at a crooked cut or a bent nail and tries again, and at rung 70 fixes work that will be hidden when it is wrong.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 40 the learner checks a frame for square with the diagonals and for plumb and level, and at rung 80 finds conflicts in a plan set before they reach the site.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner leaves tools ready for the next person, at rung 50 shows up on time with tools and gear, and at rung 90 brings a phase in on time and to the drawings.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [47-2031.00, 47-1011.00, 11-9021.00, 47-4011.00, 51-7011.00, 47-2081.00]
 scope: >
   Residential and light-commercial carpentry: hand and power tools and their
   safety, wood and building materials, reading plans, layout, framing floors,
