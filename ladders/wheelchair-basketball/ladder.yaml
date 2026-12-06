@@ -1,0 +1,112 @@
+id: wheelchair-basketball
+name: Wheelchair Basketball
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: basketball
+summary: >
+  Basketball played from a sports wheelchair: chair fit and strapping,
+  pushing, turning and stopping, falling and getting back up safely under a
+  coach, dribbling within the push rule, shooting and passing from the
+  chair, team spacing, guarding without illegal chair contact, how
+  classification works and who decides it, and whole games in a youth
+  program.
+why_it_matters: >
+  Wheelchair basketball is one of the most played Paralympic team sports,
+  and youth programs welcome players who use wheelchairs every day and,
+  in practice and recreational play, friends and siblings who do not.
+  Reading the floor while handling a chair and a ball, and keeping contact
+  within the rules, is judgment the player makes at speed.
+scope: >
+  Wheelchair basketball in a coach-run youth program: a Move United member
+  organization, an NWBA Junior Division team (Prep or Varsity), a U.S.
+  Paralympics club, or a school or club adaptive program. Open to every
+  learner, with or without a disability, in practices and recreational play
+  as the program allows; sanctioned NWBA junior competition has its own
+  eligibility rules, which the NWBA and its classifiers apply. The parts
+  of a sports chair, fit and strapping (set by the coach, or by the
+  learner's own seating or therapy team), pushing, turning and stopping,
+  falling and getting back up as the coach teaches it, the court, the
+  chair's own rules (the push and dribble rule, staying seated, the chair
+  as part of the player), dribbling with either hand, shooting close,
+  bank, driving, set and free-throw shots from the chair, chest and bounce
+  passes, spacing, beating a passive defender, guarding within the rules,
+  concussion and heat signs, classification named and explained, and
+  whole games. Chair choice and medical seating advice belong to the
+  learner's health and seating professionals; First Rungs gives none, and
+  teaches no technique for falling or contact. Classification is decided
+  only by trained classifiers under NWBA or IWBF rules, never by a parent,
+  coach or the learner. Rules are pointed to, never restated: the NWBA rule
+  book and Junior Division guidelines, and the IWBF rules. Full-court
+  pressing defence, set plays, 3x3, coaching and officiating belong to the
+  Basketball field ladder or later study. Counts toward Basketball rung 15,
+  as the Basketball ladder's scope allows ("wheelchair basketball may share
+  these rungs where a coach confirms the fit"): together the five rungs meet
+  every can-do of Basketball rungs 0, 5, 10 and 15 in their chair form,
+  with no entry prerequisite. Safety: coach-run sessions with a checked
+  chair, straps and anti-tip caster; falls practised only on mats under the
+  coach; game contact within the rules; CDC HEADS UP for any fall or knock
+  to the head; heat guidance for players who sweat less; hoop rule.
+rungs:
+  - slug: the-sports-chair-fit-straps-and-first-pushes
+    name: "The Sports Chair: Fit, Straps and First Pushes"
+  - slug: falling-getting-up-and-the-court
+    name: Falling, Getting Up and the Court
+  - slug: pushing-with-the-ball-and-the-dribble-rule
+    name: Pushing with the Ball and the Dribble Rule
+  - slug: shooting-from-the-chair-and-team-play
+    name: Shooting from the Chair and Team Play
+  - slug: games-defence-and-classification
+    name: Games, Defence and Classification
+counts_toward:
+  - ladder: basketball
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [basketball]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: NWBA Junior Division Guidelines 2025-26 (PDF)
+    publisher: National Wheelchair Basketball Association
+    url: https://cdn3.sportngin.com/attachments/document/9997-3515122/NWBA_Junior_Division_Guidelines_2025-2026.pdf
+    used_for: the Prep and Varsity divisions, lowered baskets and shorter free-throw lines for Prep, Varsity classification classes and on-court limits, team classifiers, and the disability certification needed for sanctioned junior play, at rungs 1, 4 and 5 (no text copied; no rule restated)
+  - title: Player eligibility
+    publisher: National Wheelchair Basketball Association
+    url: https://www.nwba.org/playereligibility
+    used_for: eligibility decided by the NWBA's committee and classification panels, and the divisions where non-disabled players may play, at rung 5
+  - title: Junior Division
+    publisher: National Wheelchair Basketball Association
+    url: https://www.nwba.org/juniordivision
+    used_for: the youth program named at rungs 1 to 3 (reached from NWBA search results; not opened)
+  - title: Quick rule guide
+    publisher: International Wheelchair Basketball Federation
+    url: https://iwbf.org/rules-of-wheelchair-basketball/
+    used_for: the push and dribble rule, no double dribble, the chair as part of the player and staying seated, at rung 3 (described in the learner's own words, never restated as rules)
+  - title: What is not allowed in wheelchair basketball
+    publisher: International Paralympic Committee
+    url: https://www.paralympic.org/feature/what-not-allowed-wheelchair-basketball
+    used_for: no lifting out of the seat, and classification points with a team limit on court, at rungs 3 and 5
+  - title: Move United
+    publisher: Move United
+    url: https://www.moveunitedsport.org/
+    used_for: the national adaptive sports organization and its member organizations, open to anyone, as the program route at rungs 1, 2 and 5
+  - title: Find a club
+    publisher: U.S. Olympic & Paralympic Committee (U.S. Paralympics)
+    url: https://www.usopc.org/paralympic-sport-development/find-a-club
+    used_for: the Paralympic sport club directory, as the U.S. Paralympics pathway at rungs 1 and 5 (reached from a state directory page that was opened)
+  - title: HEADS UP to Youth Sports, online concussion training
+    publisher: CDC
+    url: https://www.cdc.gov/heads-up/training/youth-sports.html
+    used_for: 'the "when in doubt, sit them out" line at rungs 2, 4 and 5 (cited by live sport ladders; not reopened)'
+  - title: Heat acclimatization
+    publisher: Korey Stringer Institute
+    url: https://koreystringer.institute.uconn.edu/heat-acclimatization/
+    used_for: heat and hydration at rungs 2 and 4 (cited by the live Basketball ladders; not reopened)
+license: CC-BY-4.0
