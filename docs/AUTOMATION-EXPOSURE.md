@@ -1,6 +1,6 @@
 # Automation exposure: method and sources
 
-Status: Draft. Method version `ae1`. Not yet shown on the site. The bands, cut points and wording below are First Rungs' own work and await a ruling before any page uses them.
+Status: Draft. Method version `ae1`. Method and wording approved for the site by Jordan Clive, 6 Dec 2026. The bands, cut points and wording below are First Rungs' own work.
 
 ## What it is
 
@@ -33,7 +33,7 @@ Why these: each is published by the group that built it, covers nearly every U.S
 
 Only bands are meant for display. The percentile and index columns are kept so anyone can check the work; they are not precise enough to show to parents as scores.
 
-## Proposed wording (awaiting ruling)
+## Wording (approved 6 Dec 2026)
 
 Card line: **AI and robots: higher exposure** (or some, or lower).
 

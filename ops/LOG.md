@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Jordan's ruling: automation exposure bands approved as drafted
+- Method `ae1` and wording approved for the site: card line "AI and robots: higher, some or lower exposure" plus the sentence that exposure is not job loss (docs/AUTOMATION-EXPOSURE.md). Questionnaire cards and opportunities articles may now read catalog/automation-exposure.csv.
+
 ## Sun 6 Dec 2026 — Degree coverage matrix (CIP 2020, HECoS, ISCED-F)
 - Every CIP 2020 program (2,325), HECoS subject (1,092) and ISCED-F 2013 detailed field (91) mapped to catalog ladders in catalog/coverage/. 2,291 of 2,295 real CIP programs already map to a catalogued ladder; only funeral service has none. Gaps: five ladders to broaden and 38 proposed new ladders in priority order (catalog/coverage/new-ladders.csv, shared with the occupation-coverage work). Independent review: fix-before-use, all fixes applied and HECoS remapped subject by subject. Web: NCES and HESA hosts unreachable; public GitHub copies of the official files used.
 
