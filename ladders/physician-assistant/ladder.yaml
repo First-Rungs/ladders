@@ -1,0 +1,174 @@
+id: physician-assistant
+name: Physician Assistant
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: physician-assistant
+summary: >-
+  Practising medicine on a team as a physician assistant (PA, also called physician
+  associate): from naming the parts of the body and telling an adult when something
+  hurts, through first aid, shadowing and certified patient care, to a master's-level
+  PA program and, at master level, entering practice as a newly certified PA who
+  takes histories, examines, diagnoses and treats common problems with a physician
+  and the wider team.
+why_it_matters: >-
+  PAs are one of the fastest-growing groups of clinicians, and many patients now
+  see a PA rather than a physician for everyday care. AI now drafts notes and suggests
+  diagnoses; young people who learn to examine, reason and judge those tools, and
+  who bring years of real patient contact, are the clinicians who will direct them
+  safely.
+who_masters:
+  summary: >-
+    People who master PA practice tend to keep their word, check the details and
+    work easily beside others. They usually care about the people in front of them,
+    stay honest about what they did and did not do, and keep their composure when
+    a case turns hard. The rungs build these habits through practice, from washing
+    hands at the right times to presenting a patient to a supervising physician.
+  habits:
+  - {habit: Following through, work_style: 1.D.3.c, how_it_grows: 'The learner keeps
+      a health habit for weeks at 15, keeps a volunteer role for a season at 40,
+      works certified shifts for many months at 60 and closes the loop on every
+      result and referral at 100.'}
+  - {habit: Attention to detail, work_style: 1.D.3.b, how_it_grows: 'The learner
+      reads a medicine label with an adult at 15, logs every patient-care hour accurately
+      at 60 and checks each AI-drafted note line by line against the patient at
+      80 and 100.'}
+  - {habit: Working well with others, work_style: 1.D.2.d, how_it_grows: 'The learner
+      helps calmly when a family member is sick at 15, works under a licensed supervisor
+      at 50, works beside nurses and physicians on rotations at 90 and brings in
+      the physician when a case is beyond them at 100.'}
+  - {habit: Honesty in the work, work_style: 1.D.3.d, how_it_grows: 'The learner
+      keeps other people''s health private at 25, stays inside the limits of their
+      certified role at 50 and reports an error or near miss through the proper
+      channel at 100.'}
+  - {habit: Keeping composure, work_style: 1.D.4.b, how_it_grows: 'The learner stays
+      still and calm for a vaccine at 10, stops and tells the supervisor when a
+      patient refuses care at 50 and leads a hard conversation with a patient or
+      family at 100.'}
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [29-1071.00, 29-1071.01, 31-9092.00, 29-2042.00, 31-1131.00, 25-1071.00]
+workforce_entry:
+  rung: 100
+  roles: [physician assistant (newly certified)]
+  basis:
+    method: credential
+    note: A PA is first hired into paid, supervised PA work after graduating from
+      an accredited program and passing the PANCE, which sit at rung 100; the certified
+      roles at 50 to 70 (EMT, nurse aide, medical assistant) are patient-care experience
+      in neighbouring fields, not PA work.
+    sources:
+    - {title: Become a PA, publisher: American Academy of Physician Associates (AAPA),
+      url: 'https://www.aapa.org/career-central/become-a-pa/'}
+    - {title: Become certified, publisher: National Commission on Certification
+        of Physician Assistants (NCCPA), url: 'https://www.nccpa.net/become-certified/'}
+scope: >-
+  PA practice as a field: the medical knowledge, history-taking, physical examination,
+  diagnostic reasoning, treatment planning, procedures, patient education and team-based
+  practice of a physician assistant across primary care, emergency medicine, surgery,
+  internal medicine, pediatrics, women's health and behavioral health; the path
+  into the profession (prerequisite sciences, hands-on patient-care experience,
+  an accredited master's-level PA program with didactic and supervised clinical
+  phases, national certification and state licensure); and the profession's competencies
+  (knowledge for practice, communication, person-centered care, interprofessional
+  collaboration, professionalism and ethics, practice-based learning and quality
+  improvement, and society and population health). Neighbouring ladders: becoming
+  a physician is Medicine, and the two ladders share their low rungs; nursing care
+  and the nurse aide role are Nursing; EMS is Emergency Medical Services; medical
+  assisting and allied health technology are Allied Health Technology; everyday
+  first aid is the First Aid ladder. This ladder points to those programs for the
+  certified roles at 50 to 70 and never teaches a clinical procedure itself.
+
+  Safety: rungs 0 to 30 are learning, first aid and CPR on manikins; shadowing at
+  40 is watching only; hands-on patient care starts at 50, only after a state-approved
+  program for a certified role, and stays within that role; from 70 the learner
+  sees patients only inside the PA program's curriculum, under its faculty and preceptors,
+  with notes and orders signed by a licensed clinician. The ladder gives no medical
+  advice.
+
+  Master level: rung 100 is a highly capable new graduate of a PA program accredited
+  by ARC-PA (a master's degree, about 27 months), who has passed the PANCE and holds
+  NCCPA certification (PA-C), ready for a first PA job under a state license, at
+  the depth of PAEA's Core Competencies for New PA Graduates and the Competencies
+  for the PA Profession. Beyond 100 (a note, not a rung): the state license itself
+  and practice under the state's collaboration or supervision rules, a postgraduate
+  residency or fellowship, NCCPA Certificates of Added Qualifications in a specialty,
+  a doctorate, and leading a service or a PA program.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+- {name: First Rungs, role: founding maintainer (drafted with AI)}
+related_ladders:
+  builds_on: [first-aid, medicine, nursing, allied-health-technology]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- {credential: Health Care Professions merit badge, issuer: Scouting America, rung: 30,
+  url: 'https://www.scouting.org/merit-badges/health-care-professions/', note: 'Exploration
+    of several health professions, as on rung 30. Proposal until a maintainer confirms.'}
+- {credential: BLS Provider course completion card, issuer: American Heart Association,
+  rung: 50, url: 'https://cpr.heart.org/en/cpr-courses-and-kits/healthcare-professional/basic-life-support-bls-training',
+  note: Required by most patient-care employers and PA programs; one part of rung
+    50. Proposal until a maintainer confirms.}
+- {credential: Emergency Medical Technician (EMT) certification, issuer: 'National
+    Registry of Emergency Medical Technicians (NREMT), with the state license',
+  rung: 50, url: 'https://nremt.org/', note: One of the certified roles that open
+    hands-on care at rung 50 and give the patient-care experience PA programs ask
+    for; a nurse aide (state registry) or certified medical assistant fills the
+    same place. Proposal until a maintainer confirms.}
+- {credential: Admission to an ARC-PA accredited PA program (most apply through
+    CASPA), issuer: PA programs; CASPA is run by PAEA, rung: 70, url: 'https://caspa.liaisoncas.com/',
+  note: 'Usually after a bachelor''s degree, the prerequisite sciences and hands-on
+    patient-care hours; some programs have a pre-professional phase that admits
+    students earlier. Proposal until a maintainer confirms.'}
+- {credential: 'PACKRAT (Physician Assistant Clinical Knowledge Rating and Assessment
+    Tool), taken at the end of the didactic year', issuer: Physician Assistant Education
+    Association (PAEA), rung: 80, url: 'https://paeaonline.org/assessment/packrat',
+  note: 'A self-assessment programs use to show progress, not a pass or fail credential;
+    it signals the knowledge depth of rung 80. Proposal until a maintainer confirms.'}
+- {credential: End of Rotation exams, issuer: PAEA, rung: 90, url: 'https://paeaonline.org/assessment/end-of-rotation',
+  note: Taken after core supervised clinical practice experiences; one measure among
+    the program's own evaluations. Proposal until a maintainer confirms.}
+- {credential: 'Master''s degree from an ARC-PA accredited PA program, and NCCPA
+    certification after passing the PANCE (PA-C)', issuer: PA programs; National
+    Commission on Certification of Physician Assistants, rung: 100, url: 'https://www.nccpa.net/become-certified/',
+  note: 'The state license follows and sits just past 100, as the residency and
+    medical license do for Medicine. Proposal until a maintainer confirms.'}
+sources:
+- {title: 'Competencies for the PA Profession (adopted 2005, amended 2021)', publisher: 'NCCPA,
+    ARC-PA, AAPA and PAEA', url: 'https://nccpa.net/wp-content/uploads/PACompetencies.pdf',
+  used_for: 'defining rungs 80 to 100 (the seven competency domains: knowledge for
+    practice, interpersonal and communication skills, person-centered care, interprofessional
+    collaboration, professionalism and ethics, practice-based learning and quality
+    improvement, society and population health); no wording reused'}
+- {title: Become a PA, publisher: American Academy of Physician Associates (AAPA),
+  url: 'https://www.aapa.org/career-central/become-a-pa/', used_for: 'the path at
+    rungs 50 to 100: prerequisites, hands-on patient-care experience, accredited
+    programs of about 27 months awarding master''s degrees, the PANCE and state
+    licensure'}
+- {title: 'What is a PA?', publisher: AAPA, url: 'https://www.aapa.org/about/what-is-a-pa/',
+  used_for: rungs 15 to 30 (what PAs do and where they work)}
+- {title: Become certified (PANCE), publisher: NCCPA, url: 'https://www.nccpa.net/become-certified/',
+  used_for: placing NCCPA certification at 100}
+- {title: PACKRAT and End of Rotation exams, publisher: Physician Assistant Education
+    Association (PAEA), url: 'https://paeaonline.org/assessment/end-of-rotation',
+  used_for: rungs 80 and 90 (didactic self-assessment; the seven core rotation areas)}
+- {title: 'CASPA, the Centralized Application Service for Physician Assistants',
+  publisher: PAEA (Liaison), url: 'https://caspa.liaisoncas.com/', used_for: rung
+    70 (applying to PA programs)}
+- {title: Physician assistant career profile, publisher: Explore Health Careers,
+  url: 'https://explorehealthcareers.org/career/medicine/physician-assistant/',
+  used_for: rungs 30 and 40}
+- {title: Accreditation Standards for Physician Assistant Education, publisher: Accreditation
+    Review Commission on Education for the Physician Assistant (ARC-PA), url: 'https://www.arc-pa.org/',
+  used_for: program accreditation at 70 to 100 (standards page not opened while
+    drafting; unverified)}
+- {title: Medicine field ladder, publisher: First Rungs, url: 'https://firstrungs.org/ladders/medicine/',
+  used_for: 'calibration of rungs 0 to 60 and the Safety Gates at 40 to 100, reused
+    here'}
+- {title: Nursing field ladder, publisher: First Rungs, url: 'https://firstrungs.org/ladders/nursing/',
+  used_for: the certified nurse aide role at 50}
+license: CC-BY-4.0
