@@ -39,6 +39,19 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-2021.00, 27-2022.00, 39-9031.00, 29-9091.00, 29-1128.00, 27-2023.00]
+workforce_entry:
+  rung: 60
+  roles: ["assistant track and field coach", "assistant cross country coach"]
+  basis:
+    method: credential
+    note: "Rung 60 is where the learner holds a first coaching certificate and coaches a school or youth group under a senior coach, which is how paid assistant coaching in track and field usually starts. Coaching a team through a whole season as an event specialist is rung 70."
+    sources:
+      - title: "Level 1"
+        publisher: "USA Track & Field"
+        url: https://www.usatf.org/programs/coaches/level-1
+      - title: "Coaches and Scouts (27-2022.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/27-2022.00
 scope: >
   Running (sprints, middle and long distance, cross-country and road), jumps,
   throws, hurdles, relays and race walking; training, coaching and
