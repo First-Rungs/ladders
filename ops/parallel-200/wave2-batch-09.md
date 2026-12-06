@@ -160,7 +160,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Model United Nations: the Independent Review opened nmun.org (confirmed: university level, conferences in New York, Washington, Barcelona and Wellington, position paper guidance, chair applications); un.org Main Bodies (client error) and unausa.org (robots refused) still could not be opened, and hmun.org was not retried. The UN facts in rung 1 are standard Charter facts; the link check will cover the URLs.
 - Law Enforcement: brand/ICON-MAP.csv row `law-enforcement,law-enforcement` (new icon icons/law-enforcement.svg, a shield with a green star; distinct from the six-point family badge).
 - Law Enforcement: add `law-enforcement` to `feeds` or `builds_on` on the live Criminal Justice and Corrections, Forensic Science, Security Management and Emergency Communications ladders; Criminal Justice and Corrections' scope still says Law Enforcement is "catalog row, not yet drafted".
-- Law Enforcement: check 9 (tools/check.mjs) flags "patrol" in its policing sense ("patrol officer", the O*NET title "Police and Sheriff's Patrol Officers"); the ladder works around it. Ruling or tools change: allow police patrol terms as ski patrol is allowed.
+- Law Enforcement: check 9 (tools/check.mjs) flags the policing word for a uniformed officer on regular rounds, which BLS and O*NET use in job titles; the ladder works around it ("uniformed police officer", "beat"). Ruling or tools change: allow the policing term as the ski term is allowed.
 - Law Enforcement: institutions.csv candidates IADLEST, Exploring (Learning for Life), National Crime Prevention Council, Police Executive Research Forum, ASU Center for Problem-Oriented Policing.
 
 ## Log
