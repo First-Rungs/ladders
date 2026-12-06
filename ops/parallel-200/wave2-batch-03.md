@@ -22,7 +22,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 10. [x] `forensic-science` Forensic Science (field, authored; Sciences & math; parent of: fingerprinting; youth sources: merit badge: Fingerprinting; merit badge: Crime Prevention; **likely Safety Gate:** no real crime scenes; chemicals) — [#547](https://github.com/First-Rungs/ladders/pull/547), review PASS WITH FIXES
 11. [x] `fingerprinting` Fingerprinting (skill, authored; Sciences & math; counts toward: forensic-science (this batch); youth sources: merit badge: Fingerprinting; **likely Safety Gate:** powders and fuming chemicals) — [#555](https://github.com/First-Rungs/ladders/pull/555), review PASS WITH FIXES
 12. [x] `geography` Geography (field, authored; Sciences & math; parent of: world-geography, map-making) — [#572](https://github.com/First-Rungs/ladders/pull/572), review PASS WITH FIXES
-13. [ ] `world-geography` World Geography (skill, authored; Sciences & math; counts toward: geography (this batch))
+13. [~] `world-geography` World Geography (skill, authored; Sciences & math; counts toward: geography (this batch)) — PR pending
 14. [ ] `map-making` Map Making (skill, authored; Sciences & math; counts toward: geography (this batch))
 15. [ ] `speedcubing` Speedcubing (skill, authored; Sciences & math; counts toward: mathematics)
 16. [ ] `logic-puzzles` Logic Puzzles (skill, authored; Sciences & math; counts toward: mathematics)
