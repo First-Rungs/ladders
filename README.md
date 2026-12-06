@@ -22,7 +22,7 @@ Read the ladders at **[firstrungs.org](https://firstrungs.org)**.
 ## The two choices every ladder makes
 
 1. **Kind: authored or reference.**
-   - *Authored* ladders are written by First Rungs contributors, rung by rung.
+   - *Authored* ladders are written by First Rungs and checked by expert reviewers, rung by rung.
    - *Reference* ladders point to a leading institution's own standard and map its levels onto 0 to 100. We never rewrite or copy that standard, and we add no can-dos of our own.
 2. **Size: field or skill.**
    - A *field ladder* covers a working life: always 0 to 100, with a rung at least every 10 and finer rungs where a step is too big.

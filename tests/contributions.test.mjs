@@ -1,5 +1,5 @@
 // npm test: contributions are measured from git history (lines changed per person,
-// bots and AI-drafted commits skipped, co-authors credited), ranked, and shown on /contributors/ and ladder pages.
+// bots and AI-drafted commits skipped, co-authors credited), ranked, and shown on /reviewers/ and ladder pages.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -68,13 +68,15 @@ test('matching by GitHub login or name, and the top 10% rule', () => {
   assert.deepEqual([...topTenPercent([{ name: 'Reviewer', lines: 0, reviewed: 23 }, { name: 'Founder', lines: 0, reviewed: 0 }])], ['reviewer']);
 });
 
-test('/contributors/ lists consented people by activity and is linked from the footer', () => {
+test('/reviewers/ lists consented maintainers and reviewers by activity, is linked from the footer, and /contributors/ redirects there', () => {
   const dir = mkTmp('fr-contrib-page-');
   execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, FR_SITE_OUT: dir }, stdio: 'pipe' });
-  const page = fs.readFileSync(path.join(dir, 'contributors', 'index.html'), 'utf8');
-  const listed = [...page.matchAll(/<b class="pname">([^<]+)<\/b>/g)].map((m) => m[1]);
+  const page = fs.readFileSync(path.join(dir, 'reviewers', 'index.html'), 'utf8');
+  const listed = [...page.matchAll(/<li class="(?:pcard|rv)" data-item[^>]*>[\s\S]*?<b(?: class="pname")?>([^<]+)<\/b>/g)].map((m) => m[1]);
   assert.deepEqual(listed.sort(), loadPeople(ROOT).map((p) => p.name).sort());
-  assert.match(page, /data-scope="contrib-list"/);
-  assert.match(fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), /<a href="\/contributors\/">Contributors<\/a>/);
+  assert.match(page, /data-scope="people-list"/);
+  assert.match(fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), /<a href="\/reviewers\/">Reviewers<\/a>/);
+  const redirects = JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8')).redirects;
+  for (const src of ['/contributors', '/contributors/']) assert.ok(redirects.some((r) => r.source === src && r.destination === '/reviewers/'), src);
   fs.rmSync(dir, { recursive: true, force: true });
 });

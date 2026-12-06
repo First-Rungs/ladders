@@ -14,7 +14,7 @@ import crypto from 'node:crypto';
 import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
-import { contributorNames, expertContributorNames, loadPeople, domainMaintainers, nameKey, reviewsFor } from '../tools/contributors.mjs';
+import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, domainMaintainers, nameKey, reviewsFor } from '../tools/contributors.mjs';
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -223,18 +223,23 @@ const plainLine = (l) => {
 // ---------- institutions the ladders point to: every credential issuer, ranked (tools/institutions.mjs, catalog/institutions.csv) ----------
 const INST = institutionTable(root);
 const institutions = INST.rows;
-// Contributors: people credited by name on any ladder, plus the founder (tools/contributors.mjs).
+// Maintainers and expert reviewers, shown apart (tools/contributors.mjs).
 // community/contributors.yaml: people who agreed to be shown, with their own summary and link.
 const people = loadPeople(root);
 // Hand-written lines per person from git history (tools/contributions.mjs).
 const contributions = loadContributions(root);
-// Contributors are the people who submit the forms, credited on each ladder. Rank by
+// Reviewers are the people who submit the forms, credited on each ladder. Rank by
 // can-dos reviewed (can_dos_reviewed on a ladder credit), then by lines changed by hand.
 // AI-drafted commits count for nobody (tools/contributions.mjs).
 const ranked = people.map((p) => ({ ...p, ...contributionsFor(p, contributions.people), ...reviewsFor(p, ladders) }))
   .sort((a, b) => b.reviewed - a.reviewed || b.lines - a.lines || a.name.localeCompare(b.name));
 const topSet = topTenPercent(ranked);
-const contributorCount = contributorNames([...ladders, { maintainers: people.map((p) => p.name) }]).length;
+// The homepage counts expert reviewers only; maintainers have their own row.
+const reviewerCount = expertReviewerNames(ladders).length;
+const maintKeys = new Set(maintainerNames(ladders).map(nameKey));
+const isMaint = (p) => maintKeys.has(nameKey(p.name));
+const rankedMaint = ranked.filter(isMaint);
+const rankedRev = ranked.filter((p) => !isMaint(p));
 const maintainers = domainMaintainers(ladders);
 const personOf = (name) => people.find((p) => nameKey(p.name) === nameKey(name));
 const canDoCount = ladders.reduce((n, l) => n + l.rungsData.reduce((m, r) => m + (r.can_dos || []).length, 0), 0);
@@ -282,7 +287,7 @@ ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
 <nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>
 <main id="main"><div class="wrap${wide ? ' wide' : ''}">${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}</div></main>
-<footer><div class="wrap${wide ? ' wide' : ''}"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/contributors/">Contributors</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
+<footer><div class="wrap${wide ? ' wide' : ''}"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
 <script>${THEME_JS}</script>
 </body></html>`;
 }
@@ -458,7 +463,7 @@ const madeLine = () => `<ol class="madeline">${MADE_STEPS.map(([icon, label]) =>
 
 // Homepage pieces, shared with /design-system/.
 const resultItem = (l) => `<li hidden data-item><a href="/ladders/${l.id}/" data-text="${searchText(l)}">${iconImg(l, 28)}<span><b>${esc(l.name)}</b></span>${kindChip(l, { link: false, short: true })}</a></li>`;
-const STAT_LINE = `<p class="statline"><span><b>${n(ladders.length)}</b> ladders</span><span><b>${n(canDoCount)}</b> can-dos</span><a class="people" href="/contribute/" aria-label="${n(contributorCount)} ${contributorCount === 1 ? 'contributor' : 'contributors'}: see how to contribute">${ui('nominate', 20)}<span><b>${n(contributorCount)}</b> ${contributorCount === 1 ? 'contributor' : 'contributors'}</span></a><a href="/how-it-works/#made">How we make them</a></p>`;
+const STAT_LINE = `<p class="statline"><span><b>${n(ladders.length)}</b> ladders</span><span><b>${n(canDoCount)}</b> can-dos</span><a class="people" href="/reviewers/" aria-label="${n(reviewerCount)} expert ${reviewerCount === 1 ? 'reviewer' : 'reviewers'}: see who reviews the ladders">${ui('nominate', 20)}<span><b>${n(reviewerCount)}</b> expert ${reviewerCount === 1 ? 'reviewer' : 'reviewers'}</span></a><a href="/how-it-works/#made">How we make them</a></p>`;
 const FOUNDER_FIGURE = `<figure class="fquote"><blockquote><p>${FOUNDER_QUOTE}</p></blockquote><figcaption>Jordan Clive, founder · <a href="/about/#founder">Read the founder's note</a></figcaption></figure>`;
 const trustBand = () => `<section class="hsec trust" aria-labelledby="trust-h"><h2 id="trust-h">Built on standards you trust</h2>
 <p class="sub">Each ladder points to the institutions that already set the bar in its field, and links to their own work.</p>
@@ -466,21 +471,30 @@ const trustBand = () => `<section class="hsec trust" aria-labelledby="trust-h"><
 <p><a href="/institutions/">See all ${n(institutions.length)} institutions</a></p>
 <p class="hint">We point to these institutions; they have not reviewed, approved or endorsed First Rungs.</p>
 ${FOUNDER_FIGURE}</section>`;
-// Contributor cards: only people in community/contributors.yaml with consent: true. A photo only when they supplied one; otherwise initials. No scraped text.
+// Person cards (maintainers) and reviewer rows: only people in community/contributors.yaml with consent: true. A photo only when they supplied one; otherwise initials. No scraped text.
 const initials = (name) => String(name).split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join('').toUpperCase();
 const avatarOf = (p) => (p.photo ? `<img class="avatar" src="/people/${esc(p.photo)}" alt="Photo of ${esc(p.name)}" width="56" height="56" loading="lazy" decoding="async">` : `<span class="avatar" aria-hidden="true">${esc(initials(p.name))}</span>`);
-const STAR = `<span class="pstar" title="Top 10% of contributors">${ui('star', 16)}</span>`;
+const STAR = `<span class="pstar" title="Most active 10%">${ui('star', 16)}</span>`;
 const statLine = (lines, reviewed) => {
   const parts = [reviewed ? `${n(reviewed)} ${reviewed === 1 ? 'can-do' : 'can-dos'} reviewed` : '', lines ? `${n(lines)} ${lines === 1 ? 'line' : 'lines'} changed` : ''].filter(Boolean);
   return parts.length ? `<span class="pstat">${parts.join(' · ')}</span>` : '';
 };
 const personCard = (p, extra = '', { lines, reviewed, attrs = '' } = {}) => {
   const top = topSet.has(nameKey(p.name));
-  return `<li class="pcard"${attrs}><span class="avwrap">${avatarOf(p)}${top ? STAR : ''}</span><b class="pname">${esc(p.name)}</b>${top ? `<span class="vh">Top 10% of contributors</span>` : ''}${statLine(lines, reviewed)}${p.headline ? `<span class="phead">${esc(p.headline)}</span>` : ''}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
+  return `<li class="pcard"${attrs}><span class="avwrap">${avatarOf(p)}${top ? STAR : ''}</span><b class="pname">${esc(p.name)}</b>${top ? `<span class="vh">Most active 10%</span>` : ''}${statLine(lines, reviewed)}${p.headline ? `<span class="phead">${esc(p.headline)}</span>` : ''}${p.summary ? `<p>${esc(p.summary)}</p>` : ''}${extra}${p.linkedin ? `<a class="plink" href="${esc(p.linkedin)}" rel="noopener">LinkedIn profile${vh(` of ${esc(p.name)}`)}</a>` : ''}</li>`;
 };
-const joinCard = `<li class="pcard join"><span class="avatar" aria-hidden="true">+</span><b class="pname">Join them</b><p>Know a field well? Review a ladder rung by rung and be credited by name.</p><a class="plink" href="/contribute/nominate/">Help review a ladder</a></li>`;
-const peopleStrip = () => `<div class="pstrip" role="region" aria-label="Contributors" tabindex="0"><ul>${ranked.map((p) => personCard(p)).join('')}${joinCard}</ul></div>
-<p><a href="/contributors/">See all contributors</a></p>`;
+// Expert reviewers: a lighter row than a maintainer's card: name, headline and can-dos reviewed.
+const reviewerItem = (p, { reviewed, lines, attrs = '' } = {}) => {
+  const top = topSet.has(nameKey(p.name));
+  const meta = [p.headline ? esc(p.headline) : '', reviewed ? `${n(reviewed)} ${reviewed === 1 ? 'can-do' : 'can-dos'} reviewed` : '', lines ? `${n(lines)} ${lines === 1 ? 'line' : 'lines'} changed` : ''].filter(Boolean).map((x) => `<span>${x}</span>`).join(' · ');
+  return `<li class="rv"${attrs}>${avatarOf(p)}<span><b>${esc(p.name)}</b>${top ? `<span class="rvstar" title="Most active 10%">${ui('star', 16)}<span class="vh">Most active 10%</span></span>` : ''}${meta ? `<span class="rvmeta">${meta}</span>` : ''}${p.linkedin ? ` <a href="${esc(p.linkedin)}" rel="noopener">LinkedIn${vh(` profile of ${esc(p.name)}`)}</a>` : ''}</span></li>`;
+};
+const joinReviewer = `<li class="rv join"><span class="avatar" aria-hidden="true">+</span><span><b><a href="/contribute/nominate/">Become an expert reviewer</a></b><span class="rvmeta">Know a field well? Review a ladder rung by rung and be credited by name.</span></span></li>`;
+const peopleStrip = () => `<h3 class="phd">Maintainers</h3>
+<div class="pstrip" role="region" aria-label="Maintainers" tabindex="0"><ul>${rankedMaint.map((p) => personCard(p)).join('')}</ul></div>
+<h3 class="phd">Expert reviewers</h3>
+<ul class="rvlist">${rankedRev.map((p) => reviewerItem(p, { reviewed: p.reviewed, lines: p.lines })).join('')}${joinReviewer}</ul>
+<p><a href="/reviewers/">See all maintainers and expert reviewers</a></p>`;
 // Orientation videos: video/<name>.json is the script, tools/video/render.py renders it into site/public/video/
 // (mp4, captions, poster) and writes video/<name>.timing.json, which gives the transcript and length here.
 // preload="none": nothing downloads until someone presses play. No third-party player or script.
@@ -656,15 +670,21 @@ const tellSection = (l, r) => {
   const tellRows = [['looks-like', 'What it looks like', sec('What it looks like')], ['not-yet', 'Not yet', sec('Not yet')], ['evidence', 'Evidence', evidence]].filter((x) => x[2]);
   return tellRows.length ? accordion('tell', 'looks-like', 'How to tell', `<dl class="tell">${tellRows.map(([icon, label, text]) => `<div><dt>${ui(icon, 20)}${label}</dt><dd>${md(text, 2)}</dd></div>`).join('')}</dl>`, tellRows.map((x) => x[1]).join(' · ')) : '';
 };
-// Contributors on one ladder: consented people with line changes in its files or credited on it, most to least.
-const ladderContributors = (l) => {
+// Maintainers and expert reviewers of one ladder: consented people credited on it or with
+// hand-written lines in its files. Maintainers get cards; expert reviewers get lighter rows.
+const ladderPeople = (l) => {
+  const lm = new Set(maintainerNames([l], { founders: [] }).map(nameKey));
   const credited = new Set(contributorNames([l], { founders: [] }).map(nameKey));
   const list = ranked.map((p) => ({ p, here: p.ladders[l.id] || 0, rev: p.reviewedOn[l.id] || 0 }))
     .filter(({ p, here, rev }) => here > 0 || rev > 0 || credited.has(nameKey(p.name)))
     .sort((a, b) => b.rev - a.rev || b.here - a.here || a.p.name.localeCompare(b.p.name));
-  return list.length ? `<h2 id="contributors">Contributors</h2>
-<p class="hint">Ordered by can-dos reviewed in this ladder, then by lines changed by hand in its files. A star marks the top 10% of all contributors. <a href="/contributors/">All contributors</a></p>
-<ul class="pgrid">${list.map(({ p, here, rev }) => personCard(p, '', { lines: here, reviewed: rev })).join('')}</ul>` : '';
+  const ms = list.filter(({ p }) => lm.has(nameKey(p.name)));
+  const rs = list.filter(({ p }) => !lm.has(nameKey(p.name)));
+  if (!list.length) return '';
+  return `<h2 id="reviewers">Maintainers and expert reviewers</h2>
+<p class="hint">Ordered by can-dos reviewed in this ladder, then by lines changed by hand in its files. <a href="/reviewers/">All maintainers and expert reviewers</a></p>
+${ms.length ? `<h3 class="phd">Maintainers</h3><ul class="pgrid">${ms.map(({ p, here, rev }) => personCard(p, '', { lines: here, reviewed: rev })).join('')}</ul>` : ''}
+${rs.length ? `<h3 class="phd">Expert reviewers</h3><ul class="rvlist">${rs.map(({ p, here, rev }) => reviewerItem(p, { lines: here, reviewed: rev })).join('')}</ul>` : ''}`;
 };
 const credsList = (creds) => `<ul class="creds">${creds.map((x) => `<li>${inline(x)} ${PROPOSAL_TAG}</li>`).join('')}</ul>`;
 for (const l of ladders) {
@@ -675,11 +695,11 @@ for (const l of ladders) {
   const hasCreds = rs.some((r) => credentialItems((bodySections(r.body).find((x) => x.title === 'Credentials') || {}).text).length);
   const sources = l.sources || [];
   const people = l.contributors_and_reviewers || [];
-  const experts = expertContributorNames(l).length;
+  const experts = expertReviewerNames([l], { founders: [] }).length;
   const updated = lastUpdated(l);
   write(`ladders/${l.id}`, page({ title: l.name, desc: l.summary, crumbs: `${HOME} / <a href="/ladders/">Ladders</a>`, body: `
 ${draftBanner(l)}<div class="lhead ${l.size === 'skill' ? 'skill' : 'field'}"><span class="tile big">${iconImg(l, l.size === 'skill' ? 40 : 56)}</span><div>${tags(l)}<h1>${esc(l.name)}</h1></div></div>
-<p class="xcount">${ui('nominate', 20)}<span><b>${n(experts)}</b> expert ${experts === 1 ? 'contributor' : 'contributors'} · <a href="/ladders/${l.id}/review/">Review this ladder</a></span></p>
+<p class="xcount">${ui('nominate', 20)}<span><b>${n(experts)}</b> expert ${experts === 1 ? 'reviewer' : 'reviewers'} · <a href="/ladders/${l.id}/review/">Review this ladder</a></span></p>
 ${l.size === 'skill' ? `<p class="skillof">${ui('next', 20)}<span>${ct ? `Counts toward ${ct}` : `${rs.length} named rungs`}</span></p>` : ''}<p class="lede">${esc(l.summary)}</p>
 <p class="hint lver">Version ${esc(l.version)}${updated ? ` · Last updated ${esc(updated)}` : ''} · <a href="#cite">Cite this ladder</a></p>
 <section class="rungs-sec" aria-labelledby="rungs-h"><h2 id="rungs-h">The rungs</h2>
@@ -694,12 +714,12 @@ ${l.size === 'skill' && ladderWays(l).length ? accordion('ways', 'ways-to-learn'
 <details class="about"><summary>Why it matters</summary><p>${esc(l.why_it_matters)}</p></details>
 <details class="about"><summary>Scope</summary><p>${esc(l.scope)}</p></details>
 ${sources.length ? `<details class="about"><summary>Sources consulted <span class="count">(${sources.length})</span></summary><p class="hint">Cited, never copied.</p><ul>${sources.map((s) => `<li><a href="${esc(s.url)}">${esc(s.title)}</a> (${esc(s.publisher)})</li>`).join('')}</ul></details>` : ''}
-<details class="about"><summary>Contributors and maintainers <span class="count">(${people.length + (l.maintainers || []).length})</span></summary><ul>${people.map((c) => `<li>${esc(c.name)}, ${esc(c.role)}</li>`).join('')}</ul><p><strong>Maintainers:</strong> ${(l.maintainers || []).length ? l.maintainers.map((m) => esc(typeof m === 'string' ? m : m?.name)).join(', ') : 'none yet; we are looking for them.'}</p></details>
+<details class="about"><summary>Reviewers and maintainers <span class="count">(${people.length + (l.maintainers || []).length})</span></summary><ul>${people.map((c) => `<li>${esc(c.name)}, ${esc(c.role)}</li>`).join('')}</ul><p><strong>Maintainers:</strong> ${(l.maintainers || []).length ? l.maintainers.map((m) => esc(typeof m === 'string' ? m : m?.name)).join(', ') : 'none yet; we are looking for them.'}</p></details>
 <details class="about"><summary>Changelog <span class="count">· v${esc(l.version)}</span></summary>${l.changelog ? md(l.changelog, 1) : ''}<p class="hint">Developers: <a href="${REPO}/tree/main/ladders/${l.id}">source files</a> and <a href="/developers/">file format</a>.</p></details>
 <h2 id="cite">Cite this ladder</h2><p class="cite">${esc(citation(l))}</p>
 <p class="hint">Cite the version you used. Can-do IDs do not change within a major version; see <a href="/glossary/#version">versions</a> and <a href="/how-it-works/#programs">For schools and programs</a>.</p>
 <h2>Help improve it</h2><p class="helprow"><a href="/ladders/${l.id}/review/">${ui('contribute', 20)}Review this ladder</a><a href="/contribute/suggest/?ladder=${l.id}">${ui('contribute', 20)}Suggest a change</a><a href="/contribute/nominate/?ladder=${l.id}">${ui('nominate', 20)}Nominate an expert</a></p>
-${ladderContributors(l)}
+${ladderPeople(l)}
 <script>${RUNG_JS}</script>` }));
 
   if (l.article) {
@@ -957,7 +977,7 @@ ${field('name', COMMON.name)}${field('email', COMMON.email)}
 
 const PICK_JS = `(function(){var f=document.getElementById('pick');if(!f)return;f.hidden=false;f.addEventListener('submit',function(e){e.preventDefault();var v=f.elements.ladder.value;if(v)location.href='/ladders/'+v+'/review/';else f.elements.ladder.focus()})})();`;
 write('contribute', page({ title: 'Contribute', crumbs: HOME, body: `
-<h1>Help build First Rungs</h1><p class="lede">Everything is public and open, every contributor is credited by name, and you don't need an account for any of it.</p>
+<h1>Help build First Rungs</h1><p class="lede">Everything is public and open, every reviewer is credited by name, and you don't need an account for any of it.</p>
 <h2 id="review">${ui('contribute', 24)}Review a ladder</h2><p>Know a field well? Go through a ladder rung by rung: keep, change or remove each can-do, and say what's missing. Reviews count toward a ladder becoming Expert reviewed. Helping can take as little as five minutes, such as a suggested change to one rung.</p>
 ${videoBlock('contributor', 'Review a ladder: a short orientation')}
 <form id="pick" class="pick" hidden><label class="f" for="pick-ladder">Pick a ladder to review</label><div class="sbox"><select class="f" id="pick-ladder" name="ladder"><option value="">Choose a ladder</option>${ladderOpts}</select><button type="submit">Start review</button></div></form>
@@ -975,10 +995,10 @@ ${creditSection()}
 <h2>How it works</h2><p>Every contribution goes to the First Rungs team, and to that ladder's maintainers once it has them, who review it in the open. Read the <a href="/contribute/guide/">contributing guide</a>, <a href="/governance/">how First Rungs is run</a> and the <a href="/conduct/">code of conduct</a>.</p>
 <script>${PICK_JS}</script>` }));
 
-write('contribute/maintain', page({ title: 'Become a maintainer', desc: 'How a contributor who has reviewed a ladder becomes one of its maintainers.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
+write('contribute/maintain', page({ title: 'Become a maintainer', desc: 'How an expert reviewer becomes one of a field\'s maintainers.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
 <h1>Become a maintainer</h1><p class="lede">You have reviewed a ladder. If you practice the field at master's level, you can help look after it.</p>
 ${videoBlock('maintainer', 'Become a maintainer: a short orientation')}
-<h2>What maintainers do</h2><p>Maintainers approve changes to the ladders of one field, never their own. They keep its Safety Gates in place, check every rung, link and named credential once a year, and welcome and credit new contributors. Each field has two or three maintainers, who are peers.</p>
+<h2>What maintainers do</h2><p>Maintainers approve changes to the ladders of one field, never their own. They keep its Safety Gates in place, check every rung, link and named credential once a year, and welcome and credit new reviewers. Each field has two or three maintainers, who are peers.</p>
 <p>Maintaining a field ladder and its skill ladders can take as little as five minutes a month. It is public, credited work on an open standard, which can show leadership in your field.</p>
 <h2>Who can become one</h2><p>Someone who works, or has worked, at the top of the ladder (rung 80 or above on a field ladder, or the last rung of a skill ladder), shown by a public professional record; who has reviewed a ladder in the field; who accepts the <a href="/conduct/">code of conduct</a> and the open license; who declares any interest that could bias a decision; and who can acknowledge review requests within 14 days and take part in the six-monthly activity check.</p>
 <p>Maintainers are named on their field ladder's page and cannot be anonymous; each agrees to this in writing before being listed. The step-by-step <a href="${REPO}/pull/124">maintainer path</a> is a Draft, open for comment.</p>
@@ -1128,14 +1148,20 @@ ${codeBlock('versions')}
 <p>The protocol version is in every document's <code>protocol</code> field. Version 0.x may change in ways that break; from v1.0, breaking changes ship as a new protocol version alongside the old one. Version 0.2 aims to express records as W3C Verifiable Credentials and Open Badges 3.0. Ladder versions follow the <a href="${REPO}/blob/main/docs/FEED.md#the-version-contract">feed's version contract</a>.</p>
 <p class="helprow"><a href="/contribute/suggest/">${ui('contribute', 20)}Suggest a change</a><a href="${REPO}/issues">${ui('feed', 20)}Open an issue on GitHub</a><a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">${ui('summary', 20)}Read the full spec</a></p>` }));
 
-// /contributors/: every consented contributor, by can-dos reviewed then lines, searchable.
-const contribText = (p) => esc([p.name, p.headline, p.summary].filter(Boolean).join(' ').toLowerCase());
-write('contributors', page({ title: 'Contributors', desc: 'The people who build First Rungs, ordered by how much they have reviewed and written.', crumbs: '<a href="/">Home</a>', body: `
-<h1>Contributors</h1><p class="lede">First Rungs is built in the open by its contributors.</p>
-<p>They are listed from most to least active, measured by can-dos reviewed and then by lines changed by hand in the <a href="${REPO}">First Rungs repository</a>. Drafts written with AI count for nobody. A star marks the top 10%. Only people who agreed to be listed appear here. <a href="/contribute/">Become a contributor</a></p>
-${searchBox({ mode: 'all', scope: 'contrib-list', empty: 'contrib-empty', status: 'contrib-status', label: 'Search contributors', action: '/contributors/', placeholder: 'Search by name or role', noun: ['contributor matches', 'contributors match'] })}
-<ul class="pgrid" id="contrib-list">${ranked.map((p) => personCard(p, '', { lines: p.lines, reviewed: p.reviewed, attrs: ` data-item data-text="${contribText(p)}"` })).join('')}</ul>
-<p class="hint" id="contrib-empty" hidden>No contributor matches that. <a href="/contribute/">Become one</a>.</p>
+// /reviewers/: every consented maintainer and expert reviewer, by can-dos reviewed then lines, searchable.
+// /contributors/ redirects here (vercel.json).
+const personText = (p) => esc([p.name, p.headline, p.summary].filter(Boolean).join(' ').toLowerCase());
+write('reviewers', page({ title: 'Maintainers and expert reviewers', desc: 'The maintainers and expert reviewers who keep First Rungs accurate and safe.', crumbs: '<a href="/">Home</a>', body: `
+<h1>Maintainers and expert reviewers</h1><p class="lede">Every ladder is checked by experts in its field before it leaves draft.</p>
+<p>Maintainers look after a field's ladders and approve each change. Expert reviewers check a ladder rung by rung. Each group is listed from most to least active, measured by can-dos reviewed and then by lines changed by hand in the <a href="${REPO}">First Rungs repository</a>. Drafts written with AI count for nobody. A star marks the most active 10%. Only people who agreed to be listed appear here. <a href="/contribute/nominate/">Become an expert reviewer</a></p>
+${searchBox({ mode: 'all', scope: 'people-list', empty: 'people-empty', status: 'people-status', label: 'Search maintainers and reviewers', action: '/reviewers/', placeholder: 'Search by name or field', noun: ['person matches', 'people match'] })}
+<div id="people-list">
+<h2 id="maintainers">Maintainers</h2>
+${rankedMaint.length ? `<ul class="pgrid">${rankedMaint.map((p) => personCard(p, '', { lines: p.lines, reviewed: p.reviewed, attrs: ` data-item data-text="${personText(p)}"` })).join('')}</ul>` : '<p>None listed yet.</p>'}
+<h2 id="expert-reviewers">Expert reviewers</h2>
+<ul class="rvlist">${rankedRev.map((p) => reviewerItem(p, { lines: p.lines, reviewed: p.reviewed, attrs: ` data-item data-text="${personText(p)}"` })).join('')}${joinReviewer}</ul>
+</div>
+<p class="hint" id="people-empty" hidden>Nobody matches that. <a href="/contribute/nominate/">Become an expert reviewer</a>.</p>
 <script>${SEARCH_JS}</script>` }));
 
 write('maintainers', page({ title: 'Maintainers', crumbs: '<a href="/">Home</a> / <a href="/governance/">Governance</a>', body: `
@@ -1149,7 +1175,7 @@ write('about', page({ title: 'About', crumbs: '<a href="/">Home</a>', body: `
 <p>It stands on three pillars: <strong>ladders</strong> that show what mastery takes; <strong>Mentor Checks</strong>, an open way for someone a parent trusts to confirm each step; and <strong>portable records</strong> the family keeps, in any app. First Rungs holds nothing that identifies a child: checks travel between the family's app and the mentor's app, never through us. <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
 <p>We point to the leading institutions in every field and never take their credit. Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. No accounts, and nothing that identifies a child, are collected on this site. We count visits with cookieless <a href="/terms/#privacy">Plausible Analytics</a>, which collects no personal data, and never on Climb Card pages.</p>
 <h2 id="who">Who we are</h2>
-<p>First Rungs is built in the open by its contributors and run by the people who maintain its ladders. Each field is to have two or three domain maintainers: experts in the field who keep its ladders accurate and safe and approve every change. <a href="/governance/">How maintainers are chosen</a></p>
+<p>First Rungs is reviewed in the open by experts in each field and run by the people who maintain its ladders. Each field is to have two or three domain maintainers: experts in the field who keep its ladders accurate and safe and approve every change. <a href="/governance/">How maintainers are chosen</a></p>
 <h3 id="domain-maintainers">Domain maintainers</h3>
 ${maintainers.length ? `<ul class="pgrid">${maintainers.map((m) => personCard({ ...(personOf(m.name) || {}), name: m.name }, `<span class="pmaint">Maintains ${m.ladders.map((l) => `<a href="/ladders/${l.id}/">${esc(l.name)}</a>`).join(', ')}</span>`)).join('')}</ul>` : `<p>The first domain maintainers are being appointed now. Know an expert, or are you one? <a href="/contribute/nominate/">Nominate an expert</a>.</p>`}
 <h2 id="founder">A note from the founder</h2>

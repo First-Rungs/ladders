@@ -489,7 +489,7 @@ fieldset.qi legend{font-weight:var(--font-weight-bold);padding:0 var(--space-1)}
 .gloss>div{padding:var(--space-4) 0;border-bottom:var(--border-hairline) solid var(--border);scroll-margin-top:var(--space-6)}
 .gloss dt{font-weight:var(--font-weight-bold);font-size:var(--font-size-lg);margin:0 0 var(--space-1)}
 .gloss dd{margin:0}
-/* Contributor strip (homepage) and maintainer cards (/about): community/contributors.yaml */
+/* Maintainer cards (homepage strip, ladder pages, /about) and lighter expert reviewer rows: community/contributors.yaml */
 .pstrip{overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 var(--space-4);padding:var(--space-1) 0 var(--space-3)}.pstrip:focus-visible{outline:var(--border-thick) solid var(--border-focus);outline-offset:var(--space-1)}
 .pstrip ul{list-style:none;margin:0;padding:0;display:flex;gap:var(--space-4)}
 .pstrip .pcard{flex:0 0 var(--size-grid-card);scroll-snap-align:start}
@@ -504,6 +504,15 @@ fieldset.qi legend{font-weight:var(--font-weight-bold);padding:0 var(--space-1)}
 .pstar{position:absolute;right:calc(var(--space-1) * -1);bottom:calc(var(--space-1) * -1);display:inline-flex;align-items:center;justify-content:center;padding:var(--space-1);border-radius:var(--radius-pill);background:var(--surface);border:var(--border-hairline) solid var(--accent)}.pstar svg{color:var(--accent-icon)}
 .pcard .pstat{font-size:var(--font-size-xs);color:var(--text-muted)}
 .pcard.join{border-style:dashed;background:transparent}
+.phd{font-size:var(--font-size-sm);font-weight:var(--font-weight-bold);letter-spacing:var(--font-letter-spacing-wide);text-transform:uppercase;color:var(--text-muted);margin:var(--space-5) 0 var(--space-2)}
+.rvlist{list-style:none;margin:0 0 var(--space-4);padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--size-grid-card),1fr));gap:var(--space-2) var(--space-4)}
+.rv{display:flex;align-items:center;gap:var(--space-3);padding:var(--space-2) 0;border-bottom:var(--border-hairline) solid var(--border)}
+.rv>span:last-child{display:flex;flex-wrap:wrap;align-items:center;gap:0 var(--space-1-5);font-size:var(--font-size-sm)}
+.rv .avatar{flex:none;display:inline-flex;align-items:center;justify-content:center;width:var(--size-icon-xl);height:var(--size-icon-xl);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--accent);font-size:var(--font-size-xs);font-weight:var(--font-weight-bold)}
+.rv img.avatar{object-fit:cover;background:var(--surface-sunken)}
+.rv .rvmeta{flex-basis:100%;color:var(--text-muted);font-size:var(--font-size-xs)}.rv .rvmeta>span{white-space:nowrap}
+.rvstar{display:inline-flex;color:var(--accent-icon)}
+.rv.join .avatar{background:transparent;border:var(--border-hairline) dashed var(--border)}
 
 /* Orientation videos (contribute, home, become a maintainer) */
 .vid{margin:var(--space-4) 0 var(--space-6);max-width:var(--max-width-prose)}

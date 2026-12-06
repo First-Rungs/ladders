@@ -1,10 +1,10 @@
-# Contributors: credit tied to a verified email
+# Reviewers: credit tied to a verified email
 
 Status: **Draft, built and switched off.** The code is in the repository and does nothing until `PEOPLE_ENABLED=1` is set (see "Switching it on").
 
 ## The rulings
 
-- Contributors are the people who send the forms (reviews, suggested changes, nominations, new ladders, credential mappings), not the GitHub account that files or merges them.
+- Reviewers are the people who send the forms (reviews, suggested changes, nominations, new ladders, credential mappings), not the GitHub account that files or merges them.
 - Contributions are tied to the sender's email address, confirmed by a link. There are no accounts and no passwords.
 - The records are kept in the private intake repository, not a hosted database.
 
@@ -14,13 +14,13 @@ Full accounts (sign-up, sign-in with email, GitHub or Google) were weighed again
 
 | | Email confirm link (chosen) | Full accounts |
 |---|---|---|
-| Effort for a contributor | Click one link after sending a form | Create an account before or after contributing |
+| Effort for a reviewer | Click one link after sending a form | Create an account before or after contributing |
 | What is held | Email, chosen name, credit choice, list of contributions | The same, plus sessions, sign-in providers, password resets |
 | New services | None (Resend is already planned for the thank-you email) | An auth provider and a database |
 | Cost | $0 | $0 to start, then per active user |
 | Upkeep for the founder | None | Account recovery, provider keys, support |
 
-An account adds nothing a contributor needs. The confirm link proves the same thing an account would (this person controls this address), at the moment it matters. Maintainers already need GitHub to review and merge, so they need no separate sign-in either.
+An account adds nothing a reviewer needs. The confirm link proves the same thing an account would (this person controls this address), at the moment it matters. Maintainers already need GitHub to review and merge, so they need no separate sign-in either.
 
 ## How it works
 
@@ -29,14 +29,14 @@ An account adds nothing a contributor needs. The confirm link proves the same th
 3. **The confirm page** (`/api/confirm/`) shows one button: "I sent this contribution, and I am 18 or older." Opening the link confirms nothing, so email scanners that open links cannot confirm by accident. Pressing the button ties the contribution to the person with that email, creating the person the first time. One verified email is one person.
 4. **A maintainer accepts** the contribution on GitHub: the label `accepted`, or closing the issue as completed. Only accepted contributions count.
 5. **The public file** `community/form-contributions.json` is refreshed by `node tools/people.mjs export`. It lists each verified, credited person (a random public id, their name, and their accepted contributions) and totals for people who chose not to be named. It never holds an email address. The site's counts and rankings will read it once the switch is on and the ranking work lands.
-6. **The manage link** (`/api/manage/`): a contributor enters their email and gets a one-hour link to change their name, stop being named, or delete everything held about them.
+6. **The manage link** (`/api/manage/`): a reviewer enters their email and gets a one-hour link to change their name, stop being named, or delete everything held about them.
 
 ## Counting and ranking
 
 - A contribution counts when it is confirmed by email **and** accepted by a maintainer.
 - At most 10 contributions count per person per week.
-- Once switched on, ladder pages will rank people by accepted contributions to that ladder, and the homepage and `/contributors/` across the site. Ties go to more units (can-dos reviewed), then name. `rank()` in `api/_people.js` implements this.
-- Lines changed in git by a merge account, and text drafted with AI tools, are credited to no person. (The ranking code itself belongs to the contributor-count work; it reads `community/form-contributions.json` once the switch is on, and ladder.yaml credits until then.)
+- Once switched on, ladder pages will rank people by accepted contributions to that ladder, and the homepage and `/reviewers/` across the site. Ties go to more units (can-dos reviewed), then name. `rank()` in `api/_people.js` implements this.
+- Lines changed in git by a merge account, and text drafted with AI tools, are credited to no person. (The ranking code itself belongs to the reviewer-count work; it reads `community/form-contributions.json` once the switch is on, and ladder.yaml credits until then.)
 
 ## Maintainers
 
@@ -52,13 +52,13 @@ Sending forms earns nothing by itself; a maintainer has to accept each contribut
 - **Copied text:** each contribution keeps a fingerprint (a MinHash of word triples, which cannot be turned back into words). A form whose words closely match one sent from a different address gets the label `check-originality` for maintainers.
 - **Weekly cap:** 10 counted contributions per person per week.
 - **Taking credit back:** `node tools/people.mjs revoke <issue>` (label `credit-revoked`) or `revoke-person <id>`. A revoked address is kept as a keyed hash, so deleting and starting over does not restore credit.
-- **Manage links:** at most 3 a day per address, and every answer takes the same time, so the form does not reveal who is a contributor.
+- **Manage links:** at most 3 a day per address, and every answer takes the same time, so the form does not reveal who is a reviewer.
 
 Planned next: a bot check on the form pages (Vercel BotID, included with the Vercel plan). It needs a small client script bundled into the static site, which the site build does not do yet, so it is a separate change.
 
 ## Privacy and age
 
-- Forms are for adults, 18 or older; the confirm button requires the person to say so. First Rungs never collects contributor data from children, which keeps it outside COPPA's rules for children under 13 (16 CFR Part 312). Legal review should confirm the wording.
+- Forms are for adults, 18 or older; the confirm button requires the person to say so. First Rungs never collects reviewer data from children, which keeps it outside COPPA's rules for children under 13 (16 CFR Part 312). Legal review should confirm the wording.
 - The email address is seen only by maintainers, in the private intake repository, and never published.
 - A contribution not confirmed within 60 days is removed from the records.
 - If the store is slow (over 4 seconds), the form still succeeds; that contribution simply gets no confirm link.
