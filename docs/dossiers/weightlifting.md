@@ -35,7 +35,7 @@ Pattern reused: the approved Fitness and Strength Training rung 35 barbell gate 
 Every rung has at least three kinds (website, program, article). USA Weightlifting coach courses and membership have fees (not stated); the NSCA position statements and HealthyChildren.org are free. No video or book is listed: none was opened that could be checked. No sponsors.
 
 ## Sources opened
-- USA Weightlifting, Coaching education: https://www.usaweightlifting.org/coaching-education (Level 1 and Level 2 coach courses)
+- USA Weightlifting, Coaching education: https://www.usaweightlifting.org/usaw-coach-development (Level 1 and Level 2 coach courses)
 - USA Weightlifting, Weightlifting 101: https://usaweightlifting.org/weightlifting-101 (an index of links; the linked pages were not opened)
 - USA Weightlifting, How to compete (PDF): https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt15cf5dea2f0c18d0/677da583704a102e43413279/USAW_HowtoCompete.pdf
 - NSCA, Position statements: https://www.nsca.com/about-us/position-statements (youth resistance training and long-term athletic development, free to read)
@@ -52,3 +52,5 @@ Opened with WebFetch (the proxy refuses curl to outside hosts), so status codes 
 ## Held for Jordan
 
 **Olympic Weightlifting (draft): who may sign off the snatch and the clean and jerk.** Pattern reused: Fitness and Strength Training rung 35 (approved 6 Dec 2026: a qualified strength coach watches several unloaded sessions and signs off each lift; a coach present at every barbell session), which already says the clean, snatch and jerk get the same watched sessions and sign-off. The Olympic lifts are faster and more technical than the squat, deadlift and presses, and some school strength coaches do not teach them. The draft asks for a qualified coach who has taught the snatch and the clean and jerk (a USA Weightlifting certified coach, an NSCA CSCS, or a school or club coach the program has trained and approved to teach these lifts), present at every session, with meets only under the learner's own coach. Options: (a) approve as written; (b) require a USA Weightlifting certified coach for every Olympic-lift sign-off and meet; (c) accept any coach who meets the rung 35 definition, without the "has taught these lifts" condition. Recommendation: (a). It follows the approved rung 35 gate, adds only the condition that the coach actually teaches these lifts, and does not shut out school programs whose strength coaches are trained in them.
+
+*Independent Review (6 Dec 2026):* covered by the ratified Fitness and Strength Training rung 35 barbell gate (`ops/ratified/held-safety-gates-2026-12-06.csv`); the "has taught these lifts" condition narrows the same rule. Not a new gate; not sent to Jordan.

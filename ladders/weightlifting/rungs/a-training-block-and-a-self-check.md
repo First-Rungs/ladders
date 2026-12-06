@@ -46,7 +46,7 @@ ways_to_learn:
     sponsor: false
   - kind: program
     title: "USA Weightlifting coaching education: Level 1 and Level 2 coach courses, for finding a certified coach"
-    url: https://www.usaweightlifting.org/coaching-education
+    url: https://www.usaweightlifting.org/usaw-coach-development
     sponsor: false
 ---
 
