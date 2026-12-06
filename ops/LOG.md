@@ -829,3 +829,4 @@
 - 6 Dec 2026: Opportunities articles wave5-2 drafted (Chiropractic and Osteopathy, Complementary and Integrative Health, Creative Arts Therapy, Gerontology, Midwifery, Optometry and Vision Care, Prosthetics and Orthotics, Criminal Justice and Corrections), PR #758. needs review: #758 (no reviewer subagent in this run).
 - 6 Dec 2026: Compare page (/compare/, fields and careers side by side), PR #766. needs review: #766 (new page, held for Jordan).
 - 6 Dec 2026: Compare page reviewed (PASS WITH FIXES): type-ahead search, singular career names, Compare careers from /careers/, empty rows removed; PR #766.
+- 6 Dec 2026: Index tidy per Jordan (10:32): no draft banners on /careers/ and /compare/, one-line intros on /ladders/ and /careers/, Compare ladders button; PR #783. needs review: #783 (Jordan-directed; ships after review).
