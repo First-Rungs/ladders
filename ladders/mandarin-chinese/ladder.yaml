@@ -3,7 +3,7 @@ name: Mandarin Chinese
 kind: reference
 size: field
 status: draft
-version: 0.1.2
+version: 0.1.3
 icon: mandarin-chinese
 summary: >
   Using Mandarin Chinese, from a first greeting to the Chinese a top graduate of
@@ -172,7 +172,8 @@ credential_crosswalk:
     issuer: College Board
     rung: 50
     url: https://apstudents.collegeboard.org/courses/ap-chinese-language-and-culture
-    note: About this rung for a strong score. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    note: >
+      About this rung for a strong score. The College Board's course and exam description places the course in ACTFL's Intermediate to Pre-Advanced range and calls it about equal to an intermediate college course; a strong score is read at the top of that range, Intermediate High. AP French, German, Italian and Spanish Language, described as Intermediate to Advanced, sit one rung higher, at 60. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: ACTFL Oral Proficiency Interview (OPI)
     issuer: ACTFL, through Language Testing International
     rung: 60
@@ -212,4 +213,8 @@ sources:
     publisher: Middlebury Institute of International Studies at Monterey
     url: https://www.middlebury.edu/institute/academics/degree-programs/translation-interpretation/how-to-apply
     used_for: defining rung 100 (near-native command of both working languages at entry)
+  - title: AP Chinese Language and Culture Course and Exam Description
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/media/pdf/ap-chinese-language-and-culture-course-and-exam-description.pdf
+    used_for: placing the AP Chinese Language and Culture exam (the course's stated ACTFL range, Intermediate to Pre-Advanced, and its intermediate college equivalent)
 license: CC-BY-4.0

@@ -1,5 +1,17 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: request buttons and counts (branch site/request-counts)
+- Jordan approved (6 Dec, 10:41 AM): "I want this ladder" on every field ladder page, "I want this career" on every career page, and "Request a ladder" on each "No ladder yet" career on /careers/, with approximate counts ("A few requests", "120+ requests", nothing at 0). A press posts {kind, id} to the new /api/request function (ladder and career ID allowlists, per-visitor rate limit from api/_guard.js, a daily cap), which keeps only day totals in requests/YYYY-MM-DD.json in the private intake repo with the existing GITHUB_TOKEN: no IP, no time of day. It also sends the Plausible event "Request" with props {kind, id}. One request per page per device per day (localStorage), button shows "Requested" (aria-pressed). tools/request-counts.mjs sums the day files at build time into catalog/request-counts.json and skips quietly without a token. Nightly refresh: Vercel Cron calls /api/nightly-rebuild/, which fires a deploy hook at most once in 20 hours; needs DEPLOY_HOOK_URL (steps in ops/FOR-JORDAN.md). Counts helper includes the Field of the week tie-breaker (requests after career appearances); there is no Field of the week or docs/GROWTH.md yet. Full site build could not run here (out of memory); CI builds it. needs review: #780. Web: 1 search, 1 fetch.
+
+## Sun 6 Dec 2026 — AP language placement audit (Job 18)
+- All six AP language ladders checked against the College Board CEDs (apcentral, opened): AP French and AP Spanish Language moved 50 to 60 (Intermediate to Advanced range); Chinese and Japanese stay at 50 (Intermediate to Pre-Advanced), basis written in; Spanish Literature 70 and Latin 60 unchanged. Patch bumps. No review subagent in this run. needs review: #778. Web: 8 PDFs and 1 fetch.
+
+## Sun 6 Dec 2026 — Italian 0.1.0 reference field ladder (Job 18)
+- CILS A1–QUATTRO-C2, CELI Impatto–5 (CELI adolescenti), PLIDA A1–C2 (Juniores), CEFR, ACTFL (spine), AP Italian at 60 per the College Board CED range; rung 100 against Bologna's master's in Interpreting; catalog priority 1, riasec/interests/traits rows, icon. No review subagent in this run. needs review: #777. Web: about 8 fetches.
+
+## Sun 6 Dec 2026 — German 0.1.0 reference field ladder (Job 18)
+- Goethe-Zertifikat A1–C2 (Fit in Deutsch), DSD I/II, TestDaF TDN 3–5, CEFR, ACTFL (spine), AP German at 60 per the College Board CED range (Intermediate to Advanced); catalog priority 1, riasec/interests/traits rows, icon. No review subagent in this run. needs review: #776. Web: about 12 fetches/searches.
+
 ## Sun 6 Dec 2026 — Independent Review: Home Education 1.0.0 (#769)
 - PASS WITH FIXES (docs/reviews/home-education.md): removed the two nonprofit state-law trackers so the ladder links only the U.S. Department of Education state index and the state's own text; rung 40 gate recorded as the ratified Teaching and Tutoring gate. Merged as Draft; two new gates held for Jordan.
 
@@ -844,3 +856,5 @@
 - 6 Dec 2026: Independent review of #773 (Mentor Checks Draft v0.2, org credentials): PASS WITH FIXES (status list proof and three-year cap added to 18.6), docs/reviews/mentor-org-credentials.md. Still held for Jordan; not merged.
 - 6 Dec 2026: Independent review of #770 (Ladders needing contributors): PASS WITH FIXES (skill ladders counted, search and filters by category and need, show 50 more, phone card layout), docs/reviews/needs-contributors.md.
 - 6 Dec 2026: Independent review of #784 (Career gaps): PASS WITH FIXES (12 weak mappings removed, 9 remapped or refitted, Manufacturing Technology openings corrected to 233,600); docs/reviews/career-gaps.md.
+
+- 6 Dec 2026: Career pages: experience section hidden when empty (671 pages); job outlook joined from BLS aggregates for 13 careers, "BLS does not publish a job outlook" for Legislators and Air Crew Officers, "Coming" kept for 45-1011 (row missing from the transcribed BLS table). Branch site/careers-placeholders. needs review: #782 (no reviewer subagent in this run).
