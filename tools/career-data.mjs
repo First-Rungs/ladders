@@ -28,7 +28,7 @@ for (const r of parse(fs.readFileSync(path.join(root, 'catalog', 'field-interest
 // How hard to get in: O*NET Job Zone, with First Rungs' own one-line note on what each zone usually takes.
 const ZONE_NOTE = {
   // O*NET 31.0 merged zones 1 and 2 into one zone, stored as 2.
-  2: 'Many start with little or no training; some need a high school diploma and on-the-job training.',
+  2: 'Little or no training to start; some need a diploma.',
   3: 'Usually career training, an associate degree or an apprenticeship.',
   4: 'Usually a bachelor\'s degree and a few years of related work.',
   5: 'Usually a graduate degree and years of experience.',
