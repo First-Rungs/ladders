@@ -1,0 +1,103 @@
+id: para-swimming
+name: Para Swimming
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: swimming
+summary: >
+  Para swimming as a young swimmer with a physical, vision or intellectual
+  impairment learns it in a lesson program, an adaptive program or a
+  club: swimming with the adaptations that suit their own body, strokes,
+  starts and turns that are legal for them, training with a club, and
+  classification and a first Para meet.
+why_it_matters: >
+  Swimming is one of the few sports in which swimmers with very different
+  bodies train in the same lanes and race under one set of rules, with
+  adaptations written into them. Para swimming builds water safety,
+  fitness and the habit of explaining one's own needs plainly, and it
+  opens club, school and Paralympic-pathway racing.
+scope: >
+  Para swimming in a learn-to-swim, adaptive or club program with a coach
+  on deck and a lifeguard or a coach who holds a current lifeguard or water
+  safety certificate the program accepts, after the learner has met the
+  Swimming ladder's Water Competent rung (the entry prerequisite), as the
+  learner's instructor adapts it to the learner's body: entering and
+  leaving the pool, adapted strokes, starts and turns, working with a
+  tapper, guide or assistant, club training, classification and a first
+  Para meet. Elite and international Para swimming, coaching, officiating,
+  classifying and any medical or therapy advice are outside this ladder,
+  as are open water (Open-Water Swimming) and rescue (Lifesaving). First
+  Rungs teaches no technique in detail. U.S. Paralympics Swimming's
+  getting-started steps and the International Paralympic Committee's
+  classification pages are used for the order of skills and as labels
+  only; First Rungs copies none of their text, and stroke rules,
+  adaptations and classification rules are pointed to, never restated.
+  First Rungs records no medical or classification information about any
+  child. Counts toward Aquatics rung 10, with the entry prerequisite
+  carrying Aquatics rung 0 and the water competency skills; the next step
+  is Aquatics rung 20, whose deep-water swim test and treading the learner
+  meets as the program adapts them. Safety: the Swimming and Aquatics water
+  pattern as in Water Polo, with trained help for getting in and out, the
+  Swimming ladder's rule on head-first entries for starts, and a tapper at
+  the wall for a swimmer who cannot see it.
+rungs:
+  - slug: swimming-with-adaptations
+    name: Swimming with Adaptations
+  - slug: adapted-strokes-starts-and-turns
+    name: Adapted Strokes, Starts and Turns
+  - slug: training-with-a-club
+    name: Training with a Club
+  - slug: classification-and-a-first-para-meet
+    name: Classification and a First Para Meet
+counts_toward:
+  - ladder: aquatics
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - swimming
+  feeds:
+    - aquatics
+entry_prerequisites:
+  - ladder: swimming
+    rung: water-competent
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Getting started
+    publisher: U.S. Paralympics Swimming
+    url: https://www.usparaswimming.org/getting-started
+    used_for: the recreational first steps (join a team, consider national classification, build skills until 50 m swims are safe and legal, motivational time standards) and the first meets (club, school or a recreational Para meet) (rungs 1 to 4)
+  - title: Classification
+    publisher: U.S. Paralympics Swimming
+    url: https://www.usparaswimming.org/classification
+    used_for: national classification before competing in Paralympic divisions, eligible impairments and minimum impairment criteria, the medical diagnostic form completed by a physician (rung 4 and its parent note)
+  - title: Para swimming classification
+    publisher: International Paralympic Committee (World Para Swimming)
+    url: https://www.paralympic.org/swimming/classification
+    used_for: the three impairment groups, the S, SB and SM labels, blackened goggles and the required tapper for the most vision-impaired class (rungs 2 and 4 and the tapper gate)
+  - title: Swimming (adaptive sport)
+    publisher: Move United
+    url: https://www.moveunitedsport.org/sport/swimming
+    used_for: adaptive swimming competitions under World Para Swimming rules, and Nationals standards that can be met at USA Swimming, YMCA or high school meets (rungs 3 and 4)
+  - title: Camps, clinics and certifications
+    publisher: U.S. Paralympics Swimming
+    url: https://www.usparaswimming.org/camps-clinics-certifications
+    used_for: introductory clinics and the intro and orientation session for swimmers, parents and coaches (ways to learn)
+  - title: Creating a sport for all
+    publisher: USA Swimming
+    url: https://www.usaswimming.org/news/2022/07/26/creating-a-sport-for-all
+    used_for: swimmers with a disability training and racing in USA Swimming clubs (ways to learn; not opened in this draft)
+  - title: Para swimming classification
+    publisher: Swim England
+    url: https://swimming.org/sport/para-swimming-classification
+    used_for: classification and the Para pathway in England (ways to learn; not opened in this draft)
+  - title: Swim lessons for children
+    publisher: American Red Cross
+    url: https://www.redcross.org/take-a-class/swimming/swim-lessons/kids-swim-lessons
+    used_for: learn-to-swim lessons that lead to the Water Competent prerequisite (cited by the live Swimming and Aquatics ladders; not reopened)
+license: CC-BY-4.0
