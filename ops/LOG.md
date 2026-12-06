@@ -753,3 +753,5 @@
 - 6 Dec 2026: Independent Review of career pages for every career, PR #732: PASS WITH FIXES (singular job titles where mechanical, report pay line says median only, main merged); pages stay hidden (noindex, unlinked). Reviews of #707 (PASS, merged; review corrected for six dash medians) and #720 (PASS, merged).
 
 - 6 Dec 2026: Opportunities articles wave5-1 drafted (Health Administration, Allied Health Technology, Management, Marketing, Tourism Recreation and Sport Management, Beekeeping and Apiculture, Fermentation and Brewing, Fisheries and Aquaculture), PR #745. needs review: #745 (no reviewer subagent in this run).
+
+- 6 Dec 2026: Career pages name the BLS group behind group figures (17 pages now, 20 careers) and say BLS publishes no yearly median for the six dash occupations; Allied Health Technology 1.0.1 (dead NBRC link replaced with nbrc.org, 7 places); docs/VIDEOS.md category count sixteen to seventeen. Branch fix/careers-prep-6dec.
