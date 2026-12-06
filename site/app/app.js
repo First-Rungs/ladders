@@ -55,12 +55,16 @@ async function family() { if (!st.family) { st.family = await P.newKeys(); await
 
 // ---------- feed (same origin, cached by the service worker for offline use) ----------
 let indexP; const ladderP = new Map();
-const feedIndex = () => (indexP = indexP || fetch('/feed/v1/index.json', { credentials: 'omit' }).then((r) => { if (!r.ok) throw new Error('feed'); return r.json(); }).catch((e) => { indexP = null; throw e; }));
-const feedLadder = (id) => { if (!ladderP.has(id)) ladderP.set(id, fetch(`/feed/v1/ladders/${encodeURIComponent(id)}.json`, { credentials: 'omit' }).then((r) => { if (!r.ok) throw new Error('feed'); return r.json(); }).catch((e) => { ladderP.delete(id); throw e; })); return ladderP.get(id); };
+// Same-origin requests only, so sending this site's own cookies is safe; a protected preview needs them.
+let feedProblem = null;
+const feedJson = (r) => { if (!r.ok) { feedProblem = r.status; throw new Error('feed'); } feedProblem = null; return r.json(); };
+const feedIndex = () => (indexP = indexP || fetch('/feed/v1/index.json', { credentials: 'same-origin' }).then(feedJson, (e) => { feedProblem = null; throw e; }).catch((e) => { indexP = null; throw e; }));
+const feedLadder = (id) => { if (!ladderP.has(id)) ladderP.set(id, fetch(`/feed/v1/ladders/${encodeURIComponent(id)}.json`, { credentials: 'same-origin' }).then(feedJson, (e) => { feedProblem = null; throw e; }).catch((e) => { ladderP.delete(id); throw e; })); return ladderP.get(id); };
 const entryOf = async (id) => (await feedIndex()).ladders.find((l) => l.id === id);
 const iconSrc = (e) => { try { return new URL(e.icon_url).pathname; } catch { return '/icons/ladder.svg'; } };
 const tile = (e) => `<span class="tile"><img src="${h(iconSrc(e))}" alt="" width="28" height="28"></span>`;
-const offline = '<div class="notice err"><p>The ladders could not be loaded. Connect to the internet once, and the app keeps the ladders you open for offline use.</p></div>';
+const OFFLINE = '<div class="notice err"><p>The ladders could not be loaded. Connect to the internet once, and the app keeps the ladders you open for offline use.</p></div>';
+const offlineView = () => feedProblem ? `<div class="notice err"><p>The ladders could not be loaded: the server answered ${h(feedProblem)}. Reload the page; if it keeps happening, the site may be down for a moment.</p></div>` : OFFLINE;
 
 // ---------- chrome: side switch and tabs ----------
 function chrome(side) {
@@ -163,7 +167,7 @@ async function childView(lid) {
       return `<li><a class="card fieldrow" href="#/child/${h(lid)}/ladder/${h(id)}">${tile(e)}<span><b>${h(e.name)}</b><small>${h(meta)}</small></span>${icon('chevron-right')}</a></li>`;
     }));
     list = items.join('');
-  } catch { list = offline; }
+  } catch { list = offlineView(); }
   const open = c.requests.filter((e) => e.status === 'open').length;
   view(`<p class="crumbs"><a href="#/">Children</a></p><h1>${h(c.learner.nickname)}</h1>
 ${(c.exploring || []).length ? `<h2 class="subhead">Fields being explored</h2><ul class="stack">${list}</ul>` : `<p class="lede">Explore every field, master one. Start with a few fields ${h(c.learner.nickname)} loves.</p>`}
@@ -171,7 +175,7 @@ ${(c.exploring || []).length ? `<h2 class="subhead">Fields being explored</h2><u
 ${open ? `<p class="hint">${open} mentor ${open === 1 ? 'request is' : 'requests are'} waiting for an answer.</p>` : ''}`);
 }
 async function explore(lid) {
-  let idx; try { idx = await feedIndex(); } catch { return view(offline); }
+  let idx; try { idx = await feedIndex(); } catch { return view(offlineView()); }
   const c = child(lid);
   const fams = {};
   for (const l of idx.ladders) (fams[l.family || 'Other'] = fams[l.family || 'Other'] || []).push(l);
@@ -184,7 +188,7 @@ ${order.map((f) => `<section class="famgrp" data-group><h2 class="subhead">${h(f
 // ---------- parent: a ladder for one child ----------
 async function ladderView(lid, id) {
   const c = child(lid);
-  let L, e; try { [L, e] = await Promise.all([feedLadder(id), entryOf(id)]); } catch { return view(offline); }
+  let L, e; try { [L, e] = await Promise.all([feedLadder(id), entryOf(id)]); } catch { return view(offlineView()); }
   if (!(c.exploring || []).includes(id)) { c.exploring = [...(c.exploring || []), id]; await saveChildren(); }
   const back = `<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a></p>`;
   const head = `<div class="lhead">${tile(e)}<div><h1>${h(L.ladder.name)}</h1><p class="hint">${L.ladder.size === 'field' ? 'Field ladder' : 'Skill ladder'} · ${h(L.ladder.status === 'draft' ? 'Draft' : L.ladder.status)} · <a href="${h(e.page_url)}">Ladder page</a></p></div></div>`;
@@ -381,7 +385,7 @@ async function importFile() {
 
 // ---------- mentor side ----------
 async function mentorSetup() {
-  let idx; try { idx = await feedIndex(); } catch { return view(offline); }
+  let idx; try { idx = await feedIndex(); } catch { return view(offlineView()); }
   const m = st.mentor || { display_name: '', fields: [] };
   const fields = idx.ladders.filter((l) => l.size === 'field' && l.kind !== 'reference').sort((a, b) => a.name.localeCompare(b.name));
   view(`<h1>${st.mentor ? 'My fields' : 'Set up the mentor side'}</h1>
@@ -419,7 +423,7 @@ async function mentorCheck() {
   const bad = await P.checkRequest(req);
   if (bad) return view(`<h1>Check a learner</h1><div class="notice err"><p>${h(bad)}</p></div><p><a class="btn secondary" href="#/m">Back</a></p>`);
   if (st.family && P.sameKey(req.issuer_app.public_key, st.family.jwk)) return view(`<h1>Check a learner</h1><div class="notice warn"><p>This request comes from your own parent side. Checks above rung 30 for your own children come from another adult you trust.</p></div><p><a class="btn secondary" href="#/m">Back</a></p>`);
-  let L, e; try { [L, e] = await Promise.all([feedLadder(req.ladder.id), entryOf(req.ladder.id)]); } catch { return view(offline); }
+  let L, e; try { [L, e] = await Promise.all([feedLadder(req.ladder.id), entryOf(req.ladder.id)]); } catch { return view(offlineView()); }
   if (!L) return view(`<div class="notice err"><p>This ladder is no longer published.</p></div>`);
   if (!P.inMentorFields(L, st.mentor.fields)) return view(`<h1>Check a learner</h1><div class="notice warn"><p>This request is for ${h(L.ladder.name)}, which is not one of your fields. You check only the fields you have mastered. Tell the parent, so they can ask someone else.</p></div><p><a class="btn secondary" href="#/m/fields">My fields</a></p>`);
   const changed = e && e.content_hash !== req.ladder.content_hash;
