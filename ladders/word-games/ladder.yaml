@@ -1,0 +1,54 @@
+id: word-games
+name: Crosswords and Word Games
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: reading
+summary: Playing with words, from sound, rhyme and letter games, to word ladders, anagrams, easy crosswords and tile word games, to solving newspaper crosswords and playing with strategy, to making original crosswords and competing in word-game clubs and tournaments.
+why_it_matters: Word games make letters, sounds, spelling and vocabulary into play. They build the sound awareness early readers need, stretch vocabulary and flexible thinking, and give learners a lifelong pastime they can share across generations.
+scope: 'Word play and puzzles: sound and rhyme games, word searches, word ladders, anagrams, crosswords and their clue types, tile word games and their strategy, crossword construction, word-game clubs and tournaments, and fair play. Logic and number puzzles belong to their own ladders; spelling to Spelling and Spelling Bees; reading to Reading. No brand of game is a subject of this ladder.'
+rungs:
+- slug: word-play
+  name: Word Play
+- slug: word-puzzles
+  name: Word Puzzles
+- slug: crossword-solving
+  name: Crossword Solving
+- slug: making-and-competing
+  name: Making and Competing
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - reading
+  - spelling
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Rhyming Games
+  publisher: Reading Rockets
+  url: https://www.readingrockets.org/classroom/classroom-strategies/rhyming-games
+  used_for: sound and rhyme games for early readers (rung 1)
+- title: Six Games for Reading
+  publisher: Reading Rockets
+  url: https://www.readingrockets.org/article/six-games-reading
+  used_for: word games that build reading (rungs 1 and 2)
+- title: Crossword
+  publisher: Wikipedia
+  url: https://en.wikipedia.org/wiki/Crossword
+  used_for: grid conventions and clue types (rungs 2 to 4), secondary
+- title: NASPA Youth
+  publisher: NASPA Games
+  url: https://scrabbleplayers.org/w/NASPA_Youth_SCRABBLE
+  used_for: youth word-game clubs and tournaments (rungs 3 and 4)
+- title: American Crossword Puzzle Tournament
+  publisher: American Crossword Puzzle Tournament
+  url: https://crosswordtournament.com/
+  used_for: competitive crossword solving (rungs 3 and 4)
+license: CC-BY-4.0
