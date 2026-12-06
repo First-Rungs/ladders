@@ -1,0 +1,70 @@
+id: science-fair-projects
+name: Science Fair Projects
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: science-fair-projects
+summary: Taking a project through a science fair, from a first fair test shown on a display board to an independent project with a research plan approved under the fair's rules, a logbook, an abstract and statistics, presented and defended before judges.
+why_it_matters: A science fair asks a young person to own a question for months, follow the same review rules real research follows, and explain the work to strangers who ask hard questions. Those habits carry into any science, and the fair is often a learner's first contact with working scientists.
+scope: 'The science fair as a whole: choosing a testable question, a fair test and its data table, the display board, controls and replication, graphs, a written research plan with a short literature review, risk assessment, the adult roles and prior review the fair''s rules set (adult sponsor, qualified scientist, direct supervisor, Scientific Review Committee, Institutional Review Board), the fair''s forms, the logbook, the abstract, statistics and limitations, the judging interview, and helping another student through a first project. Science practice in general (observing, variables, measuring, graphs, conclusions, community science) belongs to Scientific Investigation, which this ladder builds on and does not repeat; engineering design projects follow Engineering Design Process; lab technique belongs to Lab Safety and Technique, research with people to Psychology rung 25, and statistics past a first test to Statistics Basics and Data Science. Subject content (atoms, forces, cells, food webs) belongs to the Biology, Chemistry and Physics field ladders. The ladder counts toward no field rung, because every field rung also asks for subject content a project skill does not teach. Its top rung meets the practice can-dos of Chemistry rung 30 (hands-2, the planned, written-first fair test reported with a graph), Biology rung 30 (head-2, and hands-1 when the project is on living things) and Physics rung 30 (heart-1, checking a claim against a trustworthy source, when the project is on a physics question); the learner climbs each field''s content rungs in that field.'
+rungs:
+- slug: first-project
+  name: A First Project
+- slug: controlled-experiment
+  name: A Controlled Experiment
+- slug: research-plan-and-review
+  name: Research Plan and Review
+- slug: presented-and-defended
+  name: Presented and Defended
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - scientific-investigation
+  feeds:
+  - biology
+  - chemistry
+  - physics
+  - lab-safety-and-technique
+  - statistics-basics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: International Rules for Pre-College Science Research
+  publisher: Society for Science
+  url: https://www.societyforscience.org/isef/international-rules/
+  used_for: the official rules for the Regeneron ISEF and affiliated fairs, the forms, the Rules Wizard, the display and safety rules and the biosafety checklists (rungs 3 and 4, safety); cited, never copied
+- title: International Rules Companion Guide
+  publisher: Society for Science
+  url: https://sspcdn.blob.core.windows.net/files/Documents/SEP/ISEF/2027/Rules/Rules-Companion-Guide.pdf
+  used_for: the adult roles (adult sponsor, qualified scientist, direct supervisor), the Scientific Review Committee and Institutional Review Board, which project types need prior approval (the IRB for people, the SRC or the institution's committee for vertebrate animals and most biological-agent work) and which need a signed risk assessment (hazardous chemicals, activities or devices), the research plan written before experimentation, the logbook, the abstract in the student's own words and the rule on continuation projects (rungs 3 and 4); paraphrased, never copied
+- title: Human participants rules (with the vertebrate animals and potentially hazardous biological agents rules beside it)
+  publisher: Society for Science
+  url: https://www.societyforscience.org/isef/international-rules/human-participants/
+  used_for: the review categories that the Safety Gate follows (already cited on Psychology rung 25 and Biology rung 35)
+- title: Steps of the Scientific Method
+  publisher: Science Buddies
+  url: https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method
+  used_for: the order of a first project, from question to communicated result (rung 1)
+- title: How to Write a Science Fair Project Abstract
+  publisher: Science Buddies
+  url: https://www.sciencebuddies.org/science-fair-projects/science-fair/how-to-write-a-science-fair-project-abstract
+  used_for: the abstract (rung 4); cited-unopened
+- title: Judging tips and From a Judge's Perspective
+  publisher: Science Buddies
+  url: https://www.sciencebuddies.org/science-fair-projects/competitions/judge-tips-for-successful-scientific-interviews
+  used_for: the judging interview (rungs 2 and 4); cited-unopened
+- title: Broadcom MASTERS
+  publisher: Society for Science
+  url: https://www.societyforscience.org/broadcom-masters/
+  used_for: the national middle-school competition reached through affiliated fairs (rungs 2 and 3); the sponsor's name is part of the program's name and implies no endorsement; cited-unopened
+- title: Safety
+  publisher: National Science Teaching Association
+  url: https://www.nsta.org/safety
+  used_for: school science safety guidance behind the safety notes (already cited in live ladders)
+license: CC-BY-4.0

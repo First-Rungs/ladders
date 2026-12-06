@@ -5,7 +5,7 @@ Status: Pilot (five careers), for Jordan's review. Not linked from the site; pag
 ## What a career page answers
 
 1. **Which field ladder this career climbs**, where its first job sits on it (`workforce_entry`, docs/FIRST-JOB.md), and the rung at which a person is **definitely job ready** (`job_ready` in pilot.json: a rung and a basis). The first job is where a typical hire starts; definitely job ready is where a person has already done the job's core work, or holds the license the job requires, so an employer would hire them without doubt. It is the first-job rung when that rung already describes doing the work (Accountants, Graphic Designers), the next rung when the first job is a "ready to start" rung (Electricians, Software Developers), and the license rung when a license is required to do the work at all (Registered Nurses).
-2. **How far up the other ladders** a person entering the career typically needs to be: the Foundations and Life Skills ladders it needs at rung 40 or above, and up to six supporting field ladders. Each target is a decisive 10-rung band, such as 40–50.
+2. **How far up the other ladders** a person entering the career typically needs to be: the Foundations and Life Skills ladders it needs at rung 30 or above, and up to six supporting field ladders. Each target is a decisive 10-rung band, such as 40–50.
 3. **How to build that experience before anyone hires the learner**: projects, portfolios, volunteering, competitions, youth certifications, pre-apprenticeships, shadowing, a micro-business and youth organizations, each tied to the rungs it shows and linked to the institution that runs it.
 4. The career's existing facts: O*NET job zone, automation exposure band (docs/AUTOMATION-EXPOSURE.md), the work habits and values O*NET rates highest, and who masters the main field.
 
@@ -34,7 +34,7 @@ For each ladder, take the highest importance among the elements mapped to it for
 - No target goes above 50–60, the commit line. Higher rungs on another field's ladder describe university study or professional work in that field, which a career does not ask of a newcomer.
 - The scale is anchored so that an element O*NET rates "very important" (70 or more) puts the learner at the field's commit line (rung 50–60), the level the ladders treat as ready for entry-level work in a field.
 - Supporting ladders appear only when an element is rated 50 or more; at most six, highest first.
-- Foundations and Life Skills ladders appear only when the career needs them at rung 40 or above (the band starts at 40 or higher), so pages do not repeat the same ladders without reason (ruled by Jordan, 6 Dec 2026). The Foundations and Life Skills set is defined with the ladder pages; the pilot uses Leadership, Public Speaking, Writing, Reading, Entrepreneurship and Personal Finance.
+- Foundations and Life Skills ladders appear only when the career needs them at rung 30 or above (the band starts at 30 or higher), so pages do not repeat the same ladders without reason (ruled by Jordan, 6 Dec 2026). The Foundations and Life Skills set is defined with the ladder pages; the pilot uses Leadership, Public Speaking, Writing, Reading, Entrepreneurship and Personal Finance.
 - Elements rated 60 or more with no ladder yet are listed on the page as gaps. They are candidates for the catalog queue.
 
 ## Limits
