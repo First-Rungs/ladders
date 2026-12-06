@@ -32,13 +32,7 @@ prerequisites: []
 next:
   - ladder: bmx-riding
     rung: standing-pedalling-and-control
-safety:
-  - can_do: bmx-riding-1-hands-1
-    why: Use a helmet labelled to a bicycle or BMX safety standard (in the U.S., the CPSC bicycle helmet rule; BMX helmets are labelled to ASTM F2032, as the U.S. Consumer Product Safety Commission lists) and replace it after any crash, even with no visible damage. USA BMX asks for a CPSC-standard helmet, a long-sleeved shirt and long pants to ride its tracks and strongly recommends a full-face helmet; First Rungs asks for a full-face helmet on every track and park session.
-  - can_do: bmx-riding-1-hands-2
-    why: If the check finds a fault, the bike stays parked until an adult fixes it.
-  - can_do: bmx-riding-1-hands-3
-    why: On grass or a mat with an adult within arm's reach, far from driveways and streets.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

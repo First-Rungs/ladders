@@ -33,8 +33,7 @@ next:
 safety:
 - can_do: mountain-biking-2-hands-2
   why: Green-rated trails only, with an adult on every ride, a fitted helmet, gloves and eye protection. Walking the bike past any feature is always allowed and never counts against the learner.
-- can_do: mountain-biking-2-head-2
-  why: The learner rides only trails that are open to bikes, and follows posted closures and one-way signs.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

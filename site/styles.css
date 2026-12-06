@@ -292,6 +292,7 @@ details.check p{margin:var(--space-1) 0 0;color:var(--text)}
 .gate-badge p{margin:0}
 .gate-label{display:inline-flex;align-items:center;gap:var(--space-1-5);font-weight:var(--font-weight-bold);color:var(--safety-gate-label);margin-right:var(--space-1);vertical-align:middle}
 .gate-label svg{color:var(--safety-gate-label)}
+.note-badge{--accent-icon:var(--text-muted);background:var(--surface-sunken);border-color:var(--border);color:var(--text)}.note-badge .gate-label,.note-badge .gate-label svg{color:var(--text-muted)}
 details.more{margin:var(--space-1) 0 0;font-size:var(--font-size-sm)}details.more>summary{color:var(--link);font-weight:var(--font-weight-bold)}details.more p{margin:var(--space-1) 0 0}
 details.acc{margin-top:var(--space-8);border-top:var(--border-hairline) solid var(--accordion-border);border-bottom:var(--border-hairline) solid var(--accordion-border)}
 details.acc+details.acc{margin-top:0;border-top:0}

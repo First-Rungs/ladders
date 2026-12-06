@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: cheer-stunting-3-hands-1
     why: "Prep-level stunts are taught by the coach through progressions, on mats, with a back spot behind every flyer. The coach decides when a group moves from a thigh stand or shoulder sit to a prep."
+    tier: gate
   - can_do: cheer-stunting-3-hands-2
     why: "Bringing a shaky stunt down is safer than saving it. The back spot guards the flyer's head, neck and shoulders and is never the main support; the coach stays close enough to help."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

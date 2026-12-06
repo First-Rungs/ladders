@@ -25,6 +25,7 @@ next: [{ladder: advertising-and-promotion, rung: makes-an-honest-ad}]
 safety:
   - can_do: advertising-and-promotion-2-heart-1
     why: Posts and videos are looked at with a parent, on the family's device and accounts; the learner does not follow, message or reply to influencers or brands to study them.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

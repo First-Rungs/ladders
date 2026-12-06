@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: cookie-baking-5-head-2
     why: "Food allergies can be life-threatening. The learner never promises that a home-baked cookie is safe for an allergy; when baking for someone with a serious allergy, they confirm the ingredients with that person or the person's own adult."
+    tier: note
   - can_do: cookie-baking-5-hands-2
     why: "Selling or giving food to the public brings strangers' allergies and local food rules. A parent or leader checks the plan, every item carries its allergens, and the sale follows the organizer's or local health department's rules for home-baked food. Rules differ by state; this ladder does not give legal advice."
+    tier: gate
   - can_do: cookie-baking-5-heart-1
     why: "When the learner teaches someone younger or newer, a qualified adult is in the kitchen and handles or supervises the oven and mixer for the newer baker, who has not met the gate."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

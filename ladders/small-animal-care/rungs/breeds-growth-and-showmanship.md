@@ -37,8 +37,7 @@ next:
 safety:
   - can_do: small-animal-care-4-hands-2
     why: "Turning a rabbit onto its back for the examination is practised low over a table with a towel, with an adult beside the learner at every practice; the learner turns an animal over in a contest only after the adult has seen the hold is secure, and never turns one over for play; the learner keeps one hand on the animal at all times and never drags its nails across the table. Long sleeves protect from scratches, as many shows require."
-  - can_do: small-animal-care-4-heart-2
-    why: "Shows bring animals from many barns together. Sick animals stay home, show animals are watched for signs of illness when they come home, hands are washed after handling other people's animals, and no food or drink is taken in the barn, as the CDC advises for animal exhibits. Hot days are planned for by the adult, because rabbits in carriers and show barns overheat quickly."
+    tier: gate
 credentials:
   - credential: "Youth rabbit or cavy showmanship contest"
     issuer: "American Rabbit Breeders Association"

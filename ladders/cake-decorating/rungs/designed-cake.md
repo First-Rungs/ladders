@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: cake-decorating-5-hands-1
     why: "A stacked cake is heavy and slippery, and dowels are cut with scissors or a small saw. An adult cuts any wooden dowels and does or helps with the heavy lifting and moving of a stacked cake. Dowels and straws are removed before the cake is served. Tall tiered and carved cakes belong to Baking and Pastry rung 70."
+    tier: note
   - can_do: cake-decorating-5-hands-2
     why: "Wires, floral tape, picks and many flowers are not food, and some flowers are poisonous or have been sprayed. Only flowers confirmed edible and grown for food touch the cake; other stems go in a food-safe holder or wrap, and every non-edible part is removed before serving."
+    tier: note
   - can_do: cake-decorating-5-hands-3
     why: "Food allergies can be life-threatening. The learner confirms ingredients with the person or the person's own adult, never promises a cake is free of an allergen if any label says it may contain it, and follows the event organizer's or health department's rules for food served to the public."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

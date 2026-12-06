@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: drum-kit-basics-4-hands-2
     why: "Loud sound can damage hearing for good. The learner wears earplugs at every acoustic practice, keeps headphones and click or metronome levels comfortable, and takes quiet breaks; for a younger learner an adult sets the volume limit on the device (NIDCD, NIOSH and World Health Organization safe listening guidance)."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

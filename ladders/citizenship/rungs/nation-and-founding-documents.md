@@ -34,9 +34,7 @@ prerequisites:
 next:
   - ladder: citizenship
     rung: local-government-and-service
-safety:
-  - can_do: citizenship-3-hands-2
-    why: Site visits happen with a parent, teacher or youth leader; online virtual tours use the site's official pages with a parent's knowledge.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

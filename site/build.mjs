@@ -556,7 +556,11 @@ ${familyBody(f)}</section>`).join('')}</div>
 <script>${SEARCH_JS}</script>` }));
 
 // ---------- rung-page pieces ----------
-const isGated = (r) => (r.safety || []).length > 0;
+// Safety tiers: an entry without a tier, or with tier "gate", is a Safety Gate; tier "note" is a parent note.
+const isGate = (s) => (s.tier || 'gate') === 'gate';
+const gatesOf = (r) => (r.safety || []).filter(isGate);
+const notesOf = (r) => (r.safety || []).filter((s) => !isGate(s));
+const isGated = (r) => gatesOf(r).length > 0;
 const rungPos = (l, r) => l.size === 'skill' ? `Rung ${r.order}` : `Rung ${r.rung}`;
 // A prerequisite or next entry ({ladder, rung}) as a link with words.
 const rungRef = (ref, here) => {
@@ -569,6 +573,7 @@ const rungRef = (ref, here) => {
 };
 // Skill ladders: a short numbered track, current rung filled.
 const stepTrack = (l, cur) => `<ol class="steps-track" aria-label="${esc(l.name)} rungs">${l.rungsData.map((x) => `<li${x === cur ? ' class="on"' : ''}><a href="/ladders/${l.id}/${x.key}/"${x === cur ? ' aria-current="page"' : ''}><span class="dot" aria-hidden="true">${x.order}</span><span class="sname">${vh(`Rung ${x.order}: `)}${esc(x.title)}</span></a></li>`).join('')}</ol>`;
+const noteBadge = (why) => `<div class="gate-badge note-badge"><p><span class="gate-label">${ui('safety', 20)}Parent note</span> ${inline(why)}</p></div>`;
 const gateBadge = (why) => {
   const [core, ...more] = splitSentences(why);
   const rest = more.join(' ');
@@ -668,11 +673,12 @@ ${buildsOn.length ? `<p class="rel">${ui('prerequisites', 20)}<span><b>Builds on
 };
 const canDosSection = (r) => {
   const cds = r.can_dos || [];
-  const gates = new Map((r.safety || []).map((s) => [s.can_do, s.why]));
+  const gates = new Map(gatesOf(r).map((s) => [s.can_do, s.why]));
+  const notes = new Map(notesOf(r).map((s) => [s.can_do, s.why]));
   const checks = [...new Set(cds.map((c) => c.mentor_check).filter(Boolean))];
   const sharedCheck = checks.length === 1 && cds.length > 1 ? checks[0] : null;
   const card = (c) => `<li class="cando" id="${esc(c.id)}"><p class="cdtext">${inline(c.text)}</p><a class="cid" href="#${esc(c.id)}" data-copy="${esc(c.id)}" title="Copy can-do ID: ${esc(c.id)}"><span aria-hidden="true">#</span>${vh(`Copy can-do ID ${esc(c.id)}`)}</a>
-${gates.has(c.id) ? gateBadge(gates.get(c.id)) : ''}${c.mentor_check && !sharedCheck ? `<details class="check"><summary>${ui('mentor-check', 20)}How a mentor checks it</summary><p>${inline(c.mentor_check)}</p></details>` : ''}</li>`;
+${gates.has(c.id) ? gateBadge(gates.get(c.id)) : ''}${notes.has(c.id) ? noteBadge(notes.get(c.id)) : ''}${c.mentor_check && !sharedCheck ? `<details class="check"><summary>${ui('mentor-check', 20)}How a mentor checks it</summary><p>${inline(c.mentor_check)}</p></details>` : ''}</li>`;
   return cds.length ? `<section class="candos" aria-labelledby="cd-h">${secHead('cd-h', 'can-dos', 'Can-dos', checks.length && !sharedCheck ? `<button type="button" class="showall" data-show-checks hidden aria-pressed="false">${ui('mentor-check', 20)}<span>Show all mentor checks</span></button>` : '')}
 ${['head', 'hands', 'heart'].filter((f) => cds.some((c) => c.facet === f)).map((f) => `<div class="fblock ${f}"><h3>${ui(`facet-${f}`, 28)}<span>${FACET[f]} <small>${FACET_LONG[f]}</small></span></h3><ul class="cdlist">${cds.filter((c) => c.facet === f).map(card).join('')}</ul></div>`).join('')}
 ${sharedCheck ? `<p class="shared-check">${ui('mentor-check', 20)}<span><b>How a mentor checks it</b> ${inline(sharedCheck)}</span></p>` : ''}</section>` : '';
@@ -751,7 +757,8 @@ ${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</stron
 
   rs.forEach((r, i) => {
     const prev = rs[i - 1], next = rs[i + 1];
-    const gates = new Map((r.safety || []).map((s) => [s.can_do, s.why]));
+    const gates = new Map(gatesOf(r).map((s) => [s.can_do, s.why]));
+    const noted = new Set(notesOf(r).map((s) => s.can_do));
     const secs = bodySections(r.body);
     const sec = (t) => (secs.find((x) => x.title === t) || {}).text || '';
     const isRef = l.kind === 'reference';
@@ -781,7 +788,7 @@ ${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</stron
 
     // Safety: gates live on their can-dos; the section keeps rung-specific prose and one pointer.
     const idLine = /^\s*[-*]\s+`([^`]+)`:\s*/;
-    const safetyProse = sec('Safety').split('\n').filter((ln) => { const m = ln.match(idLine); return !(m && gates.has(m[1])); })
+    const safetyProse = sec('Safety').split('\n').filter((ln) => { const m = ln.match(idLine); return !(m && (gates.has(m[1]) || noted.has(m[1]))); })
       .map((ln) => ln.replace(idLine, '- ')).join('\n')
       .replace(/\s*These are Safety Gates: a qualified adult confirms the can-do before the learner does it on their own\./g, '').trim();
     let safety;
@@ -1280,7 +1287,7 @@ const GLOSSARY = [
   ['zones', 'Explore, Commit and Master zones', 'The three zones of every field ladder\'s 0 to 100 track. <strong>Explore</strong> (0 to 50): try many fields. <strong>Commit</strong> (50 to 80): choose one field and go deep. <strong>Master</strong> (90 to 100): master level in that field.'],
   ['evidence', 'Evidence levels', 'How a rung was confirmed: <strong>parent-attested</strong> (a parent saw it), <strong>mentor-attested</strong> (a mentor confirmed it in a <a href="#mentor-check">Mentor Check</a>) or <strong>credentialed</strong> (an issuing institution certified it). Adopters show which applies.'],
   ['mentor-check', 'Mentor Check', 'A check in which a trusted adult, chosen by a parent, watches or asks and then records <strong>yes</strong> or <strong>not yet</strong> for specific can-dos. The result is a signed record that belongs to the family. First Rungs never holds it. <a href="/mentor-checks/">How Mentor Checks work</a>.'],
-  ['safety-gate', 'Safety Gate', 'A mark on a can-do that carries real risk. A parent, certified instructor or other qualified adult teaches the skill, watches it done and confirms it before the learner does it alone. Each gate states why it is there. A Safety Gate is a reminder, not a safety plan. <a href="/safety/">About Safety Gates</a>.'],
+  ['safety-gate', 'Safety Gate', 'A mark on a can-do that carries real risk. A parent, certified instructor or other qualified adult teaches the skill, watches it done and confirms it before the learner does it alone. Each gate states why it is there. A Safety Gate is a reminder, not a safety plan. Smaller things a parent should know, such as device setup or posting online, are shown as a parent note instead, which needs no confirmation. <a href="/safety/">About Safety Gates</a>.'],
   ['rungs-not-ages', 'Rungs, not ages', 'First Rungs places each can-do by what the learner can do, never by age, and the standard asks no one\'s age. Young people reach the same rung at very different ages, and an age line would hold some back and push others on too early. Readiness is judged by the adults around the learner: a parent or caregiver decides what a child is ready for and who mentors them, a <a href="#safety-gate">Safety Gate</a> has a qualified adult teach and watch a risky skill before the learner does it alone, and where a course, program, employer or law sets a minimum age, that rule always applies. <a href="/safety/#rungs-not-ages">Safety and age rules</a>.'],
   ['climb-card', 'Climb Card', 'A portable display, made by a parent, of the mentor-checked rungs a child has reached, verified in the browser of whoever opens it. It is off until the parent makes one; the parent chooses what goes on it and who receives the link, and it expires. <a href="/card/demo/">See a demo</a>.'],
   ['status', 'Draft, Under review, Expert reviewed', 'The status of a ladder. <strong>Draft</strong>: written and checked by a separate reviewer, but not yet reviewed by named experts in the field; everything written with AI begins as a Draft. <strong>Under review</strong>: named experts in the field are reviewing it. <strong>Expert reviewed</strong>: named experts have reviewed it rung by rung, and the Draft label is removed.'],
@@ -1293,10 +1300,11 @@ write('glossary', page({ title: 'Glossary', desc: 'The defined terms of the Firs
 <p class="hint">Specifications use MUST, SHOULD and MAY as defined in RFC 2119 and RFC 8174. See the <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">Mentor Checks protocol</a> and the <a href="${REPO}/blob/main/docs/FEED.md">feed guide</a>.</p>` }));
 
 // ---------- safety and terms ----------
-const gated = ladders.map((l) => ({ l, rungs: l.rungsData.filter((r) => (r.safety || []).length) })).filter((x) => x.rungs.length).sort((a, b) => a.l.name.localeCompare(b.l.name) || (a.l.size === 'skill' ? -1 : 1));
+const gated = ladders.map((l) => ({ l, rungs: l.rungsData.filter(isGated) })).filter((x) => x.rungs.length).sort((a, b) => a.l.name.localeCompare(b.l.name) || (a.l.size === 'skill' ? -1 : 1));
 write('safety', page({ title: 'Safety', desc: 'What Safety Gates are, and who is responsible for safety when a child climbs a ladder.', crumbs: '<a href="/">Home</a>', body: `
 <h1>Safety</h1><p class="lede">First Rungs describes what someone can do. It never runs activities, and it never replaces a qualified adult.</p>
 <h2>What a Safety Gate is</h2><p>Some can-dos carry real risk: belaying a climber, using a chef's knife or a table saw, swimming in open water, giving CPR. On those can-dos we mark a <strong>Safety Gate</strong>. It means a parent, a certified instructor or another qualified adult should teach the skill, watch it done, and confirm it before the learner tries it alone. Each gate says why it is there.</p>
+<p>Gates are kept for real physical or serious risk: water, fire and heat, blades and power tools, heights, vehicles and traffic, animals, chemicals, mains electricity, contact sport, meeting people outside the family, and patient care. Smaller things a parent should know, such as setting up a device or app, keeping details and location private, posting online or keeping the volume down, are shown as a <strong>parent note</strong> on the can-do instead. A parent note is not a gate and needs no confirmation.</p>
 <p>A Safety Gate is a reminder, not a safety plan. A ladder that has no gates on a rung is not a promise that the rung is safe.</p>
 <h2>Who is responsible</h2>
 <ul><li><strong>First Rungs</strong> writes and publishes ladders. It does not run lessons, camps, classes, trips or any other activity, and it does not check anyone's skills.</li>
@@ -1306,7 +1314,7 @@ write('safety', page({ title: 'Safety', desc: 'What Safety Gates are, and who is
 <li><strong>Programs that adopt a ladder</strong> run their own activities and are responsible for their own safety rules, staff and insurance.</li></ul>
 <h2 id="rungs-not-ages">Rungs, not ages</h2><p>Ladders set no ages. A rung describes what the learner can do, and young people reach it at very different ages. Readiness is for the adults around the learner to judge: parents and caregivers decide what a child is ready for, Safety Gates bring in a qualified adult for risky skills, and any minimum age set by a course, program, employer, venue or law always applies, whatever rung the learner has reached.</p>
 <h2>Ladders with Safety Gates</h2>
-${gated.length ? `<p>${gated.length} ladders have at least one gate. Each gate is shown on the can-do it governs.</p><div class="gatelist">${gated.map(({ l, rungs }) => `<details class="about"><summary>${ui('safety-gate', 20)}<span>${esc(l.name)} <span class="count">${l.size === 'skill' ? 'skill' : 'field'} · ${plural(rungs.reduce((m, r) => m + r.safety.length, 0), 'gate', 'gates')} on ${plural(rungs.length, 'rung', 'rungs')}</span></span></summary><ul>${rungs.map((r) => `<li><a href="/ladders/${l.id}/${r.key}/#${esc(r.safety[0].can_do)}">${esc(rungPos(l, r))}: ${esc(r.title)}</a></li>`).join('')}</ul><p class="hint"><a href="/ladders/${l.id}/">The ${esc(l.name)} ladder</a></p></details>`).join('')}</div>` : '<p>No ladder has a Safety Gate yet.</p>'}
+${gated.length ? `<p>${gated.length} ladders have at least one gate. Each gate is shown on the can-do it governs.</p><div class="gatelist">${gated.map(({ l, rungs }) => `<details class="about"><summary>${ui('safety-gate', 20)}<span>${esc(l.name)} <span class="count">${l.size === 'skill' ? 'skill' : 'field'} · ${plural(rungs.reduce((m, r) => m + gatesOf(r).length, 0), 'gate', 'gates')} on ${plural(rungs.length, 'rung', 'rungs')}</span></span></summary><ul>${rungs.map((r) => `<li><a href="/ladders/${l.id}/${r.key}/#${esc(gatesOf(r)[0].can_do)}">${esc(rungPos(l, r))}: ${esc(r.title)}</a></li>`).join('')}</ul><p class="hint"><a href="/ladders/${l.id}/">The ${esc(l.name)} ladder</a></p></details>`).join('')}</div>` : '<p>No ladder has a Safety Gate yet.</p>'}
 <h2>Something unsafe on a rung?</h2><p>Tell us right away: <a href="/contribute/suggest/">suggest a change</a> and say it is about safety. Safety fixes go first. Read the <a href="/terms/">terms of use</a> too.</p>` }));
 
 write('terms', page({ title: 'Terms of use', desc: 'First Rungs is information, not instruction. Plain-words terms of use.', crumbs: '<a href="/">Home</a>', body: `

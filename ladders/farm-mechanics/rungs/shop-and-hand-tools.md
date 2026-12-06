@@ -31,8 +31,10 @@ next:
 safety:
 - can_do: farm-mechanics-1-hands-1
   why: An adult is in the shop for all work at this rung. Hand tools only; no power tools, grinders or machines, and nothing is worked on while any engine is running.
+  tier: note
 - can_do: farm-mechanics-1-hands-2
   why: Shop rags with oil or solvent can catch fire on their own; the adult shows where oily rags go (a closed metal can). Solvents and cleaners are used only with an adult, with the label read first.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

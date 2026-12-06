@@ -37,8 +37,7 @@ next:
 safety:
 - can_do: map-and-compass-2-hands-3
   why: White and Yellow courses follow trails and other clear features. Run them with a buddy or with an adult on the course, carry a whistle, and use a phone only for emergencies.
-- can_do: map-and-compass-2-hands-2
-  why: Bearing practice happens on open ground or a marked course with clear boundaries, within sight or call of an adult.
+  tier: gate
 credentials:
 - credential: Second Class rank (navigation requirements)
   issuer: Scouting America

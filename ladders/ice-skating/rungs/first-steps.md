@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: ice-skating-1-hands-1
   why: A helmet that fits is worn by every beginner; Learn to Skate USA includes a safety helmet in its first equipment check. Skates fit snugly with the heel held down; loose or borrowed skates that do not fit cause falls and sprains.
+  tier: gate
 - can_do: ice-skating-1-hands-2
   why: Falling and getting up are learned first, in a lesson or with an adult on a supervised session, before anything else.
+  tier: gate
 credentials:
 - credential: Learn to Skate USA Snowplow Sam
   issuer: Learn to Skate USA

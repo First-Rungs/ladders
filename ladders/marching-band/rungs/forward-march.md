@@ -37,8 +37,7 @@ next:
 safety:
   - can_do: marching-band-2-hands-1
     why: "Marching outdoors in warm weather follows the rung 1 heat plan (Safety Gate proposed): water, shade breaks and speaking up. Backward marching is learned slowly on even ground clear of obstacles, with the instructor watching. Asphalt and concrete get much hotter than grass in the sun, so the director keeps long fundamentals blocks on grass or in shade where possible. Shin, ankle, knee or foot pain is reported to the director and not marched through."
-  - can_do: marching-band-2-hands-3
-    why: "Wind and brass players rest the lips rather than forcing high or loud notes when tired, and stop, sit and breathe normally if light-headed. Percussion players warm up, keep a relaxed grip and stop and tell a teacher if wrists, hands or forearms hurt; earplugs are worn on an acoustic drum (NIDCD and NIOSH guidance)."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

@@ -149,7 +149,7 @@
     var rungs = (feedLadder && feedLadder.rungs) || [];
     var field = feedLadder && feedLadder.ladder && feedLadder.ladder.size === 'field';
     return rungs.map(function (r, i) {
-      return { key: String(r.key), title: r.title, number: field ? r.rung : i + 1, ids: (r.can_dos || []).map(function (c) { return c.id; }), gated: (r.safety || []).map(function (s) { return s.can_do; }) };
+      return { key: String(r.key), title: r.title, number: field ? r.rung : i + 1, ids: (r.can_dos || []).map(function (c) { return c.id; }), gated: (r.safety || []).filter(function (s) { return (s.tier || 'gate') === 'gate'; }).map(function (s) { return s.can_do; }) };
     });
   }
   // summary: one card.ladders entry; records: [{ record, sig }]; feedLadder: ladders/<id>.json or null.

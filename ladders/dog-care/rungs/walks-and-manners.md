@@ -33,10 +33,13 @@ next:
 safety:
   - can_do: dog-care-4-hands-1
     why: "Safety Gate. A mentor or parent watches several walks in quiet places, and then several on streets with traffic and other dogs, before the learner holds the leash on everyday walks; an adult stays nearby on every walk throughout this ladder. The learner walks only the family's own dog, one dog at a time, and never a dog strong enough to pull them over, which an adult walks. The leash is a fixed-length leash on a flat collar or harness, never wrapped around the hand or wrist, and never a retractable leash near roads. Walking dogs that are not the family's own, and walking without an adult nearby, wait for the Animal Training and Care rung 35 Safety Gate."
+    tier: gate
   - can_do: dog-care-4-hands-3
     why: "Off-leash recall is practised only inside a fully fenced space the adult has checked, with no other dogs present. Leave-it is taught with dropped treats or toys, never by taking things from the dog's mouth."
+    tier: gate
   - can_do: dog-care-4-heart-1
     why: "If another dog runs at them, the learner stops, keeps their own dog close and calls the adult, and never steps between fighting dogs or reaches for a collar. Any bite to a person or a dog is told to the adult at once."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

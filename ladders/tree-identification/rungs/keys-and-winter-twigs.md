@@ -30,11 +30,7 @@ prerequisites:
 next:
   - ladder: tree-identification
     rung: local-trees-native-and-invasive
-safety:
-  - can_do: tree-identification-3-head-2
-    why: "Winter twigs come from fallen branches, or are snipped from low branches by an adult with hand pruners and the owner's permission. The learner never breaks or cuts branches from a living tree in a park or on land where collecting is not allowed."
-  - can_do: tree-identification-3-hands-2
-    why: "Winter walks happen with an adult who knows where the learner is, dressed for the cold, off frozen ponds and streams, and away from trees in high wind, when dead branches fall. Poison ivy vines are still harmful in winter and are not touched."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: tool

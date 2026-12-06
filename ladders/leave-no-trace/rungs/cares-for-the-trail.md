@@ -28,11 +28,7 @@ prerequisites: []
 next:
   - ladder: leave-no-trace
     rung: low-impact-day-hiker
-safety:
-  - can_do: leave-no-trace-1-head-2
-    why: Wild animals can bite, kick, charge or carry disease. The learner stays with an adult, never walks toward an animal, and backs away if it notices them. The National Park Service advises staying at least 25 yards from most wildlife and 100 yards from predators such as bears and wolves; some parks set larger distances, so follow the posted rule where it is larger.
-  - can_do: leave-no-trace-1-hands-2
-    why: Walks at this rung are with an adult on easy trails. Stay back from water, cliff edges and roads.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: program

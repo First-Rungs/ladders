@@ -29,8 +29,10 @@ next: [{ladder: selling, rung: sells-online-and-learns-from-results}]
 safety:
   - can_do: selling-4-hands-1
     why: 'Door-to-door selling only with a parent or trusted adult alongside, in daylight, in neighborhoods the family knows; the learner never goes inside a buyer''s home. A parent approves the list of people and places before the drive starts.'
+    tier: gate
   - can_do: selling-4-heart-1
     why: 'Fundraisers follow the organization''s own rules for youth sellers, money handling and delivery. An adult helps keep cash safe and handles any online payment.'
+    tier: note
 credentials:
   - credential: Salesmanship merit badge
     issuer: Scouting America

@@ -31,8 +31,10 @@ next:
 safety:
 - can_do: fire-building-1-heart-1
   why: 'At this rung only an adult builds, lights, tends and puts out the fire, in an existing fire ring or fire pan, and only where the local fire rules of the day allow it. The learner never holds matches or a lighter and never plays with fire. Loose clothing, long hair and synthetic fabrics catch easily: keep them away from flames.'
+  tier: gate
 - can_do: fire-building-1-hands-2
   why: Gather only dead wood lying on the ground, and only where the site allows gathering; many parks and campgrounds forbid it, and some require firewood bought nearby so tree pests are not carried in. Wear gloves and watch for stinging insects, poison ivy and snakes under logs.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

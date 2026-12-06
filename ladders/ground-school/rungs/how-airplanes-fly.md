@@ -28,9 +28,7 @@ prerequisites: []
 next:
 - ladder: ground-school
   rung: charts-airspace-and-weather
-safety:
-- can_do: ground-school-1-head-2
-  why: Where the learner looks at a real airplane on an airport ramp, an adult stays beside the learner, the airplane is parked with its engine off, and nobody stands in or reaches into the arc of the propeller. A propeller can start without warning.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

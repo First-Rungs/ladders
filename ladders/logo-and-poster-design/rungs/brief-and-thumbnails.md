@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: logo-and-poster-design-2-heart-1
   why: Designing for someone outside the family. When the mark is for a club, team or neighbor, a parent or mentor knows who it is, agrees to the job and is included in messages while the learner is a minor.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

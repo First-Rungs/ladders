@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: local-history-4-hands-2
   why: While a minor, a parent or guardian knows the partner organisation, and meetings and site visits happen in public or staffed settings.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

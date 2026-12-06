@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: whitewater-3-hands-1
   why: 'Safety Gate: planned swims and defensive swimming are practised only inside a certified swiftwater or river safety course, on a site the instructor has chosen, with safety boaters and throw ropes set downstream, a helmet and a fastened whitewater life jacket, and never alone or outside a course. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in, and nobody enters moving, flooded or cold water to help.'
+  tier: gate
 - can_do: whitewater-3-hands-2
   why: 'Throw-rope practice stays inside the course: the thrower stays on land and never ties a rope to themselves, and real rescues stay with trained, equipped people.'
+  tier: gate
 - can_do: whitewater-3-hands-3
   why: 'Rolling and wet exits are practised only in a pool or on calm flatwater under a certified instructor, with a rescuer beside the boat; rolling is an outcome of a pool course and is not needed for the next rung.'
+  tier: gate
 credentials:
 - credential: 'Level 2 Essentials of River Safety and Rescue skills course'
   issuer: American Canoe Association
