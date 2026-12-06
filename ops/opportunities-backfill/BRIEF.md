@@ -39,7 +39,16 @@ Many field ladders (sports, hobbies, heritage crafts, languages) lead to few job
 - [BLS Employment Projections Table 1.2](https://www.bls.gov/emp/tables/emp-by-detailed-occupation.htm), 2025–35.
 - [BLS AI exposure categories](https://www.bls.gov/emp/publications/ai-exposure-categories.htm), page last updated 30 November 2026: four levels (low, moderate, high, very high) of exposure to what BLS calls Super Intelligence, "also known as artificial intelligence or AI"; exposure does not by itself mean jobs will be lost.
 
-Do not use `catalog/automation-exposure.csv` or its bands; that method (PR #468) is awaiting a ruling. Leave room for it: put the line `<!-- automation-exposure -->` on its own line directly after the BLS AI exposure categories bullet, so the band for each job can be dropped in once it is approved. Give `pay.csv` a `soc` column with each job's SOC code (for example `47-2031`; blank for the all-jobs row) so the bands can be joined. Keep the section to sources BLS and peer-reviewed studies, the same framing as Leadership and Reading.
+Do not use `catalog/automation-exposure.csv` or its bands; that method (PR #468) is awaiting a ruling. Leave room for it: put the line `<!-- automation-exposure -->` on its own line directly after the BLS AI exposure categories bullet, so the band for each job can be dropped in once it is approved. Give `pay.csv` a `soc` column with each job's SOC code (for example `47-2031`; blank for the all-jobs row). Bands were approved on 6 Dec 2026: after drafting, the coordinator adds an `onet_soc` column and the "AI and robots, job by job" bullet from `catalog/automation-exposure.csv` with a script, and the reviewer checks them. A broad BLS group whose O*NET jobs carry different bands shows no band, or the reviewer names the detailed jobs by band; `unrated` shows as "Not rated". Keep the section to sources BLS and peer-reviewed studies, the same framing as Leadership and Reading.
+
+## Lessons from wave 1
+
+- College teachers: BLS gives a forecast for each subject (for example English, communications, foreign languages). Use the subject's own figure, never the +7% for all postsecondary teachers.
+- When BLS gives pay only by the hour, say so in the row and leave the job out of the yearly pay chart.
+- When BLS gives openings or a pay range only for a group, say so in a footnote; do not divide the group figure.
+- Quote BLS hedges as hedges ("many states", "may be"); do not harden them to "most" or "all".
+- Check every crosswalk rung against `ladder.yaml`; several drafts misplaced a credential by one rung.
+- Table 1.2 is long; the web fetch tool cuts it off. Prefer each job's Handbook page.
 
 ## Rules
 
