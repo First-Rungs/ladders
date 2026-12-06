@@ -32,7 +32,7 @@ next:
     rung: bowing-tone-and-walking-lines
 safety:
   - can_do: double-bass-3-hands-1
-    why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (the teacher sets the endpin height and, for a seated player, a stool of the right height, as Peter Tambroni describes for beginners), keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players). The learner lets the bass lean into the body rather than holding it up with the left hand."
+    why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (the teacher sets the endpin height and, for a seated player, a stool of the right height), keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players). The learner lets the bass lean into the body rather than holding it up with the left hand."
     tier: note
 credentials:
   - credential: "ABRSM Initial Grade (Double Bass)"
@@ -83,7 +83,7 @@ Reads bass clef notes as treble clef; puts the bow down on the stand at every pi
 - `double-bass-3-heart-1`: Look over a week of the practice log with the learner and ask what they will work on next.
 
 ## Safety
-- `double-bass-3-hands-1`: Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (the teacher sets the endpin height and, for a seated player, a stool of the right height, as Peter Tambroni describes for beginners), keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players). The learner lets the bass lean into the body rather than holding it up with the left hand.
+- `double-bass-3-hands-1`: Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (the teacher sets the endpin height and, for a seated player, a stool of the right height), keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players). The learner lets the bass lean into the body rather than holding it up with the left hand.
 
 ## Credentials
 - ABRSM Initial Grade (Double Bass) (ABRSM), about this rung; see Evidence.

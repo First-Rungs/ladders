@@ -30,17 +30,13 @@ next:
     rung: first-fingers-and-pizzicato
 safety:
   - can_do: double-bass-1-hands-1
-    why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (the teacher sets the endpin height and, for a seated player, a stool of the right height, as Peter Tambroni describes for beginners), keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players). The learner lets the bass lean into the body rather than holding it up with the left hand."
+    why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (the teacher sets the endpin height and, for a seated player, a stool of the right height), keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players). The learner lets the bass lean into the body rather than holding it up with the left hand."
     tier: note
   - can_do: double-bass-1-heart-1
     why: "A bass is large, heavy and easy to knock over. The learner pushes the endpin in before moving it, carries it in its padded bag by the neck and the body, goes through doors and down stairs slowly, and asks an adult to help or uses a bass wheel on stairs, long distances or in crowds. Between uses the bass lies on its side or stands in a bass stand, never leaned alone against a wall or chair where it can fall. The metal endpin is set only when the learner is in place to play, in an endpin stop or rubber tip so it cannot slide."
     tier: note
 credentials: []
 ways_to_learn:
-  - kind: article
-    title: "Considerations When Teaching Beginners (Peter Tambroni, Double Bass Blog): sitting or standing, stool height and choosing the bow"
-    url: https://doublebassblog.org/2008/09/considerations-when-teaching-beginners.html
-    sponsor: false
   - kind: website
     title: "Young Bassists (International Society of Bassists: teacher directory, rental library, scholarships and competitions)"
     url: https://isbworldoffice.com/young-bassists.asp
@@ -79,7 +75,7 @@ Grips the neck to hold the bass up; sets the endpin so high or low that the bow 
 - `double-bass-1-heart-1`: Ask at home how many days the bass comes out of its bag, then follow the learner from slackening the bow to laying the bass down.
 
 ## Safety
-- `double-bass-1-hands-1`: Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (the teacher sets the endpin height and, for a seated player, a stool of the right height, as Peter Tambroni describes for beginners), keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players). The learner lets the bass lean into the body rather than holding it up with the left hand.
+- `double-bass-1-hands-1`: Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (the teacher sets the endpin height and, for a seated player, a stool of the right height), keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players). The learner lets the bass lean into the body rather than holding it up with the left hand.
 - `double-bass-1-heart-1`: A bass is large, heavy and easy to knock over. The learner pushes the endpin in before moving it, carries it in its padded bag by the neck and the body, goes through doors and down stairs slowly, and asks an adult to help or uses a bass wheel on stairs, long distances or in crowds. Between uses the bass lies on its side or stands in a bass stand, never leaned alone against a wall or chair where it can fall. The metal endpin is set only when the learner is in place to play, in an endpin stop or rubber tip so it cannot slide.
 
 ## Credentials

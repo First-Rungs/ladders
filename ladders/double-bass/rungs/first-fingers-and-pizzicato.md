@@ -32,7 +32,7 @@ next:
     rung: bass-clef-and-first-scales
 safety:
   - can_do: double-bass-2-hands-1
-    why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (the teacher sets the endpin height and, for a seated player, a stool of the right height, as Peter Tambroni describes for beginners), keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players). The learner lets the bass lean into the body rather than holding it up with the left hand. Plucking can raise blisters on the first and second fingers of the right hand while the skin toughens. The learner builds pizzicato time up slowly, stops before a blister forms, and tells the teacher if a finger stays sore."
+    why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (the teacher sets the endpin height and, for a seated player, a stool of the right height), keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players). The learner lets the bass lean into the body rather than holding it up with the left hand. Plucking can raise blisters on the first and second fingers of the right hand while the skin toughens. The learner builds pizzicato time up slowly, stops before a blister forms, and tells the teacher if a finger stays sore."
     tier: note
 credentials: []
 ways_to_learn:
@@ -41,8 +41,8 @@ ways_to_learn:
     url: https://www.musictheory.net/
     sponsor: false
   - kind: program
-    title: "Learn Strings (American String Teachers Association: student resources and string camps)"
-    url: https://www.astastrings.org/site/learn-strings
+    title: "American String Teachers Association (ASTA): string teaching and learning resources"
+    url: https://www.astastrings.org/
     sponsor: false
   - kind: video
     title: "The Orchestral String Section: An Introduction (Philharmonia Orchestra film)"
@@ -70,7 +70,7 @@ Squeezes the fingers together so F sharp and B are flat; uses the third finger a
 - `double-bass-2-heart-1`: After a short recording with a clear bass part, ask the learner to describe what the bass was doing and how they could tell.
 
 ## Safety
-- `double-bass-2-hands-1`: Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (the teacher sets the endpin height and, for a seated player, a stool of the right height, as Peter Tambroni describes for beginners), keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players). The learner lets the bass lean into the body rather than holding it up with the left hand. Plucking can raise blisters on the first and second fingers of the right hand while the skin toughens. The learner builds pizzicato time up slowly, stops before a blister forms, and tells the teacher if a finger stays sore.
+- `double-bass-2-hands-1`: Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (the teacher sets the endpin height and, for a seated player, a stool of the right height), keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players). The learner lets the bass lean into the body rather than holding it up with the left hand. Plucking can raise blisters on the first and second fingers of the right hand while the skin toughens. The learner builds pizzicato time up slowly, stops before a blister forms, and tells the teacher if a finger stays sore.
 
 ## Credentials
 None for this rung.
