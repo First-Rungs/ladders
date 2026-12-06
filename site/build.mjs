@@ -162,6 +162,10 @@ const iconImg = (l, size = 48) => svgIcon(`${iconFor(l)}.svg`, size);
 // One UI icon from icons/ui/ (theme-aware), always beside its words.
 const ui = (name, size = 20) => svgIcon(`ui/${name}.svg`, size, `ui ${name}`);
 const vh = (s) => `<span class="vh">${s}</span>`;
+// Definition tooltip: a term people may want defined, with its definition on hover, keyboard focus or tap.
+// CSS-only (.term in styles.css); the definition stays in the page for screen readers via aria-describedby.
+let termN = 0;
+const term = (label, def) => { const id = `term-${++termN}`; return `<span class="term"><button type="button" class="term-btn" aria-describedby="${id}">${esc(label)}${ui('summary', 14)}</button><span class="term-tip" role="tooltip" id="${id}">${esc(def)}</span></span>`; };
 // Field / skill / reference chips: icon + word, linked to where the words are explained.
 const kindChip = (l, { link = true, short = false } = {}) => {
   const skill = l.size === 'skill';
@@ -1584,7 +1588,7 @@ self.addEventListener('fetch', (e) => {
     esc, inline, md, table, ui, svgIcon, root, iconDir, ladders, byId, families, groupedUnder, ZONES, zoneOf, TAGLINE, DESCRIPTOR,
     demoLadder, demoRung, kindChip, refChip, draftChip, draftBanner, rungBar, rungTrack, fieldCard, fieldGroup, skillChip, familyTiles,
     rungNav, rungHead, rungList, accordion, whoMastersBlock, canDosSection, tellSection, credsList, credentialItems, bodySections, waysList, gateBadge, searchBox, resultItem, field, FORMS, COMMON,
-    citation, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
+    citation, term, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
     cardExample: readExample('climb-card.example.json'), cardMismatched: readExample('climb-card.mismatched.example.json'),
   });
   write('design-system', page({ title: 'Design system', desc: 'First Rungs design system reference.', wide: true,
@@ -1595,7 +1599,7 @@ self.addEventListener('fetch', (e) => {
 // ---------- /careers/: pilot career pages (site/careers.mjs, docs/CAREER-PAGES.md); noindex, linked from nowhere else ----------
 {
   const { careerPages } = await import('./careers.mjs');
-  careerPages({ root, byId, esc, page, write, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct });
+  careerPages({ root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct });
 }
 
 const count = ladders.reduce((n, l) => n + l.rungsData.length, 0);

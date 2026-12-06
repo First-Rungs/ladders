@@ -5,8 +5,9 @@
   "careers": [
     {
       "onet_soc": "47-2111.00",
-      "slug": "electricians",
+      "slug": "electrician",
       "title": "Electricians",
+      "name": "Electrician",
       "role": "an electrician",
       "primary": "electrical-trade",
       "job_ready": {
@@ -104,8 +105,9 @@
     },
     {
       "onet_soc": "29-1141.00",
-      "slug": "registered-nurses",
+      "slug": "registered-nurse",
       "title": "Registered Nurses",
+      "name": "Registered Nurse",
       "role": "a registered nurse",
       "primary": "nursing",
       "job_ready": {
@@ -214,8 +216,9 @@
     },
     {
       "onet_soc": "15-1252.00",
-      "slug": "software-developers",
+      "slug": "software-developer",
       "title": "Software Developers",
+      "name": "Software Developer",
       "role": "a software developer",
       "primary": "software-development",
       "job_ready": {
@@ -344,8 +347,9 @@
     },
     {
       "onet_soc": "13-2011.00",
-      "slug": "accountants-and-auditors",
+      "slug": "accountant-or-auditor",
       "title": "Accountants and Auditors",
+      "name": "Accountant or Auditor",
       "role": "an accountant or auditor",
       "primary": "accounting",
       "job_ready": {
@@ -454,8 +458,9 @@
     },
     {
       "onet_soc": "27-1024.00",
-      "slug": "graphic-designers",
+      "slug": "graphic-designer",
       "title": "Graphic Designers",
+      "name": "Graphic Designer",
       "role": "a graphic designer",
       "primary": "graphic-design",
       "job_ready": {

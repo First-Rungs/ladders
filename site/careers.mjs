@@ -54,7 +54,7 @@ export function careerProfiles({ root, byId }) {
 }
 
 export function careerPages(ctx) {
-  const { root, byId, esc, page, write, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct } = ctx;
+  const { root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct } = ctx;
   const n = (x) => x.toLocaleString('en-US');
   const data = careerProfiles(ctx);
   if (!data) return 0;
@@ -68,7 +68,10 @@ export function careerPages(ctx) {
 .cp-band{position:relative;display:block;height:var(--rung-track-height-sm);border-radius:var(--radius-pill);background:var(--surface-sunken);margin:var(--space-2) 0 var(--space-1)}
 .cp-band b{position:absolute;top:0;bottom:0;left:var(--lo);width:var(--w);border-radius:var(--radius-pill);background:var(--rung-track-fill)}
 .cp-band i{position:absolute;top:0;bottom:0;left:var(--at);width:var(--border-thick);background:var(--text-muted)}
-.cp-scale{display:flex;justify-content:space-between;font-size:var(--font-size-xs);color:var(--text-muted)}
+.cp-scale{position:relative;display:block;height:calc(var(--font-size-xs) * var(--font-line-height-snug));font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--text)}
+.cp-scale span{position:absolute;top:0;left:var(--at)}
+.cp-scale .lo{transform:translateX(-50%)}.cp-scale .hi{transform:translateX(-50%)}
+.cp-scale .end{transform:none;color:var(--text-muted);font-weight:var(--font-weight-regular)}.cp-scale .end.r{transform:translateX(-100%)}
 .cp-list{list-style:none;padding:0;margin:0 0 var(--space-6)}
 .cp-list>li{border-top:var(--border-hairline) solid var(--border);padding:var(--space-3) 0}
 .cp-row{display:flex;align-items:center;gap:var(--space-2);flex-wrap:wrap}
@@ -79,12 +82,28 @@ export function careerPages(ctx) {
 .cp-facts li{border:var(--border-hairline) solid var(--border);border-radius:var(--radius-xl);padding:var(--space-3)}
 .cp-facts b{display:block;font-size:var(--font-size-xs);color:var(--text-muted);font-weight:var(--font-weight-regular)}
 .cp-loose{grid-template-columns:repeat(auto-fill,minmax(var(--size-grid-chip),1fr));margin:0 0 var(--space-6)}
+.vlad{list-style:none;margin:0 0 var(--space-6);padding:0 var(--space-3);border-left:var(--border-rail) solid var(--career-accent-border);border-right:var(--border-rail) solid var(--career-accent-border);max-width:var(--max-width-text)}
+.vlad li{border-bottom:var(--border-rail) solid var(--career-accent-border);padding:var(--space-2) 0}
+.vlad li:last-child{border-bottom:0}
+.vlad a{display:flex;align-items:baseline;gap:var(--space-3);color:var(--text);text-decoration:none}
+.vlad a:hover .vt{text-decoration:underline}
+.vlad .vn{min-width:var(--size-num-min);font-weight:var(--font-weight-bold);color:var(--text-muted);text-align:right}
+.vlad .vt{position:static;display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--space-1) var(--space-2)}
+.vlad .vpill{position:static;white-space:nowrap;font-size:var(--font-size-2xs);font-weight:var(--font-weight-bold);color:var(--accent-text);background:var(--career-accent);border-radius:var(--radius-pill);padding:0 var(--space-2)}
+.vlad li.vmark .vn{color:var(--career-accent)}
+.vlad .vnote{margin:var(--space-1) 0 0 calc(var(--size-num-min) + var(--space-3));font-size:var(--font-size-sm);color:var(--text-muted)}
 .cp-kind{font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--eyebrow);text-transform:uppercase;letter-spacing:var(--font-letter-spacing-wide)}`;
   const CAREER_CSS_ALL = `\nbody{--accent:var(--career-accent);--accent-soft:var(--career-accent-soft);--accent-border:var(--career-accent-border);--accent-icon:var(--career-accent);--link:var(--career-accent);--link-hover:var(--career-accent);--eyebrow:var(--career-accent);--focus-ring:var(--career-accent);--track-fill:var(--career-accent);--rung-track-fill:var(--career-accent);--field-card-accent:var(--career-accent);--skill-chip-border-hover:var(--career-accent);--card-border-hover:var(--career-accent);--zone-commit:var(--career-accent-border);--rung-track-zone-commit:var(--career-accent-border);--zone-master:var(--career-accent);--rung-track-zone-master:var(--career-accent);--field-ladder-bg:var(--career-accent-soft);--field-ladder-border:var(--career-accent-border);--field-ladder-accent:var(--career-accent)}`;
   const skillsFor = (f) => Object.values(byId).filter((x) => x.size === 'skill' && (x.counts_toward || []).some((t) => t.ladder === f.id)).sort((a, b) => a.name.localeCompare(b.name)).slice(0, 8);
+  // Vertical ladder of the main field ladder, master level at the top; markers for first job, entry and job ready.
+  const vLadder = (l, fj, entry, jr) => {
+    const marks = (n) => [fj && fj.rung === n ? 'First job' : '', entry && entry.rung === n ? `Entry as ${c0(entry.roles[0])}` : '', jr && jr.rung === n ? 'Definitely job ready' : ''].filter(Boolean);
+    return `<ol class="vlad" aria-label="${esc(l.name)} rungs, from master level down to 0">${[...l.rungsData].sort((a, b) => b.rung - a.rung).map((r) => { const m = marks(r.rung); return `<li${m.length ? ' class="vmark"' : ''}><a href="/ladders/${l.id}/${r.key}/"><span class="vn">${r.rung}</span><span class="vt">${esc(r.title)}${m.map((x) => `<span class="vpill">${esc(x)}</span>`).join('')}</span></a>${jr && jr.rung === r.rung ? `<p class="vnote">${esc(jr.basis)}</p>` : ''}</li>`; }).join('')}</ol>`;
+  };
+  const c0 = (s) => s.charAt(0).toUpperCase() + s.slice(1);
   const DOMAIN = { skill: 'skill', knowledge: 'knowledge' };
   const basisText = (e) => !e.basis.length ? 'O*NET gives no rating for a related element for this career, so this ladder gets the lowest band.' : `O*NET importance: ${e.basis.map((r) => `${esc(r.element)} (${DOMAIN[r.domain]}) ${r.importance}`).join(', ')}`;
-  const bandBar = (lo, hi, label) => `<span class="cp-band" role="img" aria-label="${esc(label)}" style="--lo:${pct(lo)};--w:${pct(hi - lo)}"><b></b></span><span class="cp-scale" aria-hidden="true"><span>0</span><span>50</span><span>100</span></span>`;
+  const bandBar = (lo, hi, label) => `<span class="cp-band" role="img" aria-label="${esc(label)}" style="--lo:${pct(lo)};--w:${pct(hi - lo)}"><b></b></span><span class="cp-scale" aria-hidden="true"><span class="end" style="--at:0%">0</span><span class="lo" style="--at:${pct(lo)}">${lo}</span><span class="hi" style="--at:${pct(hi)}">${hi}</span><span class="end r" style="--at:100%">100</span></span>`;
   const targetItem = (e, { group = false } = {}) => {
     const l = byId[e.ladder];
     const [lo, hi] = e.band;
@@ -96,6 +115,8 @@ ${bandBar(lo, hi, `${l.name}: target rungs ${lo} to ${hi} of 100`)}
   };
   const proves = (p) => p.map((x) => { const l = byId[x.ladder]; return l ? `<a href="/ladders/${l.id}/${l.rungsData.find((r) => r.rung === x.rung)?.key ?? ''}">${esc(l.name)} ${x.rung}</a>` : ''; }).filter(Boolean).join(', ');
   const expItem = (x) => `<li><span class="cp-kind">${esc(x.kind)}</span><div class="cp-row"><b>${esc(x.title)}</b></div><p class="cp-what">${esc(x.what)}${x.org ? ` <a href="${esc(x.org.url)}">${esc(x.org.name)}</a>.` : ''}</p><p class="cp-basis">Shows: ${x.proves.length ? proves(x.proves) : 'exposure to the work, not a rung'}</p></li>`;
+  const AUTO_RISK = { higher: 'Higher', some: 'Some', lower: 'Lower', unrated: 'Not rated' };
+  const AUTO_DEF = 'How much of a job\'s work current AI or robots can already do or speed up, compared with other U.S. jobs. It is not a forecast of job loss: in many exposed jobs AI helps people do more, though entry-level tasks change first.';
   const AUTO = { higher: 'higher exposure', some: 'some exposure', lower: 'lower exposure', unrated: 'not rated' };
   const ONET_CREDIT = (soc) => `Importance ratings from <a href="https://www.onetonline.org/link/details/${esc(soc)}">O*NET OnLine</a> (O*NET 31.0), retrieved ${esc(data.onet_retrieved)}, by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. First Rungs mapped the ratings to its ladders and set the bands; USDOL/ETA has not approved, endorsed or tested these changes. O*NET&reg; is a trademark of USDOL/ETA.`;
 
@@ -109,7 +130,7 @@ ${bandBar(lo, hi, `${l.name}: target rungs ${lo} to ${hi} of 100`)}
     const entryRung = entry ? l.rungsData.find((r) => r.rung === entry.rung) : null;
     const roleText = (roles, r) => { const t = orList(roles.map(withArticle)); return r && roles.length === 1 && r.title.toLowerCase().includes(roles[0].toLowerCase()) ? '' : `, as ${t}`; };
     const body = `<p class="eyebrow">Career · pilot</p>
-<h1>${esc(c.title)}</h1>
+<h1>${esc(c.name)}</h1>
 <div class="banner">${ui('status-draft', 20)}<p><strong>Pilot for review.</strong> One of five trial career pages. The targets are a guide, not a hiring rule; employers set their own requirements, and any minimum age set by law or an employer always applies.</p></div>
 <p class="lede">No career has a ladder of its own. The field and skill ladders below best prepare a young person for work as ${esc(c.role)}, and the same ladders lead to many other careers. This page shows how far up each one to climb, and how to build that experience before an employer will pay for it.</p>
 <ul class="cp-facts">
@@ -118,17 +139,15 @@ ${fj ? `<li><b>First job in the field</b>${rungLink(l, fj.rung)}: ${esc(fjRung?.
 ${entry ? `<li><b>Entry as ${esc(c.role.replace(/^an? /, ''))}</b>${rungLink(l, entry.rung)}: ${esc(entryRung?.title || '')}</li>` : ''}
 ${jr ? `<li><b>Definitely job ready</b>${rungLink(l, jr.rung)}: ${esc(jrRung?.title || '')}</li>` : ''}
 ${f.zone_note ? `<li><b>Typical preparation (O*NET job zone ${esc(f.job_zone)})</b>${esc(f.zone_note)}</li>` : ''}
-${a.overall_band ? `<li><b>AI and robots</b>${esc(AUTO[a.overall_band] || a.overall_band)} · <a href="/glossary/">what this means</a></li>` : ''}
+${a.overall_band ? `<li><b>${term('Automation Risk', AUTO_DEF)}</b>${esc(AUTO_RISK[a.overall_band] || a.overall_band)}</li>` : ''}
 ${t.styles ? `<li><b>Work habits O*NET rates highest</b>${esc(t.styles.split(';').join(', '))}</li>` : ''}
 ${t.values ? `<li><b>What the work rewards</b>${esc(t.values.split(';').join(', '))}</li>` : ''}
 </ul>
 <h2 id="ladders">These field and skill ladders best prepare you for this career</h2>
 <p class="cp-what">Climb these. They are the same ladders every young person in the field climbs; the career is where they can lead.</p>
 <ul class="chips cp-loose cp-prep">${[[l, 'Field ladder that prepares you most'], ...c.foundations.map((e) => [byId[e.ladder], `Foundation · aim for ${e.band[0]}–${e.band[1]}`]), ...c.supporting.map((e) => [byId[e.ladder], `Supporting · aim for ${e.band[0]}–${e.band[1]}`])].map(([x, m]) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-field', 14)}${esc(m)}</small></span></a></li>`).join('')}${skillsFor(l).map((x) => `<li><a class="chip" href="/ladders/${x.id}/">${iconImg(x, 28)}<span><b>${esc(x.name)}</b><small>${ui('ladder-skill', 14)}Skill ladder · counts toward ${esc(l.name)}</small></span></a></li>`).join('')}</ul>
-<h2 id="main-ladder">1. The field ladder that prepares you most</h2>
-<p>The ${esc(l.name)} field ladder prepares a young person for this career and for others in the same field. ${fj ? `A typical entry-level hire in the field starts at about rung ${fj.rung}.${entry ? ` Work as ${esc(c.role)} starts at rung ${entry.rung}.` : ''} First Rungs' aim is for a young person to be past the first job by the time they look for work.` : ''}</p>
-${jr ? `<p><b>Definitely job ready at rung ${jr.rung}.</b> ${esc(jr.basis)}</p>` : ''}
-${rungTrack(l)}
+<h2 id="main-ladder">1. The main field ladder: ${esc(l.name)}</h2>
+${vLadder(l, fj, entry, jr)}
 ${l.who_masters?.summary ? `<p class="cp-what"><b>Who masters it.</b> ${esc(String(l.who_masters.summary).trim())} <a href="/ladders/${l.id}/#who-masters">More</a></p>` : ''}
 <h2 id="foundations">2. Foundation ladders</h2>
 <p>Field ladders every career draws on. These are the target bands for this one.</p>
@@ -143,7 +162,7 @@ ${c.gaps.length ? `<p class="cp-basis"><b>Rated important but not yet on a ladde
 <h2 id="method">How the targets are set</h2>
 <p>O*NET rates how important each skill and knowledge area is to this career on a 0 to 100 scale. First Rungs maps each one to a ladder and turns the highest rating into a 10-rung band: 70 and above sets 50–60; 60–69 sets 40–50; 50–59 sets 30–40; 40–49 sets 20–30; below 40 sets 10–20. Supporting ladders appear only when rated 50 or more. <a href="/careers/#method">Full method</a></p>
 <p class="cp-basis">${ONET_CREDIT(c.onet_soc)} Automation bands: First Rungs' method (ae1) from published research.</p>`;
-    write(`careers/${c.slug}`, page({ title: `${c.title} (pilot)`, desc: `Target rungs on First Rungs ladders for ${c.title.toLowerCase()}, and ways to build experience before the first job.`, crumbs: '<a href="/">Home</a> / <a href="/careers/">Careers</a>', head: NOINDEX, css: css + CAREER_CSS_ALL, body }));
+    write(`careers/${c.slug}`, page({ title: `${c.name} (pilot)`, desc: `The First Rungs ladders that best prepare a young person to work as ${c.role}, and ways to build experience before the first job.`, crumbs: '<a href="/">Home</a> / <a href="/careers/">Careers</a>', head: NOINDEX, css: css + CAREER_CSS_ALL, body }));
   }
 
   // ---------- /careers/: the index, laid out like /ladders/ ----------
@@ -164,7 +183,7 @@ ${c.gaps.length ? `<p class="cp-basis"><b>Rated important but not yet on a ladde
     const band = auto[r.onet_soc]?.overall_band;
     const meta = [p ? 'Career page (pilot)' : (f ? (r.fit === 'direct' ? `Prepared by ${f.name}` : `Partly prepared by ${f.name}`) : 'No field ladder yet'), BANDNAME[band] || ''].filter(Boolean).join(' · ');
     const href = p ? `/careers/${p.slug}/` : (f ? `/ladders/${f.id}/` : `https://www.onetonline.org/link/summary/${esc(r.onet_soc)}`);
-    return `<a class="chip dest${p ? ' ready' : ''}" href="${href}" data-text="${careerText(r, f)}" data-tags="${tagsOf(r)}">${ui('first-job', 24)}<span><b>${esc(r.title)}</b><small>${esc(meta)}</small></span></a>`;
+    return `<a class="chip dest${p ? ' ready' : ''}" href="${href}" data-text="${careerText(r, f)}" data-tags="${tagsOf(r)}">${ui('first-job', 24)}<span><b>${esc(p ? p.name : r.title)}</b><small>${esc(meta)}</small></span></a>`;
   };
   const umbrellaCard = (f, rows) => {
     const fj = firstJob(f);
