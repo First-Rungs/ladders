@@ -9,7 +9,7 @@ First Rungs is an open standard of capability ladders for children and teens, th
 
 1. **Ladders: what mastery takes.** Capability ladders for every field, rung by rung.
 2. **Mentor Checks: someone you trust confirms it.** An open protocol that lets a family's app ask a mentor the parent chooses to check can-dos, and get back a signed result. See [docs/MENTOR-CHECKS.md](docs/MENTOR-CHECKS.md) and the [adoption guide](https://firstrungs.org/developers/mentor-checks/).
-3. **Portable records: the family keeps it, in any app.** Results are signed files the family owns, can move between apps and can delete. First Rungs never holds them, and holds no data about children.
+3. **Portable records: the family keeps it, in any app.** Results are signed files the family owns, can move between apps and can delete. First Rungs never holds them, and holds nothing that identifies a child.
 
 Each ladder shows what a person can do at every step of a field, from **0** (knows nothing) to **100** (master level: what a highly capable 24-year-old professional can do, with master's-degree depth in a knowledge field or master-craftsperson skill in a trade). Learners can keep climbing past 100.
 
@@ -71,7 +71,7 @@ npm run check
 
 When you contribute, you agree your contribution is licensed the same way.
 
-We point to leading institutions and cite them. We never copy their text or take credit for their work. Sponsors are credited, and never control content. First Rungs holds no data about children.
+We point to leading institutions and cite them. We never copy their text or take credit for their work. Sponsors are credited, and never control content. First Rungs holds nothing that identifies a child.
 
 ## Community
 

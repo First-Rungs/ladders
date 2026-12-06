@@ -30,7 +30,7 @@ The app is free: no price, no in-app purchases, no ads, no subscriptions.
 - **Parent side** holds the learner records, the family app key (signs requests, parent checks and cards), and the mentors the family trusts.
 - **Mentor side** holds the mentor's display name, their one or two fields, and their own mentor key. It holds no learner records and keeps nothing after a hand-off (MENTOR-CHECKS.md section 4).
 - **Switching.** A switch at the top of every screen shows which side is open ("Parent" or "Mentor") and changes it in one tap. The two sides never share data: the mentor side cannot see the family's children, and the parent side cannot see other families' requests.
-- **A parent as mentor for their own child (to rule).** In Draft v0.1 the app refuses to answer, on its own mentor side, a request issued by its own parent side, so checks above rung 30 always come from another adult. Recommended, because "beyond 30 they need to find a mentor" reads as someone outside the family.
+- **A parent as mentor for their own child (ruled by the maintainer, 6 Dec 2026: no).** The app refuses to answer, on its own mentor side, a request issued by its own parent side, so checks above rung 30 always come from another adult.
 - **More than one caregiver.** Each caregiver can run the app on their own device. A parent shares a child by exporting the learner record and the other caregiver imports it; later exports merge (LEARNER-RECORD.md section 6). Live sync between caregivers is not in v0.1.
 - **Lock (optional).** The parent side can be locked with the device's own screen lock (passkey or biometric prompt where the platform offers one), so a child using the device cannot change checks.
 
@@ -84,7 +84,7 @@ The app is free: no price, no in-app purchases, no ads, no subscriptions.
 - **Checks:** Mentor Checks ([MENTOR-CHECKS.md](MENTOR-CHECKS.md)) and parent checks ([LEARNER-RECORD.md](LEARNER-RECORD.md)), with JSON Schemas in `schema/`.
 - **The child's whole record:** the learner record file. Any app can import it, verify everything in it, merge it and export it again. The First Rungs app imports and exports it, so a family can move to any conforming app and back.
 - **Showing progress:** the Climb Card and its widget.
-- **Code:** the app's protocol code is a small, dependency-free JavaScript module (`site/public/app/protocol.js`) that other apps can read or copy under Apache 2.0.
+- **Code:** the app's protocol code is a small, dependency-free JavaScript module (`site/app/protocol.js`) that other apps can read or copy under Apache 2.0.
 
 ## 8. How it is built
 
@@ -121,7 +121,7 @@ Until step 8, the app is built only into preview deployments, never the live sit
 
 ## 11. For the maintainer
 
-- **To rule:** whether a parent may mentor their own child above rung 30 (recommended: no, section 3); the app's name (recommended: "First Rungs", the app at firstrungs.org/app/).
+- **To rule:** the app's name (recommended: "First Rungs", the app at firstrungs.org/app/).
 - **Go-ahead to publish** the web app on firstrungs.org.
 - **Legal review** before publishing: COPPA and similar laws, the privacy notice, the host's request logs and their retention, app store privacy labels.
 - **Accounts, when wanted:** developer accounts with the app stores, in First Rungs' name.

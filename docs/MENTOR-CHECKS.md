@@ -2,7 +2,7 @@
 
 **Status: Draft v0.1.** The core choices are decided (ruled 4 Dec 2026, see [Decided](#15-decided)); the details are open for comment until v1.0. Suggest changes by pull request or at <https://firstrungs.org/contribute/suggest/>. A plain-language summary for parents and mentors is at <https://firstrungs.org/mentor-checks/>; an engineer's adoption guide with tested code is at <https://firstrungs.org/developers/mentor-checks/>.
 
-Mentor Checks are one of First Rungs' three pillars: **ladders** (what mastery takes), **Mentor Checks** (someone you trust confirms it) and **portable records** (the family keeps it, in any app). First Rungs holds no data about children.
+Mentor Checks are one of First Rungs' three pillars: **ladders** (what mastery takes), **Mentor Checks** (someone you trust confirms it) and **portable records** (the family keeps it, in any app). First Rungs holds nothing that identifies a child.
 
 ## Conventions
 
@@ -16,7 +16,7 @@ Mentor Checks give the evidence level `mentor-attested` (see the evidence levels
 
 ## 2. Principles
 
-1. **First Rungs holds no data about children.** First Rungs runs no service that receives, stores or forwards requests or records. Everything travels between the parent's app and the mentor's app.
+1. **First Rungs holds nothing that identifies a child.** First Rungs runs no service that receives, stores or forwards requests or records. Everything travels between the parent's app and the mentor's app.
 2. **The parent is in charge.** The parent holds the account, chooses the mentor, consents to every check, and can revoke a mentor at any time.
 3. **Everything goes through the parent.** No mentor discovery, no social features, no messaging between mentor and child.
 4. **Minimal data.** A request carries a nickname the parent chooses for that request, never a full name, birthdate, photo, school or location.
@@ -32,7 +32,7 @@ Mentor Checks give the evidence level `mentor-attested` (see the evidence levels
 | **Parent app** (issuer and holder) | Any app a parent uses, built by an adopter | Creates and signs check requests; receives, verifies and stores check records; lets the parent revoke mentors and delete records. |
 | **Mentor** (attester) | A trusted adult the parent chooses: coach, teacher, neighbour, relative, or another parent | Checks the can-dos and signs the record with a key held on their own device. |
 | **Mentor app** | The First Rungs app (later, [FAMILY-APP.md](FAMILY-APP.md)), or any conforming app, including a parent app acting in mentor mode | Opens requests, shows can-dos and mentor-check lines from the public feed, collects yes / not yet, signs and returns the record. |
-| **First Rungs** | This project | Publishes ladders and the [feed](FEED.md), this spec, the JSON schemas, and (later) the First Rungs app and a validator. Holds no data about children and runs no relay. |
+| **First Rungs** | This project | Publishes ladders and the [feed](FEED.md), this spec, the JSON schemas, and (later) the First Rungs app and a validator. Holds nothing that identifies a child and runs no relay. |
 
 A parent in one app can also be a mentor for another family's child. In that role they are a mentor like any other: they get only what that family's request contains, and their own family's data is never part of it.
 
