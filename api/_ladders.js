@@ -491,6 +491,7 @@ export const LADDER_IDS = new Set([
   'remote-pilot-certificate',
   'research-and-citation',
   'retail-and-customer-service',
+  'rhythmic-gymnastics',
   'rifle-shooting',
   'robot-building',
   'robotics',
