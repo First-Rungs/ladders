@@ -270,7 +270,7 @@ Self-declared for now. Once the validator exists, a conforming app SHOULD pass i
 
 ## 14. What First Rungs will ship later
 
-- **The First Rungs app** (replaces the reference mentor app, decided 5 Dec 2026): one free, open-source app with a parent side and a mentor side, an offline-capable web app first, no account, no ads, no tracking. Native apps may follow. Spec: [FAMILY-APP.md](FAMILY-APP.md); the learner record and parent checks it adds: [LEARNER-RECORD.md](LEARNER-RECORD.md).
+- **The First Rungs app** (replaces the reference mentor app, decided 5 Dec 2026; a minimal reference app, ruled 6 Dec 2026): one free, open-source app with a parent side and a mentor side, an offline-capable web app first, no account, no ads, no tracking. Native apps may follow. Spec: [FAMILY-APP.md](FAMILY-APP.md); the learner record and parent checks it adds: [LEARNER-RECORD.md](LEARNER-RECORD.md).
 - **A validator in `tools/`:** checks requests and records against the schemas, verifies signatures, and checks can-do IDs, gates and versions against the feed.
 - **Test vectors:** more signed examples, including gated can-dos and a major-version migration.
 
