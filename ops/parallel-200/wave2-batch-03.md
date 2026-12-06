@@ -27,7 +27,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 15. [x] `speedcubing` Speedcubing (skill, authored; Sciences & math; counts toward: mathematics) — [#614](https://github.com/First-Rungs/ladders/pull/614), review PASS WITH FIXES
 16. [x] `logic-puzzles` Logic Puzzles (skill, authored; Sciences & math; counts toward: mathematics) — [#628](https://github.com/First-Rungs/ladders/pull/628), review PASS WITH FIXES
 17. [x] `board-game-strategy` Board Game Strategy (skill, authored; Sciences & math; counts toward: mathematics) — [#654](https://github.com/First-Rungs/ladders/pull/654), review PASS WITH FIXES
-18. [ ] `math-competitions` Math Competitions (skill, authored; Sciences & math; counts toward: mathematics)
+18. [x] `math-competitions` Math Competitions (skill, authored; Sciences & math; counts toward: mathematics) — [#662](https://github.com/First-Rungs/ladders/pull/662), review PASS WITH FIXES
 19. [ ] `chess-tactics` Chess Tactics (skill, authored; Sciences & math; counts toward: chess)
 20. [ ] `science-fair-projects` Science Fair Projects (skill, authored; Sciences & math; counts toward: biology, chemistry, physics; **likely Safety Gate:** chemicals, animals and people in projects follow fair rules)
 
@@ -85,6 +85,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - logic-puzzles: ICON-MAP row `logic-puzzles,logic-puzzles`; optional mathematics `feeds` back-link; expert to check the rung-2 NRICH problem's difficulty.
 
 - board-game-strategy: ICON-MAP row `board-game-strategy,board-game-strategy`; feeds back-links on mathematics and game-design-basics; consider an American Go Association institutions row; rung 3 heart-1 bundles three things (possible split).
+- math-competitions: ICON-MAP row `math-competitions,mathematics`; feeds back-links on mental-math and mathematics; consider institutions rows for UKMT, IMO and Art of Problem Solving.
 
 ## Log
 
@@ -120,3 +121,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `logic-puzzles`: [#628](https://github.com/First-Rungs/ladders/pull/628), logic-puzzles drafted (6 web calls) and independently reviewed (6); counts_toward [] under the strict rule, partial overlap named in scope; no gate
 
 - `board-game-strategy`: [#654](https://github.com/First-Rungs/ladders/pull/654), board-game-strategy drafted (6 web calls) and independently reviewed (5); counts_toward [] under the strict rule, partial overlap named in scope; no gate
+- `math-competitions`: [#662](https://github.com/First-Rungs/ladders/pull/662), math-competitions drafted (6 web calls) and independently reviewed (6); counts_toward [] under the strict rule (every Mathematics rung includes curriculum), individually met can-dos named in scope; no gate
