@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Coordinator: held Safety Gates approved, 10:45 AM (branch coordinator/gates-1045)
+- **The 13 Safety Gates held on Family Caregiving (7, PR #767), Mentoring (4, PR #768) and Home Education (2, PR #769): approved as written by Jordan, 6 Dec 2026, 10:45 AM.** 13 rows appended to ops/ratified/held-safety-gates-2026-12-06.csv; the three items moved out of ops/FOR-JORDAN.md Safety Gates; the three dossiers' "held" lines now point to the record.
+
 ## Sun 6 Dec 2026 — Independent Review: Home Education 1.0.0 (#769)
 - PASS WITH FIXES (docs/reviews/home-education.md): removed the two nonprofit state-law trackers so the ladder links only the U.S. Department of Education state index and the state's own text; rung 40 gate recorded as the ratified Teaching and Tutoring gate. Merged as Draft; two new gates held for Jordan.
 
