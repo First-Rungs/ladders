@@ -215,7 +215,7 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
         }
         if (c.pay && payLine(c.pay)) { text(p, payLine(c.pay), tx, ty - 1, { size: 8, font: bold }); ty -= 11; }
         if (c.outlook && Number.isFinite(c.outlook.pct) && fits()) { text(p, `Outlook ${c.outlook.period}: ${c.outlook.pct > 0 ? '+' : ''}${c.outlook.pct}%${c.outlook.openings ? `, about ${Math.round(c.outlook.openings).toLocaleString('en-US')} openings a year` : ''}`, tx, ty, { size: 8 }); ty -= 10; }
-        if (c.automation && fits()) { text(p, `AI and robots: ${c.automation} exposure`, tx, ty, { size: 8 }); ty -= 10; }
+        if (c.automation && fits()) { text(p, c.automation === 'unrated' ? 'AI and robots: not rated' : `AI and robots: ${c.automation} exposure`, tx, ty, { size: 8 }); ty -= 10; }
         if (c.styles && c.styles.length && fits()) ty = para(p, `People who do well: ${c.styles.slice(0, 2).join(', ').toLowerCase()}`, tx, ty, { size: 8, width: tw, max: 1, lead: 1.25 });
         if (c.values && c.values.length && fits()) { text(p, `Rewards: ${c.values.slice(0, 2).join(', ').toLowerCase()}`, tx, ty, { size: 8 }); ty -= 10; }
       });

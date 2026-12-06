@@ -223,7 +223,7 @@ ${(c.exploring || []).length ? `<h2 class="subhead">Fields being explored</h2><u
 }
 // Explore: category tiles first, as on the homepage; then one category's ladders in the site's order.
 // Search covers every ladder from either step.
-const ladderRow = (lid, e, c) => `<li data-item data-text="${h((e.name + ' ' + (e.family || '')).toLowerCase())}"><a class="card fieldrow" href="#/child/${h(lid)}/ladder/${h(e.id)}">${tile(e)}<span><b>${h(e.name)}</b><small>${e.size === 'field' ? 'Field ladder, 0 to 100' : 'Skill ladder'}${e.kind === 'reference' ? ' · maps outside standards' : ''}${(c.exploring || []).includes(e.id) ? ' · exploring' : ''}</small></span>${icon('chevron-right')}</a></li>`;
+const ladderRow = (lid, e, c) => `<li data-item data-text="${h((e.name + ' ' + (e.family || '')).toLowerCase())}"><a class="card fieldrow" href="#/child/${h(lid)}/ladder/${h(e.id)}">${tile(e)}<span><b>${h(e.name)}</b><small>${e.size === 'field' ? 'Field ladder, 0 to 100' : 'Skill ladder'}${e.kind === 'reference' ? ' · maps outside standards' : ''}</small>${(c.exploring || []).includes(e.id) ? `<span class="badge">On ${h(c.learner.nickname)}'s list</span>` : ''}</span>${icon('chevron-right')}</a></li>`;
 async function explore(lid, slug) {
   let idx; try { idx = await feedIndex(); } catch { return view(offlineView()); }
   const c = child(lid);
@@ -235,7 +235,8 @@ async function explore(lid, slug) {
   const all = `<div class="searchall" data-group hidden><ul class="stack">${idx.ladders.slice().sort((a, b) => a.name.localeCompare(b.name)).map((e) => ladderRow(lid, e, c)).join('')}</ul></div>`;
   const search = `<label class="vh" for="q">Search every ladder</label><input id="q" class="search" type="search" placeholder="Search every ladder" data-search-all autocomplete="off">`;
   if (fam) {
-    const fields = fam.list.filter((e) => e.size === 'field'), skills = fam.list.filter((e) => e.size !== 'field');
+    const az = (a, b) => a.name.localeCompare(b.name);
+    const fields = fam.list.filter((e) => e.size === 'field').sort(az), skills = fam.list.filter((e) => e.size !== 'field').sort(az);
     return view(`<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a> / <a href="#/child/${h(lid)}/explore">Explore</a></p><h1>${h(fam.name)}</h1>${search}
 <div data-browse>${fields.length ? `<h2 class="subhead">Field ladders</h2><ul class="stack">${fields.map((e) => ladderRow(lid, e, c)).join('')}</ul>` : ''}${skills.length ? `<h2 class="subhead">Skill ladders</h2><ul class="stack">${skills.map((e) => ladderRow(lid, e, c)).join('')}</ul>` : ''}</div>${all}`);
   }
