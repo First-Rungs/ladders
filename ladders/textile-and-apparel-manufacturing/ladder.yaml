@@ -1,0 +1,165 @@
+id: textile-and-apparel-manufacturing
+name: Textile and Apparel Manufacturing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: textile-and-apparel-manufacturing
+summary: >
+  Making fiber into yarn, fabric and finished goods at production scale: from
+  reading labels and taking cloth apart, to spinning, weaving, knitting,
+  felting and dyeing by hand, to small batches, fabric testing and training-lab
+  machines, to running production cells, quality systems, technical textiles
+  and product development at the level of a recognised master practitioner.
+why_it_matters: >
+  Every garment, towel, seat belt, filter and surgical gown is made in a mill
+  or plant by people working with machines. Automated knitting, cutting,
+  color matching and inspection now do much of the routine work, so the
+  people who climb are the ones who can set those systems up, judge what they
+  produce, and keep the work safe, fair and clean.
+who_masters:
+  summary: >
+    People who master textile and apparel manufacturing tend to think before
+    they act around fast machines, hot liquids and chemicals, finish what the shift
+    promised, and check work closely against a specification. The
+    work is strongly hands-on and orderly, and it rewards a supportive
+    workplace and good relationships with the people on the line. These
+    habits are built on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 20 the learner keeps dye tools apart from food and leaves hot liquid to an adult, at rung 40 uses training-lab machines only after sign-off, and at rung 70 works under lockout and tagout when troubleshooting a line.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 25 the learner finishes a matching batch for a set date, and at rung 70 plans a shift's orders and hands over cleanly to the next shift.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner inspects items against a checklist, at rung 40 measures a garment against a specification sheet, and at rung 60 reads control charts and judges shade in a light booth.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner tries again when hand-spun yarn breaks, and at rung 60 traces a recurring defect to its cause instead of fixing each fault as it comes.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 50 the learner refuses a line target that needs guards removed, and at rung 70 speaks up when production pressure would put an operator at risk.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-6021.00, 51-6031.00, 51-6061.00, 51-6062.00, 51-6063.00, 51-6064.00, 51-6091.00]
+scope: >
+  How fiber becomes yarn, fabric and finished goods at production scale:
+  natural and manufactured fibers and fiber extrusion; spinning, winding and
+  twisting; weaving, knitting and nonwovens; dyeing, printing and finishing;
+  spreading, cutting, sewing and pressing in apparel and home-goods plants;
+  quality control and standard test methods; technical textiles; production
+  engineering, costing and plant management; and the safety, labor and
+  environmental duties of the trade. This ladder is about manufacturing
+  systems. Designing garments and collections belongs to Fashion Design;
+  making, fitting and altering one-off garments to Sewing Basics and
+  Tailoring and Sewing; knitting, weaving, quilting and dyeing as art and
+  craft to Fiber Arts and Tie-Dye and Fabric Dyeing. The hand spinning,
+  weaving, knitting and dyeing at rungs 10 to 20 are here to show how
+  industrial processes work, not as crafts in their own right. Leather and
+  footwear, upholstery and general manufacturing technology have their own
+  catalog rows.
+  Safety: rung 20 keeps hot dye work with an adult; rung 25 reuses the Sewing
+  Basics machine-and-iron gate; rung 40 is the Safety Gate for industrial and
+  training-lab machines and names federal youth employment rules, so any
+  plant-floor work is observation, simulation or a supervised training
+  program while the learner is a minor.
+  Beyond 100 (a note, not a rung): the Textile Institute's Fellowship
+  (CText FTI), a doctorate in textiles, managing a whole plant, leading a
+  manufacturing company or a standards committee, and years of teaching textile engineering at
+  university level.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [sewing-basics, fiber-arts]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Textile merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/textile
+    note: About rungs 20 to 30 (fibers natural and manufactured, yarn and fabric construction, hands-on projects such as weaving, felting, dyeing and fiber identification, ecological concerns and careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Sewing project, beginner level
+    issuer: 4-H (Wisconsin 4-H example)
+    rung: 25
+    url: https://4h.extension.wisc.edu/projects/family-home-health/sewing-project/
+    note: About this rung for home machine work; the same project sits at rung 20 on Tailoring and Sewing and Fashion Design. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: OSHA 10-hour General Industry card
+    issuer: US Department of Labor, OSHA Outreach Training Program
+    rung: 60
+    url: https://www.osha.gov/training/outreach
+    note: A workplace safety awareness card, often asked of interns and new hires in plants; about rung 60. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in textile technology, textile engineering or a related field
+    issuer: Accredited universities (example, NC State Wilson College of Textiles)
+    rung: 70
+    url: https://catalog.ncsu.edu/undergraduate/textiles/
+    note: About this rung on completion with internships. Proposal until a maintainer confirms.
+  - credential: Licentiateship of the Textile Institute (LTI)
+    issuer: The Textile Institute
+    rung: 80
+    url: https://www.textileinstitute.org/professional-development/professional-qualifications/
+    note: About rungs 75 to 85 (a solid understanding of the field with a specialism, and one to five years of experience depending on route). Proposal until the issuer or a maintainer confirms.
+  - credential: Master's degree in textiles (example, M.S. Textiles)
+    issuer: Accredited universities (example, NC State Wilson College of Textiles)
+    rung: 100
+    url: https://catalog.ncsu.edu/graduate/textiles/textiles/textiles-ms/
+    note: About this rung on completion with industry experience, as a label for the depth of knowledge; the degree alone does not make a master practitioner (thirty credits with specializations in textile technology, textile management, design and fashion or branding and retail, and supervised or thesis research). Proposal until a maintainer confirms.
+  - credential: Chartered Associateship of the Textile Institute (CText ATI)
+    issuer: The Textile Institute
+    rung: 90
+    url: https://www.textileinstitute.org/professional-development/professional-qualifications/
+    note: About rung 90 (a broad, high level of knowledge with a specialism, and two to ten years of experience depending on route; the Institute rates it equal to a good honours degree, so it marks a chartered practitioner rather than a master); the Fellowship (CText FTI, a major personal contribution to the industry) sits beyond 100. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: M.S. Textiles (catalog entry)
+    publisher: Wilson College of Textiles, NC State University
+    url: https://catalog.ncsu.edu/graduate/textiles/textiles/textiles-ms/
+    used_for: defining rung 100 (master's depth across textile technology and management, with supervised or thesis research) and placing a bachelor's degree at rung 70
+  - title: Professional qualifications (LTI, CText ATI, CText FTI)
+    publisher: The Textile Institute
+    url: https://www.textileinstitute.org/professional-development/professional-qualifications/
+    used_for: rungs 80 and 90 and beyond 100 (experience and depth asked for each grade)
+  - title: AATCC home page (test methods, learning modules, student chapters)
+    publisher: AATCC (American Association of Textile Chemists and Colorists)
+    url: https://www.aatcc.org/
+    used_for: rungs 30 to 90 (standard test methods for colorfastness and dimensional change, color evaluation, student chapters and professional meetings)
+  - title: Committee D13 on Textiles
+    publisher: ASTM International
+    url: https://www.astm.org/committee-d13
+    used_for: rungs 50 to 100 (the textile standards that mills, buyers and test labs share; committee work at rung 90)
+  - title: Sewing Machine Operators (51-6031.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/51-6031.00
+    used_for: rungs 40 and 50 (monitoring machines, loading thread, guiding work under the needle, inspecting finished items)
+  - title: Textile merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/textile
+    used_for: rungs 0 to 30 (the topics a youth on-ramp covers, placed at rung 30 in the crosswalk); labels only, no text copied
+  - title: What jobs are off-limits for young workers
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: the youth employment rules named at rungs 40 and 60
+  - title: Tailoring and Sewing, Sewing Basics and Fiber Arts (field and skill ladders)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/tailoring-and-sewing
+    used_for: scope boundaries, the Sewing Basics machine-and-iron gate reused at rung 25, and the industrial machine gate matched at rung 40
+  - title: How Clothes Get Their Color (4-H Clothing and Textiles project)
+    publisher: University of Tennessee Extension
+    url: https://4h.tennessee.edu/wp-content/uploads/sites/47/2020/04/How-clothes-get-their-color.pdf
+    used_for: rung 20 (dyes, fibers and colorfastness at home)
+  - title: "What You Can Do: Circular Actions for Fashion Designers"
+    publisher: Ellen MacArthur Foundation
+    url: https://content.ellenmacarthurfoundation.org/m/349be6601dd99805/original/Campus-Circular-Actions-Fashion-Designers-A-11-25.pdf
+    used_for: rungs 30 and 60 (the environmental cost of fast production and less waste in making)
+  - title: "From Field to Fabric"
+    publisher: PBS North Carolina
+    url: https://www.pbs.org/video/from-field-to-fabric-kdcien
+    used_for: ways to learn on rungs 0 to 15 and 40 (a cotton field, a print works and a finishing plant)
+license: CC-BY-4.0

@@ -14,6 +14,7 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 11-9021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence
 11-9031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
 11-9032.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Independence;Working with others
+11-9041.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Achievement
 11-9051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
 11-9111.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence
 11-9151.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence
@@ -64,6 +65,8 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 17-1012.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions
 17-1022.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Independence
 17-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Recognition
+17-2021.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Independence
+17-2031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions
 17-2041.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Recognition;Good working conditions
 17-2051.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;Good working conditions
 17-2061.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Good working conditions;Achievement
@@ -144,6 +147,7 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 23-1022.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Working with others;Achievement
 25-1021.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
 25-1022.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Achievement;Independence
+25-1032.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Achievement
 25-1041.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Recognition
 25-1042.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Good working conditions;Recognition
 25-1054.00,5,Usually a graduate degree and years of experience.,,,,,,,,,,,,Recognition;Good working conditions
@@ -189,6 +193,7 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 27-2032.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence
 27-2041.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence
 27-2042.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Working with others;Achievement
+27-2099.00,,,,,,,,,,,,,,
 27-3011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Recognition
 27-3023.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Recognition
 27-3031.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Achievement;Independence
@@ -298,6 +303,8 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 47-2221.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
 47-2231.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;A supportive employer
 47-4011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
+47-4041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
+47-4071.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
 49-2022.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
 49-2094.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Good working conditions
 49-2098.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Working with others
@@ -312,7 +319,9 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 49-9021.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
 49-9051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
 49-9063.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Independence
+49-9069.00,,,,,,,,,,,,,,
 49-9081.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Achievement
+49-9094.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;Good working conditions
 51-1011.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer
 51-2041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Good working conditions
 51-3011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Independence
@@ -326,6 +335,11 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 51-6041.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Achievement
 51-6051.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
 51-6052.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Achievement;Independence
+51-6061.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
+51-6062.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
+51-6063.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
+51-6064.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
+51-6091.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
 51-7011.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Working with others;A supportive employer
 51-7021.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
 51-7042.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
@@ -337,6 +351,7 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 51-9161.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
 51-9162.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Independence
 51-9195.05,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Achievement;Working with others
+53-1042.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
 53-1044.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,
 53-2011.00,4,Usually a bachelor's degree and a few years of related work.,,,,,,,,,,,,Independence;A supportive employer
 53-2012.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,A supportive employer;Independence
@@ -348,3 +363,5 @@ onet_soc,job_zone,zone_note,education,experience,training,wage_p10,wage_median,w
 53-5022.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,Independence;A supportive employer
 53-5031.00,3,"Usually career training, an associate degree or an apprenticeship.",,,,,,,,,,,,Independence;A supportive employer
 53-6032.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,
+53-7062.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others
+53-7081.00,2,Little or no training to start; some need a diploma.,,,,,,,,,,,,A supportive employer;Working with others

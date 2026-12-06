@@ -2,6 +2,7 @@ id,holland,careers,basis
 3d-fabrication,RIC,51-4061.00;51-9162.00;51-9161.00;51-4041.00;17-2141.00;27-1021.00,linked-occupations
 accounting,CEI,13-2011.00;43-3031.00;13-2082.00;11-3031.01;13-2061.00;13-2041.00,linked-occupations
 aerospace-engineering,IRC,17-2011.00;17-3021.00;49-3011.00;53-2011.00;17-2141.00;19-2012.00,linked-occupations
+agricultural-and-biosystems-engineering,RIC,17-2021.00;19-4012.01;11-9041.00;25-1032.00;17-2031.00;19-4012.00,linked-occupations
 american-sign-language,SAC,27-3091.00;29-1127.00;25-2057.00;25-2058.00;21-1015.00;25-1124.00,linked-occupations
 animal-science,IRS,19-1011.00;29-1131.00;29-2056.00;11-9013.00;19-4012.00;25-1041.00,linked-occupations
 animal-training-and-care,RSC,39-2011.00;39-2021.00;29-2056.00;31-9096.00;33-9011.00;19-1023.00,linked-occupations
@@ -95,6 +96,7 @@ mathematics,ICR,15-2021.00;15-2041.00;15-2011.00;15-2031.00;25-1022.00;15-2051.0
 mechanical-engineering,RIC,17-2141.00;17-3027.00;17-2011.00;17-2199.08;17-2112.00;17-3013.00,linked-occupations
 medicine,ISR,29-1215.00;29-1216.00;29-1221.00;29-1241.00;19-1042.00;29-1071.00,linked-occupations
 meteorology,IRC,19-2021.00;19-2041.00;19-2043.00;15-2041.00;53-2021.00;19-2099.01,linked-occupations
+mining-and-extraction,RCI,47-1011.00;19-4043.00;17-2151.00;49-3031.00;51-9061.00;17-2111.00,authored
 museum-curation,AIC,25-4012.00;25-4013.00;25-4011.00;19-3093.00;25-4022.00;39-7011.00,linked-occupations
 music-composition,AIE,27-2041.00;27-2042.00;27-4014.00;25-1121.00;27-2012.00;29-1129.02,linked-occupations
 music-performance,AES,27-2042.00;27-2041.00;25-1121.00;29-1129.02;27-4014.00;49-9063.00,linked-occupations
@@ -137,3 +139,7 @@ criminal-justice-and-corrections,CSE,33-3012.00;21-1092.00;33-1011.00;25-1111.00
 allied-health-technology,CIR,29-2031.00;29-1126.00;29-2055.00;31-9093.00;29-9021.00;29-2072.00,linked-occupations
 air-transport-operations,CER,53-2021.00;53-2022.00;53-2031.00;53-1044.00;53-6032.00;11-3071.00,linked-occupations
 security-management,CRE,33-9032.00;33-9093.00;33-1091.00;11-3013.00;33-9099.02;33-9031.00,linked-occupations
+textile-and-apparel-manufacturing,RCI,51-6031.00;51-6061.00;51-6062.00;51-6063.00;51-6064.00;51-6091.00,linked-occupations
+waste-and-hazardous-materials,RCE,53-7081.00;47-4041.00;47-4071.00;53-1042.00;53-7062.00;19-4042.00,linked-occupations
+stunt-and-circus-performance,ARS,27-2099.00;27-2011.00;27-2031.00;27-2032.00;27-2012.00;27-2022.00,authored
+gunsmithing,RCI,51-4041.00;51-4111.00;51-7011.00;49-9094.00;51-4121.00;49-9069.00,authored

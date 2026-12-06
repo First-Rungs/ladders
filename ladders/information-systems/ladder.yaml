@@ -46,6 +46,12 @@ who_masters:
       how_it_grows: Pushing back on data the organization should not hold at rung 50, raising privacy concerns at 70 and bringing bad news early at 80 build the habit of saying plainly what is true.
   basis:
     method: authored
+workforce_entry:
+  rung: 70
+  roles: ["junior systems analyst", "junior business analyst"]
+  basis:
+    method: rung-text
+    note: "Rung 70, Ready for a first systems analyst or IS role, matches the depth of a bachelor's graduate in information systems with a capstone or internship, which is what a first analyst role asks for. Leading analysis and design across an organization as a working professional is rung 80."
 scope: >
   Information systems as a field: how people, processes, data and technology
   fit together in organizations; systems analysis and design (requirements,

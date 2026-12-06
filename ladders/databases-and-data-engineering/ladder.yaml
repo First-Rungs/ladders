@@ -46,6 +46,12 @@ who_masters:
       how_it_grows: Recording what was actually seen at rung 10, saying when a query looks wrong at 20 and refusing a request that breaks privacy rules at 90 build the habit of telling the truth about the data.
   basis:
     method: authored
+workforce_entry:
+  rung: 70
+  roles: ["junior data engineer", "junior database administrator"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is the level of an entry data engineer or administrator who builds and runs pipelines and databases that others depend on. Designing data platforms for a team is rung 80."
 scope: >
   Databases and data engineering as a field: organizing and modelling data;
   tables, keys and relational design; SQL from first queries to advanced

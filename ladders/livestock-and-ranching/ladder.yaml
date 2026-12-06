@@ -45,6 +45,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [11-9013.00, 45-2093.00, 19-1011.00, 29-1131.00, 29-2056.00, 45-2091.00]
+workforce_entry:
+  rung: 50
+  roles: ["ranch hand", "farmhand"]
+  basis:
+    method: rung-text
+    note: "Rung 50, Works a season on a livestock operation, describes a full season as part of a crew, handling animals with low-stress methods, which is the work of a new ranch or farm hand. Running one livestock enterprise as a business is rung 60."
 scope: >
   Farm animal husbandry and the business of producing them: cattle (beef and
   dairy), sheep, goats, pigs, poultry, rabbits and other farm animals. Covers

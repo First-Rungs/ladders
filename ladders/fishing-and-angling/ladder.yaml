@@ -41,6 +41,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [45-3031.00, 33-3031.00, 19-1023.00, 19-4021.00, 39-7012.00, 11-9013.00]
+workforce_entry:
+  rung: 60
+  roles: ["assistant fishing guide", "deckhand"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is work as an assistant under a licensed professional and teaching beginners, which is where paid work in fishing starts. Working as a licensed guide or captain is rung 70."
 scope: >
   Recreational and professional angling in fresh and salt water: tackle and
   knots, casting, reading water and fish, rules and licenses, handling and
