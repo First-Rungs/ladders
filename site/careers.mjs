@@ -73,7 +73,11 @@ export function careerPages(ctx) {
 .cp-scale .lo{transform:translateX(-50%)}.cp-scale .hi{transform:translateX(-50%)}
 .cp-scale .end{transform:none;color:var(--text-muted);font-weight:var(--font-weight-regular)}.cp-scale .end.r{transform:translateX(-100%)}
 .cp-list{list-style:none;padding:0;margin:0 0 var(--space-6)}
-.cp-list>li{border-top:var(--border-hairline) solid var(--border);padding:var(--space-3) 0}
+.cp-list>li{padding:0;margin:0 0 var(--space-10)}
+.cp-list>li:last-child{margin-bottom:0}
+.cp-list .cp-basis{margin-top:var(--space-1-5)}
+.cp-list .cp-what{margin-top:var(--space-2-5)}
+.cp-list .cp-scale{margin-bottom:var(--space-1)}
 .cp-row{display:flex;align-items:center;gap:var(--space-2);flex-wrap:wrap}
 .cp-row .cp-t{font-size:var(--font-size-lg);font-weight:var(--font-weight-bold);margin-left:auto;white-space:nowrap}
 .cp-basis,.cp-what{font-size:var(--font-size-sm);color:var(--text-muted);margin:var(--space-1) 0 0}
