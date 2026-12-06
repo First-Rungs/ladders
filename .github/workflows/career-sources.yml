@@ -48,12 +48,13 @@ jobs:
           for y in 26 25 24; do
             if get "https://www.bls.gov/oes/special-requests/oesm${y}nat.zip" "$tmp/oews.zip"; then oews=$y; break; fi
           done
-          [ -n "$oews" ] || { echo "no OEWS national file found"; exit 1; }
-          unzip -q -o "$tmp/oews.zip" -d "$tmp/oews"
-          cp "$(find "$tmp/oews" -name 'national_M20*_dl.xlsx' | head -1)" "data/bls/oews-national-may20${oews}.xlsx"
+          if [ -n "$oews" ]; then
+            unzip -q -o "$tmp/oews.zip" -d "$tmp/oews"
+            cp "$(find "$tmp/oews" -name 'national_M20*_dl.xlsx' | head -1)" "data/bls/oews-national-may20${oews}.xlsx"
+          else echo "::warning::bls.gov refused the OEWS download (it blocks automated requests; use the BLS API)"; fi
           # BLS Employment Projections, all occupational tables, and the O*NET-SOC crosswalk.
-          get "https://www.bls.gov/emp/ind-occ-matrix/occupation.xlsx" data/bls/ep-occupation.xlsx
-          get "https://www.bls.gov/emp/classifications-crosswalks/nem-onet-to-soc-crosswalk.xlsx" data/bls/ep-onet-crosswalk.xlsx
+          get "https://www.bls.gov/emp/ind-occ-matrix/occupation.xlsx" data/bls/ep-occupation.xlsx || { rm -f data/bls/ep-occupation.xlsx; echo "::warning::EP occupation.xlsx not fetched"; }
+          get "https://www.bls.gov/emp/classifications-crosswalks/nem-onet-to-soc-crosswalk.xlsx" data/bls/ep-onet-crosswalk.xlsx || { rm -f data/bls/ep-onet-crosswalk.xlsx; echo "::warning::EP crosswalk not fetched"; }
           # Every sheet of the BLS workbooks also as CSV, so scripts need no spreadsheet library.
           pip install -q openpyxl==3.1.5
           python3 - <<'PY'
