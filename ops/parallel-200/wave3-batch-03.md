@@ -11,7 +11,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [ ] `special-education` Special Education (field, authored; Education; new-ladders row 3; licensed field: the initial special education teaching license near 70; **likely Safety Gate:** working with children with disabilities, including physical assistance, under a licensed teacher)
-2. [~] `health-informatics` Health Informatics (field, authored; Technology; new-ladders row 13; health information management, medical coding and clinical informatics; sits beside health-administration; **likely Safety Gate:** none expected; patient privacy rules as notes)
+2. [!] `health-informatics` Health Informatics (field, authored; Technology; new-ladders row 13; health information management, medical coding and clinical informatics; sits beside health-administration; **likely Safety Gate:** none expected; patient privacy rules as notes) · PR https://github.com/First-Rungs/ladders/pull/721 · needs review: #721 (no reviewer subagent in this run)
 3. [ ] `soil-science` Soil Science (field, authored; Food & farming; new-ladders row 23; soil science and agronomy; **likely Safety Gate:** soil pits and trenches, field equipment, lab chemicals)
 4. [ ] `intelligence-and-national-security` Intelligence and National Security (field, authored; Public safety & law; new-ladders row 33; analysis from open sources only below adult rungs; **likely Safety Gate:** none expected; legal limits on collecting information about people)
 5. [ ] `building-maintenance-and-services` Building Maintenance, Cleaning and Facility Services (field, authored; Trades & making; new-ladders row 43; **likely Safety Gate:** cleaning chemicals, ladders, power equipment, youth-labor rules)
@@ -30,3 +30,5 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 - `health-informatics`: ICON-MAP row `health-informatics,health-informatics`; `feeds: [health-informatics]` on data-science; Health Administration's scope could point here for coding, standards and informatics depth, and Allied Health Technology's health information strand likewise; institutions: AHIMA, AAPC, CAHIIM, HL7 International, AMIA, HIMSS.
 
 ## Log
+
+- `health-informatics`: PR #721, needs review, field ladder, 14 rungs, 52 can-dos, gate at 50
