@@ -18,6 +18,34 @@ why_it_matters: >
   people who check those tools against the ground, design practices that work,
   earn landowners' trust and bring opposing groups to a decision are the ones
   the field needs.
+who_masters:
+  summary: >
+    People who master conservation and natural resources tend to take the
+    lead on field crews and in public meetings, keep honest records, and dig
+    into the evidence behind a management choice. The work mixes outdoor
+    fieldwork with investigation and planning, and it rewards independence
+    and seeing results on the land. These habits are built on the rungs, not
+    given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: The learner plans and finishes a project with a mentor at rung 30, leads a field crew with its safety plan and data checks at rung 90, and runs a fair public meeting on a contested issue at the same rung.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: From rung 20 the learner records readings that look wrong instead of dropping them, and at rung 80 refuses to change data or recommendations under pressure.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 20 the learner checks an app's species suggestion against a field guide, and by rung 90 reviews the research on a management question and names what is still uncertain.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner keeps working through a whole stewardship shift at rung 15 and through a full crew season, on time and in bad weather, at rung 40.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 40 the learner follows a field protocol step by step and checks GPS points against an aerial image, and at rung 70 meets a professional protocol's quality checks for a full season.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1031.00, 19-1031.03, 33-3031.00, 19-2041.00, 45-4011.00, 19-1032.00]
 scope: >
   Soil and water conservation, watersheds, rangeland management, fish and
   wildlife management as applied practice, invasive species and habitat

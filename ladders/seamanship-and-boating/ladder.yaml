@@ -14,6 +14,34 @@ why_it_matters: >
   everyone aboard. A young person who learns it in order, with a recognised
   boating course and a qualified adult, gains a lifelong pastime, a first job
   afloat and a path to a captain's license and a maritime career.
+who_masters:
+  summary: >
+    People who master seamanship and boating tend to check the boat, the
+    weather and the crew before leaving the dock, take charge of a crew
+    calmly, and stay steady when an engine fails or the weather turns. The
+    work is hands-on and outdoors, with other people's safety in the
+    operator's hands, and it rewards dependable service and the freedom of
+    running a boat. These habits are built on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 20 the learner runs the pre-departure checks, at rung 30 sets a turn-back rule from the forecast, and at rung 40 says no to an unsafe trip and gives the reason.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 40 the learner briefs crew and passengers and skippers a day trip, and at rung 80 runs a bridge team and crew drills for fire, flooding and abandon ship.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 40 the learner learns what to do when the boat loses power, runs aground or takes on water, and at rung 70 keeps paying passengers' confidence when conditions turn.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 15 the learner keeps lookout and calls boats, markers and hazards by direction, at rung 50 logs positions and weather on watch, and at rung 90 keeps logs, certificates and inspections current.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 35 the learner admits being lost or unsure and asks for help, at rung 80 owns a mistake in the log, and at rung 100 says honestly what they do not know.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [53-5021.00, 53-5022.00, 53-5011.00, 49-3051.00, 53-5031.00, 33-3031.00]
 scope: >
   Powered recreational boating and general seamanship: passenger safety, life
   jackets, boat parts, the state boater education course and card, engine

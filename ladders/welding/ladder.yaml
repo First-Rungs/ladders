@@ -16,6 +16,33 @@ why_it_matters: >
   robots cannot reach. Robots and software now run many repeat shop welds, so
   the welders who climb are the ones who can weld what machines cannot, judge
   machine-made welds and keep a crew safe.
+who_masters:
+  summary: >
+    People who master welding tend to run every safety check before striking
+    an arc, measure and judge each weld against a standard, and cut out a
+    bad weld rather than hide it. The work is hands-on and physical, set by
+    drawings, procedures and codes, and it rewards an employer and crew that
+    back safe work. These habits are built on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner follows a shop's rules exactly, at rung 35 says the pre-arc checks aloud and refuses to weld when one fails, and at rung 90 corrects an unsafe act on the spot.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 40 the learner gauges each weld and builds a project to a tolerance set before starting, and at rung 80 judges their own welds against a code book's acceptance criteria.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 40 the learner cuts out and redoes a bad weld instead of hiding it, and at rung 60 reports a doubtful weld before it is covered up or painted.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 45 the learner stays on fire watch for as long as the shop requires, and at rung 50 shows up on time, dressed and ready, through a whole course or contest.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 20 the learner redoes a drawing until someone else could build from it, and at rung 100 works through a hard welding problem and proves the fix with tests.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-4121.00, 51-4122.00, 47-2221.00, 51-2041.00, 47-2152.00, 51-4041.00]
 scope: >
   Arc welding (stick, MIG, flux-core and TIG), oxy-fuel and plasma cutting,
   metal preparation and fit-up, drawings and welding symbols, metals and

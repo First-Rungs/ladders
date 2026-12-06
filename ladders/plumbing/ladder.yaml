@@ -19,6 +19,34 @@ why_it_matters: >
   now help with layout, sizing and leak finding, so the plumbers who climb are
   the ones who can judge that work, solve problems in real buildings and lead
   a crew.
+who_masters:
+  summary: >
+    People who master plumbing tend to stop and check before any torch,
+    trench or gas line, speak up about a joint that does not look right, and
+    keep at a leak or a failed test until the cause is found. The work is
+    hands-on and practical, shaped by codes and inspection, and it rewards
+    room to work on one's own and an employer that backs safe work. These
+    habits are built on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 0 the learner knows to leave a home that smells of gas, at rung 35 refuses to light a torch where it has not been made safe, and at rung 45 stops work before entering a trench or crawl space.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 25 the learner asks about a joint that does not look right instead of hiding it, at rung 60 keeps an honest daily record, and at rung 80 refuses a shortcut that puts drinking water at risk.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 40 the learner redoes work after a failed test without excuses, at rung 70 tracks down service problems to their cause, and at rung 100 solves a failed test with no clear cause.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 25 the learner checks each PEX crimp with a go/no-go gauge, and at rung 40 slopes drains correctly and allows for each fitting when working out pipe lengths.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 90 the learner leads a small crew through rough-in, top-out and trim and teaches apprentices step by step, and at rung 100 grows journeypersons into people who lead.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [47-2152.00, 49-9021.00, 47-4011.00, 11-9021.00, 51-8031.00]
 scope: >
   Plumbing in homes and commercial buildings: water supply and drain, waste
   and vent systems, pipe materials and joining, fixtures, water heaters,

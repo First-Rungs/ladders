@@ -17,6 +17,34 @@ why_it_matters: >
   mechanics they can rely on. Diagnostic apps and electronic systems now
   report many faults, so the mechanics who climb are the ones who can judge
   that information, do the careful hands-on work and teach it.
+who_masters:
+  summary: >
+    People who master bicycle mechanics tend to find the cause of a fault
+    before replacing parts, check every safety-critical bolt and adjustment,
+    and tell riders the truth about their bikes. The work is hands-on, with
+    steady, orderly checking, and it rewards room to work on one's own and
+    the satisfaction of a bike that rides right. These habits are built on
+    the rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 15 the learner reads the cause of a flat from the hole in the tube, and at rung 40 tracks down a creak step by step before replacing parts.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 25 the learner makes one adjustment at a time and torques bolts to the maker's mark, and at rung 50 assembles a whole bike with every bolt torqued and a written final check.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 15 the learner keeps going calmly when a tire is tight or a patch does not hold, and at rung 30 finishes a full tune-up that passes a mentor's safety check.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 10 the learner asks an adult to check a quick release or seatpost before anyone rides, and at rung 35 stops and asks when unsure on a customer's bike.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 20 the learner tells a rider plainly when a bike is not safe to ride, and at rung 70 says so about a frame, fork or battery even when it costs the sale.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [49-3091.00, 49-3053.00, 49-3052.00, 17-2141.00, 27-1021.00, 41-2022.00]
 scope: >
   The bicycle mechanic's trade: tools and shop safety, inspection and safety
   checks, tires and wheels, brakes, drivetrains and shifting (mechanical,
