@@ -18,7 +18,7 @@ can_dos:
     mentor_check: "Ask for a tune from memory and listen for a steady beat and clean string crossings."
   - id: violin-2-hands-3
     facet: hands
-    text: "Can play back on the violin a short rhythm or a three-note pattern right after the teacher plays it."
+    text: "Can play back on the violin, right after hearing it, a short rhythm on one open string or a three-note pattern on the A string."
     mentor_check: "Play three short patterns one at a time and listen for each one played back in time."
   - id: violin-2-heart-1
     facet: heart
@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: violin-2-hands-1
     why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (Suzuki Association of the Americas guidance on sizing), keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players)."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

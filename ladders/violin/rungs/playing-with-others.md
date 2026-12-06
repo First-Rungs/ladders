@@ -6,7 +6,7 @@ title: "Playing with Others"
 can_dos:
   - id: violin-5-head-1
     facet: head
-    text: "Can explain the job of their part in an ensemble piece (melody, harmony or accompaniment) and how that job changes how loudly and how smoothly they play."
+    text: "Can say whether their part in an ensemble piece carries the tune, a harmony or an accompaniment (first and second violins often split these), and how that changes the bow they use and how much sound they give."
     mentor_check: "Ask the learner, piece by piece, what their part does and how they play because of it."
   - id: violin-5-hands-1
     facet: hands
@@ -14,15 +14,15 @@ can_dos:
     mentor_check: "Watch a duet or an ensemble rehearsal and note whether the learner keeps their part when the other part moves differently."
   - id: violin-5-hands-2
     facet: hands
-    text: "Can play their part through a performance for an audience, such as a group class concert, a studio recital or a school orchestra concert, following the leader's or conductor's cues and tempo and carrying on after a slip without stopping."
+    text: "Can play their part through a performance for an audience, such as a group class concert, a studio recital or a school orchestra concert, watching the leader or conductor for the start, the tempo and the ending, and picking the part up again at the next bar after a slip."
     mentor_check: "Watch the performance, or a full run-through, and note whether the learner follows the cues and keeps going."
   - id: violin-5-hands-3
     facet: hands
-    text: "Can tune to the group's A before playing, wait in rest position, stay still through rests and between pieces, and bow or stand when the group does."
+    text: "Can tune quietly to the A the group is given, wait in rest position with the violin under the arm, keep still through rests and between pieces, and take a bow together with the group."
     mentor_check: "Watch the tuning and the moments between pieces at a dress rehearsal or concert."
   - id: violin-5-heart-1
     facet: heart
-    text: "Can come to every rehearsal with the part practiced and the violin ready, share a stand politely, and help a newer player find the place or a fingering."
+    text: "Can arrive at each rehearsal with the part practiced, the bow rosined and a pencil ready, share a stand politely, and show a newer player where the group is or which finger to use."
     mentor_check: "Ask the teacher or conductor whether the learner arrives prepared and helps newer players."
 prerequisites:
   - ladder: violin
@@ -35,8 +35,10 @@ next:
 safety:
   - can_do: violin-5-hands-2
     why: "Performances on this rung are lessons, group classes, recitals and school, youth or community concerts with a teacher, conductor or other responsible adult in charge, played acoustically; any microphones or sound system are set up and run by adults. On long rehearsal and concert days the learner rests the arms and hands between run-throughs, drinks water, and stops and tells the teacher if playing starts to hurt."
+    tier: note
   - can_do: violin-5-hands-3
     why: "Strings are under high tension and can snap. The learner tunes with the fine tuners only, slowly, never past the pitch, with the face and eyes clear of the strings and bridge; a teacher or another adult turns the pegs and changes strings until the learner has been shown how and checked."
+    tier: note
 credentials:
   - credential: "ABRSM Grade 1 or 2 (Violin)"
     issuer: "ABRSM"

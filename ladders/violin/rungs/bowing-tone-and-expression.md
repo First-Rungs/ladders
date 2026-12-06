@@ -14,11 +14,11 @@ can_dos:
     mentor_check: "Ask for a passage with each bowing, then for the same phrase loud and then soft."
   - id: violin-4-hands-2
     facet: hands
-    text: "Can play the G major scale of one octave, which uses both the high and the low second finger, and hear when a note is out of tune and move the finger to fix it."
-    mentor_check: "Ask for the scale, then play a slightly flat note and ask the learner to find and fix the same note on their own violin."
+    text: "Can play the G major scale of one octave from the open G string, play a G major tune on the A and E strings that needs the low second finger (C natural and G natural), and hear when a note is out of tune and move the finger to fix it."
+    mentor_check: "Ask for the scale and a G major tune on the A and E strings, then play a slightly flat note and ask the learner to find and fix the same note on their own violin."
   - id: violin-4-hands-3
     facet: hands
-    text: "Can make up a short musical answer on the violin to a phrase the teacher plays, in the same key and beat."
+    text: "Can answer a short phrase the teacher plays with a phrase of their own on the A and E strings, in the same key and beat, ending on the home note."
     mentor_check: "Play two short phrases and listen for an answer that keeps the key and the beat."
   - id: violin-4-heart-1
     facet: heart
@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: violin-4-hands-1
     why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, checked by the teacher as the learner grows (Suzuki Association of the Americas guidance on sizing), keeps shoulders, wrists and thumb relaxed, takes short breaks, rests sore fingertips while they toughen, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players)."
+    tier: note
   - can_do: violin-4-heart-1
     why: "Recordings of the learner stay with the family or are shared only through a parent-managed account."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool
@@ -66,7 +68,7 @@ Makes loud by pressing until the bow crunches; plays every note with the same bo
 ## How a mentor checks it
 - `violin-4-head-1`: Ask the learner to explain and show how to make a note louder without a scratch, and point to dynamic markings in a piece.
 - `violin-4-hands-1`: Ask for a passage with each bowing, then for the same phrase loud and then soft.
-- `violin-4-hands-2`: Ask for the scale, then play a slightly flat note and ask the learner to find and fix the same note on their own violin.
+- `violin-4-hands-2`: Ask for the scale and a G major tune on the A and E strings, then play a slightly flat note and ask the learner to find and fix the same note on their own violin.
 - `violin-4-hands-3`: Play two short phrases and listen for an answer that keeps the key and the beat.
 - `violin-4-heart-1`: Listen to a recording together and ask what to fix; ask when the learner trusts the ear over the app, and why.
 
