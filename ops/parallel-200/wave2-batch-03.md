@@ -14,7 +14,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 2. [x] `memory-techniques` Memory Techniques (skill, authored; Sciences & math; counts toward: psychology (this batch)) — [#419](https://github.com/First-Rungs/ladders/pull/419), review PASS WITH FIXES
 3. [x] `mindfulness` Mindfulness and Focus (skill, authored; Sciences & math; counts toward: psychology (this batch); **likely Safety Gate:** not therapy; signposting if distress) — [#429](https://github.com/First-Rungs/ladders/pull/429), review PASS WITH FIXES
 4. [x] `marine-biology` Marine Biology (field, authored; Sciences & math; parent of: tide-pooling, aquarium-keeping, snorkeling; **likely Safety Gate:** shore and water safety, handling wildlife) — [#449](https://github.com/First-Rungs/ladders/pull/449), review PASS WITH FIXES
-5. [ ] `tide-pooling` Tide Pooling (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** tides and waves; leave animals in place)
+5. [x] `tide-pooling` Tide Pooling (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** tides and waves; leave animals in place) — [#467](https://github.com/First-Rungs/ladders/pull/467), review PASS WITH FIXES
 6. [ ] `aquarium-keeping` Aquarium Keeping (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** electricity and water)
 7. [ ] `snorkeling` Snorkeling (skill, authored; Sciences & math; counts toward: marine-biology (this batch), aquatics; **likely Safety Gate:** water: swimming prerequisite, buddy, PFD or vest)
 8. [ ] `paleontology` Paleontology (field, authored; Sciences & math; parent of: fossil-hunting; **likely Safety Gate:** field sites, permits, cliffs)
@@ -53,6 +53,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `marine-biology`: ICON-MAP row `marine-biology,marine-biology`; add it to `related_ladders.feeds` on ecology-and-wildlife-biology and biology; institutions.csv candidates: Center for Ocean Leadership (UCAR) for the National Ocean Sciences Bowl; American Academy of Underwater Sciences.
 
+- `tide-pooling`: ICON-MAP row `tide-pooling,tide-pooling`; add it to `related_ladders.feeds` on marine-biology. marine-biology has no row in `catalog/field-interests.csv` (build warning). Marine Biology 20 still credits iNaturalist with its old affiliation; retitle to "iNaturalist".
+
 ## Log
 
 - `psychology`: [#401](https://github.com/First-Rungs/ladders/pull/401), PASS WITH FIXES; rung 25 human-participants Safety Gate held; 21 web calls (12 draft, 9 review)
@@ -62,3 +64,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `mindfulness`: [#429](https://github.com/First-Rungs/ladders/pull/429), PASS WITH FIXES; counts toward psychology 10; wellbeing pointers as safety entries (ruling held); 12 web calls
 
 - `marine-biology`: [#449](https://github.com/First-Rungs/ladders/pull/449), PASS WITH FIXES; rung 35 water and handling Safety Gate held; 22 web calls (14 draft, over the cap, 8 review)
+
+- `tide-pooling`: [#467](https://github.com/First-Rungs/ladders/pull/467), PASS WITH FIXES; counts toward marine-biology 20; no new Safety Gate; 12 web calls
