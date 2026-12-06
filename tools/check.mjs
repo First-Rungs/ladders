@@ -29,8 +29,8 @@
 //  10 who masters     field ladders only; habits written as things a learner grows, with no
 //                     fixed-gift words (gifted, innate, natural talent, born leader, born to,
 //                     a gift for, prodigy, talent).
-//                     Missing on a field ladder is a notice until the backfill finishes,
-//                     then an error (WHO_MASTERS_REQUIRED). See docs/WHO-MASTERS.md.
+//                     A field ladder without the block fails (WHO_MASTERS_REQUIRED); the
+//                     message points to its row in catalog/field-traits.csv. See docs/WHO-MASTERS.md.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -131,8 +131,26 @@ export const FIXED_TRAIT_BANNED = [
   { re: /\b(?:you|they|learners?) (?:either )?(?:have it|has it) or (?:you|they) (?:don't|do not)\b/i, why: 'a fixed-gift phrase ("have it or don\'t")' },
   { re: /\btalent(?:ed|s)?\b/i, why: '"talent" (name the habit and how it grows instead)' },
 ];
-// Set to true once every field ladder has who_masters; a field ladder without it then fails.
-export const WHO_MASTERS_REQUIRED = false;
+// true since every field ladder carries who_masters (6 Dec 2026): a field ladder without it fails.
+export const WHO_MASTERS_REQUIRED = true;
+let _ftRows;
+// The field's row from catalog/field-traits.csv as {release, careers} (careers [] when the row has
+// none, so authored), or undefined when the field has no row or the file is missing.
+function fieldTraitsRow(id) {
+  if (_ftRows === undefined) {
+    const f = path.join(HERE, '..', 'catalog', 'field-traits.csv');
+    _ftRows = new Map(fs.existsSync(f) ? fs.readFileSync(f, 'utf8').split(/\r?\n/).slice(1).filter(Boolean).map((l) => l.split(',')).map((c) => [c[0], { release: c[1], careers: c[3] ? c[3].split(';') : [] }]) : []);
+  }
+  return _ftRows.get(id);
+}
+export function missingWhoMastersMessage(id, isRef) {
+  const row = fieldTraitsRow(id);
+  const careers = row?.careers ?? [];
+  const from = careers.length
+    ? `fill it from the "${id}" row in catalog/field-traits.csv (basis: {method: onet-careers, onet_release: "${row.release}", careers: [${careers.join(', ')}]}) with habit names from catalog/work-styles.csv`
+    : `catalog/field-traits.csv has no careers for "${id}", so write it from the field's own sources and rungs with basis: {method: authored}`;
+  return `field ladder needs who_masters: add it after why_it_matters (copy the block from templates/${isRef ? 'reference' : 'field'}-ladder/ladder.yaml) and ${from}. See docs/WHO-MASTERS.md`;
+}
 let _wsIds;
 function workStyleIds() {
   if (_wsIds !== undefined) return _wsIds;
@@ -249,7 +267,7 @@ export function checkLadder(ladder, { rel = (p) => p } = {}) {
   }
   // who_masters (field ladders): habits that grow with practice, never fixed gifts. See docs/WHO-MASTERS.md.
   const wm = h.who_masters;
-  if (!isSkill && !wm && WHO_MASTERS_REQUIRED) add(headerFile, 10, 'field ladder needs who_masters (docs/WHO-MASTERS.md)');
+  if (!isSkill && !wm && WHO_MASTERS_REQUIRED) add(headerFile, 10, missingWhoMastersMessage(ladder.id, isRef));
   if (wm && typeof wm === 'object') {
     if (isSkill) add(headerFile, 10, 'who_masters belongs on field ladders only');
     const known = workStyleIds();

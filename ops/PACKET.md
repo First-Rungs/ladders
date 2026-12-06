@@ -53,7 +53,7 @@ why_it_matters: >              # 1–2 sentences
 who_masters:                   # field ladders only (docs/WHO-MASTERS.md)
   summary: >                   # 2–3 sentences: what people who master it tend to be like
   habits:                      # 3–5: [{habit, work_style?, how_it_grows}], strongest first
-  basis: {method: onet-careers, onet_release: "30.3", careers: [...]}   # or {method: authored}
+  basis: {method: onet-careers, onet_release: "31.0", careers: [...]}   # copy from catalog/field-traits.csv   # or {method: authored}
 scope: >                       # boundaries; what belongs to neighbouring ladders
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]   # field: numbers; skill: list of {slug, name}
 counts_toward: []              # skill only: [{ladder: culinary-arts, rung: 20}]
@@ -130,4 +130,4 @@ ways_to_learn:                 # 3+ distinct kinds
 - File format ruled as above (4 Dec). Eleven field families (Health & care, Food & farming added); twelve since the Athletics ruling below. Reference ladders map every major standard side by side (`external_standard` is a list).
 - **Twelve field families (ruled by Jordan, 4 Dec 2026):** Athletics is split from Outdoors & movement. It holds sports and athletic performance (alpine skiing, snowboarding, cross-country skiing, aquatics and swimming, climbing, cycling, running, fitness and strength, martial arts, gymnastics, skating, team sports, tennis, golf, coaching, and their skill ladders). The rest is renamed **Outdoors** (wilderness skills, map and compass, outdoor leadership and guiding, backcountry travel, water craft, fishing, shooting sports, horses, land and animals). Dance stays in Arts. The CSV column is still `family`.
 - **Mastery framing (Jordan, 4 Dec 2026):** First Rungs is about the first rungs of the job market, which AI and robots are taking; the world now demands mastery. On every field ladder, 0–50 is for **exploring** many fields, 50–80 is where the learner **commits** to one, and 90–100 is **master** level. Skill ladders are tasters that count toward a field's path to mastery. New descriptor: "Explore every field, master one."
-- **Field ladders run by breadth within each category (Jordan, 5 Dec 2026):** most broadly applicable to people first (Leadership leads Leadership & service). Scores live in `catalog/breadth.csv` (`life` + `work`, each 0–50); method in `catalog/BREADTH.md`. A change that adds a field ladder to `catalog/catalog.csv` adds its breadth row too.
+- **Field ladders run alphabetically within each category (Jordan, 6 Dec 2026, replacing the 5 Dec breadth order).** Breadth scores stay as data, published in the feed. Scores live in `catalog/breadth.csv` (`life` + `work`, each 0–50); method in `catalog/BREADTH.md`. A change that adds a field ladder to `catalog/catalog.csv` adds its breadth row too.
