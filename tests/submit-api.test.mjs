@@ -62,3 +62,17 @@ test('rejects unknown forms, bots and odd input', async () => {
   assert.equal((await call({ ...nom, kind: JSON.parse('{"toString":1}') })).code, 400);
   assert.equal((await call({ kind: '__proto__', elapsedSeconds: 30 })).code, 400);
 });
+test('adopt form: files a public [Adopter] issue and checks its link and choices; no field shadows the form kind or the hidden field', async () => {
+  const { FORMS } = await import('../api/_forms.js');
+  for (const k of ['kind', 'website', 'name', 'email', 'credit', 'elapsedSeconds', 'ladderName']) assert.ok(!Object.hasOwn(FORMS.adopt.fields, k), `adopt form must not use the reserved field "${k}"`);
+  const b = { kind: 'adopt', elapsedSeconds: 30, organization: 'Example Academy', org_type: 'School or college', org_url: 'https://example.org', role: 'Both', how: 'We use the Carpentry ladder.', listing: 'Not yet', name: 'Pat', email: 'p@example.org', credit: true };
+  const r = await call(b);
+  assert.equal(r.j.ok, true);
+  const pub = r.calls[0].body;
+  assert.equal(pub.title, '[Adopter] Example Academy');
+  assert.deepEqual(pub.labels, ['adopter', 'from-website']);
+  assert.ok(!JSON.stringify(pub).includes('p@example.org'));
+  assert.equal((await call({ ...b, org_url: 'example.org' })).code, 400);
+  assert.equal((await call({ ...b, listing: 'Maybe' })).code, 400);
+  assert.equal((await call({ ...b, org_type: '' })).code, 400);
+});

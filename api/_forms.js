@@ -7,6 +7,9 @@
 //   type: text | textarea | ladder (a select of published ladders) | select
 //   required, max (characters), hint, placeholder, options (for select)
 //   private: true  → goes only to the private intake repo, never the public issue
+// Form options:
+//   page: a full site path when the form sits inside its own page (built there,
+//         not at /contribute/<path>/); see site/build.mjs
 //   public label   → the heading used in the public issue
 
 export const COMMON = {
@@ -70,6 +73,22 @@ export const FORMS = {
       credential_url: { label: "Link to the issuer's page", type: 'url', max: 500, },
       why: { label: 'Why this rung', type: 'textarea', required: true, max: 4000, hint: 'What does earning it show a person can do?' },
       expertise: { label: 'Your connection to this credential', type: 'textarea', required: true, max: 3000, hint: 'For example "I run this program". Published with your mapping.' },
+    },
+  },
+  adopt: {
+    path: 'adopt',
+    page: 'adopt',
+    title: 'Tell us you have adopted First Rungs',
+    lede: 'Using the ladders, the feed or Mentor Checks? Tell us how, and whether we may list you as an adopter or backer.',
+    issueTitle: (d) => `[Adopter] ${d.organization}`,
+    labels: ['adopter'],
+    fields: {
+      organization: { label: 'Organization', type: 'text', required: true, max: 160, hint: 'As you would want it shown.' },
+      org_type: { label: 'What it is', type: 'select', required: true, options: ['School or college', 'Apprenticeship or training program', 'Club or youth program', 'App or product', 'Library or community group', 'Other'] },
+      org_url: { label: 'Website', type: 'url', required: true, max: 500, hint: 'Its public website, starting with https://' },
+      role: { label: 'How you take part', type: 'select', required: true, options: ['We use First Rungs (adopter)', 'We want to support First Rungs (backer)', 'Both'] },
+      how: { label: 'How you use or support First Rungs', type: 'textarea', required: true, max: 3000, hint: 'Which ladders, the feed, Mentor Checks, credential mappings, or support in kind. Plain words are fine. Published with your note.' },
+      listing: { label: 'May we list you on firstrungs.org?', type: 'select', required: true, options: ['Yes, list our name and link', 'Not yet'], hint: 'A listing is credit only. We confirm the exact wording with you before anything is published.' },
     },
   },
 };

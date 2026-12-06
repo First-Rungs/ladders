@@ -47,7 +47,7 @@ First Rungs has its own name, words, colors and accounts. None of these appear i
 
 - Where a field's own vocabulary uses one of these words, use the field's precise term instead: "ski patrol" and "ski patroller" (the profession), "backcountry trip" or "extended trip" (not "expedition"), "self-supported tour" (cycling), "club meeting" (not "troop meeting").
 - Scouting America appears only as a cited credential issuer: "Eagle Scout (Scouting America)", "Patrol leader, Scouts BSA" as a credential name. Do not describe ladders as "merit-badge sized"; say "short" or "about the size of a single badge or course".
-- Patrol Family itself is named only on /about (Origins and Supporters, as founding supporter: credit only, no say) and in the README credit line. Never in ladders, rung pages, ladder credits or the homepage. Ladder credits name "First Rungs".
+- Patrol Family itself is named only on /about (Origins and Supporters, as founding supporter: credit only, no say), in the README credit line, and in the adopters and backers listing (`community/adopters.yaml`, shown on the homepage row and /adopt/; ruled 6 Dec 2026). The listing is plain: name, role, a one-line description in the First Rungs voice, and a link, drawn in First Rungs' own style with no logo, colors, typefaces or slogans from Patrol Family. Never in ladders, rung pages or ladder credits. Ladder credits name "First Rungs".
 - First Rungs is a standard, not a program or a game: no badges it awards, streaks, points or rewards.
 
 ## Defined terms

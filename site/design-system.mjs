@@ -310,6 +310,7 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   comp('c-trust', 'Trust band', 'trustBand()', h.trustBand());
   comp('c-made', 'Made band', 'madeBand()', h.madeBand());
   comp('c-people', 'Contributor strip', 'peopleStrip()', h.peopleStrip());
+  comp('c-adopters', 'Adopters and backers band', 'adoptersBand()', h.adoptersBand(), 'Cards from community/adopters.yaml in First Rungs\' own style, then the dashed call to adopt, styled like "Join them".');
   comp('c-stats', 'Stats strip', 'STAT_LINE', h.STAT_LINE);
   comp('c-steps', 'Step strips', 'madeLine() · checkSteps()', `${h.madeLine()}${h.checkSteps()}`);
   {

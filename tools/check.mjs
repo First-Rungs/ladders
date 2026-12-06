@@ -141,7 +141,8 @@ export const VOICE_ALLOW = [
   /\bWoodshop for Kids\b/g, /\bPublic Speaking for Kids\b/g, /\bSwim Lessons for Kids\b/g, /\bKids sewing projects\b/g,
 ];
 // kind: 'prose' (Markdown, YAML: quoted text passes) or 'code' (JS, JSON: string literals are copy, so quotes don't exempt).
-// Patrol Family is named only in the README credit line and on /about (Origins, Supporters).
+// Patrol Family is named only in the README credit line, on /about (Origins, Supporters), and as a plain
+// entry in community/adopters.yaml (homepage adopters and backers row, /adopt/; ruled 6 Dec 2026).
 // tests/check.test.mjs also checks that site/build.mjs names it only inside the /about page.
 export const VOICE_FILE_ALLOW = {
   'README.md': [/^Founded and maintained by Jordan Clive\. Founding supporter: Patrol Family\b/g],

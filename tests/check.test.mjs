@@ -6,6 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import YAML from 'yaml';
 import { runChecks, voiceProblems, checkVoiceFiles } from '../tools/check.mjs';
 
 const FIX = path.join(path.dirname(fileURLToPath(import.meta.url)), 'fixtures');
@@ -203,4 +204,18 @@ test('site/build.mjs names Patrol Family only inside the /about page', () => {
   assert.ok(start > 0 && end > start);
   const outside = src.slice(0, start) + src.slice(end);
   assert.equal(/Patrol Family|patrolfamily\.com/i.test(outside), false);
+});
+
+test('adopters and backers: consented entries only, drawn in First Rungs style, Patrol Family listed without a logo', () => {
+  const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+  const { adopters = [] } = YAML.parse(fs.readFileSync(path.join(root, 'community', 'adopters.yaml'), 'utf8')) || {};
+  for (const a of adopters) {
+    assert.ok(a.name && a.url && a.kind, `${a.name}: name, kind and url are required`);
+    assert.ok(['adopter', 'backer', 'adopter and backer'].includes(a.role), `${a.name}: role`);
+    assert.ok(!a.line || a.line.length <= 140, `${a.name}: line is at most 140 characters`);
+    assert.deepEqual(voiceProblems(a.line || ''), [], `${a.name}: line is in the First Rungs voice`);
+    if (a.logo) assert.ok(fs.existsSync(path.join(root, 'site', 'public', 'adopters', a.logo)), `${a.name}: logo file exists`);
+  }
+  const pf = adopters.find((a) => /^Patrol Family$/i.test(a.name));
+  if (pf) assert.equal(pf.logo, undefined, 'Patrol Family is a plain listing (ruled 6 Dec 2026): no logo');
 });
