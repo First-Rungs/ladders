@@ -18,6 +18,34 @@ why_it_matters: >
   of every flight, so the pilots who matter most are the ones who understand
   the aircraft and its systems well enough to manage the automation, notice
   when it is wrong, and take over by hand.
+who_masters:
+  summary: >
+    People who master piloting tend to think before acting, stay composed and
+    steady when a flight gets busy, and check every detail every time. The
+    work is hands-on and follows exact procedures, and it rewards an employer
+    that backs its crews, steady work and the independence to make decisions
+    in the air. These habits are built rung by rung with a flight instructor,
+    not brought to the first lesson.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 5 the learner learns what the pilot checked before takeoff, and from rung 40 makes sound go and no-go decisions against personal minimums set with an instructor."
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: "From rung 20 the learner takes an instructor's corrections lesson by lesson, and from rung 40 holds to written personal minimums rather than stretching them for a passenger or a schedule."
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: "Before the first solo at rung 25 the learner shows consistent go-arounds and emergency procedures, and at rung 50 flies by instruments alone in cloud while working with air traffic control."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 10 the learner follows a preflight checklist with the pilot, and from rung 20 does the preflight inspection and logs every lesson."
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: "At rung 25 the learner flies solo on the strength of what the instructor has seen and signed off, and only within the limits of that endorsement."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [53-2012.00, 53-2011.00, 53-2021.00, 49-3011.00, 17-2011.00, 17-3021.00]
 scope: >
   Piloting of crewed aircraft as the FAA certificates it in the United States
   under 14 CFR part 61: the student pilot certificate, the sport, recreational

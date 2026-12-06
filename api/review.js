@@ -7,6 +7,8 @@
 // Limits: api/_guard.js (per-visitor rate limit, site-wide cap, ladder-ID allowlist).
 // Apache-2.0.
 import { sendThanks } from './_thanks.js';
+import { peopleEnabled, recordPending } from './_people.js';
+import { defaultStore } from './_people-store.js';
 import { isKnownLadder, visitorWait, siteWideWait, tooMany, waitText } from './_guard.js';
 
 const PUBLIC_REPO = 'First-Rungs/ladders';
@@ -67,6 +69,7 @@ export default async function handler(req, res) {
   const rungs = Array.isArray(d.rungs) ? d.rungs.slice(0, 40) : [];
   let kept = 0, changed = 0, removed = 0, unreviewed = 0;
   const sections = [];
+  const written = []; // only the reviewer's own words, for the repeat check
   for (const r of rungs) {
     if (!r || typeof r !== 'object') continue;
     const lines = [];
@@ -75,6 +78,7 @@ export default async function handler(req, res) {
       if (!c || typeof c !== 'object') continue;
       if (!CANDO.test(clean(c.id, 120))) continue;
       const note = clean(c.note, 2000);
+      if (note) written.push(note);
       // No choice and no note: reported as not reviewed, never counted as kept.
       // A note with no choice is treated as a suggested change.
       const verdict = c.verdict || (note ? 'change' : '');
@@ -86,6 +90,7 @@ export default async function handler(req, res) {
     }
     const pitch = PITCH[r.pitch];
     const missing = clean(r.missing, 2000);
+    if (missing) written.push(missing);
     if (!lines.length && !missing && (!pitch || r.pitch === 'right')) continue;
     sections.push(`### ${safe(r.label, 40)} — ${safe(r.title, 160)}\n${pitch ? `Rung is **${pitch}**.\n` : ''}${lines.join('\n')}${missing ? `\n\n**Missing at this rung:**\n${quote(missing)}` : ''}`);
   }
@@ -122,7 +127,14 @@ export default async function handler(req, res) {
         });
       } catch (e) { console.error('intake failed', e.message); }
     }
-    if (email) await sendThanks({ email, kind: 'review', issueUrl: issue.html_url, issueNumber: issue.number });
+    // Email-verified credit (docs/PEOPLE.md), off unless PEOPLE_ENABLED=1. A review's units are the can-dos it reviewed.
+    let confirmUrl = null;
+    if (email && peopleEnabled()) {
+      const r = await recordPending(defaultStore(), { email, name, credit, kind: 'review', ladder, issue: issue.number, units: kept + changed + removed, text: [expertise, ...written, overall].join('\n') });
+      confirmUrl = r.confirmUrl;
+      if (r.flagged) { try { await gh(`/repos/${PUBLIC_REPO}/issues/${issue.number}/labels`, { labels: ['check-originality'] }); } catch (e) { console.error('label failed', e.message); } }
+    }
+    if (email) await sendThanks({ email, kind: 'review', issueUrl: issue.html_url, issueNumber: issue.number, confirmUrl });
     return res.status(200).json({ ok: true, url: issue.html_url });
   } catch (e) {
     console.error(e.message);

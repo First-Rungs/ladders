@@ -14,6 +14,35 @@ why_it_matters: >
   produce persuasive text without end, so what counts is the person who can test
   a claim, hear the other side at its strongest, judge fairly and change their
   mind when the evidence says so.
+who_masters:
+  summary: >
+    People who master debate and rhetoric tend to engage closely with other
+    people's arguments, dig into evidence before they speak, keep their
+    composure when a round turns against them, and argue honestly even when
+    it costs them. The work rewards achievement and independent judgment and
+    fills the day with research, argument, persuasion and fair decisions
+    about who made the better case. These habits are built on the rungs
+    through practice, not given at the start.
+  habits:
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: The learner answers someone who disagrees with words at rung 0, restates an opponent's best argument fairly at rung 50, and gives debaters useful feedback as a judge and coach at rungs 60 and 80.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: From rung 40 the learner researches both sides of a resolution and checks each source, and by rung 70 keeps a season-long evidence file from academic and expert sources.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 60 the learner builds a case on an impromptu motion after a short preparation time, and at rung 100 answers arguments never heard before in close rounds.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: The learner changes an answer out loud when shown a fact at rung 20, concedes a point in a round instead of defending it out of pride at rung 60, and decides against a view they share as a judge at rung 80.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: From rung 40 the learner quotes evidence without changing its meaning, and at rung 100 never misquotes or invents evidence, even to win.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [23-1011.00, 11-1031.00, 27-3031.00, 27-3023.00, 23-1022.00, 25-1122.00]
 scope: >
   Building and testing arguments, research and evidence for argument, debate
   formats (classroom debate; NSDA and NCFL events such as Lincoln-Douglas,

@@ -18,6 +18,34 @@ why_it_matters: >
   melody or tune a recorded voice note by note, so the singers who matter
   most are the ones who tell a story to a live audience, sing and listen with
   other musicians, look after a voice that has to last a career, and teach.
+who_masters:
+  summary: >
+    People who master singing tend to perform with trust in what practice has
+    built, make style and phrasing choices of their own, and sing closely with
+    pianists, bands and other singers. The work is shared with accompanists,
+    bands, casts and students, and it rewards good relations with them, a sense
+    of accomplishment and the recognition that comes with leading roles. These
+    habits are built on the rungs, not given.
+  habits:
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: At rung 50 the learner sings with a voice that carries over a piano or band without strain, and at rung 60 sings an audition program across periods, styles and languages.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner makes first choices of style and phrasing of their own, and at rung 40 sings songs in several languages or styles.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 80 the learner sings with a pianist, band or ensemble and takes first roles in opera or musical theater, and at rung 100 adds ensemble work and teaching others.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 20 the learner works at steady pitch and supported breath, and at rung 40 at control of breath, vowels and dynamics across a wider range.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: Graded exams from rung 10 give the learner practice singing before an examiner, and at rung 100 the learner gives a memorized recital in several languages.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2042.00]
 scope: >
   Solo singing as the graded systems examine it, in two traditions side by
   side: classical voice (The Royal Conservatory Certificate Program, ABRSM

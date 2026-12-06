@@ -170,3 +170,17 @@ test('an imported file cannot bring in parent checks above the ceiling or extra 
   assert.equal(child.mentors.length, 0);
   assert.ok(problems.length >= 1);
 });
+
+test('Safety Gate tiers: a note is not gated; tier gate or a "Safety Gate." why is high-risk; untagged gates are standard', () => {
+  const L = { ladder: { id: 'x', size: 'field' }, rungs: [{ rung: 10, can_dos: [{ id: 'a' }, { id: 'b' }, { id: 'c' }, { id: 'd' }, { id: 'e' }], safety: [
+    { can_do: 'a', why: 'An adult sets up the tablet.' },
+    { can_do: 'b', why: 'Water.', tier: 'gate' },
+    { can_do: 'c', why: 'Safety Gate. First time on the printer.' },
+    { can_do: 'd', why: 'Keep the volume low.', tier: 'note' },
+  ] }] };
+  assert.deepEqual(['a', 'b', 'c', 'd', 'e'].map((id) => P.isGated(L, id)), [true, true, true, false, false]);
+  assert.deepEqual(['a', 'b', 'c', 'd', 'e'].map((id) => P.isHighRisk(L, id)), [false, true, true, false, false]);
+  assert.equal(P.noteOf(L, 'd'), 'Keep the volume low.');
+  assert.equal(P.gateWhy(L, 'd'), null);
+  assert.ok(P.gateStatement('x'.repeat(400)).length <= 280);
+});

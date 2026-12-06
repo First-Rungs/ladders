@@ -8,9 +8,10 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { loadTokens, primitiveVar } from '../tools/tokens.mjs';
+import { mkTmp } from './tmpdir.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
-const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-ds-'));
+const dir = mkTmp('fr-ds-');
 execFileSync(process.execPath, [path.join(ROOT, 'site', 'build.mjs')], { env: { ...process.env, FR_SITE_OUT: dir, PLAUSIBLE_SCRIPT_ID: 'testID_123' }, stdio: 'pipe' });
 const files = [];
 const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); if (e.isDirectory()) walk(p); else files.push(path.relative(dir, p)); } };
@@ -47,4 +48,27 @@ test('every icon in icons/ and icons/ui/ appears on /design-system/ at 48 and 24
   const tiles = (html.match(/<li class="ds-icon">/g) || []).length;
   assert.equal(tiles, names.length);
   for (const n of names) assert.ok(html.includes(`<b>${n}</b>`), `icon ${n}`);
+});
+
+// One layout for every page (component.layout in brand/tokens.json): header, body and footer share one
+// container with no per-page width, and the design system documents the rule.
+test('every page puts its header, body and footer in the same container', () => {
+  const pages = files.filter((f) => f.endsWith('.html'));
+  const bad = pages.filter((f) => {
+    const h = fs.readFileSync(path.join(dir, f), 'utf8');
+    if (!/<header class="site/.test(h)) return false;
+    return !/<header class="site[^"]*"><div class="wrap">/.test(h) || !/<main[^>]*><div class="wrap">/.test(h)
+      || (/<footer>/.test(h) && !/<footer><div class="wrap">/.test(h)) || /class="wrap [^"]+"/.test(h);
+  });
+  assert.deepEqual(bad.slice(0, 10), []);
+  const unbalanced = pages.filter((f) => {
+    const m = fs.readFileSync(path.join(dir, f), 'utf8').match(/<main[^>]*>([\s\S]*?)<\/main>/);
+    return m && (m[1].match(/<div[\s>]/g) || []).length !== (m[1].match(/<\/div>/g) || []).length;
+  });
+  assert.deepEqual(unbalanced.slice(0, 10), [], 'every <div> inside <main> is closed');
+  const css = fs.readFileSync(path.join(ROOT, 'site', 'styles.css'), 'utf8');
+  assert.match(css, /\.wrap\{max-width:var\(--layout-container\)/);
+  assert.match(css, /\.col\{max-width:var\(--layout-content\)\}/);
+  assert.ok(!/\.wrap\.[\w-]+\{/.test(css), 'no width variants of .wrap');
+  assert.match(html, /<section class="ds-sec" id="layout"/);
 });

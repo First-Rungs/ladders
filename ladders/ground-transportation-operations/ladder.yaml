@@ -1,0 +1,118 @@
+id: ground-transportation-operations
+name: Ground Transportation Operations
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  How goods and people move over land, and the safe habits of the people who
+  move them: staying safe around trucks, buses, trains, forklifts and work
+  zones; knowing the jobs, rules and credentials of trucking, transit and
+  school buses, railroads, warehouses and flagging; reading inspections, loads,
+  routes and logs; knowing a young worker's rights and limits in this work;
+  and, only where the law allows for the learner, first training at the
+  controls in an authorised program under a qualified instructor.
+why_it_matters: >
+  Almost everything a family eats, wears and uses arrived on a truck, a train
+  or a forklift, and millions of people earn a living driving, flagging and
+  loading. Many of these jobs need no degree but carry real danger, and the
+  law keeps young people away from most of them for good reason. A young
+  person who learns the hazards, the rules and the habits early is safer near
+  big vehicles now, and ready to train properly when the law allows.
+scope: >
+  Ground transportation work as a field of jobs: commercial truck and bus
+  driving (the commercial driver's license, CDL), school bus and transit
+  operation, freight and passenger rail crews, warehouse forklifts and other
+  powered industrial trucks, and work-zone flagging. Rungs 1 to 4 involve no
+  operation of any vehicle or powered equipment: the learner is a walker,
+  rider, passenger, observer and planner, and studies the rules and the young
+  worker's rights. Rung 5 is a Safety Gate: hands-on training at the controls
+  happens only where the law allows for the learner, inside an authorised
+  training program (a CDL school on the federal Training Provider Registry, an
+  employer or school forklift program that meets the OSHA training standard, a
+  flagger certification course, a railroad or college program) and under its
+  qualified instructor. Licensing comes from the state, under federal rules;
+  minimum ages differ by credential and by state, and federal youth-labor
+  rules keep minors from operating forklifts and from most driving jobs, so no
+  rung states them and the learner reads them from the official sources.
+  Learning to drive a family car belongs to Safe Driving; vehicle repair to
+  Car Care and Maintenance and Automotive Technology; railroad history to
+  Railroading; hazard analysis and safety programs as a profession to
+  Occupational Safety; freight planning and logistics management to a Supply
+  Chain and Logistics field when one is drafted. Finishing this ladder counts
+  toward Occupational Safety rung 25, with Occupational Safety rung 20 named
+  as a prerequisite of rung 4.
+rungs:
+  - slug: safe-around-big-vehicles
+    name: Safe Around Trucks, Buses and Trains
+  - slug: how-ground-transportation-works
+    name: How Ground Transportation Works
+  - slug: inspections-loads-and-logs
+    name: Inspections, Loads and Logs
+  - slug: ready-for-a-transportation-job
+    name: Ready for a Transportation Job
+  - slug: training-at-the-controls
+    name: Training at the Controls
+counts_toward:
+  - ladder: occupational-safety
+    rung: 25
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [safe-driving, occupational-safety]
+  feeds: [occupational-safety, osha-10, supply-chain-and-logistics, automotive-technology, railroading]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Commercial Driver's License
+    publisher: U.S. Federal Motor Carrier Safety Administration (FMCSA)
+    url: https://www.fmcsa.dot.gov/registration/commercial-drivers-license
+    used_for: states issue CDLs under federal rules, FMCSA issues none; one license from the home state; endorsements for double and triple trailers, tanks, hazardous materials and passengers (rungs 2 and 5)
+  - title: Entry-Level Driver Training (ELDT)
+    publisher: U.S. Federal Motor Carrier Safety Administration (FMCSA)
+    url: https://www.fmcsa.dot.gov/registration/commercial-drivers-license/entry-level-driver-training-eldt
+    used_for: who must complete entry-level training (a first Class A or B CDL, an upgrade from B to A, a first school bus, passenger or hazardous materials endorsement) and the Training Provider Registry that records it (rung 5)
+  - title: Powered Industrial Trucks (forklifts)
+    publisher: U.S. Occupational Safety and Health Administration (OSHA)
+    url: https://www.osha.gov/powered-industrial-trucks
+    used_for: the employer's duty to train and evaluate every operator under 29 CFR 1910.178(l), OSHA's statement that minors may not operate forklifts at work, and the sample daily checklists (rungs 2, 3 and 5)
+  - title: 29 CFR 570.58, Occupations involved in the operation of power-driven hoisting apparatus (Hazardous Occupations Order 7)
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.58
+    used_for: forklifts, high-lift trucks, cranes and hoists closed to minors at work, with no apprentice or student-learner exemption (rungs 3 to 5)
+  - title: 29 CFR 570.52, Occupations of motor-vehicle driver and outside helper (Hazardous Occupations Order 2)
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.52
+    used_for: driving on public roads and riding outside a vehicle as a helper closed to most minors at work, with one narrow exception (rungs 4 and 5); already reviewed on Safe Driving
+  - title: "Our Roads, Our Safety: tips for bicyclists and pedestrians"
+    publisher: U.S. Federal Motor Carrier Safety Administration (FMCSA)
+    url: https://www.fmcsa.dot.gov/ourroads/tips-bicyclists-and-pedestrians
+    used_for: blind spots of large vehicles, wide right turns, long stopping distances and staying visible (rung 1)
+  - title: School Bus Safety
+    publisher: U.S. National Highway Traffic Safety Administration
+    url: https://www.nhtsa.gov/road-safety/school-bus-safety
+    used_for: waiting well back from the curb, boarding after the driver's signal, never walking behind the bus, crossing well ahead with eye contact, telling the driver about dropped items, and the yellow and red lights and stop arm (rung 1)
+  - title: Rail safety for young people
+    publisher: Operation Lifesaver
+    url: https://oli.org/kids
+    used_for: crossing tracks only at marked crossings, and tracks as private property (rung 1); already reviewed on Railroading
+  - title: Training and flagger certification
+    publisher: American Traffic Safety Services Association (ATSSA)
+    url: https://www.atssa.com/training
+    used_for: flagger certification training, online or in person, as one authorised route to flagging (rungs 2 and 5); state requirements vary
+  - title: "Youth@Work: Talking Safety"
+    publisher: U.S. National Institute for Occupational Safety and Health (NIOSH)
+    url: https://www.cdc.gov/niosh/talkingsafety/
+    used_for: a young worker's rights, hazards of first jobs and speaking up (rung 4); already reviewed on Occupational Safety
+  - title: YouthRules
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/youthrules
+    used_for: where young workers check which jobs and hours the law allows (rung 4); already reviewed on Occupational Safety
+  - title: Occupational Safety field ladder, rungs 20 to 30
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/occupational-safety/
+    used_for: the counts_toward target (rung 25) and the rung 20 prerequisite
+license: CC-BY-4.0
