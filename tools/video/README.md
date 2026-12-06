@@ -5,7 +5,7 @@ Three short, narrated videos: one that welcomes new visitors, and two for people
 | Video | For | Call to action | Shown on |
 |---|---|---|---|
 | `visitor` | A new visitor | Find a ladder | Homepage, right after the opening section |
-| `contributor` | Anyone who knows a field well | Review a ladder (`/contribute/`) | Homepage ("How every ladder is made"), `/contribute/` |
+| `reviewer` | Anyone who knows a field well | Review a ladder (`/contribute/`) | Homepage ("How every ladder is made"), `/contribute/` |
 | `maintainer` | People who have reviewed a ladder | Nominate yourself (`/contribute/nominate/`) | `/contribute/maintain/`, linked from `/contribute/`, `/maintainers/` and the message shown after a review is sent |
 
 The script and storyboard for both are in [docs/VIDEOS.md](../../docs/VIDEOS.md).
@@ -35,7 +35,7 @@ Then, from the repository root:
 
 ```sh
 .venv/bin/python tools/video/render.py visitor --chrome /usr/bin/google-chrome
-.venv/bin/python tools/video/render.py contributor --chrome /usr/bin/google-chrome
+.venv/bin/python tools/video/render.py reviewer --chrome /usr/bin/google-chrome
 .venv/bin/python tools/video/render.py maintainer --chrome /usr/bin/google-chrome
 node site/build.mjs
 ```
