@@ -228,8 +228,7 @@ const institutions = INST.rows;
 // Contributors: people credited by name on any ladder, plus the founder (tools/contributors.mjs).
 // community/contributors.yaml: people who agreed to be shown, with their own summary and link.
 const people = loadPeople(root);
-// Contributions: lines changed per person from git history (tools/contributions.mjs).
-// Consented people only, most to least; the top 10% get a star.
+// Hand-written lines per person from git history (tools/contributions.mjs).
 const contributions = loadContributions(root);
 // Contributors are the people who submit the forms, credited on each ladder. Rank by
 // can-dos reviewed (can_dos_reviewed on a ladder credit), then by lines changed by hand.
@@ -1113,9 +1112,9 @@ ${codeBlock('versions')}
 <p>The protocol version is in every document's <code>protocol</code> field. Version 0.x may change in ways that break; from v1.0, breaking changes ship as a new protocol version alongside the old one. Version 0.2 aims to express records as W3C Verifiable Credentials and Open Badges 3.0. Ladder versions follow the <a href="${REPO}/blob/main/docs/FEED.md#the-version-contract">feed's version contract</a>.</p>
 <p class="helprow"><a href="/contribute/suggest/">${ui('contribute', 20)}Suggest a change</a><a href="${REPO}/issues">${ui('feed', 20)}Open an issue on GitHub</a><a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">${ui('summary', 20)}Read the full spec</a></p>` }));
 
-// /contributors/: every consented contributor, most to least lines changed, searchable.
+// /contributors/: every consented contributor, by can-dos reviewed then lines, searchable.
 const contribText = (p) => esc([p.name, p.headline, p.summary].filter(Boolean).join(' ').toLowerCase());
-write('contributors', page({ title: 'Contributors', desc: 'The people who build First Rungs, ordered by how much they have changed.', crumbs: '<a href="/">Home</a>', body: `
+write('contributors', page({ title: 'Contributors', desc: 'The people who build First Rungs, ordered by how much they have reviewed and written.', crumbs: '<a href="/">Home</a>', body: `
 <h1>Contributors</h1><p class="lede">First Rungs is built in the open by its contributors.</p>
 <p>They are listed from most to least active, measured by can-dos reviewed and then by lines changed by hand in the <a href="${REPO}">First Rungs repository</a>. Drafts written with AI count for nobody. A star marks the top 10%. Only people who agreed to be listed appear here. <a href="/contribute/">Become a contributor</a></p>
 ${searchBox({ mode: 'all', scope: 'contrib-list', empty: 'contrib-empty', status: 'contrib-status', label: 'Search contributors', action: '/contributors/', placeholder: 'Search by name or role', noun: ['contributor matches', 'contributors match'] })}

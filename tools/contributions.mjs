@@ -28,7 +28,8 @@ const SKIP_FILES = [/^package-lock\.json$/, /^api\/_ladders\.js$/, /^site\/dist\
 // Bots and AI assistants: GitHub apps, Anthropic's Claude, the project's own automation.
 export const isBot = (name, email) => /\[bot\]/i.test(`${name} ${email}`)
   || /^(noreply@anthropic\.com|noreply@firstrungs\.org)$/i.test(String(email).trim())
-  || /^(first rungs coordinator|github|dependabot)$/i.test(String(name).trim());
+  || /^(first rungs coordinator|github|dependabot|copilot)$/i.test(String(name).trim())
+  || /\+copilot@users\.noreply\.github\.com$/i.test(String(email).trim());
 const nameKey = (s) => String(s ?? '').normalize('NFKC').replace(/\s+/g, ' ').trim().toLowerCase();
 // A GitHub login from a GitHub noreply address: 123+login@users.noreply.github.com.
 export const loginFromEmail = (email) => (String(email).match(/^(?:\d+\+)?([A-Za-z0-9-]+)@users\.noreply\.github\.com$/i) || [])[1]?.toLowerCase() || null;

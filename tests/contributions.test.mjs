@@ -1,5 +1,5 @@
 // npm test: contributions are measured from git history (lines changed per person,
-// bots skipped, co-authors credited), ranked, and shown on /contributors/ and ladder pages.
+// bots and AI-drafted commits skipped, co-authors credited), ranked, and shown on /contributors/ and ladder pages.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -49,6 +49,7 @@ test('bot and login helpers', () => {
   assert.ok(!isBot('Claude Monet', 'claude@example.com'), 'a person named Claude is a person');
   assert.ok(isBot('First Rungs Coordinator', 'noreply@firstrungs.org'));
   assert.ok(isBot('vercel[bot]', 'x@y'));
+  assert.ok(isBot('Copilot', '198982749+Copilot@users.noreply.github.com'));
   assert.ok(!isBot('Jordan Clive', 'jordan@example.com'));
   assert.equal(loginFromEmail('5431582+JordanCClive@users.noreply.github.com'), 'jordancclive');
   assert.equal(loginFromEmail('a@b.com'), null);
