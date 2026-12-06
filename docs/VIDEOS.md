@@ -8,40 +8,40 @@ The narration is a synthesized voice. None of the videos uses the founder's face
 
 Audience and goal: a new visitor to the homepage; what First Rungs is for and how the site is organized (categories, field and skill ladders, rungs and can-dos, the three parts). It describes the site at the level of ideas, not page layout, so it stays true as pages change. Call to action: find a ladder.
 
-Running time: about 81 seconds.
+Running time: about 84 seconds.
 
 | Scene | On screen | Narration |
 |---|---|---|
-| hook (10 s) | Welcome title: "What was your child born to do?", then what First Rungs is for. | What was your child born to do? First Rungs is the reference tool that parents and caregivers can use to explore early with our young ones. |
-| why (13 s) | Why it matters now, in two lines, then the descriptor. | AI and robots are taking the first rungs of many careers. The work that is left rewards real mastery. So young people explore many fields early, then commit to one and climb toward mastery. |
+| hook (12 s) | Welcome title: "What was your child born to do?", then what First Rungs is for. | What was your child born to do? First Rungs is the reference tool parents and caregivers use to help a young person climb past the first rungs of a field before their first job. |
+| why (14 s) | Why it matters now, in two lines, then the descriptor. | AI and robots are taking the first rungs of many careers. The work that is left rewards real mastery. So young people should reach their first job already past the first rungs of the field they chose. |
 | categories (16 s) | The twelve category tiles with their icons, as on the homepage. | The site is a library of ladders. Each ladder describes what mastery takes in one field, and the ladders are grouped into categories, from the arts and athletics to technology and the trades. Search by name, or browse a category. |
-| ladders (10 s) | The 0 to 100 track with Explore, Commit and Master zones filling in; then four Culinary Arts skill ladders as chips. | A field ladder runs from 0, knowing nothing, to 100, master level. Skill ladders are short tasters that count toward a field. |
+| ladders (10 s) | The 0 to 100 track with Foundations, Commit and Master zones filling in; then four Culinary Arts skill ladders as chips. | A field ladder runs from 0, knowing nothing, to 100, master level. Skill ladders are short ladders for one skill that count toward a field. |
 | rung (9 s) | A rung card (Culinary Arts, rung 80) with Head, Hands and Heart can-dos; "Yes" and "Not yet" appear. | Each rung lists a few can-dos, across head, hands and heart. A mentor you trust watches each one, and says yes, or not yet. |
 | pillars (14 s) | The three parts with their icons, and the line that First Rungs holds no data about children. | So First Rungs has three parts: the ladders, Mentor Checks, where someone you trust confirms each can-do, and portable records that your family keeps, in any app. First Rungs never holds data about children. |
-| cta (9 s) | Call to action: "Find a field your child loves", a Find a ladder button and firstrungs.org. | Start with a field your child loves. Find a ladder at firstrungs.org. Explore every field, master one. |
+| cta (9 s) | Call to action: "Find a field your child loves", a Find a ladder button and firstrungs.org. | Start with a field your child loves. Find a ladder at firstrungs.org. Past the first rungs before the first job. |
 
 ## Reviewer orientation: review a ladder
 
 Audience and goal: anyone who knows a field well; the call to action is to review a ladder at firstrungs.org/contribute.
 
-Running time: about 105 seconds.
+Running time: about 107 seconds.
 
 | Scene | On screen | Narration |
 |---|---|---|
-| hook (14 s) | Plain white stage; the two lines appear in turn, the second in Rung Green, then what First Rungs is for, in smaller type. | AI and robots are taking the first rungs of many careers. The work that is left rewards real mastery. First Rungs is the reference tool that parents and caregivers can use to explore early with our young ones. |
-| scale (18 s) | The 0 to 100 track with Explore, Commit and Master zones; the green fill runs from 0 to 100 and lights each rung as it passes. | First Rungs is an open standard that describes what mastery takes in every field. Each field ladder runs from 0, knowing nothing, to 100, master level. Young people explore many fields on the lower rungs, commit to one, and climb toward mastery. |
+| hook (15 s) | Plain white stage; the two lines appear in turn, the second in Rung Green, then what First Rungs is for, in smaller type. | AI and robots are taking the first rungs of many careers. The work that is left rewards real mastery. First Rungs helps young people climb past those first rungs in the field they choose, before their first job. |
+| scale (18 s) | The 0 to 100 track with Foundations, Commit and Master zones; the green fill runs from 0 to 100 and lights each rung as it passes. | First Rungs is an open standard that describes what mastery takes in every field. Each field ladder runs from 0, knowing nothing, to 100, master level. Young people choose a field, build its foundations, and climb it past entry level toward master level. |
 | rung (10 s) | A rung card from Culinary Arts, rung 80, with one Head, Hands and Heart can-do; "Yes", "Yes" and "Not yet" appear as the mentor line is spoken. | Each rung lists a few can-dos, across head, hands and heart. A mentor the family trusts watches each one, and says yes, or not yet. |
-| draft (14 s) | "Every ladder starts as a Draft", then the six steps from Researched to Expert maintained; the first four are ticked and Expert reviewed is highlighted. | Every ladder starts as a Draft. Each one is researched, drafted and checked independently before it is published. The next step is review by people who practice the field. That step needs you. |
+| draft (13 s) | "Every ladder starts as a Draft", then the six steps from Researched to Expert maintained; the first four are ticked and Expert reviewed is highlighted. | Every ladder starts as a Draft. Each one is researched, drafted and checked independently before it is published. The next step is review by people who practice the field. That step needs you. |
 | review (12 s) | The real review form (Culinary Arts) scrolls past rung 0 with its Keep, Change and Remove choices; four points appear beside it. | If you know a field well, review its ladder. Go through it rung by rung. For each can-do, choose keep, change or remove, and say what is missing. You do not need an account. |
-| matters (15 s) | "As little as five minutes": a suggested change to one rung is a start; who relies on the ladders, and why expert review matters to them. | Helping can take as little as five minutes, such as a suggested change to one rung. It makes a real difference to young people, and to their parents and caregivers. They need to know that people who practice the field stand behind the ladder. |
+| matters (16 s) | "As little as five minutes": a suggested change to one rung is a start; who relies on the ladders, and why expert review matters to them. | Helping can take as little as five minutes, such as a suggested change to one rung. Young people will use it to get past the first rungs of your field before they start work. They need to know that people who practice the field stand behind the ladder. |
 | credit (12 s) | Three points with the site's icons: handled in the open, credited by name if you choose, free and openly licensed. | Your review is handled in the open. If you choose, you are credited by name on the ladder. The ladders are free and openly licensed, for any family, school or program to use. |
-| cta (10 s) | Call to action: "Review a ladder in your field", a Start your review button and the address firstrungs.org/contribute. | Pick a ladder in your field, and start your review at firstrungs.org/contribute. Help young people start early toward the work they were born to do. |
+| cta (12 s) | Call to action: "Review a ladder in your field", a Start your review button and the address firstrungs.org/contribute. | Pick a ladder in your field, and start your review at firstrungs.org/contribute. Help young people reach their first job already past the first rungs of your field. |
 
 ## Maintainer orientation: become a maintainer
 
 Audience and goal: people who have reviewed a ladder; the call to action is to nominate themselves as a maintainer at firstrungs.org/nominate (a short address that redirects to the Nominate an expert form). It follows the Draft maintainer path (docs/MAINTAINERS.md, PR #124) and GOVERNANCE.md.
 
-Running time: about 121 seconds.
+Running time: about 122 seconds.
 
 | Scene | On screen | Narration |
 |---|---|---|
@@ -52,4 +52,4 @@ Running time: about 121 seconds.
 | who (14 s) | The four criteria (rung 80 or above, or a skill ladder's last rung; a review in the field; the code of conduct and license; declared interests). | A maintainer works, or has worked, at the top of the ladder: rung 80 or above. They have reviewed a ladder in the field, and accept the code of conduct and the open license. They declare any interest that could bias a decision. |
 | path (28 s) | The six steps of the path as cards (nomination, fit check, trial review, decision, invitation, written consent); the steps the reviewer takes are tinted green; step 6 says maintainers are named on the field ladder page and cannot be anonymous. Footnote: the path is a Draft, open for comment. | First, nominate yourself. The field's maintainers, or the steering group, check your public professional record. A full review of the ladder serves as your trial review. The field's maintainers then vote, or the steering group decides where a field has none. A person, never an automated process, sends the invitation. Maintainers are named on their field ladder's page and cannot be anonymous, so you agree to this in writing before you are listed. |
 | never (10 s) | Three things the role never is. | Maintainers never use the role to sell their services. They never collect data about learners, and never arrange mentoring through First Rungs. |
-| cta (12 s) | Call to action: "Become a maintainer", a Nominate yourself button and firstrungs.org/nominate (a short address that redirects to the Nominate an expert form). | If you want to keep your field's ladder accurate and safe, nominate yourself. Go to firstrungs.org/nominate. Thank you for helping young people see what mastery takes. |
+| cta (13 s) | Call to action: "Become a maintainer", a Nominate yourself button and firstrungs.org/nominate (a short address that redirects to the Nominate an expert form). | If you want to keep your field's ladder accurate and safe, nominate yourself. Go to firstrungs.org/nominate. Thank you for helping young people start work past the first rungs of your field. |
