@@ -121,7 +121,7 @@ export function designSystemBody(h) {
   const credit = mdSection(VOICE, 'Register').split('\n').filter((l) => /^- \*\*Generous with credit/.test(l));
   const register = mdSection(VOICE, 'Register');
   const look = mdSection(VOICE, 'Look, in one line');
-  const zonesTable = wrapTable(['Zone', 'From', 'To', 'Meaning'], h.ZONES.map(([k, name, a, b]) => `<tr><th scope="row">${esc(name)}</th><td>${a}</td><td>${b}</td><td>${k === 'explore' ? 'Try many fields.' : k === 'commit' ? 'Choose one field and go deep.' : 'Master level in that field.'}</td></tr>`));
+  const zonesTable = wrapTable(['Zone', 'From', 'To', 'Meaning'], h.ZONES.map(([k, name, a, b]) => `<tr><th scope="row">${esc(name)}</th><td>${a}</td><td>${b}</td><td>${k === 'explore' ? 'The knowledge and habits the chosen field rests on.' : k === 'commit' ? 'Choose one field and go deep.' : 'Master level in that field.'}</td></tr>`));
   const demoField = h.demoLadder;
   const principles = `
 <p class="ds-src">From <code>ops/PACKET.md</code>, <code>brand/VOICE.md</code> and the site's own constants in <code>site/build.mjs</code>.</p>
@@ -329,7 +329,7 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   const pick = (t) => formFields.find(([, f]) => f.type === t);
   const COMPONENTS = [];
   const comp = (id, title, src, html, note = '') => COMPONENTS.push([id, title, src, html, note]);
-  comp('c-buttons', 'Buttons', '.btn.primary · .btn.secondary · button.send · .showall', `<p class="actions"><a class="btn primary" href="#c-buttons">Find a ladder</a> <a class="btn secondary" href="#c-buttons">Explore, commit, master</a></p><p><button class="send" type="button">Send</button> <button class="send" type="button" disabled>Sending</button></p><p><button type="button" class="showall" aria-pressed="false">${ui('mentor-check', 20)}<span>Show all mentor checks</span></button></p>`);
+  comp('c-buttons', 'Buttons', '.btn.primary · .btn.secondary · button.send · .showall', `<p class="actions"><a class="btn primary" href="#c-buttons">Find a ladder</a> <a class="btn secondary" href="#c-buttons">Foundations, commit, master</a></p><p><button class="send" type="button">Send</button> <button class="send" type="button" disabled>Sending</button></p><p><button type="button" class="showall" aria-pressed="false">${ui('mentor-check', 20)}<span>Show all mentor checks</span></button></p>`);
   comp('c-header', 'Header', 'page() in site/build.mjs', `<div class="ds-frame">${h.HEADER_HTML}</div>`, 'The site header, cut from the page template. Below 700 px the links fold into the Menu.');
   comp('c-theme', 'Theme toggle', 'THEME_TOGGLE', `<p>${h.THEME_TOGGLE}</p>`, 'Works here as everywhere: it switches this whole page.');
   comp('c-tile', 'Category tile', "familyTiles('/ladders/', list)", h.familyTiles('/ladders/', families.slice(0, 3)));
@@ -337,7 +337,7 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   comp('c-fgroup', 'Field ladder with its skill ladders', `fieldGroup(byId['${fieldWithSkills.id}'])`, `<ul class="fgroups ds-one">${h.fieldGroup(fieldWithSkills)}</ul>`);
   comp('c-chip', 'Skill ladder chip', `skillChip(byId['${skill.id}'])`, `<div class="ds-narrow">${h.skillChip(skill)}</div>`);
   comp('c-kinds', 'Kind and status chips', 'kindChip() · refChip() · draftChip()', `<p class="chiprow">${h.kindChip({ size: 'field' })}${h.kindChip({ size: 'skill' })}${reference ? h.refChip(reference) : ''}${h.draftChip({ status: 'draft', name: demoField.name })}${h.draftChip({ status: 'under-review', name: demoField.name })}${h.draftChip({ status: 'expert-reviewed', name: demoField.name })}</p><p class="chiprow">${h.kindChip({ size: 'field' }, { link: false, short: true })}${h.kindChip({ size: 'skill' }, { link: false, short: true })} <span class="tag">tag</span><span class="tag prop">proposal</span></p>`);
-  comp('c-track', 'Rung bar and track', `rungBar() · rungTrack(byId['${demoField.id}']) · rungTrack(l, ${dr.rung})`, `<div class="ds-narrow"><span class="ds-label">Card bar</span>${h.rungBar(demoField)}</div><span class="ds-label">Ladder page track</span>${h.rungTrack(demoField)}<span class="ds-label">Track with the current rung lit (rung ${dr.rung})</span><div class="rnav">${h.rungTrack(demoField, dr.rung)}</div>`, 'Zones: Explore 0 to 50, Commit 50 to 80, Master 90 to 100. Larger dots are rungs a skill ladder counts toward.');
+  comp('c-track', 'Rung bar and track', `rungBar() · rungTrack(byId['${demoField.id}']) · rungTrack(l, ${dr.rung})`, `<div class="ds-narrow"><span class="ds-label">Card bar</span>${h.rungBar(demoField)}</div><span class="ds-label">Ladder page track</span>${h.rungTrack(demoField)}<span class="ds-label">Track with the current rung lit (rung ${dr.rung})</span><div class="rnav">${h.rungTrack(demoField, dr.rung)}</div>`, 'Zones: Foundations 0 to 50, Commit 50 to 80, Master 90 to 100. Larger dots are rungs a skill ladder counts toward.');
   comp('c-rnav', 'Rung navigator', `rungNav(byId['${demoField.id}'], rung ${dr.rung}) · rungNav(byId['${skill.id}'], rung ${sr[si].order})`, `${h.rungNav(demoField, dr, fr[di - 1], fr[di + 1])}${h.rungNav(skill, sr[si], sr[si - 1], sr[si + 1])}`);
   comp('c-candos', 'Can-do cards with Head, Hands and Heart blocks', `canDosSection(${demoField.id} rung ${dr.rung})`, h.canDosSection(dr), 'Each card holds its mentor-check disclosure. The # copies the can-do ID.');
   comp('c-check', 'Mentor-check disclosure', 'details.check', `<div class="cando"><p class="cdtext">${inline((dr.can_dos || [])[0]?.text || '')}</p><details class="check" open><summary>${ui('mentor-check', 20)}How a mentor checks it</summary><p>${inline((dr.can_dos || [])[0]?.mentor_check || '')}</p></details></div>`);
@@ -365,7 +365,8 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   comp('c-quote', 'Founder quote', 'FOUNDER_FIGURE', h.FOUNDER_FIGURE);
   comp('c-trust', 'Trust band', 'trustBand()', h.trustBand());
   comp('c-made', 'Made band', 'madeBand()', h.madeBand());
-  comp('c-people', 'Contributor strip', 'peopleStrip()', h.peopleStrip());
+  comp('c-people', 'Maintainers and expert reviewers', 'peopleStrip()', h.peopleStrip());
+  comp('c-adopters', 'Adopters and backers band', 'adoptersBand()', h.adoptersBand([{ name: 'Example Academy', role: 'adopter', tagline: 'Hands-on learning since 1950.', url: 'https://example.org' }]), 'Organization cards: the banner carries the organization\'s own brand; name, tagline and link rows are its own words; the frame stays First Rungs\'. Shown with a placeholder organization (no banner, so the plain band). Then the dashed call to adopt.');
   comp('c-stats', 'Stats strip', 'STAT_LINE', h.STAT_LINE);
   comp('c-steps', 'Step strips', 'madeLine() · checkSteps()', `${h.madeLine()}${h.checkSteps()}`);
   {
