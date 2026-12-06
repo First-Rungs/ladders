@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Skills wave: catalog rows for batch 05 (branch catalog/skills-wave-batch-05)
+- Four Tier 2 skill rows (hockey-goaltending, hurdles, rhythmic-gymnastics, artistic-swimming) and ops/skills-wave/batch-05.md; api/_ladders.js regenerated. Tier 1 of GAPS.md is fully claimed. Drafts in PRs #725 to #728; two Safety Gate patterns added to ops/FOR-JORDAN.md. needs review: #719, #725, #726, #727, #728 (no Agent tool in this run). Web use: none for the rows.
+
 ## Sun 6 Dec 2026 — Site & Repo: career sources README fixed (branch data/career-sources, PR #707)
 - data/README.md now matches the files on the branch: credits the O*NET 31.0 Database (and the 30.2 Database for Work Values), drops the BLS lines for files that are not there and the cut-off "May 20" year, and names the three BLS files still to be added by hand (data/bls/oews-national-may<YYYY>.xlsx, ep-occupation.xlsx, ep-onet-crosswalk.xlsx). The workflow writes the same README. Lands the O*NET, GSS and Census source files on main.
 - needs review: #707 (this run could not start a separate Independent Review subagent; not merged).
