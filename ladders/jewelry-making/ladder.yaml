@@ -43,6 +43,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [51-9071.00]
+workforce_entry:
+  rung: 60
+  roles: ["bench jeweler", "jewelry repairer"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is the level of a beginning bench jeweler, sizing and repairing rings, setting prong stones and taking in customers' pieces with records, which is the work a new hire at a jewelry store or repair shop is given. Custom commissions to a professional bench standard are rung 70."
 scope: >
   Jewelry as a craft, art and trade: stringing and beading; wirework; cold
   connections such as rivets; metal fabrication (sawing, piercing, filing,

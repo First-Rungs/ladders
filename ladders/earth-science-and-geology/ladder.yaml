@@ -47,6 +47,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [19-2042.00, 19-4043.00, 19-2043.00, 17-2151.00, 19-2041.00, 17-2081.00]
+workforce_entry:
+  rung: 80
+  roles: ["geologist-in-training", "staff geologist"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the end of a strong bachelor's degree in geology with the Fundamentals of Geology exam, and a bachelor's degree is the most common requirement for a new geoscientist. Graduate research is rung 90."
+    sources:
+      - title: "Geoscientists, Except Hydrologists and Geographers (19-2042.00)"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/19-2042.00
 scope: >
   Five strands run through every rung: Earth materials (rocks, minerals and
   soils), Earth processes (plate tectonics, earthquakes, volcanoes, weathering,
