@@ -18,6 +18,34 @@ why_it_matters: >
   science. Sensors, cameras and software now record much of what animals do;
   the animal scientists who can ask the right question, design a fair study and
   judge what the data and the tools say are the ones the field needs.
+who_masters:
+  summary: >
+    People who master animal science tend to dig into how and why animals
+    work, try new ways to answer a question, keep honest and careful records
+    and think before they act around animals and in the lab. The work is
+    hands-on and investigative, and it rewards independence and the
+    achievement of a question answered well. These habits are built on the
+    rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 5 the learner asks how and why questions about an animal and looks for the answer, and at rung 80 reviews the published research on a question and finds where studies disagree.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 40 the learner designs a small study with a control group and changes the plan to lower stress on the animals, and at rung 100 completes original thesis research.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 20 the learner writes down a missed feeding, a weight loss or a mistake rather than leaving it out, and at rung 50 follows the approved protocol exactly when no one is watching.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 15 the learner weighs a small animal and graphs its growth, and at rung 35 collects weights, body condition scores and feed records from calm, handled animals.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 15 the learner ends a handling session when an animal struggles, and at rung 35 refuses a task that feels unsafe and reports a bite, spill or exposure at once.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1011.00, 29-1131.00, 29-2056.00, 11-9013.00, 19-4012.00, 25-1041.00]
 scope: >
   The science behind kept animals (farm animals first, with companion,
   laboratory and working animals where the science is shared): anatomy and

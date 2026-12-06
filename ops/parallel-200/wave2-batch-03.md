@@ -16,8 +16,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 4. [x] `marine-biology` Marine Biology (field, authored; Sciences & math; parent of: tide-pooling, aquarium-keeping, snorkeling; **likely Safety Gate:** shore and water safety, handling wildlife) — [#449](https://github.com/First-Rungs/ladders/pull/449), review PASS WITH FIXES
 5. [x] `tide-pooling` Tide Pooling (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** tides and waves; leave animals in place) — [#467](https://github.com/First-Rungs/ladders/pull/467), review PASS WITH FIXES
 6. [x] `aquarium-keeping` Aquarium Keeping (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** electricity and water) — [#483](https://github.com/First-Rungs/ladders/pull/483), review PASS WITH FIXES
-7. [ ] `snorkeling` Snorkeling (skill, authored; Sciences & math; counts toward: marine-biology (this batch), aquatics; **likely Safety Gate:** water: swimming prerequisite, buddy, PFD or vest)
-8. [ ] `paleontology` Paleontology (field, authored; Sciences & math; parent of: fossil-hunting; **likely Safety Gate:** field sites, permits, cliffs)
+7. [x] `snorkeling` Snorkeling (skill, authored; Sciences & math; counts toward: marine-biology (this batch), aquatics; **likely Safety Gate:** water: swimming prerequisite, buddy, PFD or vest) — [#497](https://github.com/First-Rungs/ladders/pull/497), review PASS WITH FIXES
+8. [x] `paleontology` Paleontology (field, authored; Sciences & math; parent of: fossil-hunting; **likely Safety Gate:** field sites, permits, cliffs) — [#523](https://github.com/First-Rungs/ladders/pull/523), review PASS WITH FIXES
 9. [ ] `fossil-hunting` Fossil Hunting (skill, authored; Sciences & math; counts toward: paleontology (this batch), earth-science-and-geology; **likely Safety Gate:** cliffs, tides, collecting law)
 10. [ ] `forensic-science` Forensic Science (field, authored; Sciences & math; parent of: fingerprinting; youth sources: merit badge: Fingerprinting; merit badge: Crime Prevention; **likely Safety Gate:** no real crime scenes; chemicals)
 11. [ ] `fingerprinting` Fingerprinting (skill, authored; Sciences & math; counts toward: forensic-science (this batch); youth sources: merit badge: Fingerprinting; **likely Safety Gate:** powders and fuming chemicals)
@@ -43,6 +43,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 - **Ruling: water test kits at home (Aquarium Keeping, Marine Biology 15, Environmental Science). Pattern: Chemistry 25 / Environmental Science 25.** Marine Biology 15 allows reagent test kits "with an adult nearby"; Environmental Science allows only pH and dip test strips at home while the learner is a minor. Aquarium Keeping follows the stricter rule: strips and a thermometer at home with an adult present; heaters and filters on a GFCI outlet with drip loops, unplugged before hands go in the tank, electrics set up by an adult (Robotics 35 pattern); handwashing and gloves over cuts (CDC); animals and plants never released or flushed. Options: (a) strips and a thermometer only at home while a minor, everywhere (as Aquarium Keeping does now); (b) allow liquid reagent kits at home with an adult nearby, as Marine Biology 15 says; (c) (a) at home, plus reagent kits under a trained adult at school or a club. Recommendation: (a) now and (c) as the standing rule; strips read every value these rungs ask for, and Marine Biology 15's note should then be aligned. (Independent Review agrees.)
 
+- **Safety Gate: Paleontology 35 (digs, field tools, prep lab).** Should a minor use a rock hammer and splitting tools, and clean fossils with hand tools in a prep lab, without the supervising adult beside them, once that adult has watched several sessions and signed off? (a) Approve as written: power tools, acids and solvents stay preparator-only while a minor and never at home; shore sites below cliffs only on a falling tide; abandoned mines never entered. (b) As (a), but all prep-lab work with the preparator beside a minor. (c) As (a), but hammer work always with an adult within arm's reach. Recommend (a), following the Geology 35 pattern; the Independent Review agrees.
+
 ## Follow-ups
 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
@@ -59,6 +61,10 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `aquarium-keeping`: ICON-MAP row `aquarium-keeping,aquarium-keeping`; add it to `related_ladders.feeds` on marine-biology. Once the test-kit ruling is made, align marine-biology rung 15 safety note.
 
+- `snorkeling`: ICON-MAP row `snorkeling,snorkeling`; add it to `related_ladders.feeds` on marine-biology.
+
+- paleontology: add `paleontology` to `feeds` in earth-science-and-geology and biology; ICON-MAP row `paleontology,paleontology`; add a catalog/field-interests.csv row; rebuild who_masters from catalog/field-traits.csv when it lands; consider a credential at rungs 50–70 (science fair award, as on Ecology); confirm Science Olympiad Fossils is on the current event list.
+
 ## Log
 
 - `psychology`: [#401](https://github.com/First-Rungs/ladders/pull/401), PASS WITH FIXES; rung 25 human-participants Safety Gate held; 21 web calls (12 draft, 9 review)
@@ -72,3 +78,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `tide-pooling`: [#467](https://github.com/First-Rungs/ladders/pull/467), PASS WITH FIXES; counts toward marine-biology 20; no new Safety Gate; 12 web calls
 
 - `aquarium-keeping`: [#483](https://github.com/First-Rungs/ladders/pull/483), PASS WITH FIXES; counts toward marine-biology 15; test-kit consistency ruling held; 11 web calls
+
+- `snorkeling`: [#497](https://github.com/First-Rungs/ladders/pull/497), PASS WITH FIXES; counts toward marine-biology 20 (aquatics not fully met, dropped); entry prerequisite swimming deep-water-swimmer; no new Safety Gate; 12 web calls
+
+- `paleontology`: [#523](https://github.com/First-Rungs/ladders/pull/523), paleontology drafted (12 web calls) and independently reviewed (8); Safety Gate at 35 held

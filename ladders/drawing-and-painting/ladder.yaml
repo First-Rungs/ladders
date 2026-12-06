@@ -17,6 +17,33 @@ why_it_matters: >
   demand, so the artists who matter make physical work with an original
   position, know their materials, judge where AI tools belong, and stand behind
   every choice as the author.
+who_masters:
+  summary: >
+    People who master drawing and painting tend to try new approaches and media,
+    follow an open question through a series of works, and look closely enough
+    to see what is really there. The work is mostly independent making, and it
+    rewards the freedom to set one's own direction and the achievement of a
+    finished body of work. These habits are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 40 the learner renders one subject in four media and says what each changed, and at rung 60 makes a series that shows experiment and revision.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 60 the learner follows a question through a series of works and explains how the idea changed while making it.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 15 the learner draws while looking closely at an object and glancing back often, and at rung 40 mixes colors to match what they see.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 15 the learner reworks a picture that has gone wrong, and at rung 70 finishes an ambitious work that takes weeks of sustained effort.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: At rung 20 the learner adds to a sketchbook most weeks without being reminded, and at rung 50 keeps a studio routine for months without a class or assignment.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-1013.00, 27-1024.00, 27-1014.00, 27-1011.00, 25-4013.00, 27-1025.00]
 scope: >
   Drawing and painting made for their own sake, in the studio and for the
   gallery: observational drawing, figure drawing, color, composition and
