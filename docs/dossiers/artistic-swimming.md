@@ -16,7 +16,7 @@
 
 **Safety (held for Jordan as Safety Gates).**
 - Deep water (1 hands-1, 1 hands-2, 2 hands-1, 4 hands-1): the Swimming and Aquatics water gate as in Water Polo (lifeguard or certified coach watching, the program's swim test, shallow-water start, head count and buddy checks, out when tired or cold). USA Artistic Swimming's club guide says beginners start in shallow water with hands-on teaching.
-- Breath-holding (2 hands-3, 3 hands-1, 3 hands-2, 4 hands-2): new for this ladder. Following the American Red Cross, YMCA of the USA and USA Swimming joint statement on hypoxic blackout (Nov 2022): no hyperventilating, one breath for each underwater skill, no breath-holding contests, surfacing on the coach's count, every underwater skill watched by the coach or lifeguard, never alone or with only peers, at the pool or at home.
+- Breath-holding (2 hands-3, 3 hands-1, 3 hands-2, 4 hands-2): new for this ladder. Built on the American Red Cross, YMCA of the USA and USA Swimming joint statement on hypoxic blackout (Nov 2022), which names hyperventilation before underwater swimming and extended breath-holding as dangerous, limits swimmers to a single inhalation per submersion and asks instructors to set safety limits on underwater activities: no hyperventilating, one breath for each underwater skill; and, as First Rungs' own applications of it, no breath-holding contests, surfacing on the coach's count, every underwater skill watched by the coach or lifeguard, never alone or with only peers, at the pool or at home.
 - Head knocks in patterns (4 hands-1): CDC HEADS UP added to the water gate.
 - Lifts, throws and acrobatic movements are left out of the ladder entirely.
 
