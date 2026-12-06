@@ -13,7 +13,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 1. [x] `comics-and-cartooning` Comics and Cartooning (field, authored; Arts; parent of: comic-making, manga-drawing, character-design) — [PR #403](https://github.com/First-Rungs/ladders/pull/403), review: PASS WITH FIXES
 2. [x] `comic-making` Comic Making (skill, authored; Arts; counts toward: comics-and-cartooning (this batch)) — [PR #426](https://github.com/First-Rungs/ladders/pull/426), review: PASS WITH FIXES
 3. [x] `manga-drawing` Manga Drawing (skill, authored; Arts; counts toward: comics-and-cartooning (this batch), drawing-and-painting) — [PR #444](https://github.com/First-Rungs/ladders/pull/444), review: PASS WITH FIXES
-4. [~] `character-design` Character Design (skill, authored; Arts; counts toward: comics-and-cartooning (this batch)) — PR #455
+4. [x] `character-design` Character Design (skill, authored; Arts; counts toward: comics-and-cartooning (this batch)) — [PR #455](https://github.com/First-Rungs/ladders/pull/455), review: PASS WITH FIXES
 5. [ ] `fashion-design` Fashion Design (field, authored; Arts; parent of: fashion-sketching, tie-dye, cosplay; youth sources: 4-H: Sewing)
 6. [ ] `fashion-sketching` Fashion Sketching (skill, authored; Arts; counts toward: fashion-design (this batch))
 7. [ ] `tie-dye` Tie-Dye and Fabric Dyeing (skill, authored; Arts; counts toward: fashion-design (this batch), fiber-arts; **likely Safety Gate:** dyes and fixers; gloves)
