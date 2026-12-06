@@ -23,7 +23,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 11. [ ] `musical-theater` Musical Theater (skill, authored; Arts; counts toward: voice-singing (this batch), theater-acting)
 12. [x] `violin-and-strings` Violin and Strings (field, reference; Arts; parent of: string-orchestra; reference: map ABRSM graded exams; RCM Certificate Program side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Music) — merged [#441](https://github.com/First-Rungs/ladders/pull/441), review: PASS WITH FIXES
 13. [x] `string-orchestra` String Orchestra Playing (skill, authored; Arts; counts toward: violin-and-strings (this batch)) — merged [#452](https://github.com/First-Rungs/ladders/pull/452), review: PASS WITH FIXES
-14. [ ] `wind-and-brass` Wind and Brass Instruments (field, reference; Arts; parent of: recorder, marching-band; reference: map ABRSM graded exams; RCM Certificate Program side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Music)
+14. [x] `wind-and-brass` Wind and Brass Instruments (field, reference; Arts; parent of: recorder, marching-band; reference: map ABRSM graded exams; RCM Certificate Program side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling; youth sources: merit badge: Music) — merged [#471](https://github.com/First-Rungs/ladders/pull/471), review: PASS WITH FIXES
 15. [ ] `recorder` Recorder (skill, authored; Arts; counts toward: wind-and-brass (this batch))
 16. [ ] `marching-band` Marching Band (skill, authored; Arts; counts toward: wind-and-brass (this batch), drums-and-percussion (this batch); **likely Safety Gate:** heat and long rehearsals)
 17. [x] `beat-making` Beat Making (skill, authored; Arts; counts toward: music-composition, audio-production) — merged [#335](https://github.com/First-Rungs/ladders/pull/335), review: PASS WITH FIXES (can-dos tightened so audio-production 0-20 and music-composition 0-10 are met whole; copyright wording aligned with Circular 56A)
@@ -75,6 +75,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Violin and Strings: ICON-MAP row `violin-and-strings,violin-and-strings`; institutions row for ASTA; confirm ABRSM ARSM for bowed strings, Trinity grade RQF levels, RCM viola and double bass, and ASTACAP levels before promotion.
 - Singing Basics: add `singing-basics` to feeds on Voice and Singing and Music Performance; ICON-MAP row `singing-basics,voice-singing`; optional line in Choir Singing's scope that solo singing belongs to Singing Basics.
 - String Orchestra Playing: add `string-orchestra` to feeds on Violin and Strings and Music Performance; ICON-MAP row `string-orchestra,violin-and-strings`; rung-summary house note gains a fourth case; institutions rows for ASTA and Carnegie Hall (Weill Music Institute).
+- Wind and Brass Instruments: ICON-MAP rows `wind-and-brass,wind-and-brass` (and `violin-and-strings`, `voice-singing`); `catalog/field-interests.csv` has no profile for wind-and-brass, violin-and-strings or voice-singing, so they are left out of questionnaire matches; Bugling could add `wind-and-brass` to counts_toward at about 10 to 20; confirm ARSM for wind and brass, Trinity diplomas by instrument and other RCM wind syllabi before promotion.
 
 ## Log
 
@@ -94,4 +95,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Violin and Strings 0.1.0 reference field merged (PR #441). Maps ABRSM Bowed Strings, RCM Violin and Cello, Trinity strings by level name, placed as on Guitar and Piano. New icon. No Safety Gate.
 - Singing Basics 1.0.0 merged (PR #454). Counts toward Voice and Singing 20 (one-route) and Music Performance 20 (met whole). No new gate (AP35).
 - String Orchestra Playing 1.0.0 merged (PR #452). Counts toward Violin and Strings 20 (rung summary) and Music Performance 20 (met whole). No Safety Gate; acoustic school concerts with adults in charge.
+- Wind and Brass Instruments 0.1.0 reference field merged (PR #471). Maps ABRSM Woodwind and Brass, RCM Clarinet and Trumpet, Trinity Woodwind and Brass by level name, placed as on Guitar and Piano. New icon. No Safety Gate.
 
