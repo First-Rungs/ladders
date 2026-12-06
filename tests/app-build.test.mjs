@@ -23,7 +23,7 @@ test('the app is built into previews, with its service worker and manifest', () 
   for (const f of ['index.html', 'app.js', 'protocol.js', 'store.js', 'sw.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png']) assert.ok(fs.existsSync(path.join(appDir, f)), f);
   const sw = fs.readFileSync(path.join(appDir, 'sw.js'), 'utf8');
   assert.match(sw, /fr-app-[0-9a-f]{12}/);
-  assert.doesNotMatch(fs.readFileSync(path.join(appDir, 'app.js'), 'utf8'), /\/\*@(ICONS|SITE)\*\//, 'placeholders filled');
+  assert.doesNotMatch(fs.readFileSync(path.join(appDir, 'app.js'), 'utf8'), /\/\*@(ICONS|SITE|FAMILIES)\*\//, 'placeholders filled');
 });
 
 test('the app page is noindex, no-referrer, and loads no analytics or outside code', () => {
