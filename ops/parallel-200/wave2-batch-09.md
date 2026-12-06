@@ -26,7 +26,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 14. [x] `mock-trial` Mock Trial (skill, authored; Leadership & service; counts toward: law (this batch)) — PR #677, review PASS WITH FIXES
 15. [x] `know-your-rights` Knowing Your Rights (skill, authored; Leadership & service; counts toward: law (this batch), civics-and-government) — PR #685, review PASS WITH FIXES
 16. [x] `model-un` Model United Nations (skill, authored; Leadership & service; counts toward: civics-and-government, debate-and-rhetoric; **wording:** name the activity generically; cite organizers) — PR #703, review PASS WITH FIXES
-17. [!] needs review: #714 `student-government` Student Government (skill, authored; Leadership & service; counts toward: civics-and-government, leadership) — PR #714, drafted 6 Dec 2026 (resumed run); this run could not start a separate Independent Review subagent, so it is not merged
+17. [x] `student-government` Student Government (skill, authored; Leadership & service; counts toward: civics-and-government, leadership) — PR #714, review PASS
 18. [ ] `law-enforcement` Law Enforcement (field, authored; Leadership & service; youth sources: merit badge: Crime Prevention; **likely Safety Gate:** ride-alongs and Explorer posts; no weapons)
 19. [ ] `personal-safety` Personal Safety and Crime Prevention (skill, authored; Leadership & service; counts toward: family-life; youth sources: merit badge: Crime Prevention)
 20. [ ] `community-volunteering` Community Volunteering (skill, authored; Leadership & service; counts toward: leadership; **likely Safety Gate:** supervision by unfamiliar adults)
@@ -195,4 +195,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - model-un: PR #703, PASS WITH FIXES, Fetched: NMUN, Best Delegate (UN Main Bodies and UNA-USA refused; reused links marked unverified).
 
-- student-government: PR #714, needs review (no reviewer subagent in this run), Fetched: NASC about page, Boys State, YMCA Youth and Government, Robert's Rules; link checks by curl.
+- student-government: PR #714, PASS (Independent Review), Fetched: NASC about page, Boys State, YMCA Youth and Government, Robert's Rules; link checks by curl.
