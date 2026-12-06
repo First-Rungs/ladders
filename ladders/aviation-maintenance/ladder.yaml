@@ -1,0 +1,225 @@
+id: aviation-maintenance
+name: Aviation Maintenance
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: aviation-maintenance
+summary: >
+  Keeping aircraft safe to fly: from naming an airplane's parts and keeping
+  track of every tool, through shop work, supervised work on real aircraft
+  and the FAA mechanic certificate with airframe and powerplant ratings, to
+  the judgment of an inspection authorization holder who decides when an
+  aircraft is airworthy, solves the faults others cannot and trains the
+  mechanics who come next.
+why_it_matters: >
+  Every flight depends on people who inspect, repair and sign for aircraft.
+  Health-monitoring systems, predictive software, digital records and
+  inspection drones now do much of the watching and looking up, so the
+  mechanics who climb are the ones who can judge what those tools report,
+  read approved data deeply and stand behind their signature.
+who_masters:
+  summary: >
+    People who master aviation maintenance tend to check every step against
+    the data, think about what could go wrong before they touch an aircraft,
+    and finish and record every job so the next person can trust it. The
+    work is hands-on and orderly, and it rewards an employer that backs its
+    mechanics, good teammates and good working conditions. These habits are
+    built on the rungs, not given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From measuring with a caliper and keeping track of every tool at rung 20, through judging rivets against a chart at 30, to inspecting other mechanics' work at 90 and judging airworthiness at 100.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: From rung 50 the learner keeps tool control, a clean area and full records through a shift, and from 75 writes every record entry so the next mechanic can follow it.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: The Safety Gates at rungs 25 and 35 build the habit of checking tools and hazards before work starts, and from rung 60 the learner traces a fault on the schematics before touching the aircraft.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 30 the learner shows the instructor their own mistakes, at 70 refuses to sign for work they did not do, and at 90 holds an aircraft from release when the work does not meet the data.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [49-3011.00, 49-2091.00]
+workforce_entry:
+  rung: 50
+  roles: ["aircraft maintenance helper", "apprentice aircraft mechanic"]
+  basis:
+    method: rung-text
+    note: "Rung 50, Ready for a first aviation maintenance job, is where the learner has the general knowledge and work habits a repair station or operator expects of a new helper or apprentice, who works under a certificated mechanic before holding a certificate. Doing that work on real aircraft is rung 60."
+scope: >
+  Aircraft maintenance as the FAA certificates it in the United States under
+  14 CFR part 65 subpart D: the general subjects every mechanic shares,
+  airframe structures and systems, piston and turbine powerplants and
+  propellers, inspection, maintenance records and the rules in 14 CFR parts
+  43, 91, 145 and 147, mapped beside the FAA's Aviation Mechanic Airman
+  Certification Standards (FAA-S-ACS-1). Avionics maintenance is included as
+  far as a certificated mechanic and avionics technician share it. Flying
+  aircraft is Aviation Piloting; designing them is Aerospace Engineering;
+  model aircraft are RC Aviation; cars and light trucks are Automotive
+  Technology; circuits as a discipline are Electronics; layup as a craft is
+  Composite Layup. EASA Part-66 licences are shown side by side for learners
+  outside the United States.
+  Rungs 0 to 20 are hand work and models. Two finer rungs are Safety Gates:
+  power and air tools on practice panels (25) and first work on and around a
+  real aircraft under a certificated mechanic (35). Rung 75 is the FAA
+  mechanic certificate with airframe and powerplant ratings, the field's base
+  license; rung 100 carries inspection authorization judgment. No rung page
+  teaches a maintenance procedure: at every rung the work follows the
+  manufacturer's current data, FAA regulations and the person in charge.
+  Federal youth-labor rules on hoists, driving and power-driven machinery
+  are noted where that work appears.
+  Beyond 100 (a note, not a rung): director of maintenance or chief
+  inspector of an airline or large repair station, designated airworthiness
+  representative work for the FAA, a degree in aviation maintenance
+  management or engineering, and long careers recognized by the FAA's Charles
+  Taylor Master Mechanic Award.
+rungs: [0, 10, 20, 25, 30, 35, 40, 50, 60, 70, 75, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [hand-tool-basics, model-building, rc-aviation, small-engine-repair, electronics]
+  feeds: [aviation-piloting, aerospace-engineering, quality-and-inspection]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Aviation merit badge
+    issuer: Scouting America
+    rung: 10
+    url: https://www.scouting.org/merit-badges/aviation/
+    note: About this rung (how aircraft fly, their parts and controls, a model or drone, flight operations and careers). Aviation Piloting places it at 15 and RC Aviation at 30, where it marks other things. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: OSHA 10-Hour General Industry card
+    issuer: U.S. Department of Labor, OSHA Outreach Training Program
+    rung: 35
+    url: https://www.osha.gov/training/outreach
+    note: About this rung for general shop safety only. Proposal until a maintainer confirms.
+  - credential: Aviation Mechanic General knowledge test (passed)
+    issuer: Federal Aviation Administration
+    rung: 50
+    url: https://www.faa.gov/mechanics/testing
+    note: About this rung. Students who finish the general section of a part 147 school may take it before meeting the experience rules (14 CFR 65.75(c)). Proposal until a maintainer confirms.
+  - credential: Registered apprenticeship, Airframe and Powerplant Mechanic (first year)
+    issuer: U.S. Department of Labor and state apprenticeship agencies
+    rung: 60
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Certified Aircraft Electronics Technician (CAET, Level 1 of 3)
+    issuer: Aircraft Electronics Association
+    rung: 60
+    url: https://aea.net/caet/
+    note: About this rung for avionics knowledge only. No prerequisites; a written exam on foundational knowledge for entry-level avionics technicians (electrical theory, regulations, communication and navigation systems, instruments, wiring and safety), aligned with the ASTM standard for aircraft electronics technicians. It replaces the earlier NCATT AET. Proposal until the issuer or a maintainer confirms.
+  - credential: SkillsUSA aviation maintenance contest (strong state or national showing)
+    issuer: SkillsUSA
+    rung: 60
+    url: https://www.skillsusa.org/
+    note: About this rung for skill only; a contest does not show work on aircraft over time. Contest names change by year. Proposal until a maintainer confirms.
+  - credential: Certificate of completion, FAA-certificated aviation maintenance technician school (14 CFR part 147)
+    issuer: An FAA-certificated aviation maintenance technician school
+    rung: 70
+    url: https://www.atec-amt.org/
+    note: About this rung. The certificate meets the FAA's experience rule for the mechanic tests in place of 18 or 30 months of practical experience. Proposal until a maintainer confirms.
+  - credential: Mechanic certificate with airframe and powerplant ratings (A&P)
+    issuer: Federal Aviation Administration
+    rung: 75
+    url: https://www.faa.gov/mechanics/become
+    note: About this rung, the field's base license (14 CFR part 65 subpart D). The FAA sets eligibility rules, so a learner may meet the rung in skill before holding the certificate. Proposal until a maintainer confirms.
+  - credential: Registered apprenticeship, Airframe and Powerplant Mechanic, completed
+    issuer: U.S. Department of Labor and state apprenticeship agencies (examples, the national work process schedule at 5,000 hours and the Oregon standard at 4,812 hours)
+    rung: 80
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: About this rung on completion, together with the certificate. Proposal until a maintainer confirms.
+  - credential: CAET-Advanced (Level 2 of 3)
+    issuer: Aircraft Electronics Association
+    rung: 80
+    url: https://aea.net/caet/
+    note: About this rung for avionics work only. Hands-on competency across 65 tasks in eight system categories, with a written and an oral exam. CAET-Pro (Level 3, leadership and safety management) is announced but not yet offered. Proposal until the issuer or a maintainer confirms.
+  - credential: Part-66 aircraft maintenance licence, category B1 or B2
+    issuer: European Union Aviation Safety Agency (EASA) and national authorities
+    rung: 80
+    url: https://www.easa.europa.eu/en/the-agency/faqs/part-66
+    note: International side by side. B1 (mechanical) and B2 (avionics) holders certify release to service after maintenance. Proposal until a maintainer confirms.
+  - credential: Part-66 aircraft maintenance licence, category C
+    issuer: European Union Aviation Safety Agency (EASA) and national authorities
+    rung: 90
+    url: https://www.easa.europa.eu/en/the-agency/faqs/part-66
+    note: International side by side. Category C certifies release to service of an aircraft after base maintenance as a whole, a lead and inspector role. Proposal until a maintainer confirms.
+  - credential: Inspection Authorization (IA)
+    issuer: Federal Aviation Administration
+    rung: 100
+    url: https://www.faa.gov/sites/faa.gov/files/ia_info_guide.pdf
+    note: About this rung. Eligibility needs the certificate with both ratings for at least three years and active maintenance work for the two years before applying, plus a written test (14 CFR 65.91); a learner reaches it only with a fast start. Rung 100 also needs the troubleshooting, program and teaching work. Proposal until a maintainer confirms.
+sources:
+  - title: Aviation Mechanic General, Airframe, and Powerplant Airman Certification Standards (FAA-S-ACS-1)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/training_testing/testing/acs/Aviation_Mechanic_Certification_Standards.pdf
+    used_for: rungs 40 to 75 (general, airframe and powerplant subject areas; knowledge, risk management and skill elements); never quoted
+  - title: Airman Certification Standards (index)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/training_testing/testing/acs
+    used_for: which standard is current for mechanics (FAA-S-ACS-1, effective 21 Sep 2022) and the companion guide
+  - title: 14 CFR part 65 subpart D, Mechanics (sections 65.71 to 65.95)
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-65/subpart-D
+    used_for: rungs 50 to 100 (eligibility, knowledge, experience and skill rules; certificate privileges and limits; inspection authorization eligibility, renewal and privileges)
+  - title: 14 CFR part 147, Aviation Maintenance Technician Schools
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-H/part-147
+    used_for: rungs 40 to 70 (curriculum aligned to the ACS, certificate of completion, early testing after the general section)
+  - title: 14 CFR part 43, Maintenance, Preventive Maintenance, Rebuilding, and Alteration
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-C/part-43
+    used_for: rungs 40 to 100 (who may maintain and approve for return to service, records, major and minor repairs and alterations); named, never quoted
+  - title: 14 CFR part 145, Repair Stations
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-14/chapter-I/subchapter-H/part-145
+    used_for: rungs 60 to 100 (supervised work by uncertificated employees, inspectors, leads)
+  - title: Become an Aviation Mechanic
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/mechanics/become
+    used_for: rungs 50 to 75 (routes to the certificate, the three tests, the AMT handbooks, avionics technicians)
+  - title: Inspection Authorization information guide
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/sites/faa.gov/files/ia_info_guide.pdf
+    used_for: rungs 90 and 100
+  - title: Aviation Maintenance Technician Handbooks, General (FAA-H-8083-30), Airframe (FAA-H-8083-31) and Powerplant (FAA-H-8083-32)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/amtg_handbook.pdf
+    used_for: rungs 20 to 80 (topics only)
+  - title: Bulletin 2002-20, Airframe and Powerplant Mechanic (RAPIDS 0005), work process schedule
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: https://apprenticeship.gov/sites/default/files/bulletins/Bul2002-20_AirframePowerplantMechanic.pdf
+    used_for: rungs 50 to 80 (5,000-hour time-based term; general, airframe and powerplant work processes)
+  - title: Air Frame and Power Plant apprenticeship standards (0005)
+    publisher: Oregon Bureau of Labor and Industries
+    url: https://oregon.gov/boli/apprenticeship/Standards/5035_0005.0.pdf
+    used_for: rung 80 (a state term of 4,812 hours)
+  - title: Aircraft Mechanics and Service Technicians (49-3011.00), Avionics Technicians (49-2091.00), Aviation Inspectors (53-6051.01), First-Line Supervisors of Mechanics, Installers, and Repairers (49-1011.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/49-3011.00
+    used_for: rungs 60 to 100 (core tasks), job zones and the questionnaire's Holland code
+  - title: Part-66 aircraft maintenance licence, questions and answers
+    publisher: European Union Aviation Safety Agency (EASA)
+    url: https://www.easa.europa.eu/en/the-agency/faqs/part-66
+    used_for: the international side-by-side at rungs 80 and 90
+  - title: CAET certifications (CAET, CAET-Advanced, CAET-Pro)
+    publisher: Aircraft Electronics Association
+    url: https://aea.net/caet/
+    used_for: rungs 60 and 80 (avionics; levels, prerequisites and exam formats)
+  - title: Aviation merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/aviation/
+    used_for: rung 10 (topics only); no wording reused
+  - title: Maintenance human factors
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/about/initiatives/maintenance_hf
+    used_for: the heart can-dos at rungs 40, 90 and 100 (fatigue, pressure, reporting errors)
+  - title: Child labor provisions for nonagricultural occupations (Fact Sheet #43)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
+    used_for: youth-labor notes in Safety (hoists, driving, power-driven machinery)
+license: CC-BY-4.0

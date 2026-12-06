@@ -1,5 +1,18 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Ladder Factory: Aviation Maintenance 1.0.0 (branch ladder/aviation-maintenance)
+- Queue empty of unclaimed items, so the Factory took the next catalog priority-2 ladder not reserved by ops/parallel-200: aviation-maintenance (queue item 66). 14 rungs (finer 25, 35, 75), 67 can-dos; FAA A&P certificate at 75, CAET at 60, CAET-Advanced, A&P apprenticeship and EASA Part-66 B1/B2 at 80, Part-66 C at 90, Inspection Authorization judgment at 100. First job at 50 (helper, apprentice). Existing icon used. field-interests row (RCI) and three careers added.
+- Independent Review (docs/reviews/aviation-maintenance.md): FIX AND RESUBMIT (stale AET credential, ungated rung 70 test-range can-do, missing Safety Gates item), fixed once, then PASS. Nine Safety Gates added to ops/FOR-JORDAN.md for Jordan.
+- Web use: about 20 content fetches and 3 searches across drafting and review, plus scripted status checks on cited links.
+
+## Sun 6 Dec 2026 — Site & Repo: one text width (branch site/one-measure)
+
+- Every running-text block (ledes, steps, notes, founder note, search box and results, quiz panels, videos, charts, dialogs, the climb card) now stops at one measure, `--layout-measure` (680px). The old 560, 640 and 720 widths and the home measure token are gone; diagrams and stat lines use the content column.
+- Rule added to brand/DESIGN-RULES.md ("Text width") and a test that every max-width is a layout width or a grid size.
+- Chart figures keep their own graphic size (`size.chart`, 560px) so chart labels stay near body size.
+- Change 5 of the six look changes from the design audit, approved by Jordan in the project thread.
+- Independent Review (docs/reviews/one-measure.md): PASS WITH FIXES (chart labels would grow; rule text overclaimed; test now also bans literal widths; fixed)
+
 ## Sun 6 Dec 2026 — Site & Repo: one button (branch site/one-button)
 - Third approved look change from the design-system audit. `.btn` is the one button (pill, thick border, 44px tall) in two styles (primary, secondary) and two sizes (regular, `.btn.sm`, moved from app.css with `.btn.danger`). Form submit buttons now match the primary button's border and padding; "Show all mentor checks" is the small secondary button. Rule in brand/DESIGN-RULES.md (Buttons), with a test.
 - Independent Review (docs/reviews/one-button.md): PASS (empty lines left in app.css removed).
@@ -24,6 +37,9 @@
 - Four research drafters placed the first job from published entry requirements (method job-data or credential, sources cited); four separate reviewers opened every source and checked rungs and scope (docs/reviews/first-job-researched.md): PASS WITH FIXES in all four (Cycling to cycling instructor; Wilderness Skills and Geography to unset, their careers belong to other ladders; History back to research; notes reworded where they echoed sources).
 - Batch 5 added the six field ladders merged since (two from O*NET, four from rung text). ops/PACKET.md now asks every new field ladder to place it.
 - Unset fields with no paid entry role of their own (languages, several instruments and sports, hobby crafts) go to Jordan as one ruling. Web use: about 60 fetches across drafting and review.
+
+## Sun 6 Dec 2026 — Site & Repo: skill ladders A to Z when filtered
+- Jordan found the Skill filter on /ladders/ confusing in its parent-ladder groupings. Choosing Skill ladders now shows one flat list, A to Z, and hides the category links; search works inside it and ?kind=skill still restores it. All and Field are unchanged.
 
 ## Sun 6 Dec 2026 — Site & Repo: interest profiles for 32 field ladders (branch site/field-interest-rows)
 - Main's questionnaire test failed: 34 of 168 field ladders had no row in catalog/field-interests.csv. Added rows for the 32 still missing. Careers: the ladder's own catalog O*NET codes, topped up to six by judgment where it listed fewer (basis `authored`), every code checked against O*NET 31.0. Holland codes computed from O*NET 31.0 Career Interest Types (OI scores averaged over the six careers, top three). 64 new careers added to catalog/careers.csv and catalog/career-data.csv.
