@@ -6,7 +6,7 @@ Reviewed 4 Dec 2026 by the Independent Review thread (did not write the draft). 
 
 ## Checks
 1. **Build and tests.** `npm ci`, `npm test` (0 fail), `node tools/check.mjs` (25 ladders, all pass), `node site/build.mjs` (25 ladders, 245 rung pages) pass before and after fixes and after merging main.
-2. **Format.** Field ladder, rungs 0 to 100 by tens, 53 can-dos, 4 to 6 per rung, head, hands and heart on every rung, each with a mentor check. IDs follow `aquatics-<rung>-<facet>-<n>` (plain id: no skill ladder holds the name `aquatics`). Every can-do starts with "Can". No ages, percentages, points, "children"/"child", Patrol Family words or kid data. Version 1.0.0 is right for a first release. `icon: swimming` shares the Swimming icon.
+2. **Format.** Field ladder, rungs 0 to 100 by tens, 53 can-dos, 4 to 6 per rung, head, hands and heart on every rung, each with a mentor check. IDs follow `aquatics-<rung>-<facet>-<n>` (plain id: no skill ladder holds the name `aquatics`). Every can-do starts with "Can". No ages, percentages, points, "children"/"child", borrowed brand words or kid data. Version 1.0.0 is right for a first release. `icon: swimming` shares the Swimming icon.
 3. **Links.** Every URL checked with a browser user agent: all 200 except cdc.gov and poolsafely.gov, which answer 403 to scripts (bot blocking; both are live public pages). scouting.org merit badge URLs without a trailing slash redirect (301) to the right page.
 4. **Sources spot-checked.**
    - Red Cross instructor-training page: says Red Cross Instructor Trainers teach and certify other instructors. Confirms the rung 100 credential (not opened in drafting).
