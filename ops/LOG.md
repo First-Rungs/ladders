@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: automation exposure and work styles on career cards (branch site/automation-line)
+- Career cards now show "AI and robots: higher/some/lower exposure" (Jordan's ruling, 6 Dec 2026; wording from the automation exposure thread); "People who do well" was already on main. The Job Zone 1 to 2 note was shortened to fit one line (catalog/career-data.csv rebuilt). The source line is measured first so cards never run into it.
+
 ## Sun 6 Dec 2026 — Ruling: contributors are tied to a verified email (branch site/email-verified-contributors)
 - Founder's rulings: credit goes to the person who sends a form, tied to their email by a confirm link, with no accounts; records kept in the private intake repo (not a hosted database). Built switched off behind PEOPLE_ENABLED (docs/PEOPLE.md): confirm and manage links, private store, public export (community/form-contributions.json), credit only for maintainer-accepted contributions, weekly cap, per-address limit, throwaway-address block, copy check, revoke; "How credit works" on /contribute/, /contribute/maintain/, every form and /privacy/.
 
