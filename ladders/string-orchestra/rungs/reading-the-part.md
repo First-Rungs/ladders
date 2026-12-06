@@ -14,12 +14,12 @@ can_dos:
     mentor_check: "Point to each marking in a part and ask what it asks the player to do."
   - id: string-orchestra-3-hands-1
     facet: hands
-    text: "Can play a short part from notation at a steady tempo with only a few slips, following its bowing marks and changing between pizz. and arco where marked."
-    mentor_check: "Give a short part the learner has prepared and listen for steady tempo, the marked bowings and the pizz. and arco changes."
+    text: "Can play short parts from notation in at least two different keys, each at a steady tempo with only a few slips, following its bowing marks and changing between pizz. and arco where marked."
+    mentor_check: "Give two short parts in different keys that the learner has prepared and listen for steady tempo, the marked bowings and the pizz. and arco changes."
   - id: string-orchestra-3-hands-2
     facet: hands
-    text: "Can tune each string with the fine tuners to a tuner or a given pitch, listening until the two sounds stop beating against each other, and ask the teacher to turn a peg when a string is far out."
-    mentor_check: "Detune one string slightly at the fine tuner and watch the learner bring it back, checking by ear before looking at the tuner."
+    text: "Can tune each string with the fine tuners (on a double bass, the geared machine heads) to a tuner or a given pitch, listening until the two sounds stop beating against each other, and ask the teacher to turn a peg when a string is far out."
+    mentor_check: "Detune one string slightly at the fine tuner (or machine head) and watch the learner bring it back, checking by ear before looking at the tuner."
   - id: string-orchestra-3-heart-1
     facet: heart
     text: "Can practice their part alone with a simple plan (warm-up, the hard spot slowly, then the whole part), write fingerings and bowings in pencil, and say what got better before the next rehearsal."
@@ -32,7 +32,7 @@ next:
     rung: in-the-section
 safety:
   - can_do: string-orchestra-3-hands-2
-    why: "Strings are under high tension and can snap. The learner tunes with the fine tuners only, slowly, never past the pitch, with the face and eyes clear of the strings and bridge; a teacher or another adult turns the pegs and changes strings until the learner has been shown how and checked."
+    why: "Strings are under high tension and can snap. The learner tunes with the fine tuners only (on a double bass, the geared machine heads, turned the way the teacher showed), slowly, never past the pitch, with the face and eyes clear of the strings and bridge; a teacher or another adult turns the pegs and changes strings until the learner has been shown how and checked."
 credentials: []
 ways_to_learn:
   - kind: tool
@@ -57,23 +57,23 @@ ways_to_learn:
 The learner reads their own part in their instrument's clef, follows its bowing marks and tunes with the fine tuners. Practice at home now has a plan.
 
 ## What it looks like
-Before the next rehearsal the learner opens the part, finds the bar where the slurs change, and practises it slowly before playing the whole page. In class they read an unfamiliar eight-bar line in the alto clef on the viola, play the down-bows and up-bows as marked, and switch to pizzicato at the right bar. Before playing they check each string against the tuner and turn a fine tuner a little until the sound settles.
+Before the next rehearsal the learner opens the part, finds the bar where the slurs change, and practices it slowly before playing the whole page. In class they read an unfamiliar eight-bar line in the alto clef on the viola, play the down-bows and up-bows as marked, and switch to pizzicato at the right bar. Before playing they check each string against the tuner and turn a fine tuner a little until the sound settles.
 
 ## Evidence
 A teacher or mentor hears a short part read from notation, checks note names, markings and fine-tuner tuning, and sees the learner's practice plan and pencil marks (mentor-attested).
 
 ## Not yet
-Writes letter names over every note; ignores slurs and plays every note in its own bow; loses the count in a dotted rhythm; turns the pegs alone or winds a string sharp; practises only the parts already easy.
+Writes letter names over every note; ignores slurs and plays every note in its own bow; loses the count in a dotted rhythm; turns the pegs alone or winds a string sharp; practices only the parts already easy.
 
 ## How a mentor checks it
 - `string-orchestra-3-head-1`: Point to notes in a part and ask for each name and where it is played, then ask the learner to count a dotted rhythm aloud.
 - `string-orchestra-3-head-2`: Point to each marking in a part and ask what it asks the player to do.
-- `string-orchestra-3-hands-1`: Give a short part the learner has prepared and listen for steady tempo, the marked bowings and the pizz. and arco changes.
-- `string-orchestra-3-hands-2`: Detune one string slightly at the fine tuner and watch the learner bring it back, checking by ear before looking at the tuner.
+- `string-orchestra-3-hands-1`: Give two short parts in different keys that the learner has prepared and listen for steady tempo, the marked bowings and the pizz. and arco changes.
+- `string-orchestra-3-hands-2`: Detune one string slightly at the fine tuner (or machine head) and watch the learner bring it back, checking by ear before looking at the tuner.
 - `string-orchestra-3-heart-1`: Ask the learner to describe their plan for the week and show the pencil marks, then hear the hard spot.
 
 ## Safety
-- `string-orchestra-3-hands-2`: Strings are under high tension and can snap. The learner tunes with the fine tuners only, slowly, never past the pitch, with the face and eyes clear of the strings and bridge; a teacher or another adult turns the pegs and changes strings until the learner has been shown how and checked.
+- `string-orchestra-3-hands-2`: Strings are under high tension and can snap. The learner tunes with the fine tuners only (on a double bass, the geared machine heads, turned the way the teacher showed), slowly, never past the pitch, with the face and eyes clear of the strings and bridge; a teacher or another adult turns the pegs and changes strings until the learner has been shown how and checked.
 
 ## Credentials
 None for this rung.

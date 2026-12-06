@@ -10,7 +10,7 @@ can_dos:
     mentor_check: "Ask the learner, piece by piece, what their section does and how they play because of it."
   - id: string-orchestra-5-hands-1
     facet: hands
-    text: "Can tune with the section before a rehearsal or concert, taking the A from the concertmaster, a keyboard or a tuner, checking the other strings against it by ear, and fine-tuning quietly, with the teacher turning any peg."
+    text: "Can tune with the section before a rehearsal or concert, taking the A from the concertmaster, a keyboard or a tuner, checking the other strings against it by ear, and fine-tuning quietly (a double bass player on the machine heads), with the teacher turning any peg."
     mentor_check: "Watch the tuning before a rehearsal and listen to each open string afterwards."
   - id: string-orchestra-5-hands-2
     facet: hands
@@ -38,9 +38,9 @@ next:
     rung: 30
 safety:
   - can_do: string-orchestra-5-hands-1
-    why: "Strings are under high tension and can snap. The learner tunes with the fine tuners only, slowly, never past the pitch, with the face and eyes clear of the strings and bridge; a teacher or another adult turns the pegs and changes strings until the learner has been shown how and checked."
+    why: "Strings are under high tension and can snap. The learner tunes with the fine tuners only (on a double bass, the geared machine heads, turned the way the teacher showed), slowly, never past the pitch, with the face and eyes clear of the strings and bridge; a teacher or another adult turns the pegs and changes strings until the learner has been shown how and checked."
   - can_do: string-orchestra-5-hands-2
-    why: "Concert days are long. The learner rests the arms and hands between run-throughs, drinks water, and stops and tells the teacher if playing starts to hurt, rather than playing through pain."
+    why: "Concert days are long. The learner rests the arms and hands between run-throughs, drinks water, and stops and tells the teacher if playing starts to hurt, rather than playing through pain. Concerts on this rung are school, youth or community orchestra concerts with a teacher, conductor or other responsible adult in charge; the orchestra plays acoustically, and any microphones or sound system are set up and run by adults."
   - can_do: string-orchestra-5-hands-3
     why: "A cello or double bass is large and easy to damage or drop. The learner carries it in its case, by the handle and with the endpin in, never by the neck alone, and asks for a second person or a trolley where it is heavy, on stairs or in a crowd."
 credentials:
@@ -70,13 +70,13 @@ ways_to_learn:
 The learner plays a full part in a school or youth orchestra concert. They tune with the section, follow the conductor, bow with their section and carry on after a slip, and they judge recordings of their own rehearsals.
 
 ## What it looks like
-On concert night the learner arrives early, unpacks and tunes quietly to the concertmaster's A. They walk on with the orchestra, wait in rest position, and lift the instrument when the conductor raises the baton. In the slow movement they play the accompaniment softly under the first violins' melody; when a shift goes wrong in the last piece they lose a note, find the next bar and carry on. The week before, listening to a recording of the dress rehearsal, they had pointed out that the second violins were late after the long rest.
+On concert night the learner arrives early, unpacks and tunes quietly to the concertmaster's A. They walk on with the orchestra, wait in rest position, and lift the instrument when the conductor raises the baton. In the slow movement they play the accompaniment softly under the first violins' melody; when a string crossing goes wrong in the last piece they lose a note, find the next bar and carry on. The week before, listening to a recording of the dress rehearsal, they had pointed out that the second violins were late after the long rest.
 
 ## Evidence
-A conductor or teacher sees the learner tune, rehearse and play a whole concert, and hears their comments on a rehearsal recording (mentor-attested). A printed programme or recording of the concert can be kept as a record (parent-attested). A pass at ABRSM Grade 1 or 2, RCM Level 1 or 2 or Trinity Grade 1 or 2 on the same instrument reads at about the same level, but those exams also ask for scales, sight-reading and aural tests that this ladder does not teach, so a pass is read alongside a mentor's check.
+A conductor or teacher sees the learner tune, rehearse and play a whole concert, and hears their comments on a rehearsal recording (mentor-attested). A printed program or recording of the concert can be kept as a record (parent-attested). A pass at ABRSM Grade 1 or 2, RCM Level 1 or 2 or Trinity Grade 1 or 2 on the same instrument reads at about the same level, but those exams also ask for scales, sight-reading and aural tests that this ladder does not teach, so a pass is read alongside a mentor's check.
 
 ## Not yet
-Stops after a slip and waits to be told where the orchestra is; tunes loudly or turns the pegs alone; looks only at the stand partner, not the conductor; plays the accompaniment as loud as the melody; arrives at the dress rehearsal without having practised the part.
+Stops after a slip and waits to be told where the orchestra is; tunes loudly or turns the pegs alone; looks only at the stand partner, not the conductor; plays the accompaniment as loud as the melody; arrives at the dress rehearsal without having practiced the part.
 
 ## How a mentor checks it
 - `string-orchestra-5-head-1`: Ask the learner, piece by piece, what their section does and how they play because of it.
@@ -87,8 +87,8 @@ Stops after a slip and waits to be told where the orchestra is; tunes loudly or 
 - `string-orchestra-5-heart-2`: Ask the conductor or section leader whether the learner arrives prepared and helps newer players.
 
 ## Safety
-- `string-orchestra-5-hands-1`: Strings are under high tension and can snap. The learner tunes with the fine tuners only, slowly, never past the pitch, with the face and eyes clear of the strings and bridge; a teacher or another adult turns the pegs and changes strings until the learner has been shown how and checked.
-- `string-orchestra-5-hands-2`: Concert days are long. The learner rests the arms and hands between run-throughs, drinks water, and stops and tells the teacher if playing starts to hurt, rather than playing through pain.
+- `string-orchestra-5-hands-1`: Strings are under high tension and can snap. The learner tunes with the fine tuners only (on a double bass, the geared machine heads, turned the way the teacher showed), slowly, never past the pitch, with the face and eyes clear of the strings and bridge; a teacher or another adult turns the pegs and changes strings until the learner has been shown how and checked.
+- `string-orchestra-5-hands-2`: Concert days are long. The learner rests the arms and hands between run-throughs, drinks water, and stops and tells the teacher if playing starts to hurt, rather than playing through pain. Concerts on this rung are school, youth or community orchestra concerts with a teacher, conductor or other responsible adult in charge; the orchestra plays acoustically, and any microphones or sound system are set up and run by adults.
 - `string-orchestra-5-hands-3`: A cello or double bass is large and easy to damage or drop. The learner carries it in its case, by the handle and with the endpin in, never by the neck alone, and asks for a second person or a trolley where it is heavy, on stairs or in a crowd.
 
 ## Credentials

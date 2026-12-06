@@ -33,7 +33,7 @@ next:
   - ladder: string-orchestra
     rung: first-finger-patterns
 safety:
-  - can_do: string-orchestra-1-head-2
+  - can_do: string-orchestra-1-hands-1
     why: "Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, keeps shoulders, wrists and thumb relaxed, takes short breaks, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players)."
   - can_do: string-orchestra-1-heart-1
     why: "A cello or double bass is large and easy to damage or drop. The learner carries it in its case, by the handle and with the endpin in, never by the neck alone, and asks for a second person or a trolley where it is heavy, on stairs or in a crowd."
@@ -74,7 +74,7 @@ Grips the bow with a straight, locked thumb; lets the violin or viola slide down
 - `string-orchestra-1-heart-1`: Ask a parent or caregiver how often practice happens, and watch the learner pack the instrument away.
 
 ## Safety
-- `string-orchestra-1-head-2`: Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, keeps shoulders, wrists and thumb relaxed, takes short breaks, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players).
+- `string-orchestra-1-hands-1`: Strain builds slowly in string playing. The learner plays an instrument and bow sized to fit, keeps shoulders, wrists and thumb relaxed, takes short breaks, and stops and tells a teacher if fingers, hands, arms, shoulders, neck or back hurt (Eastman School of Music guidance for string players).
 - `string-orchestra-1-heart-1`: A cello or double bass is large and easy to damage or drop. The learner carries it in its case, by the handle and with the endpin in, never by the neck alone, and asks for a second person or a trolley where it is heavy, on stairs or in a crowd.
 
 ## Credentials
