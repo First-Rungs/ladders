@@ -22,7 +22,7 @@ can_dos:
     mentor_check: Ask to see the tallies and the look-back, and how each count was made.
   - id: advertising-and-promotion-4-heart-1
     facet: heart
-    text: Can set or check a price that is fair to buyers as well as to the seller, make sure the price and offer in every ad match what buyers find at the event, and explain how they weighed both sides.
+    text: Can set a price, agreed with the adult in charge, that is fair to buyers as well as to the seller, make sure the price and offer in every ad match what buyers find at the event, and explain how they weighed both sides.
     mentor_check: Compare the ad with the table on the day and ask whom the price is fair to and why.
 prerequisites: [{ladder: advertising-and-promotion, rung: makes-an-honest-ad}]
 next: [{ladder: marketing, rung: 25}]

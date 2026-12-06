@@ -10,7 +10,7 @@ can_dos:
     mentor_check: Ask who a given ad is aimed at, what shows it, and how an app might choose ads for someone.
   - id: advertising-and-promotion-2-head-2
     facet: head
-    text: Can explain why ads aimed at children have extra rules, naming the Federal Trade Commission's rule that ads must be truthful and backed by evidence, the Children's Advertising Review Unit, and the children's privacy law that limits collecting data from young children online.
+    text: Can explain that the Federal Trade Commission requires every ad to be truthful and not misleading, and why ads aimed at children have extra rules, naming the Children's Advertising Review Unit's guidelines for ads aimed at children under thirteen and the children's privacy law that limits collecting data from young children online.
     mentor_check: Ask why an ad for young children is held to stricter rules than one for adults, and who watches over such ads.
   - id: advertising-and-promotion-2-hands-1
     facet: hands
