@@ -1,0 +1,192 @@
+id: creative-arts-therapy
+name: Creative Arts Therapy
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Using art, music, dance and movement, drama and recreation to help people
+  reach health, learning and emotional goals: from making things and naming
+  feelings, to a steady creative practice, wellbeing literacy and supervised
+  volunteering in care settings, to supervised clinical training and, at
+  master level, practising as a master's-level creative arts therapist who
+  assesses, plans, leads and evaluates therapy, completes a thesis or
+  capstone and handles hard ethical cases well.
+why_it_matters: >
+  Hospitals, schools, rehabilitation units, care homes and mental health
+  programs use the arts to reach people that words and medicine alone do
+  not. AI can now generate music and images on request, but it cannot sit
+  with a frightened child, read how a client responds in the moment, or
+  carry the trust a therapeutic relationship needs. A young person who
+  pairs real skill in an art form with care, ethics and clinical judgment
+  is needed across health and care.
+who_masters:
+  summary: >
+    People who master creative arts therapy tend to notice what each person
+    needs and to reach out warmly, while staying honest about what they see
+    and what the work can do. They usually keep a hopeful, steady manner when
+    progress is slow, and they work closely with families and other
+    professionals. The rungs build each of these habits through practice,
+    from the learner's own creative life to supervised clinical work.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: The learner reads feelings in faces at rung 0, adapts an activity for someone who moves or hears differently at rung 15, follows a person's own pace while volunteering at rung 30, and adjusts the art form to a client in the moment from rung 70.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: Including a left-out classmate at rung 15, helping lead group activities at rung 20 and volunteering alongside people in care at rung 30 grow into leading individual and group sessions from rung 70.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: The learner keeps showing up for every volunteer shift at rung 30, reflects on their own needs and limits at rung 50, takes supervision feedback into the next session at rung 60, and keeps up self-care while carrying a caseload at rung 80.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: The learner says plainly that making art for oneself is not therapy at rung 10, keeps an honest reflective log at rung 30, separates observation from interpretation in notes at rung 60, and describes the evidence without overstating it at rung 100.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: Following an adult leader's plan at rung 20 and working under a volunteer coordinator at rung 30 lead to the interdisciplinary team work of rung 90.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [29-1129.01, 29-1129.02, 29-1125.00, 21-1094.00, 25-1071.00, 11-9111.00]
+scope: >
+  The creative arts therapies as health professions: art therapy, music
+  therapy, dance/movement therapy, drama therapy (including psychodrama as
+  practised by drama therapists) and recreational therapy (therapeutic
+  recreation), with expressive arts therapy where programs combine them.
+  Programs the coverage lists group here also sit on this ladder, sharing
+  its three strands and both Safety Gates: play therapy, horticultural
+  therapy, animal-assisted therapy, arts in health (arts programs in
+  hospitals and care settings) and pre-art therapy tracks; their own
+  credentials are not yet in the crosswalk.
+  Three strands run through every rung: the learner's own creative practice
+  in at least one art form; wellbeing, disability and inclusion literacy,
+  later the psychology, human biology and clinical foundations the
+  professions require; and service, from helping an adult leader through
+  supervised volunteering to supervised clinical training and practice.
+  Firm rule: the learner never practises therapy on anyone, including
+  friends and family. Rungs 0 to 50 stay with the learner's own creative
+  practice, wellbeing literacy, inclusive group activities an adult leads,
+  and volunteering under a care organization's staff; no rung below 60
+  chooses activities for anyone's health, asks about anyone's problems or
+  observes therapy sessions. Wellbeing rule: no rung diagnoses, treats or
+  gives clinical advice, and the rungs that touch feelings or mental health
+  say where a parent or caregiver goes for professional help. Rung 25 is a
+  Safety Gate before volunteering where people receive care; rung 60 is a
+  Safety Gate before any clinical contact, which happens only as an adult
+  student in an approved degree program under a credentialed supervisor.
+  Music therapy and recreational therapy credential at the bachelor's level
+  (MT-BC, CTRS, rung 70); art, dance/movement and drama therapy are
+  master's-level professions (provisional credentials at rung 100). Rungs 0
+  to 30 have finer rungs at 5, 15 and 25 because most learners are there.
+  Neighbouring ladders: Drawing and Painting, Music Performance, Dance,
+  Theater Acting and the other arts ladders measure the art forms themselves;
+  Psychology owns psychological science; Counseling and Social Work
+  (catalogued) owns talk-based helping practice; Physical and Occupational
+  Therapy owns rehabilitation through movement and daily tasks; Nursing and
+  Medicine own clinical care; Mindfulness and First Aid are related skills.
+  Beyond 100 (a note, not a rung): full registration and board
+  certification after post-graduate supervised practice (such as the ATR
+  and ATR-BC, the BC-DMT and the RDT), state licensure as a creative arts,
+  art or music therapist or a professional counselor where a state requires
+  it, supervisor credentials, doctoral study, and leading a department or
+  training program.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [drawing-and-painting, music-performance, dance, theater-acting, psychology]
+  feeds: [counseling-and-social-work, physical-therapy-and-rehabilitation, nursing]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Disabilities Awareness merit badge
+    issuer: Scouting America
+    rung: 15
+    url: https://www.scouting.org/merit-badges/disabilities-awareness/
+    note: The disability and inclusion strand of rung 15. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Art, Music or Theater merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/art/
+    note: Signals the creative-practice strand of rung 20 only (the Music and Theater badges are at https://www.scouting.org/merit-badges/music/ and https://www.scouting.org/merit-badges/theater/). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Music Therapist-Board Certified (MT-BC)
+    issuer: Certification Board for Music Therapists
+    rung: 70
+    url: https://www.musictherapy.org/about/requirements
+    note: Earned after a bachelor's degree from an AMTA-approved program with at least 1,200 hours of clinical training, including a supervised internship, and the national board exam (AMTA requirements and education standards, opened). The entry credential for practice, so it sits where licensed fields place the base license. Proposal until a maintainer confirms.
+  - credential: Certified Therapeutic Recreation Specialist (CTRS)
+    issuer: National Council for Therapeutic Recreation Certification
+    rung: 70
+    url: https://www.nctrc.org/
+    note: Bachelor's degree, supervised internship and exam, or an equivalency path (BLS Occupational Outlook Handbook, opened). Proposal until a maintainer confirms.
+  - credential: Provisional Registered Art Therapist (ATR-P)
+    issuer: Art Therapy Credentials Board
+    rung: 100
+    url: https://www.arttherapy.org/credentials
+    note: Master's-level education complete and a supervisory relationship in place (AATA credentials page, opened). The ATR and the board-certified ATR-BC follow post-graduate supervised experience and sit beyond 100. Proposal until a maintainer confirms.
+  - credential: Registered Dance/Movement Therapist (R-DMT)
+    issuer: Dance/Movement Therapy Certification Board (American Dance Therapy Association)
+    rung: 100
+    url: https://www.adta.org/become-a-dance-movement-therapist
+    note: The entry-level, master's-level credential (ADTA page, opened); the BC-DMT sits beyond 100. Proposal until a maintainer confirms.
+  - credential: Master's degree in art, music, dance/movement or drama therapy from an approved or accredited program
+    issuer: Accredited universities (CAAHEP for art therapy, AMTA, ADTA and NADTA program approval)
+    rung: 100
+    url: https://www.caahep.org/students/find-an-accredited-program
+    note: Knowledge depth for rung 100; the rung also needs the supervised practice on its page. The Registered Drama Therapist (RDT) adds work experience after the degree (NADTA, opened) and sits beyond 100. Proposal until a maintainer confirms.
+sources:
+  - title: Becoming an art therapist
+    publisher: American Art Therapy Association
+    url: https://arttherapy.org/becoming-art-therapist/
+    used_for: rungs 50 to 100 (master's degree for entry; studio art in two- and three-dimensional media and developmental and abnormal psychology as prerequisites; at least 100 practicum and 600 internship hours under supervision; CAAHEP accreditation); no wording reused
+  - title: Credentials and licensure
+    publisher: American Art Therapy Association
+    url: https://www.arttherapy.org/credentials
+    used_for: rung 100 and Beyond 100 (ATR-P, ATR, ATR-BC and ATCS from the Art Therapy Credentials Board; states with art therapy licenses and others that regulate under another license)
+  - title: Required education for the ATR
+    publisher: Art Therapy Credentials Board
+    url: https://atcb.org/atr-required-education
+    used_for: rungs 80 and 100 (graduate education for registration)
+  - title: Educational requirements for music therapists
+    publisher: American Music Therapy Association
+    url: https://www.musictherapy.org/about/requirements
+    used_for: rungs 50 to 70 (bachelor's entry, 1,200 clinical training hours, the CBMT board exam and the MT-BC)
+  - title: Standards for education and clinical training
+    publisher: American Music Therapy Association
+    url: https://musictherapy.org/members/edctstan
+    used_for: rungs 50 to 100 (musical, clinical and music therapy foundations; functional piano, guitar, percussion and voice; pre-internship and internship supervision; master's-level advanced competencies and a culminating project)
+  - title: Code of ethics
+    publisher: American Music Therapy Association
+    url: https://musictherapy.org/about/ethics
+    used_for: rungs 60 to 100 (ethics as a practice requirement)
+  - title: Become a dance/movement therapist
+    publisher: American Dance Therapy Association
+    url: https://www.adta.org/become-a-dance-movement-therapist
+    used_for: rungs 50 to 100 (master's entry through approved programs or the alternate route; R-DMT and BC-DMT from the DMTCB; broad dance background; volunteering in human service settings; shadowing limited by confidentiality)
+  - title: Education and credentials
+    publisher: North American Drama Therapy Association
+    url: https://www.nadta.org/education-credentials
+    used_for: rungs 80 to 100 and Beyond 100 (master's-level RDT through accredited programs or alternative training; psychology and drama therapy coursework, theatre experience, supervised internship and work experience)
+  - title: Recreational therapists, Occupational Outlook Handbook
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/healthcare/recreational-therapists.htm
+    used_for: rungs 30 and 70 (bachelor's degree with internship, certification by exam, therapeutic use of arts, music, dance, sports and community outings; qualities of the work)
+  - title: Certified Therapeutic Recreation Specialist
+    publisher: National Council for Therapeutic Recreation Certification
+    url: https://www.nctrc.org/
+    used_for: rung 70 (the CTRS credential)
+  - title: Disabilities Awareness merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/disabilities-awareness/
+    used_for: rung 15 (disability and inclusion as a youth starting point)
+  - title: Teen volunteering
+    publisher: Nationwide Children's Hospital
+    url: https://www.nationwidechildrens.org/giving/ways-to-give/volunteering/teen-volunteers
+    used_for: rungs 25 and 30 (an example of a hospital teen volunteer program with its own application, age rules and orientation)
+  - title: Special Olympics Unified Sports
+    publisher: Special Olympics
+    url: https://www.specialolympics.org/what-we-do/sports/unified-sports
+    used_for: rungs 15 and 30 (inclusive recreation as a supervised youth setting)
+license: CC-BY-4.0

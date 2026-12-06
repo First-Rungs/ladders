@@ -1,11 +1,24 @@
 # Operations log (newest first)
 
+## Sat 5 Dec 2026 — Ladder Factory: Machining and CNC 1.0.0, PASS WITH FIXES (PR #526)
+- Queue empty of unclaimed ladders, so took the next catalog priority-2 ladder (machining) as queue item 65. Authored field ladder, rungs 0–100 by tens plus Safety Gates at 25 (drill press, band saw, bench grinder beside a qualified instructor) and 35 (manual lathe and mill); 68 can-dos. 40 first CNC run on a proven program; 50 NIMS Level I; 80 completed machinist apprenticeship; 100 master machinist and CNC programmer (GDTP Senior). Senior rungs reframed toward judging CAM, probing, AI-suggested programs and unattended runs. Icon `icons/machining.svg` (existing). field-interests row RCI; three career titles added.
+- Independent Review (docs/reviews/machining.md): PASS WITH FIXES ("hand-cranked drill" at 20; home-use claim corrected in dossier and FOR-JORDAN). Coordinator added the who_masters block (new check 10 on main) from catalog/field-traits.csv after review. Follow-ups: SME CMfgT at 90 is too high (entry-level cert); Tool and Die mapping vs machinist hours; GDTP Technologist listed at 80 but crosswalked at 70; 100 heart-1 mentor check; icon reads as hardware. Safety Gate (rungs 25, 35) added to FOR-JORDAN.
+- Web use: drafting 7 searches + 12 fetches (3 refused), review 2 fetches; plus curl link checks (no dead links; dol.gov, mass.gov, youthrules.gov, skillsusa.org block scripts).
+
+## Sun 6 Dec 2026 — Site & Repo: automation exposure and work styles on career cards (branch site/automation-line)
+- Career cards now show "AI and robots: higher/some/lower exposure" (Jordan's ruling, 6 Dec 2026; wording from the automation exposure thread); "People who do well" was already on main. The Job Zone 1 to 2 note was shortened to fit one line (catalog/career-data.csv rebuilt). The source line is measured first so cards never run into it.
+
 ## Sun 6 Dec 2026 — Ruling: contributors are tied to a verified email (branch site/email-verified-contributors)
 - Founder's rulings: credit goes to the person who sends a form, tied to their email by a confirm link, with no accounts; records kept in the private intake repo (not a hosted database). Built switched off behind PEOPLE_ENABLED (docs/PEOPLE.md): confirm and manage links, private store, public export (community/form-contributions.json), credit only for maintainer-accepted contributions, weekly cap, per-address limit, throwaway-address block, copy check, revoke; "How credit works" on /contribute/, /contribute/maintain/, every form and /privacy/.
 
 ## Sun 6 Dec 2026 — Opportunities backfill: claims and brief
 - Jordan asked for opportunities articles (/ladders/<id>/opportunities/) for every field ladder beyond Leadership and Reading. 138 field ladders claimed in ops/opportunities-backfill/claims.csv, in 23 batches by category; brief in ops/opportunities-backfill/BRIEF.md. One pull request per batch, each independently reviewed. The daily Opportunity Research run skips claimed ids. No web use.
 
+## Sun 6 Dec 2026 — Site & Repo: rung links lead every ladder page
+- Two prospective contributors scrolled past the rung links on ladder pages. The rung list now comes straight after the ladder heading, each rung a whole-row link card; the 0 to 100 track, mastery block and standards follow it, and "Why it matters" joins the About disclosures.
+- Rung pages open with the rung number, large, beside the title. How to tell, Safety, Credentials and Ways to learn fold into accordions (a link to #safety, #ways and so on opens its section). Ways to learn links open in a new tab and say so.
+- Skill ladder pages gain a Ways to learn accordion, gathered once each from their rungs (the links were always on the rung pages; ladder pages never showed them). New tokens: rung-card, rung-head, accordion. Design system: rung heading, rung list and accordion entries.
+- Independent Review: PASS WITH FIXES (reference-ladder intro wording, a hint when Safety notes sit inside the closed section, case-safe de-duplication, hash reveal on ladder pages), all applied. No web use.
 ## Sun 6 Dec 2026 — Site & Repo: career facts for the field reports (branch site/career-facts)
 - Jordan chose a GitHub Action on a data branch. `.github/workflows/career-sources.yml` on `data/career-sources` fetched O*NET 31.0 (and 30.2 Work Values) unchanged. bls.gov refused the Action (403), so Jordan chose a one-time hand download of the BLS files on his computer.
 - `tools/career-data.mjs` builds `catalog/career-data.csv`. Career cards now show how hard each career is to get into and what the work rewards; pay and outlook follow once the BLS files land.
