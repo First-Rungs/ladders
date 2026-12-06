@@ -1,0 +1,109 @@
+id: polymer-clay
+name: Polymer Clay
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: polymer-clay
+summary: >
+  Modeling small sculptures, charms and beads in oven-bake polymer clay:
+  conditioning and shaping clay, joining figures that stand, mixing colors,
+  building and slicing canes, making a relief tile and beads, curing work
+  safely in an oven at the package temperature, building a figure over a
+  foil and wire armature, and finishing and showing a small body of work.
+why_it_matters: >
+  Polymer clay lets a young sculptor model fine detail at a kitchen table and
+  keep the result, with no kiln. It teaches planning in three dimensions,
+  patient hands, and respect for heat and blades. Image generators now draw a
+  figure in seconds, so the maker who can judge whether that figure would
+  stand, bake and last, and change it, keeps the craft in their own hands.
+scope: >
+  Polymer clay at home, in a club, at camp or in a class: conditioning,
+  pinching, rolling and joining; color mixing and simple blends; canes
+  (spiral, target and patterned) reduced and sliced; beads and charms pierced
+  before baking; relief tiles with pressed and carved texture; figures over
+  foil and wire armatures; curing in a home oven or a toaster oven kept for
+  craft use; sanding, buffing and water-based finishes made for polymer clay;
+  judging a design, including one from an image generator, before building it;
+  and polymer clay as an art medium in museum collections. Fired clay and the
+  kiln belong to Ceramics and Pottery; plaster, carving wood and stone, drills
+  and casting to Sculpture from its rung 25 Safety Gate; stringing and wire
+  findings to Beading and Jewelry Making, which a learner can take next to
+  turn canes and beads into finished jewelry; resin, liquid clay used as a
+  glue, solvent varnishes and sprays stay with an adult while the learner is
+  a minor. Brand names appear only as examples on the clay makers' own safety
+  pages and imply no endorsement.
+  Finishing counts toward Sculpture rung 20 (Plans a figure on an armature and
+  makes it stand) as that rung's modeling part, the "part of a rung" reading
+  used across batch 05 since Knitting and Crochet
+  (docs/reviews/knitting-and-crochet.md) and still open for the
+  Coordinator. Met: sculpture-00-head-1,
+  -00-hands-1, -00-heart-1, -05-head-1, -05-hands-2, -05-heart-1, -10-head-1,
+  -10-hands-1, -10-heart-1, -15-head-1, -15-head-2, -15-hands-1, -15-heart-1,
+  -20-head-1, -20-hands-1 and -20-heart-1. Not taught here, and climbed on
+  the field ladder: sculpture-00-hands-2 (a stacked tower), -05-hands-1 (a
+  cardboard and tape form), -10-hands-2 (soap carving), -10-hands-3 (a found
+  object assemblage) and -20-hands-2 (a wire line sculpture). The Sculpture
+  rung 25 Safety Gate (carving tools, plaster, stone and studio dust) is not
+  taught or claimed, so no rung above 20 is claimed.
+rungs:
+  - slug: conditioning-shapes-and-a-first-bake
+    name: Conditioning, Shapes and a First Bake
+  - slug: joined-figures-and-mixed-colors
+    name: Joined Figures and Mixed Colors
+  - slug: canes-beads-reliefs-and-safe-curing
+    name: Canes, Beads, Reliefs and Safe Curing
+  - slug: armature-figures-finishing-and-a-show
+    name: Armature Figures, Finishing and a Show
+counts_toward:
+  - ladder: sculpture
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - sculpture
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Sculpture field ladder, rungs 0 to 25
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/sculpture
+    used_for: the counts_toward placement, the can-do by can-do match on rung 4, the wire rule of rung 20 and the rung 25 Safety Gate this ladder stops below
+  - title: Frequently asked questions (oven-bake clay)
+    publisher: Sculpey (Polyform Products; a clay maker, cited for its own safety guidance, not a sponsor)
+    url: https://www.sculpey.com/pages/faqs-1
+    used_for: the curing rules on rungs 1 and 3 (bake at the package temperature and time, a separate oven thermometer, good ventilation, a barrier between clay and food pans, never a microwave, baking completed by an adult, burnt clay can release small amounts of hydrogen chloride gas that irritate eyes and nose, so the room is aired and the oven cleaned), the clay-only tools and hand-washing rule, and the rule that pieces never hold food or drink
+  - title: Six things to avoid when baking polymer clay
+    publisher: Sculpey (Polyform Products; not a sponsor)
+    url: https://www.sculpey.com/blogs/blog/6-things-to-avoid-when-baking-polymer-clay
+    used_for: rung 3 (a fully preheated oven checked with a thermometer, the middle shelf, a tile, glass or silicone surface with paper under the piece, a paper tent over thin parts, oven mitts, cooling fully before handling, conventional or toaster oven only, and what burnt, underbaked, cracked and bubbled pieces tell the maker)
+  - title: FIMO, five steps before getting started
+    publisher: STAEDTLER (a clay maker; not a sponsor)
+    url: https://www.staedtler.com/uk/en/discover/fimo-5-steps-before-getting-started/
+    used_for: rung 1 (a smooth work surface such as a tile or baking paper, wiping hands and surface clean, kneading to condition, storing clay wrapped away from dust, heat and sunlight) and the second clay maker's view that the package temperature is never exceeded and an oven thermometer is advised
+  - title: Millefiori beads lesson
+    publisher: Illinois State Museum
+    url: https://www.museum.state.il.us/ismdepts/anthro/beads/pdfs/millebeadsLesson.pdf
+    used_for: rung 3 (spiral, target and lace canes, reducing and slicing with a thin sharp blade, chilling soft canes, piercing beads from both sides; a dedicated baking dish, pans and utensils never returned to food, toaster-oven coils that scorch clay and release fumes, washing hands; demonstrating each step; a thin, very sharp cutter or single-edge razor blade, which is why rung 3 adds blade rules from Drawing and Painting rung 25) and the Venetian glass millefiori history on rung 4
+  - title: 'Visual Arts: Clay project'
+    publisher: University of Illinois Extension, Illinois 4-H
+    url: https://4h.extension.illinois.edu/ways-participate/projects/visual-arts-clay
+    used_for: the youth project setting (the project names polymer clay as an alternative to natural clay; pinch and coil methods at beginner level)
+  - title: How Polymer Hit the Big Time (Monica Moses)
+    publisher: American Craft Council, American Craft magazine
+    url: https://craftcouncil.org/magazine/article/how-polymer-hit-big-time
+    used_for: rung 4 (polymer clay widely available in the United States from the 1970s and begun by hobbyists, the pasta machine and the Skinner blend as key developments, imitative work, and the polymer collection at the Racine Art Museum with smaller groups at other museums)
+  - title: Materials safety (the AP and CL seals)
+    publisher: Art and Creative Materials Institute
+    url: https://www.acmiart.org/materials-safety
+    used_for: the products rule on every rung (AP-sealed clay and finishes for younger learners; a CL-sealed product is never given to a child in grade 6 or below, and an adult decides; Poison Control if a labelled product is swallowed)
+  - title: Culinary Arts rung 15 and Drawing and Painting rung 25 Safety Gates
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/culinary-arts
+    used_for: the oven link on rung 3 (the Culinary Arts rung 15 heat gate, which names the stovetop; Culinary Arts rung 30, where oven work enters, says the rung 15 gates still apply and adds oven mitts, not towels) and the blade and solvents links on rungs 3 and 4 (Drawing and Painting rung 25 craft knives, solvents and sprays)
+license: CC-BY-4.0

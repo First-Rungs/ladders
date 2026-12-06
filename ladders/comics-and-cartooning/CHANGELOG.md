@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (6 Dec 2026)
+
+- Wording only: rungs 0 to 50 are now the Foundations zone (renamed from Explore, ruled 6 Dec 2026). No can-do changed.
+
 ## 1.0.0 (5 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable cartoonist with an MFA in comics, or a professional cartoonist with a published body of work, can do at the start of a career.
 - Fourteen rungs, 67 can-dos: 0 to 100 by tens, plus finer rungs at 5, 15 and 25 because most learners are in the lower rungs. Rung titles: 0 Reads and tells stories in pictures; 5 Draws a story in a row of boxes; 10 Makes a short comic strip; 15 Draws cartoon characters with feeling; 20 Plans a one-page comic before drawing it; 25 Shares comics safely in print and online; 30 Finishes a short comic and prints copies; 40 Writes and draws for a reader; 50 Makes comics with craft and range; 60 Builds a sustained comics project; 70 Gets comics published and sold; 80 Works as an emerging cartoonist; 90 Runs an independent comics practice; 100 Authors a mature body of comics work.
