@@ -13,6 +13,8 @@
 - Change 6 of the six look changes from the design audit, approved by Jordan in the project thread.
 - Independent Review (docs/reviews/page-tops.md): PASS WITH FIXES (heading label classes, missing ledes on opportunities pages, rule text, stronger test; fixed)
 
+## Sun 6 Dec 2026 — Site & Repo: Foundations and Life Skills, one category (branch site/life-skills)
+- Requested by Jordan. The Foundation ladders category becomes "Foundations and Life Skills": the six foundations plus 13 proposed life skills everyone needs (Fitness and Strength Training, Family Life and Home Management, Cooking Basics, Food and Nutrition, First Aid, CPR and AED, Swimming, Fire Safety, Home Repairs, Safe Driving, Time Management, Social Media Safety, Citizenship). Field ladders first, then skill ladders; each also stays in its own category and is counted once. The list is a proposal for Jordan's ruling.
 ## Sun 6 Dec 2026 — Site & Repo: one text width (branch site/one-measure)
 
 - Every running-text block (ledes, steps, notes, founder note, search box and results, quiz panels, videos, charts, dialogs, the climb card) now stops at one measure, `--layout-measure` (680px). The old 560, 640 and 720 widths and the home measure token are gone; diagrams and stat lines use the content column.
