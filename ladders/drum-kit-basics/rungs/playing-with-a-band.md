@@ -39,12 +39,16 @@ next:
 safety:
   - can_do: drum-kit-basics-5-hands-1
     why: "A click in headphones is often turned up to be heard over the drums. The learner wears earplugs under closed headphones or uses in-ear monitors at a level the adult in charge sets, keeps the click at the lowest level that can still be heard, and takes quiet breaks (NIDCD, NIOSH and World Health Organization safe listening guidance)."
+    tier: note
   - can_do: drum-kit-basics-5-hands-2
     why: "Loud sound can damage hearing for good, and a band rehearsal is louder than practice alone. The learner wears earplugs made for music (or foam earplugs fitted as the packet shows) from the first song to the last, plays at the level the adult in charge sets, and uses lighter sticks, rods or brushes in a small room when asked."
+    tier: note
   - can_do: drum-kit-basics-5-hands-3
     why: "Cymbal stands can tip and cases are heavy. The learner places stands on a level floor with legs spread, lifts heavy cases with a second person or moves them on a cart, bending the knees and keeping the back straight, and keeps cables where no one will trip. An adult checks any mains-powered gear (an electronic kit, monitor or amplifier) before use, as on Audio and Music Production rung 25; the learner never opens equipment."
+    tier: note
   - can_do: drum-kit-basics-5-heart-1
     why: "While a minor, the learner plays for an audience only at a school, family or youth event with a responsible adult present and in charge, and never at an adult venue or an event where alcohol is served. That adult, or someone signed off at Audio and Music Production rung 35, sets the sound system's power, speaker and cable positions and the event's level limit (WHO safe listening venue standard); the learner plugs an electronic kit only into the amp or input that person gives them, plugs into the mains only where that person approves, and sets up or runs the sound system itself only after their own rung 35 sign-off on that ladder. The learner wears earplugs made for music (or foam earplugs fitted as the packet shows) on stage and near the speakers, and the band keeps stage volume within the limit the adult set. Any paid booking while a minor needs the agreement of a parent or guardian and follows local youth-employment rules."
+    tier: note
 credentials:
   - credential: "Trinity Rock & Pop Drums Grade 1"
     issuer: "Trinity College London"

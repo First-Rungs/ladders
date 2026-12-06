@@ -29,6 +29,7 @@ next: [{ladder: hip-hop-dance, rung: routine-and-teaching}]
 safety:
   - can_do: hip-hop-dance-4-hands-2
     why: "Cyphers and battles happen at a class, school, youth center or youth jam with an adult in charge, never at an adult venue or an event where alcohol is served. The floor is checked for space, grip and hazards, dancers keep clear of each other's rounds, and no one dances a power move, headspin, freeze, flip or drop they have not been taught by a qualified breaking teacher."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

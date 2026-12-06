@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: basic-circuits-2-heart-1
     why: A short across a battery pack, including a mistake on a breadboard's power rails, can make wires and cells hot enough to burn. Learners use small alkaline or rechargeable AA packs, never car, tool or lithium packs, which wait for the Electronics rung 25 battery gate.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: tool

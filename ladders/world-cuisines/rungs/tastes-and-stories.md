@@ -28,9 +28,7 @@ prerequisites: []
 next:
   - ladder: world-cuisines
     rung: pantry-rice-and-spices
-safety:
-  - can_do: world-cuisines-1-hands-1
-    why: "No chef's knife and no heat at this rung. Rice paper is softened in warm tap water, never boiling water. Before the learner shares the dish, an adult checks the ingredients for allergens such as sesame, peanuts, tree nuts, milk and fish with everyone who will eat it."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: program

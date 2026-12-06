@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: running-a-meeting-5-hands-1
     why: Online and hybrid meetings of young people follow the program's youth protection rules. They use the program's approved platform, an adult leader is present for the whole meeting (more than one where the program requires it), there is no private one-on-one channel between an adult and a young member, links go only to members, and nothing is recorded without the program's permission and everyone's knowledge.
+    tier: note
   - can_do: running-a-meeting-5-hands-2
     why: Minutes and action lists hold no personal details about members and go only through the group's approved channel; follow-up messages between an adult and a young member copy a parent or a second leader, as the program requires.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

@@ -35,10 +35,7 @@ next:
 safety:
 - can_do: bike-repair-1-hands-2
   why: Pumping past the printed maximum can burst a tube or blow a tire off the rim. The learner stops at the printed range and an adult checks the first few times.
-- can_do: bike-repair-1-hands-3
-  why: 'Soap and water and bicycle chain lube only. Degreasers, solvents and spray lubricants are used by an adult at every rung of this skill. Spokes, chainrings and chains catch fingers: the learner turns the cranks by hand, slowly, with fingers away from the teeth.'
-- can_do: bike-repair-1-heart-1
-  why: A bike that fails the check stays parked until an adult has fixed it or checked the learner's fix. An adult checks every brake, wheel, seatpost and torque job the learner does before anyone rides the bike, at every rung of this skill. Test rides are in a car-free lot, in a fitted helmet; riding on roads follows the Cycling rung 35 Safety Gate.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

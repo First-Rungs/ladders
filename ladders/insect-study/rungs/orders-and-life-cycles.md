@@ -31,10 +31,9 @@ next:
 - ladder: insect-study
   rung: colonies-helpers-and-stingers
 safety:
-- can_do: insect-study-2-hands-1
-  why: Raise only common, unprotected species, with a parent's agreement. Hands are washed after handling insects, their food and their containers. Hairy or spiny caterpillars are moved on their leaf, not touched. Insects bought from a shop, such as mealworms, are never released outdoors; local insects go back where they were found.
 - can_do: insect-study-2-hands-2
   why: Any app account is set up by a parent within the service's own rules, and saved observations do not show the learner's home location.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

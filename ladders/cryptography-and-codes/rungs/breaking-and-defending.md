@@ -31,8 +31,7 @@ next: []
 safety:
 - can_do: cryptography-and-codes-4-hands-2
   why: Trying security skills on a system without permission can break the law, such as the US Computer Fraud and Abuse Act or the UK Computer Misuse Act, even when nothing is damaged. The learner practises only on a practice range or competition built for learners, or on a device they own, never on a real website or on a school, work or friend's account, device or network. A parent or caregiver approves the range account within its own sign-up rules and knows which platforms the learner uses.
-- can_do: cryptography-and-codes-4-heart-1
-  why: Getting into an account or device without the owner's permission is against the law, even with a known password; the learner practises only on practice ranges built for learners.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

@@ -32,11 +32,7 @@ prerequisites: []
 next:
   - ladder: yoga
     rung: sun-salutations-and-standing-poses
-safety:
-  - can_do: yoga-1-hands-1
-    why: "New poses are learned from a yoga teacher, a PE teacher or a parent or caregiver who knows them, with that adult watching. A learner with a health condition (for example asthma, a heart condition, a joint, hip, knee or back problem, a balance problem, or an eye condition such as glaucoma) or a recent injury, and a parent or caregiver, ask the learner's doctor which poses fit, and tell the yoga teacher before class. Yoga is not a treatment and is never a reason to wait before seeing a doctor."
-  - can_do: yoga-1-heart-1
-    why: "A stretch should feel like gentle pulling, never sharp. Sharp pain, pain in a joint, numbness or pins and needles, dizziness, or pain that does not ease with rest means stop and tell an adult; if it comes back, a parent or caregiver takes the learner to their doctor, who may refer them to a physical therapist."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: video

@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: backpacking-3-hands-1
     why: 'Trail stoves and fuel can cause burns, fires and carbon monoxide poisoning. At this rung a qualified adult watches every time, and until a mentor has signed off the stove routine an adult connects fuel canisters and fills, pumps and primes liquid-fuel stoves. Stoves are used only where and when the local fire rules of the day allow them, outdoors on stable ground away from dry plants, and never in or near a tent, vestibule, camper or car; the same goes for lanterns, heaters and grills, because carbon monoxide builds up in any closed or partly closed space. Fuel is carried and stored as its maker says. This ladder never asks a learner to build an open fire. This follows the stove rule of Outdoor Cooking rung 2.'
+    tier: gate
   - can_do: backpacking-3-head-1
     why: 'Treatment makes germs safe but does not remove chemicals or toxic algae. Skip murky, scummy or downstream-of-mine water, and follow the product''s instructions (see the CDC guide).'
+    tier: note
   - can_do: backpacking-3-heart-1
     why: 'Every overnight trip at this rung has a qualified adult along who answers for the group (a registered, trained leader in a youth program, or a parent with the skills and first aid training for that trip). The adult checks the forecast, the plan and the gear before the group leaves.'
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program

@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: canoeing-4-hands-1
   why: Stroke practice stays on calm, sheltered water on a course the instructor sets, with a group and the instructor afloat, life jackets fastened, never alone.
+  tier: gate
 - can_do: canoeing-4-hands-2
   why: 'Safety Gate: swamped-canoe re-entry and assisted rescues are practised only in a course with a certified instructor, a rescue boat or lifeguard, warm water and fastened life jackets. In a real emergency the learner helps only by calling, reaching, throwing and rowing; until certified as a lifeguard or rescuer, the learner never goes in.'
+  tier: gate
 - can_do: canoeing-4-hands-3
   why: Rescue-bag throws are practised from shore or a dock at a target or a willing swimmer in guarded water, with the instructor in charge. The thrower stays on land and never ties the rope to themselves.
+  tier: gate
 credentials:
 - credential: Canoeing merit badge
   issuer: Scouting America

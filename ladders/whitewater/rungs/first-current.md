@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: whitewater-2-hands-1
   why: 'Safety Gate: moving water only with a certified instructor guiding, safety boaters and rescue gear in place, a helmet and a fastened whitewater life jacket, on a river that fits the group on that day''s flow. The learner never runs a river alone, never paddles near a low-head dam, strainer or flooded river, and never starts a river day with fewer than three boats. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in, and nobody enters moving, flooded or cold water to help.'
+  tier: gate
 - can_do: whitewater-2-hands-2
   why: 'Eddy turns and ferries are practised on calm Class I water with the instructor close by and safety boaters downstream; the learner never tries them above a hazard.'
+  tier: gate
 credentials:
 - credential: 'Level 2 Essentials of River Canoeing or Essentials of River Kayaking skills course'
   issuer: American Canoe Association

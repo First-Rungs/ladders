@@ -35,10 +35,7 @@ next:
 safety:
   - can_do: raising-poultry-1-head-3
     why: "Public health advice warns that chicks, ducklings and adult birds often carry Salmonella even when they look clean. The youngest learners watch chicks, ducklings and other poultry but do not touch or hold them, as the CDC advises, and an adult supervises the learner around birds and while they wash. Birds never come into the kitchen or where food is made or eaten."
-  - can_do: raising-poultry-1-hands-1
-    why: "Candling is done by the teacher, leader or another adult running the incubator, who decides whether the learner may hold the candler. Eggs come out of the incubator only as briefly as the hatch plan allows."
-  - can_do: raising-poultry-1-heart-1
-    why: "A peck or scratch that breaks the skin is washed at once with soap and running water and told to an adult, who decides whether care is needed. Roosters that chase people are handled by adults."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

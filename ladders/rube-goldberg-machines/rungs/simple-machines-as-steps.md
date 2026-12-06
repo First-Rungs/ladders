@@ -30,9 +30,7 @@ prerequisites:
 next:
   - ladder: rube-goldberg-machines
     rung: gears-and-cranks-as-steps
-safety:
-  - can_do: rube-goldberg-machines-3-hands-2
-    why: Loads and drop weights stay small and are never lifted or hung over anyone; the pulley hangs from a secure point an adult has checked.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: tool

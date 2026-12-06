@@ -41,10 +41,13 @@ next:
 safety:
 - can_do: djing-5-hands-1
   why: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (WHO and NIOSH safe listening guidance).
+  tier: note
 - can_do: djing-5-heart-1
   why: Mix sites are online services. Accounts are made within each service's own sign-up rules, a parent sets privacy, contact and spending controls, and while the learner is younger than the service allows, mixes are shared only through a parent-managed account. The learner posts no personal details (full name, school, home location or photos that show them), no one else's voice without permission, and no mix on a platform whose terms do not cover the music in it.
+  tier: note
 - can_do: djing-5-heart-2
   why: Recordings of people can be shared further than anyone meant, and laws on recording people differ by place. While the learner is a minor, a parent or guardian approves before any recording of a person is posted or sent beyond the family or class, and recordings carry no full names, school or home location.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

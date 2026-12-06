@@ -30,11 +30,7 @@ prerequisites:
 next:
 - ladder: home-escape-planning
   rung: two-ways-out
-safety:
-- can_do: home-escape-planning-2-hands-1
-  why: The learner presses the test button only with an adult present. The learner stays on the floor, pressing a ceiling alarm's button with a broom handle if it is out of reach; an adult handles any step stool or ladder and changes batteries, as on Firefighting rung 10; hard-wired alarm wiring stays with a qualified electrician.
-- can_do: home-escape-planning-2-hands-2
-  why: The walk-through is with an adult. The learner points and reports; an adult moves heaters, unplugs cords and clears blocked exits.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

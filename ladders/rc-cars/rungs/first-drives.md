@@ -31,8 +31,10 @@ next:
 safety:
 - can_do: rc-cars-1-heart-1
   why: 'RC cars are fast, low and hard for drivers to see. They run only in a closed area an adult has chosen (a driveway with no traffic, an empty court or a track), never on streets or among traffic, and never toward people or animals. An adult is nearby for every session, at this rung and on every rung after it.'
+  tier: note
 - can_do: rc-cars-1-head-2
   why: 'A car switched on before its transmitter can run off at full speed. An adult shows the order and watches until the learner does it every time.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: video

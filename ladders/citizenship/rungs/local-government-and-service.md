@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: citizenship-4-hands-1
     why: Online research goes through official sites with a parent's knowledge. The learner posts no personal details (home address, school, phone, photos) in public comments, forms or social media.
+    tier: note
   - can_do: citizenship-4-hands-2
     why: Public meetings and civic events are attended with a parent, teacher or youth leader. Contact with adults outside the family goes through that adult, and the host's youth protection rules apply.
+    tier: note
   - can_do: citizenship-4-hands-3
     why: Volunteer work is arranged through a parent or leader with an organization that has adult supervision and youth protection rules; tasks with tools, traffic, water or heights follow their own ladders' Safety Gates.
+    tier: note
 credentials:
   - credential: Citizenship in the Community merit badge
     issuer: Scouting America

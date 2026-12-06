@@ -1,4 +1,4 @@
-// Email-verified contributors (ruled by the founder, 6 Dec 2026): a contribution
+// Email-verified reviewers (ruled by the founder, 6 Dec 2026): a contribution
 // counts toward a person once the owner of the email address given on the form
 // clicks the confirm link in the thank-you email. No passwords and no accounts:
 // the verified email is the identity. Full design: docs/PEOPLE.md.
@@ -199,7 +199,7 @@ export async function confirmContribution(store, token, { adult } = {}, now = Da
 
 // A person asks for their manage link by email. Returns the link if the address
 // belongs to a verified person, else null. The caller answers the same way either
-// way, so the form never reveals who is a contributor.
+// way, so the form never reveals who is a reviewer.
 export async function manageLinkFor(store, email, now = Date.now()) {
   const s = await store.read();
   const person = Object.values(s.people).find((x) => x.email === normEmail(email));

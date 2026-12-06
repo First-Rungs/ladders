@@ -35,8 +35,7 @@ next:
 safety:
 - can_do: beekeeping-1-heart-1
   why: Before the learner spends time near flowers that bees are working, the family knows whether the learner has had a strong reaction to a sting and talks with the learner's doctor if unsure. An adult is told of every sting. Swelling far from the sting, hives over the body, trouble breathing or swallowing, or a swollen face or throat after a sting needs emergency help at once. Medical advice comes from the learner's doctor, not from this ladder.
-- can_do: beekeeping-1-hands-1
-  why: Only bees already found dead are handled, with tweezers; a dead bee's stinger can still prick. Hands are washed afterward.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

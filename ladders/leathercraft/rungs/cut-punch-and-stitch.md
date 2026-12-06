@@ -33,10 +33,13 @@ next:
 safety:
 - can_do: leathercraft-2-hands-1
   why: 'Safety Gate. This is the leather part of the Heritage Crafts rung 25 Safety Gate: a mentor or qualified adult shows safe cutting first and watches several sessions on different days before the learner cuts without an adult beside them. Leather is cut only on a cutting board against a steel straightedge, with the holding hand flat behind the straightedge; the blade is drawn toward the cutting board edge, never toward the body; it is closed, retracted or covered every time it is put down; and a first-aid kit is within reach. A cut-resistant glove on the holding hand is a good choice for beginners.'
+  tier: gate
 - can_do: leathercraft-2-hands-2
   why: Pricking irons and stitching chisels are struck with a mallet on a punching board, held upright by the shank with the fingers above the teeth, and pulled straight out. Blades are changed by an adult or with an adult watching, and old blades go into a closed container.
+  tier: gate
 - can_do: leathercraft-2-head-2
   why: Stropping is done away from the body. Sharpening on a stone or a powered sharpener is done by an adult, or with an adult beside the learner until a mentor has watched it.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

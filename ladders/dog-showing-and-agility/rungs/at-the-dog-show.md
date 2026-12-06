@@ -31,6 +31,7 @@ next:
 safety:
   - can_do: dog-showing-and-agility-1-hands-2
     why: "Show grounds hold many unfamiliar dogs, some tired or stressed. The learner stays with an adult, does not reach into crates, pens or cars, does not crouch face to face with a dog, and washes hands after touching any dog. If a loose dog comes near, the learner stands still with arms in and calls the adult, as in Dog Care and Training. Any bite or scratch is washed and told to the adult at once."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: oral-history-5-hands-1
   why: An adult sponsor (a parent, teacher, historical society or library) stands behind a project run by young people. Narrators outside the family are contacted through that sponsor, interviews happen where a trusted adult knows the time and place, and a parent or guardian signs for any minor narrator or interviewer.
+  tier: gate
 - can_do: oral-history-5-hands-2
   why: A deposit agreement is a legal document, so an adult signs it alongside a learner who is a minor.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

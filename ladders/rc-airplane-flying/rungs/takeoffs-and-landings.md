@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: rc-airplane-flying-2-hands-3
   why: 'An electric motor can start without warning while armed, and a spinning propeller cuts deeply. A qualified adult shows how and watches until it is a habit.'
+  tier: gate
 - can_do: rc-airplane-flying-2-hands-1
   why: 'Takeoffs and landings are still flown on a buddy box with an experienced pilot on the master transmitter.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: course
