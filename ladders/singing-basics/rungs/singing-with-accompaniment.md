@@ -10,7 +10,7 @@ can_dos:
     mentor_check: "Ask the learner to map a song's form aloud, then to show where they come in after the introduction."
   - id: singing-basics-4-hands-1
     facet: hands
-    text: "Can sing two songs in different styles, such as a folk song and a pop or musical theater song, with a piano, guitar or backing track, using most of their comfortable range, staying in tune and in time with the accompaniment and finishing with it."
+    text: "Can sing two songs in different styles, such as a folk song and a pop or musical theater song, with a piano, guitar or backing track, each wider in range than their first song and using most of their comfortable range, staying in tune and in time with the accompaniment and finishing with it."
     mentor_check: "Listen to both songs with their accompaniment and check the entries, the tuning and the ending."
   - id: singing-basics-4-hands-2
     facet: hands
@@ -18,7 +18,7 @@ can_dos:
     mentor_check: "Look at the marked breaths, then listen for phrases sung to the end without strain."
   - id: singing-basics-4-hands-3
     facet: hands
-    text: "Can hold their own melody in a round, or against a second part sung or played by someone else, without drifting to the other part."
+    text: "Can keep their own melody steady while another voice or instrument sounds a different line against it, as in a round or a song with a second part, without sliding onto the other line."
     mentor_check: "Sing or play a second part, or start a round, and listen for the learner's part staying on its own line."
   - id: singing-basics-4-heart-1
     facet: heart
@@ -32,7 +32,7 @@ next:
     rung: performing-a-song
 safety:
   - can_do: singing-basics-4-hands-1
-    why: "Backing tracks and headphones can be loud. The learner keeps headphones and speakers at a comfortable volume and takes listening breaks, and for a younger learner an adult sets a volume limit on the device (WHO safe listening guidance). Singing louder to be heard over a backing track strains the voice: the learner turns the track down instead. The vocal care and range notes from the earlier rungs still apply."
+    why: "Backing tracks and headphones can be loud. The learner keeps headphones and speakers at a comfortable volume (WHO safe listening guidance), takes listening breaks, and for a younger learner an adult sets a volume limit on the device. Singing louder to be heard over a backing track strains the voice: the learner turns the track down instead. The vocal care and range notes from the earlier rungs still apply."
 credentials: []
 ways_to_learn:
   - kind: program
@@ -40,7 +40,7 @@ ways_to_learn:
     url: https://www.trinitycollege.com/qualifications/music/grade-exams/singing/new-singing-syllabus
     sponsor: false
   - kind: program
-    title: "Trinity College London Rock & Pop exams, vocals sung to backing tracks"
+    title: "Trinity College London Rock & Pop exams, including vocals"
     url: https://trinitycollege.com/qualifications/music/rock-and-pop
     sponsor: false
   - kind: tool
@@ -73,4 +73,4 @@ Comes in early or late after the introduction; runs out of breath mid-phrase and
 - `singing-basics-4-heart-1`: Listen to a recording with the learner and ask them to point out the slips and the fix they chose.
 
 ## Safety
-- `singing-basics-4-hands-1`: Backing tracks and headphones can be loud. The learner keeps headphones and speakers at a comfortable volume and takes listening breaks, and for a younger learner an adult sets a volume limit on the device (WHO safe listening guidance). Singing louder to be heard over a backing track strains the voice: the learner turns the track down instead. The vocal care and range notes from the earlier rungs still apply.
+- `singing-basics-4-hands-1`: Backing tracks and headphones can be loud. The learner keeps headphones and speakers at a comfortable volume (WHO safe listening guidance), takes listening breaks, and for a younger learner an adult sets a volume limit on the device. Singing louder to be heard over a backing track strains the voice: the learner turns the track down instead. The vocal care and range notes from the earlier rungs still apply.

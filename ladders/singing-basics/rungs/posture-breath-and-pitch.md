@@ -14,11 +14,11 @@ can_dos:
     mentor_check: "Play two short pieces and several pairs of notes and ask the learner to describe each."
   - id: singing-basics-1-hands-1
     facet: hands
-    text: "Can stand, or sit tall, in a singing posture with feet steady, knees soft, shoulders relaxed and head level, take a low, quiet breath and sing a long note on one breath with a clear, steady sound and no pushing."
+    text: "Can take the singing stance a teacher shows, standing or sitting tall (weight balanced, knees unlocked, shoulders loose, chin level), breathe in low and silently so the ribs widen, and hold one long note on that breath with a clear, steady tone and no pushing."
     mentor_check: "Watch the posture and the breath, and listen to one long note for a clear, steady sound without strain."
   - id: singing-basics-1-hands-2
     facet: hands
-    text: "Can match a single note played or sung by a teacher, and sing back a short pattern of a few notes in tune right after hearing it."
+    text: "Can echo a single note from a keyboard or a teacher's voice until the two sound the same, and copy a short tune of a few notes in tune straight after hearing it."
     mentor_check: "Play or sing three single notes and three short patterns and listen for each sung back in tune."
   - id: singing-basics-1-heart-1
     facet: heart
@@ -34,7 +34,7 @@ safety:
 credentials: []
 ways_to_learn:
   - kind: tool
-    title: "Chrome Music Lab (free music experiments in a browser, including a voice spinner and a pitch game)"
+    title: "Chrome Music Lab (free music experiments in a browser, on pitch, rhythm and sound)"
     url: https://musiclab.chromeexperiments.com/
     sponsor: false
   - kind: video
