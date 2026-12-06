@@ -42,8 +42,9 @@ scope: >
   Engineering exam at 70; validated models for real decisions at 80; graduate
   specialization at 90; and 100 is a highly capable master's graduate leading
   integrated design. Beyond 100 (a note, not a rung): the Professional Engineer
-  license after years of supervised experience, doctoral research and leading
-  an engineering organization.
+  license, which most states grant after an accredited degree, the FE exam,
+  about four years of progressive experience under a licensed engineer and the
+  PE exam (NCEES); doctoral research; and leading an engineering organization.
 who_masters:
   summary: >
     People who master engineering science tend to be inventive, curious and
@@ -135,6 +136,10 @@ sources:
     publisher: FIRST
     url: https://www.firstinspires.org/robotics/frc
     used_for: rung 50
+  - title: Licensure
+    publisher: NCEES
+    url: https://ncees.org/licensure/
+    used_for: the Professional Engineer license beyond 100
   - title: Code of ethics and licensure
     publisher: National Society of Professional Engineers
     url: https://www.nspe.org/
