@@ -477,7 +477,7 @@ fieldset.qi legend{font-weight:var(--font-weight-bold);padding:0 var(--space-1)}
   details:not([open])>*:not(summary){display:block}
   details::details-content{content-visibility:visible;display:block}
   .cando,.mg-item{break-inside:avoid}
-  [data-print]{display:none!important}
+  [data-print],.mg-tools{display:none!important}
   .mg-rung h2{break-after:avoid}
 }
 

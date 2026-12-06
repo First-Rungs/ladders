@@ -933,7 +933,7 @@ for (const l of ladders.filter(hasGuide)) {
 ${draftBanner(l)}<p class="eyebrow">Mentor guide</p><h1>${esc(l.name)}</h1>
 <p class="lede">Every can-do on this ladder, with the one-line check a mentor uses to watch or ask, then say yes or not yet. Print it, or keep it open while you check.</p>
 <p class="hint">Version ${esc(l.version)} · ${plural(rs.length, 'rung', 'rungs')} · ${plural(total, 'can-do', 'can-dos')}${gated ? ` · ${plural(gated, 'rung has', 'rungs have')} a Safety Gate` : ''}</p>
-<p class="helprow"><button type="button" class="btn secondary" data-print hidden>Print this guide</button><a href="/ladders/${l.id}/">Back to the ladder</a></p>
+<p class="helprow mg-tools"><button type="button" class="btn secondary" data-print hidden>Print this guide</button><a href="/ladders/${l.id}/">Back to the ladder</a></p>
 <h2 id="how">How to use it</h2>
 <ul class="mg-how"><li>The parent chooses who checks. ${l.size === 'field' ? 'Parents check rungs up to 30 themselves; above 30, the parent asks a mentor they trust.' : (skillParentOk(l) ? 'A parent can check every rung of this skill ladder, or ask a mentor they trust.' : 'This skill ladder counts toward a field rung above 30, so a mentor the parent trusts checks it.')} <a href="/mentor-checks/">About Mentor Checks</a></li>
 <li>For each can-do, do what the check line says: watch, ask or look at the work. Then say <strong>yes</strong> or <strong>not yet</strong>. Not yet is normal; it says what to practise next.</li>
