@@ -21,8 +21,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 9. [x] `cooking-basics` Cooking Basics (skill, authored; Food & farming; counts toward: culinary-arts; youth sources: 4-H: Foods and Nutrition; **likely Safety Gate:** knives and heat (Culinary Arts 15 pattern)) · merged: [PR #411](https://github.com/First-Rungs/ladders/pull/411), review: PASS WITH FIXES
 10. [x] `kitchen-science` Kitchen Science (skill, authored; Food & farming; counts toward: food-science (this batch); **likely Safety Gate:** heat and chemicals) · merged: [PR #417](https://github.com/First-Rungs/ladders/pull/417), review: PASS WITH FIXES
 11. [x] `cake-decorating` Cake Decorating (skill, authored; Food & farming; counts toward: baking-and-pastry) · merged: [PR #427](https://github.com/First-Rungs/ladders/pull/427), review: PASS WITH FIXES
-12. [ ] `cookie-baking` Cookie Baking (skill, authored; Food & farming; counts toward: baking-and-pastry; **likely Safety Gate:** oven)
-13. [ ] `economics` Economics (field, authored; Business & money; parent of: money-basics, stock-market-basics)
+12. [x] `cookie-baking` Cookie Baking (skill, authored; Food & farming; counts toward: baking-and-pastry; **likely Safety Gate:** oven) · merged: [PR #440](https://github.com/First-Rungs/ladders/pull/440), review: PASS WITH FIXES
+13. [x] `economics` Economics (field, authored; Business & money; parent of: money-basics, stock-market-basics) · merged: [PR #447](https://github.com/First-Rungs/ladders/pull/447), review: PASS WITH FIXES
 14. [ ] `money-basics` Money Basics (skill, authored; Business & money; counts toward: personal-finance, economics (this batch))
 15. [ ] `stock-market-basics` Stock Market Basics (skill, authored; Business & money; counts toward: economics (this batch), personal-finance; **likely Safety Gate:** no real trading accounts for minors without a parent)
 16. [ ] `marketing` Marketing (field, authored; Business & money; parent of: advertising-and-promotion)
@@ -101,6 +101,17 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - cake-decorating: add `cake-decorating` to `related_ladders.feeds` on `ladders/baking-and-pastry/ladder.yaml`.
 - cake-decorating: ICON-MAP row `cake-decorating,cake-decorating` (own icon: piping bag with a green rosette).
 - cake-decorating: Baking and Pastry scope note could name Cake Decorating as counting toward rung 20 (as it does for Bread Baking).
+- cookie-baking: add `cookie-baking` to `related_ladders.feeds` on `ladders/baking-and-pastry/ladder.yaml`.
+- cookie-baking: ICON-MAP row `cookie-baking,cookie-baking` (own icon: a cookie with a bite out of it and green chips).
+- cookie-baking: Baking and Pastry scope note could name Cookie Baking as counting toward rung 20 (as it does for Bread Baking).
+- cookie-baking: institutions.csv rows, if missing, for Purdue University Extension (Indiana 4-H), Nebraska Extension and University of Minnesota Extension (cited as sources; no credentials).
+- cookie-baking (Independent Review): Bread Baking's scope sends cookies to Baking and Pastry and Cooking Basics' scope does not name Cookie Baking; both could point to Cookie Baking in a minor version.
+- cookie-baking (Independent Review): Held for Jordan stays empty; Independent Review agrees no new Safety Gate is needed (oven, mixer and knife follow the pending Baking and Pastry rung 15 gate, met on rung 2; stovetop follows Culinary Arts rung 15).
+- economics: ICON-MAP row `economics,economics` (own icon: supply and demand lines crossing on axes, green equilibrium point; distinct from Finance and Investing's candlesticks, Personal Finance's piggy bank and Accounting's ledger).
+- economics: `feeds` back-links on live parents: Finance and Investing already lists `economics` in `builds_on`; consider adding `economics` to `related_ladders.feeds` of `ladders/mathematics/ladder.yaml` and to `builds_on` of `ladders/personal-finance/ladder.yaml` (optional; economics lists personal-finance, finance-and-investing, entrepreneurship and civics-and-government in its own `feeds`).
+- economics: no Safety Gate. Real money is kept out by reuse of Finance and Investing rungs 20 (simulation only) and 40 (custodial account, adult custodian decides); Stock Market Basics should cite the same entries rather than a new gate.
+- economics: institutions.csv rows if missing: Council for Economic Education (National Economics Challenge), Federal Reserve System (High School and College Fed Challenge), National Association for Business Economics (CBE, Beyond 100 note only).
+- economics review (PR #447): Independent Review opened the College Fed Challenge, AEA, EconEdLink, Crash Course, Khan Academy, Open Library and BLS CPI links; FRED and MIT OCW remain unverified. Independent Review agrees: no Safety Gate and nothing held for Jordan.
 
 ## Log
 - animal-science: PR #326, review PASS WITH FIXES, 24 web fetches (draft and review).
@@ -114,3 +125,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - cooking-basics: PR #411, review PASS WITH FIXES, 14 web fetches (draft and review).
 - kitchen-science: PR #417, review PASS WITH FIXES, 18 web fetches (draft and review).
 - cake-decorating: PR #427, review PASS WITH FIXES, 18 web fetches (draft and review).
+- cookie-baking: PR #440, review PASS WITH FIXES, 20 web fetches (draft and review).
+- economics: PR #447, review PASS WITH FIXES, 26 web fetches (draft and review).
