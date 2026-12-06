@@ -10,7 +10,7 @@ can_dos:
   mentor_check: Ask why people crawl low and leave at once instead of stopping to pack or look around.
 - id: home-escape-planning-1-head-2
   facet: head
-  text: Can explain that matches and lighters are tools for adults, and that the learner tells an adult at once on finding one, instead of picking it up.
+  text: Can explain that matches, lighters and candles are tools for adults, and that the learner tells an adult at once on finding a match or lighter, instead of picking it up.
   mentor_check: Ask what they would do if they found a lighter under a sofa cushion.
 - id: home-escape-planning-1-hands-1
   facet: hands
@@ -54,7 +54,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner knows that smoke is the first danger and that the job in a fire is to get low, get out and get help. They know matches and lighters are for adults, and that firefighters are helpers even when their gear looks frightening.
+The learner knows that smoke is the first danger and that the job in a fire is to get low, get out and get help. They know matches, lighters and candles are for adults, and that firefighters are helpers even when their gear looks frightening.
 
 ## What it looks like
 A parent stretches a bedsheet across the hallway. The learner drops to hands and knees, crawls under it to the bedroom door and on to the front door, then stands at the mailbox and acts out the call: the street address, "there is a fire", and "everyone is out".

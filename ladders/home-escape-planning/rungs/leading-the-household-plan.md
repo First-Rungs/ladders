@@ -18,8 +18,8 @@ can_dos:
   mentor_check: Ask to see the notes from the last two drills and what changed between them.
 - id: home-escape-planning-5-heart-1
   facet: heart
-  text: Can plan with the adults for everyone in the home who needs help to get out, such as a baby, an older relative, a person who uses a wheelchair or someone who may not wake to a sounding alarm, agree who helps whom, and ask that person what help they want.
-  mentor_check: Ask who in the home needs help, who has that job, and what the person themselves said about it.
+  text: Can plan with the adults for everyone in the home who needs help to get out, such as a baby, an older relative, a person who uses a wheelchair or someone who may not wake to a sounding alarm, agree who helps whom, and ask each person who can answer what help they want.
+  mentor_check: Ask who in the home needs help, who has that job, and what that person said about it, if they can say.
 - id: home-escape-planning-5-heart-2
   facet: heart
   text: Can walk a babysitter, overnight guest or new household member through the plan politely and check that they know both ways out of the room where they sleep.
@@ -73,7 +73,7 @@ Runs a drill without telling the adults; forgets the person who sleeps downstair
 - `home-escape-planning-5-head-1`: Ask them to describe the plan for a relative's home or an apartment building they know, then name the two ways out of the room they are in.
 - `home-escape-planning-5-hands-1`: Ask a parent to describe the last drill the learner led, including the time and the count.
 - `home-escape-planning-5-hands-2`: Ask to see the notes from the last two drills and what changed between them.
-- `home-escape-planning-5-heart-1`: Ask who in the home needs help, who has that job, and what the person themselves said about it.
+- `home-escape-planning-5-heart-1`: Ask who in the home needs help, who has that job, and what that person said about it, if they can say.
 - `home-escape-planning-5-heart-2`: Ask a recent guest or sitter whether the learner showed them the plan and the ways out.
 
 ## Safety
