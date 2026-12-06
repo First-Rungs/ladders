@@ -45,6 +45,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [19-1012.00, 19-4013.00, 29-1031.00, 19-2031.00, 19-4031.00, 17-2041.00]
+workforce_entry:
+  rung: 70
+  roles: ["associate food scientist", "food technologist"]
+  basis:
+    method: job-data
+    note: "Food scientists and technologists usually hold a four-year degree in food science or a neighbouring science, so a first job in product development or quality starts at rung 70, the approved bachelor's degree with a preventive controls certificate."
+    sources:
+      - title: "Agricultural and Food Scientists: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/life-physical-and-social-science/agricultural-and-food-scientists.htm#tab-4
 scope: >
   Food chemistry (water, carbohydrates, proteins, lipids, browning reactions,
   emulsions, texture), food microbiology and fermentation, food processing and

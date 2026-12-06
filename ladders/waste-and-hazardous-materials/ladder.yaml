@@ -53,6 +53,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [47-4041.00, 47-4071.00, 53-1042.00, 53-7062.00, 53-7081.00]
+workforce_entry:
+  rung: 60
+  roles: ["recycling sorter", "hazardous materials removal worker"]
+  basis:
+    method: credential
+    note: "Rung 60 is where the learner has the hazardous waste and hazmat training the law requires and does a first job under a supervisor, such as picking on a sorting line or helping on a collection route. Holding a specialist credential and classifying waste is rung 70."
+    sources:
+      - title: "47-4041.00 - Hazardous Materials Removal Workers"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/47-4041.00
 scope: >
   Waste and materials work, end to end: reducing and reusing, solid waste
   collection, transfer and disposal, recycling and materials recovery,

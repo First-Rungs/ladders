@@ -50,6 +50,19 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [11-3071.00, 53-1044.00, 53-2021.00, 53-2022.00, 53-2031.00, 53-6032.00]
+workforce_entry:
+  rung: 50
+  roles: ["ramp agent", "flight attendant trainee"]
+  basis:
+    method: job-data
+    note: "Rung 50 is the learner's first paid work in the operation, holding an airport badge or an airline training place and doing a strand's entry tasks under supervision; airlines hire flight attendants with a high school education and train them before the federal certificate. Holding that first credential and working the role's normal duties is rung 60."
+    sources:
+      - title: "Flight Attendants: How to Become a Flight Attendant"
+        publisher: "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook"
+        url: https://www.bls.gov/ooh/transportation-and-material-moving/flight-attendants.htm#tab-4
+      - title: "53-2031.00 - Flight Attendants"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/53-2031.00
 scope: >
   Everything that moves aircraft, passengers and cargo safely apart from flying
   and fixing the aircraft, in five strands: air traffic control; flight
