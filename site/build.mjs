@@ -480,16 +480,16 @@ const peopleStrip = () => `<div class="pstrip" role="region" aria-label="Contrib
 // Orientation videos: video/<name>.json is the script, tools/video/render.py renders it into site/public/video/
 // (mp4, captions, poster) and writes video/<name>.timing.json, which gives the transcript and length here.
 // preload="none": nothing downloads until someone presses play. No third-party player or script.
-const VIDEOS = Object.fromEntries(['contributor', 'maintainer'].map((v) => {
+const VIDEOS = Object.fromEntries(['visitor', 'contributor', 'maintainer'].map((v) => {
   const t = path.join(root, 'video', `${v}.timing.json`);
   return [v, fs.existsSync(t) && fs.existsSync(path.join(here, 'public', 'video', `${v}.mp4`)) ? JSON.parse(fs.readFileSync(t, 'utf8')) : null];
 }));
 const mmss = (sec) => `${Math.floor(sec / 60)}:${String(Math.round(sec % 60)).padStart(2, '0')}`;
 const transcript = (t) => t.scenes.map((sc) => `<p>${t.cues.filter((c) => c.start >= sc.start && c.start < sc.end).map((c) => esc(c.text)).join(' ')}</p>`).join('');
-const videoBlock = (v, label) => {
+const videoBlock = (v, label, size = '') => {
   const t = VIDEOS[v];
   if (!t) return '';
-  return `<figure class="vid"><video controls preload="none" playsinline poster="/video/${v}.jpg" width="1280" height="720" aria-label="${esc(label)}"><source src="/video/${v}.mp4" type="video/mp4"><track kind="captions" src="/video/${v}.vtt" srclang="en" label="English" default><a href="/video/${v}.mp4">Download the video</a></video>
+  return `<figure class="vid${size ? ` ${size}` : ''}"><video controls preload="none" playsinline poster="/video/${v}.jpg" width="1280" height="720" aria-label="${esc(label)}"><source src="/video/${v}.mp4" type="video/mp4"><track kind="captions" src="/video/${v}.vtt" srclang="en" label="English" default><a href="/video/${v}.mp4">Download the video</a></video>
 <figcaption><span><b>${esc(label)}</b> · ${mmss(t.duration)} · Synthesized narration, with captions</span><details><summary>Read the transcript</summary>${transcript(t)}</details></figcaption></figure>`;
 };
 // How every ladder is made: its own homepage section, at the same level as the trust band.
@@ -514,6 +514,9 @@ write('', page({ wide: true, desc: `${SITE_LINE} ${DESCRIPTOR}`, body: `
 <section class="hsec" aria-labelledby="why-h"><h2 id="why-h">Why mastery, why now</h2>
 <ol class="whynow">${WHY_POINTS.map(([head, text]) => `<li><b>${head}</b><span>${text}</span></li>`).join('')}</ol>
 </section>
+${VIDEOS.visitor ? `<section class="hsec" aria-labelledby="welcome-h"><h2 id="welcome-h">New here? Start with this</h2>
+<p class="sub">What First Rungs is for, and how the site is organized.</p>
+${videoBlock('visitor', 'Welcome to First Rungs: a short orientation', 'full')}</section>` : ''}
 
 <section class="hsec" aria-labelledby="see-rung"><h2 id="see-rung">See a rung</h2>
 <p class="sub">Rung ${demoRung.rung} of ${esc(demoLadder.name)}, on the climb toward master level. Each can-do is something a mentor can watch and say yes or not yet.</p>
