@@ -241,7 +241,7 @@ async function explore(lid, slug) {
 <div data-browse>${fields.length ? `<h2 class="subhead">Field ladders</h2><ul class="stack">${fields.map((e) => ladderRow(lid, e, c)).join('')}</ul>` : ''}${skills.length ? `<h2 class="subhead">Skill ladders</h2><ul class="stack">${skills.map((e) => ladderRow(lid, e, c)).join('')}</ul>` : ''}</div>${all}`);
   }
   const tiles = `<ul class="famgrid">${fams.map((f) => { const nf = f.list.filter((e) => e.size === 'field').length, ns = f.list.length - nf; return `<li><a class="fam" href="#/child/${h(lid)}/explore/${h(f.slug)}">${f.icon}<span class="ft"><b>${h(f.name)}</b><span class="fc" aria-hidden="true">${[nf ? `${nf} field` : '', ns ? `${ns} skill` : ''].filter(Boolean).join(' · ')}</span><span class="vh">${[nf ? `${nf} field ${nf === 1 ? 'ladder' : 'ladders'}` : '', ns ? `${ns} skill ${ns === 1 ? 'ladder' : 'ladders'}` : ''].filter(Boolean).join(' and ')}</span></span></a></li>`; }).join('')}</ul>`;
-  view(`<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a></p><h1>Explore a field</h1>
+  view(`<p class="crumbs"><a href="#/child/${h(lid)}">${h(c.learner.nickname)}</a></p><h1>Choose a field</h1>
 <p class="lede">Choose a category, or search every ladder.</p>${search}<div data-browse>${tiles}</div>${all}`);
 }
 

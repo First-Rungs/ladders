@@ -56,7 +56,7 @@ ${confirm}
 
 Thank you for ${what}. It is now with the First Rungs team, who review every contribution in the open.${follow}
 
-Every rung is checked by people who know the field. Your time helps young people be past the first rungs of your field before their first job.
+Every rung is checked by people who know the field. Your time helps young people get past the first rungs of your field before their first job.
 ${confirmText}
 Become a maintainer
 If you practise your field at master level, you can help look after its ladders. Maintainers approve changes, keep Safety Gates in place and welcome new contributors. A two-minute video explains the role and the path:
@@ -81,7 +81,7 @@ You received this one message because you gave your email address on a form at f
 <tr><td>
 ${p('Hello,')}
 ${p(`Thank you for ${esc(what)}. It is now with the First Rungs team, who review every contribution in the open.${url ? ` You can ${a(url, 'follow it on GitHub')} (no account is needed to read it).` : ''}`)}
-${p('Every rung is checked by people who know the field. Your time helps young people be past the first rungs of your field before their first job.')}
+${p('Every rung is checked by people who know the field. Your time helps young people get past the first rungs of your field before their first job.')}
 ${confirm ? `<h2 style="font-family:'Atkinson Hyperlegible Next','Atkinson Hyperlegible',Arial,Helvetica,sans-serif;margin:32px 0 8px;font-size:20px;line-height:1.3;color:${COLORS.ink}">Count it toward your name</h2>
 ${p('So that this contribution is credited to you, confirm that you sent it. The link works for 30 days. Contributors must be 18 or older.')}
 ${p(a(confirm, 'Confirm that I sent it'))}` : ''}

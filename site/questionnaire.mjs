@@ -139,7 +139,7 @@ ${s.items.map(item).join('\n')}</section>`).join('\n')}
 <h3>Help research on children's interests (optional)</h3>
 <label class="check"><input type="checkbox" name="research" id="q-research" checked> Share these answers, without the child's number, for research on how children's interests relate to fields. This box starts ticked; untick it to keep the answers on this device. <a href="/privacy/#questionnaire">What is kept</a></label>
 </section>
-<p class="qnav"><button type="button" class="btn secondary" data-back hidden>Back</button><button type="button" class="btn primary" data-next>Next</button><button type="submit" class="btn primary" data-finish hidden>See the top ten</button></p>
+<p class="qnav"><button type="button" class="btn secondary" data-back hidden>Back</button><button type="button" class="btn primary" data-next>Next</button><button type="submit" class="btn primary" data-finish hidden>See the ten fields</button></p>
 <p class="qerr" role="alert" aria-live="assertive"></p>
 </form>
 <section class="qresults" id="qresults" hidden aria-live="polite"></section>

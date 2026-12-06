@@ -453,7 +453,7 @@ const AUDIENCES = [
 const WHY_POINTS = [
   ['AI and robots are taking the first rungs.', 'The beginner work that used to teach a trade or a profession is going first.'],
   ['The work left rewards real mastery.', 'Judging, directing and improving what machines do takes deep skill, not a first try.'],
-  ['The aim is to start work already past the first rungs.', 'A young person who chooses a field early and climbs it with mentors gets there.'],
+  ['The aim is to start work already past the first rungs.', 'A young person who chooses a field early and climbs it with mentors the family trusts can start work past entry level.'],
 ];
 
 const FOUNDER_QUOTE = 'The first rungs of many careers are disappearing, and children can\'t wait until their twenties to start climbing toward mastery.';

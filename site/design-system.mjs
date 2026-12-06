@@ -283,7 +283,7 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
   const pick = (t) => formFields.find(([, f]) => f.type === t);
   const COMPONENTS = [];
   const comp = (id, title, src, html, note = '') => COMPONENTS.push([id, title, src, html, note]);
-  comp('c-buttons', 'Buttons', '.btn.primary · .btn.secondary · button.send · .showall', `<p class="actions"><a class="btn primary" href="#c-buttons">Find a ladder</a> <a class="btn secondary" href="#c-buttons">Explore, commit, master</a></p><p><button class="send" type="button">Send</button> <button class="send" type="button" disabled>Sending</button></p><p><button type="button" class="showall" aria-pressed="false">${ui('mentor-check', 20)}<span>Show all mentor checks</span></button></p>`);
+  comp('c-buttons', 'Buttons', '.btn.primary · .btn.secondary · button.send · .showall', `<p class="actions"><a class="btn primary" href="#c-buttons">Find a ladder</a> <a class="btn secondary" href="#c-buttons">Foundations, commit, master</a></p><p><button class="send" type="button">Send</button> <button class="send" type="button" disabled>Sending</button></p><p><button type="button" class="showall" aria-pressed="false">${ui('mentor-check', 20)}<span>Show all mentor checks</span></button></p>`);
   comp('c-header', 'Header', 'page() in site/build.mjs', `<div class="ds-frame">${h.HEADER_HTML}</div>`, 'The site header, cut from the page template. Below 700 px the links fold into the Menu.');
   comp('c-theme', 'Theme toggle', 'THEME_TOGGLE', `<p>${h.THEME_TOGGLE}</p>`, 'Works here as everywhere: it switches this whole page.');
   comp('c-tile', 'Category tile', "familyTiles('/ladders/', list)", h.familyTiles('/ladders/', families.slice(0, 3)));

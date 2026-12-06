@@ -106,7 +106,7 @@ Specifications (docs/MENTOR-CHECKS.md, docs/FEED.md) use MUST, MUST NOT, SHOULD,
 
 | Use | Avoid |
 |---|---|
-| the learner (standard); your child, children and teens (parent pages); young people (mission) | kid, kids, kiddo, youngsters, users |
+| the learner (standard); your child, children and teens (parent pages); young people (purpose) | kid, kids, kiddo, youngsters, users |
 | parents and caregivers | moms and dads, families (when you mean the adults) |
 | ladder, rung, can-do | level (except "master level" and an institution's own levels), tier, stage, milestone |
 | field ladder, skill ladder, reference ladder | course, curriculum, track |

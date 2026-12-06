@@ -176,8 +176,8 @@ export const VOICE_BANNED = [
   { re: /\bbold agency\b/i, why: 'Patrol Family idiom "bold agency"' },
   { re: /\b(?:powerful|amazing|game-changing|epic|awesome)\b/i, why: 'a hype word' },
   { re: /\bsuper\b/, why: 'a hype word ("super")' },
-  // The mission (Jordan, 6 Dec 2026): young people start work already past the first rungs of the field they choose.
-  // Never present sampling many fields, or the low rungs, as the goal. See brand/VOICE.md, "The mission".
+  // The purpose (Jordan, 6 Dec 2026): young people start work already past the first rungs of the field they choose.
+  // Never present sampling many fields, or the low rungs, as the goal. See brand/VOICE.md, "The purpose (ruled)".
   { re: /\bClimb the first rungs early\b/i, why: 'the retired tagline (say "Past the first rungs before the first job.")' },
   { re: /\bExplore every field\b/i, why: 'the retired descriptor (say "Choose a field. Climb past entry level.")' },
   { re: /\b(?:explore|explores|exploring|try|trying|sample|sampling) (?:many|several|lots of|a lot of) fields\b/i, why: 'sampling many fields as the goal (the aim is to climb past the first rungs of one chosen field)' },

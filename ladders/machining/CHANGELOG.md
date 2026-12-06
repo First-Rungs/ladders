@@ -2,7 +2,7 @@
 
 ## 1.0.1 (6 Dec 2026)
 
-- Wording only: rungs 0 to 50 are now the Foundations zone (renamed from Explore, ruled 6 Dec 2026). No can-do changed.
+- Wording only: rungs 0 to 50 are now the Foundations zone (renamed from Explore, ruled 6 Dec 2026). The rung 50 summary now says the learner "commits" to the field rather than "may commit". No can-do changed.
 
 ## 1.0.0 (5 Dec 2026)
 - First draft, at master level from the start: 100 is a master machinist and CNC programmer who takes a hard new part from first drawing to steady production, directs and improves the shop's automated machining and teaches apprentices. A completed registered machinist apprenticeship (journeyworker) sits at 80; a completed tool and die apprenticeship and SME's Certified Manufacturing Technologist at 90; ASME's GDTP Senior at 100.
