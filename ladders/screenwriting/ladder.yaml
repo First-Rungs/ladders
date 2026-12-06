@@ -1,0 +1,52 @@
+id: screenwriting
+name: Screenwriting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: filmmaking
+summary: Writing stories for the screen, from a first scene in script form read aloud with friends, to a short script from their own life shaped like a film, to adapting between prose and script and rewriting after table reads, to a full short screenplay that gets filmed or entered in a contest.
+why_it_matters: Every film and show starts on the page. Screenwriting teaches a learner to tell a story through what an audience sees and hears, to write characters with reasons, and to work with feedback and with the people who bring words to the screen.
+scope: 'Writing scripts for film and video: script format, story shape for short films, showing through action, writing from life, fair characters, adapting between prose and script, table reads and rewrites, loglines and synopses, short screenplays, working with a film group and contests. Directing, shooting and editing belong to Filmmaking; stage plays to their own ladders; other creative writing to Creative Writing. Finishing this ladder counts toward Creative Writing rung 25.'
+rungs:
+- slug: first-scenes
+  name: First Scenes
+- slug: a-short-script
+  name: A Short Script
+- slug: rewrites-and-table-reads
+  name: Rewrites and Table Reads
+- slug: a-script-on-screen
+  name: A Script on Screen
+counts_toward:
+- ladder: creative-writing
+  rung: 25
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - creative-writing
+  - filmmaking
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Screenplay format guide
+  publisher: StudioBinder
+  url: https://www.studiobinder.com/blog/screenplay-format/
+  used_for: script format (rungs 1 and 3)
+- title: 'Pixar in a Box: The Art of Storytelling'
+  publisher: Khan Academy and Pixar
+  url: https://www.khanacademy.org/computing/pixar/storytelling
+  used_for: story structure and character (rungs 1 to 3)
+- title: Where to find scripts online
+  publisher: Writers Guild Foundation
+  url: https://wgfoundation.org/web-resources-where-to-find-scripts-online
+  used_for: reading produced scripts (rungs 2 and 3)
+- title: Moviemaking merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/moviemaking/
+  used_for: getting a script made (rung 4)
+license: CC-BY-4.0
