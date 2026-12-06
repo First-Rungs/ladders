@@ -21,7 +21,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 9. [x] `fossil-hunting` Fossil Hunting (skill, authored; Sciences & math; counts toward: paleontology (this batch), earth-science-and-geology; **likely Safety Gate:** cliffs, tides, collecting law) — [#537](https://github.com/First-Rungs/ladders/pull/537), review PASS WITH FIXES
 10. [x] `forensic-science` Forensic Science (field, authored; Sciences & math; parent of: fingerprinting; youth sources: merit badge: Fingerprinting; merit badge: Crime Prevention; **likely Safety Gate:** no real crime scenes; chemicals) — [#547](https://github.com/First-Rungs/ladders/pull/547), review PASS WITH FIXES
 11. [x] `fingerprinting` Fingerprinting (skill, authored; Sciences & math; counts toward: forensic-science (this batch); youth sources: merit badge: Fingerprinting; **likely Safety Gate:** powders and fuming chemicals) — [#555](https://github.com/First-Rungs/ladders/pull/555), review PASS WITH FIXES
-12. [~] `geography` Geography (field, authored; Sciences & math; parent of: world-geography, map-making) — PR pending
+12. [x] `geography` Geography (field, authored; Sciences & math; parent of: world-geography, map-making) — [#572](https://github.com/First-Rungs/ladders/pull/572), review PASS WITH FIXES
 13. [ ] `world-geography` World Geography (skill, authored; Sciences & math; counts toward: geography (this batch))
 14. [ ] `map-making` Map Making (skill, authored; Sciences & math; counts toward: geography (this batch))
 15. [ ] `speedcubing` Speedcubing (skill, authored; Sciences & math; counts toward: mathematics)
@@ -73,6 +73,8 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - fingerprinting: add `fingerprinting` to forensic-science `feeds`; ICON-MAP row `fingerprinting,forensic-science`; consider splitting the bundled top-rung can-do 4-hands-2 later.
 
+- geography: ICON-MAP row `geography,geography`; add a catalog/field-interests.csv row.
+
 ## Log
 
 - `psychology`: [#401](https://github.com/First-Rungs/ladders/pull/401), PASS WITH FIXES; rung 25 human-participants Safety Gate held; 21 web calls (12 draft, 9 review)
@@ -96,3 +98,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `forensic-science`: [#547](https://github.com/First-Rungs/ladders/pull/547), forensic-science drafted (12 web calls) and independently reviewed (8); who_masters from O*NET 19-4092.00; Safety Gate at 25 held
 
 - `fingerprinting`: [#555](https://github.com/First-Rungs/ladders/pull/555), fingerprinting drafted (6 web calls) and independently reviewed (5); top rung widened to meet Forensic Science 20 by itself; no new gate (stays under Forensic Science 25)
+
+- `geography`: [#572](https://github.com/First-Rungs/ladders/pull/572), geography drafted in two passes (usage-limit cut-off; 18 web calls total) and independently reviewed (8); who_masters from O*NET 19-3092.00; no new gate
