@@ -27,7 +27,7 @@ export function wrap(text, font, size, maxWidth) {
 
 const clip = (lines, max) => (lines.length <= max ? lines : [...lines.slice(0, max - 1), `${lines[max - 1].replace(/[\s,.;:]+\S*$/, '')}…`]);
 
-export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profile, picks, types, full, monthYear, site = 'firstrungs.org' }) {
+export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profile, picks, types, full, monthYear, confidence = '', site = 'firstrungs.org' }) {
   const doc = await PDFLib.PDFDocument.create();
   doc.registerFontkit(fontkit);
   const reg = await doc.embedFont(fonts.regular, { subset: true });
@@ -69,7 +69,9 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
     text(p, 'O*NET is a trademark of USDOL/ETA. Ladders CC BY 4.0, First Rungs. A starting point for exploring, not a test.', M, 24, { size: 6, color: C.muted });
   };
   const total = full ? 1 + picks.length : 1;
-  const HOW_TO_USE = 'Read each field\'s higher rungs with your child and choose the one to climb. The aim is for your child to be past the first rungs of that field by the time they start work.';
+  const HOW_TO_USE = child.teen
+    ? 'Read each field\'s higher rungs and choose the one to climb, with a parent or mentor beside you. The aim is to be past the first rungs of that field by the time you start work.'
+    : 'Read each field\'s higher rungs with your child and choose the one to climb. The aim is for your child to be past the first rungs of that field by the time they start work.';
   const MORE = `The eleven-page report adds a page for each field, with where the climb starts and the careers it leads to: ${site}/questionnaire/`;
 
   // ---------- page 1: the top ten ----------
@@ -81,7 +83,7 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
     y -= 18;
     text(p, childLabel, M, y, { size: 10, color: C.muted });
     y -= 26;
-    text(p, 'What your child chooses to do', M, y, { size: 11, font: bold });
+    text(p, child.teen ? 'What you choose to do' : 'What your child chooses to do', M, y, { size: 11, font: bold });
     y -= 16;
     const colW = INNER / 2; const barW = 120;
     types.forEach((t, i) => {
@@ -93,8 +95,10 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
       p.drawRectangle({ x: bx, y: yy - 1, width: barW, height: 7, color: C.sunken, borderColor: C.border, borderWidth: 0.5 });
       p.drawRectangle({ x: bx, y: yy - 1, width: Math.max(2, barW * ((profile.scores[t.key] - 1) / 4)), height: 7, color: top ? C.accent : C.commit });
     });
-    y -= 3 * 15 + 18;
-    text(p, 'Ten fields that fit your child', M, y, { size: 11, font: bold });
+    y -= 3 * 15 + 6;
+    if (confidence) { y = para(p, `Confidence: ${confidence}`, M, y, { size: 8.5, color: C.muted, width: INNER, max: 2 }); y -= 2; }
+    y -= 12;
+    text(p, child.teen ? 'Ten fields that fit' : 'Ten fields that fit your child', M, y, { size: 11, font: bold });
     y -= 20;
     // Fit the list and the box above the footer: when every "why" line wraps to two lines
     // (categories ticked), tighten the gap between fields instead of running into the footer.

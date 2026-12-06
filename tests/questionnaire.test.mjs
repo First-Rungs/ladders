@@ -6,7 +6,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import {
-  ITEMS, ITEM_IDS, TYPES, FAMILIES, VERSION, MAX_PER_FAMILY, profile, recommend, whyLine, researchRecord, validResearchRecord,
+  ITEMS, ITEM_IDS, TYPES, FAMILIES, VERSION, MAX_PER_FAMILY, MAX_RELATED, INTEREST_ITEMS, STRENGTH_ITEMS, TYPE_KEYS, profile, recommend, whyLine,
+  researchRecord, validResearchRecord, relatedMap, correlation, confidence, confidenceLine, fieldTop,
 } from '../site/public/js/questionnaire-core.js';
 import { parseCsv, loadFieldInterests } from '../site/questionnaire.mjs';
 import { makeReport } from '../site/public/js/report-pdf.js';
@@ -20,7 +21,10 @@ const all = (v) => Object.fromEntries(ITEM_IDS.map((id) => [id, v]));
 const leaning = (t) => Object.fromEntries(ITEMS.map((i) => [i.id, i.type === t ? 5 : 2]));
 const { rows, careers } = loadFieldInterests(root);
 const catalogIds = new Set(parseCsv(fs.readFileSync(path.join(root, 'catalog', 'catalog.csv'), 'utf8')).map((r) => r.id));
-const fields = rows.map((r) => ({ id: r.id, name: r.id, family: (parseCsv(fs.readFileSync(path.join(root, 'catalog', 'catalog.csv'), 'utf8')).find((c) => c.id === r.id) || {}).family, holland: r.holland }));
+const catRows = parseCsv(fs.readFileSync(path.join(root, 'catalog', 'catalog.csv'), 'utf8'));
+const fields = rows.map((r) => ({ id: r.id, name: (catRows.find((c) => c.id === r.id) || {}).name || r.id, family: (catRows.find((c) => c.id === r.id) || {}).family, riasec: r.riasec, careerCodes: r.careers.split(';') }));
+const related = relatedMap(fields);
+const withRelated = fields.map((f) => ({ ...f, related: related[f.id] }));
 
 test('24 questions, four per interest type, ids unique', () => {
   assert.equal(ITEMS.length, 24);
@@ -45,15 +49,15 @@ test('a flat profile names no strongest interests and claims no fit', () => {
 
 test('recommend: ten fields, at most three per category, fits the child', () => {
   for (const t of ['R', 'I', 'A', 'S', 'E', 'C']) {
-    const { picks } = recommend(fields, leaning(t));
+    const { picks } = recommend(withRelated, leaning(t));
     assert.equal(picks.length, 10);
     const per = {};
     for (const p of picks) per[p.field.family] = (per[p.field.family] || 0) + 1;
     assert.ok(Math.max(...Object.values(per)) <= MAX_PER_FAMILY);
-    assert.ok(picks.slice(0, 3).every((p) => p.field.holland.includes(t)), `top three for ${t} share its letter`);
+    assert.ok(picks.slice(0, 3).every((p) => fieldTop(p.field).includes(t)), `top three for ${t} lean to it in O*NET`);
     assert.ok(picks.every((p) => whyLine(p).length > 20));
   }
-  const same = recommend(fields, all(3)); const again = recommend(fields, all(3));
+  const same = recommend(withRelated, all(3)); const again = recommend(withRelated, all(3));
   assert.deepEqual(same.picks.map((p) => p.field.id), again.picks.map((p) => p.field.id), 'deterministic');
 });
 
@@ -68,6 +72,7 @@ test('field profiles: every row valid, six careers each, every career titled', (
   for (const r of rows) {
     assert.ok(catalogIds.has(r.id) || fs.existsSync(path.join(root, 'ladders', r.id)), `${r.id} is a known ladder`);
     assert.match(r.holland, /^[RIASEC]{3}$/, r.id);
+    assert.ok(r.riasec, `${r.id} has a six-score profile in catalog/field-riasec.csv`);
     assert.equal(new Set(r.holland).size, 3, r.id);
     const codes = r.careers.split(';');
     assert.equal(codes.length, 6, r.id);
@@ -205,4 +210,193 @@ test('automation exposure: approved wording, quoted titles still get a band', as
   const src = fs.readFileSync(path.join(root, 'site', 'public', 'js', 'report-pdf.js'), 'utf8');
   for (const s of ["Exposure means current AI or robots can already do or speed up much of a job\\'s work, compared with other U.S. jobs. It is not a forecast of job loss: in many exposed jobs AI helps people do more, though entry-level tasks change first.",
     'Automation exposure: First Rungs bands from OpenAI and UPenn (GPTs are GPTs), Microsoft Research (Working with AI) and Anthropic (robot exposure index); method at docs/AUTOMATION-EXPOSURE.md.']) assert.ok(src.includes(s), s);
+});
+
+// ---------- q2: O*NET six-score profiles, ties, coverage, related-field cap, confidence, adjustments, teen version ----------
+
+const K = ['R', 'I', 'A', 'S', 'E', 'C'];
+const fieldRiasec = parseCsv(fs.readFileSync(path.join(root, 'catalog', 'field-riasec.csv'), 'utf8'));
+const careerInterests = Object.fromEntries(parseCsv(fs.readFileSync(path.join(root, 'catalog', 'career-interests.csv'), 'utf8')).map((r) => [r.onet_soc, r]));
+
+test('field profiles: six O*NET scores per field, reproducible from the occupations, release cited', () => {
+  assert.equal(fieldRiasec.length, rows.length, 'one profile per row of field-interests.csv');
+  const releases = new Set();
+  for (const f of fieldRiasec) {
+    assert.ok(rows.some((r) => r.id === f.id), f.id);
+    const occ = f.occupations.split(';').filter(Boolean);
+    assert.ok(occ.length >= 1, `${f.id} has at least one scored occupation`);
+    for (const k of K) {
+      const v = Number(f[k]);
+      assert.ok(v >= 1 && v <= 7, `${f.id} ${k} on O*NET's 1 to 7 scale`);
+      const mean = occ.reduce((s, c) => s + Number(careerInterests[c][k]), 0) / occ.length;
+      assert.ok(Math.abs(mean - v) < 0.006, `${f.id} ${k} is the mean of its occupations' O*NET scores`);
+    }
+    for (const c of occ) assert.match(careerInterests[c].onet_release, /^\d+\.\d+$/);
+    assert.ok(['onet-linked', 'listed-careers'].includes(f.basis), f.id);
+    if (f.basis === 'listed-careers') assert.match(f.note, /derived from its listed careers/, f.id);
+    assert.ok(occ.every((c) => careerInterests[c]), `${f.id}: every occupation has a row in career-interests.csv`);
+    releases.add(f.onet_release);
+  }
+  assert.equal(releases.size, 1, 'one O*NET release');
+  const doc = fs.readFileSync(path.join(root, 'docs', 'QUESTIONNAIRE.md'), 'utf8');
+  assert.ok(doc.includes(`O*NET ${[...releases][0]}`), 'docs/QUESTIONNAIRE.md names the O*NET release the profiles come from');
+});
+
+// Answers whose six scores follow a field's O*NET profile, stretched to the 1 to 5 scale. Different
+// variants spread the same type score over the three questions differently (different answers, same scores).
+function answersFor(field, variant = 0) {
+  const v = K.map((k) => field.riasec[k]); const lo = Math.min(...v); const hi = Math.max(...v);
+  const a = {};
+  K.forEach((k, i) => {
+    const total = Math.round((1 + (4 * (v[i] - lo)) / (hi - lo)) * 4); // 3 interest answers + strength = 4 x score
+    const st = Math.min(5, Math.max(1, Math.round(total / 4)));
+    const rest = Math.max(3, Math.min(15, total - st));
+    const triples = [];
+    for (let x = 1; x <= 5; x++) for (let y = 1; y <= 5; y++) { const z = rest - x - y; if (z >= 1 && z <= 5) triples.push([x, y, z]); }
+    triples.sort((p, q) => (Math.max(...p) - Math.min(...p)) - (Math.max(...q) - Math.min(...q)));
+    const t = triples[(variant * (i + 1)) % triples.length];
+    INTEREST_ITEMS.filter((x) => x.type === k).forEach((it, j) => { a[it.id] = t[j]; });
+    a[STRENGTH_ITEMS.find((x) => x.type === k).id] = st;
+  });
+  return a;
+}
+
+test('every field can surface: for each field some set of answers puts it in the top ten', () => {
+  const never = [];
+  for (const f of withRelated) {
+    let found = false;
+    for (let variant = 0; variant < 12 && !found; variant++) {
+      for (const fam of [[], [f.family]]) {
+        if (recommend(withRelated, answersFor(f, variant), fam).picks.some((p) => p.field.id === f.id)) { found = true; break; }
+      }
+    }
+    if (!found) never.push(f.id);
+  }
+  assert.deepEqual(never, [], `fields that never surface: ${never.join(', ')}`);
+});
+
+test('no alphabetical tie bias: tied fields win in turn, not by name', () => {
+  // Fields whose O*NET profiles are identical tie on every set of answers.
+  const groups = [];
+  for (const f of withRelated) {
+    const g = groups.find((x) => correlation(x[0].riasec, f.riasec) > 0.99999 && K.every((k) => x[0].riasec[k] === f.riasec[k]));
+    if (g) g.push(f); else groups.push([f]);
+  }
+  const tied = groups.filter((g) => g.length >= 3).sort((a, b) => b.length - a.length)[0];
+  assert.ok(tied, 'the catalog has a group of at least three fields with the same profile');
+  const ids = tied.map((f) => f.id).sort();
+  const wins = Object.fromEntries(ids.map((id) => [id, 0]));
+  let seed = 11; const rnd = () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; };
+  const N = 600;
+  for (let k = 0; k < N; k++) {
+    const a = answersFor(tied[0], 0);
+    for (const id of ITEM_IDS) if (rnd() < 0.3) a[id] = Math.max(1, Math.min(5, a[id] + (rnd() < 0.5 ? -1 : 1)));
+    const first = recommend(withRelated, a).picks.find((p) => ids.includes(p.field.id));
+    if (first) wins[first.field.id]++;
+  }
+  const total = Object.values(wins).reduce((s, x) => s + x, 0);
+  const fair = total / ids.length;
+  assert.ok(total > N * 0.5, 'the tied group usually surfaces for answers shaped like it');
+  for (const id of ids) assert.ok(wins[id] > fair * 0.5 && wins[id] < fair * 1.5, `${id} wins ${wins[id]} of ${total} ties (fair share ${fair.toFixed(0)}): ${JSON.stringify(wins)}`);
+  assert.ok(wins[ids[0]] < fair * 1.5, 'the alphabetically first field does not win ties');
+  // A flat set of answers is all ties: its ten are not the ten first by name.
+  const flat = recommend(withRelated, all(3)).picks.map((p) => p.field.name);
+  const firstTen = [...withRelated].sort((a, b) => a.name.localeCompare(b.name)).slice(0, 10).map((f) => f.name);
+  assert.ok(flat.filter((n) => firstTen.includes(n)).length <= 3, `flat answers list: ${flat.join(', ')}`);
+});
+
+test('the related-field cap: no field in the top ten has more than two closely related fields beside it', () => {
+  let seed = 5; const rnd = () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; };
+  const answerSets = [...TYPE_KEYS.map((t) => leaning(t)), ...withRelated.slice(0, 60).map((f) => answersFor(f))];
+  for (let k = 0; k < 200; k++) answerSets.push(Object.fromEntries(ITEM_IDS.map((id) => [id, Math.floor(rnd() * 6)])));
+  let capped = 0;
+  for (const a of answerSets) {
+    const { picks } = recommend(withRelated, a);
+    assert.equal(picks.length, 10);
+    for (const p of picks) {
+      const near = picks.filter((q) => q !== p && related[p.field.id].includes(q.field.id));
+      assert.ok(near.length <= MAX_RELATED, `${p.field.id} has ${near.length} closely related fields in one list`);
+    }
+    const uncapped = recommend(withRelated, a, [], { maxRelated: 99 }).picks.map((p) => p.field.id).join();
+    if (uncapped !== picks.map((p) => p.field.id).join()) capped++;
+  }
+  assert.ok(capped > 0, 'the cap changes some lists');
+  // Related means a near-identical O*NET profile or three shared careers, both ways.
+  for (const [id, list] of Object.entries(related)) for (const o of list) assert.ok(related[o].includes(id), `${id} ~ ${o} is symmetric`);
+});
+
+test('confidence: high for clear, complete answers; lower for "Not sure", close scores and young children', () => {
+  assert.equal(confidence(leaning('I'), '13-15').level, 'high');
+  assert.equal(confidence(leaning('I'), '4-6').level, 'medium');
+  assert.ok(confidence(leaning('I'), '4-6').reasons.includes('young'));
+  assert.equal(confidence(all(3)).level, 'low');
+  assert.ok(confidence(all(3)).reasons.includes('close'));
+  const sparse = { ...all(0), i1: 5, i2: 5, r1: 1 };
+  assert.equal(confidence(sparse).level, 'low');
+  assert.ok(confidence(sparse).reasons.includes('notsure'));
+  for (const l of ['high', 'medium', 'low']) assert.match(confidenceLine({ level: l, reasons: [] }), /^(High|Medium|Low)\. /);
+  const rec = recommend(withRelated, leaning('A'), [], { ageBand: '16-18' });
+  assert.equal(rec.confidence.level, 'high');
+});
+
+test('parent adjustments nudge one interest, change the list, and never raise confidence', () => {
+  const a = leaning('I');
+  const before = recommend(withRelated, a);
+  const after = recommend(withRelated, a, [], { adjust: { A: 1 } });
+  assert.ok(after.profile.scores.A > before.profile.scores.A);
+  assert.equal(after.profile.answerScores.A, before.profile.answerScores.A, 'answers themselves unchanged');
+  assert.notDeepEqual(after.picks.map((p) => p.field.id), before.picks.map((p) => p.field.id));
+  assert.deepEqual(after.confidence, before.confidence);
+  assert.deepEqual(recommend(withRelated, a, [], { adjust: { A: 7, Z: 1 } }).picks.map((p) => p.field.id), before.picks.map((p) => p.field.id), 'only -1, 0 or 1 per type counts');
+  const pick = after.picks.find((p) => p.led.adjusted.includes('A'));
+  if (pick) assert.match(whyLine(pick), /seen more/);
+});
+
+test('show the why: each line names the answers that led to the field', () => {
+  for (const t of TYPE_KEYS) {
+    const a = leaning(t);
+    for (const p of recommend(withRelated, a).picks) {
+      const line = whyLine(p);
+      assert.ok(line.length < 200, line);
+      if (p.led.items.length) {
+        assert.match(line, /^From the answers "/);
+        for (const it of p.led.items) assert.ok(line.includes(ITEMS.find((i) => i.id === it.id).short), line);
+        assert.ok(p.led.items.every((it) => a[it.id] >= 3));
+      }
+    }
+  }
+  assert.match(whyLine(recommend(withRelated, leaning('S')).picks[0], 'teen'), /^From the answers/);
+  assert.match(whyLine(recommend(withRelated, all(3), ['Arts']).picks.find((p) => p.familyPicked) || { flat: true, field: {}, familyPicked: false }, 'teen'), /you|You/);
+});
+
+test('teen version: the same questions in the first person, scored the same, nothing new sent', () => {
+  for (const it of INTEREST_ITEMS) assert.match(it.teen, /^I /, it.id);
+  for (const it of ITEMS) assert.ok(it.short && it.short.length < 45, it.id);
+  // Scoring reads only item ids, so the wording a teen saw cannot change the list.
+  assert.deepEqual(recommend(withRelated, leaning('E')).picks.map((p) => p.field.id), recommend(withRelated, leaning('E')).picks.map((p) => p.field.id));
+  const rec = researchRecord({ answers: all(4), families: [], ageBand: '13-15', form: 'teen', adjust: { R: 1 } });
+  assert.deepEqual(Object.keys(rec).sort(), ['age', 'answers', 'families', 'v'], 'adjustments and the form are never part of a research record');
+  const page = fs.readFileSync(path.join(root, 'site', 'public', 'js', 'questionnaire.js'), 'utf8');
+  assert.match(page, /if \(isTeen\(c\)\) return; \/\/ the teen version sends nothing/);
+  assert.ok(!/fetch\((?!'\/questionnaire\/fields\.json'|'\/api\/research'|'\/api\/share-check'|url\))/.test(page.replace(/fetch\(`[^`]*`/g, '')), 'no new requests from the page');
+});
+
+test('tools/field-riasec.mjs: means of scored occupations, "All Other" codes left out, never invents a score', async () => {
+  const os = await import('node:os');
+  const { run } = await import('../tools/field-riasec.mjs');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'riasec-'));
+  fs.mkdirSync(path.join(dir, 'catalog')); fs.mkdirSync(path.join(dir, 'onet', '31.0'), { recursive: true });
+  fs.writeFileSync(path.join(dir, 'catalog', 'catalog.csv'), 'id,name,size,family,onet_codes\nwoodwork,Woodwork,field,Trades & making,47-2031.00\nchess,Chess,field,Athletics,\n');
+  fs.writeFileSync(path.join(dir, 'catalog', 'field-interests.csv'), 'id,holland,careers,basis\nwoodwork,RCE,47-2031.00;11-9199.00,linked-occupations\nchess,ICE,15-2031.00,authored\n');
+  const names = ['Realistic', 'Investigative', 'Artistic', 'Social', 'Enterprising', 'Conventional'];
+  const line = (code, vals) => names.map((n, i) => `${code}\t1.B.1.${'abcdef'[i]}\t${n}\tOI\t${vals[i]}\t02/2026\tMachine Learning`).join('\n');
+  fs.writeFileSync(path.join(dir, 'onet', '31.0', 'Career Interest Types.txt'), `O*NET-SOC Code\tElement ID\tElement Name\tScale ID\tData Value\tDate\tDomain Source\n${line('47-2031.00', [7, 2, 3, 1, 2, 4])}\n${line('15-2031.00', [1, 7, 2, 2, 3, 6])}\n`);
+  const r = run({ onetDir: path.join(dir, 'onet', '31.0'), root_: dir });
+  const wood = r.fieldRows.find((x) => x.id === 'woodwork'); const chess = r.fieldRows.find((x) => x.id === 'chess');
+  assert.equal(wood.R, 7); assert.equal(wood.basis, 'onet-linked'); assert.match(wood.note, /11-9199\.00/);
+  assert.equal(chess.I, 7); assert.equal(chess.basis, 'listed-careers'); assert.match(chess.note, /derived from its listed careers/);
+  assert.equal(r.release, '31.0');
+  fs.writeFileSync(path.join(dir, 'catalog', 'field-interests.csv'), 'id,holland,careers,basis\nwoodwork,RCE,11-9199.00,linked-occupations\n');
+  fs.writeFileSync(path.join(dir, 'catalog', 'catalog.csv'), 'id,name,size,family,onet_codes\nwoodwork,Woodwork,field,Trades & making,\n');
+  assert.throws(() => run({ onetDir: path.join(dir, 'onet', '31.0'), root_: dir, write: false }), /never invent scores/);
 });
