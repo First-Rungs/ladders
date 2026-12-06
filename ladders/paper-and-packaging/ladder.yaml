@@ -131,12 +131,12 @@ credential_crosswalk:
     issuer: Institute of Packaging Professionals (IoPP)
     rung: 70
     url: https://www.iopp.org/cpp/
-    note: The IoPP's early-career credential, listed beside the CPP; about rung 70. Eligibility not confirmed at drafting. Proposal until the issuer or a maintainer confirms.
+    note: The IoPP's early-career credential for packagers with fewer than six years of academic and work experience (O*NET's certification record); the candidate takes a written test first and finishes the second part after the sixth year, which leads on to the CPP. About rung 70, beside a packaging degree. Proposal until the issuer or a maintainer confirms.
   - credential: Certified Packaging Professional (CPP)
     issuer: Institute of Packaging Professionals (IoPP)
-    rung: 90
+    rung: 80
     url: https://www.iopp.org/cpp/
-    note: Recognises knowledge and experience across the packaging value chain (materials, design, manufacturing, distribution, sustainability and business); needs years of practice, so about rung 90. Proposal until the issuer or a maintainer confirms.
+    note: Recognises knowledge and experience across the packaging value chain (materials, design, manufacturing, distribution, sustainability and business). IoPP opens it to packagers with about six years of combined academic and work experience (the CPIT is the route for those with fewer, finished after the sixth year), so a packaging graduate with a few years of practice qualifies; about rung 80. Proposal until the issuer or a maintainer confirms.
   - credential: Master's degree in packaging or paper science (examples, Michigan State University School of Packaging; paper science and engineering programmes)
     issuer: Accredited universities
     rung: 100
@@ -158,7 +158,7 @@ sources:
   - title: Certified Packaging Professional (CPP)
     publisher: Institute of Packaging Professionals (IoPP)
     url: https://www.iopp.org/cpp/
-    used_for: rungs 70 and 90 (the CPIT and CPP, and the breadth of packaging knowledge they cover)
+    used_for: rungs 70 and 80 (the CPIT and CPP, and the breadth of packaging knowledge they cover)
   - title: "29 CFR 570.63: balers, compactors and paper-products machines (Hazardous Occupations Order 12)"
     publisher: US Department of Labor, via the Electronic Code of Federal Regulations
     url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.63
