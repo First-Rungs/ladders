@@ -24,11 +24,7 @@ prerequisites: []
 next:
   - ladder: bridge-building
     rung: fair-bridge-tests
-safety:
-  - can_do: bridge-building-1-hands-2
-    why: "Storm drains, culverts and ditches fill quickly in rain and can pull a person in. The learner watches water from a safe place with an adult and never goes into or beside fast water."
-  - can_do: bridge-building-1-heart-1
-    why: "Real bridges have traffic, edges and water below. The learner stays on the footpath, away from railings they could climb, with an adult."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: video

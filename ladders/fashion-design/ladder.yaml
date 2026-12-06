@@ -44,6 +44,16 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [27-1022.00]
+workforce_entry:
+  rung: 80
+  roles: ["assistant designer", "design assistant"]
+  basis:
+    method: job-data
+    note: "Fashion designers usually need a bachelor's degree and a strong portfolio, and many begin as assistant designers, so a first design job starts at rung 80, the bachelor's thesis collection. Rung 90 describes the learner already working in that role."
+    sources:
+      - title: "Fashion Designers: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/arts-and-design/fashion-designers.htm#tab-4
 scope: >
   Fashion design as a design discipline: research, trend and concept; sketching
   and fashion illustration; fabric, fiber and color; pattern-making and draping

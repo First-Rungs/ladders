@@ -31,6 +31,7 @@ next:
 safety:
 - can_do: canoeing-1-hands-2
   why: Everything at this rung happens on land, at a dock or at the shore with an adult within reach. The learner enters a canoe only when the adult in charge says so, in a fastened life jacket, and never alone. Entry to any paddling on the water needs the Swimming ladder's Water Competent rung. If anyone falls in, the learner calls the adult and helps only by reaching or throwing from the dock or shore, and never goes in.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

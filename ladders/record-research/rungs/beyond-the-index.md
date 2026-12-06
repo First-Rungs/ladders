@@ -37,6 +37,7 @@ next:
 safety:
 - can_do: record-research-3-hands-4
   why: While a minor, a parent or mentor knows of any visit and approves any request that costs money or shares the learner's details.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

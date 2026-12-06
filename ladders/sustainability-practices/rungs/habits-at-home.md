@@ -31,6 +31,7 @@ next:
 safety:
   - can_do: sustainability-practices-1-hands-2
     why: Litter is picked up with gloves and a grabber, with an adult nearby. The learner never touches needles, broken glass, batteries, chemical containers or dead animals; they stop and tell the adult, who deals with them.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

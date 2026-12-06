@@ -39,10 +39,13 @@ next:
 safety:
 - can_do: canoeing-3-hands-1
   why: Deep water only where a lifeguard or certified instructor is watching, life jacket fastened. The Swimming ladder's Deep-Water Swimmer rung (a swimmer test given by a lifeguard or certified instructor) comes before this rung.
+  tier: gate
 - can_do: canoeing-3-hands-2
   why: 'Solo paddling stays on calm water inside the area the instructor sets, with other boats and the instructor on the water, life jacket fastened. Paddling solo never means paddling alone: someone qualified is always watching.'
+  tier: gate
 - can_do: canoeing-3-hands-3
   why: 'Safety Gate: the capsize drill runs only with a certified instructor beside the canoe, warm and calm water, a rescue boat or lifeguard ready and a fastened life jacket. Nobody does the drill alone or tries it in cold water to see what happens. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in.'
+  tier: gate
 credentials:
 - credential: Swimmer classification (Scouting America swimmer test)
   issuer: Scouting America

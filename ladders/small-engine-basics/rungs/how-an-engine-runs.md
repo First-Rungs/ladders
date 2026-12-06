@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: small-engine-basics-2-hands-1
   why: The engine is off and cool and the spark plug wire pulled before this work, with an adult beside the learner. Starting the engine stays with the adult.
+  tier: gate
 - can_do: small-engine-basics-2-hands-2
   why: The machine stays level and upright for this job; tipping a mower waits until it is taught at rung 3.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

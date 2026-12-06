@@ -30,9 +30,7 @@ prerequisites:
 next:
 - ladder: archaeology-fieldwork
   rung: field-ready
-safety:
-- can_do: archaeology-fieldwork-3-hands-1
-  why: Plans and profiles are drawn only in units the supervisor has cleared; the rung 2 rules still apply, so deep units whose sides could collapse are for trained adults, and an employed minor stays out of trenches deeper than four feet.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: video

@@ -37,8 +37,7 @@ next:
 safety:
   - can_do: leave-no-trace-2-heart-2
     why: Never pick up needles, broken glass, sharp metal or anything that may hold body fluids or chemicals. Wear gloves, keep the bag away from the body, wash hands afterwards, and let an adult report or remove hazards.
-  - can_do: leave-no-trace-2-hands-2
-    why: Hikes at this rung are with an adult. Never step off where the edge drops away; wait at a wide, safe spot instead. Horses can startle, so speak calmly and stand still until they pass.
+    tier: note
 credentials:
   - credential: Outdoor Ethics Awareness Award (Scouts BSA)
     issuer: Scouting America

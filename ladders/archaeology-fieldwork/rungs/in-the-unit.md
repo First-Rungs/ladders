@@ -29,10 +29,10 @@ next:
 safety:
 - can_do: archaeology-fieldwork-2-hands-1
   why: Excavation only under a professional archaeologist in a structured program, with a parent's consent; deep units with sides that could collapse are dug by trained adults. A minor employed on a site is kept out of trenches deeper than four feet by United States federal youth-labor rules.
+  tier: gate
 - can_do: archaeology-fieldwork-2-hands-2
   why: Programs set their own entry rules and need a parent's consent; follow site rules on sun, heat, water, edges of excavation units and tools.
-- can_do: archaeology-fieldwork-2-heart-1
-  why: Possible human bones mean work stops and everything stays in place; the supervisor contacts the authorities as the law requires.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: video

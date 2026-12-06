@@ -12,7 +12,8 @@
 //   2 rung coverage   field: 0, 100 and every multiple of 10, one file per rung;
 //                     skill: 3-5 rungs, one file per rung
 //   3 can-do set      3-6 can-dos, head, hands and heart each present
-//   4 can-do IDs      pattern, unique, match ladder/rung/facet; stable vs BASE_REF
+//   4 can-do IDs      pattern, unique, match ladder/rung/facet; stable vs BASE_REF (a renamed ladder passes with
+//                     a full rescale-map.csv, a major bump and a permanent redirect in vercel.json)
 //   5 wording         "Can ..." openers; no percentages, points, ages
 //   6 ways to learn   (offline part) 3+ distinct kinds, https only.
 //                     Whether links resolve is tools/linkcheck.mjs (nightly).
@@ -42,6 +43,8 @@ import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import matter from 'gray-matter';
 import Ajv2020 from 'ajv/dist/2020.js';
+// Safety entries without a tier are read as Safety Gates (safe default); listed as a notice so they get tiered.
+const UNTIERED = [];
 import addFormats from 'ajv-formats';
 import { peopleProblems } from './contributors.mjs';
 
@@ -179,6 +182,15 @@ export const VOICE_BANNED = [
   { re: /\bbold agency\b/i, why: 'Patrol Family idiom "bold agency"' },
   { re: /\b(?:powerful|amazing|game-changing|epic|awesome)\b/i, why: 'a hype word' },
   { re: /\bsuper\b/, why: 'a hype word ("super")' },
+  // The purpose (Jordan, 6 Dec 2026): young people start work already past the first rungs of the field they choose.
+  // Never present sampling many fields, or the low rungs, as the goal. See brand/VOICE.md, "The purpose (ruled)".
+  { re: /\bClimb the first rungs early\b/i, why: 'the retired tagline (say "Past the first rungs before the first job.")' },
+  { re: /\bExplore every field\b/i, why: 'the retired descriptor (say "Choose a field. Climb past entry level.")' },
+  { re: /\b(?:explore|explores|exploring|try|trying|sample|sampling) (?:many|several|lots of|a lot of) fields\b/i, why: 'sampling many fields as the goal (the aim is to climb past the first rungs of one chosen field)' },
+  { re: /\bexplore widely\b/i, why: 'sampling as the goal (say "choose a field early")' },
+  { re: /\bExplore zone\b/, why: 'the retired zone name (rungs 0 to 50 are the Foundations zone)' },
+  { re: /\btaste of (?:a|the|this|that) field\b/i, why: 'a skill ladder as a sample (say "one skill within a field")' },
+  { re: /\bskill ladders? (?:is|are) (?:a )?(?:short )?tasters?\b/i, why: 'a skill ladder as a taster (say it counts toward a rung of a field ladder)' },
 ];
 // Proper names and credential titles that contain a word above. Quote anything else.
 export const VOICE_ALLOW = [
@@ -190,7 +202,8 @@ export const VOICE_ALLOW = [
   /\bWoodshop for Kids\b/g, /\bPublic Speaking for Kids\b/g, /\bSwim Lessons for Kids\b/g, /\bKids sewing projects\b/g,
 ];
 // kind: 'prose' (Markdown, YAML: quoted text passes) or 'code' (JS, JSON: string literals are copy, so quotes don't exempt).
-// Patrol Family is named only in the README credit line and on /about (Origins, Supporters).
+// Patrol Family is named only in the README credit line, on /about (Origins, Supporters), and as a plain
+// entry in community/adopters.yaml (homepage adopters and backers row, /adopt/) and community/apps.yaml (/apps/); ruled 6 Dec 2026.
 // tests/check.test.mjs also checks that site/build.mjs names it only inside the /about page.
 export const VOICE_FILE_ALLOW = {
   'README.md': [/^Founded and maintained by Jordan Clive\. Founding supporter: Patrol Family\b/g],
@@ -234,7 +247,9 @@ export function checkVoiceFiles(repoRoot = process.cwd(), files = VOICE_FILES) {
   for (const [kind, patterns] of Object.entries(files)) {
     for (const rel of [...new Set(patterns.flatMap((p) => expand(repoRoot, p)))].sort()) {
       const lines = fs.readFileSync(path.join(repoRoot, rel), 'utf8').split('\n');
-      const allow = VOICE_FILE_ALLOW[rel.split(path.sep).join('/')] || [];
+      const key = rel.split(path.sep).join('/');
+      // A changelog records what a ladder said before, so the retired zone name may appear in past entries.
+      const allow = [...(VOICE_FILE_ALLOW[key] || []), ...(/(^|\/)CHANGELOG\.md$/.test(key) ? [/\bExplore zone\b/g] : [])];
       lines.forEach((ln, i) => { for (const w of voiceProblems(ln, { kind, allow })) errs.push({ file: `${rel}:${i + 1}`, check: 9, msg: `contains ${w}` }); });
     }
   }
@@ -408,6 +423,7 @@ export function checkLadder(ladder, { rel = (p) => p } = {}) {
     if (typeof d.title === 'string') for (const w of wordingProblems(d.title)) add(rf.file, 5, `title contains ${w}`);
     if (typeof d.title === 'string') for (const w of voiceProblems(d.title)) add(rf.file, 9, `title contains ${w}`);
     for (const s of Array.isArray(d.safety) ? d.safety : []) {
+      if (s && s.tier === undefined) add(rf.file, 5, `safety entry for ${s.can_do} has no tier: add tier gate or note (ops/PACKET.md, Safety tiers)`);
       if (s && typeof s.why === 'string') for (const w of wordingProblems(s.why)) add(rf.file, 5, `safety note for ${s.can_do} contains ${w}`);
       if (s && typeof s.why === 'string') for (const w of voiceProblems(s.why)) add(rf.file, 9, `safety note for ${s.can_do} contains ${w}`);
     }
@@ -442,6 +458,42 @@ function readLadderAtRef(ref, repoRelDir, cwd) {
 
 const major = (v) => (typeof v === 'string' && /^\d+\./.test(v) ? parseInt(v, 10) : null);
 
+// A ladder renamed from oldId passes check 4 when a current ladder (1) has a rescale-map.csv whose old_id column
+// covers every can-do ID oldId had on the base ref, (2) maps each to an ID it really has, (3) went up a major
+// version, and (4) vercel.json permanently redirects /ladders/<oldId>/ to /ladders/<newId>/.
+const canDoIds = (l) => new Set(l.rungFiles.flatMap((rf) => (Array.isArray(rf.data.can_dos) ? rf.data.can_dos : []).map((c) => c && c.id).filter(Boolean)));
+function readRescaleMap(dir) {
+  const f = path.join(dir, 'rescale-map.csv');
+  if (!fs.existsSync(f)) return null;
+  const split = (r) => [...r.matchAll(/(?:^|,)(?:"((?:[^"]|"")*)"|([^,]*))/g)].map((m) => (m[1] !== undefined ? m[1].replace(/""/g, '"') : m[2]));
+  const [head, ...rows] = fs.readFileSync(f, 'utf8').trim().split(/\r?\n/);
+  const cols = split(head).map((c) => c.trim());
+  const oi = cols.indexOf('old_id'), ni = cols.indexOf('new_id');
+  if (oi < 0 || ni < 0) return null;
+  return new Map(rows.filter(Boolean).map(split).map((v) => [String(v[oi] || '').trim(), String(v[ni] || '').trim()]));
+}
+function renamedLadder(oldId, base, ladders, top) {
+  // Candidates map at least one of the old ladder's exact IDs; prefer one that maps them all.
+  const cands = ladders.map((l) => [l, readRescaleMap(l.dir)]).filter(([, m]) => m && [...base.ids].some((x) => m.has(x)));
+  cands.sort(([, a], [, b]) => [...base.ids].filter((x) => b.has(x)).length - [...base.ids].filter((x) => a.has(x)).length);
+  for (const [l, map] of cands.slice(0, 1)) {
+    const problems = [];
+    const missing = [...base.ids].filter((x) => !map.has(x));
+    if (missing.length) problems.push(`ladder renamed to ${l.id}: ladders/${l.id}/rescale-map.csv does not map ${missing.join(', ')}`);
+    const have = canDoIds(l);
+    const dangling = [...base.ids].filter((x) => map.has(x) && !have.has(map.get(x)));
+    if (dangling.length) problems.push(`ladder renamed to ${l.id}: rescale-map.csv maps ${dangling.map((x) => `${x} -> ${map.get(x)}`).join(', ')}, which ${l.id} does not have`);
+    if (!(major(l.header?.version) !== null && major(base.header?.version) !== null && major(l.header.version) > major(base.header.version)))
+      problems.push(`ladder renamed to ${l.id}: a rename moves every can-do ID, so the major version must go up (${base.header?.version ?? '?'} -> ${l.header?.version ?? '?'})`);
+    let redirects = [];
+    try { redirects = JSON.parse(fs.readFileSync(path.join(top, 'vercel.json'), 'utf8')).redirects || []; } catch { /* no vercel.json */ }
+    const ok = redirects.some((r) => r && r.permanent === true && String(r.source || '').startsWith(`/ladders/${oldId}/`) && String(r.destination || '').startsWith(`/ladders/${l.id}/`));
+    if (!ok) problems.push(`ladder renamed to ${l.id}: vercel.json needs a permanent redirect from /ladders/${oldId}/:path* to /ladders/${l.id}/:path*`);
+    return { to: l.id, ok: problems.length === 0, problems };
+  }
+  return { to: null, ok: false, problems: [] };
+}
+
 export function checkAgainstBase(root, ladders, baseRef, cwd = process.cwd()) {
   const errs = [];
   const top = git(['rev-parse', '--show-toplevel'], cwd).trim();
@@ -457,7 +509,13 @@ export function checkAgainstBase(root, ladders, baseRef, cwd = process.cwd()) {
     const id = path.posix.basename(baseDir);
     const base = readLadderAtRef(baseRef, baseDir, top);
     if (!base || base.ids.size === 0) continue;
-    const cur = current.get(id);
+    let cur = current.get(id);
+    if (!cur) {
+      // A renamed ladder: its old folder is gone, and a current ladder's rescale-map.csv maps every old ID.
+      const renamed = renamedLadder(id, base, ladders, top);
+      if (renamed.ok) continue;
+      if (renamed.to) { for (const msg of renamed.problems) errs.push({ file: `${baseDir}/`, check: 4, msg }); continue; }
+    }
     const curIds = new Set();
     for (const rf of cur ? cur.rungFiles : []) for (const c of Array.isArray(rf.data.can_dos) ? rf.data.can_dos : []) if (c && c.id) curIds.add(c.id);
     const bumped = cur && major(cur.header?.version) !== null && major(base.header?.version) !== null && major(cur.header.version) > major(base.header.version);
@@ -526,6 +584,7 @@ if (isMain) {
     const missing = listLadderDirs(path.resolve('ladders')).map(readLadder).filter((l) => l.header?.size === 'field' && !l.header?.who_masters).length;
     if (missing) console.log(`Notice: ${missing} field ladder${missing === 1 ? '' : 's'} without who_masters yet (docs/WHO-MASTERS.md).`);
   }
+  if (UNTIERED.length) console.log(`Notice: ${UNTIERED.length} safety entr${UNTIERED.length === 1 ? 'y has' : 'ies have'} no tier and count as Safety Gates; add tier gate or note (ops/PACKET.md, Safety tiers):\n  ${UNTIERED.slice(0, 20).join('\n  ')}${UNTIERED.length > 20 ? '\n  …' : ''}`);
   if (process.argv.length <= 2 && fs.existsSync('ladders')) {
     const noJob = listLadderDirs(path.resolve('ladders')).map(readLadder).filter((l) => l.header?.size === 'field' && !l.header?.workforce_entry).length;
     if (noJob) console.log(`Notice: ${noJob} field ladder${noJob === 1 ? '' : 's'} without a first-job marker (workforce_entry) yet (docs/FIRST-JOB.md).`);

@@ -37,6 +37,7 @@ next:
 safety:
 - can_do: fishing-5-hands-2
   why: Knife work follows the rung 4 gate. The adult stays in sight, and the learner never fishes alone. Life jacket as the water or a boat requires.
+  tier: gate
 credentials:
 - credential: Fishing merit badge
   issuer: Scouting America

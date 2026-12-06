@@ -33,8 +33,7 @@ next:
 safety:
   - can_do: model-rocketry-5-hands-1
     why: An original design is still a model rocket. It stays within the size and motor limits the National Association of Rocketry Model Rocket Safety Code sets, flies only on commercial certified motors, and launches with an adult in charge, usually the team's adult mentor or a section's range safety officer. No homemade rocket motors or propellants are made or used at any rung.
-  - can_do: model-rocketry-5-head-2
-    why: High-power rocketry is outside this ladder. The National Association of Rocketry and the Tripoli Rocketry Association set their own rules on who may buy and fly high-power motors, and full Level 1 certification is for adults. A learner too young for it takes part only through the organizations' junior programs (the NAR Junior HPR Level 1 Participation Program or the Tripoli Mentoring Program), where a certified adult sponsor buys and handles every motor.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program

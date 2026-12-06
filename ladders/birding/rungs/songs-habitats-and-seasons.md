@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: birding-3-hands-1
   why: Outdoors with an adult who knows where the learner is. Near water, an adult stays close; at dawn or dusk the learner carries a light and stays with the group.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

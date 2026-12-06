@@ -34,9 +34,7 @@ prerequisites:
 next:
   - ladder: cake-decorating
     rung: designed-cake
-safety:
-  - can_do: cake-decorating-4-head-1
-    why: "Raw egg whites can carry Salmonella, and some decorating dusts sold as non-toxic have contained copper or lead and made people ill. Only products labelled edible with an ingredient list go on food; anything else stays off the cake."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: program

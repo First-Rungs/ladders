@@ -31,6 +31,7 @@ next: []
 safety:
 - can_do: using-ai-tools-5-head-2
   why: Changing an AI app's data settings is done with a parent, within the service's own sign-up rules.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

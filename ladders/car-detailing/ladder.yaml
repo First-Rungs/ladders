@@ -1,0 +1,92 @@
+id: car-detailing
+name: Car Washing and Detailing
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: car-detailing
+summary: >
+  Cleaning a car well by hand, inside and out: from helping an adult wash a
+  parked car, to a two-bucket wash and scratch-free drying, to wheels, tires,
+  glass and a light check, to cleaning the inside, reading product labels and
+  waxing by hand, to costing and running a small car wash fundraiser or
+  neighbourhood service on a lot away from traffic, with an adult in charge
+  and the wash water kept out of the storm drain.
+why_it_matters: >
+  A car wash is one of the first things many young people do for a club,
+  a team or a neighbour. A learner who cleans a car without scratching it,
+  reads every label, keeps soap out of the storm drain, notices a soft tire
+  or a light out and prices a job honestly has taken the first steps of
+  Automotive Technology and of running a small service.
+scope: >
+  Hand washing and detailing of cars and light trucks with ready-to-use
+  products: the car made safe before work (engine off, keys out, parking
+  brake on), the parts of the car to keep dry, the two-bucket wash, drying
+  with microfiber, wheels and tires with their own tools, tire pressure and
+  tread checks, glass, mirrors and lights, the outside light walk-round with
+  an adult at the controls, interior vacuuming and wipe-down, product labels
+  and safety data sheets (the OSHA Hazard Communication pattern also used on
+  Painting a Room), wax and sealant by hand, where wash water goes, and
+  costing and running a car wash fundraiser or a service for neighbours.
+  Out of scope at every rung: machine polishers, buffers and pressure
+  washers (an adult uses them, away from the learner); engine-bay washing;
+  acid wheel cleaners, degreasers, solvent tar and bug removers, ozone and
+  fogger treatments; mixing any cleaners; any work under a raised car;
+  driving or moving any car, which only adults do. Fluids, wipers, oil,
+  batteries and changing a wheel belong to Automotive Technology and the Car
+  Care and Maintenance skill ladder. Paid work at a business follows federal
+  and state youth-labor rules, noted on rung 5.
+rungs:
+  - slug: car-wash-helper
+    name: Car Wash Helper
+  - slug: two-bucket-wash-and-drying
+    name: Two-Bucket Wash and Safe Drying
+  - slug: wheels-tires-and-glass
+    name: Wheels, Tires, Glass and Lights
+  - slug: interior-labels-and-wax
+    name: Interior, Labels and Hand Waxing
+  - slug: car-wash-fundraiser
+    name: A Car Wash Fundraiser or Neighbourhood Service
+counts_toward:
+  - ladder: automotive-technology
+    rung: 5
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [automotive-technology]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Automotive Technology field ladder, rungs 0 to 10, and Car Care and Maintenance skill ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/automotive-technology/
+    used_for: calibration of every rung and the counts_toward placement (every can-do of Automotive Technology rungs 0 and 5 met; rung 10 not claimed); the light walk-round note on rung 3 is Automotive Technology rung 5's note word for word
+  - title: Basic Information about Nonpoint Source (NPS) Pollution
+    publisher: U.S. Environmental Protection Agency
+    url: https://www.epa.gov/nps/basic-information-about-nonpoint-source-nps-pollution
+    used_for: storm drains lead straight to local waters, low-phosphorus cleaners, spills cleaned up rather than hosed into the street (rungs 2 and 5); the page does not mention car washing, so washing on grass or gravel or at a car wash that treats or recycles its water is First Rungs' own advice, checked against the local stormwater office
+  - title: Hazard Communication
+    publisher: U.S. Occupational Safety and Health Administration
+    url: https://www.osha.gov/hazcom
+    used_for: labels and the safety data sheet (rung 4); reused from Painting a Room, where it was opened
+  - title: Volatile Organic Compounds' Impact on Indoor Air Quality
+    publisher: U.S. Environmental Protection Agency
+    url: https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality
+    used_for: fumes from cleaning products in a closed space, doors open while cleaning inside (rung 4); reused from Painting a Room
+  - title: Tires
+    publisher: U.S. National Highway Traffic Safety Administration
+    url: https://www.nhtsa.gov/equipment/tires
+    used_for: tire pressure on the placard, checked cold, and tread (rung 3); reused from Car Care and Maintenance
+  - title: Automotive Maintenance merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/automotive-maintenance/
+    used_for: a youth program pointed to on rungs 1 to 4; no wording reused and its title is not this ladder's
+  - title: 29 CFR 570.34, occupations permitted for younger minors
+    publisher: U.S. Government Publishing Office (eCFR)
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.34
+    used_for: youth-labor note on rung 5 (car cleaning, washing and polishing by hand allowed for hired younger teens; work with pits, racks or lifting apparatus excluded); reused from Automotive Technology, where the review opened it
+license: CC-BY-4.0

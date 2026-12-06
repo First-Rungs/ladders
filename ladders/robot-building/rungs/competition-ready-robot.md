@@ -41,8 +41,10 @@ next:
 safety:
 - can_do: robot-building-5-hands-1
   why: Competition robots carry lithium or other rechargeable packs. Charging at events follows the rules the learner showed at the Robot from Parts rung, and a team mentor runs the charging station.
+  tier: gate
 - can_do: robot-building-5-hands-3
   why: Repairs between matches are done with the robot switched off and, where tools are needed, with eye protection. Drills, saws and other power tools stay with a mentor or qualified adult until the learner passes the Robotics rung 35 gate. Soldering repairs follow the Soldering skill's Rework and Repair rung, with the battery unplugged.
+  tier: gate
 credentials:
 - credential: Robotics merit badge
   issuer: Scouting America

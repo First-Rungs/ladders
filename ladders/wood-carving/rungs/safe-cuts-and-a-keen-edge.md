@@ -33,10 +33,13 @@ next:
 safety:
 - can_do: wood-carving-2-hands-1
   why: 'Safety Gate. This is the carving-knife part of the Heritage Crafts rung 25 Safety Gate: a mentor or qualified adult shows each grip and cut first and watches several sessions on different days before the learner carves without an adult beside them. The knife cuts away from the body and the holding hand, or uses a controlled thumb-push or paring cut with the thumb guarded; a cut-resistant glove is worn on the holding hand and a thumb guard on the knife hand; the learner sits with elbows close and never cuts toward the lap or over the knees; the work is held in a clamp or bench hook when it can be; the knife is sheathed or closed every time it is put down; and a first-aid kit is within reach. A fixed-blade carving knife or a locking folding knife is used, never a folding knife without a lock.'
+  tier: gate
 - can_do: wood-carving-2-hands-2
   why: The same rules as above. Carving is done seated, in good light, with no one within arm's reach, and the learner stops when tired, because most slips come from forcing a cut or carving against the grain.
+  tier: gate
 - can_do: wood-carving-2-head-2
   why: Stropping is done away from the body. Sharpening on a stone, abrasive paper or a powered sharpener is done by an adult, or with an adult beside the learner until a mentor has watched it.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: rc-aircraft-building-2-hands-3
   why: Whenever a motor is connected during radio setup, the propeller is removed first, because a motor can start without warning while settings change. A failsafe that cuts the motor is set and tested before any first flight (the AMA Member Safety Handbook and Robotics rung 35 pattern).
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: video

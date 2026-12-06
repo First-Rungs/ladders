@@ -31,6 +31,7 @@ next:
 safety:
 - can_do: microcontrollers-1-heart-1
   why: Wall outlets carry electricity that can kill, so no project connects to the wall supply. Coin and button batteries cause severe internal burns if swallowed; adults keep them out of reach of younger children. A sealed USB power bank may power a board, but an adult charges it, as with any lithium pack.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

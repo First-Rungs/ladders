@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: woodworking-basics-2-hands-1
   why: Safety Gate. Drills grab and spin small pieces and catch loose sleeves, cords and hair. A qualified adult stays beside the learner until a mentor has watched them clamp the work, tie back loose things and change bits with the battery out or the plug pulled, several times. This is the same gate as Carpentry rung 15 and Cabinetmaking and Furniture rung 15.
+  tier: gate
 - can_do: woodworking-basics-2-hands-2
   why: Safety Gate. Sanders throw fine dust and can catch fingers. Eye, ear and dust protection go on every time, and an adult is in the room until the mentor signs off. Federal youth-labor rules name sanders among the power-driven woodworking machines minors may not run in paid work; they do not cover home or school projects, where this gate still applies.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

@@ -31,10 +31,13 @@ next: []
 safety:
 - can_do: tutoring-4-hands-1
   why: Practice for a tutee is designed and used only inside an organized program under its youth protection rules (the Tutor in a Program rules); online contact only on the program's own platform.
+  tier: note
 - can_do: tutoring-4-hands-2
   why: The learner never enters a tutee's name, photo, school work with personal details or other private information into an AI tool; only AI tools the program or a parent approves are used.
+  tier: note
 - can_do: tutoring-4-hands-3
   why: Progress records stay inside the program's own system and are shared only with the people the program allows.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

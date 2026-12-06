@@ -33,10 +33,9 @@ next:
 - ladder: outdoor-cooking
   rung: stove-cook
 safety:
-- can_do: outdoor-cooking-1-head-2
-  why: At this rung an adult runs every stove, grill and fire. The learner helps with cold food, water and cleanup and stays out of the cooking area while anything is hot.
 - can_do: outdoor-cooking-1-hands-3
   why: Ask every camper about food allergies before anyone eats, and keep a camper's safe food and utensils apart.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

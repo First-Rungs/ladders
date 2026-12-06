@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: outdoor-cooking-4-hands-2
   why: A full cast-iron Dutch oven is heavy and stays hot long after it leaves the coals. A qualified adult is at the cooking area, the oven sits on a fire pan, a metal table or bare ground away from tents, and two people move a large oven. Charcoal is lit by an adult, as at Coals and Grill.
+  tier: gate
 - can_do: outdoor-cooking-4-hands-1
   why: Cook Dutch oven dishes only where the local fire rules of the day allow charcoal or coals; when they do not, cook on a stove.
+  tier: gate
 credentials:
 - credential: 4-H Dutch Oven Cooking, Unit 1
   issuer: University of Idaho Extension (4-H Youth Development)

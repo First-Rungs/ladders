@@ -24,9 +24,7 @@ prerequisites: []
 next:
   - ladder: oral-health
     rung: food-drink-and-teeth
-safety:
-  - can_do: oral-health-1-hands-1
-    why: "The amount of fluoride toothpaste follows the learner's dentist and the product label; a parent decides. Toothpaste is spat out, not swallowed."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

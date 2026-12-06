@@ -33,10 +33,13 @@ next:
 safety:
 - can_do: leathercraft-3-hands-1
   why: The edge beveler is a blade and follows the rung 2 Safety Gate. It is pushed along the edge away from the body, with the strap held flat on the bench and the holding hand behind the tool, and its tip is covered when it is put down.
+  tier: gate
 - can_do: leathercraft-3-hands-2
   why: The swivel knife is a blade and follows the rung 2 Safety Gate (the leather part of the Heritage Crafts rung 25 gate). It is held upright and pulled toward the learner only on the cased leather on a firm surface, with the holding hand beside the work, never in front of the blade, and it is put down in its stand.
+  tier: gate
 - can_do: leathercraft-3-hands-3
   why: 'Water-based dyes, finishes and glues are the default for this ladder. Spirit (alcohol) dyes, solvent-based finishes and solvent contact cement give off flammable vapors that can harm the nerves, eyes and lungs, so while a minor the learner uses them only with an adult''s agreement, after a mentor has watched them several times: outdoors or with strong airflow (a dust mask does not stop vapors), gloves on, no flames or heaters nearby, lids back on at once, and soaked rags and daubers sealed in a closed metal container with water. The product is chosen by an adult and kept out of reach of younger children. See ops/parallel-200/batch-05.md, Held for Jordan.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

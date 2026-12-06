@@ -1,0 +1,80 @@
+id: map-making
+name: Map Making
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: geography
+summary: Making maps of real places that other people can trust, from a labelled sketch map drawn by hand, through measured maps to scale and thematic maps of data, to finished maps made with free digital tools that credit every source and keep private places off.
+why_it_matters: Every map is a set of choices about what to show and what to leave out, so a young person who makes maps learns to measure carefully, show data honestly and read other people's maps with a critical eye. Mapping software now draws most maps, and the mapmakers who matter are the ones who choose what a map should show, check it against the ground and judge whether it misleads.
+scope: 'Cartography for young mapmakers: the parts of a map, sketch maps, measuring a real area with a tape or counted paces and drawing it to scale, map projections and what they distort, thematic maps from small data sets, and finished maps made in free tools such as QGIS or from OpenStreetMap data, with credit, privacy and permission. Hand-drawn maps come first; digital tools come at the top rung. Finding the way on foot with a map and compass, bearings, contour reading for route choice and orienteering belong to Map and Compass. Knowing the world''s places, regions and features belongs to World Geography. Spatial analysis, remote sensing and GIS as a career belong to Geography and GIS and Mapping; land surveying with instruments belongs to Surveying.'
+rungs:
+- slug: sketch-maps
+  name: Sketch Maps
+- slug: maps-to-scale
+  name: Maps to Scale
+- slug: projections-and-thematic-maps
+  name: Projections and Thematic Maps
+- slug: digital-maps
+  name: Digital Maps with Free Tools
+counts_toward:
+- ladder: geography
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - geography
+  - gis-and-mapping
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Makes accurate maps of real places (Geography, rung 20)
+  publisher: First Rungs
+  url: https://firstrungs.org/ladders/geography/
+  used_for: the five can-dos the top rung must fully meet (parts of a map, projections, a measured scale map, a thematic map, credit, privacy and permission)
+- title: How are different map projections used?
+  publisher: U.S. Geological Survey
+  url: https://www.usgs.gov/faqs/how-are-different-map-projections-used
+  used_for: rung 3 (every flat map distorts something; Mercator keeps direction but stretches area near the poles; equal-area projections keep area but distort shape), cited, never copied
+- title: Topographic Map Symbols
+  publisher: U.S. Geological Survey
+  url: https://pubs.usgs.gov/gip/TopographicMapSymbols/topomapsymbols.pdf
+  used_for: map symbols and legends at rungs 1 and 2; cited-unopened in this run (reused from Geography and Map and Compass)
+- title: How do I find and download topographic maps?
+  publisher: U.S. Geological Survey
+  url: https://www.usgs.gov/faqs/how-do-i-find-and-download-topographic-maps
+  used_for: published scale maps to compare with the learner's own at rung 2; cited-unopened in this run (reused from Map and Compass)
+- title: Copyright and License
+  publisher: OpenStreetMap Foundation
+  url: https://www.openstreetmap.org/copyright
+  used_for: rung 4 (crediting OpenStreetMap and naming the Open Database License on any map made from its data)
+- title: LearnOSM, Learn OpenStreetMap Step by Step
+  publisher: Humanitarian OpenStreetMap Team
+  url: https://learnosm.org/en/
+  used_for: rung 4 (beginner guides to OpenStreetMap and its in-browser editor)
+- title: North American Cartographic Information Society
+  publisher: NACIS
+  url: https://nacis.org/
+  used_for: rungs 3 and 4 (the cartography society; Atlas of Design, student map competitions, Natural Earth public-domain data)
+- title: Geography and Map Reading Room
+  publisher: Library of Congress, Geography and Map Division
+  url: https://www.loc.gov/research-centers/geography-and-map/about-this-research-center/
+  used_for: rungs 1 and 2 (one of the largest map collections in the world, for comparing published maps); its online collection is https://www.loc.gov/maps/
+- title: QGIS Training Manual
+  publisher: QGIS project
+  url: https://docs.qgis.org/latest/en/docs/training_manual/
+  used_for: rung 4 (layers, symbology, classification and print layouts in a free GIS); cited-unopened in this run (reused from Geography)
+- title: GEOG 486, Cartography and Visualization
+  publisher: Penn State University, John A. Dutton e-Education Institute
+  url: https://courses.ems.psu.edu/geog486/
+  used_for: rung 4 (a university cartography course as the next step beyond this ladder); cited-unopened in this run (the address answered with a redirect only)
+- title: Cartography and Geographic Information Systems MS
+  publisher: University of Wisconsin-Madison
+  url: https://guide.wisc.edu/graduate/geography/cartography-geographic-information-systems-ms
+  used_for: where cartography leads at master's level (scope only); cited-unopened in this run (reused from Geography)
+license: CC-BY-4.0

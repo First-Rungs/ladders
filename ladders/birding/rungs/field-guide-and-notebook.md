@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: birding-2-hands-1
   why: Outdoors with an adult who knows where the learner is; on private land only with the owner's permission. Ticks are checked for after walks in long grass.
+  tier: note
 - can_do: birding-2-hands-2
   why: Any app account is set up by a parent within the service's own rules, and saved sightings do not show the learner's home location.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

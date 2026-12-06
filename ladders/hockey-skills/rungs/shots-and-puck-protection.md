@@ -39,8 +39,10 @@ next:
 safety:
 - can_do: hockey-skills-3-hands-3
   why: Battles for the puck along the boards are taught by the coach in practice with full gear and matched players before they are used in games, as on the Ice Hockey field ladder's rung for competitive contact. Players use body position and stick on puck only, with no hit from behind, no push into the boards and no body checking, which is not part of this ladder.
+  tier: gate
 - can_do: hockey-skills-3-hands-1
   why: Shooting on the ice happens in drills the coach runs or in games, at an empty net or a goaltender in full goaltending gear. At home, the shooting rules and setup of the rung before still apply.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

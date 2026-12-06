@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: oral-history-4-head-2
   why: A trusted adult helps choose the subject and is reachable during the interview. If a narrator tells of harm or danger to anyone, the learner stops and tells that adult; a learner does not handle it alone.
+  tier: note
 - can_do: oral-history-4-hands-1
   why: National collections set their own rules for interviewers, including who is old enough to interview and a parent's or guardian's signature on a minor interviewer's release; some ask youth groups to contact them before any interview. A parent or mentor reads those rules with the learner first.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

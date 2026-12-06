@@ -31,14 +31,15 @@ next:
 - ladder: snorkeling
   rung: reef-and-kelp-watcher
 safety:
-- can_do: snorkeling-3-head-1
-  why: The adult in charge makes the final call on going in and on getting out. The learner snorkels only in calm, shallow, guarded water, never in surf, rip currents or open-ocean currents, never in lightning, and never at night.
 - can_do: snorkeling-3-hands-1
   why: Entries and exits are from a calm beach or gentle shore only, never from rocks in waves, piers or boats. A buddy goes in and comes out together with the learner.
+  tier: gate
 - can_do: snorkeling-3-hands-2
   why: A snorkel vest or life jacket is worn, a buddy stays close and a lifeguard or qualified adult watches the whole time. Snorkeling from a boat or in currents happens only on a guided tour with a qualified guide that a parent decides on; no rung asks for it. No fast breathing before a breath-hold and no breath-holding games.
+  tier: gate
 - can_do: snorkeling-3-heart-1
   why: Fire coral, jellyfish, urchins and some fish sting or spike; nothing is touched. Sea turtles and marine mammals are protected by federal law in the United States and are left alone.
+  tier: note
 credentials:
 - credential: Snorkeling BSA award
   issuer: Scouting America

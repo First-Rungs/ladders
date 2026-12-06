@@ -37,6 +37,7 @@ next:
 safety:
   - can_do: wrestling-2-hands-3
     why: "Falls are taught by the coach on proper mats. Being taken down by a partner waits until the coach says the learner falls safely."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

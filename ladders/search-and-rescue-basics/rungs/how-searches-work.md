@@ -37,6 +37,7 @@ next:
 safety:
 - can_do: search-and-rescue-basics-2-hands-2
   why: Hikes are with a trusted adult or an organized group, on a trail matched to the group, with a trip plan left at home.
+  tier: note
 credentials:
 - credential: IS-100.C, Introduction to the Incident Command System
   issuer: FEMA Emergency Management Institute

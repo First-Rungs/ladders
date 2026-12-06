@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: home-repairs-2-hands-1
   why: 'Old paint can contain lead. In a home built before 1978, an adult has the paint tested or treated as lead-based before anything painted is sanded, scraped or cut; the learner does not do that work, and lead paint removal is left to a certified professional, as the US EPA advises. Sanding joint compound throws fine dust: a dust mask and glasses go on, and the room is aired.'
+  tier: gate
 - can_do: home-repairs-2-hands-2
   why: Utility knives and caulk scrapers cut deeply. The blade moves away from the body and the free hand, it is retracted or capped when set down, and an adult is within reach until the learner does this every time without being reminded. Caulk on a painted window frame or trim in a home built before 1978 is cut out by an adult, as above, because scraping it can disturb lead paint.
+  tier: gate
 - can_do: home-repairs-2-hands-3
   why: Painting high walls and ceilings uses a stepladder with an adult watching, as on Home Care Basics. The learner uses water-based paint an adult has chosen, with the room aired; solvent-based paints, strippers and their rags are handled by an adult, because rags soaked in some finishes can heat up and catch fire when bunched. In a home built before 1978 the learner paints only over surfaces an adult has had tested or prepared, and does not sand or scrape old paint.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: video

@@ -31,8 +31,7 @@ next:
 safety:
   - can_do: safe-driving-1-hands-1
     why: "Crossing practice happens with an adult beside or watching the learner. The learner walks and crosses without an adult only on routes and at times the parent or caregiver allows."
-  - can_do: safe-driving-1-head-1
-    why: "Car seat and booster seat rules are set by state law and the seat maker; the adult in charge chooses the seat and fits it. The learner rides in the back seat, away from the front airbag, for as long as the vehicle maker's manual and state law say a child should."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: water-skiing-and-wakeboarding-1-head-1
   why: Signals and fitting are practiced on a dock or ashore. Life jacket made for the sport, fastened and worn the whole time afloat or at the water's edge; the learner never goes afloat alone; an instructor or a qualified adult is in charge of the boat. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
+  tier: gate
 - can_do: water-skiing-and-wakeboarding-1-hands-2
   why: Rope, handle and board are checked ashore or with the engine off; the learner never handles a rope that is attached to a running boat.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

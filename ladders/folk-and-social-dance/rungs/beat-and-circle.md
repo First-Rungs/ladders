@@ -30,9 +30,7 @@ can_dos:
     mentor_check: "Watch them through a teaching moment and the end of a dance."
 prerequisites: []
 next: [{ladder: folk-and-social-dance, rung: figures-and-the-caller}]
-safety:
-  - can_do: folk-and-social-dance-1-hands-2
-    why: "Dance on a clear, dry floor that is not slippery; socks on polished floors and shoes with sticky rubber soles both cause falls and twisted knees. An adult runs the dance."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: video

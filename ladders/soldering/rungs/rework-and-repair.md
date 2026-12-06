@@ -29,10 +29,13 @@ next:
 safety:
   - can_do: soldering-4-hands-1
     why: Desoldering heats parts and can flick molten solder; a solder pump can spring back. Glasses are worn and the board is held in a clamp or helping hands, not in fingers.
+    tier: gate
   - can_do: soldering-4-hands-2
     why: Heat-shrink is shrunk with a heat gun set on the bench, never with an open flame; the gun nozzle stays hot after it is switched off. Battery leads and connectors are soldered only with no battery attached; soldering onto a lithium pack is out of scope here (Electronics rung 25 gates lithium packs).
+    tier: gate
   - can_do: soldering-4-heart-1
     why: This is the Safety Gate sign-off. An adult stays present for every session until a mentor or qualified adult has watched several full sessions and signs the learner off (the Robotics rung 35 and Electronics rung 20 pattern). After sign-off, someone at home still knows when the iron is on.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

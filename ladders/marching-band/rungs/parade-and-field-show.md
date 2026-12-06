@@ -35,10 +35,9 @@ next:
   - ladder: music-performance
     rung: 30
 safety:
-  - can_do: marching-band-5-head-1
-    why: "Parades take place only on a route closed to traffic or controlled by police or the organizer, with adults from the band walking alongside the block. The learner never steps out of the block toward traffic, between vehicles or floats, or close to horses, and stays with the band from step-off to dismissal. A bandmate who falls out is helped by the nearest adult; the block closes the gap and keeps moving as the director has planned."
   - can_do: marching-band-5-hands-1
     why: "Parades, competitions and long event days follow the rung 1 heat plan (Safety Gate proposed), with water carried or at set stops, the hat off at rests where the director allows, and lightning stopping the event (National Weather Service guidance). While a minor, the learner performs only at events the band's director leads with the program's adults present and in charge, travels only as the program arranges with a parent's or caregiver's consent, and goes home with a ride a parent or caregiver has arranged after night events. Earplugs as the director requires (NIDCD and NIOSH guidance)."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program

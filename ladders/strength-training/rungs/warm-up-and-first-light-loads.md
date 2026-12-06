@@ -37,10 +37,10 @@ next:
 safety:
   - can_do: strength-training-2-hands-2
     why: "Any external load (bands, a medicine ball, light dumbbells or kettlebells) is used only with a qualified adult present, such as a PE teacher, a school or team coach, or a certified trainer, who chooses the load. Bands are anchored to something that cannot move. The medicine ball is thrown only to a solid wall with clear space around it, never at a person. No barbells and no maximal lifts. Anyone with a health condition or a recent injury has a health professional's clearance first."
+    tier: gate
   - can_do: strength-training-2-hands-3
     why: "Damaged equipment (a nicked or worn band, a cracked handle, a loose dumbbell collar) is set aside and reported to the adult in charge, never used."
-  - can_do: strength-training-2-head-2
-    why: "Holding the breath and straining can cause dizziness. Dizziness, chest pain or trouble breathing means stop, sit down and tell the adult at once."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

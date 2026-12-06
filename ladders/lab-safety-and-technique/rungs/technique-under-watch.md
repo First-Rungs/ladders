@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: lab-safety-and-technique-4-hands-1
   why: Practice happens in a school or club lab with a qualified science teacher closely watching, using water or low-hazard solutions the teacher chooses. Goggles stay on for the whole session and nothing is ever pipetted by mouth.
+  tier: gate
 - can_do: lab-safety-and-technique-4-hands-2
   why: Heat burns, and hot glass looks the same as cold glass. Heating is done only on equipment the teacher sets up, with the teacher watching, and never at home with lab equipment while a minor.
+  tier: gate
 - can_do: lab-safety-and-technique-4-hands-4
   why: The teacher decides where every leftover goes. Nothing goes down the sink, into the trash or back into a stock bottle without the teacher's direction.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

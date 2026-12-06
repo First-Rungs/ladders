@@ -27,6 +27,7 @@ next:
 safety:
 - can_do: rc-airplane-flying-1-hands-2
   why: 'Real flights at this rung happen only on a buddy box with an experienced pilot holding the master transmitter, at a field that allows model flying. A club mentor (for example through the AMA Introductory Pilot Program) is the usual way in.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: tool

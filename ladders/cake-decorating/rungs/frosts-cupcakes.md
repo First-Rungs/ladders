@@ -31,6 +31,7 @@ next:
 safety:
   - can_do: cake-decorating-1-hands-1
     why: "On this rung an adult bakes the cupcakes, or they are bought, and the learner decorates them once they are cool. The oven, the mixer and knives wait for the Baking and Pastry rung 15 Safety Gate on the next rung."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

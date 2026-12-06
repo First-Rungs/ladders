@@ -1,0 +1,92 @@
+id: treehouse-and-fort-building
+name: Treehouse and Fort Building
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: treehouse-and-fort-building
+summary: >
+  Building places to play and hide out, from the lowest risk up: blanket and
+  cardboard forts indoors, stick forts and playhouses on the ground, a playhouse
+  frame cut and nailed with hand tools, a low platform built from the learner's
+  own plan with first power tools, and finally helping build a raised treehouse
+  that an adult leads, in a tree an arborist has checked.
+why_it_matters: >
+  A fort is many children's first building project: it asks what holds a roof
+  up, how to measure and join, and how to keep everyone safe. Climbed step by
+  step, it gives a young person the first rungs of Carpentry and Construction
+  Management, and the judgment to say when a build needs an adult, a permit or
+  a tree expert.
+scope: >
+  Indoor blanket and cardboard forts; outdoor ground-level forts from fallen
+  sticks, tarps and rope; playhouses from kits or boards built at ground level;
+  a low platform, about knee height, on firm footing; and helping build a raised
+  treehouse that an adult designs or approves and leads. Tools follow the
+  sibling Hand Tool Basics ladder and the Carpentry gates, carried word for word
+  as pointers: the handsaw at Carpentry rung 10, drill/drivers and sanders at
+  Carpentry rung 15, circular saws, miter saws and jigsaws at Carpentry rung 35,
+  and stepladders and ladders at Carpentry rung 40 and Construction Management
+  rung 25. The raised treehouse is this ladder's Safety Gate (rung 5): permission
+  from the owner, local rules, an arborist's check of the tree, guardrails and
+  soft ground cover, an adult present for all raised work and no one alone at
+  height. Out of scope: digging caves or tunnels into snow, sand or earth;
+  climbing trees with ropes or harnesses, pruning and any chainsaw work (tree
+  work belongs to Landscaping and to certified arborists); anything wired or
+  plumbed (Electrical Trade, Plumbing); rope swings, zip lines and slides fixed
+  to a treehouse; and paid building work for others.
+rungs:
+  - slug: blanket-and-cardboard-forts
+    name: Blanket and Cardboard Forts
+  - slug: ground-level-forts
+    name: Ground-Level Forts and Playhouses
+  - slug: a-frame-from-boards
+    name: A Playhouse Frame from Boards
+  - slug: low-platforms
+    name: Low Platforms
+  - slug: a-raised-treehouse
+    name: A Raised Treehouse
+counts_toward:
+  - ladder: carpentry
+    rung: 15
+  - ladder: construction-management
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [carpentry, construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Carpentry field ladder, rungs 0 to 40, and its review
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/carpentry/
+    used_for: the counts_toward placement (rungs 0, 10 and 15 met whole; 20 needs cut lists, wood types, miters and finishing) and the handsaw, drill/driver, sander, blade power tool, jigsaw, wall-raise and ladder entries carried word for word
+  - title: Construction Management field ladder, rungs 0 to 25
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/construction-management/
+    used_for: the counts_toward placement (rungs 0 to 15 met whole; 20 needs budgeting and scheduling), the rung 5 cutting entry and the rung 25 ladder entry carried word for word
+  - title: Hand Tool Basics skill ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/hand-tool-basics/
+    used_for: the pattern for a skill ladder that carries Carpentry gates as pointers, and a parallel route through the hand-tool can-dos of rung 3
+  - title: Outdoor Home Playground Safety Handbook (Publication 324)
+    publisher: US Consumer Product Safety Commission
+    url: https://www.cpsc.gov/s3fs-public/324.pdf
+    used_for: guardrails and barriers on raised platforms, opening sizes, loose-fill ground cover and where it must reach, no hard or grass surfaces underneath, capped bolts, ropes that can form a loop, ladder handholds and a seasonal inspection list (rungs 4 and 5); cited, never copied
+  - title: Find an Arborist (TreesAreGood.org)
+    publisher: International Society of Arboriculture
+    url: https://www.treesaregood.org/findanarborist
+    used_for: pointing families to a credentialed arborist and a way to verify the credential before building in a tree (rung 5), as the Landscaping ladder points to ISA
+  - title: ISA Certified Arborist
+    publisher: International Society of Arboriculture
+    url: https://www.isa-arbor.com/Credentials/Types-of-Credentials/ISA-Certified-Arborist
+    used_for: naming the credential an adult looks for in the person who checks the tree (rung 5); reused unchanged from the reviewed Landscaping ladder
+  - title: Pioneering merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/pioneering/
+    used_for: a youth program for lashed pole structures (rungs 2 and 5, ways to learn only); pointed to, never paraphrased
+license: CC-BY-4.0
