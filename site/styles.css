@@ -336,9 +336,16 @@ details.acc>summary:hover h2{color:var(--link)}
 
 /* ladder page: the rungs drawn as a ladder */
 .ladderviz{list-style:none;padding:0;margin:var(--space-4) 0}
-.ladderviz li{position:relative;display:grid;grid-template-columns:var(--ladder-viz-circle) 1fr;gap:var(--space-4);align-items:start;padding:0 0 var(--space-4)}
-.ladderviz li::before{content:"";position:absolute;left:calc(var(--ladder-viz-circle) / 2 - var(--border-thick) / 2);top:var(--ladder-viz-circle);bottom:0;width:var(--border-thick);background:var(--ladder-viz-rail)}
-.ladderviz li:last-child::before{display:none}
+.ladderviz li{position:relative;display:grid;grid-template-columns:var(--ladder-viz-width) 1fr;gap:var(--space-4);align-items:start;padding:0 0 var(--space-4);scroll-margin-top:var(--space-8)}
+.ladderviz li::before{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--ladder-viz-width);box-sizing:border-box;border-left:var(--ladder-viz-rail-width) solid var(--ladder-viz-rail);border-right:var(--ladder-viz-rail-width) solid var(--ladder-viz-rail)}
+.ladderviz li::after{content:"";position:absolute;left:0;width:var(--ladder-viz-width);top:calc(var(--space-2) + var(--ladder-viz-circle) / 2 - var(--ladder-viz-rung-width) / 2);height:var(--ladder-viz-rung-width);background:var(--ladder-viz-rail)}
+.ladderviz .rnum{position:relative;z-index:1;justify-self:center}
+.ladderviz li.jobmark{display:block;padding:0 0 var(--space-4)}
+.ladderviz li.jobmark::after{top:0;height:0;background:none;border-top:var(--border-thick) dashed var(--ladder-viz-job-line)}
+.jmtext{display:flex;align-items:center;gap:var(--space-1-5);margin-left:calc(var(--ladder-viz-width) + var(--space-4));padding-top:var(--space-2);border-top:var(--border-thick) dashed var(--ladder-viz-job-line);font-size:var(--font-size-sm);font-weight:var(--font-weight-bold);color:var(--accent)}
+.rjump{display:flex;flex-wrap:wrap;gap:var(--space-2);margin:0 0 var(--space-3)}
+.rjump a{display:inline-flex;align-items:center;gap:var(--space-1-5);padding:var(--space-1) var(--space-3);border:var(--border-hairline) solid var(--border);border-radius:var(--radius-pill);font-size:var(--font-size-sm);text-decoration:none}
+@media (max-width: token(breakpoint.sm)){.ladderviz{--ladder-viz-width:var(--ladder-viz-width-sm)}}
 .rnum{display:inline-flex;align-items:center;justify-content:center;width:var(--ladder-viz-circle);height:var(--ladder-viz-circle);border-radius:50%;border:var(--border-thick) solid var(--ladder-viz-circle-border);background:var(--ladder-viz-circle-bg);color:var(--ladder-viz-circle-text);font-weight:var(--font-weight-bold);font-size:var(--ladder-viz-number-size);font-variant-numeric:tabular-nums}
 .rungs-sec>h2{margin-top:var(--space-8)}
 .rungs-intro{margin:0 0 var(--space-3);color:var(--text-muted)}
