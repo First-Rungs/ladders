@@ -5,7 +5,7 @@
 *{box-sizing:border-box}
 svg{display:block;flex-shrink:0}
 .vh{position:absolute;top:0;left:0;width:var(--border-hairline);height:var(--border-hairline);margin:calc(var(--border-hairline) * -1);overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}input.vh{top:auto;left:auto}
-.cc{background:var(--surface);border:var(--border-hairline) solid var(--border);border-radius:var(--field-card-radius);padding:var(--space-5);max-width:var(--max-width-text)}
+.cc{background:var(--surface);border:var(--border-hairline) solid var(--border);border-radius:var(--field-card-radius);padding:var(--space-5);max-width:var(--layout-measure)}
 .cc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:var(--space-3);flex-wrap:wrap;margin:0 0 var(--space-4)}
 .cc-eyebrow{margin:0;font-size:var(--font-size-3xs);font-weight:var(--font-weight-bold);letter-spacing:var(--font-letter-spacing-wider);text-transform:uppercase;color:var(--eyebrow)}
 .cc-name{margin:var(--space-1) 0 var(--space-1);font-size:var(--font-size-5xl);line-height:var(--font-line-height-heading);letter-spacing:var(--font-letter-spacing-tight)}
