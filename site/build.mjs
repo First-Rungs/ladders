@@ -1,7 +1,7 @@
 // Builds firstrungs.org as static HTML from the ladder files in ../ladders.
 // Usage: node site/build.mjs  → writes site/dist/
 // Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
-import { creditSection, CREDIT_LINE } from './credit.mjs';
+import { creditSection, CREDIT_LINE, MAINTAIN_CREDIT } from './credit.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -968,7 +968,7 @@ ${videoBlock('maintainer', 'Become a maintainer: a short orientation')}
 <p>Maintaining a field ladder and its skill ladders can take as little as five minutes a month. It is public, credited work on an open standard, which can show leadership in your field.</p>
 <h2>Who can become one</h2><p>Someone who works, or has worked, at the top of the ladder (rung 80 or above on a field ladder, or the last rung of a skill ladder), shown by a public professional record; who has reviewed a ladder in the field; who accepts the <a href="/conduct/">code of conduct</a> and the open license; who declares any interest that could bias a decision; and who can acknowledge review requests within 14 days and take part in the six-monthly activity check.</p>
 <p>Maintainers are named on their field ladder's page and cannot be anonymous; each agrees to this in writing before being listed. The step-by-step <a href="${REPO}/pull/124">maintainer path</a> is a Draft, open for comment.</p>
-<h2>Maintainers and credit</h2><p>Maintainers work on GitHub, where they review, accept and merge changes. A contribution counts toward its sender once a maintainer accepts it, so accepting is how maintainers give credit; merging a change does not credit the maintainer who merged it. Maintainers can withdraw credit given for copied, automated or misleading work. Read <a href="/contribute/#credit">how credit works</a>.</p>
+${MAINTAIN_CREDIT}
 <p class="actions"><a class="btn primary" href="/contribute/nominate/">Nominate yourself</a> <a class="btn secondary" href="/governance/">How maintainers are chosen</a></p>` }));
 
 // Docs pages, built from the repo's own files so the site and the repo never drift apart.

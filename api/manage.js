@@ -11,13 +11,29 @@
 import { peopleEnabled, manageLinkFor, personFromManage, applyManage, normEmail, EMAIL } from './_people.js';
 import { defaultStore } from './_people-store.js';
 import { sendManageLink } from './_thanks.js';
-import { visitorWait, tooMany, waitText } from './_guard.js';
+import { createHash, randomBytes } from 'node:crypto';
+import { visitorWait, waitText } from './_guard.js';
 import { sendPage, bodyOf, queryOf, str, esc, KIND_WORDS } from './_people-pages.js';
 
 const ASK = `<p>Enter the email address you gave on a First Rungs form. If it has confirmed contributions, we will email you a link that works for one hour.</p>
 <form method="post" action="/api/manage/"><label for="e">Your email</label><input id="e" type="email" name="email" required maxlength="200"><button type="submit">Email me a link</button></form>`;
 const EXPIRED = `<p>This link has expired or is not valid.</p>${ASK}`;
 const STATUS = { pending: 'Not confirmed', confirmed: 'Confirmed' };
+
+// At most 3 manage emails per address per day (per instance), so no one can fill a
+// contributor's inbox. Only a salted hash of the address is kept, in memory.
+const SALT = randomBytes(16);
+const asked = new Map();
+function addressAllowed(email, now = Date.now()) {
+  for (const [k, t] of asked) if (!t.some((x) => now - x < 86400000)) asked.delete(k);
+  const k = createHash('sha256').update(SALT).update(email).digest('base64url');
+  const t = (asked.get(k) || []).filter((x) => now - x < 86400000);
+  if (t.length >= 3) return false;
+  asked.set(k, [...t, now]);
+  return true;
+}
+// Every answer to "email me a link" takes the same time, whether or not the address is known.
+export const ANSWER_MS = 1500;
 
 export default async function handler(req, res) {
   if (!peopleEnabled()) return sendPage(res, 404, 'Not switched on yet', '<p>Managing contributor details is not switched on yet.</p>');
@@ -44,16 +60,23 @@ export default async function handler(req, res) {
   if (req.method !== 'POST') return sendPage(res, 405, 'Not allowed', ASK);
 
   const wait = visitorWait(req, Date.now(), 'manage:');
-  if (wait) return tooMany(res, wait, `Too many tries. Please try again in ${waitText(wait)}.`);
+  if (wait) {
+    if (typeof res.setHeader === 'function') res.setHeader('Retry-After', String(wait));
+    return sendPage(res, 429, 'Too many tries', `<p>Please try again in ${esc(waitText(wait))}.</p>`);
+  }
   const d = bodyOf(req);
   const t = str(d.t);
   try {
     if (!t) {
+      const started = Date.now();
       const email = normEmail(str(d.email).slice(0, 200));
-      if (EMAIL.test(email)) {
-        const url = await manageLinkFor(store, email);
-        if (url) await sendManageLink({ email, url });
-      }
+      try {
+        if (EMAIL.test(email) && addressAllowed(email)) {
+          const url = await manageLinkFor(store, email);
+          if (url) await sendManageLink({ email, url });
+        }
+      } catch (e) { console.error('manage link failed', e.message); }
+      await new Promise((ok) => setTimeout(ok, Math.max(0, ANSWER_MS - (Date.now() - started))));
       return sendPage(res, 200, 'Check your email', '<p>If that address has confirmed contributions, a link is on its way. It works for one hour.</p>');
     }
     if (d.action === 'delete') {

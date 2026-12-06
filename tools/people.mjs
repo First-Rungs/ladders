@@ -6,22 +6,28 @@
 //     accepted, and writes the public file: names only for people who agreed to be
 //     credited, never an email address.
 //
-//   node tools/people.mjs migrate [--send]
+//   node tools/people.mjs migrate [--write | --send [--limit 90]]
 //     Turns the existing "Contact:" issues in the private intake repo into pending
 //     contributions in the store, keyed by the email each one gave. Dry run by
 //     default: it prints counts only. --write saves them; --send also emails each
-//     address its confirm link (only with the founder's go-ahead: it emails people).
+//     address its confirm link, at most --limit a run (default 90, under Resend's
+//     free 100 a day). Only with the founder's go-ahead: it emails people.
 //
 //   node tools/people.mjs revoke <issue> | revoke-person <person id>
-//     Takes credit back: labels the issue "credit-revoked", or marks the person revoked.
+//     Takes credit back: labels the issue "credit-revoked", or marks the person
+//     revoked and keeps a keyed hash of their address so starting over does not
+//     restore credit.
+//
+//   node tools/people.mjs set-maintainer <person id> <ladder id> [--remove]
+//     Marks a verified person as a maintainer of a ladder in the public file.
+//     Set by a maintainer to match ladder.yaml; never taken from a typed name.
 //
 // Env: GITHUB_TOKEN (intake repo: Issues read, Contents read/write), INTAKE_REPO,
 // PEOPLE_SECRET and PEOPLE_ENABLED=1 for migrate --write. Apache-2.0.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import YAML from 'yaml';
-import { publicExport, recordPending, emptyState } from '../api/_people.js';
+import { publicExport, recordPending, emptyState, emailKey } from '../api/_people.js';
 import { githubStore, memoryStore } from '../api/_people-store.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -42,19 +48,7 @@ export function issueStatus(issue) {
   return 'open';
 }
 
-// Ladder maintainers by ladder id, from ladder.yaml.
-export function maintainersByLadder(root = ROOT) {
-  const out = {};
-  const dir = path.join(root, 'ladders');
-  for (const id of fs.readdirSync(dir)) {
-    const f = path.join(dir, id, 'ladder.yaml');
-    if (!fs.existsSync(f)) continue;
-    const l = YAML.parse(fs.readFileSync(f, 'utf8')) || {};
-    const names = (l.maintainers || []).map((m) => (typeof m === 'string' ? m : m?.name)).filter(Boolean);
-    if (names.length) out[l.id || id] = names;
-  }
-  return out;
-}
+export const ladderIds = (root = ROOT) => new Set(fs.readdirSync(path.join(root, 'ladders')).filter((id) => fs.existsSync(path.join(root, 'ladders', id, 'ladder.yaml'))));
 
 // Reads one "Contact:" issue body from the intake repo (written by api/submit.js and api/review.js).
 export function parseContact(body) {
@@ -96,7 +90,7 @@ async function doExport(args) {
   for (const n of new Set(Object.values(state.contributions).filter((c) => c.status === 'confirmed' && c.issue).map((c) => c.issue))) {
     issues[n] = issueStatus(await gh('GET', `/repos/${PUBLIC_REPO}/issues/${n}`));
   }
-  const out = publicExport(state, { maintainers: maintainersByLadder(), issues });
+  const out = publicExport(state, { issues });
   const file = path.join(ROOT, args.includes('--out') ? args[args.indexOf('--out') + 1] : OUT);
   fs.writeFileSync(file, `${JSON.stringify(out, null, 1)}\n`);
   console.log(`${out.people.length} credited people, ${out.anonymous.contributions} unnamed contributions → ${path.relative(ROOT, file)}`);
@@ -122,12 +116,13 @@ async function doMigrate(args) {
   const store = githubStore();
   const existing = new Set(Object.values((await store.read()).contributions).map((c) => c.issue));
   const { sendThanks } = await import('../api/_thanks.js');
+  const limit = args.includes('--limit') ? Number(args[args.indexOf('--limit') + 1]) || 0 : 90;
   let saved = 0, sent = 0;
   for (const p of plan) {
     if (existing.has(p.issue)) continue; // already migrated
     const r = await recordPending(store, p);
     if (r.confirmUrl) saved++;
-    if (args.includes('--send') && r.confirmUrl && await sendThanks({ email: p.email, kind: p.kind, issueUrl: p.issueUrl, issueNumber: p.issue, confirmUrl: r.confirmUrl })) sent++;
+    if (args.includes('--send') && r.confirmUrl && sent < limit && await sendThanks({ email: p.email, kind: p.kind, issueUrl: p.issueUrl, issueNumber: p.issue, confirmUrl: r.confirmUrl })) sent++;
   }
   console.log(`Saved ${saved} pending contributions; sent ${sent} confirm emails.`);
 }
@@ -142,10 +137,27 @@ async function main() {
   }
   if (cmd === 'revoke-person' && /^p_[a-z0-9]+$/.test(args[0] || '')) {
     let found = false;
-    await githubStore().update((s) => { if (!s.people[args[0]]) return false; s.people[args[0]].revoked = true; found = true; });
+    await githubStore().update((s) => {
+      const p = s.people[args[0]];
+      if (!p) return false;
+      p.revoked = true; found = true;
+      s.revoked_emails = [...new Set([...(s.revoked_emails || []), emailKey(p.email)])];
+    });
     return console.log(found ? `${args[0]} revoked. Run export to update the public file.` : 'No such person.');
   }
-  console.log('Usage: node tools/people.mjs export | migrate [--write|--send] | revoke <issue> | revoke-person <id>');
+  if (cmd === 'set-maintainer' && /^p_[a-z0-9]+$/.test(args[0] || '') && ladderIds().has(args[1])) {
+    let found = false;
+    await githubStore().update((s) => {
+      const p = s.people[args[0]];
+      if (!p) return false;
+      found = true;
+      const set = new Set(p.maintainer_of || []);
+      if (args.includes('--remove')) set.delete(args[1]); else set.add(args[1]);
+      p.maintainer_of = [...set].sort();
+    });
+    return console.log(found ? `${args[0]} updated. Run export to update the public file.` : 'No such person.');
+  }
+  console.log('Usage: node tools/people.mjs export | migrate [--write | --send [--limit n]] | revoke <issue> | revoke-person <id> | set-maintainer <id> <ladder> [--remove]');
   process.exitCode = 1;
 }
 

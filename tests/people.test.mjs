@@ -72,6 +72,26 @@ test('record, confirm (18+ only), and one person per email', async () => {
   });
 });
 
+test('the latest form decides whether a person is named', async () => {
+  await withEnv(ON, async () => {
+    const s = memoryStore();
+    const a = await P.recordPending(s, { email: 'a@example.org', name: 'A Person', credit: true, kind: 'change' }, T0);
+    await P.confirmContribution(s, tokenOf(a.confirmUrl), { adult: true }, T0);
+    const b = await P.recordPending(s, { email: 'a@example.org', name: 'A Person', credit: false, kind: 'change' }, T0);
+    await P.confirmContribution(s, tokenOf(b.confirmUrl), { adult: true }, T0);
+    assert.equal(Object.values(s._peek().people)[0].credit, false);
+  });
+});
+
+test('a revoked address gets no new confirm link, and a slow store does not hold up the form', async () => {
+  await withEnv(ON, async () => {
+    const s = memoryStore({ ...P.emptyState(), revoked_emails: [P.emailKey('farm@example.org')] });
+    assert.equal((await P.recordPending(s, { email: 'Farm@example.org', kind: 'change' }, T0)).confirmUrl, null);
+    const slow = { update: () => new Promise((ok) => setTimeout(ok, 200)), read: async () => P.emptyState() };
+    assert.deepEqual(await P.recordPending(slow, { email: 'a@example.org', kind: 'change' }, T0, 20), { confirmUrl: null, flagged: false });
+  });
+});
+
 test('guards: throwaway addresses, daily limit per address, repeats across addresses', async () => {
   await withEnv(ON, async () => {
     const s = memoryStore();
@@ -115,7 +135,9 @@ async function seeded() {
 test('public export: accepted only, names only with consent, never an email', async () => {
   await withEnv(ON, async () => {
     const state = (await seeded())._peek();
-    const out = P.publicExport(state, { issues: { 1: 'accepted', 2: 'accepted', 3: 'accepted', 4: 'accepted', 5: 'open' }, maintainers: { hiking: ['Lee Chen'] }, now: T0 });
+    assert.ok(!P.publicExport(state, { issues: { 3: 'accepted' }, now: T0 }).people[0].maintainer_of, 'never from a typed name');
+    Object.values(state.people).find((p) => p.name === 'Lee Chen').maintainer_of = ['hiking'];
+    const out = P.publicExport(state, { issues: { 1: 'accepted', 2: 'accepted', 3: 'accepted', 4: 'accepted', 5: 'open' }, now: T0 });
     const text = JSON.stringify(out);
     assert.ok(!text.includes('@'), 'no email address');
     assert.ok(!text.includes('Hidden Person'));
@@ -181,6 +203,8 @@ test('confirm endpoint: GET shows a button and confirms nothing; POST confirms',
     assert.ok(!p.body.includes('<b>Person</b>'), 'name is escaped');
     assert.match(p.body, /api\/manage\/\?t=/);
     assert.equal(Object.values(s._peek().contributions)[0].status, 'confirmed');
+    const again = await call(confirm, { method: 'POST', body: `t=${encodeURIComponent(t)}&adult=yes` });
+    assert.ok(!/api\/manage\/\?t=/.test(again.body), 'no fresh manage link from a reused confirm link');
     assert.equal((await call(confirm, { method: 'GET', query: { t: 'nope' } })).code, 400);
   });
 });
@@ -213,6 +237,7 @@ test('migration helpers read the intake and public issues', () => {
 
 test('"How credit works" describes the confirm step only when it is switched on', () => {
   assert.ok(!creditItems(false).join(' ').includes('confirm it'));
+  assert.ok(!creditItems(false).join(' ').includes('accepted contributions'));
   assert.ok(creditItems(true).join(' ').includes('confirm it'));
   assert.ok(!privacyForms(false).includes('/api/manage/'));
   assert.ok(privacyForms(true).includes('/api/manage/'));

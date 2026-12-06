@@ -33,7 +33,11 @@ export const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 // Public, random, never derived from the email (a hash of an address can be guessed back).
 export const newId = (prefix) => `${prefix}_${randomBytes(6).toString('base64url').toLowerCase().replace(/[^a-z0-9]/g, '0')}`;
 
-export const emptyState = () => ({ version: 1, people: {}, contributions: {} });
+export const emptyState = () => ({ version: 1, people: {}, contributions: {}, revoked_emails: [] });
+
+// Addresses whose credit was revoked, kept only as a keyed hash so deleting and
+// starting over does not restore credit.
+export const emailKey = (email, secret = process.env.PEOPLE_SECRET) => createHmac('sha256', String(secret || '')).update(`revoked:${normEmail(email)}`).digest('base64url').slice(0, 32);
 
 // ---------- guards against farming credit ----------
 // Credit is earned only by contributions a maintainer accepts (see publicExport),
@@ -120,7 +124,7 @@ export const manageUrl = (token) => `${SITE}/api/manage/?t=${encodeURIComponent(
 // repeat of one sent from another address. Never throws: a failure here must never fail
 // the contribution itself.
 // `sentAt` and `bulk` are for tools/people.mjs migrate only: the original date, and no daily limit.
-export async function recordPending(store, { email, name, credit, kind, ladder, issue, units = 1, text = '', sentAt = null, bulk = false }, now = Date.now()) {
+export async function recordPending(store, { email, name, credit, kind, ladder, issue, units = 1, text = '', sentAt = null, bulk = false }, now = Date.now(), deadlineMs = 4000) {
   const none = { confirmUrl: null, flagged: false };
   try {
     const addr = normEmail(email);
@@ -128,8 +132,10 @@ export async function recordPending(store, { email, name, credit, kind, ladder, 
     const fp = fingerprint(text);
     let flagged = false;
     let url = null;
-    await store.update((s) => {
+    const write = store.update((s) => {
+      url = null; flagged = false; // a retried write starts over
       purgeStale(s, now);
+      if ((s.revoked_emails || []).includes(emailKey(addr))) return false;
       const all = Object.values(s.contributions);
       // Only another address counts: one person reusing their own experience note is normal.
       flagged = Boolean(fp) && all.some((c) => c.email !== addr && similarity(c.fp, fp) >= NEAR_DUPLICATE);
@@ -149,6 +155,10 @@ export async function recordPending(store, { email, name, credit, kind, ladder, 
       };
       url = confirmUrl(signToken({ p: 'c', c: id, x: now + CONFIRM_DAYS * 86400000 }));
     });
+    // The form has already filed its issue: never keep the sender waiting long on the store.
+    let timer;
+    const done = await Promise.race([write.then(() => true), new Promise((ok) => { timer = setTimeout(() => ok(false), deadlineMs); })]).finally(() => clearTimeout(timer));
+    if (!done) { console.error('people: store too slow, no confirm link sent'); return none; }
     return { confirmUrl: url, flagged };
   } catch (e) {
     console.error('people: could not record contribution', e.message); // never the address
@@ -175,7 +185,8 @@ export async function confirmContribution(store, token, { adult } = {}, now = Da
       s.people[person.id] = person;
     } else {
       person.adult_confirmed_at = at;
-      // A person's later choice to be named or not, made on the form, wins; the name is kept unless it was blank.
+      // The latest form's choice to be named or not wins; the name is kept unless it was blank.
+      person.credit = c.credit;
       if (c.name && !person.name) person.name = c.name;
     }
     c.person = person.id;
@@ -234,16 +245,15 @@ export async function applyManage(store, token, change, now = Date.now()) {
 // name, their public id, name and contributions (kind, ladder, issue, units,
 // date). Everyone else's confirmed contributions appear only as totals. Pending
 // (unconfirmed) contributions are not counted at all. Never an email address.
-// `maintainers`: { ladderId: [names] } from ladder.yaml, so a person whose name
-// matches a listed maintainer is marked as maintaining that ladder.
-const nameKey = (s) => String(s ?? '').normalize('NFKC').replace(/\s+/g, ' ').trim().toLowerCase();
+// `maintainer_of` is set on a person only by a maintainer (tools/people.mjs
+// set-maintainer), never from a name someone typed.
 // `issues`: { <issue number>: "accepted" | "revoked" | "open" }, read from the
-// public issues (tools/people-export.mjs). Only a contribution whose issue a
+// public issues (tools/people.mjs export). Only a contribution whose issue a
 // maintainer accepted counts: label "accepted", or closed as completed. Label
 // "credit-revoked" on the issue, or `revoked: true` on the person, removes credit.
 // At most WEEKLY_CAP contributions count per person per week (by date sent).
 const weekOf = (iso) => { const d = new Date(iso); const day = (d.getUTCDay() + 6) % 7; d.setUTCDate(d.getUTCDate() - day); return d.toISOString().slice(0, 10); };
-export function publicExport(state, { maintainers = {}, issues = {}, now = Date.now() } = {}) {
+export function publicExport(state, { issues = {}, now = Date.now() } = {}) {
   const people = [];
   const anon = { contributions: 0, units: 0, by_ladder: {} };
   const confirmed = Object.values(state.contributions)
@@ -267,7 +277,7 @@ export function publicExport(state, { maintainers = {}, issues = {}, now = Date.
       }
       continue;
     }
-    const maintainer_of = Object.entries(maintainers).filter(([, names]) => names.some((n) => nameKey(n) === nameKey(person.name))).map(([id]) => id).sort();
+    const maintainer_of = (Array.isArray(person.maintainer_of) ? person.maintainer_of : []).filter((x) => typeof x === 'string').sort();
     people.push({
       id: pid,
       name: person.name,

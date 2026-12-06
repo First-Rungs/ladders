@@ -2,7 +2,7 @@
 // file, people/store.json, in the private intake repo (INTAKE_REPO, default
 // First-Rungs/intake), read and written through GitHub's contents API. Only
 // maintainers can open that repo. Chosen by the founder over a hosted database
-// (6 Dec 2026): no new account, no cost, and fine up to a few thousand people.
+// (6 Dec 2026): no new account, no cost, and fine for thousands of contributions.
 // A database can replace it later by providing the same two methods.
 //
 // Env: GITHUB_TOKEN (needs Contents read and write on the intake repo), INTAKE_REPO.
@@ -29,7 +29,14 @@ export function githubStore({ repo = process.env.INTAKE_REPO || 'First-Rungs/int
     if (r.status === 404) return { state: emptyState(), sha: null };
     if (!r.ok) throw new Error(`store read ${r.status}`);
     const j = await r.json();
-    const state = JSON.parse(Buffer.from(j.content || '', 'base64').toString('utf8'));
+    let content = j.content;
+    if (!content || j.encoding === 'none') {
+      // Over 1 MB the contents API returns no content: read the blob instead (up to 100 MB).
+      const b = await fetch(j.git_url, { method: 'GET', headers: headers(), signal: AbortSignal.timeout(8000) });
+      if (!b.ok) throw new Error(`store blob read ${b.status}`);
+      content = (await b.json()).content;
+    }
+    const state = JSON.parse(Buffer.from(content || '', 'base64').toString('utf8'));
     if (!state || state.version !== 1 || typeof state.people !== 'object' || typeof state.contributions !== 'object') throw new Error('store file is not version 1');
     return { state, sha: j.sha };
   }

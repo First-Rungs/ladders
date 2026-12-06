@@ -6,7 +6,7 @@
 // Off unless PEOPLE_ENABLED=1 (api/_people.js). Apache-2.0.
 import { peopleEnabled, verifyToken, confirmContribution, signToken, manageUrl, MANAGE_MINUTES } from './_people.js';
 import { defaultStore } from './_people-store.js';
-import { visitorWait, tooMany, waitText } from './_guard.js';
+import { visitorWait, waitText } from './_guard.js';
 import { sendPage, bodyOf, queryOf, str, esc, KIND_WORDS } from './_people-pages.js';
 
 const EXPIRED = '<p>This link has expired or is not valid. Links work for 30 days. Your contribution was still received; if you send another form, the new email will carry a fresh link.</p>';
@@ -25,7 +25,10 @@ export default async function handler(req, res) {
   if (req.method !== 'POST') return sendPage(res, 405, 'Not allowed', '<p>Use the link in your email.</p>');
 
   const wait = visitorWait(req, Date.now(), 'confirm:');
-  if (wait) return tooMany(res, wait, `Too many tries. Please try again in ${waitText(wait)}.`);
+  if (wait) {
+    if (typeof res.setHeader === 'function') res.setHeader('Retry-After', String(wait));
+    return sendPage(res, 429, 'Too many tries', `<p>Please try again in ${esc(waitText(wait))}.</p>`);
+  }
   const d = bodyOf(req);
   const t = str(d.t);
   let r;
@@ -37,11 +40,12 @@ export default async function handler(req, res) {
   }
   if (!r.ok && r.reason === 'adult') return sendPage(res, 400, 'Not confirmed', '<p>Contributions can be credited only to people who are 18 or older. Nothing was changed.</p>');
   if (!r.ok) return sendPage(res, 400, 'Link not valid', EXPIRED);
-  const manage = manageUrl(signToken({ p: 'm', u: r.person.id, x: Date.now() + MANAGE_MINUTES * 60000 }));
+  // A fresh manage link only the first time, so a confirm link is not a lasting key to the person's details.
+  const manage = r.already ? '/api/manage/' : manageUrl(signToken({ p: 'm', u: r.person.id, x: Date.now() + MANAGE_MINUTES * 60000 }));
   const what = KIND_WORDS[r.contribution.kind] || 'Contribution';
   const credited = r.person.credit && r.person.name
     ? `It will be credited to <b>${esc(r.person.name)}</b> once a maintainer accepts it.`
     : 'You chose not to be named, so it will count only in the totals.';
   return sendPage(res, 200, r.already ? 'Already confirmed' : 'Thank you', `<p>${esc(what)}${r.contribution.issue ? ` (issue ${r.contribution.issue})` : ''} is confirmed as yours. ${credited}</p>
-<p><a href="${esc(manage)}">Change how you are credited, or delete your details</a> (this link works for one hour).</p>`);
+<p><a href="${esc(manage)}">Change how you are credited, or delete your details</a>${r.already ? '' : ' (this link works for one hour)'}.</p>`);
 }
