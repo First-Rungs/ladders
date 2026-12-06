@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: origami-4-head-3
   why: 'Image generators are used within each tool''s own sign-up rules with a parent''s agreement, as the Using AI Tools ladder says. This can-do can be met with no account, by judging the learner''s own sketch or a picture in a book.'
+  tier: note
 - can_do: origami-4-hands-2
   why: 'Showing work at home, school or a library is ordinary care. Posting photos or videos of work online while a minor follows the online part of the Comics and Cartooning rung 25 Safety Gate (accounts within each platform''s sign-up rules, a parent-managed account below its minimum, parent-set privacy and comment controls, no personal details, no private messages, never meeting anyone from online). Origami conventions, fairs and public exhibits follow its events part (an adult the parent names stays beside the learner, a pen name on any badge or label, never leaving with a person met there, an agreed meeting point and check-in time). Selling folded work while a minor follows the selling note on Jewelry Making rung 50, and needs the designer''s permission for any design that is not traditional.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program
