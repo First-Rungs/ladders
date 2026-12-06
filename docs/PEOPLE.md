@@ -40,7 +40,7 @@ An account adds nothing a reviewer needs. The confirm link proves the same thing
 
 ## Ladder Maintainers
 
-Ladder Maintainers stay named in each ladder's `maintainers` field, as `GOVERNANCE.md` describes. They confirm their own email like anyone else. A Ladder Maintainer marks a verified person as maintaining a ladder with `node tools/people.mjs set-maintainer <person id> <ladder id>`, matching ladder.yaml; the export then shows `maintainer_of`. It is never taken from a name someone typed, which anyone could copy. Ladder Maintainers work on GitHub; accepting an issue is how they give credit, and merging a change does not credit the person who merged it.
+Ladder Maintainers stay named in each ladder's `maintainers` field, as `GOVERNANCE.md` describes. They confirm their own email like anyone else. A Ladder Maintainer marks a verified person as maintaining a ladder with `node tools/people.mjs set-maintainer <person id> <ladder id>`, matching ladder.yaml; the export then shows `maintainer_of`. It is never taken from a name someone typed, which anyone could copy. Ladder Maintainers work on GitHub; accepting an issue is how they give credit, and merging a change does not credit the person who merged it. Ladder Maintainers of a field ladder also look after its career page (`articles/<ladder-id>.md`) and ask professionals in their field to review it and contribute, so the page stays accurate.
 
 ## Guarding against farmed credit
 
