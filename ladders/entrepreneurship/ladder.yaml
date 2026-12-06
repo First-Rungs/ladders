@@ -14,6 +14,34 @@ why_it_matters: >
   As AI and robots take more entry-level jobs, work a young person starts for themselves
   becomes a first rung of its own. Ventures that solve real problems for real
   customers, run honestly, build communities and livelihoods.
+who_masters:
+  summary: >
+    People who master entrepreneurship tend to take the lead, try new ways of
+    meeting a need, act before every answer is known and keep reaching out to
+    customers and backers. The work is enterprising and organized, full of
+    selling, deciding and building, and it rewards independence and visible
+    results. Each of these habits is practised on the rungs, not given at the
+    start.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 40 the learner carries a role on a team company from launch to close, and from rung 80 hires fairly and hands whole areas of the work to team members.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: From rung 50 the learner puts a simple first version in front of real customers and measures what they do, and at rung 70 decides from evidence whether to keep going, change direction or stop.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: From rung 30 the learner drops a favoured idea when what customers say points elsewhere, and at rung 50 names the riskiest assumptions in a plan and tests each one.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: From rung 30 the learner talks with likely customers before building anything, and at rung 70 keeps up interviews with people who are not yet customers.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 60 the learner turns customer complaints into specific changes, and at rung 90 leads the team through a crisis and comes out with the venture still running.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [11-1011.00, 11-1021.00, 11-2021.00, 41-3091.00, 13-1111.00, 13-1161.00]
 scope: >
   Creating and running a venture with paying customers: spotting needs,
   testing ideas with customers, pricing and selling, the venture's own money

@@ -17,6 +17,34 @@ why_it_matters: >
   and AI tools now draft meal plans, budgets and chore charts, so the people
   who climb are the ones who can judge that work, care for people and teach
   others to do the same.
+who_masters:
+  summary: >
+    People who master family life tend to notice what others need, speak
+    plainly, work well with the people they share a home with, reach out to
+    households beyond their own and follow through on the daily jobs that keep
+    a home running. The work is mostly helping, teaching and caring for people,
+    and it rewards close relationships. These habits are built through practice
+    on the rungs, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 25 the learner cares for a younger child or an older person with patience and tells the adult in charge when something seems wrong, and at rung 70 adapts a lesson so it does not assume one kind of family.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 30 the learner keeps their own record of the household jobs they did, and at rung 40 runs a home for several days and hands back a clear account.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: From rung 5 the learner shares a job with others until it is done, and at rung 30 leads a short household meeting where everyone has a say and talks through a disagreement calmly.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 50 the learner teaches a household skill to peers in a club or class, and at rung 90 builds partnerships to reach households a program has missed.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner finishes an agreed chore instead of leaving part of it for someone else, and at rung 50 runs a household's meals, cleaning, laundry, bills and upkeep for a month with no adult directing.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [25-9021.00, 21-1021.00, 21-1013.00, 39-9011.00, 29-1031.00, 21-1094.00]
 scope: >
   The work of running a household, whatever its form: chores and routines,
   cleaning and laundry, home care and upkeep, food at home (planning, shopping,
