@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 03 (wave three): Building Maintenance, Cleaning and Facility Services 1.0.0 draft (branch parallel-03/building-maintenance-and-services)
+- Field ladder, 14 rungs, 51 can-dos, first job at 40 (custodian, housekeeping attendant), maintenance technician at 50, facility manager at 80, master's-level facility management at 100, IFMA CFM at or beyond 100. New Safety Gates at 25, 30, 40, 50 and 60 held for Jordan. needs review: #PRNUM (no reviewer subagent in this run). Web: about 10 pages read (2 searches, 2 fetches), about 45 URL checks.
+
 ## Sun 6 Dec 2026 — Parallel 09 (wave three): Engineering Science 1.0.0 draft (branch parallel-09/engineering-science)
 - Independent Review PASS WITH FIXES (docs/reviews/engineering-science.md): PE license beyond 100 confirmed against NCEES (accredited degree, FE, about four years of experience, PE exam); scope note names the steps.
 - Field ladder, 14 rungs, 55 can-dos, first job at 70 (junior engineer, engineer in training; ABET degree and FE), master-level integrated design at 100, PE beyond 100; gates reuse Mechanical Engineering 20 to 70. needs review: #752 (no reviewer subagent in this run). Web: 2 pages read, about 35 URL checks.

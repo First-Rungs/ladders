@@ -1,0 +1,166 @@
+id: building-maintenance-and-services
+name: Building Maintenance, Cleaning and Facility Services
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: building-maintenance-and-services
+summary: >
+  Keeping buildings clean, safe and working: from tidying a room and cleaning a
+  surface in the right order, through reading product labels, small upkeep jobs,
+  ladders, floor machines and basic repairs in a school shop, a first job as a
+  custodian or housekeeping attendant and work as a maintenance technician, to the
+  top of the field: a master facility manager with master's-level knowledge who
+  leads the buildings and building services of a large organization and decides
+  well where people, machines and contractors do the work.
+why_it_matters: >
+  Every school, hospital, office and home depends on people who clean and
+  maintain it, and clean, working buildings keep people healthy and safe. The
+  habits start at home: notice what needs doing, do it carefully and finish it.
+workforce_entry:
+  rung: 40
+  roles: ["custodian", "housekeeping attendant"]
+  basis:
+    method: rung-text
+    note: "Rung 40 is the first paid job in the field: cleaning offices, restrooms or guest rooms to an employer's standard after its training. Maintenance technician work across trades, which asks for more training, is rung 50."
+scope: >
+  Building cleaning and custodial work, housekeeping in hotels, hospitals and
+  homes, laundry and linen services, general building maintenance and repair,
+  building systems operation (heating, cooling, water, controls, pools and
+  boilers as licensed), and facility management: operations, preventive
+  maintenance, budgets, capital planning, energy and sustainability, contractors
+  and occupant services. The rungs follow US institutions and rules; other
+  countries have their own. Licensed trade work belongs to its own ladders:
+  Electrical Trade, Plumbing, Carpentry and the heating and cooling trades; this
+  ladder asks the learner to know their limits and hand such work to licensed
+  trades. Neighbours: Home Repairs and Painting a Room are skill ladders;
+  Occupational Safety holds workplace safety as a profession; Lawn Care and
+  Landscaping hold grounds; Construction Management holds building projects;
+  Family Life holds running a household. Master level: a first job as a
+  custodian or housekeeping attendant at 40, maintenance technician at 50,
+  systems troubleshooting at 60, crew supervisor at 70, facility manager at 80,
+  leading facilities across sites at 90, and 100 is master's-level practice.
+  Beyond 100 (a note, not a rung): the Certified Facility Manager credential,
+  which asks for years of experience, and leading facilities for a national or
+  global organization.
+who_masters:
+  summary: >
+    People who master building maintenance and services tend to be dependable,
+    careful and steady. They finish what they start, check the details others
+    walk past, think about risks before acting and work well with the crew and
+    the people in the building. They tend to enjoy practical, hands-on work and
+    value good relationships and support at work, and the rungs build each of
+    these habits by practice.
+  habits:
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: Cleaning up their own mess at rung 0, keeping a monthly upkeep log at 20 and meeting the employer's schedule at 40 make finishing the job a habit.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: Cleaning in the right order at rung 5, testing a repair before calling it done at 30 and inspecting a crew's work against a written standard at 70 train the eye for detail.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: Reading a product label at rung 10, using ladders and concentrates under the safety rules at 25 and locking out equipment before work at 50 make checking for risks routine.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: Reporting a hazard at rung 20, saying when a job is beyond their training at 50 and recording the true cause of a fault at 60 build trust in the work.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: Taking part in a shop program at rung 30, training a new technician at 60 and leading a crew fairly at 70 grow the habit of working as a team.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [37-1011.00, 37-2012.00, 11-3013.00, 49-9021.00, 51-6011.00, 37-3011.00]
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [home-repairs]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Certified Custodial Technician
+    issuer: ISSA Cleaning Management Institute
+    rung: 40
+    url: https://cmi.issa.com/facility-professionals/certified-custodial-technician/
+    note: About this rung. Requirements unverified from this network (the page was blocked); proposal until the issuer or a maintainer confirms.
+  - credential: Section 608 Technician Certification
+    issuer: US Environmental Protection Agency
+    rung: 50
+    url: https://www.epa.gov/section608/section-608-technician-certification-0
+    note: Needed by law to service equipment that holds refrigerant; the type depends on the equipment.
+  - credential: Systems Maintenance Technician (SMT)
+    issuer: BOMI International (BOMA International)
+    rung: 60
+    url: https://boma.org/education/designations/systems-maintenance-technician-designation/
+    note: Five courses on building systems (air handling, water and plumbing; boilers and heating; electrical; energy management and controls; refrigeration); no experience is required to enroll. About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Pool Operator (CPO)
+    issuer: Pool & Hot Tub Alliance
+    rung: 60
+    url: https://www.phta.org/education-certification/certification/
+    note: Where the facility has a pool or spa and the local health code requires a certified operator.
+  - credential: Systems Maintenance Administrator (SMA)
+    issuer: BOMI International (BOMA International)
+    rung: 70
+    url: https://boma.org/education/designations/systems-maintenance-technician-designation/
+    note: Builds on the SMT with management courses. About this rung; requirements unverified from this network.
+  - credential: Facility Management Professional (FMP)
+    issuer: IFMA
+    rung: 80
+    url: https://www.ifma.org/credentials/facility-management-professional-fmp/
+    note: A knowledge credential for facility professionals. About this rung.
+  - credential: Sustainability Facility Professional (SFP)
+    issuer: IFMA
+    rung: 90
+    url: https://www.ifma.org/credentials/sustainability-facility-professional-sfp/
+    note: About this rung.
+  - credential: Certified Facility Manager (CFM)
+    issuer: IFMA
+    rung: 100
+    url: https://www.ifma.org/credentials/certified-facility-manager-cfm/
+    note: At or beyond this rung. An exam plus education and years of facility management experience, as its candidate handbook sets out.
+sources:
+  - title: Certified Facility Manager, Facility Management Professional and Sustainability Facility Professional
+    publisher: IFMA
+    url: https://www.ifma.org/credentials/
+    used_for: rungs 80 to 100
+  - title: Systems Maintenance Technician designation
+    publisher: BOMA International (BOMI)
+    url: https://boma.org/education/designations/systems-maintenance-technician-designation/
+    used_for: rungs 60 and 70 (read through a fetch service; blocked to direct requests from this network)
+  - title: Section 608 Technician Certification
+    publisher: US Environmental Protection Agency
+    url: https://www.epa.gov/section608/section-608-technician-certification-0
+    used_for: rung 50
+  - title: Certified Custodial Technician and Certified Custodial Supervisor
+    publisher: ISSA Cleaning Management Institute
+    url: https://cmi.issa.com/facility-professionals/certified-custodial-technician/
+    used_for: rungs 40 and 70 (program names only; requirements unverified)
+  - title: Pool & Hot Tub Alliance certifications
+    publisher: Pool & Hot Tub Alliance
+    url: https://www.phta.org/education-certification/certification/
+    used_for: rung 60
+  - title: YouthRules! and What jobs are off limits for young workers
+    publisher: US Department of Labor
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: the rung 40 gate (already cited across the repo; blocked from this network)
+  - title: Safer Choice
+    publisher: US Environmental Protection Agency
+    url: https://www.epa.gov/saferchoice
+    used_for: rungs 5 and 10
+  - title: ENERGY STAR Portfolio Manager
+    publisher: US Environmental Protection Agency
+    url: https://www.energystar.gov/buildings/benchmark
+    used_for: rungs 80 and 90
+  - title: Maintenance and Repair Workers, General
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/49-9071.00
+    used_for: rungs 40 and 50
+  - title: Facility Manager's Maintenance Handbook, Bernard T. Lewis and Richard Payant
+    publisher: McGraw-Hill (Open Library record)
+    url: https://openlibrary.org/works/OL18607538W
+    used_for: the shape of rungs 50 to 70
+license: CC-BY-4.0
