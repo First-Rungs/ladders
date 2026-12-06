@@ -15,6 +15,35 @@ why_it_matters: >
   Every family meets illness, and someone has to notice, stay and help. Nurses
   are the people who stay at the bedside around the clock, and the skills start
   at home long before any license.
+who_masters:
+  summary: >
+    People who master nursing tend to notice what each patient needs, work
+    closely with the whole care team, and stay steady through a demanding
+    shift. The work is social and hands-on, caring for people when they are
+    most vulnerable, and it rewards close relationships with patients and
+    colleagues and an employer that backs its nurses. These habits are built on
+    the rungs, from noticing when someone at home is unwell to leading nursing
+    practice at master's level, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 10 the learner checks on a sick family member without being asked, and at rung 65 stays with a frightened, grieving or angry patient or family and responds with compassion.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 50 the learner tells the nurse at once about any vital sign outside the range they were given, and at rung 70 speaks up about a doubtful order, an unsafe assignment or a near miss.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 65 the learner gives the next nurse a clear, structured hand-off report, and at rung 70 delegates a task to a nursing assistant, checks that it was done right and stays accountable for it.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 30 the learner stays calm with a frightened person until help arrives, and at rung 80 manages a full patient assignment, setting and resetting priorities across a shift.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 60 the learner passes the nursing program's dosage calculation test, and at rung 80 recognises early signs that a patient is getting worse and calls for help.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [29-1141.00, 29-2061.00, 29-1171.00, 29-1151.00, 29-1161.00, 29-1141.04]
 scope: >
   Caring for people's health as nurses do: noticing illness, comfort and daily
   care, infection prevention, medicine safety, clinical judgment, patient

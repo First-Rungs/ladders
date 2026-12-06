@@ -12,8 +12,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 1. [x] `landscaping` Landscaping and Grounds (field, authored; Outdoors; parent of: lawn-care, composting, landscape-design-basics; **likely Safety Gate:** mowers, trimmers, chemicals) — PR #459, review PASS WITH FIXES
 2. [x] `lawn-care` Lawn Care (skill, authored; Outdoors; counts toward: landscaping (this batch); **likely Safety Gate:** mowers: age rules, shoes, eye and hearing protection) — PR #478, review PASS WITH FIXES
-3. [ ] `composting` Composting (skill, authored; Outdoors; counts toward: landscaping (this batch), gardening)
-4. [ ] `landscape-design-basics` Landscape Design Basics (skill, authored; Outdoors; counts toward: landscaping (this batch))
+3. [x] `composting` Composting (skill, authored; Outdoors; counts toward: landscaping (this batch), gardening) — PR #511, review PASS WITH FIXES
+4. [x] `landscape-design-basics` Landscape Design Basics (skill, authored; Outdoors; counts toward: landscaping (this batch)) — PR #527, review PASS WITH FIXES
 5. [ ] `small-engine-repair` Small Engine Repair (field, authored; Trades & making; parent of: small-engine-basics, go-kart-building; youth sources: 4-H: Engineering; **likely Safety Gate:** fuel, blades, exhaust)
 6. [ ] `small-engine-basics` Small Engine Basics (skill, authored; Trades & making; counts toward: small-engine-repair (this batch); **likely Safety Gate:** fuel and blades; spark plug off)
 7. [ ] `go-kart-building` Go-Kart Building (skill, authored; Trades & making; counts toward: small-engine-repair (this batch), automotive-technology; **likely Safety Gate:** driving only on closed tracks with helmets)
@@ -54,8 +54,23 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Lawn Care: counts_toward landscaping 10 under the full cumulative rule (every can-do of Landscaping 0 to 10 met; the Independent Review tightened rung 1 and 4 wording so rungs 0 and 5 are met can-do for can-do). Rung 25 is met whole by rung 3 and most of 15, 20 and 30; the unmet can-dos are bed and shrub work (`landscaping-15-hands-1` pruning, `landscaping-20-hands-1` shrub planting, part of `landscaping-20-head-1`, the beds part of `landscaping-30-hands-1`). Review kept 10: ops/PACKET.md has no "part of a rung" rule and ops/parallel-200/README.md says "fully meets". Only if the Coordinator adopts a general partial-rung rule across wave two would 25 be revisited.
 - Lawn Care: institutions.csv candidates Clemson Cooperative Extension HGIC, University of New Hampshire Extension (University of Minnesota Extension and Wisconsin 4-H likely already present).
 
+- Composting: ICON-MAP row `composting,composting` (new icons/composting.svg: slatted bin, compost mound, Rung Green worm).
+- Composting: counts_toward is landscaping 10 and horticulture-and-gardening 10, not `gardening`. The batch line and catalog row name `gardening`, but Gardening is a skill ladder and WAVE-2 note says skills count toward fields only; fix the catalog row's parent_field from `landscaping;gardening` to `landscaping;horticulture-and-gardening` and the batch line wording. Both placements meet every can-do of the field's rungs 0 to 10 (strict rule as in docs/reviews/lawn-care.md); Landscaping 15 (pruning, edging, label reading, first aid) and Horticulture 20 (pollination, soil texture, a season's bed) are not composting and are not claimed. No entry prerequisite needed.
+- Composting: add `composting` to `feeds` on Landscaping and Grounds and Horticulture and Gardening if they list their skills; optionally a related link from Gardening (makes compost at its rung 3) and Lawn Care (clippings).
+- Composting: institutions.csv candidates US Environmental Protection Agency (if absent), Cornell Waste Management Institute (Cornell University), NC State Extension.
+
+- Landscape Design Basics: ICON-MAP row `landscape-design-basics,landscaping` (shares the parent icon; no new SVG).
+- Landscape Design Basics: add `landscape-design-basics` to `feeds`/skill list on Landscaping and Grounds if the parent lists its skills (its scope already names Landscape Design Basics as a skill).
+- Landscape Design Basics: counts_toward landscaping 20 with entry prerequisite Landscaping 10 (Goalkeeping/Book Discussion pattern; rungs 1 to 4 open, rung 5 needs it; Lawn Care or Composting tops meet it). Every can-do of Landscaping 15 and 20 is met by rungs 3 to 5; 25 (mower gate) is not. Confirmed can-do by can-do in review (first aid split into its own can-do, 5-head-2). Not counted toward Architecture (its rungs 0 and 10 are about buildings).
+- Landscape Design Basics: when `landscape-architecture` (catalog field, Arts) is drafted, add it as a counts_toward target if its low rungs are met, and a `feeds` link; the catalog row's parent_field could then read `landscaping;landscape-architecture`.
+- Landscape Design Basics: institutions.csv candidates American Society of Landscape Architects (ASLA), Common Ground Alliance (811), National Audubon Society, NC State Extension (if absent).
+
 ## Log
 
 - landscaping: PR #459, PASS WITH FIXES, 12 drafting fetches, 8 review fetches.
 
 - lawn-care: PR #478, PASS WITH FIXES, 6 drafting fetches, 5 review fetches.
+
+- composting: PR #511, PASS WITH FIXES, 6 drafting fetches, 5 review fetches.
+
+- landscape-design-basics: PR #527, PASS WITH FIXES, 6 drafting fetches, 5 review fetches.

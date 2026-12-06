@@ -15,6 +15,34 @@ why_it_matters: >
   households and towns that prepared do far better. A young person who learns
   to get ready, follow the plan and help others through a trusted organization
   becomes the steady person a community needs.
+who_masters:
+  summary: >
+    People who master emergency management tend to stay steady under pressure,
+    keep their composure, take the lead when a plan has to be put into action and
+    work closely with many partners. The work mixes practical tasks,
+    investigation, service to people and careful organization, and it rewards
+    strong working relationships and a workplace that stands behind its people.
+    These habits are practised from the first drill onward, not given.
+  habits:
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: From rung 0 the learner stays calm enough in a drill to listen and help a scared friend, and at rung 50 works a long or upsetting shift while looking after their own and their teammates' wellbeing.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 25 the learner talks a small group through a tabletop practice, at rung 40 plans and leads a preparedness project, and at rung 80 leads a section of the emergency operations center.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: At rung 25 the learner accepts that the job in a real disaster is to follow the plan rather than go and look, and at rung 40 takes criticism of an exercise and changes the plan.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: From rung 30 the learner follows the team leader's instructions in every drill, and at rung 60 works with people from many agencies and backgrounds so the plan serves the whole community.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner does a family preparedness job without being reminded, and at rung 80 keeps the promises made to partners and communities before a disaster.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [11-9161.00, 33-2011.00, 29-2043.00, 43-5031.00, 19-5011.00, 11-9151.00]
 scope: >
   The profession and practice of emergency management: personal and household
   readiness, alerts and warnings, community preparedness (CERT and Teen CERT,
