@@ -1,5 +1,13 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: one text width (branch site/one-measure)
+
+- Every running-text block (ledes, steps, notes, founder note, search box and results, quiz panels, videos, charts, dialogs, the climb card) now stops at one measure, `--layout-measure` (680px). The old 560, 640 and 720 widths and the home measure token are gone; diagrams and stat lines use the content column.
+- Rule added to brand/DESIGN-RULES.md ("Text width") and a test that every max-width is a layout width or a grid size.
+- Chart figures keep their own graphic size (`size.chart`, 560px) so chart labels stay near body size.
+- Change 5 of the six look changes from the design audit, approved by Jordan in the project thread.
+- Independent Review (docs/reviews/one-measure.md): PASS WITH FIXES (chart labels would grow; rule text overclaimed; test now also bans literal widths; fixed)
+
 ## Sun 6 Dec 2026 — Site & Repo: one button (branch site/one-button)
 - Third approved look change from the design-system audit. `.btn` is the one button (pill, thick border, 44px tall) in two styles (primary, secondary) and two sizes (regular, `.btn.sm`, moved from app.css with `.btn.danger`). Form submit buttons now match the primary button's border and padding; "Show all mentor checks" is the small secondary button. Rule in brand/DESIGN-RULES.md (Buttons), with a test.
 - Independent Review (docs/reviews/one-button.md): PASS (empty lines left in app.css removed).
