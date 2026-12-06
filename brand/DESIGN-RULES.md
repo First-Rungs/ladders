@@ -17,7 +17,7 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 - Every `<nav>` has an `aria-label`. The current page in a navigation list carries `aria-current="page"`.
 - Content that changes without a page load (search results, form results, the app's views) sits in a live region (`role="status"` or `aria-live="polite"`).
 - One `<h1>` per page. Headings do not skip levels.
-- Tap targets are at least `--size-touch` (44px) tall or wide, counting padding.
+- Every control and standalone link answers to at least `--size-touch` (44px) in both directions. Where the visible control is smaller (rung-track dots, chips, breadcrumbs, header links), an invisible `::before` hit area centered on it makes up the difference, so the look does not change; the selector list is under "Tap targets" in site/styles.css. Rung-track dots sit closer together than 44px on phones, so their hit area is 44px tall and as wide as the dot, so each dot keeps its own column. Text links inside sentences, lists of text links and table cells are exempt.
 - Text meets WCAG AA contrast in both themes; tests/tokens.test.mjs checks the token pairs.
 
 ## Dark mode
