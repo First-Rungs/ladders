@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: map-making-4-hands-3
   why: Accounts on mapping sites such as OpenStreetMap are made within each site's own rules for young users. A parent or caregiver gives permission before any account is made or any public edit is saved, sets privacy and contact controls, and uses a parent-managed account while the learner is under the site's minimum age. The username does not identify the learner, since every edit is public and stays linked to the account; no personal details go in a profile, a note or an edit, and edits are made only from what the learner saw from public places, as in the Esports and Game Development pattern.
+  tier: note
 - can_do: map-making-4-hands-1
   why: Measuring outdoors follows the Safety entry on Maps to Scale (a trusted adult or a program with adults in charge, public paths or land with permission, back from traffic, edges and water).
+  tier: note
 - can_do: map-making-4-heart-1
   why: Nothing on a shared map shows the learner's home, school or daily routes, or anyone else's home or private address.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

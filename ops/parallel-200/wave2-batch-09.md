@@ -20,7 +20,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 8. [x] `construction-management` Construction Management (field, authored; Trades & making; parent of: hand-tool-basics, treehouse-and-fort-building, painting-a-room; **likely Safety Gate:** site safety (OSHA 10 pattern)) — PR #613, review PASS WITH FIXES
 9. [x] `hand-tool-basics` Hand Tool Basics (skill, authored; Trades & making; counts toward: construction-management (this batch), carpentry; **likely Safety Gate:** eye protection, sharp tools) — PR #612, review PASS WITH FIXES
 10. [x] `treehouse-and-fort-building` Treehouse and Fort Building (skill, authored; Trades & making; counts toward: construction-management (this batch), carpentry; **likely Safety Gate:** heights, ladders, power tools) — PR #620, review PASS WITH FIXES
-11. [ ] `painting-a-room` Painting a Room (skill, authored; Trades & making; counts toward: construction-management (this batch); **likely Safety Gate:** ladders, old lead paint)
+11. [x] `painting-a-room` Painting a Room (skill, authored; Trades & making; counts toward: construction-management (this batch); **likely Safety Gate:** ladders, old lead paint) — PR #638, review PASS WITH FIXES
 12. [ ] `car-detailing` Car Washing and Detailing (skill, authored; Trades & making; counts toward: automotive-technology)
 13. [ ] `law` Law (field, authored; Leadership & service; parent of: mock-trial, know-your-rights; youth sources: merit badge: Law)
 14. [ ] `mock-trial` Mock Trial (skill, authored; Leadership & service; counts toward: law (this batch))
@@ -32,6 +32,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 20. [ ] `community-volunteering` Community Volunteering (skill, authored; Leadership & service; counts toward: leadership; **likely Safety Gate:** supervision by unfamiliar adults)
 
 ## Held for Jordan
+
+Ruled by Jordan 6 Dec 2026: every held Safety Gate and ruling below is approved as recommended (items the Safety Gate tiers already settle are closed). Record: `ops/ratified/held-safety-gates-2026-12-06.csv`.
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format. The coordinator moves them into ops/FOR-JORDAN.md once, after all ten wave-two batches finish.
 
@@ -113,6 +115,11 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Treehouse and Fort Building: institutions.csv rows, if not present, for the International Society of Arboriculture (ISA) and the US Consumer Product Safety Commission (CPSC).
 - Treehouse and Fort Building: counts_toward is Carpentry 15 and Construction Management 15 under the strict rule (mapping in docs/dossiers/treehouse-and-fort-building.md); recheck if either parent's rung 0 to 15 wording changes.
 
+- Painting a Room: add `painting-a-room` to `related_ladders.feeds` back-links where wanted; Construction Management (live) lists it in scope prose only, and its `feeds` would gain `painting-a-room`.
+- Painting a Room: brand/ICON-MAP.csv row `painting-a-room,painting-a-room` (new icon drawn: icons/painting-a-room.svg, a paint roller).
+- Painting a Room: counts_toward is Construction Management 5 under the strict rule (rungs 0 and 5 met whole; rung 10 needs a hand saw, a scaled drawing and a square line). The Construction Management dossier and review guessed 20 to 25 for this ladder; their lines could be corrected to 5. The Independent Review judged the draft's 1-hands-1 (a stack of cardboard boxes for CM 00-hands-1) a stretch and reworked it into building a small drying stand from blocks, cardboard or sticks that stands on its own and holds a painted piece, which meets CM 00-hands-1 whole; counts_toward stays at 5.
+- Painting a Room: when the catalog's Painting and Finishing (trade) field is drafted, add it to counts_toward at its low rungs; Drywall and Plastering would take patching beyond small holes.
+
 ## Log
 
 - landscaping: PR #459, PASS WITH FIXES, 12 drafting fetches, 8 review fetches.
@@ -134,3 +141,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - construction-management: PR #613, PASS WITH FIXES, Fetched: O*NET, BLS, CMAA CCM, AIC certification, ACE Mentor, PMI PgMP.
 
 - treehouse-and-fort-building: PR #620, PASS WITH FIXES, Fetched: CPSC Outdoor Home Playground Safety Handbook, ISA Find an Arborist, Colorado 4-H Woodworking, Pioneering merit badge.
+
+- painting-a-room: PR #638, PASS WITH FIXES, Fetched: EPA RRP rules, EPA lead-safe DIY, EPA indoor air VOCs, Painting merit badge, OSHA HazCom.

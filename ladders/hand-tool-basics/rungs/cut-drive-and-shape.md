@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: hand-tool-basics-3-hands-1
     why: Hand saws cut fingers. The board is always clamped, the free hand stays behind the saw, and an adult is within reach until the learner clamps every time without being reminded. This is the Carpentry rung 10 entry, word for word; a sign-off on either ladder counts.
+    tier: gate
   - can_do: hand-tool-basics-3-hands-2
     why: Safety glasses go on before any hammering, because nails, chips and a glancing hammer can fly. Small nails are started with light taps while held by pliers or a strip of card, never pinched at the tip of a finger.
+    tier: gate
   - can_do: hand-tool-basics-3-hands-3
     why: Utility knives cause deep cuts. The material lies on a cutting surface and the cut goes away from the body and the free hand; the blade is closed or covered the moment the cut ends and the knife never goes in a pocket. An adult changes blades and gets rid of old ones, and is within reach until a mentor has watched the learner cut safely several times. Files are used only with a handle fitted, and the work is held in a clamp or vise, never in the palm.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website
