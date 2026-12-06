@@ -1,0 +1,42 @@
+# Review: Air Transport Operations 1.0.0 (field ladder)
+
+Written by the Independent Review (did not write the draft). Branch `parallel-02/air-transport-operations`, one draft commit on `origin/main`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm run check` (all checks passed, 398 ladders) and `node site/build.mjs` (398 ladders, 3010 rung pages) pass before and after the fixes. `npm test`: 189 of 190 pass on the committed tree; the one failure is "api/_ladders.js is up to date", expected this wave because of the new catalog row (the coordinator regenerates it when landing). Run after the build regenerates that file, all 190 pass. `api/_ladders.js` was restored after each run and is not committed.
+2. **Diff.** `ladders/air-transport-operations/`, `docs/dossiers/air-transport-operations.md`, `icons/air-transport-operations.svg`, one appended line in `catalog/catalog.csv`, and this review. Nothing else.
+3. **Catalog row.** Matches `w3/air-transport-operations.row` exactly: field, authored, Trades & making (as Aviation Maintenance), the six O*NET codes, CIP 49, apprenticeship `n` (dossier found no RAPIDS title), youth source "merit badge: Aviation", priority 3. Sensible.
+4. **Format.** Fourteen rungs (0, 5, 10, 15, 20, 25, 30, 40 to 100), 61 can-dos (3 to 5 per rung), head, hands and heart on every rung, every can-do starts with "Can" and has a mentor check, IDs stable and in rung order, version 1.0.0 draft, `counts_toward: []`, ways_to_learn kinds valid with three or more kinds per rung. No ages, percentages or points in rung text; no dates; no "kid(s)" except the channel name "Crash Course Kids", already on 59 live pages; no Patrol Family words.
+5. **Icon.** Control tower cab on two legs with radio arcs as the one green idea; ink 2.25, 48 grid, title set. Reads as a tower, not confusable with Aviation (Piloting) or Drone Operations.
+6. **Sources opened (WebFetch).** 14 CFR 65.53 (knowledge test from 21, certificate from 23, English, knowledge and practical tests): confirmed. 49 USC 44728 (FAA certificate of demonstrated proficiency, issued after the carrier reports completed approved training, aircraft with 20 or more seats, names the airplane group): confirmed. BLS air traffic controllers (AT-CTI degree or experience, ATSA, FAA Academy, more than 12 months on-the-job training, tower operator certificate under part 65): confirmed. AAAE A.A.E. page (C.M. by the same exam; A.A.E. employment, degree or substitution, exam, writing, panel interview): confirmed. AAAE ACE programs: confirms Airfield Operations, Communications Center Operations and Airport Security specialties; the exam and three-year renewal come from the O*NET certification record, **unverified** by this review. FAA ACE Academy (K-12 summer program, FAA co-sponsored, careers include air traffic control and airport management, ages set by sponsors): confirmed. Previously checked (cited on live ladders): DOL youth jobs page, PHAK, AIM 4-2, VFR charts, CAP cadet pages, Scouting America Aviation, AOPA You Can Fly, NASA, NOAA JetStream. **Unverified:** FAA controller qualifications page, Pilot/Controller Glossary, LiveATC.net, ACI AMPAP, O*NET certinfo 5604-C.
+7. **Originality.** No FAA order, glossary, AAAE, ACI or Scouting America text reused; credential names are labels only.
+
+## Points checked hardest
+- **Safety Gates.** Rung 25 (authorized tour or youth program, escort, parent's or guardian's permission, issued hearing protection and vest, never alone) is the right first airside step and matches Aviation (Piloting)'s airport rules (stay where the public may go, with an adult, clear of propellers). Rung 50 matches the EMS and Nursing pattern (first real work only inside an approved program, under a supervisor, within minimum ages). Rung 15's listen-only rule is correct and names that some countries restrict listening. Rungs 0 to 40 involve no airside work; rung 50 hands-2 safety says marshalling, pushback, fueling, hazmat, airside driving and cabin safety are taught only by the employer's approved training. Rung 60 and 70 bind duties to the certificate and the FAA's and employers' minimum ages.
+- **Options.** (b) would treat a ramp tour as an ordinary visit although jet blast, propellers and moving vehicles are real hazards the learner meets first at 25; a separate gate is warranted. (c) adds an adult from the learner's own program on every tour; the authorizing airport's escort and a parent's permission already cover it, and many programs (ACE Academy) are themselves the host. (a) is right.
+- **Licensed placement.** Dispatcher certificate and tower operator certificate with facility certification at 70, AT-CTI route and dispatcher knowledge test at 60, C.M. at 80, A.A.E. and IAP after 100: consistent with the sources and with the licensed-fields ruling. The flight attendant certificate sits at 60 (it is issued at the end of initial training, before solo line work), with the cabin strand's full qualification at 70; sound, but the scope said every strand's base certificate sits at 70 (fixed).
+- **100 reachable.** A controller certified two to three years after the Academy who becomes an instructor and controller-in-charge, or an airport operations duty manager, fits a highly capable mid-twenties practitioner; the dispatcher certificate from 23 is consistent.
+- **Calibration.** Against Emergency Medical Services and Aviation (Piloting): supervised real work at 50, base credential at 70, leadership and system-wide judgment at 100. Low rungs (departure board, packing a bag, spelling alphabet, runway numbers, listening, a paper turnaround, a METAR, a safety briefing) are concrete, home- or school-based and welcoming, with real steps between them.
+- **Who masters.** Basis onet-careers, release 31.0, careers match the row. The five habits are exactly the distinctive column, and Dependability, Attention to Detail and Integrity were left out. Dependability and Integrity are the generic ones WHO-MASTERS.md names; Attention to Detail (2.45) is not generic and is arguably as telling here as Adaptability, but the wave-three brief says to prefer the distinctive column, so the choice stands. Order was not strongest first: Stress Tolerance (2.22) was ahead of Cautiousness (2.32). Reordered by average impact. Tendency wording, no fixed-gift words, every habit names real rungs.
+- **Automation.** Rung 80 judges decision-support output; rung 100 decides what new automation and AI tools may decide. Nothing a machine does routinely is asked for as the skill itself.
+
+## Findings, ranked
+1. **Rung 50 gate said every learner works "with the airport's badge"** although the air traffic strand's rung 50 is college simulator labs with no badge (fixed: "with the airport's badge where the work is airside").
+2. **Rung 50 asked a new worker to "stop" a person without a badge** (fixed: report them under the airport's rules; challenge procedures belong to the airport's training).
+3. **Minimum ages:** airports set badge ages as well as employers (fixed: "airports and employers may set higher minimum ages of their own for badges and roles").
+4. **Scope named Jordan's ruling and said every strand's base certificate sits at 70** while the flight attendant certificate sits at 60 (fixed; dossier wording also made impersonal).
+5. **who_masters order** (fixed, above).
+6. **Rung 100 credential labels** add "usually after 100" in the rung file but not in the crosswalk name (minor, not changed; checks pass).
+7. **Unverified sources** listed above, for the link check.
+
+## Fixes made
+- `ladders/air-transport-operations/ladder.yaml`: scope wording on licensed placement; habits reordered (Cautiousness first).
+- `ladders/air-transport-operations/rungs/050.md`: head-1 badge wording; Safety Gate text (badge where airside; airports' minimum ages), front matter and body.
+- `docs/dossiers/air-transport-operations.md`: habit order note, gate wording, impersonal ruling reference.
+
+## Ready to merge
+Yes, as a draft, once the coordinator regenerates `api/_ladders.js`. The two Safety Gates (rungs 25 and 50) wait on Jordan and do not block a draft. Status stays `draft` until an air traffic controller, dispatcher or airport operations professional reviews it.
+
+Follow-ups for shared files: regenerate `api/_ladders.js`; add `catalog/breadth.csv` and `catalog/field-interests.csv` rows for this field (build notices); ICON-MAP row; institutions rows for AAAE and ACI in the consolidation pass.
