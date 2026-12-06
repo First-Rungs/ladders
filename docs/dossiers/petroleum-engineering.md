@@ -27,7 +27,7 @@
 ## Sources opened
 - ABET, Criteria for Accrediting Engineering Programs 2025-2026: the petroleum program criteria (curriculum list above).
 - NCEES PE exam page: Petroleum listed among PE exams.
-- Status checks (200): SPE students, PetroBowl, training; Energy4me; EIA Energy Kids and Oil explained; USGS Central Energy Resources Science Center; EPA Class VI wells; DOE geothermal basics; OPM Flow; IADC RigPass; NCEES FE; O*NET 17-2171.00; MIT OpenCourseWare courses cited; OpenStax and Khan Academy pages; Scouting America Energy and Geology merit badges.
+- Status checks (200): SPE students, PetroBowl, training; Energy4me; EIA energy pages for young readers and Oil explained; USGS Central Energy Resources Science Center; EPA Class VI wells; DOE geothermal basics; OPM Flow; IADC RigPass; NCEES FE; O*NET 17-2171.00; MIT OpenCourseWare courses cited; OpenStax and Khan Academy pages; Scouting America Energy and Geology merit badges.
 - Not reachable to scripts: PetroWiki and OSHA pages (403), so not cited.
 
 Web use: about 60 status checks and two pages read.
