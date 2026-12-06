@@ -1,0 +1,305 @@
+id: italian
+name: Italian
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: italian
+summary: >
+  Using Italian, from a first greeting to the Italian a top graduate of a
+  master's program in interpreting or translation brings to work. The levels
+  are set by the leading language standards; First Rungs only places them on
+  one 0 to 100 scale, side by side.
+why_it_matters: >
+  Italian is spoken in Italy, San Marino, Vatican City and southern
+  Switzerland, and by large heritage communities in the Americas and
+  Australia; it is a working language of art, music, architecture, design and
+  food. Machines now translate everyday text well, so the people who matter
+  most are the ones who can judge, correct and carry meaning live between
+  languages.
+who_masters:
+  summary: >
+    People who master Italian tend to seek out Italian speakers to talk
+    with, keep listening and reading when they do not catch every word, and
+    keep practising until the verb forms and the rhythm of the language come
+    naturally. At the top rungs the ladder turns to interpreting and
+    translating, carrying meaning live between Italian and another language
+    and fitting it to any audience; the work rewards working with and for
+    other people. These habits are built on the rungs through practice, not
+    given at the start.
+  habits:
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: From rung 20 the learner trades short exchanges with help from the listener, and by rung 40 takes part in ordinary conversation in Italian on familiar topics.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 40 the learner reads plain texts without stopping at every line, and at rung 60 reads articles written for native readers and follows classes, with effort, filling gaps from context.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: The learner meets the sounds and spelling of Italian at rung 10 and keeps building, one rung at a time, to the paragraphs of rung 60 and the university-level Italian of rung 80.
+    - habit: Fitting speech to the listener
+      work_style: 1.D.2.c
+      how_it_grows: At rung 100 the learner shapes Italian precisely and flexibly for any audience, live and on the page.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 90 the learner translates and interprets in specialist fields, and at rung 100 carries meaning live between Italian and another language.
+  basis:
+    method: authored
+scope: >
+  Listening, speaking, reading and writing standard Italian, plus translating
+  and interpreting at the top rungs. Italian literature as a field of study,
+  and the regional languages of Italy (such as Sicilian, Neapolitan, Venetian
+  and Sardinian), belong to their own ladders. Children who grow up speaking
+  Italian at home can place higher in listening and speaking than in reading
+  and writing; place each skill on its own, as the standards do.
+  Beyond 100 (a note, not a rung): Italian that educated native speakers would
+  take for their own across every setting, such as the top of the US government
+  ILR scale (https://www.govtilr.org/Skills/ILRscale2.htm).
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [reading, writing]
+entry_prerequisites: []
+external_standard:
+  - name: CILS (Certificate of Italian as a Foreign Language)
+    publisher: Università per Stranieri di Siena
+    url: https://cils.unistrasi.it/1/79/I_livelli_CILS.htm
+    note: >
+      Six certificates named for the CEFR levels they certify: CILS A1 and A2,
+      then UNO-B1, DUE-B2, TRE-C1 and QUATTRO-C2. Each tests one level, so a
+      certificate shows at least the lower rung of its level; B1 and B2 each
+      span two rungs (First Rungs' placement, not the university's).
+    level_mapping:
+      - external_level: CILS A1
+        rung: 20
+      - external_level: CILS A2
+        rung: 30
+      - external_level: CILS UNO-B1
+        rung: 40
+        note: lower B1 (First Rungs' split; a certificate shows the level, not which half)
+      - external_level: CILS UNO-B1
+        rung: 50
+        note: upper B1 (First Rungs' split; a certificate shows the level, not which half)
+      - external_level: CILS DUE-B2
+        rung: 60
+        note: lower B2 (First Rungs' split; a certificate shows the level, not which half)
+      - external_level: CILS DUE-B2
+        rung: 70
+        note: upper B2 (First Rungs' split; a certificate shows the level, not which half)
+      - external_level: CILS TRE-C1
+        rung: 80
+      - external_level: CILS QUATTRO-C2
+        rung: 90
+      - external_level: CILS QUATTRO-C2
+        rung: 100
+        note: top of the CILS scale; it names nothing above C2
+  - name: CELI (Certificates of Knowledge of the Italian Language)
+    publisher: CVCL (Centre for Language Assessment and Certification), Università per Stranieri di Perugia
+    url: https://cvcl.unistrapg.it/pagine/esami-celi-generici
+    note: >
+      Six general certificates, one for each CEFR level: CELI Impatto (A1) and
+      CELI 1 to 5 (A2 to C2). CELI adolescenti, for ages 12 to 18, comes in
+      three levels from A2 to B2 and sits where its level sits. B1 and B2 each
+      span two rungs (First Rungs' placement).
+    level_mapping:
+      - external_level: CELI Impatto
+        rung: 20
+      - external_level: CELI 1 (also CELI adolescenti at A2)
+        rung: 30
+      - external_level: CELI 2 (also CELI adolescenti at B1)
+        rung: 40
+        note: lower B1 (First Rungs' split)
+      - external_level: CELI 2 (also CELI adolescenti at B1)
+        rung: 50
+        note: upper B1 (First Rungs' split)
+      - external_level: CELI 3 (also CELI adolescenti at B2)
+        rung: 60
+        note: lower B2 (First Rungs' split)
+      - external_level: CELI 3 (also CELI adolescenti at B2)
+        rung: 70
+        note: upper B2 (First Rungs' split)
+      - external_level: CELI 4
+        rung: 80
+      - external_level: CELI 5
+        rung: 90
+      - external_level: CELI 5
+        rung: 100
+        note: top of the CELI scale; it names nothing above C2
+  - name: PLIDA (Progetto Lingua Italiana Dante Alighieri)
+    publisher: Società Dante Alighieri
+    url: https://plida.dante.global/it
+    note: >
+      Certificates named for the CEFR levels: PLIDA for adults at A2 to C2,
+      and PLIDA Juniores, for ages 13 to 18, at A1, A2, B1 and B2, each
+      placed where its level sits. A1 is offered only as PLIDA Juniores. B1
+      and B2 each span two rungs (First Rungs' placement).
+    level_mapping:
+      - external_level: PLIDA Juniores A1
+        rung: 20
+      - external_level: PLIDA A2 (also PLIDA Juniores A2)
+        rung: 30
+      - external_level: PLIDA B1 (also PLIDA Juniores B1)
+        rung: 40
+        note: lower B1 (First Rungs' split)
+      - external_level: PLIDA B1 (also PLIDA Juniores B1)
+        rung: 50
+        note: upper B1 (First Rungs' split)
+      - external_level: PLIDA B2 (also PLIDA Juniores B2)
+        rung: 60
+        note: lower B2 (First Rungs' split)
+      - external_level: PLIDA B2 (also PLIDA Juniores B2)
+        rung: 70
+        note: upper B2 (First Rungs' split)
+      - external_level: PLIDA C1
+        rung: 80
+      - external_level: PLIDA C2
+        rung: 90
+      - external_level: PLIDA C2
+        rung: 100
+        note: top of the PLIDA scale; it names nothing above C2
+  - name: CEFR
+    publisher: Council of Europe
+    url: https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions
+    note: >
+      Placed through ACTFL's published one-way correspondence for speaking and
+      writing tests, which puts the lowest Novice levels below A1 and splits
+      B1 and B2 in two. For listening and reading tests ACTFL's correspondence
+      sits lower (Superior is C1 there and Distinguished C2), so a learner's
+      CEFR rating can differ by skill. Same placement as the French, Spanish
+      and German ladders.
+    level_mapping:
+      - external_level: A1
+        rung: 20
+      - external_level: A2
+        rung: 30
+      - external_level: B1
+        rung: 40
+        note: lower B1
+      - external_level: B1
+        rung: 50
+        note: upper B1
+      - external_level: B2
+        rung: 60
+        note: lower B2
+      - external_level: B2
+        rung: 70
+        note: upper B2
+      - external_level: C1
+        rung: 80
+      - external_level: C2
+        rung: 90
+      - external_level: C2
+        rung: 100
+        note: top of the CEFR; it names nothing above C2
+  - name: ACTFL Proficiency Guidelines 2024
+    publisher: ACTFL (American Council on the Teaching of Foreign Languages)
+    url: https://www.actfl.org/educator-resources/actfl-proficiency-guidelines
+    note: >
+      The spine of this ladder. One sublevel per rung from Novice High up;
+      Novice Low and Novice Mid share rung 10; Distinguished is rung 100 (First
+      Rungs' placement). ACTFL rates listening, speaking, reading and writing
+      separately.
+    level_mapping:
+      - external_level: Novice Low
+        rung: 10
+      - external_level: Novice Mid
+        rung: 10
+      - external_level: Novice High
+        rung: 20
+      - external_level: Intermediate Low
+        rung: 30
+      - external_level: Intermediate Mid
+        rung: 40
+      - external_level: Intermediate High
+        rung: 50
+      - external_level: Advanced Low
+        rung: 60
+      - external_level: Advanced Mid
+        rung: 70
+      - external_level: Advanced High
+        rung: 80
+      - external_level: Superior
+        rung: 90
+      - external_level: Distinguished
+        rung: 100
+credential_crosswalk:
+  - credential: PLIDA Juniores (A1 to B2, ages 13 to 18)
+    issuer: Società Dante Alighieri
+    rung: 20
+    url: https://plida.dante.global/it
+    note: Certificates for teenagers, placed where their level sits; listed here at A1 (rung 20). A2 sits at 30, B1 at 40 to 50 and B2 at 60 to 70.
+  - credential: CELI adolescenti (A2 to B2, ages 12 to 18)
+    issuer: CVCL, Università per Stranieri di Perugia
+    rung: 30
+    url: https://cvcl.unistrapg.it/pagine/esami-celi-adolescenti
+    note: Certificates for teenagers, placed where their level sits; listed here at A2 (rung 30). B1 sits at 40 to 50 and B2 at 60 to 70.
+  - credential: Seal of Biliteracy
+    issuer: Awarded by a US school, district or state
+    rung: 40
+    url: https://sealofbiliteracy.org/
+    note: Each state or district sets its own bar, so the rung varies; it may sit about here. Proposal until a maintainer confirms.
+  - credential: AP Italian Language and Culture exam
+    issuer: College Board
+    rung: 60
+    url: https://apstudents.collegeboard.org/courses/ap-italian-language-and-culture
+    note: >
+      About this rung for a strong score. The College Board's course and exam
+      description places the course in ACTFL's Intermediate to Advanced range
+      and calls it about equal to an upper-intermediate college course; a
+      strong score is read where that range reaches Advanced (Advanced Low).
+      The same placement as AP French, AP German and AP Spanish Language.
+      Proposal until the issuer or a maintainer confirms. Readiness, not
+      requirement.
+  - credential: ACTFL Oral Proficiency Interview (OPI)
+    issuer: ACTFL, through Language Testing International
+    rung: 60
+    url: https://www.languagetesting.com/oral-proficiency-interview-opi
+    note: Rates speaking from Novice Low to Superior (rungs 10 to 90); it does not rate Distinguished. Listed here at its Advanced Low rating. The rating shows the rung for speaking only. Proposal until a maintainer confirms.
+  - credential: Second-cycle degree (master's) in Interpreting
+    issuer: University of Bologna, Department of Interpreting and Translation (Forlì)
+    rung: 100
+    url: https://corsi.unibo.it/2cycle/Interpreting
+    note: About this rung for a graduate working into and out of Italian. Proposal until a maintainer confirms.
+sources:
+  - title: I livelli CILS (the CILS levels)
+    publisher: Università per Stranieri di Siena
+    url: https://cils.unistrasi.it/1/79/I_livelli_CILS.htm
+    used_for: the six CILS certificates and their CEFR levels
+  - title: Esami CELI generici (general CELI exams)
+    publisher: CVCL, Università per Stranieri di Perugia
+    url: https://cvcl.unistrapg.it/pagine/esami-celi-generici
+    used_for: CELI Impatto and CELI 1 to 5 and their CEFR levels
+  - title: CVCL, Università per Stranieri di Perugia
+    publisher: CVCL, Università per Stranieri di Perugia
+    url: https://cvcl.unistrapg.it/
+    used_for: CELI adolescenti (ages 12 to 18, A2 to B2) and the CVCL as the certifying centre
+  - title: PLIDA
+    publisher: Società Dante Alighieri
+    url: https://plida.dante.global/it
+    used_for: PLIDA levels A2 to C2 for adults and PLIDA Juniores (ages 13 to 18, A1 to B2)
+  - title: AP Italian Language and Culture Course and Exam Description
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/media/pdf/ap-italian-language-and-culture-course-and-exam-description.pdf
+    used_for: placing the AP Italian exam (the course's stated ACTFL range, Intermediate to Advanced, and its upper-intermediate college equivalent)
+  - title: Assigning CEFR Ratings to ACTFL Assessments
+    publisher: ACTFL
+    url: https://www.actfl.org/uploads/files/general/Assigning_CEFR_Ratings_To_ACTFL_Assessments.pdf
+    used_for: placing the CEFR against ACTFL (one-way correspondence, by skill)
+  - title: ACTFL Proficiency Guidelines
+    publisher: ACTFL
+    url: https://www.actfl.org/educator-resources/actfl-proficiency-guidelines
+    used_for: the ACTFL levels and four skills; terms of use (link, never copy)
+  - title: CEFR level descriptions
+    publisher: Council of Europe
+    url: https://www.coe.int/en/web/common-european-framework-reference-languages/level-descriptions
+    used_for: the CEFR level names (A1 to C2)
+  - title: Interpreting, second-cycle degree
+    publisher: University of Bologna
+    url: https://corsi.unibo.it/2cycle/Interpreting
+    used_for: defining rung 100 (a two-year master's in interpreting, taught in Italian and English)
+license: CC-BY-4.0

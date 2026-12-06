@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Italian 0.1.0 reference field ladder (Job 18)
+- CILS A1–QUATTRO-C2, CELI Impatto–5 (CELI adolescenti), PLIDA A1–C2 (Juniores), CEFR, ACTFL (spine), AP Italian at 60 per the College Board CED range; rung 100 against Bologna's master's in Interpreting; catalog priority 1, riasec/interests/traits rows, icon. No review subagent in this run. needs review: #777. Web: about 8 fetches.
+
 ## Sun 6 Dec 2026 — German 0.1.0 reference field ladder (Job 18)
 - Goethe-Zertifikat A1–C2 (Fit in Deutsch), DSD I/II, TestDaF TDN 3–5, CEFR, ACTFL (spine), AP German at 60 per the College Board CED range (Intermediate to Advanced); catalog priority 1, riasec/interests/traits rows, icon. No review subagent in this run. needs review: #776. Web: about 12 fetches/searches.
 
