@@ -102,6 +102,21 @@ test('the search box uses the standard field and button', () => {
   assert.match(css, /\.sbox button\{[^}]*var\(--button-primary-bg\)[^}]*var\(--button-radius\)/);
 });
 
+// Buttons (brand/DESIGN-RULES.md): one button in two sizes and two styles; the variants use the button tokens.
+test('every button is the one button', () => {
+  const css = fs.readFileSync(path.join(ROOT, 'site', 'styles.css'), 'utf8');
+  const app = fs.readFileSync(path.join(ROOT, 'site', 'app.css'), 'utf8');
+  const rule = (sel) => (css.match(new RegExp(`(?:^|[}\\n])${sel.replace(/[.*]/g, (c) => `\\${c}`)}\\{([^}]*)\\}`)) || [])[1] || '';
+  assert.match(rule('.btn'), /min-height:var\(--size-touch\)/);
+  assert.ok(rule('.btn.sm') && !/\.btn\.sm\{/.test(app), '.btn.sm lives in site/styles.css');
+  for (const sel of ['button.send', '.showall']) {
+    const r = rule(sel);
+    assert.match(r, /border-radius:var\(--button-radius\)/, `${sel} uses the button radius`);
+    assert.match(r, /border:var\(--border-thick\) solid var\(--button-/, `${sel} uses the button border`);
+    assert.match(r, /min-height:var\(--size-touch\)/, `${sel} is 44px tall`);
+  }
+});
+
 // Cards (brand/DESIGN-RULES.md): every card uses the card or field-card radius.
 test('cards use one of the two card radii', () => {
   const sheets = ['styles.css', 'climb-card.css', 'app.css'].map((f) => fs.readFileSync(path.join(ROOT, 'site', f), 'utf8')).join('\n');

@@ -141,7 +141,7 @@ input:focus,textarea:focus,select.f:focus{border-color:var(--input-border-focus)
 textarea{min-height:var(--size-textarea-min);resize:vertical}label.f{display:block;font-weight:var(--font-weight-bold);font-size:var(--font-size-sm);margin-top:var(--space-2)}
 label.check{display:block;margin:var(--space-1) 0 var(--space-3)}
 .hp{position:absolute;left:-100vw}
-button.send{background:var(--button-primary-bg);color:var(--button-primary-text);border:0;border-radius:var(--button-radius);padding:var(--button-padding-y) var(--space-6);font:inherit;font-weight:var(--font-weight-bold);cursor:pointer}button.send:hover{background:var(--button-primary-bg-hover)}button.send:disabled{opacity:var(--opacity-disabled)}
+button.send{background:var(--button-primary-bg);color:var(--button-primary-text);border:var(--border-thick) solid var(--button-primary-bg);border-radius:var(--button-radius);padding:var(--button-padding-y) var(--button-padding-x);min-height:var(--size-touch);font:inherit;font-weight:var(--font-weight-bold);cursor:pointer}button.send:hover{background:var(--button-primary-bg-hover);border-color:var(--button-primary-bg-hover)}button.send:disabled{opacity:var(--opacity-disabled)}
 .rv-rung{background:var(--card-bg);border:var(--border-hairline) solid var(--card-border);border-radius:var(--card-radius);padding:var(--card-padding);margin:var(--space-4) 0}
 .rv-cd{border-top:var(--border-hairline) solid var(--border);padding:var(--space-3) 0}.rv-cd:first-of-type{border-top:0}.rv-cd p{margin:var(--space-1) 0}
 .rv-opts{display:flex;gap:var(--space-2);flex-wrap:wrap;margin:var(--space-2) 0}.rv-opts label{border:var(--border-hairline) solid var(--border);border-radius:var(--radius-pill);padding:var(--space-1) var(--space-3);font-size:var(--font-size-xs);cursor:pointer}
@@ -162,7 +162,11 @@ table{border-collapse:collapse;width:100%;font-size:var(--font-size-sm)}td,th{bo
 .skip{position:absolute;left:-100vw;top:var(--space-2);background:var(--bg);padding:var(--space-2) var(--space-3-5);border:var(--border-thick) solid var(--focus-ring);border-radius:var(--radius-md);z-index:var(--z-skip)}.skip:focus{left:var(--space-3)}
 
 /* buttons */
-.btn{display:inline-block;padding:var(--button-padding-y) var(--button-padding-x);border-radius:var(--button-radius);font-weight:var(--font-weight-bold);text-decoration:none;border:var(--border-thick) solid var(--button-border);margin:0 var(--space-2) var(--space-2-5) 0}
+.btn{display:inline-block;padding:var(--button-padding-y) var(--button-padding-x);border-radius:var(--button-radius);font-weight:var(--font-weight-bold);text-decoration:none;border:var(--border-thick) solid var(--button-border);margin:0 var(--space-2) var(--space-2-5) 0;min-height:var(--size-touch)}
+button.btn{font:inherit;font-weight:var(--font-weight-bold);cursor:pointer}
+/* Small size and the danger style: one button, two sizes, primary or secondary (brand/DESIGN-RULES.md, Buttons). */
+.btn.sm{padding:var(--space-2) var(--space-3-5);font-size:var(--font-size-sm)}
+.btn.danger{color:var(--error-text);border-color:var(--error-border)}
 .btn.primary{background:var(--button-primary-bg);color:var(--button-primary-text)}.btn.primary:hover{background:var(--button-primary-bg-hover);border-color:var(--button-primary-bg-hover);color:var(--button-primary-text)}
 .btn.secondary{color:var(--button-secondary-text);background:var(--button-secondary-bg)}.btn.secondary:hover{background:var(--button-secondary-bg-hover);color:var(--button-secondary-text)}
 
@@ -282,8 +286,9 @@ details.about ul{margin:var(--space-2) 0;padding-left:var(--space-5)}details.abo
 /* rung page: sections */
 .sechead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-2) var(--space-4);margin:var(--space-10) 0 var(--space-3)}
 .sechead h2{display:flex;align-items:center;gap:var(--space-2-5);margin:0}
-.showall{display:inline-flex;align-items:center;gap:var(--space-1-5);font:inherit;font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--link);background:var(--bg);border:var(--border-hairline) solid var(--border-strong);border-radius:var(--radius-pill);padding:var(--space-1-5) var(--space-3);min-height:var(--size-touch);cursor:pointer}
-.showall svg{color:var(--link)}.showall:hover{border-color:var(--accent)}.showall[aria-pressed="true"]{background:var(--accent-soft)}
+/* .showall is the small secondary button with an icon. */
+.showall{display:inline-flex;align-items:center;gap:var(--space-1-5);font:inherit;font-size:var(--font-size-sm);font-weight:var(--font-weight-bold);color:var(--button-secondary-text);background:var(--button-secondary-bg);border:var(--border-thick) solid var(--button-border);border-radius:var(--button-radius);padding:var(--space-2) var(--space-3-5);min-height:var(--size-touch);cursor:pointer}
+.showall svg{color:var(--link)}.showall:hover{background:var(--button-secondary-bg-hover)}.showall[aria-pressed="true"]{background:var(--accent-soft)}
 .fblock{margin:var(--space-5) 0 0}
 .fblock h3{display:flex;align-items:center;gap:var(--space-2-5);margin:0 0 var(--space-2);font-size:var(--font-size-lg)}
 .fblock h3 small{font-weight:var(--font-weight-regular);color:var(--text-muted);font-size:var(--font-size-sm);margin-left:var(--space-1)}
@@ -444,7 +449,7 @@ fieldset.qi legend{font-weight:var(--font-weight-bold);padding:0 var(--space-1)}
 .qscale .notsure span{border-style:dashed;color:var(--text-muted)}
 .qfam{display:grid;grid-template-columns:repeat(auto-fit,minmax(var(--size-grid-chip),1fr));gap:0 var(--space-4)}
 .qnav{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-6)}
-.qnav .btn,.qshare .btn,.qreport .btn{margin:0;font:inherit;font-weight:var(--font-weight-bold);cursor:pointer}
+.qnav .btn,.qshare .btn,.qreport .btn{margin:0}
 .qerr{color:var(--error-text);font-weight:var(--font-weight-bold);margin:var(--space-2) 0 0}
 .qerr:empty{display:none}
 .qresults{max-width:var(--max-width-prose)}
@@ -564,3 +569,16 @@ nav.top a::before,.brand::before,.crumbs a::before,a.kchip::before,.sortbtn::bef
 
 /* Reduced motion: people who ask their device for less motion get no transitions or animations, and no smooth scrolling. */
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+/* Organization cards (adopters, backers, apps): distinct from contributor cards. The banner is the organization's own. */
+.orggrid{list-style:none;margin:0 0 var(--space-6);padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--size-grid-card),1fr));gap:var(--space-4)}
+.orgstrip .orgcard{flex:0 0 var(--size-grid-card);scroll-snap-align:start}
+.orgcard{display:flex;flex-direction:column;border:var(--border-hairline) solid var(--border);border-radius:var(--card-radius);background:var(--surface);overflow:hidden}
+.orgbanner{display:block;width:100%;aspect-ratio:3/1;object-fit:cover;background:var(--surface-sunken);border-bottom:var(--border-hairline) solid var(--border)}
+.orgbanner.plain{display:flex;align-items:center;justify-content:center;gap:var(--space-2);background:var(--accent-soft);color:var(--accent);font-size:var(--font-size-xl);font-weight:var(--font-weight-bold)}
+.orgbanner.plain .mark{height:var(--size-icon-xl);width:auto}
+.orgbody{display:flex;flex-direction:column;gap:var(--space-1-5);padding:var(--space-4) var(--space-5);flex:1}
+.orgbody p{margin:0;color:var(--text-muted);font-size:var(--font-size-sm)}
+.orgmeta{font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--eyebrow);text-transform:uppercase;letter-spacing:var(--font-letter-spacing-wide)}
+.orgname{font-size:var(--font-size-lg)}.orgtag{font-size:var(--font-size-sm);color:var(--text)}
+.orgurl{margin-top:auto;padding-top:var(--space-1);font-size:var(--font-size-sm);overflow-wrap:anywhere}
+.orgcard.join{border-style:dashed;background:transparent}.orgcard.join .orgbanner{border-bottom-style:dashed;background:transparent}

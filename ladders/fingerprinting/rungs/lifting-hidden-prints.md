@@ -26,11 +26,7 @@ prerequisites:
 next:
   - ladder: fingerprinting
     rung: comparing-by-ridge-detail
-safety:
-  - can_do: fingerprinting-3-hands-1
-    why: "Only household powders such as cocoa or cornstarch are used, with an adult present and the brush used gently so powder does not go into the air. Commercial fingerprint powders, magnetic powders, fuming methods and chemical developers wait for the Forensic Science rung 25 Safety Gate and are used only in a school or program lab under a qualified adult; none of them is used at home while a minor."
-  - can_do: fingerprinting-3-heart-1
-    why: "Prints are lifted only from practice surfaces that carry the learner's own prints, or the prints of a person who agrees (and, for a child, whose parent agrees). Other people's belongings and devices are never dusted, and lifted prints of other people are kept private and returned or destroyed when the activity ends."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: program
