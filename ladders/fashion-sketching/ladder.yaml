@@ -1,0 +1,101 @@
+id: fashion-sketching
+name: Fashion Sketching
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: fashion-sketching
+summary: >
+  Drawing clothes on the body so others can see a design: a realistic fashion
+  figure (croquis) in many body types, a few poses, garments that wrap the
+  body with drape, folds and seams, fabrics rendered in markers, pencils or a
+  digital program, flats beside illustrations, and a small coordinated set of
+  looks presented on a board.
+why_it_matters: >
+  A sketch is how a fashion idea first reaches anyone else, from a friend to a
+  pattern maker. AI image tools now produce fashion pictures on request, so the
+  young people who climb are the ones who can draw a design that could be
+  sewn, judge any generated image against a brief and real bodies, and say
+  plainly what is theirs.
+scope: >
+  Fashion sketching by hand and digitally: the fashion figure (croquis) built
+  from simple shapes and measured in head lengths, drawn with realistic and
+  varied bodies (heights, sizes, shapes, skin tones, ages and disabilities);
+  the long-legged, small-headed proportions of much fashion illustration are
+  taught as a style convention, never as a body to aim for; poses; garments on
+  the figure (silhouette, drape, folds, seams, darts and closures); fabric
+  knowledge for drawing (woven and knit, fibers, care labels, weight, stretch
+  and drape); rendering sheer, knit, denim and print in markers, colored
+  pencils or a digital program; flats (technical drawings) beside
+  illustrations; a small coordinated set of looks; presenting a board and
+  taking critique; and the automation check on AI fashion image tools.
+  Sewing, restyling, cutting, dyeing, pressing and fittings belong to the
+  Fashion Design field ladder, Sewing Basics and Tailoring and Sewing; drawing
+  from observation in general to Sketching; digital painting in general to
+  Digital Illustration; illustration for a reader to Illustration.
+  Counts toward Fashion Design rung 30 as the sketching and presentation part
+  of that rung, using the "part of a rung" reading from
+  docs/reviews/knitting-and-crochet.md. The top rung, with the rungs below it,
+  meets fashion-design-30-head-1 and -30-hands-1 (design principles and a
+  planned group of coordinated pieces with board, color story, swatches and
+  flats), every can-do of field rung 10 (-10-head-1, -10-hands-1, -10-hands-2,
+  -10-heart-1), every can-do of field rung 5 (-05-head-1, -05-hands-1,
+  -05-hands-2, -05-heart-1) and -00-heart-1. Not met here: -00-head-1,
+  -00-hands-1 and -00-hands-2 (naming garments' uses, laying out a real outfit,
+  sorting real clothes); every can-do of the making and safety rungs 15, 20 and
+  25 (-15-head-1, -15-hands-1, -15-hands-2, -15-heart-1, -20-head-1,
+  -20-hands-1, -20-hands-2, -20-heart-1, -25-head-1, -25-hands-1, -25-hands-2,
+  -25-hands-3, -25-heart-1); and -30-hands-2 and -30-heart-1 (making the
+  outfit and showing it at a revue). These are climbed on the field ladder,
+  Sewing Basics or Tailoring and Sewing. This ladder raises no new Safety Gate:
+  online posting follows the Comics and Cartooning rung 25 gate, craft knives
+  the Drawing and Painting rung 25 gate, and photos of real people the photo
+  rule of the Fashion Design rung 25 gate.
+rungs:
+  - slug: the-fashion-figure
+    name: The Fashion Figure
+  - slug: poses-and-garments
+    name: Poses and Garments on the Body
+  - slug: rendering-fabric
+    name: Rendering Fabric and Color
+  - slug: flats-looks-and-a-board
+    name: Flats, a Set of Looks and a Board
+counts_toward:
+  - ladder: fashion-design
+    rung: 30
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [sketching]
+  feeds: [fashion-design]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Fashion Design field ladder, rungs 0 to 30 and its rung 25 Safety Gate
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/fashion-design
+    used_for: the counts_toward placement, the can-do by can-do match, and the photo and body-language rules
+  - title: "AR: Fashion Design-Art, course descriptions (2023-24 catalog)"
+    publisher: Fashion Institute of Technology (SUNY)
+    url: https://catalog.fitnyc.edu/pastcatalogs/2023-24/undergraduate/courses/ar
+    used_for: calibrating the ladder against first college courses (fashion figure proportions, garment details and terms, sketching garments on figures of different sizes, flats and fabric and trim libraries in a vector program); cited, never copied
+  - title: FSN 715 Fashion Illustration and Diversity
+    publisher: Toronto Metropolitan University
+    url: https://torontomu.ca/calendar/2024-2025/courses/fashion/FSN/715
+    used_for: rung 1 and the body-image care throughout (drawing fashion figures inclusively, with fuller bodies, posture across ages, figures beyond conventional gendered templates and a wide range of skin tones)
+  - title: Fashion and Interior Design project and the Storyboard contest
+    publisher: Texas 4-H, Texas A&M AgriLife Extension
+    url: https://texas4-h.tamu.edu/wp-content/uploads/fashion_resource_project_fashion_interior_design.pdf
+    used_for: rung 4 (a youth storyboard of original designs told through illustrations and flats; design sketches growing from hand drawings to digital designs)
+  - title: Body Image and Self-Esteem (for Teens)
+    publisher: Nemours KidsHealth
+    url: https://kidshealth.org/en/teens/body-image.html
+    used_for: rung 1 heart can-do and the safety note on where to turn if drawing bodies brings up hard feelings (tell a parent, doctor or therapist)
+  - title: Copyright and Artificial Intelligence
+    publisher: U.S. Copyright Office
+    url: https://www.copyright.gov/ai/
+    used_for: the automation check on rung 4 (images made from prompts alone are not the user's own authorship); background, not legal advice
+license: CC-BY-4.0
