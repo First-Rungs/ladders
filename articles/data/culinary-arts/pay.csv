@@ -1,6 +1,6 @@
-label,value,highlight,low10,high10,soc,source
-Food service managers,69390,1,45960,107640,11-9051,BLS OOH Food Service Managers (Pay; May 2025)
-Chefs and head cooks,62470,1,37900,98560,35-1011,BLS OOH Chefs and Head Cooks (Pay; May 2025)
-Bakers,37160,1,28120,49020,51-3011,BLS OOH Bakers (Pay; May 2025)
-Cooks (all kinds),36640,1,,,35-2010,BLS OOH Cooks (Pay; May 2025)
-All jobs in the US,50980,0,,,,BLS OOH Chefs and Head Cooks (May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+Food service managers,69390,1,45960,107640,11-9051,11-9051.00,BLS OOH Food Service Managers (Pay; May 2025)
+Chefs and head cooks,62470,1,37900,98560,35-1011,35-1011.00,BLS OOH Chefs and Head Cooks (Pay; May 2025)
+Bakers,37160,1,28120,49020,51-3011,51-3011.00,BLS OOH Bakers (Pay; May 2025)
+Cooks (all kinds),36640,1,,,35-2010,35-2011.00;35-2012.00;35-2013.00;35-2014.00;35-2015.00;35-2019.00,BLS OOH Cooks (Pay; May 2025)
+All jobs in the US,50980,0,,,,,BLS OOH Chefs and Head Cooks (May 2025)
