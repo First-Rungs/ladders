@@ -1,0 +1,15 @@
+# Pitching: source dossier (1.0.0)
+
+**Kind and size.** One authored skill ladder (Athletics), four named rungs, counting toward the Baseball and Softball field ladder (`baseball-and-softball`, drafted in PR #701, not yet merged). Authored, because no governing body publishes a graded pitching skill standard; MLB and USA Baseball's Pitch Smart is a workload guideline, pointed to and never restated. Little League University drill pages are labels only.
+
+**Rungs.**
+1. Arm Care and Target Throwing (`arm-care-and-target-throwing`): what arm pain means; warm-up then target throws; stopping when the session ends; reporting pain the same day.
+2. Pitching in Practice (`pitching-in-practice`): the two deliveries and where the pitching rules are; pitching to a catcher's target from the program's distance with the coach's delivery; a legal start and balanced finish; accepting when the bullpen ends.
+3. A Counted First Inning (`a-counted-first-inning`): where the limits are set and the one-total rule across teams; an inning in a game or a simulated inning with a written count, stopping at the coach's limit; fielding the position; honest counts and rest days.
+4. Pitching in Games (`pitching-in-games`): illegal pitches and balks from the rulebook; two pitches, the set position and a season pitch log; working with the catcher's signs; composure and pitching changes.
+
+**counts_toward: Baseball and Softball rung 20, pitching strand only.** Rung 2 fully meets `baseball-and-softball-10-hands-4`, rung 3 meets `15-hands-4`, and rung 4 meets `20-hands-4` as drafted in PR #701. Rung 1 is groundwork (warm-up, target throwing, pain rule) beneath them and claims no field can-do. The field's 25 heart-1 (a season throwing log and rest days) is close to rung 4 but is left to the field ladder. If PR #701 changes these can-dos, this mapping needs the same change.
+
+**Safety.** Every throwing and pitching hands can-do is gated (rungs 1 to 4), following the pitching workload gate held in PR #701: Pitch Smart and the league's rules for baseball, the league's rules and the coach's plan for fast-pitch softball; no number restated; a qualified coach decides and counts; one total across teams, showcases and lessons; arm pain means stop and tell, return only with a licensed health professional's clearance; the catcher in full gear; no delivery or grip taught. New in this ladder and listed for Jordan: rung 1 makes hard throwing itself a gate (soft or reduced-weight balls first, home throwing never required), and rungs 3 and 4 add the batted-ball-to-the-pitcher line (glove up, the coach decides on a protective screen in batting practice, a hard-hit ball to the head means off for the day per CDC HEADS UP). The Pitch Smart guidelines page was opened: it says leagues should set workload limits, that pitch counts are the measure used, and that the parent and player keep to the guidelines across every team in a year.
+
+**Sources opened (web use).** Pitch Smart and its youth guidelines page, Little League University softball pitching drills (target, double arm circle), Rule 8.00 and catcher drill progression; shared batch searches. About 5 fetches.
