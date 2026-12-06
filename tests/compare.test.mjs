@@ -30,6 +30,7 @@ const D = compareData({ root: ROOT, byId, careers });
 const facts = Object.fromEntries(csv('catalog/career-data.csv').map((r) => [r.onet_soc, r]));
 const auto = Object.fromEntries(csv('catalog/automation-exposure.csv').map((r) => [r.onet_soc, r]));
 const titles = Object.fromEntries(csv('catalog/onet-occupations.csv').map((r) => [r.onet_soc, r.title]));
+const ep = Object.fromEntries(csv('data/bls/ep-occupational-projections-2025-35.csv').map((r) => [r.soc_code, r]));
 const blank = (v) => v === undefined || String(v).trim() === '';
 
 test('every field ladder is in the data, and nothing else', () => {
@@ -48,6 +49,7 @@ test('every pay, outlook and job-zone figure is the value in catalog/career-data
       else assert.equal(e[k], as(f[col]), `${soc} ${k} must equal career-data.csv ${col}`);
     }
     if (e.wh) assert.equal(f.wage_hourly, 'y');
+    if (e.wn) { assert.equal(e.w, undefined); assert.equal(ep[soc.slice(0, 7)]?.median_annual_wage_2025, '', `${soc}: BLS prints no yearly median`); }
     if (e.z !== undefined) assert.equal(D.zn[e.z], f.zone_note, `${soc}: zone note`);
   }
 });
@@ -103,7 +105,26 @@ test('every ladder fact matches the ladder\'s own files', () => {
 
 test('the page script makes up no numbers of its own', () => {
   const js = fs.readFileSync(path.join(ROOT, 'site', 'public', 'js', 'compare.js'), 'utf8');
-  // Only the column limit and the rungs named on the credential rows appear as numerals in the script.
+  // Only the column limit, the search's match ranks and the rungs named on the credential rows appear as numerals in the script.
   const nums = [...js.replace(/\/\/.*$/gm, '').matchAll(/(?<![\w.$-])\d+(?:\.\d+)?(?![\w])/g)].map((m) => Number(m[0]));
-  for (const x of nums) assert.ok([0, 1, 2, 4, 5, 70, 80, 100].includes(x), `unexpected number ${x} in compare.js`);
+  for (const x of nums) assert.ok([0, 1, 2, 3, 4, 5, 70, 80, 100].includes(x), `unexpected number ${x} in compare.js`);
+});
+
+test('every row of the table reads its column: no row that is always empty', () => {
+  const js = fs.readFileSync(path.join(ROOT, 'site', 'public', 'js', 'compare.js'), 'utf8');
+  assert.ok(!/cell:\s*function\s*\(\s*\)/.test(js), 'a row whose cell ignores its column would show the same text in every column');
+  for (const gone of ['On-the-job training', 'Time to 100']) assert.ok(!js.includes(gone), `${gone}: no data in the repo for this row`);
+});
+
+test('career names in the search are single, singular job titles, with no O*NET catch-all rows', async () => {
+  const { shortCareerName } = await import('../site/compare.mjs');
+  assert.equal(shortCareerName('Administrative Law Judges, Adjudicators, and Hearing Officers'), 'Administrative Law Judge');
+  assert.equal(shortCareerName('Medical Scientist, Except Epidemiologists'), 'Medical Scientist');
+  assert.equal(shortCareerName('Electrician'), 'Electrician');
+  assert.equal(shortCareerName('Agricultural Workers, All Other'), null);
+  const names = Object.values(D.c).map((c) => c.n);
+  for (const n of names) assert.doesNotMatch(n, /\ball other\b/i, n);
+  for (const c of Object.values(D.c)) assert.doesNotMatch(titles[c.s] || '', /\ball other\b/i, c.s);
+  const lower = names.map((n) => n.toLowerCase());
+  assert.equal(new Set(lower).size, lower.length, 'no two careers share a name');
 });

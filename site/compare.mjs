@@ -6,6 +6,43 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { parseCsv } from './questionnaire.mjs';
+import { one, PERSON } from './careers.mjs';
+
+// The name a career goes by in the compare search: one job title, singular, as the career pages use. O*NET
+// titles that list several jobs keep the first ("Administrative Law Judges, Adjudicators, and Hearing
+// Officers" to "Administrative Law Judge"); a list of kinds of one job keeps the kinds ("Child, Family, and
+// School Social Workers" to "Child, Family, or School Social Worker"); qualifiers after the job stay
+// ("Art, Drama, and Music Teachers, Postsecondary"). O*NET's catch-all rows ("..., All Other") are not one
+// job and are left out: null.
+export function shortCareerName(name) {
+  if (/\ball other\b/i.test(name)) return null;
+  const last = (t) => t.replace(/ of .*$/, '').split(/[ -]/).pop();
+  // A part names a job when its last word is a person or a plural ("Umpires", "Mates"); "Postsecondary" and
+  // "Metal and Plastic" are qualifiers.
+  const isPerson = (t) => PERSON.test(last(t)) || one(last(t)) !== null;
+  const single = (t) => { const ofAt = t.search(/ of /), headT = ofAt > -1 ? t.slice(0, ofAt) : t, rest = ofAt > -1 ? t.slice(ofAt) : ''; const w = headT.split(/[ -]/).pop(), o = one(w); return (o ? headT.slice(0, headT.length - w.length) + o : headT) + rest; };
+  const helper = name.match(/^Helpers--([^,]+?)s?(,|$)/);
+  if (helper) return `${helper[1].replace(/ie$/, 'y')} Helper`;
+  const segs = name.replace(/,? (Except|Including)\b.*$/, '').trim().split(', ');
+  const p = segs.findIndex(isPerson);
+  if (p < 0) return segs.length === 1 ? single(segs[0]) : name;
+  // Qualifiers after the last job named ("Postsecondary", "Metal and Plastic") stay.
+  let q = segs.length; while (q > p + 1 && !isPerson(segs[q - 1])) q--;
+  const quals = segs.slice(q);
+  let job;
+  if (p === 0) {
+    const parts = segs[0].split(' and ');
+    job = single(parts.length > 1 && isPerson(parts[0]) ? parts[0] : segs[0]);
+    const of = segs[q - 1].match(/ of .*$/);
+    if (q > 1 && of && !/ of /.test(job)) job += of[0];
+  } else {
+    const seg = segs[p].replace(/^(and|or) /, '');
+    const parts = seg.split(' and ');
+    const jobSeg = parts.length > 1 && parts.every(isPerson) ? parts.map(single).join(' or ') : single(seg);
+    job = [...segs.slice(0, p), `or ${jobSeg}`].join(', ');
+  }
+  return [job, ...quals].join(', ');
+}
 
 // A credential counts as a license when its own name says so ("Journeyman electrician license").
 export const LICENSE_RE = /\blicen[cs]e\b/i;
@@ -74,11 +111,17 @@ export function compareData({ root, byId, careers = [] }) {
     l[x.id] = e;
   }
 
+  // Careers: the singular name each goes by (shortCareerName), O*NET's catch-all rows left out. Two careers
+  // whose short names would match keep their full career-page names, so no two options read the same.
   const c = {};
-  for (const k of careers) {
-    if (!byId[k.primary] || !(titles[k.onet_soc] || facts[k.onet_soc])) continue;
+  const picks = careers.filter((k) => byId[k.primary] && (titles[k.onet_soc] || facts[k.onet_soc]) && !/\ball other\b/i.test(`${k.name} ${titles[k.onet_soc] || ''}`));
+  const shortOf = new Map(picks.map((k) => [k, shortCareerName(k.name) || k.name]));
+  const seen = {};
+  for (const k of picks) { const s = shortOf.get(k).toLowerCase(); seen[s] = (seen[s] || 0) + 1; }
+  for (const k of picks) {
     addOcc(k.onet_soc);
-    c[k.slug] = { n: k.name, s: k.onet_soc, l: k.primary };
+    const sn = shortOf.get(k);
+    c[k.slug] = { n: seen[sn.toLowerCase()] > 1 ? k.name : sn, s: k.onet_soc, l: k.primary };
   }
 
   const years = (key) => [...new Set(Object.values(o).map((e) => e[key]).filter(Boolean))].sort();
@@ -96,14 +139,14 @@ export function comparePage(ctx) {
   const body = `<p class="eyebrow">Compare</p>
 <h1>What reaching 100 opens up, side by side</h1>
 <p class="lede">Choose two to four field ladders or careers. The table sets them side by side: the field, the jobs it leads to, pay, outlook, education and training, automation and the path to master level.</p>
-<form class="search cmp-pick" data-compare-form><label for="cmp-q">Add a field ladder or career</label><div class="sbox"><input id="cmp-q" type="search" list="cmp-options" autocomplete="off" placeholder="Try nursing, electrical trade, software" aria-describedby="cmp-status" disabled><button type="submit" disabled>Add</button></div>
-<datalist id="cmp-options"></datalist><p class="hint" id="cmp-status" role="status" aria-live="polite"></p></form>
+<form class="search cmp-pick" data-compare-form><label for="cmp-q">Add a field ladder or career</label><div class="cmp-combo"><input id="cmp-q" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="cmp-list" autocomplete="off" spellcheck="false" placeholder="Try nursing, electrician, software" aria-describedby="cmp-status" disabled>
+<ul id="cmp-list" class="cmp-listbox" role="listbox" aria-label="Matching field ladders and careers" hidden></ul></div><p class="hint" id="cmp-status" role="status" aria-live="polite"></p></form>
 <noscript><p class="hint">The comparison table needs JavaScript. Each field ladder's page and its <em>What reaching 100 opens up</em> page show the same figures.</p></noscript>
 <div class="cmp-empty" data-compare-empty hidden><p>Nothing to compare yet. Add at least two, or start with an example: <a href="/compare/?l=electrical-trade,nursing,software-development">Electrical Trade, Nursing and Software Development</a>.</p></div>
 <div class="cmpwrap" data-compare-table tabindex="0" role="region" aria-label="Comparison table" hidden></div>
 <p class="actions cmp-actions" data-compare-actions hidden><button type="button" class="btn secondary sm" data-compare-copy>Copy link to this comparison</button></p>
 <p class="hint cmp-sources">Sources: pay is the median yearly wage from the U.S. Bureau of Labor Statistics (BLS), ${esc(wageYears)}; outlook is BLS Employment Projections, ${esc(period)}; typical preparation is the O*NET 31.0 job zone (USDOL/ETA, CC BY 4.0); automation bands are First Rungs' own method from published research; every other row comes from the ladder's own file. Pay, outlook, education and automation are for the career in the row &ldquo;Figures below are for&rdquo;.</p>`;
-  write('compare', page({ title: 'Compare fields and careers', desc: 'What reaching 100 opens up, side by side: jobs, pay, outlook, training and automation for two to four field ladders or careers.', wide: true, crumbs: '<a href="/">Home</a> / <a href="/ladders/">Ladders</a>', body: `${body}\n<script src="/js/compare.js" defer></script>` }));
+  write('compare', page({ title: 'Compare fields and careers', desc: 'What reaching 100 opens up, side by side: jobs, pay, outlook, training and automation for two to four field ladders or careers.', wide: true, body: `${body}\n<script src="/js/compare.js" defer></script>` }));
   return data;
 }
 

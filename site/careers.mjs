@@ -24,7 +24,7 @@ export const careerSlug = (t) => t.toLowerCase().replace(/&/g, ' and ').replace(
 // Singular job title from an O*NET title where the change is mechanical ("Electrical Engineers" to
 // "Electrical Engineer", "Accountants and Auditors" to "Accountant or Auditor"); otherwise the title as O*NET gives it.
 const NOT_PLURAL = /(ss|us|is)$|^(sales|arts|sciences|services|operations|relations|communications|systems|goods|products|materials|parts|records|sports|games|foods|grounds|funds|customs|logistics|athletics|economics|physics|mathematics|graphics|electronics|robotics|mechatronics|genetics|news|mass|gas|promotions|benefits|activities|resources|utilities|industries|studies|humanities|technologies|forces|arms|lands|waters|wetlands|grounds|weights|means|series|species)$/i;
-const one = (w) => {
+export const one = (w) => {
   if (NOT_PLURAL.test(w) || !/s$/.test(w)) return null;
   if (/wives$/i.test(w)) return w.slice(0, -3) + 'fe';
   if (/[^aeiou]ies$/i.test(w)) return w.slice(0, -3) + 'y';
@@ -32,7 +32,7 @@ const one = (w) => {
   return w.slice(0, -1);
 };
 // An earlier part of "X and Y Workers" is a job of its own only when it names people ("Hunters and Trappers").
-const PERSON = /(ers|ors|ists|ysts|ants|ents|ians|ives|aries|mechanics|eons|chefs|cooks|clerks|pilots|guards|aides|judges|coaches|nurses|models|athletes|architects|paralegals|postmasters|superintendents)$/i;
+export const PERSON = /(ers|ors|ists|ysts|ants|ents|ians|ives|aries|mechanics|eons|chefs|cooks|clerks|pilots|guards|aides|judges|coaches|nurses|models|athletes|architects|paralegals|postmasters|superintendents)$/i;
 const singularTitle = (t) => {
   if (/--/.test(t) || /,\s*(and|or)\s|\ball other\b/i.test(t)) return t;
   let [head, ...rest] = t.split(', ');

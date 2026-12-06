@@ -5,9 +5,11 @@
   var MAX = 4;
   var form = document.querySelector('[data-compare-form]');
   if (!form) return;
-  var input = form.querySelector('input'), addBtn = form.querySelector('button'), list = document.getElementById('cmp-options'), status = document.getElementById('cmp-status');
+  var input = document.getElementById('cmp-q'), box = document.getElementById('cmp-list'), label = form.querySelector('label'), status = document.getElementById('cmp-status');
   var wrap = document.querySelector('[data-compare-table]'), empty = document.querySelector('[data-compare-empty]'), actions = document.querySelector('[data-compare-actions]');
-  var D = null, items = [], byLabel = {};
+  var D = null, items = [], opts = [], shown = [], active = -1;
+  // ?kind=careers (the link on /careers/): the search puts careers first.
+  var careersFirst = new URLSearchParams(location.search).get('kind') === 'careers';
 
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
   function n(x) { return Number(x).toLocaleString('en-US'); }
@@ -74,15 +76,13 @@
       { label: 'Openings a year', best: function (c) { var o = occ(c); return o && o.op != null ? o.op : null; }, cell: function (c) { var o = occ(c); if (!o) return np(NO_CAREER); if (o.op == null) return np('BLS openings for this job are not in First Rungs’ data yet.'); return 'About ' + n(o.op) + (o.gp ? ' <span class="cmp-sub">' + esc(o.gp.replace('-', '–')) + '</span>' : ''); } }
     ]],
     ['Education and training', [
-      { label: 'Typical entry education', cell: function (c) { var o = occ(c); if (!o) return np(NO_CAREER); if (o.z == null) return np('O*NET has not set a job zone for this job.'); return esc((D.zn && D.zn[o.z]) || '') + ' <span class="cmp-sub">O*NET job zone ' + esc(o.z) + ' of 5</span>'; } },
-      { label: 'On-the-job training', cell: function () { return np('O*NET training figures are not in First Rungs’ data yet.'); } }
+      { label: 'Typical preparation', cell: function (c) { var o = occ(c); if (!o) return np(NO_CAREER); if (o.z == null) return np('O*NET has not set a job zone for this job.'); return esc((D.zn && D.zn[o.z]) || '') + ' <span class="cmp-sub">O*NET job zone ' + esc(o.z) + ' of 5</span>'; } }
     ]],
     ['AI and automation', [
       { label: 'Automation band', cell: function (c) { var o = occ(c); if (!o) return np(NO_CAREER); if (!o.a) return np('This job has no automation band yet.'); var parts = []; if (o.ai) parts.push('AI: ' + o.ai); if (o.rb) parts.push('robots: ' + o.rb); return esc(BAND[o.a] || cap(o.a)) + (parts.length ? ' <span class="cmp-sub">' + esc(cap(parts.join(' · '))) + '</span>' : ''); } }
     ]],
     ['Mastery path', [
-      { label: 'Rung 100', cell: function (c) { return c.F.m ? '<a href="/ladders/' + esc(c.fid) + '/100/">' + esc(c.F.m) + '</a>' : np('The ladder has no rung 100 page yet.'); } },
-      { label: 'Time to 100', cell: function () { return np('The ladder does not state a time to reach 100 as one figure.'); } }
+      { label: 'Rung 100', cell: function (c) { return c.F.m ? '<a href="/ladders/' + esc(c.fid) + '/100/">' + esc(c.F.m) + '</a>' : np('The ladder has no rung 100 page yet.'); } }
     ]]
   ];
 
@@ -91,7 +91,8 @@
     empty.hidden = cols.length > 0;
     wrap.hidden = actions.hidden = cols.length === 0;
     var full = items.length >= MAX;
-    input.disabled = addBtn.disabled = full;
+    input.disabled = full;
+    if (full) close();
     if (full) status.textContent = 'Four is the most this table compares. Remove one to add another.';
     if (!cols.length) { wrap.innerHTML = ''; return; }
     var h = '<table class="cmp"><caption class="vh">' + esc(cols.map(function (c) { return c.name; }).join(', ')) + ', side by side</caption><thead><tr><td class="cmp-corner"></td>';
@@ -117,32 +118,88 @@
     else if (!full) status.textContent = '';
   }
 
+  // Search: nothing shows until the visitor types. Matches rank by where the text matches the name (its start,
+  // the start of a later word, anywhere), then by kind, then alphabetically; a career also matches on O*NET's
+  // full title, after its own name.
+  function rank(o, q) {
+    var n = o.name.toLowerCase(), at = n.indexOf(q);
+    if (at === 0) return 0;
+    if (at > 0 && new RegExp('(^|[^a-z0-9])' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(n)) return 1;
+    if (at > 0) return 2;
+    if (o.alt && o.alt.toLowerCase().indexOf(q) > -1) return 3;
+    return -1;
+  }
   function find(q) {
     q = q.trim().toLowerCase();
     if (!q) return [];
-    if (byLabel[q]) return [byLabel[q]];
-    var all = Object.keys(byLabel).map(function (k) { return byLabel[k]; });
-    var exact = all.filter(function (x) { return x.name.toLowerCase() === q; });
-    if (exact.length) return exact;
-    return all.filter(function (x) { return x.name.toLowerCase().indexOf(q) > -1; });
+    var kindOrder = function (o) { return (o.k === 'c') === careersFirst ? 0 : 1; };
+    return opts.map(function (o) { return { o: o, r: rank(o, q) }; }).filter(function (x) { return x.r > -1; })
+      .sort(function (a, b) { return a.r - b.r || kindOrder(a.o) - kindOrder(b.o) || a.o.name.localeCompare(b.o.name); })
+      .map(function (x) { return x.o; });
+  }
+  function mark(name, q) {
+    var at = name.toLowerCase().indexOf(q.trim().toLowerCase());
+    if (at < 0 || !q.trim()) return esc(name);
+    var end = at + q.trim().length;
+    return esc(name.slice(0, at)) + '<mark>' + esc(name.slice(at, end)) + '</mark>' + esc(name.slice(end));
+  }
+  function close() {
+    box.hidden = true; box.innerHTML = ''; shown = []; active = -1;
+    input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant');
+  }
+  function setActive(i) {
+    var els = box.querySelectorAll('[role=option]');
+    if (active > -1 && els[active]) els[active].setAttribute('aria-selected', 'false');
+    active = i;
+    if (i < 0) { input.removeAttribute('aria-activedescendant'); return; }
+    els[i].setAttribute('aria-selected', 'true');
+    input.setAttribute('aria-activedescendant', els[i].id);
+    els[i].scrollIntoView({ block: 'nearest' });
+  }
+  function open() {
+    var q = input.value;
+    shown = find(q);
+    if (!q.trim()) { close(); status.textContent = ''; return; }
+    if (!shown.length) { close(); status.textContent = 'Nothing matches that. Try a field such as nursing or a career such as electrician.'; return; }
+    box.innerHTML = shown.map(function (o, i) {
+      var inTable = items.some(function (x) { return x.k === o.k && x.id === o.id; });
+      return '<li id="cmp-opt-' + i + '" role="option" aria-selected="false" data-i="' + i + '"' + (inTable ? ' aria-disabled="true"' : '') + '><span class="cmp-opt-name">' + mark(o.name, q) + '</span><span class="cmp-opt-kind">' + (o.k === 'l' ? 'Field ladder' : 'Career') + (inTable ? ' · in the table' : '') + '</span></li>';
+    }).join('');
+    box.hidden = false; active = -1;
+    input.setAttribute('aria-expanded', 'true');
+    status.textContent = shown.length + (shown.length === 1 ? ' match' : ' matches') + '. Use the up and down arrows to choose, Enter to add.';
   }
   function add(it) {
     if (items.some(function (x) { return x.k === it.k && x.id === it.id; })) { status.textContent = it.name + ' is already in the table.'; return; }
     if (items.length >= MAX) return;
     items.push({ k: it.k, id: it.id });
+    input.value = ''; close();
     writeUrl(); render();
-    input.value = '';
-    status.textContent = it.name + ' added. ' + (items.length < 2 ? 'Add one to three more to compare.' : items.length + ' in the table.');
+    if (items.length < MAX) status.textContent = it.name + ' added. ' + (items.length < 2 ? 'Add one to three more to compare.' : items.length + ' in the table.');
   }
 
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var m = find(input.value);
-    if (m.length === 1) add(m[0]);
-    else if (!m.length) status.textContent = 'Nothing matches that. Try a field such as nursing or a career such as electrician.';
-    else status.textContent = m.length + ' match that. Choose one from the list.';
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
+  input.addEventListener('input', open);
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+      e.preventDefault();
+      if (box.hidden) { open(); if (box.hidden) return; }
+      var last = shown.length - 1;
+      setActive(e.key === 'ArrowDown' ? (active >= last ? 0 : active + 1) : (active <= 0 ? last : active - 1));
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      if (!box.hidden && shown.length) add(shown[active > -1 ? active : 0]);
+    } else if (e.key === 'Escape') {
+      if (!box.hidden) { e.preventDefault(); close(); status.textContent = ''; }
+      else if (input.value) { e.preventDefault(); input.value = ''; }
+    }
   });
-  input.addEventListener('change', function () { var m = byLabel[input.value.trim().toLowerCase()]; if (m) add(m); });
+  input.addEventListener('blur', function () { setTimeout(function () { if (document.activeElement !== input) close(); }, 0); });
+  box.addEventListener('mousedown', function (e) { e.preventDefault(); });
+  box.addEventListener('click', function (e) {
+    var li = e.target.closest('[role=option]');
+    if (li) add(shown[Number(li.getAttribute('data-i'))]);
+  });
   wrap.addEventListener('click', function (e) {
     var b = e.target.closest('.cmp-remove');
     if (!b) return;
@@ -161,13 +218,11 @@
 
   fetch('/compare/data.json').then(function (r) { return r.json(); }).then(function (d) {
     D = d;
-    var opts = [];
-    Object.keys(D.l).forEach(function (id) { opts.push({ k: 'l', id: id, name: D.l[id].n, label: D.l[id].n + ' (field ladder)' }); });
-    Object.keys(D.c).forEach(function (id) { opts.push({ k: 'c', id: id, name: D.c[id].n, label: D.c[id].n + ' (career)' }); });
-    opts.sort(function (a, b) { return a.label.localeCompare(b.label); });
-    list.innerHTML = opts.map(function (o) { byLabel[o.label.toLowerCase()] = o; return '<option value="' + esc(o.label) + '"></option>'; }).join('');
+    Object.keys(D.l).forEach(function (id) { opts.push({ k: 'l', id: id, name: D.l[id].n }); });
+    Object.keys(D.c).forEach(function (id) { var o = D.o[D.c[id].s]; opts.push({ k: 'c', id: id, name: D.c[id].n, alt: o && o.t !== D.c[id].n ? o.t : '' }); });
+    if (careersFirst) { label.textContent = 'Add a career or a field ladder'; input.placeholder = 'Try electrician, registered nurse, software developer'; }
     items = readUrl();
-    input.disabled = addBtn.disabled = false;
+    input.disabled = false;
     render();
   }).catch(function () { status.textContent = 'The comparison data did not load. Reload the page to try again.'; });
 })();
