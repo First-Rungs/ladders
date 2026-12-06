@@ -6,8 +6,8 @@ title: "First Fingers and Tunes by Ear"
 can_dos:
   - id: viola-2-head-1
     facet: head
-    text: "Can listen to two short passages and say which is louder, quicker or lower, and clap and count a written rhythm of whole, half and quarter notes with rests."
-    mentor_check: "Play a calm low passage and a bright quick one on the viola and have the learner compare them in three words; then give a rhythm line to count out loud and clap."
+    text: "Can hear the teacher play a passage twice on the viola, changed once, and say whether it became louder or softer, faster or slower, higher or lower; and can clap, then bow on one open string, a written rhythm of whole, half and quarter notes with rests while counting aloud."
+    mentor_check: "Play one passage twice on the viola with a single change and ask what changed; then give a rhythm line to clap and then bow on the open D string, counting aloud."
   - id: viola-2-hands-1
     facet: hands
     text: "Can place the first, second and third fingers with the second and third close together on the D and A strings (E, F sharp, G and B, C sharp, D), play them in tune with separate bows, and cross between strings without brushing a neighbouring string."
@@ -63,7 +63,7 @@ A teacher or mentor hears the finger pattern, the tunes from memory and the patt
 Leaves a gap between the second and third fingers so F sharp and C sharp sound flat; catches the open string beside the one being played; needs to watch the teacher's fingers to copy a pattern; cannot pick out the viola in a quartet recording.
 
 ## How a mentor checks it
-- `viola-2-head-1`: Play a calm low passage and a bright quick one on the viola and have the learner compare them in three words; then give a rhythm line to count out loud and clap.
+- `viola-2-head-1`: Play one passage twice on the viola with a single change and ask what changed; then give a rhythm line to clap and then bow on the open D string, counting aloud.
 - `viola-2-hands-1`: Ask for the notes on each string and across the two, listening for tuning against the open strings and for clean crossings.
 - `viola-2-hands-2`: Ask for the tune without the music and keep a quiet beat, noting any place the pulse slips.
 - `viola-2-hands-3`: Bow three patterns on the D and A strings one by one and check that each comes back with the same notes, rhythm and string.

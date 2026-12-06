@@ -24,7 +24,7 @@
 - Rung 30 not met whole: playing back a melody by ear after a few hearings, writing a piece of one's own and getting music legally are not taught.
 
 ## Originality
-Every can-do and mentor check was written for the viola and compared by a string-similarity script with every can-do and mentor check on main. The first pass found mentor checks and two can-dos at 0.8 to 0.98 against Violin, Cello and Trumpet (care routine, echo, bowings, made-up answer, rehearsal readiness, key signatures); all were rewritten in viola terms. The highest match now is 0.68.
+Every can-do and mentor check was written for the viola and compared by a string-similarity script with every can-do and mentor check on main. The first pass found mentor checks and two can-dos at 0.8 to 0.98 against Violin, Cello and Trumpet (care routine, echo, bowings, made-up answer, rehearsal readiness, key signatures); all were rewritten in viola terms. A second pass against the rest of batch 03 rewrote 2-head-1, which echoed Trombone. The highest match now is 0.69.
 
 ## Music accuracy (checked)
 - Strings C, G, D, A, the C a fifth below the violin's G.
