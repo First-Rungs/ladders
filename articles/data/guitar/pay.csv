@@ -1,5 +1,5 @@
-label,value,highlight,low10,high10,soc,source
-"College art, drama and music teachers",78620,1,,,25-1121,BLS OOH Postsecondary Teachers (Pay; May 2025)
-Music directors and composers,73710,1,39880,165760,27-2041,BLS OOH Music Directors and Composers (Pay; May 2025)
-Sound engineering technicians,73130,1,,,27-4014,BLS OOH Broadcast Sound and Video Technicians (Pay; May 2025; percentiles given only for the whole group)
-All jobs in the US,50980,0,,,,BLS OOH Media and Communication Occupations home (May 2025)
+label,value,highlight,low10,high10,soc,onet_soc,source
+"College art, drama and music teachers",78620,1,,,25-1121,25-1121.00,BLS OOH Postsecondary Teachers (Pay; May 2025)
+Music directors and composers,73710,1,39880,165760,27-2041,27-2041.00,BLS OOH Music Directors and Composers (Pay; May 2025)
+Sound engineering technicians,73130,1,,,27-4014,27-4014.00,BLS OOH Broadcast Sound and Video Technicians (Pay; May 2025; percentiles given only for the whole group)
+All jobs in the US,50980,0,,,,,BLS OOH Media and Communication Occupations home (May 2025)
