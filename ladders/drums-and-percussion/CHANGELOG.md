@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.1 (6 Dec 2026)
+- Rung titles, as ruled by Jordan on 6 Dec 2026: rung 0 "Not started" is now "Before the first beats"; rung 100 "Master level" is now "Recitals, ensembles and teaching". Titles only; no IDs, can-dos or placements change.
+
 ## 0.1.0 (5 Dec 2026)
 - First draft. A reference ladder built to the same structure as Piano and Guitar: it maps four graded drum and percussion systems side by side onto 0 to 100 and authors no can-dos.
 - Trinity College London Rock & Pop for drums (Initial, Grades 1 to 8, Rock & Pop ATCL, LTCL and FTCL), RSL Rockschool for drums (Debut, Grades 1 to 8), ABRSM Percussion (snare drum, timpani, tuned percussion and combined percussion, Grades 1 to 8, then ARSM, LRSM and FRSM) and Trinity Drum Kit & Percussion (Initial, Grades 1 to 8), each level named and linked to its publisher, never its syllabus text.
