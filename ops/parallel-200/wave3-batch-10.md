@@ -6,7 +6,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [~] `tourism-recreation-and-sport-management` Tourism, Recreation and Sport Management (field; Business & money)
+1. [x] `tourism-recreation-and-sport-management` Tourism, Recreation and Sport Management (field; Business & money) · [#499](https://github.com/First-Rungs/ladders/pull/499), PASS WITH FIXES
 2. [ ] `arts-and-entertainment-management` Arts and Entertainment Management (field; Business & money)
 3. [ ] `prosthetics-and-orthotics` Prosthetics and Orthotics (field; Health & care)
 4. [ ] `quality-and-inspection` Quality Assurance, Inspection and Testing (field; Trades & making)
@@ -19,5 +19,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Follow-ups
 
 - All seven: `who_masters` is written with `basis: authored` because `catalog/field-traits.csv` and the O*NET release under `data/onet/` are not in the repository yet and onetcenter.org is not reachable from the drafting environment. Rebuild each block from `catalog/field-traits.csv` with `basis: onet-careers` once the backfill lands.
+tourism-recreation-and-sport-management: ICON-MAP row; breadth.csv and field-interests.csv rows; institutions.csv rows for NRPA, The Travel Institute and COSMA; feeds back-links on Event Planning, Hospitality Management, Coaching and Outdoor Leadership.
 
 ## Log
+Tourism, Recreation and Sport Management merged (#499): field 0 to 100, CPRP at 70, who_masters authored.
