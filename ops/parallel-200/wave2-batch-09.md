@@ -23,7 +23,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 11. [x] `painting-a-room` Painting a Room (skill, authored; Trades & making; counts toward: construction-management (this batch); **likely Safety Gate:** ladders, old lead paint) — PR #638, review PASS WITH FIXES
 12. [x] `car-detailing` Car Washing and Detailing (skill, authored; Trades & making; counts toward: automotive-technology) — PR #657, review PASS WITH FIXES
 13. [x] `law` Law (field, authored; Leadership & service; parent of: mock-trial, know-your-rights; youth sources: merit badge: Law) — PR #666, review PASS WITH FIXES
-14. [ ] `mock-trial` Mock Trial (skill, authored; Leadership & service; counts toward: law (this batch))
+14. [x] `mock-trial` Mock Trial (skill, authored; Leadership & service; counts toward: law (this batch)) — PR #677, review PASS WITH FIXES
 15. [ ] `know-your-rights` Knowing Your Rights (skill, authored; Leadership & service; counts toward: law (this batch), civics-and-government)
 16. [ ] `model-un` Model United Nations (skill, authored; Leadership & service; counts toward: civics-and-government, debate-and-rhetoric; **wording:** name the activity generically; cite organizers)
 17. [ ] `student-government` Student Government (skill, authored; Leadership & service; counts toward: civics-and-government, leadership)
@@ -135,6 +135,12 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - Law: the `law` row in catalog/field-traits.csv averages C 4.94, E 4.72, I 4.71, so the Holland code CEI would follow the data more closely than the approved ECI; consider at consolidation.
 - Law: the catalog row's note ("Paralegal and document review highly AI-exposed") fits; rung 50 frames that work as supervised drafting and flagging judgment calls, and rung 70 as directing and checking AI tools.
 
+- Mock Trial: brand/ICON-MAP.csv row `mock-trial,law` (no new icon; shares icons/law.svg).
+- Mock Trial: add `mock-trial` to `related_ladders.feeds` in ladders/debate-and-rhetoric/ladder.yaml (live), since it now counts toward Debate and Rhetoric 20. Law already lists `mock-trial` in its feeds.
+- Mock Trial: counts_toward is Law 5 and Debate and Rhetoric 20 under the strict rule (mapping in docs/dossiers/mock-trial.md). Law 10 fails on who makes laws for town, state and country and reading a posted public rule (civics, not mock trial); Debate and Rhetoric 30 fails on a classroom debate and naming reasoning slips. The batch line listed law only; Debate and Rhetoric was added as allowed for this item. No partial-rung claim. The Independent Review re-checked both parents can-do by can-do and agrees: a statute or ordinance in a case packet could honestly cover how a law differs from a rule and who makes laws, but not finding and reading a rule posted in a public place, so adding a civics can-do would not reach Law 10 and was not done.
+- Mock Trial: the Constitutional Rights Foundation site (crf-usa.org) now only redirects to Teach Democracy (https://teachdemocracy.org; opened by the Independent Review, which confirms it was initially named Constitutional Rights Foundation, founded 1963, and lists Mock Trial). Any catalog, institutions.csv or ladder text that names the Constitutional Rights Foundation may want "Teach Democracy (formerly Constitutional Rights Foundation)".
+- Mock Trial: institutions.csv candidates National High School Mock Trial Championship, American Mock Trial Association, Teach Democracy.
+
 ## Log
 
 - landscaping: PR #459, PASS WITH FIXES, 12 drafting fetches, 8 review fetches.
@@ -162,3 +168,5 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - car-detailing: PR #657, PASS WITH FIXES, Fetched: EPA stormwater and nonpoint-source pages, eCFR 29 CFR 570.34.
 
 - law: PR #666, PASS WITH FIXES, Fetched: Law merit badge, Street Law, NCBE, LSAC, ABA, NALA, NFPA PACE/PCCE.
+
+- mock-trial: PR #677, PASS WITH FIXES, Fetched: National High School Mock Trial Championship, AMTA/collegemocktrial.org, Cornell LII FRE, Teach Democracy.
