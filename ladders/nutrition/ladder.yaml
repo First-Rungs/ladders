@@ -43,6 +43,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [29-1031.00, 29-2051.00, 19-1012.00, 21-1091.00, 35-1011.00, 21-1094.00]
+workforce_entry:
+  rung: 70
+  roles: ["dietetic technician"]
+  basis:
+    method: rung-text
+    note: "Rung 70, Applies nutrition science, carries the Nutrition and Dietetics Technician, Registered credential, the paid role open before the registered dietitian credential. Supervised practice toward that credential is rung 90."
 scope: >
   Eating well, reading labels, planning and shopping for meals, food safety
   as it touches nutrition, nutrition science, judging evidence, community

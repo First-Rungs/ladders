@@ -44,6 +44,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [41-3091.00, 41-4012.00, 11-2022.00, 41-9031.00, 41-3021.00, 41-9022.00]
+workforce_entry:
+  rung: 30
+  roles: ["retail sales associate"]
+  basis:
+    method: rung-text
+    note: "Rung 30 is the level of a real sales role such as a part-time retail job, serving customers from greeting to payment, which is where paid selling begins. Carrying a territory as a new sales professional is rung 60."
 scope: >
   Selling to households and to businesses as a skill and a career: knowing
   the product, understanding a customer's needs, prospecting and qualifying,
