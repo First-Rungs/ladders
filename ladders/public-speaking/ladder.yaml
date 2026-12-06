@@ -15,6 +15,34 @@ why_it_matters: >
   a client or a conference. AI tools can now draft a speech in seconds, so what
   counts is the live speaker: reading a room, answering the hard question,
   keeping a debate fair and saying something true in their own voice.
+who_masters:
+  summary: >
+    People who master public speaking tend to reach out to the people in front
+    of them, trust their preparation enough to go on when nervous, take the
+    lead in a room, and adjust a talk while giving it. The work rewards
+    achievement, independence and good working relationships, and fills the
+    day with preparing, persuading, listening and coaching others. These
+    habits are built on the rungs through practice, not given at the start.
+  habits:
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: The learner shares with a small group at rung 10, introduces themselves to an audience of strangers at rung 30, and researches an unfamiliar audience and builds a talk around it at rung 70.
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: At rung 40 the learner uses a routine to settle nerves and speaks with no time to prepare, and by rung 100 gives an invited keynote to a large audience of strangers.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: The learner makes and speaks to a motion at rung 40, moderates a panel and coaches a newer speaker at rung 80, and speaks for an organization in a crisis at rung 90.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: From rung 60 the learner reads an audience mid-talk and cuts, slows down or opens the floor, and fields hostile or off-topic questions calmly.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 30 the learner says "I don't know, but I'll find out" when that is true, cites evidence aloud at rung 50, and corrects their own factual mistake in front of the audience at rung 60.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-3011.00, 27-3031.00, 23-1011.00, 25-1122.00, 11-1031.00, 13-1151.00]
 scope: >
   Speaking to audiences of every size, in person and on camera: conversation and
   listening at the bottom, then prepared, impromptu and persuasive speaking,

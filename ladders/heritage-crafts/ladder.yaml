@@ -19,6 +19,35 @@ why_it_matters: >
   copy the look of handmade work, so the makers who matter know the real
   materials and methods, judge and correct what machines and AI produce, and
   pass the craft on with credit to the people it came from.
+who_masters:
+  summary: >
+    People who master a heritage craft tend to check every stitch, weave and
+    cut against the standard of the tradition, hold their own work to a high
+    bar, work carefully with sharp tools, and keep at a piece over many
+    sittings. The work rewards achievement and fills the day with preparing
+    materials and making things by hand, alongside the makers and
+    communities who carry the tradition. These habits are built on the rungs
+    through practice, not given at the start.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner keeps every strip alternating in a first mat at rung 5, keeps stakes upright and finishes a border at rung 10, and makes a set of matching pieces to one consistent standard at rung 50.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: At rung 40 the learner makes a piece in a named regional tradition to a teacher's standard, at rung 60 makes a piece the master accepts, and at rung 90 makes work experts accept as an outstanding example.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: From rung 25 the learner uses safe carving cuts with the free hand clear of the edge, keeps the knife sharp, and stops work to report a slip or a damaged tool.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: The learner keeps a piece going over more than one sitting at rung 10, keeps a regular practice and a craft journal of mistakes over a season at rung 50, and completes a long apprenticeship at rung 60.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner names who showed them at rung 5, labels each piece with its tradition and teacher at rung 20, and prices and labels work honestly under the law on origin claims at rung 60.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-1012.00, 25-4013.00, 51-7011.00, 51-6052.00, 51-9071.00, 25-4012.00]
 scope: >
   Traditional hand crafts learned from and carried for communities: basketry
   (plaited, coiled, ribbed, wicker, splint and willow), chair seating (cane,

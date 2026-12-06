@@ -1,0 +1,91 @@
+id: composting
+name: Composting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: composting
+summary: >
+  Turning kitchen scraps and yard waste into finished compost: from sorting
+  scraps and helping at the bin, to building a pile of browns and greens,
+  keeping it damp, turned and hot, running a worm bin, and using finished
+  compost in a bed and in a shared school or community compost project.
+why_it_matters: >
+  Compost returns food and garden waste to the soil instead of a landfill,
+  and keeping a pile working teaches patience, observation and care for a
+  living system. It is a first step of Landscaping and Grounds and of
+  Horticulture and Gardening, and a learner who keeps a compost log can judge
+  what a compost sensor or app gets right or wrong.
+scope: >
+  Home, school and community composting with hand tools: browns and greens,
+  what stays out of a home pile (meat, fish, bones, dairy, oily food, pet
+  waste and cat litter, diseased or pest-ridden plants, weeds gone to seed,
+  clippings from lawns treated with weed killer, treated wood, plastics),
+  open piles, bins and tumblers, moisture, turning, temperature and a
+  compost log, worm bins with red wigglers, telling when compost is
+  finished, using it as a soil amendment and as mulch, a growing trial with
+  and without compost, and a shared compost bin at a school or community
+  garden run under an adult in charge. Out of scope at every rung: wood
+  chippers and shredders, tillers and mowers run by the learner (adults run
+  them; mowers and tillers belong to the Landscaping and Grounds rung 25 and
+  35 gates and the Horticulture and Gardening rung 35 gate); manure and
+  biosolids; commercial and municipal composting facilities; selling compost;
+  and mixing or applying any fertilizer, pesticide or herbicide. The Gardening
+  skill ladder makes compost as one part of a season's garden; this ladder
+  goes deeper into the compost itself.
+rungs:
+  - slug: compost-helper
+    name: Compost Helper
+  - slug: browns-greens-and-the-bin
+    name: Browns, Greens and the Bin
+  - slug: moisture-turning-and-heat
+    name: Moisture, Turning and Heat
+  - slug: worm-bin
+    name: A Worm Bin
+  - slug: finished-compost-and-a-shared-bin
+    name: Finished Compost and a Shared Compost Project
+counts_toward:
+  - ladder: landscaping
+    rung: 10
+  - ladder: horticulture-and-gardening
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [landscaping, horticulture-and-gardening]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Landscaping and Grounds and Horticulture and Gardening field ladders, rungs 0 to 35, and the Lawn Care review
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/landscaping/
+    used_for: calibration of every rung and the counts_toward placements (Landscaping 10 and Horticulture and Gardening 10, each met whole with every rung below it), using the strict rule set out in the Lawn Care review
+  - title: Composting at Home
+    publisher: US Environmental Protection Agency
+    url: https://www.epa.gov/recycle/composting-home
+    used_for: browns and greens, the rough ratio of browns to greens, covering scraps with browns, what stays out and why, moisture like a wrung-out sponge, turning with a fork, a hot pile killing many germs and weed seeds, curing, and using compost as an amendment and as mulch kept back from stems (rungs 1, 2, 3 and 5); cited, never copied
+  - title: Worms Can Recycle Your Garbage
+    publisher: NC State Extension
+    url: https://content.ces.ncsu.edu/worms-can-recycle-your-garbage
+    used_for: red wigglers from a worm grower rather than a bait shop or the yard, a dark bin with air and drainage holes, damp shredded bedding with a little soil, small buried feedings, foods to keep out, gentle handling, and harvesting by moving food to one side, by light or with stacked trays (rung 4); cited, never copied
+  - title: Composting in Schools
+    publisher: Cornell Waste Management Institute, Cornell University
+    url: https://compost.css.cornell.edu/schools.html
+    used_for: school compost projects indoors and outdoors and classroom compost science (rung 5)
+  - title: Ideas for Student Research Projects (Composting in Schools)
+    publisher: Cornell Waste Management Institute, Cornell University
+    url: https://compost.css.cornell.edu/ResearchIdeas.html
+    used_for: student projects on temperature profiles, turning schedules, plant growth with compost, compost tea and worm castings, and worm studies (rungs 3 and 5); the page does not set out a with-and-without-compost bean trial, which is First Rungs' own design
+  - title: Mowing practices for healthy lawns
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/garden-and-home/yard-and-garden/lawns-and-landscapes-in-minnesota/mowing-practices-for-healthy-lawns
+    used_for: clippings from herbicide-treated lawns kept out of mulch and compost (rungs 1 and 2); reused from the reviewed Lawn Care ladder, where the review opened it
+  - title: Junior Master Gardener and 4-H plant and garden projects
+    publisher: Cooperative Extension (Texas A&M AgriLife Extension, Texas 4-H; University of Minnesota Extension)
+    url: https://texas4-h.tamu.edu/project_page_jmg
+    used_for: youth programs that include composting and service in school and community gardens (ways to learn only; no credential placed)
+license: CC-BY-4.0
