@@ -31,8 +31,10 @@ next:
 safety:
   - can_do: trumpet-1-hands-2
     why: "Each player uses their own mouthpiece and does not share or swap them. The learner cleans and dries the instrument after playing as the teacher shows, and does not play while they have an active cold sore or a cold or other chest or throat infection. A school or loan instrument is cleaned and its mouthpiece disinfected by an adult before it passes to another player (Louisiana Department of Health guidance on infection control and musical instruments, checked against Cal Poly University Bands' instrument hygiene page, as on Wind and Brass Instruments and Recorder). The learner empties the water key onto a cloth or where the director allows, not onto another player, and cleans the mouthpiece with a mouthpiece brush as the teacher shows. The lips and the muscles around the mouth tire quickly. The learner rests them rather than forcing high or loud notes through tiredness, and stops and tells a teacher if the lips, jaw, teeth, hands, wrists, neck or back hurt, or a sore on the lip does not heal."
+    tier: note
   - can_do: trumpet-1-hands-1
     why: "The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

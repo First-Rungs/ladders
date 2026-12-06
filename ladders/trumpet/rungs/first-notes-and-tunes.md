@@ -18,7 +18,7 @@ can_dos:
     mentor_check: "Ask for a tune from memory and listen for a steady beat and breaths in sensible places."
   - id: trumpet-2-hands-3
     facet: hands
-    text: "Can play back on the trumpet a short rhythm or a three-note pattern right after the teacher plays it."
+    text: "Can play back on the trumpet, right after hearing it, a short rhythm on one note or a three-note pattern among the first notes of the method book."
     mentor_check: "Play three short patterns one at a time and listen for each one played back in time."
   - id: trumpet-2-heart-1
     facet: heart
@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: trumpet-2-hands-1
     why: "The lips and the muscles around the mouth tire quickly. The learner rests them rather than forcing high or loud notes through tiredness, and stops and tells a teacher if the lips, jaw, teeth, hands, wrists, neck or back hurt, or a sore on the lip does not heal. The learner plays with a relaxed, upright posture and steady, unforced breathing, in short sessions with rests between them. If the learner feels light-headed or dizzy, they stop, sit down and breathe normally before playing again."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

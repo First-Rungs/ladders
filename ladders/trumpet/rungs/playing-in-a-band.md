@@ -14,15 +14,15 @@ can_dos:
     mentor_check: "Watch the tuning before a rehearsal and listen to the tuning note afterwards."
   - id: trumpet-5-hands-2
     facet: hands
-    text: "Can hold their own part while others play different parts, and play it through a performance for an audience, such as a beginning band concert, a brass ensemble or a recital duet, following the conductor or leader and carrying on after a slip without stopping."
+    text: "Can hold their own part while others play different parts, and play it through a performance for an audience, such as a beginning band concert, a brass ensemble or a recital duet, watching the conductor or leader for the start, the tempo and the ending, and coming back in at the next bar after a cracked note or a slip."
     mentor_check: "Watch the performance, or a full run-through, and note whether the learner keeps the part, follows the cues and keeps going."
   - id: trumpet-5-hands-3
     facet: hands
-    text: "Can set up chair and stand quickly and quietly, rest the trumpet on the lap or a stand between pieces with the bell away from neighbours, count rests without fidgeting, and stand or bow when the group does."
+    text: "Can be seated with the stand set, the water key emptied and any mute ready before the downbeat, rest the trumpet on the lap or a stand between pieces with the bell away from neighbours, count long rests without fidgeting, and take a bow together with the group."
     mentor_check: "Watch the set-up and the moments between pieces at a dress rehearsal or concert."
   - id: trumpet-5-heart-1
     facet: heart
-    text: "Can come to every rehearsal with the part practiced, the lips rested and the trumpet ready, share a stand politely, and help a newer player find the place or a fingering."
+    text: "Can come to every rehearsal with the part practiced, the lips rested and the trumpet ready, share a stand politely, and show a newer trumpeter where the band is or which valves to use."
     mentor_check: "Ask the director whether the learner arrives prepared and helps newer players."
 prerequisites:
   - ladder: trumpet
@@ -35,8 +35,10 @@ next:
 safety:
   - can_do: trumpet-5-hands-2
     why: "Performances on this rung are lessons, recitals and school, youth or community band concerts with a teacher, director or other responsible adult in charge, played acoustically; any microphones or sound system are set up and run by adults. On long rehearsal and concert days the learner rests the lips between run-throughs and drinks water. A trumpet is loud at close range. The learner points the bell away from other people's ears, practices at home at a moderate volume or with a practice mute the teacher approves, and stops and tells an adult if their ears ring after playing. Loud sound can damage hearing for good, and a full band is loud at close range, most of all in front of the brass and percussion. The learner wears musicians' earplugs or other hearing protection in loud rehearsals, takes quiet breaks, and keeps headphones at a comfortable volume when playing along to tracks, with an adult setting the volume limit for a younger learner; a teacher or mentor shows how to fit earplugs and checks that they are worn (NIDCD, NIOSH and World Health Organization safe listening guidance, as on Wind and Brass Instruments and Marching Band)."
+    tier: note
   - can_do: trumpet-5-hands-3
     why: "Each player uses their own mouthpiece and does not share or swap them. The learner cleans and dries the instrument after playing as the teacher shows, and does not play while they have an active cold sore or a cold or other chest or throat infection. A school or loan instrument is cleaned and its mouthpiece disinfected by an adult before it passes to another player (Louisiana Department of Health guidance on infection control and musical instruments, checked against Cal Poly University Bands' instrument hygiene page, as on Wind and Brass Instruments and Recorder). The learner empties the water key onto a cloth or where the director allows, not onto another player, and cleans the mouthpiece with a mouthpiece brush as the teacher shows."
+    tier: note
 credentials:
   - credential: "ABRSM Grade 1 or 2 (Trumpet)"
     issuer: "ABRSM"

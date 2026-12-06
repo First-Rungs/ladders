@@ -49,3 +49,7 @@ Kinds per rung: rung 1 book, website, video; rung 2 tool, website, program; rung
 
 ## Held for Jordan
 None. No new Safety Gate; hygiene, lip and hearing notes follow the approved Recorder, Marching Band and Wind and Brass Instruments patterns.
+
+## Independent Review (6 Dec 2026)
+PASS WITH FIXES; see docs/reviews/trumpet.md. Music content checked and sound (partials on one fingering, written and concert pitch, the sharp low D corrected with the third valve slide, light mouthpiece pressure). Rung 5 can-dos that followed String Orchestra Playing's wording were reworded in trumpet terms; 2-hands-3 and 4-hands-3 made trumpet-specific; safety entries tiered as notes. counts_toward unchanged: Wind and Brass Instruments 20, Music Performance 20.
+

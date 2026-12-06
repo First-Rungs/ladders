@@ -18,7 +18,7 @@ can_dos:
     mentor_check: "Ask for the scale and the upper notes, then play a slightly flat note and ask the learner to match it and then correct it."
   - id: trumpet-4-hands-3
     facet: hands
-    text: "Can make up a short musical answer on the trumpet to a phrase the teacher plays, in the same key and beat."
+    text: "Can answer a short phrase the teacher plays with a phrase of their own on the trumpet, in the same key and beat, within the notes they can play without strain, ending on the home note."
     mentor_check: "Play two short phrases and listen for an answer that keeps the key and the beat."
   - id: trumpet-4-heart-1
     facet: heart
@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: trumpet-4-hands-2
     why: "The lips and the muscles around the mouth tire quickly. The learner rests them rather than forcing high or loud notes through tiredness, and stops and tells a teacher if the lips, jaw, teeth, hands, wrists, neck or back hurt, or a sore on the lip does not heal."
+    tier: note
   - can_do: trumpet-4-heart-1
     why: "Recordings of the learner stay with the family or are shared only through a parent-managed account."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

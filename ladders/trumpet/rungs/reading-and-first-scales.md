@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: trumpet-3-hands-2
     why: "The lips and the muscles around the mouth tire quickly. The learner rests them rather than forcing high or loud notes through tiredness, and stops and tells a teacher if the lips, jaw, teeth, hands, wrists, neck or back hurt, or a sore on the lip does not heal."
+    tier: note
 credentials:
   - credential: "Trinity College London Initial (Trumpet)"
     issuer: "Trinity College London"
