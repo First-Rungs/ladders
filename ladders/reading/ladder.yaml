@@ -3,7 +3,7 @@ name: Reading
 kind: authored
 size: field
 status: draft
-version: 1.1.2
+version: 1.2.0
 summary: >
   Reading for meaning and for life: from loving stories read aloud, to reading
   chapter books alone, to reading great literature closely, to commanding a
@@ -39,18 +39,22 @@ who_masters:
     onet_release: "31.0"
     careers: [25-4022.00, 27-3041.00, 27-3043.00, 25-2021.00, 27-3042.00, 23-1011.00]
 scope: >
-  Reading and literature: learning to read, reading for understanding, reading
-  widely, and the study of literature (close reading, literary history,
-  criticism and theory, research, reading across languages). Writing as a craft,
-  public speaking, teaching, history and individual languages are separate
-  ladders; the literature can-dos here ask for writing and teaching only as ways
-  of showing what a reader understands.
+  Reading for meaning and for life: learning to read, reading for
+  understanding, reading widely, and the first steps of literary study (close
+  reading, comparing works, writing about what a book means). Advanced
+  literary study (literary history, criticism and theory, research, scholarly
+  writing, reading across languages) belongs to Literature, the fuller ladder
+  for it. Rungs 70 to 100 keep their can-dos so that no learner's record
+  changes, and each names Literature as the fuller ladder for that study.
+  Writing as a craft, public speaking, teaching, history and individual
+  languages are separate ladders; the upper can-dos here ask for writing and
+  teaching only as ways of showing what a reader understands.
   Fluency rule (ruled 24 Nov 2026): can-dos marked (fluency) need the learner's
   own eyes on the text. A book listened to counts toward understanding and
   literature can-dos, never toward fluency.
   Beyond 100 (a note, not a rung): doctoral scholarship, books of criticism,
   scholarly editions, translating whole works, and years of work as a critic,
-  editor or teacher of literature.
+  editor or teacher of literature, all described on the Literature ladder.
 rungs: [0, 10, 20, 30, 40, 50, 55, 60, 70, 80, 90, 100]
 counts_toward: []
 maintainers: []
@@ -59,7 +63,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: []
-  feeds: [writing, history, teaching, public-speaking]
+  feeds: [literature, writing, history, teaching, public-speaking]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
