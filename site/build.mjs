@@ -559,7 +559,18 @@ const credentialItems = (text) => {
   return items.map((x) => x.replace(PROPOSAL_PAREN, '').replace(/\s+\./g, '.').replace(/\.{2,}/g, '.').trim()).filter(Boolean);
 };
 const PROPOSAL_TAG = '<span class="tag prop" title="A proposal until the issuer or a maintainer confirms it">proposal</span>';
-const waysList = (ws) => `<ul class="ways">${ws.map((w) => { const k = KIND_LABEL[w.kind] ? w.kind : 'website'; return `<li><span class="kind" title="${esc(KIND_LABEL[w.kind] || w.kind)}">${ui(`kind-${k}`, 20)}${vh(`${esc(KIND_LABEL[w.kind] || w.kind)}: `)}</span><span>${w.url ? `<a href="${esc(w.url)}">${esc(w.title)}</a>` : esc(w.title)}${w.sponsor ? ' <span class="tag">sponsor</span>' : ''}</span></li>`; }).join('')}</ul>`;
+// Ways to learn point off the site, so they open in a new tab and say so.
+const extLink = (url, text) => `<a href="${esc(url)}" target="_blank" rel="noopener">${text}${ui('external-link', 14)}${vh(' (opens in a new tab)')}</a>`;
+const waysList = (ws) => `<ul class="ways">${ws.map((w) => { const k = KIND_LABEL[w.kind] ? w.kind : 'website'; return `<li><span class="kind" title="${esc(KIND_LABEL[w.kind] || w.kind)}">${ui(`kind-${k}`, 20)}${vh(`${esc(KIND_LABEL[w.kind] || w.kind)}: `)}</span><span>${w.url ? extLink(w.url, esc(w.title)) : esc(w.title)}${w.sponsor ? ' <span class="tag">sponsor</span>' : ''}</span></li>`; }).join('')}</ul>`;
+// Every way to learn across a ladder's rungs, once each (skill ladder pages).
+const ladderWays = (l) => { const seen = new Set(); return l.rungsData.flatMap((r) => r.ways_to_learn || []).filter((w) => { const k = w.url ? w.url.replace(/\/+$/, '') : `title:${(w.title || '').toLowerCase()}`; if (seen.has(k)) return false; seen.add(k); return true; }); };
+// Secondary sections fold into accordions so the can-dos and the rung list lead. The heading stays a real h2.
+const accordion = (id, icon, text, body, meta = '') => `<details class="acc" id="${id}"><summary><h2 id="${id}-h">${ui(icon, 24)}<span>${text}</span></h2>${meta ? `<span class="acc-meta">${meta}</span>` : ''}</summary><div class="acc-body">${body}</div></details>`;
+// The rung list on a ladder page: each rung is one whole-row link card beside its number.
+const rungList = (l) => `<ol class="ladderviz">${l.rungsData.map((r) => `<li><span class="rnum" aria-hidden="true">${rungLabel(l, r)}</span><a class="rcard" href="/ladders/${l.id}/${r.key}/"><span class="rbody"><b class="rtitle">${vh(`${rungPos(l, r)}: `)}${esc(r.title)}${isGated(r) ? `<span class="gmark" title="Has a Safety Gate">${ui('safety-gate', 18)}${vh(' (has a Safety Gate)')}</span>` : ''}</b><span class="sum">${esc(summaryOf(r))}</span></span>${ui('chevron-right', 20)}</a></li>`).join('')}</ol>`;
+// The top of a rung page: the rung number, big, beside the title.
+const rungHead = (l, r, tag = 'h1') => `<div class="rhead"><span class="rbig" aria-hidden="true">${rungLabel(l, r)}</span><div><p class="rpos">${ui(l.size === 'skill' ? 'ladder-skill' : 'ladder-field', 20)}<span>${l.size === 'skill' ? `Rung ${r.order} of ${l.rungsData.length}` : `Rung ${r.rung} of 100 · ${zoneOf(r.rung)}`}</span>${draftChip(l)}</p>
+<${tag}>${esc(r.title)}</${tag}></div></div>`;
 const secHead = (id, icon, text, extra = '') => `<div class="sechead"><h2 id="${id}">${ui(icon, 24)}${text}</h2>${extra}</div>`;
 const RUNG_JS = `
 (function(){
@@ -568,6 +579,8 @@ const RUNG_JS = `
   var all=function(){return document.querySelectorAll('details')};
   window.addEventListener('beforeprint',function(){[].forEach.call(all(),function(d){d.setAttribute('data-was',d.open?'1':'0');d.open=true})});
   window.addEventListener('afterprint',function(){[].forEach.call(all(),function(d){if(d.hasAttribute('data-was')){d.open=d.getAttribute('data-was')==='1';d.removeAttribute('data-was')}})});
+  var reveal=function(){var h=location.hash.slice(1),el;try{el=h&&document.getElementById(decodeURIComponent(h))}catch(x){}for(var d=el&&el.closest('details.acc');d;d=d.parentElement&&d.parentElement.closest('details.acc'))d.open=true};
+  reveal();window.addEventListener('hashchange',reveal);
   var live=document.getElementById('copy-status');
   [].forEach.call(document.querySelectorAll('[data-copy]'),function(a){a.addEventListener('click',function(e){
     var id=a.getAttribute('data-copy'); if(!(navigator.clipboard&&navigator.clipboard.writeText)) return;
@@ -617,7 +630,7 @@ const tellSection = (l, r) => {
   let evidence = sec('Evidence');
   if (isRef) evidence = evidence.replace(/\s*Read each level's description at its publisher[^.]*\./g, '').trim();
   const tellRows = [['looks-like', 'What it looks like', sec('What it looks like')], ['not-yet', 'Not yet', sec('Not yet')], ['evidence', 'Evidence', evidence]].filter((x) => x[2]);
-  return tellRows.length ? `<section aria-labelledby="tell-h"><h2 id="tell-h">How to tell</h2><dl class="tell">${tellRows.map(([icon, label, text]) => `<div><dt>${ui(icon, 20)}${label}</dt><dd>${md(text, 2)}</dd></div>`).join('')}</dl></section>` : '';
+  return tellRows.length ? accordion('tell', 'looks-like', 'How to tell', `<dl class="tell">${tellRows.map(([icon, label, text]) => `<div><dt>${ui(icon, 20)}${label}</dt><dd>${md(text, 2)}</dd></div>`).join('')}</dl>`, tellRows.map((x) => x[1]).join(' · ')) : '';
 };
 const credsList = (creds) => `<ul class="creds">${creds.map((x) => `<li>${inline(x)} ${PROPOSAL_TAG}</li>`).join('')}</ul>`;
 for (const l of ladders) {
@@ -635,20 +648,24 @@ ${draftBanner(l)}<div class="lhead ${l.size === 'skill' ? 'skill' : 'field'}"><s
 <p class="xcount">${ui('nominate', 20)}<span><b>${n(experts)}</b> expert ${experts === 1 ? 'contributor' : 'contributors'} · <a href="/ladders/${l.id}/review/">Review this ladder</a></span></p>
 ${l.size === 'skill' ? `<p class="skillof">${ui('next', 20)}<span>${ct ? `Counts toward ${ct}` : `${rs.length} named rungs`}</span></p>` : ''}<p class="lede">${esc(l.summary)}</p>
 <p class="hint lver">Version ${esc(l.version)}${updated ? ` · Last updated ${esc(updated)}` : ''} · <a href="#cite">Cite this ladder</a></p>
-${masteryBlock(l)}${l.size === 'field' ? rungTrack(l) : ''}${refNote}<p><strong>Why it matters.</strong> ${esc(l.why_it_matters)}</p>
-${l.article && l.size === 'skill' ? `<p><a href="/ladders/${l.id}/opportunities/"><strong>What finishing this ladder opens up</strong></a>: jobs, pay, growth and how AI is changing the first rungs, with every number cited.</p>` : ''}
-${standardsTable(l)}<h2>The rungs</h2>
+<section class="rungs-sec" aria-labelledby="rungs-h"><h2 id="rungs-h">The rungs</h2>
+<p class="rungs-intro">${l.size === 'skill' ? `${rs.length} named rungs, in order.` : `${rs.length} rungs from 0 to 100.`} Open a rung to see ${l.kind === 'reference' ? `the standards placed there${ladderWays(l).length ? ' and ways to learn' : ''}` : (ladderWays(l).length ? 'its can-dos, how a mentor checks each one and ways to learn' : 'its can-dos and how a mentor checks each one')}.</p>
 ${gatedRungs.length ? `<p class="safety-line">${ui('safety', 20)}<span>Rungs marked ${ui('safety-gate', 16)}${vh('with the Safety Gate icon')} have a Safety Gate: a can-do a qualified adult confirms first. <a href="/safety/">About Safety Gates</a></span></p>` : ''}
-<ol class="ladderviz">${rs.map((r) => `<li><span class="rnum" aria-hidden="true">${rungLabel(l, r)}</span><div class="rbody"><a href="/ladders/${l.id}/${r.key}/">${vh(`${rungPos(l, r)}: `)}${esc(r.title)}</a>${isGated(r) ? `<span class="gmark" title="Has a Safety Gate">${ui('safety-gate', 18)}${vh('Has a Safety Gate')}</span>` : ''}<p class="sum">${esc(summaryOf(r))}</p></div></li>`).join('')}</ol>
-${hasCreds ? `<p class="hint">${ui('credentials', 16)}Credentials named on the rungs are proposals until the issuer or a maintainer confirms them.</p>` : ''}
+${rungList(l)}
+${hasCreds ? `<p class="hint">${ui('credentials', 16)}Credentials named on the rungs are proposals until the issuer or a maintainer confirms them.</p>` : ''}</section>
+${l.size === 'field' ? rungTrack(l) : ''}${masteryBlock(l)}${refNote}${standardsTable(l)}
+${l.article && l.size === 'skill' ? `<p><a href="/ladders/${l.id}/opportunities/"><strong>What finishing this ladder opens up</strong></a>: jobs, pay, growth and how AI is changing the first rungs, with every number cited.</p>` : ''}
+${l.size === 'skill' && ladderWays(l).length ? accordion('ways', 'ways-to-learn', 'Ways to learn', `<p class="hint">Gathered from every rung of this ladder. Each rung page lists the ones for that rung.</p>${waysList(ladderWays(l))}`, plural(ladderWays(l).length, 'link', 'links')) : ''}
 <h2>About this ladder</h2>
+<details class="about"><summary>Why it matters</summary><p>${esc(l.why_it_matters)}</p></details>
 <details class="about"><summary>Scope</summary><p>${esc(l.scope)}</p></details>
 ${sources.length ? `<details class="about"><summary>Sources consulted <span class="count">(${sources.length})</span></summary><p class="hint">Cited, never copied.</p><ul>${sources.map((s) => `<li><a href="${esc(s.url)}">${esc(s.title)}</a> (${esc(s.publisher)})</li>`).join('')}</ul></details>` : ''}
 <details class="about"><summary>Contributors and maintainers <span class="count">(${people.length + (l.maintainers || []).length})</span></summary><ul>${people.map((c) => `<li>${esc(c.name)}, ${esc(c.role)}</li>`).join('')}</ul><p><strong>Maintainers:</strong> ${(l.maintainers || []).length ? l.maintainers.map((m) => esc(typeof m === 'string' ? m : m?.name)).join(', ') : 'none yet; we are looking for them.'}</p></details>
 <details class="about"><summary>Changelog <span class="count">· v${esc(l.version)}</span></summary>${l.changelog ? md(l.changelog, 1) : ''}<p class="hint">Developers: <a href="${REPO}/tree/main/ladders/${l.id}">source files</a> and <a href="/developers/">file format</a>.</p></details>
 <h2 id="cite">Cite this ladder</h2><p class="cite">${esc(citation(l))}</p>
 <p class="hint">Cite the version you used. Can-do IDs do not change within a major version; see <a href="/glossary/#version">versions</a> and <a href="/how-it-works/#programs">For schools and programs</a>.</p>
-<h2>Help improve it</h2><p class="helprow"><a href="/ladders/${l.id}/review/">${ui('contribute', 20)}Review this ladder</a><a href="/contribute/suggest/?ladder=${l.id}">${ui('contribute', 20)}Suggest a change</a><a href="/contribute/nominate/?ladder=${l.id}">${ui('nominate', 20)}Nominate an expert</a></p>` }));
+<h2>Help improve it</h2><p class="helprow"><a href="/ladders/${l.id}/review/">${ui('contribute', 20)}Review this ladder</a><a href="/contribute/suggest/?ladder=${l.id}">${ui('contribute', 20)}Suggest a change</a><a href="/contribute/nominate/?ladder=${l.id}">${ui('nominate', 20)}Nominate an expert</a></p>
+<script>${RUNG_JS}</script>` }));
 
   if (l.article) {
     // articles/<id>.md → /ladders/<id>/opportunities/. Chart lines `![alt](data/<id>/<chart>.svg)` are inlined as SVG.
@@ -704,21 +721,20 @@ ${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</stron
       .replace(/\s*These are Safety Gates: a qualified adult confirms the can-do before the learner does it on their own\./g, '').trim();
     let safety;
     if (gates.size) {
-      safety = `<section class="safety" aria-labelledby="safety">${secHead('safety', 'safety', 'Safety')}<p class="safety-line">${ui('safety-gate', 20)}<span>${gates.size === 1 ? 'One can-do here has' : `${gates.size} can-dos here have`} a Safety Gate, marked above: a qualified adult confirms ${gates.size === 1 ? 'it' : 'them'} first. <a href="/safety/">About Safety Gates</a></span></p>${safetyProse ? md(safetyProse) : ''}</section>`;
+      safety = accordion('safety', 'safety', 'Safety', `<div class="safety"><p class="safety-line">${ui('safety-gate', 20)}<span>${gates.size === 1 ? 'One can-do here has' : `${gates.size} can-dos here have`} a Safety Gate, marked above: a qualified adult confirms ${gates.size === 1 ? 'it' : 'them'} first. <a href="/safety/">About Safety Gates</a></span></p>${safetyProse ? md(safetyProse) : ''}</div>`, `${ui('safety-gate', 16)}${gates.size === 1 ? '1 Safety Gate' : `${gates.size} Safety Gates`}`);
     } else {
       const boiler = /^None\b/i.test(safetyProse);
       const short = safetyProse && !boiler && wordCount(safetyProse) <= 24 && !/\n/.test(safetyProse);
-      safety = `<div class="safety-one" id="safety"><p class="safety-line">${ui('safety', 20)}<span><b>Safety.</b> ${short ? `${inline(safetyProse)} ` : ''}No Safety Gate on this rung; adults still supervise. <a href="/safety/">Read Safety</a></span></p>${safetyProse && !short ? `<details class="more"><summary>Safety notes for this rung</summary>${md(safetyProse)}</details>` : ''}</div>`;
+      safety = accordion('safety', 'safety', 'Safety', `<p class="safety-line">${ui('safety', 20)}<span>${short ? `${inline(safetyProse)} ` : ''}No Safety Gate on this rung; adults still supervise. <a href="/safety/">Read Safety</a></span></p>${safetyProse && !short ? md(safetyProse) : ''}`, safetyProse && !short && !boiler ? 'No Safety Gate · notes for this rung inside' : 'No Safety Gate');
     }
 
     // Credentials (authored): only when something is mapped; each item tagged as a proposal.
     const creds = isRef ? [] : credentialItems(sec('Credentials'));
-    const credentials = creds.length ? `<section aria-labelledby="cr-h">${secHead('cr-h', 'credentials', 'Credentials')}${credsList(creds)}</section>` : '';
-    const ways = (r.ways_to_learn || []).length ? `<section aria-labelledby="wl-h">${secHead('wl-h', 'ways-to-learn', 'Ways to learn')}${waysList(r.ways_to_learn)}</section>` : '';
+    const credentials = creds.length ? accordion('credentials', 'credentials', 'Credentials', credsList(creds), plural(creds.length, 'proposal', 'proposals')) : '';
+    const ways = (r.ways_to_learn || []).length ? accordion('ways', 'ways-to-learn', 'Ways to learn', waysList(r.ways_to_learn), plural(r.ways_to_learn.length, 'link', 'links')) : '';
 
     write(`ladders/${l.id}/${r.key}`, page({ title: `${l.name}: ${r.title}`, desc: summaryOf(r), crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
-<p class="rpos">${ui(l.size === 'skill' ? 'ladder-skill' : 'ladder-field', 20)}<span>${l.size === 'skill' ? `Rung ${r.order} of ${rs.length}` : `Rung ${r.rung} of 100 · ${zoneOf(r.rung)}`}</span>${draftChip(l)}</p>
-<h1>${esc(r.title)}</h1>${l.size === 'skill' && countsTowardText(l) ? `<p class="skillof">${ui('next', 20)}<span>${esc(l.name)} counts toward ${countsTowardText(l, { links: true })}</span></p>` : ''}<p class="lede">${esc(lede)}</p>
+${rungHead(l, r)}${l.size === 'skill' && countsTowardText(l) ? `<p class="skillof">${ui('next', 20)}<span>${esc(l.name)} counts toward ${countsTowardText(l, { links: true })}</span></p>` : ''}<p class="lede">${esc(lede)}</p>
 ${nav}
 ${refTable}${canDos}${tell}${extra}${safety}${credentials}${ways}
 <p class="helpline">${ui('contribute', 20)}<span>Something wrong? <a href="/contribute/suggest/?ladder=${l.id}&amp;rung=${encodeURIComponent(l.size === 'skill' ? r.title : String(r.rung))}">Suggest a change</a> · <a href="/ladders/${l.id}/review/">Review this ladder</a></span></p>
@@ -1345,7 +1361,7 @@ fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: '<
   const { body } = designSystemBody({
     esc, inline, md, table, ui, svgIcon, root, iconDir, ladders, byId, families, groupedUnder, ZONES, zoneOf, TAGLINE, DESCRIPTOR,
     demoLadder, demoRung, kindChip, refChip, draftChip, draftBanner, rungBar, rungTrack, fieldCard, fieldGroup, skillChip, familyTiles,
-    rungNav, canDosSection, tellSection, credsList, credentialItems, bodySections, waysList, gateBadge, searchBox, resultItem, field, FORMS, COMMON,
+    rungNav, rungHead, rungList, accordion, canDosSection, tellSection, credsList, credentialItems, bodySections, waysList, gateBadge, searchBox, resultItem, field, FORMS, COMMON,
     citation, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
     cardExample: readExample('climb-card.example.json'), cardMismatched: readExample('climb-card.mismatched.example.json'),
   });
