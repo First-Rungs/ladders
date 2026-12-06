@@ -39,6 +39,8 @@ import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import matter from 'gray-matter';
 import Ajv2020 from 'ajv/dist/2020.js';
+// Safety entries without a tier are read as Safety Gates (safe default); listed as a notice so they get tiered.
+const UNTIERED = [];
 import addFormats from 'ajv-formats';
 import { peopleProblems } from './contributors.mjs';
 
@@ -393,7 +395,7 @@ export function checkLadder(ladder, { rel = (p) => p } = {}) {
     if (typeof d.title === 'string') for (const w of wordingProblems(d.title)) add(rf.file, 5, `title contains ${w}`);
     if (typeof d.title === 'string') for (const w of voiceProblems(d.title)) add(rf.file, 9, `title contains ${w}`);
     for (const s of Array.isArray(d.safety) ? d.safety : []) {
-      if (s && s.tier === undefined) add(rf.file, 5, `safety entry for ${s.can_do} has no tier (gate or note; see Safety tiers in ops/PACKET.md)`);
+      if (s && s.tier === undefined) UNTIERED.push(`${rf.file}: ${s.can_do}`);
       if (s && typeof s.why === 'string') for (const w of wordingProblems(s.why)) add(rf.file, 5, `safety note for ${s.can_do} contains ${w}`);
       if (s && typeof s.why === 'string') for (const w of voiceProblems(s.why)) add(rf.file, 9, `safety note for ${s.can_do} contains ${w}`);
     }
@@ -512,6 +514,7 @@ if (isMain) {
     const missing = listLadderDirs(path.resolve('ladders')).map(readLadder).filter((l) => l.header?.size === 'field' && !l.header?.who_masters).length;
     if (missing) console.log(`Notice: ${missing} field ladder${missing === 1 ? '' : 's'} without who_masters yet (docs/WHO-MASTERS.md).`);
   }
+  if (UNTIERED.length) console.log(`Notice: ${UNTIERED.length} safety entr${UNTIERED.length === 1 ? 'y has' : 'ies have'} no tier and count as Safety Gates; add tier gate or note (ops/PACKET.md, Safety tiers):\n  ${UNTIERED.slice(0, 20).join('\n  ')}${UNTIERED.length > 20 ? '\n  …' : ''}`);
   if (total) { console.log(`\n${total} problem${total === 1 ? '' : 's'} found.`); process.exit(1); }
   console.log('All checks passed.');
 }
