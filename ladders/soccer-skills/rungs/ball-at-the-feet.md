@@ -35,10 +35,10 @@ next:
 safety:
   - can_do: soccer-skills-1-hands-2
     why: "Practices and games are run by the program's coaches, with a parent or guardian nearby. The learner wears shin guards covered by socks and the other gear the league's current rules require (the learner and a parent check the league's rules and the current Laws of the Game), with soccer shoes or flat athletic shoes and no jewelry. Gear is refitted as the learner grows. This ladder has no heading at all. The ball is played with the feet, thighs and chest only, and a ball that drops toward the head is let fall or taken on the chest. Heading belongs to the Soccer field ladder at rung 25, where a licensed coach introduces it only within U.S. Soccer's current heading guidance and the league's rules."
-  - can_do: soccer-skills-1-head-2
-    why: "Adults anchor or weight every movable goal before anyone kicks a ball at it. No one climbs on, hangs from or swings on a goal or its net, because a goal that is not anchored can tip over and crush a player."
+    tier: gate
   - can_do: soccer-skills-1-hands-3
     why: "Shooting happens in drills the coach sets up, at a goal that adults have anchored. Players wait behind the shooter, never beside the goal, behind it or in front of it unless they are the goalkeeper in the drill, and the next shot waits until the coach calls it. This ladder has no heading at all. The ball is played with the feet, thighs and chest only, and a ball that drops toward the head is let fall or taken on the chest. Heading belongs to the Soccer field ladder at rung 25, where a licensed coach introduces it only within U.S. Soccer's current heading guidance and the league's rules."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program

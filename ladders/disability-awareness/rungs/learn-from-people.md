@@ -29,8 +29,7 @@ next:
 safety:
 - can_do: disability-awareness-2-hands-1
   why: Conversations are only with people the family knows, with a parent's agreement, and the learner never presses anyone for private health details.
-- can_do: disability-awareness-2-hands-2
-  why: Visits happen with a parent or program leader.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: book

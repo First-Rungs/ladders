@@ -37,6 +37,7 @@ next:
 safety:
 - can_do: memory-techniques-4-head-1
   why: 'Memory science here is about study and everyday remembering. Questions about a child''s memory, attention or learning difficulties go to the child''s pediatrician or family doctor, the school counselor or school psychologist, never to a self-test. Wellbeing rule: no rung diagnoses, treats or gives clinical advice, and the learner never diagnoses or treats themselves or anyone else. A parent or caregiver who is worried about a child''s mood, worry, stress, attention, behaviour or safety goes to the child''s pediatrician or family doctor, the school counselor or a licensed mental health professional. In the US, anyone can call or text 988 (the 988 Suicide and Crisis Lifeline), including about someone else; call 911 if someone is in immediate danger.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

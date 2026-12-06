@@ -31,10 +31,10 @@ next:
 safety:
   - can_do: goalkeeping-1-hands-1
     why: "Practices and games are run by the program's coaches, with a parent or guardian nearby. The goalkeeper wears goalkeeper gloves that fit, shin guards covered by socks and the other gear the league's current rules require, in the shirt color those rules call for (the learner and a parent check the league's rules and the current Laws of the Game), with soccer shoes or flat athletic shoes and no jewelry. Extra padding is worn where the coach or program advises. Gear is refitted as the learner grows. This ladder has no heading: high balls are caught or punched clear with the hands."
-  - can_do: goalkeeping-1-head-2
-    why: "Movable goals are anchored or weighted by the adults who set them up before anyone stands in goal. No one climbs on, hangs from or swings on the crossbar or the net, because an unanchored goal can tip over and crush a player. In shooting drills, players wait behind the shooter and the coach sets the pace, so the goalkeeper faces one shot at a time."
+    tier: note
   - can_do: goalkeeping-1-heart-1
     why: "Practices and games follow the heat and weather guidance of the governing body or league (U.S. Soccer publishes heat, lightning and cold weather guidelines through Recognize to Recover). The coach sets water breaks, shade and a gradual start to hot-weather training. A player who feels dizzy, sick, confused or very hot tells an adult at once and stops; suspected heat stroke is a medical emergency, so an adult calls 911 and starts cooling. Play stops for thunder or lightning and starts again only when the league's waiting time has passed."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: video

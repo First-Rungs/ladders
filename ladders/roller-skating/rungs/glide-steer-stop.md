@@ -35,12 +35,9 @@ next:
   - ladder: roller-skating
     rung: backward-crossovers-trails
 safety:
-  - can_do: roller-skating-2-head-2
-    why: Never in the street or among traffic, never on paths or streets after dark, and never holding onto a vehicle, on every rung of this ladder while the learner is a minor. This is First Rungs' own rule, matching the Skateboarding and Wheel Sports field ladder; the American Academy of Pediatrics advises learning on flat, open paved surfaces free from traffic and avoiding heavy traffic. Local rules that ban skating on some sidewalks are followed.
   - can_do: roller-skating-2-hands-1
     why: A rink, a court or another car-free place, with an adult nearby and full gear on.
-  - can_do: roller-skating-2-head-1
-    why: If the check finds a fault, the skates stay off until an adult fixes it.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program

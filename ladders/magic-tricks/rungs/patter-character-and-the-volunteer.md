@@ -37,6 +37,7 @@ next:
 safety:
   - can_do: magic-tricks-3-heart-1
     why: "A volunteer is never touched without asking, never asked to hold anything unsafe and never asked for money, a phone or personal details. Volunteers are people the learner's parent or club leader agrees to, and an adult is present."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: book

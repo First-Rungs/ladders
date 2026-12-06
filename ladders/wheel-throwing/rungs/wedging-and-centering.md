@@ -33,12 +33,12 @@ next:
 - ladder: wheel-throwing
   rung: walls-cylinders-and-bowls
 safety:
-- can_do: wheel-throwing-1-head-2
-  why: 'Dust: wet wiping and mopping only; no sweeping, brushing or blowing dry clay, and no dry sanding at any rung. A well-fitting respirator rated for fine dust (N95 or P2), never a loose paper dust mask, is worn for any clean-up the adult judges dusty, such as scraping dried slurry from a splash pan. Studio clothes or an apron are washed apart from other laundry.'
 - can_do: wheel-throwing-1-hands-2
   why: 'Potter''s wheel: this is the wheel part of the Ceramics and Pottery rung 25 Safety Gate, and clearing either clears the wheel part of both. A mentor or qualified adult watches several sessions on different days before the learner throws without an adult beside them. Hair tied back, no loose sleeves, jewelry or cords, the wheel stopped before hands go near the pan or wheel head to clean, and the cord and foot pedal kept out of water and wet clay; an electric wheel is plugged into an outlet the adult has chosen, away from the water bucket.'
+  tier: gate
 - can_do: wheel-throwing-1-hands-3
   why: 'Clean-up is the dust part of the Ceramics and Pottery rung 25 gate: a mentor watches several full sessions, including clean-up, before signing off.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

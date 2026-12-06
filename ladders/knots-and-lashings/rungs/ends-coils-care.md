@@ -37,6 +37,7 @@ next:
 safety:
 - can_do: knots-and-lashings-2-hands-2
   why: 'Cutting rope and finishing ends with a flame or hot knife is done by an adult. The learner watches and helps only as the adult directs, and may cut or fuse an end with their own hands, still with the adult beside them, only after the adult has watched several sessions without a burn or a cut (the Culinary Arts 15 pattern: sharp tools and heat are cleared by a watching adult). Work on a hard, non-flammable surface, with a bucket of water and first aid for small cuts and burns at hand, and never near fuel, tents or dry grass.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

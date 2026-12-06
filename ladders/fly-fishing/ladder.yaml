@@ -3,10 +3,10 @@ name: Fly Fishing
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: fly-fishing
 summary: >
-  Fly fishing from a first look at a fly outfit, through casting to a target, reading water and insects, tying a simple fly, wading with a partner and releasing a catch, to planning and fishing a whole fly day with a second method. A second taster after the Fishing skill ladder.
+  Fly fishing from a first look at a fly outfit, through casting to a target, reading water and insects, tying a simple fly, wading with a partner and releasing a catch, to planning and fishing a whole fly day with a second method. A second skill ladder toward Fishing and Angling, after the Fishing skill ladder.
 why_it_matters: >
   Fly fishing teaches a learner to watch water, insects and fish closely, and to handle every catch with care. It is a pastime for a lifetime and a door into stream conservation.
 scope: >
@@ -42,7 +42,7 @@ credential_crosswalk:
   issuer: Scouting America
   rung: 3
   url: https://www.scouting.org/merit-badges/fly-fishing/
-  note: "Calibration: this ladder counts toward Fishing and Angling 20, below the 30 at which that ladder lists the badge, because the field rungs are cumulative and rung 25 (a boat or ice day) is not part of a fly taster; the badge itself has no boat or ice requirement. Opened in drafting and review. The badge covers safety and first aid for cuts, cold and heat, a balanced rod, line and leader, five rigging knots, the kinds of fly and tying at least two, overhead and roll casts for distance and accuracy, watching fish feed and matching the hatch, Leave No Trace and catch and release, local regulations, sportsmanship, catching and identifying a fish, and cleaning and cooking one where the rules allow. It covers rungs 1 to 3 and the catch, release and rules of rungs 4 and 5. It does not cover wading, the written plan, the log or the second method, so a mentor signs those off. Its requirement to explain removing a hook lodged in the arm is not a can-do here (the learner never removes a hook from a person). A proposal until Scouting America or a maintainer confirms it."
+  note: "Calibration: this ladder counts toward Fishing and Angling 20, below the 30 at which that ladder lists the badge, because the field rungs are cumulative and rung 25 (a boat or ice day) is not part of this fly fishing ladder; the badge itself has no boat or ice requirement. Opened in drafting and review. The badge covers safety and first aid for cuts, cold and heat, a balanced rod, line and leader, five rigging knots, the kinds of fly and tying at least two, overhead and roll casts for distance and accuracy, watching fish feed and matching the hatch, Leave No Trace and catch and release, local regulations, sportsmanship, catching and identifying a fish, and cleaning and cooking one where the rules allow. It covers rungs 1 to 3 and the catch, release and rules of rungs 4 and 5. It does not cover wading, the written plan, the log or the second method, so a mentor signs those off. Its requirement to explain removing a hook lodged in the arm is not a can-do here (the learner never removes a hook from a person). A proposal until Scouting America or a maintainer confirms it."
 sources:
 - title: Fly Fishing merit badge
   publisher: Scouting America

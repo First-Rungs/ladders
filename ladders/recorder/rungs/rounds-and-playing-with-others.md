@@ -35,6 +35,7 @@ next:
 safety:
   - can_do: recorder-5-hands-2
     why: "While a minor, the learner plays for an audience only acoustically, at a school, family, youth or community event with a responsible adult present and in charge, and never at an adult venue or an event where alcohol is served. No microphone or sound system is needed. If an event does use one, the adult in charge, or someone signed off at Audio and Music Production rung 35, sets it up with its power, speaker and cable positions and its level limit, as on Singing Basics; the learner plays only into the microphone that person gives them, does not plug in or change settings, and sets up or runs a sound system only after their own sign-off at that rung. Any recording of the performance is shared only by a parent or guardian, through a parent-managed account and with no personal details. Any paid booking while a minor needs the agreement of a parent or guardian and follows local youth-employment rules."
+    tier: note
 credentials:
   - credential: ABRSM Grade 1 (Descant Recorder), about this rung
     issuer: ABRSM

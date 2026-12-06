@@ -30,9 +30,7 @@ prerequisites:
 next:
 - ladder: fashion-sketching
   rung: flats-looks-and-a-board
-safety:
-- can_do: fashion-sketching-3-hands-2
-  why: Not a Safety Gate. Markers, colored pencils and blenders carry the AP seal of the Art and Creative Materials Institute. Alcohol-based markers and blender pens are used with a window open or good airflow, capped when not in use, and kept away from flames and from younger children.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: tool

@@ -31,8 +31,7 @@ next:
 safety:
 - can_do: camping-1-heart-1
   why: A parent, caregiver or other trusted adult is close by all night, in the next tent or the house, and the learner knows where to find them in the dark. A first night out works best in a backyard or a family campground close to home, so it can end early without fuss.
-- can_do: camping-1-head-2
-  why: Every learner carries a whistle and a flashlight after dark and walks to the toilets with a buddy or an adult. If separated, staying put helps searchers; walking on can take a learner further away.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

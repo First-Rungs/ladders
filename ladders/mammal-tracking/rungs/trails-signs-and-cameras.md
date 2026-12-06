@@ -31,12 +31,12 @@ next:
 - ladder: mammal-tracking
   rung: mammals-through-the-year
 safety:
-- can_do: mammal-tracking-3-head-2
-  why: Scat, bones, carcasses and nests are never handled with bare hands; they can carry rabies, parasites and other germs, and dried rodent droppings and nests can spread hantavirus when stirred up. Look closely with a stick or through a photo, wear disposable gloves if a mentor asks for something to be moved, and wash hands afterward. Skulls are studied as photos or museum and classroom collections, not taken from the field.
 - can_do: mammal-tracking-3-hands-1
   why: Outdoors with an adult who knows where the learner is. A trail is never followed toward a large mammal, a den or a mother with young; where bears, moose or other large animals live, the learner follows the local wildlife agency's advice and the adult's lead.
+  tier: gate
 - can_do: mammal-tracking-3-hands-2
   why: Cameras are placed and checked with an adult, only with the landowner's permission, and never aimed at homes, roads or trails people use. Photos that show people are deleted or given to the adult, not shared. Classification accounts are set up by a parent within the service's own rules.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

@@ -37,12 +37,10 @@ next:
 safety:
 - can_do: tide-pooling-4-hands-1
   why: Shore visits happen with an adult present. The learner never turns their back on the sea, watches for sneaker waves and an incoming tide that can cut off a path, and stays off wet, weedy rock edges. No rung asks the learner to enter the water; observing in the water belongs to the Snorkeling skill ladder and its swimming prerequisite.
+  tier: gate
 - can_do: tide-pooling-4-hands-2
   why: Community science accounts are set up by a parent within the service's own rules, and records do not share the learner's home location. School or group monitoring happens under the program's own trained leaders.
-- can_do: tide-pooling-4-hands-3
-  why: The adult in charge makes the final call on going and on leaving; the learner plans to be off the rocks well before the tide turns.
-- can_do: tide-pooling-4-heart-1
-  why: Collecting, keeping or handling marine animals waits for the Marine Biology rung 35 Safety Gate and a permitted project. Stranded or resting marine mammals and sea turtles are left alone and reported by an adult.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

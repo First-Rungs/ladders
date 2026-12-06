@@ -35,10 +35,10 @@ next:
 safety:
   - can_do: composting-1-head-2
     why: Sorting is done with gloves on. Pet waste, cat litter and anything that may be diseased are never handled bare-handed and never go in a home pile; an adult bags them for the trash.
+    tier: note
   - can_do: composting-1-hands-1
     why: An adult runs every machine. The lawn is cleared before the mower starts, never while it runs. While a mower, trimmer, blower or chipper is running, the learner stays indoors or well away from the area, as the American Academy of Pediatrics advises for younger children. Gloves go on at the pile, and hands are washed with soap and water afterward.
-  - can_do: composting-1-hands-2
-    why: Forks, rakes and other tools with tines are laid flat or hung up, never left tines-up where someone could step on them.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

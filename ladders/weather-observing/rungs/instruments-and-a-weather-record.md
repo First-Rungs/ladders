@@ -34,11 +34,7 @@ prerequisites:
 next:
 - ladder: weather-observing
   rung: clouds-fronts-and-forecasts
-safety:
-- can_do: weather-observing-2-hands-1
-  why: While a minor, the learner reads instruments outdoors only with an adult's agreement and never while thunder can be heard or a warning is in effect for their location. Instruments are never mounted on a roof, a ladder or a tall mast by the learner; an adult places any mast well away from power lines.
-- can_do: weather-observing-2-heart-2
-  why: Shelter for a tornado is on the lowest floor, in a small inside room away from windows. Planning is done with the household's adults, who make the final decisions.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: course

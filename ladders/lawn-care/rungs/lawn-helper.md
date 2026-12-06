@@ -32,11 +32,7 @@ prerequisites: []
 next:
   - ladder: lawn-care
     rung: water-and-grass
-safety:
-  - can_do: lawn-care-1-hands-1
-    why: An adult runs every machine. The lawn is cleared before the mower starts, never while it runs. While any mower, trimmer or blower is running, the learner stays indoors or well away from the area, as the American Academy of Pediatrics advises for younger children, and never rides on a mower as a passenger. Gloves go on for pet waste and sharp things, and hands are washed after.
-  - can_do: lawn-care-1-hands-2
-    why: Rakes and tools with tines or edges are laid flat or hung up, never left tines-up on the lawn where someone could step on them.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: article

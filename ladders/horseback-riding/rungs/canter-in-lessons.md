@@ -37,12 +37,16 @@ next:
 safety:
 - can_do: horseback-riding-4-hands-1
   why: Cantering is ridden only in lessons with a certified instructor, on a school horse suited to it, in an enclosed arena (Equestrian rung 25).
+  tier: gate
 - can_do: horseback-riding-4-hands-2
   why: The emergency dismount and one-rein stop are practised only at the walk, on the instructor's word, on a calm school horse, in an enclosed arena with soft footing. They are learned from the instructor, never from this page.
+  tier: gate
 - can_do: horseback-riding-4-hands-3
   why: Group lessons beyond the walk are ridden only with a certified instructor in an enclosed arena, on school horses the instructor chooses (Equestrian rung 10 Safety Gate).
+  tier: gate
 - can_do: horseback-riding-4-heart-1
   why: After any fall in which the head may have struck the ground, the learner stops riding for the day, an adult decides about a medical check and the helmet is replaced.
+  tier: note
 credentials:
 - credential: USPC D-3 certification (riding part)
   issuer: United States Pony Clubs

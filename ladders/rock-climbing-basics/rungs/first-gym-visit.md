@@ -27,8 +27,10 @@ next:
 safety:
   - can_do: rock-climbing-basics-1-hands-2
     why: "All roped climbing at this rung is run by gym staff or a qualified instructor, who fit and check the harness and connect the rope or auto-belay every time. A parent or guardian signs the gym's forms and stays in the building."
+    tier: gate
   - can_do: rock-climbing-basics-1-hands-1
     why: "Boulder only on low walls over proper matting, with an adult watching, and never under or beside another climber."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

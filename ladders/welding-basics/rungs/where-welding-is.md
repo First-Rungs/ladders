@@ -35,8 +35,10 @@ next:
 safety:
   - can_do: welding-basics-1-hands-1
     why: "Scrap metal has sharp edges and burrs. The learner wears work gloves, and an adult picks clean pieces with no rust, paint or oil. The learner does no cutting, grinding or welding at this rung."
+    tier: note
   - can_do: welding-basics-1-hands-2
     why: "Arc light causes painful eye burns (arc eye) and skin burns even from across a room, and sparks and spatter fly far. The learner watches only where a qualified welder or instructor places them, behind a welding screen or through a filter that welder chooses (sunglasses are never enough), out of the fume plume, with an adult beside them."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

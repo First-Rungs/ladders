@@ -39,10 +39,13 @@ next:
 safety:
   - can_do: dog-showing-and-agility-2-hands-1
     why: "The learner shows only the family's own dog, which they have trained with rewards and walked under the Dog Care and Training leash Safety Gate, and only a dog that is relaxed with strangers handling it. An adult is at the event and close to the ring. In the ring and the waiting area the learner keeps at least a dog's length from other dogs and does not let dogs meet nose to nose, as Animal Training and Care rung 30 asks at shows. Dogs that guard, have bitten or fear being touched are not shown by the learner."
+    tier: gate
   - can_do: dog-showing-and-agility-2-hands-3
     why: "Electric dryers and clippers are run by an adult, or by the learner only with that adult beside them after being shown how, away from water. Nails are trimmed by an adult or groomer. Show leads are flat or martingale leads the 4-H leader or handling class approves, used without jerks or corrections; the dog is never left in a car, and in hot weather the adult's heat plan applies (shade, water, rest and leaving early)."
+    tier: note
   - can_do: dog-showing-and-agility-2-heart-1
     why: "A dog that pants hard, drools heavily, limps, hides or growls goes back to the shade and to the adult, and the class is skipped. Illness and lameness go to the dog's veterinarian."
+    tier: note
 credentials:
   - credential: "AKC Junior Showmanship, Novice classes (with an AKC junior handler number)"
     issuer: "American Kennel Club"
