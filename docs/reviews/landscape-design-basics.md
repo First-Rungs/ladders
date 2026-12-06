@@ -1,0 +1,57 @@
+# Review: Landscape Design Basics 1.0.0 (skill ladder, new draft)
+
+Reviewed by the Independent Review (did not write the draft). Branch `parallel-09/landscape-design-basics`.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm test` (197 pass, 0 fail), `npm run check` (all 404 ladders pass), `node site/build.mjs` (404 ladders built), before and after fixes. `api/_ladders.js` unchanged. Only `ladders/landscape-design-basics/`, `docs/dossiers/landscape-design-basics.md` and this review are touched; no new icon (`icon: landscaping`, which exists).
+2. **Format.** Five named rungs, 29 can-dos after review (6, 5, 6, 6, 6; 28 as drafted), head, hands and heart on every rung. IDs follow `landscape-design-basics-<n>-<facet>-<n>`. Every can-do starts with "Can" and has a Mentor Check; the "How a mentor checks it" lists match the front matter. Prerequisite and next chains are unbroken; the top rung's `next` is Landscaping 25. `counts_toward` names a field ladder only (landscaping, earlier in this batch); `feeds: [landscaping]`; `builds_on: [lawn-care, composting]`.
+3. **Sources (5 WebFetch fetches; curl is refused by the proxy).**
+   - NC State Extension Gardener Handbook, chapter 19: site analysis (sun and shade, wind, views, soil, water, existing plants, invasives such as privet), base plan with a north arrow and common scales such as one inch to ten feet, the seven design principles, plants chosen by mature height and spread, no overcrowding at planting, and 811 (free) before completing the base plan. Every `used_for` claim confirmed.
+   - Scouting America, Landscape Architecture merit badge: a visit to a completed landscape project; five trees, five shrubs and a ground cover with their use and upkeep; a measured, scaled drawing of the entry of a worship, school or public building with drainage marked and a redesign for safety and comfort; career research. No planting plan as such, no cost estimate, no client. The crosswalk note said "visits to ... a public building's entry" (the badge measures the entry, it does not ask for a visit there); reworded (finding 3). Rung 4 placement as readiness is fair.
+   - 811beforeyoudig.com: free national service; contact a few business days before digging; wait until every utility has responded; dig carefully around marks; consider moving a project near buried lines. Rungs 1 and 5 match, including "the bed moves".
+   - National Audubon Society, Native Plants Database: search by ZIP code for bird-friendly natives; it asks for an email address. The rung 3 ways-to-learn title now says a parent enters it (finding 4).
+   - ASLA home page: the professional body, with "Become a Landscape Architect" pages on degree programs, accreditation and licensure. Confirmed.
+   - **Unverified by this review:** USDA hardiness zone map, 29 CFR 570.33 (opened by the Landscaping review), iNaturalist, SketchUp for schools, This Old House, UC ANR and RHS YouTube channels, EPA label page, Junior Master Gardener (Texas 4-H), FFA Nursery and Landscape CDE, American Red Cross first aid. All but SketchUp and FFA are reused from reviewed Landscaping, Lawn Care or Composting pages.
+4. **Originality.** NC State, the merit badge, 811, ASLA and Audubon are pointed to and described in First Rungs' own words; no handbook or badge text is reused beyond common terms (base plan, north arrow, right plant, right place, the names of design principles). The merit badge appears only in the crosswalk, rung 4 credentials and ways to learn, under its own name; its title is not used as the ladder's. Several rung 3 and 5 can-dos repeat Landscaping 15 and 20 can-do text closely; that is First Rungs' own text, reused on purpose so the counts_toward claim is met whole.
+5. **Calibration.** Rungs 1 and 2 (site reading, a base plan) are tasters a family can start this week; rung 3 sits at Landscaping 10 to 20 for plants; rungs 4 and 5 at Landscaping 20 (a job for someone else). Nothing reaches beyond field rung 20. Breadth on rungs 0 to 30 (WAVE-2 note 3): met.
+6. **Safety.** See points checked hardest.
+7. **Voice.** "The learner" throughout; no kid/kids, Patrol Family words, hype, ages, percentages or points in rung text; no data about children; no dated plans. "Younger teens" in the youth-labor note and the 570.33 source title follow the parent. British spellings ("neighbour", "labour") match the batch.
+8. **Automation check.** Strong: a sun-path app is judged against three sun sketches (rung 1), an aerial map distance against the tape (rung 2), app or AI plant suggestions against zone, sun, soil, mature size, invasives and toxicity (rung 3), and an AI design against the learner's own plan (rung 4, drawn at pot size in the example).
+9. **Wave-two notes 1 to 8.** Note 3 met. Skills count toward fields only: met. Note 7: SketchUp named only as a tool in ways to learn, not as a subject. Notes 4, 5, 6 and 8 do not apply (photos go online only through a parent-managed account, in line with note 6).
+
+## Points checked hardest
+- **counts_toward Landscaping 20 (kept, after one fix).** Strict rule from docs/reviews/lawn-care.md and composting.md: every can-do of the field rung and all lower rungs. Rungs 0, 5 and 10 are met through `entry_prerequisites: landscaping 10`, applied to rung 5 only (rung 5 front matter lists both `planting-plan-and-client` and `landscaping 10`); rungs 1 to 4 have only their own chain. This is the Goalkeeping pattern (prerequisite on a later rung, ladder-level `entry_prerequisites` naming it) and is applied correctly; Book Discussion puts its prerequisite on rung 1, which is the same mechanism. The Lawn Care and Composting tops meet Landscaping 10, as the scope says. Can-do by can-do:
+  - `landscaping-15-head-1` label reading, signal word, gear, keep-off time, reading is not using: 3-head-4 (sealed product). Met.
+  - `15-hands-1` pruners and loppers above a bud, away from the body: 5-hands-1. Met.
+  - `15-hands-2` clean edge with an edging spade or half-moon edger: 5-hands-1. Met.
+  - `15-hands-3` straight-back lift, wheelbarrow that does not tip: 5-hands-2. Met.
+  - `15-heart-1` first aid for a cut, splinter or sting and when to get help: met as drafted, but folded into the 811 can-do, so one yes/no check covered two unrelated skills. Split into its own 5-head-2 (finding 1).
+  - `20-head-1` fifteen common trees, shrubs, ground covers and lawn weeds: 3-head-1. Met.
+  - `20-hands-1` plan a hand-tool job for a neighbour or relative, tools and materials, time, fair price agreed first: 4-head-2. Met.
+  - `20-hands-2` shrub at root-ball depth, wider hole, root flare at surface, water and mulch: 5-hands-2. Met.
+  - `20-hands-3` finish a whole hand-tool job and leave the site clean: 5-hands-3 (lay out, prune, edge, plant, rake, sweep, tools back). Met.
+  - `20-heart-1` speak politely, ask what they want, come back to fix anything: 5-heart-1. Met.
+  - Rung 25 (walk-behind mower gate) is not met and not claimed.
+- **Is 20 honest for a design skill?** Yes. Landscaping 20 is "finishes a yard job for someone else", and rung 5 is a design-build job for a real client: building the bed one designed is the normal end of residential landscape design, not a detour. Pruning existing plants, edging, moving soil and planting a shrub are what installing a small bed involves. Two items lean toward the field rather than design: label reading (rung 3) is tied to the design point that the right plant can make a product unnecessary, and first aid belongs to any day of outdoor hand-tool work. Neither pulls the ladder off its subject; rungs 1 to 4, three quarters of the can-dos, are pure site analysis, drawing, plant selection and client design. The alternative (stop at Landscaping 10 with no prerequisite) would undersell a learner who has built a client's bed.
+- **No Architecture claim (confirmed).** Architecture 0 and 10 are about buildings (rooms, block houses, building parts, sketching a building's exterior); none is met by this ladder, and the scope sends building and room design to Architecture, Room Design and Floor Plan Drawing and licensed site design to Landscape Architecture (catalog field, not yet written). The follow-up to revisit when that field exists stands.
+- **Safety (no gate needed; agreed).** An adult places the 811 request, waits for every mark and checks them; the learner never digs near marked lines and the bed moves or an adult decides (rungs 1 and 5, scope; matches 811's own advice). Hand tools only at every rung; tillers, sod cutters, powered augers, saws, trimmers and mowers are adult-run or wait for the field's gates. Pruning follows the Landscaping 15 entry, plus overhead branches and anything needing a saw or ladder left to an adult. The learner never mixes, loads or applies any product, fertilizer and organic products included; label reading is on a sealed container. Poisonous plants, thorns, stinging insects and ticks noted from a distance; plants toxic to pets or young children kept out of play areas. Lifting, heat and sun covered. Measuring stays off the street; no ladders or roofs. A parent knows and agrees to every yard, client, address and price, and when the learner is due home; no entering a client's house or car (rungs 1, 4, 5). The rung 5 paid-work note is the Landscaping 20 text word for word: accurate (570.33 power-driven mowers, trimmers, edgers and cutters for hired younger teens in non-farm work; 570.65 chain saws and wood chippers for every hired minor; apprentice and student-learner exemptions; separate farm rules; stricter state rules) and states no age. Nothing exceeds the field's ungated rungs 15 and 20.
+
+## Findings, ranked
+1. **Two skills in one can-do (fixed).** `landscape-design-basics-5-head-1` paired the 811 explanation with first aid, so the Landscaping 15 first-aid can-do was met only inside an unrelated check. Split: 5-head-1 now covers 811 and a mark crossing the bed; new 5-head-2 covers first aid and when to get help. Mentor Checks and the "How a mentor checks it" list updated; CHANGELOG now 29 can-dos; dossier mapping now points to 5-head-2.
+2. **No safety gaps found.** No gate needed; held04.md stays empty.
+3. **Merit badge crosswalk note slightly off (fixed).** The note now lists the badge's parts accurately (a landscape visit, trees, shrubs and a ground cover, a measured entry drawing with drainage and a redesign, career research) in First Rungs' words.
+4. **Audubon search asks for an email (fixed).** The rung 3 ways-to-learn title now says a parent enters it.
+5. **Unverified links (open, minor).** Listed above; the site's link check will cover them.
+
+## Fixes made
+- `ladders/landscape-design-basics/rungs/building-the-bed.md`: 5-head-1 split; new 5-head-2; Mentor Checks.
+- `ladders/landscape-design-basics/rungs/right-plant-right-place.md`: Audubon ways-to-learn title.
+- `ladders/landscape-design-basics/ladder.yaml`: merit badge crosswalk note.
+- `ladders/landscape-design-basics/CHANGELOG.md`: 29 can-dos.
+- `docs/dossiers/landscape-design-basics.md`: first aid mapped to 5-head-2.
+- `/home/user/frtools/w2/fol04.md`: counts_toward line notes the review's can-do check and the split. `held04.md` unchanged (empty; no gate).
+
+## Ready to merge
+Yes, as a Draft. No Safety Gate. Follow-ups (ICON-MAP row sharing the landscaping icon, `feeds` back-link on Landscaping and Grounds, Landscape Architecture counts_toward when that field is drafted, institutions rows for ASLA, Common Ground Alliance, Audubon and NC State Extension) are in fol04.md for the consolidation pass.

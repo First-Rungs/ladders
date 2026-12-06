@@ -17,6 +17,34 @@ why_it_matters: >
   people who key plants with care, design honest studies, judge those
   results, work safely and collect within the law are the ones the field
   needs.
+who_masters:
+  summary: >
+    People who master botany and plant science tend to try new ways to study
+    plants, dig into how plants live, and check every identification and
+    record with care. The work is hands-on and investigative, in gardens,
+    greenhouses, labs and the field, and it rewards independent work and
+    studies kept up over whole seasons. These habits are built on the rungs,
+    from sprouting a bean to leading original plant research, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner designs and runs a fair test on plants, and at rung 50 designs, runs and analyzes an original plant investigation with a written plan.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 25 the learner explains how water and minerals move from roots to leaves, and at rung 90 finds the gap in the literature on a plant biology question.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 90 the learner mentors undergraduates or technicians in the field or lab, checking their identifications, data and safety, and at rung 100 takes responsibility for the safety of the people working on their project.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 20 the learner records each plant with date, place and habitat, and at rung 40 flags an uncertain identification instead of guessing and checks app or AI identifications against a key.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner keeps a dated plant journal over several weeks, at rung 30 keeps an experiment's plants healthy for its whole length, and at rung 60 gives a full season of reliable volunteer work.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1013.00, 19-4012.00, 19-1029.04, 19-1031.00, 19-1032.00, 11-9013.00]
 scope: >
   Plants as a science: plant parts, identification and families, plant
   diversity and evolution, plant anatomy and physiology, photosynthesis,

@@ -16,6 +16,34 @@ why_it_matters: >
   buyer needs and help them decide well. As AI drafts outreach and scores
   leads, the human work that matters is building trust, judging fit and
   owning the relationship, and young people can start practising it early.
+who_masters:
+  summary: >
+    People who master sales tend to reach out to people readily, stay positive
+    after a refusal, keep working toward a goal through many attempts and trust
+    the skills they have practised. The work is mostly persuading people and
+    keeping careful records, and it rewards achievement, independence and
+    service to customers. These habits are built on the rungs through practice,
+    not given.
+  habits:
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: From rung 15 the learner sells at a community fair by asking each buyer what they want, and at rung 70 works with several decision makers on a major account.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: From rung 5 the learner accepts a "no, thank you" politely and turns to greet the next person, and at rung 20 reviews a sales drive and names one thing to keep and one to change.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 40 the learner takes feedback on a role-play and shows the change in the next one, and at rung 60 meets an agreed plan of activity and results over several months.
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: At rung 30 the learner asks for the sale after showing suitable options, and at rung 40 answers objections in a timed role-play and agrees a clear next step.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: From rung 10 the learner delivers every order as promised, and at rung 60 keeps a promise to a customer even when it costs a commission.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [41-3091.00, 41-4012.00, 11-2022.00, 41-9031.00, 41-3021.00, 41-9022.00]
 scope: >
   Selling to households and to businesses as a skill and a career: knowing
   the product, understanding a customer's needs, prospecting and qualifying,

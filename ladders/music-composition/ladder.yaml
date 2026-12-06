@@ -20,6 +20,34 @@ why_it_matters: >
   matter are the ones who know what they want, direct and judge those tools,
   improve on what they give, and work with the players, singers, directors
   and listeners the music is for.
+who_masters:
+  summary: >
+    People who master music composition tend to try new musical ideas, work from
+    sketches toward a finished piece, and write in close touch with the players
+    and singers who perform it. The work is mostly writing alone, then hearing
+    it in readings and rehearsals with performers, and it rewards achievement,
+    good relations with players and the freedom to follow one's own ideas. These
+    habits are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: From rung 5 the learner tries an idea a second way by changing one thing, and at rung 40 rewrites what a generative tool suggests until the piece is their own.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 40 the learner runs a reading session and fixes parts the players find awkward, and at rung 50 arranges for a school ensemble and rehearses it with the group.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 20 the learner keeps a sketchbook of musical ideas and returns to it to start new pieces, and at rung 60 says what they want their music to say and shows how the portfolio works toward it.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 50 the learner analyses the form, harmony and orchestration of music in their style, and at rung 70 studies counterpoint and the techniques of recent music.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 30 the learner finishes a complete piece and revises it after feedback, and at rung 80 delivers a commissioned piece to a client's brief and deadline.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2041.00, 27-2042.00, 27-4014.00, 25-1121.00, 27-2012.00, 29-1129.02]
 scope: >
   Creating original music in any tradition, across five strands: ideas and
   craft (melody, rhythm, harmony, counterpoint, form), writing for voices and

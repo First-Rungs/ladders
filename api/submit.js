@@ -7,6 +7,8 @@
 // Limits: api/_guard.js (per-visitor rate limit, site-wide cap, ladder-ID allowlist). Apache-2.0.
 import { FORMS, COMMON } from './_forms.js';
 import { sendThanks } from './_thanks.js';
+import { peopleEnabled, recordPending } from './_people.js';
+import { defaultStore } from './_people-store.js';
 import { isKnownLadder, visitorWait, siteWideWait, tooMany, waitText } from './_guard.js';
 
 const PUBLIC_REPO = 'First-Rungs/ladders';
@@ -110,6 +112,13 @@ export default async function handler(req, res) {
       }
     }
   }
-  if (email) await sendThanks({ email, kind: d.kind, issueUrl: issue.html_url, issueNumber: issue.number });
+  // Email-verified credit (docs/PEOPLE.md), off unless PEOPLE_ENABLED=1.
+  let confirmUrl = null;
+  if (email && peopleEnabled()) {
+    const r = await recordPending(defaultStore(), { email, name, credit, kind: d.kind, ladder: values.ladder, issue: issue.number, units: 1, text: Object.values(values).join('\n') });
+    confirmUrl = r.confirmUrl;
+    if (r.flagged) { try { await gh('POST', `/repos/${PUBLIC_REPO}/issues/${issue.number}/labels`, { labels: ['check-originality'] }); } catch (e) { console.error('label failed', e.message); } }
+  }
+  if (email) await sendThanks({ email, kind: d.kind, issueUrl: issue.html_url, issueNumber: issue.number, confirmUrl });
   return res.status(200).json({ ok: true, url: issue.html_url });
 }
