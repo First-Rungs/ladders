@@ -675,7 +675,7 @@ const accordion = (id, icon, text, body, meta = '') => `<details class="acc" id=
 const rungList = (l) => {
   const rs = [...l.rungsData].reverse();
   const job = firstJob(l);
-  return `<ol class="ladderviz" reversed>${rs.map((r) => `<li id="rung-${r.key}"><span class="rnum" aria-hidden="true">${rungLabel(l, r)}</span><a class="rcard" href="/ladders/${l.id}/${r.key}/"><span class="rbody"><b class="rtitle">${vh(`${rungPos(l, r)}: `)}${esc(r.title)}${isGated(r) ? `<span class="gmark" title="Has a Safety Gate">${ui('safety-gate', 18)}${vh(' (has a Safety Gate)')}</span>` : ''}${isFirstJob(l, r.rung) ? ` ${FIRST_JOB_TAG}` : ''}</b><span class="sum">${esc(summaryOf(r))}</span></span>${ui('chevron-right', 20)}</a></li>${job && r.rung === job.rung ? `<li class="jobmark" id="job-ready"><span class="jmtext">${ui('first-job', 16)}Job ready from rung ${job.rung} up</span></li>` : ''}`).join('')}</ol>`;
+  return `<ol class="ladderviz">${rs.map((r) => `<li id="rung-${r.key}"><span class="rnum" aria-hidden="true">${rungLabel(l, r)}</span><a class="rcard" href="/ladders/${l.id}/${r.key}/"><span class="rbody"><b class="rtitle">${vh(`${rungPos(l, r)}: `)}${esc(r.title)}${isGated(r) ? `<span class="gmark" title="Has a Safety Gate">${ui('safety-gate', 18)}${vh(' (has a Safety Gate)')}</span>` : ''}${isFirstJob(l, r.rung) ? ` ${FIRST_JOB_TAG}` : ''}</b><span class="sum">${esc(summaryOf(r))}</span></span>${ui('chevron-right', 20)}</a></li>${job && r.rung === job.rung ? `<li class="jobmark"><span class="jmtext">${ui('first-job', 16)}Job ready from about rung ${job.rung} up</span></li>` : ''}`).join('')}</ol>`;
 };
 // Jump links above the rung list, for long lists on phones: the top rung, the first-job rung, the first rung.
 const rungJump = (l) => {
