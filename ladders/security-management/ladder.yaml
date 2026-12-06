@@ -1,0 +1,234 @@
+id: security-management
+name: Security Management
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Protecting people, places and organizations from intentional harm, from
+  noticing and reporting clearly, through supervised event help and licensed
+  officer work, to running a site's security, designing protection and
+  continuity, and at the top a recognised master practitioner who leads an
+  organization's whole security program, with master's-level study behind it.
+why_it_matters: >
+  Schools, stores, hospitals, venues and workplaces all depend on people who
+  notice what is wrong, stay calm and get the right help. A young person who
+  learns to observe, report and plan carefully, and to respect the people
+  security serves, becomes someone others can rely on when it matters.
+who_masters:
+  summary: >
+    People who master security management tend to stay calm and courteous when
+    others are upset, to be scrupulously honest in what they record, and to
+    step forward to organize others when something goes wrong. They usually
+    think through risks before acting, enjoy orderly, practical work with
+    people, and value judging situations for themselves with the backing of a
+    well-run organization. Each of these habits is grown on the rungs, from
+    calm reporting at rung 10 to leading a crisis team at rung 90.
+  habits:
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: The learner practises calm words and space in role-plays at rung 25, patience with lost and upset visitors at rung 30, and composure with angry people, words and distance first, on a licensed post at rung 50.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: Reports keep to the facts from rung 10, the shift log at rung 30 and incident reports with nothing guessed at rung 50 build it, and owning a mistake on shift at rung 60 tests it.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: The learner briefs event volunteers at rung 40, leads a shift at rung 60, runs a site's program at rung 70 and leads an organization's crisis team at rung 90.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: Drills at rung 25 come first, then alarms, medical calls and disturbances handled by procedure at rung 50, and real incidents and full-scale exercises led at rungs 90 and 100.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: From rung 10 the learner notices and tells instead of approaching or following, then weighs risks in the home survey at rung 15, the event risk assessment at rung 40 and the facility assessment at rung 70.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [11-3013.00, 25-1111.00, 33-1012.00, 33-1091.00, 33-3052.00, 33-9031.00, 33-9032.00, 33-9091.00, 33-9093.00, 33-9094.00]
+workforce_entry:
+  rung: 50
+  roles: ["security officer", "loss prevention associate"]
+  basis:
+    method: job-data
+    note: "Rung 50 is the licensed security officer who has finished the employer's training and works a post, the usual first job in the field, which most employers open to people with a high school education. Leading a shift is rung 60."
+    sources:
+      - title: "33-9032.00 - Security Guards"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/33-9032.00
+scope: >
+  Physical and organizational security as a profession: observing and
+  reporting, security surveys and designing places to discourage crime, risk
+  assessment, access control, security officer work on a post and on rounds,
+  loss prevention in retail and other businesses, event and crowd safety,
+  screening at airports and transit, physical security systems, threat
+  assessment and workplace violence prevention, crisis and business continuity
+  planning, and security leadership. Rungs 0 to 40 are home, school, club and
+  supervised volunteer work only: the learner never confronts, follows,
+  searches or holds anyone, and reports to a responsible adult or staff
+  member. Real security work starts at rung 50, only after the state's
+  security officer licence or registration and the employer's training; armed
+  work is never a can-do here. Neighbouring ladders: Law Enforcement (policing,
+  arrest, criminal investigation) and Criminal Justice and Corrections (courts
+  and corrections) are separate fields, and this ladder points to them where
+  officers hand over to police. Cybersecurity owns the protection of
+  information systems; this ladder meets it only where physical access and
+  insider threats overlap (rungs 80 and 90). Emergency Management owns
+  disasters, community preparedness and emergency operations centers; this
+  ladder uses its Incident Command System courses for working with
+  responders, and owns crisis and continuity planning inside one
+  organization. Occupational Safety owns workplace hazards and injuries;
+  this ladder is about intentional harm such as theft, intrusion and
+  violence. Personal Safety and Crime Prevention is the household skill
+  ladder beside rungs 0 to 15. Master level: 100 is a master's degree in
+  security management or a closely related field together with leading an
+  organization's whole security program through a major incident. The ASIS
+  Associate Protection Professional (APP) sits at 60 and 70, the Physical
+  Security Professional (PSP) at 80, and the Certified Protection Professional
+  (CPP), which asks for years of experience including time in charge of a
+  security function, often comes at or after 100.
+icon: security-management
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid, leadership]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Crime Prevention merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/crime-prevention/
+    note: Covers crime prevention groups including private security, a home security survey, retail crime, reporting and careers. About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Adult and Pediatric First Aid/CPR/AED certificate
+    issuer: American Red Cross
+    rung: 30
+    url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+    note: Or the American Heart Association Heartsaver card. Required at this rung (same place as Emergency Management 30).
+  - credential: IS-100.C, Introduction to the Incident Command System
+    issuer: FEMA Emergency Management Institute
+    rung: 40
+    url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en
+    note: Free online course. Used here for planning a small event with shared roles and terms.
+  - credential: Security officer licence or registration (unarmed)
+    issuer: State security licensing boards
+    rung: 50
+    url: https://www.bls.gov/ooh/protective-service/security-guards.htm
+    note: Most states require it, with a minimum age, a background check and pre-assignment training (Occupational Outlook Handbook). The entry registration for the work, not a professional licence; it opens the Safety Gate at this rung. Armed licences are separate and are not mapped.
+  - credential: Transportation Security Officer, after the TSA Academy
+    issuer: Transportation Security Administration
+    rung: 50
+    url: https://jobs.tsa.gov/TSO
+    note: A federal job, not a certificate; TSA sets citizenship, age, diploma, medical and background requirements and trains new officers at its academy. About this rung.
+  - credential: Loss Prevention Qualified (LPQ)
+    issuer: Loss Prevention Foundation
+    rung: 50
+    url: https://onetonline.org/link/certinfo/8945-A
+    note: Entry-level loss prevention certification (O*NET certification profile). About this rung.
+  - credential: Stop the Bleed course completion
+    issuer: American College of Surgeons
+    rung: 50
+    url: https://www.stopthebleed.org/
+    note: Bystander bleeding control. Good evidence for the response can-do; not required.
+  - credential: IS-200.C and IS-700.B
+    issuer: FEMA Emergency Management Institute
+    rung: 60
+    url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-200.c&lang=en
+    note: Free online courses for working with public responders. About this rung.
+  - credential: Associate Protection Professional (APP)
+    issuer: ASIS International
+    rung: 60
+    url: https://www.asisonline.org/certification/
+    note: Asks for at least a year of paid security experience and covers security fundamentals, business operations, risk and response (ASIS certification page). Fits from rung 60 to 70. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Loss Prevention Certified (LPC)
+    issuer: Loss Prevention Foundation
+    rung: 70
+    note: The Foundation's certification above LPQ, for loss prevention managers. Not opened during drafting; named, not linked. About this rung.
+  - credential: Physical Security Professional (PSP)
+    issuer: ASIS International
+    rung: 80
+    url: https://www.asisonline.org/certification/
+    note: Asks for three to five years of physical security experience and covers assessments, system design and integration and implementation (ASIS certification page). About this rung, often a little after it.
+  - credential: Certified Business Continuity Professional (CBCP)
+    issuer: DRI International
+    rung: 80
+    url: https://onetonline.org/link/certinfo/6333-B
+    note: Asks for more than two years of continuity experience (O*NET certification profile). About this rung.
+  - credential: Master's degree in security management or a closely related field
+    issuer: Colleges and universities
+    rung: 100
+    url: https://jjay.smartcatalogiq.com/2022-2023/graduate-bulletin/degrees-offered/security-management-master-of-science/
+    note: John Jay College's Security Management MS (risk and critical infrastructure, security systems design, business continuity, loss prevention, with a thesis or comprehensive project) is one example. Required at this rung.
+  - credential: Certified Protection Professional (CPP)
+    issuer: ASIS International
+    rung: 100
+    url: https://www.asisonline.org/certification/
+    note: Asks for five to seven years of security experience including three in responsible charge of a security function (ASIS certification page), so it often comes at or after this rung. Not required.
+sources:
+  - title: Board certifications (APP, PCI, CPP, PSP)
+    publisher: ASIS International
+    url: https://www.asisonline.org/certification/
+    used_for: the professional certification ladder (APP at 60, PSP at 80, CPP at or after 100); labels only
+  - title: Security Management, Master of Science (graduate bulletin)
+    publisher: John Jay College of Criminal Justice, City University of New York
+    url: https://jjay.smartcatalogiq.com/2022-2023/graduate-bulletin/degrees-offered/security-management-master-of-science/
+    used_for: defining rung 100 (master's-level study of protection management, risk, security systems, continuity and loss prevention)
+  - title: Security Guards and Gambling Surveillance Officers (Occupational Outlook Handbook)
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/protective-service/security-guards.htm
+    used_for: what officers do, state licensing, training and armed work (rungs 20 and 50)
+  - title: What Makes a Great TSO
+    publisher: Transportation Security Administration
+    url: https://jobs.tsa.gov/TSO
+    used_for: screening work and its requirements and academy training (rungs 20 and 50)
+  - title: Loss Prevention Qualified (LPQ) certification profile
+    publisher: O*NET OnLine, U.S. Department of Labor
+    url: https://onetonline.org/link/certinfo/8945-A
+    used_for: entry loss prevention certification (rung 50)
+  - title: Certified Business Continuity Professional (CBCP) certification profile
+    publisher: O*NET OnLine, U.S. Department of Labor
+    url: https://onetonline.org/link/certinfo/6333-B
+    used_for: continuity certification (rung 80)
+  - title: Crime Prevention merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/crime-prevention/
+    used_for: youth benchmark for reporting, home security surveys, retail crime and security careers (rungs 10 to 40, mapped at 30); cited, never copied
+  - title: Conflict Prevention (Power of Hello and De-Escalation Series)
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/employee-vigilance-security-soft-skills
+    used_for: noticing, reporting and de-escalation (rungs 10 and 25); the approach for trained adults is adapted so the learner observes and reports and never approaches
+  - title: Securing Public Gatherings
+    publisher: Cybersecurity and Infrastructure Security Agency
+    url: https://www.cisa.gov/topics/physical-security/securing-public-gatherings
+    used_for: event security planning resources (Mass Gathering Security Planning Tool, Security Planning Workbook) for rungs 30, 40 and 70; replaces a dated PDF link
+  - title: NFPA 101, Life Safety Code (free access listing)
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/for-professionals/codes-and-standards/list-of-codes-and-standards/free-access
+    used_for: crowd manager and egress rules as labels for event planning (rung 70); cited, never copied
+  - title: NFPA 1660 standard page
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-1660-standard-development/1660
+    used_for: continuity and crisis management programs (rungs 80 and 90); cited, never copied
+  - title: Independent Study course overviews (IS-100.C, IS-200.C, IS-700.B)
+    publisher: FEMA Emergency Management Institute
+    url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en
+    used_for: working with responders in shared terms (rungs 40 and 60)
+  - title: What jobs are off limits for young workers
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth employment rules for part-time store and venue jobs (rung 40)
+  - title: AI Risk Management Framework (AI RMF 1.0), NIST AI 100-1
+    publisher: National Institute of Standards and Technology
+    url: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
+    used_for: judging and governing automated and AI security tools (rungs 60, 80 and 100)
+  - title: Preparedness for children, teens, families and educators
+    publisher: Ready.gov (FEMA)
+    url: https://www.ready.gov/kids
+    used_for: household and school readiness at the low rungs (0 to 25)
+  - title: Calling 911
+    publisher: Nemours KidsHealth
+    url: https://kidshealth.org/en/kids/911.html
+    used_for: when and how to call for help (rungs 0 and 10)
+license: CC-BY-4.0

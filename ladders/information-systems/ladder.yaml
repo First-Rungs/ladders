@@ -1,0 +1,185 @@
+id: information-systems
+name: Information Systems
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: information-systems
+summary: >
+  Making people, processes, data and technology work together in an
+  organization: from keeping a shared list and tracing how a lunch order
+  travels, to building small systems for a club, analysing and redesigning
+  processes, setting up and supporting the systems an organization relies on,
+  and, at master level, leading the transformation of how a significant part of
+  an organization works, as a top graduate of a master's program in
+  information systems management does.
+why_it_matters: >
+  Every school, clinic, charity, city and company runs on information systems,
+  and most failures in them come from the fit between the technology and the
+  way people actually work. AI tools now draft forms, queries, process models
+  and requirements in seconds, so the field rewards young people who can find
+  the real need, judge what the tools produce, and see a change through to
+  results for the people it affects.
+who_masters:
+  summary: >
+    People who master information systems tend to ask why a process works
+    the way it does, notice what users need, and check the details that keep
+    data right. They usually work closely with others across an organization
+    and are honest about what a system can and cannot do. The rungs build each
+    of these habits through practice, from a family list to leading a
+    transformation.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: Tracing how a lunch order moves at rung 10, mapping where a process slows down at 20 and framing an organization's problem across people, processes, data and technology at 100 ask the learner to look past the surface.
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: The learner builds a tracker from what a user asks for at rung 15, interviews users at 20 and 40, and checks that no one is left out of a new system at rung 40.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: Cleaning a list at rung 15, linking tables at 25, testing a system before it goes live at 50 and checking joined queries at 60 build the habit of getting data right.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: Team design work at rung 60, settling conflicts between users at 60 and ranking an area's projects with its leaders at 90 ask the learner to reach decisions with other people.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: Pushing back on data the organization should not hold at rung 50, raising privacy concerns at 70 and bringing bad news early at 80 build the habit of saying plainly what is true.
+  basis:
+    method: authored
+workforce_entry:
+  rung: 70
+  roles: ["junior systems analyst", "junior business analyst"]
+  basis:
+    method: rung-text
+    note: "Rung 70, Ready for a first systems analyst or IS role, matches the depth of a bachelor's graduate in information systems with a capstone or internship, which is what a first analyst role asks for. Leading analysis and design across an organization as a working professional is rung 80."
+scope: >
+  Information systems as a field: how people, processes, data and technology
+  fit together in organizations; systems analysis and design (requirements,
+  process modelling, use cases, data models, prototypes and testing);
+  business processes and their improvement; data and information management
+  as organizations use it (database design and queries at the level of an
+  information systems degree); enterprise systems such as ERP and CRM,
+  configuration, integration at the design level, selection and adoption;
+  IT service management; security, privacy and ethics as they govern
+  organizational systems; IS project management; IS strategy, business cases,
+  architecture, portfolios and governance; FBLA information technology and
+  management information systems events, the IS2020 competency model, ABET's
+  Information Systems program criteria, and credentials from CompTIA,
+  PeopleCert (ITIL) and IIBA. Coding for its own sake is not the subject:
+  the learner builds and configures systems to meet an organization's needs.
+  Neighbouring ladders: the science of computation (algorithms, theory, how
+  computers work) is Computer Science; building and shipping software as a
+  craft is Software Development; running devices, servers and networks and
+  supporting users is IT Support and Networking; database engineering and data
+  pipelines in depth are Databases and Data Engineering; statistical analysis
+  and modelling are Data Science and Analytics; attack and defence as a
+  profession is Cybersecurity; interface design and user research in depth is
+  User Experience Design; one-time projects in general are Project
+  Management; managing people and ongoing operations is Management. This
+  ladder asks only what an information systems professional needs of each and
+  links to them rather than repeating them.
+  Safety and privacy: the field carries no special physical risk. Through
+  rung 30 the learner works with their own or made-up records, or with a
+  group's records only with the approval of the adult in charge, and any
+  online form, sheet or app sits on an account a parent, teacher or adviser
+  manages within the platform's own rules (the approved pattern for online
+  activity in Esports and Game Development). From rung 40 the learner handles
+  an organization's records only under its own privacy rules and the access a
+  supervisor grants. The ladder gives no legal advice.
+  Beyond 100 (a note, not a rung): serving as chief information officer or
+  head of digital for a large organization; the IIBA's CBAP, which asks for
+  several years of business analysis experience; doctoral research and
+  teaching in information systems; and many years of leading enterprise
+  architecture and transformation.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - management
+    - project-management
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: FBLA Introduction to Information Technology event (competed)
+    issuer: Future Business Leaders of America
+    rung: 30
+    url: https://www.fbla.org/high-school/competitive-events/
+    note: An objective test on computer systems, software, networks and data basics for early high school members. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: CompTIA Tech+
+    issuer: CompTIA
+    rung: 30
+    url: https://www.comptia.org/en-us/certifications/tech/
+    note: Entry certification with no experience required, covering infrastructure, applications, software development concepts, data and databases, and security. Supports the head can-dos to about this rung. Proposal until a maintainer confirms.
+  - credential: FBLA Management Information Systems event (competed)
+    issuer: Future Business Leaders of America
+    rung: 50
+    url: https://www.fbla.org/high-school/competitive-events/
+    note: A role play on applying technology to manage business information and support decisions. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Entry Certificate in Business Analysis (ECBA)
+    issuer: International Institute of Business Analysis (IIBA)
+    rung: 60
+    url: https://www.iiba.org/globalassets/certification/files/core-ba-certification-handbook.pdf
+    note: No work experience required, only professional development hours and an exam. Proposal until a maintainer confirms.
+  - credential: ITIL 4 Foundation
+    issuer: PeopleCert
+    rung: 60
+    url: https://www.mynextmove.org/profile/certinfo/14711-A
+    note: Foundation knowledge of IT service management; an exam with no experience required. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in information systems
+    issuer: Accredited universities (ABET-accredited programs follow the Information Systems program criteria)
+    rung: 70
+    url: https://www.abet.org/2026-2027_cac_criteria
+    note: About this rung with an internship or capstone. Curricula are guided by the ACM and AIS IS2020 competency model. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Certification of Capability in Business Analysis (CCBA)
+    issuer: International Institute of Business Analysis (IIBA)
+    rung: 90
+    url: https://www.iiba.org/globalassets/certification/files/core-ba-certification-handbook.pdf
+    note: Asks for thousands of hours of business analysis work, about two years full time, so most people earn it near this rung. The CBAP, which asks for about twice that, sits past 100. Proposal until a maintainer confirms.
+  - credential: Master's degree in information systems management (example, Carnegie Mellon University MISM)
+    issuer: Accredited universities (example, Carnegie Mellon University, Heinz College)
+    rung: 100
+    url: https://www.heinz.cmu.edu/programs/information-systems-management-master
+    note: About this rung for breadth and depth, with a client project carried to results. Proposal until a maintainer confirms.
+sources:
+  - title: "IS2020: A Competency Model for Undergraduate Programs in Information Systems"
+    publisher: ACM and the Association for Information Systems (AIS)
+    url: https://www.acm.org/binaries/content/assets/education/curricula-recommendations/is2020.pdf
+    used_for: the core competency areas of an undergraduate degree (foundations, data and information management, IT infrastructure, secure computing, application development, systems analysis and design, ethics, IS management and strategy, IS project management, practicum) for rungs 50 to 70, and its knowledge, skills and dispositions as a check on head, hands and heart
+  - title: ACM and AIS release IS 2020 curriculum
+    publisher: Association for Computing Machinery
+    url: https://www.acm.org/media-center/2021/june/information-systems-curricula-2020
+    used_for: the six competency realms and the scope of IS programs in business and computing schools (scope)
+  - title: Criteria for Accrediting Computing Programs
+    publisher: ABET Computing Accreditation Commission
+    url: https://www.abet.org/2026-2027_cac_criteria
+    used_for: the Information Systems program criteria (delivery, use and management of systems in an organizational environment; a major integrating project) for rung 70
+  - title: Master of Information Systems Management (MISM)
+    publisher: Carnegie Mellon University, Heinz College
+    url: https://www.heinz.cmu.edu/programs/information-systems-management-master
+    used_for: defining rung 100 (technology, management and leadership together; a client capstone project; roles such as business analyst, technology consultant, IT manager and digital transformation leader)
+  - title: Core Business Analysis Certification Handbook (ECBA, CCBA, CBAP)
+    publisher: International Institute of Business Analysis
+    url: https://www.iiba.org/globalassets/certification/files/core-ba-certification-handbook.pdf
+    used_for: the experience each business analysis certificate asks for, placing ECBA at 60, CCBA at 90 and CBAP past 100
+  - title: Computer Systems Analysts (15-1211.00)
+    publisher: O*NET OnLine, U.S. Department of Labor
+    url: https://www.onetonline.org/link/summary/15-1211.00
+    used_for: the tasks and usual preparation of systems analysis work (rungs 60 to 80); Job Zone Four
+  - title: FBLA high school competitive events
+    publisher: Future Business Leaders of America
+    url: https://www.fbla.org/high-school/competitive-events/
+    used_for: youth routes into the field (Introduction to Information Technology, Management Information Systems, Data Analysis, Computer Applications) for rungs 20 to 50
+  - title: Information Systems for Business and Beyond
+    publisher: David T. Bourgeois, Saylor Foundation (Open Textbook Library)
+    url: https://open.umn.edu/opentextbooks/textbooks/189
+    used_for: the people, processes, data and technology view of an information system, and business processes and systems development (rungs 20 to 50; cited, never copied)
+  - title: CompTIA Tech+
+    publisher: CompTIA
+    url: https://www.comptia.org/en-us/certifications/tech/
+    used_for: the entry bar for technology and data basics with no experience required (rung 30)
+license: CC-BY-4.0

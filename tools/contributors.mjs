@@ -37,19 +37,19 @@ export function contributorNames(ladders, { founders = FOUNDERS } = {}) {
 // Maintainers and expert reviewers are shown apart. Maintainers: the founders and
 // everyone in any ladder's `maintainers`. Expert reviewers: people credited in
 // `contributors_and_reviewers` with a role that names expert review ("expert" or
-// "review"), who are not maintainers of those ladders and not founders. The
-// homepage counts expert reviewers, the people whose review backs the content.
+// "review", not "maintain"). A maintainer or founder who sends a review counts as an
+// expert reviewer too, but is shown once, in the maintainers row. The homepage
+// counts expert reviewers, the people whose review backs the content.
 export const REVIEW_ROLE = /expert|review/i;
 export function maintainerNames(ladders, { founders = FOUNDERS } = {}) {
   return contributorNames(ladders.map((l) => ({ maintainers: l.maintainers || [] })), { founders });
 }
-export function expertReviewerNames(ladders, { founders = FOUNDERS } = {}) {
-  const maint = new Set(maintainerNames(ladders, { founders }).map(key));
+export function expertReviewerNames(ladders) {
   const names = [];
   for (const l of ladders) {
     for (const c of l.contributors_and_reviewers || []) {
       if (!c || typeof c !== 'object' || !REVIEW_ROLE.test(String(c.role || '')) || /maintain/i.test(String(c.role || ''))) continue;
-      if (!maint.has(key(c.name))) names.push(c.name);
+      names.push(c.name);
     }
   }
   return contributorNames([{ maintainers: names }], { founders: [] });

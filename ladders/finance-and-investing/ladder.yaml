@@ -41,6 +41,12 @@ who_masters:
     method: onet-careers
     onet_release: "31.0"
     careers: [13-2051.00, 13-2052.00, 41-3031.00, 11-3031.00, 15-2011.00, 13-2054.00]
+workforce_entry:
+  rung: 70
+  roles: ["junior financial analyst", "investment analyst"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is where a strong finance graduate is ready for a first analyst job, with the SIE exam passed. Working as an entry analyst or adviser in training at a regulated firm is rung 80."
 scope: >
   Finance as a profession: markets and how prices form, financial statement
   analysis, valuation, corporate finance (capital budgeting, cost of capital,

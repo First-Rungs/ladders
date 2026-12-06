@@ -24,7 +24,7 @@ test('counts the founder and each credited person once, not the organization', (
   assert.deepEqual(contributorNames([{ maintainers: ['jordan clive'] }], { founders: ['Jordan Clive'] }), ['Jordan Clive']);
 });
 
-test('expert reviewers are credited with an expert or review role and are not maintainers or founders', () => {
+test('expert reviewers are people credited with an expert or review role, maintainers and founders included', () => {
   const l = {
     maintainers: [{ name: 'Cy Person', github: 'cy' }, 'Dee Name'],
     contributors_and_reviewers: [
@@ -34,9 +34,9 @@ test('expert reviewers are credited with an expert or review role and are not ma
       { name: 'cy person', role: 'reviewer' },
     ],
   };
-  assert.deepEqual(expertReviewerNames([l]), ['Ada Example']);
+  assert.deepEqual(expertReviewerNames([l]), ['Ada Example', 'cy person']);
   assert.deepEqual(maintainerNames([l]), ['Jordan Clive', 'Cy Person', 'Dee Name']);
-  assert.deepEqual(expertReviewerNames([{ contributors_and_reviewers: [{ name: 'Jordan Clive', role: 'expert reviewer' }, { name: 'Eve', role: 'maintainer' }] }]), []);
+  assert.deepEqual(expertReviewerNames([{ contributors_and_reviewers: [{ name: 'Jordan Clive', role: 'expert reviewer' }, { name: 'Eve', role: 'maintainer' }] }]), ['Jordan Clive'], 'a maintainer or founder who reviews counts; a maintainer credit does not');
   assert.deepEqual(expertReviewerNames([{}]), []);
 });
 

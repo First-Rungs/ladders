@@ -18,6 +18,16 @@ why_it_matters: >
   arts groups live or die by that work. Ticketing and marketing software now
   handles much of the routine, so what counts is judgement about artists,
   audiences, money and safety, and the trust of a community.
+workforce_entry:
+  rung: 70
+  roles: ["production assistant", "venue coordinator"]
+  basis:
+    method: job-data
+    note: "Rung 70 is set at the level of a graduate of an arts or entertainment management degree with internships, and a bachelor's degree is the most common requirement reported for new hires in production work. Programming a season or managing an artist is rung 80."
+    sources:
+      - title: "Producers and Directors (27-2012.00)"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/27-2012.00
 scope: >
   Managing the arts and live entertainment: audiences, running orders and
   programs, box office and ticketing, promotion, rights and royalties,
