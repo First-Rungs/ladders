@@ -448,6 +448,7 @@ export const LADDER_IDS = new Set([
   'photo-editing',
   'photography',
   'physical-therapy-and-rehabilitation',
+  'physician-assistant',
   'physics',
   'physiology-and-pharmacology',
   'piano',
