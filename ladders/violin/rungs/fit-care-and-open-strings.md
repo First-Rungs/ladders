@@ -35,8 +35,8 @@ safety:
 credentials: []
 ways_to_learn:
   - kind: article
-    title: "One Size Fits All? Navigating the Physical and Psychological Aspects of Instrument Sizing (Suzuki Association of the Americas)"
-    url: https://suzukiassociation.org/news/one-size-fits-all-navigating-physical-psychological
+    title: "One Size Fits All?: Navigating the Physical and Psychological Intricacies of Violin Sizing (Suzuki Association of the Americas)"
+    url: https://suzukiassociation.org/journalarticle/one-size-fits-all-navigating-the-physical-and-psychological-intricacies-of-violin-sizing/
     sponsor: false
   - kind: program
     title: "Suzuki Association of the Americas (teachers, group classes and early lessons)"
