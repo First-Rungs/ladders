@@ -12,9 +12,9 @@
 
 **Automation check.** Scanning, CAD and 3D printing now produce many parts; the rungs ask for what tools do not: assessing a person, choosing and aligning a device while watching them walk, catching faults, and honesty about results.
 
-**Safety Gates (held for Jordan).** (1) Devices and patient care, from 40: devices built before a clinical program are demonstration or test pieces, worn only through a program following e-NABLE's safety guidelines with parent or guardian consent and a medical professional advising; clinic visits are observation only under the clinic's rules; no hands-on patient care until enrolled in an accredited program or in a supervised role, under a certified or licensed clinician. This follows the Medicine and Nursing rung 50 pattern. (2) The workshop, 50: plaster, thermoplastics, resins, heat guns, ovens and grinders only in a school, program or lab workshop after an instructor has seen safe use, with an instructor present while a minor, and no thermoforming, laminating or power grinding at home. This follows the Robotics 35 and Chemistry 25 pattern.
+**Safety Gates (held for Jordan).** (1) Devices and patient care, from 40: devices built before a clinical program are demonstration or test pieces, worn only through a program following e-NABLE's safety guidelines with parent or guardian consent and a medical professional advising; clinic visits are observation only under the clinic's rules; no hands-on patient care until enrolled in an accredited program or in a supervised role, under a certified or licensed clinician. This follows the Medicine and Nursing rung 50 pattern. (2) The workshop, 50: plaster, thermoplastics, resins, heat guns, ovens and grinders only in a school, program or lab workshop after an instructor has seen safe use, with an instructor present while a minor, and no thermoforming, laminating or power grinding at home. This follows the Robotics 35 and Chemistry 25 pattern. Review added the workshop gate to rung 60's lab aide can-do, where laminating and grinding also happen.
 
-**Who masters this field.** `basis: authored` until `catalog/field-traits.csv` is built: attention to detail, noticing what others need, sticking with hard problems, honesty in the work.
+**Who masters this field.** `basis: authored` until the field has rows in `catalog/field-interests.csv` and `catalog/field-traits.csv` (the traits file exists but has no row for this field yet): attention to detail, noticing what others need, sticking with hard problems, honesty in the work.
 
 **Icon.** New icon: a prosthetic leg.
 
@@ -27,3 +27,5 @@
 - OpenStax, Tinkercad, HOSA and the two merit badges are live in other ladders. The BLS page, the Amputee Coalition, ISPO, Khan Academy physics and the TED talk were not opened.
 
 Web use: five searches and five pages opened while drafting.
+
+Independent Review: `docs/reviews/prosthetics-and-orthotics.md` (PASS WITH FIXES). Review opened ABC's orthotist and prosthetist eligibility page (the written exam may be taken by master's graduates before residency; ABC is moving to dual-discipline-only practitioner exams), and the BLS, Amputee Coalition, ISPO, TED and e-NABLE get-involved pages; all resolve and support their use.
