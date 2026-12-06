@@ -24,7 +24,8 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 
 - The theme is chosen before the page paints: the visitor's saved choice (`fr-theme` in local storage), then the device setting, then light.
 - Without JavaScript the page follows the device setting (the CSS carries both themes under `prefers-color-scheme`) and the theme toggle is hidden.
-- Pages use semantic tokens only, so both themes come from the same CSS. Inline icons use `currentColor` and `--accent-icon`, so they follow the theme.
+- Pages use semantic tokens only, so both themes come from the same CSS.
+- Icon and logo source files (icons/, the mark and the fallback sun and moon in site/build.mjs) are drawn in the two brand inks, #14181F and #0B7A53, so they also work as standalone files (the favicon, downloads). They are never inlined as drawn: `themeSvg()` in tools/tokens.mjs swaps the inks for `currentColor` and `var(--accent-icon)`, so every inline icon follows the theme. A new inline SVG goes through `themeSvg()` too.
 
 ## Motion
 
