@@ -17,6 +17,31 @@ why_it_matters: >
   unattended machining now do much of the routine work, so the machinists
   who climb are the ones who can plan the process, judge and improve what
   the machines and software do, and teach.
+who_masters:
+  summary: >
+    People who master machining tend to check every measurement against the
+    drawing, think a setup through before the spindle turns, and carry a job
+    through to a part that passes inspection. The work is hands-on and
+    orderly, and it rewards an employer that supports its machinists, room
+    to make one's own calls and good working conditions. These habits are
+    built on the rungs, not given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From measuring and marking by hand at rung 10, through holding tolerance on matching pieces at 30, to inspecting complex parts against the drawing at 70 and above.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner finishes a small project from a drawing, and from rung 60 carries each CNC job from setup to a part that passes inspection.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: The Safety Gates at rungs 25 and 35 build the habit of checking the setup and guards before every powered cut, and senior rungs judge CAM programs and unattended runs before they start.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: At rungs 90 and 100 the learner cuts cycle time or scrap and proves it with numbers, and checks and improves what CAM and AI-made programs produce instead of accepting them.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-4041.00, 51-9161.00, 51-9162.00]
 scope: >
   Machining as a trade, with CNC programming merged in: measuring and
   inspection, materials, hand and bench work, drill presses, saws and
