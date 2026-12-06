@@ -73,11 +73,11 @@ credential_crosswalk:
     rung: 60
     url: https://usacheer.org/safety/high-school-nfhs-rules
     note: About this rung; completion is valid for one season. Proposal until a maintainer confirms.
-  - credential: Coaches Credentialing Program
+  - credential: Coach Credential (building and tumbling levels)
     issuer: U.S. All Star Federation
     rung: 70
-    url: https://usacheer.org/safety/safety-training
-    note: About this rung, for all star coaching. Named on USA Cheer's safety training page; the USASF credential levels were not opened. Proposal until a maintainer confirms.
+    url: https://www.usasf.net/coach-credentialing
+    note: About this rung, for all star coaching. Coaches test building and tumbling level by level, up to the level they coach, and renew by retesting; USASF requires it of cheer coaches at its world championship event. Proposal until a maintainer confirms.
   - credential: US National Team selection
     issuer: USA Cheer
     rung: 90
@@ -104,6 +104,10 @@ sources:
     publisher: U.S. All Star Federation
     url: https://www.usasf.net/files/USASF_Cheer_Age_Grid_25-26.pdf
     used_for: all star level labels at 30 to 70 (Novice and Prep tiers, Elite Levels 1 to 6, international Level 7)
+  - title: Coach Credentialing
+    publisher: U.S. All Star Federation
+    url: https://www.usasf.net/coach-credentialing
+    used_for: all star coach credential at 70 and in the Safety Gate at 25
   - title: US National Team events
     publisher: USA Cheer
     url: https://usacheer.org/us-national-team-events
