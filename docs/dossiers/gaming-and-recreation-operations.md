@@ -20,3 +20,4 @@
 
 ## Sources opened
 - Drafting: O*NET OnLine 39-1014.00 and 39-1013.00 summaries; web searches for IAAPA certification, AIMS International (not used: the organisation appears to have closed) and NCPG responsible gambling resources.
+- Independent Review: opened the U.S. Access Board guide to amusement rides (confirmed) and the Khan Academy money unit (page served; unit content not shown to the fetcher). CPSC, ASTM F24 and KidsHealth playground pages refused the fetcher and stay unverified.
