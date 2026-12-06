@@ -1,5 +1,9 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: 44px tap targets (branch site/tap-targets)
+- Jordan approved the six look changes from the design-system audit (6 Dec). First: header links, the logo, breadcrumbs, kind chips, rung-track dots, sort buttons, copy buttons, family and home pills and card links now answer to a 44px tap area through an invisible ::before hit area, so nothing moves (screenshot diff on /, /institutions/ and a rung page: no change beyond sub-pixel anti-aliasing). Rule in brand/DESIGN-RULES.md, test in tests/design-system.test.mjs.
+- Web use: none.
+
 ## Sun 6 Dec 2026 — Opportunities backfill: wave 1 (40 articles)
 - Six batches drafted and independently reviewed in parallel: athletics-1 (#564), language-1 (#565), trades-1 (#589), health (#590), technology-1 (#591), business (#592). No article rejected. Main review fixes: subject-specific college teacher forecasts, hedged BLS wording restored, crosswalk rungs aligned to ladder.yaml, exposure bands for broad job groups. Every article carries the approved automation exposure bands (docs/AUTOMATION-EXPOSURE.md). Brief updated with these lessons. Web use: about 60 searches and 330 fetches across drafting and review, throttled by the shared 100-an-hour fetch limit.
 

@@ -83,3 +83,11 @@ test('design rules are rendered and the CSS keeps them', () => {
   assert.deepEqual(ownRings, [], 'components do not draw their own focus outline');
   assert.ok(!sheets.some((c) => /\.kid[\w-]*/.test(c)), 'no "kid" class names');
 });
+
+// Tap targets (brand/DESIGN-RULES.md): small controls get an invisible 44px hit area.
+test('small controls carry the 44px hit area', () => {
+  const css = fs.readFileSync(path.join(ROOT, 'site', 'styles.css'), 'utf8');
+  const m = css.match(/([^{}]+)\{content:"";position:absolute;left:50%;top:50%;width:max\(100%,var\(--size-touch\)\);height:max\(100%,var\(--size-touch\)\)/);
+  assert.ok(m, 'hit-area rule present');
+  for (const sel of ['nav.top a', '.crumbs a', 'a.kchip', '.track li a', '.sortbtn', '.cid']) assert.ok(m[1].split(',').map((x) => x.trim()).includes(`${sel}::before`), `${sel} has a hit area`);
+});
