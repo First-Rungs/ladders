@@ -24,8 +24,7 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
   > Jordan Clive
 
 ## Rulings
-
-
+- None open.
 
 ## Promotion beyond Draft
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.
