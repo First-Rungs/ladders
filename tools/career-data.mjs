@@ -74,7 +74,9 @@ const topValues = (c) => (vals[c] || []).sort((a, b) => b[1] - a[1] || avg(a[0])
 // Pay: BLS OEWS national (newest May release on the branch). Detailed SOC codes; an O*NET code takes its
 // SOC's row. Annual figures unless BLS publishes hourly only. "#" (top-coded) keeps the top code and sets wage_topcoded; "*" (not published) stays empty.
 const blsDir = path.join(dataDir, 'bls');
-const oewsFile = fs.existsSync(blsDir) ? fs.readdirSync(blsDir).filter((f) => /^oews-national-may\d{4}--.*\.csv$/.test(f)).sort().pop() : null;
+// The workbook's sheets are converted one CSV each; take the newest release's data sheet (the one whose header has OCC_CODE),
+// not its Field Descriptions sheet.
+const oewsFile = fs.existsSync(blsDir) ? fs.readdirSync(blsDir).filter((f) => /^oews-national-may\d{4}--.*\.csv$/.test(f) && /\bOCC_CODE\b/i.test(fs.readFileSync(path.join(blsDir, f), 'utf8').split(/\r?\n/, 1)[0])).sort().pop() : null;
 const pay = {}; let payYear = '';
 if (oewsFile) {
   payYear = oewsFile.match(/may(\d{4})/)[1];
