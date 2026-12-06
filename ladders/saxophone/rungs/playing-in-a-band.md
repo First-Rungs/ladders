@@ -48,7 +48,7 @@ credentials:
     url: https://trinitycollege.com/qualifications/music/grade-exams/woodwind
   - credential: "RCM Level 1 or 2 (Saxophone)"
     issuer: "The Royal Conservatory of Music"
-    url: https://shop.rcmusic.com/products/saxophone-syllabus-2014-edition
+    url: https://teacherportal.rcmusic.com/Resources/Syllabus-Saxophone
 ways_to_learn:
   - kind: program
     title: "Music for All (student leadership and band programs)"

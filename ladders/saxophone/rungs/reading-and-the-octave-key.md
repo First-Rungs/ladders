@@ -37,7 +37,7 @@ safety:
 credentials:
   - credential: "RCM Preparatory (Saxophone)"
     issuer: "The Royal Conservatory of Music"
-    url: https://shop.rcmusic.com/products/saxophone-syllabus-2014-edition
+    url: https://teacherportal.rcmusic.com/Resources/Syllabus-Saxophone
 ways_to_learn:
   - kind: tool
     title: "musictheory.net lessons and ear and note-reading exercises"
@@ -52,8 +52,8 @@ ways_to_learn:
     url: https://www.coursera.org/learn/develop-your-musicianship
     sponsor: false
   - kind: website
-    title: "Saxophone Syllabus, 2014 Edition (The Royal Conservatory of Music; product page, syllabus booklet paid)"
-    url: https://shop.rcmusic.com/products/saxophone-syllabus-2014-edition
+    title: "Saxophone Syllabus, 2014 Edition (The Royal Conservatory of Music, Teacher Portal)"
+    url: https://teacherportal.rcmusic.com/Resources/Syllabus-Saxophone
     sponsor: false
 ---
 

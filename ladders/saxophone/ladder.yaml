@@ -88,7 +88,7 @@ credential_crosswalk:
   - credential: RCM Preparatory (Saxophone)
     issuer: The Royal Conservatory of Music
     rung: 3
-    url: https://shop.rcmusic.com/products/saxophone-syllabus-2014-edition
+    url: https://teacherportal.rcmusic.com/Resources/Syllabus-Saxophone
     note: >
       Mapped by level name only. The RCM Saxophone Syllabus, 2014 Edition
       covers the E flat alto and B flat tenor saxophones from Preparatory to
@@ -121,7 +121,7 @@ credential_crosswalk:
   - credential: RCM Level 1 or 2 (Saxophone)
     issuer: The Royal Conservatory of Music
     rung: 5
-    url: https://shop.rcmusic.com/products/saxophone-syllabus-2014-edition
+    url: https://teacherportal.rcmusic.com/Resources/Syllabus-Saxophone
     note: >
       Mapped by level name only, in step with Wind and Brass Instruments'
       placement of RCM Levels 1 and 2 at its rung 20 for clarinet and
@@ -140,9 +140,9 @@ sources:
     publisher: First Rungs
     url: https://github.com/First-Rungs/ladders/tree/main/ladders/clarinet
     used_for: the shape, depth and calibration of a first-instrument skill ladder, the reed hygiene wording, and the review fixes to avoid (shared wording, impossible scales, maker guides as the only care source)
-  - title: Saxophone Syllabus, 2014 Edition (product page)
+  - title: Saxophone Syllabus, 2014 Edition (RCM Teacher Portal)
     publisher: The Royal Conservatory of Music
-    url: https://shop.rcmusic.com/products/saxophone-syllabus-2014-edition
+    url: https://teacherportal.rcmusic.com/Resources/Syllabus-Saxophone
     used_for: the span of the RCM saxophone syllabus (Preparatory to ARCT, E flat alto and B flat tenor); level names only
   - title: Woodwind Practical Grades Qualification Specification from 2026
     publisher: ABRSM
