@@ -43,3 +43,7 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 - **Banner** (`.banner`): the state of the page itself, shown at the top and always present while it holds. Example: the Draft banner on a ladder.
 - **Notice** (`.notice`, `.notice.ok`, `.notice.err`): the result of something the visitor did on the page, such as sending a form. It appears where the action happened, in a live region, and stays.
 - **Pop-up message** (`.flash` in the app): a short confirmation that disappears on its own, such as "Saved". Never use it for an error the visitor must act on; use a notice.
+
+## Fields
+
+- Every text field, search field, text area and select uses the one field style: `--input-*` tokens, a hairline border, `--input-radius`, and at least `--size-touch` tall. A search box is a field plus a primary button beside it (`.sbox`); it has no border, corner or type size of its own.
