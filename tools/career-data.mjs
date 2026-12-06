@@ -72,7 +72,7 @@ const avg = (k) => mean[k][0] / mean[k][1];
 const topValues = (c) => (vals[c] || []).sort((a, b) => b[1] - a[1] || avg(a[0]) - avg(b[0])).slice(0, 2).map((v) => v[0]).join(';');
 
 // Pay: BLS OEWS national (newest May release on the branch). Detailed SOC codes; an O*NET code takes its
-// SOC's row. Annual figures unless BLS publishes hourly only. "#" (top-coded) and "*" (not published) stay empty.
+// SOC's row. Annual figures unless BLS publishes hourly only. "#" (top-coded) keeps the top code and sets wage_topcoded; "*" (not published) stays empty.
 const blsDir = path.join(dataDir, 'bls');
 const oewsFile = fs.existsSync(blsDir) ? fs.readdirSync(blsDir).filter((f) => /^oews-national-may\d{4}--.*\.csv$/.test(f)).sort().pop() : null;
 const pay = {}; let payYear = '';
@@ -117,8 +117,7 @@ if (epFile) {
 }
 // Satisfaction: GSS (General Social Survey, NORC at the University of Chicago), "On the whole, how satisfied
 // are you with the work you do?", survey years 2010 on, weighted. GSS occupations (Census 2010 codes) map to
-// SOC 2018 through the Census Bureau crosswalk. Small samples are shrunk toward their SOC minor group, so each
-// career gets one decisive band: higher, typical or lower than all workers, or no band when too few answered.
+// SOC 2018 through the Census Bureau crosswalk. Method and thresholds: docs/CAREER-SATISFACTION.md.
 const gssFile = path.join(dataDir, 'gss', 'satjob-by-occ10.csv');
 const cwFile = fs.existsSync(path.join(dataDir, 'census')) ? fs.readdirSync(path.join(dataDir, 'census')).find((f) => /2010-to-2018-Crosswalk\.csv$/.test(f)) : null;
 const sat = {}; let satYears = '';
@@ -139,19 +138,28 @@ const census2010ToSoc = (cw) => {
     const [soc10, occ, , soc18, occ18, title18] = r;
     if (!/^\d{3,4}$/.test(occ)) return;
     const key = String(Number(occ)); let t = [];
-    if (/^\d\d-\d{4}$/.test(soc10) && currentSoc.has(soc10)) t = [soc10];
-    else if (/^\d\d-\d{3}0$/.test(soc10) && [...currentSoc].some((c) => c.slice(0, 6) === soc10.slice(0, 6))) t = [...currentSoc].filter((c) => c.slice(0, 6) === soc10.slice(0, 6));
+    // Codes the Census Bureau lists for it in parentheses, on its own row and the lines under it.
+    const listed = [...paren(title18)];
+    for (let j = i + 1; j < rows.length && !/^\d{3,4}$/.test(rows[j][1]); j++) listed.push(...paren(rows[j][5]));
+    if (/^\d\d-\d{4}$/.test(soc10) && currentSoc.has(soc10)) t = [soc10, ...listed.filter((c) => currentSoc.has(c) && c.slice(0, 6) === soc10.slice(0, 6))];
+    else if (/^\d\d-\d{3}0$/.test(soc10) && [...currentSoc].some((c) => c.slice(0, 6) === soc10.slice(0, 6))) t = [...currentSoc].filter((c) => c.slice(0, 6) === soc10.slice(0, 6)).concat(listed.filter((c) => currentSoc.has(c)));
     else {
       // Its own row and the lines under it, up to the next 2010 occupation, list the SOC 2018 codes it became.
-      const xs = (c) => (/X/.test(c) ? [...currentSoc].filter((k) => new RegExp(`^${c.replace(/X/g, '\\d')}$`).test(k)) : [c]);
+      // An "XX" code here means "the rest of this range": it is expanded later, only to codes no one else claims.
+      const pats = []; const xs = (c) => (/X/.test(c) ? (pats.push(c), []) : [c]);
       if (/^\d\d-[\dX]{4}$/.test(soc18)) t.push(...xs(soc18));
       t.push(...paren(title18));
       for (let j = i + 1; j < rows.length && !/^\d{3,4}$/.test(rows[j][1]); j++) { if (/^\d\d-[\dX]{4}$/.test(rows[j][3])) t.push(...xs(rows[j][3])); t.push(...paren(rows[j][5])); }
       t = t.filter((c) => currentSoc.has(c));
-      if (!t.length && /X/.test(soc10)) { residual.push([key, soc10]); return; }
-      if (!t.length) for (let j = i - 1; j >= 0; j--) { if (rows[j][1]) { if (/^\d{3,4}$/.test(rows[j][1]) && rows[j][3]) break; continue; } if (/^\d\d-\d{4}$/.test(rows[j][3])) { t.push(rows[j][3]); break; } }
+      if (!t.length && (pats.length || /X/.test(soc10))) { (pats.length ? pats : [soc10]).forEach((pt) => residual.push([key, pt])); return; }
+      // A merge: the SOC 2018 row sits just above, on a line with no 2010 code, under an occupation that kept its own 2018 code.
+      if (!t.length) for (let j = i - 1; j >= 0; j--) {
+        if (/^\d{3,4}$/.test(rows[j][1])) { if (rows[j][3] || rows[j][5]) break; continue; }
+        if (/^\d\d-\d{4}$/.test(rows[j][3])) { let k = j - 1; while (k >= 0 && !/^\d{3,4}$/.test(rows[k][1])) k--; if (k < 0 || rows[k][3]) t.push(rows[j][3]); break; }
+      }
       t = [...new Set(t.filter((c) => currentSoc.has(c)))];
     }
+    t = [...new Set(t)];
     if (t.length) { map[key] = t; t.forEach((c) => claimed.add(c)); }
   });
   for (const [key, pat] of residual) {
