@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 09 (wave three): Neuroscience 1.0.0 draft (branch parallel-09/neuroscience)
+- Field ladder, 14 rungs, 52 can-dos, first job at 70 (research technician), bachelor's at 70, master's-level practice at 100; gates reuse Biology and Physiology and Pharmacology patterns (25, 50, 60, 70, 90). needs review: #NEURO (no reviewer subagent in this run). Web: 1 page read, about 30 URL checks.
+
 ## Sun 6 Dec 2026 — Parallel drafting 09: wave three batch file (branch parallel-09/wave3-batch-file)
 - Created ops/parallel-200/wave3-batch-09.md from coverage rows 9, 19, 29, 39, 49, 59, 69 and 79, with the eight catalog and breadth rows and api/_ladders.js regenerated. One ruling for Jordan before drafting (whether the doctoral exception covers Podiatry). Web use: none.
 

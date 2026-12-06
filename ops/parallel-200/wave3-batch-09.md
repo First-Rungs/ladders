@@ -10,7 +10,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 ## Ladders
 
-1. [ ] `neuroscience` Neuroscience (field, authored; Sciences & math; new-ladders row 9; brain and nervous system from molecules to behavior, between biology, psychology and physiology-and-pharmacology; **likely Safety Gate:** dissection tools, lab chemicals, research with human participants and animals)
+1. [!] `neuroscience` Neuroscience (field, authored; Sciences & math; new-ladders row 9; brain and nervous system from molecules to behavior, between biology, psychology and physiology-and-pharmacology; Safety Gates reuse approved Biology and Physiology and Pharmacology gates, see Held for Jordan) · needs review: PR #NEURO (drafted 6 Dec; no Agent tool in this run, so no Independent Review yet)
 2. [ ] `engineering-science` Engineering Science (field, authored; Technology; new-ladders row 19; general and integrated engineering across the discipline ladders; the FE exam as a pointer, not a license rung; **likely Safety Gate:** workshop and power tools, mains electricity, lab work)
 3. [ ] `podiatry` Podiatry (field, authored; Health & care; new-ladders row 29; licensed doctoral profession (DPM); scale depends on the ruling under Held for Jordan; Safety Gates reuse the Medicine rungs 40 to 100 gates)
 4. [ ] `process-plant-operations` Process and Plant Operations (field, authored; Trades & making; new-ladders row 39; chemical, power, gas and water process operators; **likely Safety Gate:** plant visits, pressure, heat, hazardous chemicals, youth-labor rules)
@@ -25,7 +25,11 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 - **Ruling: Podiatry (line 3, not yet drafted): does the 6 Dec 2026 doctoral exception extend to podiatric medicine?** Podiatry is a four-year doctoral school (DPM) after a bachelor's degree, then a three-year residency and a state license, the same shape as Medicine. The ruling names only Medicine, Veterinary Medicine and Dentistry. Options: (a) extend it: 100 is the graduating podiatric physician ready for residency, entry to podiatric medical school at 70, the license past 100, said in the scope note; (b) the 4 Dec licensed-fields rule: 100 is master-level practice and the base license sits around 70 to 80; (c) extend it to every doctoral-entry health profession (podiatry, optometry, pharmacy and the like), so later ladders need no case-by-case ruling. Recommendation: (a). A license that needs a doctorate and residency cannot honestly sit at 70 to 80 on a scale whose 100 is a capable 24-year-old; (c) is the tidier rule if more doctoral health fields are coming.
 
+- **Neuroscience (PR #NEURO): nothing new to rule; one tier for the reviewer to confirm.** Every gate reuses an approved one: sheep brain dissection under a qualified teacher at 25 (Biology 35, Physiology and Pharmacology); lab work under the institution's training and approvals at 50, 60, 70 and 90, with animal work only under the animal care committee and no euthanasia by pre-college students (Biology). Notes: science fair studies with volunteers at 30 (review committee approval and consent, the Psychology and Physiology and Pharmacology notes) and the wellbeing rule at 15. For the reviewer: rung 40 records the learner's own muscle signals with a battery-powered educational kit, marked note (parent sets it up; nothing on mains power touches the body); if the reviewer reads it as electricity on the body, it becomes a gate with a teacher or parent who has used the kit confirming the set-up. (Independent Review: not yet run.)
+
 ## Follow-ups for the consolidation pass
+
+- `neuroscience`: ICON-MAP row `neuroscience,neuroscience` (a brain with a green stem); `feeds: [neuroscience]` back-links on biology, psychology and physiology-and-pharmacology; Psychology's and Biology's scope could name this ladder for the nervous system; institutions.csv rows if missing: Society for Neuroscience (BrainFacts.org), International Brain Bee, Dana Foundation, CITI Program, AALAS, ABRET, Neuromatch, Allen Institute.
 
 ## Log
 
