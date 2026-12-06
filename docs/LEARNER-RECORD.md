@@ -142,7 +142,7 @@ A holder that also issues Mentor Check requests is a Parent app under [MENTOR-CH
 1. **Mentor fields in records.** Add an optional, signed `mentor.fields` (one or two field ladder IDs) to the Mentor Check record in v0.2, so a parent and any later reader can see the mentor's declared fields?
 2. **Parent checks on a Climb Card.** Keep cards mentor-only, or let a card show parent-attested rungs as a separate, clearly labelled line?
 3. **Live, read-only access for other apps.** A parent-approved hand-off where another app (a program, a camp, a school club) receives a learner's progress summary, never the notes, without a First Rungs service. Candidates: the Climb Card itself (already works), or a v0.2 verifiable presentation (MENTOR-CHECKS.md section 17).
-4. **A family member as mentor.** Should a parent's own mentor key be able to answer a request for their own learner above the ceiling? The First Rungs app refuses it in Draft v0.1 (docs/FAMILY-APP.md section 3); this asks whether the protocol should say so.
+4. **A family member as mentor.** The maintainer ruled on 6 Dec 2026 that a parent does not mentor their own child above the ceiling, and the First Rungs app refuses it (docs/FAMILY-APP.md section 3). Open: whether the protocol itself should say so for every app.
 
 ---
 Schemas, examples and this spec: Apache 2.0. Comments and changes welcome by pull request.
