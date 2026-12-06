@@ -1,0 +1,54 @@
+id: aquarium-keeping
+name: Aquarium Keeping
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Keeping fish and other aquatic life in a home or classroom aquarium as a small piece of applied science, from feeding a first fish with an adult to setting up and cycling a tank, testing and logging its water, stocking it with suitable animals, caring for it on a schedule, running a planted or simple marine tank, and keeping every animal, plant and drop of tank water out of the wild.
+why_it_matters: An aquarium is a working ecosystem a young person can watch every day, and many marine and freshwater biologists, aquaculturists and public aquarium staff started with one. Test strips, apps and automatic feeders now report numbers and run routines; the keeper who understands the nitrogen cycle, reads the animals, judges what the numbers mean and refuses to release anything is the one aquatic science and conservation need.
+scope: 'Aquatic systems as science: what fish and other aquatic animals need from their water (temperature, oxygen, pH, hardness and, for marine tanks, salt), tank parts and what each does (mechanical, biological and chemical filtration, heaters, thermometers, lights, lids and dechlorinator), the nitrogen cycle and cycling a new tank before animals go in, water testing with test strips and a thermometer and a water test log, stocking density and compatibility at adult size, feeding, scheduled water changes and a care log, quarantine of new animals, signs of disease and stress and when to ask an aquatic veterinarian or an experienced keeper, live plants and planted tanks, and a simple brackish or marine system. Ethics run through every rung: never releasing fish, snails, plants or tank water (invasive species), choosing captive-bred or responsibly collected animals, and rehoming through a store, club, school or public aquarium. Freshwater comes first. Everyday pet care across many kinds of animal belongs to Pet Care and Small Animal Care; this ladder goes deeper into the water and the system. Diagnosis and medicine belong to the animal''s veterinarian; the learner never doses medicine on their own. Fish farming at scale belongs to aquaculture within Animal Science and Marine Biology; wild collecting and handling belong to Marine Biology from its rung 35 Safety Gate; rocky shores are Tide Pooling. The top rung meets every can-do of Marine Biology rung 15.'
+rungs:
+- slug: first-fish-tank
+  name: First Fish Tank
+- slug: setting-up-and-cycling
+  name: Setting Up and Cycling
+- slug: stocking-and-steady-care
+  name: Stocking and Steady Care
+- slug: tank-keeper
+  name: Tank Keeper
+counts_toward:
+- ladder: marine-biology
+  rung: 15
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - marine-biology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: 4-H Marine Aquarium Project Book (Youth Project Guide to Starting and Maintaining a Saltwater Aquarium System)
+  publisher: University of Florida IFAS Extension
+  url: https://ask.ifas.ufl.edu/publication/4H433
+  used_for: the shape of a youth aquarium project (planning, tank weight, filtration types, the nitrogen cycle and a cycling period of several weeks, compatible stocking, acclimation, what to test and a test log, scheduled water changes, record keeping) behind rungs 2 to 4, and the simple marine option on rung 4; cited, never copied
+- title: 4-H Aquatic Science (4-H-447-W)
+  publisher: Purdue University Cooperative Extension Service
+  url: https://www.extension.purdue.edu/extmedia/4H/4-H-447-W.pdf
+  used_for: a beginner and advanced freshwater 4-H project (setup, dechlorinated water, stocking guidelines, feeding only what fish eat quickly, regular partial water changes, signs of disease, quarantine, a care record) behind rungs 1 to 3; an older manual, used for range, not for current methods
+- title: Fish (Healthy Pets)
+  publisher: US Centers for Disease Control and Prevention
+  url: https://www.cdc.gov/healthy-pets/about/fish.html
+  used_for: germs that fish and tank water can carry (including Salmonella and fish tank granuloma), handwashing, gloves when cleaning or with cuts, young children kept from tank cleaning, emptying tank water away from the kitchen sink, and never releasing pet fish (safety on every rung; rungs 1 and 4)
+- title: Habitattitude
+  publisher: US Fish and Wildlife Service, NOAA and the Pet Advocacy Network
+  url: https://www.habitattitude.net/
+  used_for: the national campaign against releasing aquarium animals and plants (rungs 1 and 4), as on Marine Biology rung 15
+- title: Chemistry 2e
+  publisher: OpenStax (Rice University)
+  url: https://openstax.org/details/books/chemistry-2e
+  used_for: pH and the chemistry behind ammonia, nitrite and nitrate (rungs 2 and 4), as on Marine Biology rung 15 (cited-unopened here)
+license: CC-BY-4.0
