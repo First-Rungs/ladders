@@ -3,6 +3,12 @@
 ## Sun 6 Dec 2026 — Site & Repo: request buttons and counts (branch site/request-counts)
 - Jordan approved (6 Dec, 10:41 AM): "I want this ladder" on every field ladder page, "I want this career" on every career page, and "Request a ladder" on each "No ladder yet" career on /careers/, with approximate counts ("A few requests", "120+ requests", nothing at 0). A press posts {kind, id} to the new /api/request function (ladder and career ID allowlists, per-visitor rate limit from api/_guard.js, a daily cap), which keeps only day totals in requests/YYYY-MM-DD.json in the private intake repo with the existing GITHUB_TOKEN: no IP, no time of day. It also sends the Plausible event "Request" with props {kind, id}. One request per page per device per day (localStorage), button shows "Requested" (aria-pressed). tools/request-counts.mjs sums the day files at build time into catalog/request-counts.json and skips quietly without a token. Nightly refresh: Vercel Cron calls /api/nightly-rebuild/, which fires a deploy hook at most once in 20 hours; needs DEPLOY_HOOK_URL (steps in ops/FOR-JORDAN.md). Counts helper includes the Field of the week tie-breaker (requests after career appearances); there is no Field of the week or docs/GROWTH.md yet. Full site build could not run here (out of memory); CI builds it. needs review: #780. Web: 1 search, 1 fetch.
 
+## Sun 6 Dec 2026 — Italian 0.1.0 reference field ladder (Job 18)
+- CILS A1–QUATTRO-C2, CELI Impatto–5 (CELI adolescenti), PLIDA A1–C2 (Juniores), CEFR, ACTFL (spine), AP Italian at 60 per the College Board CED range; rung 100 against Bologna's master's in Interpreting; catalog priority 1, riasec/interests/traits rows, icon. No review subagent in this run. needs review: #777. Web: about 8 fetches.
+
+## Sun 6 Dec 2026 — German 0.1.0 reference field ladder (Job 18)
+- Goethe-Zertifikat A1–C2 (Fit in Deutsch), DSD I/II, TestDaF TDN 3–5, CEFR, ACTFL (spine), AP German at 60 per the College Board CED range (Intermediate to Advanced); catalog priority 1, riasec/interests/traits rows, icon. No review subagent in this run. needs review: #776. Web: about 12 fetches/searches.
+
 ## Sun 6 Dec 2026 — Independent Review: Home Education 1.0.0 (#769)
 - PASS WITH FIXES (docs/reviews/home-education.md): removed the two nonprofit state-law trackers so the ladder links only the U.S. Department of Education state index and the state's own text; rung 40 gate recorded as the ratified Teaching and Tutoring gate. Merged as Draft; two new gates held for Jordan.
 
@@ -834,6 +840,8 @@
 - 6 Dec 2026: Find a mentor program (branch site/mentor-programs): /mentor-programs/ and 17 category pages from catalog/mentor-programs.csv (31 programs, links checked), a section on each field ladder page, link from /mentor-checks/. Held for Jordan, preview https://ladders-git-site-mentor-programs-jordan-clives-projects.vercel.app/mentor-programs/. Web use: about 80 link checks by curl. needs review: #774 (no reviewer subagent in this run).
 - 6 Dec 2026: Compare page (/compare/, fields and careers side by side), PR #766. needs review: #766 (new page, held for Jordan).
 - 6 Dec 2026: Compare page reviewed (PASS WITH FIXES): type-ahead search, singular career names, Compare careers from /careers/, empty rows removed; PR #766.
+- 6 Dec 2026: Expert reviewer "Referred by" (branch community/referred-by): optional referred_by in community/contributors.yaml (checker: must name a consented person), optional "Who referred you?" on the review form (private intake and people store only), "Referred by <name>" on reviewer credits where both consented; Jordan Clive and Samantha Clive set to Jordan Clive. No leaderboard. PR #775. needs review: #775 (no reviewer subagent in this run); held for Jordan (new visible wording).
+
 - 6 Dec 2026: Decided (coordinator, option A; easy to undo; Jordan named Scouting America as a partner at 9:33 AM): /mentor-programs/ keeps both Scouting America entries (merit badge counselors, Exploring); brand/VOICE.md now allows Scouting America as a listed mentor program. Moved from FOR-JORDAN.md. PR #774.
 - 6 Dec 2026: Independent review of #774 (Find a mentor program pages): PASS WITH FIXES (Educators Rising ages), docs/reviews/mentor-programs-site.md. Still held for Jordan; not merged.
 
@@ -842,3 +850,4 @@
 - 6 Dec 2026: Compare page reviewed (PASS WITH FIXES): type-ahead search, singular career names, Compare careers from /careers/, empty rows removed; PR #766.
 - 6 Dec 2026: Independent review of #773 (Mentor Checks Draft v0.2, org credentials): PASS WITH FIXES (status list proof and three-year cap added to 18.6), docs/reviews/mentor-org-credentials.md. Still held for Jordan; not merged.
 - 6 Dec 2026: Independent review of #770 (Ladders needing contributors): PASS WITH FIXES (skill ladders counted, search and filters by category and need, show 50 more, phone card layout), docs/reviews/needs-contributors.md.
+- 6 Dec 2026: Career pages: experience section hidden when empty (671 pages); job outlook joined from BLS aggregates for 13 careers, "BLS does not publish a job outlook" for Legislators and Air Crew Officers, "Coming" kept for 45-1011 (row missing from the transcribed BLS table). Branch site/careers-placeholders. needs review: #782 (no reviewer subagent in this run).
