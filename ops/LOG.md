@@ -91,6 +91,9 @@
 - Change 5 of the six look changes from the design audit, approved by Jordan in the project thread.
 - Independent Review (docs/reviews/one-measure.md): PASS WITH FIXES (chart labels would grow; rule text overclaimed; test now also bans literal widths; fixed)
 
+## Sun 6 Dec 2026 — Site & Repo: expert-review call to action on Draft ladders (branch site/expert-cta)
+- Requested by Jordan. Draft ladder pages show a box under the expert-reviewer count: "Are you an expert in <field>? Offer a review of this ladder. It takes about N minutes. No account is needed." with a Review this ladder button (the question is a bold line, not a heading, so the lede stays first and no heading sets its own size). N is the review page's own estimate (about 4 minutes a rung, at least 10), now one helper (`reviewMinutes`) for both.
+- Independent Review: PASS WITH FIXES (acronyms kept in "Are you an expert in CPR and AED?" and the Draft banner; the time shown is the review page's estimate, 44 to 64 minutes on field ladders, left for Jordan to rule on).
 ## Sun 6 Dec 2026 — Site & Repo: one button (branch site/one-button)
 - Third approved look change from the design-system audit. `.btn` is the one button (pill, thick border, 44px tall) in two styles (primary, secondary) and two sizes (regular, `.btn.sm`, moved from app.css with `.btn.danger`). Form submit buttons now match the primary button's border and padding; "Show all mentor checks" is the small secondary button. Rule in brand/DESIGN-RULES.md (Buttons), with a test.
 - Independent Review (docs/reviews/one-button.md): PASS (empty lines left in app.css removed).
