@@ -11,7 +11,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 ## Ladders
 
 1. [x] `neuroscience` Neuroscience (field, authored; Sciences & math; new-ladders row 9; brain and nervous system from molecules to behavior, between biology, psychology and physiology-and-pharmacology; Safety Gates reuse approved Biology and Physiology and Pharmacology gates) · PR #751, Independent Review PASS (rung 40 kit confirmed a parent note; docs/reviews/neuroscience.md)
-2. [ ] `engineering-science` Engineering Science (field, authored; Technology; new-ladders row 19; general and integrated engineering across the discipline ladders; the FE exam as a pointer, not a license rung; **likely Safety Gate:** workshop and power tools, mains electricity, lab work)
+2. [x] `engineering-science` Engineering Science (field, authored; Technology; new-ladders row 19; general and integrated engineering across the discipline ladders; FE at 70 and PE beyond 100, as on Mechanical Engineering; Safety Gates reuse Mechanical Engineering 20 to 70) · PR #752, Independent Review PASS WITH FIXES (PE steps per NCEES in the scope note; docs/reviews/engineering-science.md)
 3. [ ] `podiatry` Podiatry (field, authored; Health & care; new-ladders row 29; licensed doctoral profession (DPM); doctoral exception applied by precedent: 100 is the graduating podiatric physician, school entry at 70, license past 100; Safety Gates reuse the Medicine rungs 40 to 100 gates)
 4. [ ] `process-plant-operations` Process and Plant Operations (field, authored; Trades & making; new-ladders row 39; chemical, power, gas and water process operators; **likely Safety Gate:** plant visits, pressure, heat, hazardous chemicals, youth-labor rules)
 5. [ ] `leather-and-footwear` Leather and Footwear Production (field, authored; Trades & making; new-ladders row 49; production-scale footwear and leather goods, beside the craft ladder leatherwork; **likely Safety Gate:** knives, skiving and stitching machines, tanning chemicals)
@@ -28,6 +28,7 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 ## Follow-ups for the consolidation pass
 
 - `neuroscience`: ICON-MAP row `neuroscience,neuroscience` (a brain with a green stem); `feeds: [neuroscience]` back-links on biology, psychology and physiology-and-pharmacology; Psychology's and Biology's scope could name this ladder for the nervous system; institutions.csv rows if missing: Society for Neuroscience (BrainFacts.org), International Brain Bee, Dana Foundation, CITI Program, AALAS, ABRET, Neuromatch, Allen Institute.
+- `engineering-science`: ICON-MAP row `engineering-science,engineering-science` (a gear and a triangle on a green base line); `feeds: [engineering-science]` back-links on physics, mechanical-engineering and electrical-engineering; Engineering Design Process could `counts_toward` engineering-science rung 20; institutions.csv rows if missing: NCEES, ABET, NSPE, Museum of Science (Boston), TeachEngineering, Science Olympiad, Technology Student Association.
 
 ## Log
 

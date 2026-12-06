@@ -1,0 +1,17 @@
+# Engineering Science: source dossier (1.0.0)
+
+**Scope.** General, integrated and engineering science degrees (CIP 14.0101 and 14.1301): the shared core of mathematics, physics and computation, and design across mechanical, electrical, thermal, materials and software lines, with modeling, simulation, verification and validation. US institutions anchor the rungs; the University of Toronto program is cited for the shape of an engineering science degree.
+
+**Boundaries with neighbours.** Mechanical, Electrical, Civil and Aerospace Engineering (live) hold depth in one discipline; this ladder holds breadth and integration and follows Mechanical Engineering's placements (FE at 70, PE beyond 100, FRC subsystem lead at 50, merit badge at 30). Engineering Design Process is a skill ladder. Physics (live; `builds_on`) holds the science.
+
+**What 100 means.** Engineering is licensed, but the Professional Engineer license needs years of experience after the degree, so it sits beyond 100, as on Mechanical Engineering. 100 is a highly capable master's graduate leading integrated design: framing cross-discipline problems, verifying whole systems, governing automated tools and teaching judgement. Accredited bachelor's degree and the FE exam at 70 (first job: junior engineer, engineer in training). Validated models for real decisions at 80. Graduate specialization at 90.
+
+**Where credentials and programs sit (labels only).** Museum of Science youth engineering units and NASA STEM: 0 to 20. TeachEngineering, PhET and Science Buddies: 5 to 25. Science Olympiad, Technology Student Association and the Engineering merit badge: 30. Project Lead The Way and makerspace training: 40. FIRST Robotics Competition subsystem lead: 50. University core (MIT OCW 18.03, 2.001, 6.002; OpenStax University Physics; Hibbeler): 60. ABET degree and FE Other Disciplines: 70. Master's degree: 100.
+
+**Safety.** All gates reuse approved Mechanical Engineering patterns: hand saws and drills at 20 (ME 20), shop tools, 3D printers and laser cutters after shop training at 40 (ME 35 and 40), large team machines disabled before anyone reaches in at 50 (ME 35 and 50), university labs at 60 (ME 60), prototype tests at 70 (ME 70). Rung 25 note: low-voltage battery circuits only, nothing on mains power, no lithium charging at that rung.
+
+**Automation check.** Generative design, AI-written code and automated simulation are routine. Rung 80 asks the learner to check them against hand calculations and tests and report what they miss; rung 100 to decide where they belong and set the checks.
+
+**Who masters this field.** From `catalog/field-traits.csv` (O*NET 31.0, six careers; the catalog code 17-2199.00 has no data). Strongest: Intellectual Curiosity, Innovation, Attention to Detail, Dependability; distinctive: Innovation, Intellectual Curiosity, Tolerance for Ambiguity, Leadership Orientation, Achievement Orientation. Interests I 5.86, R 5.05, C 4.29: Holland IRC. Habits: Trying new ways, Digging deeper, Attention to detail, Living with open questions, Honesty in the work.
+
+**Sources opened.** Read: NCEES FE exam page (designed for students close to finishing an accredited degree; Other Disciplines among the exams; first step toward the P.E.) and the University of Toronto Engineering Science home page. Status checks (HTTP 200) on every other cited link. Unverified from this network (403): scouting.org Engineering merit badge (already cited by Mechanical Engineering), ASEE, National Academies Grand Challenges, BLS (not cited).
