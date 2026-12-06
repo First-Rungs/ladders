@@ -1178,7 +1178,16 @@ function field(key, f) {
 }
 // ownContact forms (the interview video sign-up) ask for the parent's own name and email, offer no credit,
 // and carry their own privacy line.
-const formHtml = (kind, form) => `<form id="cf" data-kind="${esc(kind)}"${form.done ? ` data-done="${esc(form.done)}"` : ''}>
+// A Draft form with a switch (openWhen, for example VIDEO_SIGNUP_OPEN) is built closed unless the switch is set
+// at build time: every field sits in a disabled fieldset, the button is disabled and no script is attached, so the
+// page neither saves nor sends anything. api/submit.js refuses it as well. Setting the switch needs a redeploy.
+// Function declarations, so videoAsk (used by ladder pages written earlier in the file) can call them.
+function formClosed(form) { return !!form.openWhen && process.env[form.openWhen] !== '1'; }
+function closedNote() { return '<p class="notice">Sign-ups are not open yet. This form cannot be filled in or sent until the legal review is done.</p>'; }
+const formHtml = (kind, form) => formClosed(form) ? `<form id="cf" data-kind="${esc(kind)}" data-closed="true" aria-disabled="true">${closedNote()}<fieldset class="closed" disabled>
+${Object.entries(form.fields).map(([k, f]) => field(k, f)).join('\n')}
+<p class="hint privacy">${form.privacy || PRIVACY_LINE}</p>
+<p><button class="send" type="button" disabled>Not open yet</button></p></fieldset></form>` : `<form id="cf" data-kind="${esc(kind)}"${form.done ? ` data-done="${esc(form.done)}"` : ''}>
 ${Object.entries(form.fields).map(([k, f]) => field(k, f)).join('\n')}
 ${form.ownContact ? '' : `<h2>About you</h2>
 ${field('name', COMMON.name)}${field('email', COMMON.email)}
@@ -1258,13 +1267,13 @@ function videoAsk(kind, id, name) {
   return `<section class="video-ask" aria-labelledby="${fid}-h"><h2 id="${fid}-h">Interview video</h2>
 <div class="banner"><strong>Draft — pending legal review.</strong> Sign-ups are not open yet.</div>
 <p>Want your child to ask the expert questions in our ${esc(lcName(name))} interview video? Leave your email and your child's age band. We do not ask for your child's name or any other details. <a href="/${FORMS['video-join'].page}/">How filming works</a>.</p>
-<form id="${fid}" data-done="${esc(VP.done)}"><input type="hidden" name="page_id" value="${esc(`${kind}:${id}`)}">
+${formClosed(VP) ? `<form id="${fid}" data-closed="true" aria-disabled="true">${closedNote()}<fieldset class="closed" disabled>` : `<form id="${fid}" data-done="${esc(VP.done)}">`}<input type="hidden" name="page_id" value="${esc(`${kind}:${id}`)}">
 ${field('parent_email', { ...VP.fields.parent_email })}${field('age_band', VP.fields.age_band)}
 <label class="check"><input type="checkbox" name="newsletter"> ${esc(VP.fields.newsletter.label)} (optional)</label>
-<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+${formClosed(VP) ? '' : '<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">'}
 <p class="hint privacy">Kept privately, never published. We write to you only about interviews for this ${kind === 'career' ? 'career' : 'field'}, and send the newsletter only if you tick the box. Every email has an unsubscribe link. Deleted after the season, or sooner if you ask.</p>
-<p><button class="send" type="submit">Sign up</button></p><div role="status"></div></form>
-<script>${js}</script></section>`;
+${formClosed(VP) ? '<p><button class="send" type="button" disabled>Not open yet</button></p></fieldset></form></section>' : `<p><button class="send" type="submit">Sign up</button></p><div role="status"></div></form>
+<script>${js}</script></section>`}`;
 }
 
 // ---------- /videos/join/: interview video sign-up for parents (Jordan, 6 Dec 2026; docs/VIDEOS.md) ----------

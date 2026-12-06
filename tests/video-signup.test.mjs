@@ -29,3 +29,14 @@ test('the per-page sign-up flag is off, so production pages carry no sign-up', (
     if (fs.existsSync(f)) assert.ok(!fs.readFileSync(f, 'utf8').includes('class="video-ask"'), rel);
   }
 });
+test('with VIDEO_SIGNUP_OPEN unset, the built forms cannot be filled in, saved or sent', () => {
+  if (process.env.VIDEO_SIGNUP_OPEN === '1') return;
+  const html = fs.readFileSync(path.join(dist, 'videos', 'join', 'index.html'), 'utf8');
+  const start = html.indexOf('data-kind="video-join"');
+  const form = html.slice(start, html.indexOf('</form>', start) + 7 + 200); // the form and what follows it directly
+  assert.match(form, /data-closed="true"/);
+  assert.match(form, /<fieldset class="closed" disabled>/);
+  assert.match(form, /<button class="send" type="button" disabled>/);
+  assert.ok(!/type="submit"/.test(form), 'no submit button');
+  assert.ok(!/localStorage|\/api\/submit/.test(form), 'no script that saves or sends');
+});
