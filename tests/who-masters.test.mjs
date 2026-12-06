@@ -6,7 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
-import { careerTraits, fieldTraits, rankStyles, run, parseCsv, newestRelease, onetFiles } from '../tools/who-masters.mjs';
+import { careerTraits, fieldTraits, rankStyles, run, parseCsv, newestRelease, onetFiles, styleBaseline, distinctiveStyles } from '../tools/who-masters.mjs';
 import { runChecks, fixedTraitProblems } from '../tools/check.mjs';
 import { mkTmp } from './tmpdir.mjs';
 
@@ -49,6 +49,36 @@ test('run() writes field-traits.csv and career-traits.csv with a release column'
   assert.match(fields[1].note, /authored/);
   const careers = parseCsv(fs.readFileSync(path.join(dir, 'catalog', 'career-traits.csv'), 'utf8'));
   assert.equal(careers.find((r) => r.onet_soc === '22-2222.00').styles.split(';')[0], 'Innovation');
+});
+
+test('distinctive: field mean minus the all-occupation mean, positive lifts only, each occupation counted once', () => {
+  const careers = careerTraits(ONET);
+  // Gamma (33-3333.00) has no Work Styles data and is not part of the baseline; Alpha and Beta count once each.
+  assert.deepEqual(styleBaseline(careers), { 'Attention to Detail': 2, Perseverance: 2, Innovation: 1.5 });
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'firstrungs-wm-'));
+  fs.mkdirSync(path.join(dir, 'catalog'));
+  fs.writeFileSync(path.join(dir, 'catalog', 'catalog.csv'), 'id,name,size,onet_codes\n'
+    + 'alpha,Alpha,field,11-1111.00;33-3333.00\nbeta,Beta,field,22-2222.00\nboth,Both,field,11-1111.00;22-2222.00\nlonely,Lonely,field,\n');
+  const { fieldRows } = run({ onetDir: ONET, root_: dir });
+  const csv = parseCsv(fs.readFileSync(path.join(dir, 'catalog', 'field-traits.csv'), 'utf8'));
+  const by = Object.fromEntries(csv.map((r) => [r.id, r]));
+  assert.deepEqual(Object.keys(csv[0]), ['id', 'onet_release', 'values_release', 'careers', 'styles', 'distinctive', 'interests', 'values', 'note']);
+  // Alpha: Attention 2.5 - 2.0 = +0.5; Perseverance 2.0 - 2.0 = 0 and Innovation 1.0 - 1.5 = -0.5 are left out. Gamma adds nothing.
+  assert.equal(by.alpha.distinctive, '1.D.3.b Attention to Detail:+0.5');
+  assert.equal(by.beta.distinctive, '1.D.1.a Innovation:+0.5');
+  // A field made of every occupation sits exactly on the baseline: no style stands out.
+  assert.equal(by.both.distinctive, '');
+  assert.equal(by.lonely.distinctive, '');
+  assert.equal(fieldRows.length, 4);
+});
+
+test('distinctive: lift from the unrounded mean, rounded once; at most five, largest first, then by name', () => {
+  const s = (name, mean) => ({ name, id: name.toLowerCase(), v: Math.round(mean * 100) / 100, mean });
+  // 1.6667 - 0.8338 = 0.8329 -> +0.83 (the rounded mean, 1.67, would give 0.84). 0.004 rounds to 0 and is left out.
+  assert.deepEqual(distinctiveStyles([s('A', 1.6667), s('B', 1.004)], { A: 0.8338, B: 1 }).map((x) => [x.name, x.lift]), [['A', 0.83]]);
+  const many = ['G', 'F', 'E', 'D', 'C', 'B', 'A'].map((n) => s(n, 2));
+  const base = { A: 1, B: 1, C: 1.5, D: 1.5, E: 1.8, F: 1.9, G: 3 };
+  assert.deepEqual(distinctiveStyles(many, base).map((x) => `${x.name}:+${x.lift}`), ['A:+1', 'B:+1', 'C:+0.5', 'D:+0.5', 'E:+0.2']);
 });
 
 test('O*NET releases: numeric order, 30.3 file names, Work Values read from the older release', () => {
