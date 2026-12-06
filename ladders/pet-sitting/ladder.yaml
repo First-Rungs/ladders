@@ -1,0 +1,113 @@
+id: pet-sitting
+name: Pet Sitting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: >
+  Looking after other people's pets as a small, trusted service: from caring
+  for the family's own pet, through visits to a neighbor's pet with a parent,
+  to spotting trouble and knowing whom to call, and on to a simple priced
+  service with a written agreement, a schedule kept every time and owners
+  who ask the learner back.
+why_it_matters: >
+  Families who travel need someone they trust to feed, water, clean up after
+  and walk their animals. Pet sitting is one of the most common first
+  businesses for young people, and it teaches care for animals, reliability
+  and fair dealing with customers at the same time.
+scope: >
+  Caring for pets in the owner's home or yard while the owner is away: the
+  family's own pet first, then a neighbor's pet with a parent present;
+  feeding, fresh water, litter, cage and yard cleanup and walks for one calm
+  dog; following an owner's instruction sheet; emergency contacts; signs of
+  illness and stress, and when to call the owner, the learner's adult or the
+  veterinarian; bites, scratches and germs that pass between animals and
+  people; a simple service with prices, a written agreement signed by the
+  owner and a parent, keys and house access handled with a parent, a
+  schedule, records, and growth by word of mouth only. General pet care for
+  the family's own animals belongs to Pet Care, and dog training and family
+  dog walks to Dog Care and Training; a learner who has climbed Pet Care
+  moves through rung 1 here quickly. Dog training, grooming, overnight stays
+  in the owner's home, boarding animals at the learner's home, sick or
+  unvaccinated animals, dogs that have bitten, guard things or fear people,
+  horses and livestock are outside this ladder. Diagnosis, medicine and every
+  medical procedure belong to the animal's veterinarian. Pricing beyond a
+  simple service, marketing and business plans belong to Starting a Small
+  Business and the Entrepreneurship field ladder. The top rung fully meets
+  Entrepreneurship rung 20 ("keeps customers coming back") and, through its
+  first rungs, Animal Training and Care rung 15. Visits to other people's
+  pets follow the Animal Training and Care rung 35 Safety Gate, which this
+  ladder's rung 2 carries out.
+icon: pet-sitting
+rungs:
+  - slug: family-pet-first
+    name: The Family's Own Pet First
+  - slug: neighbors-pet-with-a-parent
+    name: A Neighbor's Pet with a Parent
+  - slug: signs-of-trouble
+    name: Signs of Trouble and Whom to Call
+  - slug: a-simple-service
+    name: A Simple Service with Prices and an Agreement
+  - slug: a-reliable-season
+    name: A Season of Reliable Pet Sitting
+counts_toward:
+  - ladder: entrepreneurship
+    rung: 20
+  - ladder: animal-training-and-care
+    rung: 15
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [pet-care]
+  feeds: [entrepreneurship, animal-training-and-care]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Entrepreneurship (field ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/entrepreneurship
+    used_for: counts_toward placement (rungs 10 and 20 fully met; rung 30's customer research and one-page plan left to Starting a Small Business and the field ladder) and the rule that a parent knows where, for whom and when, and agrees to each new customer
+  - title: Animal Training and Care (field ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/animal-training-and-care
+    used_for: second counts_toward placement (rungs 5 to 15 met; rung 20's enrichment and month-long care record left to Pet Care and the field ladder) and the rung 35 Safety Gate for other people's animals, which rung 2 follows
+  - title: Dog Care and Training (skill ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/dog-care
+    used_for: dog-walking limits kept in step with its rung 4 rules (one dog at a time, never one that can pull the learner over, fixed-length leash, never wrapped around the hand)
+  - title: Healthy Pets, Healthy People
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/healthy-pets/
+    used_for: germs that pass between pets and people, handwashing and bite care (rungs 1 to 3); cited, never copied
+  - title: Emergency care for pet owners
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/resources/pet-owners/emergencycare
+    used_for: signs that need a veterinarian at once, such as trouble breathing, heavy bleeding, seizures, suspected poisoning, straining without passing urine, heatstroke and collapse, and planning who cares for an animal while the owner is away (rungs 2 and 3); restated in First Rungs' own words
+  - title: Preventing dog bites
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/resources-tools/pet-owners/dog-bite-prevention
+    used_for: stress and warning signs and meeting a dog safely (rungs 2 and 3)
+  - title: General pet care
+    publisher: ASPCA
+    url: https://www.aspca.org/pet-care/general-pet-care
+    used_for: daily care, foods that harm pets and never giving medicine without a veterinarian (rungs 1 and 2)
+  - title: Animal Poison Control
+    publisher: ASPCA
+    url: https://www.aspca.org/pet-care/aspca-poison-control
+    used_for: the poison line an adult calls, listed on the emergency card (rung 3)
+  - title: Finding the right pet sitter
+    publisher: Pet Sitters International
+    url: https://petsit.com/finding-the-right-pet-sitter
+    used_for: what owners look for in a sitter (a meeting with the pet first, a written services agreement, references), which shapes rungs 2, 4 and 5; cited, never copied
+  - title: 4-H (companion animal and entrepreneurship projects)
+    publisher: National 4-H Council
+    url: https://4-h.org/
+    used_for: youth programs pointed to at every rung
+  - title: YouthRules
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/youthrules
+    used_for: the only pointer for rules on paid work by minors (rungs 4 and 5); no rules restated
+license: CC-BY-4.0
