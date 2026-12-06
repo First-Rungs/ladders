@@ -1,0 +1,195 @@
+id: landscaping
+name: Landscaping and Grounds
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: landscaping
+summary: >
+  Building and keeping the grounds around homes, schools, parks and
+  businesses, safely and well: from picking up sticks beside an adult, to
+  mowing, trimming and planting for neighbours, to working and leading a
+  landscaping or grounds crew, to running a landscaping business or a
+  campus or city grounds program at master level.
+why_it_matters: >
+  Yard work is one of the first paid jobs many young people find, and every
+  community needs people who keep its lawns, trees, parks and campuses safe,
+  healthy and good to be in. Robotic mowers, smart irrigation controllers
+  and AI design and estimating tools now do some routine work, so the people
+  who climb are the ones who can judge that work, lead a safe crew and run
+  the operation.
+scope: >
+  Landscape maintenance and installation as a trade: hand tools, mowers and
+  handheld power equipment and their safety, plant and weed identification,
+  planting, pruning shrubs, lawns and turf, mulching and yard waste,
+  irrigation, small hardscape, integrated pest management, outdoor work
+  hazards (heat, noise, ticks, sun), working with customers, estimating,
+  leading crews and running a landscaping business or grounds program
+  (O*NET 37-3011.00 and 37-1012.00). Neighbouring ladders: Horticulture and
+  Gardening (growing plants for food, beauty and use, including nurseries
+  and greenhouses), Gardening (home food gardening, a skill ladder),
+  Forestry (forests and urban trees; chainsaws, felling and climbing are
+  adult work there too), Landscape Architecture (licensed site design),
+  Small Engine Repair (servicing the machines), Occupational Safety and the
+  Workplace Safety Card (OSHA 10), and Entrepreneurship. Skill ladders Lawn
+  Care, Composting and Landscape Design Basics count toward its lower
+  rungs once they are drafted. Rungs 0 to 30 have finer rungs at 5, 15 and
+  25 because most learners are there. Two finer rungs are Safety Gates:
+  25 (walk-behind mower) and 35 (string trimmer, edger, blower and hedge
+  trimmer). Chainsaws, wood chippers, stump grinders, tree climbing and
+  aerial lifts are adult work on every rung. Learners never mix, load or
+  apply pesticides or herbicides; pesticide applicator certification is a
+  state credential for adults (rung 70). Federal youth-labor rules on
+  power-driven mowers and trimmers, chain saws and wood chippers are noted
+  wherever paid work appears.
+  Beyond 100 (a note, not a rung): a state landscape contractor license
+  where a state requires one and the years of experience it asks for, ISA
+  Board Certified Master Arborist, leading a large regional landscape
+  company, and licensed landscape architecture (its own field ladder).
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [occupational-safety]
+  feeds: [horticulture-and-gardening, forestry, entrepreneurship]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Junior Master Gardener certification
+    issuer: Junior Master Gardener program (Cooperative Extension, Texas A&M AgriLife)
+    rung: 30
+    url: https://texas4-h.tamu.edu/project_page_jmg
+    note: About this rung for plant care, soils and water, as Horticulture and Gardening also places it; the yard-keeping and mowing can-dos need their own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Gardening merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/gardening/
+    note: About this rung for plant care and garden hazards, as Horticulture and Gardening also places it. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Landscape Architecture merit badge
+    issuer: Scouting America
+    rung: 40
+    url: https://www.scouting.org/merit-badges/landscape-architecture/
+    note: About this rung's site drawing and planting can-dos (visiting a finished landscape, choosing plants for the local climate, a scale drawing and redesign of an entrance, careers). It is design, not installation, so the install can-dos need their own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Nursery/Landscape CDE (state-level placing)
+    issuer: National FFA Organization
+    rung: 50
+    url: https://www.ffa.org/participate/cdes/nursery-landscape/
+    note: About this rung for plant, pest and equipment identification and practicums, as Horticulture and Gardening also places it. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: OSHA 10-hour Outreach card (General Industry or Construction)
+    issuer: U.S. Department of Labor, OSHA
+    rung: 50
+    url: https://www.osha.gov/training/outreach
+    note: About this rung for safety awareness before a first crew job, as Carpentry places it. Calibration, Occupational Safety places it at 30 because there it is the field's own first course. OSHA calls outreach training voluntary and not a certification. Proposal until a maintainer confirms.
+  - credential: Registered apprenticeship, landscape technician or landscape management technician (first year)
+    issuer: U.S. Department of Labor and state apprenticeship agencies
+    rung: 60
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung. O*NET lists Landscape Technician and Landscape Management Technician among example apprenticeship titles for the occupation; programs vary by state. Proposal until a maintainer confirms.
+  - credential: Landscape Industry Certified Technician, Exterior (one specialty)
+    issuer: National Association of Landscape Professionals
+    rung: 70
+    url: https://www.landscapeprofessionals.org/certification
+    note: About this rung for the specialty held (softscape or hardscape installation, maintenance or irrigation; O*NET lists turf maintenance, ornamental maintenance, softscape installation and irrigation versions). NALP describes it as for experienced technicians; its eligibility rules were not confirmed. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Certified commercial pesticide applicator (ornamental and turf category)
+    issuer: State, territorial or tribal lead agency under US EPA certification standards
+    rung: 70
+    url: https://www.epa.gov/pesticide-worker-safety/certification-standards-pesticide-applicators
+    note: About this rung's chemical can-do; the base license of the field, for adults only. Calibration, Horticulture and Gardening places applicator certification at 80 as one safety can-do of a grower; in landscape and lawn care it is the license many technicians need to do the work at all, so it sits at the field's base-license point. BLS notes most states require a license to apply pesticides. Proposal until a maintainer confirms.
+  - credential: Irrigation Association Certified Irrigation Technician
+    issuer: Irrigation Association
+    rung: 70
+    url: https://www.onetonline.org/link/localcert/37-1012.00
+    note: About this rung's irrigation specialty only; listed by O*NET for the occupation; requirements not opened. Proposal until the issuer or a maintainer confirms.
+  - credential: ISA Certified Arborist
+    issuer: International Society of Arboriculture
+    rung: 70
+    url: https://www.isa-arbor.com/Credentials/Types-of-Credentials/ISA-Certified-Arborist
+    note: About this rung for a technician whose specialty is tree care, as Forestry also places it. It is an exam of tree-care knowledge across arboriculture, a specialty credential like the technician and irrigation ones beside it, not a test of crew leadership. ISA's experience requirements are in its program guide (not opened). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Landscape Industry Certified Manager
+    issuer: National Association of Landscape Professionals
+    rung: 90
+    url: https://www.landscapeprofessionals.org/LP/Certification/manager.aspx
+    note: About this rung; NALP describes it as covering customers, finance, operations, marketing, people management and strategy. Eligibility and exam details were not confirmed. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: OSHA 30-hour Outreach card
+    issuer: U.S. Department of Labor, OSHA
+    rung: 90
+    url: https://www.osha.gov/training/outreach
+    note: About this rung for safety knowledge, as Carpentry places it; OSHA aims the 30-hour course at workers with some safety responsibility. Proposal until a maintainer confirms.
+  - credential: Certified Grounds Manager
+    issuer: Professional Grounds Management Society
+    rung: 100
+    url: https://www.onetonline.org/link/localcert/37-1012.00
+    note: About this rung for a grounds program manager; listed by O*NET for the occupation; requirements not opened and to be confirmed before promotion. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Landscaping and Groundskeeping Workers (37-3011.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/37-3011.00
+    used_for: rungs 20 to 60 (core tasks, Job Zone, example apprenticeship titles)
+  - title: National certifications for First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers (37-1012.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/localcert/37-1012.00
+    used_for: rungs 70 to 100 (which industry certifications exist and who issues them)
+  - title: Grounds Maintenance Workers, Occupational Outlook Handbook
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/building-and-grounds-cleaning/grounds-maintenance-workers.htm
+    used_for: rungs 50 to 100 (training, state pesticide licensing, advancement to crew leader and own business, hazards)
+  - title: Certification (Landscape Industry Certified Technician)
+    publisher: National Association of Landscape Professionals
+    url: https://www.landscapeprofessionals.org/certification
+    used_for: placing the technician certification at 70
+  - title: Landscape Industry Certified Manager
+    publisher: National Association of Landscape Professionals
+    url: https://www.landscapeprofessionals.org/LP/Certification/manager.aspx
+    used_for: placing the manager certification at 90 (business topics)
+  - title: ISA Certified Arborist
+    publisher: International Society of Arboriculture
+    url: https://www.isa-arbor.com/Credentials/Types-of-Credentials/ISA-Certified-Arborist
+    used_for: placing the credential at 70 and naming ISA's other credentials beyond 100
+  - title: "Lawn Mower Safety: Information for Families"
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/safety-prevention/at-home/pages/Lawnmower-Safety.aspx
+    used_for: the rung 25 and 60 mower gates (minimums for walk-behind and riding mowers, no passengers, protective gear and shoes, clearing the yard, reversing, refuelling outdoors)
+  - title: Landscape and Horticultural Services
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/landscaping
+    used_for: hazards at rungs 10 to 50 (heat and sun, pesticides, electrical, noise, eye injuries, tree work)
+  - title: "29 CFR 570.65: occupations involved in the operation of power-driven circular saws, band saws, guillotine shears, chain saws, reciprocating saws, wood chippers, and abrasive cutting discs"
+    publisher: US Government (Electronic Code of Federal Regulations)
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.65
+    used_for: youth-labor notes (chain saws and wood chippers barred to hired minors, apprentice and student-learner exemption)
+  - title: "29 CFR 570.33: occupations that minors 14 and 15 years of age may not be employed in"
+    publisher: US Government (Electronic Code of Federal Regulations)
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.33
+    used_for: youth-labor notes (younger teens may not run power-driven mowers, trimmers, edgers or cutters in non-farm jobs); reused from Horticulture and Gardening
+  - title: "Fact Sheet #40: Child Labor Provisions for Agricultural Occupations"
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/40-child-labor-farms
+    used_for: the note that farm and nursery work follows separate rules; reused from Horticulture and Gardening
+  - title: Certification Standards for Pesticide Applicators
+    publisher: US Environmental Protection Agency
+    url: https://www.epa.gov/pesticide-worker-safety/certification-standards-pesticide-applicators
+    used_for: rung 70 (restricted use pesticides only by or under certified adult applicators); reused from Horticulture and Gardening
+  - title: "EPA Explains: How to Read a Pesticide Product Label"
+    publisher: US Environmental Protection Agency
+    url: https://epa.gov/earthday/epa-explainshow-read-pesticide-product-label
+    used_for: rung 15 (reading a label is not permission to use the product); reused from Horticulture and Gardening
+  - title: Landscape Architecture merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/landscape-architecture/
+    used_for: rung 40 (site visit, plant choice, scale drawing, careers); no wording reused
+  - title: Nursery/Landscape CDE
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cdes/nursery-landscape/
+    used_for: rung 50; reused from Horticulture and Gardening
+  - title: Heat and Outdoor Workers
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/heat-health/risk-factors/heat-and-outdoor-workers.html
+    used_for: heat safety at rungs 10, 50 and 80; reused from Horticulture and Gardening
+  - title: Understand Noise Exposure
+    publisher: NIOSH
+    url: https://www.cdc.gov/niosh/noise/prevent/understand.html
+    used_for: hearing protection at rungs 25 and 35; reused from Occupational Safety
+license: CC-BY-4.0
