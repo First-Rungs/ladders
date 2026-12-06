@@ -125,7 +125,7 @@ ${s.items.map(item).join('\n')}</section>`).join('\n')}
 <li><strong>Where it is kept.</strong> In a private repository that only First Rungs maintainers can open. We keep research responses for as long as they are useful for this research and delete them when they are not.</li></ul>
 <h2 id="payments">Paying $1 for the eleven-page report</h2><p>Payment is handled by Stripe on its own page. Stripe asks for your email and card details and keeps them under <a href="https://stripe.com/privacy">its privacy policy</a>. First Rungs sees that a payment was made, not your card. Your payment is never linked to your questionnaire answers.</p>
 <h2 id="sharing">Sharing First Rungs for the eleven-page report</h2><p>The share buttons open each site's own share page with a link to firstrungs.org. First Rungs cannot see what you post, or whether you posted. The report is given on trust.</p>
-<h2>Forms</h2><p>If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by maintainers.</p>
+<h2>Forms</h2><p>If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by maintainers. If you give an email, the site may send you one thank-you message through its email service, Resend, and adds you to no mailing list.</p>
 <h2>Questions</h2><p>Open an issue on <a href="https://github.com/First-Rungs/ladders/issues">GitHub</a> or use the <a href="/contribute/">contribution forms</a>.</p>` }));
 
   return { fields: fields.length, missing };
