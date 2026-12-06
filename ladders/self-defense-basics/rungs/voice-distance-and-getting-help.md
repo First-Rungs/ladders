@@ -10,7 +10,7 @@ can_dos:
     mentor_check: "Ask them to put the steps in order and say why leaving comes first."
   - id: self-defense-basics-2-head-2
     facet: head
-    text: "Can explain that people are judged by what they do, not by how they look, and name actions that are a reason to leave and check first with a parent (such as an offer of a ride or a gift, a request to keep a secret, or someone saying a parent sent them)."
+    text: "Can explain that people are judged by what they do, not by how they look, and name actions that are a reason to leave and check first with a parent or caregiver (such as an offer of a ride or a gift, a request to keep a secret, or someone saying a parent sent them)."
     mentor_check: "Give three short examples and ask which are reasons to leave and check first."
   - id: self-defense-basics-2-hands-1
     facet: hands
@@ -57,7 +57,7 @@ ways_to_learn:
 The learner practices the skills that keep most trouble from ever becoming physical: noticing early, keeping distance, a strong voice, leaving toward a helper and telling a trusted adult. These skills are the heart of self-defense and are useful every day, with or without any further training.
 
 ## What it looks like
-In class the instructor walks toward a learner and asks for help finding a lost dog. The learner steps back, raises open hands, says "No" loudly, turns and walks quickly to the cone marked as the store counter, and tells the "clerk" that a man by the door asked for help. At home the learner and a parent practice the same steps in the kitchen and agree on which adults count as helpers.
+In class the instructor walks toward a learner and asks for help finding a lost dog. The learner steps back, raises open hands, says "No" loudly, turns and walks quickly to the cone marked as the store counter, and tells the "clerk" that a person by the door asked for help. At home the learner and a parent practice the same steps in the kitchen and agree on which adults count as helpers.
 
 ## Evidence
 The instructor watches the learner in several role-plays; a parent hears the learner explain the steps at home (mentor- or parent-attested).

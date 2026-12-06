@@ -63,7 +63,7 @@ ways_to_learn:
 The learner strikes pads with a few simple strikes and performs the course's set series of escapes from memory, each ending with moving away and calling for help. The learner knows the course's rules, what is banned in practice, the signs of a concussion, and has passed several skills checks.
 
 ## What it looks like
-The instructor holds a kick shield; the learner steps in with a palm-heel strike and a knee, then turns, runs to the wall marked as a door and shouts "Help." Later the learner performs the whole escape series for an intermediate check with a partner of similar size, then shows a newer student where to stand and how to tap.
+The instructor holds a kick shield; the learner lands a palm-heel strike and a knee on it, then turns, runs to the wall marked as a door and shouts "Help." Later the learner performs the whole escape series for an intermediate check with a partner of similar size, then shows a newer student where to stand and how to tap.
 
 ## Evidence
 The instructor's intermediate check or stripes beyond the first, and the instructor's confirmation that the learner strikes only pads (mentor-attested or credentialed by the school).
