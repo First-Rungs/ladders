@@ -60,5 +60,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/nominate",
+      "destination": "/contribute/nominate/",
+      "permanent": false
+    },
+    {
+      "source": "/nominate/",
+      "destination": "/contribute/nominate/",
+      "permanent": false
+    }
   ]
 }
