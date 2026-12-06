@@ -12,10 +12,11 @@ import { tokensCss, applyPlaceholders, themeSvg, semantic } from '../tools/token
 import { buildQuestionnaire } from './questionnaire.mjs';
 import crypto from 'node:crypto';
 import { institutionTable } from '../tools/institutions.mjs';
-import { writeLadderIds } from '../tools/ladder-ids.mjs';
+import { writeLadderIds, writeCareerIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
 import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, domainMaintainers, nameKey, reviewsFor, FOUNDERS } from '../tools/contributors.mjs';
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
+import { refreshRequestCounts, loadRequestCounts, requestsFor, formatRequests } from '../tools/request-counts.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
@@ -29,6 +30,7 @@ const SITE_LINE = 'Open capability ladders from 0 to 100, so young people start 
 const PURPOSE = 'AI and robotics are taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.';
 // Keep the forms' ladder-ID allowlist (api/_ladders.js) in step with the catalog and ladders/.
 writeLadderIds(root);
+writeCareerIds(root);
 const FEATURED = ['skiing', 'snowboarding'];
 // The ruled lockup (brand/VOICE.md): tagline and descriptor travel together, word for word.
 const TAGLINE = 'Automation is taking out the first career rungs.';
@@ -96,6 +98,24 @@ const PLAUSIBLE_SNIPPET = ANALYTICS ? `
   plausible.init()
 </script>` : '';
 const ANALYTICS_MARK = '<!--@ANALYTICS-->';
+// ---------- request buttons: "I want this" on field ladder pages, career pages and careers with no ladder yet ----------
+// A press posts {kind, id} to /api/request, which keeps only each page's daily total in the private intake repo,
+// and also sends the Plausible custom event "Request" with props {kind, id} when the snippet is present.
+// Nothing ties a request to a person. One request per page per device per day (localStorage, in try/catch).
+// Totals come from tools/request-counts.mjs (catalog/request-counts.json) and show as approximate counts.
+await refreshRequestCounts({ root });
+const REQUESTS = loadRequestCounts(root);
+const requestButton = (kind, id, { label, name, small = false }) => {
+  const count = formatRequests(requestsFor(REQUESTS, kind, id));
+  return `<span class="req${small ? ' sm' : ''}"><button type="button" class="reqbtn" data-req-kind="${kind}" data-req-id="${esc(id)}" aria-pressed="false">${ui('contribute', small ? 16 : 20)}<span data-req-label>${esc(label)}</span>${name ? vh(` for ${esc(name)}`) : ''}</button>${count ? `<span class="reqn">${count}</span>` : ''}</span>`;
+};
+const REQUEST_JS = `(function(){var d=new Date(),day=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+function key(b){return 'fr-req:'+b.getAttribute('data-req-kind')+':'+b.getAttribute('data-req-id')}
+function done(b){b.setAttribute('aria-pressed','true');var s=b.querySelector('[data-req-label]');if(s)s.textContent='Requested'}
+[].forEach.call(document.querySelectorAll('.reqbtn'),function(b){var v=null;try{v=localStorage.getItem(key(b))}catch(e){}if(v===day)done(b);
+b.addEventListener('click',function(){if(b.getAttribute('aria-pressed')==='true')return;done(b);try{localStorage.setItem(key(b),day)}catch(e){}
+try{fetch('/api/request/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind:b.getAttribute('data-req-kind'),id:b.getAttribute('data-req-id')}),keepalive:true}).catch(function(){})}catch(e){}
+try{if(typeof window.plausible==='function')window.plausible('Request',{props:{kind:b.getAttribute('data-req-kind'),id:b.getAttribute('data-req-id')}})}catch(e){}})})})();`;
 // Social sharing (Open Graph, Twitter cards): page() leaves this mark; write() fills in the page's own URL and share image.
 const SOCIAL_MARK = '<!--@SOCIAL-->';
 const ogImages = new Map(); // ladder id or 'default' → { alt, v }, filled when the images are drawn (v: content hash, so platforms refetch changed images)
@@ -847,6 +867,7 @@ ${draftBanner(l)}<div class="lhead ${l.size === 'skill' ? 'skill' : 'field'}"><s
 <p class="xcount">${ui('nominate', 20)}<span><b>${n(experts)}</b> expert ${experts === 1 ? 'reviewer' : 'reviewers'}${l.status === 'draft' ? '' : ` · <a href="/ladders/${l.id}/review/">Review this ladder</a>`}</span></p>
 ${expertCta(l)}${l.size === 'skill' ? `<p class="skillof">${ui('next', 20)}<span>${ct ? `Counts toward ${ct}` : `${rs.length} named rungs`}</span></p>` : ''}<p class="lede">${esc(l.summary)}</p>
 <p class="hint lver">Version ${esc(l.version)}${updated ? ` · Last updated ${esc(updated)}` : ''} · <a href="#cite">Cite this ladder</a></p>
+${l.size === 'field' ? `<div class="reqrow">${requestButton('ladder', l.id, { label: 'I want this ladder' })}<p class="hint">A request tells First Rungs which fields people want most. Requests are anonymous and counted only as totals.</p></div>` : ''}
 <section class="rungs-sec" aria-labelledby="rungs-h"><h2 id="rungs-h">The rungs</h2>
 <p class="rungs-intro">${l.size === 'skill' ? `${rs.length} named rungs, the top rung first.` : `${rs.length} rungs, from 100, master level, down to 0.`} Open a rung to see ${l.kind === 'reference' ? `the standards placed there${ladderWays(l).length ? ' and ways to learn' : ''}` : (ladderWays(l).length ? 'its can-dos, how a mentor checks each one and ways to learn' : 'its can-dos and how a mentor checks each one')}.</p>
 ${gatedRungs.length ? `<p class="safety-line">${ui('safety', 20)}<span>Rungs marked ${ui('safety-gate', 16)}${vh('with the Safety Gate icon')} have a Safety Gate: a can-do a qualified adult confirms first. <a href="/safety/">About Safety Gates</a></span></p>` : ''}
@@ -866,7 +887,7 @@ ${sources.length ? `<details class="about"><summary>Sources consulted <span clas
 <p class="hint">Cite the version you used. Can-do IDs do not change within a major version; see <a href="/glossary/#version">versions</a> and <a href="/how-it-works/#programs">For schools and programs</a>.</p>
 <h2>Help improve it</h2><p class="helprow"><a href="/ladders/${l.id}/review/">${ui('contribute', 20)}Review this ladder</a><a href="/contribute/suggest/?ladder=${l.id}">${ui('contribute', 20)}Suggest a change</a><a href="/contribute/nominate/?ladder=${l.id}">${ui('nominate', 20)}Nominate an expert</a></p>
 ${ladderPeople(l)}
-<script>${RUNG_JS}</script>` }));
+<script>${RUNG_JS}</script>${l.size === 'field' ? `<script>${REQUEST_JS}</script>` : ''}` }));
 
   if (l.article) {
     // articles/<id>.md → /ladders/<id>/opportunities/. Chart lines `![alt](data/<id>/<chart>.svg)` are inlined as SVG.
@@ -1774,7 +1795,7 @@ self.addEventListener('fetch', (e) => {
 // ---------- /careers/: career pages (site/careers.mjs, docs/CAREER-PAGES.md); public since 6 Dec 2026, in the main navigation ----------
 {
   const { careerPages } = await import('./careers.mjs');
-  careerPages({ root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct });
+  careerPages({ root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct, requestButton, REQUEST_JS });
 }
 
 // ---------- /compare/: field ladders and careers side by side (site/compare.mjs, site/public/js/compare.js) ----------

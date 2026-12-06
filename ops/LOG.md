@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: request buttons and counts (branch site/request-counts)
+- Jordan approved (6 Dec, 10:41 AM): "I want this ladder" on every field ladder page, "I want this career" on every career page, and "Request a ladder" on each "No ladder yet" career on /careers/, with approximate counts ("A few requests", "120+ requests", nothing at 0). A press posts {kind, id} to the new /api/request function (ladder and career ID allowlists, per-visitor rate limit from api/_guard.js, a daily cap), which keeps only day totals in requests/YYYY-MM-DD.json in the private intake repo with the existing GITHUB_TOKEN: no IP, no time of day. It also sends the Plausible event "Request" with props {kind, id}. One request per page per device per day (localStorage), button shows "Requested" (aria-pressed). tools/request-counts.mjs sums the day files at build time into catalog/request-counts.json and skips quietly without a token. Nightly refresh: Vercel Cron calls /api/nightly-rebuild/, which fires a deploy hook at most once in 20 hours; needs DEPLOY_HOOK_URL (steps in ops/FOR-JORDAN.md). Counts helper includes the Field of the week tie-breaker (requests after career appearances); there is no Field of the week or docs/GROWTH.md yet. Full site build could not run here (out of memory); CI builds it. needs review: #PR. Web: 1 search, 1 fetch.
+
 ## Sun 6 Dec 2026 — Independent Review: Home Education 1.0.0 (#769)
 - PASS WITH FIXES (docs/reviews/home-education.md): removed the two nonprofit state-law trackers so the ladder links only the U.S. Department of Education state index and the state's own text; rung 40 gate recorded as the ratified Teaching and Tutoring gate. Merged as Draft; two new gates held for Jordan.
 
