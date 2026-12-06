@@ -139,10 +139,10 @@ air-transport-operations,CER,53-2021.00;53-2022.00;53-2031.00;53-1044.00;53-6032
 security-management,CRE,33-9032.00;33-9093.00;33-1091.00;11-3013.00;33-9099.02;33-9031.00,linked-occupations
 textile-and-apparel-manufacturing,RCI,51-6031.00;51-6061.00;51-6062.00;51-6063.00;51-6064.00;51-6091.00,linked-occupations
 waste-and-hazardous-materials,RCE,53-7081.00;47-4041.00;47-4071.00;53-1042.00;53-7062.00;19-4042.00,linked-occupations
-information-systems,CIE,15-1211.00;11-3021.00;13-1111.00;15-1243.00;15-1241.00;15-1252.00,authored
-databases-and-data-engineering,ICR,15-1242.00;15-1243.00;15-1244.00;15-2051.00;15-1252.00;15-1211.00,authored
-fisheries-and-aquaculture,RIC,19-1023.00;45-3031.00;11-9013.00;25-1041.00;53-5021.00;45-2093.00,authored
-telecommunications,RCI,49-2022.00;49-2098.00;17-3023.00;27-4011.00;47-2111.00;15-1231.00,authored
+information-systems,CIE,15-1211.00;11-3021.00;13-1111.00;15-1243.00;15-1241.00;15-1252.00,linked-occupations
+databases-and-data-engineering,CIR,15-1242.00;15-1243.00;15-1244.00;15-2051.00;15-1252.00;15-1211.00,linked-occupations
+fisheries-and-aquaculture,RIC,19-1023.00;45-3031.00;11-9013.00;25-1041.00;53-5021.00;45-2093.00,linked-occupations
+telecommunications,RCI,49-2022.00;49-2098.00;17-3023.00;27-4011.00;47-2111.00;15-1231.00,linked-occupations
 violin-and-strings,AES,27-2042.00;27-2041.00;25-1121.00;29-1129.02;27-4014.00;49-9063.00,linked-occupations
 voice-singing,AES,27-2042.00;27-2041.00;25-1121.00;29-1129.02;27-4014.00;49-9063.00,linked-occupations
 wind-and-brass,AES,27-2042.00;27-2041.00;25-1121.00;29-1129.02;27-4014.00;49-9063.00,linked-occupations
