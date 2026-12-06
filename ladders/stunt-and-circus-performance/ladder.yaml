@@ -1,0 +1,164 @@
+id: stunt-and-circus-performance
+name: Circus, Variety and Stunt Performance
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: stunt-and-circus-performance
+summary: >
+  Circus arts (juggling and object manipulation, balance, acrobatics and
+  partner acrobatics, aerial arts and clowning), variety performance and
+  screen stunt work, from a first scarf toss to performing as a featured
+  artist in a major circus company or as a trusted member of a film stunt
+  team, safely and show after show.
+why_it_matters: >
+  Circus and stunt work teach young people to trust practised skill, to
+  trust partners with their safety, to fail in front of others and try
+  again, and to hold an audience. Judging when a body, a partner and a rig
+  are ready, and making an audience feel something live, stay human work.
+who_masters:
+  summary: >
+    People who master circus, variety and stunt performance tend to trust
+    skill they have drilled and had checked, work closely with partners,
+    coaches and riggers, think before they act, and keep going through
+    thousands of drops and falls. They tend to stay steady in front of an
+    audience or a camera. These habits are built on the rungs, not given.
+  habits:
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: At rung 25 the learner goes to height only after the coach's progressions and sign-off, and from rung 50 performs an audition-ready act built on skills the coach has checked.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 15 the learner bases or flies a partner balance and answers a stop call, and at rung 80 checks a partner's gear and sends the rigger the act's technical needs.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner fakes a fall on camera instead of taking a real one, at rung 40 explains why fire and stunt falls wait for professional training, and at rung 70 refuses a stunt that was not rehearsed.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner picks up a dropped ball and tries again calmly, and at rung 30 keeps a training log through a full term.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 20 the learner recovers from a drop in front of an audience without breaking character, and at rung 90 keeps a featured act consistent through a long run.
+  basis:
+    method: authored
+scope: >
+  Circus arts (juggling and object manipulation, balance and equilibristics
+  such as wire, stilts, unicycle and rolling board, acrobatics and partner
+  acrobatics, aerial arts on silks, rope, lyra, trapeze and straps, and
+  clowning and physical comedy), variety performance (magic, puppetry and
+  character acts as they appear in circus and variety shows) and screen
+  stunt performance. First Rungs never teaches acrobatic, aerial, fire or
+  stunt technique: every acrobatic, partner and aerial skill is learned from
+  a qualified circus coach on mats, every apparatus hangs from rigging a
+  qualified rigger approved, and fire props, sharp props, stunt falls,
+  fights for camera and car work are never practised below professional
+  training (rung 70), where a fire safety person or stunt coordinator runs
+  them. Rungs 0 to 10 hold only skills that are safe at home or in a
+  library or class: scarf and ball juggling, a floor line, clowning and
+  magic. Finer rungs 5, 15 and 25 cover the first class, the first partner
+  and low aerial work, and the Safety Gate for height and two-high
+  balances. Neighbouring ladders: competitive artistic gymnastics belongs to
+  Gymnastics, floor tumbling to Tumbling, trampoline to Trampoline,
+  ground-level movement to Parkour, cheer stunts to Cheerleading, acting
+  craft and stage combat to Theater Acting (stage combat staged by a
+  qualified fight director), small close-up magic to the Magic Tricks skill
+  ladder, dance to Dance, filmmaking to Filmmaking and Video, and stage
+  rigging as a career to Technical Theater. Programs and employers are named
+  as labels only: American Circus Educators (youth and recreational circus
+  safety), the International Jugglers' Association, youth circuses such as
+  the Circus Arts Conservatory's Sailor Circus Academy, the École nationale
+  de cirque (National Circus School, Montreal) preparatory programs and
+  college diploma, casting by major companies such as Cirque du Soleil, and
+  SAG-AFTRA stunt rules and stunt coordinators. Rung 100 is a highly capable
+  professional at the start of a working life: a featured artist in a major
+  circus company or a trusted performer on a film stunt team, who creates
+  new work and keeps the people around them safe. Beyond 100 (a note, not a
+  rung): stunt coordinator, which SAG-AFTRA ties to hundreds of supervised
+  stunt days; artistic director, head coach or founder of a circus school;
+  and certified rigger, a separate profession.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [gymnastics, tumbling, dance, theater-acting, magic-tricks]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Preparatory programs (advanced, high school and college preparatory tracks)
+    issuer: École nationale de cirque (National Circus School, Montreal)
+    rung: 50
+    url: https://ecolenationaledecirque.ca/en/preparatory-program/
+    note: About rungs 40 to 50; extracurricular training that prepares learners for professional circus school auditions. A program, not a credential. Proposal until a maintainer confirms.
+  - credential: Diploma of College Studies (DEC) in Circus Arts
+    issuer: École nationale de cirque (National Circus School, Montreal)
+    rung: 80
+    url: https://ecolenationaledecirque.ca/en/circus-arts-programs/auditions/
+    note: Admission by a multi-day audition sits about rung 55 to 60; graduation about rung 80. Other professional circus schools' diplomas count equally. Proposal until a maintainer confirms.
+  - credential: Casting as a circus performer
+    issuer: Cirque du Soleil
+    rung: 90
+    url: https://casting.cirquedusoleil.com/disciplines/circus-performers
+    note: A professional label, not a credential. The casting page asks circus performers for professional training or its equal and stage experience; being cast in a show sits about rung 90. Proposal until a maintainer confirms.
+  - credential: Stunt Coordinator Roster
+    issuer: SAG-AFTRA
+    rung: 100
+    url: https://sagaftra.org/contracts-industry-resources/stunt-safety/stunt-coordinator-eligibility-process
+    note: Sits past 100. Eligibility rests on hundreds of documented stunt days under recognised coordinators, which takes years after rung 100. Proposal until a maintainer confirms.
+  - credential: CPR classes
+    issuer: American Red Cross
+    rung: 60
+    url: https://www.redcross.org/take-a-class/cpr
+    note: About this rung, when the learner trains full time and begins to help with younger learners. Other recognised CPR providers count equally. Proposal until a maintainer confirms.
+sources:
+  - title: American Circus Educators launches a circus arts safety recognition program
+    publisher: StageLync (news report on the American Circus Educators Association)
+    url: https://stagelync.com/news/american-circus-educators-launches-circus-arts-safety-recognition-program
+    used_for: rung 0 to 25 safety lines (voluntary safety guidelines for circus studios on facilities, curriculum, staff and policies; aerial teacher training recognition)
+  - title: Youth Juggling Academy
+    publisher: International Jugglers' Association
+    url: https://www.juggle.org/programs/youth-juggling-academy/
+    used_for: rungs 0 to 20 (the three-ball cascade as the first juggling milestone; youth juggling clubs)
+  - title: Learn to juggle
+    publisher: Down With Gravity (Stanford University juggling club)
+    url: https://web.stanford.edu/group/dwg/learn_to_juggle.html
+    used_for: ways to learn at rungs 0 to 20
+  - title: Sailor Circus Academy
+    publisher: The Circus Arts Conservatory
+    url: https://circusarts.org/programs/sailor-circus-academy/
+    used_for: rungs 5 to 40 (a youth circus across the school grades; acrobatics, aerial, clowning and juggling disciplines; public shows)
+  - title: Preparatory programs
+    publisher: École nationale de cirque (National Circus School, Montreal)
+    url: https://ecolenationaledecirque.ca/en/preparatory-program/
+    used_for: rungs 40 to 50 (pre-professional training in acrobatics, flexibility, conditioning and balance leading to auditions)
+  - title: Auditions for circus arts programs
+    publisher: École nationale de cirque (National Circus School, Montreal)
+    url: https://ecolenationaledecirque.ca/en/circus-arts-programs/auditions/
+    used_for: rungs 50 to 80 (what a professional school audition tests; college diploma as the professional training route)
+  - title: Casting, circus performers
+    publisher: Cirque du Soleil
+    url: https://casting.cirquedusoleil.com/disciplines/circus-performers
+    used_for: defining rungs 80 to 100 (professional training or its equal, stage experience; disciplines recruited)
+  - title: Safety tips for parents of young performers (stunts and hazardous conditions)
+    publisher: SAG-AFTRA
+    url: https://sagaftra.org/membership-benefits/young-performers/parents/safety-tips
+    used_for: rung 30 and the Safety Gate at 70 (a minor's right to a trained stunt double and to refuse hazardous work; supervision by trained people)
+  - title: Stunt coordinator eligibility process
+    publisher: SAG-AFTRA
+    url: https://sagaftra.org/contracts-industry-resources/stunt-safety/stunt-coordinator-eligibility-process
+    used_for: placing stunt coordinator past 100; stunts supervised by a coordinator at 70 to 100
+  - title: ETCP Certified Rigger
+    publisher: Entertainment Services and Technology Association (ESTA)
+    url: https://etcp.esta.org/certify/certify_rigger.html
+    used_for: naming the qualified rigger at 15, 25 and 60 (label only)
+  - title: What jobs are off limits for workers under 18
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: the Safety Gate at 70 (driving and rigging jobs for workers under eighteen)
+  - title: Stage combat training
+    publisher: Society of American Fight Directors
+    url: https://safd.org/training/
+    used_for: the boundary with Theater Acting (stage combat) and ways to learn at 40 to 100
+license: CC-BY-4.0
