@@ -1,5 +1,16 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Site & Repo: a career page for every career (branch careers/all-pages)
+- /careers/<slug>/ for every O*NET career a live field ladder prepares for, from the approved pilot template (site/careers.mjs, docs/CAREER-PAGES.md); the five pilot pages keep their hand-written content. Still hidden: noindex, linked from nowhere. Generated pages use the O*NET title, have no job-ready rung, and say "Coming" for experience ideas. Pay and outlook tiles show BLS figures where catalog/career-data.csv has them and "Coming" where not. Gaps list capped at six. Questionnaire report source line names OEWS and Employment Projections with their release years from the data.
+- Includes the career data pass (careers/full-data-pass). Held for Jordan: not merged.
+
+## Sun 6 Dec 2026 — Site & Repo: career data with BLS outlook and median pay (branch careers/full-data-pass)
+- catalog/career-data.csv for all 1,016 careers: O*NET 31.0 Job Zones, 30.2 Work Values, GSS satisfaction bands, plus BLS Employment Projections 2025-35 (change percent, openings a year; 961 careers) and the OEWS May 2025 median annual wage (955 careers) from the BLS table "Occupational projections, 2025-35, and worker characteristics, 2025" (830 line items, transcribed through WebFetch into data/bls/ep-occupational-projections-2025-35.csv on data/career-sources). Lowest and highest tenth of pay stay blank until the OEWS workbook is downloaded on Jordan's Mac. catalog/career-profiles/onet-importance.csv: 61,814 O*NET 31.0 ratings for 910 careers.
+
+## Sun 6 Dec 2026 — Parallel 09 (resumed, Job 6): Law Enforcement 1.0.0 (branch parallel-09/law-enforcement, PR #723)
+- Draft field ladder, 15 rungs, 68 can-dos; first job at 60 (academy recruit), base license at 70. No tactics or weapon handling below 60. Seven new Safety Gates held for Jordan (batch file and FOR-JORDAN).
+- needs review: #723 (no separate Independent Review subagent in this run; not merged). Web use: about 16 searches and fetches, curl link checks.
+
 ## Sun 6 Dec 2026 — Parallel 09 (resumed, Job 6): Community Volunteering 1.0.0 (branch parallel-09/community-volunteering, PR #736)
 - Draft skill ladder, four rungs, 17 can-dos; counts toward Leadership 20. Safety Gates at rungs 2 and 3 (adults outside the family at an organization) held for Jordan.
 - needs review: #736 (no separate Independent Review subagent in this run; not merged). Web use: about 8 fetches, curl link checks.
@@ -739,5 +750,7 @@
 - 6 Dec 2026: Football (flag and tackle) drafted (parallel wave 2 batch 01, job 3 resume), PR #740. needs review: #740 (no reviewer subagent in this run). New Safety Gates held for Jordan.
 - 6 Dec 2026: Independent Review of Football (flag and tackle), PR #740: PASS WITH FIXES (icon redraw reverted to the brand thread's icon); merged as Draft with its Safety Gates held for Jordan.
 - 6 Dec 2026: Link and wording fixes (branch fix/links-6dec, patch 1.0.1 each): dead USA Weightlifting coaching link replaced on Fitness and Strength Training and Strength Training; dead IAEM link replaced on Emergency Management; Suzuki sizing article and ASTA Learn Strings links replaced on Violin, Cello and String Orchestra Playing; Baseball and Softball pitching gate reworded to Pitch Smart's one-record-across-the-year ask (no change to what it allows); Snare Drum review corrected to CI checks passed, local run killed for memory.
+- 6 Dec 2026: Independent Review of career pages for every career, PR #732: PASS WITH FIXES (singular job titles where mechanical, report pay line says median only, main merged); pages stay hidden (noindex, unlinked). Reviews of #707 (PASS, merged; review corrected for six dash medians) and #720 (PASS, merged).
+
 - 6 Dec 2026: Opportunities articles wave5-1 drafted (Health Administration, Allied Health Technology, Management, Marketing, Tourism Recreation and Sport Management, Beekeeping and Apiculture, Fermentation and Brewing, Fisheries and Aquaculture), PR #745. needs review: #745 (no reviewer subagent in this run).
 - 6 Dec 2026: Opportunities articles wave5-0 drafted (Conducting, Wind and Brass Instruments, Fashion Design, Sculpture, Circus Variety and Stunt Performance, Basketball, Arts and Entertainment Management, Gaming Amusement and Recreation Operations), PR #753. needs review: #753 (no reviewer subagent in this run).
