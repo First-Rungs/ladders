@@ -58,8 +58,8 @@ let indexP; const ladderP = new Map();
 // Same-origin requests only, so sending this site's own cookies is safe; a protected preview needs them.
 let feedProblem = null;
 const feedJson = (r) => { if (!r.ok) { feedProblem = r.status; throw new Error('feed'); } feedProblem = null; return r.json(); };
-const feedIndex = () => (indexP = indexP || fetch('/feed/v1/index.json', { credentials: 'same-origin' }).then(feedJson).catch((e) => { indexP = null; throw e; }));
-const feedLadder = (id) => { if (!ladderP.has(id)) ladderP.set(id, fetch(`/feed/v1/ladders/${encodeURIComponent(id)}.json`, { credentials: 'same-origin' }).then(feedJson).catch((e) => { ladderP.delete(id); throw e; })); return ladderP.get(id); };
+const feedIndex = () => (indexP = indexP || fetch('/feed/v1/index.json', { credentials: 'same-origin' }).then(feedJson, (e) => { feedProblem = null; throw e; }).catch((e) => { indexP = null; throw e; }));
+const feedLadder = (id) => { if (!ladderP.has(id)) ladderP.set(id, fetch(`/feed/v1/ladders/${encodeURIComponent(id)}.json`, { credentials: 'same-origin' }).then(feedJson, (e) => { feedProblem = null; throw e; }).catch((e) => { ladderP.delete(id); throw e; })); return ladderP.get(id); };
 const entryOf = async (id) => (await feedIndex()).ladders.find((l) => l.id === id);
 const iconSrc = (e) => { try { return new URL(e.icon_url).pathname; } catch { return '/icons/ladder.svg'; } };
 const tile = (e) => `<span class="tile"><img src="${h(iconSrc(e))}" alt="" width="28" height="28"></span>`;
