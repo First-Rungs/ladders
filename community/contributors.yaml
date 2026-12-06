@@ -1,5 +1,5 @@
-# Contributors shown on firstrungs.org: the homepage contributor strip and, for
-# maintainers, "Who we are" on /about. This repository is public, so add a person
+# Maintainers and expert reviewers shown on firstrungs.org: the homepage rows,
+# /reviewers/ and, for maintainers, "Who we are" on /about. This repository is public, so add a person
 # only after they have agreed to be listed with exactly this text and link.
 #
 # Fields
@@ -12,7 +12,7 @@
 #             site/public/people/<file>.webp (168 by 168 pixels); without one the
 #             card shows their initials
 #   github    (optional) their GitHub login, so commits made under another name
-#             still count toward their contributions on /contributors/
+#             still count toward their contributions on /reviewers/
 #   consent   (required) true only once they have agreed to this entry; anything
 #             else keeps them off the site
 #

@@ -27,6 +27,7 @@ next:
 safety:
 - can_do: microscopy-1-heart-1
   why: A lens or mirror that gathers sunlight can burn the eye and start a fire. Lenses and microscope mirrors are never pointed at the sun, and lenses are not left in sunlight on paper or wood.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

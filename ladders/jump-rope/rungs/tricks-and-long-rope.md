@@ -30,11 +30,7 @@ prerequisites:
 next:
   - ladder: jump-rope
     rung: a-short-routine
-safety:
-  - can_do: jump-rope-3-hands-2
-    why: "Double unders bring harder landings and a faster rope that stings if it hits. They are practised in short sets on a forgiving surface, with rest between sets, and the learner stops when the shins ache. A beaded, cloth or plastic-coated rope is used while learning rather than a thin bare-wire speed cable, which can cut or welt the skin, and faces stay well out of a turning rope's path. Triple unders, flips, push-up or handspring entries and partner lifts are learned only from a qualified jump rope or gymnastics coach and are out of scope here."
-  - can_do: jump-rope-3-hands-3
-    why: "Long rope and double dutch are played with a PE teacher, coach or parent or caregiver present, in a space wide enough that waiting players stand well out of the rope's path. Turners hold the handles or ends, never wrap the rope around a hand or wrist, and stop when anyone calls stop."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

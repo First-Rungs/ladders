@@ -35,10 +35,10 @@ next:
 safety:
 - can_do: mountain-biking-4-hands-3
   why: An adult or coach rides with the group every time. On a team or club ride, the learner rides in the group the coach assigns. A fitted helmet, gloves and eye protection on every ride.
+  tier: gate
 - can_do: mountain-biking-4-hands-2
   why: After a chain or wheel repair on the trail, the adult checks the bike before the learner rides a descent.
-- can_do: mountain-biking-4-heart-1
-  why: Know first aid for scrapes, falls, heat illness, dehydration and cold, and carry water. See the First Aid skill ladder (Everyday First Aid).
+  tier: note
 credentials:
 - credential: Cycling merit badge (mountain bike option)
   issuer: Scouting America

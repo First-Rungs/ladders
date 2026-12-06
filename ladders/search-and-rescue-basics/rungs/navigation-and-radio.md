@@ -39,8 +39,10 @@ next:
 safety:
 - can_do: search-and-rescue-basics-4-hands-1
   why: Navigation practice for search segments happens in a training exercise led by qualified adults, with the buddy system and a set turn-back time.
+  tier: gate
 - can_do: search-and-rescue-basics-4-hands-2
   why: Radios are used only on channels and frequencies the team or exercise is allowed to use; amateur bands need a licence, and some services need a licence or authorization too.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

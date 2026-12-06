@@ -33,10 +33,10 @@ next:
 safety:
 - can_do: babysitting-2-hands-1
   why: A parent is in the house throughout. Food is only what the parent chose, cut as the parent shows (round foods such as grapes and hot dogs are choking hazards for small children). No medicine, ever, at this rung.
-- can_do: babysitting-2-head-2
-  why: A Parent's Helper may lay a baby down only as the parent shows and only with the parent home; knowing the rule is not yet being trusted with a sleeping baby alone.
+  tier: note
 - can_do: babysitting-2-hands-2
   why: Not left alone with the children. Water play, bath time and pools stay with the parent present, with an adult within arm's reach of any child who can't swim.
+  tier: note
 credentials:
 - credential: Intro to Safe Babysitting
   issuer: Safe Sitter

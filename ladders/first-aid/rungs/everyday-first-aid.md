@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: first-aid-2-hands-2
   why: Learners give only care they have been taught, and always tell an adult; anything more than a small injury means calling emergency services.
+  tier: gate
 - can_do: first-aid-2-hands-3
   why: CPR is practised only on training manikins under a trained instructor, never on a person who is not in cardiac arrest.
+  tier: note
 credentials:
 - credential: First Aid merit badge (a proposal until a maintainer confirms it)
   issuer: Scouting America

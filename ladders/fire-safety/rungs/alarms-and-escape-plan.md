@@ -33,8 +33,7 @@ next:
 safety:
 - can_do: fire-safety-2-hands-1
   why: Battery changes are done with an adult, as on Home Repairs rung 1. Ceiling alarms are reached from a step stool or stepladder with an adult watching, never from a chair or the top step. Hard-wired alarms are tested and their backup battery changed only with an adult; their wiring stays with a qualified electrician.
-- can_do: fire-safety-2-hands-3
-  why: Practice calls are role-plays without dialling, as on First Aid rung 1. The real emergency number is called only in a real emergency, from outside the burning building.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

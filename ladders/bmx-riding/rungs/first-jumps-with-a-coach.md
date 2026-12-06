@@ -39,10 +39,13 @@ next:
 safety:
   - can_do: bmx-riding-5-hands-1
     why: "Safety Gate: first drop-ins, airs and grinds (the Skateboarding and Wheel Sports field ladder's rung 25 gate, applied to BMX). The learner tries a roll-in from a start hill or a drop-in, a jump, and a grind or rail for the first time only in a coached session with a qualified coach: a USA Cycling certified coach, a USA BMX certified coach, a skateboard educator certified by the US Skateboard Education Association (USSEA), a USA Roller Sports certified coach, or a BMX track's or skatepark program's trained coach. The coach chooses the feature and confirms the learner on that size before the learner rides it without the coach. Every step up in feature size follows the same rule. Full-face helmet (First Rungs' own rule; USA BMX strongly recommends one but does not require it of new riders), gloves, long sleeves, long pants and pads on every run; never alone at the track or park. Jumps happen only at a BMX track, pump track or skatepark, never on ramps built in a street, driveway or yard. No inverted tricks (flips) before rung 70 of the Skateboarding and Wheel Sports field ladder."
+    tier: gate
   - can_do: bmx-riding-5-hands-2
     why: "As for the roll-in: first try only in a coached session, on a feature the coach has chosen."
+    tier: gate
   - can_do: bmx-riding-5-hands-3
     why: "As for the roll-in: first try only in a coached session, on a feature the coach has chosen. Pegs are fitted and checked by an adult before the session."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program

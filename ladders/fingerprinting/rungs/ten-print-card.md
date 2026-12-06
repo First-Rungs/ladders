@@ -27,10 +27,9 @@ next:
   - ladder: fingerprinting
     rung: lifting-hidden-prints
 safety:
-  - can_do: fingerprinting-2-hands-1
-    why: "Washable ink pads or pencil graphite only, at home; commercial fingerprint ink, powders and chemicals wait for the Forensic Science rung 25 Safety Gate and a school or program lab."
   - can_do: fingerprinting-2-heart-1
     why: "Fingerprints are taken only from the learner, or from a person who agrees (and, for a child, whose parent agrees); records of other people are kept private and returned or destroyed when the activity ends. Print cards are never posted, shared online or put into apps or online tools."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

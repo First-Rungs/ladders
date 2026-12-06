@@ -35,12 +35,9 @@ next:
 - ladder: home-repairs
   rung: drill-and-hang
 safety:
-- can_do: home-repairs-3-hands-1
-  why: Chemical drain cleaners are labelled Danger and burn skin and eyes; as on Family Life rung 15, only an adult uses them. If one has already been poured into a drain, the learner does not plunge it and tells an adult. Gloves go on for toilets and drains, and hands are washed afterwards.
-- can_do: home-repairs-3-head-1
-  why: 'A main shut-off that is stiff, corroded or in a crawl space is turned by an adult. Water near outlets, extension cords and appliances can carry current: the learner does not touch anything electrical while standing in water and gets an adult to switch off the power first.'
 - can_do: home-repairs-3-hands-2
   why: Work on supply lines, valves, water heaters, and any pipe that needs cutting or soldering belongs to Plumbing Basics, the plumbing trade or an adult. Gas water heaters and gas appliances are never touched.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

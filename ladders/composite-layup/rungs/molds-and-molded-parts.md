@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: composite-layup-4-hands-1
   why: 'Many mold-making gelcoats and tooling resins are polyester or vinyl ester and give off styrene. At this rung the learner uses epoxy tooling products; styrene resins are used only in a ventilated shop with a qualified instructor. Shaping plugs with power tools follows the shop rules for those tools under adult supervision.'
+  tier: gate
 - can_do: composite-layup-4-hands-2
   why: 'Trimming molded parts makes glass or carbon dust and sharp edges. Dust capture, a particulate respirator, eye protection and gloves, under adult supervision until signed off.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

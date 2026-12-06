@@ -64,7 +64,7 @@ related_ladders:
   builds_on:
     - simple-machines
     - brick-building
-    - rube-goldberg-machines
+    - chain-reaction-machines
     - bridge-building
     - scientific-investigation
   feeds:

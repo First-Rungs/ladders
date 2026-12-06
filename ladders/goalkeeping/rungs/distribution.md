@@ -30,11 +30,7 @@ prerequisites:
 next:
   - ladder: goalkeeping
     rung: organizing-the-defense
-safety:
-  - can_do: goalkeeping-3-hands-3
-    why: "The goalkeeper's handling and back-pass rules are in the current Laws of the Game and the league's own rules (NFHS rules for high school soccer); the learner and a parent look them up there, and First Rungs does not restate them."
-  - can_do: goalkeeping-3-hands-2
-    why: "Practices and games are run by the program's coaches, with a parent or guardian nearby. The goalkeeper wears goalkeeper gloves that fit, shin guards covered by socks and the other gear the league's current rules require, in the shirt color those rules call for (the learner and a parent check the league's rules and the current Laws of the Game), with soccer shoes or flat athletic shoes and no jewelry. Extra padding is worn where the coach or program advises. Gear is refitted as the learner grows. This ladder has no heading: high balls are caught or punched clear with the hands."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: video

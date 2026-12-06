@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: rc-cars-3-heart-1
   why: 'Marshals stand on or beside a course while cars are moving. Marshal only when the track or the adult in charge allows it, wear closed shoes, watch the oncoming cars and step on the course only where the rules say. Cars are never aimed at a marshal.'
+  tier: gate
 - can_do: rc-cars-3-hands-2
   why: 'A car with no failsafe can run off at full speed if the signal is lost. An adult checks the failsafe setting with the learner before the car runs at a track or in a shared area.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: program

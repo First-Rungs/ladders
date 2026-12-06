@@ -31,8 +31,7 @@ next: []
 safety:
 - can_do: planning-an-event-4-hands-1
   why: An event with food, money or a public place needs an adult who approves the plan and the place, oversees food handling and allergies, and holds any money beyond small sums.
-- can_do: planning-an-event-4-hands-3
-  why: Handling cash carries a risk of loss or theft; an adult holds and counts any money beyond small sums with the learner.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

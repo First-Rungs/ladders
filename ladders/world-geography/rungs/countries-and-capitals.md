@@ -33,6 +33,7 @@ next: [{ladder: world-geography, rung: features-climates-and-biomes}]
 safety:
   - can_do: world-geography-2-hands-1
     why: Online map quizzes and games are used without an account where possible. Any account is made within the site's own rules for young users; a parent sets privacy, contact and spending controls, and the learner posts no personal details, as on the Esports and Game Development ladders.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

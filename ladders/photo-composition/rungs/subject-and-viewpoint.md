@@ -31,6 +31,7 @@ next:
 safety:
   - can_do: photo-composition-1-heart-1
     why: 'People: the learner asks before photographing anyone and respects a no. Younger children are photographed only with their parent or caregiver''s agreement, and the learner does not photograph strangers'' children. A parent or mentor decides with the learner where these photos may be kept or shown.'
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

@@ -28,11 +28,7 @@ prerequisites: []
 next:
   - ladder: wilderness-survival
     rung: packs-for-the-unplanned
-safety:
-  - can_do: wilderness-survival-1-hands-2
-    why: The stay-put practice is a game played in a park or backyard with the adult in sight throughout. Nobody is ever sent off to get lost on purpose, hidden from or left alone to find out what being lost feels like.
-  - can_do: wilderness-survival-1-hands-1
-    why: The whistle is for real need and for practice with an adult. A whistle blown for fun on a trail can draw searchers or other hikers for nothing and teaches others to ignore it.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: program

@@ -32,11 +32,7 @@ prerequisites: []
 next:
   - ladder: self-defense-basics
     rung: voice-distance-and-getting-help
-safety:
-  - can_do: self-defense-basics-1-hands-1
-    why: "Classes are run by a qualified instructor in a school, studio, community center or martial arts club. A parent or guardian signs the forms, tells the instructor about any health condition and stays in the building or nearby. Any movement on the floor happens on proper mats when the instructor leads it."
-  - can_do: self-defense-basics-1-head-2
-    why: "A phone number and address are learned at home and kept private; the learner does not post them, write them on gear or share them with anyone online."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: program

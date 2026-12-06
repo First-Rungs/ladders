@@ -33,8 +33,7 @@ next:
 safety:
   - can_do: planning-a-service-project-2-hands-1
     why: The adult project leader stays in charge and nearby; the crew leader is never the only one responsible for others' safety. Power tools and garden equipment follow the Carpentry 15 and 35 and Horticulture and Gardening 35 gates for every crew member.
-  - can_do: planning-a-service-project-2-hands-2
-    why: When the crew includes younger children or the project serves children or vulnerable people, the host organization's youth protection rules apply (as in Early Childhood and Childcare rungs 30 and 40); the learner is never alone with a younger child out of sight of the adult in charge.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: book

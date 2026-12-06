@@ -37,8 +37,8 @@ export async function loadLadder(id, get = (url) => fetch(url).then((r) => r.jso
 // The can-dos on one rung (each has id, facet, text and mentor_check).
 export const canDosOn = (doc, key) => doc.rungs.find((r) => r.key === key).can_dos;
 
-// Can-dos that carry a Safety Gate.
-export const gatedIds = (doc) => new Set(doc.rungs.flatMap((r) => (r.safety || []).map((s) => s.can_do)));
+// Can-dos that carry a Safety Gate (tier "gate", or no tier). Parent notes (tier "note") are not gated.
+export const gatedIds = (doc) => new Set(doc.rungs.flatMap((r) => (r.safety || []).filter((s) => (s.tier || 'gate') === 'gate').map((s) => s.can_do)));
 // #endregion feed
 
 // #region request

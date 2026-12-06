@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: djing-4-hands-1
   why: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (WHO and NIOSH safe listening guidance).
+  tier: note
 - can_do: djing-4-hands-2
   why: 'While the learner is a minor, they play for an audience only at a school, family or youth event with a responsible adult (a teacher, youth leader or parent) present and in charge, and never at an adult venue or an event where alcohol is served. The sound system''s power, speaker and cable positions and the event''s level limit are set by that adult or by someone signed off at Audio and Music Production rung 35; the learner connects the controller only to the input that person gives them, plugs in only where that person approves, and sets up or runs the sound system itself only after their own rung 35 sign-off on that ladder. Loud sound can damage hearing for good: the learner wears earplugs near the speakers, keeps any booth monitor low, and keeps the output within the limit the adult set, which follows the WHO global standard for safe listening venues and events (levels limited and monitored). Any paid booking while a minor needs the agreement of a parent or guardian and follows local youth-employment rules.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: course

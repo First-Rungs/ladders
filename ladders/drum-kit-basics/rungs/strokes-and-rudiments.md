@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: drum-kit-basics-2-heart-1
     why: "Long practice with a tight grip can strain wrists and forearms. The learner warms up, keeps the grip relaxed, takes breaks, and stops and tells a teacher if wrists, hands or forearms hurt. Earplugs are worn whenever the learner plays an acoustic drum rather than a pad (NIDCD and NIOSH guidance)."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

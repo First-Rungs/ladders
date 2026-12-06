@@ -37,6 +37,7 @@ next:
 safety:
   - can_do: running-a-meeting-2-hands-3
     why: Minutes of a youth group hold no personal details about members (no addresses, phone numbers, school schedules, health or family matters, photos) and are shared only through the group's approved channel. A meeting is recorded or transcribed by a tool only when the program's rules allow it and everyone present has been told and agreed, as the program requires.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

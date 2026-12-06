@@ -33,6 +33,7 @@ next: [{ladder: negotiation, rung: closing-and-keeping-agreements}]
 safety:
   - can_do: negotiation-3-hands-3
     why: 'AI tools are used within their own rules on who may use them and with a parent''s agreement. The learner gives the tool no real names, addresses, school or account details, and treats its advice as a draft to judge, not a decision.'
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: engineering-design-process-3-hands-1
     why: A free CAD tool is used within its own sign-up rules, on an account a parent has set up or a school provides; designs are shared only through that account, with no personal details.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: small-engine-basics-4-hands-1
   why: The engine is cool before draining, because hot oil burns, and the mower is tipped only as rung 3 taught. Used oil goes to recycling, never onto the ground or down a drain.
+  tier: gate
 - can_do: small-engine-basics-4-hands-3
   why: Draining fuel is done outdoors into an approved container with an adult, away from any flame, pilot light or running engine. Running the engine to empty the carburetor is a start and run, so it waits for rung 5 or is done by the adult.
+  tier: gate
 credentials:
 - credential: 4-H Small Engines project, first level completed
   issuer: 'Land-grant university Extension 4-H (example: Wisconsin 4-H, University of Wisconsin-Madison Division of Extension)'

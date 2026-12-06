@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: livestock-showing-3-hands-1
     why: "Halter breaking a green calf, a strong pig or any animal that has not been handled is started by an experienced adult; the learner works only with calm, halter-trained or driven animals, with the adult beside them, until they meet Livestock and Ranching rung 35, as that ladder's Safety Gate sets out. The lead is never wrapped around a hand or body, the learner wears sturdy closed boots, and a gate they can get through stays within reach. Breeding bulls, boars, rams and bucks are handled by adults; where a show's rules let a learner show a young breeding male, the learner trains it only with an adult beside them."
+    tier: gate
   - can_do: livestock-showing-3-hands-2
     why: "An adult or the animal's experienced owner moves any large animal onto the scale. Feed changes are made with the adult and, where needed, the veterinarian or a feed advisor. The learner gives no medicine, supplement or drug unless an adult has decided it with the veterinarian and records it."
+    tier: gate
   - can_do: livestock-showing-3-hands-3
     why: "Heat stress comes on fast in pens and wash racks: shade, water and work in the cooler hours, for the animal and the learner. Electric fans and their cords are set up by an adult, out of the animal's reach and away from water."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

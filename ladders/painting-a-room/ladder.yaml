@@ -1,0 +1,95 @@
+id: painting-a-room
+name: Painting a Room
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: painting-a-room
+summary: >
+  Painting a room well with water-based paint: from helping clear and cover a
+  room, to preparing walls by cleaning, patching, sanding and taping, to
+  choosing paint and sheen and reading the label and safety data sheet, to
+  cutting in, rolling and cleaning up, and finally planning, costing and
+  leading the painting of a whole room with an adult in charge.
+why_it_matters: >
+  Painting a room is often the first real home project a young person takes
+  on. It teaches careful preparation, reading labels and safety data sheets,
+  measuring and budgeting, and knowing when a job belongs to a professional:
+  the first habits of Construction Management and of the painting trade.
+scope: >
+  Interior walls, ceilings within stepladder reach, doors and trim in a room,
+  with water-based paint applied by brush and roller. Prep (moving and covering
+  furniture, cleaning, filling small holes and dents with spackle, hand sanding
+  of patches, taping, drop cloths); choosing paint and sheen; ventilation,
+  labels and safety data sheets; brushing, cutting in, rolling, recoating and
+  cleanup; measuring, quantities, budgets, schedules and leading a room. Old
+  lead paint follows EPA's lead-safe practice: in a home built before 1978, or
+  of unknown age, an adult has the paint tested before any sanding or scraping,
+  and the learner does no work on paint that holds lead or has not been tested.
+  Stepladders carry the Carpentry rung 40 and Construction Management rung 25
+  entries word for word. Near outlets and switches the learner only removes
+  and replaces cover plates, after an adult has switched the circuit off;
+  anything wired stays with a licensed electrician and the Electrical Trade
+  rung 45 gate. Out of scope: oil-based, solvent and spray paint, paint
+  strippers and heat guns, extension ladders, stairwells, high ceilings and
+  outside walls, wallpaper removal, drywall repair beyond small holes (a
+  Drywall and Plastering field once drafted), decorative and fine-art
+  painting (Drawing and Painting), and paid painting for customers.
+rungs:
+  - slug: paint-helper
+    name: Paint Helper
+  - slug: prepare-the-surface
+    name: Prepare the Surface
+  - slug: choose-paint-and-read-the-label
+    name: Choose Paint and Read the Label
+  - slug: brush-roll-and-clean-up
+    name: Brush, Roll and Clean Up
+  - slug: plan-cost-and-lead-a-room
+    name: Plan, Cost and Lead a Room
+counts_toward:
+  - ladder: construction-management
+    rung: 5
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Construction Management field ladder, rungs 0 to 25, and its review
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/construction-management/
+    used_for: the counts_toward placement (rungs 0 and 5 met whole; rung 10 needs a hand saw and a scaled drawing), the rung 25 ladder entry carried word for word and the lead-paint pointer
+  - title: Carpentry field ladder, rung 40
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/carpentry/
+    used_for: the ladder entry and youth-labor sentence carried word for word (rungs 4 and 5)
+  - title: Electrical Trade field ladder, rungs 30 to 45
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/electrical-trade/
+    used_for: the pattern for cover plates (the adult switches the breakers; building power waits for the rung 45 gate)
+  - title: Lead Renovation, Repair and Painting Program Rules
+    publisher: US Environmental Protection Agency
+    url: https://www.epa.gov/lead/lead-renovation-repair-and-painting-program-rules
+    used_for: homes, child care facilities and kindergartens built before 1978, EPA-certified firms and renovators trained in lead-safe practice, and the program's pages for consumers and do-it-yourselfers (rungs 2 and 5); cited, never copied
+  - title: Lead-Safe Renovations for Do-It-Yourselfers
+    publisher: US Environmental Protection Agency
+    url: https://www.epa.gov/lead/lead-safe-renovations-diyers
+    used_for: testing by a certified inspector or risk assessor, treating a home of unknown age as having lead paint, keeping others out of the work area and cleanup (rungs 2 and 5); cited, never copied
+  - title: Volatile Organic Compounds' Impact on Indoor Air Quality
+    publisher: US Environmental Protection Agency
+    url: https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality
+    used_for: paint as a source of fumes, ventilation, following the label, buying only what is needed and disposing of leftover paint through local collection rather than the trash (rungs 3 and 4)
+  - title: Hazard Communication
+    publisher: US Occupational Safety and Health Administration
+    url: https://www.osha.gov/hazcom
+    used_for: labels and safety data sheets in a standard 16-section format, and why workers learn to read them (rung 3)
+  - title: Painting merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/painting/
+    used_for: a youth program covering surface prep, primers and topcoats, color, tools and cleanup, ladder safety and disposal (rungs 1 to 4); pointed to only, never paraphrased, and its title is not used as this ladder's
+license: CC-BY-4.0

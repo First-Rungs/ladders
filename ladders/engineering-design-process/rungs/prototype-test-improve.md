@@ -33,8 +33,7 @@ next:
 safety:
   - can_do: engineering-design-process-4-hands-1
     why: Building uses hand tools (scissors, a hand saw, a craft knife with a cutting mat) with an adult nearby, as on Mechanical Engineering rung 20. Power tools, hot glue, soldering and lithium battery charging are done or supervised by a qualified adult until the learner passes Mechanical Engineering rung 35. Load tests keep weights small and low, with no one under or beside the load; anything that can fling or snap is tested behind a clear zone.
-  - can_do: engineering-design-process-4-heart-1
-    why: The learner stops a test the moment it becomes unsafe and calls the supervising adult.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

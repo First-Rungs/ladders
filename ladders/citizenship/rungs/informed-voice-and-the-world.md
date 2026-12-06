@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: citizenship-5-hands-1
     why: Online research goes through reliable sites with a parent's knowledge. The learner posts no personal details (home address, school, phone, photos) in public comments, forms or social media.
+    tier: note
   - can_do: citizenship-5-hands-2
     why: Messages to officials go through official sites and channels with a parent's knowledge, and carry no personal details beyond what the office's form requires and a parent approves. This ladder never requires taking part in a march, rally or protest; a learner who chooses to attend one does so with a parent's knowledge, at a lawful, permitted event, with a trusted adult, and leaves if it becomes unsafe. This applies to every cause equally.
+    tier: note
 credentials:
   - credential: Citizenship in the World merit badge
     issuer: Scouting America

@@ -33,10 +33,13 @@ next:
 safety:
   - can_do: world-cuisines-4-hands-1
     why: "Raw meat and fish fillings carry germs, and pan-fried dumplings spit when water is added to the hot pan. The Culinary Arts rung 15 gate applies; the learner adds water with the lid held as a shield and checks meat fillings with a thermometer."
+    tier: gate
   - can_do: world-cuisines-4-hands-2
     why: "A dry skillet hot enough for flatbreads burns on contact. The Culinary Arts rung 15 gate applies; flatbreads are turned with tongs or a spatula, and puffing over an open gas flame is done by an adult until a mentor has watched the learner do it safely."
+    tier: gate
   - can_do: world-cuisines-4-hands-3
     why: "Several burners at once divide attention. The Culinary Arts rung 15 gate applies, and an adult is in the kitchen for the first full meals."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: book
