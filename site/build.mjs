@@ -181,7 +181,7 @@ const catalogFamily = (() => {
   return Object.fromEntries(rows.filter(Boolean).map((r) => { const v = splitCsvRow(r); return [v[iId], v[iFam]]; }));
 })();
 // Breadth (catalog/breadth.csv, method in catalog/BREADTH.md): how broadly a field applies to people's lives (life, 0-50)
-// and work (work, 0-50). Field ladders in a category run from most to least broadly applicable; unscored ones go last.
+// and work (work, 0-50). Published in the feed as data; the site lists ladders alphabetically.
 const breadthOf = (() => {
   const f = path.join(root, 'catalog', 'breadth.csv');
   if (!fs.existsSync(f)) return {};

@@ -98,4 +98,4 @@ dialog h2{display:flex;gap:var(--space-2);align-items:center;margin:0 0 var(--sp
 .progress b{font-size:var(--font-size-xl)}
 .progress span{color:var(--text-muted);font-size:var(--font-size-sm)}
 [data-theme=dark] .fieldrow .tile img,[data-theme=dark] .lhead .tile img{filter:invert(1) hue-rotate(180deg)}
-.fieldrow .badge{flex-shrink:0;padding:var(--space-0-5) var(--space-2);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--link);font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);white-space:nowrap}
+.fieldrow .badge{display:inline-block;margin-top:var(--space-1);max-width:100%;overflow:hidden;text-overflow:ellipsis;vertical-align:top;padding:var(--space-0-5) var(--space-2);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--link);font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);white-space:nowrap}

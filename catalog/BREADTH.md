@@ -21,7 +21,6 @@ Anchors for both columns:
 | 5–14 | A specialist group or a common pastime |
 | 0–4 | A narrow specialty |
 
-Ties break on `work`, then on the ladder name.
 
 ## Evidence used
 
