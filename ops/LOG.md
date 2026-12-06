@@ -754,4 +754,4 @@
 
 - 6 Dec 2026: Opportunities articles wave5-1 drafted (Health Administration, Allied Health Technology, Management, Marketing, Tourism Recreation and Sport Management, Beekeeping and Apiculture, Fermentation and Brewing, Fisheries and Aquaculture), PR #745. needs review: #745 (no reviewer subagent in this run).
 
-- 6 Dec 2026: Career pages name the BLS group behind group figures (17 pages now, 20 careers) and say BLS publishes no yearly median for the six dash occupations; Allied Health Technology 1.0.1 (dead NBRC link replaced with nbrc.org, 7 places); docs/VIDEOS.md category count sixteen to seventeen. Branch fix/careers-prep-6dec.
+- 6 Dec 2026: Career pages name the BLS group behind group figures (17 pages now, 20 careers) and say BLS publishes no yearly median for the six dash occupations; Allied Health Technology 1.0.1 (dead NBRC link replaced with nbrc.org, 7 places); docs/VIDEOS.md category count sixteen to seventeen. PR #756. needs review: #756 (no reviewer subagent in this run).
