@@ -46,3 +46,4 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 ## Log
 
 - comics-and-cartooning: drafted (14 rungs, 67 can-dos), rung 25 Safety Gate held for Jordan; PR opened, independent review pending.
+- comics-and-cartooning: independent review PASS WITH FIXES (Library of Congress source note corrected, why_it_matters tightened; 10 new URLs opened, 0 unverified; npm test, check and build pass); docs/reviews/comics-and-cartooning.md. Ready to merge as a Draft; rung 25 gate held for Jordan.
