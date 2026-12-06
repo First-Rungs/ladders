@@ -13,6 +13,8 @@
 - Change 6 of the six look changes from the design audit, approved by Jordan in the project thread.
 - Independent Review (docs/reviews/page-tops.md): PASS WITH FIXES (heading label classes, missing ledes on opportunities pages, rule text, stronger test; fixed)
 
+## Sun 6 Dec 2026 — Site & Repo: tidier field-ladder cards; no repo link on draft articles (branch site/card-tidy)
+- Requested by Jordan. Field-ladder cards drop the Foundations, Commit and Master words under the rung line; the rung and skill-ladder counts now sit above the line with the rest of the text, and the line closes the card as a decorative, still accurate, element. The Draft banner on "What finishing this ladder opens up" pages no longer links to the article's GitHub source; the footer Source link remains.
 ## Sun 6 Dec 2026 — Site & Repo: one text width (branch site/one-measure)
 
 - Every running-text block (ledes, steps, notes, founder note, search box and results, quiz panels, videos, charts, dialogs, the climb card) now stops at one measure, `--layout-measure` (680px). The old 560, 640 and 720 widths and the home measure token are gone; diagrams and stat lines use the content column.
