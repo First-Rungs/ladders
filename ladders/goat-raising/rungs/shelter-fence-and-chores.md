@@ -37,10 +37,10 @@ next:
 safety:
   - can_do: goat-raising-2-hands-1
     why: "An adult is responsible for the herd, checks in daily and is on the property during chores. The learner does chores in pens with calm does and wethers only; the buck's pen and kidding pens are the adult's. Electric fence chargers and repairs with wire tools are done by the adult. Hands are washed after chores and chore boots stay outside the house."
+    tier: gate
   - can_do: goat-raising-2-hands-2
     why: "Only calm, halter-trained goats of a size the learner can manage, with an adult beside them. The lead is never wrapped around a hand or body, and the learner lets go and gets clear if a goat bolts or rears. Goats are never tied by a collar or halter to anything they can climb or jump over."
-  - can_do: goat-raising-2-head-2
-    why: "Bucks, especially in the breeding season, and does with newborn young stay with adults, as on Livestock and Ranching rung 35. The learner keeps a gate they can get through within reach in every pen."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

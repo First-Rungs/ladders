@@ -31,10 +31,9 @@ next:
 - ladder: home-escape-planning
   rung: leading-the-household-plan
 safety:
-- can_do: home-escape-planning-4-hands-1
-  why: The hot door is pretend; nothing is heated. In a real fire, a hot door stays closed.
 - can_do: home-escape-planning-4-hands-2
   why: A parent agrees the time of any night drill and runs it. Drills use the alarm's test button and no real smoke, smoke machine or fire. Hallways and stairs are lit enough to be safe or walked with an adult, and any upper-floor window route is shown by an adult only.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

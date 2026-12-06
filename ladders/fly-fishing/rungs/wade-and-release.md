@@ -39,10 +39,10 @@ next:
 safety:
 - can_do: fly-fishing-4-hands-1
   why: "Safety Gate: wading only in shallow, slow water with a partner, in a life jacket and the wading gear an instructor advises, with an experienced adult close by. No wading in high, fast, cold or cloudy water. Nobody wades alone."
-- can_do: fly-fishing-4-head-1
-  why: "Moving or deep water can knock a person down. The learner stays out whenever the signs say so."
+  tier: gate
 - can_do: fly-fishing-4-hands-2
   why: "The learner unhooks a fish as the Fishing ladder taught, with the instructor close by, and hands a deeply hooked fish to the adult. Hooks stay away from skin; the learner never removes a hook from a person."
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: video

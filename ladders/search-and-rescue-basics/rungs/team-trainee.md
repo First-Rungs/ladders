@@ -41,10 +41,10 @@ next:
 safety:
 - can_do: search-and-rescue-basics-5-hands-2
   why: Field searches happen only as a trained member of an organized team, under its leaders and within its own rules and the requesting agency's rules on minimum ages and supervision. In CAP, a cadet who is a minor serves on a search only under the direct supervision of a qualified senior member. A learner never self-deploys to a search, even to help.
-- can_do: search-and-rescue-basics-5-hands-1
-  why: First aid and CPR are taught and certified by a recognised course and its instructors, not by this ladder.
+  tier: gate
 - can_do: search-and-rescue-basics-5-heart-1
   why: 'Youth protection: a learner on a team works with their own team under its adult supervisors and the organization''s youth protection rules, and is kept away from hazards and distressing scenes the organization does not allow for youth members.'
+  tier: note
 credentials:
 - credential: General Emergency Services (GES) qualification
   issuer: CAP, the US Air Force Auxiliary

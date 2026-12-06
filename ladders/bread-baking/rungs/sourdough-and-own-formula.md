@@ -35,8 +35,10 @@ next:
 safety:
   - can_do: bread-baking-5-hands-2
     why: "A pot or stone preheated in a very hot oven is heavy and holds heat long after it comes out, and steam from the lid can scald. It follows the Baking and Pastry rung 15 Safety Gate the learner met on rung 2; a qualified adult is in the kitchen the first several times the learner uses a preheated pot or stone, until a mentor has watched them handle it safely."
+    tier: gate
   - can_do: bread-baking-5-heart-1
     why: "When the learner teaches someone younger or newer, a qualified adult is in the kitchen and handles or supervises the oven for the newer baker, who has not met the gate."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program

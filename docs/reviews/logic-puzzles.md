@@ -1,0 +1,40 @@
+# Review: Logic Puzzles 1.0.0 (skill ladder)
+
+Reviewed by the Independent Review (did not write the draft). Branch `parallel-03/logic-puzzles`, uncommitted worktree changes.
+
+**Verdict: PASS WITH FIXES**
+
+## Checks
+1. **Build and tests.** `npm test` (226 pass, 0 fail), `npm run check` (476 ladders, all checks pass), `node site/build.mjs` (476 ladders, 3814 rung pages) pass before and after fixes.
+2. **Format.** Four named rungs (First Grid Puzzles, Explaining Each Deduction, Logic Grids and If-Then Reasoning, Making and Testing Puzzles), five can-dos each, head, hands and heart on every rung. IDs use the rung order (`logic-puzzles-3-head-2`), as ruled for skill ladders. Every can-do starts with "Can", is yes/no observable and has a one-line mentor check. No ages, percentages, points, "kid(s)", Patrol Family idiom or hype. Every rung has three or four distinct ways-to-learn kinds. `who_masters` does not apply (skill ladder).
+3. **Rung logic.** Small grids by elimination, then named techniques, contradiction and error-finding, then clue-driven grids, conditionals and exhaustive case work, then setting puzzles with a proved unique solution and graded difficulty. Each is a real step up; the top is a capable club setter, as the dossier says.
+4. **Sources (six WebFetch calls).** Simon Tatham's Portable Puzzle Collection: opened (free, MIT licence, browser play, no account mentioned); its page does not claim every generated puzzle has exactly one solution (see fixes). NRICH 434 "Latin Numbers": a Latin-square problem tagged "Explaining, convincing and proving" and "Working systematically", as cited; it is a hard number problem (challenge level 3), so it suits the Latin-square idea more than first practice, which is how the draft uses it. forall x: Calgary: free CC BY 4.0 textbook with truth-functional logic and truth tables, as cited. World Puzzle Federation About: aims are sharing puzzle ideas, encouraging innovation and friendship; it oversees world championships and lists a Grand Prix; one member organization per country. The draft's "open to entrants through national member organizations" for the Grand Prix is not on the page (fixed). Stanford Encyclopedia "Informal Logic" and Julia Robinson Mathematics Festival: both live. Unverified (not reopened): NRICH home, MathCircles.org, Beast Academy (all reused from live ladders).
+5. **Originality.** All wording is First Rungs' own. Every example (the six-by-six grid, the four friends with pets and houses, the seven-by-seven shading puzzle, the cat-and-whiskers conditional) is generic; no puzzle from any source is reproduced. No merit badge text or title is used.
+6. **Automation check.** Sound. The dossier faces it squarely: solvers and generators do the mechanical work instantly, so the ladder asks for what stays human (explaining why each step is forced, finding where reasoning broke, proving uniqueness with a written path, judging fairness and difficulty, acting on test-solvers' notes). Rung 4 hands-2 allows a solver's solution count as a check, and Not yet names "relies on a solver's 'unique' without understanding why".
+7. **Safety.** No physical hazards. Online sharing follows the approved Esports and Game Development pattern on rung 4 heart-1 (parent-managed account, platform's own rules). No Safety Gate; agreed.
+8. **Icon.** `icons/logic-puzzles.svg`: 48 viewBox, ink at 2.25, round caps and joins, no fills or text, inner grid lines at opacity .45 (within the .35 to .55 rule), one green idea (the pencil), title "Logic Puzzles", padding about 5.5 to 6. Three shapes; reads at 24 px. Not confusable with Speedcubing (full-weight inner lines, rounder corners, green turn arrow above) or Mental Math (cloud with operation signs). No other icon in `icons/` draws a grid with a pencil. Own icon, so no `brand/ICON-MAP.csv` pairing is needed.
+
+## Points checked hardest
+- **counts_toward [] and the overlap note: accurate.** Mathematics 0 needs counting, comparing groups and naming shapes; 10 place value, two-digit arithmetic, measuring and graphs; 20 multiplication, fractions, area and patterns; 40 functions, Pythagoras, linear systems; 50 function families, geometry proof and modelling. No Mathematics rung's can-dos are all met. The single can-dos the scope names match the live text: `mathematics-00-heart-1` (keep at a puzzle after a wrong guess), `mathematics-20-heart-1` (explain and listen to a different method), `mathematics-40-heart-1` (say where the reasoning broke), and the "check a small case by listing" half of `mathematics-50-hands-3`. Further partial touches the note leaves out but that do not change the answer: `mathematics-30-heart-1` (staying with a contest-style problem) and the contradiction and contrapositive parts of `mathematics-70-hands-1`, which asks for written proofs about sets, functions and integers that this ladder does not reach. Same shape and wording pattern as the Speedcubing precedent; Mathematics is under `feeds`.
+- **No trademarked puzzle names as subjects: confirmed.** A grep for Sudoku, KenKen, Kakuro, Slitherlink, Nurikabe, Picross, Futoshiki, Nikoli, Einstein and zebra finds nothing in the ladder, dossier or icon. Types are named generically ("number-placement grid, Latin-square style", "picture-logic grid", "shading and loop puzzles"); "nonogram" is a generic term. Neighbour names are right (`word-games` is "Crosswords and Word Games"; Chess and Chess Play exist).
+- **Logic content: correct.** "If P then Q" is false only when P is true and Q false, which the rung 3 mentor check asks for. The converse does not follow; the contrapositive is equivalent; both stated correctly. "If it rains, the game is off" is false exactly when it rains and the game goes ahead. Two speakers who may each lie or tell the truth give four cases, as in What it looks like. The rung 2 contradiction example and the hidden-single example ("the other two empty cells in this box already see a 7 in their columns") are valid. The cat-and-whiskers example works because the mentor asks what must follow if the statement is true, not whether it is true of every cat. The rung 2 "pair" technique was worded loosely (fixed).
+- **Tatham link: verified, one claim removed.** Opened; good free tool. The rung 4 title said its generators "build puzzles with exactly one solution"; the page does not say so (fixed).
+
+## Findings (ranked)
+1. Rung 4 ways-to-learn title claimed a uniqueness guarantee the Tatham page does not make (fixed).
+2. Rung 4 WPF title and dossier claimed Grand Prix entry through national member organizations; the About page does not say so (fixed).
+3. `logic-puzzles-2-head-1` described the pair technique as "a pair of cells that must hold the same two values", which can be misread (fixed).
+4. Overlap note omits Mathematics 30 heart-1 and part of mathematics-70-hands-1; partial only, no change to `counts_toward` (left as is).
+5. NRICH 434 is a hard number problem; fine as a Latin-square source, but an expert may prefer an easier NRICH Latin-square task for rung 2 (follow-up).
+
+## Fixes made
+- `ladders/logic-puzzles/rungs/making-puzzles.md`: WPF link title now "its world championships and Grand Prix series"; Tatham link title now "open-source puzzle generators and solvers, MIT licence; the source code can be read".
+- `ladders/logic-puzzles/rungs/explaining-deductions.md`: `logic-puzzles-2-head-1` pair technique reworded to "two cells in a row, column or box whose only possible values are the same two, so neither value can go anywhere else in that row, column or box" (meaning unchanged; new ladder, so the ID stays).
+- `ladders/logic-puzzles/ladder.yaml`: WPF `used_for` matched to the page; Tatham `used_for` no longer says cited-unopened.
+- `docs/dossiers/logic-puzzles.md`: WPF sentence matched to the page; Tatham entry records the review's opening of it.
+
+## Web use
+Six WebFetch calls (Tatham collection, NRICH 434, forall x: Calgary, WPF About, SEP Informal Logic, JRMF); no curl.
+
+## Ready to merge
+Yes, as a Draft. No Safety Gate. Expert review by a math circle leader or experienced puzzle setter before promotion beyond Draft.

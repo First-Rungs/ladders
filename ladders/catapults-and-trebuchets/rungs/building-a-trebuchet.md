@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: catapults-and-trebuchets-4-hands-1
     why: Hand saws and drills cut. An adult shows each tool and watches its first uses, with the work clamped and eye protection on. The hand drill here is turned by hand; cordless and corded drills and every other power tool wait for Mechanical Engineering rung 35.
+    tier: gate
   - can_do: catapults-and-trebuchets-4-hands-2
     why: Safety Gate (launch sessions). A raised counterweight can fall without warning and crush fingers. No one reaches under or in front of a raised counterweight or a loaded arm; the release pin is pulled with a cord from the side. The counterweight stays light enough for the learner to lift with one hand, and an adult is present at every launch session.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program

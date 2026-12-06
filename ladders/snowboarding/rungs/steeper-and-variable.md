@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: snowboarding-4-hands-2
   why: 'jumps: an instructor or coach confirms them (qualified adult), or the parent accepts the liability.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: model-rocketry-2-hands-1
     why: Hobby knives cut and some glues give off fumes. An adult shows each tool and stays close until the learner uses it safely, in a ventilated room.
+    tier: gate
   - can_do: model-rocketry-2-heart-1
     why: This is the Safety Gate for this ladder, following Aerospace Engineering rung 15. A mentor or experienced adult confirms the learner follows the safety code on several launches before the learner prepares a rocket without close supervision; an adult stays in charge of every launch at every rung of this ladder. Only commercial certified motors are flown. No homemade rocket motors or propellants are made or used at any rung. Fire danger and local rules on launching are checked before every launch day.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

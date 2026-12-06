@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: terrain-park-3-hands-1
   why: Only features of a size and kind a coach has confirmed the learner on (the rung 2 Safety Gate); any new kind of feature, such as a first rail, goes back to a coached lesson first. Helmet always, and never alone in the park; a buddy rides with the learner and knows where to find ski patrol.
+  tier: gate
 - can_do: terrain-park-3-hands-3
   why: Grabs are taught by a coach on small jumps only. No spins or inverted tricks (flips) at this rung.
+  tier: gate
 - can_do: terrain-park-3-heart-1
   why: The learner moves a fallen rider only if the rider says they are not hurt; if someone may be hurt, the group keeps riders above stopped, stays with the rider and calls ski patrol.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

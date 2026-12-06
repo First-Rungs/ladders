@@ -35,12 +35,12 @@ next:
 - ladder: fishing
   rung: fish-a-local-water
 safety:
-- can_do: fishing-4-head-1
-  why: Hooks in skin need proper care. The learner never removes a hook from a person; an adult or a doctor does, and the learner says whether the hook is deep or near the eye.
 - can_do: fishing-4-hands-1
   why: Eye protection and clear casting space protect everyone in a group.
+  tier: gate
 - can_do: fishing-4-hands-2
   why: "Safety Gate: fillet knives are sharp and fish are slippery. The learner cleans fish only with a qualified adult beside them, until a mentor has watched several sessions without a cut and signs off the gate."
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

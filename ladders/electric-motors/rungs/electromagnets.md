@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: electric-motors-2-hands-1
     why: A bare wire across a battery is a short circuit and heats within seconds. Touch it for a moment only, with alkaline cells, never lithium or rechargeable packs, and with an adult present for the first tries.
+    tier: gate
   - can_do: electric-motors-2-hands-2
     why: The same short-circuit heat applies to the coil. Connect for a few seconds, use alkaline cells only, and unhook when warm.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: tool

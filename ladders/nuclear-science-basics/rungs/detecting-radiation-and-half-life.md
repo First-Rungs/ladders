@@ -37,10 +37,7 @@ next:
 safety:
 - can_do: nuclear-science-basics-3-hands-1
   why: Dry ice burns skin on contact and gives off carbon dioxide gas, so an adult handles it with insulated gloves, in a ventilated room, and never seals it in a closed container. Isopropyl alcohol is flammable, so it is kept away from flames and heat. Goggles are worn. No radioactive source is added; background radiation is enough. This is the cloud chamber note of Physics rung 30.
-- can_do: nuclear-science-basics-3-hands-3
-  why: The Geiger counter readings are a demonstration by an adult or teacher of everyday items only. No radioactive source is bought, borrowed or handled at home. Sealed school sources are handled only in a school lab, after the Physics rung 35 Safety Gate, as the teacher directs. No mains-powered or high-voltage builds, homemade rocket motors or radioactive sources are used at home at any rung while a minor.
-- can_do: nuclear-science-basics-3-heart-1
-  why: Smoke detectors, old luminous dials and some old glazes and glass hold radioactive material that is safe in normal use but can be harmful if broken open, scraped, inhaled or swallowed. The learner does not take them apart or collect them; an adult follows the manufacturer's or local authority's directions for disposal.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

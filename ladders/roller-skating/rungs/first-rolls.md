@@ -35,10 +35,13 @@ next:
 safety:
   - can_do: roller-skating-1-hands-1
     why: "For recreational roller and inline skating the U.S. Consumer Product Safety Commission names a helmet labelled as meeting its bicycle helmet rule; for aggressive or trick skating it names a skateboard-type helmet (ASTM F1492 or Snell N-94), which this ladder asks for in the skatepark (rung 4). A bicycle-type helmet is replaced after any crash, even with no visible damage; a skateboard-type helmet is replaced if it is cracked or its liner is crushed. Wrist guards, elbow pads and knee pads go on for every session, as the American Academy of Pediatrics advises."
+    tier: note
   - can_do: roller-skating-1-hands-2
     why: First rolls happen on carpet, grass, a mat or a smooth rink floor during a lesson or supervised session, with an adult within arm's reach and far from driveways and streets.
+    tier: gate
   - can_do: roller-skating-1-hands-3
     why: Fall practice is on grass, a mat or a rink floor, in full pads, never on rough concrete.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

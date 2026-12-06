@@ -30,11 +30,7 @@ prerequisites:
 next:
 - ladder: beekeeping
   rung: inside-the-hive
-safety:
-- can_do: beekeeping-2-hands-1
-  why: Hand tools only (trowel, hoe, watering can). An adult handles any fertilizer or treated seed. Sun and heat need a hat, water to drink and work in the cooler part of the day.
-- can_do: beekeeping-2-hands-2
-  why: The rung 1 sting rules hold. Bee counts are watched from a step away, with hands kept off flowers that bees are working.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

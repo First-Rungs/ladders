@@ -26,9 +26,7 @@ can_dos:
     mentor_check: "Watch a few children dance together and take turns, and see whether each keeps a space, stops when asked and applauds the others."
 prerequisites: []
 next: [{ladder: hip-hop-dance, rung: basics-on-the-count}]
-safety:
-  - can_do: hip-hop-dance-1-hands-1
-    why: "Dance in a clear space on a dry floor that is not slippery, in sneakers that grip without sticking; no socks on smooth floors. An adult watches."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: video

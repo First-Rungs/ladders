@@ -26,11 +26,7 @@ prerequisites:
 next:
 - ladder: home-escape-planning
   rung: closed-doors-and-night-drills
-safety:
-- can_do: home-escape-planning-3-head-1
-  why: Adults choose, install and store escape ladders and open upper-floor windows and security bars. An escape ladder is set up in practice only by an adult, or used by the learner from a ground-floor window; the learner never climbs from an upper-floor window in practice.
-- can_do: home-escape-planning-3-hands-2
-  why: The meeting place is on the home's side of the street or driveway, away from traffic, and drills end there; no one walks into the road during a drill.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: website

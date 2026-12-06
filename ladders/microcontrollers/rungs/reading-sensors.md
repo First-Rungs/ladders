@@ -37,6 +37,7 @@ next:
 safety:
 - can_do: microcontrollers-3-hands-1
   why: Temperature tests use warm or cold water in a sealed bag or a cup held by an adult, never a stove, flame or hot plate. Sensors stay on battery and USB circuits only.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

@@ -27,6 +27,7 @@ can_dos:
 safety:
 - can_do: speedcubing-4-heart-1
   why: Online timers, leaderboards and cubing forums can put the learner in contact with people they do not know. Accounts are made within each platform's own sign-up rules, a parent sets privacy, contact and spending controls, no personal details are posted, and anything shared publicly goes through a parent-managed account while the learner is too young for the platform's own sign-up rules.
+  tier: note
 prerequisites:
 - ladder: speedcubing
   rung: faster-method

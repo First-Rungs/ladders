@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: rc-airplane-flying-3-hands-3
   why: 'LiPo batteries can catch fire and burn very hot, especially when overcharged, damaged or punctured. A qualified adult sets up the charging place and supervises charging until the learner is trusted with it.'
+  tier: gate
 - can_do: rc-airplane-flying-3-hands-2
   why: 'Going solo is a sign-off by a qualified adult pilot, normally a club instructor, after watching the learner handle the full flight and a power-off landing.'
+  tier: gate
 - can_do: rc-airplane-flying-3-head-2
   why: 'Airspace rules carry legal weight. An adult checks the result with the learner until they are sure the learner reads it correctly.'
+  tier: note
 credentials:
 - credential: TRUST completion certificate
   issuer: Federal Aviation Administration (through FAA-approved test administrators)

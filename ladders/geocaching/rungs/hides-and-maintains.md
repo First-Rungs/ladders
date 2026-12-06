@@ -33,10 +33,13 @@ next:
 safety:
 - can_do: geocaching-4-hands-1
   why: Hiding and maintenance visits in parks and woods are with an adult. A cache never goes where finders would have to climb, cross water, stand near traffic, dig, or enter private land without permission. Permission from the land manager comes before the cache is placed, and a parent is part of the request.
+  tier: gate
 - can_do: geocaching-4-hands-2
   why: Owning a cache means a public listing and messages from finders the learner does not know. A parent helps with the listing and reads messages, the listing shows no personal details, and the learner never meets a finder alone.
+  tier: note
 - can_do: geocaching-4-heart-1
   why: Wear gloves for trash pickup and leave needles, broken glass and anything unknown for an adult to handle.
+  tier: note
 credentials:
 - credential: Geocaching merit badge
   issuer: Scouting America

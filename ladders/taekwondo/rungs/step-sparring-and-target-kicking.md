@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: taekwondo-3-hands-1
     why: "Step sparring is set and watched by a qualified instructor. Punches and kicks stop short of the partner, with no contact to the head or face."
+    tier: gate
   - can_do: taekwondo-3-hands-2
     why: "Target drills are set and watched by the instructor, who decides the height of the target and how hard to kick. A holder who feels unsafe drops the target and steps back."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

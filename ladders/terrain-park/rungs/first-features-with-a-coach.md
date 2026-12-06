@@ -41,10 +41,13 @@ next:
 safety:
 - can_do: terrain-park-2-hands-2
   why: 'Safety Gate: first jumps. The learner tries a jump for the first time only in a coached lesson or resort park program, with a PSIA-AASI certified instructor (a Freestyle Specialist where the ski area has one) or the program''s park coach. The coach chooses the feature and confirms the learner on that size before the learner rides it without the coach. Helmet always; never alone in the park; no inverted tricks (flips) at any rung.'
+  tier: gate
 - can_do: terrain-park-2-hands-3
   why: 'Safety Gate: first boxes and rails. The same rule as first jumps: the first box, and later the first rail, only in a coached lesson or resort park program, and the coach confirms each before the learner rides it without the coach. Falls on boxes and rails often land on the edge of the feature; the learner is taught to bail to the side.'
+  tier: gate
 - can_do: terrain-park-2-hands-1
   why: Ollies are practised on gentle groomed snow away from other skiers and riders, never in a landing or on a run's busy line.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

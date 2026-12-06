@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: knots-and-lashings-4-hands-2
   why: 'Practice poles are small and light, and the learner carries or stands any pole that is longer than they are only with a partner. Wear gloves, keep eyes clear of pole ends and cord ends, build on level ground at low height, and do not stand under a loaded tripod. The load is chosen and hung by an adult. No knot on this ladder is ever trusted to hold a person: climbing, rescue, belaying and any work at height belong to the Climbing ladder with a certified instructor.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

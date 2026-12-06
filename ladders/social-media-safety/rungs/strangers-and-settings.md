@@ -29,10 +29,13 @@ next:
 safety:
 - can_do: social-media-safety-2-head-2
   why: If anyone online asks for photos, secrets, money or a move to a private app, or makes a threat, the learner stops replying, does not pay or send anything, blocks the account without deleting the messages or their own profile, and tells a trusted adult the same day. The learner is not to blame, even after a choice they regret. The adult can report it to the platform and to the CyberTipline of the National Center for Missing & Exploited Children, and Take It Down can help stop images taken of a minor from spreading on participating platforms. The learner never meets in person anyone known only from online.
+  tier: note
 - can_do: social-media-safety-2-hands-1
   why: If anyone online asks for photos, secrets, money or a move to a private app, or makes a threat, the learner stops replying, does not pay or send anything, blocks the account without deleting the messages or their own profile, and tells a trusted adult the same day. The learner is not to blame, even after a choice they regret. The adult can report it to the platform and to the CyberTipline of the National Center for Missing & Exploited Children, and Take It Down can help stop images taken of a minor from spreading on participating platforms. The learner never meets in person anyone known only from online.
+  tier: note
 - can_do: social-media-safety-2-hands-1
   why: The learner uses social media only through an account made within the platform's own sign-up rules; below its minimum sign-up requirement, only through a parent-managed account. In every case a parent sets privacy, comment, message and spending controls. Personal details (full name, school, address, location, phone number and passwords) stay private.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

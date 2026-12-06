@@ -33,8 +33,10 @@ next:
 safety:
   - can_do: world-cuisines-5-hands-1
     why: "Cooking for guests adds time pressure and food that waits. The Culinary Arts rung 15 gate applies, an adult is in the home during the meal, and food is not left out longer than safe holding times allow."
+    tier: gate
   - can_do: world-cuisines-5-hands-2
     why: "A mistake with an allergen can cause a severe reaction. The learner confirms every allergy and dietary need with the guest or the guest's parent or caregiver, reads every label, keeps separate tools for the guest's food, and serves no dish where they are unsure; a guest with a serious allergy follows the plan that guest's own family already has. Religious dietary laws are confirmed with the guest, who decides what meets their practice. Some guests who keep halal or kosher eat only meat or food prepared under their own standards, such as certified meat or a kosher kitchen; the learner asks, never claims a dish is halal or kosher, and welcomes a guest who prefers to bring or choose their own food."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

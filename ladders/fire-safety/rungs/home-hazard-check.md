@@ -33,10 +33,10 @@ next:
 safety:
 - can_do: fire-safety-3-hands-1
   why: The learner finds and reports hazards; an adult decides on and makes any fix beyond moving an object or cleaning a lint screen. No can-do opens an outlet, switch or panel cover or touches wiring or gas (Home Repairs, Electrical Trade). Gasoline and other flammable liquids are handled only by an adult.
+  tier: note
 - can_do: fire-safety-3-hands-2
   why: Pan-fire practice uses a cold stove and an unlit pan only. Cooking itself follows the Culinary Arts rung 15 gate (lid ready, lid on and heat off, never water), with a mentor or qualified adult watching before the learner cooks alone. No food or oil is ever set alight to practise.
-- can_do: fire-safety-3-head-2
-  why: A battery that is swelling, hot, hissing or smoking is not touched. The learner moves away, warns others and tells an adult, and in a fire gets out and calls the emergency number.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

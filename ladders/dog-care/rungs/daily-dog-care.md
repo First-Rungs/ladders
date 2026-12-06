@@ -31,12 +31,12 @@ next:
   - ladder: dog-care
     rung: first-cues
 safety:
-  - can_do: dog-care-2-head-1
-    why: "If a dog eats something it should not, an adult calls a veterinarian or an animal poison control line at once. The learner never gives a dog any medicine, flea, tick or worm product unless an adult who got it from the veterinarian gives it with them."
   - can_do: dog-care-2-hands-2
     why: "An adult removes ticks and decides whether a cut or sore needs the veterinarian. Nail trimming, ear cleaning, bathing with products and clippers are adult jobs on this ladder. A dog that growls or stiffens when touched is handled by an adult and its veterinarian, because pain often lies behind it."
+    tier: gate
   - can_do: dog-care-2-hands-1
     why: "Dog waste can carry worms and other germs, so it is picked up with a bag, binned and followed by handwashing with soap and running water. Public health advice is not to feed dogs a raw diet, because raw pet foods can carry Salmonella and Listeria; if the family feeds raw food or raw chews anyway, an adult prepares them and cleans up."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

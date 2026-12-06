@@ -37,6 +37,7 @@ next:
 safety:
   - can_do: wrestling-3-hands-1
     why: "Takedowns are drilled under the coach, on proper mats, with a cooperative partner of similar size who already falls safely (rung 2). The partner is finished to the mat under control, never lifted and dropped or slammed, and never driven onto the head or neck. A fall that hurts the head, neck or shoulder ends practice and is told to a parent."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article
