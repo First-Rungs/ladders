@@ -1,0 +1,139 @@
+id: skateboarding
+name: Skateboarding and Wheel Sports
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: skateboarding
+summary: >
+  Riding a skateboard, roller or inline skates, or a BMX bike with skill,
+  style and judgment: from a first roll on flat ground, through the skatepark
+  and first coached drop-ins, to competing on the international stage or
+  riding professionally, coaching riders to national level and judging
+  contests.
+why_it_matters: >
+  Skateparks are where many young people first learn to set their own goals,
+  fall and get up, take turns and look after a shared public space. Riders
+  who reach a high level also coach, judge and help design the parks their
+  communities build, work that stays human.
+scope: >
+  Freestyle wheel sports, where the rider climbs on one set of wheels: a
+  skateboard, roller or inline skates, or a BMX bike. Rungs 0 to 30 are
+  written so that a rider on any of the three can meet every can-do, with
+  board examples beside skate and bike examples. Five strands run through the
+  ladder: riding skill (flat ground, transitions, street features, airs),
+  safety and gear (helmets, pads, falling, where to ride), setup and
+  maintenance, skatepark etiquette and community, and from rung 40 contests,
+  judging and coaching. Safety runs through every rung: a helmet always, pads
+  on boards and skates, never in the street, never at night, never holding
+  onto a moving vehicle, and skatepark rules. First drop-ins, airs and grinds,
+  and every step up in feature size, happen in a coached session (the Safety
+  Gate at rung 25). Inverted tricks open only at rung 70, first into a foam
+  pit or airbag with a coach. Bike riding on roads, BMX racing, road and
+  trail cycling belong to the Cycling ladder; mountain biking to its own
+  skill ladder; artistic roller skating, speed skating, roller derby and
+  rink hockey to other ladders; ice skating to Skating. Electric boards and
+  scooters are out of scope. First Rungs never teaches tricks; they are
+  learned from certified coaches and skatepark programs. Beyond 100 (a note,
+  not a rung): Olympic and world championship medals, head judging at the
+  Olympic Games, and the top levels of World Skate coach accreditation or
+  USA Cycling Level 1.
+rungs: [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Certified skateboard educator
+    issuer: US Skateboard Education Association (partner of USA Skateboarding)
+    rung: 60
+    url: https://usaskateboarding.com/pages/coaches-certification
+    note: About this rung (teaching beginners as a professional skateboard educator). The certification's levels and requirements were not on the pages opened; confirm on the issuer's own site. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Level 1 Registered Coach
+    issuer: USA Roller Sports
+    rung: 60
+    url: https://www.usarollersports.org/certification-requirements
+    note: About this rung for skaters (background screening and an open-book rules and coaching test; valid one year, then Level 2). Proposal until a maintainer confirms.
+  - credential: Level 2 Certified Coach
+    issuer: USA Roller Sports
+    rung: 70
+    url: https://www.usarollersports.org/certification-requirements
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Level 3 Coach (Certified Coach)
+    issuer: USA Cycling
+    rung: 70
+    url: https://assets.usacycling.org/prod/assets/USA-Cycling-Coach-Certification-and-License-Renewal-Program-v11-FINAL.pdf
+    note: About this rung for BMX riders, matching the Cycling ladder's placement. Proposal until a maintainer confirms.
+  - credential: Level 3 Advanced Coach
+    issuer: USA Roller Sports
+    rung: 80
+    url: https://www.usarollersports.org/certification-requirements
+    note: About this rung (two years at Level 2 and a proctored advanced test). Proposal until a maintainer confirms.
+  - credential: Coach Education and Accreditation System (four levels)
+    issuer: World Skate
+    rung: 80
+    url: https://www.worldskate.org/skateboarding/about/coaching.html
+    note: The middle levels sit about here and the upper levels at 100 and beyond; the page opened did not describe each level, so the mapping is a proposal until a maintainer confirms.
+  - credential: Level 2 Coach (Intermediate Certified Coach)
+    issuer: USA Cycling
+    rung: 100
+    url: https://assets.usacycling.org/prod/assets/USA-Cycling-Coach-Certification-and-License-Renewal-Program-v11-FINAL.pdf
+    note: About this rung for BMX coaches, matching the Cycling ladder. Level 1 sits past 100. Proposal until a maintainer confirms.
+  - credential: Level 4 Elite Coach
+    issuer: USA Roller Sports
+    rung: 100
+    url: https://www.usarollersports.org/certification-requirements
+    note: Awarded by the Elite Coaches committee on accomplishments. An example for the coaching path, not the definition of the rung. Proposal until a maintainer confirms.
+  - credential: BMX Freestyle national team designation
+    issuer: USA Cycling
+    rung: 100
+    url: https://usacycling.org/team-usa/bmx-freestyle
+    note: An example for the competition path (BMX park is the Olympic freestyle discipline). Skateboard and roller riders have their own national teams through USA Skateboarding and USA Roller Sports. Many master-level riders are professionals who never hold a team place. Proposal until a maintainer confirms.
+sources:
+  - title: Skateboard safety
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/safety-prevention/at-play/pages/Skateboard-Safety.aspx
+    used_for: rungs 0 to 30 and every safety entry (certified helmet, wrist guards, elbow and knee pads; close supervision of young riders; most injuries on roads, sidewalks and parking lots; never skitching; skatepark rules; a class for the basics, including falling; injuries early in learning); cited by topic, never copied
+  - title: Coaches certification
+    publisher: USA Skateboarding
+    url: https://usaskateboarding.com/pages/coaches-certification
+    used_for: the qualified coach at the rung 25 Safety Gate and the certified skateboard educator at rung 60 (US Skateboard Education Association certification; the S.K.A.T.E. Safe skatepark initiative)
+  - title: USA Skateboarding and US Skateboard Education Association partnership
+    publisher: USA Skateboarding
+    url: https://www.usaskateboarding.com/blogs/news/us-skateboard-education-association-partnership
+    used_for: skateboard educators working with city skateparks, camps and after-school programs (rungs 25, 50 and 60)
+  - title: Coaching (Coach Education and Accreditation System)
+    publisher: World Skate
+    url: https://www.worldskate.org/skateboarding/about/coaching.html
+    used_for: the four-level international coach accreditation and coaches' code of conduct (rungs 80 to 100 and Beyond 100)
+  - title: Skateboarding regulations (street and park competition rules and judging criteria)
+    publisher: World Skate
+    url: https://www.worldskate.org/skateboarding/about/regulations.html
+    used_for: competition and judging strand at rungs 40 to 100 (street and park as the Olympic disciplines, with their own rules and judging criteria)
+  - title: Skateboard judging education channel announcement
+    publisher: World Skate
+    url: https://www.skateboarding.worldskate.org/news/1669-skateboard-judging-education-youtube-channel-announcement.html
+    used_for: judging fundamentals course and trick ledgers (rungs 40, 60 and 80)
+  - title: Coaches and officials certification requirements
+    publisher: USA Roller Sports
+    url: https://www.usarollersports.org/certification-requirements
+    used_for: coach Levels 1 to 4 at rungs 60 to 100; SafeSport and background screening for coaches and officials
+  - title: BMX Freestyle, Team USA
+    publisher: USA Cycling
+    url: https://usacycling.org/team-usa/bmx-freestyle
+    used_for: defining rung 100 for BMX riders (BMX park as the Olympic freestyle discipline, judged on difficulty, execution, style and variety; national team designation; World Cups and world championships at rungs 80 to 100)
+  - title: Coach Certification and License Renewal Program (v11)
+    publisher: USA Cycling
+    url: https://assets.usacycling.org/prod/assets/USA-Cycling-Coach-Certification-and-License-Renewal-Program-v11-FINAL.pdf
+    used_for: BMX coaching path at rungs 70 and 100, matching the Cycling ladder
+  - title: Bike safety tips
+    publisher: Safe Kids Worldwide
+    url: https://www.safekids.org/tip/bike-safety-tips
+    used_for: helmet fit and supervision for young BMX riders at rungs 0 to 30
+license: CC-BY-4.0
