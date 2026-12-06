@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: go-kart-building-3-hands-3
   why: Runs happen only on a closed private course or lot (a driveway or lane with no traffic whose run-out stops well short of any street, or an organised gravity race), never on a public road, street or footpath, with an adult present and watching every run and someone at the bottom to keep the run-out clear. One driver per kart, no passengers, and no towing behind a bicycle, car or other vehicle. A helmet is worn on every run (the course's rules may name a standard), with gloves, closed shoes and long sleeves and trousers. The first runs start on a gentle slope and the slope rises only after the brake has stopped the kart at the line several times. Organised gravity races follow their own rules and car inspection.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

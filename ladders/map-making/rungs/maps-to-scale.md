@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: map-making-2-hands-1
   why: Measuring is done with a parent, caregiver or other trusted adult, or on a school, club or museum trip with adults in charge, while the learner is a minor. The learner stays on public paths, sidewalks and open ground or on land they have permission to use, keeps back from traffic, edges and water, and tells an adult where they are going and when they will be back, as on the Geography and Map and Compass ladders.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

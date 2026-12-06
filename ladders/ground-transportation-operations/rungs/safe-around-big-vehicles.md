@@ -35,10 +35,10 @@ next:
 safety:
   - can_do: ground-transportation-operations-1-hands-1
     why: "Bus-stop and crossing practice happens with a parent, caregiver or teacher until they judge the learner ready. The learner never picks up something dropped near a bus; they tell the driver."
+    tier: gate
   - can_do: ground-transportation-operations-1-hands-2
     why: "Tracks are private property, and walking on or along them, on trestles or in rail yards is trespassing and can kill. The learner crosses only at marked public crossings, never goes around lowered gates and never stops on the tracks."
-  - can_do: ground-transportation-operations-1-hands-3
-    why: "The learner learns work-zone signs as a road user. Directing traffic is a trained adult job; the learner never holds a paddle or signals traffic on a real road."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website
