@@ -84,7 +84,7 @@ From `catalog/coverage/unpaid-callings.csv` (rank order). For every adult callin
 U1. [x] parenting (field, Family & home). Parenting. Catalog row PR https://github.com/First-Rungs/ladders/pull/761; ladder PR https://github.com/First-Rungs/ladders/pull/762 (draft 1.0.0; Independent Review: PASS, docs/reviews/parenting.md; four new Safety Gates and a first-job ruling wait on Jordan).
 U2. [ ] family-caregiving (field, Family & home). Family Caregiving.
 U3. [ ] mentoring (field, Leadership & service). Mentoring.
-U4. [~] home-education (field, Family & home). Home Education. Claimed by Job 17 (branch ladder/home-education), 6 Dec 2026.
+U4. [x] home-education (field, Family & home). Home Education. Ladder PR https://github.com/First-Rungs/ladders/pull/769 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/home-education.md; two new Safety Gates wait on Jordan).
 U5. [ ] religious-ministry (field, Leadership & service; broaden: religious-ministry). Faith Leadership and Ministry.
 U6. [ ] family-life (field, Family & home; existing: family-life). Family Life and Home Management.
 U7. [ ] coaching (field, Athletics; broaden: coaching). Coaching.
