@@ -1,5 +1,11 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 01 (wave two): Throwing and Catching 1.0.0 draft (branch parallel-01/throwing-and-catching, PR #748)
+- Skill ladder, 5 rungs, 19 can-dos, counts toward Baseball and Softball 20 and Football (flag and tackle) 20 for the throwing and catching strand (mapped to each field's real 00 to 20 hands-1 can-dos). Safety Gates held for Jordan (playing catch, rungs 2 to 5; hard throwing, rungs 4 and 5; both reuse approved text). needs review: #748 (no reviewer subagent in this run; not merged). Web: about 7 fetches and 1 search.
+
+## Sun 6 Dec 2026 — Parallel 01 (wave two): Flag Football 1.0.0 draft (branch parallel-01/flag-football, PR #746)
+- Skill ladder, 5 rungs, 19 can-dos, counts toward Football (flag and tackle) 20 for the flag play strand (mapped to the field's real can-dos 00 to 20 hands-2, 05 and 10 hands-3). Parent notes only, no new Safety Gate. needs review: #746 (no reviewer subagent in this run; not merged). Web: about 8 fetches.
+
 ## Sun 6 Dec 2026 — Site & Repo: a career page for every career (branch careers/all-pages)
 - /careers/<slug>/ for every O*NET career a live field ladder prepares for, from the approved pilot template (site/careers.mjs, docs/CAREER-PAGES.md); the five pilot pages keep their hand-written content. Still hidden: noindex, linked from nowhere. Generated pages use the O*NET title, have no job-ready rung, and say "Coming" for experience ideas. Pay and outlook tiles show BLS figures where catalog/career-data.csv has them and "Coming" where not. Gaps list capped at six. Questionnaire report source line names OEWS and Employment Projections with their release years from the data.
 - Includes the career data pass (careers/full-data-pass). Held for Jordan: not merged.
@@ -755,3 +761,4 @@
 - 6 Dec 2026: Opportunities articles wave5-1 drafted (Health Administration, Allied Health Technology, Management, Marketing, Tourism Recreation and Sport Management, Beekeeping and Apiculture, Fermentation and Brewing, Fisheries and Aquaculture), PR #745. needs review: #745 (no reviewer subagent in this run).
 
 - 6 Dec 2026: Career pages name the BLS group behind group figures (17 pages now, 20 careers) and say BLS publishes no yearly median for the six dash occupations; Allied Health Technology 1.0.1 (dead NBRC link replaced with nbrc.org, 7 places); docs/VIDEOS.md category count sixteen to seventeen. PR #756. needs review: #756 (no reviewer subagent in this run).
+- 6 Dec 2026: Opportunities articles wave5-0 drafted (Conducting, Wind and Brass Instruments, Fashion Design, Sculpture, Circus Variety and Stunt Performance, Basketball, Arts and Entertainment Management, Gaming Amusement and Recreation Operations), PR #753. needs review: #753 (no reviewer subagent in this run).
