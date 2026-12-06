@@ -33,8 +33,7 @@ next:
 safety:
   - can_do: collecting-4-heart-1
     why: 'Buying, selling and trading while a minor: a parent or guardian agrees to every purchase, sale or trade and holds any online account or payment method used. The learner never shares a home address, school or bank details with a buyer, and treats overpayments, requests to pay outside a site''s own system and "send it first" offers as scams (U.S. Federal Trade Commission guidance). At coin and stamp shows, club meetings and swaps the learner goes with a trusted adult, and never meets someone from online alone or at a private place.'
-  - can_do: collecting-4-head-2
-    why: 'Looted and protected items: the learner does not buy ancient coins, antiquities or Native American objects without a documented history, or feathers and other parts of protected birds and animals, and asks an adult or club expert before any such purchase. The United States restricts imports of archaeological and ethnological material from many countries under agreements and emergency actions made through the Convention on Cultural Property Implementation Act (U.S. Department of State, Cultural Heritage Center, archived page), and federal law forbids taking or trading artifacts from federal and tribal lands.'
+    tier: note
 credentials:
   - credential: Collections merit badge
     issuer: Scouting America

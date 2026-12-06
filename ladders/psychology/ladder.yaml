@@ -18,6 +18,44 @@ why_it_matters: >
   that research and run analyses in seconds; the psychologists who matter are
   the ones who design fair studies, protect the people in them, and can tell
   a sound finding from a confident but wrong one.
+who_masters:
+  summary: >
+    People who master psychology tend to notice what others feel and need, dig
+    into why people think and act as they do, and say plainly what a study did
+    and did not show. The work joins investigation with close work alongside
+    people, and it rewards good relationships and the independence to follow a
+    question. These habits are built on the rungs, from naming feelings to
+    defending original research, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 0 the learner notices when a friend looks upset and asks whether they are all right, and at rung 25 stops a study session when a participant hesitates or looks uncomfortable.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 5 the learner uses an optical illusion to show that two people can see the same thing differently, and at rung 40 traces a news story about a study back to its original abstract.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 30 the learner reports results that did not support the prediction, and at rung 100 communicates findings to scientists and the public without overstating them.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 50 the learner explains why some well-known findings did not replicate, and at rung 60 gives the strongest opposing evidence fairly when arguing a position.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 70 the learner runs research sessions exactly to an approved script and logs anything that went wrong, and at rung 80 manages a long project to its deadline.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-3033.00, 19-3032.00, 19-3034.00, 21-1014.00, 25-1066.00, 19-4061.00]
+workforce_entry:
+  rung: 80
+  roles: ["research assistant", "clinical research assistant"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the end of a strong bachelor's degree in psychology, which entry research assistant jobs most often ask for, so a typical first hire starts here. Work as a student research assistant during the degree is rung 70."
+    sources:
+      - title: "Social Science Research Assistants (19-4061.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/19-4061.00
 scope: >
   Psychological science. Five strands run through every rung: mind and brain
   (the nervous system, sensation, perception, attention, memory, cognition),

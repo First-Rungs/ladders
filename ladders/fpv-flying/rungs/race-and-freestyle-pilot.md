@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: fpv-flying-5-hands-1
   why: 'Race events run under the organizer''s rules (for example a MultiGP chapter or an AMA-sanctioned event), with nets or a safe pilot area, a spotter for each pilot, and the race director''s control of video channels and power. A parent or guardian follows the organizer''s rules for minors.'
+  tier: gate
 - can_do: fpv-flying-5-hands-2
   why: 'Freestyle only where recreational flying is allowed, away from people, roads and property, with a visual observer beside the pilot. A qualified adult approves each new site.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

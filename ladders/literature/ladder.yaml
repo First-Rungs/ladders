@@ -17,6 +17,44 @@ why_it_matters: >
   closely, argue for a reading and hear other readings fairly can judge any
   text, including the fluent summaries and analyses AI tools now produce, and
   that judgment serves law, teaching, publishing, media and public life.
+who_masters:
+  summary: >
+    People who master literature tend to ask what a work means and how it
+    makes that meaning, read works from far outside their own time and place,
+    stay open to more than one reading, and look at each line closely before
+    making a claim. The work rewards achievement and independent thought, and
+    fills the day with reading, discussion, writing and teaching others. These
+    habits are built on the rungs through practice, not given at the start.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: The learner says what in a story shows how a character feels at rung 5, close-reads a passage at rung 50, and finds and weighs scholarship on a work at rung 70.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner chooses a kind of book not read before and finishes it, at rung 40 compares a work with an adaptation, and at rung 70 applies two critical approaches to one work.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: From rung 50 the learner changes an interpretation when the text shows it does not fit, and at rung 60 analyses an unseen poem or passage with no notes, in a set time.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner backs a claim with a quotation, at rung 40 corrects a summary against the text, and at rung 70 scans metrical verse and notes where the pattern breaks.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: The learner builds on another reader's point at rung 25, leads a seminar discussion at rung 50, and teaches a class session so students reach readings of their own at rung 90.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [25-1123.00, 27-3041.00, 27-3043.00, 25-4022.00, 25-2031.00, 27-3042.00]
+workforce_entry:
+  rung: 80
+  roles: ["editorial assistant"]
+  basis:
+    method: job-data
+    note: "Editors usually hold a four-year degree in English or a neighbouring subject, and many begin as editorial assistants, so a first editorial job starts at rung 80, the literature bachelor's degree with an honors thesis."
+    sources:
+      - title: "Editors: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/media-and-communication/editors.htm#tab-4
 scope: >
   Literature as a subject of study: story elements and retelling, character
   and theme, figurative language and form, poetry, drama and literary

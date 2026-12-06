@@ -6,6 +6,40 @@ status: draft
 version: 1.0.0
 summary: Asking questions that data can answer and answering them honestly, from counting and graphing at home to running statistical investigations, coding analyses and models, and leading data science work at master level.
 why_it_matters: Decisions in health, business, sport, science and government now run on data. Routine reports and charts are increasingly produced by AI tools, so the field rewards people who can frame the right question, judge whether an analysis is sound, and explain what the data does and does not show.
+who_masters:
+  summary: >
+    People who master data science tend to ask where numbers come from, check
+    each step of an analysis, and draw honest conclusions when the answer is
+    uncertain. The work is investigative and orderly, with part of it spent
+    persuading people to act on what the data shows, and it rewards
+    achievement. These habits are practised and built on the rungs, from the
+    first tally on.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "From rung 15 the learner asks where data came from and who was left out, and at rung 30 understands every line of an analysis, including lines an AI tool suggested."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 25 the learner cleans real data with a record of every change, and at rung 30 codes analyses that others can rerun."
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: "From rung 20 the learner draws a conclusion that names its uncertainty, and at rung 40 reports the limits of what the data can show."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 15 the learner redraws misleading graphs fairly, and at rung 70 tells decision makers the truth about the data."
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 60 the learner builds and compares several predictive models, and at rung 90 adapts methods for hard problems."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [15-2051.00, 15-2051.01, 15-2041.00, 15-2031.00, 13-1161.00, 15-2051.02]
+workforce_entry:
+  rung: 50
+  roles: ["junior data analyst", "data analyst"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is readiness for entry analytics work: framing questions, querying and cleaning data and building clear reports, so a first analyst job starts here. Building and validating predictive models is rung 60."
 scope: Statistical thinking, data collection, cleaning, visualization, statistical inference, programming for analysis, machine learning as a tool for prediction, experiments and causal reasoning, communication and data ethics. Building AI systems belongs to Artificial Intelligence; general programming to Software Development; mathematical statistics at research depth to Mathematics. Data and Statistics Basics (statistics-basics) is a planned skill ladder that will count toward a rung here.
 rungs:
 - 0

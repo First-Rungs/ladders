@@ -15,6 +15,43 @@ why_it_matters: >
   healthy stays human work. A young person who can train safely, compete
   fairly and help others do the same has work open in schools, clubs and
   meets.
+who_masters:
+  summary: >
+    People who master running and track and field tend to take the lead, stay
+    positive after a poor day, follow a training plan through a season and set
+    a high bar in their chosen event. The sport is physical and pursued beside
+    teammates and coaches, and it rewards achievement and close working
+    relationships. These habits are built on the rungs, not given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 40 the learner leads the team warm-up and speaks up about unsafe equipment, and at rung 60 plans and leads a youth practice across event groups.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: From rung 0 the learner keeps playing after a fall or a lost game, and at rung 30 accepts a poor day and encourages a teammate who struggled.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner arrives on time with water and gear, and at rung 30 follows the coach's season plan of easy days, hard days and a rest week.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: At rung 35 the learner writes a season plan for one event and reaches a championship meet, and at rung 50 commits to one event at state, regional or college level.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2021.00, 27-2022.00, 39-9031.00, 29-9091.00, 29-1128.00, 27-2023.00]
+workforce_entry:
+  rung: 60
+  roles: ["assistant track and field coach", "assistant cross country coach"]
+  basis:
+    method: credential
+    note: "Rung 60 is where the learner holds a first coaching certificate and coaches a school or youth group under a senior coach, which is how paid assistant coaching in track and field usually starts. Coaching a team through a whole season as an event specialist is rung 70."
+    sources:
+      - title: "Level 1"
+        publisher: "USA Track & Field"
+        url: https://www.usatf.org/programs/coaches/level-1
+      - title: "Coaches and Scouts (27-2022.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/27-2022.00
 scope: >
   Running (sprints, middle and long distance, cross-country and road), jumps,
   throws, hurdles, relays and race walking; training, coaching and

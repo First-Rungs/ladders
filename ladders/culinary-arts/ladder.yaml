@@ -13,6 +13,40 @@ why_it_matters: >
   Everyone eats, and someone who can cook can feed a family, a camp or a
   whole dining room. Machines are taking over the most repetitive line work,
   so the cooks who climb are the ones who can taste, judge, teach and lead.
+who_masters:
+  summary: >
+    People who master culinary arts tend to take the lead in a kitchen, start
+    the next job without being asked, try new ways with a dish, stay steady
+    when the tickets stack up and watch every detail of food safety. The work
+    is hands-on and fast, and it rewards independence, a close kitchen team
+    and the achievement of food served right. These habits are built on the
+    rungs, not given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 40 the learner gives one or two helpers each a clear job, and at rung 90 runs the pass through a full service and keeps the line in time.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: At rung 60 the learner reads the ticket rail and says what to start next, and at rung 70 helps a cook whose station is buried without being asked, then goes back to their own.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 70 the learner uses the science of browning and emulsions to rescue a dish that went wrong, and at rung 80 creates a dish for the menu and costs each plate.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 60 the learner keeps working clean and calm when the tickets stack up, and at rung 90 keeps a crew calm and respectful through a bad night.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner checks meat, fish and eggs with a food thermometer, and at rung 90 takes a guest's allergy from the order to the plate with nothing missed.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [35-1011.00, 35-2014.00, 11-9051.00, 35-1012.00, 51-3011.00, 19-1012.00]
+workforce_entry:
+  rung: 50
+  roles: [prep cook]
+  basis:
+    method: rung-text
+    note: Rung 50 is the set of foundations a professional kitchen expects of a new cook, so a typical first kitchen job, prepping under a cook or chef, starts here. Holding a station through service as a line cook is rung 60.
 scope: >
   Savory cooking at home, outdoors and in professional kitchens: knife and heat
   safety, food safety, cooking methods, stations and service, menus and food

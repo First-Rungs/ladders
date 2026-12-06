@@ -39,10 +39,13 @@ next:
 safety:
 - can_do: rowing-3-hands-1
   why: Passengers board and sit only as the adult in charge directs, in fastened life jackets, on calm water, with no more people or gear than the boat is rated for.
+  tier: gate
 - can_do: rowing-3-hands-2
   why: 'Safety Gate: the swamped-boat drill runs only in a certified course, with a certified instructor beside the boat, a rescue boat or lifeguard ready, warm calm water and fastened life jackets, and only after the Swimming ladder''s Deep-Water Swimmer rung. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in.'
+  tier: gate
 - can_do: rowing-3-hands-3
   why: Day trips only on sheltered water, with qualified adult leaders in charge, life jackets fastened, a shore contact told the plan and a rule that no boat goes alone. Cold water and wind can turn a short trip dangerous. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket; until certified as a lifeguard or rescuer, the learner never goes in.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

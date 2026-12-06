@@ -39,6 +39,7 @@ next:
 safety:
   - can_do: action-camera-filming-4-heart-1
     why: Shared video can show where a young person skis, skates or trains. While the learner is a minor, a parent or guardian approves sharing beyond family and friends, and the post gives no full names, school or home location (as on Video Editing and Home Recording). Footage that shows a crash or a risky move is never shared to make it look easy.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

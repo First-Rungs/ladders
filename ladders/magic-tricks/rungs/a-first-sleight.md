@@ -30,9 +30,7 @@ prerequisites:
 next:
   - ladder: magic-tricks
     rung: patter-character-and-the-volunteer
-safety:
-  - can_do: magic-tricks-2-hands-1
-    why: Sleights use only cards and small soft or everyday objects (coins, sponge balls, paper). No sharp objects, and nothing placed in the mouth; small props stay out of reach of younger children.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: book

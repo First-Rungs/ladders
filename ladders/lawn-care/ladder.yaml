@@ -1,0 +1,94 @@
+id: lawn-care
+name: Lawn Care
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: landscaping
+summary: >
+  Keeping a lawn healthy and safe to use: from clearing and raking it beside
+  an adult, to watering it well, mowing it safely with a walk-behind mower,
+  testing its soil and overseeding thin patches, to keeping a neighbour's
+  lawn through a season for a fair price agreed with a parent.
+why_it_matters: >
+  Mowing a neighbour's lawn is one of the first paid jobs many young people
+  find. A learner who knows why grass grows well, mows safely and keeps
+  promises to a customer has taken the first steps of Landscaping and
+  Grounds, and can judge what a mowing app, a sprinkler controller or a
+  robotic mower gets right or wrong.
+scope: >
+  Home and neighbourhood lawn care with hand tools and a walk-behind mower:
+  lawn tools, clearing and raking, pulling lawn weeds by hand, watering and
+  measuring it, mulch rings around lawn trees, mowing height and frequency,
+  the walk-behind mower and its Safety Gate, hand edging, soil sampling and
+  home soil test kits read against an extension or university lab test,
+  overseeding, plugs and sod patches, clippings, and pricing and keeping a
+  neighbour's lawn with a parent who knows every customer. Rung 3 carries the
+  Landscaping and Grounds rung 25 walk-behind mower gate, word for word where
+  they overlap. Out of scope at every rung: riding, zero-turn and stand-on
+  mowers (Landscaping rung 60); string trimmers, power edgers, blowers and
+  hedge trimmers (Landscaping rung 35 gate); powered aerators, dethatchers,
+  sod cutters and seeders run by the learner; chainsaws and all tree work;
+  mixing, loading or applying any fertilizer, lime, pesticide or herbicide,
+  weed-and-feed and organic products included, which adults do. Pruning,
+  planting shrubs and beds, and composting belong to Landscaping and Grounds
+  and the Composting skill ladder. Paid work is stricter than yard work at
+  home; the federal youth-labor rules are noted on rungs 3 and 5.
+rungs:
+  - slug: lawn-helper
+    name: Lawn Helper
+  - slug: water-and-grass
+    name: Water and Grass
+  - slug: walk-behind-mowing
+    name: Safe Walk-Behind Mowing
+  - slug: soil-seed-and-edges
+    name: Soil Tests, Overseeding and Hand Edging
+  - slug: a-neighbours-lawn
+    name: A Neighbour's Lawn Through a Season
+counts_toward:
+  - ladder: landscaping
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [landscaping]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Landscaping and Grounds field ladder, rungs 0 to 30, and its review
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/landscaping/
+    used_for: calibration of every rung, the counts_toward placement (rung 10 met whole; rung 25 met whole on the mowing strand) and the Safety Gate wording at rung 3
+  - title: "Lawn Mower Safety: Information for Families"
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/safety-prevention/at-home/pages/Lawnmower-Safety.aspx
+    used_for: the rung 3 gate (walk-behind minimum, younger children indoors, eye and hearing protection, closed-toe shoes, clearing the lawn, guards and catcher in place, across slopes, no pulling backward, no wet grass or low light, blade work only by an adult, refuelling outdoors when cool) and the rung 1 keep-away rule; cited, never copied
+  - title: Mowing practices for healthy lawns
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/garden-and-home/yard-and-garden/lawns-and-landscapes-in-minnesota/mowing-practices-for-healthy-lawns
+    used_for: the one-third rule, mowing height and frequency, raising the height in summer heat, sharp blades and leaving clippings, and keeping clippings from herbicide-treated lawns out of mulch and compost (rung 5)
+  - title: Renovating a lawn for quality and sustainability
+    publisher: University of Minnesota Extension
+    url: https://extension.umn.edu/garden-and-home/yard-and-garden/lawns-and-landscapes-in-minnesota/renovating-a-lawn-for-quality-and-sustainability
+    used_for: soil test before seeding, late-summer timing, loosening the soil, seed-to-soil contact, keeping seed damp, seed mixes for sun and shade (rung 4)
+  - title: Are garden soil test kits a good alternative to lab testing?
+    publisher: University of New Hampshire Extension
+    url: https://extension.unh.edu/blog/2020/04/are-garden-soil-test-kits-good-alternative-lab-testing
+    used_for: what a home kit can show (pH within a rough range) and why a lab test with recommendations is still needed (rung 4)
+  - title: How Often Should A Lawn Be Watered?
+    publisher: Clemson Cooperative Extension, Home and Garden Information Center
+    url: https://hgic.clemson.edu/how-often-should-a-lawn-be-watered/
+    used_for: about an inch a week counting rain, deep and less frequent watering, early-morning watering, measuring a sprinkler with cans, rain sensors (rungs 2 and 5)
+  - title: Small Engines Curriculum
+    publisher: Wisconsin 4-H (University of Wisconsin-Madison Extension)
+    url: https://4h.extension.wisc.edu/4h-resources/small-engines-curriculum/
+    used_for: a youth program on small engines like a mower's, with safety labels (Level 1) and starting a small business (Level 2) (rungs 3 and 5); the page does not name mowers
+  - title: "29 CFR 570.33: occupations that minors 14 and 15 years of age may not be employed in"
+    publisher: US Government (Electronic Code of Federal Regulations)
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.33
+    used_for: youth-labor note on power-driven mowers in paid non-farm work (rungs 3 and 5); reused from Landscaping and Grounds, where the review opened it
+license: CC-BY-4.0

@@ -6,6 +6,40 @@ status: draft
 version: 1.0.0
 summary: Designing and building games that people want to play, from changing the rules of a family game and making a first digital game to shipping games with a team and leading original games at master level.
 why_it_matters: Games are one of the largest creative industries and a common way young people first discover programming, art, sound, story and teamwork. Routine asset and code production is increasingly done by AI tools, so the field rewards people who can design, judge, direct and finish whole games that players care about.
+who_masters:
+  summary: >
+    People who master game development tend to try new ideas, dig into why a
+    game works, and adjust their plans as players' reactions come in. The work
+    is creative and investigative, building and testing games with others, and
+    it rewards independence and the satisfaction of finishing something people
+    play. These habits are built on the rungs through practice; they are not
+    given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 5 the learner changes a rule on purpose and tests the effect, and at rung 90 creates mechanics, tools or methods that others adopt."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 15 the learner keeps a design notebook and uses design vocabulary to explain why games work, and at rung 50 analyses game systems."
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: "From rung 20 the learner reworks a game after each recorded playtest, and at rung 40 cuts scope so the team can still ship on time."
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "At rung 10 the learner finishes a complete game with a goal, rules and an ending, and at rung 30 finishes a small game in a professional engine."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 25 the learner fixes the bugs players find, and at rung 70 meets performance targets without dropping player safety or accessibility."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [15-1255.01, 15-1252.00, 27-1014.00, 15-1253.00, 27-2012.00, 27-4014.00]
+workforce_entry:
+  rung: 50
+  roles: ["junior game developer", "game tester"]
+  basis:
+    method: rung-text
+    note: "Rung 50, Ready for entry game work or study, is where a learner with a portfolio of finished games and a specialty is ready for entry game work under supervision. Working in a production team is rung 60, and shipping a published game in a professional role is rung 70."
 scope: Game design, prototyping and playtesting, game programming in engines, art and audio for games, production and publishing, for board, card and digital games. Competitive play is a skill ladder (Esports) and the first design steps are Game Design Basics, both counting toward rungs here. General programming belongs to Software Development; animation and illustration to their own ladders; storytelling craft to Writing.
 rungs:
 - 0

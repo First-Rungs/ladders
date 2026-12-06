@@ -29,8 +29,10 @@ next: [{ladder: stop-motion-animation, rung: puppets-and-motion}]
 safety:
   - can_do: stop-motion-animation-2-hands-1
     why: Stop-motion sets are often lit with desk lamps, which can get hot. The learner uses cool-running LED lamps where possible, keeps paper and fabric away from bulbs and lets lamps cool before moving them; an adult checks the set-up first.
+    tier: note
   - can_do: stop-motion-animation-2-hands-2
     why: Screen time adds up quickly in frame-by-frame work. A parent agrees how long a session lasts, and the learner takes breaks to stand, stretch and look into the distance.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

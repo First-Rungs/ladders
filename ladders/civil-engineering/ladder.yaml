@@ -17,6 +17,45 @@ why_it_matters: >
   calculations, so the engineers who climb are the ones who understand loads,
   ground and water well enough to set the problem, judge the answer and keep
   the public safe.
+who_masters:
+  summary: >
+    People who master civil engineering tend to take the lead on shared
+    projects, think through risks before acting, and report what they find
+    honestly, because the public relies on their work. The work mixes hands-on
+    building and investigation with exact, orderly records, and it rewards
+    independent work under steady, well-supported conditions. These habits are
+    practised on the rungs, from the first model bridge on; they are not
+    given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: "At rung 40 the learner helps a team plan a future city and present it to engineers, and at rung 100 leads a small team that defends its designs with evidence."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 20 the learner learns from real failures that checks protect people, and at rung 80 checks software and AI output with hand estimates and raises concerns early, in writing."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "From rung 5 the learner records test results honestly, surprises included, and at rung 90 explains risk plainly to the public."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 25 the learner measures a small site and draws it to scale, and at rung 50 solves simple structures by hand to check a program's answer."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 10 the learner explains how shapes carry loads and proves it with a test, and at rung 15 load-tests a model bridge to failure to see what gave way."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-2051.00, 17-3022.00, 17-1022.00, 11-9021.00, 17-2081.00, 47-4011.00]
+workforce_entry:
+  rung: 70
+  roles: ["engineer in training", "junior civil engineer"]
+  basis:
+    method: job-data
+    note: "Rung 70 holds the accredited civil engineering degree and the Fundamentals of Engineering exam, and a bachelor's degree is what most employers ask of a new civil engineer. Designing project elements to code under a licensed engineer in a first post is rung 80."
+    sources:
+      - title: "Civil Engineers (17-2051.00)"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/17-2051.00
 scope: >
   The engineering of the built environment: structures and loads, materials,
   geotechnical engineering (soils and foundations), transportation, water

@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: parkour-1-hands-1
   why: Step-downs are practised in a coached gym onto a mat, from a box no higher than the learner's knee; never from walls, furniture, play structures or anything higher.
+  tier: gate
 - can_do: parkour-1-hands-2
   why: Rolls are learned on mats in a class led by a qualified coach; never on hard ground, gravel or stairs until the coach says the roll is ready, and never from a jump or a drop.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

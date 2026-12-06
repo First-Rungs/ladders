@@ -18,6 +18,40 @@ why_it_matters: >
   measuring and mapping; foresters who check those tools against the ground,
   write plans that fit owners and the land, keep crews safe and bring people
   to a decision are the ones forests need.
+who_masters:
+  summary: >
+    People who master forestry tend to lead crews and bring people with
+    different goals to a shared plan, think through the risks before a saw
+    starts, and keep measuring through long field seasons. The work joins
+    hands-on outdoor work with measurement and planning, and it rewards
+    independence and close working ties with crews and landowners. These
+    habits are built on the rungs, not given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 90 the learner leads and trains a crew or junior foresters through a full season, and at rung 100 mentors new foresters.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: The learner spots the warning signs of a hazard tree at rung 30, stops work and speaks up at rung 35, and explains a safe felling plan before any saw is started at rung 60.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner keeps a planted tree alive through its first season, and at rung 60 meets a protocol's quality checks through a full field season.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 40 the learner records plots that do not fit what was expected and redoes a doubtful measurement, and at rung 80 follows a professional code of ethics under a client's or employer's pressure.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: From rung 35 the learner works to a crew's standard and spacing, at rung 50 builds a woodland plan around the landowner's goals, and at rung 90 brings groups with different goals to a decision.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1032.00, 45-4011.00, 19-4071.00, 33-2022.00, 37-3013.00, 19-1031.00]
+workforce_entry:
+  rung: 60
+  roles: ["forestry technician", "forestry aide"]
+  basis:
+    method: rung-text
+    note: "Rung 60 is work as a member of a forestry crew collecting data and marking timber under qualified leads, the usual first job in forestry. Working as a skilled forest or urban forestry technician is rung 70."
 scope: >
   Forest science as practised (tree identification, tree growth and forest
   change), forest measurement and timber cruising, silviculture and forest

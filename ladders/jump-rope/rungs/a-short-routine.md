@@ -34,11 +34,7 @@ next:
     rung: 20
   - ladder: strength-training
     rung: bodyweight-basics
-safety:
-  - can_do: jump-rope-4-hands-1
-    why: "A routine uses only tricks the learner already does cleanly in practice, on a forgiving surface with space around for the audience. Power and gymnastic skills, flips and partner lifts belong to a qualified jump rope or gymnastics coach and are out of scope here. Club and competition coaches are screened and trained by their organization; a parent or caregiver checks this before joining a team."
-  - can_do: jump-rope-4-hands-2
-    why: "The learner teaches with a parent, caregiver, PE teacher or coach present, uses words and demonstration rather than moving the beginner's body, and keeps the beginner's sessions short."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: website

@@ -31,8 +31,10 @@ next:
 safety:
   - can_do: livestock-showing-1-hands-2
     why: "Fair barns hold animals from many farms. Hands are washed after the barn even when no animal was touched; no food, drinks, pacifiers or toys in animal areas; the youngest learners watch poultry but do not touch or hold them, as the CDC advises for animal exhibits."
+    tier: note
   - can_do: livestock-showing-1-heart-1
     why: "The learner touches an animal only when its exhibitor is holding it and says yes, and stands to the side, never behind a cow, sheep or goat or in front of a pig being driven. Aisles where animals are being moved to the ring or wash rack are kept clear."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program

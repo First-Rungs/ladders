@@ -17,6 +17,44 @@ why_it_matters: >
   so the engineers who climb are the ones who understand fields, circuits and
   energy well enough to set the problem, judge the answer and keep people
   safe.
+who_masters:
+  summary: >
+    People who master electrical engineering tend to try new circuit and
+    system designs, find out why a measurement and a calculation disagree, and
+    set a high bar for their own work. The work is hands-on and investigative,
+    measuring and analysing real systems, and it rewards achievement, steady
+    and well-paid work, and recognition. These habits are practised and built
+    on the rungs; they are not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 20 the learner tests panel angles and turbine blades to find what gives the most power, and at rung 30 designs an electrical project of their own from requirements to a tested build."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 10 the learner builds a motor and a generator to see how electricity and magnetism connect, and at rung 40 compares measurement with calculation to find out why they differ."
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: "From rung 50 the learner backs each design choice with physics, data sheets and logged tests, and at rung 80 produces work that a senior engineer reviews and approves."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At the Safety Gates of rungs 35 and 45 the learner shows a mentor safe handling of batteries, soldering and bench power, and then the hazards and rules of mains-powered equipment."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 25 the learner checks currents against component ratings, and at rung 30 keeps a schematic and a notebook for the build."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-2071.00, 17-2072.00, 17-2061.00, 17-3023.00, 17-2141.00]
+workforce_entry:
+  rung: 70
+  roles: ["junior electrical engineer", "engineer in training"]
+  basis:
+    method: job-data
+    note: "An entry-level electrical engineer usually needs a bachelor's degree in electrical engineering, and no license is required to start, so a first engineering job opens at rung 70, where the accredited degree and the Fundamentals of Engineering exam sit. Design work approved by a senior engineer in that first job is rung 80."
+    sources:
+      - title: "Electrical and Electronics Engineers: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/architecture-and-engineering/electrical-and-electronics-engineers.htm#tab-4
 scope: >
   The engineering degree path in electrical systems: electricity and
   magnetism, circuit analysis, energy and power, motors and generators,

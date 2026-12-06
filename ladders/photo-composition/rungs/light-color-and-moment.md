@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: photo-composition-3-heart-1
     why: 'Location: photographing near roads, railways, cliffs, rooftops, piers, rivers, lakes or the sea, in crowds or in heat, cold or storms can lead to traffic injuries, falls, drowning or exposure. While a minor, the learner shoots in these places only with an adult present, stays behind barriers and off roads and railway tracks, keeps back from edges and water, and never walks while looking at the screen near traffic or an edge. Looking at the sun through a lens or viewfinder can harm the eyes.'
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

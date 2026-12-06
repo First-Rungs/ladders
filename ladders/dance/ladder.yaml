@@ -17,6 +17,39 @@ why_it_matters: >
   to perform. AI can now generate movement and edit dance video, so the dancers
   who matter are the ones who can dance live, make work with something to say,
   teach others safely and judge what any tool produces.
+who_masters:
+  summary: >
+    People who master dance tend to make up new movement, work closely with
+    other dancers and teachers, adjust to new styles and stages, and perform
+    with trust in what they have practised. The work is artistic and physical
+    and done among people, and it rewards strong working relationships and
+    achievement. These habits are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: From rung 30 the learner makes up phrases from an idea, and by rung 80 makes a body of choreography with a clear artistic voice.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 30 the learner teaches a phrase to a partner, and at rung 50 leads a group warm-up and teaches a group dance to other dancers.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 60 the learner adapts to a new style's way of moving in an audition class, and at rung 70 dances convincingly in two contrasting styles.
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: At rung 20 the learner performs a class dance without the teacher in front, and at rung 50 performs turns, jumps and balances with control and clear focus.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 30 the learner keeps their place in a group formation, and at rung 80 works in a rehearsal room on time, warmed up and respectful to everyone in it.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-2031.00, 27-2032.00, 25-1121.00, 39-9031.00, 27-2012.00, 27-2011.00]
+workforce_entry:
+  rung: 80
+  roles: ["dancer", "dance teacher"]
+  basis:
+    method: rung-text
+    note: "Rung 80 is the professional entry standard, the level of a strong graduate of a professional dance program who can also teach a safe class, so a first paid dancing or teaching job starts here. Dancing a full company season is rung 90."
 scope: >
   Every style a dancer may train in: ballet, modern and contemporary, jazz,
   tap, hip hop, and folk, cultural and social dance. Five strands run through

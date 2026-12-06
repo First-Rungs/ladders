@@ -29,8 +29,10 @@ next:
 safety:
 - can_do: emergency-preparedness-4-hands-2
   why: An adult drives any route practice and is in charge of the drill. Practices never involve real hazards.
+  tier: note
 - can_do: emergency-preparedness-4-heart-1
   why: Visits to a neighbour happen with a parent's or caregiver's knowledge and permission.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

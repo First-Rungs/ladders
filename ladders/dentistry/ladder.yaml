@@ -16,6 +16,41 @@ why_it_matters: >
   preventable. Dentistry joins science, careful hands and calm care for
   people who are often afraid, and it starts with a young person who brushes
   well and tells an adult when a tooth hurts.
+who_masters:
+  summary: >
+    People who master dentistry tend to notice what each patient needs, think
+    through the risks before they act, and work with exact care in a small
+    space. The work is hands-on and scientific, done face to face with
+    patients and beside a dental team, and it rewards good relationships with
+    patients and the independence of directing their care. These habits are
+    built on the rungs, from brushing with help to caring for patients as a
+    new dentist, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 20 the learner teaches a younger child or a family member to brush well, patiently and without shaming, and at rung 90 adapts their communication to patients of different backgrounds, ages and abilities in a community clinic.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 40 the learner explains why every patient is treated as possibly infectious, and at rung 50 explains how sharps, radiation, chemicals and aerosols put people at risk in a dental office.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 80 the learner passes preclinical simulation competencies judged by faculty, and at rung 90 writes or corrects a clinical note so that it is accurate and complete.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 60 the learner reflects honestly on why they want to work in dentistry, and at rung 100 explains every option honestly with its costs and recommends only the treatment a patient needs.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 70 the learner works as a professional on a dental team, following the dentist's plan and asking when something seems wrong.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [29-1021.00, 29-1292.00, 29-1022.00, 29-1023.00, 31-9091.00, 51-9081.00]
+workforce_entry:
+  rung: 50
+  roles: ["dental assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 50 is a trained dental assistant working under an on-site dentist, the first paid role in dentistry open before any license. The licensed support role of dental hygienist, or entry to dental school, is rung 70."
 scope: >
   The health of the teeth, gums and mouth as dentists and their teams care
   for it: daily oral care, how teeth and oral disease develop, prevention,

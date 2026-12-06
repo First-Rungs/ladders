@@ -35,10 +35,9 @@ next:
 - ladder: fishing-and-angling
   rung: 25
 safety:
-- can_do: fly-fishing-5-hands-1
-  why: "The trip is planned with an adult, who stays nearby. Someone at home knows the plan. Wading follows the rung 4 gate. Boats and ice are not part of this plan unless the Fishing and Angling rung 25 gates are met."
 - can_do: fly-fishing-5-hands-2
   why: "A second method on the same water brings its own hooks; the learner follows the hook rules from the Fishing ladder and never removes a hook from a person."
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

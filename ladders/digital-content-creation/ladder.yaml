@@ -17,6 +17,40 @@ why_it_matters: >
   in seconds, so what matters is the judgment to make things worth an
   audience's time, keep themselves and others safe, respect others' work and be
   honest about ads and AI.
+who_masters:
+  summary: >
+    People who master digital content creation tend to try new formats and
+    ideas, adjust quickly when platforms and audiences change, start projects
+    without being asked, and keep to a schedule their audience can count on.
+    The work rewards achievement and independence and fills the day with
+    making, publishing, reading results and deciding what to make next. These
+    habits are built on the rungs through practice, not given at the start.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 25 the learner turns one idea into two formats, at rung 40 tests a change such as length or thumbnails and judges the result, and by rung 90 builds formats others copy.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: From rung 25 the learner fits each piece to its platform, and at rung 70 and rung 100 adapts the work as platform rules, algorithms and generative AI change.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: The learner plans and makes a short piece at rung 10, asks viewers for feedback and acts on it at rung 15, and runs a small channel or publication with a plan at rung 30.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 30 the learner keeps a regular schedule for a term, and at rung 70 delivers paid work to briefs, deadlines and budgets.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner checks every fact in an explainer at rung 15, credits every source and track at rung 20, and corrects automatic captions before publishing at rung 25.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-3043.00, 27-4032.00, 13-1161.01, 27-3031.00, 27-4021.00, 11-2021.00]
+workforce_entry:
+  rung: 70
+  roles: ["content producer", "social media coordinator"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is the first rung that describes paid work, as a content producer or social media coordinator delivering to briefs, deadlines and budgets for an employer or client. Producing approved content for an organisation under a supervisor is rung 50, and leading content at bachelor's depth is rung 80."
 scope: >
   Creating and publishing digital content across video, writing, audio and
   images for online audiences: audience and purpose, planning, formats, editing

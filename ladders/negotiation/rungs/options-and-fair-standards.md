@@ -26,9 +26,7 @@ can_dos:
     mentor_check: 'Role-play a friend pushing an unwanted trade, then have the learner ask for something and hear a no; watch both.'
 prerequisites: [{ladder: negotiation, rung: wants-and-reasons}]
 next: [{ladder: negotiation, rung: preparing-and-making-offers}]
-safety:
-  - can_do: negotiation-2-head-2
-    why: 'Trades of money, devices, game accounts or other valuables while a minor are agreed with a parent first. In-game items and accounts are traded only within the game''s own rules and never with someone the learner knows only online.'
+safety: []
 credentials: []
 ways_to_learn:
   - kind: article

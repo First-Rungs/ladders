@@ -32,13 +32,7 @@ prerequisites: []
 next:
   - ladder: strength-training
     rung: warm-up-and-first-light-loads
-safety:
-  - can_do: strength-training-1-hands-1
-    why: "Each move is learned from a PE teacher, coach or other qualified adult who watches and corrects. Train on a non-slip floor with clear space around. Anyone with a health condition (for example asthma, a heart condition, diabetes or a seizure disorder) or a recent injury asks a health professional which activities fit first, and keeps any needed medicine, such as an inhaler, close by."
-  - can_do: strength-training-1-hands-3
-    why: "Step-ups use a low, stable step or box that cannot slide or tip, never a chair on wheels or a stack of objects."
-  - can_do: strength-training-1-head-2
-    why: "Sharp pain, joint pain or pain that does not ease is a reason to stop, tell an adult and have it checked by a health professional before training again."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: article

@@ -15,6 +15,44 @@ why_it_matters: >
   so the engineers who climb are the ones who understand forces, energy and
   materials well enough to set the problem, judge the answer and keep people
   safe.
+who_masters:
+  summary: >
+    People who master mechanical engineering tend to look for better ways to
+    make a machine do its job, measure and analyse how it behaves, and hold
+    their work to a high standard. The work is hands-on and investigative,
+    building, measuring and analysing real machines, and it rewards steady,
+    well-supported work and the chance to work independently. Each of these
+    habits grows with practice on the rungs, from the first simple machine on.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 5 the learner changes one part of a model to make it do something new, and at rung 30 takes an original device from a stated problem to a tested, improved prototype."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 20 the learner measures a throwing machine one variable at a time to explain how it behaves, and at rung 25 takes apart, repairs and tunes a real small machine."
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: "From rung 50 the learner shows the calculation behind each component choice, and at rung 80 takes a subsystem through to a verified product."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 25 the learner logs each change to a machine, at rung 30 keeps a notebook another person can follow, and at rung 60 checks analysis software with hand calculations."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At the Safety Gate of rung 35 the learner shows a mentor safe use of each tool and switches machines off before reaching in, and at rung 80 gets test plans approved before testing."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-2141.00, 17-3027.00, 17-2011.00, 17-2199.08, 17-2112.00, 17-3013.00]
+workforce_entry:
+  rung: 70
+  roles: ["junior mechanical engineer", "design engineer", "engineer in training"]
+  basis:
+    method: job-data
+    note: "Rung 70 is the depth of an accredited bachelor's degree in mechanical engineering, the degree that entry engineering jobs most often ask for, so a typical first hire starts here. Leading a subsystem through to a verified product is rung 80."
+    sources:
+      - title: "Mechanical Engineers (17-2141.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/17-2141.00
 scope: >
   The engineering of machines and mechanical systems: simple machines and
   mechanisms, statics and dynamics, mechanics of materials, machine design,
@@ -55,7 +93,7 @@ contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
 related_ladders:
-  builds_on: [physics, mathematics, simple-machines, brick-building, rube-goldberg-machines, catapults-and-trebuchets, rc-cars, engineering-design-process]
+  builds_on: [physics, mathematics, simple-machines, brick-building, chain-reaction-machines, catapults-and-trebuchets, rc-cars, engineering-design-process]
   feeds: [robotics, aerospace-engineering, automotive-technology, industrial-design, 3d-fabrication]
 entry_prerequisites: []
 external_standard: null

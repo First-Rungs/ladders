@@ -35,8 +35,10 @@ next:
 safety:
 - can_do: handwriting-5-hands-2
   why: 'Forms that ask for personal details. While the learner is a minor, real forms with a name, address, date of birth or signature are filled in with a parent or guardian, who decides what is written; practice forms use made-up details.'
+  tier: note
 - can_do: handwriting-5-head-1
   why: 'Transcription apps. Photos of handwritten pages may be stored by the app''s provider. A parent agrees to the app, and pages with personal details are not uploaded.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

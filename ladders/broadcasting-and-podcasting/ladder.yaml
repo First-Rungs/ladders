@@ -16,6 +16,41 @@ why_it_matters: >
   now transcribe, clean up and even voice audio, so the producers who matter
   are the ones who find true stories, treat people fairly, know the law and
   can direct and check the tools.
+who_masters:
+  summary: >
+    People who master broadcasting and podcasting tend to try new ways of
+    telling a story in sound, adjust calmly when a live show changes course,
+    stay steady with a microphone open and a clock running, and deliver every
+    episode on time. The work rewards independent, creative effort and fills
+    the day with writing for the ear, interviewing, recording and deciding what
+    an audience will hear. These habits are built on the rungs through
+    practice, not given at the start.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 60 the learner designs where ambient sound, music and silence go in a piece, and at rung 90 produces a narrative series and places it within the tradition of radio documentary and narrative podcasts.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: The learner records a first conversation at rung 10, sets up an interview with an adult outside the family at rung 25, and hosts a guest from outside the school at rung 50.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 40 the learner fills a short gap on a live show without dead air, and at rung 80 keeps a live special such as election night coverage accurate as events move.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: From rung 40 the learner hosts to the clock, ends at a hard out and owns an on-air mistake calmly, then holds to an outlet's standards on deadline at rung 70.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner finishes a set-length segment on time at rung 30 and delivers every episode of a weekly show on schedule at rung 60.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-3011.00, 27-3023.00, 27-2012.00, 27-4012.00, 27-4014.00, 27-3031.00]
+workforce_entry:
+  rung: 70
+  roles: ["associate producer", "assistant producer"]
+  basis:
+    method: rung-text
+    note: "Rung 70 is where the learner works as an entry-level producer under an editor, at about the level of a strong graduate of a broadcast or audio program. Leading a series and editing other producers is rung 80."
 scope: >
   Radio and audio broadcasting and podcasting: planning, scripting for the
   ear, voice and hosting, interviewing, recording and editing, sound design,

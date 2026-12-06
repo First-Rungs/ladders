@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: swimming-4-hands-2
   why: 'Head-first entries cause spinal injuries in shallow or unknown water. Dives only into water marked or checked as deep enough under the facility''s rules, taught and watched by a certified instructor or coach; never into open water you have not checked, never into an above-ground or shallow pool.'
+  tier: gate
 - can_do: swimming-4-hands-3
   why: 'Underwater swimming happens with a lifeguard watching. No breath-holding contests and no fast breathing before going under: both can cause a blackout without warning.'
+  tier: gate
 - can_do: swimming-4-heart-1
   why: 'Rescue drills use a practice victim and a lifeguard or certified instructor running them. Real help stays on the deck or shore: reach or throw, never go.'
+  tier: gate
 credentials:
 - credential: Learn-to-Swim Levels 5 and 6
   issuer: American Red Cross

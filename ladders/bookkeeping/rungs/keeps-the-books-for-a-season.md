@@ -29,8 +29,7 @@ next: [{ladder: accounting, rung: 25}, {ladder: entrepreneurship, rung: 30}]
 safety:
   - can_do: bookkeeping-5-hands-1
     why: 'Keeping books for others: a parent agrees to each business or club and knows what records the learner keeps; the owner or an adult treasurer holds every bank or payment account and signs every payment, and the learner never has authority to move money.'
-  - can_do: bookkeeping-5-head-2
-    why: 'Tax and pay rules: sales tax, payroll, income tax and youth labor questions go to a parent, the owner or a qualified adviser; the ladder gives no tax advice and the learner files nothing on anyone''s behalf.'
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: program

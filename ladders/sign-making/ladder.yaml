@@ -1,0 +1,90 @@
+id: sign-making
+name: Sign Making and Graphics Installation
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: graphic-design
+summary: Designing, making and installing signs and large graphics, from lettering a poster and choosing readable colours to cutting vinyl, printing and laminating, applying graphics to walls, windows and vehicles, building and installing signs safely at height with permits and codes, and leading a sign business and its major projects at master level.
+why_it_matters: Signs tell people where to go, what a place is and how to stay safe, and every shop front, hospital corridor, stadium and fleet vehicle needs them designed, made and fitted well. The trade mixes design, materials, machines and careful installation, and skilled installers are in short supply. Design software and AI can now draft layouts quickly, so the field rewards people who judge readability and access, prepare files that print right, install neatly and safely, and serve customers well.
+scope: Design for signs (lettering, typography, colour, contrast, readability and wayfinding), materials (vinyl, papers, films, rigid substrates, metals, acrylics, LEDs), production (hand lettering and sign painting, vinyl cutting, wide-format printing, laminating, routing and fabrication), installation (walls, windows, floors, vehicles, building signs), safety at height and with tools, accessibility rules for signs, permits and codes, estimating and running a sign business. Graphic design in general is Graphic Design; printing presses and bookbinding are Printing and Bookbinding; wiring illuminated signs is the Electrical Trade; welding and metalwork are their own ladders.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - graphic-design
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: OSHA 10-Hour Construction outreach card
+  issuer: U.S. Occupational Safety and Health Administration (through authorized trainers)
+  rung: 50
+  url: https://www.osha.gov/training/outreach
+  note: Common entry safety training for installers. Proposal until a maintainer confirms. Readiness, not requirement.
+- credential: PDAA Master Certification
+  issuer: PRINTING United Alliance (Professional Decal Application Alliance)
+  rung: 60
+  url: https://printing.org/detail/resource/PDAA-Certification
+  note: A hands-on test of vinyl graphics installation, open to installers at member companies; despite its name it marks a qualified installer, not mastery of the whole trade. Proposal until a maintainer confirms.
+- credential: Signage technician apprenticeship (Level 3, England)
+  issuer: Skills England
+  rung: 60
+  url: https://skillsengland.education.gov.uk/apprenticeships/st0824-v1-0
+  note: The national apprenticeship standard for signage technicians in England (design, manufacture, fabrication and installation, including work at height). Proposal until a maintainer confirms.
+sources:
+- title: Careers in the sign industry
+  publisher: International Sign Association
+  url: https://signs.org/resources-training/careers
+  used_for: the trade association's view of sign industry careers and training (background for rungs 30 to 70)
+- title: Signage technician apprenticeship standard
+  publisher: Skills England
+  url: https://skillsengland.education.gov.uk/apprenticeships/st0824-v1-0
+  used_for: what a qualified signage technician knows and does (rungs 50 to 70; cited, never copied)
+- title: PDAA Certification
+  publisher: PRINTING United Alliance
+  url: https://printing.org/detail/resource/PDAA-Certification
+  used_for: the installer's certification bar (rung 60)
+- title: Ladder safety
+  publisher: U.S. Occupational Safety and Health Administration
+  url: https://www.osha.gov/etools/construction/falls/ladder-safety
+  used_for: safe ladder use and fall prevention (rungs 40 to 70)
+- title: Guide to the ADA Accessibility Standards, Chapter 7, Signs
+  publisher: U.S. Access Board
+  url: https://www.access-board.gov/ada/guides/chapter-7-signs/
+  used_for: accessible sign rules such as tactile characters, Braille, contrast and mounting height (rungs 40 to 80)
+license: CC-BY-4.0
+who_masters:
+  summary: People who master sign making tend to be exact about measurements and finish, careful about safety when they work at height or with machines, and dependable about deadlines. They usually enjoy trying new materials and methods and work smoothly with a crew on site. The rungs below grow each habit, from lettering a poster to leading installations.
+  habits:
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: The learner spaces letters evenly at rung 10, checks a file's size and type before cutting or printing at rung 30 and applies window or wall graphics neatly as part of a crew at rung 50.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: The learner uses a craft knife on a cutting mat with a mentor at rung 20, sets up a stepladder by its rules and stops when a job feels unsafe at rung 40, plans access, fixings and permits before an install at rung 60 and stops crew work when conditions change at rung 70.
+  - habit: Trying new ways
+    work_style: 1.D.1.a
+    how_it_grows: The learner tries two lettering styles at rung 10, proposes and proves a new production method at rung 90 and designs an original wayfinding system or method at rung 100.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: The learner finishes a sign for a school or club event on time at rung 20 and delivers shop work on the date promised, or warns early, at rung 50.
+  - habit: Working well with others
+    work_style: 1.D.2.d
+    how_it_grows: The learner shares the work fairly on a group event sign at rung 20, applies graphics as part of an install crew at rung 50 and leads a crew through a project at rung 70.
+  basis:
+    method: authored

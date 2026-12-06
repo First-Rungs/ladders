@@ -1,0 +1,56 @@
+id: logic-puzzles
+name: Logic Puzzles
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+summary: Solving pencil-and-paper logic puzzles by reasoning rather than guessing, from small number-placement grids and picture-logic grids, through explaining each deduction in words, logic grid puzzles and if-then reasoning with truth tables, to making original puzzles that have exactly one solution and judging how hard they are.
+why_it_matters: A logic puzzle is a small, complete argument that a young person can hold in one hand. Solving one trains the habit of asking "how do I know?", and making one teaches the checking that every proof, program and plan needs.
+scope: 'Pencil-and-paper deduction puzzles with one intended solution: number-placement grids (Latin-square style, with or without boxes or cage sums), grid-deduction puzzles such as shading and loop puzzles, picture-logic grids (nonograms), logic grid puzzles built from clues, and truth-teller and liar puzzles; explaining a deduction in words; and, under the "and", "or", "not" and "if-then" connectives, a first truth table. At the top the learner makes, test-solves and grades original puzzles. No puzzle brand is a subject of this ladder; puzzle types are named generically. Mechanical and twisty puzzles belong to Speedcubing, word puzzles to Crosswords and Word Games, chess problems to the Chess ladders, contest mathematics and formal proof to the Mathematics field ladder, and programming a solver to the computing ladders. Counts toward no Mathematics rung: the top rung does not cover the arithmetic, fractions, measurement, geometry or data can-dos of any whole Mathematics rung. It shares the heart can-do of Mathematics 0 (keeping at a puzzle after a wrong try), meets the explain-and-listen can-do of Mathematics 20, the find-where-the-reasoning-broke can-do of Mathematics 40, and the check-a-small-case-by-listing part of a Mathematics 50 counting can-do, and adds the logic the Mathematics ladder assumes but does not teach as a topic: elimination, case analysis, proof by contradiction, the conditional and its converse, truth tables, and the idea of a unique solution.'
+rungs:
+- slug: first-grids
+  name: First Grid Puzzles
+- slug: explaining-deductions
+  name: Explaining Each Deduction
+- slug: logic-grids-and-if-then
+  name: Logic Grids and If-Then Reasoning
+- slug: making-puzzles
+  name: Making and Testing Puzzles
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - mathematics
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: About the World Puzzle Federation
+  publisher: World Puzzle Federation
+  url: https://worldpuzzle.org/about
+  used_for: the international body for puzzle championships and its Grand Prix series, its aims of sharing puzzle ideas and encouraging innovation (rung 4; cited, never copied)
+- title: Latin numbers (an NRICH problem)
+  publisher: NRICH, University of Cambridge
+  url: https://nrich.maths.org/434
+  used_for: Latin squares as a mathematical object and tasks tagged for explaining, convincing and proving (rungs 1 and 2; the problem itself is not reproduced)
+- title: 'forall x: Calgary, an introduction to formal logic (Richard Zach and others, Open Logic Project)'
+  publisher: Open Logic Project, University of Calgary
+  url: https://forallx.openlogicproject.org/
+  used_for: connectives, truth-table semantics and the validity of an argument (rung 3)
+- title: NRICH (University of Cambridge)
+  publisher: NRICH, University of Cambridge
+  url: https://nrich.maths.org/
+  used_for: problem collections for reasoning and explaining (rungs 1 to 3; reused from the Mathematics ladder, not reopened)
+- title: MathCircles.org
+  publisher: National Association of Math Circles
+  url: https://mathcircles.org/
+  used_for: finding a local math circle where logic puzzles are worked and discussed (rungs 2 and 3; reused, not reopened)
+- title: Simon Tatham's Portable Puzzle Collection
+  publisher: Simon Tatham
+  url: https://www.chiark.greenend.org.uk/~sgtatham/puzzles/
+  used_for: free, open-source generated grid puzzles to practise on (rungs 1, 2 and 4)
+license: CC-BY-4.0

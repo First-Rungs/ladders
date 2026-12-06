@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: parkour-3-hands-1
   why: Precision jumps are learned in a coached gym, between marks on the floor or onto blocks no higher than the learner's knee, never between walls, rails, roofs or anything with a drop beside or between them.
+  tier: gate
 - can_do: parkour-3-hands-2
   why: Vaults are learned over low padded boxes with mats, under a qualified coach, before any vault over a hard object; never over railings, walls with a drop behind them or anything beside traffic or water.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

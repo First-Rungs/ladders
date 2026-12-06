@@ -22,7 +22,7 @@ automotive-technology,Automotive Technology,field,authored,Trades & making,,49-3
 diesel-and-heavy-equipment-mechanics,Diesel and Heavy Equipment Mechanics,field,authored,Trades & making,,49-3031.00;49-3042.00;49-3041.00,47,n,merit badge: Farm Mechanics,,3,
 collision-repair,Collision Repair,field,authored,Trades & making,,49-3021.00,47,n,,,3,
 small-engine-repair,Small Engine Repair,field,authored,Trades & making,,49-3053.00,47,n,4-H: Engineering,,3,
-aviation-maintenance,Aviation Maintenance,field,authored,Trades & making,,49-3011.00;49-2091.00,47,y: Airframe & Powerplant Mechanic (RAPIDS 0005),merit badge: Aviation,,2,FAA A&P certificate anchors upper rungs
+aviation-maintenance,Aviation Maintenance,field,authored,Transportation & logistics,,49-3011.00;49-2091.00,47,y: Airframe & Powerplant Mechanic (RAPIDS 0005),merit badge: Aviation,,2,FAA A&P certificate anchors upper rungs
 bicycle-mechanics,Bicycle Mechanics,field,authored,Trades & making,,49-3091.00,47,n,merit badge: Cycling,,3,
 industrial-maintenance,Industrial Maintenance and Millwright,field,authored,Trades & making,,49-9041.00;49-9044.00;49-9071.00,47,y: Millwright (RAPIDS 0335),,,3,
 cabinetmaking-and-furniture,Cabinetmaking and Furniture,field,authored,Trades & making,,51-7011.00;51-7021.00,48,y: Cabinetmaker (RAPIDS 0055),merit badge: Woodwork; merit badge: Wood Carving,,2,
@@ -31,11 +31,13 @@ tailoring-and-sewing,Tailoring and Sewing,field,authored,Trades & making,,51-605
 leatherwork,Leatherwork,field,authored,Trades & making,,51-6041.00,48,n,merit badge: Leatherwork,,3,
 blacksmithing-and-metalsmithing,Blacksmithing and Metalsmithing,field,authored,Trades & making,,51-4022.00,48,n,merit badge: Metalwork,,3,No exact O*NET match; forging code used
 jewelry-making,Jewelry Making,field,authored,Trades & making,,51-9071.00,48,n,,,3,
+precision-instruments-and-horology,"Precision Instruments, Watches and Clocks",field,authored,Trades & making,,49-9064.00;49-9061.00,47,n,,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv)
 glassworking,Glassworking,field,authored,Trades & making,,51-9195.04,50;48,n,,,3,
 culinary-arts,Culinary Arts,field,authored,Food & farming,,35-1011.00;35-2014.00,12,y: Cook (Any Ind) (RAPIDS 0090),merit badge: Cooking; 4-H: Foods,,1,Deep-domain parent (smoothie-making counts toward it); strong youth on-ramp; kitchen automation pressures entry line-cook work
 baking-and-pastry,Baking and Pastry,field,authored,Food & farming,,51-3011.00,12,y: Baker (Bake Produce) (RAPIDS 0028),merit badge: Cooking; 4-H: Foods,,2,
 butchery,Butchery and Meat Cutting,field,authored,Food & farming,,51-3021.00,12,n,,,3,
 printing-and-bookbinding,Printing and Bookbinding,field,authored,Trades & making,,51-5112.00;51-5113.00,10;48,n,merit badge: Graphic Arts,,3,
+sign-making,Sign Making and Graphics Installation,field,authored,Trades & making,,,10;50,n,,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv)
 locksmithing,Locksmithing,field,authored,Trades & making,,49-9094.00,47,y: Locksmith (RAPIDS 0289),,,3,
 instrument-making-and-repair,Musical Instrument Making and Repair,field,authored,Trades & making,,49-9063.00,47;50,n,,,3,
 solar-installation,Solar Installation,field,authored,Trades & making,,47-2231.00,46;15,n,merit badge: Energy; merit badge: Sustainability,,3,NABCEP credentials map upper rungs
@@ -55,6 +57,7 @@ animation,Animation,field,authored,Arts,,27-1014.00,50;11,n,merit badge: Animati
 graphic-design,Graphic Design,field,authored,Arts,,27-1024.00,50,n,merit badge: Graphic Arts,,1,Strong youth on-ramp; entry production design highly AI-exposed
 industrial-design,Industrial and Product Design,field,authored,Arts,,27-1021.00,50,n,merit badge: Inventing; merit badge: Model Design and Building,,2,
 fashion-design,Fashion Design,field,authored,Arts,,27-1022.00,50;19,n,4-H: Sewing,,3,
+modeling,Modeling,skill,authored,Arts,fashion-design,,,n,,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv); Safety Gate (agencies and minors)
 interior-design,Interior Design,field,authored,Arts,,27-1025.00,50;04,n,4-H: Family and Consumer Science,,3,
 architecture,Architecture,field,authored,Arts,,17-1011.00;17-3011.00,04,n,merit badge: Architecture,,2,
 landscape-architecture,Landscape Architecture,field,authored,Arts,,17-1012.00,04,n,merit badge: Landscape Architecture,,3,
@@ -76,11 +79,13 @@ statistics,Statistics,field,authored,Sciences & math,,15-2041.00,27,n,,,2,
 physics,Physics,field,authored,Sciences & math,,19-2012.00,40,n,merit badge: Nuclear Science; 4-H: Physical Sciences,,2,
 chemistry,Chemistry,field,authored,Sciences & math,,19-2031.00;19-4031.00,40,n,merit badge: Chemistry; 4-H: Physical Sciences,,2,
 biology,Biology,field,authored,Sciences & math,,19-1029.04;19-4021.00,26,n,merit badge: Insect Study; 4-H: Biological Sciences,,2,
+physiology-and-pharmacology,Physiology and Pharmacology,field,authored,Sciences & math,,19-1042.00;19-1029.04;25-1042.00,26,n,,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv)
 genetics-and-molecular-biology,Genetics and Molecular Biology,field,authored,Sciences & math,,19-1029.03;19-1029.02,26,n,,,3,
 microbiology,Microbiology,field,authored,Sciences & math,,19-1022.00,26,n,,,3,
 ecology-and-wildlife-biology,Ecology and Wildlife Biology,field,authored,Sciences & math,,19-1023.00,26;03,n,merit badge: Bird Study; merit badge: Mammal Study; merit badge: Reptile and Amphibian Study; merit badge: Fish and Wildlife Management,,2,
 botany-and-plant-science,Botany and Plant Science,field,authored,Sciences & math,,19-1013.00,01;26,n,merit badge: Plant Science; 4-H: Gardens and Plants,,3,
 animal-science,Animal Science,field,authored,Food & farming,,19-1011.00,01,n,merit badge: Animal Science; 4-H: Animals,,2,
+fisheries-and-aquaculture,Fisheries and Aquaculture,field,authored,Food & farming,,11-9013.00;25-1041.00;45-1011.00;45-3031.00;53-5021.00,01.0303;03.0301;49.0303,n,merit badge: Fishing; merit badge: Oceanography; merit badge: Fish and Wildlife Management; 4-H: Aquaculture; FFA: SAE,,3,"Added for ops/parallel-200 wave three batch 06 (catalog/coverage/new-ladders.csv); Safety Gate (rung 35: water, boats and hatchery chemicals)"
 food-science,Food Science,field,authored,Food & farming,,19-1012.00;19-4013.00,01,n,4-H: Foods,,3,
 astronomy,Astronomy,field,authored,Sciences & math,,19-2011.00,40,n,merit badge: Astronomy; merit badge: Space Exploration,,2,
 earth-science-and-geology,Earth Science and Geology,field,authored,Sciences & math,,19-2042.00;19-4043.00,40,n,merit badge: Geology; 4-H: Physical Sciences,,2,
@@ -94,10 +99,13 @@ forensic-science,Forensic Science,field,authored,Sciences & math,,19-4092.00,43;
 medicine,Medicine,field,authored,Health & care,,29-1215.00;29-1216.00,51,n,merit badge: Health Care Professions,,2,Re-filed into Health & care (eleven families ruled 4 Dec 2026)
 nursing,Nursing,field,authored,Health & care,,29-1141.00;29-2061.00,51,n,merit badge: Health Care Professions,,2,Re-filed into Health & care (eleven families ruled 4 Dec 2026)
 dentistry,Dentistry,field,authored,Health & care,,29-1021.00;29-1292.00,51,n,merit badge: Dentistry,,3,
+optometry-and-vision-care,Optometry and Vision Care,field,authored,Health & care,,29-1041.00;29-2081.00;29-2057.00,51,n,,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv)
 pharmacy,Pharmacy,field,authored,Health & care,,29-1051.00;29-2052.00,51,n,,,3,Pharmacy technician entry work automating
 veterinary-medicine,Veterinary Medicine,field,authored,Health & care,,29-1131.00;29-2056.00,01;51,n,merit badge: Veterinary Medicine; 4-H: Biological Sciences,,2,
 nutrition,Nutrition and Dietetics,field,authored,Health & care,,29-1031.00;29-2051.00,19;51,n,4-H: Foods; merit badge: Cooking,,2,Deep-domain parent (smoothie-making counts toward it)
 physical-therapy-and-rehabilitation,Physical and Occupational Therapy,field,authored,Health & care,,29-1123.00;29-1122.00;31-2021.00,51,n,,,3,
+chiropractic-and-osteopathy,Chiropractic and Osteopathy,field,authored,Health & care,,29-1011.00,51,n,,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv); licensed chiropractic and UK osteopathy; US osteopathic physicians stay on medicine
+complementary-and-integrative-health,Complementary and Integrative Health,field,authored,Health & care,,31-9011.00;29-1291.00;29-1299.01;29-1129.00;29-9099.00;25-1071.00,51.3300;51.3301;51.3302;51.3303;51.3304;51.3305;51.3306;51.3399;51.3499;51.3501;51.3502;51.3503;51.3599;51.3601;51.3602;51.3603;51.3699;51.3701;51.3702;51.3703;51.3704;51.3799,n,merit badge: Health Care Professions; HOSA,,3,"Added for ops/parallel-200 wave three batch 06 (catalog/coverage/new-ladders.csv); massage and bodywork, acupuncture and naturopathic medicine with evidence framing; Safety Gate (rung 60: first hands-on technique on another person)"
 public-health,Public Health,field,authored,Health & care,,21-1091.00;19-1041.00,51,n,merit badge: Public Health,,3,
 medical-laboratory-science,Medical Laboratory Science,field,authored,Health & care,,29-2011.00;29-2012.00,51,n,,,3,Lab automation high
 medical-imaging,Medical Imaging,field,authored,Health & care,,29-2034.00;29-2032.00,51,n,,,3,
@@ -132,6 +140,7 @@ latin-and-classical-greek,Latin and Classical Greek,field,authored,Language & co
 software-development,Software Development,field,authored,Technology,,15-1252.00;15-1251.00,11,n,merit badge: Programming; 4-H: Engineering,,1,"Strong youth on-ramp; entry coding heavily AI-assisted; reframe toward specifying, reviewing, directing AI"
 web-development,Web Development,field,authored,Technology,,15-1254.00;15-1255.00,11,n,merit badge: Digital Technology,,1,Strong on-ramp; site building highly automated
 data-science,Data Science and Analytics,field,authored,Technology,,15-2051.00;15-2051.01,11;27,n,,,1,Entry analyst work AI-exposed
+databases-and-data-engineering,Databases and Data Engineering,field,authored,Technology,,15-1242.00;15-1243.00;15-1243.01,11.0802,n,,,2,Added for ops/parallel-200 wave three batch 06 (catalog/coverage/new-ladders.csv)
 artificial-intelligence,Artificial Intelligence,field,authored,Technology,,15-1221.00,11,n,merit badge: Artificial Intelligence,,1,The field doing the eroding; youth on-ramp now exists
 cybersecurity,Cybersecurity,field,authored,Technology,,15-1212.00;15-1299.04,11;43,n,merit badge: Cybersecurity,,1,Strong youth on-ramp (CTFs); entry SOC triage automating
 it-and-networking,IT Support and Networking,field,authored,Technology,,15-1231.00;15-1232.00;15-1244.00,11,n,merit badge: Digital Technology,,2,Help-desk entry work highly AI-exposed; CompTIA maps
@@ -146,7 +155,7 @@ gis-and-mapping,GIS and Mapping,field,authored,Technology,,15-1299.02;17-1021.00
 surveying,Surveying,field,authored,Technology,,17-1022.00;17-3031.00,15,n,merit badge: Surveying,,3,
 rc-aviation,RC Aviation,field,authored,Technology,,,36;14,n,merit badge: Aviation; merit badge: Model Design and Building,,1,Deep domain; AMA and FAA TRUST/Part 107 as credential crosswalk; no occupation code
 drone-operations,Drone Operations,field,authored,Technology,,53-2012.00,,n,,,2,FAA Part 107 anchors a mid rung
-aviation-piloting,Aviation (Piloting),field,reference,Technology,,53-2012.00;53-2011.00,49,n,merit badge: Aviation,FAA Airman Certification Standards,2,"FAA certificates (student, private, instrument, commercial, ATP) define the ladder"
+aviation-piloting,Aviation (Piloting),field,reference,Transportation & logistics,,53-2012.00;53-2011.00,49,n,merit badge: Aviation,FAA Airman Certification Standards,2,"FAA certificates (student, private, instrument, commercial, ATP) define the ladder"
 aerospace-engineering,Aerospace Engineering,field,authored,Technology,,17-2011.00;17-3021.00,14,n,merit badge: Space Exploration; merit badge: Aviation; 4-H: Engineering,,2,
 mechanical-engineering,Mechanical Engineering,field,authored,Technology,,17-2141.00;17-3027.00,14,n,merit badge: Engineering; 4-H: Engineering,,2,
 electrical-engineering,Electrical Engineering,field,authored,Technology,,17-2071.00,14,n,merit badge: Electricity,,2,
@@ -172,12 +181,13 @@ sales,Sales,field,authored,Business & money,,41-3091.00;41-4012.00,52,n,merit ba
 management,Management,field,authored,Business & money,,11-1021.00,52,n,merit badge: American Business,,2,
 project-management,Project Management,field,authored,Business & money,,13-1082.00;15-1299.09,52,n,,,2,
 human-resources,Human Resources,field,authored,Business & money,,13-1071.00;11-3121.00,52,n,,,3,
-supply-chain-and-logistics,Supply Chain and Logistics,field,authored,Business & money,,11-3071.04;13-1081.00,52,n,,,3,
+supply-chain-and-logistics,Supply Chain and Logistics,field,authored,Transportation & logistics,,11-3071.04;13-1081.00,52,n,,,3,
 real-estate,Real Estate,field,authored,Business & money,,41-9022.00;41-9021.00,52,n,,,3,
 insurance-and-risk,Insurance and Risk,field,authored,Business & money,,13-2053.00;13-2054.00,52,n,,,3,
 actuarial-science,Actuarial Science,field,authored,Business & money,,15-2011.00,27;52,n,,,3,
-hospitality-management,Hospitality and Food Service Management,field,authored,Business & money,,11-9081.00;11-9051.00,52;12,n,,,3,
-event-planning,Event Planning,field,authored,Business & money,,13-1121.00,52,n,,,3,
+hospitality-management,Hospitality and Food Service Management,field,authored,Hospitality & tourism,,11-9081.00;11-9051.00,52;12,n,,,3,
+gaming-and-recreation-operations,"Gaming, Amusement and Recreation Operations",field,authored,Hospitality & tourism,,39-1014.00;39-3091.00;39-3011.00;39-3012.00;39-1013.00,31;52,n,,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv); Safety Gate (gambling)
+event-planning,Event Planning,field,authored,Hospitality & tourism,,13-1121.00,52,n,,,3,
 retail-and-customer-service,Retail and Customer Service,field,authored,Business & money,,41-2031.00;43-4051.00,52,n,,,3,A common first job; customer-service work highly AI-exposed
 office-administration,Office Administration,field,authored,Business & money,,43-6014.00;43-9061.00,52,n,,,3,Highly AI-exposed
 e-commerce,E-commerce,field,authored,Business & money,,13-1199.06,52,n,,,3,
@@ -197,6 +207,7 @@ sailing,Sailing,field,authored,Outdoors,,53-5011.00,36;49,n,merit badge: Small-B
 seamanship-and-boating,Seamanship and Boating,field,authored,Outdoors,,53-5021.00;53-5022.00,49,n,merit badge: Motorboating; merit badge: Water Sports,,3,USCG credentials anchor upper rungs
 fishing-and-angling,Fishing and Angling,field,authored,Outdoors,,45-3031.00,03;36,n,merit badge: Fishing; merit badge: Fly-Fishing; 4-H: Natural Resources,,3,
 shooting-sports,Shooting Sports and Archery,field,authored,Outdoors,,,36,n,merit badge: Archery; merit badge: Rifle Shooting; merit badge: Shotgun Shooting; 4-H: Shooting Sports,,3,Safety Gate field
+hunting-and-game-management,Hunting and Game Management,field,authored,Outdoors,,,03,n,4-H: Shooting Sports,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv); Safety Gate field
 equestrian,Horsemanship and Equestrian,field,authored,Outdoors,,39-2011.00,01;36,n,merit badge: Horsemanship; 4-H: Animals: Horse/Pony,,3,US Pony Clubs levels may map
 cycling,Cycling,field,authored,Athletics,,,31;36,n,merit badge: Cycling,,3,
 running-and-athletics,Running and Track and Field,field,authored,Athletics,,27-2021.00,31,n,merit badge: Athletics; merit badge: Multisport,,3,
@@ -217,29 +228,29 @@ conservation-and-natural-resources,Conservation and Natural Resources,field,auth
 animal-training-and-care,Animal Training and Care,field,authored,Outdoors,,39-2011.00;39-2021.00,01,y: Animal Trainer (RAPIDS 0871),merit badge: Dog Care; merit badge: Pets; 4-H: Animals: Companions,,3,
 scuba-and-diving,Scuba and Diving,field,reference,Outdoors,,49-9092.00,36,n,merit badge: Scuba Diving,PADI / RSTC diver levels,3,Safety Gate
 leadership,Leadership,field,authored,Leadership & service,,11-1021.00,52;28,n,4-H: Leadership Development; merit badge: Communication,,1,Deep domain; existing 18-yr draft to re-scale
-teaching,Teaching and Tutoring,field,authored,Leadership & service,,25-2021.00;25-2031.00;25-3041.00,13,n,4-H: Leadership Development,,2,Tutoring is a youth on-ramp; AI tutoring reshapes entry roles
-early-childhood-and-childcare,Early Childhood and Childcare,field,authored,Health & care,,39-9011.00;25-2011.00,13;19,y: Child Care Development Specialist (RAPIDS 0840),4-H: Family and Consumer Science,,2,Babysitting is a youth on-ramp
+teaching,Teaching and Tutoring,field,authored,Education,,25-2021.00;25-2031.00;25-3041.00,13,n,4-H: Leadership Development,,2,Tutoring is a youth on-ramp; AI tutoring reshapes entry roles
+early-childhood-and-childcare,Early Childhood and Childcare,field,authored,Education,,39-9011.00;25-2011.00,13;19,y: Child Care Development Specialist (RAPIDS 0840),4-H: Family and Consumer Science,,2,Babysitting is a youth on-ramp
 family-life,Family Life and Home Management,field,authored,Leadership & service,,25-9021.00,19,n,merit badge: Family Life; 4-H: Family and Consumer Science,,2,
 counseling-and-social-work,Counseling and Social Work,field,authored,Health & care,,21-1014.00;21-1021.00,44;42,n,merit badge: Disabilities Awareness,,3,
 emergency-medical-services,Emergency Medical Services,field,authored,Health & care,,29-2042.00;29-2043.00,51,y: Ambulance Attendant (Emt) (RAPIDS 0724),merit badge: First Aid; merit badge: Emergency Preparedness,,2,Safety Gate field
-firefighting,Firefighting,field,authored,Leadership & service,,33-2011.00;33-2021.00,43,y: Fire Fighter (RAPIDS 0195),merit badge: Fire Safety,,3,Safety Gate field
-wildland-fire,Wildland Fire,field,authored,Leadership & service,,33-2022.00;33-2011.00,43;03,n,merit badge: Wildland Fire Management,,3,Safety Gate field
-law-enforcement,Law Enforcement,field,authored,Leadership & service,,33-3051.00;33-3021.00,43,n,merit badge: Crime Prevention,,3,
-emergency-management,Emergency Management,field,authored,Leadership & service,,11-9161.00,43,n,merit badge: Emergency Preparedness; merit badge: Search and Rescue; 4-H: Emergency Preparedness and Personal Safety,,3,
-occupational-safety,Occupational Safety,field,authored,Leadership & service,,19-5011.00;19-5012.00,51;15,n,merit badge: Safety,,3,OSHA Outreach crosswalk
-military-service,Military Service and Leadership,field,authored,Leadership & service,,55-1016.00;55-3016.00,28;29,n,merit badge: Military Service Veterans,,3,
-law,Law,field,authored,Leadership & service,,23-1011.00;23-2011.00,22,n,merit badge: Law,,2,Paralegal and document review highly AI-exposed
+firefighting,Firefighting,field,authored,Public safety & law,,33-2011.00;33-2021.00,43,y: Fire Fighter (RAPIDS 0195),merit badge: Fire Safety,,3,Safety Gate field
+wildland-fire,Wildland Fire,field,authored,Public safety & law,,33-2022.00;33-2011.00,43;03,n,merit badge: Wildland Fire Management,,3,Safety Gate field
+law-enforcement,Law Enforcement,field,authored,Public safety & law,,33-3051.00;33-3021.00,43,n,merit badge: Crime Prevention,,3,
+emergency-management,Emergency Management,field,authored,Public safety & law,,11-9161.00,43,n,merit badge: Emergency Preparedness; merit badge: Search and Rescue; 4-H: Emergency Preparedness and Personal Safety,,3,
+occupational-safety,Occupational Safety,field,authored,Public safety & law,,19-5011.00;19-5012.00,51;15,n,merit badge: Safety,,3,OSHA Outreach crosswalk
+military-service,Military Service and Leadership,field,authored,Public safety & law,,55-1016.00;55-3016.00,28;29,n,merit badge: Military Service Veterans,,3,
+law,Law,field,authored,Public safety & law,,23-1011.00;23-2011.00,22,n,merit badge: Law,,2,Paralegal and document review highly AI-exposed
 civics-and-government,Civics and Government,field,authored,Leadership & service,,11-1031.00;19-3094.00,45;33,n,merit badge: Citizenship in the Community; merit badge: Citizenship in the Nation; merit badge: Citizenship in the World; merit badge: Citizenship in Society; 4-H: Service,,2,
 public-administration,Public Administration,field,authored,Leadership & service,,11-9151.00,44,n,,,3,
 nonprofit-and-community-service,Nonprofit and Community Service,field,authored,Leadership & service,,11-9151.00;13-1131.00,44,n,4-H: Service,,3,
-mediation,Mediation and Conflict Resolution,field,authored,Leadership & service,,23-1022.00,22;35,n,,,3,
+mediation,Mediation and Conflict Resolution,field,authored,Public safety & law,,23-1022.00,22;35,n,,,3,
 religious-ministry,Religious Ministry,field,authored,Leadership & service,,21-2011.00;21-2021.00,39,n,,,3,
 family-history,Family History,field,authored,Heritage & history,,,54,n,merit badge: Genealogy,,1,Deep domain; existing 18-yr draft to re-scale; BCG certification anchors upper rungs
 history,History,field,authored,Heritage & history,,19-3093.00,54,n,merit badge: American Heritage; merit badge: Scouting Heritage,,2,
 archaeology,Archaeology,field,authored,Heritage & history,,19-3091.00,45,n,merit badge: Archaeology; 4-H: Social Science,,3,
 museum-curation,Museum Curation and Conservation,field,authored,Heritage & history,,25-4012.00;25-4013.00,30;50,n,merit badge: Collections; merit badge: Coin Collecting; merit badge: Stamp Collecting,,3,
 archives-and-records,Archives and Records,field,authored,Heritage & history,,25-4011.00,25,n,,,3,
-library-science,Library Science,field,authored,Heritage & history,,25-4022.00;25-4031.00,25,n,,,3,
+library-science,Library Science,field,authored,Education,,25-4022.00;25-4031.00,25,n,,,3,
 art-history,Art History,field,authored,Heritage & history,,,50,n,,,3,
 philosophy-and-religious-studies,Philosophy and Religious Studies,field,authored,Heritage & history,,,38,n,,,3,
 cultural-studies,Cultural Studies,field,authored,Heritage & history,,25-1062.00,05,n,merit badge: American Cultures; merit badge: Indian Lore; 4-H: Culture,,3,
@@ -356,19 +367,19 @@ wilderness-first-aid,Wilderness First Aid,skill,reference,Health & care,wilderne
 swimming,Swimming,skill,authored,Athletics,aquatics,,,n,merit badge: Swimming,American Red Cross Learn-to-Swim levels,1,Safety Gate; drowning prevention; authored skill ladder with Red Cross / YMCA / Scouting levels mapped in credential_crosswalk (no single standard reaches lifeguard-ready)
 lifesaving,Lifesaving,skill,authored,Athletics,aquatics,,,n,merit badge: Lifesaving,,2,Safety Gate
 lifeguarding,Lifeguarding,skill,reference,Athletics,aquatics;emergency-medical-services,,,n,,American Red Cross Lifeguarding,2,Common first job; Safety Gate
-emergency-preparedness,Emergency Preparedness,skill,authored,Leadership & service,emergency-management;family-life,,,n,merit badge: Emergency Preparedness; 4-H: Emergency Preparedness and Personal Safety,,2,
+emergency-preparedness,Emergency Preparedness,skill,authored,Public safety & law,emergency-management;family-life,,,n,merit badge: Emergency Preparedness; 4-H: Emergency Preparedness and Personal Safety,,2,
 fire-safety,Fire Safety,skill,authored,Leadership & service,firefighting;family-life,,,n,merit badge: Fire Safety,,3,
-search-and-rescue-basics,Search and Rescue Basics,skill,authored,Leadership & service,emergency-management;ski-patrol-and-mountain-rescue,,,n,merit badge: Search and Rescue,,3,Safety Gate
+search-and-rescue-basics,Search and Rescue Basics,skill,authored,Public safety & law,emergency-management;ski-patrol-and-mountain-rescue,,,n,merit badge: Search and Rescue,,3,Safety Gate
 fingerprinting,Fingerprinting,skill,authored,Sciences & math,forensic-science;law-enforcement,,,n,merit badge: Fingerprinting,,3,
-safe-driving,Safe Driving,skill,authored,Leadership & service,occupational-safety,,,n,merit badge: Traffic Safety,,2,
-osha-10,Workplace Safety Card (OSHA 10),skill,reference,Leadership & service,occupational-safety;construction-management,,,n,merit badge: Safety,OSHA Outreach Training (10/30-hour),2,Common first-job credential
-babysitting,Babysitting,skill,authored,Health & care,early-childhood-and-childcare;family-life,,,n,4-H: Family and Consumer Science,American Red Cross Babysitting Basics,1,Classic youth first job; Safety Gate; authored skill ladder with Red Cross and Safe Sitter courses mapped in credential_crosswalk (no single course covers helping at home through solo infant care)
-tutoring,Tutoring,skill,authored,Leadership & service,teaching,,,n,4-H: Leadership Development,,2,
+safe-driving,Safe Driving,skill,authored,Transportation & logistics,occupational-safety,,,n,merit badge: Traffic Safety,,2,
+osha-10,Workplace Safety Card (OSHA 10),skill,reference,Public safety & law,occupational-safety;construction-management,,,n,merit badge: Safety,OSHA Outreach Training (10/30-hour),2,Common first-job credential
+babysitting,Babysitting,skill,authored,Education,early-childhood-and-childcare;family-life,,,n,4-H: Family and Consumer Science,American Red Cross Babysitting Basics,1,Classic youth first job; Safety Gate; authored skill ladder with Red Cross and Safe Sitter courses mapped in credential_crosswalk (no single course covers helping at home through solo infant care)
+tutoring,Tutoring,skill,authored,Education,teaching,,,n,4-H: Leadership Development,,2,
 running-a-meeting,Running a Meeting,skill,authored,Leadership & service,leadership;civics-and-government,,,n,4-H: Leadership Development,,1,Feeds Leadership rungs
 planning-a-service-project,Planning a Service Project,skill,authored,Leadership & service,leadership;nonprofit-and-community-service,,,n,4-H: Service,,1,Feeds Leadership rungs
-teaching-a-skill,Teaching a Skill,skill,authored,Leadership & service,teaching;leadership,,,n,4-H: Leadership Development,,1,Feeds Leadership and Teaching rungs
+teaching-a-skill,Teaching a Skill,skill,authored,Education,teaching;leadership,,,n,4-H: Leadership Development,,1,Feeds Leadership and Teaching rungs
 citizenship,Citizenship,skill,authored,Leadership & service,civics-and-government,,,n,merit badge: Citizenship in the Community; merit badge: Citizenship in the Nation; merit badge: Citizenship in the World; merit badge: Citizenship in Society,,2,
-disability-awareness,Disability Awareness,skill,authored,Leadership & service,counseling-and-social-work;teaching,,,n,merit badge: Disabilities Awareness,,3,
+disability-awareness,Disability Awareness,skill,authored,Education,counseling-and-social-work;teaching,,,n,merit badge: Disabilities Awareness,,3,
 camping,Camping,skill,authored,Outdoors,wilderness-skills,,,n,merit badge: Camping,,2,
 hiking,Hiking,skill,authored,Outdoors,wilderness-skills,,,n,merit badge: Hiking,,2,
 backpacking,Backpacking,skill,authored,Outdoors,wilderness-skills,,,n,merit badge: Backpacking,,2,
@@ -519,7 +530,7 @@ magic-tricks,Magic Tricks,skill,authored,Arts,theater-acting,,,n,,,2,Added for o
 simple-machines,Simple Machines,skill,authored,Technology,mechanical-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
 brick-building,Brick Building and Construction Sets,skill,authored,Technology,mechanical-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
 rc-cars,RC Cars,skill,authored,Technology,mechanical-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
-rube-goldberg-machines,Chain-Reaction Machines,skill,authored,Technology,mechanical-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+chain-reaction-machines,Chain-Reaction Machines,skill,authored,Technology,mechanical-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
 catapults-and-trebuchets,Catapults and Trebuchets,skill,authored,Technology,mechanical-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
 microcontrollers,Microcontroller Projects,skill,authored,Technology,electrical-engineering;electronics,,,n,,,2,Added for ops/parallel-200 wave two batch 07
 electric-motors,Electric Motors,skill,authored,Technology,electrical-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
@@ -528,9 +539,9 @@ bridge-building,Model Bridge Building,skill,authored,Technology,civil-engineerin
 engineering-design-process,Engineering Design Process,skill,authored,Technology,mechanical-engineering;civil-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
 paper-airplanes,Paper Airplanes,skill,authored,Technology,aviation-piloting;aerospace-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
 kite-making-and-flying,Kite Making and Flying,skill,authored,Technology,aerospace-engineering,,,n,,,2,Added for ops/parallel-200 wave two batch 07
-flight-simulation,Flight Simulation,skill,authored,Technology,aviation-piloting,,,n,,,2,Added for ops/parallel-200 wave two batch 07
-fire-extinguisher-use,Fire Extinguisher Use,skill,authored,Leadership & service,firefighting,,,n,,,2,Added for ops/parallel-200 wave two batch 07
-home-escape-planning,Home Fire Escape Planning,skill,authored,Leadership & service,firefighting,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+flight-simulation,Flight Simulation,skill,authored,Transportation & logistics,aviation-piloting,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+fire-extinguisher-use,Fire Extinguisher Use,skill,authored,Public safety & law,firefighting,,,n,,,2,Added for ops/parallel-200 wave two batch 07
+home-escape-planning,Home Fire Escape Planning,skill,authored,Public safety & law,firefighting,,,n,,,2,Added for ops/parallel-200 wave two batch 07
 computer-science,Computer Science,field,authored,Technology,,15-1221.00,11,n,,,2,Added for ops/parallel-200 wave two batch 08
 block-coding,Block Coding,skill,authored,Technology,computer-science,,,n,,,2,Added for ops/parallel-200 wave two batch 08
 python-basics,Python Basics,skill,authored,Technology,computer-science;software-development,,,n,,,2,Added for ops/parallel-200 wave two batch 08
@@ -557,11 +568,11 @@ hand-tool-basics,Hand Tool Basics,skill,authored,Trades & making,construction-ma
 treehouse-and-fort-building,Treehouse and Fort Building,skill,authored,Trades & making,construction-management;carpentry,,,n,,,2,Added for ops/parallel-200 wave two batch 09
 painting-a-room,Painting a Room,skill,authored,Trades & making,construction-management,,,n,,,2,Added for ops/parallel-200 wave two batch 09
 car-detailing,Car Washing and Detailing,skill,authored,Trades & making,automotive-technology,,,n,,,2,Added for ops/parallel-200 wave two batch 09
-mock-trial,Mock Trial,skill,authored,Leadership & service,law,,,n,,,2,Added for ops/parallel-200 wave two batch 09
-know-your-rights,Knowing Your Rights,skill,authored,Leadership & service,law;civics-and-government,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+mock-trial,Mock Trial,skill,authored,Public safety & law,law,,,n,,,2,Added for ops/parallel-200 wave two batch 09
+know-your-rights,Knowing Your Rights,skill,authored,Public safety & law,law;civics-and-government,,,n,,,2,Added for ops/parallel-200 wave two batch 09
 model-un,Model United Nations,skill,authored,Leadership & service,civics-and-government;debate-and-rhetoric,,,n,,,2,Added for ops/parallel-200 wave two batch 09
 student-government,Student Government,skill,authored,Leadership & service,civics-and-government;leadership,,,n,,,2,Added for ops/parallel-200 wave two batch 09
-personal-safety,Personal Safety and Crime Prevention,skill,authored,Leadership & service,family-life,,,n,merit badge: Crime Prevention,,2,Added for ops/parallel-200 wave two batch 09
+personal-safety,Personal Safety and Crime Prevention,skill,authored,Public safety & law,family-life,,,n,merit badge: Crime Prevention,,2,Added for ops/parallel-200 wave two batch 09
 community-volunteering,Community Volunteering,skill,authored,Leadership & service,leadership,,,n,,,2,Added for ops/parallel-200 wave two batch 09
 digital-content-creation,Digital Content Creation,field,authored,Language & communication,,27-3043.00;27-4032.00,09,n,,,2,Added for ops/parallel-200 wave two batch 10
 online-video-making,Online Video Making,skill,authored,Language & communication,digital-content-creation;filmmaking,,,n,,,2,Added for ops/parallel-200 wave two batch 10
@@ -582,3 +593,59 @@ slam-poetry,Spoken Word Poetry,skill,authored,Language & communication,public-sp
 bioinformatics,Bioinformatics,field,authored,Sciences & math,,19-1029.01;15-2099.01,26;11,n,,,2,Biology and computing together; ISCB curriculum competencies anchor the top
 machine-learning,Machine Learning,skill,authored,Technology,artificial-intelligence;data-science,,,n,merit badge: Artificial Intelligence,,2,Hands-on taster for the ML strand of Artificial Intelligence
 oral-health,Oral Health,skill,authored,Health & care,dentistry,,,n,merit badge: Dentistry,,2,Beginner taster for Dentistry
+security-management,Security Management,field,authored,Public safety & law,,11-3013.00;11-9199.00;13-1199.00;25-1111.00;33-1012.00;33-1091.00;33-1099.00;33-3052.00;33-9031.00;33-9032.00;33-9091.00;33-9093.00;33-9094.00;33-9099.00,43,n,merit badge: Crime Prevention,,3,Added for wave three batch 02 (catalog/coverage/new-ladders.csv)
+air-transport-operations,Air Transport Operations,field,authored,Transportation & logistics,,11-3071.00;53-1044.00;53-2021.00;53-2022.00;53-2031.00;53-6032.00,49,n,merit badge: Aviation,,3,Added for wave three batch 02 (catalog/coverage/new-ladders.csv)
+allied-health-technology,Allied Health Technology,field,authored,Health & care,,15-1211.01;25-1071.00;29-1126.00;29-1299.00;29-2031.00;29-2055.00;29-2072.00;29-2099.00;29-9021.00;29-9093.00;29-9099.00;31-9093.00;31-9094.00;31-9099.00,51,n,merit badge: Health Care Professions,,3,Added for wave three batch 02 (catalog/coverage/new-ladders.csv)
+criminal-justice-and-corrections,Criminal Justice and Corrections,field,authored,Public safety & law,,11-9199.00;19-3039.00;19-3041.00;19-4092.00;19-4099.00;21-1021.00;25-1111.00;33-1011.00;33-1012.00;33-3012.00;33-3021.00;33-3051.00,43;45,n,merit badge: Crime Prevention,,2,Added for wave three batch 02 (catalog/coverage/new-ladders.csv)
+international-relations,International Relations,field,authored,Leadership & service,,11-9199.00;19-3094.00;19-3099.00;19-4061.00;23-1022.00;25-1065.00;25-1199.00;55-1014.00;55-1016.00;55-1019.00;55-3014.00,28;30;44;45,n,merit badge: Citizenship in the World; Model UN (UNA-USA); Academic WorldQuest (World Affairs Councils of America),,2,Added for ops/parallel-200 wave three batch 07
+tourism-recreation-and-sport-management,"Tourism, Recreation and Sport Management",field,authored,Hospitality & tourism,,11-9072.00;39-9032.00;39-7011.00;39-7012.00;41-3041.00;13-1011.00,03.0207;31.0101;31.0301;31.0504;31.0508;52.0903;52.1905;52.1906,n,merit badge: Sports; DECA: Hospitality and Tourism; DECA: Sports and Entertainment Marketing,,2,Added for ops/parallel-200 wave three batch 10 (catalog/coverage/new-ladders.csv)
+arts-and-entertainment-management,Arts and Entertainment Management,field,authored,Business & money,,11-9199.00;13-1011.00;27-2012.00;27-2041.00,50.1001;50.1002;50.1003;50.1004;50.1099,n,merit badge: Theater; merit badge: Music; DECA: Sports and Entertainment Marketing; Educational Theatre Association: International Thespian Society,,2,Added for ops/parallel-200 wave three batch 10 (catalog/coverage/new-ladders.csv)
+gunsmithing,Gunsmithing,field,authored,Trades & making,,,,n,merit badge: Rifle Shooting; merit badge: Shotgun Shooting; 4-H: Shooting Sports,,3,Added for wave three batch 02 (catalog/coverage/new-ladders.csv)
+stunt-and-circus-performance,"Circus, Variety and Stunt Performance",field,authored,Arts,,27-2099.00,,n,American Circus Educators: Circus Arts Safety Program; International Jugglers' Association: Youth Juggling Academy,,3,Added for wave three batch 02 (catalog/coverage/new-ladders.csv)
+waste-and-hazardous-materials,"Waste, Recycling and Hazardous Materials",field,authored,Trades & making,,47-4041.00;47-4071.00;53-1042.00;53-7062.00;53-7081.00,,n,merit badge: Sustainability,,3,Added for wave three batch 02 (catalog/coverage/new-ladders.csv)
+textile-and-apparel-manufacturing,Textile and Apparel Manufacturing,field,authored,Trades & making,,51-6021.00;51-6031.00;51-6061.00;51-6062.00;51-6063.00;51-6064.00;51-6091.00;51-6099.00,,n,merit badge: Textile; 4-H: Sewing,,3,Added for wave three batch 02 (catalog/coverage/new-ladders.csv)
+health-administration,Health Administration,field,authored,Business & money,,11-9111.00;29-9021.00;29-2072.00;43-6013.00;13-1041.00;43-1011.00,51.0701;51.0702;51.0703;51.0704;51.0705;51.0710;51.0712;51.0716;51.0717;51.0718;51.0719;51.0720;51.0722;51.0799;51.2211;51.2213,n,HOSA: Healthcare Administration; HOSA: Health Informatics; HOSA: Medical Law and Ethics; merit badge: Medicine,,2,Added for ops/parallel-200 wave three batch 04 (catalog/coverage/new-ladders.csv)
+information-systems,Information Systems,field,authored,Technology,,11-3021.00;15-1211.00;15-1221.00;15-1243.00;15-1251.00;15-1252.00;15-1253.00;15-1255.00;15-1299.08;15-1299.09;25-1021.00,11.0104;11.0401;52.1201;52.1206;52.1207;52.1299,n,merit badge: Digital Technology; FBLA: Introduction to Information Technology; FBLA: Management Information Systems,,2,Added for ops/parallel-200 wave three batch 06 (catalog/coverage/new-ladders.csv)
+creative-arts-therapy,Creative Arts Therapy,field,authored,Health & care,,29-1129.01;29-1129.02;29-1125.00;21-1094.00;25-1071.00;11-9111.00,51,n,merit badge: Art; merit badge: Music; merit badge: Theater; merit badge: Disabilities Awareness,,3,Added for ops/parallel-200 wave three batch 07
+prosthetics-and-orthotics,Prosthetics and Orthotics,field,authored,Health & care,,29-2091.00;51-9082.00,51.2307,n,merit badge: Disabilities Awareness; merit badge: Health Care Professions; HOSA; e-NABLE,,2,Added for ops/parallel-200 wave three batch 10 (catalog/coverage/new-ladders.csv)
+urban-and-regional-planning,Urban and Regional Planning,field,authored,Leadership & service,,19-3051.00;19-3099.01;53-6041.00,03.0206;04.0301;44.0403;45.1201,n,DiscoverE: Future City Competition; merit badge: Citizenship in the Community,,2,Added for ops/parallel-200 wave three batch 04 (catalog/coverage/new-ladders.csv)
+telecommunications,Telecommunications and Low-Voltage Systems,field,authored,Trades & making,,49-2021.00;49-2022.00;49-2097.00;49-2098.00;49-9052.00,47.0103,y: Telecommunications Technician; Fiber Optic Technician; Installer Technician (electrical training ALLIANCE),merit badge: Radio; merit badge: Digital Technology; SkillsUSA: Telecommunications Cabling,,2,Added for ops/parallel-200 wave three batch 06 (catalog/coverage/new-ladders.csv)
+midwifery,Midwifery,field,authored,Health & care,,29-1161.00;29-1299.00;25-1072.00,51.3401;51.3807,n,merit badge: Health Care Professions,,3,Added for ops/parallel-200 wave three batch 07 (catalog/coverage/new-ladders.csv); direct-entry and nurse midwifery; Safety Gate (clinical births and licensure)
+quality-and-inspection,"Quality Assurance, Inspection and Testing",field,authored,Trades & making,,51-9061.00;17-3028.00;11-3051.01;53-6051.07;45-2011.00;17-2112.00;17-3029.01,15.0702;15.1501;14.3501,y: Quality Control Inspector; NDT Technician,merit badge: Engineering; SkillsUSA,,2,Added for ops/parallel-200 wave three batch 10 (catalog/coverage/new-ladders.csv)
+ground-transportation-operations,Ground Transportation Operations,skill,authored,Transportation & logistics,occupational-safety,25-1194.00;47-4051.00;53-1043.00;53-1049.00;53-3011.00;53-3031.00;53-3032.00;53-3033.00;53-3051.00;53-3052.00;53-3053.00;53-3054.00;53-3099.00;53-4011.00;53-4013.00;53-4022.00;53-4031.00;53-4041.00;53-4099.00;53-7051.00,49.0205;49.0207;49.0208;49.0209;49.0299,y: Heavy Truck Driver (registered apprenticeship; RAPIDS code to confirm),merit badge: Railroading; Operation Lifesaver,,2,Added for ops/parallel-200 wave three batch 07 (catalog/coverage/new-ladders.csv); Safety Gate (vehicles and minimum ages)
+flooring-and-insulation,"Flooring, Insulation and Building Envelope",field,authored,Trades & making,,47-2041.00;47-2042.00;47-2043.00;47-2131.00;47-2132.00;47-4099.03,46.0413;46.0414,y: Floor Layer; Carpet Installer; Insulation Worker; Heat and Frost Insulator; Weatherization Installer,merit badge: Home Repairs; merit badge: Energy; SkillsUSA,,2,Added for ops/parallel-200 wave three batch 10 (catalog/coverage/new-ladders.csv)
+wood-products-manufacturing,Wood Products Manufacturing,field,authored,Trades & making,,51-7041.00;51-7042.00;51-7099.00;45-4023.00;51-1011.00,03.0509;48.0701;48.0703,y: Cabinetmaker (RAPIDS 0055); Woodwork Manufacturing Specialist (competency-based; RAPIDS code to confirm),merit badge: Woodwork; 4-H: Woodworking; SkillsUSA: Cabinetmaking,,3,Added for ops/parallel-200 wave three batch 06 (catalog/coverage/new-ladders.csv); Safety Gate (rungs 35 and 45: woodworking machines and the plant floor)
+mining-and-extraction,"Mining, Quarrying, Oil and Gas Operations",field,authored,Trades & making,,47-5011.00;47-5012.00;47-5013.00;47-5023.00;47-5032.00;47-5041.00;47-5043.00;47-5044.00;47-5049.00;47-5051.00;47-5071.00;47-5081.00;47-5099.00,46.0504;46.0505;15.0901,n,merit badge: Mining in Society; merit badge: Geology,,2,Added for ops/parallel-200 wave three batch 07
+postal-and-courier-services,Postal and Courier Services,field,authored,Transportation & logistics,,11-9131.00;43-5021.00;43-5051.00;43-5052.00;43-5053.00,,n,merit badge: Stamp Collecting; merit badge: Cycling; MSSC: Certified Logistics Associate,,2,Added for ops/parallel-200 wave three batch 10 (catalog/coverage/new-ladders.csv)
+emergency-communications,Emergency Communications and Dispatch,field,authored,Public safety & law,,43-5031.00;11-9161.00;29-2042.00;33-2011.00,,y: Emergency Medical Dispatcher; Public Safety Telecommunicator,merit badge: Emergency Preparedness; merit badge: Radio; Exploring: Fire and EMS,,2,Added for ops/parallel-200 wave three batch 10 (catalog/coverage/new-ladders.csv)
+gerontology,Gerontology,field,authored,Health & care,,19-3099.00;19-1042.00;21-1022.00;21-1093.00;11-9111.00;29-1125.00,30.1101,n,Dementia Friends USA (USAging); merit badge: Genealogy,,2,Added for ops/parallel-200 wave three batch 04 (catalog/coverage/new-ladders.csv)
+shipbuilding-and-ship-repair,Shipbuilding and Ship Repair,field,authored,Trades & making,,51-2041.00;51-4121.00;47-2152.00;47-2031.00;49-3051.00;17-2121.00,47.0616;48.0511,y: Shipfitter (RAPIDS 0513); Shipwright - Ship and Boat (RAPIDS 0979); Rigger - Ship and Boat Building (RAPIDS 0473),merit badge: Model Design and Building; merit badge: Woodwork; merit badge: Welding; SeaPerch; youth boatbuilding programs,,2,Added for ops/parallel-200 wave three batch 07 (catalog/coverage/new-ladders.csv); Safety Gates (hand tools 15; boat shop 25; welding and cutting 35; shipyard work areas and confined spaces 50 and 60)
+dental-and-optical-technology,"Dental, Optical and Prosthetic Technology",field,authored,Trades & making,,51-9081.00;51-9083.00,51.0603;51.1006,y: Dental Laboratory Technician; Dental Ceramist; Optical Laboratory Technician; Optician,merit badge: Dentistry; HOSA; SkillsUSA,,2,Added for ops/parallel-200 wave three batch 07 (catalog/coverage/new-ladders.csv); dental laboratory and ophthalmic laboratory technology; medical prosthetics stay with prosthetics-and-orthotics; Safety Gate (lab equipment and chemicals)
+agricultural-and-biosystems-engineering,Agricultural and Biosystems Engineering,field,authored,Technology,,17-2021.00;19-4012.01;11-9041.00;25-1032.00,14.0301;14.4501,n,4-H: Engineering; 4-H: Robotics; FFA: Agricultural Technology and Mechanical Systems,,3,Added for ops/parallel-200 wave three batch 04 (catalog/coverage/new-ladders.csv)
+paper-and-packaging,"Paper, Pulp and Packaging Production",field,authored,Trades & making,,51-9196.00;51-9012.00;51-9111.00;51-5112.00;17-2041.00;27-1021.00,03.0509;14.4001;15.1503,"y: Fourdrinier-Machine Operator (RAPIDS 0204); Machine Set-Up Operator, Paper (RAPIDS 0327); Recovery Operator, Paper (RAPIDS 0420); Printer-Slotter Operator (RAPIDS 0451)",merit badge: Pulp and Paper; Manufacturing Day; SkillsUSA,,3,Added for ops/parallel-200 wave three batch 04 (catalog/coverage/new-ladders.csv)
+pyrotechnics-and-special-effects,Pyrotechnics and Special Effects,field,authored,Trades & making,,47-5032.00;27-1014.00;27-1027.00;27-4015.00,50.0502,n,merit badge: Theater; merit badge: Chemistry; merit badge: Fire Safety,,3,Added for ops/parallel-200 wave three batch 06 (catalog/coverage/new-ladders.csv); Safety Gate field (explosives; rung 50 and above adult-only)
+metal-production,"Metal Casting, Forming and Finishing",field,authored,Trades & making,,51-4021.00;51-4022.00;51-4023.00;51-4051.00;51-4052.00;51-4071.00;51-4072.00;51-4191.00;51-4193.00,,"y: Molder (RAPIDS 0349); Coremaker (RAPIDS 0094); Heat Treater I (RAPIDS 0233); Forging-Press Operator I (RAPIDS 0196); Caster (Nonfer Metal) (RAPIDS 0044)",merit badge: Metalwork; SkillsUSA; Manufacturing Day; Foundry Educational Foundation,,3,Added for ops/parallel-200 wave three batch 04 (catalog/coverage/new-ladders.csv)
+fermentation-and-brewing,Fermentation and Brewing,field,authored,Food & farming,,11-9013.00;11-9051.00;19-1012.00;19-1013.00;19-4013.00;25-1041.00;45-1011.00;51-3092.00;51-9012.00,01.0309;01.1003;01.1004;01.1005;52.0910,y: Professional Brewer; Cellar Worker (Wine) (DOL list of apprenticeable occupations; RAPIDS codes to confirm),4-H: Food and Nutrition; 4-H: Plant Science; FFA: Food Science and Technology CDE; FFA: SAE,,3,Added for ops/parallel-200 wave three batch 06 (catalog/coverage/new-ladders.csv); Safety Gates (rung 45: non-alcoholic production floors and vineyards; rung 60: alcohol at adult rungs only)
+conducting,Conducting,field,authored,Arts,,27-2041.00;25-1121.00;25-2031.00,50.0906;13.1312,n,merit badge: Music; ACDA student membership; Music for All student leadership,,3,Added for ops/parallel-200 wave three batch 07
+violin,Violin,skill,authored,Arts,violin-and-strings;music-performance,,,n,,,2,Added for ops/skills-wave batch 01
+cello,Cello,skill,authored,Arts,violin-and-strings;music-performance,,,n,,,2,Added for ops/skills-wave batch 01
+flute,Flute,skill,authored,Arts,wind-and-brass;music-performance,,,n,,,2,Added for ops/skills-wave batch 01
+clarinet,Clarinet,skill,authored,Arts,wind-and-brass;music-performance,,,n,,,2,Added for ops/skills-wave batch 01
+trumpet,Trumpet,skill,authored,Arts,wind-and-brass;music-performance,,,n,,,2,Added for ops/skills-wave batch 01
+sprinting-and-relays,Sprinting and Relays,skill,authored,Athletics,running-and-athletics,,,n,,,2,Added for ops/skills-wave batch 02
+jumping-events,"Long, Triple and High Jump",skill,authored,Athletics,running-and-athletics,,,n,,,2,Added for ops/skills-wave batch 02
+throwing-events,Shot Put and Discus,skill,authored,Athletics,running-and-athletics,,,n,,,2,Added for ops/skills-wave batch 02
+bouldering,Bouldering,skill,authored,Athletics,climbing,,,n,,,2,Added for ops/skills-wave batch 02
+futsal,Futsal,skill,authored,Athletics,soccer,,,n,,,2,Added for ops/skills-wave batch 02
+saxophone,Saxophone,skill,authored,Arts,wind-and-brass;music-performance,,,n,,,2,Added for ops/skills-wave batch 03
+trombone,Trombone,skill,authored,Arts,wind-and-brass;music-performance,,,n,,,2,Added for ops/skills-wave batch 03
+viola,Viola,skill,authored,Arts,violin-and-strings;music-performance,,,n,,,2,Added for ops/skills-wave batch 03
+double-bass,Double Bass,skill,authored,Arts,violin-and-strings;music-performance,,,n,,,2,Added for ops/skills-wave batch 03
+piano-first-steps,Piano First Steps,skill,authored,Arts,piano;music-performance,,,n,,,2,Added for ops/skills-wave batch 03
+snare-drum-and-rudiments,Snare Drum and Rudiments,skill,authored,Arts,drums-and-percussion;music-performance,,,n,,,2,Added for ops/skills-wave batch 04
+diving,Springboard Diving,skill,authored,Athletics,aquatics,,,n,,,2,Added for ops/skills-wave batch 04
+water-polo,Water Polo,skill,authored,Athletics,aquatics,,,n,,,2,Added for ops/skills-wave batch 04
+weightlifting,Olympic Weightlifting,skill,authored,Athletics,fitness-and-strength,,,n,,,2,Added for ops/skills-wave batch 04
+wheelchair-basketball,Wheelchair Basketball,skill,authored,Athletics,basketball,,,n,,,2,Added for ops/skills-wave batch 04
+apiculture,Beekeeping and Apiculture,field,authored,Food & farming,,11-9013.00;45-2093.00;19-1023.00;45-2011.00;19-4012.00,01.0310;26.0702,y: Beekeeper (RAPIDS 0886),4-H: Biological Sciences; FFA: SAE,,2,Added for ops/parallel-200 wave three batch 04 (catalog/coverage/new-ladders.csv)
+personal-and-household-services,Personal and Household Services,field,authored,Leadership & service,,39-9099.00;51-6011.00;51-6021.00;37-2012.00;37-1011.00;39-1022.00,12.9999;19.0601;19.0901,"y: Dry Cleaner (RAPIDS 0649); Manager, Household (Private Residence) (RAPIDS 1061)",4-H: Family and Consumer Science; FCCLA; merit badge: Family Life,,3,Added for ops/parallel-200 wave three batch 04 (catalog/coverage/new-ladders.csv)

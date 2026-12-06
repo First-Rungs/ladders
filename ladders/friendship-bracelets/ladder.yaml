@@ -1,0 +1,109 @@
+id: friendship-bracelets
+name: Friendship Bracelets
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: friendship-bracelets
+summary: >
+  Making knotted, braided and woven bracelets from thread by hand: choosing
+  and winding floss, braids and twisted cords, forward and backward knots,
+  candy stripes and chevrons from a pattern chart, a woven band on a cardboard
+  loom, a round kumihimo braid on a foam disk, an original pattern, and the
+  traditions behind the craft named and credited with care.
+why_it_matters: >
+  Bracelet making trains patient hands, counting, planning a pattern in color
+  and the habit of finishing something to give away. Apps now turn letters
+  and photos into bracelet charts in seconds, so the maker who can read a
+  chart, judge it, fix it and tie it well keeps the craft, and the choices in
+  it, in their own hands.
+scope: >
+  Friendship bracelets made by hand at home, in a club, at camp or in a class:
+  six-strand embroidery floss, perle cotton, yarn and hemp cord; winding floss
+  onto card bobbins and measuring lengths; anchoring work with tape, a
+  clipboard or a safety pin; three-strand braids and twisted cords; the
+  forward, backward, forward-backward and backward-forward knots; candy
+  stripe, chevron, diamond and similar patterns; reading a pattern chart and
+  counting knots and rows; finishing tails with braids, loops and a sliding or
+  tied closure; a woven band on a cardboard loom; a round braid on a foam
+  kumihimo disk; judging and correcting a chart made by an app or AI tool; an
+  original pattern; and the history of knotting, macramé and kumihimo named
+  and credited with respect. Beads, findings, clasps, wire and metal belong to
+  Beading and Jewelry Making; macramé wall hangings, knitting, crochet,
+  embroidery and loom weaving beyond a band belong to Fiber Arts and its other
+  skill ladders. The tools are thread, tape, a clipboard, a safety pin, a blunt
+  tapestry needle, a foam disk, cardboard and small scissors, used with
+  ordinary care; no rung needs a Safety Gate. Dyeing floss with hot water or
+  mordants and cutting with a rotary cutter are out of scope here and follow
+  the Fiber Arts rung 25 Safety Gate. Thread ends are knotted or braided,
+  never sealed with a lighter or other flame.
+  Finishing counts toward Fiber Arts rung 10 (Makes a small finished piece) as
+  that rung's bracelet part, the "part of a rung" reading used by Knitting and
+  Crochet, Quilting, Basketry and Embroidery and set out in
+  docs/reviews/knitting-and-crochet.md. Met: fiber-arts-00-head-1,
+  -00-hands-1, -00-heart-1, -05-head-1, -05-heart-1, -10-head-1, -10-hands-1
+  and -10-heart-1 (eight of the twelve can-dos of rungs 0 to 10). Not taught
+  here, and climbed on the field ladder: the lacing card
+  (fiber-arts-00-hands-2), paper weaving (-05-hands-1), a finger-knitted
+  chain (-05-hands-2) and running stitch on cloth (-10-hands-2). Rungs 15 and
+  20 are not claimed, because their knitting, crochet, embroidery, yarn-label,
+  pattern-abbreviation and felting can-dos are not taught here, although this
+  ladder also meets fiber-arts-15-heart-1 and -20-heart-1 for a mentor's
+  later use. A link to Jewelry Making waits until that field ladder is merged.
+rungs:
+  - slug: braids-and-a-first-bracelet
+    name: Floss, Braids and a First Bracelet
+  - slug: forward-and-backward-knots
+    name: Forward and Backward Knots
+  - slug: chevrons-charts-and-a-woven-band
+    name: Chevrons, Charts and a Woven Band
+  - slug: braided-designed-and-given
+    name: Braided, Designed and Given
+counts_toward:
+  - ladder: fiber-arts
+    rung: 10
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+    - fiber-arts
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Fiber Arts field ladder, rungs 0 to 20, and the Knitting and Crochet and Embroidery reviews
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/fiber-arts
+    used_for: the counts_toward placement and the can-do by can-do match on the bracelet strand
+  - title: 4-H Macramé I and Advanced, project guide (400.C-11)
+    publisher: New Mexico State University Cooperative Extension Service, New Mexico 4-H
+    url: https://aces.nmsu.edu/4h/projects/documents/macrame-greentop-fixed.pdf
+    used_for: the youth project shape behind rungs 2 to 4 (basic knots and terms first, small articles using them, more knots and variations next, then design principles, the history of the craft and an original piece, with teaching and giving as service); cited, never copied
+  - title: 4-H Fiber and Textile Arts project
+    publisher: University of Wisconsin–Madison Extension, Wisconsin 4-H
+    url: https://4h.extension.wisc.edu/opportunities/projects/expressive-arts/fiber-and-textile-arts
+    used_for: the youth project setting and the cardboard-loom weaving on rung 3
+  - title: History
+    publisher: BraceletBook
+    url: https://www.braceletbook.com/history
+    used_for: rung 2 (the candy stripe as a simple beginner pattern, its example tied from three strands of floss) and rung 4 (knotting arts arising in many places, macramé's spread, and the friendship bracelet as a likely descendant of Central American Indigenous crafts, offered as a suggestion rather than settled fact)
+  - title: How do you make a friendship bracelet?
+    publisher: Wonderopolis
+    url: https://wonderopolis.org/wonder/How-Do-You-Make-a-Friendship-Bracelet
+    used_for: rung 4 (bracelets as handmade tokens of friendship, the custom of wearing one until it wears through, and knots and patterns commonly credited to Indigenous makers in Central America); the custom is also why rung 1 teaches tying a bracelet on loosely and cutting it off when needed
+  - title: Kumihimo, intricate and highly functional braided cords from Japan
+    publisher: Web Japan (Ministry of Foreign Affairs of Japan)
+    url: https://web-japan.org/trends/11_fashion/fas202009_traditional-craft-braid.html
+    used_for: rung 4 (kumihimo arriving in Japan from China and Korea with Buddhism, its use on scrolls, swords, armor and kimono cords, and its use today in bracelets and accessories), credited as a tradition and not presented as the learner's invention
+  - title: "Handi-hour Crafting: Friendship Bracelets"
+    publisher: Smithsonian American Art Museum, Renwick Gallery
+    url: https://americanart.si.edu/videos/handi-hour-crafting-friendship-bracelets-154030
+    used_for: a way to learn on rungs 1 and 2 (a museum's public craft program making friendship bracelets)
+  - title: Safely Soothing Teething Pain in Infants and Children
+    publisher: US Food and Drug Administration
+    url: https://www.fda.gov/consumers/consumer-updates/safely-soothing-teething-pain-infants-and-children
+    used_for: the rule on rungs 1 and 4 that bracelets and cords are never given to a baby or toddler (reports of choking and strangulation from jewelry worn by infants)
+license: CC-BY-4.0

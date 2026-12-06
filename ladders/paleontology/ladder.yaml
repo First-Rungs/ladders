@@ -1,0 +1,149 @@
+id: paleontology
+name: Paleontology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: paleontology
+summary: >
+  Understanding and investigating the history of life through fossils, from
+  noticing that a fossil is a trace of something that lived long ago, to
+  identifying and recording fossils, reading the fossil record in rock layers,
+  and working on supervised digs and in collections, to designing, carrying out
+  and defending original paleontological research at the depth of a master's
+  degree in paleontology.
+why_it_matters: >
+  Fossils are the only direct record of how life changed over deep time, how
+  ecosystems recovered from mass extinctions and how living things answered
+  past changes in climate. Paleontology trains careful observation, honest
+  records and reasoning from incomplete evidence. As scanners, databases and AI
+  tools take over routine imaging, sorting and counting, the paleontologists who
+  matter are the ones who read real specimens and rocks, judge whether automated
+  results can be trusted, and keep fossils and their data in public hands.
+who_masters:
+  summary: >
+    People who master paleontology tend to be patient observers who notice
+    small differences in shape and rock and write them down at once. They
+    usually enjoy working from incomplete evidence, return to hard specimens and
+    long projects many times, and treat locality data, permits and public
+    collections as a trust. Each of these is a habit the rungs below build
+    through practice.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner records every specimen with its place and layer from the numbered collection at rung 20, through the field notebook at rung 40 and the collection database at rung 60, to the thesis specimens deposited at rung 100.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: Questions about how a fossil formed and what it says about its world (rungs 10 and 15) grow into investigations at rungs 30 and 50 and a research question placed in the literature at rungs 90 and 100.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: The learner meets the gaps in the fossil record at rung 30, reports sampling bias and uncertainty at rung 50, and judges how a fossil bed formed and how well the data support each branch of a tree at rung 70.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: Several-week investigations at rung 30, slow preparation work and dig seasons at rungs 35 and 40, and a thesis at rungs 80 to 100 all reward returning to the same specimen or data set and trying again with one change.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner leaves protected fossils in place from rung 10, reports mistakes and damage as a volunteer at rung 40, keeps results that do not fit at rung 30, and gives credit and shares data at rungs 60 and 100.
+  basis:
+    method: authored
+workforce_entry:
+  rung: 80
+  roles: ["fossil preparator", "paleontological monitor"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the end of a strong bachelor's degree with a paleontology emphasis, the degree most entry geoscience jobs ask for, so a typical first paid role in fossil preparation or field monitoring starts here. Graduate research is rung 90."
+    sources:
+      - title: "Geoscientists, Except Hydrologists and Geographers (19-2042.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/19-2042.00
+scope: >
+  Five strands run through every rung: fossils and how they form (preservation,
+  taphonomy and the gaps in the record), the history of life (evolution,
+  phylogeny, radiations and mass extinctions over deep time), fossils in rock
+  (stratigraphy, relative and numeric dating, ancient environments and
+  climates), field, lab and collection practice (finding, identifying,
+  recording, excavating, preparing and curating specimens, and quantitative
+  and computational analysis) and judgement and care (field safety,
+  collecting law, specimens and data held in public trust, checking claims and
+  tool output). Earth Science and Geology owns rocks, minerals, Earth processes
+  and geologic mapping, which this ladder uses (listed under builds_on with
+  Biology). Biology owns living systems and general evolution; Ecology and
+  Wildlife Biology owns living populations and habitats. Archaeology owns human
+  artifacts and sites; this ladder covers fossil humans only as part of the
+  history of life. The Fossil Hunting skill ladder counts toward rung 20 here.
+  Rungs 0 to 30 have finer rungs at 5, 15 and 25 because most learners are
+  there. A finer rung, 35, is a Safety Gate before the learner uses a rock
+  hammer and splitting tools without an adult beside them, cleans fossils in a
+  preparation lab, or joins digs and trips to quarries, badlands and sea
+  cliffs. At no rung does the learner enter an abandoned mine, tunnel or shaft,
+  stand beneath a cliff or quarry face, collect in a national park, keep a
+  vertebrate fossil found on US federal land without a permit, or use acids,
+  solvents or power tools for fossil preparation at home while a minor.
+  Beyond 100 (a note, not a rung): doctoral research that opens a new
+  question, leading a museum collection or a field program, and setting a
+  subfield's direction.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [earth-science-and-geology, biology]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Science Olympiad Fossils (Division B), placing at a regional tournament
+    issuer: Science Olympiad
+    rung: 40
+    url: https://www.soinc.org/fossils-b
+    note: A team event in which students identify and classify fossils and use them to reason about past environments, adaptations, evolutionary relationships and the dating and correlation of rock units, with an official fossil list. Matches Division B placings at 40 on Earth Science and Geology, Physics and Botany and Plant Science. Whether the event is on a given year's slate was not confirmed. A proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in geology or biology with a paleontology emphasis
+    issuer: Accredited universities
+    rung: 80
+    url: https://www.americangeosciences.org/
+    note: With field camp or field courses and a senior thesis or capstone. Matches the bachelor's at 80 on Earth Science and Geology, Biology and Physics. The AGI page was not opened in this draft. A proposal until a maintainer confirms.
+  - credential: Master's degree in paleontology with a thesis (example, South Dakota Mines Paleontology MS)
+    issuer: Accredited universities
+    rung: 100
+    url: https://sdsmt.edu/academics/explore-all-programs/paleontology-ms.html
+    note: One example of a master's in paleontology (thesis track with a written thesis and an oral defense of an original contribution; courses such as paleobiology, field paleontology, fossil preparation and conservation, paleontological resource management and quantitative methods). Reaches 100 with demonstrated independent research. A proposal until a maintainer confirms.
+sources:
+  - title: Paleontology, MS
+    publisher: South Dakota Mines
+    url: https://sdsmt.edu/academics/explore-all-programs/paleontology-ms.html
+    used_for: rungs 90 and 100, as one worked example (thesis and defense; field paleontology, preparation and conservation, resource management, quantitative methods, museum work)
+  - title: Fossils event
+    publisher: Science Olympiad
+    url: https://www.soinc.org/fossils-b
+    used_for: rungs 20 to 40 (identifying and classifying fossils; past environments, adaptations, relationships, dating and correlation) and the rung 40 credential
+  - title: Laws, regulations and policies (Fossils and Paleontology)
+    publisher: US National Park Service
+    url: https://www.nps.gov/subjects/fossils/fossil-protection.htm
+    used_for: collecting law on rungs 10, 20, 35 and 80 (the Paleontological Resources Preservation Act across the federal land agencies, permits, penalties; no collecting in national parks; specimen permits only for institutions)
+  - title: Guidelines from the Ethics Education Committee for collecting, documenting and curating
+    publisher: Society of Vertebrate Paleontology
+    url: https://vertpaleo.org/wp-content/uploads/2021/01/Guidelines-from-the-Ethics-Education-Committee.pdf
+    used_for: rungs 40 to 100 (permits and landowner permission, locality and layer data, deposit in public repositories, curation, sharing data)
+  - title: Educational resources
+    publisher: The Paleontological Society
+    url: https://www.paleosoc.org/educational-resources
+    used_for: rungs 0 to 30 (observing, measuring and modeling fossils, a geologic timeline, group brochures) and pointers to the Digital Atlas of Ancient Life, Earth@Home, ACCESS Paleo and Understanding Evolution
+  - title: University of California Museum of Paleontology
+    publisher: University of California, Berkeley
+    url: https://ucmp.berkeley.edu/
+    used_for: ways to learn (the Paleontology Portal, Understanding Evolution, Understanding Science, online exhibits and education pages)
+  - title: Smithsonian National Museum of Natural History
+    publisher: Smithsonian Institution
+    url: https://naturalhistory.si.edu/
+    used_for: ways to learn (museum visits at rungs 0, 15 and 40); the home page opened listed no paleontology links in its text
+  - title: Can I Keep This? A guide to collecting on public lands
+    publisher: Bureau of Land Management
+    url: https://www.blm.gov/sites/default/files/docs/2021-10/Can%20I%20Keep%20This%202021%20-%20508%20Final%20Version.pdf
+    used_for: collecting rules on rungs 20 and 35 (reasonable personal amounts of common invertebrate and plant fossils where allowed; vertebrate fossils need permits); cited from the live Earth Science and Geology ladder, not reopened
+  - title: Permits (Geology)
+    publisher: US National Park Service
+    url: https://www.nps.gov/subjects/geology/permits.htm
+    used_for: collecting rules on rung 20; cited from the live Earth Science and Geology ladder, not reopened
+license: CC-BY-4.0

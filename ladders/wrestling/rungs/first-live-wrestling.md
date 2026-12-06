@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: wrestling-5-hands-2
     why: "Safety Gate (the Martial Arts field ladder's rung 25 gate, applied to live wrestling; no separate gate): this is the first rung with live wrestling against a resisting partner. It happens only in a practice run by a certified coach (a school coach working under the state high school association's rules, or a club coach with USA Wrestling leader membership, which needs SafeSport training and a background check, and a USA Wrestling coaching certification), who decides when the learner is ready, matches partners by weight, size, experience and skill, chooses the starting positions, sets how hard each round goes and stops rounds at once. Live wrestling happens on clean, proper wrestling mats with no gaps. Headgear (ear guards) is worn in every live round. A mouth guard is worn where the school, club or event asks for one and always by a learner with braces, and is recommended in every live round. Slams, lifting a partner and bringing them back to the mat with force, and the illegal and potentially dangerous holds named in NFHS and USA Wrestling rules are never used, and the coach stops any hold that puts pressure on the head, neck or a joint. Wrestling has no strikes and no chokes; holds on the throat, mouth or nose are illegal. Anyone with signs of a concussion stops and does not return until a doctor clears them. A learner with any suspicious rash or sore stays off the mat until a doctor clears them in writing. A parent or guardian knows when live wrestling begins and can watch. Live wrestling happens only at practice under that coach or in matches with a referee, never at home, at school or with friends."
+    tier: gate
   - can_do: wrestling-5-head-2
     why: "Weight is never cut. Any choice of weight class involves a parent and a doctor or the school's athletic trainer, under the state association's weight management program or the governing body's weight rules, and weight is checked by someone other than the coach where the program asks for it."
+    tier: note
   - can_do: wrestling-5-hands-1
     why: "The coach fits and checks headgear and the mats before live wrestling; broken headgear or a gap in the mats is fixed first."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

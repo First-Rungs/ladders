@@ -39,12 +39,13 @@ next:
 safety:
 - can_do: motorboating-2-hands-1
   why: Life jacket fastened and worn the whole time afloat; the learner never goes afloat alone; a qualified adult or instructor is in charge of the boat. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer. Lines are handled only as the operator directs, with hands clear of cleats under load and of the gap between boat and dock.
-- can_do: motorboating-2-head-2
-  why: Carbon monoxide is learned as a danger to prevent. The learner never tests it, and tells an adult at once about headache, dizziness or confusion and moves to fresh air as the adult directs.
+  tier: gate
 - can_do: motorboating-2-hands-2
   why: Lookout duty is done seated inside the boat, never on the bow or gunwale while under way.
+  tier: gate
 - can_do: motorboating-2-hands-3
   why: Fueling is done by an adult only, with the engine off, no flame, no smoking and passengers ashore; the learner watches from a safe distance and never handles the nozzle.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

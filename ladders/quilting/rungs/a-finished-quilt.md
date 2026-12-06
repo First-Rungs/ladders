@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: quilting-4-hands-3
   why: Machine quilting follows the Sewing Basics Machine Basics gate; the weight of a quilt is supported on a table so it does not drag the fabric toward the needle. Safety pins are closed and counted out as the quilting goes. Spray basting adhesives are not used while a minor unless an adult chooses the product and it is used outdoors or with strong airflow.
+  tier: gate
 - can_do: quilting-4-hands-4
   why: Binding strips are rotary cut under the rung 2 gate; pressing follows the Sewing Basics iron rule.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: article

@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: skiing-2-hands-2
   why: 'lift riding: a parent or instructor confirms it.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

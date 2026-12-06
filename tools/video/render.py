@@ -107,9 +107,10 @@ def main():
         f.write('WEBVTT\n\n' + '\n'.join(f'{i + 1}\n{vtt_time(c["start"])} --> {vtt_time(c["end"])}\n{c["text"]}\n' for i, c in enumerate(cues)))
     json.dump({'title': spec['title'], 'duration': round(total, 2), 'scenes': timing, 'cues': cues},
               open(os.path.join(ROOT, 'video', f'{a.name}.timing.json'), 'w'), indent=1)
-    # Poster: the end of the scene named by "poster" in the script (an informative still, not a button that looks clickable).
+    # Poster: a still from the scene named by "poster" in the script (an informative still, not a button that looks clickable).
+    # "poster_at" is seconds into that scene; without it, the poster is the end of the scene.
     ps = next((x for x in timing if x['id'] == spec.get('poster')), timing[-1])
-    poster_t = ps['end'] - 0.5
+    poster_t = min(ps['start'] + spec['poster_at'], ps['end'] - 0.5) if 'poster_at' in spec else ps['end'] - 0.5
     print(f'{a.name}: frames ({total:.1f}s)')
     asyncio.run(frames(a.name, spec, timing, total, a.fps, a.chrome, os.path.join(OUT, f'{a.name}.mp4'), wav_path, poster_t))
     full = os.path.join(OUT, f'{a.name}-poster-full.jpg')

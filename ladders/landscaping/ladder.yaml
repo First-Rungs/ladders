@@ -18,6 +18,40 @@ why_it_matters: >
   and AI design and estimating tools now do some routine work, so the people
   who climb are the ones who can judge that work, lead a safe crew and run
   the operation.
+who_masters:
+  summary: >
+    People who master landscaping tend to check the site and the machine
+    before starting, keep at physical work through a whole season, and turn
+    up when they said they would. The work is almost all hands-on and
+    outdoors, often on a crew, and it rewards good relations with co-workers
+    and customers and an employer that backs its crews. These habits are
+    built on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: From rung 25 the learner checks a mower before use and stops the engine before clearing a clog, at rung 35 declines jobs that need a ladder, chainsaw or chemical, and at rung 40 explains why utility lines are marked before any digging.
+    - habit: Sticking with hard jobs
+      work_style: 1.D.1.h
+      how_it_grows: At rung 5 the learner keeps at a chore until it is done, and at rung 30 keeps lawns and beds through a whole growing season.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 30 the learner keeps a schedule for each customer, turns up when promised and says early when they cannot, and at rung 60 shows up ready for every shift.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 40 the learner works as one of a team on a group planting, at rung 50 follows a crew leader's instructions at a fair pace, and at rung 70 trains a new crew member.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 20 the learner plants a shrub at the right depth with the root flare at the surface, and at rung 40 does the same for young trees, loosening circling roots and keeping mulch off the trunk.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [37-3011.00, 37-3013.00]
+workforce_entry:
+  rung: 50
+  roles: ["landscape laborer", "grounds maintenance worker"]
+  basis:
+    method: rung-text
+    note: "Rung 50, Ready for a first crew job, is where the learner knows the region's plants, prunes properly and knows a crew's hazards, which is what a landscaping or grounds crew expects of a new hire. A full season on a crew or a first-year registered apprenticeship is rung 60."
 scope: >
   Landscape maintenance and installation as a trade: hand tools, mowers and
   handheld power equipment and their safety, plant and weed identification,

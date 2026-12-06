@@ -17,6 +17,44 @@ why_it_matters: >
   robotic weeders now do routine work; growers who can read the plants,
   diagnose what is wrong, plan a whole season and teach others are the ones
   who keep a growing operation productive.
+who_masters:
+  summary: >
+    People who master horticulture and gardening tend to stick with plants
+    through a whole season, try new ways to grow them, learn from other
+    growers and from research, keep careful records and, in time, lead others.
+    The work is hands-on and often outdoors, and it rewards independence and
+    the achievement of a healthy, productive planting. These habits are built
+    on the rungs, not given.
+  habits:
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner keeps caring for a plant for weeks without being reminded, and at rung 50 diagnoses a sick plant by working through its symptoms, the pattern across the planting and the recent history.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 70 the learner sets up a fair trial comparing two varieties or methods, and at rung 90 designs a long-term soil health and pest management program for a site and measures whether it works.
+    - habit: Learning from others
+      work_style: 1.D.2.a
+      how_it_grows: At rung 60 the learner answers gardeners' questions from research-based Extension sources rather than guesswork, and says plainly when they need to find out.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner keeps a garden journal of planting dates, weather, problems and harvests, and at rung 70 keeps records of which grafts take.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 50 the learner leads a group garden project through a season, and at rung 90 trains and supervises a crew or volunteers in safe, skilled growing.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [37-3011.00, 45-2092.00, 37-1012.00, 17-1012.00, 19-1013.00, 11-9013.00]
+workforce_entry:
+  rung: 40
+  roles: ["nursery worker", "greenhouse worker"]
+  basis:
+    method: job-data
+    note: "Nursery and greenhouse workers usually need no more than a high school education and learn the job through short on-the-job training, so a first growing job starts at rung 40, where the learner propagates plants, reads a soil test and manages pests with a plan."
+    sources:
+      - title: "45-2092.00 - Farmworkers and Laborers, Crop, Nursery, and Greenhouse"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/45-2092.00
 scope: >
   Horticulture: vegetables, fruit, herbs, flowers, nursery and landscape
   plants, grown in gardens, market gardens, orchards, nurseries and

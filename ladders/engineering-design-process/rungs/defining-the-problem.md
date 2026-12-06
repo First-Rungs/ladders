@@ -27,6 +27,7 @@ next:
 safety:
   - can_do: engineering-design-process-1-heart-1
     why: Interviews are with family, classmates, teachers or neighbors the family knows, with a parent's agreement; no personal details about the person interviewed are posted or shared.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: website

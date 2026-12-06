@@ -17,6 +17,41 @@ why_it_matters: >
   images and video in seconds, so the people who matter are the ones who can
   go and find out, check what is real, treat the people in a story fairly and
   stand behind what they publish.
+who_masters:
+  summary: >
+    People who master journalism tend to look for new angles on a story,
+    reach out to many kinds of people, start reporting before anyone assigns
+    it, and check each fact before it is published. The work rewards
+    independence and achievement and fills the day with asking questions,
+    finding records, writing on deadline and deciding what the public needs
+    to know. These habits are built on the rungs through practice, not given
+    at the start.
+  habits:
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: The learner asks a family member three questions at rung 5, interviews a neighbour for an exact quote at rung 15, and builds a source list on a beat at rung 40.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 25 the learner tells a story as a feature and a news photo, at rung 30 helps make an audio, video or photo story, and by rung 80 reports across text, audio, video and data.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: From rung 40 the learner covers a beat and produces regular stories, and at rung 50 digs into documents and public records for an in-depth story.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 30 the learner checks whether a viral post is real before reporting it, and at rung 70 reports breaking news as facts arrive, filing clean copy on deadline.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner checks one fact with a second source at rung 20, checks quotes against a recording at rung 40, and edits others' stories for accuracy and style at rung 50.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-3023.00, 27-3041.00, 27-3011.00, 27-4021.00, 27-3031.00, 27-2012.00]
+workforce_entry:
+  rung: 80
+  roles: ["reporter", "news assistant"]
+  basis:
+    method: rung-text
+    note: "Rung 80, Works as an entry-level journalist, is the level of a new reporter on a professional staff, reporting across formats at the level of an accredited journalism graduate. Daily reporting under an editor for a college or community outlet is rung 70, and leading investigations and editing others is rung 90."
 scope: >
   Reporting and writing the news across print, web, audio and video: asking
   questions and interviewing, facts and opinions, leads, quotes and

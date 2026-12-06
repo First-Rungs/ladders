@@ -35,10 +35,10 @@ next:
 safety:
 - can_do: home-repairs-1-hands-1
   why: Bulbs get hot and can break. The lamp is unplugged or the switch is off and the bulb cool before it is touched. Fixtures out of reach from the floor need a step stool or stepladder, used only with an adult watching until a mentor has seen the learner set it up and climb it safely several times (feet on a step, never the top step or the paint shelf, three points of contact). A bulb that breaks in its socket is left to an adult, with the power off at the breaker.
+  tier: gate
 - can_do: home-repairs-1-hands-2
   why: Alarms on the ceiling are reached from a step stool or stepladder with an adult watching, as above. Hard-wired alarms are tested and their backup battery changed only with an adult; their wiring is mains work and stays with a qualified adult or an electrician.
-- can_do: home-repairs-1-head-2
-  why: This ladder never asks the learner to open an outlet, switch, fixture or panel cover, reset a breaker, or touch a gas line or gas appliance. As on Electrical Trade rung 30, the learner tells an adult when a breaker trips and the adult resets it with the panel cover on; a GFCI outlet that has tripped is reported to the adult too. Gas leaks are left to the gas utility or a professional.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book

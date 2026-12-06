@@ -18,6 +18,44 @@ why_it_matters: >
   seconds; young people who can reason about trade-offs, read the evidence and
   tell a sound claim from a weak one are needed in business, government and
   public life.
+who_masters:
+  summary: >
+    People who master economics tend to keep asking why people and markets
+    behave as they do, to work calmly with incomplete evidence, and to try new
+    ways of answering a question. The work is mostly investigation with data,
+    models and writing, and it rewards independent thinking and results that
+    hold up under review. Each habit is practised on the rungs, not handed out
+    in advance.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: From rung 20 the learner explains why a price tends to rise or fall and tracks one over several weeks, and at rung 60 runs a first regression and asks why it may not show cause and effect.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 50 the learner changes a forecast when new data contradict it, and at rung 80 states the uncertainty around a finding in a brief for a decision-maker.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 70 the learner weighs several methods for estimating cause and effect, and at rung 100 chooses a fitting approach for a new question and explains the trade-offs.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: From rung 25 the learner reports a mistake in a market game that went in their own favour, and at rung 70 reports a result that does not support the hypothesis as plainly as one that does.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-3011.00]
+workforce_entry:
+  rung: 70
+  roles: ["research assistant", "economic analyst"]
+  basis:
+    method: job-data
+    note: "Most economist posts ask for a graduate degree, but some entry roles, chiefly in government and research support, open to a bachelor's graduate with strong economics, statistics and mathematics, which is rung 70. The analyst work done in such a role, forecasts and briefs for decision-makers, is rung 80."
+    sources:
+      - title: "Economists: How to Become One"
+        publisher: "U.S. Bureau of Labor Statistics"
+        url: https://www.bls.gov/ooh/life-physical-and-social-science/economists.htm#tab-4
+      - title: "19-3011.00 - Economists"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/19-3011.00
 scope: >
   The economy and economic reasoning: scarcity, choice and opportunity cost,
   incentives, producers and consumers, specialization and trade, markets,

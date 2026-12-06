@@ -3,7 +3,7 @@ name: Comics and Cartooning
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: comics-and-cartooning
 summary: >
   Telling stories and making arguments in sequential pictures and words: from
@@ -17,6 +17,34 @@ why_it_matters: >
   produce panels on request, but the U.S. Copyright Office has found that images made from
   prompts alone are not the user's own authorship; the cartoonists who matter write and
   draw their own stories, judge and disclose any tools they use, and own their work.
+who_masters:
+  summary: >
+    People who master comics and cartooning tend to invent new characters and
+    ways of telling a story, start pages from rough plans and revise them, and
+    keep a project going until it is finished and in readers' hands. The work is
+    mostly making pictures and words, often alone, and it rewards independence
+    and the achievement of a finished book. These habits are built on the rungs,
+    not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: From rung 15 the learner invents original characters, and at rung 50 designs page layouts that slow down or speed up a scene on purpose.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 20 the learner plans a page in rough thumbnails, watches a reader go through it and fixes where the reader gets lost in a second version.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 80 the learner researches a nonfiction comic from interviews, documents and places, and checks the facts before drawing.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner keeps characters, costumes and settings consistent from page to page, and at rung 80 checks print files and a printer's proof before a run.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 30 the learner keeps working on one comic for weeks until it is finished, and at rung 40 keeps a strip going for a full term on a schedule they set.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-1013.00, 27-1024.00, 27-1014.00, 27-1011.00, 27-3043.00, 27-3041.00]
 scope: >
   Sequential art and cartooning, traditional and digital: comic strips, gag and
   editorial cartoons, comic books, graphic novels, webcomics, manga and

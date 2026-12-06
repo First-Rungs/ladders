@@ -25,12 +25,9 @@ next:
   - ladder: solar-power-projects
     rung: solar-cells-and-circuits
 safety:
-  - can_do: solar-power-projects-1-heart-1
-    why: "Looking at the sun can permanently damage eyesight in moments, and ordinary sunglasses do not protect the eyes; a lens, magnifier or mirror can also focus sunlight hot enough to start a fire. The learner lines up a panel by its shadow, never by looking toward the sun, and an adult checks the setup for outdoor sessions."
   - can_do: solar-power-projects-1-hands-2
     why: "The inside of a solar oven and its foil get hot. The learner opens it with an oven mitt. Food warmed in it is only food that is safe to eat without cooking, such as chocolate to melt; no raw meat, fish or eggs, because a box oven may not reach a safe cooking temperature (the Culinary Arts rung 15 pattern for heat and food)."
-  - can_do: solar-power-projects-1-hands-1
-    why: "Kit motors and fans use their own small solar cell; nothing plugs into the wall. Small parts and any button cells stay away from younger children, who can choke on or swallow them."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

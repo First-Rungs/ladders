@@ -1,0 +1,104 @@
+id: prosthetics-and-orthotics
+name: Prosthetics and Orthotics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: prosthetics-and-orthotics
+summary: >
+  Designing, making and fitting artificial limbs and braces: from noticing how
+  bodies move and building a model hand, to designing simple aids with the
+  people who use them, building demonstration devices in supervised programs,
+  shaping materials in a workshop, fabricating devices to prescription as a
+  certified technician, and assessing, fitting and aligning devices in an
+  accredited master's program and residency.
+why_it_matters: >
+  An artificial leg or a well-made brace can decide whether a person walks to
+  school, goes back to work or plays again. Orthotists and prosthetists join
+  anatomy, engineering and craft with close listening to each patient. Scanning
+  and 3D printing now make some parts faster, so what counts is clinical
+  judgement: assessing a person, choosing and aligning a device, and being
+  honest about what it can do.
+workforce_entry:
+  rung: 60
+  roles: ["prosthetics lab aide", "orthotics lab aide"]
+  basis:
+    method: rung-text
+    note: "Rung 60 includes fabricating components as a lab aide under a certified technician, the first paid work in the field before any credential. Fabricating complete devices as a certified technician is rung 70."
+scope: >
+  Orthotics and prosthetics: movement and anatomy, assistive devices and
+  respect for the people who use them, joints, levers and gait, measurement
+  and consent, design of simple aids, 3D design and printing, materials,
+  workshop fabrication, moulds and scans, the science behind devices,
+  technician work to prescription, quality checks, clinical assessment,
+  fitting, dynamic alignment, documentation, evidence and residency.
+  Siblings with their own ladders: Biomedical Engineering (designing medical
+  devices in general), Physical Therapy and Rehabilitation (therapy and
+  training to use a device) and Medicine. This ladder does not repeat their
+  can-dos.
+  Beyond 100 (a note, not a rung): ABC certification as an orthotist and
+  prosthetist after an accredited residency, a state licence where required,
+  independent practice, running a clinic, and research or teaching in a
+  master's program.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - biomedical-engineering
+  - physical-therapy-and-rehabilitation
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: O&P technician certification
+  issuer: American Board for Certification in Orthotics, Prosthetics and Pedorthics
+  rung: 70
+  url: https://www.abcop.org/individual-certification/get-certified/o-p-technician/eligibility
+who_masters:
+  summary: >
+    People who master this field tend to be careful with detail, patient
+    with slow, hand-made work, and attentive to what each patient needs.
+    They usually enjoy both building things and working with people. The
+    rungs build each habit, from measuring a foot twice to aligning a
+    prosthesis while the patient walks.
+  habits:
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Accurate measurements at rung 20, parts to a drawing at 50 and quality checks at 70 train the eye for millimetres that matter to comfort.
+  - habit: Noticing what others need
+    work_style: 1.D.2.c
+    how_it_grows: Asking the user what they need at rung 30, plain explanations to patients at 80 and shared decisions at 90 keep the person at the centre.
+  - habit: Sticking with hard problems
+    work_style: 1.D.1.h
+    how_it_grows: Improving an aid over several versions at rung 30 and redoing work to the standard at 60 and 70 build the patience the craft needs.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: Sending back a faulty device at rung 70 and telling patients what a device can and cannot do at 100 make honesty part of the job.
+  basis:
+    method: authored
+sources:
+- title: Orthotist and prosthetist eligibility
+  publisher: American Board for Certification in Orthotics, Prosthetics and Pedorthics
+  url: https://www.abcop.org/individual-certification/get-certified/orthotist-prosthetist/eligibility
+  used_for: master's degree, accredited residency and exams (rungs 80 to 100 and beyond)
+- title: O&P technician eligibility
+  publisher: American Board for Certification in Orthotics, Prosthetics and Pedorthics
+  url: https://www.abcop.org/individual-certification/get-certified/o-p-technician/eligibility
+  used_for: technician program or two years under a certified practitioner (rung 70)
+- title: Orthotic fitter eligibility
+  publisher: American Board for Certification in Orthotics, Prosthetics and Pedorthics
+  url: https://www.abcop.org/individual-certification/get-certified/orthotic-fitter/eligibility
+  used_for: supervised fitting hours, a learning route at rung 70
+- title: Future student guide
+  publisher: National Commission on Orthotic and Prosthetic Education
+  url: https://ncope.org/index.php/home-page-v2/academic-programs/the-orthotic-prosthetic-profession/future-student/
+  used_for: master's-level entry, science prerequisites and residency (rungs 60 to 100)
+- title: Safety guidelines
+  publisher: Enabling the Future (e-NABLE)
+  url: https://enablingthefuture.org/safety-guidelines/
+  used_for: consent and medical advice before a 3D-printed device is worn (rung 40)
+license: CC-BY-4.0

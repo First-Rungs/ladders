@@ -17,6 +17,35 @@ why_it_matters: >
   Historical thinking builds the habits every field needs: asking where a
   claim comes from, weighing evidence, explaining causes, and being fair to
   people who see things differently.
+who_masters:
+  summary: >
+    People who master history tend to keep asking how and why things happened,
+    say plainly what the sources cannot tell, check every date and quotation
+    against more than one source, and hold to the evidence when it is
+    unwelcome. The work rewards achievement and independent study and fills
+    the day with reading sources, researching in archives, arguing from
+    evidence and explaining the past to others. These habits are built on the
+    rungs through practice, not given at the start.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: The learner asks an older person a question about the past at rung 0, turns a topic into a question history can answer at rung 30, and researches one topic over months with archival sources at rung 50.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 20 the learner says "the source doesn't tell us" instead of making up an answer, and at rung 40 compares two accounts that disagree and explains why each author saw it that way.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: From rung 20 the learner checks each date in more than one place, at rung 60 corrects every error in an AI-drafted timeline, and at rung 80 catches an altered or invented quote.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner credits every source and helper at rung 50, changes a conclusion openly when new evidence goes against it at rung 80, and corrects errors in public at rung 100.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 50 the learner works one research topic over months and revises after criticism, and at rung 80 writes a long thesis that answers the strongest objections.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-3093.00, 25-1125.00, 25-4011.00, 25-4012.00, 25-2031.00, 23-1011.00]
 scope: >
   Historical thinking in any period or place: chronology, sourcing and
   corroborating primary sources, context, cause and consequence, change and

@@ -1,0 +1,194 @@
+id: construction-management
+name: Construction Management
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: construction-management
+summary: >
+  Planning, budgeting, scheduling and leading the building of things safely,
+  from reading a simple plan and measuring for a small make, through budgeting
+  and scheduling small projects and leading a team build, to running real
+  building projects as a project manager or superintendent and, at master
+  level, leading a construction firm or an owner's building program.
+why_it_matters: >
+  Every school, home, road and hospital is built by teams that someone has to
+  plan, pay for, schedule and keep safe. Scheduling software, estimating tools
+  and AI can now draft plans in minutes, so the people who climb in this field
+  are the ones who can judge those plans against a real site, lead crews and
+  trades through problems and keep their word to the owner.
+who_masters:
+  summary: >
+    People who master construction management tend to take charge of a group
+    and a plan, act on the next problem before anyone asks, change course
+    calmly when weather, deliveries or drawings change, and keep their word on
+    cost, time and safety. The work is mostly persuading and organizing people,
+    with steady record-keeping and a strong practical, hands-on side, and it
+    rewards good working conditions, room to make one's own calls and results
+    people can see. These habits are practised rung by rung, not given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 25 the learner leads a small team build and opens the day with a safety talk, at rung 60 runs a coordination meeting with the trades, and at rung 90 leads several projects and the managers on them.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: At rung 15 the learner walks the work area for hazards before anyone says to, at rung 60 chases the oldest open question in the log, and at rung 90 prices a project's biggest risks before it starts.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 20 the learner changes a small project's plan when materials cost more, at rung 70 prices and negotiates change orders, and at rung 80 moves a schedule when the weather or a crew will not allow it.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 30 the learner finishes the fix list with the person a project is for, at rung 50 keeps a daily log the same way every day, and at rung 80 hands a building over on the agreed date.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 20 the learner tells the person paying about a cost rise before buying, at rung 80 gives an owner bad news early with a plan, and at rung 100 turns down a shortcut that would break a code or a promise.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [11-9021.00]
+scope: >
+  Managing the building of things: reading plans, measuring, tool and site
+  safety, planning, estimating and budgeting, scheduling, contracts and the
+  paperwork that holds a project together, quality and inspections, leading
+  teams, crews and subcontractors, and running construction firms and
+  building programs (O*NET 11-9021.00, Construction Managers). The hands-on
+  trades are their own field ladders (Carpentry, Electrical Trade, Plumbing,
+  Welding), as are designing buildings (Architecture), designing structures
+  and roads (Civil Engineering), safety as a profession (Occupational Safety)
+  and general project management (Project Management). This ladder touches
+  each only as far as a construction manager needs it. The skill ladders Hand
+  Tool Basics, Treehouse and Fort Building and Painting a Room count toward
+  its lower rungs once drafted.
+  Rungs 0 to 30 have finer rungs at 5, 15 and 25 because most learners are
+  there, and they give breadth: reading a simple plan, measuring, tool safety,
+  planning a small build, budgeting materials, scheduling a small project and
+  teamwork on a build. This ladder adds no new Safety Gate. Rung 15 carries
+  the Carpentry rung 15 power-tool gate word for word; saws follow the
+  Carpentry rung 35 gate and ladders the Carpentry rung 40 entry, both word
+  for word; rung 35 carries the Occupational Safety rung 45 gate for first
+  visits to working sites word for word; the OSHA 10-hour and 30-hour cards
+  (rungs 50 and 70) carry the Workplace Safety Card (OSHA 10) ladder's
+  wording that the cards authorize no hazardous work. Electrical work stays
+  with Electrical Trade, whose rung 45 gate applies; in homes built before
+  1978 an adult has paint checked for lead before anyone sands or scrapes it;
+  nobody digs before utility lines are marked. Federal youth-labor rules on
+  construction work are noted wherever paid site work appears.
+  Placement: 50 is ready for a construction management degree, a
+  pre-apprenticeship or a first job beside a construction manager (OSHA 10
+  Construction); 60 a project engineer or assistant (AIC Associate
+  Constructor, CMAA Construction Manager-in-Training); 70 runs part of a
+  project under a project manager (OSHA 30, a state contractor's license
+  where a state requires one), the field's base level; 80 a working
+  project manager or superintendent (AIC Certified Professional Constructor,
+  PMI PMP); 90 a senior project manager or general superintendent who leads
+  several projects (CMAA Certified Construction Manager, PMI PgMP); 100 the
+  head of a construction firm or an owner's program director, with no single
+  credential.
+  Beyond 100 (a note, not a rung): leading a national builder, directing a
+  city's or a state's capital program, and teaching construction management
+  in a university.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [carpentry, occupational-safety, project-management]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Home Repairs merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/home-repairs/
+    note: About this rung for planning and doing small repairs at home with the right tools; not the budgeting and scheduling can-dos on its own. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: OSHA 10-hour Construction Outreach card
+    issuer: U.S. Department of Labor, OSHA
+    rung: 50
+    url: https://www.osha.gov/training/outreach
+    note: About this rung for safety awareness before a first site job, as Carpentry places it. OSHA calls outreach training voluntary and not a certification; the Workplace Safety Card (OSHA 10) ladder maps the card itself. Proposal until a maintainer confirms.
+  - credential: Associate Constructor (AC, Level 1)
+    issuer: American Institute of Constructors (AIC)
+    rung: 60
+    url: https://www.professionalconstructor.org/certification
+    note: About this rung. AIC describes it as entry level, for people entering the construction workforce who are not yet eligible for the CPC; many university construction programs have seniors take the exam. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Construction Manager-in-Training (CMIT)
+    issuer: Construction Management Association of America (CMAA)
+    rung: 60
+    url: https://www.cmaanet.org/CMIT
+    note: About this rung for entry; CMAA lists it as its entry-level program, with levels 1 to 4 whose requirements were not opened. Proposal until the issuer or a maintainer confirms.
+  - credential: OSHA 30-hour Construction Outreach card
+    issuer: U.S. Department of Labor, OSHA
+    rung: 70
+    url: https://www.osha.gov/training/outreach
+    note: About this rung, where the learner first has some safety responsibility for others; Carpentry places it at 90 beside crew leadership and Occupational Safety at 50. Proposal until a maintainer confirms.
+  - credential: Fundamentals of Crew Leadership
+    issuer: NCCER
+    rung: 70
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/fundamentals-of-crew-leadership
+    note: About this rung for leading crews in the field; Carpentry places it at 90 because there it sits at the top of a trade. Proposal until a maintainer confirms.
+  - credential: Certified Professional Constructor (CPC, Level 2)
+    issuer: American Institute of Constructors (AIC)
+    rung: 80
+    url: https://www.professionalconstructor.org/certification
+    note: About this rung. AIC describes it as recognizing a professional constructor's experience and education through a comprehensive exam; experience rules were not on the page opened. Proposal until the issuer or a maintainer confirms.
+  - credential: Project Management Professional (PMP)
+    issuer: Project Management Institute (PMI)
+    rung: 80
+    url: https://www.pmi.org/certifications/project-management-pmp
+    note: About this rung for project management practice, not construction knowledge on its own. Proposal until the issuer or a maintainer confirms.
+  - credential: State contractor's license (general or building contractor), where a state requires one
+    issuer: State contractor licensing boards
+    rung: 70
+    url: https://www.bls.gov/ooh/management/construction-managers.htm
+    note: BLS says some states require construction managers to hold a license; rules differ by state and work type. Named only as a kind of credential; placed at 70 as the field's base license (the brief's 70 to 80 band); many working project managers at 80 hold one. Proposal until a maintainer confirms.
+  - credential: Certified Construction Manager (CCM)
+    issuer: Construction Management Association of America (CMAA), through the Construction Manager Certification Institute
+    rung: 90
+    url: https://www.cmaanet.org/certification/ccm
+    note: About this rung. CMAA says candidates must meet education and field-experience criteria, give references and pass an exam across ten practice areas; the program is accredited under ISO/IEC 17024. Exact experience combinations were not opened. Proposal until the issuer or a maintainer confirms.
+  - credential: Program Management Professional (PgMP)
+    issuer: Project Management Institute (PMI)
+    rung: 90
+    url: https://www.pmi.org/certifications/program-management-pgmp
+    note: About this rung for leading a program of several related projects, one band above PMP as Project Management places it (PMP 60, PgMP 80 there); not construction knowledge on its own, and not the firm or program leadership of rung 100. Eligibility was not on the page opened. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Construction Managers (11-9021.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/11-9021.00
+    used_for: "rungs 50 to 100 (core tasks: schedules, budgets and cost reports, contracts, subcontractors, codes and inspections; Job Zone Four; job titles from foreman and superintendent to general superintendent)"
+  - title: Construction Managers, Occupational Outlook Handbook
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/management/construction-managers.htm
+    used_for: rungs 50 to 100 (degree or trade-experience routes, about a year under an experienced manager, state licenses, optional certification, field office work)
+  - title: Certification and Certified Construction Manager
+    publisher: Construction Management Association of America (CMAA)
+    url: https://www.cmaanet.org/certification/ccm
+    used_for: placing CMIT at 60 and CCM at 90
+  - title: AIC Certification (Associate Constructor and Certified Professional Constructor)
+    publisher: American Institute of Constructors
+    url: https://www.professionalconstructor.org/certification
+    used_for: placing AC at 60 and CPC at 80
+  - title: ACE Mentor Program of America
+    publisher: ACE Mentor Program
+    url: https://www.acementor.org/
+    used_for: the high school path at rungs 35 to 50 (free mentoring by architecture, construction and engineering professionals)
+  - title: Carpentry ladder (live), rungs 10, 15, 35, 40 and 60
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/carpentry
+    used_for: the power-tool, ladder and site safety entries carried word for word, and calibration of crew leadership
+  - title: Occupational Safety ladder (live), rung 45, and Workplace Safety Card (OSHA 10) ladder
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/occupational-safety
+    used_for: the site-visit gate carried word for word at rung 35 and the OSHA card wording at rungs 50 and 70
+  - title: Outreach Training Program
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/training/outreach
+    used_for: placing OSHA 10 at 50 and OSHA 30 at 70; reused from live ladders
+  - title: Jobs off limits for minors (hazardous occupations)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth-labor notes; reused from Carpentry
+license: CC-BY-4.0

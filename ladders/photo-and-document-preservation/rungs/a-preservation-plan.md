@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: photo-and-document-preservation-4-hands-2
   why: While a minor, a parent or guardian knows of and agrees to any contact with a repository, and signs any deposit or donation agreement.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website
