@@ -1,0 +1,195 @@
+id: saxophone
+name: Saxophone
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: wind-and-brass
+summary: >
+  Starting the saxophone: a rented or borrowed alto saxophone hung from a
+  neck strap set to fit, a reed set on the mouthpiece and cared for, a
+  steady tone from the embouchure and the first notes, tunes by memory and
+  by ear, reading the treble clef staff as an E flat instrument in the keys
+  a beginning band uses, the octave key and the low notes, tone,
+  articulation and dynamics, and playing a part with others in a beginning
+  school or community band, jazz ensemble or recital.
+why_it_matters: >
+  The saxophone is one of the instruments young people most often choose
+  when a school band program begins, and it opens the door to both the
+  concert band and the jazz band. Its first rungs teach breath and
+  embouchure control, careful listening, steady daily practice and playing
+  in balance with others. Tuners and fingering apps can now show a pitch or
+  a fingering, so what counts is a player who shapes the sound with air and
+  embouchure, looks after reeds and instrument, and plays well with a group.
+scope: >
+  The E flat alto saxophone as a first instrument (the B flat tenor is
+  played much the same way at this level, a fourth lower in sound), from
+  the first lesson to about the level of a beginning school band or an
+  ABRSM, RCM or Trinity Grade or Level 1 to 2: renting or borrowing a
+  saxophone, with the reed strength left to the teacher; the parts and how
+  the reed makes the sound; assembly without bending the octave key, the
+  reed and ligature, and the neck strap; the embouchure and a tone on the
+  mouthpiece and neck; the first notes and tunes by memory and by ear;
+  reading the treble clef staff, written and concert pitch, and the written
+  keys of G, C and D major (the band's concert B flat, E flat and F); the
+  octave key; the low notes down to low C; slurs, legato and staccato, and
+  dynamics; tuning by moving the mouthpiece on the neck cork; a made-up
+  reply to a phrase; practice to a plan; reed and instrument care; and
+  playing a part with others and for an audience. The altissimo register,
+  vibrato, jazz improvisation beyond a first reply, doubling on other
+  woodwinds, solo repertoire and graded exam preparation belong to Wind and
+  Brass Instruments, which this ladder counts toward. Instrument-neutral
+  performance as a whole belongs to Music Performance; the recorder, flute,
+  clarinet, trumpet, trombone and marching band have their own ladders;
+  instrument repair belongs to its own ladder. Leading institutions are
+  cited, never copied: ABRSM, The Royal Conservatory of Music, Trinity
+  College London and the National Association for Music Education. Safety,
+  as on Wind and Brass Instruments, Recorder and Clarinet: one's own
+  mouthpiece and reeds, never shared, with a school or loan saxophone
+  cleaned and its mouthpiece disinfected by an adult before it passes on,
+  and no playing with an active cold sore or a chest or throat infection
+  (Louisiana Department of Health and Cal Poly University Bands hygiene
+  guidance); the weight carried by the neck strap, not the right thumb or
+  the neck; rest for tired lips and stopping when the lips, jaw, teeth,
+  thumb or wrist hurt (the lip and embouchure notes of Wind and Brass
+  Instruments); breath and rest, stopping if light-headed; hearing in loud
+  band rehearsals (NIDCD, NIOSH and World Health Organization safe
+  listening guidance); performances only at lessons, recitals and school,
+  youth or community concerts with a responsible adult in charge, played
+  acoustically; recordings kept in the family or shared through a
+  parent-managed account. No can-do needs a qualified adult beyond the
+  learner's own teacher, so there is no Safety Gate.
+rungs:
+  - slug: reed-strap-and-first-sounds
+    name: Reed, Neck Strap and the First Sounds
+  - slug: first-notes-and-tunes
+    name: Left-Hand Notes and Tunes by Ear
+  - slug: reading-and-the-octave-key
+    name: Reading the Staff and the Octave Key
+  - slug: tone-low-notes-and-expression
+    name: Tone, the Low Notes and Expression
+  - slug: playing-in-a-band
+    name: Playing in a Beginning Band or Jazz Ensemble
+counts_toward:
+  - ladder: wind-and-brass
+    rung: 20
+  - ladder: music-performance
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [wind-and-brass, music-performance, marching-band]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: RCM Preparatory (Saxophone)
+    issuer: The Royal Conservatory of Music
+    rung: 3
+    url: https://shop.rcmusic.com/products/saxophone-syllabus-2014-edition
+    note: >
+      Mapped by level name only. The RCM Saxophone Syllabus, 2014 Edition
+      covers the E flat alto and B flat tenor saxophones from Preparatory to
+      ARCT (product page). Wind and Brass Instruments does not yet map the
+      RCM saxophone syllabus; its RCM Preparatory sits at its rung 10 for
+      clarinet and trumpet, which this ladder passes by rung 3. ABRSM and
+      Trinity examine saxophone only from Grade 1, so neither has a level
+      here. The exam also has set pieces and other tests that this ladder
+      does not teach in full, so a pass is read alongside a mentor's check.
+      A proposal until a maintainer confirms.
+  - credential: ABRSM Grade 1 or 2 (Saxophone)
+    issuer: ABRSM
+    rung: 5
+    url: https://www.abrsm.org/sites/default/files/2025-06/ABRSM%20Woodwind%20Practical%20Grades%20Qualification%20Specification%20from%202026.pdf
+    note: >
+      Mapped by level name only. Wind and Brass Instruments places ABRSM
+      Grades 1 and 2 at its rung 20, the rung this ladder counts toward. The
+      exams also ask for set scales, sight-reading and aural tests that this
+      ladder does not teach in full, so a pass is read alongside a mentor's
+      check of the top rung. A proposal until a maintainer confirms.
+  - credential: Trinity College London Grade 1 or 2 (Saxophone)
+    issuer: Trinity College London
+    rung: 5
+    url: https://trinitycollege.com/qualifications/music/grade-exams/woodwind
+    note: >
+      Mapped by level name only, as for ABRSM above; Wind and Brass
+      Instruments places Trinity Grades 1 and 2 at its rung 20 and records
+      that Trinity examines saxophone from Grade 1. Read alongside a
+      mentor's check. A proposal until a maintainer confirms.
+  - credential: RCM Level 1 or 2 (Saxophone)
+    issuer: The Royal Conservatory of Music
+    rung: 5
+    url: https://shop.rcmusic.com/products/saxophone-syllabus-2014-edition
+    note: >
+      Mapped by level name only, in step with Wind and Brass Instruments'
+      placement of RCM Levels 1 and 2 at its rung 20 for clarinet and
+      trumpet. Read alongside a mentor's check. A proposal until a
+      maintainer confirms.
+sources:
+  - title: Wind and Brass Instruments (reference field ladder), scope, rungs 0 to 30, sources and review
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/wind-and-brass
+    used_for: choosing counts_toward (rung 20, where ABRSM and Trinity Grades 1 and 2 and RCM Levels 1 and 2 sit; short pieces in a few keys and a modest range, clean tonguing and slurs, a steady pulse and a clear tone, read from notation; a seat in a beginning band named as evidence), saxophone examined by ABRSM and Trinity from Grade 1, showing why rung 30 is not met, the hygiene, breath, hearing and lip notes, and the icon
+  - title: Music Performance (field ladder), rungs 0 to 30
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/music-performance
+    used_for: checking that the ladder meets every can-do of rungs 0, 10 and 20 whole, and that rung 30 is not met
+  - title: Clarinet, Flute, Trumpet, Recorder and Marching Band (skill ladders) and their reviews
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/clarinet
+    used_for: the shape, depth and calibration of a first-instrument skill ladder, the reed hygiene wording, and the review fixes to avoid (shared wording, impossible scales, maker guides as the only care source)
+  - title: Saxophone Syllabus, 2014 Edition (product page)
+    publisher: The Royal Conservatory of Music
+    url: https://shop.rcmusic.com/products/saxophone-syllabus-2014-edition
+    used_for: the span of the RCM saxophone syllabus (Preparatory to ARCT, E flat alto and B flat tenor); level names only
+  - title: Woodwind Practical Grades Qualification Specification from 2026
+    publisher: ABRSM
+    url: https://www.abrsm.org/sites/default/files/2025-06/ABRSM%20Woodwind%20Practical%20Grades%20Qualification%20Specification%20from%202026.pdf
+    used_for: saxophone examined at Grades 1 to 8 with no Initial Grade (as recorded on Wind and Brass Instruments); level names only
+  - title: Woodwind graded exams
+    publisher: Trinity College London
+    url: https://trinitycollege.com/qualifications/music/grade-exams/woodwind
+    used_for: saxophone examined from Grade 1 (as recorded on Wind and Brass Instruments); level names only
+  - title: Saxophone Basics (John Cipolla)
+    publisher: Western Kentucky University
+    url: https://people.wku.edu/john.cipolla/Teaching_files/Saxophone%20Basics.pdf
+    used_for: checking the embouchure (top teeth resting on the mouthpiece, lower lip over the lower teeth as a cushion, corners firm, chin flat), relaxed curved fingers, and tuning by moving the mouthpiece on the neck cork, listening rather than only watching a meter; no text used
+  - title: Instrument Maintenance
+    publisher: Florida International University Bands
+    url: https://bands.fiu.edu/members/instrument-maintenance.pdf
+    used_for: saxophone care (wipe the neck joint, cork grease on the mouthpiece cork, reeds taken off the mouthpiece after playing, swab after playing) and the trombone notes reused here; no text used
+  - title: 2014 Music Standards, Ensemble Strand
+    publisher: National Association for Music Education (NAfME)
+    url: https://nafme.org/wp-content/uploads/2023/04/2014-Music-Standards-Ensemble-Strand.pdf
+    used_for: calibrating rung 5 against the Novice ensemble performance standards (as on Trumpet and Clarinet)
+  - title: Music for All
+    publisher: Music for All
+    url: https://musicforall.org/programs/
+    used_for: band programs listed under rung 5 (as on Marching Band)
+  - title: Infection Control and Musical Instruments
+    publisher: Louisiana Department of Health, Office of Public Health
+    url: https://ldh.la.gov/assets/oph/Center-PHCH/Center-CH/infectious-epi/EpiManual/ICMusicalInstruments.pdf
+    used_for: the hygiene notes (reused from Wind and Brass Instruments, Recorder and Clarinet)
+  - title: Instrument Hygiene (Band Handbook)
+    publisher: Cal Poly University Bands
+    url: https://mband.calpoly.edu/handbook/instrument_hygiene.html
+    used_for: a current check of the hygiene notes (reused); listed under rung 1
+  - title: Soft Tissue Issues and Considerations in Woodwind and Brass Musicians (Fiona Collins)
+    publisher: Colgate Oral Health Network
+    url: https://www.colgateoralhealthnetwork.com/?p=40378
+    used_for: the lip and embouchure notes, as cited on Wind and Brass Instruments
+  - title: What Loud Noises Can Do to Your Hearing (Noisy Planet)
+    publisher: National Institute on Deafness and Other Communication Disorders (NIDCD)
+    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+    used_for: the hearing notes on rung 5 (as on Marching Band and Trumpet)
+  - title: Music Theory Lessons and Exercises
+    publisher: musictheory.net
+    url: https://www.musictheory.net/
+    used_for: free lessons and drills on rhythm and the treble clef (reused from live ladders)
+  - title: Developing Your Musicianship
+    publisher: Berklee College of Music (Coursera)
+    url: https://www.coursera.org/learn/develop-your-musicianship
+    used_for: a free-to-enroll course on reading and rhythm (reused from live ladders)
+license: CC-BY-4.0
