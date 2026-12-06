@@ -1,0 +1,158 @@
+id: law-enforcement
+name: Law Enforcement
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: law-enforcement
+summary: >-
+  Keeping communities safe under the law: from knowing who police are and how to get help, to reporting clearly, preventing crime, understanding rights and fair policing, and observing the work in a youth program, to training in a certified academy, serving as a certified officer and investigator, and, at master level, leading and evaluating policing strategies the way a senior investigator or police leader with master's-degree depth does.
+why_it_matters: >-
+  Police are the part of government most people meet in person, and every stop, report and arrest touches someone's safety and rights. Cameras, databases and AI tools now record, sort and even draft much of the work, so the field needs people who tell the truth, keep their composure, respect every person's rights and check what the tools produce.
+who_masters:
+  summary: >-
+    People who master law enforcement tend to stay steady when a situation is tense, tell the truth when it costs them and keep their temper under provocation. They follow through on duty, take the lead when a scene needs order, and check details carefully, because a report or a piece of evidence can decide someone's liberty. The rungs build each of these habits through practice, from honest reports to leading a unit.
+  habits:
+  - habit: Steady under pressure
+    work_style: 1.D.4.a
+    how_it_grows: The learner practises it by making a calm practice emergency call at 5, staying with the post's rules on ride-alongs at 40, holding courtesy in provoking academy scenarios at 60 and testifying under cross-examination at 80.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: The learner grows it by owning up at 0, keeping what they saw apart from what they guessed at 10, answering honestly in a mock background interview at 50 and reporting a colleague's misconduct at 80.
+  - habit: Keeping composure
+    work_style: 1.D.4.b
+    how_it_grows: The learner practises it by accepting an adviser's correction at 35, keeping courtesy with people who are angry at 70 and owning a unit's mistake in public at 90.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: The learner grows it by keeping up post meetings and training for months at 35, keeping a fitness plan over months at 50 and finishing field training and probation at 70.
+  - habit: Taking the lead
+    work_style: 1.D.1.i
+    how_it_grows: The learner grows it by teaching younger children a safety lesson at 25, coaching a new officer at 80 and leading a squad and a cross-agency program at 90 and 100.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 33-3051.00
+    - 33-3021.00
+workforce_entry:
+  rung: 60
+  roles:
+  - police recruit (academy trainee)
+  - deputy sheriff trainee
+  basis:
+    method: rung-text
+    note: Rung 60 is the hired or sponsored recruit in a state-certified basic academy, which most agencies pay as a first job. Working alone as a certified officer, after field training and state certification, is rung 70. Most agencies set a minimum age, usually 21, for sworn officers (BLS); some offer cadet roles earlier.
+    sources:
+    - title: Police and Detectives, Occupational Outlook Handbook
+      publisher: U.S. Bureau of Labor Statistics
+      url: https://www.bls.gov/ooh/protective-service/police-and-detectives.htm
+scope: >-
+  Policing and criminal investigation as a public service: how to get help, observing and reporting, rules and laws, rights that shape policing, evidence, crime prevention, community trust, youth programs such as law enforcement Exploring and citizens' police academies, hiring standards, the certified basic academy, field training, answering calls for service, investigation, crisis intervention, supervision, instruction, problem-oriented policing, technology governance and program evaluation. Agencies covered are city and county police, sheriffs' offices, state police and federal agencies. Before the academy the learner observes, studies, reports and serves the community; no rung below 60 teaches tactics, restraint or force, and no rung below 60 has the learner handle a firearm, a replica or training weapon, a Taser or a weapon simulator, even where a youth program offers it. Firearms, defensive tactics and emergency driving are taught only in a state-certified academy, to adult recruits, by certified instructors; this ladder names those qualifications and never teaches them. Contested questions (use of force rules, school resource officers, surveillance technology) are judged on accuracy, evidence and fairness, never on the side the learner takes. Neighbouring ladders: Criminal Justice and Corrections (courts, corrections and the system as a whole), Forensic Science and Fingerprinting (crime laboratory and scene work), Security Management (private security), Emergency Communications (dispatch), Law (legal practice), Personal Safety and Crime Prevention (a skill ladder for the learner and their family). US institutions come first; learners elsewhere use their own country's police training and certification at the same rungs. Master level: 100 is a senior investigator or police leader who designs, leads and evaluates policing programs across agencies with the knowledge depth of a master's degree in criminal justice, criminology or public administration (the degree is a label at 100, not a requirement). Beyond 100 (a note, not a rung): commanding a large agency, executive programs such as the FBI National Academy (for experienced officers nominated by their agency head), and national standard-setting work.
+rungs:
+- 0
+- 5
+- 10
+- 15
+- 20
+- 25
+- 30
+- 35
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - civics-and-government
+  feeds:
+  - criminal-justice-and-corrections
+  - forensic-science
+  - fingerprinting
+  - security-management
+  - emergency-communications
+  - law
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Crime Prevention merit badge
+  issuer: Scouting America
+  rung: 25
+  url: https://www.scouting.org/merit-badges/crime-prevention/
+  note: About this rung (why crime happens, who prevents it, a home security survey, reporting, peer pressure, online crime, an interview with an officer and careers). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+- credential: First aid and CPR/AED certificate
+  issuer: American Red Cross, American Heart Association or equivalent
+  rung: 35
+  url: https://www.redcross.org/take-a-class/first-aid
+  note: Many youth law enforcement programs ask for it, and every academy teaches first aid. Proposal until a maintainer confirms.
+- credential: Basic peace officer certification (state POST or equivalent)
+  issuer: Each state's Peace Officer Standards and Training commission or equivalent
+  rung: 70
+  url: https://www.iadlest.org/main/model-standards
+  note: 'The base license for a sworn officer, at the bottom of the 70 to 80 band for licensed fields. States differ: some certify on academy graduation, others after field training. IADLEST publishes model standards for POST commissions. Proposal until a maintainer confirms.'
+- credential: Crisis Intervention Team (CIT) training
+  issuer: Local CIT programs, often with state POST approval
+  rung: 80
+  url: https://bja.ojp.gov/program/pmhc/training
+  note: Usually a 40-hour course taught with mental health partners. Proposal until a maintainer confirms.
+- credential: State POST instructor certification, or the FBI Law Enforcement Instructor School
+  issuer: State POST commissions; FBI Training Division
+  rung: 90
+  url: https://le.fbi.gov/training
+  note: The FBI describes its 40-hour instructor course as aligned with many state POST instructor certification requirements. Proposal until a maintainer confirms.
+sources:
+- title: Police and Detectives, Occupational Outlook Handbook
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/protective-service/police-and-detectives.htm
+  used_for: rungs 50 to 90 (education from a high school diploma to a degree, the agency academy and its subjects, the usual minimum age, cadet programs, detectives starting as officers, promotion after probation by exam and performance); workforce_entry
+- title: Model Standards for POST Administration (2022)
+  publisher: International Association of Directors of Law Enforcement Standards and Training (IADLEST)
+  url: https://www.iadlest.org/main/model-standards
+  used_for: rungs 60 and 70 (basic academy standards from a job task analysis, field training before certification, certification and decertification for dishonesty and serious crimes); no wording reused
+- title: Law Enforcement Exploring
+  publisher: Exploring (Learning for Life)
+  url: https://www.exploring.org/law-enforcement/
+  used_for: rungs 35 and 40 (posts sponsored by agencies for young people who have completed sixth grade, through age twenty, classroom training, ride-alongs, community service, support roles); its page also lists pistol shooting, which this ladder leaves out for minors
+- title: Crime Prevention merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/crime-prevention/
+  used_for: 'rungs 20 to 30 (topics only: why crime happens, prevention, home security survey, reporting, peer pressure, online crime, an officer interview, careers); never copied'
+- title: National Crime Prevention Council
+  publisher: National Crime Prevention Council
+  url: https://www.ncpc.org/
+  used_for: rung 25 (home and neighbourhood safety and community crime prevention education)
+- title: The FBI National Academy and leadership training
+  publisher: Federal Bureau of Investigation
+  url: https://le.fbi.gov/training
+  used_for: beyond 100 and rung 90 (the ten-week National Academy for experienced officers nominated by their agency head; the 40-hour Law Enforcement Instructor School)
+- title: 'What Works: De-escalation Training'
+  publisher: National Institute of Justice
+  url: https://nij.ojp.gov/topics/articles/what-works-de-escalation-training
+  used_for: rungs 60 and 90 (the randomized trial of PERF's ICAT training in Louisville, with fewer uses of force and injuries, and the finding that supervisors must reinforce training)
+- title: ICAT Training Guide
+  publisher: Police Executive Research Forum
+  url: https://www.policeforum.org/icat-training-guide
+  used_for: rung 60 (de-escalation curriculum named, not taught)
+- title: Final Report of the President's Task Force on 21st Century Policing (2015)
+  publisher: Office of Community Oriented Policing Services, U.S. Department of Justice
+  url: https://portal.cops.usdoj.gov/resourcecenter/RIC/Publications/cops-w0771-pub.pdf
+  used_for: 'rungs 20, 70 and 100 (procedural justice: fairness, voice, respect and honest reasons as the basis of trust; community input on policy and technology)'
+- title: Police-Mental Health Collaboration training
+  publisher: Bureau of Justice Assistance
+  url: https://bja.ojp.gov/program/pmhc/training
+  used_for: rung 80 (Crisis Intervention Team and related training)
+- title: Center for Problem-Oriented Policing
+  publisher: Arizona State University
+  url: https://popcenter.asu.edu/
+  used_for: rungs 90 and 100 (problem-oriented policing and problem-specific guides)
+- title: CrimeSolutions
+  publisher: National Institute of Justice
+  url: https://crimesolutions.ojp.gov/
+  used_for: rungs 90 and 100 (rated evidence on what works in crime prevention and policing programs)
+license: CC-BY-4.0
