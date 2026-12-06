@@ -276,13 +276,13 @@ function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
 <link rel="icon" href="${FAVICON}">
 <style>${CSS}${css}</style></head><body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site"><div class="wrap${wide ? ' wide' : ''}"><a class="brand" href="/">${MARK}first rungs</a>
+<header class="site"><div class="wrap"><a class="brand" href="/">${MARK}first rungs</a>
 <div class="hright"><nav class="top" aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav>
 ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
 <nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>
-<main id="main"><div class="wrap${wide ? ' wide' : ''}">${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}</div></main>
-<footer><div class="wrap${wide ? ' wide' : ''}"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/contributors/">Contributors</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
+<main id="main"><div class="wrap">${wide ? '' : '<div class="col">'}${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}${wide ? '' : '</div>'}</div></main>
+<footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/contributors/">Contributors</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
 <script>${THEME_JS}</script>
 </body></html>`;
 }
@@ -327,13 +327,20 @@ const fieldCard = (f) => {
 };
 const fieldGroup = (f) => { const skills = groupedUnder(f); return `<li class="fgroup" data-fgroup>${fieldCard(f)}${skills.length ? `<ul class="chips" aria-label="Skill ladders that count toward ${esc(f.name)}">${skills.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul>` : ''}</li>`; };
 const familyBody = (f) => `${f.fields.length ? `<ul class="fgroups">${f.fields.map(fieldGroup).join('')}</ul>` : ''}${f.loose.length ? `<div data-fgroup><p class="subhead">${f.fields.length ? 'More skill ladders' : 'Skill ladders'}</p><ul class="chips loose">${f.loose.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul></div>` : ''}`;
+// First job (workforce_entry, docs/FIRST-JOB.md): the rung where a typical entry-level hire in the field stands.
+const firstJob = (l) => (l.size === 'field' && l.workforce_entry && l.rungsData.some((r) => r.rung === l.workforce_entry.rung) ? l.workforce_entry : null);
+const isFirstJob = (l, n) => Number.isInteger(n) && firstJob(l)?.rung === n;
+const orList = (xs) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} or ${xs[xs.length - 1]}`);
+const withArticle = (w) => `${/^(?:[aio]|e(?!u)|u(?!ni|s[eu]|t[ie]|r[aeiou]))/i.test(w) ? 'an' : 'a'} ${w}`;
+const firstJobText = (l) => `A typical entry-level hire in ${l.name} starts at about this rung, as ${orList(firstJob(l).roles.map(withArticle))}.`;
+const FIRST_JOB_TAG = `<span class="fjtag">${ui('first-job', 16)}First job</span>`;
 // The 0–100 track on field ladder pages (and on their rung pages, with the current rung lit).
 const rungTrack = (l, current) => {
   const ns = fieldRungs(l);
   const feeders = feedersOf(l);
   const feedRungs = new Set(feeders.flatMap((s) => (s.counts_toward || []).filter((c) => c.ladder === l.id).map((c) => c.rung)));
   return `<${current === undefined ? 'section' : 'div'} class="track${current === undefined ? '' : ' in-nav'}"${current === undefined ? '' : ' role="group"'} aria-label="${esc(l.name)} rungs, 0 to 100">${current === undefined ? `<p class="tlabel"><b>0 to 100</b><span>Explore it, then master it · ${ns.length} rungs</span></p>` : ''}
-${zoneLabels()}<p class="vh">${ZONE_TEXT}</p><ol${current !== undefined ? ` style="--fill:${pct(current)}"` : ''}>${ns.map((n) => { const r = l.rungsData.find((x) => x.rung === n); const cls = [n === current ? 'on' : '', feedRungs.has(n) ? 'feed' : '', n % 10 ? 'minor' : '', n % 20 && n % 50 ? 'mid' : ''].filter(Boolean).join(' '); return `<li${cls ? ` class="${cls}"` : ''} style="--at:${pct(n)}">${r ? `<a href="/ladders/${l.id}/${r.key}/" aria-label="Rung ${n}: ${esc(r.title)}"${n === current ? ' aria-current="page"' : ''}></a>` : ''}<span aria-hidden="true">${n}</span></li>`; }).join('')}</ol>
+${zoneLabels()}<p class="vh">${ZONE_TEXT}</p><ol${firstJob(l) ? ' class="has-job"' : ''}${current !== undefined ? ` style="--fill:${pct(current)}"` : ''}>${ns.map((n) => { const r = l.rungsData.find((x) => x.rung === n); const job = isFirstJob(l, n); const cls = [n === current ? 'on' : '', feedRungs.has(n) ? 'feed' : '', n % 10 ? 'minor' : '', n % 20 && n % 50 ? 'mid' : '', job ? 'job' : ''].filter(Boolean).join(' '); return `<li${cls ? ` class="${cls}"` : ''} style="--at:${pct(n)}">${r ? `<a href="/ladders/${l.id}/${r.key}/" aria-label="Rung ${n}: ${esc(r.title)}${job ? ' (first job)' : ''}"${n === current ? ' aria-current="page"' : ''}></a>` : ''}<span aria-hidden="true">${n}</span>${job ? '<em class="fj" aria-hidden="true">First job</em>' : ''}</li>`; }).join('')}</ol>
 ${feeders.length && current === undefined ? `<div class="feeds">${feeders.map((s) => skillChip(s)).join('')}</div>` : ''}</${current === undefined ? 'section' : 'div'}>`;
 };
 const ladderCard = (l) => (l.size === 'field' ? fieldCard(l) : skillChip(l));
@@ -591,7 +598,7 @@ const ladderWays = (l) => { const seen = new Set(); return l.rungsData.flatMap((
 // Secondary sections fold into accordions so the can-dos and the rung list lead. The heading stays a real h2.
 const accordion = (id, icon, text, body, meta = '') => `<details class="acc" id="${id}"><summary><h2 id="${id}-h">${ui(icon, 24)}<span>${text}</span></h2>${meta ? `<span class="acc-meta">${meta}</span>` : ''}</summary><div class="acc-body">${body}</div></details>`;
 // The rung list on a ladder page: each rung is one whole-row link card beside its number.
-const rungList = (l) => `<ol class="ladderviz">${l.rungsData.map((r) => `<li><span class="rnum" aria-hidden="true">${rungLabel(l, r)}</span><a class="rcard" href="/ladders/${l.id}/${r.key}/"><span class="rbody"><b class="rtitle">${vh(`${rungPos(l, r)}: `)}${esc(r.title)}${isGated(r) ? `<span class="gmark" title="Has a Safety Gate">${ui('safety-gate', 18)}${vh(' (has a Safety Gate)')}</span>` : ''}</b><span class="sum">${esc(summaryOf(r))}</span></span>${ui('chevron-right', 20)}</a></li>`).join('')}</ol>`;
+const rungList = (l) => `<ol class="ladderviz">${l.rungsData.map((r) => `<li><span class="rnum" aria-hidden="true">${rungLabel(l, r)}</span><a class="rcard" href="/ladders/${l.id}/${r.key}/"><span class="rbody"><b class="rtitle">${vh(`${rungPos(l, r)}: `)}${esc(r.title)}${isGated(r) ? `<span class="gmark" title="Has a Safety Gate">${ui('safety-gate', 18)}${vh(' (has a Safety Gate)')}</span>` : ''}${isFirstJob(l, r.rung) ? ` ${FIRST_JOB_TAG}` : ''}</b><span class="sum">${esc(summaryOf(r))}</span></span>${ui('chevron-right', 20)}</a></li>`).join('')}</ol>`;
 // The top of a rung page: the rung number, big, beside the title.
 const rungHead = (l, r, tag = 'h1') => `<div class="rhead"><span class="rbig" aria-hidden="true">${rungLabel(l, r)}</span><div><p class="rpos">${ui(l.size === 'skill' ? 'ladder-skill' : 'ladder-field', 20)}<span>${l.size === 'skill' ? `Rung ${r.order} of ${l.rungsData.length}` : `Rung ${r.rung} of 100 · ${zoneOf(r.rung)}`}</span>${draftChip(l)}</p>
 <${tag}>${esc(r.title)}</${tag}></div></div>`;
@@ -769,7 +776,7 @@ ${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</stron
     const ways = (r.ways_to_learn || []).length ? accordion('ways', 'ways-to-learn', 'Ways to learn', waysList(r.ways_to_learn), plural(r.ways_to_learn.length, 'link', 'links')) : '';
 
     write(`ladders/${l.id}/${r.key}`, page({ title: `${l.name}: ${r.title}`, desc: summaryOf(r), crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
-${rungHead(l, r)}${l.size === 'skill' && countsTowardText(l) ? `<p class="skillof">${ui('next', 20)}<span>${esc(l.name)} counts toward ${countsTowardText(l, { links: true })}</span></p>` : ''}<p class="lede">${esc(lede)}</p>
+${rungHead(l, r)}${isFirstJob(l, r.rung) ? `<p class="firstjob">${ui('first-job', 20)}<span><b>First job.</b> ${esc(firstJobText(l))} <a href="/glossary/#first-job">About first jobs</a></span></p>` : ''}${l.size === 'skill' && countsTowardText(l) ? `<p class="skillof">${ui('next', 20)}<span>${esc(l.name)} counts toward ${countsTowardText(l, { links: true })}</span></p>` : ''}<p class="lede">${esc(lede)}</p>
 ${nav}
 ${refTable}${canDos}${tell}${extra}${safety}${credentials}${ways}
 <p class="helpline">${ui('contribute', 20)}<span>Something wrong? <a href="/contribute/suggest/?ladder=${l.id}&amp;rung=${encodeURIComponent(l.size === 'skill' ? r.title : String(r.rung))}">Suggest a change</a> · <a href="/ladders/${l.id}/review/">Review this ladder</a></span></p>
@@ -1246,6 +1253,7 @@ const GLOSSARY = [
   ['skill-ladder', 'Skill ladder', 'A short ladder of three to five named rungs: a taste of a field. Each skill ladder counts toward a rung of a field ladder, so the climb toward mastery never starts over.'],
   ['reference-ladder', 'Reference ladder', 'A ladder that places a leading institution\'s own standard on the 0 to 100 scale. First Rungs writes no can-dos for it and never copies the institution\'s text; the level names link to the publisher. A ladder that First Rungs writes itself is an <em>authored</em> ladder.'],
   ['mastery', 'Mastery (master level)', 'Rung 100 on a field ladder: what a highly capable 24-year-old can do, with master\'s-degree depth in a knowledge field or master-craftsperson skill in a trade. In licensed fields, 100 is master-level practice and the base license sits at about 70 to 80. A learner may climb past 100.'],
+  ['first-job', 'First job', 'On a field ladder that carries one, the rung where a typical entry-level hire in the field stands, and the jobs people are first hired into there. It is marked "First job" on the 0 to 100 track and on that rung\'s page. Each placement rests on the rung\'s own text, an entry credential such as an apprenticeship or license, or entry requirements published by a leading institution, and is a guide, not a hiring rule: employers set their own requirements, and any minimum age set by law or an employer always applies.'],
   ['zones', 'Explore, Commit and Master zones', 'The three zones of every field ladder\'s 0 to 100 track. <strong>Explore</strong> (0 to 50): try many fields. <strong>Commit</strong> (50 to 80): choose one field and go deep. <strong>Master</strong> (90 to 100): master level in that field.'],
   ['evidence', 'Evidence levels', 'How a rung was confirmed: <strong>parent-attested</strong> (a parent saw it), <strong>mentor-attested</strong> (a mentor confirmed it in a <a href="#mentor-check">Mentor Check</a>) or <strong>credentialed</strong> (an issuing institution certified it). Adopters show which applies.'],
   ['mentor-check', 'Mentor Check', 'A check in which a trusted adult, chosen by a parent, watches or asks and then records <strong>yes</strong> or <strong>not yet</strong> for specific can-dos. The result is a signed record that belongs to the family. First Rungs never holds it. <a href="/mentor-checks/">How Mentor Checks work</a>.'],
@@ -1458,7 +1466,7 @@ if (APP_PUBLISH || process.env.VERCEL_ENV !== 'production') {
 <script>${THEME_HEAD_JS}</script><link rel="icon" href="${FAVICON}"><style>${CSS}${appCss}</style></head>`;
   const html = `${head}<body class="app"><a class="skip" href="#app">Skip to content</a>
 <header class="site apphead"><div class="wrap"><a class="brand" href="/app/#/">${MARK}first rungs</a><div class="hright"><div class="sideswitch" id="side" role="group" aria-label="Side" hidden></div>${THEME_TOGGLE}</div></div></header>
-<main><div class="wrap" id="app" tabindex="-1" aria-live="polite"><noscript><p>The First Rungs app needs JavaScript.</p></noscript></div></main>
+<main><div class="wrap"><div class="col" id="app" tabindex="-1" aria-live="polite"><noscript><p>The First Rungs app needs JavaScript.</p></noscript></div></div></main>
 <nav class="tabs" id="tabs" aria-label="App" hidden></nav><div class="flash" id="flash" role="status" hidden></div><dialog id="dialog"></dialog>
 <script>${THEME_JS}</script><script type="module" src="/app/app.js"></script></body></html>`;
   write('app', html); // fills in the share tags; the app page has no analytics mark
