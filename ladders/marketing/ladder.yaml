@@ -44,7 +44,7 @@ scope: >
   four-Ps plan with a promotion carried out).
   Research with people: no rung collects data about children. From rung 25 a
   survey is approved by a parent or teacher, asked only of agreeing adults at
-  first, with consent and anonymous answers (Safety Gate, Psychology 25
+  first, with consent and anonymous answers (Safety Gate, the live Psychology 25
   pattern); from rung 50 studies follow the school's or competition's rules
   with an adult sponsor, and from rung 70 they go through ethics review.
   Posting online follows Digital Content Creation rung 20 (parent-managed or
@@ -61,8 +61,8 @@ contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
 related_ladders:
-  builds_on: [economics]
-  feeds: [advertising-and-promotion, sales, entrepreneurship, graphic-design, digital-content-creation]
+  builds_on: [economics, sales, entrepreneurship]
+  feeds: [advertising-and-promotion, graphic-design, digital-content-creation]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
@@ -85,7 +85,7 @@ credential_crosswalk:
     issuer: American Marketing Association
     rung: 80
     url: https://www.ama.org/pcm/
-    note: Shorter self-paced specialist tracks with an exam; they signal the digital and content parts of a working marketer's knowledge at 80, not the whole rung. Proposal until the issuer or a maintainer confirms.
+    note: Shorter self-paced online learning tracks (the AMA also lists a longer Digital Marketing Expert track); they signal the digital and content parts of a working marketer's knowledge at 80, not the whole rung. Proposal until the issuer or a maintainer confirms.
   - credential: AMA PCM Marketing Management certification
     issuer: American Marketing Association
     rung: 90
