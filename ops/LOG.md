@@ -1,5 +1,10 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel drafting 05: wave three batch file and three field ladders (needs review)
+- Created ops/parallel-200/wave3-batch-05.md (PR #706) from coverage rows 5, 15, 25, 35, 45, 55, 65 and 75.
+- Drafted Physician Assistant (PR #722), Education Administration (PR #729) and Petroleum Engineering (PR #735), each 1.0.0 draft with dossier, icon, catalog rows and first job. needs review: #706, #722, #729, #735 (no Agent tool in this run, so no Independent Review subagent; nothing merged).
+- One Safety Gate for Jordan (Education Administration rung 50, student records); the other two ladders reuse approved gates. Web use: three searches, about seven pages read, about 150 link status checks.
+
 ## Sun 6 Dec 2026 — Brand: icons batch 4 + launch announcement draft
 - Drew 25 icons: conducting (the one ladder in ladders/ without an icon), then catalog priority 2 not covered by an open PR (chinese-characters, avalanche-safety, pitching, fielding, american-football, flag-football, throwing-and-catching, volleyball, tennis-strokes, cross-country-running, sports-officiating, student-government, personal-safety, community-volunteering), then priority 3 (hvac-refrigeration, masonry, concrete-finishing, roofing, drywall-and-plaster, tile-and-stone-setting, glazing, sheet-metal, ironworking, boilermaking). Shared 8 in brand/ICON-MAP.csv (hitting, volleyball-passing-and-setting, volleyball-serving, tennis, leatherwork, composites-fabrication, painting-and-finishing, nonprofit-and-community-service). Sheet brand/sheets/batch-4.png. Icons drawn so far: 372 ladder icons + 18 family icons; 543 / 650 catalog and repo ladders covered with pairings (every ladder in ladders/ has one; priority 2 gaps are all in open PRs). Launch announcement draft added to ops/FOR-JORDAN.md ("To send in your name"), not sent. Independent Review: PASS WITH FIXES (docs/reviews/brand-icons-batch-4.md; boilermaking, community-volunteering and roofing redrawn, one announcement sentence fixed). Note: the Brand task's stored prompt still carries the retired lockup and "say kids"; this run followed brand/VOICE.md. Web use: none.
 
