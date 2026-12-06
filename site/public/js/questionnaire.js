@@ -7,7 +7,7 @@ import { TYPES, AGE_BANDS, ITEMS, recommend, whyLine, researchRecord } from './q
 const KEY = 'fr-questionnaire';
 const SITE = 'https://firstrungs.org';
 const SHARE_TEXT = 'First Rungs: open ladders from 0 to 100 in every field, so parents and caregivers can see what mastery takes. Find your child\'s top ten fields to explore.';
-const SHARE_URL = `${SITE}/questionnaire/`;
+const SHARE_URL = `${SITE}/`;
 const $ = (sel, el = document) => el.querySelector(sel);
 const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -106,8 +106,6 @@ function sendResearch(c) {
 
 // ---------- results ----------
 const ageLabel = (k) => (AGE_BANDS.find((a) => a.key === k) || {}).label || '';
-let payEnabled = null;
-const checkPay = () => (payEnabled !== null ? Promise.resolve(payEnabled) : fetch('/api/checkout').then((r) => (r.ok ? r.json() : { enabled: false })).then((d) => (payEnabled = Boolean(d.enabled))).catch(() => (payEnabled = false)));
 
 async function pickList(n) {
   const c = childOf(n);
@@ -118,12 +116,12 @@ async function pickList(n) {
 }
 
 function shareLinks() {
-  const t = encodeURIComponent(SHARE_TEXT); const u = encodeURIComponent(SHARE_URL);
+  const t = encodeURIComponent(SHARE_TEXT); const u = encodeURIComponent(SHARE_URL); const both = encodeURIComponent(`${SHARE_TEXT} ${SHARE_URL}`);
   return [
-    ['Bluesky', `https://bsky.app/intent/compose?text=${encodeURIComponent(`${SHARE_TEXT} ${SHARE_URL}`)}`],
+    ['Bluesky', `https://bsky.app/intent/compose?text=${both}`],
     ['X', `https://x.com/intent/tweet?text=${t}&url=${u}`],
     ['Facebook', `https://www.facebook.com/sharer/sharer.php?u=${u}`],
-    ['LinkedIn', `https://www.linkedin.com/sharing/share-offsite/?url=${u}`],
+    ['Threads', `https://www.threads.net/intent/post?text=${both}`],
   ];
 }
 
@@ -134,7 +132,6 @@ async function showResults(n) {
   const { picks, profile } = rec;
   form.hidden = true;
   results.hidden = false;
-  const enabled = await checkPay();
   results.innerHTML = `<h2 id="qr-h" tabindex="-1">Top ten fields for Child ${esc(n)}</h2>
 <p class="hint">Age ${esc(ageLabel(c.age))}. Saved on this device only.</p>
 <h3>What your child chooses to do</h3>
@@ -146,11 +143,13 @@ async function showResults(n) {
 <h3>Your report</h3>
 <p><button type="button" class="btn primary" data-pdf="1">Download the one-page report (PDF)</button></p>
 ${c.unlocked ? `<p><button type="button" class="btn primary" data-pdf="11">Download the eleven-page report (PDF)</button></p>` : `<div class="qunlock"><h3>Get the eleven-page report</h3>
-<p>The one-page report plus a page for each field: what it is, the first rungs to try, and six careers it leads to. Pay $1, or share First Rungs with other parents.</p>
-${enabled ? `<p><button type="button" class="btn primary" data-pay>Pay $1</button></p>` : ''}
-<p><b>Share First Rungs</b></p>
-<p class="qshare">${shareLinks().map(([name, href]) => `<a class="btn secondary" href="${esc(href)}" target="_blank" rel="noopener" data-share>${esc(name)}</a>`).join('')}${navigator.share ? '<button type="button" class="btn secondary" data-native>More ways to share</button>' : ''}<button type="button" class="btn secondary" data-copy>Copy link</button></p>
-<div class="qshared" hidden><p>Thank you. First Rungs cannot see your post, so it takes your word for it.</p><p><button type="button" class="btn primary" data-unlock>I shared it: get the eleven-page report</button></p></div>
+<p>The one-page report plus a page for each field: its first rungs, the easiest credentials to start with, where to meet people in the field, and the careers it leads to, with how hard each is to get into, pay and outlook. Free when you share First Rungs with other parents.</p>
+<p><b>1. Share First Rungs in a public post</b></p>
+<p class="qshare">${shareLinks().map(([name, href]) => `<a class="btn secondary" href="${esc(href)}" target="_blank" rel="noopener" data-share>${esc(name)}</a>`).join('')}</p>
+<p class="hint">On Facebook, set the post to Public and type firstrungs.org in it, so the check can find the link.</p>
+<form class="qshared" data-check novalidate><p><label for="q-post"><b>2. Paste the link to your post</b></label><br><input type="url" id="q-post" class="f" inputmode="url" autocomplete="off" placeholder="https://bsky.app/profile/…/post/…" required></p>
+<p><button type="submit" class="btn primary">Check my post</button></p>
+<p class="hint">First Rungs looks up the public post once to check that it links to firstrungs.org. The link is not stored. <a href="/privacy/#sharing">More</a></p></form>
 </div>`}
 <p class="qerr" role="alert" aria-live="assertive"></p>
 </div>
@@ -166,11 +165,6 @@ results.addEventListener('click', async (e) => {
   const n = results.dataset.child; const c = childOf(n);
   const rerr = $('.qerr', results);
   if (b.dataset.pdf) { e.preventDefault(); await download(n, b.dataset.pdf === '11', b, rerr); }
-  else if (b.hasAttribute('data-share')) { revealShared(); }
-  else if (b.hasAttribute('data-native')) { try { await navigator.share({ title: 'First Rungs', text: SHARE_TEXT, url: SHARE_URL }); revealShared(); } catch {} }
-  else if (b.hasAttribute('data-copy')) { try { await navigator.clipboard.writeText(SHARE_URL); b.textContent = 'Link copied'; revealShared(); } catch { rerr.textContent = `Copy this link: ${SHARE_URL}`; } }
-  else if (b.hasAttribute('data-unlock')) { c.unlocked = true; save(state); await showResults(n); }
-  else if (b.hasAttribute('data-pay')) { await pay(n, b, rerr); }
   else if (b.hasAttribute('data-edit')) { results.hidden = true; form.hidden = false; fill(n); show(0); }
   else if (b.hasAttribute('data-another')) {
     const used = Object.keys(state.children).map(Number);
@@ -178,7 +172,23 @@ results.addEventListener('click', async (e) => {
     $('#q-child').value = String(m); results.hidden = true; form.hidden = false; fill(String(m)); show(0); renderSaved();
   }
 });
-const revealShared = () => { const s = $('.qshared', results); if (s) s.hidden = false; };
+results.addEventListener('submit', async (e) => {
+  const f = e.target.closest('form[data-check]');
+  if (!f) return;
+  e.preventDefault();
+  const n = results.dataset.child; const c = childOf(n);
+  const rerr = $('.qerr', results); const btn = $('button', f); const url = $('#q-post', f).value.trim();
+  rerr.textContent = '';
+  if (!url) { rerr.textContent = 'Paste the link to your post first.'; $('#q-post', f).focus(); return; }
+  btn.disabled = true; const label = btn.textContent; btn.textContent = 'Checking…';
+  try {
+    const r = await fetch('/api/share-check', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url }) });
+    const d = await r.json().catch(() => ({}));
+    if (d.ok) { c.unlocked = true; save(state); await showResults(n); const b = $('[data-pdf="11"]', results); if (b) b.focus(); return; }
+    rerr.textContent = d.error || 'We could not check the post just now. Please try again in a minute.';
+  } catch { rerr.textContent = 'We could not check the post just now. Please try again in a minute.'; }
+  btn.disabled = false; btn.textContent = label;
+});
 
 // ---------- PDF ----------
 const script = (src) => new Promise((ok, no) => { if (document.querySelector(`script[src="${src}"]`)) return ok(); const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
@@ -203,46 +213,6 @@ async function download(n, full, button, rerr) {
   } finally { button.disabled = false; button.textContent = label; }
 }
 
-// ---------- paying $1 (Stripe Checkout, through /api/checkout) ----------
-async function pay(n, button, rerr) {
-  button.disabled = true; rerr.textContent = '';
-  try {
-    state.pending = n; save(state); // which child to unlock on return; the number never leaves this device
-    const r = await fetch('/api/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' });
-    const d = await r.json();
-    if (!r.ok || !d.url || !/^https:\/\/checkout\.stripe\.com\//.test(d.url)) throw new Error('checkout');
-    location.assign(d.url);
-  } catch {
-    button.disabled = false;
-    rerr.textContent = 'Payment could not start. Please try again, or share First Rungs instead.';
-  }
-}
-// The session id is kept on this device until Stripe's answer arrives, so a check that fails
-// (network, a slow Stripe) is tried again on the next visit instead of losing a paid unlock.
-let payNote = '';
-async function returnFromPayment() {
-  const q = new URLSearchParams(location.search);
-  if (q.has('paid') || q.has('cancelled')) history.replaceState(null, '', location.pathname);
-  if (q.get('paid')) state.paidSession = q.get('paid');
-  else if (q.has('cancelled')) delete state.paidSession;
-  else if (!state.paidSession) return null;
-  const n = state.pending; const sid = state.paidSession;
-  const clear = () => { delete state.pending; delete state.paidSession; save(state); };
-  if (!n || !state.children[n]) { clear(); return null; }
-  if (!sid) { clear(); return n; }
-  save(state);
-  try {
-    const r = await fetch(`/api/checkout?session_id=${encodeURIComponent(sid)}`);
-    if (r.status === 502 || r.status >= 504) throw new Error('check'); // Stripe or the network: try again later
-    const d = await r.json();
-    if (d.paid) state.children[n].unlocked = true;
-    clear();
-  } catch {
-    payNote = 'The payment could not be checked just now. Reload this page in a minute to try again.';
-  }
-  return n;
-}
-
 // ---------- children saved on this device ----------
 function renderSaved() {
   const list = Object.entries(state.children).filter(([, c]) => c.age || Object.keys(c.answers).length);
@@ -263,13 +233,10 @@ saved.addEventListener('click', async (e) => {
 // ---------- start ----------
 (async () => {
   form.hidden = false;
-  const back = await returnFromPayment();
-  const first = back || Object.keys(state.children).find((k) => !state.children[k].done) || '1';
+  const first = Object.keys(state.children).find((k) => !state.children[k].done) || '1';
   $('#q-child').value = first;
   fill(first);
   show(0, false);
   renderSaved();
-  if (back && state.children[back].done) { $('#q-child').value = back; await showResults(back); }
-  if (payNote) { const e = $('.qerr', results.hidden ? form : results); if (e) e.textContent = payNote; }
   loadFields().catch(() => {});
 })();
