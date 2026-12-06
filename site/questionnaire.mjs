@@ -20,15 +20,18 @@ export const parseCsv = (text) => {
 // BLS and O*NET files; every number carries its source and year). Empty until that file exists.
 export function loadCareerData(root) {
   const f = path.join(root, 'catalog', 'career-data.csv');
-  if (!fs.existsSync(f)) return {};
+  const t = path.join(root, 'catalog', 'career-traits.csv');
+  // Work Styles per career (tools/who-masters.mjs, O*NET Work Styles, CC BY 4.0), most important first.
+  const traits = fs.existsSync(t) ? Object.fromEntries(parseCsv(fs.readFileSync(t, 'utf8')).map((r) => [r.onet_soc, r.styles ? r.styles.split(';').map((x) => x.trim()).filter(Boolean) : []])) : {};
   const num = (v) => (v === '' || v === undefined ? null : Number(v));
-  return Object.fromEntries(parseCsv(fs.readFileSync(f, 'utf8')).map((r) => [r.onet_soc, {
+  const data = !fs.existsSync(f) ? {} : Object.fromEntries(parseCsv(fs.readFileSync(f, 'utf8')).map((r) => [r.onet_soc, {
     zone: num(r.job_zone), zoneNote: r.zone_note, education: r.education, experience: r.experience, training: r.training,
     pay: r.wage_median ? { p10: num(r.wage_p10), median: num(r.wage_median), p90: num(r.wage_p90), year: r.wage_year, hourly: r.wage_hourly === 'y' } : null,
     outlook: r.outlook_pct !== '' && r.outlook_pct !== undefined ? { pct: num(r.outlook_pct), period: r.outlook_period, openings: num(r.openings) } : null,
     values: r.values ? r.values.split(';') : [],
-    styles: r.styles ? r.styles.split(';') : [],
   }]));
+  for (const [code, styles] of Object.entries(traits)) data[code] = { ...(data[code] || {}), styles };
+  return data;
 }
 
 export function loadFieldInterests(root) {
@@ -160,7 +163,7 @@ ${s.items.map(item).join('\n')}</section>`).join('\n')}
 <li><strong>Research is your choice.</strong> The "Share these answers" box starts ticked; untick it and nothing is sent. When it is ticked, your browser sends the answers to First Rungs: the questionnaire version, the age band, each answer and the areas you ticked. The record holds no child number, no free text and no device or browser details. It is stored with the month it arrived, not the day or time, and without your IP address. The private repository that holds it keeps its own history of when each file was added, which only maintainers can see. Once sent, a response cannot be withdrawn, because nothing in it links it to you. With the box unticked, your answers never leave your device.</li>
 <li><strong>What research is for.</strong> To learn how children's interests relate to fields, and to improve the questions and the matching. We publish only totals and patterns, never single responses.</li>
 <li><strong>Where it is kept.</strong> In a private repository that only First Rungs maintainers can open. We keep research responses for as long as they are useful for this research and delete them when they are not.</li></ul>
-<h2 id="sharing">Sharing First Rungs for the eleven-page report</h2><p>The share buttons open each site's own share page with a link to firstrungs.org. To unlock the eleven-page report you paste the link to your public post. First Rungs' server looks that post up once through the site's own public service (Bluesky's public API, X's embed service, or Meta's embed service for Facebook and Threads) and checks that it links to firstrungs.org. The site sees a request from First Rungs' server about that post, not your device. First Rungs does not store or log the link, your account name or the post, and the check is never linked to your questionnaire answers. Only the fact that the report is unlocked is kept, in your browser on that device.</p>
+<h2 id="sharing">Sharing First Rungs for the eleven-page report</h2><p>The share buttons open each site's own share page with a link to firstrungs.org. To unlock the eleven-page report you paste the link to your public post. First Rungs' server looks that post up once through the site's own public service (Bluesky's public API, X's embed service, or Meta's embed service for Facebook and Threads) and checks that it links to firstrungs.org. For X, it also follows each shortened t.co link in the post one step to see where it points. The site sees a request from First Rungs' server about that post, not your device. First Rungs does not store or log the link, your account name or the post, and the check is never linked to your questionnaire answers. To limit how often one visitor can ask, the server keeps a salted hash of your network address in memory for up to a day; it is never written down. Only the fact that the report is unlocked is kept, in your browser on that device.</p>
 <h2>Forms</h2><p>If you send a review or suggestion, what you write is published for the team to act on; your email, if you give one, is seen only by maintainers.</p>
 <h2>Questions</h2><p>Open an issue on <a href="https://github.com/First-Rungs/ladders/issues">GitHub</a> or use the <a href="/contribute/">contribution forms</a>.</p>` }));
 

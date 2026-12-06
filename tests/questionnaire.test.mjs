@@ -124,7 +124,7 @@ test('share check: pasted links route to the right platform; others refused', ()
   assert.equal(parsePost('https://x.com/someone/status/1234567890123').platform, 'x');
   assert.equal(parsePost('https://twitter.com/someone/status/1234567890123').url, 'https://twitter.com/someone/status/1234567890123');
   assert.equal(parsePost('https://www.facebook.com/someone/posts/pfbid02abc').platform, 'facebook');
-  assert.equal(parsePost('https://www.threads.com/@someone/post/C1a2B3c4D5').url, 'https://www.threads.net/@someone/post/C1a2B3c4D5');
+  assert.equal(parsePost('https://www.threads.com/@someone/post/C1a2B3c4D5').url, 'https://www.threads.com/@someone/post/C1a2B3c4D5');
   for (const bad of ['', 'not a url', 'http://x.com/a/status/1234567890', 'https://linkedin.com/posts/abc', 'https://x.com/someone', 'https://firstrungs.org/', 'https://evil.example/bsky.app/profile/a/post/b']) assert.equal(parsePost(bad), null, bad);
 });
 
@@ -139,17 +139,25 @@ test('share check: unlocks only when the public post links to firstrungs.org', a
   assert.equal((await checkPost(parsePost('https://bsky.app/profile/did:plc:abc/post/3kabc123'))).ok, false);
   withFetch(() => reply({ posts: [] }));
   assert.equal((await checkPost(parsePost('https://bsky.app/profile/did:plc:abc/post/3kabc123'))).reason, 'missing');
-  withFetch((u, o) => (u.startsWith('https://t.co/') ? { ok: false, status: 301, headers: { get: () => 'https://firstrungs.org/' } } : reply({ html: '<blockquote>See <a href="https://t.co/AbC123xyz">link</a></blockquote>' })));
+  withFetch((u, o) => (u.startsWith('https://t.co/') ? { ok: false, status: 301, headers: { get: () => 'https://firstrungs.org/' } } : reply({ html: '<blockquote><p lang="en">See <a href="https://t.co/AbC123xyz">link</a></p>&mdash; Someone</blockquote>' })));
   assert.equal((await checkPost(parsePost('https://x.com/someone/status/1234567890123'))).ok, true);
-  withFetch(() => reply({ html: '<blockquote>Our weekend</blockquote>' }));
-  assert.equal((await checkPost(parsePost('https://x.com/someone/status/1234567890123'))).ok, false);
+  for (const html of ['<blockquote><p>Our weekend</p>&mdash; firstrungs.org fan</blockquote>', '<blockquote><p>Try notfirstrungs.org</p></blockquote>', '<blockquote><p>Try firstrungs.org.evil.example</p></blockquote>']) {
+    withFetch(() => reply({ html }));
+    assert.equal((await checkPost(parsePost('https://x.com/someone/status/1234567890123'))).ok, false, html);
+  }
+  withFetch(() => reply({ html: '<blockquote><p>Worth a look: <a href="#">firstrungs.org</a>.</p></blockquote>' }));
+  assert.equal((await checkPost(parsePost('https://x.com/someone/status/1234567890123'))).ok, true);
+  withFetch(() => reply({ posts: [{ record: { text: 'Look', facets: [{ features: [{ uri: 'https://firstrungs.org/' }] }] }, embed: {} }] }));
+  assert.equal((await checkPost(parsePost('https://bsky.app/profile/did:plc:abc/post/3kabc123'))).ok, true);
+  withFetch(() => reply({ posts: [{ record: { text: 'Quoting a friend' }, embed: { record: { value: { text: 'firstrungs.org' } } } }] }));
+  assert.equal((await checkPost(parsePost('https://bsky.app/profile/did:plc:abc/post/3kabc123'))).ok, false);
   withFetch(() => reply({ html: '<div>Worth a look: firstrungs.org</div>' }));
   assert.equal((await checkPost(parsePost('https://www.facebook.com/someone/posts/pfbid02abc'))).ok, true);
-  assert.match(urls.at(-1), /^https:\/\/graph\.facebook\.com\/oembed_post\?/);
+  assert.match(urls.at(-1), /^https:\/\/graph\.facebook\.com\/oembed_post\?omitscript=true&/);
   assert.equal((await checkPost(parsePost('https://www.threads.net/@someone/post/C1a2B3c4D5'))).ok, true);
   assert.match(urls.at(-1), /^https:\/\/graph\.threads\.net\/v1\.0\/oembed\?/);
   _resetVisitors();
-  withFetch(() => reply({}, 404));
+  withFetch(() => reply({}, 403));
   const gone = await run(shareCheck, { method: 'POST', body: JSON.stringify({ url: 'https://www.facebook.com/someone/posts/pfbid02abc' }) });
   assert.equal(gone.j.ok, false);
   assert.equal(gone.j.error, SHARE_MESSAGES.missing);

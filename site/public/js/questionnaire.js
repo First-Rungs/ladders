@@ -147,9 +147,10 @@ ${c.unlocked ? `<p><button type="button" class="btn primary" data-pdf="11">Downl
 <p><b>1. Share First Rungs in a public post</b></p>
 <p class="qshare">${shareLinks().map(([name, href]) => `<a class="btn secondary" href="${esc(href)}" target="_blank" rel="noopener" data-share>${esc(name)}</a>`).join('')}</p>
 <p class="hint">On Facebook, set the post to Public and type firstrungs.org in it, so the check can find the link.</p>
-<form class="qshared" data-check novalidate><p><label for="q-post"><b>2. Paste the link to your post</b></label><br><input type="url" id="q-post" class="f" inputmode="url" autocomplete="off" placeholder="https://bsky.app/profile/…/post/…" required></p>
+<form class="qshared" data-check novalidate><p><label for="q-post"><b>2. Paste the link to your post</b></label><br><input type="url" id="q-post" class="f" inputmode="url" autocomplete="off" placeholder="https://bsky.app/profile/…/post/…" required aria-describedby="q-post-err q-post-hint"></p>
+<p class="qerr" id="q-post-err" role="alert" aria-live="assertive"></p>
 <p><button type="submit" class="btn primary">Check my post</button></p>
-<p class="hint">First Rungs looks up the public post once to check that it links to firstrungs.org. The link is not stored. <a href="/privacy/#sharing">More</a></p></form>
+<p class="hint" id="q-post-hint">First Rungs looks up the public post once to check that it links to firstrungs.org. The link is not stored. <a href="/privacy/#sharing">More</a></p></form>
 </div>`}
 <p class="qerr" role="alert" aria-live="assertive"></p>
 </div>
@@ -177,17 +178,18 @@ results.addEventListener('submit', async (e) => {
   if (!f) return;
   e.preventDefault();
   const n = results.dataset.child; const c = childOf(n);
-  const rerr = $('.qerr', results); const btn = $('button', f); const url = $('#q-post', f).value.trim();
-  rerr.textContent = '';
-  if (!url) { rerr.textContent = 'Paste the link to your post first.'; $('#q-post', f).focus(); return; }
-  btn.disabled = true; const label = btn.textContent; btn.textContent = 'Checking…';
+  const input = $('#q-post', f); const rerr = $('#q-post-err', f); const btn = $('button', f); const url = input.value.trim();
+  const label = btn.textContent;
+  const fail = (msg) => { rerr.textContent = msg; input.setAttribute('aria-invalid', 'true'); btn.disabled = false; btn.textContent = label; input.focus(); };
+  rerr.textContent = ''; input.removeAttribute('aria-invalid');
+  if (!url) return fail('Paste the link to your post first.');
+  btn.disabled = true; btn.textContent = 'Checking…';
   try {
     const r = await fetch('/api/share-check', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url }) });
     const d = await r.json().catch(() => ({}));
     if (d.ok) { c.unlocked = true; save(state); await showResults(n); const b = $('[data-pdf="11"]', results); if (b) b.focus(); return; }
-    rerr.textContent = d.error || 'We could not check the post just now. Please try again in a minute.';
-  } catch { rerr.textContent = 'We could not check the post just now. Please try again in a minute.'; }
-  btn.disabled = false; btn.textContent = label;
+    fail(d.error || 'We could not check the post just now. Please try again in a minute.');
+  } catch { fail('We could not check the post just now. Please try again in a minute.'); }
 });
 
 // ---------- PDF ----------

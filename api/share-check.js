@@ -7,7 +7,8 @@
 // What this cannot prove: that the post is the parent's own, or that it stays up. Apache-2.0.
 import { visitorWait, tooMany, waitText } from './_guard.js';
 
-const SITE = /firstrungs\.org/i;
+// firstrungs.org as its own domain: not notfirstrungs.org, not firstrungs.org.evil.example.
+const SITE = /(^|[^\w.-])(www\.)?firstrungs\.org(?![\w.-]*\w)/i;
 const TIMEOUT = 8000;
 const get = async (url, opts = {}) => {
   const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), TIMEOUT);
@@ -25,7 +26,7 @@ export function parsePost(raw) {
   if (host === 'bsky.app' && p[0] === 'profile' && p[2] === 'post' && p[1] && /^[a-z0-9]+$/i.test(p[3] || '')) return { platform: 'bluesky', actor: p[1], rkey: p[3] };
   if ((host === 'x.com' || host === 'twitter.com') && p[1] === 'status' && /^\d{5,25}$/.test(p[2] || '') && /^\w{1,15}$/.test(p[0])) return { platform: 'x', url: `https://twitter.com/${p[0]}/status/${p[2]}` };
   if (host === 'facebook.com' || host === 'fb.com') return { platform: 'facebook', url: `https://www.facebook.com${u.pathname}${u.search}` };
-  if ((host === 'threads.net' || host === 'threads.com') && /^@[\w.]{1,40}$/.test(p[0] || '') && p[1] === 'post' && /^[\w-]{5,40}$/.test(p[2] || '')) return { platform: 'threads', url: `https://www.threads.net/${p[0]}/post/${p[2]}` };
+  if ((host === 'threads.net' || host === 'threads.com') && /^@[\w.]{1,40}$/.test(p[0] || '') && p[1] === 'post' && /^[\w-]{5,40}$/.test(p[2] || '')) return { platform: 'threads', url: `https://www.threads.com/${p[0]}/post/${p[2]}` };
   return null;
 }
 
@@ -44,15 +45,18 @@ export async function checkPost(post) {
     const d = await json(`https://public.api.bsky.app/xrpc/app.bsky.feed.getPosts?uris=${encodeURIComponent(`at://${did}/app.bsky.feed.post/${post.rkey}`)}`);
     const p = (d.posts || [])[0];
     if (!p) return { ok: false, reason: 'missing' };
-    return { ok: SITE.test(JSON.stringify(p.record || {})) || SITE.test(JSON.stringify(p.embed || {})), reason: 'nolink' };
+    const r = p.record || {};
+    const own = [r.text, ...(r.facets || []).flatMap((f) => (f.features || []).map((x) => x.uri || '')), r.embed && r.embed.external && r.embed.external.uri, r.embed && r.embed.media && r.embed.media.external && r.embed.media.external.uri];
+    return { ok: own.some((t) => t && SITE.test(String(t).replace(/^https?:\/\//, ' '))), reason: 'nolink' };
   }
   if (post.platform === 'x') {
     const d = await json(`https://publish.x.com/oembed?omit_script=true&url=${encodeURIComponent(post.url)}`);
-    if (SITE.test(d.html || '')) return { ok: true };
-    return { ok: SITE.test(await tcoTargets(d.html || '')), reason: 'nolink' };
+    const body = (String(d.html || '').match(/<p[^>]*>([\s\S]*?)<\/p>/) || [])[1] || '';
+    if (SITE.test(body.replace(/<[^>]+>/g, ' '))) return { ok: true };
+    return { ok: (await tcoTargets(body)).split(' ').some((t) => { try { return /^(www\.)?firstrungs\.org$/i.test(new URL(t).hostname); } catch { return false; } }), reason: 'nolink' };
   }
   if (post.platform === 'facebook') {
-    const d = await json(`https://graph.facebook.com/oembed_post?omit_script=true&url=${encodeURIComponent(post.url)}`);
+    const d = await json(`https://graph.facebook.com/oembed_post?omitscript=true&url=${encodeURIComponent(post.url)}`);
     return { ok: SITE.test(d.html || ''), reason: 'nolink' };
   }
   if (post.platform === 'threads') {
@@ -75,13 +79,13 @@ export default async function handler(req, res) {
   try { if (typeof d === 'string') d = JSON.parse(d); } catch { return res.status(400).json({ ok: false, error: 'Bad request.' }); }
   const post = parsePost(d && typeof d.url === 'string' ? d.url.slice(0, 500) : '');
   if (!post) return res.status(400).json({ ok: false, error: MESSAGES.unsupported });
-  const wait = visitorWait(req);
+  const wait = visitorWait(req, Date.now(), 'share:');
   if (wait) return tooMany(res, wait, `Please try again in ${waitText(wait)}.`);
   try {
     const r = await checkPost(post);
     return res.status(200).json(r.ok ? { ok: true } : { ok: false, error: MESSAGES[r.reason] || MESSAGES.nolink });
   } catch (e) {
-    const missing = e.status === 400 || e.status === 404;
+    const missing = [400, 401, 403, 404].includes(e.status);
     return res.status(missing ? 200 : 502).json({ ok: false, error: missing ? MESSAGES.missing : MESSAGES.error });
   }
 }

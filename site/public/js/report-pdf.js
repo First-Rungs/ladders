@@ -126,7 +126,8 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
   // ---------- pages 2 to 11: one field-summary page per field ----------
   // Layout (Jordan, 6 Dec 2026): first rungs as number and title only, the easiest credentials to
   // start with, where to meet people, then the careers: how hard to get in, pay, outlook, training.
-  const money = (n, hourly) => (hourly ? `$${n.toFixed(2)}/hr` : `$${Math.round(n / 1000)}k`);
+  const money = (n, hourly) => (!Number.isFinite(n) ? null : hourly ? `$${n.toFixed(2)}/hr` : `$${Math.round(n / 1000)}k`);
+  const payLine = (pay) => { const lo = money(pay.p10, pay.hourly); const hi = money(pay.p90, pay.hourly); const mid = money(pay.median, pay.hourly); if (!mid) return null; return lo && hi ? `Pay: ${lo} to ${hi}, middle ${mid}` : `Pay: middle ${mid}`; };
   const ZONE = ['', 'little or no preparation', 'some preparation', 'medium preparation', 'considerable preparation', 'extensive preparation'];
   if (full) picks.forEach((pk, i) => {
     const f = pk.field;
@@ -171,7 +172,7 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
     text(p, 'Careers this field leads to', M, y, { size: 12, font: bold });
     y -= 8;
     const cards = f.careers.slice(0, 6);
-    const hasData = cards.some((c) => c.zone || c.pay || c.outlook);
+    const hasData = cards.some((c) => c.zone || c.pay || c.outlook || (c.styles && c.styles.length));
     if (!hasData) {
       for (const c of cards) {
         y -= 15;
@@ -181,22 +182,25 @@ export async function makeReport({ PDFLib, fontkit, fonts, colors, child, profil
       y -= 16;
       para(p, 'For pay, outlook and the training each career takes, see O*NET OnLine (onetonline.org).', M, y, { size: 8.5, color: C.muted });
     } else {
-      const cardH = Math.min(118, (y - 92) / 3 - 8);
-      cards.forEach((c, k) => {
+      // A full card needs about 88 pt (a two-line title about 98). When the sections above run long, show four careers, not six.
+      const rows = (y - 84) / 3 - 8 >= 88 ? 3 : 2;
+      const cardH = Math.max(60, Math.min(rows === 3 ? 104 : 118, (y - 84) / rows - 8));
+      cards.slice(0, rows * 2).forEach((c, k) => {
         const cx = k % 2 ? xr : M; const cy = y - Math.floor(k / 2) * (cardH + 8) - 4;
         p.drawRectangle({ x: cx, y: cy - cardH, width: colW, height: cardH, color: C.sunken, borderColor: C.border, borderWidth: 0.5 });
         let ty = cy - 14; const tx = cx + 8; const tw = colW - 16;
+        const fits = () => ty > cy - cardH + 6; // the last lines (rewards first) give way on a short card
         ty = para(p, c.title, tx, ty, { size: 9.5, font: bold, width: tw, max: 2, lead: 1.2 }) - 2;
-        if (c.zone) {
+        if (ZONE[c.zone]) {
           text(p, `How hard to get in: ${c.zone} of 5, ${ZONE[c.zone]}`, tx, ty, { size: 8, font: bold }); ty -= 10;
           if (c.zoneNote) ty = para(p, c.zoneNote, tx, ty, { size: 7.5, color: C.muted, width: tw, max: 1, lead: 1.25 });
         }
-        if (c.pay) { text(p, `Pay: ${money(c.pay.p10, c.pay.hourly)} to ${money(c.pay.p90, c.pay.hourly)}, middle ${money(c.pay.median, c.pay.hourly)}`, tx, ty - 1, { size: 8, font: bold }); ty -= 11; }
-        if (c.outlook) { text(p, `Outlook ${c.outlook.period}: ${c.outlook.pct > 0 ? '+' : ''}${c.outlook.pct}%${c.outlook.openings ? `, about ${Math.round(c.outlook.openings).toLocaleString('en-US')} openings a year` : ''}`, tx, ty, { size: 8 }); ty -= 10; }
-        if (c.styles && c.styles.length) ty = para(p, `People who do well: ${c.styles.slice(0, 2).join(', ').toLowerCase()}`, tx, ty, { size: 8, width: tw, max: 1, lead: 1.25 });
-        if (c.values && c.values.length) { text(p, `Rewards: ${c.values.slice(0, 2).join(', ').toLowerCase()}`, tx, ty, { size: 8 }); ty -= 10; }
+        if (c.pay && payLine(c.pay)) { text(p, payLine(c.pay), tx, ty - 1, { size: 8, font: bold }); ty -= 11; }
+        if (c.outlook && Number.isFinite(c.outlook.pct) && fits()) { text(p, `Outlook ${c.outlook.period}: ${c.outlook.pct > 0 ? '+' : ''}${c.outlook.pct}%${c.outlook.openings ? `, about ${Math.round(c.outlook.openings).toLocaleString('en-US')} openings a year` : ''}`, tx, ty, { size: 8 }); ty -= 10; }
+        if (c.styles && c.styles.length && fits()) ty = para(p, `People who do well: ${c.styles.slice(0, 2).join(', ').toLowerCase()}`, tx, ty, { size: 8, width: tw, max: 1, lead: 1.25 });
+        if (c.values && c.values.length && fits()) { text(p, `Rewards: ${c.values.slice(0, 2).join(', ').toLowerCase()}`, tx, ty, { size: 8 }); ty -= 10; }
       });
-      y = y - 3 * (cardH + 8) - 6;
+      y = y - rows * (cardH + 8) - 6;
       para(p, 'Pay: lowest tenth to highest tenth of U.S. workers, and the middle (median), from BLS OEWS. Outlook: BLS Employment Projections. How hard to get in: O*NET Job Zone. People who do well: O*NET Work Styles. Rewards: O*NET Work Values.', M, y, { size: 6.5, color: C.muted, lead: 1.25 });
     }
     footer(p, `${site}/ladders/${f.id}/`, i + 2, total);
