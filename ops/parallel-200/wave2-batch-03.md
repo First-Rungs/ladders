@@ -15,8 +15,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 3. [x] `mindfulness` Mindfulness and Focus (skill, authored; Sciences & math; counts toward: psychology (this batch); **likely Safety Gate:** not therapy; signposting if distress) — [#429](https://github.com/First-Rungs/ladders/pull/429), review PASS WITH FIXES
 4. [x] `marine-biology` Marine Biology (field, authored; Sciences & math; parent of: tide-pooling, aquarium-keeping, snorkeling; **likely Safety Gate:** shore and water safety, handling wildlife) — [#449](https://github.com/First-Rungs/ladders/pull/449), review PASS WITH FIXES
 5. [x] `tide-pooling` Tide Pooling (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** tides and waves; leave animals in place) — [#467](https://github.com/First-Rungs/ladders/pull/467), review PASS WITH FIXES
-6. [ ] `aquarium-keeping` Aquarium Keeping (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** electricity and water)
-7. [ ] `snorkeling` Snorkeling (skill, authored; Sciences & math; counts toward: marine-biology (this batch), aquatics; **likely Safety Gate:** water: swimming prerequisite, buddy, PFD or vest)
+6. [x] `aquarium-keeping` Aquarium Keeping (skill, authored; Sciences & math; counts toward: marine-biology (this batch); **likely Safety Gate:** electricity and water) — [#483](https://github.com/First-Rungs/ladders/pull/483), review PASS WITH FIXES
+7. [x] `snorkeling` Snorkeling (skill, authored; Sciences & math; counts toward: marine-biology (this batch), aquatics; **likely Safety Gate:** water: swimming prerequisite, buddy, PFD or vest) — [#497](https://github.com/First-Rungs/ladders/pull/497), review PASS WITH FIXES
 8. [ ] `paleontology` Paleontology (field, authored; Sciences & math; parent of: fossil-hunting; **likely Safety Gate:** field sites, permits, cliffs)
 9. [ ] `fossil-hunting` Fossil Hunting (skill, authored; Sciences & math; counts toward: paleontology (this batch), earth-science-and-geology; **likely Safety Gate:** cliffs, tides, collecting law)
 10. [ ] `forensic-science` Forensic Science (field, authored; Sciences & math; parent of: fingerprinting; youth sources: merit badge: Fingerprinting; merit badge: Crime Prevention; **likely Safety Gate:** no real crime scenes; chemicals)
@@ -41,6 +41,8 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 - **Safety Gate: Marine Biology (draft, field ladder), rung 35, boat-based and in-water field work and handling marine animals. Patterns: Swimming and Aquatics (water) plus Ecology 35 / Biology 35 (permit holder signs off).** Should a learner who is a minor join boat-based or in-water field work and hold or help process marine animals within a permitted project? As written: the Swimming deep-water rung and the program's own water skills check first; a life jacket on boats and docks; a buddy; no fast breathing before breath-hold dives and no breath-holding games (Aquatics 50 rule); a qualified adult always present; handling only after the permit holder has watched over several sessions and signed off; never marine mammals, sea turtles, venomous or stranded animals. Rungs 0 to 30 observe from shore or in shallow water with an adult and leave animals in place. Options: (a) approve as written; (b) shore and dock work only while a minor; (c) as (a), plus a qualified adult in the water beside the minor. Recommendation: (a); it matches the approved Aquatics and Ecology 35 gates. (Independent Review agrees with (a).)
 
+- **Ruling: water test kits at home (Aquarium Keeping, Marine Biology 15, Environmental Science). Pattern: Chemistry 25 / Environmental Science 25.** Marine Biology 15 allows reagent test kits "with an adult nearby"; Environmental Science allows only pH and dip test strips at home while the learner is a minor. Aquarium Keeping follows the stricter rule: strips and a thermometer at home with an adult present; heaters and filters on a GFCI outlet with drip loops, unplugged before hands go in the tank, electrics set up by an adult (Robotics 35 pattern); handwashing and gloves over cuts (CDC); animals and plants never released or flushed. Options: (a) strips and a thermometer only at home while a minor, everywhere (as Aquarium Keeping does now); (b) allow liquid reagent kits at home with an adult nearby, as Marine Biology 15 says; (c) (a) at home, plus reagent kits under a trained adult at school or a club. Recommendation: (a) now and (c) as the standing rule; strips read every value these rungs ask for, and Marine Biology 15's note should then be aligned. (Independent Review agrees.)
+
 ## Follow-ups
 
 Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP rows, catalog wording, institutions.csv rows). The coordinator applies them in the consolidation pass.
@@ -55,6 +57,10 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 
 - `tide-pooling`: ICON-MAP row `tide-pooling,tide-pooling`; add it to `related_ladders.feeds` on marine-biology. marine-biology has no row in `catalog/field-interests.csv` (build warning). Marine Biology 20 still credits iNaturalist with its old affiliation; retitle to "iNaturalist".
 
+- `aquarium-keeping`: ICON-MAP row `aquarium-keeping,aquarium-keeping`; add it to `related_ladders.feeds` on marine-biology. Once the test-kit ruling is made, align marine-biology rung 15 safety note.
+
+- `snorkeling`: ICON-MAP row `snorkeling,snorkeling`; add it to `related_ladders.feeds` on marine-biology.
+
 ## Log
 
 - `psychology`: [#401](https://github.com/First-Rungs/ladders/pull/401), PASS WITH FIXES; rung 25 human-participants Safety Gate held; 21 web calls (12 draft, 9 review)
@@ -66,3 +72,7 @@ Shared-file changes this batch needs (feeds back-links on live parents, ICON-MAP
 - `marine-biology`: [#449](https://github.com/First-Rungs/ladders/pull/449), PASS WITH FIXES; rung 35 water and handling Safety Gate held; 22 web calls (14 draft, over the cap, 8 review)
 
 - `tide-pooling`: [#467](https://github.com/First-Rungs/ladders/pull/467), PASS WITH FIXES; counts toward marine-biology 20; no new Safety Gate; 12 web calls
+
+- `aquarium-keeping`: [#483](https://github.com/First-Rungs/ladders/pull/483), PASS WITH FIXES; counts toward marine-biology 15; test-kit consistency ruling held; 11 web calls
+
+- `snorkeling`: [#497](https://github.com/First-Rungs/ladders/pull/497), PASS WITH FIXES; counts toward marine-biology 20 (aquatics not fully met, dropped); entry prerequisite swimming deep-water-swimmer; no new Safety Gate; 12 web calls

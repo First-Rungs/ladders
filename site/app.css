@@ -37,7 +37,6 @@ body.app #app:focus{outline:none}
 .kidcard .avatar,.fieldrow .avatar{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:var(--size-tile-sm);height:var(--size-tile-sm);border-radius:var(--radius-pill);background:var(--accent-soft);color:var(--link);font-weight:var(--font-weight-bold);font-size:var(--font-size-xl)}
 .fieldrow .tile,.lhead .tile{margin:0;flex-shrink:0;width:var(--size-tile-sm);height:var(--size-tile-sm)}
 .fieldrow .tile img,.lhead .tile img{width:var(--size-icon-lg);height:var(--size-icon-lg)}
-.famgrp{margin:0 0 var(--space-4)}
 input.search{width:100%;font:inherit;font-size:var(--input-font-size);background:var(--input-bg);color:var(--input-text);border:var(--border-hairline) solid var(--input-border);border-radius:var(--input-radius);padding:var(--space-3) var(--space-4);margin:0 0 var(--space-3)}
 
 /* A ladder for one child: rungs and check rows */
