@@ -33,7 +33,7 @@ function run(handler, body) {
 }
 
 test('every form kind, and reviews, have thank-you wording', () => {
-  for (const kind of [...Object.keys(FORMS), 'review']) assert.ok(WHAT[kind], kind);
+  for (const kind of [...Object.keys(FORMS).filter((k) => !FORMS[k].privateOnly), 'review']) assert.ok(WHAT[kind], kind); // private-only forms send no thank-you email
 });
 
 test('the message links the maintainer video with its thumbnail, and the issue', () => {

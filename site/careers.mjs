@@ -162,7 +162,7 @@ function careerProfilesOnce({ root, byId }) {
 }
 
 export function careerPages(ctx) {
-  const { root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct, requestButton = () => '', REQUEST_JS = '' } = ctx;
+  const { videoAsk = () => '', root, byId, esc, page, write, term, rungTrack, rungBar, familySlug, familyImg, firstJob, orList, withArticle, iconImg, ui, pct, requestButton = () => '', REQUEST_JS = '' } = ctx;
   const n = (x) => x.toLocaleString('en-US');
   const data = careerProfiles(ctx);
   if (!data) return 0;
@@ -293,6 +293,7 @@ ${c.foundations.length ? `<ul class="cp-list">${c.foundations.map((e) => targetI
 <ul class="cp-list">${c.supporting.map((e) => targetItem(e)).join('') || `<li>${unrated ? 'Not rated by O*NET yet.' : 'None rated 50 or more.'}</li>`}</ul>
 ${c.gaps.length ? `<p class="cp-basis"><b>Rated important but not yet on a ladder:</b> ${c.gaps.slice(0, MAX_GAPS).map((r) => `${esc(r.element)} (${r.importance})`).join(', ')}${c.gaps.length > MAX_GAPS ? `, and ${c.gaps.length - MAX_GAPS} more` : ''}.</p>` : ''}
 ${experienceSection(c, l, { esc, expItem })}
+${videoAsk('career', c.slug, c.name)}
 <h2 id="method">How the targets are set</h2>
 <p>O*NET rates how important each skill and knowledge area is to this career on a 0 to 100 scale. First Rungs maps each one to a ladder and turns the highest rating into a 10-rung band: 70 and above sets 50–60; 60–69 sets 40–50; 50–59 sets 30–40; 40–49 sets 20–30; below 40 sets 10–20. Supporting ladders appear only when rated 50 or more. <a href="/careers/#method">Full method</a></p>
 <p class="cp-basis">${ONET_CREDIT(c.onet_soc)}${BLS_CREDIT(f)} Automation bands: First Rungs' method (ae1) from published research.</p>${REQUEST_JS ? `\n<script>${REQUEST_JS}</script>` : ''}`;

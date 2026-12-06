@@ -55,6 +55,8 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
 ## Parked (Jordan: not now)
 Jordan's answer on 6 Dec 2026 was "not now". Not raised in digests until he brings them back.
 - Legal review (no adviser named).
+  - Video release for minors and sign-up form need a Utah lawyer's review before launch.
+  - Interview video sign-up switches, all off until that review clears (branch videos/kids-signup): `site/video-signup.json` `show_on_pages` (the per-page sign-up on field ladder and career pages; preview builds show it), and `VIDEO_SIGNUP_OPEN=1` in Vercel (accepts sign-ups). The newsletter box stays a no-op until a separate First Rungs Kit account exists and `KIT_API_KEY` and `KIT_FORM_ID` are set.
 - USPTO trademark search for FIRST RUNGS.
 - GitHub repo description.
 - An optional First Rungs bot GitHub account.

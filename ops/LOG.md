@@ -1,5 +1,11 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Independent Review: interview video sign-up (#781)
+- PASS WITH FIXES (docs/reviews/kids-video-signup.md): both sign-up forms now build closed (disabled, no script) unless VIDEO_SIGNUP_OPEN=1 at build time, so nothing is saved or sent with the switch off; merged as Draft, pending legal review (ruling 1A).
+
+## Sun 6 Dec 2026 — Job 26: interview videos with children and teens, Draft (PR #781, held for Jordan)
+- Draft — pending legal review, not merged: /videos/join/ sign-up for parents (unlisted, noindex, no analytics), a per-page sign-up on field ladder and career pages behind site/video-signup.json (off in production, shown in previews), both filing only to the private intake repo and closed until VIDEO_SIGNUP_OPEN=1; newsletter hook api/_kit.js (no-op until KIT_API_KEY and KIT_FORM_ID); docs/video/parent-release-draft.md and docs/video/on-set-safety.md; docs/VIDEOS.md plan; FOR-JORDAN Parked legal review line. Preview: https://ladders-git-videos-kids-signup-jordan-clives-projects.vercel.app/videos/join/. Web: none.
+
 ## Sun 6 Dec 2026 — Coordinator: new descriptor everywhere, 10:45 AM ruling (branch brand/descriptor-6dec)
 - "Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery." replaces the earlier 6 Dec descriptor in the lockup, footer, share image (three lines at 34px), README, VOICE, launch copy, thank-you email, check whitelist, PACKET and video sources; one DESCRIPTOR constant for hero and lockup. Visitor and reviewer videos re-rendered. PR #787. Independent Review: PASS (docs/reviews/descriptor-6dec.md).
 

@@ -2,7 +2,31 @@
 
 Status: Draft. Three short narrated videos: one that welcomes new visitors, and two for experts who might review and look after the ladders. How they are rendered, and where they are shown, is in [tools/video/README.md](../tools/video/README.md). The narration below is generated from `video/visitor.json`, `video/reviewer.json` and `video/maintainer.json`; keep the three in step. Words the voice would misread are respelled for it in each script's `pronounce` list ("can-dos" is spoken as "can-do's").
 
-The narration is a synthesized voice. None of the videos uses the founder's face or voice, or speaks in the founder's name.
+The narration of these three orientation videos is a synthesized voice. None of them uses the founder's face or voice, or speaks in the founder's name.
+
+## Interview videos with children and teens (plan, Draft — pending legal review)
+
+Status: Draft — pending legal review, as of 6 Dec 2026. Not live: no child is filmed, and no sign-up is accepted, until a lawyer licensed in Utah has reviewed the release and the sign-up form. This replaces the earlier rule of no minors on camera. Ruled by Jordan Clive, 6 Dec 2026 (10:41 AM).
+
+Each episode for the First Rungs YouTube channel is an interview with one expert in one field. Jordan Clive leads the interview, in his own face and voice. Two children or teens, from neighboring age bands, ask the expert their own questions. Parents and legal guardians sign their children up; children never sign themselves up.
+
+| Track | Age bands of the two young people | What the episode covers |
+|---|---|---|
+| Fields | 8 to 10 and 11 to 12 | What a field is like from the inside, and what its first rungs look like. |
+| General careers | 11 to 12 and 13 to 14 | What a career is like day to day, how people enter it, and what to start on now. |
+| Specialized careers | 15 to 16 and 17 to 18 | What reaching master level in a specialized career takes, and how to get past its first rungs before the first job. |
+
+The Draft pieces:
+
+- **Sign-up page:** `/videos/join/` (built by `site/build.mjs`). Unlisted, noindex, no analytics, not in the sitemap. The form asks only for the parent's name and email, the child's age band (never a birthdate), the track, the fields or careers of interest, and availability. It never asks for a child's name, photo, school, town or contact details. Submissions go through `api/submit.js` to the private First-Rungs/intake repo only, nothing public, and are deleted after the season or sooner on request. The function refuses the form until `VIDEO_SIGNUP_OPEN=1` is set in Vercel.
+- **Per-page sign-up:** a compact form on every field ladder page and career page (Jordan, 6 Dec 2026, 10:45 AM): "Want your child to ask the expert questions in our [field or career] interview video?" It collects only the parent's email and the child's age band, records the page it came from (`ladder:<id>` or `career:<slug>`), and offers an unticked box to also join the First Rungs newsletter. Each submission is one issue in the private First-Rungs/intake repo, titled and labelled by page id and age band, so that Jordan can later write to parents whose children were not picked about specific interviews he lines up.
+  - **Follow-ups:** only about interviews for the page the parent signed up from. The newsletter only if the box was ticked. An unsubscribe link in every email.
+  - **Feature flag:** hidden until legal review clears. `site/video-signup.json` → `show_on_pages: false` keeps it off production pages; preview builds show it for review. Both forms are also built closed (a disabled fieldset, a disabled button, no script that saves or sends) and refused by the function until `VIDEO_SIGNUP_OPEN=1` is set in Vercel; the site must be redeployed after setting it.
+  - **Newsletter hook:** `api/_kit.js`, for a separate First Rungs Kit account that does not exist yet. It does nothing until `KIT_API_KEY` and `KIT_FORM_ID` are set in Vercel, and never blocks a sign-up.
+- **Parent release:** [docs/video/parent-release-draft.md](video/parent-release-draft.md). Consent to record and publish, first name only, withdrawal before publication, no payment unless agreed separately, and YouTube's Made for Kids designation.
+- **On-set safety checklist:** [docs/video/on-set-safety.md](video/on-set-safety.md). Parent present the whole time, two-adult rule, no private one-on-one contact with any child, public or studio location, breaks, no personal details on camera or in metadata, YouTube settings, footage storage and deletion.
+
+Before launch: a Utah lawyer reviews the release, the checklist and both sign-up forms (listed in `ops/FOR-JORDAN.md`, under Parked, legal review). Then Jordan decides whether to link the page, set `show_on_pages` to true and set `VIDEO_SIGNUP_OPEN=1`.
 
 ## Visitor orientation: welcome to First Rungs
 

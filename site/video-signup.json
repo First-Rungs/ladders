@@ -1,0 +1,4 @@
+{
+  "show_on_pages": false,
+  "note": "Per-page interview video sign-up on field ladder and career pages. Draft, pending legal review: keep false until a Utah lawyer has reviewed docs/video/parent-release-draft.md and the sign-up forms (ops/FOR-JORDAN.md). Preview builds show it for review; production shows it only when this is true. The forms also stay closed until VIDEO_SIGNUP_OPEN=1 is set in Vercel."
+}
