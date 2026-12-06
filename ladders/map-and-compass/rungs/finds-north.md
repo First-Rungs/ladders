@@ -28,9 +28,7 @@ prerequisites: []
 next:
 - ladder: map-and-compass
   rung: map-and-compass
-safety:
-- can_do: map-and-compass-1-hands-1
-  why: At this rung map practice happens on trails, in parks and on school grounds with an adult nearby. Every learner carries a whistle and knows to stop and stay put if they lose the group.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: program

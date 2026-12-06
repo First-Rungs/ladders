@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: self-defense-basics-2-hands-1
     why: "Role-plays are set up and watched by the instructor, who plays the other person or chooses a classmate and keeps every role-play calm, short and without contact at this rung. A learner may sit out any role-play and is never pushed to replay something upsetting."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

@@ -70,7 +70,7 @@ const record = (req, mentorName, results, created) => {
 const forCard = (rec) => ({ ...cardForm(rec), proof: hasNotes(rec) ? rec.card_proof : rec.proof });
 
 const idsOn = (l, keysWanted) => l.rungs.filter((r) => keysWanted.includes(r.key)).flatMap((r) => r.can_dos.map((c) => c.id));
-const gateOf = (l) => Object.fromEntries(l.rungs.flatMap((r) => (r.safety || []).map((s) => [s.can_do, s.why])));
+const gateOf = (l) => Object.fromEntries(l.rungs.flatMap((r) => (r.safety || []).filter((s) => (s.tier || 'gate') === 'gate').map((s) => [s.can_do, s.why])));
 // The mentor's Safety Gate affirmation (at most 280 characters, as the record schema says).
 const gateStatement = (why) => { const s = `I am a parent or qualified adult and confirm: ${why}`; return s.length <= 280 ? s : 'I am a parent or qualified adult and meet this can-do\'s Safety Gate, as its rung page describes.'; };
 // Results for a list of can-do IDs, checked a few minutes apart from a start time; gates affirmed.

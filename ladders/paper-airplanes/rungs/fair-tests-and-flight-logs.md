@@ -30,9 +30,7 @@ prerequisites:
 next:
   - ladder: paper-airplanes
     rung: gliders
-safety:
-  - can_do: paper-airplanes-4-hands-1
-    why: "The launch line faces open space with no one in the flight path, and measurers stand to the side, never in front of the thrower. No test runs near a road."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: article

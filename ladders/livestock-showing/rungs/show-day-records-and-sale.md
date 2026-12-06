@@ -37,10 +37,9 @@ next:
   - ladder: animal-science
     rung: 25
 safety:
-  - can_do: livestock-showing-5-head-1
-    why: "The learner never gives medicine or decides a treatment. Every treatment is chosen by the veterinarian or the responsible adult, given by them, and recorded; the learner's part is to know the rule and keep the record."
   - can_do: livestock-showing-5-hands-3
     why: "Loading and unloading large animals onto trailers is done by experienced adults; the learner stays clear of ramps and gates while animals are moving. Returning animals are watched for illness and kept apart, and hands are washed after every chore, as the CDC advises after animal exhibits."
+    tier: gate
 credentials:
   - credential: "4-H livestock project shown at a county or state fair"
     issuer: "National 4-H Council and land-grant university Extension"

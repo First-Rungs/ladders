@@ -37,10 +37,13 @@ next:
 safety:
 - can_do: comic-making-5-hands-2
   why: 'Craft knives and paper trimmers follow the Comics and Cartooning rung 25 Safety Gate, which ties to Drawing and Painting rung 25: a mentor shows safe cutting first and watches several sessions before the learner cuts without an adult beside them; cuts are made on a cutting mat, away from the body, and the blade is covered or retracted every time it is put down; a guillotine trimmer''s arm is lowered and locked after each cut. Scissors are fine for practice one-sheet zines; this can-do asks for the knife or trimmer, as Comics and Cartooning rung 25 does.'
+  tier: gate
 - can_do: comic-making-5-hands-3
   why: 'Publishing comics online while a minor follows the Comics and Cartooning rung 25 Safety Gate, which ties to Digital Content Creation rung 20: accounts are made within each platform''s own sign-up rules; below its minimum, comics go out only through a class, school or parent-managed account; a parent sets privacy, comment, message and spending controls and agrees to each page before it goes public; no personal details (full name, school, address, location, face where the family chooses) appear in the comic, the profile or its files; comments are off or go to a parent; there are no private messages or off-platform chats; and the learner never meets anyone from online in person.'
+  tier: note
 - can_do: comic-making-5-heart-2
   why: 'Sharing comics at events open to the public (school and library fairs, small-press fairs, comic conventions) follows the Comics and Cartooning rung 25 events rule: while a minor, a parent, guardian or adult they name stays at the table or beside the learner for the whole event; money and any card reader are handled with that adult; the badge, table sign and books carry a pen name only; the learner does not go anywhere with, or leave with, a person met at the event, and agrees a meeting point and a check-in time with the adult before walking the floor alone.'
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: article

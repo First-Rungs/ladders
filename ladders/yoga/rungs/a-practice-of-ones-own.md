@@ -34,13 +34,7 @@ prerequisites:
 next:
   - ladder: yoga
     rung: leads-a-short-practice
-safety:
-  - can_do: yoga-3-hands-1
-    why: "The practice uses only poses the learner has already learned with an adult watching, at home with a parent or caregiver nearby. A parent or caregiver, and a yoga or PE teacher if the learner has one, look over the plan before it starts. A new pose from a video or app waits until an adult who knows it can watch. A learner with a health condition (for example asthma, a heart condition, a joint, hip, knee or back problem, a balance problem, or an eye condition such as glaucoma) or a recent injury, and a parent or caregiver, ask the learner's doctor which poses fit, and tell the yoga teacher before class. Yoga is not a treatment and is never a reason to wait before seeing a doctor."
-  - can_do: yoga-3-hands-2
-    why: "A self-check is run by a teacher, coach or parent, after a warm-up. It records what the learner can do now. It never includes weighing, body measurements or photographs of the body, and no one is ranked against anyone else."
-  - can_do: yoga-3-heart-1
-    why: "Doing all the missed sessions at once is a common cause of strains. Soreness that lasts, or pain in one spot, is a reason to rest and tell an adult."
+safety: []
 credentials: []
 ways_to_learn:
   - kind: article

@@ -29,6 +29,7 @@ next:
 safety:
 - can_do: architectural-models-3-hands-1
   why: Massing blocks are cut with a hobby knife as signed off at the rung before. A hot-wire foam cutter has a burning-hot wire and gives off fumes; it is used only after a trained adult in the school shop or makerspace has shown the learner and signed them off, under extraction or in a ventilated room, never touching the wire unless the cutter is off.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

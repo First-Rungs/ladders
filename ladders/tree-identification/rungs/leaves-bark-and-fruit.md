@@ -35,10 +35,9 @@ next:
   - ladder: tree-identification
     rung: keys-and-winter-twigs
 safety:
-  - can_do: tree-identification-2-hands-1
-    why: "Tree walks happen with an adult who knows where the learner is, or on a known route agreed with a parent. Leaves are taken from the ground or low branches only, with permission on private land; the learner does not climb."
   - can_do: tree-identification-2-hands-3
     why: "Identification app accounts are set up by a parent within the service's own rules, and records do not show the learner's home location."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool

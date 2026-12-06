@@ -37,8 +37,10 @@ next:
 safety:
   - can_do: self-defense-basics-5-hands-2
     why: "Safety Gate (the Martial Arts field ladder's rung 25 gate, applied to pressure-tested self-defense scenarios; no separate gate): this is the first rung with a resisting role-player. Scenarios happen only in a class run by a certified or qualified self-defense or martial arts instructor, who decides when the learner is ready, chooses the role-player (an adult or trained assistant in protective padding, or a partner matched by size, experience and skill), sets the contact level, keeps the role-player's resistance matched to the learner so that each scenario ends with the learner getting free and getting away, and stops a scenario at once. The learner strikes only pads or a padded suit, never a partner's bare body or head; there is no head contact, following the American Academy of Pediatrics' advice that children avoid blows to the head. No chokes, throws, joint locks or weapons, real or practice, are part of a scenario. Scenarios are short and built around getting away and getting help, never around fear or a learner's own past experience. A mouth guard is worn in every scenario. Anyone with signs of a concussion stops and does not return until a doctor clears them. A parent or guardian knows when scenario practice begins and can watch. Scenarios happen only in class under that instructor, never at home, at school or with friends."
+    tier: gate
   - can_do: self-defense-basics-5-hands-1
     why: "The instructor checks the learner's gear and the role-player's padding before scenarios; worn or poorly fitting gear is replaced first."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: article

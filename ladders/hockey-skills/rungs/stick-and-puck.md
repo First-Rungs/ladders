@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: hockey-skills-1-heart-1
   why: On the ice the learner always wears full hockey gear, including a HECC-certified helmet with a full facemask (cage or shield), a neck laceration protector and a mouthguard, as on the Ice Hockey field ladder. Stick skills are learned in a learn-to-play program or practice run by a coach. Home stickhandling with a ball happens indoors in a clear room or outdoors in a yard or driveway set back from the street, never in the street, with an adult nearby.
+  tier: gate
 - can_do: hockey-skills-1-hands-2
   why: Skating with the eyes up is learned on quiet ice with a coach, after the learner can glide and stop.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program

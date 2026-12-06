@@ -31,6 +31,7 @@ next: []
 safety:
 - can_do: block-coding-4-heart-2
   why: Sharing in an online community means contact with strangers; a parent or caregiver sets privacy and comment settings and reviews what is shared.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: tool

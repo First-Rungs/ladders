@@ -35,12 +35,9 @@ next:
 - ladder: lifesaving
   rung: reach-throw-row
 safety:
-- can_do: lifesaving-1-head-3
-  why: 'Ice, moving water, floods, rip currents and cold water drown trained rescuers every year. On these, the learner calls emergency services and helps from a safe place on shore; specialist teams do the rescue.'
 - can_do: lifesaving-1-hands-2
   why: 'Reaching assists are practised only in a guarded pool with a lifeguard or certified lifesaving instructor running the drill. This ladder names the assist; the course and its instructor teach it.'
-- can_do: lifesaving-1-heart-1
-  why: 'Raising the alarm adds to a lifeguard or qualified adult supervisor and never replaces one. At this rung the learner helps in a real emergency only by calling for help and reaching from a secure place.'
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

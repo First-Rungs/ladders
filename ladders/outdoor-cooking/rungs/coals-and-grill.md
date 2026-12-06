@@ -37,8 +37,10 @@ next:
 safety:
 - can_do: outdoor-cooking-3-hands-1
   why: 'An adult builds and lights every fire and every charcoal fire on this ladder and stays at the fire ring or grill while it burns; building fires is the Fire Building skill ladder, with its own gate. Cook only in an existing fire ring or a grill where the local fire rules of the day allow it. Never add lighter fluid to coals that are lit or warm, and never bring a charcoal grill or hot coals into a tent, camper, garage or car: they give off carbon monoxide.'
+  tier: gate
 - can_do: outdoor-cooking-3-hands-3
   why: "A fire ring that looks out can hold live coals for a long time. Smokey Bear's rule holds: if it is too hot to touch, it is too hot to leave; keep water and a shovel beside the fire from the start."
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

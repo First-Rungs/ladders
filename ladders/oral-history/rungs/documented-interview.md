@@ -33,8 +33,10 @@ next:
 safety:
 - can_do: oral-history-3-hands-1
   why: A narrator outside the household is contacted through a parent or mentor, and the interview happens where a trusted adult knows the time and place. A minor cannot sign a release alone, so a parent or guardian signs for a minor narrator or interviewer.
+  tier: gate
 - can_do: oral-history-3-hands-2
   why: Uploading a recording to an online transcription or AI service shares it with that company. Do it only if the narrator agreed to that use, and with a parent's or mentor's say on which service.
+  tier: note
 credentials: []
 ways_to_learn:
 - kind: website

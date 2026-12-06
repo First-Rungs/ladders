@@ -35,14 +35,12 @@ next:
   - ladder: lawn-care
     rung: a-neighbours-lawn
 safety:
-  - can_do: lawn-care-4-head-2
-    why: Reading only. Learners never mix, load or apply pesticides, herbicides or fertilizers, including weed-and-feed products and organic ones; reading a label is not permission to use the product. Every product, whatever its signal word, is used only by an adult, kept in its original container and stored out of reach. Restricted use pesticides are for certified adult applicators only.
-  - can_do: lawn-care-4-head-1
-    why: Lime, sulfur and fertilizer, and any spreader loaded with them, are handled by an adult who follows the lab report and the label.
   - can_do: lawn-care-4-hands-1
     why: Home kit reagents are used with an adult beside the learner, with gloves and eye protection as the kit says, and kept away from younger children. Before digging deeper than the top few inches, an adult checks for buried lines; in the US, a call to 811 comes first for any deeper digging.
+    tier: gate
   - can_do: lawn-care-4-hands-2
     why: Seed coated with a treatment is handled with gloves as its label says, and hands are washed after. Powered aerators, dethatchers, sod cutters and seeders are run by an adult at every rung of this ladder.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

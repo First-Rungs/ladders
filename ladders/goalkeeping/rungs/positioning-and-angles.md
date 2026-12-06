@@ -33,10 +33,10 @@ next:
 safety:
   - can_do: goalkeeping-2-hands-2
     why: "Safety Gate: diving and collisions. Going to ground and diving are learned only in coach-run practice on soft grass or mats, step by step as a qualified coach introduces them; never on hard or frozen ground, never in a crowded goalmouth during warm-up, and never alone at home. The coach decides when the learner is ready to dive in games. First Rungs teaches no diving technique. A parent or guardian knows when diving practice begins and may ask that it wait."
+    tier: gate
   - can_do: goalkeeping-2-hands-1
     why: "Movable goals are anchored or weighted by the adults who set them up before anyone stands in goal. No one climbs on, hangs from or swings on the crossbar or the net, because an unanchored goal can tip over and crush a player. In shooting drills, players wait behind the shooter and the coach sets the pace, so the goalkeeper faces one shot at a time."
-  - can_do: goalkeeping-2-head-2
-    why: "The goalkeeper's handling and back-pass rules are in the current Laws of the Game and the league's own rules (NFHS rules for high school soccer); the learner and a parent look them up there, and First Rungs does not restate them."
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: article

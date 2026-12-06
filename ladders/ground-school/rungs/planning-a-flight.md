@@ -30,9 +30,7 @@ prerequisites:
 next:
 - ladder: ground-school
   rung: knowledge-test-ready
-safety:
-- can_do: ground-school-3-head-1
-  why: Where the learner studies systems on a real airplane, it is with a certificated flight instructor or mechanic, on the ground, with the engine off, ignition switched off and keys out. Nobody touches or stands in the arc of the propeller.
+safety: []
 credentials: []
 ways_to_learn:
 - kind: book

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (6 Dec 2026)
+
+- Wording only: rungs 0 to 50 are now the Foundations zone (renamed from Explore, ruled 6 Dec 2026). No can-do changed.
+
 ## 1.0.0 (4 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable technician, designer or stage manager can do at the start of a career: lead a lighting, sound, technical direction or stage management department in a professional season, deliver shows on time and within budget, integrate every system into one cue structure, lead crews and own safety, at the level of a strong MFA graduate in technical direction, design or stage management.
 - Fourteen rungs (0 to 100 by tens, plus finer Safety Gate rungs 25, 45 and 55), 71 can-dos across four strands (lighting, sound, scenery and props, stage management). Rung titles: 0 Notices the lights, sounds and scenery in a story; 10 Helps put on a simple show; 20 Runs a cue and builds a prop for a class play; 25 Scene shop Safety Gate: first power tools and ladders; 30 Crews a school production; 40 Holds a crew position and tries every department; 45 Height and power Safety Gate; 50 Designs or stage manages one area of a school production; 55 Fly system Safety Gate; 60 Designs or stage manages a full production; 70 Trains in depth in one department; 80 Ready for professional crew, assistant design and stage management work; 90 Works at MFA depth in design, technical direction or stage management; 100 Leads production at professional level.

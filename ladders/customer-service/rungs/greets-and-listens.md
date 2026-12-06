@@ -22,9 +22,7 @@ can_dos:
     mentor_check: Ask the adult in charge how the learner treated a customer who was curt or bought nothing.
 prerequisites: []
 next: [{ladder: customer-service, rung: answers-and-knows-when-to-ask}]
-safety:
-  - can_do: customer-service-1-hands-1
-    why: 'Serving the public happens only where a parent, teacher or other trusted adult is in charge and within sight, as at a family stand (Entrepreneurship rung 10), a school store or a staffed library desk. The learner never goes anywhere with a customer and never gives out a name beyond a first name, a phone number, an address or a school.'
+safety: []
 credentials: []
 ways_to_learn:
   - kind: book

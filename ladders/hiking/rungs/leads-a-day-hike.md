@@ -41,8 +41,7 @@ next:
 safety:
   - can_do: hiking-4-hands-2
     why: The learner leads, but a qualified adult (one who knows the route, can give first aid and carries a way to call for help) is on every hike, approves the plan beforehand, answers for the group and can overrule any decision. This ladder never asks a learner to hike or lead without an adult; travel without an adult is a separate step gated on the Wilderness Skills and Map and Compass ladders.
-  - can_do: hiking-4-head-1
-    why: The plan names a way to call for help that works on that trail, and the trip plan with the return time is left with someone at home. Check the park or forest for closures, alerts and permits before the hike.
+    tier: gate
 credentials:
   - credential: Hiking merit badge
     issuer: Scouting America

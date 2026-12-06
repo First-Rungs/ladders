@@ -33,12 +33,12 @@ next:
 - ladder: small-boat-sailing
   rung: sail-single-handed
 safety:
-- can_do: small-boat-sailing-3-head-2
-  why: Life jacket fastened and worn the whole time afloat; the learner never sails alone or unwatched; a qualified instructor or adult in charge. Any guided capsize drill runs only inside a certified course, with an instructor beside the boat, warm and calm water and a rescue boat or lifeguard ready; this ladder does not teach it. In a real emergency the learner helps only by calling, reaching, throwing and rowing in a life jacket, and never goes in until certified as a lifeguard or the equivalent rescuer.
 - can_do: small-boat-sailing-3-hands-1
   why: The triangle is sailed only in light wind, inside the marked area, with the instructor aboard or alongside in a rescue boat.
+  tier: gate
 - can_do: small-boat-sailing-3-hands-2
   why: Landing and tying up happen with the instructor close by, in a life jacket, at a dock with safe footing.
+  tier: gate
 credentials:
 - credential: Swimmer classification (Scouting America swimmer test)
   issuer: Scouting America

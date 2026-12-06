@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: roller-skating-4-heart-1
     why: First skatepark visits happen with an adult, at quiet times, following the park's posted rules, including its helmet and pad rules. Never alone at the park while a minor.
+    tier: gate
   - can_do: roller-skating-4-hands-1
     why: "Low banks and small quarter pipes, rolled up from the flat only and turned back below the coping. No drop-ins, airs, grinds or rails at this rung: those are first tried only in a coached session with a qualified coach (a USA Roller Sports certified coach, a certified skateboard educator, or a skatepark program's trained coach), under the Safety Gate at rung 25 of the Skateboarding and Wheel Sports field ladder. In the park the learner wears a skateboard-type helmet, the type the U.S. Consumer Product Safety Commission names for aggressive or trick skating; wrist guards, elbow pads and knee pads on every run."
+    tier: gate
   - can_do: roller-skating-4-hands-3
     why: An adult watches tool work and checks every wheel and axle nut before the skates are worn.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: program

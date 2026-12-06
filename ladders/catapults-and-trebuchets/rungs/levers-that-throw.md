@@ -30,9 +30,7 @@ prerequisites:
 next:
   - ladder: catapults-and-trebuchets
     rung: winches-and-triggers
-safety:
-  - can_do: catapults-and-trebuchets-2-hands-2
-    why: Loads stay small and are never lifted over anyone; the pulley hangs from a secure point an adult has checked.
+safety: []
 credentials: []
 ways_to_learn:
   - kind: tool

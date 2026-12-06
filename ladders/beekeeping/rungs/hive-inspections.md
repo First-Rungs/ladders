@@ -33,10 +33,13 @@ next:
 safety:
 - can_do: beekeeping-4-hands-1
   why: The rung 3 Safety Gate holds. An experienced adult beekeeper stays at the open hive. Full deep boxes and honey supers are very heavy; the learner lifts only frames and boxes they can hold close with a straight back, and an adult lifts the rest.
+  tier: gate
 - can_do: beekeeping-4-heart-1
   why: The learner reports signs of disease and does not diagnose. Suspected American foulbrood and other notifiable diseases go to the state apiary inspector through the adult beekeeper.
+  tier: gate
 - can_do: beekeeping-4-hands-2
   why: Alcohol used in a wash is kept away from the smoker and any flame. Sampled bees come from a frame without the queen, which the mentor checks first.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: video

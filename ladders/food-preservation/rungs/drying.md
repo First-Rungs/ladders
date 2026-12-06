@@ -33,6 +33,7 @@ next:
 safety:
 - can_do: food-preservation-2-hands-1
   why: Slicing fruit uses a paring knife or a chef's knife. An adult cuts, or stays beside the learner as the Knife Skills ladder describes. Mandoline slicers stay with an adult. Dehydrator trays and vents get warm; the learner unplugs the unit before reaching in.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

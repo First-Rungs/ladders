@@ -33,10 +33,10 @@ next:
 safety:
 - can_do: farm-mechanics-3-hands-1
   why: Checks are done only with the engine off, the key out of the ignition and in the adult's pocket, the parking brake set, every part stopped, any implement lowered to the ground and the adult present, the same rule as Crop Farming rung 25. Never under raised equipment, near a PTO shaft, or on a machine not blocked from rolling. Coolant is checked only when the engine is cold.
+  tier: gate
 - can_do: farm-mechanics-3-hands-2
   why: Greasing is done only under the same engine-off, key-out rule. Grease points behind shields are reached only after the adult has locked out the machine; shields go back on before the key does.
-- can_do: farm-mechanics-3-head-2
-  why: Fluid escaping under pressure can be injected under the skin and needs emergency care even if the wound looks small. Leaks are found with a piece of cardboard held by an adult, never with a hand.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website

@@ -31,8 +31,7 @@ next:
 safety:
   - can_do: backpacking-1-hands-2
     why: 'Every overnight trip at this rung has a qualified adult along who answers for the group (a registered, trained leader in a youth program, or a parent with the skills and first aid training for that trip). The adult checks the forecast, the plan and the gear before the group leaves. A first night out stays close to the trailhead, so the trip can end early if the weather turns or the learner is cold or unwell.'
-  - can_do: backpacking-1-head-2
-    why: 'Food storage follows the rules of the place: some campsites and parks require a bear canister, a locker or a hang. Ask the land manager before the trip.'
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

@@ -33,6 +33,7 @@ next:
 safety:
   - can_do: hiking-2-hands-1
     why: Hikes at this rung are with an adult who knows the trail and the way back to the trailhead. Heat, cold and dehydration come on fast; carry more water than seems needed and turn back early.
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website

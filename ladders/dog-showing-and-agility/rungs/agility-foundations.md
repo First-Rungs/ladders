@@ -37,10 +37,13 @@ next:
 safety:
   - can_do: dog-showing-and-agility-4-hands-1
     why: "Safety Gate. The learner and the family dog start agility only in a class or 4-H club led by a qualified agility instructor, on equipment the instructor sets up and checks. The dog's veterinarian clears the dog for jumping and contact obstacles before it does them, and the instructor sets jump heights to the class rules for the dog's measured height, or lower as the veterinarian advises; this ladder gives no advice on when a dog's growth allows jumping. The instructor watches the learner and dog on the A-frame, the dog walk and the teeter several times, starting with the obstacles lowered, before the learner runs them without the instructor beside them. Off-leash work happens only in a fenced ring with no other dogs loose. Contact obstacles, weave poles and jumps are used only on the class equipment the instructor has checked; the learner does not build or set up a teeter, A-frame or dog walk at home, and home practice is limited to what the instructor approves. The learner runs in sneakers or turf shoes and the dog wears a flat collar with nothing hanging from it, or no collar, as the class allows."
+    tier: gate
   - can_do: dog-showing-and-agility-4-hands-3
     why: "Heat is a real danger for running dogs and for the learner: no agility in the heat of the day, shade and water between runs, and an end to the session when the dog pants hard or slows. Stretches are only those the instructor has shown; anything that looks like pain goes to the veterinarian."
+    tier: gate
   - can_do: dog-showing-and-agility-4-heart-1
     why: "No dog is forced, lifted or pushed onto an obstacle, and no food, toys or devices are used in the trial ring where the rules forbid them. Rewards only, as at earlier rungs."
+    tier: note
 credentials:
   - credential: "AKC Agility Course Test (ACT), first level"
     issuer: "American Kennel Club"
