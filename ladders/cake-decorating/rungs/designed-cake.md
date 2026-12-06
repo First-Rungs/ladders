@@ -22,7 +22,7 @@ can_dos:
     mentor_check: "Read the label against the recipe and ask where the cake was kept before serving."
   - id: cake-decorating-5-hands-4
     facet: hands
-    text: "Can prepare a cake for a 4-H or county fair exhibit to the class rules, with its skills sheet and assembly diagram, and score their own and others' cakes against the judging points."
+    text: "Can prepare a cake for a 4-H or county fair exhibit to that class's own rules, on a real cake or the foam form the class calls for, with any skills sheet or assembly diagram it asks for, and score their own and others' cakes against the judging points."
     mentor_check: "Read the skills sheet beside the exhibit, then ask them to score two cakes and explain each score."
   - id: cake-decorating-5-heart-1
     facet: heart
@@ -66,7 +66,7 @@ ways_to_learn:
 ---
 
 ## Summary
-The learner designs a cake for a real event, plans the work, and builds it as drawn: a small two-tier cake with proper supports, labelled for allergens and kept safe to eat. They can enter and judge a 4-H or county fair cake decorating class, and tell when a design they were shown cannot be built.
+The learner designs a cake for a real event, plans the work, and builds it as drawn: a small two-tier cake with proper supports, labelled for allergens and kept safe to eat. They can enter a 4-H or county fair cake decorating class, score cakes against its judging points, and tell when a design they were shown cannot be built.
 
 ## What it looks like
 A neighbour asks for a cake for a small anniversary party and mentions that one guest cannot eat nuts. The learner draws the cake, lists the colours and borders, and writes a plan: bake and freeze layers on the first day, fill and crumb coat on the second, stack and decorate on the third. Each tier sits on its own board with trimmed dowels in the lower tier. Sugar flowers sit on top; the real roses from the garden stay on the table, not in the cake. A card beside it names the cake and lists wheat, eggs and milk, and states that no nuts were used and the labels were checked. An adult helps carry it to the car.

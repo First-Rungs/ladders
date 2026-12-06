@@ -10,7 +10,7 @@ can_dos:
     mentor_check: "Ask them while they mix, then ask what would happen if the leavener were left out."
   - id: cake-decorating-2-hands-1
     facet: hands
-    text: "Can line a cupcake tin or grease and line a cake pan, fill each cup or pan evenly, bake it with dry mitts from a preheated oven, and tell when it is done with a tester and a light press on top."
+    text: "Can bake cupcakes or a single-layer cake from a recipe: line the cupcake tin or grease and line the pan, fill each cup or pan evenly, bake it with dry mitts from a preheated oven, and tell when it is done with a tester and a light press on top."
     mentor_check: "Watch a full bake from preheating to the pan cooling on a rack, and ask why a wet mitt would burn."
   - id: cake-decorating-2-hands-2
     facet: hands

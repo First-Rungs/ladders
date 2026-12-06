@@ -26,8 +26,8 @@ can_dos:
     mentor_check: "Watch them make the ganache and finish the cake with it."
   - id: cake-decorating-3-heart-1
     facet: heart
-    text: "Can wait for layers to cool and for the crumb coat to chill before the next step, even when the cake is wanted soon."
-    mentor_check: "Ask the adult at home whether the learner rushed any step, then ask the learner what goes wrong when the wait is skipped."
+    text: "Can wait for layers to cool and for the crumb coat to chill before the next step, even when the cake is wanted soon, and stop to ask for help when unsure with a knife or hot cream."
+    mentor_check: "Ask the adult at home whether the learner rushed any step or went on when unsure at the knife or the cream, then ask the learner what goes wrong when the wait is skipped."
 prerequisites:
   - ladder: cake-decorating
     rung: bakes-and-pipes
@@ -79,7 +79,7 @@ Layers that lean because the domes were left on; filling squeezing out at the si
 - `cake-decorating-3-hands-1`: Watch them level and split a layer and slice a handful of strawberries.
 - `cake-decorating-3-hands-2`: Look at the finished cake from the side and the top, then cut it and look at the layers.
 - `cake-decorating-3-hands-3`: Watch them make the ganache and finish the cake with it.
-- `cake-decorating-3-heart-1`: Ask the adult at home whether the learner rushed any step, then ask the learner what goes wrong when the wait is skipped.
+- `cake-decorating-3-heart-1`: Ask the adult at home whether the learner rushed any step or went on when unsure at the knife or the cream, then ask the learner what goes wrong when the wait is skipped.
 
 ## Safety
 - `cake-decorating-3-hands-1`: Serrated and paring knives cause cuts, and a cake layer gives way under the blade. The knife part of the Baking and Pastry rung 15 Safety Gate applies: the learner practices with a qualified adult beside them until a mentor has seen them cut safely several times.

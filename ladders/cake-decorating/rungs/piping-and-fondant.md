@@ -47,6 +47,10 @@ ways_to_learn:
     title: "Cake decorating luster dust and toxic metal poisonings (CDC, Morbidity and Mortality Weekly Report)"
     url: https://www.cdc.gov/mmwr/volumes/70/wr/mm7043a2.htm
     sponsor: false
+  - kind: article
+    title: "Royal Icing Made Safe (Iowa State University Extension and Outreach, AnswerLine)"
+    url: https://blogs.extension.iastate.edu/answerline/2024/12/17/royal-icing-made-safe/
+    sponsor: false
   - kind: website
     title: "FDA advises bakers to avoid non-edible food decorative products (U.S. Food and Drug Administration)"
     url: https://www.fda.gov/food/food-additives-petitions/fda-advises-home-and-commercial-bakers-avoid-use-non-edible-food-decorative-products
