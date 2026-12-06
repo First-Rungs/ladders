@@ -1,0 +1,44 @@
+# First Rungs design rules
+
+The rules every page and the app follow, beyond the tokens. The design system page at /design-system/ renders this file in its Rules section, so change the rules here. Tokens live in brand/tokens.json; the layout rule is in `component.layout` there.
+
+## Focus
+
+- Every focusable element shows one focus ring: `outline: var(--border-focus) solid var(--focus-ring)`, offset `var(--border-focus)`. The rule is set once, on `:focus-visible`, in site/styles.css and site/climb-card.css.
+- Components do not draw their own focus outline. A component may add to the ring (a border color change on a card, for example) but never replaces or hides it.
+- A control built on a visually hidden input (the 1-to-5 scale, file pickers, segmented controls) shows the ring on the visible element next to the input.
+- A region that scrolls sideways is focusable (`tabindex="0"`), labelled, and shows the ring.
+
+## Accessibility
+
+- Every page starts with a "Skip to content" link to `<main id="main">`.
+- Text for screen readers only uses `.vh`. Never hide text with `display:none` when a screen reader should read it.
+- Decorative icons carry `aria-hidden="true"`. An icon that carries meaning has a text label next to it or in `.vh`. Color is never the only signal: a status chip always has a word.
+- Every `<nav>` has an `aria-label`. The current page in a navigation list carries `aria-current="page"`.
+- Content that changes without a page load (search results, form results, the app's views) sits in a live region (`role="status"` or `aria-live="polite"`).
+- One `<h1>` per page. Headings do not skip levels.
+- Tap targets are at least `--size-touch` (44px) tall or wide, counting padding.
+- Text meets WCAG AA contrast in both themes; tests/tokens.test.mjs checks the token pairs.
+
+## Dark mode
+
+- The theme is chosen before the page paints: the visitor's saved choice (`fr-theme` in local storage), then the device setting, then light.
+- Without JavaScript the page follows light and the theme toggle is hidden.
+- Pages use semantic tokens only, so both themes come from the same CSS. Inline icons use `currentColor` and `--accent-icon`, so they follow the theme.
+
+## Motion
+
+- Motion is for feedback only: hover, opening and closing, toggles. Nothing moves on its own, and video never plays automatically.
+- Transitions use the motion tokens (`--motion-duration-fast`, `--motion-duration-base`, `--motion-easing-standard`).
+- When a device asks for reduced motion (`prefers-reduced-motion: reduce`), every transition, animation and smooth scroll is switched off.
+
+## Print
+
+- Rung and ladder pages are meant to be printed and used as checklists.
+- Print hides the header, footer, skip link, theme toggle, copy buttons, the helpline and back and next links, opens every expandable section, and keeps each can-do on one page.
+
+## Messages: banner, notice or pop-up
+
+- **Banner** (`.banner`): the state of the page itself, shown at the top and always present while it holds. Example: the Draft banner on a ladder.
+- **Notice** (`.notice`, `.notice.ok`, `.notice.err`): the result of something the visitor did on the page, such as sending a form. It appears where the action happened, in a live region, and stays.
+- **Pop-up message** (`.flash` in the app): a short confirmation that disappears on its own, such as "Saved". Never use it for an error the visitor must act on; use a notice.
