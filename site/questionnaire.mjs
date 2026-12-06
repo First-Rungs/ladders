@@ -8,7 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import {
-  VERSION, TYPES, AGE_BANDS, SCALE, INTEREST_ITEMS, STRENGTH_ITEMS, FAMILIES,
+  VERSION, TYPES, AGE_BANDS, SCALE, TEEN_SCALE, TEEN_AGE_BANDS, INTEREST_ITEMS, STRENGTH_ITEMS, FAMILIES, relatedMap,
 } from './public/js/questionnaire-core.js';
 
 // RFC 4180-ish: quoted fields with doubled quotes, no newlines inside fields.
@@ -40,7 +40,11 @@ export function loadCareerData(root) {
 
 export function loadFieldInterests(root) {
   const careers = Object.fromEntries(parseCsv(fs.readFileSync(path.join(root, 'catalog', 'careers.csv'), 'utf8')).map((r) => [r.onet_soc, r.title]));
-  const rows = parseCsv(fs.readFileSync(path.join(root, 'catalog', 'field-interests.csv'), 'utf8'));
+  // Six-score interest profile per field from O*NET (tools/field-riasec.mjs, catalog/field-riasec.csv).
+  const riasec = Object.fromEntries(parseCsv(fs.readFileSync(path.join(root, 'catalog', 'field-riasec.csv'), 'utf8'))
+    .map((r) => [r.id, Object.fromEntries(['R', 'I', 'A', 'S', 'E', 'C'].map((k) => [k, Number(r[k])]))]));
+  const rows = parseCsv(fs.readFileSync(path.join(root, 'catalog', 'field-interests.csv'), 'utf8'))
+    .map((r) => ({ ...r, riasec: riasec[r.id] || null }));
   return { careers, rows };
 }
 
@@ -58,11 +62,11 @@ export function buildQuestionnaire(ctx) {
   const { careers, rows } = loadFieldInterests(root);
   const careerData = loadCareerData(root);
   const byId = Object.fromEntries(ladders.map((l) => [l.id, l]));
-  const missing = ladders.filter((l) => l.size === 'field' && !rows.some((r) => r.id === l.id)).map((l) => l.id);
-  if (missing.length) console.warn(`questionnaire: no interest profile in catalog/field-interests.csv for ${missing.join(', ')} (left out of the matches)`);
+  const missing = ladders.filter((l) => l.size === 'field' && !rows.some((r) => r.id === l.id && r.riasec)).map((l) => l.id);
+  if (missing.length) console.warn(`questionnaire: no interest profile in catalog/field-interests.csv and catalog/field-riasec.csv for ${missing.join(', ')} (left out of the matches)`);
 
   // ---------- /questionnaire/fields.json: what the page and the reports need, per live field ladder ----------
-  const fields = rows.filter((r) => byId[r.id] && byId[r.id].size === 'field').map((r) => {
+  const fields = rows.filter((r) => byId[r.id] && byId[r.id].size === 'field' && r.riasec).map((r) => {
     const l = byId[r.id];
     const rungs = (l.rungsData.length ? l.rungsData.map((x) => x.rung) : (l.rungs || [])).filter((n) => typeof n === 'number');
     // First rungs: number and title only (Jordan, 6 Dec 2026).
@@ -89,12 +93,15 @@ export function buildQuestionnaire(ctx) {
       }
     }
     return {
-      id: l.id, name: l.name, family: l.family, status: l.status, kind: l.kind, holland: r.holland,
+      id: l.id, name: l.name, family: l.family, status: l.status, kind: l.kind, riasec: r.riasec, careerCodes: r.careers.split(';').filter(Boolean),
       line: plainLine(l), summary: String(l.summary || '').trim().replace(/\s+/g, ' '),
       rungs, first, credentials, meet, article: Boolean(l.article),
       careers: r.careers.split(';').filter(Boolean).map((code) => ({ title: careers[code] || code, ...(careerData[code] || {}) })),
     };
   }).sort((a, b) => a.name.localeCompare(b.name));
+  // Closely related fields, worked out once here so the page does not have to (questionnaire-core.js).
+  const related = relatedMap(fields);
+  for (const f of fields) { f.related = related[f.id]; delete f.careerCodes; }
   const c = (name) => semantic(name, 'light');
   const meta = {
     version: VERSION,
@@ -116,28 +123,33 @@ export function buildQuestionnaire(ctx) {
   fs.writeFileSync(path.join(vendor, 'fontkit-LICENSE.txt'), `@pdf-lib/fontkit ${JSON.parse(fs.readFileSync(path.join(fontkitDir, 'package.json'), 'utf8')).license} license. See https://github.com/Hopding/fontkit\n`);
 
   // ---------- /questionnaire/ ----------
-  const scale = (id) => `<div class="qscale">${SCALE.map((s) => `<label><input type="radio" name="${id}" value="${s.value}"><span>${esc(s.label)}</span></label>`).join('')}<label class="notsure"><input type="radio" name="${id}" value="0"><span>Not sure</span></label></div>`;
-  const item = (it) => `<fieldset class="qi"><legend>${esc(it.text)}</legend>${scale(it.id)}</fieldset>`;
+  // Parent and teen wording sit side by side; the form's "teen" class shows one (questionnaire.js).
+  const two = (parent, teen) => (parent === teen ? esc(parent) : `<span class="qp">${esc(parent)}</span><span class="qt">${esc(teen)}</span>`);
+  const scale = (id) => `<div class="qscale">${SCALE.map((s, i) => `<label><input type="radio" name="${id}" value="${s.value}"><span>${two(s.label, TEEN_SCALE[i].label)}</span></label>`).join('')}<label class="notsure"><input type="radio" name="${id}" value="0"><span>Not sure</span></label></div>`;
+  const item = (it) => `<fieldset class="qi"><legend>${two(it.text, it.teen || it.text)}</legend>${scale(it.id)}</fieldset>`;
   const itemSteps = steps();
   const total = 2 + itemSteps.length;
   const stepHead = (n, title, sub) => `<p class="qstep">Step ${n} of ${total}</p><h2>${title}</h2>${sub ? `<p class="hint">${sub}</p>` : ''}`;
   const childOpts = Array.from({ length: 9 }, (_, i) => `<option value="${i + 1}">Child ${i + 1}</option>`).join('');
   const body = `
 <h1>Find the field that fits your child</h1>
-<p class="lede">Answer 24 short questions about what your child chooses to do. You get ten fields that fit, to choose the one your child will climb, and a free one-page report. About five minutes. No names.</p>
+<p class="lede">Answer 24 short questions about what your child chooses to do. You get ten fields that fit, to choose the one your child will climb, and a free one-page report. About five minutes. No names. Teens of 13 and older can answer a teen version themselves.</p>
 <noscript><div class="banner"><p>The questionnaire runs in your browser and needs JavaScript. You can still <a href="/ladders/">browse every ladder</a>.</p></div></noscript>
 <form class="qz" id="qz" novalidate hidden>
 <section class="qpane" data-step="0">${stepHead(1, 'Which child is this for?', 'Use a number, not a name. The number is only for you and stays on this device, so you can come back to each child\'s list.')}
 <p><label for="q-child"><b>Child</b></label><br><select class="f" id="q-child" name="child">${childOpts}</select></p>
-<fieldset class="qi"><legend>How old is your child?</legend><div class="qscale ages">${AGE_BANDS.map((a) => `<label><input type="radio" name="age" value="${a.key}"><span>${esc(a.label)}</span></label>`).join('')}</div></fieldset>
-<p class="hint">Teens can answer alongside you. Answer for what your child chooses to do when no one asks, not what you hope they will do.</p>
+<fieldset class="qi"><legend>Who is answering?</legend><div class="qscale"><label><input type="radio" name="form" value="parent" checked><span>A parent or caregiver</span></label><label><input type="radio" name="form" value="teen"><span>The teen, aged 13 to 18</span></label></div></fieldset>
+<p class="hint qp">A teen of 13 or older can answer the teen version: the same questions in their own words, scored the same way. Stay nearby. Answers from the teen version stay on this device.</p>
+<fieldset class="qi"><legend>${two('How old is your child?', 'How old are you?')}</legend><div class="qscale ages">${AGE_BANDS.map((a) => `<label${TEEN_AGE_BANDS.includes(a.key) ? '' : ' class="qp"'}><input type="radio" name="age" value="${a.key}"><span>${esc(a.label)}</span></label>`).join('')}</div></fieldset>
+<p class="hint">${two('Answer for what your child chooses to do when no one asks, not what you hope they will do.', 'Answer for what you choose to do when no one asks, not what you think you should do.')}</p>
 </section>
-${itemSteps.map((s, i) => `<section class="qpane" data-step="${i + 1}" hidden>${s.kind === 'interest' ? stepHead(i + 2, 'What does your child choose to do?', 'How much is each one like your child? Choose "Not sure" when you don\'t know.') : stepHead(i + 2, 'What does your child pick up quickly?', 'Compared with other children their age, how quickly do they learn each of these?')}
+${itemSteps.map((s, i) => `<section class="qpane" data-step="${i + 1}" hidden>${s.kind === 'interest' ? stepHead(i + 2, two('What does your child choose to do?', 'What do you choose to do?'), two('How much is each one like your child? Choose "Not sure" when you don\'t know.', 'How much is each one like you? Choose "Not sure" when you don\'t know.')) : stepHead(i + 2, two('What does your child pick up quickly?', 'What do you pick up quickly?'), two('Compared with other children their age, how quickly do they learn each of these?', 'Compared with others your age, how quickly do you learn each of these?'))}
 ${s.items.map(item).join('\n')}</section>`).join('\n')}
-<section class="qpane" data-step="${total - 1}" hidden>${stepHead(total, 'Which areas does your child already return to?', 'Choose any. Leave them all blank if nothing stands out yet.')}
+<section class="qpane" data-step="${total - 1}" hidden>${stepHead(total, two('Which areas does your child already return to?', 'Which areas do you already return to?'), 'Choose any. Leave them all blank if nothing stands out yet.')}
 <div class="qfam">${FAMILIES.map((f) => `<label class="check"><input type="checkbox" name="family" value="${esc(f)}"> ${esc(f)}</label>`).join('')}</div>
-<h3>Help research on children's interests (optional)</h3>
-<label class="check"><input type="checkbox" name="research" id="q-research" checked> Share these answers, without the child's number, for research on how children's interests relate to fields. This box starts ticked; untick it to keep the answers on this device. <a href="/privacy/#questionnaire">What is kept</a></label>
+<div class="qp"><h3>Help research on children's interests (optional)</h3>
+<label class="check"><input type="checkbox" name="research" id="q-research" checked> Share these answers, without the child's number, for research on how children's interests relate to fields. This box starts ticked; untick it to keep the answers on this device. <a href="/privacy/#questionnaire">What is kept</a></label></div>
+<p class="hint qt">These answers stay on this device. The teen version sends nothing for research.</p>
 </section>
 <p class="qnav"><button type="button" class="btn secondary" data-back hidden>Back</button><button type="button" class="btn primary" data-next>Next</button><button type="submit" class="btn primary" data-finish hidden>See the ten fields</button></p>
 <p class="qerr" role="alert" aria-live="assertive"></p>

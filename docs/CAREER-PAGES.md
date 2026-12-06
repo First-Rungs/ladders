@@ -14,10 +14,10 @@ Status: Draft, for Jordan's review. Five hand-written pilot pages plus one gener
 | File | What it holds |
 |---|---|
 | `catalog/career-profiles/onet-importance.csv` | `onet_soc,domain,element,importance`: O*NET 31.0 importance (0–100, as O*NET OnLine shows it) for skills and knowledge areas, built by `tools/career-data.mjs` from the O*NET 31.0 Database files (Skills, Knowledge, scale IM, converted to 0–100 as O*NET OnLine does). |
-| `catalog/career-profiles/element-map.csv` | `domain,element,ladder,foundation`: which First Rungs ladder builds each O*NET element. One element may feed more than one ladder. |
+| `catalog/career-profiles/element-map.csv` | `domain,element,ladder,foundation`: which First Rungs ladder builds each O*NET element. One element may feed more than one ladder. The `foundation` column is a note only; `catalog/foundations.csv` decides which ladders are Foundations and Life Skills. |
 | `catalog/career-profiles/pilot.json` | Per career: O*NET-SOC code, slug, title, role, primary ladder, optional `entry` (`rung`, `roles`) when the career starts above the field's first job (Registered Nurses: rung 70, above the CNA first job at 50), per-career mapping overrides (`"domain|element": "<ladder>"`, or `""` when the main ladder already covers it), and the experience items. |
 | `catalog/coverage/soc-coverage.csv` | Every O*NET career and the live ladders that prepare for it. A career gets a generated page when one of them is a field ladder (the first listed is its main ladder). |
-| `catalog/career-data.csv` | Job zone, pay (BLS OEWS) and outlook (BLS Employment Projections). Until the BLS files are added, the pay and outlook tiles on every page say "Coming". |
+| `catalog/career-data.csv` | Job zone, pay (BLS OEWS) and outlook (BLS Employment Projections). Pay is the median only until the OEWS workbook adds the lowest and highest tenths. Where BLS publishes no figure for a career, its tile says "Coming". |
 | `site/careers.mjs` | Computes the bands at build time and writes `/careers/` and `/careers/<slug>/`. |
 
 ## How a band is set
@@ -36,7 +36,7 @@ For each ladder, take the highest importance among the elements mapped to it for
 - No target goes above 50–60, the commit line. Higher rungs on another field's ladder describe university study or professional work in that field, which a career does not ask of a newcomer.
 - The scale is anchored so that an element O*NET rates "very important" (70 or more) puts the learner at the field's commit line (rung 50–60), the level the ladders treat as ready for entry-level work in a field.
 - Supporting ladders appear only when an element is rated 50 or more; at most six, highest first.
-- Foundations and Life Skills ladders appear only when the career needs them at rung 30 or above (the band starts at 30 or higher), so pages do not repeat the same ladders without reason (ruled by Jordan, 6 Dec 2026). The Foundations and Life Skills set is defined with the ladder pages; the pilot uses Leadership, Public Speaking, Writing, Reading, Entrepreneurship and Personal Finance.
+- Foundations and Life Skills ladders appear only when the career needs them at rung 30 or above (the band starts at 30 or higher), so pages do not repeat the same ladders without reason (ruled by Jordan, 6 Dec 2026). The set is `catalog/foundations.csv` (id, group foundation|life-skill, reason), the same list the homepage and Ladders page show; career pages read it, and a ladder in it is labelled Foundations or Life skills. A listed ladder with no mapped O*NET element rated for the career is not shown.
 - Elements rated 60 or more with no ladder yet are listed on the page as gaps, up to six, highest first, with a count of the rest. They are candidates for the catalog queue.
 
 ## Limits

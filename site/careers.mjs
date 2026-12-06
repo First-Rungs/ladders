@@ -11,8 +11,10 @@ import { parseCsv } from './questionnaire.mjs';
 // O*NET OnLine importance (0–100) of the highest-rated element mapped to a ladder → a 10-rung band.
 export const BANDS = [[70, 50, 60], [60, 40, 50], [50, 30, 40], [40, 20, 30], [0, 10, 20]];
 export const bandFor = (imp) => { const b = BANDS.find(([min]) => imp >= min); return [b[1], b[2]]; };
-export const FOUNDATIONS = ['Leadership', 'Communication', 'Reading', 'Entrepreneurship', 'Money'];
-const FOUNDATION_MIN = 30; // list a foundation only when its band starts at 30 or above
+const FOUNDATION_MIN = 30; // list a Foundations or Life Skills ladder only when its band starts at 30 or above
+const GROUP_LABEL = { foundation: 'Foundations', 'life-skill': 'Life skills' };
+// The Foundations and Life Skills ladders: one list, catalog/foundations.csv (id, group, reason), shared with the ladder pages.
+export const foundationList = (root) => { const f = path.join(root, 'catalog', 'foundations.csv'); return fs.existsSync(f) ? parseCsv(fs.readFileSync(f, 'utf8')).filter((r) => r.id && GROUP_LABEL[r.group]) : []; };
 const SUPPORT_MIN = 50; // supporting ladders need an element rated 50 or more
 const GAP_MIN = 60; // elements rated 60 or more with no ladder are listed as gaps
 const MAX_SUPPORT = 6;
@@ -69,6 +71,9 @@ export function careerProfiles({ root, byId }) {
     slugs.add(slug);
     generated.push({ onet_soc: r.key, slug, title: r.title, name, role: '', primary, fit: r.fit, generated: true, overrides: {}, experience: [] });
   }
+  const fl = foundationList(root);
+  const fGroup = Object.fromEntries(fl.map((r) => [r.id, GROUP_LABEL[r.group]]));
+  const fOrder = Object.fromEntries(fl.map((r, i) => [r.id, i]));
   const careers = [...pilot.careers, ...generated].map((c) => {
     const rows = imp.filter((r) => r.onet_soc === c.onet_soc).map((r) => ({ ...r, importance: Number(r.importance) }));
     const per = {}; // ladder → { foundation, basis: [rows] }
@@ -89,13 +94,9 @@ export function careerProfiles({ root, byId }) {
       e.band = bandFor(e.top);
       return e;
     });
-    const FALLBACK = { Leadership: 'leadership', Communication: 'public-speaking', Reading: 'reading', Entrepreneurship: 'entrepreneurship', Money: 'personal-finance' };
-    const foundations = FOUNDATIONS.flatMap((f) => {
-      const hit = all.filter((e) => e.foundation === f).sort((a, b) => b.top - a.top);
-      // No mapped element rated for this career: the lowest band, and say why.
-      return (hit.length ? hit : [{ ladder: FALLBACK[f], foundation: f, basis: [], top: 0, band: bandFor(0) }]).map((e) => ({ ...e, group: f }));
-    });
-    const supporting = all.filter((e) => !e.foundation && e.top >= SUPPORT_MIN).sort((a, b) => b.top - a.top).slice(0, MAX_SUPPORT);
+    // A ladder listed in catalog/foundations.csv counts as Foundations or Life Skills, in the file's order.
+    const foundations = all.filter((e) => e.ladder in fGroup).sort((a, b) => fOrder[a.ladder] - fOrder[b.ladder]).map((e) => ({ ...e, group: fGroup[e.ladder] }));
+    const supporting = all.filter((e) => !(e.ladder in fGroup) && e.top >= SUPPORT_MIN).sort((a, b) => b.top - a.top).slice(0, MAX_SUPPORT);
     const gaps = rows.filter((r) => !mapped.has(`${r.domain}|${r.element}`) && r.importance >= GAP_MIN && !(r.domain === 'skill' && r.element === 'Programming')).sort((a, b) => b.importance - a.importance || a.element.localeCompare(b.element));
     // Foundations and Life Skills ladders appear only when the career needs them at rung 30 or above (Jordan, 6 Dec 2026).
     return { ...c, rows, foundations: foundations.filter((e) => e.band[0] >= FOUNDATION_MIN), supporting, gaps };
@@ -299,7 +300,7 @@ body{--accent:var(--career-accent);--accent-hover:var(--career-accent);--accent-
 <li><b>Ratings.</b> O*NET rates how important each of its skills and knowledge areas is to each career, 0 to 100. Career pages use the O*NET 31.0 Database ratings, shown 0 to 100 as on O*NET OnLine.</li>
 <li><b>Mapping.</b> First Rungs maps each rated element to the ladder that builds it, for example Speaking to Public Speaking, Reading Comprehension to Reading, Writing and English Language to Writing, Coordination and Management of Personnel Resources to Leadership, Persuasion and Management of Financial Resources to Entrepreneurship. Elements the career's main ladder already covers are not repeated.</li>
 <li><b>Bands.</b> A ladder's band comes from the highest-rated element mapped to it: 70 and above sets rungs 50–60, the commit line, which is the ceiling; 60–69 sets 40–50; 50–59 sets 30–40; 40–49 sets 20–30; below 40 sets 10–20. Every band is 10 rungs wide.</li>
-<li><b>What appears.</b> Foundations and Life Skills ladders (in the pilot: Leadership; Communication, as Public Speaking and Writing; Reading; Entrepreneurship; Money, as Personal Finance) appear only when the career needs them at rung 30 or above. Up to six supporting ladders appear when rated 50 or more. Elements rated 60 or more with no ladder yet are listed as gaps, up to six on a page.</li>
+<li><b>What appears.</b> Foundations and Life Skills ladders (the list shown first on the <a href="/ladders/#foundations">Ladders page</a>) appear only when the career needs them at rung 30 or above. Up to six supporting ladders appear when rated 50 or more. Elements rated 60 or more with no ladder yet are listed as gaps, up to six on a page.</li>
 <li><b>Limits.</b> Importance says how much an element matters, not how much of it a new hire has. The bands are a guide that the full data pass and expert review will refine.</li>
 </ol>
 <p class="cp-basis">Career list and ratings from the <a href="https://www.onetcenter.org/database.html">O*NET&reg; Database</a> by USDOL/ETA, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. First Rungs grouped the careers under its ladders; USDOL/ETA has not approved, endorsed or tested these changes. O*NET&reg; is a trademark of USDOL/ETA.</p>

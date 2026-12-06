@@ -3,7 +3,7 @@ name: Health Administration
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: health-administration
 summary: >
   Running the parts of health care that are not the care itself: from keeping
@@ -71,7 +71,11 @@ scope: >
   Archives and Records; bystander first aid is the First Aid skill ladder;
   keeping the books is Accounting. Public Health (the health of whole
   populations) and Medical Assisting (clinical and office work in a clinic)
-  are catalogued fields this ladder points toward.
+  are catalogued fields this ladder points toward. Health Informatics shares
+  the RHIT and RHIA with this ladder and goes deeper into the information
+  itself (coding standards, interoperability, system design, health data
+  analytics and AI with health information); this ladder keeps health
+  information management as one department of a health organization.
   Privacy: the learner never handles real patient records or anyone else's
   health information on rungs 0 to 40. At home, health matters are the
   family's own, and a parent decides what is written down and where it is
