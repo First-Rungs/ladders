@@ -1,0 +1,213 @@
+id: shipbuilding-and-ship-repair
+name: Shipbuilding and Ship Repair
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Building, repairing and refitting ships and boats in a yard: from floating a
+  model hull and naming a ship's parts, to boat-shop woodwork, shipyard safety
+  and first welds in a training shop, to fitting and repairing hull structure
+  as an apprentice and journeyworker, to planning and leading new construction
+  and dry-dock repair at the level of a master shipwright or ship
+  superintendent.
+why_it_matters: >
+  Ships carry most of the world's trade, and every ferry, tug, fishing boat
+  and navy ship has to be built, docked, inspected and repaired by people who
+  can read a hull. Robots now cut plate and weld straight panel seams, so the
+  people who climb are the ones who can fit, repair and judge what machines
+  cannot reach inside a hull, and keep a crew safe while they do it.
+who_masters:
+  summary: >
+    People who master shipbuilding and ship repair tend to think through the
+    hazards before they start, check every fit, frame and weld against the
+    drawing, and keep at a hard repair until it is right. The work is strongly
+    hands-on and orderly, set by drawings, class rules and permits, and it
+    rewards a yard that backs its crews and the freedom to solve a problem on
+    the hull. These habits are built on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner names the permits a shipyard asks for before hot work or entry into a tank, at rung 50 stops when a space has no current test, and at rung 90 plans hot work and gas-freeing with the marine chemist before a job starts.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner checks a lofted line against the table of offsets, at rung 40 fits a stiffened panel square to the drawing, and at rung 80 judges plate cut by a machine against the nesting plan.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 20 the learner rechecks and refairs a lofted line until it lies fair, and at rung 100 traces a recurring crack to its cause and proves the repair.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 25 the learner stays with a team boat until launch day, and at rung 70 finishes a repair to the last weld test and paper record before the ship leaves the dock.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 40 the learner reports a mis-cut stiffener instead of forcing it, and at rung 60 calls the lead when a fit-up is out of tolerance before it is welded over.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-2041.00, 51-4121.00, 47-2152.00, 47-2031.00, 49-3051.00, 17-2121.00]
+workforce_entry:
+  rung: 50
+  roles: [shipyard apprentice, shipfitter helper]
+  basis:
+    method: rung-text
+    note: Rung 50 is where the learner is first taken on by a shipyard or marine-trades program as an apprentice or helper and works in the yard under a journeyworker, so a typical first paid shipyard job starts here. Fitting hull structure as a working apprentice is rung 60.
+    sources: []
+scope: >
+  Building, repairing and converting steel, aluminium, wood and composite
+  vessels in shipyards and boatyards: hull form and parts, lines and lofting,
+  ship structure and structural drawings, plate and stiffener fit-up,
+  block and module construction, launching and docking, dry-dock and
+  afloat repair, outfitting foundations and penetrations, rigging and
+  materials handling, shipyard safety under the OSHA shipyard standards
+  (29 CFR 1915), repair specifications and classification-society surveys,
+  and planning and leading yard work. Neighbours: Welding (all welding
+  processes, procedures and welder qualification) is its own field, and this
+  ladder uses welding only as a shipyard trade needs it; Marine Engineering and
+  Naval Architecture (a catalogued field, not yet drafted) holds hull design,
+  hydrodynamics and ship systems engineering, which this ladder touches only
+  as a builder reads and checks them; Seamanship and Boating, Sailing and
+  Motorboating hold operating vessels; Carpentry and Woodworking Basics hold
+  general woodwork; Plumbing and Pipefitting, Electrical Trade and Sheet Metal
+  hold those trades ashore; Occupational Safety holds safety as a profession.
+  Small-boat building as a hobby has no ladder of its own yet; its youth
+  programs sit at rungs 15 to 25 here. Marine engine and systems repair in
+  boatyards is touched at 70 to 80 through the ABYC credentials, and belongs
+  mostly to Small Engine Repair and a future marine technology ladder.
+  Safety: rungs 0 to 10 are models, drawings and guided public tours; rung 15
+  (hand tools in a boat shop with an adult) and rung 25 (a youth boatbuilding
+  program, with epoxy and any power tools under its instructors) are the
+  first gates; rung 35 reuses the Welding rung 35 and 45 gates for first welds
+  and thermal cutting in a school or training shop; rung 50 is the shipyard
+  Safety Gate (no shipyard work area, dry dock, tank or confined space except
+  as an enrolled apprentice or trainee in an authorised program, under the
+  OSHA shipyard rules and the yard's own program, with a qualified
+  instructor or journeyworker); rung 60 adds confined and enclosed space entry
+  only with a current test by the yard's competent person or a Marine Chemist
+  and the yard's training. Federal youth-labor rules are named wherever paid
+  work appears.
+  Beyond 100 (a note, not a rung): a doctorate in naval architecture, chief
+  of a shipyard's production or repair division, a classification society's
+  senior surveyor, and leading a yard through a new class of ship.
+rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [welding, woodworking-basics, occupational-safety]
+  feeds: [marine-engineering]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Model Design and Building merit badge
+    issuer: Scouting America
+    rung: 10
+    url: https://www.scouting.org/merit-badges/model-design-and-building/
+    note: About this rung when the model is a ship or boat hull built from plans. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Woodwork merit badge
+    issuer: Scouting America
+    rung: 15
+    url: https://www.scouting.org/merit-badges/woodwork/
+    note: About this rung for hand-tool safety and a first project, when done under a qualified adult as the rung 15 gate asks. Proposal until the issuer or a maintainer confirms.
+  - credential: Welding merit badge
+    issuer: Scouting America
+    rung: 35
+    url: https://www.scouting.org/merit-badges/welding/
+    note: About this rung when the welding is done in a school or training shop beside a qualified welding instructor, as the Welding rung 35 gate asks. Proposal until the issuer or a maintainer confirms.
+  - credential: OSHA 10-Hour Maritime card
+    issuer: U.S. Department of Labor, OSHA
+    rung: 50
+    url: https://www.osha.gov/training/outreach/maritime
+    note: About this rung for shipyard hazard awareness; the knowledge itself is asked for at rung 30. OSHA says outreach training is not a certification. Proposal until a maintainer confirms.
+  - credential: NCCER Maritime Industry Fundamentals (with NCCER Core)
+    issuer: NCCER
+    rung: 50
+    url: https://www.nccer.org/newsroom/nccer-releases-new-curricula-and-assessments-for-the-maritime-industry
+    note: About this rung (introduction to the maritime industry and the core craft modules, including basic rigging). Proposal until the issuer or a maintainer confirms.
+  - credential: NCCER Maritime Structural Fitter, Level 1
+    issuer: NCCER
+    rung: 60
+    url: https://www.nccer.org/newsroom/nccer-releases-new-curricula-and-assessments-for-the-maritime-industry
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: AWS Certified Welder (plate, to a code or specification)
+    issuer: American Welding Society
+    rung: 60
+    url: https://www.aws.org/certification-and-education/professional-certification/certified-welder-program/
+    note: About this rung for a shipfitter or welder who tacks and welds structure; the Welding ladder places the same test at its rung 60. Proposal until the issuer or a maintainer confirms.
+  - credential: NCCER Maritime Structural Fitter, Level 2
+    issuer: NCCER
+    rung: 70
+    url: https://www.nccer.org/newsroom/nccer-releases-new-curricula-and-assessments-for-the-maritime-industry
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: ABYC technician certifications (for example Marine Systems, Marine Electrical or Marine Composites)
+    issuer: American Boat and Yacht Council
+    rung: 80
+    url: https://abycinc.org/abyc-for-students/
+    note: About this rung for a boatyard repair route, alongside journeyworker hull skill; one certificate alone is a supporting sign, not the rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered shipyard apprenticeship, completed (journeyworker shipfitter, shipwright, marine rigger or a related shipyard craft), such as through The Apprentice School at Newport News Shipbuilding or a naval shipyard apprentice program
+    issuer: U.S. Department of Labor and state apprenticeship agencies; shipyard apprentice schools
+    rung: 80
+    url: https://www.as.edu/shipbuilding-disciplines/
+    note: About this rung on completion, matching the journeyworker level in Welding and Electrical Trade. Proposal until a maintainer confirms.
+  - credential: Fundamentals of Crew Leadership
+    issuer: NCCER
+    rung: 90
+    url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/fundamentals-of-crew-leadership
+    note: About this rung for new leaders and foremen. Proposal until a maintainer confirms.
+  - credential: OSHA 30-Hour Maritime card
+    issuer: U.S. Department of Labor, OSHA
+    rung: 90
+    url: https://www.osha.gov/training/outreach/maritime
+    note: About this rung for safety knowledge of a leader. Not a certification. Proposal until a maintainer confirms.
+  - credential: Master's degree in naval architecture and marine engineering (for example the MSE at the University of Michigan)
+    issuer: Universities
+    rung: 100
+    url: https://name.engin.umich.edu/graduate/
+    note: About this rung as a label for the engineering route to master level, when joined with time on real new-construction or repair work. The master shipwright or ship superintendent route reaches the same rung through long yard practice. Proposal until a maintainer confirms.
+sources:
+  - title: Shipyard Employment standards, 29 CFR 1915, table of contents
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/laws-regs/regulations/standardnumber/1915/1915TableofContents
+    used_for: rung 30 hazard list and all Safety entries (confined and enclosed spaces, surface preparation, welding, cutting and heating, scaffolds and staging, rigging and materials handling, fire protection and fire watch, toxic substances such as lead and asbestos)
+  - title: "29 CFR 1915.12, precautions before entering confined and enclosed spaces"
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/laws-regs/regulations/standardnumber/1915/1915.12
+    used_for: rungs 30, 50 and 60 (testing order for oxygen, flammable atmospheres and toxic substances; the competent person and the Marine Chemist); no technique given
+  - title: Shipbuilding disciplines
+    publisher: The Apprentice School at Newport News Shipbuilding
+    url: https://www.as.edu/shipbuilding-disciplines/
+    used_for: rungs 50 to 80 (the shipyard crafts an apprenticeship covers, such as shipfitter, rigger, pipefitter, welder, coatings and non-destructive testing, and the academic course work beside the craft)
+  - title: NCCER releases new curricula and assessments for the maritime industry
+    publisher: NCCER
+    url: https://www.nccer.org/newsroom/nccer-releases-new-curricula-and-assessments-for-the-maritime-industry
+    used_for: rungs 50 to 70 (Maritime Industry Fundamentals, Maritime Structural Fitter and Maritime Pipefitting levels)
+  - title: Graduate programs, Naval Architecture and Marine Engineering
+    publisher: University of Michigan
+    url: https://name.engin.umich.edu/graduate/
+    used_for: defining rung 100 on the engineering route (master's degrees in marine systems design)
+  - title: ABYC for students
+    publisher: American Boat and Yacht Council
+    url: https://abycinc.org/abyc-for-students/
+    used_for: the boatyard repair route at rungs 70 and 80 (ABYC standards and technician certifications)
+  - title: Young Mariners Initiative
+    publisher: The Center for Wooden Boats
+    url: https://www.cwb.org/ymi
+    used_for: youth programs at rungs 5 to 25 (model boats, carpentry basics, internships)
+  - title: Youth boatbuilding programs
+    publisher: The Apprenticeshop
+    url: https://www.apprenticeshop.org/junio-apprenticeships
+    used_for: rungs 15 and 25 (youth building small wooden boats beside boatbuilding instructors)
+  - title: Welding, Cutting and Brazing safety topic
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/welding-cutting-brazing
+    used_for: Safety entries at rungs 35 to 60 (fumes, fire and the maritime welding standards)
+  - title: Jobs off limits for minors (hazardous occupations)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth-labor notes in Safety (power-driven hoisting equipment, metal-forming machines, power saws; student-learner and apprentice exemptions)
+  - title: Outreach Training Program, Maritime
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/training/outreach/maritime
+    used_for: placing the 10-hour and 30-hour Maritime cards at rungs 50 and 90
+license: CC-BY-4.0
