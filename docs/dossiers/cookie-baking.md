@@ -1,0 +1,36 @@
+# Cookie Baking: source dossier (1.0.0)
+
+**Scope.** A skill ladder in the Food & farming family, about the size of a single badge or course. It runs from a first batch of drop cookies scooped with an adult at the oven to a scaled, honestly labelled bake sale batch and a fair plate judged against an extension score sheet. It covers raw flour and dough safety, measuring by cup and by weight, drop, bar, rolled, slice-and-bake and sandwich cookies, cookie science (butter temperature, creaming, sugars, eggs and leaveners, spread, chew and crisp), baking-sheet and oven management, storing, freezing and shipping, scaling, adapting for egg-free or nut-free bakes, allergen labels, and fair entries. Piped decoration, detailed royal icing, fondant and cakes belong to Cake Decorating (whose scope already sends cookies here); breads to Bread Baking; pies, pastry and the field to Baking and Pastry; general cooking to Cooking Basics.
+
+**The top.** Finishing means the learner scales a recipe by weight, catches a recipe that will not work (from a book, an app or an AI tool), names the nine major allergens and labels honestly, adapts a recipe to leave out eggs or nuts, packs and labels a batch for a sale or the post within the organizer's and state's rules, prepares and self-judges a fair plate, and teaches a newer baker. The fair part follows what extension judges look at: the Purdue 4-H 791A Cookies score sheet (outside and inside characteristics, appearance and aroma, a complete recipe card) and the Nebraska Extension 4-H Foods Judging Guide (what a good drop, bar, rolled or refrigerator cookie looks like, and common faults with their causes). Automation check: apps and AI write and scale cookie recipes on request, so rung 5 asks the learner to check the arithmetic and catch planted errors, and rung 3 asks them to diagnose real batches, rather than to produce recipe text.
+
+**The bottom.** Rung 1 is built so a household can start this week with a bowl, a spoon, a lined tray and an adult at the oven. It follows Wisconsin 4-H Cooking 101 (measuring, mixing) and Baking and Pastry rungs 0 and 10. FDA's flour page and CDC's raw dough page shape the raw dough can-do: flour and eggs in dough are raw, raw dough is not tasted, and hands and surfaces are washed.
+
+**Placement of the middle rungs.**
+- Rung 2 (A Batch on Their Own) carries the whole Baking and Pastry rung 15 Safety Gate in cookie form: oven (with turning sheets and cooling racks), home mixer (creaming), a knife (chopping chocolate or slicing bars), first aid for small burns and cuts, and asking for help; the head can-do asks the gate's damp-mitt and running-mixer questions. It also meets Baking and Pastry 20 hands-1 (cookies baked to doneness).
+- Rung 3 (Cookie Science, Chewy and Crisp) holds leaveners, eggs, butter and sugar (Baking and Pastry 20 head-1, put in cookie terms), weighing on a scale, butter temperature and melting in short microwave bursts (Baking and Pastry 20 hands-3; stovetop melting follows the Culinary Arts rung 15 stove gate), fault-finding from the Nebraska guide and King Arthur's spread article, side-by-side test batches modelled on King Arthur's cookie chemistry tests, and bar cookies in a lined, evenly filled pan (Baking and Pastry 20 hands-2).
+- Rung 4 (Rolled, Sliced and Sandwich Cookies) adds chilled and rolled doughs, slice-and-bake logs, sandwich fillings, a simple glaze or flooded icing made with meringue powder (matching Cake Decorating's rule against raw egg whites, and pointing there for piping), storing crisp and soft cookies apart and freezing, and sharing with tasters (Baking and Pastry 20 heart-1).
+- Rung 5 as above.
+
+**Counts toward Baking and Pastry rung 20.** Across rungs 1 to 5 the learner meets the rung 15 gate and all five rung 20 can-dos: leaveners and eggs (3-head-1, for cookies rather than muffins), cookies baked to doneness (2-hands-3), pans lined and filled evenly and cookies spaced (1-hands-2, 3-hands-3), butter or chocolate melted without scorching (3-hands-1), sharing and planning a change (4-heart-1). Rung 30 asks for yeast bread, pie crust, a layer cake and allergen baking; the allergen can-do is met at rung 5, the rest are outside this ladder, so 30 is the `next`, not a claim. Rung 5 also touches Baking and Pastry 40 (scaling, a labelled sale batch, storage), which this ladder does not claim. Same placement as Bread Baking and Cake Decorating.
+
+**Safety.** No new Safety Gate. Oven, mixer and knife follow the Baking and Pastry rung 15 gate (pending with Jordan in ops/FOR-JORDAN.md), all met on rung 2; the adult runs the oven on rung 1. Stovetop melting follows the Culinary Arts rung 15 stove gate. Raw dough is a rung 1 can-do (FDA, CDC). Icing uses meringue powder or pasteurized egg whites, and only decorations labelled edible (as on Cake Decorating). Allergens: rung 5 follows Baking and Pastry 30's confirm-with-the-person rule and adds honest wording ("made without" in a shared home kitchen, never a safety promise), using FDA's list of the nine major allergens and its note that advisory statements must be truthful. Selling follows Baking and Pastry 40's pattern: a parent or leader checks the plan, and the organizer's and state's own rules apply. Minnesota Extension's cottage food labelling page is cited only as an example; rules differ by state and the ladder gives no legal advice. Teaching a newer baker keeps a qualified adult in the kitchen, as on Bread Baking. Home equipment only (DOL Fact Sheet #58).
+
+**Icon.** Own icon: a round cookie with a bite out of it, chips in green. It reads as a different object from Baking and Pastry's loaf and Cake Decorating's piping bag.
+
+## Sources opened (WebFetch, this draft)
+- Purdue University Extension, 4-H 791A Cookies score sheet: https://www.extension.purdue.edu/4-H/_docs/projects/foods/baked-scorecards/4-h-791a-cookies.pdf
+- Nebraska Extension, 4-H Foods Judging Guide (cookies section): https://extension.unl.edu/sites/unl.edu.ianr.extension/files/media/file/Food%20Judging%20Guide.pdf
+- U.S. FDA, Food Allergies: https://www.fda.gov/food/food-labeling-nutrition/food-allergies
+- King Arthur Baking Company, Cookie chemistry: https://www.kingarthurbaking.com/blog/2016/03/14/cookie-chemistry
+- King Arthur Baking Company, Why are my cookies spreading? https://www.kingarthurbaking.com/blog/2023/12/19/why-are-my-cookies-spreading (opened with `?page=1`)
+- University of Minnesota Extension, Labeling cottage food items: https://extension.umn.edu/cottage-food/labeling-cottage-food-items
+
+Six fetches, plus four searches.
+
+## Sources reused from live ladders (checked in their reviews)
+- FDA Handling Flour Safely and CDC Raw Flour and Dough (Bread Baking); Wisconsin 4-H Cooking curriculum and DOL Fact Sheet #58 (Baking and Pastry); NFPA cooking safety, Red Cross First Aid online, America's Test Kitchen channel and America's Test Kitchen Kids recipes (Baking and Pastry, Culinary Arts); The Complete Baking Book for Young Chefs (Bread Baking).
+
+## Not opened
+- Other extension cookie score sheets and fair books found by search (Illinois 4-H, Oregon State cookie evaluation form, Colorado 4-H cake decorating cookie units, Alabama 4-H Bake Off) could be added as ways to learn in a minor version.
+- King Arthur's and America's Test Kitchen's general cookie guides (found by search, not opened).
