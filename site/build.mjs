@@ -1241,6 +1241,9 @@ function field(key, f) {
 // at build time: every field sits in a disabled fieldset, the button is disabled and no script is attached, so the
 // page neither saves nor sends anything. api/submit.js refuses it as well. Setting the switch needs a redeploy.
 // Function declarations, so videoAsk (used by ladder pages written earlier in the file) can call them.
+// The interview video sign-up (docs/VIDEOS.md) is held from production until legal review: /videos/join/ and the
+// per-page sign-up are built only when VIDEO_SIGNUP_OPEN=1 is set at build time.
+function videoSignupOpen() { return process.env.VIDEO_SIGNUP_OPEN === '1'; }
 function formClosed(form) { return !!form.openWhen && process.env[form.openWhen] !== '1'; }
 function closedNote() { return '<p class="notice">Sign-ups are not open yet. This form cannot be filled in or sent until the legal review is done.</p>'; }
 const formHtml = (kind, form) => formClosed(form) ? `<form id="cf" data-kind="${esc(kind)}" data-closed="true" aria-disabled="true">${closedNote()}<fieldset class="closed" disabled>
@@ -1313,12 +1316,13 @@ write(FORMS.app.page, page({ title: 'Submit an app', desc: 'For app makers: how 
 ${formHtml('app', FORMS.app)}` }));
 
 // ---------- per-page interview video sign-up (Jordan, 6 Dec 2026, 10:45 AM; docs/VIDEOS.md) ----------
-// A compact form on every field ladder page and career page. Draft, pending legal review: drawn only when
-// site/video-signup.json sets show_on_pages, or in a preview build; api/submit.js refuses it until VIDEO_SIGNUP_OPEN=1.
+// A compact form on every field ladder page and career page. Draft, pending legal review (Jordan's ruling 1A,
+// 6 Dec 2026): held from production. Drawn only when VIDEO_SIGNUP_OPEN=1 is set at build time AND
+// site/video-signup.json sets show_on_pages (or the build is a preview); api/submit.js refuses it until VIDEO_SIGNUP_OPEN=1.
 // Parent email and age band only, plus the page it came from and an unticked newsletter box.
 // (A function declaration, read once on first use: ladder pages are written before this point in the file.)
 function videoAsk(kind, id, name) {
-  videoAsk.on ??= JSON.parse(fs.readFileSync(path.join(here, 'video-signup.json'), 'utf8')).show_on_pages === true || process.env.VERCEL_ENV === 'preview' || process.env.VIDEO_SIGNUP_PAGES === '1';
+  videoAsk.on ??= videoSignupOpen() && (JSON.parse(fs.readFileSync(path.join(here, 'video-signup.json'), 'utf8')).show_on_pages === true || process.env.VERCEL_ENV === 'preview' || process.env.VIDEO_SIGNUP_PAGES === '1');
   if (!videoAsk.on) return '';
   const VP = FORMS['video-page'];
   const fid = `va-${kind}`;
@@ -1337,8 +1341,10 @@ ${formClosed(VP) ? '<p><button class="send" type="button" disabled>Not open yet<
 
 // ---------- /videos/join/: interview video sign-up for parents (Jordan, 6 Dec 2026; docs/VIDEOS.md) ----------
 // Draft, pending legal review. Nothing on the site links here; noindex, no analytics, not in the sitemap.
+// Held from production (Jordan's ruling 1A, 6 Dec 2026): the page is built only when VIDEO_SIGNUP_OPEN=1 is set at
+// build time, after legal review. Unset, it is not built, so /videos/join/ returns 404 and nothing links to it.
 // The form is refused by api/submit.js until VIDEO_SIGNUP_OPEN=1. Release draft: docs/video/parent-release-draft.md.
-{
+if (videoSignupOpen()) {
   const VJ = FORMS['video-join'];
   const TRACKS = [
     ['Fields', 'ages 8 to 10 and 11 to 12', 'What a field is like from the inside: what people in it make, fix, study or care for, and what the first rungs look like.'],
