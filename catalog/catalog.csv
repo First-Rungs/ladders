@@ -672,3 +672,6 @@ leather-and-footwear,Leather and Footwear Production,field,authored,Trades & mak
 maritime-operations,Commercial Maritime Operations,field,authored,Transportation & logistics,,53-5011.00;53-5021.00;53-6011.00,49.0309;49.0399,n,,,3,Added for ops/parallel-200 wave three batch 09 (catalog/coverage/new-ladders.csv); Safety Gate (vessels underway)
 logging-and-forestry-operations,Logging and Forest Operations,field,authored,Food & farming,,45-4021.00;45-4022.00;45-4023.00;45-4029.00,03.0511,n,,,3,Added for ops/parallel-200 wave three batch 09 (catalog/coverage/new-ladders.csv); Safety Gate (chainsaws and felling; logging closed to minors)
 taxidermy,Taxidermy,field,authored,Trades & making,,,01.0508,n,,,3,Added for ops/parallel-200 wave three batch 09 (catalog/coverage/new-ladders.csv); Safety Gate (blades and chemicals)
+open-water-swimming,Open-Water Swimming,skill,authored,Athletics,aquatics,,,n,,,2,Added for ops/skills-wave batch 06
+para-swimming,Para Swimming,skill,authored,Athletics,aquatics,,,n,,,2,Added for ops/skills-wave batch 06
+goalball,Goalball,skill,authored,Athletics,fitness-and-strength,,,n,,,2,Added for ops/skills-wave batch 06
