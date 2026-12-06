@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Builds catalog/automation-exposure.csv: an automation exposure band for every
-// career in catalog/careers.csv, keyed by O*NET-SOC code.
+// O*NET-SOC occupation (catalog/onet-occupations.csv) and every career First
+// Rungs lists (catalog/careers.csv), keyed by O*NET-SOC code.
 //
 // Method: docs/AUTOMATION-EXPOSURE.md. Sources are downloaded from their
 // publishers each run and are not stored in this repository; only the derived
@@ -19,6 +20,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CAREERS = join(ROOT, 'catalog/careers.csv');
+const OCCUPATIONS = join(ROOT, 'catalog/onet-occupations.csv');
 const OUT = join(ROOT, 'catalog/automation-exposure.csv');
 
 export const METHOD_VERSION = 'ae1';
@@ -161,7 +163,7 @@ export function compute(sources, careers) {
     const ai = aiVals.length ? Math.round(aiVals.reduce((a, b) => a + b, 0) / aiVals.length) : null;
     const aiBand = band(ai, CUTS.ai);
     const robotBand = band(rb, CUTS.robots);
-    const all = overall(aiBand, robotBand);
+    const all = overall(aiBand, robotBand) || 'unrated';
     // Flag when the two AI sources disagree by more than a third of the range.
     const split = e != null && m != null && Math.abs(e - m) > 33;
     const notes = [];
@@ -173,7 +175,7 @@ export function compute(sources, careers) {
       ai_percentile: ai == null ? '' : String(ai),
       robot_index: rb == null ? '' : rb.toFixed(2),
       ai_band: aiBand, robot_band: robotBand, overall_band: all,
-      driver: all ? driver(aiBand, robotBand, all) : '',
+      driver: all === 'unrated' ? '' : driver(aiBand, robotBand, all),
       flags: notes.join(' '),
     };
   });
@@ -202,7 +204,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2);
   const fromIdx = args.indexOf('--from');
   const from = fromIdx >= 0 ? args[fromIdx + 1] : null;
-  const careers = parseCsv(readFileSync(CAREERS, 'utf8'));
+  // Every O*NET occupation, plus any listed career not in that list, sorted by code.
+  const byCode = new Map();
+  for (const f of [OCCUPATIONS, CAREERS]) {
+    for (const r of parseCsv(readFileSync(f, 'utf8'))) if (!byCode.has(r.onet_soc)) byCode.set(r.onet_soc, r);
+  }
+  const careers = [...byCode.values()].sort((a, b) => a.onet_soc.localeCompare(b.onet_soc));
   const rows = compute(await load(from), careers);
   const csv = toCsv(rows);
   if (args.includes('--check')) {
@@ -214,7 +221,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   } else {
     writeFileSync(OUT, csv);
     const count = (k, v) => rows.filter((r) => r[k] === v).length;
-    console.log(`${rows.length} careers. overall: ${BANDS.map((b) => `${b} ${count('overall_band', b)}`).join(', ')}, none ${count('overall_band', '')}`);
+    console.log(`${rows.length} occupations. overall: ${BANDS.map((b) => `${b} ${count('overall_band', b)}`).join(', ')}, unrated ${count('overall_band', 'unrated')}`);
     console.log(`ai: ${BANDS.map((b) => `${b} ${count('ai_band', b)}`).join(', ')}; robots: ${BANDS.map((b) => `${b} ${count('robot_band', b)}`).join(', ')}`);
   }
 }
