@@ -1,0 +1,93 @@
+id: fingerprinting
+name: Fingerprinting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: forensic-science
+summary: >
+  Recording and comparing fingerprints with household materials: from
+  finding the patterns on the learner's own fingertips, through a clear
+  ten-print card and lifting the learner's own hidden prints with cocoa or
+  cornstarch and tape, to comparing a mystery print with a set of known
+  cards by ridge detail, with a second person checking the answer.
+why_it_matters: >
+  Fingerprints are one of the oldest kinds of forensic evidence, and
+  comparing them well asks for patience, a careful eye, honest limits and
+  respect for other people's privacy. It is a safe, hands-on first step
+  into forensic science and into the careful habits every science needs.
+scope: >
+  The learner's own fingerprints and the prints of family members or
+  friends who agree: fingertip pattern types (loops, whorls and arches),
+  ink-pad and pencil-and-tape prints, a ten-print card, why fingerprints
+  work as evidence, visible, impressed and latent prints, lifting the
+  learner's own latent prints with household powders, a soft brush and
+  clear tape, ridge details, and comparing a mystery print with a small set
+  of known cards in the way examiners do (analysis, comparison, evaluation
+  and a second person's check). Only household materials are used: washable
+  ink pads, soft pencil graphite, clear tape, cocoa or cornstarch, clay or
+  soap for impressed prints. Commercial and magnetic fingerprint powders,
+  fuming methods and chemical developers are outside this ladder; they wait
+  for the Forensic Science rung 25 Safety Gate and a school or program lab,
+  which this ladder does not reach. Prints are taken only from the learner
+  or from people who agree (and, for a child, whose parent agrees), are kept
+  private and are returned or destroyed when the activity ends; no rung
+  tries to identify a real person from a print, lifts prints from other
+  people's belongings, or matches prints to a real crime. Mock scenes with
+  several kinds of evidence, chain of custody and lab work belong to the
+  Forensic Science field ladder from rung 25 up; policing belongs to Law
+  Enforcement (catalog, not yet live). The top rung on its own fully meets
+  every can-do of Forensic Science rung 20 ("Records and compares
+  fingerprints").
+rungs:
+  - slug: fingertip-patterns
+    name: Fingertip Patterns
+  - slug: ten-print-card
+    name: A Clear Ten-Print Card
+  - slug: lifting-hidden-prints
+    name: Lifting Hidden Prints
+  - slug: comparing-by-ridge-detail
+    name: Comparing Prints by Ridge Detail
+counts_toward:
+  - ladder: forensic-science
+    rung: 20
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [forensic-science]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Forensic Science (field ladder)
+    publisher: First Rungs
+    url: https://github.com/First-Rungs/ladders/tree/main/ladders/forensic-science
+    used_for: counts_toward placement (every can-do of rung 20 met by the top rung itself, built up across the four rungs) and the safety and consent entries of rungs 10 to 25, which this ladder follows word for word in meaning
+  - title: Biometric Training (fingerprint and palm print recording, fingerprint cards)
+    publisher: Federal Bureau of Investigation, Criminal Justice Information Services
+    url: https://www.fbi.gov/services/cjis/fingerprints-and-other-biometrics/biometric-training
+    used_for: what a ten-print card records and the idea that clear, complete prints matter (rung 2); the friction ridge background at rungs 2 and 4; cited, never copied
+  - title: "Latent Print Examination and Human Factors: Improving the Practice through a Systems Approach (NIST IR 7842, 2012)"
+    publisher: Expert Working Group on Human Factors in Latent Print Analysis, National Institute of Standards and Technology and National Institute of Justice
+    url: https://nvlpubs.nist.gov/nistpubs/ir/2012/NIST.IR.7842.pdf
+    used_for: analysis, comparison, evaluation and verification, a second check made without knowing the first answer, documenting each step, and not overstating a match (rung 4)
+  - title: Are Fingerprint Patterns Inherited?
+    publisher: Science Buddies
+    url: https://www.sciencebuddies.org/science-fair-projects/project-ideas/Genom_p009/genetics-genomics/are-fingerprint-patterns-inherited
+    used_for: a youth project comparing pattern types across a family, with signed consent and a parent's consent for a child (rungs 1 and 2); opened at review
+  - title: Fingerprinting merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/fingerprinting/
+    used_for: a youth on-ramp across all four rungs and a credential at the top rung; cited, not opened, never copied
+  - title: Forensics event (Division C)
+    publisher: Science Olympiad
+    url: https://www.soinc.org/forensics-c
+    used_for: where fingerprint work leads next in school competition (rung 4 ways to learn); reused from the Forensic Science ladder, not reopened
+  - title: Careers in Forensic Science
+    publisher: American Academy of Forensic Sciences
+    url: https://www.aafs.org/careers-forensic-science
+    used_for: where latent print examination sits among forensic careers (rung 4 ways to learn); reused from the Forensic Science ladder, not reopened
+license: CC-BY-4.0
