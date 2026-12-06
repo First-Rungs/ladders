@@ -1,5 +1,16 @@
 # Operations log (newest first)
 
+## Sun 6 Dec 2026 — Parallel 09 (wave three): Neuroscience 1.0.0 draft (branch parallel-09/neuroscience)
+- Independent Review PASS (docs/reviews/neuroscience.md): rung 40 battery kit confirmed a parent note; reused gates fit.
+- Field ladder, 14 rungs, 52 can-dos, first job at 70 (research technician), bachelor's at 70, master's-level practice at 100; gates reuse Biology and Physiology and Pharmacology patterns (25, 50, 60, 70, 90). needs review: #751 (no reviewer subagent in this run). Web: 1 page read, about 30 URL checks.
+
+## Sun 6 Dec 2026 — Coordinator: Podiatry under the doctoral exception (branch parallel-09/wave3-batch-file)
+- **Does the 6 Dec doctoral exception extend to Podiatry? A, extend it.** 100 is the graduating podiatric physician ready for residency, entry to podiatric medical school at 70, the full license past 100, said in the scope note. Applied by precedent of the 6 Dec doctoral-fields ruling (Coordinator, 6 Dec); Jordan may overrule. Podiatry (DPM, then residency, then a state license) has the same shape as Medicine. Added to the doctoral exception list in ops/PACKET.md; removed from ops/FOR-JORDAN.md Rulings.
+
+## Sun 6 Dec 2026 — Parallel drafting 09: wave three batch file (branch parallel-09/wave3-batch-file)
+- Created ops/parallel-200/wave3-batch-09.md from coverage rows 9, 19, 29, 39, 49, 59, 69 and 79, with the eight catalog and breadth rows and api/_ladders.js regenerated. One ruling for Jordan before drafting (whether the doctoral exception covers Podiatry). needs review: #747 (no reviewer subagent in this run). Web use: none.
+
+
 ## Sun 6 Dec 2026 — Parallel 01 (wave two): Volleyball 1.0.0 draft (branch parallel-01/volleyball, PR #750)
 - Field ladder, indoor and beach, 15 rungs, 59 can-dos; 100 a core role on a top professional or senior national team (FIVB World Championship or the Olympic Games). workforce_entry unset (sports field). Safety Gates held for Jordan (floor defense at 25; helper, strength and coaching gates at 30, 35, 50 and 60 reuse the Basketball gates). needs review: #750 (no reviewer subagent in this run; not merged). Web: about 12 fetches and 20 link checks.
 
