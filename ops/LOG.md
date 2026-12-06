@@ -2,6 +2,7 @@
 
 ## Sun 6 Dec 2026 — Site & Repo: token check covers every markup file (branch site/token-check-coverage)
 - tools/check-tokens.mjs now scans inline styles in either quote style in site/design-system.mjs, site/questionnaire.mjs and site/app/app.js as well as site/build.mjs (all pass today). brand/DESIGN-RULES.md records the icon-ink rule: source SVGs keep the two brand inks for standalone use and are always inlined through `themeSvg()`. From the design-system audit, item 3 and 4.
+- Independent Review (docs/reviews/token-check-coverage.md): PASS.
 - Web use: none.
 
 ## Sun 6 Dec 2026 — Site & Repo: design-system audit, invisible fixes (branch site/ds-invisible-fixes)
