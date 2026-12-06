@@ -33,13 +33,13 @@ The badge credits an adult's professional work on an open standard. It is not so
 
 ### 3. Connectors
 
-**Built**: the how-to. **To build**: Connector credit on ladder pages and the home-page feature.
+**Built**: the how-to. **To build**: Connector credit on ladder pages and the Connectors list.
 
 Many experts will hear about First Rungs from someone they know. A Connector is a person who introduces practitioners to a ladder in their field.
 
 - The how-to is at /contribute/connect/. The Connector sends the ladder's review link with a note in their own words, and the expert writes "Introduced by" and the Connector's name in the review's Overall box. Connectors may also nominate experts, with their agreement, through /contribute/nominate/.
 - When a review a Connector brought in is accepted, the Connector is credited by name alongside the reviewer.
-- Connectors with accepted reviews are to be featured on the home page.
+- The Connectors list: every Connector with at least one accepted review, ranked by the number of accepted reviews they brought in, featured on the home page. Only names are shown, never contact details.
 
 ### 4. A visible person
 
@@ -49,9 +49,9 @@ People answer people. Every ladder page is to name Jordan Clive, Founder and Lea
 
 ### 5. The newsletter is the hub
 
-**To build** (needs an account).
+**To build** (Jordan is setting up its account; it has sent nothing yet).
 
-One newsletter carries the weekly rhythm: new ladders, ladders newly Expert reviewed (with their reviewers and Connectors named), and the fields that need experts now, starting with the Field of the week. Every ask, badge and Connector credit links back to it, so a person who arrives once can follow along. It needs its own account before it starts (a money-and-accounts item for Jordan).
+One newsletter carries the weekly rhythm: new ladders, ladders newly Expert reviewed (with their reviewers and Connectors named), and the fields that need experts now, starting with the Field of the week. Every ask, badge and Connector credit links back to it, so a person who arrives once can follow along.
 
 ### 6. Field of the week (home page)
 
@@ -61,7 +61,7 @@ The home page features one field each week, from `catalog/field-of-week.csv`. Th
 
 1. **Review the ladder**, and its skill ladders: links to each review form.
 2. **Become a Ladder Maintainer**: links to the maintainer path (/contribute/maintain/).
-3. **Be featured on the First Rungs YouTube channel**: a short interest form (/contribute/youtube/), a contribution form of the "YouTube feature" type. Nothing is recorded or published without the person's agreement, and no date is promised.
+3. **Offer to appear on the First Rungs YouTube channel**: a short interest form (/contribute/youtube/), a contribution form of the "YouTube feature" type. The channel is not set up yet; the form gathers offers, nothing is recorded or published without the person's agreement, and no date is promised.
 4. **Ask others in the field to review**: the Connector how-to (/contribute/connect/).
 5. **Weigh in on the field's career pages**: links to the career pages whose main ladder it is, and the Suggest a change form, set to that ladder with "Career page" in the Rung box.
 
@@ -88,7 +88,7 @@ Weeks start on Sunday.
 | During the week | Triage reviews, YouTube interest and career-page fixes from the website forms; credit reviewers and Connectors | Site & Repo, Coordinator |
 | Friday | Newsletter draft: new ladders, newly reviewed ladders, next week's field | Brand, for Jordan to send |
 
-Nothing is posted, sent or signed up for without Jordan (ops/THREADS.md). The YouTube channel and the newsletter each need an account first; until they exist, their sections stay interest lists.
+Nothing is posted, sent or signed up for without Jordan (ops/THREADS.md). The YouTube channel and the newsletter are not live yet; until they are, the YouTube form is an interest list and the newsletter has no issues.
 
 ## What success looks like
 

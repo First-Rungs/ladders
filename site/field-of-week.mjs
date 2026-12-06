@@ -62,7 +62,7 @@ export function fowSection({ entry, ladder, skills = [], careers = [], need = nu
   const asks = [
     ['contribute', reviewHref(ladder.id), `Review the ${name} ladder`, `Go through it rung by rung: keep, change or remove each can-do, and say what is missing. About ${minutes} minutes.${skillLinks.length ? ` Its skill ladders need the same: ${list(skillLinks)}.` : ''}`],
     ['nominate', MAINTAIN_PATH, 'Become a Ladder Maintainer', `If you practice ${lower} at master's level and have reviewed the ladder, help look after it with two or three peers.`],
-    ['kind-video', `${YOUTUBE_PATH}?ladder=${encodeURIComponent(ladder.id)}`, 'Be featured on the First Rungs YouTube channel', `Tell us you would explain on camera what mastery in ${lower} takes. A short form; nothing is recorded without your agreement.`],
+    ['kind-video', `${YOUTUBE_PATH}?ladder=${encodeURIComponent(ladder.id)}`, 'Offer to appear on the First Rungs YouTube channel', `Tell us you would explain on camera what mastery in ${lower} takes. The channel is not open yet; nothing is recorded without your agreement.`],
     ['external-link', CONNECT_PATH, 'Ask others in the field to review', `Send the ladder to practitioners you know. When a review you brought in is accepted, you are credited as its Connector.`],
     ['first-job', careerFixHref(ladder.id), `Weigh in on the ${name} career pages`, `${careerLinks.length ? `Read ${list(careerLinks)}, then say` : 'Say'} what is wrong or missing in their jobs, pay or entry paths.`],
   ];

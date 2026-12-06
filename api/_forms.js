@@ -77,8 +77,8 @@ export const FORMS = {
   },
   youtube: {
     path: 'youtube',
-    title: 'Be featured on the First Rungs YouTube channel',
-    lede: 'First Rungs plans short videos in which practitioners explain what it takes to reach master level in their field. Tell us you would like to take part. Nothing is recorded or published without your agreement, and no date is promised yet.',
+    title: 'Offer to appear on the First Rungs YouTube channel',
+    lede: 'First Rungs plans a YouTube channel of short videos in which practitioners explain what it takes to reach master level in their field. The channel is not open yet. Tell us you would like to take part. Nothing is recorded or published without your agreement, and no date is promised yet.',
     issueTitle: (d) => `[YouTube feature] ${d.ladderName}`,
     labels: ['youtube-feature'],
     fields: {
