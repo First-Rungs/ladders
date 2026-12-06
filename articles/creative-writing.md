@@ -30,13 +30,13 @@ Writers and authors are the only job here whose main product is imaginative writ
 |---|---|---|---|---|---|---|---|
 | [Writers and authors](https://www.bls.gov/OOH/media-and-communication/writers-and-authors.htm) | Write books, scripts, poems, stories and articles | $76,910 | $44,310 | $139,870 | 140,300 | 0% | about 11,900 |
 | [Editors](https://www.bls.gov/ooh/media-and-communication/editors.htm) | Choose, shape and correct other people's writing | $77,920 | $41,250 | $153,700 | 105,000 | −1% | about 7,900 |
-| [College English and literature teachers](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | Teach literature and writing, including creative writing, at colleges | $78,760 | | | | +7% (all college teachers) | about 103,300 (all college teachers) |
+| [College English and literature teachers](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm) | Teach literature and writing, including creative writing, at colleges | $78,760 | | | 69,300 | 0% | about 103,300 (all college teachers) |
 | [High school teachers](https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm?external_link=true) | Teach subjects such as English to teenagers | $72,040 | $48,780 | $107,600 | 1,087,500 | 0% | about 63,500 |
 | All U.S. jobs | | $50,980 | | | | +3.5% | |
 
-*Pay, job counts, job change and openings: BLS Occupational Outlook Handbook pages linked in each row (May 2025 wages, 2025–35 projections). The Handbook rounds job change to whole percents. BLS gives the pay of English and literature teachers in colleges, but its job counts and forecasts cover college teachers of all subjects. High school teachers are counted across all subjects. All-jobs pay: [BLS Handbook, Media and Communication](https://www.bls.gov/ooh/media-and-communication/home.htm?external_link=true); all-jobs growth: [BLS news release, 27 Aug 2026](https://www.bls.gov/news.release/ecopro.nr0.htm).*
+*Pay, job counts, job change and openings: BLS Occupational Outlook Handbook pages linked in each row (May 2025 wages, 2025–35 projections). The Handbook rounds job change to whole percents. BLS gives the pay, job count and forecast of English and literature teachers in colleges, but its openings figure covers college teachers of all subjects. High school teachers are counted across all subjects. All-jobs pay: [BLS Handbook, Media and Communication](https://www.bls.gov/ooh/media-and-communication/home.htm?external_link=true); all-jobs growth: [BLS news release, 27 Aug 2026](https://www.bls.gov/news.release/ecopro.nr0.htm).*
 
-## Where the jobs are growing, and where they are not
+## Where the jobs are flat or shrinking
 
 ![Expected change in jobs from 2025 to 2035 for four writing-centered jobs and for all jobs](data/creative-writing/growth.svg)
 
@@ -44,7 +44,7 @@ Writers and authors are the only job here whose main product is imaginative writ
 
 - **Writers and authors:** about 500 fewer jobs by 2035, out of 140,300, which BLS calls "little or no change" ([BLS Handbook, Writers and Authors](https://www.bls.gov/OOH/media-and-communication/writers-and-authors.htm)).
 - **Editors:** about 1,100 fewer jobs, a 1% decline. BLS links this to print newspapers and magazines losing ground to other kinds of media ([BLS Handbook, Editors](https://www.bls.gov/ooh/media-and-communication/editors.htm)).
-- **College teachers:** about 98,200 more jobs across all subjects, a 7% rise, much faster than the average for all jobs ([BLS Handbook, Postsecondary Teachers](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm)).
+- **College English and literature teachers:** no change, at 69,300 jobs in both 2025 and 2035, while college teachers across all subjects are expected to grow 7% ([BLS Handbook, Postsecondary Teachers](https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm)).
 
 ## How people get there
 
@@ -65,6 +65,7 @@ Government forecasters and researchers have both looked at how AI that writes is
 - **AI speeds up routine writing.** In an experiment with 453 college-educated professionals doing writing tasks from their own kind of work, those given ChatGPT finished in 40% less time on average, and the quality of their work rose 18% ([Noy and Zhang, *Science*, July 2023](https://scale.stanford.edu/publications/experimental-evidence-productivity-effects-generative-artificial-intelligence)).
 - **Freelance work felt it first.** A peer-reviewed study of an online freelance market found that after ChatGPT was released, freelancers in the kinds of work most affected by it saw both their number of jobs and their earnings fall, and that the top freelancers were not spared ([Hui, Reshef and Zhou, *Organization Science*, Nov 2024](https://profiles.wustl.edu/en/publications/the-short-term-effects-of-generative-artificial-intelligence-on-e/)).
 - **Exposure is not the same as job loss.** Alongside its 2025–35 forecasts, BLS sorts each job into four levels of exposure (low, moderate, high and very high) to what it calls Super Intelligence, "also known as artificial intelligence or AI." BLS says exposure does not by itself mean jobs will be lost ([BLS AI exposure categories](https://www.bls.gov/emp/publications/ai-exposure-categories.htm), updated 30 Nov 2026).
+- **AI and robots, job by job.** First Rungs sorts jobs into three bands of exposure to AI and robots: college English and literature teachers, editors and writers and authors (higher exposure); high school teachers (some exposure). Exposure means current AI or robots can already do or speed up much of a job's work, compared with other U.S. jobs. It is not a forecast of job loss: in many exposed jobs AI helps people do more, though entry-level tasks change first. The bands draw on research by OpenAI and the University of Pennsylvania (*GPTs are GPTs*), Microsoft Research (*Working with AI*) and Anthropic (robot exposure index); see [how the bands are made](https://github.com/First-Rungs/ladders/blob/main/docs/AUTOMATION-EXPOSURE.md).
 <!-- automation-exposure -->
 
 None of this says what any one young person should do. Forecasts like these change every year, and this page will be updated when BLS publishes new ones.
