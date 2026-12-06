@@ -294,6 +294,7 @@ export const LADDER_IDS = new Set([
   'hospitality-management',
   'human-resources',
   'hunting-and-game-management',
+  'hurdles',
   'hvac-refrigeration',
   'ice-hockey',
   'ice-skating',
