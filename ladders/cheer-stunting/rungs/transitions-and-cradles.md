@@ -18,11 +18,11 @@ can_dos:
     mentor_check: "The coach watches several attempts and confirms."
   - id: cheer-stunting-4-heart-1
     facet: heart
-    text: "Can keep attention on the crowd and the performance, cheer for their own team without taunting another team or its fans, and stay positive when the team is losing or a stunt falls."
+    text: "Can keep attention on the crowd and the performance, cheer for their own team without taunting another team or its fans, and stay positive when the team is losing or a stunt or other skill falls."
     mentor_check: "Watch a full game or showcase, or ask the coach."
   - id: cheer-stunting-4-heart-2
     facet: heart
-    text: "Can call down or stop when a stunt feels unsafe, decline a skill they are not ready for, and report any blow to the head, dizziness or lasting pain to the coach at once."
+    text: "Can call down or stop when a stunt or any other skill feels unsafe, decline a skill they are not ready for, and report any blow to the head, dizziness or lasting pain to the coach at once."
     mentor_check: "Ask them what they would do in each case, then ask the coach whether they do it."
 prerequisites:
   - ladder: cheer-stunting
@@ -84,7 +84,7 @@ The flyer bends or reaches out in the cradle; the bases catch late; the learner 
 - `cheer-stunting-4-hands-1`: Cradles and pop-downs are learned from low stunts first, on mats, with the coach watching and the back spot in place. Stunts at games happen only on a surface the rules allow, with the coach present and the team's spotters in place; a coach who sees a wet field, a hard floor without mats or a crowded sideline calls stunts off.
 - `cheer-stunting-4-heart-2`: Concussions in cheer happen most often in stunts and tumbling. The learner, the coach and a parent learn the warning signs; the coach removes anyone with signs from practice, and the learner returns only when a health professional clears it.
 
-The Cheerleading ladder's rung 0 safety pattern applies, as written on the first rung of this ladder. Everything on this rung stays at prep level or below; going higher waits for the next rung and its Safety Gate.
+Every rung of this ladder follows the Cheerleading ladder's rung 0 safety pattern. Stunting happens only in a class or team led by a coach the program has trained in cheer safety. For school teams many state associations, districts and schools require USA Cheer safety training; a parent or caregiver can ask the program to confirm the coach's training before a first class. Lifts and stunts happen only when that coach is present and leading them, on mats or another surface the rules allow, with spotters in place. They are never tried at home, at a sleepover, on a trampoline, on hard ground or from a video alone. A parent or guardian signs the program's forms and tells the coach about any health condition. Pain that lasts is reported to the coach. After a blow to the head the learner stops for the day and returns only when a health professional clears it, following the program's concussion protocol. Everything on this rung stays at prep level or below; going higher waits for the next rung and its Safety Gate.
 
 ## Credentials
 

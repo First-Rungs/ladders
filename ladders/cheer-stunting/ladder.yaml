@@ -26,10 +26,9 @@ scope: >
   rules allow, with spotters, and only at the levels the governing rules
   allow. Rule and level names (the NFHS spirit rules written with USA Cheer
   for school teams, and the U.S. All Star Federation (USASF) levels for all
-  star teams) are labels used as examples only. Pyramids beyond a braced
-  prep-level pyramid, basket tosses, flips in stunts and inversions are
-  outside this ladder; they belong to the Cheerleading ladder's rung 40 and
-  above. Tumbling belongs to the Tumbling skill ladder; jumps, motions and
+  star teams) are labels used as examples only. Pyramids, basket tosses, flips in stunts and inversions are outside this
+  ladder; pyramids belong to the Cheerleading ladder from rung 25, and
+  tosses, flips in stunts and inversions from rung 40. Tumbling belongs to the Tumbling skill ladder; jumps, motions and
   crowd leading to Cheer Jumps and Motions.
 rungs:
   - slug: roles-grips-and-counts
