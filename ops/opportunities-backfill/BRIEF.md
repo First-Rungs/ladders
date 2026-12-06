@@ -39,7 +39,7 @@ Many field ladders (sports, hobbies, heritage crafts, languages) lead to few job
 - [BLS Employment Projections Table 1.2](https://www.bls.gov/emp/tables/emp-by-detailed-occupation.htm), 2025–35.
 - [BLS AI exposure categories](https://www.bls.gov/emp/publications/ai-exposure-categories.htm), page last updated 30 November 2026: four levels (low, moderate, high, very high) of exposure to what BLS calls Super Intelligence, "also known as artificial intelligence or AI"; exposure does not by itself mean jobs will be lost.
 
-Do not use `catalog/automation-exposure.csv` or its bands; that method (PR #468) is awaiting a ruling. Leave room for it: put the line `<!-- automation-exposure -->` on its own line directly after the BLS AI exposure categories bullet, so the band for each job can be dropped in once it is approved. Keep the section to sources BLS and peer-reviewed studies, the same framing as Leadership and Reading.
+Do not use `catalog/automation-exposure.csv` or its bands; that method (PR #468) is awaiting a ruling. Leave room for it: put the line `<!-- automation-exposure -->` on its own line directly after the BLS AI exposure categories bullet, so the band for each job can be dropped in once it is approved. Give `pay.csv` a `soc` column with each job's SOC code (for example `47-2031`; blank for the all-jobs row) so the bands can be joined. Keep the section to sources BLS and peer-reviewed studies, the same framing as Leadership and Reading.
 
 ## Rules
 
