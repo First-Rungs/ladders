@@ -78,8 +78,8 @@ scope: >
   not people; home maps are the family's own and are not posted. Online GIS
   follows each platform's own account rules (the approved Esports and Game
   Development pattern): school- or parent-managed accounts, or software that
-  needs no account; Esri's no-cost public accounts are for adults (as of Dec
-  2026). No map shows where any child lives, studies or travels, the
+  needs no account; Esri's no-cost public accounts are for adults. No map
+  shows where any child lives, studies or travels, the
   learner's own included. Public comment is never required, and a parent
   agrees first while the learner is a minor. Surveys at rung 40 are
   anonymous and run through an adult-led group (Entrepreneurship rung 30).
@@ -148,7 +148,7 @@ sources:
     publisher: U.S. Bureau of Labor Statistics
     url: https://www.bls.gov/ooh/life-physical-and-social-science/urban-and-regional-planners.htm
     used_for: entry education (master's or accredited bachelor's), internships at 50 and 70, and the New Jersey license note
-  - title: Walkability checklist for youth
+  - title: Walkability checklist
     publisher: U.S. National Highway Traffic Safety Administration (host)
     url: https://www.nhtsa.gov/sites/nhtsa.gov/files/8015-walkabilitychecklistforyouth.pdf
     used_for: the walk audit at rung 10 (room to walk, crossings, driver behavior, pleasantness)
