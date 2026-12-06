@@ -26,6 +26,11 @@
 //                     amazing, game-changing, epic, awesome, super), in ladders and,
 //                     from the command line, in site copy, docs, schemas and templates.
 //                     Quoted text, code, URLs and the proper names in VOICE_ALLOW pass.
+//  10 who masters     field ladders only; habits written as things a learner grows, with no
+//                     fixed-gift words (gifted, innate, natural talent, born leader, born to,
+//                     a gift for, prodigy, talent).
+//                     Missing on a field ladder is a notice until the backfill finishes,
+//                     then an error (WHO_MASTERS_REQUIRED). See docs/WHO-MASTERS.md.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -114,6 +119,29 @@ const BANNED = [
 
 function wordingProblems(text) {
   return BANNED.filter((b) => b.re.test(text)).map((b) => b.why);
+}
+
+// ---------- who masters (check 10) ----------
+// Traits are written as habits a learner grows by practice (readiness, not ages or gifts).
+export const FIXED_TRAIT_BANNED = [
+  { re: /\b(?:gifted|innate|inborn|in-born|god-given)\b/i, why: 'a fixed-gift word ("gifted", "innate", "inborn")' },
+  { re: /\bnatural(?:ly)?[- ](?:talents?|abilit(?:y|ies)|gifts?|born|ear|eye|knack)\b|\bnaturals\b|\ba natural(?: (?:at|with|for)\b|[.,;:!?]|$)/i, why: 'a fixed-gift phrase ("natural talent", "a natural")' },
+  { re: /\bborn (?:with|leaders?|to)\b|\bborn (?!under\b|after\b|in\b)[a-z]+ers?\b/i, why: 'a fixed-gift phrase ("born with", "born leader", "born to")' },
+  { re: /\b(?:a|the) gift for\b|\bprodig(?:y|ies)\b/i, why: 'a fixed-gift phrase ("a gift for", "prodigy")' },
+  { re: /\b(?:you|they|learners?) (?:either )?(?:have it|has it) or (?:you|they) (?:don't|do not)\b/i, why: 'a fixed-gift phrase ("have it or don\'t")' },
+  { re: /\btalent(?:ed|s)?\b/i, why: '"talent" (name the habit and how it grows instead)' },
+];
+// Set to true once every field ladder has who_masters; a field ladder without it then fails.
+export const WHO_MASTERS_REQUIRED = false;
+let _wsIds;
+function workStyleIds() {
+  if (_wsIds !== undefined) return _wsIds;
+  const f = path.join(HERE, '..', 'catalog', 'work-styles.csv');
+  _wsIds = fs.existsSync(f) ? new Set(fs.readFileSync(f, 'utf8').split(/\r?\n/).slice(1).map((l) => l.split(',')[0]).filter(Boolean)) : null;
+  return _wsIds;
+}
+export function fixedTraitProblems(text) {
+  return FIXED_TRAIT_BANNED.filter((b) => b.re.test(String(text ?? ''))).map((b) => b.why);
 }
 
 // ---------- voice (check 9) ----------
@@ -217,6 +245,23 @@ export function checkLadder(ladder, { rel = (p) => p } = {}) {
   for (const key of ['name', 'summary', 'why_it_matters', 'scope']) {
     if (typeof h[key] === 'string') for (const w of wordingProblems(h[key])) add(headerFile, 5, `${key} contains ${w}`);
     if (typeof h[key] === 'string') for (const w of voiceProblems(h[key])) add(headerFile, 9, `${key} contains ${w}`);
+  }
+  // who_masters (field ladders): habits that grow with practice, never fixed gifts. See docs/WHO-MASTERS.md.
+  const wm = h.who_masters;
+  if (!isSkill && !wm && WHO_MASTERS_REQUIRED) add(headerFile, 10, 'field ladder needs who_masters (docs/WHO-MASTERS.md)');
+  if (wm && typeof wm === 'object') {
+    if (isSkill) add(headerFile, 10, 'who_masters belongs on field ladders only');
+    const known = workStyleIds();
+    for (const x of Array.isArray(wm.habits) ? wm.habits : []) {
+      if (known && x?.work_style && !known.has(x.work_style)) add(headerFile, 10, `who_masters habit "${x.habit}": work_style ${x.work_style} is not in catalog/work-styles.csv`);
+    }
+    const texts = [['who_masters summary', wm.summary], ...(Array.isArray(wm.habits) ? wm.habits.flatMap((x, i) => [[`who_masters habit ${i + 1}`, x?.habit], [`who_masters habit ${i + 1} how_it_grows`, x?.how_it_grows]]) : [])];
+    for (const [label, s] of texts) {
+      if (typeof s !== 'string') continue;
+      for (const w of wordingProblems(s)) add(headerFile, 5, `${label} contains ${w}`);
+      for (const w of voiceProblems(s)) add(headerFile, 9, `${label} contains ${w}`);
+      for (const w of fixedTraitProblems(s)) add(headerFile, 10, `${label} contains ${w}`);
+    }
   }
   // 9 voice in the rest of the header's own words (not the titles of outside works or credentials)
   for (const c of Array.isArray(h.credential_crosswalk) ? h.credential_crosswalk : []) {
@@ -443,6 +488,10 @@ if (isMain) {
     for (const f of walk(dir).filter((f) => /\.(md|ya?ml|csv|mjs|js|json)$/.test(f))) {
       if (/^(<{7} |>{7} )/m.test(fs.readFileSync(f, 'utf8'))) { console.log(`  x ${f} [markers] leftover merge-conflict markers`); total++; }
     }
+  }
+  if (!WHO_MASTERS_REQUIRED && process.argv.length <= 2 && fs.existsSync('ladders')) {
+    const missing = listLadderDirs(path.resolve('ladders')).map(readLadder).filter((l) => l.header?.size === 'field' && !l.header?.who_masters).length;
+    if (missing) console.log(`Notice: ${missing} field ladder${missing === 1 ? '' : 's'} without who_masters yet (docs/WHO-MASTERS.md).`);
   }
   if (total) { console.log(`\n${total} problem${total === 1 ? '' : 's'} found.`); process.exit(1); }
   console.log('All checks passed.');
