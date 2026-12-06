@@ -81,7 +81,7 @@ Items 4–23 come from the catalog's first pass; items 24–43 from the second p
 
 From `catalog/coverage/unpaid-callings.csv` (rank order). For every adult calling, 100 is a master practitioner who trains others, at any age (ruling 8b; ops/PACKET.md). Family rows go in the Family & home category. A new id needs its catalog row (and breadth and interest-profile rows for fields) in a separate small PR before drafting. `existing` rows: check the live ladder covers the calling and log it; `broaden` rows: a minor version of the existing ladder.
 
-U1. [ ] parenting (field, Family & home). Parenting.
+U1. [x] parenting (field, Family & home). Parenting. Catalog row PR https://github.com/First-Rungs/ladders/pull/761; ladder PR https://github.com/First-Rungs/ladders/pull/762 (draft 1.0.0; Independent Review: PASS, docs/reviews/parenting.md; four new Safety Gates and a first-job ruling wait on Jordan).
 U2. [ ] family-caregiving (field, Family & home). Family Caregiving.
 U3. [ ] mentoring (field, Leadership & service). Mentoring.
 U4. [ ] home-education (field, Family & home). Home Education.
