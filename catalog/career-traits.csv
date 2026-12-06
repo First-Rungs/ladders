@@ -139,10 +139,12 @@ onet_soc,title,onet_release,values_release,styles,interests,values,note
 19-3034.00,School Psychologists,31.0,30.2,Empathy;Cooperation;Dependability;Attention to Detail;Sincerity,R:1;I:5;A:3.31;S:6.77;E:2.82;C:4.01,Relationships;Independence;Achievement,
 19-3039.00,"Psychologists, All Other",31.0,30.2,,,,no Work Styles data for this code in this release
 19-3041.00,Sociologists,31.0,30.2,Intellectual Curiosity;Innovation;Achievement Orientation;Integrity;Dependability,R:1.56;I:6.5;A:3.99;S:4.36;E:3.08;C:3.6,Achievement;Independence;Recognition,
+19-3051.00,Urban and Regional Planners,31.0,30.2,Dependability;Cooperation;Integrity;Intellectual Curiosity;Attention to Detail,R:3.22;I:5.31;A:3.06;S:3.03;E:4.46;C:3.96,Relationships;Achievement;Working Conditions,
 19-3091.00,Anthropologists and Archeologists,31.0,30.2,Intellectual Curiosity;Innovation;Attention to Detail;Adaptability;Achievement Orientation,R:3.99;I:6.84;A:4.21;S:3.67;E:1.63;C:3.19,Achievement;Independence;Working Conditions,
 19-3092.00,Geographers,31.0,30.2,Intellectual Curiosity;Attention to Detail;Innovation;Dependability;Adaptability,R:5.11;I:6.74;A:3.69;S:2.72;E:2.1;C:3.69,Independence;Achievement;Working Conditions,
 19-3093.00,Historians,31.0,30.2,Intellectual Curiosity;Attention to Detail;Integrity;Dependability;Achievement Orientation,R:2.39;I:5.32;A:3.7;S:3.22;E:2.35;C:4.87,Achievement;Recognition;Relationships,
 19-3094.00,Political Scientists,31.0,30.2,Intellectual Curiosity;Integrity;Attention to Detail;Achievement Orientation;Tolerance for Ambiguity,R:1;I:6.71;A:3.87;S:3.42;E:3.61;C:3.52,Achievement;Working Conditions;Recognition,
+19-3099.01,Transportation Planners,31.0,30.2,Attention to Detail;Dependability;Intellectual Curiosity;Achievement Orientation;Cooperation,R:3.59;I:5.6;A:2.01;S:1.76;E:3.14;C:4.87,Achievement;Independence;Working Conditions,
 19-4012.00,Agricultural Technicians,31.0,30.2,Dependability;Attention to Detail;Perseverance;Integrity;Achievement Orientation,R:6.82;I:4.57;A:1;S:1.46;E:1.99;C:4.26,Relationships;Support;Working Conditions,
 19-4012.01,Precision Agriculture Technicians,31.0,30.2,Attention to Detail;Innovation;Dependability;Intellectual Curiosity;Cautiousness,R:6.46;I:5.4;A:1.23;S:1.39;E:2.11;C:4.95,Working Conditions;Independence;Achievement,
 19-4013.00,Food Science Technicians,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Integrity;Achievement Orientation,R:5.57;I:4.51;A:1.33;S:1.73;E:1.96;C:5.04,Support;Relationships;Achievement,
@@ -404,5 +406,6 @@ onet_soc,title,onet_release,values_release,styles,interests,values,note
 53-5021.00,"Captains, Mates, and Pilots of Water Vessels",31.0,30.2,Leadership Orientation;Dependability;Cautiousness;Attention to Detail;Stress Tolerance,R:5.61;I:2.64;A:1;S:1.88;E:4.22;C:4.56,Independence;Support;Relationships,
 53-5022.00,Motorboat Operators,31.0,30.2,Dependability;Cautiousness;Integrity;Attention to Detail;Self-Control,R:6.54;I:2.22;A:1.12;S:1.99;E:3.19;C:3.66,Relationships;Support;Independence,
 53-5031.00,Ship Engineers,31.0,30.2,Dependability;Attention to Detail;Cautiousness;Stress Tolerance;Leadership Orientation,R:6.44;I:3.54;A:1;S:1.76;E:3.73;C:4.91,Relationships;Support;Independence,
+53-6041.00,Traffic Technicians,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Integrity;Stress Tolerance,R:4.87;I:4.38;A:1.4;S:1.93;E:1.96;C:4.47,Independence;Relationships;Support,
 55-1016.00,Infantry Officers,31.0,30.2,,,,no Work Styles data for this code in this release
 55-3016.00,Infantry,31.0,30.2,,,,no Work Styles data for this code in this release
