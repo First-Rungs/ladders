@@ -30,17 +30,17 @@ safety:
   - can_do: docent-and-interpretation-3-hands-1
     why: Working with other people's children in a program. Only inside the institution's organized education program, after its youth protection training, with a parent's permission while the learner is a minor, in sight of the teacher or staff member in charge, and never alone with a child out of staff sight. This is the ratified Teaching and Tutoring gate for working with other people's children in programs (6 Dec 2026), applied here.
     tier: gate
-  - can_do: docent-and-interpretation-3-hands-2
+  - can_do: docent-and-interpretation-3-hands-1
     why: At zoos, farms and outdoor sites, animal handling and water or trail work follow those ladders' own Safety Gates and the institution's rules.
     tier: note
 credentials:
   - credential: Certified Interpretive Guide (CIG)
     issuer: National Association for Interpretation
-    url: https://www.interpnet.com/NAI/nai/_prof_development/cig.aspx
+    url: https://nai-us.org/nai/_prof_development/cig.aspx
 ways_to_learn:
   - kind: course
     title: "National Association for Interpretation: Certified Interpretive Guide course"
-    url: https://www.interpnet.com/NAI/nai/_prof_development/cig.aspx
+    url: https://nai-us.org/nai/_prof_development/cig.aspx
     sponsor: false
   - kind: website
     title: National Association for Interpretation
@@ -72,4 +72,4 @@ Gives the same talk to every group; programs have topics but no theme; never che
 
 ## Safety
 - `docent-and-interpretation-3-hands-1` (Safety Gate): Working with other people's children in a program. Only inside the institution's organized education program, after its youth protection training, with a parent's permission while the learner is a minor, in sight of the teacher or staff member in charge, and never alone with a child out of staff sight. This is the ratified Teaching and Tutoring gate for working with other people's children in programs (6 Dec 2026), applied here.
-- `docent-and-interpretation-3-hands-2` (parent note): At zoos, farms and outdoor sites, animal handling and water or trail work follow those ladders' own Safety Gates and the institution's rules.
+- `docent-and-interpretation-3-hands-1` (parent note): At zoos, farms and outdoor sites, animal handling and water or trail work follow those ladders' own Safety Gates and the institution's rules.

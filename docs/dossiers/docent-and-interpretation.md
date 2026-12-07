@@ -6,7 +6,7 @@
 
 **Counts toward.** Not claimed. Museum Curation and History rungs 0 to 10 include can-dos this ladder does not teach (for example handling and labeling a collection, or a timeline of one's own family), so nothing is met whole under the strict rule.
 
-**Safety.** 1-hands-2 and 2-hands-1 (serving at an institution with adults outside the family) apply the ratified Community Volunteering rung 2 gate; 3-hands-2 (leading programs for school groups of other people's children) applies the ratified Teaching and Tutoring gate. Parent note on animals and outdoor sites at rung 3. No new gate.
+**Safety.** 1-hands-2 and 2-hands-1 (serving at an institution with adults outside the family) apply the ratified Community Volunteering rung 2 gate; 3-hands-1 (leading programs for school groups of other people's children) applies the ratified Teaching and Tutoring gate. Parent note on animals and outdoor sites at rung 3. No new gate.
 
 **Automation check.** Audio guides and AI chat now answer visitors' factual questions; the can-dos centre on reading a live audience, connecting meaning to people and training others.
 

@@ -36,7 +36,7 @@ credential_crosswalk:
   - credential: Certified Interpretive Guide (CIG)
     issuer: National Association for Interpretation
     rung: 3
-    url: https://www.interpnet.com/NAI/nai/_prof_development/cig.aspx
+    url: https://nai-us.org/nai/_prof_development/cig.aspx
     note: The entry certification for front-line interpreters.
   - credential: Certified Interpretive Trainer (CIT)
     issuer: National Association for Interpretation
@@ -46,7 +46,7 @@ credential_crosswalk:
 sources:
   - title: Certified Interpretive Guide course
     publisher: National Association for Interpretation
-    url: https://www.interpnet.com/NAI/nai/_prof_development/cig.aspx
+    url: https://nai-us.org/nai/_prof_development/cig.aspx
     used_for: the entry certification for interpretive guides (rung 3)
   - title: Professional certifications
     publisher: National Association for Interpretation
