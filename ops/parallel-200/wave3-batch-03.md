@@ -25,8 +25,7 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 Ruled by Jordan 6 Dec 2026, 8:46 AM: every gate below that was held after the earlier approvals is approved as written (option (a)), and has moved out of this section. Record: `ops/ratified/held-safety-gates-2026-12-06.csv`. Items: Special Education, Health Informatics, Soil Science, Intelligence and National Security, Building Maintenance, Cleaning and Facility Services.
 
-- **Appliance and Equipment Repair (PR #806): four new Safety Gates, rungs 20, 30, 40 and 50 (`appliance-and-equipment-repair-20-hands-1`, `-30-hands-1`, `-40-hands-1`, `-50-hands-1`).** Question, options and recommendation (a) in ops/FOR-JORDAN.md. Merged as Draft with the gate text in place; Independent Review agrees with (a).
-- **Rail Operations (PR #805): two new Safety Gates, rung 30 heritage railroad volunteering (`rail-operations-30-hands-1`) and rung 40 first railroad job (`rail-operations-40-hands-1`).** Question, options and recommendation (a) in ops/FOR-JORDAN.md. Merged as Draft with the gate text in place; Independent Review agrees with (a).
+Ruled by Jordan 7 Dec 2026, 9:13 AM: every gate held here after the 6 Dec approvals is approved as written (option (a)), and has moved out of this section. Record: `ops/ratified/held-safety-gates-2026-12-06.csv`. Items: Appliance and Equipment Repair, Rail Operations.
 
 ## Follow-ups for the consolidation pass
 
