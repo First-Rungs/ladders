@@ -1,0 +1,161 @@
+id: insurance-and-risk
+name: Insurance and Risk
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: insurance-and-risk
+summary: >
+  Understanding, pricing and paying for risk fairly: from spotting risks at
+  home, through how insurance shares risk, claims and policy work and licensed
+  adjusting and underwriting, to managing risk for organizations and designing
+  the risk systems that others learn to run.
+why_it_matters: >
+  Insurance lets families and businesses recover from fires, crashes, storms
+  and illness, and it employs hundreds of thousands in claims and
+  underwriting. AI now scores risks and reviews simple claims, so the valuable
+  skills are judgment on hard cases, honesty, fair treatment of people after a
+  loss and checking that models are fair.
+who_masters:
+  summary: >
+    People who master insurance and risk tend to keep honesty in their work,
+    think before acting, check details, set a high bar and stay with hard
+    problems. The work is organised and enterprising, with an analytical side.
+    Each habit is practised on the rungs, from checking smoke alarms to
+    designing risk systems, not given.
+  habits:
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: At rung 40 the learner records a loss exactly as reported, and at rung 60 pays what the policy owes even when no one would notice less.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: At rung 10 the learner checks the smoke alarms with a parent, and at rung 60 weighs every fact before deciding a claim.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: At rung 20 the learner makes a complete home inventory, and at rung 50 reads policy wording line by line.
+  - habit: Working without a full answer
+    work_style: 1.D.1.d
+    how_it_grows: At rung 50 the learner decides a claim with some facts still unknown and says what would change it, and at rung 80 prices risks no one has insured before.
+  - habit: Sticking with hard problems
+    work_style: 1.D.1.h
+    how_it_grows: At rung 60 the learner works a complex claim through to a fair settlement, and at rung 90 rebuilds a program after a catastrophe.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [13-1031.00, 43-9041.00, 13-2053.00, 13-1032.00, 41-3021.00, 15-2011.00, 13-2054.00]
+workforce_entry:
+  rung: 40
+  roles:
+  - insurance claims clerk
+  - policy processing clerk
+  - insurance customer service representative
+  basis:
+    method: rung-text
+    note: Claims and policy processing clerks and insurance customer service representatives are hired to take first notice of loss, process policies and documents accurately and keep information private, which is what rung 40 describes. The licensed adjuster or producer is rung 50.
+scope: >
+  Insurance and risk work: risk and probability, how insurance pools risk,
+  personal and commercial lines (auto, home, life, health, liability,
+  property, workers' compensation), policies and coverage, claims intake,
+  investigation, estimating and settlement, fraud, underwriting and pricing,
+  insurance law and regulation, privacy, catastrophe response, reinsurance,
+  risk management for organizations and the fair use of AI models in pricing
+  and claims. Calibration: 100 is master level, a highly capable professional
+  with master's-level depth in risk management or insurance and top
+  professional designations (such as CPCU and ARM), who designs risk systems
+  and trains their leaders. The state adjuster or producer license is an entry
+  license with a short course and exam, so it sits at 50 rather than at the 70
+  to 80 of a professional license; the CPCU sits at 80. Neighbours: pricing
+  with advanced mathematics as a profession is Actuarial Science; investing
+  and banking are Finance and Investing; selling as a profession is Sales; law
+  is Law; vehicle repair is Collision Repair. Beyond 100 (a note, not a rung):
+  research and national insurance regulation.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - budgeting
+  - mathematics
+  feeds:
+  - actuarial-science
+  - finance-and-investing
+  - law
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Associate in General Insurance (AINS)
+  issuer: The Institutes
+  rung: 50
+  url: https://www.theinstitutes.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: State adjuster license or property and casualty producer license
+  issuer: The state insurance department (see NAIC)
+  rung: 50
+  url: https://content.naic.org/
+  note: About this rung; the state sets the rules. Proposal until a maintainer confirms.
+- credential: Associate in Claims (AIC) or Associate in Commercial Underwriting (AU)
+  issuer: The Institutes
+  rung: 60
+  url: https://www.theinstitutes.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Chartered Property Casualty Underwriter (CPCU)
+  issuer: The Institutes
+  rung: 80
+  url: https://www.theinstitutes.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Associate in Risk Management (ARM)
+  issuer: The Institutes
+  rung: 80
+  url: https://www.theinstitutes.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Financial Risk Manager (FRM)
+  issuer: Global Association of Risk Professionals (GARP)
+  rung: 90
+  url: https://www.garp.org/frm
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Master's degree in risk management and insurance
+  issuer: Universities
+  rung: 100
+  url: https://www.rims.org/
+  note: About this rung for knowledge depth, together with a record of designing risk programs and training leaders. Proposal until a maintainer confirms.
+sources:
+- title: Claims Adjusters, Appraisers, Examiners, and Investigators (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/business-and-financial/claims-adjusters-appraisers-examiners-and-investigators.htm
+  used_for: first job and why it matters
+- title: Claims Adjusters, Examiners, and Investigators (13-1031.00)
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/13-1031.00
+  used_for: who masters it and the tasks of rungs 40 to 70
+- title: The Institutes (CPCU and associate designations)
+  publisher: The Institutes
+  url: https://www.theinstitutes.org/
+  used_for: rungs 50 to 80
+- title: National Association of Insurance Commissioners
+  publisher: NAIC
+  url: https://content.naic.org/
+  used_for: rung 50 (state licensing) and rungs 60 to 90 (regulation)
+- title: Insurance Information Institute
+  publisher: Triple-I
+  url: https://www.iii.org/
+  used_for: rungs 10 to 40 (how insurance works)
+- title: National Insurance Crime Bureau
+  publisher: NICB
+  url: https://www.nicb.org/
+  used_for: rungs 40 to 60 (fraud)
+- title: RIMS, the risk management society
+  publisher: RIMS
+  url: https://www.rims.org/
+  used_for: rungs 80 to 100
+- title: Financial Risk Manager
+  publisher: Global Association of Risk Professionals
+  url: https://www.garp.org/frm
+  used_for: rung 90
+- title: FloodSmart
+  publisher: Federal Emergency Management Agency (National Flood Insurance Program)
+  url: https://www.floodsmart.gov/
+  used_for: rungs 20 and 60
+license: CC-BY-4.0
