@@ -26,3 +26,6 @@ Five other pages still say "a mobile app" (how-it-works steps, rung pages' recor
 `npm run check` passes; `node site/build.mjs` builds; `npm test` 347/347.
 
 Verdict: pass with the fixes above. Landed.
+
+## Follow-up: brand/hero-7dec-app
+Per Jordan's instruction to address the mobile-app framing everywhere, a follow-up PR replaced every remaining "a mobile app" claim with the First Rungs web app, marked "(coming soon)" while site/app.json keeps it unpublished: How it works (the "parent asks" step, Portable records, For parents), the record hint on rung pages, the About page and the Mentor Checks page (they share those sections), and the questionnaire results hint (hard-coded in site/public/js/questionnaire.js; app.json's note says to drop it when the app is published). The hero line now reads "the free First Rungs web app (coming soon). Free to use." as the coordinator specified. The built site has no "mobile app" left.
