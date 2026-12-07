@@ -1,0 +1,60 @@
+id: election-work
+name: Election Work
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: civics-and-government
+summary: Helping run fair, accurate elections as a poll worker for a local election office, from understanding how elections are run, through working the polls as a student and an experienced poll worker, to leading a polling place and training other poll workers.
+why_it_matters: Every election depends on hundreds of thousands of trained poll workers, and many election offices struggle to find enough. Many states let high school students serve, so a young person can help their community vote and learn how democracy works from the inside.
+scope: 'Working for a local election office as a poll worker or election judge: how elections are administered, poll worker training and oaths, setting up and closing a polling place, checking in voters, issuing ballots, helping voters with accessible equipment, provisional ballots and problems as procedures direct, chain of custody and reconciliation, leading a polling place, and recruiting and training poll workers. Rules differ by state and county: the ladder points to the U.S. Election Assistance Commission''s lookup tool and state compendium and to each local election office, and never states or interprets election law. It is strictly nonpartisan: no rung favors a party, candidate or ballot measure, and the learner keeps their own views out of the polling place. Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): the top rung is a master practitioner who trains others, a poll worker trainer. Rungs 1 and 2 cover what a young person can do now (understanding elections, and
+  serving as a student poll worker where the state allows it). No rung is tied to an age. Neighbours: Civics and Government is the field ladder this skill counts toward; election administration as a career belongs there.'
+rungs:
+- slug: understands-how-elections-run
+  name: Understands How Elections Run
+- slug: student-poll-worker
+  name: Student Poll Worker
+- slug: experienced-poll-worker
+  name: Experienced Poll Worker
+- slug: polling-place-lead
+  name: Polling Place Lead
+- slug: poll-worker-trainer
+  name: Poll Worker Trainer
+counts_toward:
+- ladder: civics-and-government
+  rung: 30
+related_ladders:
+  builds_on:
+  - civics-and-government
+  feeds:
+  - civics-and-government
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Poll worker training and oath (the local election office's own)
+  issuer: County and city election offices
+  rung: 2
+  url: https://www.eac.gov/help-america-vote
+  note: Each jurisdiction trains and swears in its own poll workers. A proposal until a maintainer confirms it.
+sources:
+- title: Help America Vote, become a poll worker (with the Poll Worker Recruitment Lookup Tool, the Poll Worker Preparedness Checklist and the State Compendium of Election Worker Laws and Statutes)
+  publisher: U.S. Election Assistance Commission
+  url: https://www.eac.gov/help-america-vote
+  used_for: rungs 1 to 3 (what poll workers do, finding local requirements, preparing for Election Day); opened 7 Dec 2026
+- title: Poll Worker Resources for Election Officials
+  publisher: U.S. Election Assistance Commission
+  url: https://www.eac.gov/election-officials/poll-worker-resources-election-officials
+  used_for: rungs 4 and 5 (recruitment and training resources for election officials); opened 7 Dec 2026
+- title: Studies and Reports (Election Administration and Voting Survey)
+  publisher: U.S. Election Assistance Commission
+  url: https://www.eac.gov/research-and-data/studies-and-reports
+  used_for: why it matters (poll worker numbers and recruitment difficulty, as cited in the research row)
+- title: State election office finder
+  publisher: USA.gov
+  url: https://www.usa.gov/state-election-office
+  used_for: rung 1 (finding the state and local election office)
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+license: CC-BY-4.0
