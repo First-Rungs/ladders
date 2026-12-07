@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Podiatry (podiatry) 1.0.0 draft field ladder, 11 rungs, 38 can-dos; doctoral exception by precedent (100 = graduating DPM, school at 70); every gate applies a ratified Medicine gate; field-interests ISR with traits rows; new icon. PR #825, Independent Review pending. Web use: 1 search, 1 fetch, about 25 link checks.
+- 7 Dec 2026: Stream wave-left: Podiatry (podiatry) 1.0.0 draft field ladder, 11 rungs, 38 can-dos; doctoral exception by precedent (100 = graduating DPM, school at 70); every gate applies a ratified Medicine gate; field-interests ISR with traits rows; new icon. PR #825, Independent Review: PASS WITH FIXES (docs/reviews/podiatry.md). Web use: 1 search, 1 fetch, about 25 link checks.
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 
