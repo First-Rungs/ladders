@@ -44,3 +44,6 @@ Independent Review (did not write the draft). Pull request #438, branch `paralle
 9. **D License at 60 for a college player is generous.** Not blocking; the dossier flags it and the crosswalk says "about this rung".
 
 Soccer is ready to merge with these fixes; the heading gate waits on Jordan as written in the batch file.
+
+## Follow-up, 7 Dec 2026 (cleanup-7dec, sports consistency)
+- Rung 35 `soccer-35-hands-2`: the refereeing and helper entry was a parent note while Volleyball rung 30, Basketball rung 30 and Sports Officiating treat the same activity as a gate. Per Jordan's instruction for this run, the gate version is used everywhere: the entry is now `tier: gate`, applying the approved Volleyball rung 30 helper and official gate text (`volleyball-30-hands-2`) with the soccer-specific route (state referee program, Grassroots license, assignor and mentor). Every condition of the old note is kept; nothing new is allowed. Not a new gate, so nothing is held for Jordan.

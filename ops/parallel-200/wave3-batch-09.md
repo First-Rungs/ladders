@@ -25,11 +25,7 @@ Safety Gates and rulings from this batch, each as a concrete question with 2 to 
 
 - None open. The Podiatry scale question was applied by precedent of the 6 Dec doctoral-fields ruling (option A; Coordinator, 6 Dec 2026; Jordan may overrule); see ops/LOG.md.
 
-- **Commercial Maritime Operations (PR #829): three new Safety Gates, rungs 30, 50 and 60 (`maritime-operations-30-hands-1`, `-50-hands-1`, `-60-hands-1`); rungs 10 and 20 reuse the approved Seamanship and Boating gates.** Question, options and recommendation (a) in ops/FOR-JORDAN.md. Merged as Draft with the gate text in place; Independent Review agrees with (a).
-- **Logging and Forest Operations (PR #830): four new Safety Gates, rungs 20, 30, 50 and 60 (`logging-and-forestry-operations-20-hands-2`, `-30-hands-1`, `-50-hands-1`, `-60-hands-1`).** Question, options and recommendation (a) in ops/FOR-JORDAN.md. Merged as Draft with the gate text in place; Independent Review agrees with (a).
-- **Leather and Footwear Production (PR #827): three new Safety Gates, rungs 30, 40 and 50 (`leather-and-footwear-30-hands-1`, `-40-hands-1`, `-50-hands-1`); rung 20 reuses the Leathercraft cutting gate.** Question, options and recommendation (a) in ops/FOR-JORDAN.md. Merged as Draft with the gate text in place; Independent Review agrees with (a).
-- **Process and Plant Operations (PR #826): three new Safety Gates, rungs 40, 50 and 60 (`process-plant-operations-40-hands-1`, `-50-hands-1`, `-60-hands-1`), and a parent note at 30.** Question, options and recommendation (a) in ops/FOR-JORDAN.md. Merged as Draft with the gate text in place; Independent Review agrees with (a).
-- **Taxidermy (PR #831): three new Safety Gates, rungs 30, 40 and 50 (`taxidermy-30-hands-1`, `-40-hands-1`, `-50-hands-1`).** Question, options and recommendation (a) in ops/FOR-JORDAN.md. Merged as Draft with the gate text in place; Independent Review agrees with (a).
+Ruled by Jordan 7 Dec 2026, 9:13 AM: every gate held here after the 6 Dec approvals is approved as written (option (a)), and has moved out of this section. Record: `ops/ratified/held-safety-gates-2026-12-06.csv`. Items: Commercial Maritime Operations, Logging and Forest Operations, Leather and Footwear Production, Process and Plant Operations, Taxidermy.
 
 ## Follow-ups for the consolidation pass
 
