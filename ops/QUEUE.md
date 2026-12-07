@@ -153,6 +153,24 @@ G13. [x] insurance-and-risk (field). Insurance and Risk: 2 careers, about 38,400
 G14. [x] real-estate (field). Real Estate: 1 career, about 36,900 openings a year; property, real estate and community association managers. PR #843.
 G15. [x] physical-therapy-and-rehabilitation (field). Physical and Occupational Therapy: 6 careers, about 35,000 openings a year; physical and occupational therapy assistants and aides, recreational therapists. PR #844.
 
+Rerun 7 Dec 2026 (tools/career-gaps.mjs, docs/coverage/career-gaps.md) after G1 to G15 and the wave-three ladders landed: 82 careers still have no live field ladder (69 need one of 30 unwritten field ladders; 13 name a live ladder whose fit is not clear). The next fifteen by yearly openings follow; not yet approved by Jordan.
+
+G16. [ ] butchery (field). Butchery and Meat Cutting: 2 careers, about 24,700 openings a year; meat, poultry and fish cutters and trimmers, slaughterers and meat packers.
+G17. [ ] library-science (field). Library Science: 3 careers, about 23,700 openings a year; librarians and media collections specialists, library technicians, library science teachers.
+G18. [ ] medical-imaging (field). Medical Imaging: 4 careers, about 22,100 openings a year; radiologic and MRI technologists, diagnostic medical sonographers, nuclear medicine technologists.
+G19. [ ] printing-and-bookbinding (field). Printing and Bookbinding: 2 careers, about 14,400 openings a year; printing press operators, print binding and finishing workers.
+G20. [ ] concrete-finishing (field). Concrete Finishing: 2 careers, about 13,700 openings a year; cement masons and concrete finishers, terrazzo workers.
+G21. [ ] industrial-maintenance (field). Industrial Maintenance and Millwright: 1 career, about 13,600 openings a year; installation, maintenance and repair helpers.
+G22. [ ] roofing (field). Roofing: 2 careers, about 12,600 openings a year; roofers and roofers' helpers.
+G23. [ ] speech-language-pathology (field). Speech-Language Pathology: 2 careers, about 12,500 openings a year; speech-language pathologists and assistants.
+G24. [ ] water-and-wastewater-treatment (field, new). Water and Wastewater Treatment: 1 career, about 10,000 openings a year; water and wastewater treatment plant and system operators; new id (proposed in catalog/coverage/new-ladders.csv), needs a catalog row (and breadth and interest-profile rows) first.
+G25. [ ] sheet-metal (field). Sheet Metal: 1 career, about 9,800 openings a year; sheet metal workers.
+G26. [ ] drywall-and-plaster (field). Drywall and Plastering: 3 careers, about 9,000 openings a year; drywall and ceiling tile installers, tapers, plasterers and stucco masons.
+G27. [ ] masonry (field). Masonry: 5 careers, about 8,200 openings a year; brick, block and stone masons, segmental pavers, masons' helpers.
+G28. [ ] interior-design (field). Interior Design: 1 career, about 7,700 openings a year; interior designers.
+G29. [ ] floral-design (field). Floral Design: 1 career, about 5,200 openings a year; floral designers.
+G30. [ ] glazing (field). Glazing: 1 career, about 3,900 openings a year; glaziers.
+
 ## Protocol work
 
 1. [~] **The First Rungs app, a minimal reference app (parent and mentor sides):** spec docs/FAMILY-APP.md, learner record and parent checks docs/LEARNER-RECORD.md (Jordan, 5 Dec). Jordan ruled 6 Dec that it is a minimal reference app: it shows the protocols working end to end and leaves everything else to apps built on First Rungs (docs/FAMILY-APP.md section 1). Order of work in docs/FAMILY-APP.md section 10. Claimed by the app thread.
