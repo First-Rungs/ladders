@@ -104,7 +104,7 @@ U20. [ ] emergency-medical-services (field, Health & care; existing: emergency-m
 U21. [ ] casa-advocacy (skill, Leadership & service). Court Advocacy for Children (CASA).
 U22. [ ] hospice-volunteering (skill, Health & care). Hospice and End-of-Life Volunteering.
 U23. [ ] crisis-line-volunteering (skill, Health & care). Crisis Line Volunteering.
-U24. [ ] election-work (skill, Leadership & service). Election Work.
+U24. [x] election-work (skill, Leadership & service). Election Work. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/859 (draft 1.0.0, 5 rungs, 17 can-dos; counts toward Civics and Government 30; Independent Review pending; no Safety Gates).
 U25. [ ] board-service (skill, Leadership & service). Board Service.
 U26. [ ] school-and-parent-group-leadership (skill, Leadership & service). School and Parent Group Leadership.
 U27. [ ] fundraising (skill, Business & money). Fundraising.
