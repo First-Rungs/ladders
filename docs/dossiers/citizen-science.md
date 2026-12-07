@@ -6,7 +6,7 @@
 
 **Counts toward.** Not claimed. Biology and Conservation rungs 0 to 10 include can-dos this ladder does not teach (for example life cycles and caring for living things), so no field rung is met whole under the strict rule.
 
-**Safety.** 2-hands-2 (stream or water monitoring) applies the ratified Conservation and Natural Resources rung 20 gate word for word. Parent notes on 1-hands-1 (accounts and location privacy on observation apps) and 4-hands-1 (public events with other families). No new gate.
+**Safety.** 2-hands-2 (stream or water monitoring) applies the ratified Conservation and Natural Resources rung 20 gate word for word. Parent notes on 1-hands-1 (accounts and location privacy on observation apps), 3-hands-1 (online contact when identifying others' records; added by the Independent Review) and 4-hands-1 (public events with other families). No new gate.
 
 **Automation check.** Image recognition now suggests species and classifies images; the can-dos centre on careful observation, following protocol, judging identifications and leading people.
 

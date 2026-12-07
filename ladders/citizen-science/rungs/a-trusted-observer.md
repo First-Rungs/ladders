@@ -26,7 +26,10 @@ prerequisites:
 next:
   - ladder: citizen-science
     rung: leading-and-training-observers
-safety: []
+safety:
+  - can_do: citizen-science-3-hands-1
+    why: Adding identifications and comments to other people's records is contact with people online. A parent knows which projects the learner takes part in, and the learner shares no personal details in comments or messages.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool
@@ -60,3 +63,6 @@ Agrees with others' identifications without checking; argues instead of explaini
 - `citizen-science-3-hands-1`: Ask a naturalist or project reviewer to check a sample.
 - `citizen-science-3-hands-2`: Ask the observer helped.
 - `citizen-science-3-heart-1`: Look at a disagreement in the record.
+
+## Safety
+- `citizen-science-3-hands-1` (parent note): Adding identifications and comments to other people's records is contact with people online. A parent knows which projects the learner takes part in, and the learner shares no personal details in comments or messages.
