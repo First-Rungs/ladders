@@ -679,6 +679,7 @@ export const LADDER_IDS = new Set([
   'word-games',
   'world-cuisines',
   'world-geography',
+  'worship-music-leadership',
   'wrestling',
   'writing',
   'yoga',
