@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Mon 7 Dec 2026 — Callings B: U43 Community Volunteering checked (PR #838)
+- Existing skill ladder covers the calling as the general on-ramp; training others sits in Leadership and the specific calling ladders. Queue ticked; no ladder change. needs review: #838. Web: none.
+
 ## Mon 7 Dec 2026 — Callings B: U39 Horticulture and Gardening checked (PR #837)
 - Existing field ladder covers the calling: Extension Master Gardener already at rung 60 in the crosswalk, training and teaching at 90 and 100. Queue ticked; no ladder change. needs review: #837. Web: none.
 
