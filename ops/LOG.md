@@ -10,6 +10,7 @@
 
 
 
+- 7 Dec 2026: Callings A: Pastoral Care and Volunteer Chaplaincy (pastoral-care-and-chaplaincy) 1.0.0 draft skill ladder, unpaid callings U29, PR https://github.com/First-Rungs/ladders/pull/866 (catalog row included; review pending; no new gate). Web: about 9 link checks, 2 page reads.
 ## Mon 7 Dec 2026 — Callings B: Community Organizing and Advocacy 1.0.0 draft (unpaid callings U47, PR #881)
 - New skill ladder, Leadership & service, four rungs, 16 can-dos; nonpartisan methods; top rung builds coalitions and trains organizers (ruling 8b). Catalog row, icon, dossier. One gate applies ratified Community Volunteering 2; parent notes on media and petitions; no new gate. needs review: #881. Web: 0 searches, about 15 link checks.
 - 7 Dec 2026: Callings A: Food Bank and Meal Service (food-security-volunteering) 1.0.0 draft skill ladder, unpaid callings U28, PR https://github.com/First-Rungs/ladders/pull/865 (catalog row included; review pending; one new Safety Gate held). Web: about 10 link checks, 1 page read.
