@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Tennis (tennis) 0.1.0 draft reference field ladder: USTA NTRP 1.5 to 6.0 on rungs 10 to 100 and the ITF World Tennis Number's starting end, light rung pages, no can-dos; field-interests RSE (sport careers, as Volleyball) with field-traits and field-riasec rows; workforce_entry unset (sport field). PR #798, Independent Review pending. Web use: 3 fetches, 1 search, link checks.
+- 7 Dec 2026: Stream wave-left: Tennis (tennis) 0.1.0 draft reference field ladder: USTA NTRP 1.5 to 6.0 on rungs 10 to 100 and the ITF World Tennis Number's starting end, light rung pages, no can-dos; field-interests RSE (sport careers, as Volleyball) with field-traits and field-riasec rows; workforce_entry unset (sport field). PR #798, Independent Review: PASS WITH FIXES (docs/reviews/tennis.md). Web use: 3 fetches, 1 search, link checks.
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 
