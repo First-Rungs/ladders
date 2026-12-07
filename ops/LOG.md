@@ -2,7 +2,9 @@
 
 
 
+
 - 7 Dec 2026: Callings B review: the two held Safety Gate questions (Partnership and Marriage #872, Animal Shelter Volunteering #875) copied into ops/FOR-JORDAN.md on main so they reach the morning digest; both PRs reviewed and left open until Jordan rules.
+- 7 Dec 2026: Stream wave-left: Taxidermy (taxidermy) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; no real specimens below 30; first job at 50; license and federal permit at 60; field-interests RIC with traits rows; new icon; three new Safety Gates held for Jordan. PR #831, Independent Review: PASS WITH FIXES (docs/reviews/taxidermy.md). Web use: about 16 link checks.
 - 7 Dec 2026: Stream wave-left: Appliance and Equipment Repair (appliance-and-equipment-repair) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; first job at 40; EPA 608 at 50; field-interests RCI with traits rows; new icon; four new Safety Gates (20 to 50) held for Jordan. PR #806, Independent Review: PASS WITH FIXES (docs/reviews/appliance-and-equipment-repair.md). Web use: 1 fetch (failed), about 17 link checks.
 ## Mon 7 Dec 2026 — Callings B: Home Building for Others 1.0.0 draft (unpaid callings U45, PR #880)
 - New skill ladder, Trades & making, four rungs, 15 can-dos; top rung supervises build days and trains crew leaders (ruling 8b). Catalog row, icon, dossier. Gates carry ratified Carpentry 10, 15 and 40, Community Volunteering 2 and Conservation 90 crew-lead wording; no new gate. needs review: #880. Web: 0 searches, 1 page read, about 12 link checks.
