@@ -3,10 +3,13 @@
 ## Mon 7 Dec 2026 — Callings B: Home Building for Others 1.0.0 draft (unpaid callings U45, PR #880)
 - New skill ladder, Trades & making, four rungs, 15 can-dos; top rung supervises build days and trains crew leaders (ruling 8b). Catalog row, icon, dossier. Gates carry ratified Carpentry 10, 15 and 40, Community Volunteering 2 and Conservation 90 crew-lead wording; no new gate. needs review: #880. Web: 0 searches, 1 page read, about 12 link checks.
 
+
 ## Mon 7 Dec 2026 — Callings B: Community Organizing and Advocacy 1.0.0 draft (unpaid callings U47, PR #881)
 - New skill ladder, Leadership & service, four rungs, 16 can-dos; nonpartisan methods; top rung builds coalitions and trains organizers (ruling 8b). Catalog row, icon, dossier. One gate applies ratified Community Volunteering 2; parent notes on media and petitions; no new gate. needs review: #881. Web: 0 searches, about 15 link checks.
+- 7 Dec 2026: Stream wave-left: Rail Operations (rail-operations) 1.0.0 draft field ladder, 11 rungs, 37 can-dos; first job at 40; FRA conductor 50 and engineer 60; field-interests RCE with traits rows; shares the Railroading icon; two new Safety Gates (30, 40) held for Jordan. PR #805, Independent Review: PASS WITH FIXES (docs/reviews/rail-operations.md). Web use: about 30 link checks, no searches.
 - U42 sports-officiating skipped by Callings B: its ladder is still being drafted in PR #804 (wave-left), so there is no live ladder to check yet; the U42 line stays open for a later run once #804 lands.
 
+- 7 Dec 2026: Callings A: School and Parent Group Leadership (school-and-parent-group-leadership) 1.0.0 draft skill ladder, unpaid callings U26, PR https://github.com/First-Rungs/ladders/pull/863 (catalog row included; review pending; no new gate). Web: about 10 link checks, 3 page reads.
 - 7 Dec 2026: Callings A: Board Service (board-service) 1.0.0 draft skill ladder, unpaid callings U25, PR https://github.com/First-Rungs/ladders/pull/861 (catalog row included; review pending; no gates). Web: about 8 link checks, 2 page reads.
 ## Mon 7 Dec 2026 — Callings B: Citizen Science 1.0.0 draft (unpaid callings U37, PR #879)
 - New skill ladder, Sciences & math, four rungs, 15 can-dos; top rung leads and trains observers (Master Naturalist depth; ruling 8b). Catalog row, icon, dossier. Gate carries ratified Conservation 20 for water sampling; parent notes on location privacy; no new gate. needs review: #879. Web: 0 searches, about 15 link checks.

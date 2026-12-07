@@ -560,6 +560,7 @@ export const LADDER_IDS = new Set([
   'sandbox-world-building',
   'saving-and-investing',
   'saxophone',
+  'school-and-parent-group-leadership',
   'science-fair-projects',
   'scientific-investigation',
   'screenwriting',
