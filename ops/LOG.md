@@ -1,6 +1,5 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Plastics and Rubber Processing (plastics-and-rubber-processing) 1.0.0 draft field ladder, 11 rungs, 34 can-dos; first job at 50; new catalog, breadth, field-interests (RCI) and traits rows; new icon; four new Safety Gates held for Jordan. PR #817, Independent Review: PASS WITH FIXES (docs/reviews/plastics-and-rubber-processing.md). Web use: about 22 link checks.
 
 
 
@@ -8,6 +7,7 @@
 
 
 - 7 Dec 2026: Callings B review: the two held Safety Gate questions (Partnership and Marriage #872, Animal Shelter Volunteering #875) copied into ops/FOR-JORDAN.md on main so they reach the morning digest; both PRs reviewed and left open until Jordan rules.
+- 7 Dec 2026: Stream wave-left: Plastics and Rubber Processing (plastics-and-rubber-processing) 1.0.0 draft field ladder, 11 rungs, 34 can-dos; first job at 50; new catalog, breadth, field-interests (RCI) and traits rows; new icon; four new Safety Gates held for Jordan. PR #817, Independent Review: PASS WITH FIXES (docs/reviews/plastics-and-rubber-processing.md). Web use: about 22 link checks.
 - 7 Dec 2026: Stream wave-left: General Construction and Site Work (general-construction) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; first job at 50; new catalog, breadth, field-interests (RCI) and traits rows; new icon; six new Safety Gates (10 to 60) held for Jordan. PR #815, Independent Review: PASS WITH FIXES (docs/reviews/general-construction.md). Web use: about 17 link checks.
 - 7 Dec 2026: Stream wave-left: Funeral Service (funeral-service) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; licensed field, license at 70; first job at 40; new catalog, breadth, field-interests (CES) and traits rows; new icon; three new Safety Gates (40, 50, 60) held for Jordan. PR #811, Independent Review: PASS WITH FIXES (docs/reviews/funeral-service.md). Web use: about 26 link checks.
 - 7 Dec 2026: Stream wave-left: Sustainability and ESG (sustainability-and-esg) 1.0.0 draft field ladder, 11 rungs, 36 can-dos; first job at 70; field-interests ICE with traits rows; shares the Sustainability Practices icon; no Safety Gates. PR #807, Independent Review: PASS WITH FIXES (docs/reviews/sustainability-and-esg.md). Web use: about 30 link checks.
