@@ -61,6 +61,10 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
 - **Real Estate (draft field ladder `real-estate`, career gaps G14, PR @@PR@@): 1 new Safety Gate. Held for Jordan.**
   - 40-hands-1, showing properties to people outside the family: for an employer, visitors' identity recorded first, another staff member told where the learner is, never alone with a stranger in a vacant unit, a minor only alongside licensed adult staff. Options: (a) approve as written; (b) no showings by minors at all. Recommendation: (a), it follows the agent-safety practices brokerages already use.
 
+- **Food and Beverage Service (draft field ladder `food-and-beverage-service`, career gaps G1, PR #802): 2 new Safety Gates. Held for Jordan.**
+  - 30-hands-1, first shifts in a food service operation: training first, a named supervisor on site, within federal and state youth-labor rules (the stricter applies), no slicers, fryers or other hot or sharp equipment unless trained and allowed. Options: (a) approve as written; (b) also keep minors out of kitchens entirely until rung 50. Recommendation: (a), it defers to the law and the employer, as Wood Products 45 does for first plant shifts.
+  - 50-hands-1, serving or handling alcohol: only where state law allows the learner, after the responsible beverage service training the state or employer requires, a manager on duty. Options: (a) approve as written; (b) move all alcohol service to rung 60. Recommendation: (a), state law already sets who may serve.
+
 ## Parked (Jordan: not now)
 Jordan's answer on 6 Dec 2026 was "not now". Not raised in digests until he brings them back.
 - Legal review (no adviser named).
