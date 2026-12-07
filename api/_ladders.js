@@ -245,6 +245,7 @@ export const LADDER_IDS = new Set([
   'food-handling',
   'food-preservation',
   'food-science',
+  'food-security-volunteering',
   'forensic-science',
   'forestry',
   'fossil-hunting',
