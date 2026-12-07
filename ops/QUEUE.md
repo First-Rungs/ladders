@@ -120,7 +120,7 @@ U36. [ ] partnership-and-marriage (skill, Family & home). Partnership and Marria
 U37. [ ] citizen-science (skill, Sciences & math). Citizen Science.
 U38. [ ] trail-stewardship (skill, Outdoors). Trail and Park Stewardship.
 U39. [x] horticulture-and-gardening (field, Food & farming; existing: horticulture-and-gardening). Horticulture and Gardening (Master Gardener). Checked 7 Dec by Callings B: the live field ladder (draft 1.0.1) already anchors Extension Master Gardener certification at rung 60 and Junior Master Gardener at 30, and its rungs 90 and 100 cover training volunteers and teaching the public, so it meets ruling 8b; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/837.
-U40. [ ] docent-and-interpretation (skill, Heritage & history). Docent and Interpretive Guiding.
+U40. [x] docent-and-interpretation (skill, Heritage & history). Docent and Interpretive Guiding. Ladder PR https://github.com/First-Rungs/ladders/pull/874 (draft 1.0.0; Callings B; no new Safety Gate).
 U41. [ ] animal-shelter-volunteering (skill, Outdoors). Animal Shelter Volunteering.
 U42. [ ] sports-officiating (skill, Athletics; existing: sports-officiating). Sports Officiating.
 U43. [x] community-volunteering (skill, Leadership & service; existing: community-volunteering). Community Volunteering. Checked 7 Dec by Callings B: the live skill ladder (draft 1.0.0) covers volunteering from helping beside a parent to leading a few newer volunteers; it is the general on-ramp, and training others sits in Leadership and the specific calling ladders; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/838.

@@ -173,6 +173,7 @@ export const LADDER_IDS = new Set([
   'disability-awareness',
   'diving',
   'djing',
+  'docent-and-interpretation',
   'dog-care',
   'dog-showing-and-agility',
   'double-bass',
