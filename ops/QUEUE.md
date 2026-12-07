@@ -124,7 +124,7 @@ U40. [x] docent-and-interpretation (skill, Heritage & history). Docent and Inter
 U41. [ ] animal-shelter-volunteering (skill, Outdoors). Animal Shelter Volunteering.
 U42. [ ] sports-officiating (skill, Athletics; existing: sports-officiating). Sports Officiating.
 U43. [x] community-volunteering (skill, Leadership & service; existing: community-volunteering). Community Volunteering. Checked 7 Dec by Callings B: the live skill ladder (draft 1.0.0) covers volunteering from helping beside a parent to leading a few newer volunteers; it is the general on-ramp, and training others sits in Leadership and the specific calling ladders; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/838.
-U44. [ ] service-club-leadership (skill, Leadership & service). Service Club Leadership.
+U44. [x] service-club-leadership (skill, Leadership & service). Service Club Leadership. Ladder PR https://github.com/First-Rungs/ladders/pull/876 (draft 1.0.0; Callings B; no new Safety Gate).
 U45. [ ] habitat-building (skill, Trades & making). Home Building for Others.
 U46. [x] charitable-giving (skill, Business & money). Charitable Giving and Philanthropy. Ladder PR https://github.com/First-Rungs/ladders/pull/877 (draft 1.0.0; Callings B; no new Safety Gate).
 U47. [x] community-organizing (skill, Leadership & service). Community Organizing and Advocacy. Ladder PR https://github.com/First-Rungs/ladders/pull/881 (draft 1.0.0; Callings B; no new Safety Gate).
