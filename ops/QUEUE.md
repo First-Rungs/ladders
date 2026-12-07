@@ -116,7 +116,7 @@ U32. [ ] interfaith-service (skill, Leadership & service). Interfaith Cooperatio
 U33. [ ] co-op-teaching (skill, Family & home). Co-op Teaching.
 U34. [ ] tutoring (skill, Leadership & service; existing: tutoring). Tutoring.
 U35. [ ] grandparenting (skill, Family & home). Grandparenting and Kinship Care.
-U36. [ ] partnership-and-marriage (skill, Family & home). Partnership and Marriage.
+U36. [x] partnership-and-marriage (skill, Family & home). Partnership and Marriage. Ladder PR https://github.com/First-Rungs/ladders/pull/872 (draft 1.0.0; Callings B; one gate element held for Jordan in ops/FOR-JORDAN.md).
 U37. [ ] citizen-science (skill, Sciences & math). Citizen Science.
 U38. [ ] trail-stewardship (skill, Outdoors). Trail and Park Stewardship.
 U39. [ ] horticulture-and-gardening (field, Food & farming; existing: horticulture-and-gardening). Horticulture and Gardening (Master Gardener).

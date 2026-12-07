@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Mon 7 Dec 2026 — Callings B: Partnership and Marriage 1.0.0 draft (unpaid callings U36, PR #872)
+- New skill ladder, Family & home, five rungs, 20 can-dos; relationship education, not therapy; top rung trains mentor couples (ruling 8b). Catalog row, icon, dossier. Rung 5 gate applies ratified Mentoring 70 with an added domestic violence screening sentence, held for Jordan. needs review: #872. Web: 0 searches, about 15 link checks.
+
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 
