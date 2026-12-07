@@ -563,14 +563,14 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 35-2015.00,"Cooks, Short Order",covered,culinary-arts,direct,,,
 35-2019.00,"Cooks, All Other",covered,culinary-arts,direct,,,
 35-2021.00,Food Preparation Workers,covered,culinary-arts,direct,,,
-35-3011.00,Bartenders,new,culinary-arts,partial,,food-and-beverage-service,Bar service
-35-3023.00,Fast Food and Counter Workers,new,,none,,food-and-beverage-service,
-35-3023.01,Baristas,new,culinary-arts,partial,,food-and-beverage-service,Coffee service
-35-3031.00,Waiters and Waitresses,new,,none,,food-and-beverage-service,
-35-3041.00,"Food Servers, Nonrestaurant",new,,none,,food-and-beverage-service,
-35-9011.00,Dining Room and Cafeteria Attendants and Bartender Helpers,new,,none,,food-and-beverage-service,
+35-3011.00,Bartenders,covered,food-and-beverage-service;culinary-arts,direct,,,Bar service
+35-3023.00,Fast Food and Counter Workers,covered,food-and-beverage-service,direct,,,
+35-3023.01,Baristas,covered,food-and-beverage-service;culinary-arts,direct,,,Coffee service
+35-3031.00,Waiters and Waitresses,covered,food-and-beverage-service,direct,,,
+35-3041.00,"Food Servers, Nonrestaurant",covered,food-and-beverage-service,direct,,,
+35-9011.00,Dining Room and Cafeteria Attendants and Bartender Helpers,covered,food-and-beverage-service,direct,,,
 35-9021.00,Dishwashers,new,culinary-arts,partial,,food-and-beverage-service,Kitchen support
-35-9031.00,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",new,,none,,food-and-beverage-service,
+35-9031.00,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",covered,food-and-beverage-service,direct,,,
 35-9099.00,"Food Preparation and Serving Related Workers, All Other",new,culinary-arts,partial,,food-and-beverage-service,
 37-1011.00,First-Line Supervisors of Housekeeping and Janitorial Workers,covered,building-maintenance-and-services,direct,,,
 37-1012.00,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",covered,horticulture-and-gardening,direct,,,grounds crew management
