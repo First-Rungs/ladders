@@ -109,7 +109,7 @@ U25. [ ] board-service (skill, Leadership & service). Board Service.
 U26. [ ] school-and-parent-group-leadership (skill, Leadership & service). School and Parent Group Leadership.
 U27. [ ] fundraising (skill, Business & money). Fundraising.
 U28. [ ] food-security-volunteering (skill, Food & farming). Food Bank and Meal Service.
-U29. [x] pastoral-care-and-chaplaincy (skill, Health & care). Pastoral Care and Volunteer Chaplaincy. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/866 (draft 1.0.0, 5 rungs, 19 can-dos; counts toward Faith Leadership and Ministry 50 and 60; Independent Review pending; no new gate, gates wait on the held Faith Leadership ruling).
+U29. [x] pastoral-care-and-chaplaincy (skill, Health & care). Pastoral Care and Volunteer Chaplaincy. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/866 (draft 1.0.0, 5 rungs, 19 can-dos; counts toward Faith Leadership and Ministry 50 and 60; Independent Review: PASS WITH FIXES, docs/reviews/pastoral-care-and-chaplaincy.md; no new gate, gates wait on the held Faith Leadership ruling).
 U30. [x] worship-music-leadership (skill, Arts). Worship Music Leadership. Ladder PR https://github.com/First-Rungs/ladders/pull/800 (draft 1.0.0; Callings B; no new Safety Gate).
 U31. [x] youth-ministry (skill, Leadership & service). Youth Ministry. Ladder PR https://github.com/First-Rungs/ladders/pull/810 (draft 1.0.0; Callings B; no new Safety Gate).
 U32. [ ] interfaith-service (skill, Leadership & service). Interfaith Cooperation.

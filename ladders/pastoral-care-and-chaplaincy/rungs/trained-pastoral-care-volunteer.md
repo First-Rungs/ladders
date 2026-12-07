@@ -27,6 +27,9 @@ next:
 - ladder: pastoral-care-and-chaplaincy
   rung: volunteer-chaplain
 safety:
+- can_do: pastoral-care-and-chaplaincy-3-hands-1
+  why: Caring one to one for a person outside the family over months means meeting them in person. Only through the faith community's or program's lay care program, after its screening and training, with each care receiver assigned by the program, meeting in the places and ways it allows and taking part in its supervision group; concerns about the person's safety go to the program's leader at once. A learner who is still a minor does not take one-to-one care assignments. This follows the approved Mentoring rung 50 gate.
+  tier: gate
 - can_do: pastoral-care-and-chaplaincy-3-hands-2
   why: Visiting patients is patient care. Only as a trained spiritual care volunteer of the facility, after its screening, health requirements and orientation, under a named chaplain, following the patient's wishes; no care tasks. This follows the approved Family Caregiving rung 70 gate and the Faith Leadership and Ministry rung 70 gate (held for Jordan, 6 Dec 2026).
   tier: gate
@@ -77,6 +80,7 @@ The program's leader, a hospital chaplain or the faith community's care coordina
 
 ## Safety
 
+- `pastoral-care-and-chaplaincy-3-hands-1` (Safety Gate): one-to-one care only as assigned by the program, after its screening and training, with its supervision group; no one-to-one assignments for a minor. Follows the approved Mentoring rung 50 gate.
 - `pastoral-care-and-chaplaincy-3-hands-2` (Safety Gate): patient visits only as the facility's trained volunteer under a named chaplain. Follows the approved Family Caregiving rung 70 gate and the held Faith Leadership and Ministry rung 70 gate.
 
 ## Credentials
