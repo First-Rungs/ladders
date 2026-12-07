@@ -31,7 +31,7 @@ safety:
   why: Vigils are patient care at the end of life. Only as a trained volunteer of the hospice or hospital's vigil program, at assigned times, with staff reachable and the nurse called for any change or death; no care tasks beyond the program's training. This follows the approved Family Caregiving rung 70 gate.
   tier: gate
 - can_do: hospice-volunteering-4-hands-2
-  why: Leading bereavement groups means meeting people outside the family in person and hearing private information. Only as a volunteer of the organization that runs the group, after its training on confidentiality and reporting, with a trained leader present. This is the approved Family Caregiving rung 70 group gate.
+  why: Leading bereavement groups means meeting people outside the family in person and hearing private information. Only as a volunteer of the organization that runs the group, after its training on confidentiality and reporting, with a trained leader present at every meeting. This is the approved Family Caregiving rung 70 group gate.
   tier: gate
 credentials: []
 ways_to_learn:
@@ -77,4 +77,4 @@ The hospice's volunteer coordinator or bereavement coordinator checks each can-d
 ## Safety
 
 - `hospice-volunteering-4-hands-1` (Safety Gate): vigils only through the program, with staff reachable and no care beyond its training. Follows the approved Family Caregiving rung 70 gate.
-- `hospice-volunteering-4-hands-2` (Safety Gate): bereavement groups only through the organization, after its training, with a trained leader present. The approved Family Caregiving rung 70 group gate.
+- `hospice-volunteering-4-hands-2` (Safety Gate): bereavement groups only through the organization, after its training, with a trained leader present at every meeting. The approved Family Caregiving rung 70 group gate.

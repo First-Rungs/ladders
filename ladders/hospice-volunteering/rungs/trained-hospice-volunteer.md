@@ -30,7 +30,7 @@ next:
   rung: vigil-and-bereavement-volunteer
 safety:
 - can_do: hospice-volunteering-3-hands-1
-  why: Visiting hospice patients and families is working with clients and patient care. Only as a trained volunteer of a hospice, after its screening, health requirements and training, in the defined roles the hospice assigns, under a designated staff supervisor; no lifting, personal care, food or medicines unless the hospice has trained and assigned that task. This follows the approved Family Caregiving rung 70 gate.
+  why: Visiting hospice patients and families is working with clients and patient care. Only as a trained volunteer of a hospice, after its screening, health requirements and training, in the defined roles the hospice assigns, under a designated staff supervisor; no lifting, personal care, food or medicines unless the hospice has trained and assigned that task; a volunteer who is still a minor visits homes only in pairs or with staff (the approved Gerontology rung 50 ruling). This follows the approved Family Caregiving rung 70 gate.
   tier: gate
 credentials: []
 ways_to_learn:
@@ -79,7 +79,7 @@ The hospice's volunteer coordinator checks each can-do.
 
 ## Safety
 
-- `hospice-volunteering-3-hands-1` (Safety Gate): visiting patients only as a trained hospice volunteer in assigned roles under a staff supervisor, with no personal care or medicines. Follows the approved Family Caregiving rung 70 gate.
+- `hospice-volunteering-3-hands-1` (Safety Gate): visiting patients only as a trained hospice volunteer in assigned roles under a staff supervisor, with no personal care or medicines; a minor visits homes only in pairs or with staff. Follows the approved Family Caregiving rung 70 gate.
 
 ## Credentials
 
