@@ -22,7 +22,7 @@ Growth runs in three stages, in this order. A stage starts only when the one bef
 
 The First Rungs YouTube channel starts with episode 1, which features the Ladder Maintainer of one field. This replaces the earlier recommendation to wait until the YouTube interest form (/contribute/youtube/) has five offers.
 
-- **Waits on Jordan:** creating the channel under First Rungs' own email (not Patrol Family's), alongside the First Rungs Kit newsletter account (ops/FOR-JORDAN.md, Money and accounts).
+- **Waits on Jordan:** creating the channel under First Rungs' own email, alongside the First Rungs Kit newsletter account (ops/FOR-JORDAN.md, Money and accounts).
 - **Episode 1 needs one confirmed Ladder Maintainer first**, through the maintainer path (docs/MAINTAINERS.md). Nothing is recorded or published without that person's agreement.
 - What the channel later adds to ladder and career pages, and the interview sign-up for children and teens, is planned in docs/VIDEOS.md.
 
