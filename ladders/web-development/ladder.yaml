@@ -3,7 +3,7 @@ name: Web Development
 kind: authored
 size: field
 status: draft
-version: 1.1.0
+version: 1.1.1
 icon: web-development
 summary: >
   Building the websites and web apps people use in a browser, from changing a
@@ -81,7 +81,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [software-development, graphic-design]
-  feeds: [user-experience-design, cybersecurity]
+  feeds: [ux-design, cybersecurity]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
