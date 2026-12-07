@@ -23,7 +23,9 @@ can_dos:
 prerequisites:
 - ladder: sports-officiating
   rung: managing-the-game
-next: []
+next:
+- ladder: sports-officiating
+  rung: trains-and-assesses-officials
 safety: []
 credentials: []
 ways_to_learn:
@@ -33,7 +35,7 @@ ways_to_learn:
   sponsor: false
 - kind: program
   title: Become a referee (U.S. Soccer)
-  url: https://www.ussoccer.com/referees
+  url: https://www.ussoccer.com/refereeing/become-a-referee
   sponsor: false
 - kind: book
   title: Laws of the Game (The IFAB)
