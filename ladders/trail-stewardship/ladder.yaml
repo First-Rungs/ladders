@@ -1,0 +1,73 @@
+id: trail-stewardship
+name: Trail and Park Stewardship
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: trail-stewardship
+summary: "Caring for trails, parks and public lands as a volunteer: from a family workday, to serving on a trail crew with hand tools, leading a crew, and planning stewardship projects with land managers and training the people who lead them."
+why_it_matters: Public lands depend on volunteers to keep trails open and landscapes healthy. A young person who learns to work hard outdoors with a crew, use tools safely and leave a place better than they found it gains habits that serve every outdoor and conservation path.
+scope: "Volunteer stewardship of trails, parks, land trust preserves and watersheds: litter and invasive plant removal by hand, trail tread and drainage work with hand tools, crew membership and crew leadership, project planning with a land manager, and training crew leaders. Saw work is adult work under a land manager's sawyer program; this ladder rates chainsaw clearing under the ratified Forestry gate and leaves crosscut saw work to that program, unrated here. Organizations named are examples, and no endorsement is implied. Outdoor ethics belong to Leave No Trace, professional land management to Conservation and Natural Resources and Forestry, and backcountry travel to the outdoor ladders."
+rungs:
+  - slug: workday-volunteer
+    name: Workday Volunteer
+  - slug: crew-member
+    name: Crew Member
+  - slug: crew-leader
+    name: Crew Leader
+  - slug: stewardship-leader
+    name: Stewardship Leader
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - leave-no-trace
+    - community-volunteering
+  feeds:
+    - conservation-and-natural-resources
+    - forestry
+    - outdoor-leadership-and-guiding
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Volunteer
+    publisher: National Park Service
+    url: https://www.nps.gov/getinvolved/volunteer.htm
+    used_for: the Volunteers-In-Parks program (rungs 1 to 4)
+  - title: Youth programs
+    publisher: National Park Service
+    url: https://www.nps.gov/subjects/youthprograms/index.htm
+    used_for: youth crews and programs in parks (rungs 2 and 3)
+  - title: Student Conservation Association
+    publisher: SCA
+    url: https://www.thesca.org/
+    used_for: youth and young adult conservation crews (rungs 2 and 3)
+  - title: The Corps Network
+    publisher: The Corps Network
+    url: https://corpsnetwork.org/
+    used_for: service and conservation corps nationwide (rungs 2 to 4)
+  - title: Trail Construction and Maintenance Notebook (2007 edition)
+    publisher: USDA Forest Service Technology and Development Program
+    url: https://www.fs.usda.gov/t-d/pubs/pdfpubs/pdf07232806/pdf07232806dpi72.pdf
+    used_for: trail tread, drainage and tool work (rungs 2 to 4)
+  - title: Trails
+    publisher: USDA Forest Service
+    url: https://www.fs.usda.gov/managing-land/trails
+    used_for: how a land manager plans and maintains trails (rung 4)
+  - title: Volunteer with the Forest Service
+    publisher: USDA Forest Service
+    url: https://www.fs.usda.gov/working-with-us/volunteers
+    used_for: volunteer roles on national forests (rungs 1 to 4)
+  - title: Volunteer
+    publisher: Appalachian Trail Conservancy
+    url: https://appalachiantrail.org/get-involved/volunteer/
+    used_for: an example of trail club crews and crew leader roles (rungs 2 to 4)
+  - title: American Trails
+    publisher: American Trails
+    url: https://www.americantrails.org/
+    used_for: trail training and resources (rung 4); the site refused the link checker, so details are unverified
+license: CC-BY-4.0

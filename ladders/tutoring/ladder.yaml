@@ -3,7 +3,7 @@ name: Tutoring
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: teaching
 summary: Helping one person or a small group learn school subjects, from helping a sibling with homework without doing it for them to planning sessions, tutoring inside a program and using learning science so what the tutee learns lasts.
 why_it_matters: Good tutoring is one of the best-studied ways to help someone catch up, and tutors learn their own subjects more deeply by explaining them. AI tools now explain and quiz on demand, so a human tutor matters most for noticing what someone needs, keeping them going and judging which help actually works.
@@ -53,4 +53,8 @@ sources:
   publisher: First Rungs
   url: https://firstrungs.org/ladders/teaching/
   used_for: calibration and the program safeguarding rules; the top two rungs meet every can-do of the field's rungs 20 and 25
+- title: Become a volunteer tutor
+  publisher: Reading Partners
+  url: https://readingpartners.org/volunteer/
+  used_for: an example of a literacy tutoring program that trains volunteers and gives them a structured weekly session (rung 3); added as a literacy tutoring anchor for unpaid callings U34
 license: CC-BY-4.0

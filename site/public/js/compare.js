@@ -54,6 +54,12 @@
   function credRow(r) {
     return { label: 'Credential at rung ' + r, cell: function (c) { var x = c.F['c' + r]; return x ? '<ul class="cmp-list">' + x.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' : np('The ladder maps no credential to rung ' + r + '.'); } };
   }
+  // BLS Employment Projections' entry rows, in its own words. A row reading "None" in every column is left out.
+  function prepRow(label, k, hideNone) {
+    function v(c) { var o = occ(c); return o && o[k] ? o[k] : null; }
+    return { label: label, hide: hideNone ? function (cols) { return cols.every(function (c) { var x = v(c); return !x || x.toLowerCase() === 'none'; }); } : null,
+      cell: function (c) { var o = occ(c); if (!o) return np(NO_CAREER); var x = v(c); return x ? esc(x) + ' <span class="cmp-sub">BLS Employment Projections</span>' : np('BLS entry requirements for this job are not in First Rungs’ data yet.'); } };
+  }
   function jobLink(soc) { var o = D.o[soc]; if (!o) return ''; return o.p ? '<a href="/careers/' + esc(o.p) + '/">' + esc(o.t) + '</a>' : esc(o.t); }
 
   var GROUPS = [
@@ -77,7 +83,8 @@
       { label: 'Openings a year', best: function (c) { var o = occ(c); return o && o.op != null ? o.op : null; }, cell: function (c) { var o = occ(c); if (!o) return np(NO_CAREER); if (o.op == null) return np('BLS openings for this job are not in First Rungs’ data yet.'); return 'About ' + n(o.op) + (o.gp ? ' <span class="cmp-sub">' + esc(o.gp.replace('-', '–')) + '</span>' : ''); } }
     ]],
     ['Education and training', [
-      { label: 'Typical preparation', cell: function (c) { var o = occ(c); if (!o) return np(NO_CAREER); if (o.z == null) return np('O*NET has not set a job zone for this job.'); return esc((D.zn && D.zn[o.z]) || '') + ' <span class="cmp-sub">O*NET job zone ' + esc(o.z) + ' of 5</span>'; } }
+      { label: 'Typical preparation', cell: function (c) { var o = occ(c); if (!o) return np(NO_CAREER); if (o.z == null) return np('O*NET has not set a job zone for this job.'); return esc((D.zn && D.zn[o.z]) || '') + ' <span class="cmp-sub">O*NET job zone ' + esc(o.z) + ' of 5</span>'; } },
+      prepRow('Typical education to enter', 'ed', false), prepRow('Work experience needed', 'ex', true), prepRow('On-the-job training', 'tr', true)
     ]],
     ['AI and automation', [
       { label: 'Automation band', cell: function (c) { var o = occ(c); if (!o) return np(NO_CAREER); if (!o.a) return np('This job has no automation band yet.'); var parts = []; if (o.ai) parts.push('AI: ' + o.ai); if (o.rb) parts.push('robots: ' + o.rb); return esc(BAND[o.a] || cap(o.a)) + (parts.length ? ' <span class="cmp-sub">' + esc(cap(parts.join(' · '))) + '</span>' : ''); } }
@@ -104,6 +111,7 @@
     GROUPS.forEach(function (g) {
       h += '<tbody><tr class="cmp-group"><th scope="rowgroup" colspan="' + (cols.length + 1) + '"><span>' + esc(g[0]) + '</span></th></tr>';
       g[1].forEach(function (row) {
+        if (row.hide && row.hide(cols)) return;
         var vals = row.best ? cols.map(row.best) : [], have = vals.filter(function (v) { return v != null; }), top = have.length > 1 ? Math.max.apply(null, have) : null;
         h += '<tr><th scope="row">' + esc(row.label) + '</th>';
         cols.forEach(function (c, i) {

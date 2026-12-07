@@ -137,7 +137,7 @@ export function buildQuestionnaire(ctx) {
 <noscript><div class="banner"><p>The questionnaire runs in your browser and needs JavaScript. You can still <a href="/ladders/">browse every ladder</a>.</p></div></noscript>
 <form class="qz" id="qz" novalidate hidden>
 <section class="qpane" data-step="0">${stepHead(1, 'Which child is this for?', 'Use a number, not a name. The number is only for you and stays on this device, so you can come back to each child\'s list.')}
-<p><label for="q-child"><b>Child</b></label><br><select class="f" id="q-child" name="child">${childOpts}</select></p>
+<p><label class="f" for="q-child">Child</label><span class="select-box"><select class="f" id="q-child" name="child">${childOpts}</select></span></p>
 <fieldset class="qi"><legend>Who is answering?</legend><div class="qscale"><label><input type="radio" name="form" value="parent" checked><span>A parent or caregiver</span></label><label><input type="radio" name="form" value="teen"><span>The teen, aged 13 to 18</span></label></div></fieldset>
 <p class="hint qp">A teen of 13 or older can answer the teen version: the same questions in their own words, scored the same way. Stay nearby. Answers from the teen version stay on this device.</p>
 <fieldset class="qi"><legend>${two('How old is your child?', 'How old are you?')}</legend><div class="qscale ages">${AGE_BANDS.map((a) => `<label${TEEN_AGE_BANDS.includes(a.key) ? '' : ' class="qp"'}><input type="radio" name="age" value="${a.key}"><span>${esc(a.label)}</span></label>`).join('')}</div></fieldset>

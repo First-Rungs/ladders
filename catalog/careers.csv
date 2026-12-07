@@ -4,9 +4,12 @@ onet_soc,title
 11-1031.00,Legislators
 11-2021.00,Marketing Managers
 11-2022.00,Sales Managers
+11-3012.00,Administrative Services Managers
 11-3021.00,Computer and Information Systems Managers
 11-3031.00,Financial Managers
 11-3031.01,Treasurers and Controllers
+11-3061.00,Purchasing Managers
+11-3071.04,Supply Chain Managers
 11-3121.00,Human Resources Managers
 11-9013.00,"Farmers, Ranchers, and Other Agricultural Managers"
 11-9021.00,Construction Managers
@@ -15,15 +18,21 @@ onet_soc,title
 11-9041.00,Architectural and Engineering Managers
 11-9051.00,Food Service Managers
 11-9111.00,Medical and Health Services Managers
+11-9141.00,"Property, Real Estate, and Community Association Managers"
 11-9151.00,Social and Community Service Managers
 11-9161.00,Emergency Management Directors
 13-1021.00,"Buyers and Purchasing Agents, Farm Products"
+13-1031.00,"Claims Adjusters, Examiners, and Investigators"
+13-1032.00,"Insurance Appraisers, Auto Damage"
+13-1081.00,Logisticians
 13-1082.00,Project Management Specialists
 13-1111.00,Management Analysts
 13-1151.00,Training and Development Specialists
 13-1161.00,Market Research Analysts and Marketing Specialists
 13-1161.01,Search Marketing Strategists
 13-2011.00,Accountants and Auditors
+13-2022.00,Appraisers of Personal and Business Property
+13-2023.00,Appraisers and Assessors of Real Estate
 13-2041.00,Credit Analysts
 13-2051.00,Financial and Investment Analysts
 13-2052.00,Personal Financial Advisors
@@ -143,6 +152,7 @@ onet_soc,title
 21-2021.00,"Directors, Religious Activities and Education"
 23-1011.00,Lawyers
 23-1022.00,"Arbitrators, Mediators, and Conciliators"
+23-2093.00,"Title Examiners, Abstractors, and Searchers"
 25-1021.00,"Computer Science Teachers, Postsecondary"
 25-1022.00,"Mathematical Science Teachers, Postsecondary"
 25-1032.00,"Engineering Teachers, Postsecondary"
@@ -239,7 +249,9 @@ onet_soc,title
 29-9091.00,Athletic Trainers
 31-1121.00,Home Health Aides
 31-1122.00,Personal Care Aides
+31-2011.00,Occupational Therapy Assistants
 31-2021.00,Physical Therapist Assistants
+31-2022.00,Physical Therapist Aides
 31-9091.00,Dental Assistants
 31-9096.00,Veterinary Assistants and Laboratory Animal Caretakers
 31-9097.00,Phlebotomists
@@ -284,12 +296,20 @@ onet_soc,title
 41-3041.00,Travel Agents
 41-3091.00,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel"
 41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products"
+41-9021.00,Real Estate Brokers
 41-9022.00,Real Estate Sales Agents
 41-9031.00,Sales Engineers
 43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks"
 43-4051.00,Customer Service Representatives
+43-4171.00,Receptionists and Information Clerks
 43-5021.00,Couriers and Messengers
 43-5031.00,Public Safety Telecommunicators
+43-9041.00,Insurance Claims and Policy Processing Clerks
+43-6011.00,Executive Secretaries and Executive Administrative Assistants
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+43-9061.00,"Office Clerks, General"
+43-5011.01,Freight Forwarders
+43-5071.00,"Shipping, Receiving, and Inventory Clerks"
 45-2091.00,Agricultural Equipment Operators
 45-2092.00,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse"
 45-2093.00,"Farmworkers, Farm, Ranch, and Aquacultural Animals"
@@ -299,10 +319,12 @@ onet_soc,title
 47-2031.00,Carpenters
 47-2081.00,Drywall and Ceiling Tile Installers
 47-2111.00,Electricians
+47-2142.00,Paperhangers
 47-2152.00,"Plumbers, Pipefitters, and Steamfitters"
 47-2152.04,Solar Thermal Installers and Technicians
 47-2221.00,Structural Iron and Steel Workers
 47-2231.00,Solar Photovoltaic Installers
+47-3014.00,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons"
 47-4011.00,Construction and Building Inspectors
 49-2022.00,"Telecommunications Equipment Installers and Repairers, Except Line Installers"
 49-2094.00,"Electrical and Electronics Repairers, Commercial and Industrial Equipment"
@@ -351,6 +373,7 @@ onet_soc,title
 51-9081.00,Dental Laboratory Technicians
 51-9083.00,Ophthalmic Laboratory Technicians
 51-9111.00,Packaging and Filling Machine Operators and Tenders
+51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders"
 51-9151.00,Photographic Process Workers and Processing Machine Operators
 51-9161.00,Computer Numerically Controlled Tool Operators
 51-9162.00,Computer Numerically Controlled Tool Programmers
@@ -359,6 +382,11 @@ onet_soc,title
 53-2011.00,"Airline Pilots, Copilots, and Flight Engineers"
 53-2012.00,Commercial Pilots
 53-2021.00,Air Traffic Controllers
+53-3031.00,Driver/Sales Workers
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers
+53-3051.00,"Bus Drivers, School"
+53-3052.00,"Bus Drivers, Transit and Intercity"
+53-3053.00,Shuttle Drivers and Chauffeurs
 53-5011.00,Sailors and Marine Oilers
 53-5021.00,"Captains, Mates, and Pilots of Water Vessels"
 53-5022.00,Motorboat Operators
@@ -393,6 +421,7 @@ onet_soc,title
 51-6063.00,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders"
 51-6064.00,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders"
 51-6091.00,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers"
+53-7065.00,Stockers and Order Fillers
 53-7081.00,Refuse and Recyclable Material Collectors
 47-4041.00,Hazardous Materials Removal Workers
 47-4071.00,Septic Tank Servicers and Sewer Pipe Cleaners
