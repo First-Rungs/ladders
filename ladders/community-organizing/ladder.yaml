@@ -1,0 +1,77 @@
+id: community-organizing
+name: Community Organizing and Advocacy
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: community-organizing
+summary: "Bringing people together to solve a shared community problem and speak up for it: from understanding how local decisions are made, to organizing a neighborhood meeting, running an issue campaign, building a coalition, and training other organizers."
+why_it_matters: Most improvements in a town, from a safer crosswalk to a new library program, happen because neighbors organized and asked. A young person who learns to listen to a community, frame a clear request and work with people who disagree learns how self-government works in practice.
+scope: "Nonpartisan methods of local organizing and advocacy: listening to a community, researching an issue, holding meetings, building a group and a coalition, framing a request, speaking to decision-makers and the media, and training organizers. The ladder teaches methods and never positions: it takes no side on any issue, party or candidate, and the examples are deliberately ordinary local problems. Organizations named are examples, and no endorsement is implied. How government works belongs to Civics and Government, persuasive speaking to Public Speaking, and partisan campaign work is outside First Rungs."
+rungs:
+  - slug: how-local-decisions-are-made
+    name: How Local Decisions Are Made
+  - slug: organizing-a-meeting
+    name: Organizing a Meeting
+  - slug: running-an-issue-campaign
+    name: Running an Issue Campaign
+  - slug: building-coalitions-and-training-organizers
+    name: Building Coalitions and Training Organizers
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - citizenship
+    - planning-a-service-project
+  feeds:
+    - civics-and-government
+    - leadership
+    - public-speaking
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Community Tool Box
+    publisher: Center for Community Health and Development, University of Kansas
+    url: https://ctb.ku.edu/en
+    used_for: free guides to assessing needs, organizing, advocacy and coalition building (all rungs)
+  - title: Assessing community needs and resources
+    publisher: Community Tool Box
+    url: https://ctb.ku.edu/en/assessing-community-needs-and-resources
+    used_for: listening to a community and researching an issue (rungs 1 and 2)
+  - title: Advocating for change
+    publisher: Community Tool Box
+    url: https://ctb.ku.edu/en/advocating-change
+    used_for: advocacy principles and methods (rungs 3 and 4)
+  - title: Principles of advocacy
+    publisher: Community Tool Box
+    url: https://ctb.ku.edu/en/table-of-contents/advocacy/advocacy-principles
+    used_for: framing a request and working with decision-makers (rung 3)
+  - title: Media advocacy
+    publisher: Community Tool Box
+    url: https://ctb.ku.edu/en/table-of-contents/advocacy/media-advocacy
+    used_for: working with local media (rung 3)
+  - title: Building leadership
+    publisher: Community Tool Box
+    url: https://ctb.ku.edu/en/building-leadership
+    used_for: developing and training community leaders (rung 4)
+  - title: National Civic League
+    publisher: National Civic League
+    url: https://www.nationalcivicleague.org/
+    used_for: civic engagement and local problem-solving (rungs 2 to 4)
+  - title: Points of Light
+    publisher: Points of Light
+    url: https://www.pointsoflight.org/
+    used_for: civic engagement resources (rungs 1 and 2)
+  - title: iCivics
+    publisher: iCivics
+    url: https://www.icivics.org/
+    used_for: how local government and civic action work, for young people (rung 1)
+  - title: Leading Change Network
+    publisher: Leading Change Network
+    url: https://www.leadingchangenetwork.org/
+    used_for: organizing practice and training organizers (rung 4)
+license: CC-BY-4.0

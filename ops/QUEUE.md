@@ -127,7 +127,7 @@ U43. [x] community-volunteering (skill, Leadership & service; existing: communit
 U44. [ ] service-club-leadership (skill, Leadership & service). Service Club Leadership.
 U45. [x] habitat-building (skill, Trades & making). Home Building for Others. Ladder PR https://github.com/First-Rungs/ladders/pull/880 (draft 1.0.0; Callings B; no new Safety Gate).
 U46. [x] charitable-giving (skill, Business & money). Charitable Giving and Philanthropy. Ladder PR https://github.com/First-Rungs/ladders/pull/877 (draft 1.0.0; Callings B; no new Safety Gate).
-U47. [ ] community-organizing (skill, Leadership & service). Community Organizing and Advocacy.
+U47. [x] community-organizing (skill, Leadership & service). Community Organizing and Advocacy. Ladder PR https://github.com/First-Rungs/ladders/pull/881 (draft 1.0.0; Callings B; no new Safety Gate).
 U48. [x] emergency-preparedness (skill, Leadership & service; existing: emergency-preparedness). Emergency Preparedness. Checked 7 Dec by Callings B: the live skill ladder (draft 1.0.0) covers household preparedness up to a Preparedness Leader rung that runs projects and teaches a younger group; CERT is U16 and Emergency Management holds the trainer level; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/839.
 U49. [x] budgeting (skill, Business & money; existing: budgeting). Budgeting. Checked 7 Dec by Callings B: the live skill ladder (draft 1.0.0) covers household budgeting up to a shared household budget and counts toward Personal Finance 20, which holds the master level; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/840.
 U50. [x] civil-air-patrol-service (skill, Technology). Civil Air Patrol Service. Ladder PR https://github.com/First-Rungs/ladders/pull/878 (draft 0.1.0 reference skill ladder; Callings B; Civil Air Patrol added to VOICE_ALLOW; no new Safety Gate).
@@ -145,7 +145,7 @@ G6. [ ] manufacturing-technology (field). Manufacturing Technology: 18 careers, 
 G7. [x] medical-assisting (field). Medical Assisting: 2 careers, about 127,700 openings a year; medical assistants and phlebotomists, a common first job in health care. PR #848.
 G8. [ ] heavy-equipment-operation (field). Heavy Equipment Operation: 10 careers, about 126,500 openings a year; operating engineers, industrial truck operators, crane and paving equipment operators.
 G9. [ ] human-resources (field). Human Resources: 9 careers, about 118,000 openings a year; HR specialists and managers, labor relations and compensation work.
-G10. [ ] hospitality-management (field). Hospitality and Food Service Management: 5 careers, about 56,000 openings a year; lodging and hotel desk work, concierges and passenger attendants.
+G10. [x] hospitality-management (field). Hospitality and Food Service Management: 5 careers, about 56,000 openings a year; lodging and hotel desk work, concierges and passenger attendants. PR #851.
 G11. [ ] pharmacy (field). Pharmacy: 2 careers, about 49,800 openings a year; pharmacy technicians and aides.
 G12. [x] painting-and-finishing (field). Painting and Finishing (trade): 5 careers, about 41,800 openings a year; construction painters and coating and spraying operators. PR #836.
 G13. [x] insurance-and-risk (field). Insurance and Risk: 2 careers, about 38,400 openings a year; claims adjusters and insurance claims clerks. PR #842.
