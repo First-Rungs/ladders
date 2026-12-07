@@ -375,7 +375,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 27-1023.00,Floral Designers,planned,,none,floral-design,,
 27-1024.00,Graphic Designers,covered,graphic-design;ux-design,direct,,,
 27-1025.00,Interior Designers,planned,,none,interior-design,,
-27-1026.00,Merchandise Displayers and Window Trimmers,planned,graphic-design,partial,retail-and-customer-service,,Visual merchandising
+27-1026.00,Merchandise Displayers and Window Trimmers,covered,retail-and-customer-service;graphic-design,partial,,,Visual merchandising
 27-1027.00,Set and Exhibit Designers,covered,technical-theater;architecture,direct,,,
 27-1029.00,"Designers, All Other",covered,graphic-design;industrial-design,direct,,,
 27-2011.00,Actors,covered,theater-acting,direct,,,
@@ -418,7 +418,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-1029.00,"Dentists, All Other Specialists",covered,dentistry,direct,,,
 29-1031.00,Dietitians and Nutritionists,covered,nutrition,direct,,,
 29-1041.00,Optometrists,new,medicine,partial,,optometry-and-vision-care,Optometry is its own licensed field
-29-1051.00,Pharmacists,planned,chemistry,partial,pharmacy,,
+29-1051.00,Pharmacists,covered,pharmacy;chemistry,direct,,,
 29-1071.00,Physician Assistants,covered,medicine,direct,,,
 29-1071.01,Anesthesiologist Assistants,new,medicine,partial,,allied-health-technology,Clinical technical role; needs allied-health technology field
 29-1081.00,Podiatrists,covered,medicine,direct,,,Foot and ankle specialty
@@ -486,7 +486,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-2042.00,Emergency Medical Technicians,covered,emergency-medical-services,direct,,,
 29-2043.00,Paramedics,covered,emergency-medical-services,direct,,,
 29-2051.00,Dietetic Technicians,covered,nutrition,direct,,,
-29-2052.00,Pharmacy Technicians,planned,,none,pharmacy,,
+29-2052.00,Pharmacy Technicians,covered,pharmacy,direct,,,
 29-2053.00,Psychiatric Technicians,covered,nursing;psychology,direct,,,Direct patient support role
 29-2055.00,Surgical Technologists,new,medicine,partial,,allied-health-technology,Clinical technical role; needs allied-health technology field
 29-2056.00,Veterinary Technologists and Technicians,new,veterinary-medicine,partial,,veterinary-technology,Animal care support role
@@ -520,7 +520,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 31-9092.00,Medical Assistants,covered,medical-assisting,direct,,,
 31-9093.00,Medical Equipment Preparers,covered,allied-health-technology,direct,,,Sterile processing and equipment prep
 31-9094.00,Medical Transcriptionists,covered,health-administration;health-informatics,direct,,,
-31-9095.00,Pharmacy Aides,planned,,none,pharmacy,,
+31-9095.00,Pharmacy Aides,covered,pharmacy,direct,,,
 31-9096.00,Veterinary Assistants and Laboratory Animal Caretakers,new,veterinary-medicine;animal-training-and-care,partial,,veterinary-technology,Animal care support role
 31-9097.00,Phlebotomists,covered,medical-assisting,direct,,,
 31-9099.00,"Healthcare Support Workers, All Other",new,medicine,partial,,allied-health-technology,Residual healthcare role
@@ -616,12 +616,12 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 39-9032.00,Recreation Workers,covered,outdoor-leadership-and-guiding,direct,,,recreation programming and leadership
 39-9041.00,Residential Advisors,planned,leadership,partial,counseling-and-social-work,,
 39-9099.00,"Personal Care and Service Workers, All Other",covered,personal-and-household-services,direct,,,
-41-1011.00,First-Line Supervisors of Retail Sales Workers,planned,sales;leadership,partial,retail-and-customer-service,,
+41-1011.00,First-Line Supervisors of Retail Sales Workers,covered,retail-and-customer-service;sales;leadership,direct,,,
 41-1012.00,First-Line Supervisors of Non-Retail Sales Workers,covered,sales;leadership,direct,,,
-41-2011.00,Cashiers,planned,,none,retail-and-customer-service,,
+41-2011.00,Cashiers,covered,retail-and-customer-service,direct,,,
 41-2012.00,Gambling Change Persons and Booth Cashiers,covered,gaming-and-recreation-operations,direct,,,
-41-2021.00,Counter and Rental Clerks,planned,sales,partial,retail-and-customer-service,,
-41-2022.00,Parts Salespersons,planned,sales;automotive-technology,partial,retail-and-customer-service,,
+41-2021.00,Counter and Rental Clerks,covered,retail-and-customer-service;sales,direct,,,
+41-2022.00,Parts Salespersons,covered,retail-and-customer-service;sales;automotive-technology,partial,,,
 41-2031.00,Retail Salespersons,covered,sales,direct,,,
 41-3011.00,Advertising Sales Agents,covered,sales,direct,,,
 41-3021.00,Insurance Sales Agents,covered,sales,direct,,,
@@ -649,13 +649,13 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 43-3041.00,Gambling Cage Workers,covered,gaming-and-recreation-operations,direct,,,
 43-3051.00,Payroll and Timekeeping Clerks,planned,accounting,partial,human-resources,,
 43-3061.00,Procurement Clerks,covered,supply-chain-and-logistics;accounting,direct,,,
-43-3071.00,Tellers,planned,accounting,partial,retail-and-customer-service,,
+43-3071.00,Tellers,covered,retail-and-customer-service;accounting,partial,,,
 43-3099.00,"Financial Clerks, All Other",covered,office-administration;accounting,partial,,,
 43-4011.00,Brokerage Clerks,covered,office-administration;finance-and-investing,partial,,,
 43-4021.00,Correspondence Clerks,covered,office-administration;writing,direct,,,
 43-4031.00,"Court, Municipal, and License Clerks",planned,civics-and-government,partial,public-administration,,
 43-4041.00,"Credit Authorizers, Checkers, and Clerks",covered,office-administration;finance-and-investing,partial,,,
-43-4051.00,Customer Service Representatives,planned,,none,retail-and-customer-service,,
+43-4051.00,Customer Service Representatives,covered,retail-and-customer-service,direct,,,
 43-4061.00,"Eligibility Interviewers, Government Programs",planned,civics-and-government,partial,public-administration,,
 43-4071.00,File Clerks,covered,office-administration;archives-and-records,direct,,,
 43-4081.00,"Hotel, Motel, and Resort Desk Clerks",covered,hospitality-management,direct,,,
@@ -663,7 +663,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 43-4121.00,"Library Assistants, Clerical",planned,archives-and-records,partial,library-science,,
 43-4131.00,Loan Interviewers and Clerks,covered,office-administration;finance-and-investing,partial,,,
 43-4141.00,New Accounts Clerks,covered,office-administration;finance-and-investing,partial,,,
-43-4151.00,Order Clerks,planned,sales,partial,retail-and-customer-service,,
+43-4151.00,Order Clerks,covered,retail-and-customer-service;sales,direct,,,
 43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",planned,,none,human-resources,,
 43-4171.00,Receptionists and Information Clerks,covered,office-administration,direct,,,
 43-4181.00,Reservation and Transportation Ticket Agents and Travel Clerks,covered,tourism-recreation-and-sport-management,direct,,,
@@ -970,8 +970,8 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 53-5022.00,Motorboat Operators,covered,seamanship-and-boating,direct,,,
 53-5031.00,Ship Engineers,planned,,none,marine-engineering,,
 53-6011.00,Bridge and Lock Tenders,new,,none,,maritime-operations,Bridge and lock tending
-53-6021.00,Parking Attendants,planned,,none,retail-and-customer-service,,
-53-6031.00,Automotive and Watercraft Service Attendants,planned,automotive-technology,partial,retail-and-customer-service,,Fuel and fluid service
+53-6021.00,Parking Attendants,covered,retail-and-customer-service,partial,,,
+53-6031.00,Automotive and Watercraft Service Attendants,covered,retail-and-customer-service;automotive-technology,partial,,,Fuel and fluid service
 53-6032.00,Aircraft Service Attendants,covered,air-transport-operations,direct,,,
 53-6041.00,Traffic Technicians,covered,civil-engineering,direct,,,Traffic engineering support
 53-6051.00,Transportation Inspectors,covered,quality-and-inspection,partial,,,Safety inspection of vehicles and systems
