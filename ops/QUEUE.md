@@ -107,7 +107,7 @@ U23. [x] crisis-line-volunteering (skill, Health & care). Crisis Line Volunteeri
 U24. [x] election-work (skill, Leadership & service). Election Work. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/859 (draft 1.0.0, 5 rungs, 17 can-dos; counts toward Civics and Government 30; Independent Review: PASS WITH FIXES, docs/reviews/election-work.md; one new Safety Gate (poll work) waits on Jordan).
 U25. [x] board-service (skill, Leadership & service). Board Service. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/861 (draft 1.0.0, 5 rungs, 20 can-dos; counts toward Leadership 55 and 70; Independent Review: PASS WITH FIXES, docs/reviews/board-service.md; one ratified gate applied, nothing new for Jordan).
 U26. [x] school-and-parent-group-leadership (skill, Leadership & service). School and Parent Group Leadership. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/863 (draft 1.0.0, 5 rungs, 17 can-dos; counts toward Leadership 40 and 70; builds on Board Service; Independent Review: PASS, docs/reviews/school-and-parent-group-leadership.md; no new gate).
-U27. [ ] fundraising (skill, Business & money). Fundraising.
+U27. [x] fundraising (skill, Business & money). Fundraising. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/864 (draft 1.0.0, 5 rungs, 17 can-dos; counts toward Sales 20 and Leadership 55; Independent Review: PASS, docs/reviews/fundraising.md; no new gate).
 U28. [ ] food-security-volunteering (skill, Food & farming). Food Bank and Meal Service.
 U29. [ ] pastoral-care-and-chaplaincy (skill, Health & care). Pastoral Care and Volunteer Chaplaincy.
 U30. [x] worship-music-leadership (skill, Arts). Worship Music Leadership. Ladder PR https://github.com/First-Rungs/ladders/pull/800 (draft 1.0.0; Callings B; no new Safety Gate).
@@ -124,7 +124,7 @@ U40. [x] docent-and-interpretation (skill, Heritage & history). Docent and Inter
 U41. [ ] animal-shelter-volunteering (skill, Outdoors). Animal Shelter Volunteering.
 U42. [ ] sports-officiating (skill, Athletics; existing: sports-officiating). Sports Officiating.
 U43. [x] community-volunteering (skill, Leadership & service; existing: community-volunteering). Community Volunteering. Checked 7 Dec by Callings B: the live skill ladder (draft 1.0.0) covers volunteering from helping beside a parent to leading a few newer volunteers; it is the general on-ramp, and training others sits in Leadership and the specific calling ladders; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/838.
-U44. [ ] service-club-leadership (skill, Leadership & service). Service Club Leadership.
+U44. [x] service-club-leadership (skill, Leadership & service). Service Club Leadership. Ladder PR https://github.com/First-Rungs/ladders/pull/876 (draft 1.0.0; Callings B; no new Safety Gate).
 U45. [ ] habitat-building (skill, Trades & making). Home Building for Others.
 U46. [x] charitable-giving (skill, Business & money). Charitable Giving and Philanthropy. Ladder PR https://github.com/First-Rungs/ladders/pull/877 (draft 1.0.0; Callings B; no new Safety Gate).
 U47. [x] community-organizing (skill, Leadership & service). Community Organizing and Advocacy. Ladder PR https://github.com/First-Rungs/ladders/pull/881 (draft 1.0.0; Callings B; no new Safety Gate).
@@ -144,7 +144,7 @@ G5. [x] ground-transportation-operations (field, new). Ground Transportation Ope
 G6. [x] manufacturing-technology (field). Manufacturing Technology: 18 careers, about 233,600 openings a year; team assemblers, production workers and machine operators across the production group. PR #855.
 G7. [x] medical-assisting (field). Medical Assisting: 2 careers, about 127,700 openings a year; medical assistants and phlebotomists, a common first job in health care. PR #848.
 G8. [ ] heavy-equipment-operation (field). Heavy Equipment Operation: 10 careers, about 126,500 openings a year; operating engineers, industrial truck operators, crane and paving equipment operators.
-G9. [ ] human-resources (field). Human Resources: 9 careers, about 118,000 openings a year; HR specialists and managers, labor relations and compensation work.
+G9. [x] human-resources (field). Human Resources: 9 careers, about 118,000 openings a year; HR specialists and managers, labor relations and compensation work. PR #850.
 G10. [x] hospitality-management (field). Hospitality and Food Service Management: 5 careers, about 56,000 openings a year; lodging and hotel desk work, concierges and passenger attendants. PR #851.
 G11. [x] pharmacy (field). Pharmacy: 2 careers, about 49,800 openings a year; pharmacy technicians and aides. PR #853.
 G12. [x] painting-and-finishing (field). Painting and Finishing (trade): 5 careers, about 41,800 openings a year; construction painters and coating and spraying operators. PR #836.
