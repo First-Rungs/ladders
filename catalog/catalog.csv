@@ -13,7 +13,7 @@ masonry,Masonry,field,authored,Trades & making,,47-2021.00;47-2022.00,46,y: Bric
 concrete-finishing,Concrete Finishing,field,authored,Trades & making,,47-2051.00,46,y: Cement Mason (RAPIDS 0075),,,3,
 roofing,Roofing,field,authored,Trades & making,,47-2181.00,46,y: Roofer (RAPIDS 0480),,,3,
 drywall-and-plaster,Drywall and Plastering,field,authored,Trades & making,,47-2081.00;47-2161.00,46,y: Plasterer (RAPIDS 0423),,,3,
-painting-and-finishing,Painting and Finishing (trade),field,authored,Trades & making,,47-2141.00,46,y: Painter (Const) (RAPIDS 0379),,,3,
+painting-and-finishing,Painting and Finishing (trade),field,authored,Trades & making,,47-2141.00,46,y: Painter (Const) (RAPIDS 0379),,,3,"Career gaps G12 (7 Dec 2026); construction and maintenance painters, paperhangers, painters' helpers, painting and coating workers and spray machine operators; shares the Painting a Room icon; Safety Gates (ladders and lead paint; sprays and solvents; scaffolds and lifts; abrasive blasting and confined spaces)"
 tile-and-stone-setting,Tile and Stone Setting,field,authored,Trades & making,,47-2044.00,46,y: Tile Setter (RAPIDS 0573),,,3,
 glazing,Glazing,field,authored,Trades & making,,47-2121.00,46,y: Glazier (RAPIDS 0221),,,3,
 sheet-metal,Sheet Metal,field,authored,Trades & making,,47-2211.00,46,y: Sheet Metal Worker (RAPIDS 0510),,,3,
@@ -247,6 +247,7 @@ firefighting,Firefighting,field,authored,Public safety & law,,33-2011.00;33-2021
 wildland-fire,Wildland Fire,field,authored,Public safety & law,,33-2022.00;33-2011.00,43;03,y: Wildland Fire Fighter Specialist (RAPIDS 0544HY),merit badge: Wildland Fire Management,,3,Safety Gate field
 law-enforcement,Law Enforcement,field,authored,Public safety & law,,33-3051.00;33-3021.00,43,y: Police Officer (RAPIDS 0437),merit badge: Crime Prevention,,3,
 emergency-management,Emergency Management,field,authored,Public safety & law,,11-9161.00,43,n,merit badge: Emergency Preparedness; merit badge: Search and Rescue; 4-H: Emergency Preparedness and Personal Safety,,3,
+disaster-relief-volunteering,Disaster Relief Volunteering,skill,authored,Leadership & service,emergency-management,,,n,merit badge: Emergency Preparedness,,1,Unpaid calling U19; skill ladder counting toward Emergency Management; covers Red Cross Medical Reserve Corps and faith-based disaster teams; 100 = a master practitioner who trains others (adult-calling ruling 8b); Safety Gates (local response; deployment)
 occupational-safety,Occupational Safety,field,authored,Public safety & law,,19-5011.00;19-5012.00,51;15,n,merit badge: Safety,,3,OSHA Outreach crosswalk
 military-service,Military Service and Leadership,field,authored,Public safety & law,,55-1016.00;55-3016.00,28;29,n,merit badge: Military Service Veterans,,3,
 law,Law,field,authored,Public safety & law,,23-1011.00;23-2011.00,22,y: Paralegal (RAPIDS 1003),merit badge: Law,,2,Paralegal and document review highly AI-exposed

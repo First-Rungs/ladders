@@ -99,7 +99,7 @@ U15. [x] religious-education-teaching (skill, Leadership & service). Religious E
 U16. [x] cert (skill, Leadership & service). Community Emergency Response (CERT). Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/824 (reference skill ladder, draft 0.1.0: FEMA's CERT courses on five rungs from IS-317.A to Train-the-Trainer; counts toward Emergency Management 30; Independent Review: PASS, docs/reviews/cert.md; no gates, reference ladder).
 U17. [x] search-and-rescue (field, Outdoors). Search and Rescue. Catalog, breadth, interest and trait rows and ladder PR https://github.com/First-Rungs/ladders/pull/845 (field ladder, draft 1.0.0, 11 rungs, 43 can-dos; first job at 60; Search and Rescue Basics now counts toward rung 30; Independent Review: PASS WITH FIXES, docs/reviews/search-and-rescue.md; three new Safety Gates wait on Jordan).
 U18. [x] emergency-radio-communications (skill, Technology). Emergency Radio Communications. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/846 (reference skill ladder, draft 0.1.0: ARRL ARES task book Basic, Intermediate, Advanced and Emergency Coordinator on four rungs; counts toward Emergency Communications and Dispatch 40; Independent Review: PASS, docs/reviews/emergency-radio-communications.md; no gates, reference ladder).
-U19. [ ] disaster-relief-volunteering (skill, Leadership & service). Disaster Relief Volunteering.
+U19. [x] disaster-relief-volunteering (skill, Leadership & service). Disaster Relief Volunteering. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/847 (draft 1.0.0, 5 rungs, 21 can-dos; counts toward Emergency Management 35 and 50; Independent Review: PASS WITH FIXES, docs/reviews/disaster-relief-volunteering.md; two new Safety Gates wait on Jordan).
 U20. [ ] emergency-medical-services (field, Health & care; existing: emergency-medical-services). Emergency Medical Services.
 U21. [ ] casa-advocacy (skill, Leadership & service). Court Advocacy for Children (CASA).
 U22. [ ] hospice-volunteering (skill, Health & care). Hospice and End-of-Life Volunteering.
@@ -147,7 +147,7 @@ G8. [ ] heavy-equipment-operation (field). Heavy Equipment Operation: 10 careers
 G9. [ ] human-resources (field). Human Resources: 9 careers, about 118,000 openings a year; HR specialists and managers, labor relations and compensation work.
 G10. [ ] hospitality-management (field). Hospitality and Food Service Management: 5 careers, about 56,000 openings a year; lodging and hotel desk work, concierges and passenger attendants.
 G11. [ ] pharmacy (field). Pharmacy: 2 careers, about 49,800 openings a year; pharmacy technicians and aides.
-G12. [ ] painting-and-finishing (field). Painting and Finishing (trade): 5 careers, about 41,800 openings a year; construction painters and coating and spraying operators.
+G12. [x] painting-and-finishing (field). Painting and Finishing (trade): 5 careers, about 41,800 openings a year; construction painters and coating and spraying operators. PR #836.
 G13. [x] insurance-and-risk (field). Insurance and Risk: 2 careers, about 38,400 openings a year; claims adjusters and insurance claims clerks. PR #842.
 G14. [x] real-estate (field). Real Estate: 1 career, about 36,900 openings a year; property, real estate and community association managers. PR #843.
 G15. [ ] physical-therapy-and-rehabilitation (field). Physical and Occupational Therapy: 6 careers, about 35,000 openings a year; physical and occupational therapy assistants and aides, recreational therapists.

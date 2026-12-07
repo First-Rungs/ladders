@@ -172,6 +172,7 @@ export const LADDER_IDS = new Set([
   'digital-forensics',
   'digital-illustration',
   'disability-awareness',
+  'disaster-relief-volunteering',
   'diving',
   'djing',
   'docent-and-interpretation',

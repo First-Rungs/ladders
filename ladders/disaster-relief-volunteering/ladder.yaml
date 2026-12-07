@@ -1,0 +1,88 @@
+id: disaster-relief-volunteering
+name: Disaster Relief Volunteering
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: emergency-management
+summary: Helping people through and after disasters as a trained volunteer with an established relief organization, from preparedness events and support roles, through responding to local disasters such as home fires and serving at shelters, to deploying to large disasters and leading and training other relief volunteers.
+why_it_matters: After a home fire, a flood or a hurricane, trained volunteers provide much of the shelter, food, comfort and casework families need. A young person who starts with preparedness and support roles can grow into the volunteer a community calls on and the leader who trains the next ones.
+scope: 'Volunteer disaster relief through established organizations such as the American Red Cross, Medical Reserve Corps units, and the faith-based and community members of National VOAD: preparedness and support roles, local response to home fires and small disasters, sheltering and feeding, emotional support through psychological first aid, deployment to large disasters, coordination among relief organizations, and leading and training volunteers. Every role is done only through an organization, after its training, when it assigns the learner, and within its rules on who may serve in which roles; nobody self-deploys. Medical and mental health care belong to licensed members of the organizations (Medical Reserve Corps clinical roles, disaster mental health) and to their own ladders. Each organization named is an example and none is favored. Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): this calling is climbed mostly as an adult, so the top rung is a master practitioner
+  who trains others: a volunteer leader who runs local response or a shelter and teaches the organization''s disaster courses. Rungs 1 and 2 cover what a young person can do now within each organization''s youth rules. No rung is tied to an age. Neighbours: Emergency Management is the field ladder this skill counts toward and holds disaster work as a profession. Emergency Preparedness holds household readiness; Community Emergency Response (CERT) holds neighbourhood response teams; Search and Rescue holds searching; First Aid holds first aid; Food Bank and Meal Service (queued) holds everyday food relief.'
+rungs:
+- slug: prepared-youth-volunteer
+  name: Prepared Youth Volunteer
+- slug: trained-disaster-volunteer
+  name: Trained Disaster Volunteer
+- slug: local-disaster-responder
+  name: Local Disaster Responder
+- slug: deployable-volunteer
+  name: Deployable Volunteer
+- slug: disaster-volunteer-leader-and-trainer
+  name: Disaster Volunteer Leader and Trainer
+counts_toward:
+- ladder: emergency-management
+  rung: 35
+- ladder: emergency-management
+  rung: 50
+related_ladders:
+  builds_on:
+  - emergency-preparedness
+  - first-aid
+  - community-volunteering
+  feeds:
+  - emergency-management
+  - cert
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Red Cross Youth club membership or youth volunteer role
+  issuer: American Red Cross
+  rung: 1
+  url: https://www.redcross.org/red-cross-youth.html
+  note: A proposal until the issuer or a maintainer confirms it.
+- credential: IS-100.C and IS-700.B
+  issuer: FEMA Emergency Management Institute
+  rung: 2
+  url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-700.b&lang=en
+  note: Free online incident command courses many relief organizations ask of volunteers. A proposal until a maintainer confirms it.
+- credential: Disaster Action Team member
+  issuer: American Red Cross (local chapters)
+  rung: 3
+  url: https://www.redcross.org/volunteer/volunteer-opportunities/disaster-action-team.html
+  note: Volunteers who respond to local disasters such as home fires to provide comfort and support. A proposal until the issuer or a maintainer confirms it.
+- credential: Psychological First Aid (course completion)
+  issuer: National Child Traumatic Stress Network and National Center for PTSD (field operations guide), or a relief organization's own course
+  rung: 3
+  url: https://www.nctsn.org/resources/psychological-first-aid-pfa-field-operations-guide-2nd-edition
+  note: A proposal until a maintainer confirms it.
+sources:
+- title: Disaster Action Team; Become a Volunteer
+  publisher: American Red Cross
+  url: https://www.redcross.org/volunteer/volunteer-opportunities/disaster-action-team.html
+  used_for: rungs 3 to 5 (local response to a family's worst day; Duty Officers who coordinate responses)
+- title: Red Cross Youth
+  publisher: American Red Cross
+  url: https://www.redcross.org/red-cross-youth.html
+  used_for: rung 1 (youth clubs and roles)
+- title: National Voluntary Organizations Active in Disaster
+  publisher: National VOAD
+  url: https://www.nvoad.org/
+  used_for: rungs 4 and 5 (cooperation, communication, coordination and collaboration among relief organizations)
+- title: Medical Reserve Corps
+  publisher: Administration for Strategic Preparedness and Response (ASPR), HHS
+  url: https://aspr.hhs.gov/MRC/Pages/index.aspx
+  used_for: scope and rung 2 (local units of medical and non-medical volunteers); the page refused this run's proxy (unverified)
+- title: Psychological First Aid Field Operations Guide, 2nd edition
+  publisher: National Child Traumatic Stress Network and National Center for PTSD
+  url: https://www.nctsn.org/resources/psychological-first-aid-pfa-field-operations-guide-2nd-edition
+  used_for: rungs 3 and 4 (the evidence-informed approach to helping people in the hours and weeks after a disaster)
+- title: IS-288.A, The Role of Voluntary Organizations in Emergency Management
+  publisher: FEMA Emergency Management Institute
+  url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-288.a&lang=en
+  used_for: rung 5 (how voluntary organizations fit into emergency management)
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+license: CC-BY-4.0
