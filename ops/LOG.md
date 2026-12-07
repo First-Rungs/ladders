@@ -3,14 +3,19 @@
 ## Mon 7 Dec 2026 — Callings B: Home Building for Others 1.0.0 draft (unpaid callings U45, PR #880)
 - New skill ladder, Trades & making, four rungs, 15 can-dos; top rung supervises build days and trains crew leaders (ruling 8b). Catalog row, icon, dossier. Gates carry ratified Carpentry 10, 15 and 40, Community Volunteering 2 and Conservation 90 crew-lead wording; no new gate. needs review: #880. Web: 0 searches, 1 page read, about 12 link checks.
 
+- 7 Dec 2026: Callings B review: U42 sports-officiating checked against the live ladder (landed in #804) and ticked; covers the calling through competitive games and mentoring a new official; an instructor or assessor rung noted as a follow-up. Web: none.
+
 ## Mon 7 Dec 2026 — Callings B: Service Club Leadership 1.0.0 draft (unpaid callings U44, PR #876)
 - New skill ladder, Leadership & service, five rungs, 20 can-dos; member to club president, top rung trains club officers (ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2, Mentoring 70 and the live Planning a Service Project 4; no new gate. needs review: #876. Web: 1 search, about 15 link checks.
 
 
 
 
+
+
 ## Mon 7 Dec 2026 — Callings B: Community Organizing and Advocacy 1.0.0 draft (unpaid callings U47, PR #881)
 - New skill ladder, Leadership & service, four rungs, 16 can-dos; nonpartisan methods; top rung builds coalitions and trains organizers (ruling 8b). Catalog row, icon, dossier. One gate applies ratified Community Volunteering 2; parent notes on media and petitions; no new gate. needs review: #881. Web: 0 searches, about 15 link checks.
+- 7 Dec 2026: Callings A: Food Bank and Meal Service (food-security-volunteering) 1.0.0 draft skill ladder, unpaid callings U28, PR https://github.com/First-Rungs/ladders/pull/865 (catalog row included; review pending; one new Safety Gate held). Web: about 10 link checks, 1 page read.
 - 7 Dec 2026: Callings A: Fundraising (fundraising) 1.0.0 draft skill ladder, unpaid callings U27, PR https://github.com/First-Rungs/ladders/pull/864 (catalog row included; review pending; no new gate). Web: about 8 link checks, 1 page read.
 - 7 Dec 2026: Stream wave-left: Rail Operations (rail-operations) 1.0.0 draft field ladder, 11 rungs, 37 can-dos; first job at 40; FRA conductor 50 and engineer 60; field-interests RCE with traits rows; shares the Railroading icon; two new Safety Gates (30, 40) held for Jordan. PR #805, Independent Review: PASS WITH FIXES (docs/reviews/rail-operations.md). Web use: about 30 link checks, no searches.
 - U42 sports-officiating skipped by Callings B: its ladder is still being drafted in PR #804 (wave-left), so there is no live ladder to check yet; the U42 line stays open for a later run once #804 lands.
@@ -1005,6 +1010,12 @@
 
 - 6 Dec 2026: /api/request throttle (branch api/request-throttle): per-visitor limits using a salted IP hash with no raw IP kept (one counted request per page per day, 20 an hour, 100 a day, 429 with Retry-After), concurrent presses collapsed into one GitHub write, button shows "Please try again later" on 429, tests. Protects the forms' shared GITHUB_TOKEN. PR #788.
 - 6 Dec 2026: Independent review of #788 (/api/request throttle): PASS (reviewer added a test for the allowlist and the 429 path), docs/reviews/request-throttle.md. The "Please try again later" label is routine error text; merged.
+- 7 Dec 2026: Heavy Equipment Operation (`heavy-equipment-operation`) 1.0.0 draft field ladder (career gaps G8), 11 rungs, 43 can-dos; maps 11 careers on /careers/; 3 new Safety Gates held for Jordan. PR #860. Web use: link checks by curl only.
+
+- 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
+- 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+- 7 Dec 2026: Independent review of #860 (Heavy Equipment Operation, G8): PASS WITH FIXES (rungs 90 and 100 recalibrated), docs/reviews/heavy-equipment-operation.md. Three new Safety Gates held for Jordan. Web use: curl link checks only.
+
 - 7 Dec 2026: Human Resources (`human-resources`) 1.0.0 draft field ladder (career gaps G9), 11 rungs, 43 can-dos; maps 11 careers on /careers/. PR #850. Web use: link checks by curl only.
 
 - 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
