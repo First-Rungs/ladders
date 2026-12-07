@@ -1,0 +1,79 @@
+id: partnership-and-marriage
+name: Partnership and Marriage
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: partnership-and-marriage
+summary: "The skills of a lasting, healthy partnership: from knowing what healthy relationships look like, to communicating and handling conflict well, building a committed partnership, keeping it strong through the seasons of life, and training other couples."
+why_it_matters: A stable, loving partnership is one of the strongest foundations a family can have, and the skills behind it can be learned. A young person who learns respect, honest communication and repair in friendships and family is preparing for every close relationship ahead.
+scope: "Relationship education, not therapy: healthy and unhealthy relationship signs, communication, conflict and repair, shared decisions and money, commitment, keeping a partnership strong through transitions, and leading relationship education for couples. It includes every partnership form and takes no side on how families choose to form. The lower rungs are healthy relationship skills that young people practise in friendships and family; romantic relationships appear only from rung 3. Abuse is never treated as a communication problem: the ladder points to hotlines and trained programs. Counseling and therapy belong to licensed professionals; parenting together belongs to Parenting."
+rungs:
+  - slug: healthy-relationship-basics
+    name: Healthy Relationship Basics
+  - slug: communication-and-repair
+    name: Communication and Repair
+  - slug: building-a-partnership
+    name: Building a Partnership
+  - slug: keeping-it-strong
+    name: Keeping It Strong
+  - slug: mentoring-couples
+    name: Mentoring Couples
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - family-life
+  feeds:
+    - family-life
+    - parenting
+    - mentoring
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Certified Family Life Educator (CFLE)
+    issuer: National Council on Family Relations
+    rung: 5
+    url: https://www.ncfr.org/cfle-certification
+    note: Evidence for an educator who trains couples; one of several routes.
+sources:
+  - title: The Gottman Institute
+    publisher: The Gottman Institute
+    url: https://www.gottman.com/
+    used_for: research-based couples education and the skills of friendship, conflict and repair (rungs 2 to 5)
+  - title: Research
+    publisher: The Gottman Institute
+    url: https://www.gottman.com/about/research/
+    used_for: the research behind the couples skills named (rungs 3 and 4)
+  - title: PREP and Within Our Reach
+    publisher: PREP Inc.
+    url: https://www.prepinc.com/
+    used_for: structured relationship education programs (rungs 3 and 5); home page resolves (checked by the Independent Review), program details not opened
+  - title: PREPARE/ENRICH
+    publisher: PREPARE/ENRICH
+    url: https://www.prepare-enrich.com/
+    used_for: an example of a structured couples assessment and program used by facilitators (rungs 3 and 5)
+  - title: CFLE certification
+    publisher: National Council on Family Relations
+    url: https://www.ncfr.org/cfle-certification
+    used_for: the Certified Family Life Educator credential (rung 5)
+  - title: Healthy Marriage and Responsible Fatherhood
+    publisher: Administration for Children and Families (US Department of Health and Human Services)
+    url: https://www.acf.hhs.gov/ofa/programs/healthy-marriage-responsible-fatherhood
+    used_for: publicly funded relationship education programs and their domestic violence protocols (rungs 3 and 5)
+  - title: Love Notes
+    publisher: The Dibble Institute
+    url: https://www.dibbleinstitute.org/love-notes/
+    used_for: an example of a healthy relationship curriculum for young people (rungs 1 and 2)
+  - title: love is respect
+    publisher: The National Domestic Violence Hotline
+    url: https://www.loveisrespect.org/
+    used_for: healthy and unhealthy relationship signs for young people, and where to get help (rung 1)
+  - title: The National Domestic Violence Hotline
+    publisher: The National Domestic Violence Hotline
+    url: https://www.thehotline.org/
+    used_for: where adults get help with abuse (rungs 3 to 5)
+license: CC-BY-4.0

@@ -2,7 +2,8 @@
 // Usage: node site/build.mjs  → writes site/dist/
 // Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
 import { ladderNeeds, needsTable, needsFilters, NEEDS_JS, NEEDS_PAGE_SIZE } from './needs-contributors.mjs';
-import { readFow, currentFow, fowSection } from './field-of-week.mjs';
+import { readFow, fowSection, fowWeeks, fowBanner, fowHeadJs, fowHomeSection, fowRow, FOW_JS, FOW_PATH } from './field-of-week.mjs';
+import { hasMaintainer } from './needs-contributors.mjs';
 import { careerProfiles } from './careers.mjs';
 import { creditSection, CREDIT_LINE, MAINTAIN_CREDIT } from './credit.mjs';
 import fs from 'node:fs';
@@ -80,7 +81,14 @@ function table(rows) {
   const cells = (r) => r.replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
   const body = rows.filter((r) => !/^\|[\s:|-]+\|$/.test(r));
   const [head, ...rest] = body;
-  return `<table><tr>${cells(head).map((c) => `<th>${inline(c)}</th>`).join('')}</tr>${rest.map((r) => `<tr>${cells(r).map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</table>`;
+  return tableWrap(`<table><tr>${cells(head).map((c) => `<th scope="col">${inline(c)}</th>`).join('')}</tr>${rest.map((r) => `<tr>${cells(r).map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</table>`, `Table: ${cells(head).map((c) => c.replace(/[*_`\[\]]|\([^)]*\)/g, '')).filter(Boolean).join(', ')}`);
+}
+// Wide tables (/design-system/#c-table, brand/DESIGN-RULES.md "Tables"): every table sits in one .tablewrap, a labelled,
+// focusable region that scrolls sideways on its own, so the page is never wider than the screen. The first column stays
+// put while the rest scrolls; SITE_UI_JS fades the right edge while there is more to see. `stack` marks the tables whose
+// rows become cards on phones (ladders needing contributors, the design system's token tables): no scrolling there.
+function tableWrap(html, label, cls = '') {
+  return `<div class="tablewrap${cls ? ` ${cls}` : ''}" role="region" tabindex="0" aria-label="${String(label).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')}">${html}</div>`;
 }
 // ---------- analytics: Plausible (cookieless, no personal data), off when no script ID ----------
 // site/analytics.json {"plausibleScriptId": "<id>" | null}; the PLAUSIBLE_SCRIPT_ID env var overrides it.
@@ -146,7 +154,7 @@ function write(rel, html) {
   html = markNav(rel, html);
   const file = path.join(out, rel, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html.replace(SOCIAL_MARK, () => socialTags(rel)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) || isVideoJoinPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
+  fs.writeFileSync(file, html.replace(SOCIAL_MARK, () => socialTags(rel)).replace(FOW_BAR_MARK, () => (isCardPath(rel) ? '' : FOW.bar)).replace(SITE_UI_MARK, () => (isCardPath(rel) || isPrintViewPath(rel) ? '' : SITE_UI)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) || isVideoJoinPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
 }
 const FACET = { head: 'Head', hands: 'Hands', heart: 'Heart' };
 const FACET_LONG = { head: 'what they know', hands: 'what they can do', heart: 'how they carry it' };
@@ -212,6 +220,43 @@ const bodySections = (body) => {
 const wordCount = (s) => String(s || '').split(/\s+/).filter(Boolean).length;
 const splitSentences = (s) => String(s || '').trim().split(/(?<=[.!?])\s+(?=[A-Z"'(])/);
 const byId = Object.fromEntries(ladders.map((l) => [l.id, l]));
+// Field of the week (site/field-of-week.mjs, catalog/field-of-week.csv): which weeks have started is decided by the
+// build date (UTC; FR_TODAY=YYYY-MM-DD pins it, for tests and previews), so a build is deterministic for its day.
+// Each week's status (maintainer found or not) comes from its ladder's `maintainers`.
+const FOW = (() => {
+  const f = path.join(root, 'catalog', 'field-of-week.csv');
+  const today = process.env.FR_TODAY || new Date().toISOString().slice(0, 10);
+  const rows = fs.existsSync(f) ? readFow(fs.readFileSync(f, 'utf8')) : [];
+  const weeks = fowWeeks(rows, today).filter((r) => byId[r.ladder_id]).map((entry) => ({ entry, ladder: byId[entry.ladder_id], found: hasMaintainer(byId[entry.ladder_id]) }));
+  const cur = weeks[0] || null;
+  return { today, weeks, cur, bar: cur ? fowBanner({ ...cur, esc, ui }) : '', head: cur ? `<script>${fowHeadJs(cur.entry.week_start)}</script>` : '' };
+})();
+const FOW_BAR_MARK = '<!--@FOWBAR-->';
+// Site UI script, one small script on every page (site/styles.css "Wide tables" and "Back to top"; /design-system/):
+// 1. Each .tablewrap and the compare table's .cmpwrap gets .tw-more while more of it lies to the right (the edge fades)
+//    and .tw-moved once scrolled (a rule beside the sticky first column); on phones a "Scroll →" pill shows until then.
+// 2. The back-to-top button shows after about one and a half screens, steps aside (.is-dodge) when a form button or the
+//    Field of the week close button is under it, scrolls smoothly to the top (instantly with reduced motion) and moves
+//    focus to the logo link. The Climb Card and the mentor guide (a print view) leave it out.
+const SITE_UI_MARK = '<!--@SITEUI-->';
+const SITE_UI_JS = `(function(){var d=document,w=window;
+function tw(el){var x=el.scrollWidth-el.clientWidth,l=el.scrollLeft;el.classList.toggle('tw-more',x>1&&l<x-1);el.classList.toggle('tw-moved',l>1)}
+function hook(el){if(el._tw)return;el._tw=1;if(el.classList.contains('tablewrap')&&!el.classList.contains('stack')){var s=d.createElement('span');s.className='tw-hint';s.setAttribute('aria-hidden','true');s.textContent='Scroll \\u2192';el.appendChild(s)}tw(el);el.addEventListener('scroll',function(){tw(el)},{passive:true});if(w.MutationObserver&&el.classList.contains('cmpwrap'))new MutationObserver(function(){tw(el)}).observe(el,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden']})}
+function all(){[].forEach.call(d.querySelectorAll('.tablewrap,.cmpwrap'),function(el){el._tw?tw(el):hook(el)})}
+all();w.addEventListener('resize',all);w.addEventListener('load',all);
+var b=d.querySelector('body>.totop');if(!b)return;
+var rm=w.matchMedia?w.matchMedia('(prefers-reduced-motion: reduce)'):{matches:false},q=0;
+function hit(r){var g=8,o=d.querySelectorAll('form button,form input[type=submit],form .btn,.actions .btn,.fowbar-x,.sharerow .btn,button.send');for(var i=0;i<o.length;i++){var e=o[i].getBoundingClientRect();if(e.width&&e.right>r.left-g&&e.left<r.right+g&&e.bottom>r.top-g&&e.top<r.bottom+g)return true}return false}
+function upd(){q=0;var on=w.pageYOffset>w.innerHeight*1.5;b.classList.toggle('is-on',on);b.classList.toggle('is-dodge',on&&hit(b.getBoundingClientRect()))}
+function ask(){if(!q)q=(w.requestAnimationFrame||setTimeout)(upd)}
+w.addEventListener('scroll',ask,{passive:true});w.addEventListener('resize',ask);upd();
+b.addEventListener('click',function(){w.scrollTo({top:0,left:0,behavior:rm.matches?'auto':'smooth'});var h=d.querySelector('header.site .brand');if(h)try{h.focus({preventScroll:true})}catch(e){h.focus()}});
+})();`;
+const SITE_UI = `<button class="totop" type="button" aria-label="Back to top">${svgIcon('ui/arrow-up.svg', 20, 'ui arrow-up')}</button><script>${SITE_UI_JS}</script>`;
+const isPrintViewPath = (rel) => /^ladders\/[^/]+\/mentor-guide$/.test(rel);
+// Preload the two body weights so the text is set in Atkinson at first paint: without it the font swap re-wraps the
+// Field of the week bar on narrow screens (3 lines to 2 at 375 px) and shifts the page under it.
+const FONT_PRELOAD = [400, 700].map((w) => `<link rel="preload" href="/fonts/atkinson-hyperlegible-next-latin-${w}-normal.woff2" as="font" type="font/woff2" crossorigin>`).join('');
 ladders.sort((a, b) => (FEATURED.indexOf(a.id) + 1 || 99) - (FEATURED.indexOf(b.id) + 1 || 99) || a.name.localeCompare(b.name));
 
 // ---------- families (catalog/catalog.csv `family` column) ----------
@@ -378,18 +423,18 @@ function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
 <meta property="og:description" content="${esc(shareText(desc || SITE_LINE))}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : HOME_TITLE)}"><meta name="twitter:description" content="${esc(shareText(desc || SITE_LINE))}">${SOCIAL_MARK}
 <meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
-<script>${THEME_HEAD_JS}</script>
-<link rel="icon" href="${FAVICON}">
+<script>${THEME_HEAD_JS}</script>${FOW.head}
+${FONT_PRELOAD}<link rel="icon" href="${FAVICON}">
 <style>${CSS}${css}</style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap"><a class="brand" href="/">${MARK}first rungs</a>
 <div class="hright"><nav class="top" aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav>
 ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
-<nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>
+<nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>${FOW_BAR_MARK}
 <main id="main"><div class="wrap">${wide ? '' : '<div class="col">'}${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}${wide ? '' : '</div>'}</div></main>
 <footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
-<script>${THEME_JS}</script>
+<script>${THEME_JS}${FOW.cur ? FOW_JS : ''}</script>${SITE_UI_MARK}
 </body></html>`;
 }
 // Minutes a review takes: about 4 a rung, never under 10 (also on the review page), shown as a friendly phrase
@@ -416,7 +461,7 @@ const standardsTable = (l) => {
     return `<tr><td>${r ? `<a href="/ladders/${l.id}/${r.key}/">${n}</a>` : n}</td>${stds.map((s) => `<td>${levelsAt(s, n).map((m) => levelLink(s, m)).join(', ') || '<span class="hint">no level here</span>'}</td>`).join('')}</tr>`;
   }).join('');
   return `<h2>The standards, side by side</h2><p>Each level name links to its publisher. The placements are First Rungs' own; the descriptions belong to the publishers, so read them there.</p>
-<table><tr><th>Rung</th>${stds.map((s) => `<th><a href="${esc(s.url)}">${esc(s.name)}</a></th>`).join('')}</tr>${rows}</table>
+${tableWrap(`<table><tr><th scope="col">Rung</th>${stds.map((s) => `<th scope="col"><a href="${esc(s.url)}">${esc(s.name)}</a></th>`).join('')}</tr>${rows}</table>`, `The standards, side by side: ${stds.length} standards`, 'std-side')}
 ${stds.filter((s) => s.note).map((s) => `<p class="hint"><strong>${esc(s.name)}.</strong> ${inline(s.note)}</p>`).join('')}`;
 };
 const searchText = (l) => esc(`${l.name} ${plainLine(l)} ${l.summary} ${l.family}`.toLowerCase().replace(/\s+/g, ' '));
@@ -687,15 +732,15 @@ const adoptersBand = (list = adopters) => `<section class="hsec adopters-sec" ar
 
 // Ladders needing contributors (site/needs-contributors.mjs), used by the Field of the week and /contribute/.
 const NEEDS = ladderNeeds({ root, ladders, byId });
-// Field of the week (site/field-of-week.mjs, catalog/field-of-week.csv, docs/GROWTH.md): the row whose week has started.
-const fowBand = (() => {
-  const f = path.join(root, 'catalog', 'field-of-week.csv');
-  if (!fs.existsSync(f)) return '';
-  const entry = currentFow(readFow(fs.readFileSync(f, 'utf8')), new Date().toISOString().slice(0, 10));
-  const ladder = entry && byId[entry.ladder_id];
-  if (!ladder) return '';
+// Field of the week (site/field-of-week.mjs, catalog/field-of-week.csv, docs/GROWTH.md; redesign 7 Dec 2026): the home page
+// has a short section with a row of every week so far; this week's full feature lives on /field-of-the-week/.
+const fowCard = (l) => ladderCard(l);
+const fowBand = FOW.cur ? fowHomeSection({ weeks: FOW.weeks, card: fowCard, esc, ui }) : '';
+const fowFeature = (() => {
+  if (!FOW.cur) return '';
+  const { entry, ladder } = FOW.cur;
   const careers = ((careerProfiles({ root, byId }) || {}).careers || []).filter((c) => c.primary === ladder.id).map((c) => ({ slug: c.slug, name: c.name }));
-  return fowSection({ entry, ladder, skills: groupedUnder(ladder).filter((s) => s.status !== 'expert-reviewed'), careers, need: NEEDS.find((r) => r.ladder.id === ladder.id) || null, esc, ui });
+  return fowSection({ entry, ladder, skills: groupedUnder(ladder).filter((s) => s.status !== 'expert-reviewed'), careers, need: NEEDS.find((r) => r.ladder.id === ladder.id) || null, esc, ui, id: 'this-week', cls: 'fow fow-feature' });
 })();
 
 write('', page({ wide: true, desc: SITE_LINE, body: `
@@ -732,6 +777,14 @@ ${fowBand}
 
 ${adoptersBand()}
 <script>${SEARCH_JS}</script>` }));
+
+// /field-of-the-week/: a child of home. This week's full feature, then every week so far with its status (anchor per week).
+if (FOW.cur) write(FOW_PATH.replace(/^\/|\/$/g, ''), page({ wide: true, title: 'Field of the week', desc: `Field of the week: ${FOW.cur.ladder.name}. Each week First Rungs asks practitioners in one field to review its ladder and help look after it.`, crumbs: `<a href="/">Home</a> <span class="sep" aria-hidden="true">\u203a</span> <span aria-current="page">Field of the week</span>`, body: `<h1>Field of the week</h1>
+<p class="lede">Each week First Rungs asks practitioners in one field to review its ladder and help look after it.</p>
+${fowFeature}
+<section class="hsec fow-all" aria-labelledby="fow-all-h"><h2 id="fow-all-h">Every field of the week</h2>
+<p class="sub">Newest first. A check marks a field whose ladder now has a Ladder Maintainer.</p>
+${fowRow({ weeks: FOW.weeks, card: fowCard, esc, ui, anchor: true, id: 'fow-row-all' })}</section>` }));
 
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>Ladders</h1>
 <p class="lede">What each field and skill takes, from knowing nothing to master level.</p>
@@ -978,7 +1031,7 @@ ${ladderPeople(l)}
       figs.push(`<figure class="chart" aria-label="${esc(alt)}">${themeSvg(fs.readFileSync(f, 'utf8'))}</figure>`);
       return `\n@@FIG${figs.length - 1}@@\n`;
     });
-    const html = md(text, 0).replace(/<p>@@FIG(\d+)@@<\/p>/g, (m, n) => figs[n]).replace(/<table>/g, '<div class="tablewrap"><table>').replace(/<\/table>/g, '</table></div>');
+    const html = md(text, 0).replace(/<p>@@FIG(\d+)@@<\/p>/g, (m, n) => figs[n]);
     const title = l.article.data.title || `What ${l.name} opens up`;
     write(`ladders/${l.id}/opportunities`, page({ title, desc: `Jobs, pay, growth and how AI is changing the first rungs: what the ${l.name} ladder opens up.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 ${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</strong> Numbers as of ${esc(l.article.data.numbers_as_of || '')}. Not yet reviewed by named experts. Work in this field? <a href="/contribute/nominate/?ladder=${l.id}">Offer to review it</a>.</div>` : ''}<h1>${esc(title)}</h1><p class="lede">Jobs, pay, growth and how AI is changing the first rungs: what the ${esc(l.name)} ladder opens up.</p><div class="article">${html}</div>
@@ -1006,7 +1059,7 @@ ${l.size === 'field' ? `<p class="actions"><a class="btn secondary" href="/compa
 
     // Reference rungs: standards and credentials in one table, the caveat once.
     const refTable = isRef && (stds.length || (r.credentials || []).length) ? `<section aria-labelledby="std-h">${secHead('std-h', 'credentials', 'Standards and credentials at this rung')}
-<table class="stdtable"><tr><th scope="col">Standard or exam</th><th scope="col">At this rung</th></tr>${stds.map((s) => { const ms = levelsAt(s, r.rung); return `<tr><td><a href="${esc(s.url)}">${esc(s.name)}</a></td><td>${ms.length ? ms.map((m) => `${levelLink(s, m)}${m.note ? ` <span class="hint">(${inline(m.note)})</span>` : ''}`).join('; ') : '<span class="hint">no level here</span>'}</td></tr>`; }).join('')}${(r.credentials || []).map((c) => `<tr><td>${c.url ? `<a href="${esc(c.url)}">${esc(c.credential)}</a>` : esc(c.credential)}</td><td><span class="hint">Credential from</span> ${esc(c.issuer)}</td></tr>`).join('')}</table>
+${tableWrap(`<table class="stdtable"><tr><th scope="col">Standard or exam</th><th scope="col">At this rung</th></tr>${stds.map((s) => { const ms = levelsAt(s, r.rung); return `<tr><td><a href="${esc(s.url)}">${esc(s.name)}</a></td><td>${ms.length ? ms.map((m) => `${levelLink(s, m)}${m.note ? ` <span class="hint">(${inline(m.note)})</span>` : ''}`).join('; ') : '<span class="hint">no level here</span>'}</td></tr>`; }).join('')}${(r.credentials || []).map((c) => `<tr><td>${c.url ? `<a href="${esc(c.url)}">${esc(c.credential)}</a>` : esc(c.credential)}</td><td><span class="hint">Credential from</span> ${esc(c.issuer)}</td></tr>`).join('')}</table>`, 'Standards and credentials at this rung')}
 <p class="hint">Placements are First Rungs' own; read each level's description at its publisher.</p></section>` : '';
 
     // How to tell: looks like, not yet, evidence, as three labelled rows.
@@ -1187,9 +1240,9 @@ ${ZONE_DIAGRAM}
 <li><b>Master, 90 to 100.</b> Master level: what a highly capable 24-year-old professional can do. Starting early means getting there sooner.</li></ul>
 <p><strong>Skill ladders are steps.</strong> A skill ladder covers one skill within a field, about the size of a single badge or course, and each one counts toward a rung on that field's ladder, so the climb toward mastery never starts over.</p>
 <h2 id="ladders">Ladders</h2><p>Every ladder makes two choices, and every rung is written so an observer can answer yes or no.</p>
-<table><tr><th></th><th>Authored</th><th>Reference</th></tr>
-<tr><th>Field ladder</th><td>First Rungs writes it, 0 to 100</td><td>A leading institution's standard, mapped to 0 to 100</td></tr>
-<tr><th>Skill ladder</th><td>First Rungs writes it, 3 to 5 named rungs</td><td>An existing short credential, mapped to a field rung</td></tr></table>
+${tableWrap(`<table><tr><td></td><th scope="col">Authored</th><th scope="col">Reference</th></tr>
+<tr><th scope="row">Field ladder</th><td>First Rungs writes it, 0 to 100</td><td>A leading institution's standard, mapped to 0 to 100</td></tr>
+<tr><th scope="row">Skill ladder</th><td>First Rungs writes it, 3 to 5 named rungs</td><td>An existing short credential, mapped to a field rung</td></tr></table>`, 'Ladder sizes and kinds')}
 <h2 id="sizes">Field ladders and skill ladders</h2><p><strong>Field ladders</strong> are the size of a working life. They always run from 0, knowing nothing, to 100, master level: what a highly capable 24-year-old can do, with master's-degree depth in knowledge fields or master-craftsperson skill in the trades. A 70 means the same depth of mastery in every field.</p>
 <p><strong>Skill ladders</strong> are the size of a single badge or course: one skill within the field, in a few named rungs, like skiing the whole mountain. Each counts toward a rung of a field ladder, its path to mastery, so nothing is climbed twice.</p>
 <h2 id="kinds">Authored and reference</h2><p>Where no one has defined a field well, First Rungs writes the ladder. Where a leading institution already has a strong standard, we map our scale to theirs and point to them. We never rewrite or copy their work. See <a href="/institutions/">every institution our ladders point to</a>.</p>
@@ -1241,8 +1294,8 @@ function field(key, f) {
   const id = `cf-${key}`;
   let input;
   if (f.type === 'textarea') input = `<textarea id="${id}" name="${key}" maxlength="${f.max || 4000}" rows="4"${req}></textarea>`;
-  else if (f.type === 'ladder') input = `<select id="${id}" name="${key}"${req} class="f"><option value="">Choose a ladder</option>${ladderOpts}</select>`;
-  else if (f.type === 'select') input = `<select id="${id}" name="${key}"${req} class="f"><option value="">Choose one</option>${f.options.map((o) => `<option>${esc(o)}</option>`).join('')}</select>`;
+  else if (f.type === 'ladder') input = `<span class="select-box"><select id="${id}" name="${key}"${req} class="f"><option value="">Choose a ladder</option>${ladderOpts}</select></span>`;
+  else if (f.type === 'select') input = `<span class="select-box"><select id="${id}" name="${key}"${req} class="f"><option value="">Choose one</option>${f.options.map((o) => `<option>${esc(o)}</option>`).join('')}</select></span>`;
   else input = `<input id="${id}" type="${f.type === 'email' ? 'email' : f.type === 'url' ? 'url' : 'text'}" name="${key}" maxlength="${f.max || 200}"${req}>`;
   return `<label class="f" for="${id}">${esc(f.label)}${f.required ? '' : ` <span class="hint opt">(${f.recommended ? 'recommended' : 'optional'})</span>`}</label>${hint}${input}`;
 }
@@ -1383,9 +1436,9 @@ ${formHtml('video-join', VJ)}` }));
 // Ladders needing contributors (site/needs-contributors.mjs): ranked by career pages that list them; top ten on /contribute/.
 const NEEDS_PATH = '/contribute/ladders-needing-contributors/';
 const needsHow = 'A ladder is listed when it is not yet Expert reviewed, has no named Ladder Maintainer, or both. Ladders are ranked by how many career pages list them, as the main field ladder, a Foundations or Life Skills ladder, a supporting ladder, or a skill ladder that counts toward the main field ladder. Ties are ordered by category, then by name.';
-write('contribute/ladders-needing-contributors', page({ title: 'Ladders needing contributors', desc: 'Every First Rungs ladder that needs an expert review or a Ladder Maintainer, ranked by how many career pages list it.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
+write('contribute/ladders-needing-contributors', page({ wide: true, title: 'Ladders needing contributors', desc: 'Every First Rungs ladder that needs an expert review or a Ladder Maintainer, ranked by how many career pages list it.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `<div class="needs-wide">
 <h1>Ladders needing contributors</h1><p class="lede">${n(NEEDS.length)} of ${n(ladders.length)} ladders need an expert review, a Ladder Maintainer, or both. The ladders listed on the most career pages come first.</p>
-<p>${needsHow} An expert review goes through the ladder rung by rung; a Ladder Maintainer looks after it afterwards (<a href="/contribute/maintain/">how reviewers become Ladder Maintainers</a>).</p>
+<p>${needsHow} An expert review goes through the ladder rung by rung; a Ladder Maintainer looks after it afterwards (<a href="/contribute/maintain/">how reviewers become Ladder Maintainers</a>).</p></div>
 ${needsFilters(NEEDS, { esc })}
 ${needsTable(NEEDS, { esc, ui, caption: 'Ladders needing contributors, ranked by career pages', id: 'needs-table' })}
 <p class="hint" id="needs-empty" hidden>No ladder matches that. Try a shorter word or another category.</p>
@@ -1398,7 +1451,7 @@ write('contribute', page({ title: 'Contribute', crumbs: HOME, body: `
 <h1>Help build First Rungs</h1><p class="lede">Everything is public and open, every reviewer is credited by name, and you don't need an account for any of it.</p>
 <h2 id="review">${ui('contribute', 24)}Review a ladder</h2><p>Know a field well? Go through a ladder rung by rung: keep, change or remove each can-do, and say what's missing. Reviews count toward a ladder becoming Expert reviewed. Helping can take as little as five minutes, such as a suggested change to one rung.</p>
 ${videoBlock('reviewer', 'Review a ladder: a short orientation')}
-<form id="pick" class="pick" hidden><label class="f" for="pick-ladder">Pick a ladder to review</label><div class="sbox"><select class="f" id="pick-ladder" name="ladder"><option value="">Choose a ladder</option>${ladderOpts}</select><button type="submit">Start review</button></div></form>
+<form id="pick" class="pick" hidden><label class="f" for="pick-ladder">Pick a ladder to review</label><div class="sbox"><span class="select-box"><select class="f" id="pick-ladder" name="ladder"><option value="">Choose a ladder</option>${ladderOpts}</select></span><button type="submit">Start review</button></div></form>
 <details class="about"><summary>All ${ladders.length} ladders</summary><ul class="picklist">${ladders.slice().sort(byName).map((l) => `<li><a href="/ladders/${l.id}/review/">${esc(l.name)}</a> <span class="hint">${l.rungsData.length} rungs · about ${Math.max(10, l.rungsData.length * 4)} min</span></li>`).join('')}</ul></details>
 <h2 id="needs">${ui('nominate', 24)}Ladders needing contributors</h2><p>These ten ladders are listed on the most career pages, and each needs an expert review, a Ladder Maintainer, or both.</p>
 ${needsTable(NEEDS.slice(0, 10), { esc, ui, caption: 'Top ten ladders needing contributors' })}
@@ -1648,7 +1701,7 @@ write('maintainers', page({ title: 'Ladder Maintainers', crumbs: HOME, body: `
 <h1>Ladder Maintainers</h1><p class="lede">Each field has two or three Ladder Maintainers, who are peers. Being a Ladder Maintainer is a status kept by staying active.</p>
 <h2 id="lead">${esc(LEAD_MAINTAINER.title)}</h2><p><a href="/about/#lead-maintainer">${esc(LEAD_MAINTAINER.name)}</a> is the ${esc(LEAD_MAINTAINER.title)}. He ${LEAD_DUTY}. <a href="/governance/">How First Rungs is run</a></p>
 <h2 id="by-ladder">Ladder Maintainers by ladder</h2>
-<table><tr><th>Ladder</th><th>Maintainers</th></tr>${ladders.map((l) => `<tr><td><a href="/ladders/${l.id}/">${esc(l.name)}</a></td><td>${(l.maintainers || []).length ? l.maintainers.map((m) => esc(typeof m === 'string' ? m : m?.name)).join(', ') : 'None yet. <a href="/contribute/nominate/">Nominate someone, or yourself</a>.'}</td></tr>`).join('')}</table>
+${tableWrap(`<table><tr><th scope="col">Ladder</th><th scope="col">Maintainers</th></tr>${ladders.map((l) => `<tr><td><a href="/ladders/${l.id}/">${esc(l.name)}</a></td><td>${(l.maintainers || []).length ? l.maintainers.map((m) => esc(typeof m === 'string' ? m : m?.name)).join(', ') : 'None yet. <a href="/contribute/nominate/">Nominate someone, or yourself</a>.'}</td></tr>`).join('')}</table>`, 'Ladder Maintainers by ladder')}
 <p>Emeritus Ladder Maintainers are thanked here by name once there are any. Read <a href="/governance/">how Ladder Maintainers are chosen</a>, or <a href="/contribute/maintain/">become a Ladder Maintainer</a>.</p>` }));
 
 write('about', page({ title: 'About', crumbs: HOME, body: `
@@ -1682,7 +1735,7 @@ const INST_JS = `
   var input=document.getElementById('inst-q'), status=document.getElementById('inst-status'), empty=document.getElementById('inst-empty');
   var rank=function(r){return +r.getAttribute('data-rank')};
   var pick=document.createElement('p'); pick.className='instsort';
-  pick.innerHTML='<label for="inst-sort">Sort by</label> <select id="inst-sort"></select>';
+  pick.innerHTML='<label for="inst-sort">Sort by</label><span class="select-box"><select class="f" id="inst-sort"></select></span>';
   var sel=pick.querySelector('select'); input.form.appendChild(pick);
   function sortBy(key,dir){
     var th=t.tHead.querySelector('[data-key="'+key+'"]'), num=!!th.getAttribute('data-num'), m=dir==='ascending'?1:-1;
@@ -1736,7 +1789,7 @@ let instRowHtml, instThead;
 <p class="lede">Leading institutions already set the bar in their fields. Our ladders point to ${n(totalCreds)} credentials from ${n(institutions.length)} of them: badges, certificates, exams and awards a young person can earn on the way past entry level in their field.</p>
 <p class="hint">We point to these institutions; they have not reviewed, approved or endorsed First Rungs.</p>
 <form class="search" role="search" action="/institutions/" method="get"><label for="inst-q">Search the institutions</label><div class="sbox"><input id="inst-q" type="search" name="q" autocomplete="off" placeholder="Try Scouting, chess, Utah, university"><button type="submit">Search</button></div><p class="hint" id="inst-status" role="status" aria-live="polite"></p></form>
-<div class="insttable"><table id="inst-table"><caption class="vh">Institutions ranked by credentials pointed to. Select a column heading to sort.</caption>
+<div class="insttable tablewrap stack" role="region" tabindex="0" aria-label="Institutions our ladders point to"><table id="inst-table"><caption class="vh">Institutions ranked by credentials pointed to. Select a column heading to sort.</caption>
 ${instThead}
 <tbody>${institutions.map(rowHtml).join('')}</tbody></table></div>
 <p class="hint" id="inst-empty" hidden>No institution matches that. Try a shorter word.</p>
@@ -2005,7 +2058,7 @@ self.addEventListener('fetch', (e) => {
     esc, inline, md, table, ui, svgIcon, root, iconDir, ladders, byId, families, groupedUnder, ZONES, zoneOf, TAGLINE, DESCRIPTOR,
     demoLadder, demoRung, kindChip, refChip, draftChip, draftBanner, rungBar, rungTrack, fieldCard, fieldGroup, skillChip, familyTiles,
     rungNav, rungHead, rungList, rungJump, accordion, whoMastersBlock, canDosSection, tellSection, credsList, credentialItems, bodySections, waysList, gateBadge, searchBox, resultItem, field, FORMS, COMMON,
-    citation, term, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, adoptersBand, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
+    citation, term, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, adoptersBand, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions, standardsTable,
     cardExample: readExample('climb-card.example.json'), cardMismatched: readExample('climb-card.mismatched.example.json'),
   });
   write('design-system', page({ title: 'Design system', desc: 'First Rungs design system reference.', wide: true,

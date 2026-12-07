@@ -47,6 +47,7 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 ## Fields
 
 - Every text field, search field, text area and select uses the one field style: `--input-*` tokens, a hairline border, `--input-radius`, and at least `--size-touch` tall. A search box is a field plus a primary button beside it (`.sbox`); it has no border, corner or type size of its own.
+- Every dropdown is the one Select (`/design-system/#c-select`): a native `<select class="f">` inside `<span class="select-box">`, with `appearance: none` and the chevron-down UI icon drawn in the text color. It keeps the native picker on phones and for screen readers. No option is ever cut short: filter rows wrap so each select keeps the width of its longest option, a select beside a button takes the whole row on phones with the button below, and option labels stay short. `npm run check` fails on a bare `<select>`. A type-to-find list of hundreds of choices is a combobox instead (the compare page).
 
 ## Buttons
 
@@ -60,7 +61,19 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 
 ## Text width
 
-- One measure. Running text, ledes, lists of steps, notes, search boxes and results, quiz panels, videos (except the full-width home video, `.vid.full`), dialogs and the climb card stop at `--layout-measure` (680px). Anything wider than text (diagrams, stat lines) stops at the content column, `--layout-content`; grids use the whole container. The only other widths are graphic sizes: grid tiles (`--size-grid-*`) and chart figures (`--size-chart`), which keep chart labels near body size.
+- One measure. Running text, ledes, lists of steps, notes, search boxes and results, quiz panels, videos (except the full-width home video, `.vid.full`), dialogs and the climb card stop at `--layout-measure` (680px). Anything wider than text (diagrams, stat lines) stops at the content column, `--layout-content`; grids use the whole container. Data tables with action links (the ladders-needing-contributors and institutions tables) use the whole container too; their links never break inside themselves (`white-space: nowrap`), and below `breakpoint.md` their rows stack as cards. The only other widths are graphic sizes: grid tiles (`--size-grid-*`) and chart figures (`--size-chart`), which keep chart labels near body size.
+
+## Tables
+
+- Every table sits in one `.tablewrap` (`tableWrap()` in site/build.mjs; `/design-system/#c-table`): a labelled region with `tabindex="0"` that scrolls sideways on its own. The page itself is never wider than the screen; `html` and `body` clip sideways overflow as a backstop, and `tools/page-width.mjs` (run in CI) fails if a sampled page is wider than a 375px phone.
+- Cells keep at least `--size-stat-min`, so text is never squeezed to a word per line. The first column (Rung, or the row label) stays put while the rest scrolls. While more of the table lies to the right, its right edge fades and, on phones, a "Scroll →" pill sits over its top right until the reader scrolls; the fade goes at the end.
+- Tables read one row at a time (ladders needing contributors, institutions, the design system's token tables) add `.stack`: on phones their rows become cards instead of scrolling (below `breakpoint.md`; institutions below `breakpoint.sm`). Between there and where they fit, they scroll like any other table.
+
+## Back to top
+
+- Every page but the Climb Card and the mentor guide (a print view) has one back-to-top button, fixed at the bottom right. It appears once the reader is about one and a half screens down. It is a `<button>` with `aria-label="Back to top"` and the arrow-up icon, drawn from tokens in both themes.
+- It scrolls smoothly to the top, or jumps there when the device asks for reduced motion, and then moves focus to the logo link.
+- It stays clear of the iPhone home bar and toolbar (safe-area insets), steps aside while a form button or the Field of the week close button is under it, is never printed, and never moves the page.
 
 ## Page tops and headings
 

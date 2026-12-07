@@ -3,7 +3,7 @@ name: Volleyball
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: volleyball
 summary: >
   Playing, coaching and officiating volleyball, indoors and on sand: from a
@@ -21,32 +21,32 @@ why_it_matters: >
 
 who_masters:
   summary: >
-    People who master volleyball tend to set a high bar for their own play,
-    keep working through long seasons and lost sets, and trust the touches
-    they have trained when the score is close. They usually stay steady
-    under pressure and can be counted on by teammates on every contact,
-    because no one can finish a point alone. None of this is fixed: the
-    rungs build each habit from the first session onward.
+    People who master volleyball tend to be players teammates can count on
+    for every contact, because no one can finish a point alone. They trust
+    the touches they have trained when the score is close, keep their
+    composure when a call goes against them, stay steady under pressure and
+    keep working through long seasons and lost sets. None of this is fixed:
+    the rungs build each habit from the first session onward.
   habits:
-    - habit: Setting a high bar
-      work_style: 1.D.1.b
-      how_it_grows: The learner sets one measured serving or passing goal for an off-season at 35, holds a position group to the coach's standard at 50, and chooses the learner's own development targets at 80.
-    - habit: Sticking with hard problems
-      work_style: 1.D.1.h
-      how_it_grows: The learner keeps serving after misses at 5, works through a losing season at 30, and comes back from setbacks across a college season at 60.
-    - habit: Trusting practised skill
-      work_style: 1.D.1.g
-      how_it_grows: The learner serves in a game under the league's rules at 10, takes a set position on a competitive team at 25, and serves or passes in the deciding points of a top match at 90.
-    - habit: Steady under pressure
-      work_style: 1.D.4.a
-      how_it_grows: The learner reports a knock even in a close set at 15, keeps poise after a run of points against the team at 40, and steadies the court in a deciding set at 70.
     - habit: Being someone the team can count on
       work_style: 1.D.3.c
       how_it_grows: The learner calls every ball at 10, carries out the learner's job in the team's rotation at 20, and works scorer or line judge duty for other teams' matches at 30.
+    - habit: Trusting practised skill
+      work_style: 1.D.1.g
+      how_it_grows: The learner serves in a game under the league's rules at 10, takes a set position on a competitive team at 25, and serves or passes in the deciding points of a top match at 90.
+    - habit: Self-control
+      work_style: 1.D.4.b
+      how_it_grows: The learner accepts a referee's call without arguing at 20, plays every point within the rules and stays quiet after a call the team does not like at 25, and is the player whose quiet after a call a youth team is shown on purpose at 100.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: The learner reports a knock even in a close set at 15, keeps poise after a run of points against the team at 40, and steadies the court in a deciding set at 70.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: The learner keeps serving after misses at 5, works through a losing season at 30, and comes back from setbacks across a college season at 60.
   basis:
     method: onet-careers
     onet_release: "31.0"
-    careers: [27-2021.00]
+    careers: [27-2021.00, 27-2022.00, 27-2023.00, 29-9091.00, 29-1128.00, 39-9031.00]
 
 scope: >
   Volleyball as played indoors (six players a side) and on sand (beach
@@ -88,7 +88,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: []
-  feeds: []
+  feeds: [sports-officiating]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

@@ -148,7 +148,9 @@ test('page tops follow the one pattern', () => {
     const html = fs.readFileSync(f, 'utf8');
     if (rel === 'app' || rel === 'design-system') continue;
     const depth = rel ? rel.split(path.sep).length : 0;
-    assert.equal(/class="crumbs"/.test(html), depth >= 2, `/${rel}/ has a breadcrumb only if it is below the top level`);
+    // /field-of-the-week/ is the one top-level page with a breadcrumb, Home › Field of the week, because Jordan's design
+    // makes it a child of the home page (7 Dec 2026) and it is not in the main nav, so the crumb is its way back.
+    assert.equal(/class="crumbs"/.test(html), depth >= 2 || rel === 'field-of-the-week', `/${rel}/ has a breadcrumb only if it is below the top level`);
     assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `/${rel}/ has one h1`);
     assert.doesNotMatch(html, /class="(tagline|fkind|phd|h-sm)"/, `/${rel}/ uses .eyebrow and .subhead, not an older label`);
     if (!/^(contribute\/guide|governance|conduct|questionnaire\/method|app|design-system)$/.test(rel.split(path.sep).join('/'))) { const top = html.slice(html.indexOf('</h1>')).split(/<h2[\s>]/)[0]; assert.match(top, /<p class="lede"/, `/${rel}/ has a lede between its h1 and its first section`); }
@@ -159,4 +161,29 @@ test('page tops follow the one pattern', () => {
   const sized = [...css.matchAll(/(?:^|[}\n])([^{}@]*\bh[1-3]\b[^{}]*)\{[^}]*font-size/g)].map((m) => m[1].trim()).filter((sel) => /\bh[1-3]$/.test(sel));
   for (const sel of sized) assert.match(sel, /^(h[1-3]|\.hero2 h1|\.hsec>h2,\.band>h2,\.rungs-sec>h2)$/, `${sel} sets no heading size of its own`);
   for (const js of ['app/app.js', 'public/js/questionnaire.js']) assert.doesNotMatch(fs.readFileSync(path.join(ROOT, 'site', js), 'utf8'), /class="(tagline|fkind|phd|h-sm)"/);
+});
+
+// Tables and Back to top (brand/DESIGN-RULES.md): every built table sits in a labelled, focusable .tablewrap, so the page
+// never grows wider than the screen (tools/page-width.mjs checks the widths in a browser); the back-to-top button is on
+// every page but the Climb Card and the mentor guide.
+test('every table scrolls in its own .tablewrap, and Back to top is where it belongs', () => {
+  const pages = files.filter((f) => f.endsWith('.html'));
+  const bare = [];
+  for (const f of pages) {
+    const h = fs.readFileSync(path.join(dir, f), 'utf8');
+    for (const m of h.matchAll(/<table[\s>]/g)) {
+      const open = h.lastIndexOf('<div class="', m.index);
+      const tag = h.slice(open, m.index);
+      if (!/^<div class="(?:[\w-]+ )*tablewrap[\s"][^>]*>\s*$/.test(tag) || !/ role="region"/.test(tag) || !/ tabindex="0"/.test(tag) || !/ aria-label="[^"]+"/.test(tag)) bare.push(f);
+    }
+  }
+  assert.deepEqual([...new Set(bare)].slice(0, 10), [], 'tables outside a .tablewrap region');
+  const css = fs.readFileSync(path.join(ROOT, 'site', 'styles.css'), 'utf8');
+  assert.match(css, /\.tablewrap\{[^}]*overflow-x:auto/);
+  assert.match(css, /html,body\{overflow-x:clip\}/);
+  const btn = /<button class="totop" type="button" aria-label="Back to top">/;
+  for (const f of ['index.html', 'ladders/index.html', 'institutions/index.html']) assert.match(fs.readFileSync(path.join(dir, f), 'utf8'), btn, f);
+  for (const f of pages.filter((p) => /^card\b|\/mentor-guide\//.test(p))) assert.doesNotMatch(fs.readFileSync(path.join(dir, f), 'utf8'), /class="totop"/, f);
+  assert.match(css, /@media print\{[^@]*\.totop\{display:none!important\}/);
+  assert.match(html, /id="c-totop"/);
 });

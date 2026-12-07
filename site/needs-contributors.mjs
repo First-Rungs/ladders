@@ -42,10 +42,10 @@ export function needsTable(rows, { esc, ui, caption, id = '' }) {
     r.maintainer ? `<a href="/contribute/maintain/">Become a Ladder Maintainer<span class="vh"> of ${esc(r.ladder.name)}</span></a>` : '',
   ].filter(Boolean).join('<br>');
   const need = (r) => [r.review ? 'review' : '', r.maintainer ? 'maintainer' : ''].filter(Boolean).join(' ');
-  return `<div class="tablewrap needs" role="region" aria-label="${esc(caption)}" tabindex="0"><table${id ? ` id="${id}"` : ''}>
+  return `<div class="tablewrap needs stack" role="region" aria-label="${esc(caption)}" tabindex="0"><table${id ? ` id="${id}"` : ''}>
 <caption class="vh">${esc(caption)}</caption>
 <thead><tr><th scope="col">Rank</th><th scope="col">Ladder</th><th scope="col">What it needs</th><th scope="col">Career pages</th><th scope="col">Category</th><th scope="col">How to help</th></tr></thead>
-<tbody>${rows.map((r) => `<tr data-cat="${esc(r.category)}" data-need="${need(r)}" data-text="${esc(`${r.ladder.name} ${r.category}`.toLowerCase())}"><td class="num" data-label="Rank">${r.rank}</td><th scope="row" data-label="Ladder"><a href="/ladders/${r.ladder.id}/">${esc(r.ladder.name)}</a></th><td class="needs-b" data-label="What it needs">${badges(r)}</td><td class="num" data-label="Career pages">${r.careers}</td><td data-label="Category">${esc(r.category)}</td><td data-label="How to help">${actions(r)}</td></tr>`).join('')}</tbody>
+<tbody>${rows.map((r) => `<tr data-cat="${esc(r.category)}" data-need="${need(r)}" data-text="${esc(`${r.ladder.name} ${r.category}`.toLowerCase())}"><td class="num" data-label="Rank">${r.rank}</td><th scope="row" data-label="Ladder"><a href="/ladders/${r.ladder.id}/">${esc(r.ladder.name)}</a></th><td class="needs-b" data-label="What it needs">${badges(r)}</td><td class="num" data-label="Career pages">${r.careers}</td><td class="needs-c" data-label="Category">${esc(r.category)}</td><td class="needs-how" data-label="How to help">${actions(r)}</td></tr>`).join('')}</tbody>
 </table></div>`;
 }
 
@@ -55,8 +55,8 @@ export function needsFilters(rows, { esc }) {
   const cats = [...new Set(rows.map((r) => r.category))].sort((a, b) => a.localeCompare(b));
   return `<form class="search needsf" id="needs-f" role="search" hidden>
 <div class="needsf-q"><label for="needs-q">Search by ladder name</label><input id="needs-q" type="search" name="q" autocomplete="off" placeholder="Try nursing, welding, piano"></div>
-<div><label for="needs-cat">Category</label><select id="needs-cat" name="cat"><option value="">All categories</option>${cats.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join('')}</select></div>
-<div><label for="needs-need">What it needs</label><select id="needs-need" name="need"><option value="">Expert review or Maintainer</option><option value="review">Expert review</option><option value="maintainer">Maintainer</option></select></div>
+<div><label for="needs-cat">Category</label><span class="select-box"><select class="f" id="needs-cat" name="cat"><option value="">All categories</option>${cats.map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join('')}</select></span></div>
+<div><label for="needs-need">What it needs</label><span class="select-box"><select class="f" id="needs-need" name="need"><option value="">All needs</option><option value="review">Expert review</option><option value="maintainer">Maintainer</option></select></span></div>
 <p class="hint" id="needs-status" role="status" aria-live="polite"></p></form>`;
 }
 export const NEEDS_JS = `

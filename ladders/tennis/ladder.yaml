@@ -1,0 +1,130 @@
+id: tennis
+name: Tennis
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: tennis-strokes
+summary: >-
+  Tennis from a first rally to the play of a nationally ranked tournament player. The levels are set by the USTA's National Tennis Rating Program (NTRP) and the ITF World Tennis Number; First Rungs only places them on one 0 to 100 scale, side by side.
+why_it_matters: >-
+  Tennis is a sport for a whole life: it builds footwork, focus and the habit of solving a problem alone in the middle of a match. No machine plays the point for the learner; what matters is practice, good coaching and composure.
+who_masters:
+  summary: >-
+    People who master tennis tend to be dependable in training, sure of the strokes they have built, and in control of themselves when a match turns against them. They stay steady under pressure and keep working through long losing stretches. These habits are built on the rungs, not given.
+  habits:
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: From rung 20 the learner keeps a weekly lesson or practice, and by rung 60 trains on a plan across a full season of league or junior play.
+  - habit: Trusting practised skill
+    work_style: 1.D.1.g
+    how_it_grows: At rung 40 the learner relies on steady medium-paced strokes in match play, and at rung 70 starts to use spin and power on purpose.
+  - habit: Self-control
+    work_style: 1.D.4.b
+    how_it_grows: From rung 30 the learner calls lines fairly in matches without an umpire, and at rung 80 stays composed against strong, varied opponents.
+  - habit: Steady under pressure
+    work_style: 1.D.4.a
+    how_it_grows: At rung 50 the learner plays rated league or tournament matches, and from rung 90 plays tournaments where every point is contested.
+  - habit: Sticking with hard problems
+    work_style: 1.D.1.h
+    how_it_grows: Between rungs 40 and 70 the learner rebuilds weak strokes with a coach over many months, the slowest climb on the scale.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 27-2021.00
+    - 27-2022.00
+    - 27-2023.00
+    - 29-9091.00
+    - 29-1128.00
+    - 39-9031.00
+scope: >-
+  Singles and doubles tennis as the USTA rates adult and older junior players on the NTRP, with the ITF World Tennis Number shown beside it. Rungs 10 to 100 follow NTRP 1.5 to 6.0, one half-level a rung; every placement is First Rungs', not the USTA's. The World Tennis Number runs from 40 for a new player to 1 for the best professionals, is rated separately for singles and doubles, and the USTA says there is no direct conversion between it and NTRP, so only its starting end is placed here (rung 10). Youth red, orange and green ball play is the usual way a young learner reaches rungs 10 to 30. Strokes are learned on the Tennis Strokes skill ladder, which counts toward this one; coaching belongs to Coaching and officiating to Sports Officiating. Beyond 100 (a note, not a rung): NTRP 6.5 and 7.0, world-class and professional tour play, and a World Tennis Number near 1.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard:
+- name: National Tennis Rating Program (NTRP)
+  publisher: United States Tennis Association (USTA)
+  url: https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html
+  note: >-
+    The USTA's general rating scale, 1.5 for a beginner to 7.0 for a touring professional, used to place players in USTA League and many club programs. Each half-level is placed on one rung from 10 to 100. Read each level's description at the USTA; First Rungs reproduces none of it.
+  level_mapping:
+  - external_level: NTRP 1.5
+    rung: 10
+    url: https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html
+  - external_level: NTRP 2.0
+    rung: 20
+    url: https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html
+  - external_level: NTRP 2.5
+    rung: 30
+    url: https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html
+  - external_level: NTRP 3.0
+    rung: 40
+    url: https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html
+  - external_level: NTRP 3.5
+    rung: 50
+    url: https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html
+  - external_level: NTRP 4.0
+    rung: 60
+    url: https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html
+  - external_level: NTRP 4.5
+    rung: 70
+    url: https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html
+  - external_level: NTRP 5.0
+    rung: 80
+    url: https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html
+  - external_level: NTRP 5.5
+    rung: 90
+    url: https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html
+  - external_level: NTRP 6.0
+    rung: 100
+    url: https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html
+    note: NTRP 6.5 and 7.0 (world-class and touring professional play) sit beyond 100
+- name: ITF World Tennis Number (WTN)
+  publisher: International Tennis Federation, with the USTA in the United States
+  url: https://www.usta.com/en/home/play/itf-world-tennis-number.html
+  note: >-
+    A rating for every player from 40 (new to the game) to 1 (the best professionals), separate for singles and doubles and updated weekly from recorded matches. The USTA states that it has no direct conversion to NTRP, so only the starting number is placed.
+  level_mapping:
+  - external_level: WTN 40 (the starting number)
+    rung: 10
+    url: https://www.usta.com/en/home/play/itf-world-tennis-number.html
+    note: lower numbers are stronger; no further placement until the publishers or a maintainer give a basis
+credential_crosswalk: []
+sources:
+- title: Understanding NTRP ratings
+  publisher: USTA
+  url: https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html
+  used_for: the NTRP scale and its ends (1.5 beginner, 6.0 to 7.0 national and world-class)
+- title: NTRP ratings FAQs
+  publisher: USTA
+  url: https://www.usta.com/en/home/play/adult-tennis/programs/national/usta-ntrp-ratings-faqs.html
+  used_for: how NTRP ratings are given and checked
+- title: ITF World Tennis Number
+  publisher: USTA
+  url: https://www.usta.com/en/home/play/itf-world-tennis-number.html
+  used_for: the 40 to 1 scale, separate singles and doubles numbers, and the statement that it has no direct NTRP conversion
+- title: Youth tennis (Net Generation)
+  publisher: USTA
+  url: https://www.usta.com/en/home/play/youth-tennis.html
+  used_for: youth red, orange and green ball play at rungs 10 to 30
+license: CC-BY-4.0
