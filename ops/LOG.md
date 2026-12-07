@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Mon 7 Dec 2026 — Callings B: Co-op Teaching 1.0.0 draft (unpaid callings U33, PR #867)
+- New skill ladder, Family & home, five rungs, 20 can-dos; top rung trains co-op teachers (ruling 8b). Catalog row, icon, dossier. Gates carry the ratified Home Education 40 and 80 gates word for word; no new gate. needs review: #867. Web: 0 searches, 2 page reads, about 10 link checks.
+
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 

@@ -113,7 +113,7 @@ U29. [ ] pastoral-care-and-chaplaincy (skill, Health & care). Pastoral Care and 
 U30. [x] worship-music-leadership (skill, Arts). Worship Music Leadership. Ladder PR https://github.com/First-Rungs/ladders/pull/800 (draft 1.0.0; Callings B; no new Safety Gate).
 U31. [ ] youth-ministry (skill, Leadership & service). Youth Ministry.
 U32. [ ] interfaith-service (skill, Leadership & service). Interfaith Cooperation.
-U33. [ ] co-op-teaching (skill, Family & home). Co-op Teaching.
+U33. [x] co-op-teaching (skill, Family & home). Co-op Teaching. Ladder PR https://github.com/First-Rungs/ladders/pull/867 (draft 1.0.0; Callings B; no new Safety Gate).
 U34. [ ] tutoring (skill, Leadership & service; existing: tutoring). Tutoring.
 U35. [ ] grandparenting (skill, Family & home). Grandparenting and Kinship Care.
 U36. [ ] partnership-and-marriage (skill, Family & home). Partnership and Marriage.
