@@ -162,6 +162,7 @@ export const LADDER_IDS = new Set([
   'databases-and-data-engineering',
   'debate-and-rhetoric',
   'debate-basics',
+  'dementia-caregiving',
   'dental-and-optical-technology',
   'dentistry',
   'diesel-and-heavy-equipment-mechanics',
