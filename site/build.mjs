@@ -750,7 +750,7 @@ ${adoptersBand()}
 <script>${SEARCH_JS}</script>` }));
 
 // /field-of-the-week/: a child of home. This week's full feature, then every week so far with its status (anchor per week).
-if (FOW.cur) write(FOW_PATH.replace(/^\/|\/$/g, ''), page({ wide: true, title: 'Field of the week', desc: `Field of the week: ${FOW.cur.ladder.name}. Each week First Rungs asks practitioners in one field to review its ladder and help look after it.`, crumbs: `<a href="/">Home</a> <span class="sep" aria-hidden="true">\u203a</span> <span aria-current="page">Field of the week</span>`, body: `<h1>Field of the week</h1>
+if (FOW.cur) write(FOW_PATH.replace(/^\/|\/$/g, ''), page({ wide: true, title: 'Field of the week', desc: `Field of the week: ${FOW.cur.ladder.name}. Each week First Rungs asks practitioners in one field to review its ladder and help look after it.`, crumbs: `<a href="/">Home</a> <span class="sep" aria-hidden="true">/</span> <span aria-current="page">Field of the week</span>`, body: `<h1>Field of the week</h1>
 <p class="lede">Each week First Rungs asks practitioners in one field to review its ladder and help look after it.</p>
 ${fowFeature}
 <section class="hsec fow-all" aria-labelledby="fow-all-h"><h2 id="fow-all-h">Every field of the week</h2>

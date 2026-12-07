@@ -3,7 +3,7 @@ name: Graphic Design
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: graphic-design
 summary: >
   Designing with type, image, color and layout so people understand and act:
@@ -59,6 +59,9 @@ scope: >
   filmmaking, web development (writing the code), user experience research as
   its own field, printing and bookbinding as a trade, and fine art are separate
   ladders; this ladder covers what a master graphic designer does with them.
+  Interface design and design systems as a career of their own (research,
+  interaction and visual interface design for products) are on the UX and UI
+  Design ladder.
   Beyond 100 (a note, not a rung): art direction and creative direction over
   many years, leading a design studio or in-house design organization, design
   systems used across a whole company or government, and the body of work
@@ -71,7 +74,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: []
-  feeds: [illustration, photography, animation, web-development, user-experience-design, printing-and-bookbinding, filmmaking]
+  feeds: [illustration, photography, animation, web-development, ux-design, printing-and-bookbinding, filmmaking]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
