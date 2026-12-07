@@ -93,7 +93,7 @@ U9. [x] becoming-a-mother (skill, Family & home). Motherhood. Catalog row and la
 U10. [x] youth-group-leadership (skill, Leadership & service). Youth Group Leadership. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/809 (draft 1.0.0, 5 rungs, 22 can-dos; counts toward Leadership 40 and 55; Independent Review: PASS WITH FIXES, docs/reviews/youth-group-leadership.md; two new Safety Gates (adult group leader, overnight trips) wait on Jordan).
 U11. [x] firefighting (field, Leadership & service; broaden: firefighting). Firefighting. Broadened in PR https://github.com/First-Rungs/ladders/pull/812 (Firefighting 1.1.0: five new can-dos naming the volunteer path at 50, 70, 80, 90 and 100; family left as Public safety & law; Independent Review: PASS WITH FIXES, docs/reviews/firefighting-1-1-0.md; one new Safety Gate (50-hands-4) waits on Jordan).
 U12. [x] foster-and-adoptive-parenting (skill, Family & home). Foster, Adoptive and Kinship Parenting. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/814 (draft 1.0.0, 5 rungs, 23 can-dos; counts toward Parenting 50, 60, 70; Independent Review: PASS WITH FIXES, docs/reviews/foster-and-adoptive-parenting.md; three new Safety Gates wait on Jordan).
-U13. [ ] dementia-caregiving (skill, Family & home). Dementia Caregiving.
+U13. [x] dementia-caregiving (skill, Family & home). Dementia Caregiving. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/816 (draft 1.0.0, 5 rungs, 22 can-dos; counts toward Family Caregiving 60 and 70; Independent Review: PASS WITH FIXES, docs/reviews/dementia-caregiving.md; gates follow approved Family Caregiving gates, two added lines wait on Jordan).
 U14. [ ] special-needs-caregiving (skill, Family & home). Caring for a Child with Special Health Care Needs.
 U15. [ ] religious-education-teaching (skill, Leadership & service). Religious Education Teaching.
 U16. [ ] cert (skill, Leadership & service). Community Emergency Response (CERT).
@@ -113,7 +113,7 @@ U29. [ ] pastoral-care-and-chaplaincy (skill, Health & care). Pastoral Care and 
 U30. [x] worship-music-leadership (skill, Arts). Worship Music Leadership. Ladder PR https://github.com/First-Rungs/ladders/pull/800 (draft 1.0.0; Callings B; no new Safety Gate).
 U31. [x] youth-ministry (skill, Leadership & service). Youth Ministry. Ladder PR https://github.com/First-Rungs/ladders/pull/810 (draft 1.0.0; Callings B; no new Safety Gate).
 U32. [ ] interfaith-service (skill, Leadership & service). Interfaith Cooperation.
-U33. [ ] co-op-teaching (skill, Family & home). Co-op Teaching.
+U33. [x] co-op-teaching (skill, Family & home). Co-op Teaching. Ladder PR https://github.com/First-Rungs/ladders/pull/867 (draft 1.0.0; Callings B; no new Safety Gate).
 U34. [x] tutoring (skill, Leadership & service; existing: tutoring). Tutoring. Checked 7 Dec by Callings B: the live skill ladder covers volunteer tutoring, and training other tutors sits in Teaching and Tutoring (which it counts toward and feeds). Patch 1.0.1 adds Reading Partners as a literacy tutoring anchor. PR https://github.com/First-Rungs/ladders/pull/869.
 U35. [x] grandparenting (skill, Family & home). Grandparenting and Kinship Care. Ladder PR https://github.com/First-Rungs/ladders/pull/868 (draft 1.0.0; Callings B; no new Safety Gate).
 U36. [ ] partnership-and-marriage (skill, Family & home). Partnership and Marriage.
