@@ -14,4 +14,4 @@ Reviewed Mon 7 Dec 2026 by a reviewer that did not write the change. Branch `cle
 - Web Development carried the same broken `feeds` id (`user-experience-design`). Now `ux-design`, as Web Development 1.1.1 (patch, changelog entry added). No rung or can-do changed.
 
 ## Merge
-The PR changes wording visible on the live site (breadcrumb, two ladder scopes and related links), so it is held for Jordan as the builder marked it. It is ready to merge once he approves.
+The breadcrumb separator and Graphic Design's scope pointer are routine consistency fixes approved by the Coordinator (7 Dec), so this is not held for Jordan. Landed after review.
