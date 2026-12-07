@@ -5,7 +5,7 @@ Only five kinds of items belong here: rulings; promotion beyond Draft; anything 
 ## Replies to website contributors
 Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) post as written; (b) edit the wording; (c) don't reply.
 
-- **#563, review of User Experience Design (reviewer: Jordan Clive, i.e. you).** Draft: "Thank you for reviewing all 57 can-dos. We removed ux-design-70-heart-1 as you suggested (PR #625, version 2.0.0) and added a new heart can-do at rung 70 so every rung keeps head, hands and heart. Your idea of one UI/UX field ladder is now queue item 67 for a scope decision." Recommendation: (c) no reply, since the review is yours; PR #625 already says "Closes #563".
+- **#563, review of User Experience Design (reviewer: Jordan Clive, i.e. you).** Draft: "Thank you for reviewing all 57 can-dos. We removed ux-design-70-heart-1 as you suggested (PR #625, version 2.0.0) and added a new heart can-do at rung 70 so every rung keeps head, hands and heart. Your idea of one UI/UX field ladder is adopted: the ladder is now UX and UI Design (version 2.1.0, PR #803)." Recommendation: (c) no reply, since the review is yours; PR #625 already says "Closes #563".
 
 ## To send in your name
 
@@ -24,7 +24,7 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
   > Jordan Clive
 
 ## Rulings
-- **UI and UX: one ladder or two? (queue item 67, from website review #563; Catalog & Taxonomy, 6 Dec 2026).** The reviewer suggests one UI/UX field ladder because designers now do both. Evidence: O*NET files both kinds of work under one occupation, 15-1255.00 Web and Digital Interface Designers, and the Department of Labor's new User Experience Designer apprenticeship (Bulletin 2025-77, RAPIDS 2098) uses that same code. The live ladder `ux-design` ("User Experience Design", draft 2.0.1) already teaches interface writing and usability but leaves building interfaces in code to Web Development, and its scope gives visual design, typography and design-system components to Graphic Design, so option (a) moves that line. Options: (a) keep one ladder and the id `ux-design`, rename it "UX and UI Design", and add visual interface design can-dos (layout, type, color, components, design systems) in a minor version, with no can-do IDs changed; (b) keep the name and scope, and add one line to the summary that UI design is part of it; (c) draft a separate UI Design field ladder. Recommendation: (a). It matches how O*NET and the apprenticeship classify the job, keeps every existing link and record working, and gives the reviewer's point a real change rather than a sentence.
+- None open.
 
 ## Promotion beyond Draft
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.
@@ -60,6 +60,10 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
 
 - **Supply Chain and Logistics (draft field ladder `supply-chain-and-logistics`, career gaps G2, PR #828): 1 new Safety Gate. Held for Jordan.**
   - 30-hands-1, first warehouse or stockroom shifts: the site's safety orientation, a named supervisor, on foot in marked walkways, within youth-labor rules (which close forklifts, balers and some conveyor work to minors; the stricter applies), never riding or operating powered equipment. Options: (a) approve as written; (b) volunteer-only (food bank or school stockroom) until rung 40. Recommendation: (a), it matches Wood Products 45 first plant shifts and defers to the law.
+
+- **Food and Beverage Service (draft field ladder `food-and-beverage-service`, career gaps G1, PR #802): 2 new Safety Gates. Held for Jordan.**
+  - 30-hands-1, first shifts in a food service operation: training first, a named supervisor on site, within federal and state youth-labor rules (the stricter applies), no slicers, fryers or other hot or sharp equipment unless trained and allowed. Options: (a) approve as written; (b) also keep minors out of kitchens entirely until rung 50. Recommendation: (a), it defers to the law and the employer, as Wood Products 45 does for first plant shifts.
+  - 50-hands-1, serving or handling alcohol: only where state law allows the learner, after the responsible beverage service training the state or employer requires, a manager on duty. Options: (a) approve as written; (b) move all alcohol service to rung 60. Recommendation: (a), state law already sets who may serve.
 
 ## Parked (Jordan: not now)
 Jordan's answer on 6 Dec 2026 was "not now". Not raised in digests until he brings them back.
