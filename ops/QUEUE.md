@@ -120,7 +120,7 @@ U36. [ ] partnership-and-marriage (skill, Family & home). Partnership and Marria
 U37. [ ] citizen-science (skill, Sciences & math). Citizen Science.
 U38. [ ] trail-stewardship (skill, Outdoors). Trail and Park Stewardship.
 U39. [ ] horticulture-and-gardening (field, Food & farming; existing: horticulture-and-gardening). Horticulture and Gardening (Master Gardener).
-U40. [ ] docent-and-interpretation (skill, Heritage & history). Docent and Interpretive Guiding.
+U40. [x] docent-and-interpretation (skill, Heritage & history). Docent and Interpretive Guiding. Ladder PR https://github.com/First-Rungs/ladders/pull/874 (draft 1.0.0; Callings B; no new Safety Gate).
 U41. [ ] animal-shelter-volunteering (skill, Outdoors). Animal Shelter Volunteering.
 U42. [ ] sports-officiating (skill, Athletics; existing: sports-officiating). Sports Officiating.
 U43. [ ] community-volunteering (skill, Leadership & service; existing: community-volunteering). Community Volunteering.
