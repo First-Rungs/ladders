@@ -507,6 +507,7 @@ export const LADDER_IDS = new Set([
   'planning-a-service-project',
   'planning-an-event',
   'plant-identification',
+  'plastics-and-rubber-processing',
   'plumbing',
   'plumbing-basics',
   'podiatry',
