@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Logging and Forest Operations (logging-and-forestry-operations) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; no chainsaw or felling below 50; first job at 50 for adults only (HO 4); field-interests RCI with traits rows; shares the Forestry icon; four new Safety Gates held for Jordan. PR #830, Independent Review pending. Web use: about 20 link checks.
+- 7 Dec 2026: Stream wave-left: Logging and Forest Operations (logging-and-forestry-operations) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; no chainsaw or felling below 50; first job at 50 for adults only (HO 4); field-interests RCI with traits rows; shares the Forestry icon; four new Safety Gates held for Jordan. PR #830, Independent Review: PASS WITH FIXES (docs/reviews/logging-and-forestry-operations.md). Web use: about 20 link checks.
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 

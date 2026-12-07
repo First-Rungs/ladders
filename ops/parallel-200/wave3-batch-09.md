@@ -16,7 +16,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 4. [ ] `process-plant-operations` Process and Plant Operations (field, authored; Trades & making; new-ladders row 39; chemical, power, gas and water process operators; **likely Safety Gate:** plant visits, pressure, heat, hazardous chemicals, youth-labor rules)
 5. [ ] `leather-and-footwear` Leather and Footwear Production (field, authored; Trades & making; new-ladders row 49; production-scale footwear and leather goods, beside the craft ladder leatherwork; **likely Safety Gate:** knives, skiving and stitching machines, tanning chemicals)
 6. [ ] `maritime-operations` Commercial Maritime Operations (field, authored; Transportation & logistics, moved from the coverage row's Technology; new-ladders row 59; deck and engine work on commercial vessels, beside seamanship-and-boating; credentials from the U.S. Coast Guard (Merchant Mariner Credential) and STCW; **likely Safety Gate:** water, vessels underway, deck machinery)
-7. [x] `logging-and-forestry-operations` Logging and Forest Operations (field, authored; Food & farming; new-ladders row 69; harvesting work beside forestry; **likely Safety Gate:** chainsaws, felling, logging machinery; logging is a hazardous occupation closed to minors under federal youth-labor rules) · PR https://github.com/First-Rungs/ladders/pull/830 (drafted 7 Dec 2026 by stream wave-left) · review: pending
+7. [x] `logging-and-forestry-operations` Logging and Forest Operations (field, authored; Food & farming; new-ladders row 69; harvesting work beside forestry; **likely Safety Gate:** chainsaws, felling, logging machinery; logging is a hazardous occupation closed to minors under federal youth-labor rules) · PR https://github.com/First-Rungs/ladders/pull/830 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
 8. [ ] `taxidermy` Taxidermy (field, authored; Trades & making; new-ladders row 79; **likely Safety Gate:** blades, preservation chemicals, wildlife and salvage law (legal risk))
 
 ## Held for Jordan
@@ -24,6 +24,8 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format.
 
 - None open. The Podiatry scale question was applied by precedent of the 6 Dec doctoral-fields ruling (option A; Coordinator, 6 Dec 2026; Jordan may overrule); see ops/LOG.md.
+
+- **Logging and Forest Operations (PR #830): four new Safety Gates, rungs 20, 30, 50 and 60 (`logging-and-forestry-operations-20-hands-2`, `-30-hands-1`, `-50-hands-1`, `-60-hands-1`).** Question, options and recommendation (a) in ops/FOR-JORDAN.md. Merged as Draft with the gate text in place; Independent Review agrees with (a).
 
 ## Follow-ups for the consolidation pass
 
