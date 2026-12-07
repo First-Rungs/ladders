@@ -1,0 +1,99 @@
+id: dementia-caregiving
+name: Dementia Caregiving
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: family-caregiving
+summary: Caring well for a person living with dementia, from understanding what dementia is and spending kind, patient time with a relative who has it, through sharing the daily care and keeping the person safe, to supporting other dementia caregivers and training the people who teach them.
+why_it_matters: Millions of families care for a relative living with dementia, mostly without pay or training, and the person's days depend on how well those around them understand the disease. A young person who learns to be patient and skilled with a grandparent who has dementia can grow into the caregiver, volunteer or trainer a community leans on.
+scope: 'Caring for a person living with Alzheimer''s disease or another dementia at home and in the community: what dementia is and is not, the stages and common changes in memory, mood and behavior, communicating without arguing, meaningful activity, daily routines and personal care as clinicians teach it, home safety (wandering, driving, firearms, medicines and scams), planning with the person while they can still take part, the caregiver''s own health, and supporting and training other dementia caregivers. It treats the person with dementia as a person first and keeps their voice at the center. It gives no medical or legal advice and never teaches a procedure: the person''s doctor, the Alzheimer''s Association, the National Institute on Aging and the programs named on each rung do. No evidence asks a learner to share details of a person''s diagnosis, and nothing recorded identifies them. Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): dementia caregiving is climbed mostly
+  as an adult, so the top rung is a master practitioner who trains others: a certified leader of an evidence-based dementia caregiver program who trains new leaders. Rungs 1 and 2 cover what a young person can do now (understanding dementia and being a patient companion to a relative who has it). No rung is tied to an age. Neighbours: Family Caregiving is the field ladder this skill counts toward and holds caregiving for any illness or disability, end-of-life care and caregiving as a profession. Hospice and End-of-Life Volunteering (queued) holds volunteer hospice work; Nursing and Medicine hold clinical care.'
+rungs:
+- slug: dementia-aware
+  name: Dementia Aware
+- slug: dementia-companion
+  name: Dementia Companion
+- slug: dementia-care-partner
+  name: Dementia Care Partner
+- slug: dementia-care-guide
+  name: Dementia Care Guide
+- slug: dementia-care-trainer
+  name: Dementia Care Trainer
+counts_toward:
+- ladder: family-caregiving
+  rung: 60
+- ladder: family-caregiving
+  rung: 70
+related_ladders:
+  builds_on:
+  - family-caregiving
+  - first-aid
+  feeds:
+  - family-caregiving
+  - nursing
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Alzheimer's Association education programs for families (for example Understanding Alzheimer's and Dementia), completed
+  issuer: Alzheimer's Association
+  rung: 3
+  url: https://www.alz.org/help-support/resources/education-training-center
+  note: Free education programs for caregivers; meets the course can-do on rung 3 with Savvy Caregiver or a comparable program. A proposal until the issuer or a maintainer confirms it.
+- credential: Savvy Caregiver program, completed as a family caregiver
+  issuer: Savvy Caregiver (program developers, delivered by local agencies)
+  rung: 3
+  url: https://www.savvycaregiver.com/
+  note: A multi-session education program for family caregivers of people living with dementia. A proposal until the issuer or a maintainer confirms it.
+- credential: Community Educator or support group facilitator (volunteer training)
+  issuer: Alzheimer's Association
+  rung: 4
+  url: https://www.alz.org/get-involved-now/volunteer
+  note: The Association trains volunteers to deliver prepared presentations on brain health, dementia and caregiving, and to help lead caregiver support groups. A proposal until the issuer or a maintainer confirms it.
+- credential: Certified class leader, then master trainer, of an evidence-based caregiver program (Savvy Caregiver or Powerful Tools for Caregivers, for example)
+  issuer: Program developers
+  rung: 5
+  url: https://www.powerfultoolsforcaregivers.org/class-leaders/
+  note: The same credentials Family Caregiving names at rungs 80 and 100; here used for a dementia caregiver program. A proposal until a maintainer confirms it.
+sources:
+- title: 10 Early Signs and Symptoms of Alzheimer's
+  publisher: Alzheimer's Association
+  url: https://www.alz.org/alzheimers-dementia/10_signs
+  used_for: rung 1 (dementia is not normal aging; warning signs and seeing a doctor); cited, never copied
+- title: Communication and Alzheimer's; Stages and Behaviors
+  publisher: Alzheimer's Association
+  url: https://www.alz.org/help-support/caregiving/daily-care/communications
+  used_for: rungs 2 and 3 (communicating without arguing; responding to changes in behavior)
+- title: Wandering; Dementia and Driving
+  publisher: Alzheimer's Association
+  url: https://www.alz.org/help-support/caregiving/safety/wandering
+  used_for: rung 3 (wandering plans and the driving conversation) and its Safety Gate and note
+- title: Alzheimer's Caregiving, and Home Safety Tips
+  publisher: National Institute on Aging
+  url: https://www.nia.nih.gov/health/alzheimers-caregiving
+  used_for: rungs 2 and 3 (daily care, home safety, caregiver health)
+- title: Volunteer with the Alzheimer's Association
+  publisher: Alzheimer's Association
+  url: https://www.alz.org/get-involved-now/volunteer
+  used_for: rung 4 (community educators who deliver prepared presentations; local chapter roles; about 7 million Americans living with Alzheimer's and nearly 13 million caregivers)
+- title: Support Groups
+  publisher: Alzheimer's Association
+  url: https://www.alz.org/help-support/community/support-groups
+  used_for: rung 4 (caregiver support groups and trained facilitators)
+- title: Savvy Caregiver
+  publisher: Savvy Caregiver
+  url: https://www.savvycaregiver.com/
+  used_for: rungs 3 and 5 (an evidence-based dementia caregiver program); the site refused this run's reader, so no can-do rests on its wording
+- title: Powerful Tools for Caregivers, class leaders
+  publisher: Powerful Tools for Caregivers (Iowa State University)
+  url: https://www.powerfultoolsforcaregivers.org/class-leaders/
+  used_for: rung 5 (class leader and master trainer path, as on Family Caregiving 80 and 100)
+- title: Caregiver's Guide to Understanding Dementia Behaviors
+  publisher: Family Caregiver Alliance
+  url: https://www.caregiver.org/resource/caregivers-guide-understanding-dementia-behaviors/
+  used_for: rung 3 (responding to behavior changes); reused from Family Caregiving
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+license: CC-BY-4.0
