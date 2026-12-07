@@ -13,13 +13,15 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 3. [!] `petroleum-engineering` Petroleum Engineering (field, authored; Technology; coverage row 25; drilling, reservoir and production engineering, plus carbon storage and geothermal; Safety Gates reuse Chemistry 25 and Mining, Quarrying, Oil and Gas Operations 45 and 50) · needs review: [PR #735](https://github.com/First-Rungs/ladders/pull/735) (drafted 6 Dec; no Independent Review yet)
 4. [ ] `funeral-service` Funeral Service (field, authored; Health & care; coverage row 35; mortuary science and funeral direction; **likely Safety Gate:** embalming chemicals, care of the deceased, families in grief)
 5. [ ] `general-construction` General Construction and Site Work (field, authored; Trades & making; coverage row 45; **likely Safety Gate:** power tools, heights, trenches, site work)
-6. [x] `plastics-and-rubber-processing` Plastics and Rubber Processing (field, authored; Trades & making; coverage row 55; **likely Safety Gate:** hot moulding machines, fumes) · PR https://github.com/First-Rungs/ladders/pull/817 (drafted 7 Dec 2026 by stream wave-left) · review: pending
+6. [x] `plastics-and-rubber-processing` Plastics and Rubber Processing (field, authored; Trades & making; coverage row 55; **likely Safety Gate:** hot moulding machines, fumes) · PR https://github.com/First-Rungs/ladders/pull/817 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
 7. [ ] `glass-and-ceramics-production` Glass and Ceramics Production (field, authored; Trades & making; coverage row 65; **likely Safety Gate:** kilns, furnaces, hot glass, silica dust)
 8. [ ] `communication-studies` Communication and Media Studies (field, authored; Language & communication; coverage row 75; **likely Safety Gate:** none expected)
 
 ## Held for Jordan
 
 Ruled by Jordan 6 Dec 2026, 8:46 AM: every gate below that was held after the earlier approvals is approved as written (option (a)), and has moved out of this section. Record: `ops/ratified/held-safety-gates-2026-12-06.csv`. Items: Education Administration, Physician Assistant.
+
+- **Plastics and Rubber Processing (PR #817): four new Safety Gates, rungs 20, 30, 50 and 60 (`plastics-and-rubber-processing-20-hands-1`, `-30-hands-1`, `-50-hands-1`, `-60-hands-1`).** Question, options and recommendation (a) in ops/FOR-JORDAN.md. Merged as Draft with the gate text in place; Independent Review agrees with (a).
 
 ## Follow-ups
 

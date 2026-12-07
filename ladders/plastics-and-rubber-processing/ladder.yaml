@@ -77,7 +77,7 @@ credential_crosswalk:
   issuer: National Institute for Metalworking Skills
   rung: 60
   url: https://www.nims-skills.org/credentials
-  note: Some NIMS credentials cover plastics processing; which apply is unverified. Proposal until a maintainer confirms.
+  note: Named only as a nearby industrial-technology credential; whether any NIMS credential covers plastics processing is unverified (the site could not be read from this network). Proposal until a maintainer confirms.
 - credential: Extruder Operator (Plastics) or Injection-Molding-Machinist Operator registered apprenticeship
   issuer: US Department of Labor registered programs
   rung: 60
