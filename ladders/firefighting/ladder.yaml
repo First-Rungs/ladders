@@ -3,7 +3,7 @@ name: Firefighting
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.1.0
 summary: >
   Protecting people and property from fire and other emergencies, from knowing
   how to get out and get help, through fire science, home fire safety,
@@ -85,6 +85,15 @@ scope: >
   Beyond 100 (a note, not a rung): chief officer roles, executive fire officer
   programs, a master's in fire protection engineering with a professional
   engineer license, and fire research.
+  The volunteer path (unpaid callings U11, 1.1.0): most US firefighters are
+  volunteers, and volunteer and combination departments protect much of the
+  country. Volunteers climb the same rungs and certifications as career
+  firefighters; rung 50 names the probationary member of a volunteer or
+  combination department, rung 70 the commitments a volunteer keeps beside a
+  paid job or school, rung 80 recruiting and mentoring members, rung 90 how a
+  volunteer department is governed and funded, and rung 100 designing and
+  running a department's member training and training its instructors (the
+  adult-calling ruling 8b: a master practitioner who trains others).
 rungs: [0, 5, 10, 15, 20, 25, 30, 35, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
 maintainers: []
@@ -250,4 +259,8 @@ sources:
     publisher: First Rungs
     url: https://firstrungs.org/ladders/emergency-management/
     used_for: calibration (fine rungs 0 to 30, the no-live-fire extinguisher gate, the youth-program gate pattern, EMT at 60, shared credential placements)
+  - title: Make Me A Firefighter (volunteer opportunities and recruitment resources)
+    publisher: National Volunteer Fire Council
+    url: https://www.makemeafirefighter.org/
+    used_for: "the volunteer path (1.1.0): seven in ten firefighters and emergency responders are volunteers; finding a local department; recruitment resources (rungs 50 and 80)"
 license: CC-BY-4.0
