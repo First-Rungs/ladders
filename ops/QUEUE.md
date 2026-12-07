@@ -101,7 +101,7 @@ U17. [ ] search-and-rescue (field, Outdoors). Search and Rescue.
 U18. [ ] emergency-radio-communications (skill, Technology). Emergency Radio Communications.
 U19. [ ] disaster-relief-volunteering (skill, Leadership & service). Disaster Relief Volunteering.
 U20. [ ] emergency-medical-services (field, Health & care; existing: emergency-medical-services). Emergency Medical Services.
-U21. [ ] casa-advocacy (skill, Leadership & service). Court Advocacy for Children (CASA).
+U21. [x] casa-advocacy (skill, Leadership & service). Court Advocacy for Children (CASA). Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/852 (reference skill ladder, draft 0.1.0: the CASA/GAL volunteer model from pre-service training to peer coordinator; adults only; Independent Review pending; no gates, reference ladder).
 U22. [ ] hospice-volunteering (skill, Health & care). Hospice and End-of-Life Volunteering.
 U23. [ ] crisis-line-volunteering (skill, Health & care). Crisis Line Volunteering.
 U24. [ ] election-work (skill, Leadership & service). Election Work.
