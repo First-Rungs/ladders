@@ -1,0 +1,125 @@
+id: funeral-service
+name: Funeral Service
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: funeral-service
+summary: >-
+  Caring for the dead and for the families who grieve them: from talking about loss and the customs people use to mark a death, through volunteer work at cemeteries, a first job as a funeral attendant and mortuary science study, to licensed practice as a funeral director and embalmer, and at the top of the field a master practitioner with master's-level knowledge who leads a funeral service and teaches others.
+why_it_matters: >-
+  Every family meets death, and the people who care for the body, guide the family's choices and run a dignified service help them through one of the hardest weeks of their lives. That work rests on trust, calm and judgment that no machine replaces.
+workforce_entry:
+  rung: 40
+  roles:
+  - funeral attendant
+  - funeral home assistant
+  basis:
+    method: rung-text
+    note: 'Rung 40 is the first paid job: a funeral attendant greeting families, ushering and helping at services after the employer''s training. Licensed funeral directing and embalming come after mortuary science study and an apprenticeship, at rung 70.'
+who_masters:
+  summary: >-
+    People who master funeral service tend to be dependable, careful, honest and kind. They keep their composure in hard moments, notice details others miss and treat every family with patience and respect. They usually value steady relationships and service, and the rungs build each habit by practice.
+  habits:
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Keeping a volunteer commitment at rung 30, being on time for every service at 40 and carrying out every detail a family chose at 70 make reliability a habit.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Checking a service program for names and dates at rung 40, following preparation-room procedure at 50 and filing death certificates and permits correctly at 60 train the eye for detail.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: Explaining choices plainly at rung 60, giving every family the itemized price list at 70 and running an honest business at 80 build trust.
+  - habit: Kindness to the grieving
+    work_style: 1.D.2.c
+    how_it_grows: Writing a condolence note at rung 10, listening to a grieving friend at 20 and guiding a family through arrangements at 60 grow compassion.
+  - habit: Self-control
+    work_style: 1.D.4.b
+    how_it_grows: Staying calm and quiet at a service at rung 40, steady work in the preparation room at 50 and composure with a distressed family at 70 build self-control.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 39-4031.00
+    - 39-4011.00
+    - 39-4021.00
+    - 11-9171.00
+    - 39-4012.00
+    - 11-9151.00
+scope: >-
+  Funeral directing, embalming and preparation of the deceased, cremation, arranging and conducting services, care for grieving families, funeral home management, and mass fatality response. Mortuary science programs are accredited by the American Board of Funeral Service Education; licensing is by state boards, often with the National Board Examination of The International Conference of Funeral Service Examining Boards, and rules differ by state; First Rungs points to them and restates none. The Federal Trade Commission's Funeral Rule governs prices and disclosures. Grief counseling belongs to Counseling, chaplaincy to Faith Leadership and Ministry, and forensic death investigation to Forensic Science. Lower rungs are about loss, customs and service, never about handling remains. Master level: first job at 40, mortuary science student at 50, apprentice at 60, licensed funeral director and embalmer at 70, funeral home manager at 80, leader of a firm or mass fatality response at 90, and 100 is master practice with master's-level knowledge. Beyond 100 (a note, not a rung): leading a national funeral service organization or a mortuary science school.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: National Board Examination (arts and sciences sections)
+  issuer: The International Conference of Funeral Service Examining Boards
+  rung: 60
+  url: https://www.theconferenceonline.org/national-board-exam/
+  note: Taken by mortuary science graduates; used by most state boards.
+- credential: Funeral director and embalmer license
+  issuer: State funeral service licensing boards
+  rung: 70
+  url: https://www.theconferenceonline.org/
+  note: Requirements, apprenticeship length and exams differ by state.
+- credential: Certified Funeral Service Practitioner (CFSP)
+  issuer: Academy of Professional Funeral Service Practice
+  rung: 80
+  url: https://www.cfsp.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+sources:
+- title: American Board of Funeral Service Education (accreditation of mortuary science programs)
+  publisher: ABFSE
+  url: https://www.abfse.org/
+  used_for: rungs 50 to 70
+- title: National Board Examination
+  publisher: The International Conference of Funeral Service Examining Boards
+  url: https://www.theconferenceonline.org/national-board-exam/
+  used_for: rungs 60 and 70
+- title: Funeral Industry Practices (the Funeral Rule), 16 CFR Part 453
+  publisher: Federal Trade Commission (eCFR)
+  url: https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-453
+  used_for: rungs 70 and 80
+- title: Formaldehyde standard, 29 CFR 1910.1048
+  publisher: OSHA (eCFR)
+  url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-Z/section-1910.1048
+  used_for: the rung 50 gate
+- title: Bloodborne pathogens standard, 29 CFR 1910.1030
+  publisher: OSHA (eCFR)
+  url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-Z/section-1910.1030
+  used_for: the rung 50 gate
+- title: National Funeral Directors Association
+  publisher: NFDA
+  url: https://nfda.org/
+  used_for: careers and practice at rungs 40 to 90
+- title: Morticians, Undertakers, and Funeral Arrangers
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/39-4031.00
+  used_for: rungs 60 to 80
+- title: The Dougy Center for Grieving Children and Families
+  publisher: Dougy Center
+  url: https://www.dougy.org/
+  used_for: grief at rungs 0 to 20
+- title: Volunteer at a national cemetery
+  publisher: US Department of Veterans Affairs, National Cemetery Administration
+  url: https://www.cem.va.gov/cem/volunteers.asp
+  used_for: rung 30
+license: CC-BY-4.0
