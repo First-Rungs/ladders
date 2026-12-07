@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Communication and Media Studies (communication-studies) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; first job at 70; new catalog, breadth, field-interests (EAS) and traits rows; new icon; no Safety Gates, two parent notes. PR #822, Independent Review pending. Web use: about 18 link checks.
+- 7 Dec 2026: Stream wave-left: Communication and Media Studies (communication-studies) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; first job at 70; new catalog, breadth, field-interests (EAS) and traits rows; new icon; no Safety Gates, two parent notes. PR #822, Independent Review: PASS (docs/reviews/communication-studies.md). Web use: about 18 link checks.
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 
