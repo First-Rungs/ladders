@@ -107,7 +107,7 @@ U23. [ ] crisis-line-volunteering (skill, Health & care). Crisis Line Volunteeri
 U24. [ ] election-work (skill, Leadership & service). Election Work.
 U25. [ ] board-service (skill, Leadership & service). Board Service.
 U26. [ ] school-and-parent-group-leadership (skill, Leadership & service). School and Parent Group Leadership.
-U27. [x] fundraising (skill, Business & money). Fundraising. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/864 (draft 1.0.0, 5 rungs, 17 can-dos; counts toward Sales 20 and Leadership 55; Independent Review pending; no new gate).
+U27. [x] fundraising (skill, Business & money). Fundraising. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/864 (draft 1.0.0, 5 rungs, 17 can-dos; counts toward Sales 20 and Leadership 55; Independent Review: PASS, docs/reviews/fundraising.md; no new gate).
 U28. [ ] food-security-volunteering (skill, Food & farming). Food Bank and Meal Service.
 U29. [ ] pastoral-care-and-chaplaincy (skill, Health & care). Pastoral Care and Volunteer Chaplaincy.
 U30. [x] worship-music-leadership (skill, Arts). Worship Music Leadership. Ladder PR https://github.com/First-Rungs/ladders/pull/800 (draft 1.0.0; Callings B; no new Safety Gate).
