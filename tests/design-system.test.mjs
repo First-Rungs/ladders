@@ -148,7 +148,8 @@ test('page tops follow the one pattern', () => {
     const html = fs.readFileSync(f, 'utf8');
     if (rel === 'app' || rel === 'design-system') continue;
     const depth = rel ? rel.split(path.sep).length : 0;
-    // /field-of-the-week/ is the one top-level page with a breadcrumb, Home › Field of the week (Jordan, 7 Dec 2026).
+    // /field-of-the-week/ is the one top-level page with a breadcrumb, Home › Field of the week, because Jordan's design
+    // makes it a child of the home page (7 Dec 2026) and it is not in the main nav, so the crumb is its way back.
     assert.equal(/class="crumbs"/.test(html), depth >= 2 || rel === 'field-of-the-week', `/${rel}/ has a breadcrumb only if it is below the top level`);
     assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `/${rel}/ has one h1`);
     assert.doesNotMatch(html, /class="(tagline|fkind|phd|h-sm)"/, `/${rel}/ uses .eyebrow and .subhead, not an older label`);

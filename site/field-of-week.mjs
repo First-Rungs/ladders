@@ -71,7 +71,7 @@ export function fowSection({ entry, ladder, skills = [], careers = [], need = nu
 <h2 id="fow-h">${name}</h2>
 <p class="sub">First Rungs is looking for <b class="fow-who">${esc(entry.who_we_seek)}</b>.${state.length ? ` The <a href="/ladders/${ladder.id}/">${name} ladder</a> is a Draft: ${list(state)}.` : ''}</p>
 <ul class="waysto fow-asks">${asks.map(([icon, href, head, text]) => `<li>${ui(icon, 28)}<span><a href="${href}"><b>${head}</b></a> ${text}</span></li>`).join('')}</ul>
-<p class="hint">Each week First Rungs features the field at the top of the <a href="/contribute/ladders-needing-contributors/">ladders needing contributors</a>, skipping fields featured in the last ${FOW_GAP_WEEKS} weeks.</p></section>`;
+<p class="hint">Each week First Rungs features the field people ask for most, then the field at the top of the <a href="/contribute/ladders-needing-contributors/">ladders needing contributors</a>, skipping fields featured in the last ${FOW_GAP_WEEKS} weeks.</p></section>`;
 }
 
 // ---------- Field of the week, redesign (Jordan, 7 Dec 2026) ----------
@@ -107,7 +107,8 @@ export const FOUND_TEXT = 'Maintainer found';
 export const SEEKING_TEXT = 'Seeking a maintainer';
 
 // One week in the row: an h3 with the week, then the field's own ladder card (the same card as /ladders/), with a
-// large check badge over its top-right corner once a maintainer is lined up, or a small "Seeking a maintainer" pill.
+// large check badge over its top-right corner once a maintainer is lined up, or a "Seeking a maintainer" pill on the
+// same corner. Both are absolutely placed, so the status never changes a card's height.
 export function fowItem({ entry, ladder, found, card, esc, anchor = false, level = 'h3' }) {
   const status = found
     ? `<span class="fow-badge" role="img" aria-label="${FOUND_TEXT}" title="${FOUND_TEXT}">${CHECK_SVG.replace('<svg', '<svg aria-hidden="true" focusable="false" width="28" height="28"').replace('#14181F', 'currentColor')}</span>`

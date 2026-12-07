@@ -209,3 +209,13 @@ test('built /field-of-the-week/: breadcrumb, the full feature with resolving lin
   for (const r of rows.filter((x) => x.week_start > today())) assert.ok(!page.includes(`data-week="${r.week_start}"`), `${r.week_start} has not started`);
   assert.ok(fs.readFileSync(path.join(dist, 'sitemap.xml'), 'utf8').includes('<loc>https://firstrungs.org/field-of-the-week/</loc>'));
 });
+
+test('row layout: both statuses sit on the card corner (absolute), so every card in the row keeps the same size', () => {
+  const css = fs.readFileSync(path.join(ROOT, 'site', 'styles.css'), 'utf8');
+  for (const sel of ['.fow-badge', '.fow-pill']) {
+    const rule = css.match(new RegExp(`\\${sel}\\{([^}]*)\\}`));
+    assert.ok(rule && /position:absolute/.test(rule[1]) && /top:/.test(rule[1]) && /right:/.test(rule[1]), `${sel} is placed on the card's top-right corner`);
+  }
+  assert.doesNotMatch(css, /\.fow-item\.found [^{]*\{[^}]*padding/, 'no padding only on found cards (it made their titles wrap differently)');
+  assert.match(css, /\.fow-item\{flex:0 0 [^;]+;/, 'every item has the same fixed width');
+});

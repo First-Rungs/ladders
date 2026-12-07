@@ -225,6 +225,9 @@ const FOW = (() => {
   return { today, weeks, cur, bar: cur ? fowBanner({ ...cur, esc, ui }) : '', head: cur ? `<script>${fowHeadJs(cur.entry.week_start)}</script>` : '' };
 })();
 const FOW_BAR_MARK = '<!--@FOWBAR-->';
+// Preload the two body weights so the text is set in Atkinson at first paint: without it the font swap re-wraps the
+// Field of the week bar on narrow screens (3 lines to 2 at 375 px) and shifts the page under it.
+const FONT_PRELOAD = [400, 700].map((w) => `<link rel="preload" href="/fonts/atkinson-hyperlegible-next-latin-${w}-normal.woff2" as="font" type="font/woff2" crossorigin>`).join('');
 ladders.sort((a, b) => (FEATURED.indexOf(a.id) + 1 || 99) - (FEATURED.indexOf(b.id) + 1 || 99) || a.name.localeCompare(b.name));
 
 // ---------- families (catalog/catalog.csv `family` column) ----------
@@ -392,7 +395,7 @@ function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : HOME_TITLE)}"><meta name="twitter:description" content="${esc(shareText(desc || SITE_LINE))}">${SOCIAL_MARK}
 <meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
 <script>${THEME_HEAD_JS}</script>${FOW.head}
-<link rel="icon" href="${FAVICON}">
+${FONT_PRELOAD}<link rel="icon" href="${FAVICON}">
 <style>${CSS}${css}</style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap"><a class="brand" href="/">${MARK}first rungs</a>

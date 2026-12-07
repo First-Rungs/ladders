@@ -702,12 +702,11 @@ a.cmp-sub{color:var(--link)}
 .fow-row{overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--space-1);padding:0 0 var(--space-3);border-radius:var(--radius-md)}
 .fow-row ul{list-style:none;margin:0;padding:0;display:flex;gap:var(--space-4)}
 .fow-item{flex:0 0 min(calc(var(--size-grid-card) * 1.25),80%);scroll-snap-align:start;display:flex;flex-direction:column;padding:var(--space-3) var(--space-3) 0 0;scroll-margin-top:var(--space-6)}
-.fow-week{font-size:var(--font-size-md);margin:0 0 var(--space-2);color:var(--text-muted)}
+.fow-week{font-size:var(--font-size-md);margin:0 0 var(--space-4);color:var(--text-muted)}
 .fow-cardwrap{position:relative;flex:1 1 auto;display:flex;flex-direction:column}
 .fow-cardwrap>.fcard{flex:1 1 auto}
-.fow-item.found .fcard .ftop{padding-right:var(--space-3)}
 .fow-badge{position:absolute;top:calc(var(--size-tile-xs) / -2.5);right:calc(var(--size-tile-xs) / -2.5);display:inline-flex;align-items:center;justify-content:center;width:var(--size-tile-xs);height:var(--size-tile-xs);border-radius:var(--radius-pill);background:var(--accent);color:var(--accent-text);border:var(--border-thick) solid var(--surface);box-shadow:var(--shadow-card);pointer-events:none}
-.fow-pill{align-self:flex-start;margin-top:var(--space-2);font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--kind-chip-text);background:var(--kind-chip-bg);border:var(--border-hairline) solid var(--kind-chip-border);border-radius:var(--radius-pill);padding:var(--space-0-5) var(--space-2-5)}
+.fow-pill{position:absolute;top:0;right:var(--space-3);transform:translateY(-50%);white-space:nowrap;font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--kind-chip-text);background:var(--kind-chip-bg);border:var(--border-hairline) solid var(--kind-chip-border);border-radius:var(--radius-pill);padding:var(--space-0-5) var(--space-2-5);box-shadow:var(--shadow-card);pointer-events:none}
 .fow-arrows{display:none}
 .fow-arrow{display:inline-flex;align-items:center;justify-content:center;width:var(--size-touch);height:var(--size-touch);border-radius:var(--radius-pill);border:var(--border-hairline) solid var(--border);background:var(--surface);color:var(--text);cursor:pointer}
 .fow-arrow.prev svg{transform:scaleX(-1)}
