@@ -61,13 +61,14 @@ scope: >
   room, service standards and beverage programs. Calibration: 100 is master
   level, a highly capable professional who directs service at the highest
   level and teaches others to do it, with master's-level depth in hospitality
-  and top-tier beverage knowledge (for example the Court of Master Sommeliers'
-  upper levels or an equal record). Neighbours: cooking is Culinary Arts;
+  and advanced beverage knowledge (for example the Court of Master Sommeliers'
+  Advanced Sommelier, the WSET Diploma or an equal record). Neighbours: cooking is Culinary Arts;
   baking is Baking and Pastry; managing a restaurant or hotel as a business is
   Hospitality and Food Service Management; nutrition is Food and Nutrition.
   Catalog and Taxonomy chose a new field here rather than widening Hospitality
   and Food Service Management, because serving guests is its own working life
   and the largest first job in the economy. Beyond 100 (a note, not a rung):
+  directing service across a restaurant group, the Master Sommelier diploma,
   leading national service education and writing industry standards.
 rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
 counts_toward: []
@@ -121,16 +122,11 @@ credential_crosswalk:
   rung: 70
   url: https://www.mastersommeliers.org/
   note: About this rung. Proposal until the issuer or a maintainer confirms.
-- credential: Advanced Sommelier
-  issuer: Court of Master Sommeliers, Americas
-  rung: 90
-  url: https://www.mastersommeliers.org/
-  note: About this rung. Proposal until the issuer or a maintainer confirms.
-- credential: Master Sommelier diploma, or a master's degree in hospitality management with a record of leading service
-  issuer: Court of Master Sommeliers, Americas; universities
+- credential: Advanced Sommelier, the WSET Level 4 Diploma in Wines, or a master's degree in hospitality management with a record of leading service
+  issuer: Court of Master Sommeliers, Americas; Wine & Spirit Education Trust; universities
   rung: 100
   url: https://www.mastersommeliers.org/
-  note: About this rung only together with a record of training service professionals. Proposal until a maintainer confirms.
+  note: About this rung only together with a record of training service professionals. The Master Sommelier diploma is past 100. Proposal until a maintainer confirms.
 sources:
 - title: Food and Beverage Serving and Related Workers (Occupational Outlook Handbook)
   publisher: U.S. Bureau of Labor Statistics
@@ -163,7 +159,7 @@ sources:
 - title: Court of Master Sommeliers, Americas
   publisher: Court of Master Sommeliers
   url: https://www.mastersommeliers.org/
-  used_for: defining rungs 70 to 100 (the sommelier levels)
+  used_for: defining rungs 70 to 100 (the sommelier levels; Master Sommelier is past 100)
 - title: Child labor
   publisher: Wage and Hour Division, U.S. Department of Labor
   url: https://www.dol.gov/agencies/whd/child-labor

@@ -4,7 +4,7 @@
 
 **New id or widen Hospitality Management (Catalog & Taxonomy).** The queue line allowed widening `hospitality-management` instead. Its catalog row is the management field (lodging and food service managers, G10), and serving guests is a working life of its own with more yearly openings than any other gap (about 1,501,700). A new field keeps both ladders honest; the call is easy to undo by folding this ladder into G10 later.
 
-**Anchors.** 100: sets a house's or a school's standard of service and trains its instructors, with master's-level hospitality knowledge and top-tier beverage credentials (Master Sommelier diploma as the example). 50: works every front-of-house station and trains a new hire on one. 0: before the first table set for guests. 20: serves guests at a home or community meal with an adult in charge. 80: designs a restaurant's service and beverage list.
+**Anchors.** 100: sets a house's or a school's standard of service and trains its instructors, with master's-level hospitality knowledge and advanced beverage credentials (Advanced Sommelier or the WSET Diploma as examples; the Master Sommelier diploma is past 100, as review recalibrated). 50: works every front-of-house station and trains a new hire on one. 0: before the first table set for guests. 20: serves guests at a home or community meal with an adult in charge. 80: designs a restaurant's service and beverage list.
 
 **workforce_entry.** Rung 30 (busser, host, counter worker), method rung-text: these are hired with a food handler card and on-the-job training under a supervisor.
 
