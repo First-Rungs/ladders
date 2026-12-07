@@ -4,6 +4,9 @@
 //   node tools/field-of-week.mjs --add --seek "licensed electricians, master electricians and electrical instructors" [--notes "…"]
 // The pick is the highest-ranked field ladder in the "Ladders needing contributors" ranking not featured in the last 8 weeks.
 // who_we_seek is written by the run that adds the row: the exact practitioners First Rungs is looking for in that field.
+// The pick is locked once its week starts: the ranking is recomputed only when the next week's row is added, so a later
+// ranking change takes effect the following week, unless the Coordinator switches the pick in the first days of a week
+// (by editing the CSV row and saying why in notes; 7 Dec 2026, Public Speaking replaced Writing, moved to the next week).
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';

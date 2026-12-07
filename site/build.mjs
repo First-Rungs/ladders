@@ -2,7 +2,8 @@
 // Usage: node site/build.mjs  → writes site/dist/
 // Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
 import { ladderNeeds, needsTable, needsFilters, NEEDS_JS, NEEDS_PAGE_SIZE } from './needs-contributors.mjs';
-import { readFow, currentFow, fowSection } from './field-of-week.mjs';
+import { readFow, fowSection, fowWeeks, fowBanner, fowHeadJs, fowHomeSection, fowRow, FOW_JS, FOW_PATH } from './field-of-week.mjs';
+import { hasMaintainer } from './needs-contributors.mjs';
 import { careerProfiles } from './careers.mjs';
 import { creditSection, CREDIT_LINE, MAINTAIN_CREDIT } from './credit.mjs';
 import fs from 'node:fs';
@@ -146,7 +147,7 @@ function write(rel, html) {
   html = markNav(rel, html);
   const file = path.join(out, rel, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html.replace(SOCIAL_MARK, () => socialTags(rel)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) || isVideoJoinPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
+  fs.writeFileSync(file, html.replace(SOCIAL_MARK, () => socialTags(rel)).replace(FOW_BAR_MARK, () => (isCardPath(rel) ? '' : FOW.bar)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) || isVideoJoinPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
 }
 const FACET = { head: 'Head', hands: 'Hands', heart: 'Heart' };
 const FACET_LONG = { head: 'what they know', hands: 'what they can do', heart: 'how they carry it' };
@@ -212,6 +213,18 @@ const bodySections = (body) => {
 const wordCount = (s) => String(s || '').split(/\s+/).filter(Boolean).length;
 const splitSentences = (s) => String(s || '').trim().split(/(?<=[.!?])\s+(?=[A-Z"'(])/);
 const byId = Object.fromEntries(ladders.map((l) => [l.id, l]));
+// Field of the week (site/field-of-week.mjs, catalog/field-of-week.csv): which weeks have started is decided by the
+// build date (UTC; FR_TODAY=YYYY-MM-DD pins it, for tests and previews), so a build is deterministic for its day.
+// Each week's status (maintainer found or not) comes from its ladder's `maintainers`.
+const FOW = (() => {
+  const f = path.join(root, 'catalog', 'field-of-week.csv');
+  const today = process.env.FR_TODAY || new Date().toISOString().slice(0, 10);
+  const rows = fs.existsSync(f) ? readFow(fs.readFileSync(f, 'utf8')) : [];
+  const weeks = fowWeeks(rows, today).filter((r) => byId[r.ladder_id]).map((entry) => ({ entry, ladder: byId[entry.ladder_id], found: hasMaintainer(byId[entry.ladder_id]) }));
+  const cur = weeks[0] || null;
+  return { today, weeks, cur, bar: cur ? fowBanner({ ...cur, esc, ui }) : '', head: cur ? `<script>${fowHeadJs(cur.entry.week_start)}</script>` : '' };
+})();
+const FOW_BAR_MARK = '<!--@FOWBAR-->';
 ladders.sort((a, b) => (FEATURED.indexOf(a.id) + 1 || 99) - (FEATURED.indexOf(b.id) + 1 || 99) || a.name.localeCompare(b.name));
 
 // ---------- families (catalog/catalog.csv `family` column) ----------
@@ -364,7 +377,7 @@ function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
 <meta property="og:description" content="${esc(shareText(desc || SITE_LINE))}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : HOME_TITLE)}"><meta name="twitter:description" content="${esc(shareText(desc || SITE_LINE))}">${SOCIAL_MARK}
 <meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
-<script>${THEME_HEAD_JS}</script>
+<script>${THEME_HEAD_JS}</script>${FOW.head}
 <link rel="icon" href="${FAVICON}">
 <style>${CSS}${css}</style></head><body>
 <a class="skip" href="#main">Skip to content</a>
@@ -372,10 +385,10 @@ function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
 <div class="hright"><nav class="top" aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav>
 ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
-<nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>
+<nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>${FOW_BAR_MARK}
 <main id="main"><div class="wrap">${wide ? '' : '<div class="col">'}${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}${wide ? '' : '</div>'}</div></main>
 <footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
-<script>${THEME_JS}</script>
+<script>${THEME_JS}${FOW.cur ? FOW_JS : ''}</script>
 </body></html>`;
 }
 // Minutes a review takes: about 4 a rung, never under 10 (also on the review page), shown as a friendly phrase
@@ -671,15 +684,15 @@ const adoptersBand = (list = adopters) => `<section class="hsec adopters-sec" ar
 
 // Ladders needing contributors (site/needs-contributors.mjs), used by the Field of the week and /contribute/.
 const NEEDS = ladderNeeds({ root, ladders, byId });
-// Field of the week (site/field-of-week.mjs, catalog/field-of-week.csv, docs/GROWTH.md): the row whose week has started.
-const fowBand = (() => {
-  const f = path.join(root, 'catalog', 'field-of-week.csv');
-  if (!fs.existsSync(f)) return '';
-  const entry = currentFow(readFow(fs.readFileSync(f, 'utf8')), new Date().toISOString().slice(0, 10));
-  const ladder = entry && byId[entry.ladder_id];
-  if (!ladder) return '';
+// Field of the week (site/field-of-week.mjs, catalog/field-of-week.csv, docs/GROWTH.md; redesign 7 Dec 2026): the home page
+// has a short section with a row of every week so far; this week's full feature lives on /field-of-the-week/.
+const fowCard = (l) => ladderCard(l);
+const fowBand = FOW.cur ? fowHomeSection({ weeks: FOW.weeks, card: fowCard, esc, ui }) : '';
+const fowFeature = (() => {
+  if (!FOW.cur) return '';
+  const { entry, ladder } = FOW.cur;
   const careers = ((careerProfiles({ root, byId }) || {}).careers || []).filter((c) => c.primary === ladder.id).map((c) => ({ slug: c.slug, name: c.name }));
-  return fowSection({ entry, ladder, skills: groupedUnder(ladder).filter((s) => s.status !== 'expert-reviewed'), careers, need: NEEDS.find((r) => r.ladder.id === ladder.id) || null, esc, ui });
+  return fowSection({ entry, ladder, skills: groupedUnder(ladder).filter((s) => s.status !== 'expert-reviewed'), careers, need: NEEDS.find((r) => r.ladder.id === ladder.id) || null, esc, ui, id: 'this-week', cls: 'fow fow-feature' });
 })();
 
 write('', page({ wide: true, desc: SITE_LINE, body: `
@@ -716,6 +729,14 @@ ${fowBand}
 
 ${adoptersBand()}
 <script>${SEARCH_JS}</script>` }));
+
+// /field-of-the-week/: a child of home. This week's full feature, then every week so far with its status (anchor per week).
+if (FOW.cur) write(FOW_PATH.replace(/^\/|\/$/g, ''), page({ wide: true, title: 'Field of the week', desc: `Field of the week: ${FOW.cur.ladder.name}. Each week First Rungs asks practitioners in one field to review its ladder and help look after it.`, crumbs: `<a href="/">Home</a> <span class="sep" aria-hidden="true">\u203a</span> <span aria-current="page">Field of the week</span>`, body: `<h1>Field of the week</h1>
+<p class="lede">Each week First Rungs asks practitioners in one field to review its ladder and help look after it.</p>
+${fowFeature}
+<section class="hsec fow-all" aria-labelledby="fow-all-h"><h2 id="fow-all-h">Every field of the week</h2>
+<p class="sub">Newest first. A check marks a field whose ladder now has a Ladder Maintainer.</p>
+${fowRow({ weeks: FOW.weeks, card: fowCard, esc, ui, anchor: true, id: 'fow-row-all' })}</section>` }));
 
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>Ladders</h1>
 <p class="lede">What each field and skill takes, from knowing nothing to master level.</p>

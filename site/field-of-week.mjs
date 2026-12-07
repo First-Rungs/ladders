@@ -52,7 +52,7 @@ const list = (xs) => xs.length < 3 ? xs.join(' and ') : `${xs.slice(0, -1).join(
 
 // The home-page section. entry: a CSV row; ladder: its field ladder; skills: its skill ladders; careers: career pages whose
 // main ladder it is ({slug, name}); need: its row in the needs ranking (or null when it no longer needs anything).
-export function fowSection({ entry, ladder, skills = [], careers = [], need = null, esc, ui }) {
+export function fowSection({ entry, ladder, skills = [], careers = [], need = null, esc, ui, id = 'field-of-the-week', cls = 'hsec fow' }) {
   const name = esc(ladder.name);
   const lower = esc(ladder.name.toLowerCase());
   const minutes = Math.max(10, ladder.rungsData.length * 4);
@@ -66,10 +66,82 @@ export function fowSection({ entry, ladder, skills = [], careers = [], need = nu
     ['external-link', CONNECT_PATH, 'Ask others in the field to review', `Send the ladder to practitioners you know. When a review you brought in is accepted, you are credited as its Connector.`],
     ['first-job', careerFixHref(ladder.id), `Weigh in on the ${name} career pages`, `${careerLinks.length ? `Read ${list(careerLinks)}, then say` : 'Say'} what is wrong or missing in their jobs, pay or entry paths.`],
   ];
-  return `<section class="hsec fow" id="field-of-the-week" aria-labelledby="fow-h" data-fow="${esc(ladder.id)}">
+  return `<section class="${cls}" id="${id}" aria-labelledby="fow-h" data-fow="${esc(ladder.id)}">
 <p class="eyebrow">Field of the week · from ${fmtDate(entry.week_start)}</p>
 <h2 id="fow-h">${name}</h2>
 <p class="sub">First Rungs is looking for <b class="fow-who">${esc(entry.who_we_seek)}</b>.${state.length ? ` The <a href="/ladders/${ladder.id}/">${name} ladder</a> is a Draft: ${list(state)}.` : ''}</p>
 <ul class="waysto fow-asks">${asks.map(([icon, href, head, text]) => `<li>${ui(icon, 28)}<span><a href="${href}"><b>${head}</b></a> ${text}</span></li>`).join('')}</ul>
 <p class="hint">Each week First Rungs features the field at the top of the <a href="/contribute/ladders-needing-contributors/">ladders needing contributors</a>, skipping fields featured in the last ${FOW_GAP_WEEKS} weeks.</p></section>`;
 }
+
+// ---------- Field of the week, redesign (Jordan, 7 Dec 2026) ----------
+// A slim announcement bar under the header on every page, a short home-page section with a scrollable row of every
+// week so far (newest first), and /field-of-the-week/ with this week's full feature, the same row, and an anchor per week.
+// A week's status comes from the repo's maintainer data: its ladder's `maintainers` (site/needs-contributors.mjs).
+export const FOW_PATH = '/field-of-the-week/';
+export const FOW_DISMISS_KEY = 'fr-fow-dismissed';
+
+// Every week that has started by `today`, newest first (the row's order).
+export function fowWeeks(rows, today) {
+  return rows.filter((r) => r.week_start <= today).sort((a, b) => b.week_start.localeCompare(a.week_start));
+}
+
+// "Week of December 6, 2026".
+export const weekLabel = (d) => `Week of ${new Date(t(d)).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}`;
+
+// The announcement line. found: the field has a named Ladder Maintainer.
+export const bannerLine = (name, found) => `Field of the week: ${name}. ${found ? 'Maintainer found. Thank you!' : 'We’re looking for a maintainer.'}`;
+
+// Runs in <head> before first paint, so a dismissed bar never shows and never shifts the page.
+export const fowHeadJs = (week) => `(function(){try{if(localStorage.getItem('${FOW_DISMISS_KEY}')===${JSON.stringify(week)})document.documentElement.classList.add('fow-off')}catch(e){}})();`;
+
+// The bar. Dismissal is remembered for this week only (the stored value is the week's start date).
+export function fowBanner({ entry, ladder, found, esc, ui }) {
+  return `<div class="fowbar" id="fowbar" role="region" aria-label="Field of the week announcement" data-fow-week="${esc(entry.week_start)}"><div class="wrap">
+<p><span class="fowbar-line">${esc(bannerLine(ladder.name, found))}</span> <a href="${FOW_PATH}">See how to help<span aria-hidden="true"> →</span></a></p>
+<button type="button" class="fowbar-x" data-fow-dismiss aria-label="Dismiss the Field of the week announcement">${ui('close', 16)}</button></div></div>`;
+}
+
+const CHECK_SVG = '<svg viewBox="0 0 48 48" fill="none" stroke="#14181F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 25l7 7 15-15"/></svg>';
+export const FOUND_TEXT = 'Maintainer found';
+export const SEEKING_TEXT = 'Seeking a maintainer';
+
+// One week in the row: an h3 with the week, then the field's own ladder card (the same card as /ladders/), with a
+// large check badge over its top-right corner once a maintainer is lined up, or a small "Seeking a maintainer" pill.
+export function fowItem({ entry, ladder, found, card, esc, anchor = false, level = 'h3' }) {
+  const status = found
+    ? `<span class="fow-badge" role="img" aria-label="${FOUND_TEXT}" title="${FOUND_TEXT}">${CHECK_SVG.replace('<svg', '<svg aria-hidden="true" focusable="false" width="28" height="28"').replace('#14181F', 'currentColor')}</span>`
+    : `<span class="fow-pill">${SEEKING_TEXT}</span>`;
+  return `<li class="fow-item${found ? ' found' : ''}"${anchor ? ` id="${esc(entry.week_start)}"` : ''} data-week="${esc(entry.week_start)}" data-status="${found ? 'found' : 'seeking'}">
+<${level} class="fow-week">${weekLabel(entry.week_start)}</${level}>
+<div class="fow-cardwrap">${card(ladder)}${status}</div></li>`;
+}
+
+// The scrollable row: scroll-snap, a focusable region (arrow keys scroll it), and previous/next buttons on desktop.
+export function fowRow({ weeks, card, esc, ui, anchor = false, id = 'fow-row', level = 'h3' }) {
+  return `<div class="fow-rowwrap" data-fow-row>
+<div class="fow-arrows"><button type="button" class="fow-arrow prev" data-dir="-1" aria-controls="${id}" aria-label="Newer weeks" disabled>${ui('chevron-right', 20)}</button><button type="button" class="fow-arrow next" data-dir="1" aria-controls="${id}" aria-label="Earlier weeks">${ui('chevron-right', 20)}</button></div>
+<div class="fow-row" id="${id}" role="region" aria-label="Fields of the week, newest first" tabindex="0"><ul>${weeks.map((w) => fowItem({ ...w, card, esc, anchor, level })).join('')}</ul></div></div>`;
+}
+
+// The home-page section: a heading, the row, and a link to every week.
+export function fowHomeSection({ weeks, card, esc, ui }) {
+  return `<section class="hsec fow-home" id="field-of-the-week" aria-labelledby="fow-h"><h2 id="fow-h">Field of the week</h2>
+<p class="sub">Each week First Rungs asks practitioners in one field to review its ladder and help look after it.</p>
+${fowRow({ weeks, card, esc, ui })}
+<p><a href="${FOW_PATH}">All fields of the week<span aria-hidden="true"> →</span></a></p></section>`;
+}
+
+// The bar's dismiss button and the rows' arrow buttons. localStorage is wrapped in try/catch (private modes throw).
+export const FOW_JS = `
+(function(){
+  var bar=document.getElementById('fowbar');
+  if(bar){var x=bar.querySelector('[data-fow-dismiss]');if(x)x.addEventListener('click',function(){try{localStorage.setItem('${FOW_DISMISS_KEY}',bar.getAttribute('data-fow-week'))}catch(e){}document.documentElement.classList.add('fow-off');bar.hidden=true;var m=document.getElementById('main');if(m&&m.focus){m.setAttribute('tabindex','-1');m.focus()}})}
+  [].forEach.call(document.querySelectorAll('[data-fow-row]'),function(w){
+    var row=w.querySelector('.fow-row'),btns=w.querySelectorAll('.fow-arrow');
+    function step(){var li=row.querySelector('li');return li?li.getBoundingClientRect().width:row.clientWidth}
+    function sync(){var max=row.scrollWidth-row.clientWidth-1;btns[0].disabled=row.scrollLeft<=0;btns[1].disabled=row.scrollLeft>=max;w.classList.toggle('fits',max<=0)}
+    [].forEach.call(btns,function(b){b.addEventListener('click',function(){row.scrollBy({left:Number(b.getAttribute('data-dir'))*step(),behavior:'smooth'})})});
+    row.addEventListener('scroll',sync,{passive:true});window.addEventListener('resize',sync);sync();
+  });
+})();`;
