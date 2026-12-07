@@ -68,9 +68,9 @@
 60. [x] web-development (field). Builds on software-development (live); icon exists. PR https://github.com/First-Rungs/ladders/pull/111 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/web-development.md; Safety Gate at 20, 40, 60 waits on Jordan).
 60a. [x] **Web Development 1.1.0 (minor).** PR https://github.com/First-Rungs/ladders/pull/180 (draft 1.1.0; Independent Review: PASS WITH FIXES, docs/reviews/web-development-1-1.md). Independent Review follow-up 1: rewrite the senior can-dos that repeat Software Development's (all of 100; 90 mentoring and migration; 70 shipping and review; 60 full-stack) around web-specific work, or point to Software Development; also make 40 heart-1 a true heart can-do and retitle 50 away from "junior developer". Wording only, no ID changes; see docs/reviews/web-development.md.
 61. [x] cybersecurity (field). CTFs and CyberPatriot at the bottom; icon exists; ethics and legal limits as Safety Gates. PR https://github.com/First-Rungs/ladders/pull/112 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/cybersecurity.md; testing-rule Safety Gate, shared with Artificial Intelligence rung 80, waits on Jordan).
-62. [~] data-science (field). Claimed by ops/parallel-200 batch 08. Parent of statistics-basics; icon exists.
-63. [~] welding (field). Claimed by ops/parallel-200 batch 09. AWS certifications anchor the trade; icon exists; Safety Gates for hot work.
-64. [~] teaching (field). Claimed by ops/parallel-200 batch 08. Parent of tutoring and teaching-a-skill; feeds Leadership; icon exists.
+62. [x] data-science (field). Live: Data Science and Analytics, merged in https://github.com/First-Rungs/ladders/pull/201 (ops/parallel-200 batch 08). Parent of statistics-basics; icon exists.
+63. [x] welding (field). Live: Welding, merged in https://github.com/First-Rungs/ladders/pull/352 (ops/parallel-200 batch 09). AWS certifications anchor the trade; icon exists; Safety Gates for hot work.
+64. [x] teaching (field). Live: Teaching and Tutoring, merged in https://github.com/First-Rungs/ladders/pull/254 (ops/parallel-200 batch 08). Parent of tutoring and teaching-a-skill; feeds Leadership; icon exists.
 65. [x] machining (field, "Machining and CNC"; catalog priority 2, taken by the Ladder Factory when the queue ran out, 5 Dec). PR https://github.com/First-Rungs/ladders/pull/526 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/machining.md; Safety Gates at 25 and 35 wait on Jordan).
 66. [x] aviation-maintenance (field, "Aviation Maintenance"; catalog priority 2, taken by the Ladder Factory when the queue ran out, 6 Dec). FAA A&P certificate anchors the licensed rungs (base license near 70–80, master-level practice at 100, per the licensed-fields ruling); icon exists. Draft 1.0.0; Independent Review: FIX AND RESUBMIT, then PASS, docs/reviews/aviation-maintenance.md; nine Safety Gates approved as written by Jordan, 6 Dec 2026 (option (a)).
 67. [~] (Raised to Jordan as a ruling in ops/FOR-JORDAN.md by Catalog & Taxonomy, 6 Dec 2026; recommendation: one ladder, renamed "UX and UI Design", id unchanged.) **UI/UX scope question (from website review #563).** The reviewer of User Experience Design suggests combining UX and UI into one UI/UX field ladder, since designers now do both. Scope decision for Catalog & Taxonomy (and Jordan if it renames a live ladder); the review's one removal is applied in PR https://github.com/First-Rungs/ladders/pull/625.
@@ -110,7 +110,7 @@ U26. [ ] school-and-parent-group-leadership (skill, Leadership & service). Schoo
 U27. [ ] fundraising (skill, Business & money). Fundraising.
 U28. [ ] food-security-volunteering (skill, Food & farming). Food Bank and Meal Service.
 U29. [ ] pastoral-care-and-chaplaincy (skill, Health & care). Pastoral Care and Volunteer Chaplaincy.
-U30. [ ] worship-music-leadership (skill, Arts). Worship Music Leadership.
+U30. [x] worship-music-leadership (skill, Arts). Worship Music Leadership. Ladder PR https://github.com/First-Rungs/ladders/pull/800 (draft 1.0.0; Callings B; no new Safety Gate).
 U31. [ ] youth-ministry (skill, Leadership & service). Youth Ministry.
 U32. [ ] interfaith-service (skill, Leadership & service). Interfaith Cooperation.
 U33. [ ] co-op-teaching (skill, Family & home). Co-op Teaching.

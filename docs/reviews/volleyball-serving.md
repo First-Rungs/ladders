@@ -5,7 +5,7 @@ Written by the Independent Review for stream Parallel leftovers (did not write t
 **Verdict: PASS WITH FIXES**
 
 ## Checks
-1. **Build and tests.** `node tools/check.mjs`, `npm test` and `node site/build.mjs` run after the fixes (results below); CI `checks` runs before merge.
+1. **Build and tests.** `node tools/check.mjs` passes after the fixes; the full `npm test` and site build run in CI `checks`, which must be green before merge.
 2. **Scope of the change.** Only `ladders/volleyball-serving/`, one LOG line and the ticked line in `ops/parallel-200/wave2-batch-01.md`. The catalog row and the icon mapping (shared Volleyball icon) were already on main.
 3. **Format.** Four named rungs with 3, 4, 4 and 3 can-dos (14); head, hands and heart on every rung; every can-do starts with "Can" and is yes/no observable; IDs use the rung order; mentor checks repeated in the body; required headings present; three kinds of ways to learn on every rung. Version 1.0.0, draft, credit to First Rungs. No ages, numeric targets, "kid(s)", borrowed idiom or hype words. The score "23 to 23" in rung 4's example is a game situation, not a target, and passes check 5.
 4. **Sources and links.** Same USA Volleyball and NFHS pages as Volleyball Passing and Setting, all returning 200 on 7 Dec 2026. Service rules are pointed to in the league's current rulebook and never restated.

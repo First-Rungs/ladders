@@ -1,6 +1,17 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Volleyball Serving (volleyball-serving) 1.0.0 draft skill ladder, 4 rungs, 14 can-dos; counts toward Volleyball 15 (serving strand); no Safety Gates. PR #797, Independent Review pending. Web use: none beyond link checks.
+- 7 Dec 2026: Stream wave-left: Volleyball Serving (volleyball-serving) 1.0.0 draft skill ladder, 4 rungs, 14 can-dos; counts toward Volleyball 15 (serving strand); no Safety Gates. PR #797, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-serving.md). Web use: none beyond link checks.
+
+- 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 16 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
+
+
+## Mon 7 Dec 2026 — Callings B: Worship Music Leadership 1.0.0 draft (unpaid callings U30, PR #800)
+- New skill ladder, Arts, five rungs, 21 can-dos; top rung trains other worship musicians (ruling 8b); AGO and RSCM anchors; neutral across traditions. Catalog row, icon, dossier. Gates apply ratified Conducting 15 and 80; no new gate. needs review: #800. Web: 0 searches, 4 page reads, about 15 link checks.
+
+
+- 7 Dec 2026: Site & Repo: /ladders shows the 123 catalogued-but-not-yet-written ladders as "Coming" in their category (collapsed list, unlinked, each with an anonymous Request button using the existing /api/request and allowlist), a "Coming" filter beside Field and Skill, and the count in each category heading; tests/coming-ladders.test.mjs. Checked at 375 and 1100 px. Items (a), (b), (c), (f) and most of (d) were already live; next is (e): /mentors, /parents, /programs, /license, /trademark, /news. Branch site/coming-ladders. No web use.
+- 7 Dec 2026: Stream wave-left: QUEUE 62 to 64 (data-science, welding, teaching) marked done with the PRs that shipped them (#201, #352, #254); the duplicate brick-building line in ops/parallel-200/wave2-batch-07.md ticked (already merged as #313). PR #795. No web use.
+
 ## Mon 7 Dec 2026 — Ladder Factory: Fatherhood 1.0.0 draft (unpaid callings U8; PRs #793 catalog, #794 ladder)
 - Catalog row first (#793, merged): becoming-a-father, skill, Family & home, parent field Parenting. Skill ladder, 5 named rungs (Baby Helper, Ready for a Newborn, Hands-On Father, Father Mentor, Fatherhood Trainer) counting toward Parenting 10, 25, 50, 70 and 80; 28 can-dos. Top rung leads a fatherhood program as designed and trains its coaches (ruling 8b); rungs 1 and 2 open to a young person. Inclusive of every family form; no parent role ranked above another. Five gates reuse ratified Parenting gates; one new Safety Gate (4-hands-2, a returning father teaching baby care keeps his baby in his own care) held in ops/FOR-JORDAN.md. New icon (adult with a child on his shoulders). Independent Review: PASS WITH FIXES (docs/reviews/becoming-a-father.md: reused gates restored to ratified wording, "the child's parent or guardian" so single fathers are not blocked). Follow-ups: confirm the Postpartum Support International and fatherhood.gov links in the nightly link check. Web: drafting about 30 searches/fetches plus about 60 link checks; review 13 curl fetches.
 
