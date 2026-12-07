@@ -6,7 +6,7 @@ title: Communication and Repair
 can_dos:
   - id: partnership-and-marriage-2-head-1
     facet: head
-    text: Can explain habits that make conflict worse, such as criticism, contempt, defensiveness and stonewalling, and the habits that help, such as a gentle start and taking a break to calm down.
+    text: Can explain habits that make conflict worse, such as the four the Gottman Institute's research names (criticism, contempt, defensiveness and stonewalling), and the habits that help, such as a gentle start and taking a break to calm down.
     mentor_check: Ask them to explain each habit with an example.
   - id: partnership-and-marriage-2-hands-1
     facet: hands
