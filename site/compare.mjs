@@ -48,6 +48,8 @@ export function shortCareerName(name) {
 export const LICENSE_RE = /\blicen[cs]e\b/i;
 export const CRED_RUNGS = [70, 80, 100];
 const MAX_JOBS = 4;
+// Data keys for the three BLS entry rows and the career-data.csv columns they copy.
+export const PREP = [['ed', 'education'], ['ex', 'experience'], ['tr', 'training']];
 
 const num = (v) => { if (v === undefined || v === null || String(v).trim() === '') return null; const x = Number(v); return Number.isFinite(x) ? x : null; };
 
@@ -78,6 +80,8 @@ export function compareData({ root, byId, careers = [] }) {
     if (op !== null) e.op = op;
     const z = num(f.job_zone);
     if (z !== null) { e.z = z; if (f.zone_note) zn[z] = f.zone_note; } // one note per job zone, kept once in zn
+    // BLS Employment Projections' typical education, work experience and on-the-job training, in its own words.
+    for (const [k, col] of PREP) if (String(f[col] ?? '').trim()) e[k] = String(f[col]).trim();
     if (a.overall_band) { e.a = a.overall_band; if (a.ai_band) e.ai = a.ai_band; if (a.robot_band) e.rb = a.robot_band; }
     o[soc] = e;
     return soc;
@@ -145,7 +149,7 @@ export function comparePage(ctx) {
 <div class="cmp-empty" data-compare-empty hidden><p>Nothing to compare yet. Add at least two, or start with an example: <a href="/compare/?l=electrical-trade,nursing,software-development">Electrical Trade, Nursing and Software Development</a>.</p></div>
 <div class="cmpwrap" data-compare-table tabindex="0" role="region" aria-label="Comparison table" hidden></div>
 <p class="actions cmp-actions" data-compare-actions hidden><button type="button" class="btn secondary sm" data-compare-copy>Copy link to this comparison</button></p>
-<p class="hint cmp-sources">Sources: pay is the median yearly wage from the U.S. Bureau of Labor Statistics (BLS), ${esc(wageYears)}; outlook is BLS Employment Projections, ${esc(period)}; typical preparation is the O*NET 31.0 job zone (USDOL/ETA, CC BY 4.0); automation bands are First Rungs' own method from published research; every other row comes from the ladder's own file. Pay, outlook, education and automation are for the career in the row &ldquo;Figures below are for&rdquo;.</p>`;
+<p class="hint cmp-sources">Sources: pay is the median yearly wage from the U.S. Bureau of Labor Statistics (BLS), ${esc(wageYears)}; outlook is BLS Employment Projections, ${esc(period)}; typical preparation is the O*NET 31.0 job zone (USDOL/ETA, CC BY 4.0); typical education to enter, work experience needed and on-the-job training are BLS Employment Projections, ${esc(period)}; automation bands are First Rungs' own method from published research; every other row comes from the ladder's own file. Pay, outlook, education and automation are for the career in the row &ldquo;Figures below are for&rdquo;.</p>`;
   write('compare', page({ title: 'Compare fields and careers', desc: 'What reaching 100 opens up, side by side: jobs, pay, outlook, training and automation for two to four field ladders or careers.', wide: true, body: `${body}\n<script src="/js/compare.js" defer></script>` }));
   return data;
 }

@@ -10,6 +10,22 @@ Each element below is marked **Built** or **To build**, as of 6 Dec 2026.
 
 The unit of growth is the field, not the audience. A week in which one licensed electrician reviews the Electrical ladder is a better week than one with a thousand new visitors and no reviews.
 
+## Order of growth: warm first (Jordan Clive, 7 Dec 2026)
+
+Growth runs in three stages, in this order. A stage starts only when the one before it is done.
+
+1. **Expert reviews from people Jordan knows personally.** A dozen or more reviews from experts Jordan knows. Each expert reviews only a field they actually work in. Who is asked stays with Jordan and out of this repository (see "Public repository" below).
+2. **Then share First Rungs publicly** on Facebook, LinkedIn, X and other networks, from First Rungs' own accounts or from Jordan's own accounts when he chooses to post.
+3. **Only after the site shows traction, approach experts Jordan does not know well.** This includes the weekly "Is this right?" ask in the field's own places (element 1), which waits for this stage.
+
+## The YouTube channel (Jordan Clive, 7 Dec 2026)
+
+The First Rungs YouTube channel starts with episode 1, which features the Ladder Maintainer of one field. This replaces the earlier recommendation to wait until the YouTube interest form (/contribute/youtube/) has five offers.
+
+- **Waits on Jordan:** creating the channel under First Rungs' own email, alongside the First Rungs Kit newsletter account (ops/FOR-JORDAN.md, Money and accounts).
+- **Episode 1 needs one confirmed Ladder Maintainer first**, through the maintainer path (docs/MAINTAINERS.md). Nothing is recorded or published without that person's agreement.
+- What the channel later adds to ladder and career pages, and the interview sign-up for children and teens, is planned in docs/VIDEOS.md.
+
 ## The elements
 
 ### 1. A weekly "Is this right?" ask, in the field's own places
