@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Sustainability and ESG (sustainability-and-esg) 1.0.0 draft field ladder, 11 rungs, 36 can-dos; first job at 70; field-interests ICE with traits rows; shares the Sustainability Practices icon; no Safety Gates. PR #807, Independent Review pending. Web use: about 30 link checks.
+- 7 Dec 2026: Stream wave-left: Sustainability and ESG (sustainability-and-esg) 1.0.0 draft field ladder, 11 rungs, 36 can-dos; first job at 70; field-interests ICE with traits rows; shares the Sustainability Practices icon; no Safety Gates. PR #807, Independent Review: PASS WITH FIXES (docs/reviews/sustainability-and-esg.md). Web use: about 30 link checks.
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 
