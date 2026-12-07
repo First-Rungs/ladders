@@ -115,7 +115,7 @@ U31. [ ] youth-ministry (skill, Leadership & service). Youth Ministry.
 U32. [ ] interfaith-service (skill, Leadership & service). Interfaith Cooperation.
 U33. [ ] co-op-teaching (skill, Family & home). Co-op Teaching.
 U34. [ ] tutoring (skill, Leadership & service; existing: tutoring). Tutoring.
-U35. [ ] grandparenting (skill, Family & home). Grandparenting and Kinship Care.
+U35. [x] grandparenting (skill, Family & home). Grandparenting and Kinship Care. Ladder PR https://github.com/First-Rungs/ladders/pull/868 (draft 1.0.0; Callings B; no new Safety Gate).
 U36. [ ] partnership-and-marriage (skill, Family & home). Partnership and Marriage.
 U37. [ ] citizen-science (skill, Sciences & math). Citizen Science.
 U38. [ ] trail-stewardship (skill, Outdoors). Trail and Park Stewardship.
