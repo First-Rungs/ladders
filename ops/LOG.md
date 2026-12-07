@@ -1,10 +1,18 @@
 # Operations log (newest first)
 
 - 7 Dec 2026: Brand: icons batch 5 (PR #858, merged): drew 25 icons for the unclaimed unpaid-callings queue items, career gaps G3, G8, G11 and priority 3 building-inspection and diesel-and-heavy-equipment-mechanics; while the batch waited, Ladder Factory PRs for 16 of those ladders landed or opened with their own icons, so those drawings were withdrawn and 10 shipped (hospice-volunteering, crisis-line-volunteering, election-work, board-service, school-and-parent-group-leadership, fundraising, food-security-volunteering, pastoral-care-and-chaplaincy, building-inspection, diesel-and-heavy-equipment-mechanics). Sheet brand/sheets/batch-5.png. Icons drawn so far (all threads): 416 ladder icons + 17 family icons; 605 / 698 catalog and repo ladders covered on main with pairings (93 priority-3 gaps). Independent Review: PASS WITH FIXES (docs/reviews/brand-icons-batch-5.md). For the Coordinator: the Brand thread and the Ladder Factory now draw icons for the same queue items in parallel; future Brand runs should draw only catalog rows not in ops/QUEUE.md. No copy this run (VOICE.md, launch copy and announcement already done). Web use: none.
+## Mon 7 Dec 2026 — Callings B: Charitable Giving and Philanthropy 1.0.0 draft (unpaid callings U46, PR #877)
+- New skill ladder, Business & money, four rungs, 16 can-dos; top rung leads a giving circle and teaches giving (ruling 8b). Catalog row, icon, dossier. One gate applies ratified Community Volunteering 2 to site visits; parent notes on money; no new gate. needs review: #877. Web: 0 searches, about 12 link checks.
+
+
+
+
 
 ## Mon 7 Dec 2026 — Callings B: U49 Budgeting checked (PR #840)
 - Existing skill ladder covers household budgeting; Personal Finance holds the master level. Queue ticked; no ladder change. needs review: #840. Web: none.
+- 7 Dec 2026: Stream wave-left: Sports Officiating (sports-officiating) 1.0.0 draft skill ladder, 4 rungs, 13 can-dos; counts toward Soccer 35, Basketball 30 and Volleyball 30 (officiating route); rung 2 applies the Volleyball 30 helper and official gate merged on main (nothing new). PR #804, Independent Review: PASS WITH FIXES (docs/reviews/sports-officiating.md). Web use: link checks only.
 
+- 7 Dec 2026: Callings A: unpaid callings U20 Emergency Medical Services checked; the live ladder already covers volunteer squads (EMR at 50 through a volunteer department, EMT 60, paramedic 70 to 80, teaching 90, EMS leader 100), nothing to draft; queue ticked in PR https://github.com/First-Rungs/ladders/pull/849. No web use.
 - 7 Dec 2026: Callings A: Disaster Relief Volunteering (disaster-relief-volunteering) 1.0.0 draft skill ladder, unpaid callings U19, PR https://github.com/First-Rungs/ladders/pull/847 (catalog row included; review pending; two new Safety Gates held). Web: about 10 link checks, 2 page reads.
 ## Mon 7 Dec 2026 — Callings B: Interfaith Cooperation 1.0.0 draft (unpaid callings U32, PR #862)
 - New skill ladder, Leadership & service, four rungs, 15 can-dos; top rung builds lasting interfaith cooperation and trains facilitators (ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2 and the live Planning a Service Project 4; no new gate. needs review: #862. Web: 0 searches, about 10 link checks.
@@ -965,10 +973,16 @@
 
 - 6 Dec 2026: /api/request throttle (branch api/request-throttle): per-visitor limits using a salted IP hash with no raw IP kept (one counted request per page per day, 20 an hour, 100 a day, 429 with Retry-After), concurrent presses collapsed into one GitHub write, button shows "Please try again later" on 429, tests. Protects the forms' shared GITHUB_TOKEN. PR #788.
 - 6 Dec 2026: Independent review of #788 (/api/request throttle): PASS (reviewer added a test for the allowlist and the 429 path), docs/reviews/request-throttle.md. The "Please try again later" label is routine error text; merged.
+- 7 Dec 2026: Painting and Finishing (trade) (`painting-and-finishing`) 1.0.0 draft field ladder (career gaps G12), 11 rungs, 44 can-dos; maps 6 careers on /careers/; 3 new Safety Gates held for Jordan. PR #836. Web use: link checks by curl only.
+
 - 7 Dec 2026: Real Estate (`real-estate`) 1.0.0 draft field ladder (career gaps G14), 11 rungs, 43 can-dos; maps 5 careers on /careers/; 1 new Safety Gate held for Jordan. PR #843. Web use: link checks by curl only.
 
 - 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
 - 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+- 7 Dec 2026: Field of the week redesign (Jordan): announcement bar under the header on every page (dismissible per week), short home section with a scrollable row of weeks and maintainer status, new /field-of-the-week/ page with the full feature. Coordinator switch: Public Speaking is the field for the week of 6 Dec (666 vs 661 career pages); Writing moves to 13 Dec. Pick locked once its week starts. Jordan designed and approved it (7 Dec 2026); PR #835.
+- 7 Dec 2026: Field of the week pick is now demand first (request presses in the last 8 weeks for the field, its skill ladders and careers, plus 3x interview applications once the sign-up exists), needs-contributors rank second; under 5 points falls back to the needs ranking. tools/field-of-week.mjs prints the top 5 candidates (PR #835).
+- 7 Dec 2026: Independent review of #835 (Field of the week redesign): PASS WITH FIXES (status pill on the card corner, equal card sizes and title wrapping, font preload against the bar's layout shift, demand-first hint), docs/reviews/fotw-redesign.md. Jordan designed and approved it; not held.
+
 - 7 Dec 2026: Independent review of #843 (Real Estate, G14): PASS WITH FIXES (30-hands-1 to the ratified Community Volunteering gate; rungs 80 to 100 recalibrated), docs/reviews/real-estate.md. One new Safety Gate held for Jordan. Web use: curl link checks only.
 
 - 7 Dec 2026: Insurance and Risk (`insurance-and-risk`) 1.0.0 draft field ladder (career gaps G13), 11 rungs, 43 can-dos; maps 4 careers on /careers/; 1 new Safety Gate held for Jordan. PR #842. Web use: link checks by curl only.
@@ -994,6 +1008,8 @@
 
 - 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
 - 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+- 7 Dec 2026: Independent review of #836 (Painting and Finishing, G12): PASS WITH FIXES (rung 90 and 100 examples recalibrated), docs/reviews/painting-and-finishing.md. Three new Safety Gates held for Jordan. Web use: curl link checks only.
+
 - 7 Dec 2026: One Select for every dropdown (branch ui/dropdowns): native select.f inside span.select-box with appearance none and the chevron-down icon, matching the search field; documented at /design-system/#c-select and in brand/DESIGN-RULES.md; applied to the ladders-needing-contributors filters ("All needs"), the review picker, every form select, the questionnaire and the institutions sort; npm run check fails on a bare select. Same PR: the ladders-needing-contributors table now uses the full container, How to help links never break inside, and rows stack as cards below 700px. Requested by Jordan on 7 Dec, so not held.
 - 7 Dec 2026: Independent review of ui/dropdowns (One Select; wide ladders-needing-contributors table): PASS WITH FIXES (stacked cards keep need chips and How to help links in clean columns; the review picker gives the select the whole row on phones; the select check accepts a wrapper with other attributes), docs/reviews/ui-dropdowns.md.
 
