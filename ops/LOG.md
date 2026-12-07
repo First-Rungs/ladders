@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Appliance and Equipment Repair (appliance-and-equipment-repair) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; first job at 40; EPA 608 at 50; field-interests RCI with traits rows; new icon; four new Safety Gates (20 to 50) held for Jordan. PR #PRNUM, Independent Review pending. Web use: 1 fetch (failed), about 17 link checks.
+- 7 Dec 2026: Stream wave-left: Appliance and Equipment Repair (appliance-and-equipment-repair) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; first job at 40; EPA 608 at 50; field-interests RCI with traits rows; new icon; four new Safety Gates (20 to 50) held for Jordan. PR #806, Independent Review pending. Web use: 1 fetch (failed), about 17 link checks.
 - 7 Dec 2026: Stream wave-left: QUEUE 62 to 64 (data-science, welding, teaching) marked done with the PRs that shipped them (#201, #352, #254); the duplicate brick-building line in ops/parallel-200/wave2-batch-07.md ticked (already merged as #313). PR #795. No web use.
 
 ## Mon 7 Dec 2026 — Ladder Factory: Fatherhood 1.0.0 draft (unpaid callings U8; PRs #793 catalog, #794 ladder)
