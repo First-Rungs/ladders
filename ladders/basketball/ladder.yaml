@@ -3,7 +3,7 @@ name: Basketball
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: basketball
 summary: >
   Playing, coaching and officiating basketball: from a first session in
@@ -98,7 +98,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [fitness-and-strength, first-aid]
-  feeds: [teaching]
+  feeds: [teaching, sports-officiating]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
