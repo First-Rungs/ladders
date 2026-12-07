@@ -9,7 +9,9 @@
 
 
 
+
 - 7 Dec 2026: Callings B review: the two held Safety Gate questions (Partnership and Marriage #872, Animal Shelter Volunteering #875) copied into ops/FOR-JORDAN.md on main so they reach the morning digest; both PRs reviewed and left open until Jordan rules.
+- 7 Dec 2026: Stream wave-left: Process and Plant Operations (process-plant-operations) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; first job at 50; field-interests RCI with traits rows; new icon; three new Safety Gates (40, 50, 60) held for Jordan. PR #826, Independent Review: PASS WITH FIXES (docs/reviews/process-plant-operations.md). Web use: about 16 link checks.
 - 7 Dec 2026: Stream wave-left: Podiatry (podiatry) 1.0.0 draft field ladder, 11 rungs, 38 can-dos; doctoral exception by precedent (100 = graduating DPM, school at 70); every gate applies a Medicine gate merged on main; field-interests ISR with traits rows; new icon. PR #825, Independent Review: PASS WITH FIXES (docs/reviews/podiatry.md). Web use: 1 search, 1 fetch, about 25 link checks.
 - 7 Dec 2026: Stream wave-left: Communication and Media Studies (communication-studies) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; first job at 70; new catalog, breadth, field-interests (EAS) and traits rows; new icon; no Safety Gates, two parent notes. PR #822, Independent Review: PASS (docs/reviews/communication-studies.md). Web use: about 18 link checks.
 - 7 Dec 2026: Stream wave-left: Glass and Ceramics Production (glass-and-ceramics-production) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; first job at 50; new catalog, breadth, field-interests (RCI) and traits rows; shares the Ceramics icon; rung 20 applies ratified Ceramics gates; four new Safety Gates held for Jordan. PR #820, Independent Review: PASS WITH FIXES (docs/reviews/glass-and-ceramics-production.md). Web use: about 15 link checks.
