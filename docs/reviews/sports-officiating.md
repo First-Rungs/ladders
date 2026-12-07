@@ -23,3 +23,8 @@ Written by the Independent Review for stream Parallel leftovers (did not write t
 
 ## Follow-up (not done here)
 - Add `sports-officiating` to the `feeds` back-links on Soccer, Basketball and Volleyball in a later patch to those live ladders.
+
+## Follow-up, 7 Dec 2026 (cleanup-7dec, version 1.1.0)
+- Refereeing is now a gate on all three parent rungs (Soccer 35 moved from note to gate, applying the approved Volleyball rung 30 text); this ladder's rung 2 gate already applied it.
+- New top rung 5 (instructor and assessor, ruling 8b). Its safeguarding entry is a note pointing to the governing body's own safeguarding rules and the Volleyball rung 30 gate; no new gate. Awaiting the Independent Review.
+- Dead link: `ussoccer.com/referees` now serves "Page Not Found"; replaced with `ussoccer.com/refereeing/become-a-referee` (title "Become a Referee", checked 7 Dec 2026). `ussoccer.com/refereeing/referee-coach` ("Referee Coach Pathway") checked the same day.
