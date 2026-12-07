@@ -1,0 +1,60 @@
+id: habitat-building
+name: Home Building for Others
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: habitat-building
+summary: "Building and repairing homes with and for families who need them, as a volunteer: from helping off-site, to working on build days under a crew leader, leading a volunteer crew, and supervising build days and training crew leaders."
+why_it_matters: Volunteer builders help families into safe, decent homes and help older neighbors stay in theirs. A young person who learns to work safely on a site beside strangers, for a family they have met, gains trade skills and a lasting sense of what service builds.
+scope: "Volunteer home building and repair with organizations such as Habitat for Humanity and Rebuilding Together: off-site support, build days, working with homeowner partners, crew leadership, site safety briefings, and supervising build days and training crew leaders. Each organization and affiliate sets its own minimum ages and which tasks younger volunteers may do. Organizations named are examples, and no endorsement is implied. Trade skill itself belongs to Carpentry and Home Repairs, and site management as a profession to Construction Management."
+rungs:
+  - slug: helping-off-site
+    name: Helping Off-Site
+  - slug: build-day-volunteer
+    name: Build Day Volunteer
+  - slug: crew-leader
+    name: Crew Leader
+  - slug: site-supervisor
+    name: Site Supervisor
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - home-repairs
+    - community-volunteering
+  feeds:
+    - carpentry
+    - construction-management
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Volunteer
+    publisher: Habitat for Humanity International
+    url: https://www.habitat.org/volunteer
+    used_for: build day and other volunteer roles (rungs 1 to 4)
+  - title: Youth programs
+    publisher: Habitat for Humanity International
+    url: https://www.habitat.org/volunteer/near-you/youth-programs
+    used_for: campus chapters and youth involvement, and reporting concerns (rungs 1 and 2)
+  - title: Habitat ReStores
+    publisher: Habitat for Humanity International
+    url: https://www.habitat.org/restores
+    used_for: off-site volunteering in home improvement stores that fund building (rung 1)
+  - title: Rebuilding Together
+    publisher: Rebuilding Together
+    url: https://rebuildingtogether.org/
+    used_for: repairs that help homeowners stay in their homes, with skilled volunteer leaders (rungs 2 to 4)
+  - title: Carpentry field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/carpentry/
+    used_for: the ratified Safety Gates for hand saws, drills and ladders (rungs 2 to 4)
+  - title: Construction Management field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/construction-management/
+    used_for: site supervision as a profession (rung 4)
+license: CC-BY-4.0
