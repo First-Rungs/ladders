@@ -35,10 +35,10 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 11-9039.00,"Education Administrators, All Other",new,teaching;leadership,partial,,education-administration,
 11-9041.00,Architectural and Engineering Managers,planned,mechanical-engineering;civil-engineering;project-management,partial,management,,
 11-9041.01,Biofuels/Biodiesel Technology and Product Development Managers,planned,mechanical-engineering,partial,energy-systems,,
-11-9051.00,Food Service Managers,planned,culinary-arts,partial,hospitality-management,,
+11-9051.00,Food Service Managers,covered,hospitality-management;culinary-arts,direct,,,
 11-9071.00,Gambling Managers,covered,gaming-and-recreation-operations,direct,,,
 11-9072.00,"Entertainment and Recreation Managers, Except Gambling",covered,tourism-recreation-and-sport-management,direct,,,
-11-9081.00,Lodging Managers,planned,,none,hospitality-management,,
+11-9081.00,Lodging Managers,covered,hospitality-management,direct,,,
 11-9111.00,Medical and Health Services Managers,covered,health-administration,direct,,,
 11-9121.00,Natural Sciences Managers,planned,biology;chemistry;physics,partial,management,,
 11-9121.01,Clinical Research Coordinators,planned,biology;nursing,partial,public-health,,Clinical trials coordination needs research-regulatory field
@@ -555,7 +555,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 33-9099.00,"Protective Service Workers, All Other",covered,law-enforcement,direct,,,
 33-9099.02,Retail Loss Prevention Specialists,covered,security-management,direct,,,
 35-1011.00,Chefs and Head Cooks,covered,culinary-arts,direct,,,
-35-1012.00,First-Line Supervisors of Food Preparation and Serving Workers,planned,culinary-arts,partial,hospitality-management,,
+35-1012.00,First-Line Supervisors of Food Preparation and Serving Workers,covered,hospitality-management;culinary-arts,direct,,,
 35-2011.00,"Cooks, Fast Food",covered,culinary-arts,direct,,,
 35-2012.00,"Cooks, Institution and Cafeteria",covered,culinary-arts,direct,,,
 35-2013.00,"Cooks, Private Household",covered,culinary-arts,direct,,,
@@ -606,8 +606,8 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 39-5092.00,Manicurists and Pedicurists,new,,none,,,Review 6 Dec 2026: cosmetology does not clearly prepare for this career; Catalog & Taxonomy to name a field ladder (nail technology; Cosmetology leaves nail work to the Nail Art skill ladder)
 39-5093.00,Shampooers,covered,cosmetology,direct,,,
 39-5094.00,Skincare Specialists,new,,none,,,Review 6 Dec 2026: cosmetology does not clearly prepare for this career; Catalog & Taxonomy to name a field ladder (esthetics; Cosmetology leaves skin care to an esthetics ladder)
-39-6011.00,Baggage Porters and Bellhops,planned,,none,hospitality-management,,
-39-6012.00,Concierges,planned,,none,hospitality-management,,
+39-6011.00,Baggage Porters and Bellhops,covered,hospitality-management,direct,,,
+39-6012.00,Concierges,covered,hospitality-management,direct,,,
 39-7011.00,Tour Guides and Escorts,new,outdoor-leadership-and-guiding;history,partial,,tourism-recreation-and-sport-management,guiding covers part; tourism field needed
 39-7012.00,Travel Guides,new,outdoor-leadership-and-guiding;history,partial,,tourism-recreation-and-sport-management,guiding covers part; tourism field needed
 39-9011.00,Childcare Workers,covered,early-childhood-and-childcare,direct,,,
@@ -658,7 +658,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 43-4051.00,Customer Service Representatives,planned,,none,retail-and-customer-service,,
 43-4061.00,"Eligibility Interviewers, Government Programs",planned,civics-and-government,partial,public-administration,,
 43-4071.00,File Clerks,planned,archives-and-records,partial,office-administration,,
-43-4081.00,"Hotel, Motel, and Resort Desk Clerks",planned,,none,hospitality-management,,
+43-4081.00,"Hotel, Motel, and Resort Desk Clerks",covered,hospitality-management,direct,,,
 43-4111.00,"Interviewers, Except Eligibility and Loan",planned,,none,office-administration,,
 43-4121.00,"Library Assistants, Clerical",planned,archives-and-records,partial,library-science,,
 43-4131.00,Loan Interviewers and Clerks,planned,finance-and-investing,partial,office-administration,,
@@ -977,7 +977,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 53-6051.00,Transportation Inspectors,covered,quality-and-inspection,partial,,,Safety inspection of vehicles and systems
 53-6051.01,Aviation Inspectors,covered,aviation-maintenance,direct,,,
 53-6051.07,"Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation",covered,quality-and-inspection,partial,,,Safety inspection of vehicles and systems
-53-6061.00,Passenger Attendants,planned,,none,hospitality-management,,
+53-6061.00,Passenger Attendants,covered,hospitality-management,partial,,,
 53-6099.00,"Transportation Workers, All Other",planned,,none,supply-chain-and-logistics,,
 53-7011.00,Conveyor Operators and Tenders,planned,,none,supply-chain-and-logistics,,
 53-7021.00,Crane and Tower Operators,planned,,none,heavy-equipment-operation,,
