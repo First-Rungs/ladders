@@ -119,6 +119,7 @@ export const LADDER_IDS = new Set([
   'civil-engineering',
   'clarinet',
   'climbing',
+  'co-op-teaching',
   'coaching',
   'coding-basics',
   'collecting',
