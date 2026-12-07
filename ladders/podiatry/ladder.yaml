@@ -1,0 +1,117 @@
+id: podiatry
+name: Podiatry
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: podiatry
+summary: >-
+  Caring for the foot and ankle as a podiatric physician: from learning how feet work and stay healthy, through shadowing a podiatrist, a certified first patient-contact role and pre-podiatry science, to podiatric medical school, and at the top of the scale a graduating podiatric physician (DPM) ready for residency.
+why_it_matters: >-
+  Foot and ankle problems keep people from walking, working and playing, and in diabetes they can cost a limb. Podiatric physicians prevent and treat them, from sports injuries to wound care and surgery; AI tools can suggest and draft, and the physician judges, examines and decides with the patient.
+workforce_entry:
+  rung: 100
+  roles:
+  - podiatric resident
+  basis:
+    method: rung-text
+    note: 'As on Medicine: the first paid role of the field itself is residency, which starts after rung 100 (a graduating podiatric physician matched to a residency). Earlier certified roles at 50, such as nurse aide or EMT, belong to other fields.'
+who_masters:
+  summary: >-
+    People who master podiatry tend to be careful with detail, dependable and honest, and they bring empathy and self-control to patients in pain. They check their findings, work well on care teams and keep learning. They usually enjoy science and helping people with hands-on care, and the rungs build each habit by practice.
+  habits:
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Checking a shoe's fit at rung 10, writing exact shadowing notes at 40 and examining a foot to the school's standard at 80 train the eye for detail.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Keeping a volunteer commitment at rung 40, a months-long patient-contact log at 60 and following a patient through a clerkship at 90 build reliability.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: Learning the limits of a certified role at rung 50 and checking an AI suggestion against the patient at 80 make care careful.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: Leaving identifying details out of reflections at rung 40 and saying clearly what they are unsure of at 100 build trust.
+  - habit: Kindness to patients
+    work_style: 1.D.2.c
+    how_it_grows: Speaking respectfully with patients at rung 40, asking permission before care at 50 and leading a hard conversation about an amputation risk at 100 grow compassion.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 29-1081.00
+    - 29-1242.00
+    - 29-1229.06
+    - 29-1215.00
+    - 29-1123.00
+    - 31-9092.00
+scope: >-
+  Podiatric medicine and surgery of the foot, ankle and lower leg as practised by doctors of podiatric medicine (DPM) in the United States. Doctoral health field exception (ruled by Jordan 6 Dec 2026, applied to Podiatry by precedent): 100 is the graduating podiatric physician ready for residency, entry to a podiatric medical school accredited by the Council on Podiatric Medical Education sits at 70, and the full license sits past 100. Parts I and II of the American Podiatric Medical Licensing Examination (from the National Board of Podiatric Medical Examiners) are passed before residency; residency is matched through CASPR. Beyond 100 (a note, not a rung): a three-year podiatric medicine and surgery residency, APMLE Part III, a state license, and board certification. Medicine holds physician training in general; Physician Assistant, Nursing and Physical Therapy hold their own professions. No learner gives hands-on care before rung 50; every gate follows the Medicine ladder's gates.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - biology
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Enrollment in a CPME-accredited podiatric medical school
+  issuer: Council on Podiatric Medical Education (accreditor)
+  rung: 70
+  url: https://www.cpme.org/
+  note: Admission through the AACPM application service.
+- credential: APMLE Part I
+  issuer: National Board of Podiatric Medical Examiners
+  rung: 80
+  url: https://www.nbpme.org/
+  note: Basic sciences; passed before residency.
+- credential: APMLE Part II and the DPM degree
+  issuer: National Board of Podiatric Medical Examiners; the podiatric medical school
+  rung: 100
+  url: https://www.apmsa.org/national-board-exams
+  note: Parts I and II are passed before residency; Part III is taken during residency, past 100.
+sources:
+- title: American Association of Colleges of Podiatric Medicine
+  publisher: AACPM
+  url: https://www.aacpm.org/
+  used_for: admission and schools at rungs 60 and 70
+- title: Council on Podiatric Medical Education
+  publisher: CPME
+  url: https://www.cpme.org/
+  used_for: accreditation at rungs 70 to 100
+- title: National Board Exams
+  publisher: American Podiatric Medical Students' Association
+  url: https://www.apmsa.org/national-board-exams
+  used_for: APMLE Parts I to III at rungs 80 and 100
+- title: National Board of Podiatric Medical Examiners
+  publisher: NBPME
+  url: https://www.nbpme.org/
+  used_for: rungs 80 and 100
+- title: CASPR overview for applicants
+  publisher: National Matching Services
+  url: https://natmatch.com/caspr/applicants/applicant-overview.html
+  used_for: the residency match at rung 100
+- title: 'American Podiatric Medical Association: students'
+  publisher: APMA
+  url: https://www.apma.org/students
+  used_for: rungs 20 to 60
+- title: Podiatrists
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/29-1081.00
+  used_for: rungs 90 and 100
+license: CC-BY-4.0

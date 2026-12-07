@@ -1,0 +1,123 @@
+id: logging-and-forestry-operations
+name: Logging and Forest Operations
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: forestry
+summary: >-
+  Harvesting timber safely and well: from naming and measuring trees, through clearing brush with hand tools, volunteer trail and forest crews and a forest technology program, to adult work on a logging crew, qualified felling and machine operation, and at the top of the field a forest operations leader with master's-level knowledge who plans harvests that protect people, water and the forest, and trains crews.
+why_it_matters: >-
+  Wood builds homes and makes paper, and well-planned harvests keep forests healthy and reduce wildfire fuel. Logging is among the most dangerous jobs in the country, and machines now do much of the felling; people who plan the work, run the machines with judgment and keep crews alive are what make it safe.
+workforce_entry:
+  rung: 50
+  roles:
+  - logging crew member
+  - choker setter
+  - forestry technician (seasonal)
+  basis:
+    method: rung-text
+    note: 'Rung 50 is the first paid job on a logging crew, for an adult only: federal youth-labor rules close logging occupations to minors. Seasonal forestry technician work that involves no logging is also a common first job at this rung.'
+who_masters:
+  summary: >-
+    People who master logging and forest operations tend to be dependable, careful and persistent. They check every tree, tool and machine before they act, keep to the plan through cold, heat and long days, and look out for every person on the crew. They usually enjoy hard, practical work outdoors with machines, and the rungs build each habit by practice.
+  habits:
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Finishing a tree inventory at rung 20, keeping a volunteer crew's schedule at 30 and working every day of a harvest at 50 build reliability.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Measuring trees exactly at rung 20, cruising a stand at 40 and grading logs at 60 train the eye for detail.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: Checking a tool before brush clearing at rung 20, sizing up every tree's lean and hazards before felling at 60 and planning a safe harvest at 80 make checking for hazards routine.
+  - habit: Sticking with hard work
+    work_style: 1.D.1.h
+    how_it_grows: A long day on a trail crew at rung 30 and a full season on a logging crew at 50 build persistence.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: Recording true measurements at rung 40, reporting a near miss at 50 and scaling logs fairly at 70 build trust.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 45-4021.00
+    - 45-4022.00
+    - 45-4023.00
+    - 45-1011.00
+    - 19-4071.00
+    - 19-1032.00
+scope: >-
+  Timber harvesting and forest operations: tree measurement and timber cruising, felling, bucking and skidding, mechanized harvesting (feller-bunchers, harvesters, forwarders, skidders), log grading and scaling, loading and hauling, logging roads and water-quality best management practices, crew safety, and running logging businesses. Forest science and management belong to Forestry; arborist work in towns belongs to its own ladder; sawmills to Wood Products Manufacturing. Federal youth-labor rules close logging occupations to minors, and OSHA's logging standard governs the work; First Rungs points to them and restates none. No rung below 50 asks the learner to run a chainsaw, fell a tree or work in a logging operation. Master level: first job at 50 (adults only), qualified faller or machine operator at 60, crew lead at 70, harvest planner or logging business owner at 80, leading forest operations at 90, and 100 is master's-level practice. Beyond 100 (a note, not a rung): leading operations for a large forest company or public forest.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - forestry
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Game of Logging chainsaw safety and productivity training (levels 1 to 4)
+  issuer: Game of Logging
+  rung: 50
+  url: https://gameoflogging.com/
+  note: For adults; levels 1 and 2 about this rung, 3 and 4 toward 60. Proposal.
+- credential: Logger, Allround registered apprenticeship
+  issuer: US Department of Labor registered programs
+  rung: 60
+  url: https://www.apprenticeship.gov/apprenticeship-occupations
+  note: RAPIDS 0900.
+- credential: State logger training and certification (often through the SFI Implementation Committees)
+  issuer: State programs and the Sustainable Forestry Initiative
+  rung: 70
+  url: https://forests.org/
+  note: Programs and names differ by state.
+sources:
+- title: Logging operations, 29 CFR 1910.266
+  publisher: OSHA (eCFR)
+  url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-R/section-1910.266
+  used_for: rungs 50 to 90
+- title: Occupations in logging and sawmilling (Hazardous Occupations Order 4), 29 CFR 570.54
+  publisher: US Department of Labor (eCFR)
+  url: https://www.ecfr.gov/current/title-29/subtitle-A/chapter-V/subchapter-A/part-570/subpart-E/section-570.54
+  used_for: the scope and the rung 50 gate
+- title: Fallers
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/45-4021.00
+  used_for: rungs 50 and 60
+- title: Forest Resources Association
+  publisher: FRA
+  url: https://forestresources.org/
+  used_for: logging safety and business at rungs 70 to 90
+- title: Sustainable Forestry Initiative
+  publisher: SFI
+  url: https://forests.org/
+  used_for: logger training and responsible harvesting at rungs 70 to 90
+- title: Society of American Foresters
+  publisher: SAF
+  url: https://www.eforester.org/
+  used_for: rungs 80 to 100
+- title: Student Conservation Association
+  publisher: SCA
+  url: https://www.thesca.org/
+  used_for: youth crews at rung 30
+- title: Forest Measurements, Thomas E. Burkhart and others
+  publisher: Waveland Press (Open Library search)
+  url: https://openlibrary.org/search?q=Forest+Measurements+Avery+Burkhart
+  used_for: measurement and cruising at rungs 20 and 40
+license: CC-BY-4.0

@@ -1,0 +1,110 @@
+id: glass-and-ceramics-production
+name: Glass and Ceramics Production
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: ceramics
+summary: >-
+  Making glass and ceramic products at scale: from knowing what sand and clay become, through firing clay and testing tiles with a teacher, a materials technology program and a first plant job, to running kilns, furnaces and forming lines, and at the top of the field a glass and ceramics production leader with master's-level knowledge who engineers materials and processes, cuts energy use and trains others.
+why_it_matters: >-
+  Windows, bottles, tiles, bricks, fiberglass, phone screens and spark plugs are glass and ceramics, made in furnaces and kilns that use a great deal of energy. Making them better, safer and cleaner needs people who understand the materials and can judge what the machines and sensors report.
+workforce_entry:
+  rung: 50
+  roles:
+  - production worker (glass or ceramics plant)
+  - kiln or furnace operator helper
+  basis:
+    method: rung-text
+    note: 'Rung 50 is the first paid job: production or kiln and furnace helper work in a glass, tile, brick or technical ceramics plant after the employer''s training. Running a line or kiln independently is rung 60.'
+who_masters:
+  summary: >-
+    People who master glass and ceramics production tend to be careful with detail, dependable and cautious around heat and dust. They watch for small flaws, follow procedures exactly and work through a stubborn defect patiently. They usually enjoy practical, hands-on work with materials and machines, and the rungs build each habit by practice.
+  habits:
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Spotting cracks and bubbles at rung 10, recording a firing at 30 and inspecting ware against a standard at 50 train the eye for detail.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Finishing a clay piece through firing at rung 20, keeping a shift log at 50 and holding a kiln schedule at 60 make reliability a habit.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: Cleaning clay dust wet at rung 20, staying out of the hot zone at 50 and locking out a press before clearing it at 60 make checking for hazards routine.
+  - habit: Setting a high bar
+    work_style: 1.D.1.b
+    how_it_grows: Improving a tile recipe at rung 40, cutting defects at 70 and cutting a furnace's energy use at 90 build ambition for better work.
+  - habit: Sticking with hard problems
+    work_style: 1.D.1.h
+    how_it_grows: Tracing a recurring crack at rung 70 and running a designed experiment on a glass composition at 80 build persistence.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 51-9051.00
+    - 51-9195.04
+    - 51-9195.05
+    - 51-9041.00
+    - 17-2131.00
+    - 51-9061.00
+scope: >-
+  Production-scale manufacture of glass (flat, container, fiber and specialty) and ceramics (tile, brick, sanitaryware, tableware, refractories and technical ceramics): raw materials and batching, forming, drying, melting and firing, annealing, glazing, finishing, quality control, and the process and materials engineering behind them. Studio pottery belongs to Ceramics and craft glassblowing to Glassworking, which build toward the lower rungs; glazing windows into buildings belongs to the construction trades. OSHA's respirable crystalline silica standard, machine guarding and heat rules, and the federal and state youth-labor rules govern the plant floor; First Rungs points to them and restates none. Master level: first job at 50, line or kiln operator at 60, senior technician at 70, process or ceramic engineer at 80, leading plant engineering at 90, and 100 is master's-level practice. Beyond 100 (a note, not a rung): leading research or operations for a major glass or ceramics maker.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - ceramics
+  - glassworking
+  - chemistry
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Model & Mold Maker (Brick) registered apprenticeship
+  issuer: US Department of Labor registered programs
+  rung: 60
+  url: https://www.apprenticeship.gov/apprenticeship-occupations
+  note: RAPIDS 0343; few programs run today.
+sources:
+- title: The American Ceramic Society
+  publisher: ACerS
+  url: https://ceramics.org/
+  used_for: rungs 70 to 100 (blocked from this network; organization named only)
+- title: Glass Manufacturing Industry Council
+  publisher: GMIC
+  url: https://www.gmic.org/
+  used_for: glass production and energy at rungs 60 to 90
+- title: Inamori School of Engineering (New York State College of Ceramics)
+  publisher: Alfred University
+  url: https://www.alfred.edu/
+  used_for: ceramic and glass engineering degrees at rungs 80 and 100
+- title: Respirable crystalline silica, 29 CFR 1910.1053
+  publisher: OSHA (eCFR)
+  url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-Z/section-1910.1053
+  used_for: the gates at 50 and 60
+- title: Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/51-9051.00
+  used_for: rungs 50 and 60
+- title: Tile Council of North America
+  publisher: TCNA
+  url: https://www.tcnatile.com/
+  used_for: tile production and testing at rungs 30 and 40
+- title: Introduction to Ceramics, W. D. Kingery and others
+  publisher: Wiley (Open Library search)
+  url: https://openlibrary.org/search?q=Introduction+to+Ceramics+Kingery
+  used_for: the shape of rungs 40 to 100
+license: CC-BY-4.0

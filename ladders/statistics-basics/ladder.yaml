@@ -3,7 +3,7 @@ name: Data and Statistics Basics
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: statistics
 summary: Learning from data, from counting and graphing answers to a question, through finding the typical value and the spread, to reasoning about chance and samples and running a full statistical investigation with a fair conclusion.
 why_it_matters: Numbers and graphs are in every news story, advertisement, sports page and school report. A learner who can ask a good question, collect fair data, summarise it and say how sure the answer is can judge claims for themselves and is ready for data science, research and almost any job that uses evidence.
@@ -19,6 +19,8 @@ rungs:
   name: Investigate a Question
 counts_toward:
 - ladder: data-science
+  rung: 20
+- ladder: statistics
   rung: 20
 maintainers: []
 contributors_and_reviewers:
