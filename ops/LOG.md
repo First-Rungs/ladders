@@ -1,5 +1,10 @@
 # Operations log (newest first)
 
+- 7 Dec 2026: Stream wave-left: Volleyball Serving (volleyball-serving) 1.0.0 draft skill ladder, 4 rungs, 14 can-dos; counts toward Volleyball 15 (serving strand); no Safety Gates. PR #797, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-serving.md). Web use: none beyond link checks.
+- 7 Dec 2026: Small fixes (branch fix-7dec/interest-profiles): questionnaire interest profiles for the six field ladders without one (American Football, Baseball and Softball, Cosmetology and Barbering, Emergency Communications and Dispatch, Sculpture, Wood Products Manufacturing); nine careers added to catalog/careers.csv. Web: none.
+
+- 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 16 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
+
 - 7 Dec 2026: Small fixes (branch fix-7dec/bls-education): BLS projections CSV regains its typical education, work experience and on-the-job training columns for all 831 line items, plus the missing 45-1011 row; tools/career-data.mjs fills career-data.csv's education, experience and training columns; 45-1011's career page shows pay and outlook instead of "Coming". Web: 8 WebFetch reads of the BLS table.
 
 - 7 Dec 2026: Jordan's ruling, 2:08 AM, recorded: UI and UX are one ladder (queue item 67, from website review #563; he chose option (a)). `ux-design` keeps its id, is renamed "UX and UI Design" and gains visual interface design can-dos (layout, type, color, components, design systems) in minor version 2.1.0, no can-do IDs changed (PR #803). Queue item 67 ticked; the ruling removed from ops/FOR-JORDAN.md Rulings and the #563 reply draft updated. Branch fix-7dec/ruling-ux-ui. Web: none.
