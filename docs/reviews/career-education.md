@@ -16,4 +16,4 @@ Reviewer: independent reviewer (not the builder). Date: 7 Dec 2026.
 
 ## Verdict
 
-PASS WITH FIXES. This is a visible change to career pages and /compare/; per the operating rules it is held for Jordan's approval of the preview before merging.
+PASS WITH FIXES. Showing the restored BLS data is coordinator-approved (7 Dec 2026), so it is not held for Jordan. A /compare/ cell that reads "None" shows "None", not a blank.
