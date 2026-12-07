@@ -1,0 +1,118 @@
+id: taxidermy
+name: Taxidermy
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: taxidermy
+summary: >-
+  Preserving and mounting animals so they look alive, within the wildlife laws: from studying animal anatomy and the laws on keeping wildlife, through sculpting and casting replicas and preparing a lawful specimen beside a mentor, a first job in a taxidermy studio and licensed work as a taxidermist, to the top of the field: a master taxidermist and museum preparator with master's-level knowledge of anatomy, materials and conservation who teaches others.
+why_it_matters: >-
+  Museum dioramas, hunters' and anglers' trophies and teaching collections depend on taxidermists, and a good mount teaches people about animals they may never see alive. It joins anatomy, sculpture and chemistry, and the eye for a living pose is the artist's own.
+workforce_entry:
+  rung: 50
+  roles:
+  - taxidermy studio assistant
+  basis:
+    method: rung-text
+    note: 'Rung 50 is the first paid job: an assistant in a licensed taxidermy studio, skinning, fleshing and preparing forms under the taxidermist after training. Working under one''s own state license is rung 60.'
+who_masters:
+  summary: >-
+    People who master taxidermy tend to be careful with detail, dependable and persistent, with an inventive eye for form. They study anatomy closely, follow the wildlife laws exactly and rework a mount until it looks alive. They usually enjoy hands-on making with a scientific side, and the rungs build each habit by practice.
+  habits:
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Sketching anatomy from reference at rung 10, matching eye position and muscle shape at 40 and scoring well at competition at 70 train the eye for detail.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Finishing a replica at rung 20, delivering customers' mounts on the date promised at 60 and keeping the records the law asks for at 70 build reliability.
+  - habit: Sticking with hard problems
+    work_style: 1.D.1.h
+    how_it_grows: Redoing a pose at rung 40 and remaking a bird mount until it passes a judge at 80 build persistence.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: Checking that every specimen is lawful at rung 30, refusing work the law forbids at 60 and labelling museum work truthfully at 90 build trust.
+  - habit: Finding new ways
+    work_style: 1.D.1.a
+    how_it_grows: Sculpting a form from reference at rung 20, designing a habitat base at 70 and inventing a conservation method for an old mount at 90 build inventiveness.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 27-1012.00
+    - 25-4013.00
+    - 19-1023.00
+    - 27-1013.00
+    - 45-3031.00
+    - 33-3031.00
+scope: >-
+  Preserving and mounting fish, birds, mammals and reptiles, and making replicas, for clients, museums and teaching: anatomy and reference study, skinning and fleshing, tanning and preservation, sculpting and forms, eyes and finishing, habitat bases, competition, studio business, museum preparation and the conservation of old mounts. Wildlife law governs every specimen: the federal Migratory Bird Treaty Act and its permits, the Endangered Species Act, and state licenses for taxidermists and rules on possessing game and salvaged animals; First Rungs points to them and restates none, and the learner checks the current rules before taking any specimen. Wildlife biology and hunting belong to their own ladders; sculpture to the art ladders; museum work in general to Museum Curation. Master level: first job at 50, licensed taxidermist at 60, competition and studio owner at 70, master competitor at 80, museum preparator and teacher at 90, and 100 is master's-level practice. Beyond 100 (a note, not a rung): heading a natural history museum's exhibits department.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - hunting-and-game-management
+  - ecology-and-wildlife-biology
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: State taxidermy license
+  issuer: State wildlife agencies
+  rung: 60
+  url: https://www.fishwildlife.org/
+  note: Most states license commercial taxidermists; rules differ by state. Find the state agency through the Association of Fish and Wildlife Agencies.
+- credential: Federal migratory bird taxidermy permit
+  issuer: US Fish and Wildlife Service
+  rung: 60
+  url: https://www.ecfr.gov/current/title-50/chapter-I/subchapter-B/part-21
+  note: Needed to mount migratory birds for others; under 50 CFR Part 21.
+- credential: Competition ribbons and certifications
+  issuer: National Taxidermists Association and state associations
+  rung: 70
+  url: https://www.nationaltaxidermists.com/
+  note: About this rung; proposal.
+sources:
+- title: National Taxidermists Association
+  publisher: NTA
+  url: https://www.nationaltaxidermists.com/
+  used_for: competition, education and the trade at rungs 40 to 90
+- title: Migratory Bird Treaty Act of 1918
+  publisher: US Fish and Wildlife Service
+  url: https://www.fws.gov/law/migratory-bird-treaty-act-1918
+  used_for: the scope and rungs 10 and 30
+- title: 50 CFR Part 21, Migratory Bird Permits
+  publisher: US Fish and Wildlife Service (eCFR)
+  url: https://www.ecfr.gov/current/title-50/chapter-I/subchapter-B/part-21
+  used_for: rung 60
+- title: Association of Fish and Wildlife Agencies (state agencies)
+  publisher: AFWA
+  url: https://www.fishwildlife.org/
+  used_for: state licenses at rungs 30 to 70
+- title: Museum Technicians and Conservators
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/25-4013.00
+  used_for: rungs 90 and 100
+- title: American Alliance of Museums
+  publisher: AAM
+  url: https://www.aam-us.org/
+  used_for: museum standards at rungs 90 and 100
+- title: Mammal taxidermy (Open Library search)
+  publisher: Open Library
+  url: https://openlibrary.org/search?q=Mammal+Taxidermy
+  used_for: the shape of rungs 30 to 60
+license: CC-BY-4.0

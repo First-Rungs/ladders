@@ -1,0 +1,173 @@
+id: heavy-equipment-operation
+name: Heavy Equipment Operation
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: heavy-equipment-operation
+summary: >
+  Moving earth and materials safely with heavy machines: from staying safe
+  around working equipment, through site safety and training at the controls,
+  to operating excavators, loaders, cranes and paving equipment to grade,
+  leading equipment crews and running heavy civil operations that others learn
+  to lead.
+why_it_matters: >
+  Roads, bridges, buildings, pipelines and mines are built by equipment
+  operators, and the trade pays well through apprenticeship without a college
+  degree. Machines now carry GPS grade control and some run by remote or on
+  their own, so the valuable skills are judgment on a changing site,
+  precision, safety for the crew around the machine and leading the work.
+who_masters:
+  summary: >
+    People who master heavy equipment tend to think before acting, follow
+    through, check details, stay steady under pressure and keep at a hard job
+    until it is right. The work is practical and hands-on, with a problem-
+    solving side. Each habit is practised on the rungs, from keeping clear of a
+    working machine to running a heavy civil job, not given.
+  habits:
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: At rung 30 the learner checks for buried utilities and overhead lines before any digging, and at rung 60 plans a crane lift before the load leaves the ground.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: At rung 40 the learner completes the daily machine inspection every shift, and at rung 70 brings an apprentice through to the journey level.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: At rung 50 the learner cuts a trench to the grade on the stakes, and at rung 70 checks machine-control models against the plans.
+  - habit: Steady under pressure
+    work_style: 1.D.4.a
+    how_it_grows: At rung 50 the learner keeps control when ground shifts or a co-worker steps close, and at rung 80 directs a critical lift calmly.
+  - habit: Sticking with hard problems
+    work_style: 1.D.1.h
+    how_it_grows: At rung 40 the learner keeps practising a control pattern until it is smooth, and at rung 60 works out a difficult lift or grade problem.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [47-2073.00, 53-7051.00, 53-7021.00, 47-2071.00, 47-4051.00, 47-5022.00]
+workforce_entry:
+  rung: 40
+  roles:
+  - apprentice operating engineer
+  - industrial truck operator
+  - highway maintenance worker
+  basis:
+    method: rung-text
+    note: Apprentice operating engineers, forklift and industrial truck operators and highway maintenance workers are hired for safe work around equipment and then trained at the controls under a qualified operator, which is what rung 40 describes. Operating to grade on live jobs is rung 50.
+scope: >
+  Operating heavy equipment in construction, highways, mining, ports and
+  industry: site safety (struck-by, caught-between, trenching and excavation,
+  overhead lines, buried utilities), hand signals and spotting, daily
+  inspection and basic maintenance, excavators, loaders, dozers, graders,
+  backhoes, skid steers, industrial trucks, paving and compaction, pile
+  driving, cranes, hoists and rigging, dredges, reading plans and grade, GPS
+  and laser machine control, remote and autonomous equipment, crew leadership
+  and heavy civil operations. Calibration: 100 is master level, a highly
+  capable professional at the journey level and beyond, with master's-level
+  depth in construction management and top certifications (such as NCCCO's
+  operator and lift director certifications), who leads heavy civil operations
+  and trains their leaders. The journey-level card, like a base license, sits
+  at rung 70. Neighbours: building structures is Carpentry and the building
+  trades; designing roads and earthworks is Civil Engineering; driving trucks
+  on roads is Ground Transportation Operations; warehouses are Supply Chain
+  and Logistics; repairing machines is Diesel Technology. No rung is tied to
+  an age; federal and state law set every minimum, and the stricter rule
+  applies. Beyond 100 (a note, not a rung): directing operations for a regional or national contractor, teaching in a construction management program, national standards for equipment
+  and lift safety.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - occupational-safety
+  - ground-transportation-operations
+  feeds:
+  - civil-engineering
+  - management
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: OSHA 10-Hour Construction card
+  issuer: OSHA Outreach Training Program
+  rung: 30
+  url: https://www.osha.gov/training/outreach
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: NCCER Core Curriculum
+  issuer: NCCER
+  rung: 30
+  url: https://www.nccer.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Forklift operator training and evaluation under 29 CFR 1910.178(l)
+  issuer: The employer or training program
+  rung: 40
+  url: https://www.osha.gov/powered-industrial-trucks
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: NCCER Heavy Equipment Operations credentials
+  issuer: NCCER
+  rung: 50
+  url: https://www.nccer.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: NCCCO Mobile Crane Operator, Rigger and Signalperson certifications
+  issuer: National Commission for the Certification of Crane Operators (NCCCO)
+  rung: 60
+  url: https://www.nccco.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Journey-level card in a registered operating engineers apprenticeship
+  issuer: International Union of Operating Engineers or another registered sponsor
+  rung: 70
+  url: https://www.iuoe.org/
+  note: 'About this rung: the journey-level card, like a base license. Proposal until the issuer or a maintainer confirms.'
+- credential: NCCCO Lift Director certification
+  issuer: National Commission for the Certification of Crane Operators (NCCCO)
+  rung: 80
+  url: https://www.nccco.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Master's degree in construction management from an accredited program
+  issuer: Universities (ACCE-accredited programs)
+  rung: 100
+  url: https://www.acce-hq.org/
+  note: About this rung for knowledge depth, together with a record of leading heavy civil work and training leaders. Proposal until a maintainer confirms.
+sources:
+- title: Construction Equipment Operators (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/construction-and-extraction/construction-equipment-operators.htm
+  used_for: first job and why it matters
+- title: Operating Engineers and Other Construction Equipment Operators (47-2073.00)
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/47-2073.00
+  used_for: who masters it and the tasks of rungs 40 to 70
+- title: International Union of Operating Engineers
+  publisher: IUOE
+  url: https://www.iuoe.org/
+  used_for: rungs 40 to 70 (apprenticeship and journey level)
+- title: NCCER
+  publisher: NCCER
+  url: https://www.nccer.org/
+  used_for: rungs 30 to 50 (Core and Heavy Equipment Operations)
+- title: National Commission for the Certification of Crane Operators
+  publisher: NCCCO
+  url: https://www.nccco.org/
+  used_for: rungs 60 and 80
+- title: Cranes and derricks in construction
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/cranes-derricks
+  used_for: rung 60 Safety Gate
+- title: Trenching and excavation
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/trenching-excavation
+  used_for: rungs 30 to 50
+- title: Call 811
+  publisher: Common Ground Alliance
+  url: https://call811.com/
+  used_for: rungs 10 and 30 (buried utilities)
+- title: Child labor
+  publisher: Wage and Hour Division, U.S. Department of Labor
+  url: https://www.dol.gov/agencies/whd/child-labor
+  used_for: Safety Gates at rungs 40 and 50 (equipment closed to minors)
+- title: American Council for Construction Education
+  publisher: ACCE
+  url: https://www.acce-hq.org/
+  used_for: defining rung 100
+license: CC-BY-4.0

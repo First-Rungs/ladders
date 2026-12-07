@@ -3,7 +3,7 @@ name: Search and Rescue Basics
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: The first rungs of search and rescue, from staying found and knowing what to do when lost, through how searches are organized and the search techniques teams practise, to joining an organized search and rescue team as a trainee.
 why_it_matters: Every year people are lost in parks, woods and mountains, and most are found by trained volunteers. A young person who learns to stay found, and later to search as part of a disciplined team, gains skills that protect them outdoors and a real way to serve others.
 scope: 'What to do when lost; how searches are organized (incident command, lost person behaviour, clues, search urgency); search techniques practised in training exercises (hasty search, line or grid search, sound sweeps, tracking basics); navigation and radio protocol for searchers; team roles; personal gear and readiness; and joining an organized youth search and rescue team as a trainee. Real field searches happen only as a trained member of an organized team, under its leaders and its own rules on minimum ages. Collapsed-structure search is knowledge only here (CERT teaches light search in training). Technical rope rescue, swiftwater, avalanche and wilderness medicine belong to their own ladders. Disaster response more broadly belongs to the Emergency Management field ladder; camping and trip leading to Wilderness Skills; land navigation in depth to Map and Compass.'
@@ -19,6 +19,8 @@ rungs:
 - slug: team-trainee
   name: Team Trainee
 counts_toward:
+- ladder: search-and-rescue
+  rung: 30
 - ladder: emergency-management
   rung: 30
 - ladder: wilderness-skills
@@ -32,6 +34,7 @@ related_ladders:
   - map-and-compass
   - first-aid
   feeds:
+  - search-and-rescue
   - emergency-management
   - wilderness-skills
   - emergency-medical-services
