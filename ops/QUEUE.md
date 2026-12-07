@@ -118,7 +118,7 @@ U34. [ ] tutoring (skill, Leadership & service; existing: tutoring). Tutoring.
 U35. [ ] grandparenting (skill, Family & home). Grandparenting and Kinship Care.
 U36. [ ] partnership-and-marriage (skill, Family & home). Partnership and Marriage.
 U37. [ ] citizen-science (skill, Sciences & math). Citizen Science.
-U38. [ ] trail-stewardship (skill, Outdoors). Trail and Park Stewardship.
+U38. [x] trail-stewardship (skill, Outdoors). Trail and Park Stewardship. Ladder PR https://github.com/First-Rungs/ladders/pull/873 (draft 1.0.0; Callings B; one gate element held for Jordan in ops/FOR-JORDAN.md).
 U39. [ ] horticulture-and-gardening (field, Food & farming; existing: horticulture-and-gardening). Horticulture and Gardening (Master Gardener).
 U40. [ ] docent-and-interpretation (skill, Heritage & history). Docent and Interpretive Guiding.
 U41. [ ] animal-shelter-volunteering (skill, Outdoors). Animal Shelter Volunteering.

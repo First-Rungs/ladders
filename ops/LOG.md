@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Mon 7 Dec 2026 — Callings B: Trail and Park Stewardship 1.0.0 draft (unpaid callings U38, PR #873)
+- New skill ladder, Outdoors, four rungs, 16 can-dos; top rung plans projects with land managers and trains crew leaders (ruling 8b). Catalog row, icon, dossier. Gates carry ratified Conservation 15, 35 and 90 and Forestry 60; crosscut saw sentence held for Jordan. needs review: #873. Web: 0 searches, 1 PDF read, about 15 link checks.
+
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 
