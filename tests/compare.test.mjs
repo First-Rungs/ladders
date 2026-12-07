@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import matter from 'gray-matter';
-import { compareData, LICENSE_RE, CRED_RUNGS } from '../site/compare.mjs';
+import { compareData, LICENSE_RE, CRED_RUNGS, PREP } from '../site/compare.mjs';
 import { careerProfiles } from '../site/careers.mjs';
 import { parseCsv } from '../site/questionnaire.mjs';
 
@@ -52,6 +52,18 @@ test('every pay, outlook and job-zone figure is the value in catalog/career-data
     if (e.wn) { assert.equal(e.w, undefined); assert.equal(ep[soc.slice(0, 7)]?.median_annual_wage_2025, '', `${soc}: BLS prints no yearly median`); }
     if (e.z !== undefined) assert.equal(D.zn[e.z], f.zone_note, `${soc}: zone note`);
   }
+});
+
+test('every education, work experience and on-the-job training value is BLS wording copied from career-data.csv', () => {
+  let n = 0;
+  for (const [soc, e] of Object.entries(D.o)) {
+    const f = facts[soc] || {};
+    for (const [k, col] of PREP) {
+      if (blank(f[col])) assert.equal(e[k], undefined, `${soc} ${k}`);
+      else { assert.equal(e[k], f[col].trim(), `${soc} ${k}`); n++; }
+    }
+  }
+  assert.ok(n > 0, 'the data carries the BLS entry columns');
 });
 
 test('the job-zone notes are copied from the CSV, one per zone', () => {
@@ -113,7 +125,8 @@ test('the page script makes up no numbers of its own', () => {
 test('every row of the table reads its column: no row that is always empty', () => {
   const js = fs.readFileSync(path.join(ROOT, 'site', 'public', 'js', 'compare.js'), 'utf8');
   assert.ok(!/cell:\s*function\s*\(\s*\)/.test(js), 'a row whose cell ignores its column would show the same text in every column');
-  for (const gone of ['On-the-job training', 'Time to 100']) assert.ok(!js.includes(gone), `${gone}: no data in the repo for this row`);
+  for (const gone of ['Time to 100']) assert.ok(!js.includes(gone), `${gone}: no data in the repo for this row`);
+  for (const row of ['Typical education to enter', 'Work experience needed', 'On-the-job training']) assert.ok(js.includes(`prepRow('${row}'`), `${row}: row in the table`);
 });
 
 test('career names in the search are single, singular job titles, with no O*NET catch-all rows', async () => {

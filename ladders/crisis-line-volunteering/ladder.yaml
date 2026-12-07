@@ -1,0 +1,92 @@
+id: crisis-line-volunteering
+name: Crisis Line Volunteering
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: psychology
+summary: Helping people through moments of emotional crisis, from knowing the signs that a friend is struggling and how to get them help, through trained peer support and mental health first aid, to answering a crisis line as a supervised volunteer and training and coaching other crisis counselors.
+why_it_matters: Suicide is a leading cause of death for young people, and most people in crisis turn first to a friend. A young person who knows how to notice, listen and connect someone to help can save a life now, and trained crisis line volunteers give that help to strangers at any hour.
+scope: 'Mental health literacy, peer support, mental health first aid and volunteer crisis counseling by phone, text or chat through established crisis services (such as Crisis Text Line and the crisis centers of the 988 Suicide and Crisis Lifeline network): recognizing signs of distress and suicide risk, listening and connecting people to help, safety planning as a crisis service trains it, self-care, and training and coaching volunteers. Rungs 1 and 2 are mental health literacy and peer support for young people; crisis line roles are adult roles, as the services require. Volunteers work only inside a service, after its training, under its supervisors and protocols, and never diagnose, treat or counsel outside the service. Emergencies go to emergency services or 988. The ladder gives no clinical advice. Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): the top rung is a master practitioner who trains others: a certified Mental Health First Aid or crisis service trainer and
+  shift coach. No rung is tied to an age. Neighbours: Counseling and Social Work (catalogued, not yet drafted) and Psychology hold mental health as a profession and a science; First Aid holds physical first aid; Mentoring holds one-to-one mentoring.'
+rungs:
+- slug: mental-health-literate
+  name: Mental Health Literate
+- slug: trained-peer-helper
+  name: Trained Peer Helper
+- slug: mental-health-first-aider
+  name: Mental Health First Aider
+- slug: crisis-counselor-volunteer
+  name: Crisis Counselor Volunteer
+- slug: crisis-line-trainer-and-coach
+  name: Crisis Line Trainer and Coach
+counts_toward: []
+related_ladders:
+  builds_on:
+  - first-aid
+  feeds:
+  - counseling-and-social-work
+  - psychology
+  - mentoring
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: teen Mental Health First Aid (tMHFA)
+  issuer: Mental Health First Aid USA (National Council for Mental Wellbeing)
+  rung: 2
+  url: https://mentalhealthfirstaid.org/organizations/teens/
+  note: Taught to teens in schools and youth organizations. A proposal until the issuer or a maintainer confirms it.
+- credential: Mental Health First Aid (adult or youth course) certification
+  issuer: Mental Health First Aid USA (National Council for Mental Wellbeing)
+  rung: 3
+  url: https://mentalhealthfirstaid.org/
+  note: A proposal until the issuer or a maintainer confirms it.
+- credential: QPR Gatekeeper training
+  issuer: QPR Institute
+  rung: 3
+  url: https://qprinstitute.com/
+  note: A suicide prevention gatekeeper course. A proposal until the issuer or a maintainer confirms it.
+- credential: Crisis Counselor training and supervised shifts
+  issuer: Crisis Text Line, or a crisis center in the 988 Suicide and Crisis Lifeline network
+  rung: 4
+  url: https://www.crisistextline.org/volunteer/
+  note: A proposal until the issuer or a maintainer confirms it.
+- credential: Mental Health First Aid Instructor
+  issuer: Mental Health First Aid USA (National Council for Mental Wellbeing)
+  rung: 5
+  url: https://mentalhealthfirstaid.org/individuals/teach-mhfa/
+  note: Instructor training to teach the course. A proposal until the issuer or a maintainer confirms it.
+sources:
+- title: Volunteer with Crisis Text Line
+  publisher: Crisis Text Line
+  url: https://www.crisistextline.org/volunteer/
+  used_for: rung 4 (a free, self-paced online training of about two weeks in reflective listening, collaborative problem-solving and safety planning, then supervised shifts as a volunteer Crisis Counselor); opened 7 Dec 2026
+- title: Teen Mental Health First Aid
+  publisher: Mental Health First Aid USA
+  url: https://mentalhealthfirstaid.org/organizations/teens/
+  used_for: rungs 1 and 2 (teens learning the signs, how to talk to a friend and how to get a trusted adult involved); opened 7 Dec 2026
+- title: Teach Mental Health First Aid (instructor training)
+  publisher: Mental Health First Aid USA
+  url: https://mentalhealthfirstaid.org/individuals/teach-mhfa/
+  used_for: rung 5
+- title: 988 Suicide and Crisis Lifeline
+  publisher: 988 Lifeline (Vibrant Emotional Health, for SAMHSA)
+  url: https://988lifeline.org/
+  used_for: every rung (the national number for crisis support and its network of local crisis centers)
+- title: Suicide Prevention
+  publisher: National Institute of Mental Health
+  url: https://www.nimh.nih.gov/health/topics/suicide-prevention
+  used_for: rungs 1 and 3 (warning signs and what helps)
+- title: QPR Institute
+  publisher: QPR Institute
+  url: https://qprinstitute.com/
+  used_for: rung 3 (gatekeeper training)
+- title: Sources of Strength
+  publisher: Sources of Strength
+  url: https://sourcesofstrength.org/
+  used_for: rung 2 (a peer leader suicide prevention program in schools)
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+license: CC-BY-4.0

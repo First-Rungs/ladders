@@ -1,0 +1,109 @@
+id: appliance-and-equipment-repair
+name: Appliance and Equipment Repair
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: appliance-and-equipment-repair
+summary: >-
+  Keeping machines working: from using appliances safely and reading a manual, through taking apart unplugged devices and fixing small ones beside a qualified adult, a first job as a repair technician's helper and certified work on major appliances and equipment, to the top of the field: a master repair leader with master's-level knowledge who runs a service operation, trains technicians and makes products easier to repair.
+why_it_matters: >-
+  Repair keeps homes and businesses running, saves money and keeps machines out of landfills. As appliances fill with electronics and diagnostics software, the people who can judge a fault, use those tools well and teach others are in demand.
+workforce_entry:
+  rung: 40
+  roles:
+  - appliance repair technician trainee
+  - service technician helper
+  basis:
+    method: rung-text
+    note: 'Rung 40 is the first paid job: an employer-trained helper or trainee in an appliance or equipment service company. Independent diagnosis and repair of major appliances, with EPA Section 608 certification where refrigerant is involved, is rung 50.'
+who_masters:
+  summary: >-
+    People who master appliance and equipment repair tend to be dependable, careful and exact. They check details others skip, think about hazards before opening a machine and keep going on a fault that will not show itself. They usually enjoy hands-on work with tools and clear procedures, and the rungs build each habit by practice.
+  habits:
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Putting every screw back at rung 20, finishing a repair café fix at 30 and closing each service call with the customer at 50 make finishing the job a habit.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Photographing wiring before taking it apart at rung 20, reading a wiring diagram at 40 and testing a repair before calling it done at 50 train the eye for detail.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: Unplugging before opening anything at rung 20, locking out power at 40 and handling refrigerant only with certification at 50 make checking for hazards routine.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: Saying when a fix is beyond them at rung 30, quoting fairly at 50 and recommending replacement only when repair truly does not pay at 70 build trust.
+  - habit: Sticking with hard problems
+    work_style: 1.D.1.h
+    how_it_grows: Tracing an intermittent fault at rung 60 and solving the repeat failures others gave up on at 70 build persistence.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 49-9031.00
+    - 49-2092.00
+    - 49-9091.00
+    - 49-2094.00
+    - 49-9071.00
+    - 49-2011.00
+scope: >-
+  Repair and service of household appliances (washers, dryers, dishwashers, ranges, refrigerators, small appliances), power tools and motors, vending and office machines, and light commercial equipment such as commercial kitchen and laundry machines. Heating, cooling and refrigeration systems in buildings belong to their own trade ladders; consumer electronics and computers belong to Electronics and Computer Building; licensed electrical and gas work belongs to the Electrical Trade and Plumbing ladders, and this ladder asks the learner to know those limits. The rungs follow US rules: EPA Section 608 governs refrigerant, and state and local codes govern gas and electrical work; First Rungs points to them and restates none. Master level: first job at 40, certified technician at 50, advanced diagnostics at 60, senior or commercial technician and trainer at 70, service manager or business owner at 80, leading service and repairability across products at 90, and 100 is master's-level practice. Beyond 100 (a note, not a rung): leading service for a national manufacturer or retailer.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - electronics
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Section 608 Technician Certification (Type I for small appliances; Universal)
+  issuer: US Environmental Protection Agency (through approved testing organizations)
+  rung: 50
+  url: https://www.epa.gov/section608/section-608-technician-certification-0
+  note: Required by law to open a refrigerant circuit; Type I covers small appliances such as household refrigerators.
+- credential: Electronics technician certifications
+  issuer: ETA International
+  rung: 60
+  url: https://www.etai.org/
+  note: For equipment with electronic controls. About this rung; proposal.
+sources:
+- title: Section 608 Technician Certification
+  publisher: US Environmental Protection Agency
+  url: https://www.epa.gov/section608/section-608-technician-certification-0
+  used_for: rungs 50 and 60
+- title: Home Appliance Repairers
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/49-9031.00
+  used_for: rungs 40 to 70
+- title: Repair Café
+  publisher: Repair Café International Foundation
+  url: https://www.repaircafe.org/en/
+  used_for: volunteer repair events at rungs 20 and 30
+- title: iFixit repair guides
+  publisher: iFixit
+  url: https://www.ifixit.com/
+  used_for: teardown and repair practice at rungs 20 to 50
+- title: How to Diagnose and Fix Everything Electronic, Michael Jay Geier
+  publisher: McGraw-Hill (Open Library search)
+  url: https://openlibrary.org/search?q=How+to+Diagnose+and+Fix+Everything+Electronic
+  used_for: the shape of rungs 30 to 60
+- title: YouthRules! and What jobs are off limits for young workers
+  publisher: US Department of Labor
+  url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+  used_for: the rung 40 gate (already cited across the repo; blocked from this network)
+license: CC-BY-4.0

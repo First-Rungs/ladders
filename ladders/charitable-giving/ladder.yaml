@@ -1,0 +1,68 @@
+id: charitable-giving
+name: Charitable Giving and Philanthropy
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: charitable-giving
+summary: "Giving money and goods wisely for the good of others: from setting aside part of what one has to give, to choosing and checking charities, keeping a yearly giving plan, leading a giving circle that makes grants, and teaching others to give well."
+why_it_matters: Generous, thoughtful giving sustains the organizations that feed, heal and teach whole communities. A young person who learns to give from what they have, check where it goes and decide with others how to help is learning stewardship and judgment that last a lifetime.
+scope: "Personal and group charitable giving: setting aside money to give, religious giving traditions such as tithing, tzedakah, zakat and dana alongside secular giving (described, never prescribed), evaluating charities, giving plans, giving circles and youth philanthropy boards, grantmaking basics and teaching others to give. It gives no tax or legal advice and points to official sources. Organizations named are examples, and no endorsement is implied. Raising money for an organization belongs to Fundraising, household money to Budgeting and Personal Finance, and running a nonprofit to the field ladders."
+rungs:
+  - slug: setting-aside-to-give
+    name: Setting Aside to Give
+  - slug: choosing-a-charity
+    name: Choosing a Charity Wisely
+  - slug: a-giving-plan
+    name: A Giving Plan
+  - slug: leading-and-teaching-giving
+    name: Leading and Teaching Giving
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - budgeting
+    - money-basics
+  feeds:
+    - personal-finance
+    - community-volunteering
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Learning to Give
+    publisher: Learning to Give
+    url: https://www.learningtogive.org/
+    used_for: philanthropy education lessons for young people (rungs 1 and 2)
+  - title: Lessons and units
+    publisher: Learning to Give
+    url: https://www.learningtogive.org/resources/lessons-units
+    used_for: lessons on giving, sharing and the common good (rungs 1 and 4)
+  - title: Lilly Family School of Philanthropy
+    publisher: Indiana University
+    url: https://philanthropy.indianapolis.iu.edu/
+    used_for: research on giving and philanthropy education (rungs 3 and 4)
+  - title: Giving USA
+    publisher: Giving USA Foundation
+    url: https://givingusa.org/
+    used_for: the annual report on American giving, researched by the Lilly Family School (rung 3)
+  - title: Charity Navigator
+    publisher: Charity Navigator
+    url: https://www.charitynavigator.org/
+    used_for: charity ratings and evaluation (rung 2)
+  - title: BBB Wise Giving Alliance
+    publisher: BBB Wise Giving Alliance
+    url: https://www.give.org/
+    used_for: charity accountability standards and reports (rung 2)
+  - title: Tax Exempt Organization Search
+    publisher: Internal Revenue Service
+    url: https://www.irs.gov/charities-non-profits/tax-exempt-organization-search
+    used_for: checking a charity's tax-exempt status (rung 2); the site refused the link checker
+  - title: Philanthropy Together
+    publisher: Philanthropy Together
+    url: https://www.philanthropytogether.org/
+    used_for: giving circles and how to start one (rung 4)
+license: CC-BY-4.0
