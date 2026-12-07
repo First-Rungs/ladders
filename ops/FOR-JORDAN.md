@@ -24,7 +24,7 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
   > Jordan Clive
 
 ## Rulings
-- None open.
+- **UI and UX: one ladder or two? (queue item 67, from website review #563; Catalog & Taxonomy, 6 Dec 2026).** The reviewer suggests one UI/UX field ladder because designers now do both. Evidence: O*NET files both kinds of work under one occupation, 15-1255.00 Web and Digital Interface Designers, and the Department of Labor's new User Experience Designer apprenticeship (Bulletin 2025-77, RAPIDS 2098) uses that same code. The live ladder `ux-design` ("User Experience Design", draft 2.0.1) already teaches interface writing and usability but leaves building interfaces in code to Web Development, and its scope gives visual design, typography and design-system components to Graphic Design, so option (a) moves that line. Options: (a) keep one ladder and the id `ux-design`, rename it "UX and UI Design", and add visual interface design can-dos (layout, type, color, components, design systems) in a minor version, with no can-do IDs changed; (b) keep the name and scope, and add one line to the summary that UI design is part of it; (c) draft a separate UI Design field ladder. Recommendation: (a). It matches how O*NET and the apprenticeship classify the job, keeps every existing link and record working, and gives the reviewer's point a real change rather than a sentence.
 
 ## Promotion beyond Draft
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.

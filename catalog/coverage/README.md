@@ -14,7 +14,7 @@ propose a correction by pull request with a one-line reason.
 | `soc-coverage.csv` | O*NET-SOC 30.0 occupation (includes every SOC 2018 detailed occupation) | 1,016 |
 | `esco-coverage.csv` | ESCO occupation (European Commission) | 3,043 |
 | `isco-coverage.csv` | ISCO-08 unit group, rolled up from its ESCO occupations | 436 |
-| `apprenticeship-coverage.csv` | U.S. Registered Apprenticeship occupation (RAPIDS code) | 1,414 |
+| `apprenticeship-coverage.csv` | U.S. Registered Apprenticeship occupation (RAPIDS code) | 1,468 |
 | `crafts-coverage.csv` | NCCER craft, Canadian Red Seal trade, SkillsUSA skilled and technical contest | 205 |
 | `trade-schools-coverage.csv` | Trade taught across large trade schools, Job Corps and the building-trades unions | 151 |
 | `gaps.csv` | Ladder to write, ranked | 166 |
@@ -34,7 +34,7 @@ Columns in the coverage files:
 |---|---:|---:|---:|---:|
 | O*NET-SOC 30.0 | 1,016 | 323 (32%) | 471 (46%) | 222 (22%) |
 | ESCO | 3,043 | 957 (31%) | 1,316 (43%) | 770 (25%) |
-| Registered Apprenticeship | 1,414 | 400 (28%) | 707 (50%) | 307 (22%) |
+| Registered Apprenticeship | 1,468 | 427 (29%) | 727 (50%) | 314 (21%) |
 | NCCER, Red Seal, SkillsUSA | 205 | 75 (37%) | 108 (53%) | 22 (11%) |
 | Trade schools and building trades | 151 | 45 (30%) | 82 (54%) | 24 (16%) |
 
@@ -53,7 +53,11 @@ in every list to `covered`. The ranked order is in `GAPS.md`.
 - **Registered Apprenticeship occupations**, U.S. Department of Labor, Office of Apprenticeship, list of
   officially recognized apprenticeable occupations (public domain). Base list from a public mirror of an older
   edition (about 2017 to 2018) plus additions from the March 2020 revision. Known gap: occupations added after
-  2020, and post-2018 additions with titles S to Z, are not yet in the file.
+  2020, and post-2018 additions with titles S to Z, are not yet in the file. Refreshed 6 Dec 2026 against the
+  official 2020 list (Bulletin 2020-64, apprenticeship.gov): its 37 missing variant codes and 5 S to Z
+  additions (42 rows) are in, rows whose code is not on the 2020 list say so in `note`, and 12 occupations added after
+  2020 are in with codes read from their bulletins. The other occupation bulletins since 2020 are listed, with
+  titles and links but not yet codes, in `apprenticeship-bulletins.csv`.
 - **NCCER** craft curricula (NCCER catalog), **Red Seal** trades (red-seal.ca, 55 trades), **SkillsUSA
   Championships** skilled and technical contests. Titles only.
 - **Trade schools**: Job Corps training areas, North America's Building Trades Unions affiliates, Home Builders
