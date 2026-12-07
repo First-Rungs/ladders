@@ -3,14 +3,14 @@ name: Sports Officiating
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.1.0
 icon: sports-officiating
 summary: >-
-  Refereeing and officiating team sports: from knowing the rules and signals and keeping score, through a governing body's entry course and first games with a mentor, to managing competitive games fairly and calmly with a crew.
+  Refereeing and officiating team sports: from knowing the rules and signals and keeping score, through a governing body's entry course and first games with a mentor, to managing competitive games fairly and calmly with a crew, and at the top training and assessing other officials.
 why_it_matters: >-
   No game happens without officials, and many youth leagues are short of them. Officiating builds rules knowledge, quick fair judgment and composure under pressure, and it is paid work many young people can start with training.
 scope: >-
-  Officiating soccer, basketball and volleyball, the three sports whose field ladders this counts toward, and other team sports by the same path: rules and signals, scorekeeping and clock work, a governing body's entry course (for example U.S. Soccer's Grassroots referee course, a USA Volleyball region's junior official training or a local basketball officials' association), first games with an assignor and a mentor, and game management with a crew. Each governing body sets its own course, minimum age, license levels and fees; First Rungs names none of them as rules and points to the body. Counts toward Soccer rung 35, Basketball rung 30 and Volleyball rung 30, for the officiating route only. Officiating a game for other people's children follows the Volleyball rung 30 helper and official Safety Gate merged on main (an assignor and an adult responsible for the venue; abuse of a young official reported at once); this ladder adds no new gate. Coaching belongs to Coaching.
+  Officiating soccer, basketball and volleyball, the three sports whose field ladders this counts toward, and other team sports by the same path: rules and signals, scorekeeping and clock work, a governing body's entry course (for example U.S. Soccer's Grassroots referee course, a USA Volleyball region's junior official training or a local basketball officials' association), first games with an assignor and a mentor, and game management with a crew. Each governing body sets its own course, minimum age, license levels and fees; First Rungs names none of them as rules and points to the body. Counts toward Soccer rung 35, Basketball rung 30 and Volleyball rung 30, for the officiating route only. Officiating a game for other people's children follows the Volleyball rung 30 helper and official Safety Gate merged on main (an assignor and an adult responsible for the venue; abuse of a young official reported at once); this ladder adds no new gate. The top rung trains, assesses and mentors other officials, as a master practitioner does (U.S. Soccer's referee mentor and referee coach roles are one example). Coaching belongs to Coaching.
 rungs:
 - slug: rules-signals-and-the-table
   name: Rules, Signals and the Table
@@ -20,6 +20,8 @@ rungs:
   name: Managing the Game
 - slug: competitive-games-and-a-crew
   name: Competitive Games and a Crew
+- slug: trains-and-assesses-officials
+  name: Trains and Assesses Officials
 counts_toward:
 - ladder: soccer
   rung: 35
@@ -43,18 +45,27 @@ credential_crosswalk:
 - credential: Grassroots Referee license
   issuer: U.S. Soccer (through state referee programs)
   rung: 2
-  url: https://www.ussoccer.com/referees
+  url: https://www.ussoccer.com/refereeing/become-a-referee
   note: Entry license for small-sided youth games; course, age and fees set by U.S. Soccer and the state program.
 - credential: Junior or regional referee and scorer certification
   issuer: USA Volleyball regions
   rung: 2
   url: https://usavolleyball.org/resources-for-officials/
   note: Requirements set by each region.
+- credential: Referee Mentor or Referee Coach
+  issuer: U.S. Soccer (through state referee programs)
+  rung: 5
+  url: https://www.ussoccer.com/refereeing/referee-coach
+  note: Roles in U.S. Soccer's referee coach pathway; training and requirements set by U.S. Soccer and the state referee program.
 sources:
-- title: Referees
+- title: Become a Referee
   publisher: U.S. Soccer
-  url: https://www.ussoccer.com/referees
+  url: https://www.ussoccer.com/refereeing/become-a-referee
   used_for: the Grassroots referee path at rungs 2 to 4
+- title: Referee Coach Pathway
+  publisher: U.S. Soccer
+  url: https://www.ussoccer.com/refereeing/referee-coach
+  used_for: the referee mentor and referee coach roles (match evaluations, education sessions) at rung 5
 - title: Resources for officials
   publisher: USA Volleyball
   url: https://usavolleyball.org/resources-for-officials/
