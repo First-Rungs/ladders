@@ -100,7 +100,7 @@ U16. [x] cert (skill, Leadership & service). Community Emergency Response (CERT)
 U17. [x] search-and-rescue (field, Outdoors). Search and Rescue. Catalog, breadth, interest and trait rows and ladder PR https://github.com/First-Rungs/ladders/pull/845 (field ladder, draft 1.0.0, 11 rungs, 43 can-dos; first job at 60; Search and Rescue Basics now counts toward rung 30; Independent Review: PASS WITH FIXES, docs/reviews/search-and-rescue.md; three new Safety Gates wait on Jordan).
 U18. [x] emergency-radio-communications (skill, Technology). Emergency Radio Communications. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/846 (reference skill ladder, draft 0.1.0: ARRL ARES task book Basic, Intermediate, Advanced and Emergency Coordinator on four rungs; counts toward Emergency Communications and Dispatch 40; Independent Review: PASS, docs/reviews/emergency-radio-communications.md; no gates, reference ladder).
 U19. [x] disaster-relief-volunteering (skill, Leadership & service). Disaster Relief Volunteering. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/847 (draft 1.0.0, 5 rungs, 21 can-dos; counts toward Emergency Management 35 and 50; Independent Review: PASS WITH FIXES, docs/reviews/disaster-relief-volunteering.md; two new Safety Gates wait on Jordan).
-U20. [ ] emergency-medical-services (field, Health & care; existing: emergency-medical-services). Emergency Medical Services.
+U20. [x] emergency-medical-services (field, Health & care; existing: emergency-medical-services). Emergency Medical Services. Checked 7 Dec by Callings A: the live ladder (draft 2.0.1) already covers volunteer squads on the same rungs (EMR through a volunteer fire department or school at rung 50, EMT at 60, paramedic at 70 to 80, leading a crew and teaching new paramedics at 90, an EMS leader who trains others at 100, which meets ruling 8b), so nothing to draft. Record PR https://github.com/First-Rungs/ladders/pull/849 (Independent Review: PASS, docs/reviews/u20-ems-existing.md).
 U21. [ ] casa-advocacy (skill, Leadership & service). Court Advocacy for Children (CASA).
 U22. [ ] hospice-volunteering (skill, Health & care). Hospice and End-of-Life Volunteering.
 U23. [ ] crisis-line-volunteering (skill, Health & care). Crisis Line Volunteering.
@@ -118,7 +118,7 @@ U34. [x] tutoring (skill, Leadership & service; existing: tutoring). Tutoring. C
 U35. [x] grandparenting (skill, Family & home). Grandparenting and Kinship Care. Ladder PR https://github.com/First-Rungs/ladders/pull/868 (draft 1.0.0; Callings B; no new Safety Gate).
 U36. [ ] partnership-and-marriage (skill, Family & home). Partnership and Marriage.
 U37. [ ] citizen-science (skill, Sciences & math). Citizen Science.
-U38. [ ] trail-stewardship (skill, Outdoors). Trail and Park Stewardship.
+U38. [x] trail-stewardship (skill, Outdoors). Trail and Park Stewardship. Ladder PR https://github.com/First-Rungs/ladders/pull/873 (draft 1.0.0; Callings B; no new Safety Gate: crosscut saws left unrated by the Independent Review).
 U39. [x] horticulture-and-gardening (field, Food & farming; existing: horticulture-and-gardening). Horticulture and Gardening (Master Gardener). Checked 7 Dec by Callings B: the live field ladder (draft 1.0.1) already anchors Extension Master Gardener certification at rung 60 and Junior Master Gardener at 30, and its rungs 90 and 100 cover training volunteers and teaching the public, so it meets ruling 8b; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/837.
 U40. [x] docent-and-interpretation (skill, Heritage & history). Docent and Interpretive Guiding. Ladder PR https://github.com/First-Rungs/ladders/pull/874 (draft 1.0.0; Callings B; no new Safety Gate).
 U41. [ ] animal-shelter-volunteering (skill, Outdoors). Animal Shelter Volunteering.
@@ -150,7 +150,7 @@ G11. [ ] pharmacy (field). Pharmacy: 2 careers, about 49,800 openings a year; ph
 G12. [x] painting-and-finishing (field). Painting and Finishing (trade): 5 careers, about 41,800 openings a year; construction painters and coating and spraying operators. PR #836.
 G13. [x] insurance-and-risk (field). Insurance and Risk: 2 careers, about 38,400 openings a year; claims adjusters and insurance claims clerks. PR #842.
 G14. [x] real-estate (field). Real Estate: 1 career, about 36,900 openings a year; property, real estate and community association managers. PR #843.
-G15. [ ] physical-therapy-and-rehabilitation (field). Physical and Occupational Therapy: 6 careers, about 35,000 openings a year; physical and occupational therapy assistants and aides, recreational therapists.
+G15. [x] physical-therapy-and-rehabilitation (field). Physical and Occupational Therapy: 6 careers, about 35,000 openings a year; physical and occupational therapy assistants and aides, recreational therapists. PR #844.
 
 ## Protocol work
 
