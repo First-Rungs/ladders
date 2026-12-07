@@ -916,3 +916,4 @@
 
 - 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
 - 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+- 7 Dec 2026: Independent review of #836 (Painting and Finishing, G12): PASS WITH FIXES (rung 90 and 100 examples recalibrated), docs/reviews/painting-and-finishing.md. Three new Safety Gates held for Jordan. Web use: curl link checks only.
