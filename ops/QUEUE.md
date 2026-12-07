@@ -106,7 +106,7 @@ U22. [ ] hospice-volunteering (skill, Health & care). Hospice and End-of-Life Vo
 U23. [ ] crisis-line-volunteering (skill, Health & care). Crisis Line Volunteering.
 U24. [ ] election-work (skill, Leadership & service). Election Work.
 U25. [ ] board-service (skill, Leadership & service). Board Service.
-U26. [x] school-and-parent-group-leadership (skill, Leadership & service). School and Parent Group Leadership. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/863 (draft 1.0.0, 5 rungs, 17 can-dos; counts toward Leadership 40 and 70; builds on Board Service; Independent Review pending; no new gate).
+U26. [x] school-and-parent-group-leadership (skill, Leadership & service). School and Parent Group Leadership. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/863 (draft 1.0.0, 5 rungs, 17 can-dos; counts toward Leadership 40 and 70; builds on Board Service; Independent Review: PASS, docs/reviews/school-and-parent-group-leadership.md; no new gate).
 U27. [ ] fundraising (skill, Business & money). Fundraising.
 U28. [ ] food-security-volunteering (skill, Food & farming). Food Bank and Meal Service.
 U29. [ ] pastoral-care-and-chaplaincy (skill, Health & care). Pastoral Care and Volunteer Chaplaincy.
