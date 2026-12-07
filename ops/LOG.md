@@ -2,6 +2,18 @@
 
 - 7 Dec 2026: Jordan's ruling, 2:08 AM, recorded: UI and UX are one ladder (queue item 67, from website review #563; he chose option (a)). `ux-design` keeps its id, is renamed "UX and UI Design" and gains visual interface design can-dos (layout, type, color, components, design systems) in minor version 2.1.0, no can-do IDs changed (PR #803). Queue item 67 ticked; the ruling removed from ops/FOR-JORDAN.md Rulings and the #563 reply draft updated. Branch fix-7dec/ruling-ux-ui. Web: none.
 
+- 7 Dec 2026: Small fixes (branch fix-7dec/interest-profiles): questionnaire interest profiles for the six field ladders without one (American Football, Baseball and Softball, Cosmetology and Barbering, Emergency Communications and Dispatch, Sculpture, Wood Products Manufacturing); nine careers added to catalog/careers.csv. Web: none.
+
+- 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
+
+
+## Mon 7 Dec 2026 — Callings B: Worship Music Leadership 1.0.0 draft (unpaid callings U30, PR #800)
+- New skill ladder, Arts, five rungs, 21 can-dos; top rung trains other worship musicians (ruling 8b); AGO and RSCM anchors; neutral across traditions. Catalog row, icon, dossier. Gates apply ratified Conducting 15 and 80; no new gate. needs review: #800. Web: 0 searches, 4 page reads, about 15 link checks.
+
+
+- 7 Dec 2026: Site & Repo: /ladders shows the 123 catalogued-but-not-yet-written ladders as "Coming" in their category (collapsed list, unlinked, each with an anonymous Request button using the existing /api/request and allowlist), a "Coming" filter beside Field and Skill, and the count in each category heading; tests/coming-ladders.test.mjs. Checked at 375 and 1100 px. Items (a), (b), (c), (f) and most of (d) were already live; next is (e): /mentors, /parents, /programs, /license, /trademark, /news. Branch site/coming-ladders. No web use.
+- 7 Dec 2026: Stream wave-left: QUEUE 62 to 64 (data-science, welding, teaching) marked done with the PRs that shipped them (#201, #352, #254); the duplicate brick-building line in ops/parallel-200/wave2-batch-07.md ticked (already merged as #313). PR #795. No web use.
+
 ## Mon 7 Dec 2026 — Ladder Factory: Fatherhood 1.0.0 draft (unpaid callings U8; PRs #793 catalog, #794 ladder)
 - Catalog row first (#793, merged): becoming-a-father, skill, Family & home, parent field Parenting. Skill ladder, 5 named rungs (Baby Helper, Ready for a Newborn, Hands-On Father, Father Mentor, Fatherhood Trainer) counting toward Parenting 10, 25, 50, 70 and 80; 28 can-dos. Top rung leads a fatherhood program as designed and trains its coaches (ruling 8b); rungs 1 and 2 open to a young person. Inclusive of every family form; no parent role ranked above another. Five gates reuse ratified Parenting gates; one new Safety Gate (4-hands-2, a returning father teaching baby care keeps his baby in his own care) held in ops/FOR-JORDAN.md. New icon (adult with a child on his shoulders). Independent Review: PASS WITH FIXES (docs/reviews/becoming-a-father.md: reused gates restored to ratified wording, "the child's parent or guardian" so single fathers are not blocked). Follow-ups: confirm the Postpartum Support International and fatherhood.gov links in the nightly link check. Web: drafting about 30 searches/fetches plus about 60 link checks; review 13 curl fetches.
 
@@ -898,3 +910,5 @@
 
 - 6 Dec 2026: /api/request throttle (branch api/request-throttle): per-visitor limits using a salted IP hash with no raw IP kept (one counted request per page per day, 20 an hour, 100 a day, 429 with Retry-After), concurrent presses collapsed into one GitHub write, button shows "Please try again later" on 429, tests. Protects the forms' shared GITHUB_TOKEN. PR #788.
 - 6 Dec 2026: Independent review of #788 (/api/request throttle): PASS (reviewer added a test for the allowlist and the 429 path), docs/reviews/request-throttle.md. The "Please try again later" label is routine error text; merged.
+- 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
+- 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
