@@ -303,6 +303,7 @@ export const LADDER_IDS = new Set([
   'home-repairs',
   'horseback-riding',
   'horticulture-and-gardening',
+  'hospice-volunteering',
   'hospitality-management',
   'human-resources',
   'hunting-and-game-management',
