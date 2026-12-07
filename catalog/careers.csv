@@ -8,6 +8,7 @@ onet_soc,title
 11-3021.00,Computer and Information Systems Managers
 11-3031.00,Financial Managers
 11-3031.01,Treasurers and Controllers
+11-3051.00,Industrial Production Managers
 11-3061.00,Purchasing Managers
 11-3071.04,Supply Chain Managers
 11-3121.00,Human Resources Managers
@@ -18,6 +19,7 @@ onet_soc,title
 11-9032.00,"Education Administrators, Kindergarten through Secondary"
 11-9041.00,Architectural and Engineering Managers
 11-9051.00,Food Service Managers
+11-9081.00,Lodging Managers
 11-9111.00,Medical and Health Services Managers
 11-9141.00,"Property, Real Estate, and Community Association Managers"
 11-9151.00,Social and Community Service Managers
@@ -102,6 +104,7 @@ onet_soc,title
 17-3023.00,Electrical and Electronic Engineering Technologists and Technicians
 17-3024.00,Electro-Mechanical and Mechatronics Technologists and Technicians
 17-3024.01,Robotics Technicians
+17-3026.00,Industrial Engineering Technologists and Technicians
 17-3027.00,Mechanical Engineering Technologists and Technicians
 17-3027.01,Automotive Engineering Technicians
 17-3031.00,Surveying and Mapping Technicians
@@ -247,6 +250,7 @@ onet_soc,title
 29-2042.00,Emergency Medical Technicians
 29-2043.00,Paramedics
 29-2051.00,Dietetic Technicians
+29-2052.00,Pharmacy Technicians
 29-2056.00,Veterinary Technologists and Technicians
 29-2061.00,Licensed Practical and Licensed Vocational Nurses
 29-2081.00,"Opticians, Dispensing"
@@ -257,7 +261,9 @@ onet_soc,title
 31-2021.00,Physical Therapist Assistants
 31-2022.00,Physical Therapist Aides
 31-9091.00,Dental Assistants
+31-9095.00,Pharmacy Aides
 31-9096.00,Veterinary Assistants and Laboratory Animal Caretakers
+31-9097.00,Phlebotomists
 33-2011.00,Firefighters
 33-2021.00,Fire Inspectors and Investigators
 33-2022.00,Forest Fire Inspectors and Prevention Specialists
@@ -286,6 +292,8 @@ onet_soc,title
 39-2021.00,Animal Caretakers
 39-3092.00,Costume Attendants
 39-5091.00,"Makeup Artists, Theatrical and Performance"
+39-6011.00,Baggage Porters and Bellhops
+39-6012.00,Concierges
 39-7011.00,Tour Guides and Escorts
 39-7012.00,Travel Guides
 39-9011.00,Childcare Workers
@@ -293,6 +301,9 @@ onet_soc,title
 39-9032.00,Recreation Workers
 39-9041.00,Residential Advisors
 39-9099.00,"Personal Care and Service Workers, All Other"
+41-1011.00,First-Line Supervisors of Retail Sales Workers
+41-2011.00,Cashiers
+41-2021.00,Counter and Rental Clerks
 41-2022.00,Parts Salespersons
 41-3021.00,Insurance Sales Agents
 41-3031.00,"Securities, Commodities, and Financial Services Sales Agents"
@@ -305,6 +316,9 @@ onet_soc,title
 43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks"
 43-4051.00,Customer Service Representatives
 43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping"
+43-4151.00,Order Clerks
+43-5011.01,Freight Forwarders
+43-4081.00,"Hotel, Motel, and Resort Desk Clerks"
 43-4171.00,Receptionists and Information Clerks
 43-5021.00,Couriers and Messengers
 43-5031.00,Public Safety Telecommunicators
@@ -345,8 +359,10 @@ onet_soc,title
 49-9051.00,Electrical Power-Line Installers and Repairers
 49-9063.00,Musical Instrument Repairers and Tuners
 49-9081.00,Wind Turbine Service Technicians
+49-9097.00,Signal and Track Switch Repairers
 51-1011.00,First-Line Supervisors of Production and Operating Workers
 51-2041.00,Structural Metal Fabricators and Fitters
+51-2092.00,Team Assemblers
 51-3011.00,Bakers
 51-4022.00,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic"
 51-4041.00,Machinists
@@ -372,6 +388,8 @@ onet_soc,title
 51-7042.00,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing"
 51-8031.00,Water and Wastewater Treatment Plant and System Operators
 51-9012.00,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders"
+51-9023.00,"Mixing and Blending Machine Setters, Operators, and Tenders"
+51-9032.00,"Cutting and Slicing Machine Setters, Operators, and Tenders"
 51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers"
 51-9071.00,Jewelers and Precious Stone and Metal Workers
 51-9081.00,Dental Laboratory Technicians
@@ -391,6 +409,11 @@ onet_soc,title
 53-3051.00,"Bus Drivers, School"
 53-3052.00,"Bus Drivers, Transit and Intercity"
 53-3053.00,Shuttle Drivers and Chauffeurs
+53-4011.00,Locomotive Engineers
+53-4013.00,"Rail Yard Engineers, Dinkey Operators, and Hostlers"
+53-4022.00,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers"
+53-4031.00,Railroad Conductors and Yardmasters
+53-4041.00,Subway and Streetcar Operators
 53-5011.00,Sailors and Marine Oilers
 53-5021.00,"Captains, Mates, and Pilots of Water Vessels"
 53-5022.00,Motorboat Operators
