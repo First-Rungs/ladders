@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Mon 7 Dec 2026 — Callings B: Charitable Giving and Philanthropy 1.0.0 draft (unpaid callings U46, PR #877)
+- New skill ladder, Business & money, four rungs, 16 can-dos; top rung leads a giving circle and teaches giving (ruling 8b). Catalog row, icon, dossier. One gate applies ratified Community Volunteering 2 to site visits; parent notes on money; no new gate. needs review: #877. Web: 0 searches, about 12 link checks.
+
 
 ## Mon 7 Dec 2026 — Callings B: U49 Budgeting checked (PR #840)
 - Existing skill ladder covers household budgeting; Personal Finance holds the master level. Queue ticked; no ladder change. needs review: #840. Web: none.
