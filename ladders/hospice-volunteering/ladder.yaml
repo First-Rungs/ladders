@@ -1,0 +1,85 @@
+id: hospice-volunteering
+name: Hospice and End-of-Life Volunteering
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: family-caregiving
+summary: Being present with people at the end of life and with those who grieve, from understanding grief and supporting a grieving friend, through visiting older people and serving as a trained hospice volunteer, to sitting vigil, supporting the bereaved, and training new hospice volunteers.
+why_it_matters: Medicare-certified hospices are required to use trained volunteers, and people who are dying and their families value companionship, respite and a calm presence that no one is paid to give. Families also care for their own dying relatives, and the same skills serve them at home.
+scope: 'Volunteering with a hospice or end-of-life program and caring for one''s own family at the end of life: grief and how to support a grieving person, visiting older or seriously ill people through a program, hospice volunteer orientation and roles (companionship, respite for caregivers, office and bereavement support), confidentiality, boundaries, cultural and religious respect, vigil at the end of life, bereavement support, care of veterans, and training and mentoring volunteers. Every role with patients is done through a hospice or program, after its screening and training, under a supervising staff member; Medicare''s hospice rules require hospices to train and supervise volunteers in defined roles. Volunteers give no medical, nursing or personal care beyond what the hospice''s training allows, and never give medicines. The ladder respects every faith and none and never presses a belief on a patient or family. Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): this calling
+  is climbed mostly as an adult, so the top rung is a master practitioner who trains others: an experienced volunteer who trains and mentors new hospice volunteers. Rungs 1 and 2 cover what a young person can do now (understanding grief, supporting a grieving friend, and visiting older people through a program). No rung is tied to an age. Neighbours: Family Caregiving is the field ladder this skill counts toward and holds caring for a relative through serious illness and the end of life. Dementia Caregiving holds dementia care; Pastoral Care and Volunteer Chaplaincy (queued) holds spiritual care; Nursing and Medicine hold clinical hospice care.'
+rungs:
+- slug: grief-aware
+  name: Grief Aware
+- slug: companion-visitor
+  name: Companion Visitor
+- slug: trained-hospice-volunteer
+  name: Trained Hospice Volunteer
+- slug: vigil-and-bereavement-volunteer
+  name: Vigil and Bereavement Volunteer
+- slug: end-of-life-volunteer-trainer
+  name: End-of-Life Volunteer Trainer
+counts_toward:
+- ladder: family-caregiving
+  rung: 60
+- ladder: family-caregiving
+  rung: 70
+related_ladders:
+  builds_on:
+  - family-caregiving
+  feeds:
+  - family-caregiving
+  - nursing
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Hospice volunteer orientation and training (the hospice's own program, required by Medicare's conditions of participation)
+  issuer: Medicare-certified hospices
+  rung: 3
+  url: https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-418/subpart-C/section-418.78
+  note: A proposal until a maintainer confirms it.
+- credential: We Honor Veterans volunteer training (hospice partner programs)
+  issuer: We Honor Veterans (National Alliance for Care at Home with the Department of Veterans Affairs)
+  rung: 4
+  url: https://www.wehonorveterans.org/
+  note: A proposal until the issuer or a maintainer confirms it.
+- credential: End-of-life doula training
+  issuer: For example the International End of Life Doula Association (INELDA) or programs recognized by the National End-of-Life Doula Alliance
+  rung: 4
+  url: https://inelda.org/
+  note: One route to deeper vigil and family support skills; not required. A proposal until a maintainer confirms it.
+sources:
+- title: 42 CFR 418.78, Conditions of participation, Volunteers
+  publisher: US Code of Federal Regulations (eCFR)
+  url: https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-418/subpart-C/section-418.78
+  used_for: rungs 3 and 5 (hospices must train volunteers to industry standards, use them in defined administrative or direct patient care roles under a designated employee, and keep volunteer hours at least equal to a set share of paid patient care hours); opened 7 Dec 2026
+- title: National Alliance for Care at Home (formerly NHPCO)
+  publisher: National Alliance for Care at Home
+  url: https://allianceforcareathome.org/
+  used_for: scope (the national association for hospice and home care, including volunteer practice)
+- title: We Honor Veterans
+  publisher: National Alliance for Care at Home with the Department of Veterans Affairs
+  url: https://www.wehonorveterans.org/
+  used_for: rung 4 (veteran-centered end-of-life care and veteran volunteers)
+- title: The Dougy Center, grief support resources
+  publisher: The Dougy Center for Grieving Children and Families
+  url: https://www.dougy.org/grief-support-resources
+  used_for: rung 1 (supporting grieving children, teens and families)
+- title: End of Life
+  publisher: National Institute on Aging
+  url: https://www.nia.nih.gov/health/end-life
+  used_for: rungs 3 and 4 (what happens at the end of life and how to comfort a dying person); reused from Family Caregiving
+- title: International End of Life Doula Association; National End-of-Life Doula Alliance
+  publisher: INELDA; NEDA
+  url: https://inelda.org/
+  used_for: rungs 4 and 5 (vigil and end-of-life doula training as a deeper route)
+- title: CaringInfo
+  publisher: National Alliance for Care at Home
+  url: https://www.caringinfo.org/
+  used_for: rung 3 (advance care planning and caregiving information for families)
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+license: CC-BY-4.0
