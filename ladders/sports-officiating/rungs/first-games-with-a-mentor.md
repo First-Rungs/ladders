@@ -29,11 +29,11 @@ safety:
 credentials:
 - credential: Grassroots Referee license
   issuer: U.S. Soccer (through state referee programs)
-  url: https://www.ussoccer.com/referees
+  url: https://www.ussoccer.com/refereeing/become-a-referee
 ways_to_learn:
 - kind: program
   title: Become a referee (U.S. Soccer)
-  url: https://www.ussoccer.com/referees
+  url: https://www.ussoccer.com/refereeing/become-a-referee
   sponsor: false
 - kind: course
   title: 'U.S. Center for SafeSport: training and resources'

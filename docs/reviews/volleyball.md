@@ -20,3 +20,6 @@ Independent Review (did not write the draft). Pull request #750, branch `paralle
 2. **"Ratified" overstated.** The held entries called the helper, strength and coaching gates "ratified Basketball gates"; the 6 Dec ratification record lists only Basketball's drawing-a-charge gate. Fixed to "the Basketball gates merged on main" in the batch file and ops/FOR-JORDAN.md.
 
 The rung 25 gate is held for Jordan; the ladder merges as Draft, following the batch precedent.
+
+## Follow-up, 7 Dec 2026 (cleanup-7dec)
+- Field-traits career set aligned with Tennis and with Volleyball's own field-interests row (six sport careers instead of 27-2021.00 alone), as the Tennis review flagged; who_masters rewritten from the regenerated row. `feeds` back-link to Sports Officiating added.
