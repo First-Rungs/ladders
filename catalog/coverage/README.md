@@ -54,8 +54,8 @@ in every list to `covered`. The ranked order is in `GAPS.md`.
   officially recognized apprenticeable occupations (public domain). Base list from a public mirror of an older
   edition (about 2017 to 2018) plus additions from the March 2020 revision. Known gap: occupations added after
   2020, and post-2018 additions with titles S to Z, are not yet in the file. Refreshed 6 Dec 2026 against the
-  official 2020 list (Bulletin 2020-64, apprenticeship.gov): its 42 missing variant codes and the S to Z
-  additions are in, rows whose code is not on the 2020 list say so in `note`, and 12 occupations added after
+  official 2020 list (Bulletin 2020-64, apprenticeship.gov): its 37 missing variant codes and 5 S to Z
+  additions (42 rows) are in, rows whose code is not on the 2020 list say so in `note`, and 12 occupations added after
   2020 are in with codes read from their bulletins. The other occupation bulletins since 2020 are listed, with
   titles and links but not yet codes, in `apprenticeship-bulletins.csv`.
 - **NCCER** craft curricula (NCCER catalog), **Red Seal** trades (red-seal.ca, 55 trades), **SkillsUSA
