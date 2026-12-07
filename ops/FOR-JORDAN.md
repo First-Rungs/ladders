@@ -32,7 +32,10 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
 ## Money and accounts
 - **Create the First Rungs YouTube channel and Kit newsletter account, under First Rungs' own email (Jordan, 7 Dec 2026).** Episode 1 features one confirmed Ladder Maintainer; the video buttons and interview prompt wait on both accounts and legal review (docs/GROWTH.md, docs/VIDEOS.md).
 - Hosting: Vercel (Jordan's personal team, project `ladders`), DNS at Namecheap; live since 4 Dec. Nothing to do.
-- Check: is THANKS_REPLY_TO set in Vercel (Production) to conduct@firstrungs.org? If not, add it and redeploy; until then, replies to thank-you emails go nowhere.
+- **Check one Vercel setting for the thank-you email (Resend is set up, 6 Dec).** Replies to thank-you emails go nowhere until `THANKS_REPLY_TO` is set. Steps:
+  1. vercel.com → project **ladders** → **Settings** → **Environment Variables**. If `THANKS_REPLY_TO` is listed for Production with the value `conduct@firstrungs.org`, stop here: nothing to do.
+  2. Otherwise: **Add New** → Key `THANKS_REPLY_TO`, Value `conduct@firstrungs.org`, Environment **Production** only → **Save**.
+  3. **Deployments** → the ⋯ menu on the newest Production deployment → **Redeploy**.
 - Branch protection on main: done 4 Dec (pull request + `checks` required, no approvals).
 - **Nightly refresh of request counts (one Vercel setting; PR site/request-counts).** You approved "I want this" buttons on 6 Dec, 10:41 AM. Requests are counted for free in the private intake repo with the existing `GITHUB_TOKEN` and also sent to Plausible as the event "Request" with properties kind and id (goal and properties already created). Nothing else is needed for counting. Counts on pages refresh whenever the site rebuilds (every merge). For a nightly refresh too, a Vercel Cron job is ready and needs a deploy hook. Options: (a) add the hook (about two minutes); (b) skip it: counts refresh only on merges. Recommendation: (a). Steps:
   1. vercel.com → project **ladders** → **Settings** → **Git** → **Deploy Hooks** → Name `nightly`, Branch `main` → **Create Hook** → copy the URL it shows.
