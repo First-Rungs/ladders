@@ -1,0 +1,113 @@
+id: communication-studies
+name: Communication and Media Studies
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: communication-studies
+summary: >-
+  Understanding how people and media communicate, and using that knowledge well: from listening carefully and retelling a story, through analyzing ads, news and speeches, running a school campaign and studying communication theory and research, a first job as a communications coordinator, to the top of the field: a communication strategist and scholar with master's-level knowledge who designs, tests and teaches communication that works.
+why_it_matters: >-
+  Families, schools, companies and governments all succeed or fail on how well they communicate, and media now reach everyone all the time. Software can draft messages and count clicks; people who understand audiences, judge what is true and fair, and know what actually changes minds are needed more than ever.
+workforce_entry:
+  rung: 70
+  roles:
+  - communications coordinator
+  - communications specialist
+  basis:
+    method: rung-text
+    note: 'Rung 70 is the first paid job in the field: a communications coordinator or specialist, usually hired with a bachelor''s degree in communication or a related field and a portfolio.'
+who_masters:
+  summary: >-
+    People who master communication and media studies tend to be dependable, inventive and drawn to people. They try new ways to reach an audience, adapt when a message falls flat and stay curious about why people believe and act as they do. They usually enjoy persuading, creating and working with others, and the rungs build each habit by practice.
+  habits:
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Finishing a media log at rung 20, running a campaign to its end at 50 and meeting every deadline at 70 make reliability a habit.
+  - habit: Finding new ways
+    work_style: 1.D.1.a
+    how_it_grows: Remaking an ad for a new audience at rung 30, designing a campaign at 50 and testing a new strategy at 90 build inventiveness.
+  - habit: Interest in people
+    work_style: 1.D.2.f
+    how_it_grows: Listening and retelling at rung 10, interviewing an audience at 50 and studying how groups talk at 60 grow interest in others.
+  - habit: Adapting
+    work_style: 1.D.1.f
+    how_it_grows: Changing a talk for a new audience at rung 30, revising a campaign midway at 50 and handling a communication crisis at 80 build flexibility.
+  - habit: Curiosity
+    work_style: 1.D.1.c
+    how_it_grows: Asking who made a message and why at rung 20, comparing news coverage at 40 and asking original research questions at 90 grow curiosity.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 25-1122.00
+    - 27-3031.00
+    - 11-2032.00
+    - 27-3023.00
+    - 13-1161.00
+    - 27-3043.00
+scope: >-
+  The study and practice of human and mediated communication: interpersonal, group and organizational communication, rhetoric and persuasion, media literacy and media effects, strategic and public relations communication, health and risk communication, and communication research methods. Neighbours hold the crafts: Public Speaking, Writing, Journalism, Advertising and Promotion, and Marketing; this ladder holds the understanding that ties them together and the strategy that uses it. Master level: first job at 70, communication strategy at 80, original research or complex programs at 90, and 100 is master's-level practice. Beyond 100 (a note, not a rung): a doctorate and a research or teaching career, or leading communication for a national organization.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - public-speaking
+  - writing
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Accreditation in Public Relations (APR)
+  issuer: Universal Accreditation Board (through PRSA and partner organizations)
+  rung: 90
+  url: https://www.prsa.org/accreditation
+  note: For experienced practitioners. About this rung.
+sources:
+- title: Why study communication
+  publisher: National Communication Association
+  url: https://www.natcom.org/academic-professional-resources/why-study-communication
+  used_for: the scope and rungs 60 to 100
+- title: Accreditation in Public Relations
+  publisher: PRSA
+  url: https://www.prsa.org/accreditation
+  used_for: rung 90
+- title: Public Relations Specialists
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/27-3031.00
+  used_for: rungs 70 and 80
+- title: Checkology and news literacy resources
+  publisher: News Literacy Project
+  url: https://newslit.org/
+  used_for: rungs 20 to 40
+- title: Civic Online Reasoning
+  publisher: Digital Inquiry Group (founded at Stanford)
+  url: https://cor.inquirygroup.org/
+  used_for: rungs 30 and 40
+- title: National Association for Media Literacy Education
+  publisher: NAMLE
+  url: https://namle.org/
+  used_for: rungs 20 and 30
+- title: Pew Research Center
+  publisher: Pew Research Center
+  url: https://www.pewresearch.org/
+  used_for: survey methods and media research at rungs 40 to 90
+- title: A First Look at Communication Theory, Em Griffin and others
+  publisher: McGraw-Hill (Open Library search)
+  url: https://openlibrary.org/search?q=A+First+Look+at+Communication+Theory
+  used_for: the shape of rungs 60 to 100
+license: CC-BY-4.0
