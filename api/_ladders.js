@@ -256,6 +256,7 @@ export const LADDER_IDS = new Set([
   'game-modding',
   'gaming-and-recreation-operations',
   'gardening',
+  'general-construction',
   'genetics-and-molecular-biology',
   'geocaching',
   'geography',
