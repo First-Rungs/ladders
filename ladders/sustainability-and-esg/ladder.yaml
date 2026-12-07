@@ -1,0 +1,114 @@
+id: sustainability-and-esg
+name: Sustainability and ESG
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: sustainability-practices
+summary: >-
+  Helping organizations use resources well and report honestly on their effects: from counting a household's waste and energy, through school projects with measured results, carbon footprints and reading sustainability reports, a first job as a sustainability coordinator or ESG analyst and running a reporting program, to the top of the field: a sustainability leader with master's-level knowledge who sets an organization's strategy and reports on it truthfully.
+why_it_matters: >-
+  Companies, schools and cities are asked by customers, investors and laws to measure and cut their emissions, waste and social harms. Software now gathers much of the data; people who can judge whether it is right, explain it plainly and turn it into real change are needed.
+workforce_entry:
+  rung: 70
+  roles:
+  - sustainability coordinator
+  - ESG analyst
+  basis:
+    method: rung-text
+    note: 'Rung 70 is the first paid job in the field: a sustainability coordinator or ESG analyst, usually hired with a bachelor''s degree and an internship or project record.'
+who_masters:
+  summary: >-
+    People who master sustainability and ESG work tend to be careful with detail, dependable and curious. They check numbers others take on trust, hold to the truth when a rosier story would be easier, and look for new ways to cut waste and harm. They usually enjoy investigating and organizing information, and the rungs build each habit by practice.
+  habits:
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Reading meters and bills at rung 10, checking an emissions inventory against its sources at 50 and preparing data for assurance at 80 train the eye for detail.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: Reporting a project's real results at rung 30, spotting greenwashing at 40 and refusing to overstate progress at 90 make honest reporting a habit.
+  - habit: Curiosity
+    work_style: 1.D.1.c
+    how_it_grows: Asking where waste goes at rung 10, tracing a product's supply chain at 60 and studying new science and standards at 100 grow curiosity.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Keeping a tracking log for a month at rung 10, finishing a school project at 30 and meeting a reporting deadline at 80 build reliability.
+  - habit: Finding new ways
+    work_style: 1.D.1.a
+    how_it_grows: Designing a school waste fix at rung 30, proposing a supplier change at 60 and writing a transition plan at 90 build inventiveness.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 19-2041.00
+    - 17-2081.00
+scope: >-
+  Corporate and organizational sustainability: environmental, social and governance (ESG) performance, greenhouse gas accounting, resource and waste programs, sustainability reporting and disclosure, supply chain responsibility and the strategy that ties them together. The science of the environment belongs to Environmental Science; energy systems to their engineering ladders; investing to Finance; household habits to the Sustainability Practices skill ladder, which builds toward the lower rungs. The rungs point to leading frameworks (the GHG Protocol, the IFRS Sustainability Disclosure Standards, the GRI Standards) and restate none of them; reporting laws differ by country and change often. Master level: first job at 70, program manager at 80, organization-wide strategy at 90, and 100 is master's-level practice. Beyond 100 (a note, not a rung): chief sustainability officer of a large company or public body.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - sustainability-practices
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: LEED Green Associate
+  issuer: Green Business Certification Inc. (USGBC)
+  rung: 60
+  url: https://www.usgbc.org/credentials
+  note: A knowledge credential on green buildings. About this rung.
+- credential: Fundamentals of Sustainability Accounting (FSA) Credential
+  issuer: IFRS Foundation
+  rung: 80
+  url: https://www.ifrs.org/products-and-services/sustainability-products-and-services/fsa-credential/
+  note: About this rung; proposal until a maintainer confirms.
+- credential: Sustainability professional certification
+  issuer: International Society of Sustainability Professionals (ISSP)
+  rung: 80
+  url: https://www.isses.org/
+  note: Named for reference; requirements unverified.
+sources:
+- title: GHG Protocol Corporate Standard and Scope 3 Standard
+  publisher: World Resources Institute and WBCSD
+  url: https://ghgprotocol.org/corporate-standard
+  used_for: rungs 40 to 90
+- title: IFRS Sustainability Disclosure Standards
+  publisher: IFRS Foundation
+  url: https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/
+  used_for: rungs 50 to 90
+- title: GRI Standards
+  publisher: Global Reporting Initiative
+  url: https://www.globalreporting.org/standards/
+  used_for: rungs 50 to 90
+- title: Sustainability Specialists
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/13-1199.05
+  used_for: rungs 70 and 80
+- title: Eco-Schools USA
+  publisher: National Wildlife Federation
+  url: https://www.nwf.org/eco-schools-usa
+  used_for: school green teams at rungs 20 and 30
+- title: En-ROADS climate simulator
+  publisher: Climate Interactive and MIT Sloan
+  url: https://en-roads.climateinteractive.org/
+  used_for: rung 40
+- title: Greenhouse Gas Equivalencies Calculator
+  publisher: US Environmental Protection Agency
+  url: https://www.epa.gov/energy/greenhouse-gas-equivalencies-calculator
+  used_for: rungs 30 and 40
+license: CC-BY-4.0
