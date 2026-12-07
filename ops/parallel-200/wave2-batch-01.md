@@ -27,7 +27,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 15. [x] `volleyball-passing-and-setting` Volleyball Passing and Setting (skill, authored; Athletics; counts toward: volleyball (this batch)) · PR https://github.com/First-Rungs/ladders/pull/796 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
 16. [ ] `volleyball-serving` Volleyball Serving (skill, authored; Athletics; counts toward: volleyball (this batch))
 17. [ ] `tennis` Tennis (field, reference; Athletics; parent of: tennis-strokes; reference: map USTA NTRP; ITF World Tennis Number side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling)
-18. [x] `tennis-strokes` Tennis Strokes (skill, authored; Athletics; counts toward: tennis (this batch)) · PR https://github.com/First-Rungs/ladders/pull/799 (drafted 7 Dec 2026 by stream wave-left) · review: pending
+18. [x] `tennis-strokes` Tennis Strokes (skill, authored; Athletics; counts toward: tennis (this batch)) · PR https://github.com/First-Rungs/ladders/pull/799 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
 19. [ ] `cross-country-running` Cross Country Running (skill, authored; Athletics; counts toward: running-and-athletics; **likely Safety Gate:** heat, trails, running alone)
 20. [ ] `sports-officiating` Sports Officiating (skill, authored; Athletics; counts toward: soccer (this batch), basketball (this batch), volleyball (this batch); **likely Safety Gate:** abuse of young officials; adult assignor)
 

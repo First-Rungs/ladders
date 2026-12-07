@@ -7,7 +7,7 @@ can_dos:
 - id: tennis-strokes-1-head-1
   facet: head
   text: Can show the ready position and the forehand grip and say why the player turns the shoulders before the ball arrives.
-  mentor_check: Ask them to show and explain.
+  mentor_check: Ask the learner to show and explain.
 - id: tennis-strokes-1-hands-1
   facet: hands
   text: Can hit a fed ball with a forehand over the net into the court several times in a row, with a slower youth ball where the program uses one.
@@ -50,7 +50,7 @@ A coach or parent watches a feeding drill (parent-attested or mentor-attested).
 Swings late with an open chest; wanders off between turns.
 
 ## How a mentor checks it
-- `tennis-strokes-1-head-1`: Ask them to show and explain.
+- `tennis-strokes-1-head-1`: Ask the learner to show and explain.
 - `tennis-strokes-1-hands-1`: Feed ten balls and watch.
 - `tennis-strokes-1-heart-1`: Watch a group lesson.
 

@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Tennis Strokes (tennis-strokes) 1.0.0 draft skill ladder, 5 rungs, 18 can-dos; counts toward Tennis 30 (NTRP 2.5); no Safety Gates. PR #799, Independent Review pending. Web use: link checks only.
+- 7 Dec 2026: Stream wave-left: Tennis Strokes (tennis-strokes) 1.0.0 draft skill ladder, 5 rungs, 18 can-dos; counts toward Tennis 30 (NTRP 2.5); no Safety Gates. PR #799, Independent Review: PASS WITH FIXES (docs/reviews/tennis-strokes.md). Web use: link checks only.
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 

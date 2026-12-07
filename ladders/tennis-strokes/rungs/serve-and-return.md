@@ -7,7 +7,7 @@ can_dos:
 - id: tennis-strokes-3-head-1
   facet: head
   text: Can explain where to stand and where the serve must land in singles and doubles, using the Rules of Tennis.
-  mentor_check: Ask them to show the service boxes and explain a fault and a let.
+  mentor_check: Ask the learner to show the service boxes and explain a fault and a let.
 - id: tennis-strokes-3-hands-1
   facet: hands
   text: Can serve overhand into the correct service box from both sides, with a steady toss.
@@ -56,7 +56,7 @@ A coach watches a practice set (mentor-attested).
 Serves underhand or with a wild toss; argues calls.
 
 ## How a mentor checks it
-- `tennis-strokes-3-head-1`: Ask them to show the service boxes and explain a fault and a let.
+- `tennis-strokes-3-head-1`: Ask the learner to show the service boxes and explain a fault and a let.
 - `tennis-strokes-3-hands-1`: Watch ten serves from each side.
 - `tennis-strokes-3-hands-2`: Serve ten balls and count returns in.
 - `tennis-strokes-3-heart-1`: Watch a practice set without an umpire.

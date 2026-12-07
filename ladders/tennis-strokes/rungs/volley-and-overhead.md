@@ -7,7 +7,7 @@ can_dos:
 - id: tennis-strokes-4-head-1
   facet: head
   text: Can explain why a volley uses a short punch rather than a full swing, and when to come forward.
-  mentor_check: Ask them to explain and show.
+  mentor_check: Ask the learner to explain and show.
 - id: tennis-strokes-4-hands-1
   facet: hands
   text: Can volley a fed ball on both sides into the court from near the net.
@@ -56,7 +56,7 @@ A coach watches a drill and a doubles game (mentor-attested).
 Swings at volleys; backs away from the net; leaves the middle ball for the partner.
 
 ## How a mentor checks it
-- `tennis-strokes-4-head-1`: Ask them to explain and show.
+- `tennis-strokes-4-head-1`: Ask the learner to explain and show.
 - `tennis-strokes-4-hands-1`: Feed ten balls at the net.
 - `tennis-strokes-4-hands-2`: Feed short lobs.
 - `tennis-strokes-4-heart-1`: Watch a doubles game.
