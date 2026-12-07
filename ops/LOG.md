@@ -3,9 +3,13 @@
 ## Mon 7 Dec 2026 — Callings B: Service Club Leadership 1.0.0 draft (unpaid callings U44, PR #876)
 - New skill ladder, Leadership & service, five rungs, 20 can-dos; member to club president, top rung trains club officers (ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2, Mentoring 70 and the live Planning a Service Project 4; no new gate. needs review: #876. Web: 1 search, about 15 link checks.
 
+## Mon 7 Dec 2026 — Callings B: Co-op Teaching 1.0.0 draft (unpaid callings U33, PR #867)
+- New skill ladder, Family & home, five rungs, 20 can-dos; top rung trains co-op teachers (ruling 8b). Catalog row, icon, dossier. Gates carry the ratified Home Education 40 and 80 gates word for word; no new gate. needs review: #867. Web: 0 searches, 2 page reads, about 10 link checks.
+
 ## Mon 7 Dec 2026 — Callings B: Grandparenting and Kinship Care 1.0.0 draft (unpaid callings U35, PR #868)
 - New skill ladder, Family & home, five rungs, 20 can-dos; top rung supports and trains kinship families (ruling 8b). Catalog row, icon, dossier. One gate applies ratified Mentoring 70; parent notes elsewhere; no new gate. needs review: #868. Web: 0 searches, about 25 link checks.
 
+- 7 Dec 2026: Callings A: Caring for a Child with Special Health Care Needs (special-needs-caregiving) 1.0.0 draft skill ladder, unpaid callings U14, PR https://github.com/First-Rungs/ladders/pull/821 (catalog row included; review pending; one new Safety Gate held). Web: about 20 link checks, 2 page reads.
 ## Mon 7 Dec 2026 — Callings B: U34 Tutoring checked, 1.0.1 (PR #869)
 - Existing skill ladder covers the calling; patch 1.0.1 adds Reading Partners as a literacy anchor (source and way to learn at rung 3). needs review: #869. Web: 0 searches, 1 page read, about 5 link checks.
 
