@@ -1,6 +1,8 @@
 # Operations log (newest first)
 
 - 7 Dec 2026: Opportunity Research: Baseball and Softball article (articles/baseball-and-softball.md; pay, growth and high-school-to-NCAA charts; BLS Handbook May 2025 wages and 2025–35 projections, NCAA/NFHS 2024–25 counts, MLB ABS Challenge System release). PR #883, Independent Review: PASS WITH FIXES (docs/reviews/baseball-and-softball-article.md). Open needs-review PRs from other threads were not reviewed this run. Web: 7 searches and 10 fetches by the drafter, 12 web calls by the reviewer.
+## Mon 7 Dec 2026 — Callings B: U48 Emergency Preparedness checked (PR #839)
+- Existing skill ladder covers the family plan to Preparedness Leader; CERT is U16; Emergency Management holds the trainer level. Queue ticked; no ladder change. needs review: #839. Web: none.
 
 ## Mon 7 Dec 2026 — Callings B: Docent and Interpretive Guiding 1.0.0 draft (unpaid callings U40, PR #874)
 - New skill ladder, Heritage & history, four rungs, 16 can-dos; top rung trains docents (NAI CIT; ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2 and Teaching and Tutoring; no new gate. needs review: #874. Web: 1 search, 3 page reads, about 15 link checks.
@@ -967,4 +969,7 @@
 
 - 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
 - 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+- 7 Dec 2026: One Select for every dropdown (branch ui/dropdowns): native select.f inside span.select-box with appearance none and the chevron-down icon, matching the search field; documented at /design-system/#c-select and in brand/DESIGN-RULES.md; applied to the ladders-needing-contributors filters ("All needs"), the review picker, every form select, the questionnaire and the institutions sort; npm run check fails on a bare select. Same PR: the ladders-needing-contributors table now uses the full container, How to help links never break inside, and rows stack as cards below 700px. Requested by Jordan on 7 Dec, so not held.
+- 7 Dec 2026: Independent review of ui/dropdowns (One Select; wide ladders-needing-contributors table): PASS WITH FIXES (stacked cards keep need chips and How to help links in clean columns; the review picker gives the select the whole row on phones; the select check accepts a wrapper with other attributes), docs/reviews/ui-dropdowns.md.
+
 - 7 Dec 2026: Restored CRLF line endings in catalog/coverage/soc-coverage.csv (the Office Administration merge, #834, rewrote the file with LF; no row changed). Keeps every open branch that edits the file mergeable. Branch gaps/coverage-crlf.
