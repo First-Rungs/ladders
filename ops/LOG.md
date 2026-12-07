@@ -6,6 +6,7 @@
 ## Mon 7 Dec 2026 — Callings B: U39 Horticulture and Gardening checked (PR #837)
 - Existing field ladder covers the calling: Extension Master Gardener already at rung 60 in the crosswalk, training and teaching at 90 and 100. Queue ticked; no ladder change. needs review: #837. Web: none.
 
+- 7 Dec 2026: Callings A: Firefighting 1.1.0 names the volunteer path (five new can-dos, no ID changes), unpaid callings U11, PR https://github.com/First-Rungs/ladders/pull/812 (review pending). Web: 6 link checks, 1 page read.
 - 7 Dec 2026: Stream wave-left: Tennis (tennis) 0.1.0 draft reference field ladder: USTA NTRP 1.5 to 6.0 on rungs 10 to 100 and the ITF World Tennis Number's starting end, light rung pages, no can-dos; field-interests RSE (sport careers, as Volleyball) with field-traits and field-riasec rows; workforce_entry unset (sport field). PR #798, Independent Review: PASS WITH FIXES (docs/reviews/tennis.md). Web use: 3 fetches, 1 search, link checks.
 
 - 7 Dec 2026: Callings A: Youth Group Leadership (youth-group-leadership) 1.0.0 draft skill ladder, unpaid callings U10, PR https://github.com/First-Rungs/ladders/pull/809 (catalog row included; review pending; one new Safety Gate held). Web: about 25 link checks, 4 page reads.
