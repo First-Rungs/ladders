@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Rail Operations (rail-operations) 1.0.0 draft field ladder, 11 rungs, 37 can-dos; first job at 40; FRA conductor 50 and engineer 60; field-interests RCE with traits rows; shares the Railroading icon; two new Safety Gates (30, 40) held for Jordan. PR #805, Independent Review pending. Web use: about 30 link checks, no searches.
+- 7 Dec 2026: Stream wave-left: Rail Operations (rail-operations) 1.0.0 draft field ladder, 11 rungs, 37 can-dos; first job at 40; FRA conductor 50 and engineer 60; field-interests RCE with traits rows; shares the Railroading icon; two new Safety Gates (30, 40) held for Jordan. PR #805, Independent Review: PASS WITH FIXES (docs/reviews/rail-operations.md). Web use: about 30 link checks, no searches.
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 
