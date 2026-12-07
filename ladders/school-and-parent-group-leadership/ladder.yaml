@@ -1,0 +1,73 @@
+id: school-and-parent-group-leadership
+name: School and Parent Group Leadership
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: family-education
+summary: Leading the parent and community groups that support schools (PTAs and PTSAs, parent-teacher organizations, booster clubs) and serving on school boards, from taking part as a student member, through volunteering and chairing committees, to leading a group or serving on a board, and training the next parent leaders.
+why_it_matters: Parent groups raise money, run family events and speak up for children, and school boards set policy for whole districts, yet both depend on volunteers who often start with little training. A young person who learns how these groups work can serve as a student member now and later lead them well.
+scope: 'Volunteer leadership around schools: student membership in parent-teacher groups, school volunteering under the school''s policy, committees and events, leading a parent group (officers, budgets, bylaws, nonprofit compliance, working with the principal, and advocacy), elected or appointed school board service, and training parent leaders. Covers PTAs and PTSAs, independent parent-teacher organizations, booster clubs and school boards. Each group''s bylaws, the school district''s policies and state law govern; the ladder points to National PTA, the National School Boards Association and each district and gives no legal advice. It takes no side on school policy debates. Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): the top rung is a master practitioner who trains others, a parent leader trainer. Rung 1 covers what a young person can do now (taking part as a student member of a PTSA or as a student representative). No rung is tied to an age. Neighbours: Leadership is
+  the field ladder this skill counts toward. Board Service holds board governance in general (a prerequisite for rung 4); Student Government holds student councils; Fundraising (queued) holds raising money; Home Education and Co-op Teaching hold families who teach their own children.'
+rungs:
+- slug: student-member
+  name: Student Member
+- slug: school-volunteer
+  name: School Volunteer
+- slug: committee-chair
+  name: Committee Chair
+- slug: group-president-or-board-member
+  name: Group President or School Board Member
+- slug: parent-leader-trainer
+  name: Parent Leader Trainer
+counts_toward:
+- ladder: leadership
+  rung: 40
+- ladder: leadership
+  rung: 70
+related_ladders:
+  builds_on:
+  - board-service
+  - student-government
+  - running-a-meeting
+  feeds:
+  - leadership
+  - civics-and-government
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Thrive learning community courses for PTA leaders
+  issuer: National PTA
+  rung: 3
+  url: https://www.pta.org/home/run-your-pta/PTA-Leader-Resources
+  note: Self-paced courses for new volunteers through experienced leaders. A proposal until the issuer or a maintainer confirms it.
+sources:
+- title: Why Students Need PTA (student membership and volunteer roles)
+  publisher: National PTA
+  url: https://www.pta.org/home/About-National-Parent-Teacher-Association/Benefits-of-PTA-Membership/Student-Leadership
+  used_for: rung 1 (student voice in PTAs and PTSAs, and examples of student volunteer roles); opened 7 Dec 2026
+- title: PTA Leader Resources (Thrive learning community)
+  publisher: National PTA
+  url: https://www.pta.org/home/run-your-pta/PTA-Leader-Resources
+  used_for: rungs 3 to 5 (leader training and resources); opened 7 Dec 2026
+- title: Run Your PTA
+  publisher: National PTA
+  url: https://www.pta.org/home/run-your-pta
+  used_for: rungs 3 and 4 (running a local unit)
+- title: Advocacy Training
+  publisher: National PTA
+  url: https://www.pta.org/home/advocacy/advocacy-resources/Advocacy-Training
+  used_for: rung 4 (speaking up for children with school and public officials)
+- title: National School Boards Association
+  publisher: National School Boards Association
+  url: https://www.nsba.org/
+  used_for: rung 4 (school board service)
+- title: The Center for Family Engagement
+  publisher: National PTA
+  url: https://www.pta.org/the-center-for-family-engagement
+  used_for: rungs 3 and 5 (engaging every family)
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+license: CC-BY-4.0

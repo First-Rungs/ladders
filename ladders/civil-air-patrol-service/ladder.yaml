@@ -1,0 +1,124 @@
+id: civil-air-patrol-service
+name: Civil Air Patrol Service
+kind: reference
+size: skill
+status: draft
+version: 0.1.0
+icon: civil-air-patrol-service
+summary: >
+  Serving in Civil Air Patrol, the civilian auxiliary of the US Air Force:
+  climbing its Cadet Program from the first achievement to the Spaatz Award,
+  and serving as an adult member in emergency services and in leading and
+  training cadets. The standard is Civil Air Patrol's own; First Rungs only
+  places its phases and awards side by side on five named rungs.
+why_it_matters: >
+  Civil Air Patrol gives young people a structured path in aerospace,
+  leadership, fitness and character, with real responsibility as they rise,
+  and its adult members search for missing aircraft and people and support
+  communities in disasters. A young person who climbs its program learns to
+  lead others and to serve when called.
+scope: >
+  Civil Air Patrol's Cadet Program (for young people from 12 to 18 at
+  joining, as Civil Air Patrol states), its four phases, sixteen achievements
+  and milestone awards, and adult membership in emergency services, aerospace
+  education and cadet programs, including the training of other members.
+  First Rungs never restates Civil Air Patrol's tests, requirements or
+  regulations; each rung points to its pages. Flight training toward a pilot
+  certificate belongs to Aviation (Piloting), search and rescue as a field to
+  Search and Rescue and Emergency Management, and military service to its own
+  ladders.
+rungs:
+  - slug: learning-phase
+    name: Learning Phase (Wright Brothers Award)
+  - slug: leadership-phase
+    name: Leadership Phase (Billy Mitchell Award)
+  - slug: command-phase
+    name: Command Phase (Amelia Earhart Award)
+  - slug: executive-phase
+    name: Executive Phase (Eaker and Spaatz Awards)
+  - slug: adult-member-service
+    name: Adult Member Service and Training
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [aviation-piloting, emergency-management, leadership, aerospace-engineering]
+entry_prerequisites: []
+external_standard:
+  - name: Civil Air Patrol Cadet Program (Stripes to Diamonds)
+    publisher: Civil Air Patrol
+    url: https://www.gocivilairpatrol.com/programs/cadets/stripes-to-diamonds/
+    note: >
+      Civil Air Patrol sets every requirement, test and promotion; its
+      squadrons award them. Four phases of sixteen achievements, each phase
+      closed by a milestone award, lead to the Spaatz Award. Placements are
+      First Rungs' own.
+    level_mapping:
+      - external_level: Phase I, the Learning Phase (Achievements 1 to 3) and the Wright Brothers Award
+        rung: 1
+        url: https://www.gocivilairpatrol.com/programs/cadets/stripes-to-diamonds/wright/
+      - external_level: Phase II, the Leadership Phase (Achievements 4 to 8) and the Brig Gen Billy Mitchell Award
+        rung: 2
+        url: https://www.gocivilairpatrol.com/programs/cadets/stripes-to-diamonds/mitchell/
+      - external_level: Phase III, the Command Phase (Achievements 9 to 11) and the Amelia Earhart Award
+        rung: 3
+        url: https://www.gocivilairpatrol.com/programs/cadets/stripes-to-diamonds/earhart/
+      - external_level: Phase IV, the Executive Phase (Achievements 12 to 16), the Gen Ira C Eaker Award and the Gen Carl A Spaatz Award
+        rung: 4
+        url: https://www.gocivilairpatrol.com/programs/cadets/stripes-to-diamonds/spaatz-award/
+  - name: Civil Air Patrol adult membership, education and training, and emergency services qualifications
+    publisher: Civil Air Patrol
+    url: https://www.gocivilairpatrol.com/join/active-adult-in-cap/
+    note: >
+      Adult members train through Civil Air Patrol's education and training
+      levels and qualify for emergency services roles through its own
+      training; experienced members mentor and train others. Placements are
+      First Rungs' own.
+    level_mapping:
+      - external_level: Adult membership with emergency services training, education and training levels, and service as a mentor and trainer of members
+        rung: 5
+        url: https://www.gocivilairpatrol.com/programs/emergency-services/education-and-training/
+        note: the top rung of this ladder is a member who trains others (adult-calling ruling 8b); it also suits a former cadet who joins as an adult
+credential_crosswalk:
+  - credential: Gen Carl A Spaatz Award
+    issuer: Civil Air Patrol
+    rung: 4
+    url: https://www.gocivilairpatrol.com/programs/cadets/stripes-to-diamonds/spaatz-award/
+    note: The Cadet Program's highest award.
+sources:
+  - title: Ranks and awards (Stripes to Diamonds)
+    publisher: Civil Air Patrol
+    url: https://www.gocivilairpatrol.com/programs/cadets/stripes-to-diamonds/
+    used_for: the four phases, sixteen achievements and milestone awards (rungs 1 to 4)
+  - title: Youth in the Cadet Program
+    publisher: Civil Air Patrol
+    url: https://www.gocivilairpatrol.com/join/youth-in-cadet-program/
+    used_for: who may join the Cadet Program and what it offers (rung 1)
+  - title: Cadet tests and exams
+    publisher: Civil Air Patrol
+    url: https://www.gocivilairpatrol.com/programs/cadets/stripes-to-diamonds/cadet-tests--exams/
+    used_for: how cadets are tested for promotion (rungs 1 to 4)
+  - title: Cadet library
+    publisher: Civil Air Patrol
+    url: https://www.gocivilairpatrol.com/programs/cadets/library/
+    used_for: the Cadet Program's learning materials (rungs 1 to 4)
+  - title: Active adult in CAP
+    publisher: Civil Air Patrol
+    url: https://www.gocivilairpatrol.com/join/active-adult-in-cap/
+    used_for: adult membership (rung 5)
+  - title: Emergency services education and training
+    publisher: Civil Air Patrol
+    url: https://www.gocivilairpatrol.com/programs/emergency-services/education-and-training/
+    used_for: emergency services training for members (rung 5)
+  - title: Level IV senior leadership
+    publisher: Civil Air Patrol
+    url: https://www.gocivilairpatrol.com/members/cap-national-hq/ed-training/level-iv-senior-leadership/
+    used_for: adult member education and training levels (rung 5)
+  - title: Aerospace education
+    publisher: Civil Air Patrol
+    url: https://www.gocivilairpatrol.com/programs/aerospace-education/
+    used_for: aerospace education for cadets and members (rungs 1 to 5)
+license: CC-BY-4.0
