@@ -162,6 +162,7 @@ button.send{white-space:nowrap;background:var(--button-primary-bg);color:var(--b
 /* footer */
 footer{border-top:var(--border-hairline) solid var(--footer-border);color:var(--footer-text);font-size:var(--footer-font-size);padding:var(--space-6) 0 var(--space-10)}footer a{color:var(--footer-text)}
 footer p{margin:0 0 var(--space-1-5)}
+footer .fsocial{display:flex;gap:var(--space-2);margin-top:var(--space-3)}footer .fsocial a{display:inline-flex;align-items:center;justify-content:center;width:var(--theme-toggle-size);height:var(--theme-toggle-size);border:var(--border-hairline) solid var(--theme-toggle-border);border-radius:var(--radius-pill);color:var(--text);transition:border-color var(--motion-duration-fast) var(--motion-easing-standard)}footer .fsocial a:hover{border-color:var(--theme-toggle-hover-border)}
 
 /* articles and tables */
 figure.chart{margin:var(--space-5) 0;max-width:var(--size-chart);color:var(--text)}figure.chart svg{display:block;width:100%;height:auto}
