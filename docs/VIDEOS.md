@@ -30,6 +30,20 @@ The Draft pieces:
 
 Before launch: a Utah lawyer reviews the release, the checklist and both sign-up forms (listed in `ops/FOR-JORDAN.md`, under Parked, legal review). Then Jordan decides whether to set `VIDEO_SIGNUP_OPEN=1` in Vercel and redeploy (which builds `/videos/join/` and opens the forms), whether to set `show_on_pages` to true, and whether to link the page.
 
+### Video buttons and the interview prompt on ladder and career pages (planned, not built; Jordan Clive, 7 Dec 2026)
+
+Status: planned. **Blocked on three things:** the First Rungs YouTube channel exists, the separate First Rungs Kit newsletter account exists, and legal review of the sign-up for children and teens has cleared (above). Nothing here is built until all three are done. Tracked in ops/QUEUE.md, Protocol work.
+
+1. **Request buttons, renamed.**
+   - Field ladder pages: "I want this ladder" becomes **"I want a video for this ladder"**.
+   - Career pages that have a ladder: "I want this career" becomes **"I want a video for this career"**.
+   - Career pages with no ladder yet: keep a ladder request, worded **"I want a ladder for this career"**.
+2. **Same counts, one new kind.** The existing request counts stay. The renamed video buttons feed the same counting (`api/request.js`, the private intake repo and the Plausible "Request" event) with a new kind, `video`, next to `ladder` and `career`. Counts already gathered are kept.
+3. **A second prompt** on those pages: "Does your child want to interview an expert in [field or career] on camera? Apply here." It opens the parent sign-up drafted and held above (behind `VIDEO_SIGNUP_OPEN`). It replaces the per-page sign-up question described above.
+   - The form asks a few key questions: the child's age band (never a birthdate) and what the child would ask the expert.
+   - It also takes the parent's email and a newsletter box, unticked by default.
+   - It collects no child's name, photo or contact details at sign-up.
+
 ## Visitor orientation: welcome to First Rungs
 
 Audience and goal: a new visitor to the homepage; what First Rungs is for and how the site is organized (categories, field and skill ladders, rungs and can-dos, the three parts). It describes the site at the level of ideas, not page layout, so it stays true as pages change. Call to action: find a ladder.
