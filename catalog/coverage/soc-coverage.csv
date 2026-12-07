@@ -730,8 +730,8 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 47-2121.00,Glaziers,planned,,none,glazing,,
 47-2131.00,"Insulation Workers, Floor, Ceiling, and Wall",covered,flooring-and-insulation,direct,,,
 47-2132.00,"Insulation Workers, Mechanical",new,plumbing,partial,,flooring-and-insulation,
-47-2141.00,"Painters, Construction and Maintenance",planned,,none,painting-and-finishing,,
-47-2142.00,Paperhangers,planned,,none,painting-and-finishing,,
+47-2141.00,"Painters, Construction and Maintenance",covered,painting-and-finishing,direct,,,
+47-2142.00,Paperhangers,covered,painting-and-finishing,direct,,,
 47-2151.00,Pipelayers,new,plumbing,partial,,general-construction,
 47-2152.00,"Plumbers, Pipefitters, and Steamfitters",covered,plumbing,direct,,,
 47-2152.04,Solar Thermal Installers and Technicians,planned,plumbing,partial,solar-installation,,
@@ -744,7 +744,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 47-3011.00,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",planned,,none,masonry,,
 47-3012.00,Helpers--Carpenters,covered,carpentry,direct,,,
 47-3013.00,Helpers--Electricians,covered,electrical-trade,direct,,,
-47-3014.00,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",planned,,none,painting-and-finishing,,
+47-3014.00,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",covered,painting-and-finishing,direct,,,
 47-3015.00,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",covered,plumbing,direct,,,
 47-3016.00,Helpers--Roofers,planned,,none,roofing,,
 47-3019.00,"Helpers, Construction Trades, All Other",new,carpentry,partial,,general-construction,
@@ -887,7 +887,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-6093.00,Upholsterers,planned,,none,upholstery,,
 51-6099.00,"Textile, Apparel, and Furnishings Workers, All Other",covered,textile-and-apparel-manufacturing,direct,,,
 51-7011.00,Cabinetmakers and Bench Carpenters,covered,cabinetmaking-and-furniture;carpentry,direct,,,
-51-7021.00,Furniture Finishers,planned,cabinetmaking-and-furniture,partial,painting-and-finishing,,
+51-7021.00,Furniture Finishers,covered,cabinetmaking-and-furniture;painting-and-finishing,partial,,,
 51-7031.00,"Model Makers, Wood",planned,cabinetmaking-and-furniture,partial,manufacturing-technology,,Pattern and model work in wood
 51-7032.00,"Patternmakers, Wood",planned,cabinetmaking-and-furniture,partial,manufacturing-technology,,Pattern and model work in wood
 51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",planned,cabinetmaking-and-furniture,partial,manufacturing-technology,,Woodworking machine operation
@@ -921,8 +921,8 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-9082.00,Medical Appliance Technicians,covered,prosthetics-and-orthotics;dental-and-optical-technology,direct,,,
 51-9083.00,Ophthalmic Laboratory Technicians,covered,dental-and-optical-technology,direct,,,
 51-9111.00,Packaging and Filling Machine Operators and Tenders,covered,paper-and-packaging,partial,,,
-51-9123.00,"Painting, Coating, and Decorating Workers",planned,,none,painting-and-finishing,,
-51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",planned,,none,painting-and-finishing,,
+51-9123.00,"Painting, Coating, and Decorating Workers",covered,painting-and-finishing,direct,,,
+51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",covered,painting-and-finishing,direct,,,
 51-9141.00,Semiconductor Processing Technicians,planned,electronics,partial,semiconductor-technology,,
 51-9151.00,Photographic Process Workers and Processing Machine Operators,planned,photography,partial,printing-and-bookbinding,,Photo lab processing
 51-9161.00,Computer Numerically Controlled Tool Operators,planned,3d-fabrication,partial,machining,,
