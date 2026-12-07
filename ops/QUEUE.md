@@ -92,7 +92,7 @@ U8. [x] becoming-a-father (skill, Family & home). Fatherhood. Catalog row PR htt
 U9. [ ] becoming-a-mother (skill, Family & home). Motherhood.
 U10. [ ] youth-group-leadership (skill, Leadership & service). Youth Group Leadership.
 U11. [ ] firefighting (field, Leadership & service; broaden: firefighting). Firefighting.
-U12. [x] foster-and-adoptive-parenting (skill, Family & home). Foster, Adoptive and Kinship Parenting. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/814 (draft 1.0.0, 5 rungs, 23 can-dos; counts toward Parenting 50, 60, 70; Independent Review pending; three new Safety Gates in FOR-JORDAN).
+U12. [x] foster-and-adoptive-parenting (skill, Family & home). Foster, Adoptive and Kinship Parenting. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/814 (draft 1.0.0, 5 rungs, 23 can-dos; counts toward Parenting 50, 60, 70; Independent Review: PASS WITH FIXES, docs/reviews/foster-and-adoptive-parenting.md; three new Safety Gates wait on Jordan).
 U13. [ ] dementia-caregiving (skill, Family & home). Dementia Caregiving.
 U14. [ ] special-needs-caregiving (skill, Family & home). Caring for a Child with Special Health Care Needs.
 U15. [ ] religious-education-teaching (skill, Leadership & service). Religious Education Teaching.

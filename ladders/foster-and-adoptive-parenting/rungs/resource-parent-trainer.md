@@ -36,6 +36,12 @@ safety:
 - can_do: foster-and-adoptive-parenting-5-hands-1
   why: Training and mentoring other resource parents in person is working with clients. Only through the licensing agency or an organization it authorizes, after its background check and confidentiality training and with a named supervisor; children's cases are never discussed in ways that identify them. This follows the approved Parenting rung 80 gate.
   tier: gate
+- can_do: foster-and-adoptive-parenting-5-hands-2
+  why: Mentoring a new resource parent in person is the same client work as hands-1, under the same agency, checks, confidentiality and named supervisor; the mentor never takes charge of the mentee's placed children outside the agency's rules. This follows the approved Parenting rung 80 gate.
+  tier: gate
+- can_do: foster-and-adoptive-parenting-5-hands-3
+  why: Leading a support group of resource parents in person is the same client work as hands-1, under the same agency, checks, confidentiality and named supervisor; children's cases are never discussed in ways that identify them. This follows the approved Parenting rung 80 gate.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: course
@@ -85,3 +91,5 @@ The agency's training coordinator or the professional co-trainer checks each can
 ## Safety
 
 - `foster-and-adoptive-parenting-5-hands-1` (Safety Gate): training and mentoring other resource parents only through the licensing agency or an authorized organization, with its checks and a named supervisor. This follows the approved Parenting rung 80 gate.
+- `foster-and-adoptive-parenting-5-hands-2` (Safety Gate): mentoring a new resource parent under the same agency, checks and supervisor as hands-1. This follows the approved Parenting rung 80 gate.
+- `foster-and-adoptive-parenting-5-hands-3` (Safety Gate): leading a support group under the same agency, checks and supervisor as hands-1. This follows the approved Parenting rung 80 gate.
