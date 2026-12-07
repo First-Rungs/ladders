@@ -3,7 +3,7 @@ name: Soccer
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: soccer
 summary: >
   Playing, coaching and refereeing soccer: from a first session with shin
@@ -90,7 +90,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: []
-  feeds: []
+  feeds: [sports-officiating]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

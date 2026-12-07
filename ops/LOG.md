@@ -1,5 +1,7 @@
 # Operations log (newest first)
 
+- 7 Dec 2026: Cleanup (B, sports consistency): feeds back-links for Cross Country Running (Running and Athletics) and Sports Officiating (Soccer, Basketball, Volleyball); Soccer rung 35 refereeing now applies the approved Volleyball rung 30 gate, as Volleyball 30 and Sports Officiating do; Volleyball field-traits career set aligned with Tennis (who_masters rewritten); Sports Officiating 1.1.0 adds a top rung that trains and assesses officials (ruling 8b), and its dead U.S. Soccer link is replaced. Web use: 1 search, about 12 link checks.
+
 
 
 
