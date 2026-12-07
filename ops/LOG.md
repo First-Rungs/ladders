@@ -4,8 +4,10 @@
 - New skill ladder, Business & money, four rungs, 16 can-dos; top rung leads a giving circle and teaches giving (ruling 8b). Catalog row, icon, dossier. One gate applies ratified Community Volunteering 2 to site visits; parent notes on money; no new gate. needs review: #877. Web: 0 searches, about 12 link checks.
 
 
+
 ## Mon 7 Dec 2026 — Callings B: U49 Budgeting checked (PR #840)
 - Existing skill ladder covers household budgeting; Personal Finance holds the master level. Queue ticked; no ladder change. needs review: #840. Web: none.
+- 7 Dec 2026: Stream wave-left: Sports Officiating (sports-officiating) 1.0.0 draft skill ladder, 4 rungs, 13 can-dos; counts toward Soccer 35, Basketball 30 and Volleyball 30 (officiating route); rung 2 applies the Volleyball 30 helper and official gate merged on main (nothing new). PR #804, Independent Review: PASS WITH FIXES (docs/reviews/sports-officiating.md). Web use: link checks only.
 
 - 7 Dec 2026: Callings A: Disaster Relief Volunteering (disaster-relief-volunteering) 1.0.0 draft skill ladder, unpaid callings U19, PR https://github.com/First-Rungs/ladders/pull/847 (catalog row included; review pending; two new Safety Gates held). Web: about 10 link checks, 2 page reads.
 ## Mon 7 Dec 2026 — Callings B: Interfaith Cooperation 1.0.0 draft (unpaid callings U32, PR #862)
