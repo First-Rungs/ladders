@@ -113,6 +113,7 @@ export const LADDER_IDS = new Set([
   'chinese-characters',
   'chiropractic-and-osteopathy',
   'choir-singing',
+  'citizen-science',
   'citizenship',
   'civics-and-government',
   'civil-engineering',
