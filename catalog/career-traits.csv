@@ -315,6 +315,9 @@ onet_soc,title,onet_release,values_release,styles,interests,values,note
 39-9032.00,Recreation Workers,31.0,30.2,Cooperation;Dependability;Social Orientation;Leadership Orientation;Optimism,R:3.75;I:1.98;A:3.05;S:4.9;E:4.51;C:3.46,Relationships;Independence;Achievement,
 39-9041.00,Residential Advisors,31.0,30.2,Dependability;Cooperation;Empathy;Social Orientation;Optimism,R:2.82;I:2.37;A:2.25;S:5.28;E:3.81;C:4.63,Relationships;Support;Independence,
 39-9099.00,"Personal Care and Service Workers, All Other",31.0,30.2,,,,no Work Styles data for this code in this release
+41-1011.00,First-Line Supervisors of Retail Sales Workers,31.0,30.2,Dependability;Leadership Orientation;Social Orientation;Cooperation;Achievement Orientation,R:2.75;I:1.14;A:1;S:3.64;E:7;C:5.61,Independence;Relationships;Working Conditions,
+41-2011.00,Cashiers,31.0,30.2,Dependability;Integrity;Social Orientation;Attention to Detail;Cooperation,R:2.9;I:1;A:1;S:2.59;E:3.62;C:6.21,Relationships;Support;Achievement,
+41-2021.00,Counter and Rental Clerks,31.0,30.2,Social Orientation;Dependability;Cooperation;Attention to Detail;Integrity,R:3.17;I:1;A:1.27;S:3.3;E:3.86;C:5.9,Relationships;Support;Independence,
 41-2022.00,Parts Salespersons,31.0,30.2,Dependability;Social Orientation;Attention to Detail;Cooperation;Integrity,R:5.64;I:1.6;A:1;S:1.96;E:3.83;C:5.12,Relationships;Independence;Support,
 41-2031.00,Retail Salespersons,31.0,30.2,Social Orientation;Optimism;Dependability;Cooperation;Perseverance,R:3.2;I:1;A:1.98;S:2.96;E:6.13;C:5.17,Relationships;Support;Achievement,
 41-3021.00,Insurance Sales Agents,31.0,30.2,Social Orientation;Dependability;Perseverance;Achievement Orientation;Integrity,R:1;I:2.25;A:1.09;S:3.71;E:5.95;C:5.46,Relationships;Independence;Achievement,
@@ -328,6 +331,7 @@ onet_soc,title,onet_release,values_release,styles,interests,values,note
 43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,31.0,30.2,Dependability;Leadership Orientation;Cooperation;Social Orientation;Attention to Detail,R:1.58;I:1.38;A:1;S:4.33;E:6.9;C:5.7,Support;Relationships;Independence,
 43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",31.0,30.2,Attention to Detail;Dependability;Cautiousness;Integrity;Achievement Orientation,R:1.63;I:2.18;A:1;S:1.49;E:2.87;C:7,Support;Relationships;Achievement,
 43-4051.00,Customer Service Representatives,31.0,30.2,Dependability;Self-Control;Cooperation;Social Orientation;Empathy,R:1.97;I:1.63;A:1;S:3.77;E:5.08;C:6.32,Relationships;Support;Independence,
+43-4151.00,Order Clerks,31.0,30.2,Attention to Detail;Dependability;Cooperation;Integrity;Social Orientation,R:2.57;I:1;A:1;S:2.52;E:4.54;C:6.97,Support;Independence;Working Conditions,
 43-5021.00,Couriers and Messengers,31.0,30.2,Dependability;Attention to Detail;Integrity;Cautiousness;Social Orientation,R:4.47;I:1.07;A:1;S:2.96;E:2.86;C:5.07,Relationships;Support;Working Conditions,
 43-5031.00,Public Safety Telecommunicators,31.0,30.2,Stress Tolerance;Self-Control;Integrity;Dependability;Attention to Detail,R:4.33;I:2.91;A:1;S:3.65;E:2.89;C:5.52,Relationships;Support;Achievement,
 43-6013.00,Medical Secretaries and Administrative Assistants,31.0,30.2,Attention to Detail;Dependability;Cooperation;Integrity;Social Orientation,R:2.29;I:3.02;A:1;S:4.13;E:3.17;C:6.67,Relationships;Support;Working Conditions,
