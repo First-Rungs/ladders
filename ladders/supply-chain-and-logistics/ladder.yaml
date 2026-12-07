@@ -1,0 +1,173 @@
+id: supply-chain-and-logistics
+name: Supply Chain and Logistics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: supply-chain-and-logistics
+summary: >
+  Getting goods to the people who need them: from keeping a household's
+  supplies counted and stocked, through safe warehouse work, receiving,
+  shipping and planning, to analysing and managing supply chains and designing
+  resilient networks that others learn to run.
+why_it_matters: >
+  Everything people buy, eat or use moves through a supply chain, and the work
+  employs millions, from stockers and freight handlers to logisticians. Robots
+  and software now pick, sort and forecast, so the valuable skills are
+  planning, judging data, solving problems when something breaks and leading
+  the people and machines that move goods.
+who_masters:
+  summary: >
+    People who master supply chains tend to follow through on every order, check
+    the details, keep honest records, think before acting and take the lead when
+    a shipment goes wrong. The work is organised and enterprising, with a
+    practical side. Each habit is practised on the rungs, from counting a pantry
+    to designing a network, not given.
+  habits:
+  - habit: Taking the lead
+    work_style: 1.D.1.i
+    how_it_grows: At rung 50 the learner coordinates a late shipment with carriers and customers, and at rung 80 leads a distribution center's team.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: At rung 30 the learner finishes every pick on their list before the truck leaves, and at rung 70 keeps a plan on schedule across a season.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: At rung 40 the learner receives a shipment against its purchase order and finds every difference, and at rung 60 cleans the data before an analysis.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: At rung 40 the learner records counts as they are, and at rung 80 runs supplier contracts and audits fairly.
+  - habit: Starting without being asked
+    work_style: 1.D.1.e
+    how_it_grows: At rung 50 the learner spots a stock-out coming and reorders before it happens, and at rung 90 builds a plan for disruptions before they arrive.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [13-1081.00, 11-3071.04, 43-5071.00, 53-7065.00, 43-5011.01, 11-3061.00]
+workforce_entry:
+  rung: 30
+  roles:
+  - warehouse associate
+  - stocker and order filler
+  - material handler
+  basis:
+    method: rung-text
+    note: Warehouse associates, stockers and material handlers are hired for reliable, safe work in a warehouse or stockroom with on-the-job training, which is what rung 30 describes. Receiving and shipping clerk work is rung 40 and logistics coordinator work is rung 50.
+scope: >
+  Moving and managing goods: inventory, warehousing, stocking, picking and
+  packing, receiving and shipping, material handling, transportation planning
+  and dispatch, freight and customs basics, purchasing and supplier
+  management, demand and supply planning, logistics analysis, distribution
+  center management, and supply chain design, risk and resilience.
+  Calibration: 100 is master level, a highly capable professional with
+  master's-level depth in supply chain management (for example MIT's master's
+  program or an equal) and top professional certification (such as ASCM's CSCP
+  and CLTD), who designs resilient supply chains and trains those who run
+  them. Neighbours: driving trucks and buses is Ground Transportation
+  Operations; operating forklifts as a career with heavy equipment is Heavy
+  Equipment Operation; running factories is Manufacturing Technology; the
+  postal service is Postal and Courier Services; selling is Sales. Beyond 100
+  (a note, not a rung): research on supply chains, teaching graduate courses,
+  and leading a global company's supply chain or national logistics systems.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - occupational-safety
+  - mathematics
+  feeds:
+  - management
+  - entrepreneurship
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Certified Logistics Associate (CLA)
+  issuer: Manufacturing Skill Standards Council (MSSC)
+  rung: 30
+  url: https://www.msscusa.org/certification/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Forklift operator training and evaluation under 29 CFR 1910.178(l)
+  issuer: The employer or training program
+  rung: 40
+  url: https://www.osha.gov/powered-industrial-trucks
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Logistics Technician (CLT)
+  issuer: Manufacturing Skill Standards Council (MSSC)
+  rung: 40
+  url: https://www.msscusa.org/certification/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified in Logistics, Transportation and Distribution (CLTD)
+  issuer: Association for Supply Chain Management (ASCM)
+  rung: 70
+  url: https://www.ascm.org/learning-development/certifications-credentials/cltd/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified in Planning and Inventory Management (CPIM)
+  issuer: Association for Supply Chain Management (ASCM)
+  rung: 70
+  url: https://www.ascm.org/learning-development/certifications-credentials/cpim/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Customs broker license
+  issuer: U.S. Customs and Border Protection
+  rung: 70
+  url: https://www.cbp.gov/trade/programs-administration/customs-brokers/license
+  note: About this rung for the customs path only. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Supply Chain Professional (CSCP)
+  issuer: Association for Supply Chain Management (ASCM)
+  rung: 80
+  url: https://www.ascm.org/learning-development/certifications-credentials/cscp/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Professional in Supply Management (CPSM)
+  issuer: Institute for Supply Management
+  rung: 80
+  url: https://www.ismworld.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Master's degree in supply chain management (MIT Supply Chain Management program as an example)
+  issuer: Massachusetts Institute of Technology
+  rung: 100
+  url: https://scm.mit.edu/
+  note: About this rung for knowledge depth, together with a record of designing supply chains and training others; any comparable master's fits. Proposal until a maintainer confirms.
+sources:
+- title: Logisticians (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/business-and-financial/logisticians.htm
+  used_for: first job and the upper rungs
+- title: Logisticians (13-1081.00)
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/13-1081.00
+  used_for: who masters it and the tasks of rungs 50 to 70
+- title: Certifications and credentials
+  publisher: Association for Supply Chain Management
+  url: https://www.ascm.org/
+  used_for: defining rungs 70 to 100 (CPIM, CLTD, CSCP)
+- title: MSSC certifications
+  publisher: Manufacturing Skill Standards Council
+  url: https://www.msscusa.org/certification/
+  used_for: rungs 30 and 40 (Certified Logistics Associate and Technician)
+- title: Warehousing
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/warehousing
+  used_for: Safety Gates at rungs 30 and 40
+- title: Powered industrial trucks
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/powered-industrial-trucks
+  used_for: rung 40 Safety Gate (forklift training)
+- title: Customs broker license
+  publisher: U.S. Customs and Border Protection
+  url: https://www.cbp.gov/trade/programs-administration/customs-brokers/license
+  used_for: rung 70 (customs path)
+- title: MIT Center for Transportation & Logistics
+  publisher: Massachusetts Institute of Technology
+  url: https://scm.mit.edu/
+  used_for: defining rung 100
+- title: Institute for Supply Management
+  publisher: ISM
+  url: https://www.ismworld.org/
+  used_for: rung 80 (purchasing and supply management)
+- title: Council of Supply Chain Management Professionals
+  publisher: CSCMP
+  url: https://cscmp.org/
+  used_for: rungs 60 to 90
+license: CC-BY-4.0
