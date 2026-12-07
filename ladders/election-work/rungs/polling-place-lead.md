@@ -22,7 +22,10 @@ prerequisites:
 next:
 - ladder: election-work
   rung: poll-worker-trainer
-safety: []
+safety:
+- can_do: election-work-4-hands-1
+  why: Working a polling place is paid public-facing work with strangers. The same terms as the rung 2 gate (2-hands-1), held for Jordan with it, so only as appointed by the local election office, after its training and oath, within the state's rules on who may serve, and never alone with ballots or equipment.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: website
@@ -65,4 +68,4 @@ Election office staff check each can-do.
 
 ## Safety
 
-No Safety Gate on this rung.
+- `election-work-4-hands-1` (Safety Gate, held for Jordan): poll work under the same terms as the rung 2 gate.

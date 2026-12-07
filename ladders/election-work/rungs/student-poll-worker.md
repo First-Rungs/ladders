@@ -28,8 +28,8 @@ next:
   rung: experienced-poll-worker
 safety:
 - can_do: election-work-2-hands-1
-  why: The election office sets who may serve, the hours and the pay; parents may want to check the shift length, the location and transport for an early start and a late finish. The learner keeps a phone with them and does not leave the polling place with ballots or materials.
-  tier: note
+  why: Working a polling place is paid public-facing work with strangers. Only as a poll worker the local election office has appointed, after its training and oath, under the chief judge and within the state's rules on who may serve (including student poll workers) and youth-labor rules; never alone with ballots or equipment, and never leaving the polling place with them. Parents check the shift length, location and transport for an early start and a late finish. New gate, held for Jordan, 7 Dec 2026.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: program
@@ -73,7 +73,7 @@ The polling place's chief judge or the election office checks each can-do.
 
 ## Safety
 
-- `election-work-2-hands-1` (parent note): the election office sets who may serve, the hours and the pay; parents check shift length and transport.
+- `election-work-2-hands-1` (Safety Gate, new, held for Jordan): poll work only as appointed by the election office, after its training and oath, under the chief judge and the state's rules on who may serve; never alone with ballots; parents check shift length and transport.
 
 ## Credentials
 
