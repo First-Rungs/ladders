@@ -973,3 +973,5 @@
 - 7 Dec 2026: Independent review of ui/dropdowns (One Select; wide ladders-needing-contributors table): PASS WITH FIXES (stacked cards keep need chips and How to help links in clean columns; the review picker gives the select the whole row on phones; the select check accepts a wrapper with other attributes), docs/reviews/ui-dropdowns.md.
 
 - 7 Dec 2026: Restored CRLF line endings in catalog/coverage/soc-coverage.csv (the Office Administration merge, #834, rewrote the file with LF; no row changed). Keeps every open branch that edits the file mergeable. Branch gaps/coverage-crlf.
+- 7 Dec 2026: Career pages and /compare/ show BLS Employment Projections typical education to enter, work experience needed and on-the-job training (experience and training hidden when "None" on career pages; on /compare/ when "None" in every column). Branch fix-7dec/career-education; coordinator-approved. PR #882.
+- 7 Dec 2026: Independent review of #882 (BLS entry rows): PASS WITH FIXES (projection period added to the career-page tiles), docs/reviews/career-education.md.
