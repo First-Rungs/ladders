@@ -101,6 +101,7 @@ export const LADDER_IDS = new Set([
   'ceramics',
   'chain-reaction-machines',
   'character-design',
+  'charitable-giving',
   'cheer-jumps-and-motions',
   'cheer-stunting',
   'cheerleading',
