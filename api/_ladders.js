@@ -58,6 +58,7 @@ export const LADDER_IDS = new Set([
   'bass-guitar',
   'beading',
   'beat-making',
+  'becoming-a-father',
   'beekeeping',
   'bicycle-mechanics',
   'bike-repair',
