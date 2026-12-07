@@ -1,0 +1,162 @@
+id: hospitality-management
+name: Hospitality and Food Service Management
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: hospitality-management
+summary: >
+  Welcoming guests and running the places that host them: from welcoming a
+  guest at home, through front desk, concierge and supervisor work, to
+  managing hotels and restaurants as businesses and leading hospitality groups
+  and the people who will lead them.
+why_it_matters: >
+  Hotels, restaurants, resorts and travel employ millions and give many young
+  people their first chance to lead a team. Booking engines, dynamic pricing
+  and service robots now handle routine steps, so what stays valuable is warm,
+  attentive service, judgment with guests and staff, and running a property
+  well as a business.
+who_masters:
+  summary: >
+    People who master hospitality management tend to reach out to guests and
+    staff, stay positive and steady under pressure, work closely with every
+    department, notice what a guest needs and follow through on every promise.
+    The work is enterprising and organised, with a warm social side. Each habit
+    is practised on the rungs, from a guest at home to leading a hotel group,
+    not given.
+  habits:
+  - habit: Reaching out to people
+    work_style: 1.D.2.f
+    how_it_grows: At rung 10 the learner welcomes a visiting guest at home, and at rung 50 knows the regular guests and staff of their shift by name.
+  - habit: Staying positive under pressure
+    work_style: 1.D.2.e
+    how_it_grows: At rung 40 the learner stays warm through a full front desk with a delayed tour group, and at rung 70 keeps a team steady through a sold-out weekend.
+  - habit: Working well with others
+    work_style: 1.D.2.d
+    how_it_grows: At rung 50 the learner coordinates housekeeping, maintenance and the front desk for a shift, and at rung 80 leads every department of a large property together.
+  - habit: Noticing what others need
+    work_style: 1.D.2.c
+    how_it_grows: At rung 40 the learner anticipates a guest's needs from their reservation, and at rung 80 designs service around what guests value.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: At rung 30 the learner completes every guest request they take, and at rung 60 meets the department's budget and standards month after month.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [11-9081.00, 11-9051.00, 43-4081.00, 39-6012.00, 35-1012.00, 39-6011.00]
+workforce_entry:
+  rung: 30
+  roles:
+  - front desk agent
+  - bellhop
+  - concierge assistant
+  basis:
+    method: rung-text
+    note: Front desk agents, bellhops and concierge assistants are hired for courtesy, reliability and accurate use of the property's systems, then trained on the job, which is what rung 30 describes. Shift supervision is rung 50.
+scope: >
+  Hospitality operations and management in hotels, resorts, restaurants,
+  clubs, cruise and travel: guest welcome and service, front office and
+  reservations, concierge, bell and passenger service, housekeeping and rooms
+  operations, food and beverage management, guest recovery, safety and
+  security for guests, supervision, revenue and cost management, brand
+  standards, general management and leading hospitality groups. Calibration:
+  100 is master level, a highly capable professional with master's-level depth
+  in hospitality management (for example Cornell's master of management in
+  hospitality or an equal) and top professional recognition (such as AHLEI's
+  Certified Hotel Administrator), who leads hospitality enterprises and trains
+  their leaders. Neighbours: serving food and drink is Food and Beverage
+  Service; cooking is Culinary Arts; events are Event Planning; tourism and
+  recreation programs are Tourism, Recreation and Sport Management; running
+  any business is Management and Entrepreneurship. Beyond 100 (a note, not a
+  rung): leading a national hotel or restaurant company, graduate teaching, research and national standards in hospitality.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - food-and-beverage-service
+  - customer-service
+  - leadership
+  feeds:
+  - management
+  - entrepreneurship
+  - event-planning
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Certified Guest Service Professional (CGSP)
+  issuer: American Hotel & Lodging Educational Institute (AHLEI)
+  rung: 40
+  url: https://www.ahlei.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Hospitality Supervisor (CHS)
+  issuer: American Hotel & Lodging Educational Institute (AHLEI)
+  rung: 50
+  url: https://www.ahlei.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: ServSafe Manager (Certified Food Protection Manager)
+  issuer: National Restaurant Association
+  rung: 60
+  url: https://www.servsafe.com/ServSafe-Manager
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Hospitality Department Trainer and department manager certifications
+  issuer: American Hotel & Lodging Educational Institute (AHLEI)
+  rung: 60
+  url: https://www.ahlei.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Revenue Management Executive (CRME)
+  issuer: Hospitality Sales and Marketing Association International (HSMAI)
+  rung: 80
+  url: https://www.hsmai.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Hotel Administrator (CHA)
+  issuer: American Hotel & Lodging Educational Institute (AHLEI)
+  rung: 80
+  url: https://www.ahlei.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Master's degree in hospitality management (Cornell Nolan School of Hotel Administration as an example)
+  issuer: Universities
+  rung: 100
+  url: https://sha.cornell.edu/
+  note: About this rung for knowledge depth, together with a record of leading hospitality businesses and training leaders. Proposal until a maintainer confirms.
+sources:
+- title: Lodging Managers (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/management/lodging-managers.htm
+  used_for: first job and the upper rungs
+- title: Food Service Managers (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/management/food-service-managers.htm
+  used_for: rungs 50 to 80 (food service management)
+- title: Lodging Managers (11-9081.00)
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/11-9081.00
+  used_for: who masters it and the tasks of rungs 50 to 80
+- title: American Hotel & Lodging Educational Institute
+  publisher: AHLEI
+  url: https://www.ahlei.org/
+  used_for: rungs 40 to 80 (line, supervisor, manager and executive certifications)
+- title: ServSafe Manager
+  publisher: National Restaurant Association
+  url: https://www.servsafe.com/ServSafe-Manager
+  used_for: rung 60
+- title: Hospitality Sales and Marketing Association International
+  publisher: HSMAI
+  url: https://www.hsmai.org/
+  used_for: rung 80 (revenue management)
+- title: American Hotel & Lodging Association
+  publisher: AHLA
+  url: https://www.ahla.com/
+  used_for: rungs 30 to 90
+- title: Nolan School of Hotel Administration
+  publisher: Cornell University
+  url: https://sha.cornell.edu/
+  used_for: defining rung 100
+- title: Child labor
+  publisher: Wage and Hour Division, U.S. Department of Labor
+  url: https://www.dol.gov/agencies/whd/child-labor
+  used_for: rung 30 Safety Gate
+license: CC-BY-4.0
