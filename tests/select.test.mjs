@@ -19,6 +19,9 @@ test('selectProblems: a raw or half-styled <select> fails, the standard passes',
   assert.equal(selectProblems('<span class="select-box"><select id="a"></select></span>').length, 1, 'wrapper but no class f');
   assert.deepEqual(selectProblems('<span class="select-box"><select class="f" id="a"></select></span>'), []);
   assert.deepEqual(selectProblems(`<span class='select-box'><select id='a' class='f wide'></select></span>`), []);
+  assert.deepEqual(selectProblems('<span id="w" class="x select-box" data-k="1">\n  <select data-class="g" class="f"></select></span>'), [], 'wrapper with other attributes and classes');
+  assert.equal(selectProblems('<span class="select-box-x"><select class="f"></select></span>').length, 1, 'a look-alike class is not the wrapper');
+  assert.equal(selectProblems('<span class="select-box"></span><p><select class="f"></select></p>').length, 1, 'a closed wrapper earlier does not count');
 });
 
 test('no bare <select> in site or app source', () => {

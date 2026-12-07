@@ -552,7 +552,7 @@ export function selectProblems(text, label = 'source') {
   for (const m of text.matchAll(/<select\b[^>]*>/g)) {
     const at = `${label}:${text.slice(0, m.index).split('\n').length}`;
     if (!/\bclass=(["'])(?:[^"']*\s)?f(?:\s[^"']*)?\1/.test(m[0])) out.push(`${at}: <select> without class "f"; use the Select in /design-system/#c-select`);
-    if (!/<span class=(["'])select-box(?:\s[^"']*)?\1>\s*$/.test(text.slice(Math.max(0, m.index - 80), m.index))) out.push(`${at}: <select> not inside <span class="select-box">; use the Select in /design-system/#c-select`);
+    if (!/<span\b[^>]*\bclass=(["'])(?:[^"']*\s)?select-box(?:\s[^"']*)?\1[^>]*>\s*$/.test(text.slice(Math.max(0, m.index - 160), m.index))) out.push(`${at}: <select> not inside <span class="select-box">; use the Select in /design-system/#c-select`);
   }
   return out;
 }

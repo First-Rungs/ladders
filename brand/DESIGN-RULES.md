@@ -47,7 +47,7 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 ## Fields
 
 - Every text field, search field, text area and select uses the one field style: `--input-*` tokens, a hairline border, `--input-radius`, and at least `--size-touch` tall. A search box is a field plus a primary button beside it (`.sbox`); it has no border, corner or type size of its own.
-- Every dropdown is the one Select (`/design-system/#c-select`): a native `<select class="f">` inside `<span class="select-box">`, with `appearance: none` and the chevron-down UI icon drawn in the text color. It keeps the native picker on phones and for screen readers. No option is ever cut short: filter rows wrap so each select keeps the width of its longest option, and option labels stay short. `npm run check` fails on a bare `<select>`. A type-to-find list of hundreds of choices is a combobox instead (the compare page).
+- Every dropdown is the one Select (`/design-system/#c-select`): a native `<select class="f">` inside `<span class="select-box">`, with `appearance: none` and the chevron-down UI icon drawn in the text color. It keeps the native picker on phones and for screen readers. No option is ever cut short: filter rows wrap so each select keeps the width of its longest option, a select beside a button takes the whole row on phones with the button below, and option labels stay short. `npm run check` fails on a bare `<select>`. A type-to-find list of hundreds of choices is a combobox instead (the compare page).
 
 ## Buttons
 

@@ -646,6 +646,8 @@ form.needsf{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-3);align-
 .needs-more{text-align:center}
 @media (max-width: token(breakpoint.sm)){
   .needsf>div{flex-basis:100%}
+  /* A select beside a button gets the whole row on phones, so long ladder names are not cut short; the button sits below. */
+  .sbox:has(.select-box){flex-wrap:wrap}.sbox .select-box{flex-basis:100%}
 }
 @media (max-width: token(breakpoint.md)){
   .needs table{min-width:0}.needs thead{position:absolute;width:var(--border-hairline);height:var(--border-hairline);overflow:hidden;clip:rect(0 0 0 0)}
@@ -654,7 +656,8 @@ form.needsf{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-3);align-
   .needs td,.needs tbody th{border:0;padding:var(--space-0-5) 0;display:grid;grid-template-columns:var(--tell-label-width) 1fr;gap:var(--space-2);text-align:left}.needs td.num{text-align:left}
   .needs td::before,.needs tbody th::before{content:attr(data-label);color:var(--text-muted);font-size:var(--font-size-xs);font-weight:var(--font-weight-regular)}
   .needs tbody th{grid-template-columns:1fr;font-size:var(--font-size-md)}.needs tbody th::before{display:none}
-  .needs td.needs-c{min-width:0}.needs td.needs-how{grid-template-columns:1fr;gap:var(--space-1)}
+  .needs td.needs-c{min-width:0}.needs td.needs-how{grid-template-columns:1fr;gap:var(--space-1)}.needs td.needs-how br{display:none}.needs td.needs-how a{justify-self:start}
+  .needs td.needs-b{row-gap:var(--space-1)}.needs td.needs-b::before{grid-row:1/span 2}.needs td.needs-b>.kchip{grid-column:2;justify-self:start;margin:0}
 }
 /* Mentor programs (/mentor-programs/, Draft): one card per program; one column on narrow screens. */
 .mprogs{list-style:none;padding:0;margin:var(--space-3) 0 var(--space-5);display:grid;grid-template-columns:1fr 1fr;gap:var(--space-3)}
