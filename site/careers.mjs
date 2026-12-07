@@ -96,7 +96,8 @@ export const prepTiles = (f) => {
   return PREP_TILES.map(([k, label, keepNone]) => {
     const v = String(f[k] ?? '').trim();
     if (!v || (!keepNone && v.toLowerCase() === 'none')) return '';
-    return `<li><b>${label} (BLS Employment Projections)</b>${e(v)}</li>`;
+    const src = f.outlook_period ? `BLS Employment Projections, ${String(f.outlook_period).replace('-', '–').replace(/[<>&"']/g, '')}` : 'BLS Employment Projections';
+    return `<li><b>${label} (${src})</b>${e(v)}</li>`;
   }).filter(Boolean).join('\n');
 };
 

@@ -61,6 +61,7 @@ test('BLS entry tiles: education always shows; experience and training hide when
   assert.doesNotMatch(none, /Work experience needed|On-the-job training/);
   assert.equal(prepTiles({ education: '', experience: '', training: '' }), '');
   assert.equal(prepTiles({}), '');
+  assert.match(prepTiles({ education: "Master's degree", outlook_period: '2025-35' }), /\(BLS Employment Projections, 2025–35\)<\/b>/);
 });
 
 test('every career-data.csv row with BLS entry columns yields an education tile', () => {
