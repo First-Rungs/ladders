@@ -18,3 +18,5 @@
 - Not opened: Khan Academy home page and 4-H programs (both live on many ladders); the Teaching and Tutoring ladder page.
 
 **Safety (review addition).** Tutoring That Lasts now flags practice design (inside the program, as Teaching and Tutoring rung 25 does) and judging AI explanations (no tutee's private information goes into an AI tool; only tools the program or a parent approves).
+
+**Unpaid callings U34 (7 Dec 2026, version 1.0.1).** Checked against the calling: the four rungs cover volunteer tutoring from home help to tutoring inside a program; the master practitioner who trains other tutors (ruling 8b) sits in the Teaching and Tutoring field ladder, which this ladder counts toward (rung 25) and feeds. The catalog's literacy anchors: Reading Partners' volunteer page (opened; it describes a weekly session of a little over an hour with training) is added as a source and a way to learn at rung 3. ProLiteracy refused the link checker (403) and is not cited.
