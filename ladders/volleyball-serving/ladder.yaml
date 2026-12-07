@@ -1,0 +1,50 @@
+id: volleyball-serving
+name: Volleyball Serving
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: volleyball
+summary: >-
+  Serving in volleyball: from an underhand serve over a lowered net to an overhand float or topspin serve aimed at a zone, kept in under match pressure.
+why_it_matters: >-
+  The serve is the one skill a player does alone, and every point starts with it. Choosing a target from what the other team does is the server's own judgment.
+scope: >-
+  The underhand serve, the overhand float serve and the topspin serve, in indoor six-a-side and sand doubles play, learned in a school, recreation or junior club program with a coach. The jump serve is named as a next step and is learned only as a coach introduces it. Passing and setting belong to the Volleyball Passing and Setting skill ladder; attacking, team systems and officiating belong to the Volleyball field ladder. Counts toward Volleyball rung 15 for the serving strand only (the serving can-dos of rungs 0 to 15). The league's current rulebook (NFHS for most US high schools, USA Volleyball for junior clubs) sets the service rules; First Rungs points to it and restates none of it.
+rungs:
+- slug: first-serves
+  name: First Serves
+- slug: overhand-serve
+  name: Overhand Serve
+- slug: serving-to-zones
+  name: Serving to Zones
+- slug: serving-under-pressure
+  name: Serving Under Pressure
+counts_toward:
+- ladder: volleyball
+  rung: 15
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - volleyball
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: 'Resources for coaches: IMPACT, Coach Academy, lesson plans and drills'
+  publisher: USA Volleyball
+  url: https://usavolleyball.org/resources-for-coaches/
+  used_for: the order of serving skills (cited by the live Volleyball ladder; not reopened)
+- title: Volleyball rules publications
+  publisher: NFHS
+  url: https://www.nfhs.org/sports/volleyball/rules
+  used_for: service rules at rungs 1 to 4, pointed to and never restated
+- title: Try Volleyball
+  publisher: USA Volleyball
+  url: https://usavolleyball.org/try-volleyball/
+  used_for: introductory clinics at rung 1
+license: CC-BY-4.0
