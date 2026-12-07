@@ -1,0 +1,155 @@
+id: office-administration
+name: Office Administration
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: office-administration
+summary: >
+  Keeping an organization's work organised and moving: from keeping a personal
+  calendar and files, through front desk, records and assistant work, to
+  running an office, supporting executives and designing the administrative
+  systems that others learn to run.
+why_it_matters: >
+  Every school, clinic, business and public office depends on people who keep
+  schedules, records and communication in order, and these roles employ
+  millions. Software and AI now type, file and schedule, so the valuable
+  skills are judgment, discretion, organizing people and work, and making sure
+  the tools are used well.
+who_masters:
+  summary: >
+    People who master office administration tend to follow through, check
+    details, work well with others, reach out to the people they serve and keep
+    composure when many requests arrive at once. The work is organised and
+    enterprising, with a social side. Each habit is practised on the rungs, from
+    a school folder system to running an office, not given.
+  habits:
+  - habit: Reaching out to people
+    work_style: 1.D.2.f
+    how_it_grows: At rung 30 the learner greets every visitor and caller warmly, and at rung 60 keeps an executive's contacts informed and on side.
+  - habit: Working well with others
+    work_style: 1.D.2.d
+    how_it_grows: At rung 40 the learner coordinates calendars across a team, and at rung 70 leads the administrative staff of an office.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: At rung 20 the learner sends a club's minutes the day after each meeting, and at rung 50 keeps every office deadline on a tracked list.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: At rung 30 the learner enters data without errors, and at rung 60 prepares board papers that are complete and correct.
+  - habit: Keeping composure
+    work_style: 1.D.4.b
+    how_it_grows: At rung 40 the learner handles a busy front desk calmly, and at rung 60 manages competing requests from leaders without losing track.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [43-6014.00, 43-9061.00, 43-4171.00, 43-6011.00, 43-1011.00, 11-3012.00]
+workforce_entry:
+  rung: 30
+  roles:
+  - receptionist
+  - office clerk
+  - data entry clerk
+  basis:
+    method: rung-text
+    note: Receptionists, general office clerks and data entry clerks are hired for courtesy, accurate keyboard and filing work and reliability, then trained on the office's systems, which is what rung 30 describes. Administrative assistant work for a team is rung 40.
+scope: >
+  Administrative work in any organization: front desk and reception,
+  telephones and correspondence, scheduling and calendars, data entry and
+  records, filing and records management, mail, office software and
+  automation, confidentiality, meeting and travel support, executive
+  assistance, office management and administrative services management.
+  Calibration: 100 is master level, a highly capable professional with
+  master's-level depth in organizational management or public administration
+  and top professional recognition (such as IAAP's Certified Administrative
+  Professional with a record of leading administration), who designs
+  administrative systems and trains their leaders. Neighbours: bookkeeping and
+  accounting are Accounting; medical offices are Health Administration;
+  records as an archive are Archives and Records; managing a business is
+  Management; human resources is Human Resources. Beyond 100 (a note, not a rung): directing administration for a large
+  organization, teaching graduate courses and leading national standards for
+  administrative practice.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - keyboarding
+  - writing
+  feeds:
+  - management
+  - human-resources
+  - health-administration
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Microsoft Office Specialist (Associate)
+  issuer: Microsoft through Certiport
+  rung: 40
+  url: https://certiport.pearsonvue.com/Certifications/Microsoft/MOS/Overview
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Microsoft Office Specialist Expert
+  issuer: Microsoft through Certiport
+  rung: 50
+  url: https://certiport.pearsonvue.com/Certifications/Microsoft/MOS/Overview
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Administrative Professional (CAP)
+  issuer: International Association of Administrative Professionals (IAAP)
+  rung: 60
+  url: https://www.iaap-hq.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: CAP with Organizational Management specialty
+  issuer: International Association of Administrative Professionals (IAAP)
+  rung: 70
+  url: https://www.iaap-hq.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Records Manager (CRM)
+  issuer: Institute of Certified Records Managers
+  rung: 80
+  url: https://www.icrm.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Master's degree in public administration or organizational management
+  issuer: Universities
+  rung: 100
+  url: https://www.naspaa.org/
+  note: About this rung for knowledge depth, together with a record of designing administrative systems and training others. Proposal until a maintainer confirms.
+sources:
+- title: Secretaries and Administrative Assistants (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/office-and-administrative-support/secretaries-and-administrative-assistants.htm
+  used_for: first job and why it matters
+- title: Secretaries and Administrative Assistants, Except Legal, Medical, and Executive (43-6014.00)
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/43-6014.00
+  used_for: who masters it and the tasks of rungs 30 to 60
+- title: Certified Administrative Professional
+  publisher: International Association of Administrative Professionals
+  url: https://www.iaap-hq.org/
+  used_for: rungs 60 and 70
+- title: Microsoft Office Specialist
+  publisher: Certiport (Pearson VUE)
+  url: https://certiport.pearsonvue.com/Certifications/Microsoft/MOS/Overview
+  used_for: rungs 40 and 50
+- title: Institute of Certified Records Managers
+  publisher: ICRM
+  url: https://www.icrm.org/
+  used_for: rung 80
+- title: ARMA International
+  publisher: ARMA International
+  url: https://www.arma.org/
+  used_for: rungs 50 to 90 (records and information management)
+- title: HIPAA for professionals
+  publisher: U.S. Department of Health and Human Services
+  url: https://www.hhs.gov/hipaa/index.html
+  used_for: rung 50 (confidential records)
+- title: NASPAA
+  publisher: Network of Schools of Public Policy, Affairs and Administration
+  url: https://www.naspaa.org/
+  used_for: defining rung 100
+- title: FBLA
+  publisher: Future Business Leaders of America
+  url: https://www.fbla.org/
+  used_for: rungs 20 to 50
+license: CC-BY-4.0

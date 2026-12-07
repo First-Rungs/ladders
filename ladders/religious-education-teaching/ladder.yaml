@@ -1,0 +1,87 @@
+id: religious-education-teaching
+name: Religious Education Teaching
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: religious-ministry
+summary: Teaching children, teens or adults in a faith community's religious education program well and safely, from assisting a teacher as a classroom aide, through teaching and leading classes, to coordinating a program and training its volunteer teachers. The ladder is about how to teach and care for learners, never about what any tradition believes.
+why_it_matters: Most religious education in the United States is taught by volunteers, often with little training, and a child's memory of a class depends as much on the teacher's care as on the lesson. A young person who learns to teach well and keep children safe can grow into the teacher and trainer a community depends on.
+scope: 'Volunteer teaching in religious education programs of every tradition, such as Sunday schools, catechesis, Hebrew and religious schools, weekend Islamic schools, Bala Vihar and other children''s and youth classes, and adult classes: planning lessons, managing a class, teaching learners of different ages and needs, including children with disabilities, working with parents, youth protection, coordinating a program, and training volunteer teachers. The content of every lesson comes from the learner''s own tradition and its leaders; this ladder sets no doctrine, favors no tradition, and judges only how well and how safely the learner teaches. Each tradition''s own teacher training is cited as an example. Youth protection runs through every rung. Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): this calling is climbed mostly as an adult, so the top rung is a master practitioner who trains others: a teacher trainer who prepares and coaches a program''s volunteer teachers.
+  Rungs 1 and 2 cover what a young person can do now (assisting a teacher, then teaching a class with an adult in charge); rungs 3 to 5 are adult roles. No rung is tied to an age. Neighbours: Faith Leadership and Ministry and Teaching are the field ladders this skill counts toward. Teaching a Skill holds teaching any skill in general; Youth Ministry (queued) holds leading young people''s groups in a faith community; Youth Group Leadership holds secular youth groups; Tutoring holds one-to-one academic help.'
+rungs:
+- slug: classroom-aide
+  name: Classroom Aide
+- slug: classroom-teacher
+  name: Classroom Teacher
+- slug: lead-teacher
+  name: Lead Teacher
+- slug: program-coordinator
+  name: Program Coordinator
+- slug: teacher-trainer
+  name: Teacher Trainer
+counts_toward:
+- ladder: religious-ministry
+  rung: 30
+- ladder: religious-ministry
+  rung: 50
+- ladder: teaching
+  rung: 30
+related_ladders:
+  builds_on:
+  - teaching-a-skill
+  feeds:
+  - religious-ministry
+  - teaching
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: The program's youth protection training (for example MinistrySafe, Darkness to Light's Stewards of Children, or a diocesan or denominational safe environment course)
+  issuer: Faith communities and their training providers
+  rung: 1
+  url: https://www.d2l.org/training-catalog/stewards-of-children/
+  note: Each community sets which course its aides and teachers take. A proposal until a maintainer confirms it.
+- credential: Basic catechist certification or the community's own first-level teacher training
+  issuer: Dioceses, denominations, synagogues, mosques and other faith communities
+  rung: 2
+  url: https://www.usccb.org/committees/evangelization-catechesis
+  note: The US Conference of Catholic Bishops' committee is one example of a body that oversees catechist formation; each diocese sets its own certification. Other traditions have their own. A proposal until a maintainer confirms it.
+- credential: Advanced catechist or master teacher certification, or the community's equivalent
+  issuer: Dioceses, denominations and other faith communities
+  rung: 3
+  url: https://www.usccb.org/committees/evangelization-catechesis
+  note: A proposal until a maintainer confirms it.
+sources:
+- title: Teaching in the Savior's Way (a teaching manual for all who teach in the home and in the Church)
+  publisher: The Church of Jesus Christ of Latter-day Saints
+  url: https://www.churchofjesuschrist.org/study/manual/teaching-in-the-saviors-way-2022
+  used_for: an example of a tradition's own teacher training (rungs 2 and 5); cited, never copied, and no doctrine used
+- title: Evangelization and Catechesis committee
+  publisher: United States Conference of Catholic Bishops
+  url: https://www.usccb.org/committees/evangelization-catechesis
+  used_for: an example of a body overseeing catechist formation (rungs 2, 3 and 5)
+- title: The Jewish Education Project
+  publisher: The Jewish Education Project
+  url: https://www.jewishedproject.org/
+  used_for: an example of professional development for teachers in Jewish education (rungs 3 and 5)
+- title: Islamic Society of North America
+  publisher: Islamic Society of North America
+  url: https://isna.net/
+  used_for: an example of a national body serving weekend Islamic schools and their teachers (scope)
+- title: MinistrySafe
+  publisher: MinistrySafe
+  url: https://ministrysafe.com/
+  used_for: rungs 1 and 4 (a child safety system for faith communities, including training and screening)
+- title: Stewards of Children
+  publisher: Darkness to Light
+  url: https://www.d2l.org/training-catalog/stewards-of-children/
+  used_for: rung 1 (an organization-neutral child abuse prevention course)
+- title: How Learning Works (Susan A. Ambrose and others)
+  publisher: Jossey-Bass (Open Library record)
+  url: https://openlibrary.org/works/OL15535951W
+  used_for: rungs 3 and 5 (research-based principles of learning for teachers and teacher trainers)
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+license: CC-BY-4.0
