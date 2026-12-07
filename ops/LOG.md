@@ -1,6 +1,13 @@
 # Operations log (newest first)
 
 - 7 Dec 2026: Stream wave-left: Process and Plant Operations (process-plant-operations) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; first job at 50; field-interests RCI with traits rows; new icon; three new Safety Gates (40, 50, 60) held for Jordan. PR #826, Independent Review pending. Web use: about 16 link checks.
+- 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
+
+
+## Mon 7 Dec 2026 — Callings B: Worship Music Leadership 1.0.0 draft (unpaid callings U30, PR #800)
+- New skill ladder, Arts, five rungs, 21 can-dos; top rung trains other worship musicians (ruling 8b); AGO and RSCM anchors; neutral across traditions. Catalog row, icon, dossier. Gates apply ratified Conducting 15 and 80; no new gate. needs review: #800. Web: 0 searches, 4 page reads, about 15 link checks.
+
+
 - 7 Dec 2026: Site & Repo: /ladders shows the 123 catalogued-but-not-yet-written ladders as "Coming" in their category (collapsed list, unlinked, each with an anonymous Request button using the existing /api/request and allowlist), a "Coming" filter beside Field and Skill, and the count in each category heading; tests/coming-ladders.test.mjs. Checked at 375 and 1100 px. Items (a), (b), (c), (f) and most of (d) were already live; next is (e): /mentors, /parents, /programs, /license, /trademark, /news. Branch site/coming-ladders. No web use.
 - 7 Dec 2026: Stream wave-left: QUEUE 62 to 64 (data-science, welding, teaching) marked done with the PRs that shipped them (#201, #352, #254); the duplicate brick-building line in ops/parallel-200/wave2-batch-07.md ticked (already merged as #313). PR #795. No web use.
 
