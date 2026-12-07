@@ -100,7 +100,7 @@ U16. [ ] cert (skill, Leadership & service). Community Emergency Response (CERT)
 U17. [ ] search-and-rescue (field, Outdoors). Search and Rescue.
 U18. [ ] emergency-radio-communications (skill, Technology). Emergency Radio Communications.
 U19. [ ] disaster-relief-volunteering (skill, Leadership & service). Disaster Relief Volunteering.
-U20. [x] emergency-medical-services (field, Health & care; existing: emergency-medical-services). Emergency Medical Services. Checked 7 Dec by Callings A: the live ladder (draft 2.0.1) already covers volunteer squads on the same rungs (EMR through a volunteer fire department or school at rung 50, EMT at 60, paramedic at 70 to 80, leading a crew and teaching new paramedics at 90, an EMS leader who trains others at 100, which meets ruling 8b), so nothing to draft. Record PR https://github.com/First-Rungs/ladders/pull/849.
+U20. [x] emergency-medical-services (field, Health & care; existing: emergency-medical-services). Emergency Medical Services. Checked 7 Dec by Callings A: the live ladder (draft 2.0.1) already covers volunteer squads on the same rungs (EMR through a volunteer fire department or school at rung 50, EMT at 60, paramedic at 70 to 80, leading a crew and teaching new paramedics at 90, an EMS leader who trains others at 100, which meets ruling 8b), so nothing to draft. Record PR https://github.com/First-Rungs/ladders/pull/849 (Independent Review: PASS, docs/reviews/u20-ems-existing.md).
 U21. [ ] casa-advocacy (skill, Leadership & service). Court Advocacy for Children (CASA).
 U22. [ ] hospice-volunteering (skill, Health & care). Hospice and End-of-Life Volunteering.
 U23. [ ] crisis-line-volunteering (skill, Health & care). Crisis Line Volunteering.
