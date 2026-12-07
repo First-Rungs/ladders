@@ -1,0 +1,79 @@
+id: citizen-science
+name: Citizen Science
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: citizen-science
+summary: "Collecting and sharing real scientific data as a volunteer: from first observations with a family, to following a project's protocol as a regular observer, becoming a trusted observer whose data and identifications others rely on, and leading and training a local team of observers."
+why_it_matters: Scientists depend on volunteers for observations of birds, rainfall, plants, streams and galaxies that no lab could gather alone. A young person who learns to observe carefully, record honestly and follow a protocol is doing real science and learning its habits.
+scope: "Volunteer data collection and classification for organized science projects: wildlife and plant observation, weather and rainfall reporting, water and stream monitoring, online classification projects, and local monitoring teams and BioBlitzes. Following protocols, data quality, identification, understanding how the data are used, privacy of locations, and leading and training observers. Master Naturalist programs are an anchor at the top. Organizations named are examples, and no endorsement is implied. Bird identification belongs to Birding, weather observation skills to Weather Observing, and designing research to the science field ladders."
+rungs:
+  - slug: first-observations
+    name: First Observations
+  - slug: a-regular-observer
+    name: A Regular Observer
+  - slug: a-trusted-observer
+    name: A Trusted Observer
+  - slug: leading-and-training-observers
+    name: Leading and Training Observers
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - birding
+    - weather-observing
+  feeds:
+    - biology
+    - conservation-and-natural-resources
+    - meteorology
+    - environmental-science
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Master Naturalist certification (state programs)
+    issuer: State Master Naturalist programs (see ANROSP)
+    rung: 4
+    url: https://anrosp.org/
+    note: Programs and requirements vary by state.
+sources:
+  - title: eBird
+    publisher: Cornell Lab of Ornithology
+    url: https://ebird.org/
+    used_for: bird observation checklists and data quality (rungs 1 to 3)
+  - title: iNaturalist
+    publisher: iNaturalist
+    url: https://www.inaturalist.org/
+    used_for: observations of any organism, community identification and Research Grade data (rungs 1 to 3)
+  - title: CoCoRaHS
+    publisher: Community Collaborative Rain, Hail and Snow Network
+    url: https://www.cocorahs.org/
+    used_for: daily precipitation reporting with a standard gauge and training (rung 2)
+  - title: CoCoRaHS training
+    publisher: CoCoRaHS
+    url: https://www.cocorahs.org/Content.aspx?page=training_slideshows
+    used_for: protocol training for observers (rung 2)
+  - title: Zooniverse
+    publisher: Zooniverse
+    url: https://www.zooniverse.org/
+    used_for: online classification projects open to anyone (rungs 1 and 2)
+  - title: SciStarter
+    publisher: SciStarter
+    url: https://scistarter.org/
+    used_for: finding projects by topic and place (rungs 1 and 4)
+  - title: GLOBE Observer
+    publisher: NASA GLOBE Program
+    url: https://observer.globe.gov/
+    used_for: observations used alongside satellite data (rung 2)
+  - title: Association for Advancing Participatory Sciences
+    publisher: AAPS
+    url: https://participatorysciences.org/
+    used_for: the field of participatory science and its practice (rungs 3 and 4)
+  - title: Alliance of Natural Resource Outreach and Service Programs
+    publisher: ANROSP
+    url: https://anrosp.org/
+    used_for: state Master Naturalist programs (rung 4)
+license: CC-BY-4.0
