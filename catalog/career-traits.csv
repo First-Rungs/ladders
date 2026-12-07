@@ -393,6 +393,7 @@ onet_soc,title,onet_release,values_release,styles,interests,values,note
 47-2031.00,Carpenters,31.0,30.2,Dependability;Attention to Detail;Cautiousness;Perseverance;Integrity,R:6.75;I:1.91;A:2.18;S:1.9;E:1.79;C:3.46,Support;Independence;Working Conditions,
 47-2044.00,Tile and Stone Setters,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Perseverance;Achievement Orientation,R:7;I:1.47;A:2.53;S:1.34;E:1;C:3.66,Independence;Support;Working Conditions,
 47-2051.00,Cement Masons and Concrete Finishers,31.0,30.2,Dependability;Attention to Detail;Cautiousness;Stress Tolerance;Perseverance,R:7;I:2.29;A:1.66;S:1;E:1;C:3.27,Relationships;Support;Independence,
+47-2061.00,Construction Laborers,31.0,30.2,Dependability;Perseverance;Cautiousness;Stress Tolerance;Attention to Detail,R:7;I:2.68;A:1.38;S:1.23;E:1.35;C:3.61,Support;Relationships;Working Conditions,
 47-2071.00,"Paving, Surfacing, and Tamping Equipment Operators",31.0,30.2,Dependability;Cautiousness;Stress Tolerance;Attention to Detail;Integrity,R:7;I:1.72;A:1;S:1;E:1;C:3.69,Support;Relationships;Independence,
 47-2073.00,Operating Engineers and Other Construction Equipment Operators,31.0,30.2,Cautiousness;Dependability;Stress Tolerance;Perseverance;Integrity,R:7;I:2.93;A:1;S:1.14;E:1.26;C:3.88,Support;Relationships;Working Conditions,
 47-2081.00,Drywall and Ceiling Tile Installers,31.0,30.2,Dependability;Attention to Detail;Cautiousness;Perseverance;Stress Tolerance,R:7;I:1.96;A:2.3;S:1.18;E:1;C:3.14,Support;Independence;Working Conditions,
@@ -400,6 +401,7 @@ onet_soc,title,onet_release,values_release,styles,interests,values,note
 47-2121.00,Glaziers,31.0,30.2,Dependability;Attention to Detail;Cautiousness;Stress Tolerance;Perseverance,R:6.32;I:2.09;A:2.33;S:1.68;E:1.67;C:3.59,Working Conditions;Relationships;Achievement,
 47-2141.00,"Painters, Construction and Maintenance",31.0,30.2,Dependability;Attention to Detail;Cautiousness;Perseverance;Achievement Orientation,R:7;I:1.47;A:2.51;S:1.26;E:1;C:3.5,Support;Independence;Working Conditions,
 47-2142.00,Paperhangers,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Perseverance;Achievement Orientation,R:5.86;I:1;A:2.97;S:1.58;E:1.14;C:3.9,Relationships;Support;Working Conditions,
+47-2151.00,Pipelayers,31.0,30.2,Dependability;Attention to Detail;Cautiousness;Perseverance;Cooperation,R:7;I:2.43;A:1;S:1.3;E:1.14;C:3.54,Support;Relationships;Independence,
 47-2152.00,"Plumbers, Pipefitters, and Steamfitters",31.0,30.2,Dependability;Attention to Detail;Cautiousness;Perseverance;Integrity,R:7;I:2.2;A:1;S:1.16;E:1;C:3.72,Relationships;Independence;Support,
 47-2152.04,Solar Thermal Installers and Technicians,31.0,30.2,,,,no Work Styles data for this code in this release
 47-2161.00,Plasterers and Stucco Masons,31.0,30.2,Dependability;Attention to Detail;Cautiousness;Perseverance;Achievement Orientation,R:7;I:1.56;A:2.56;S:1.38;E:1.05;C:3.3,Independence;Relationships;Working Conditions,
@@ -409,6 +411,7 @@ onet_soc,title,onet_release,values_release,styles,interests,values,note
 47-2231.00,Solar Photovoltaic Installers,31.0,30.2,Dependability;Attention to Detail;Cautiousness;Integrity;Perseverance,R:7;I:2.65;A:1.39;S:1.19;E:1.73;C:4.08,Achievement;Support;Working Conditions,
 47-3014.00,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",31.0,30.2,Dependability;Cooperation;Attention to Detail;Cautiousness;Humility,R:6.52;I:1.11;A:1.78;S:2.43;E:1.36;C:3.47,Relationships;Support;Working Conditions,
 47-4011.00,Construction and Building Inspectors,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Integrity;Leadership Orientation,R:6.17;I:4.1;A:1.22;S:1.46;E:2.15;C:5.41,Support;Independence;Working Conditions,
+47-4031.00,Fence Erectors,31.0,30.2,Dependability;Attention to Detail;Cautiousness;Perseverance;Achievement Orientation,R:7;I:2.08;A:1.35;S:1.35;E:1;C:3.68,Relationships;Support;Working Conditions,
 47-4051.00,Highway Maintenance Workers,31.0,30.2,Dependability;Cautiousness;Attention to Detail;Perseverance;Stress Tolerance,R:7;I:1.7;A:1.04;S:1.77;E:1.47;C:3.52,Support;Relationships;Working Conditions,
 47-5022.00,"Excavating and Loading Machine and Dragline Operators, Surface Mining",31.0,30.2,Dependability;Cautiousness;Attention to Detail;Stress Tolerance;Perseverance,R:7;I:2.4;A:1;S:1;E:1;C:3.55,Support;Independence;Relationships,
 49-2011.00,"Computer, Automated Teller, and Office Machine Repairers",31.0,30.2,Attention to Detail;Dependability;Cautiousness;Perseverance;Integrity,R:5.83;I:2.65;A:1;S:1.75;E:1.79;C:5.5,Support;Independence;Working Conditions,
