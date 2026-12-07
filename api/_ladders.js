@@ -513,6 +513,7 @@ export const LADDER_IDS = new Set([
   'real-estate',
   'record-research',
   'recorder',
+  'religious-education-teaching',
   'religious-ministry',
   'remote-pilot-certificate',
   'research-and-citation',
