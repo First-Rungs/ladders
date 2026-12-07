@@ -166,7 +166,7 @@ async function showResults(n) {
 <p class="hint">For a parent or caregiver. If the answers missed an interest you have seen in your child, mark it as seen more or seen less. The list changes at once. The change stays on this device and is never sent.</p>
 ${TYPES.map((t) => `<fieldset class="qi"><legend>${esc(t.name)}</legend><div class="qscale">${[[-1, 'Seen less'], [0, 'As answered'], [1, 'Seen more']].map(([v, l]) => `<label><input type="radio" name="adj-${t.key}" value="${v}"${adj[t.key] === v ? ' checked' : ''}><span>${l}</span></label>`).join('')}</div></fieldset>`).join('')}
 </details>
-<p class="hint">${teen ? 'Read each field\'s higher rungs and choose the one to climb, with a parent or mentor beside you.' : 'Read each field\'s higher rungs with your child and choose the one to climb. The aim is for your child to be past the first rungs of that field by the time they start work.'} Track the rungs ${teen ? 'you reach' : 'your child reaches'} in <a href="/apps/">a mobile app</a>.</p>
+<p class="hint">${teen ? 'Read each field\'s higher rungs and choose the one to climb, with a parent or mentor beside you.' : 'Read each field\'s higher rungs with your child and choose the one to climb. The aim is for your child to be past the first rungs of that field by the time they start work.'} Track the rungs ${teen ? 'you reach' : 'your child reaches'} in <a href="/apps/">the First Rungs web app</a> (coming soon).</p>
 <div class="qreport">
 <h3>Your report</h3>
 <p><button type="button" class="btn primary" data-pdf="1">Download the one-page report (PDF)</button></p>

@@ -49,6 +49,7 @@ const HERO_QUESTION = 'What was your child born to do?';
 const HOME_TITLE = `First Rungs · ${HERO_H1}`;
 // Whether the First Rungs web app is published (site/app.json); the home hero and /apps/ say "coming soon" until it is.
 const APP_LIVE = JSON.parse(fs.readFileSync(path.join(here, 'app.json'), 'utf8')).publish === true;
+const APP_SOON = APP_LIVE ? '' : ' (coming soon)';
 const SHARE_DESC = 'Many of today\'s entry-level jobs are being automated. Open capability ladders from 0 to 100 help parents and expert mentors get young people past the first rungs of the field they choose.';
 // Zones on every 0–100 field track (Jordan, 4 Dec 2026; Explore renamed Foundations, 6 Dec 2026): build the foundations of the chosen field,
 // commit to it, climb to master level. The key 'explore' stays as the CSS and token name.
@@ -619,7 +620,7 @@ const PILLARS = [
 const pillarList = (cls = 'pillars') => `<ul class="${cls}">${PILLARS.map(([icon, name, line, href]) => `<li><a href="${href}">${ui(icon, 28)}<span><b>${name}</b><small>${line}</small></span></a></li>`).join('')}</ul>`;
 // How a rung gets checked: the Mentor Checks flow in three steps (homepage strip and /mentor-checks/).
 const CHECK_STEPS = [
-  ['can-dos', 'The parent asks', 'In <a href="/apps/">a mobile app</a> the family chooses, the parent picks the can-dos and sends a link or QR code to a mentor they know.'],
+  ['can-dos', 'The parent asks', `In <a href="/apps/">the First Rungs web app</a>${APP_SOON}, or another app the family chooses from those listed, the parent picks the can-dos and sends a link or QR code to a mentor they know.`],
   ['mentor-check', 'A mentor you trust checks it', 'With the simple mentor app, they use each can-do\'s \u201cHow a mentor checks it\u201d line: watch, ask, tap yes or not yet.'],
   ['evidence', 'The record goes home', 'The signed result is saved to the family\'s record, in whatever app the family uses.'],
 ];
@@ -754,7 +755,7 @@ write('', page({ wide: true, desc: SHARE_DESC, body: `
 <p class="lede stakes">${esc(HERO_STAKES)}</p>
 <p class="hero-q">${HERO_QUESTION}</p>
 <p class="descriptor">${DESCRIPTOR}</p>
-<p class="lede">Children need more assistance on an earlier timeline to experiment with fields and then commit to the right one. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">the First Rungs web app</a>${APP_LIVE ? '' : ' (coming soon)'}. Free to use.</p>
+<p class="lede">Children need more assistance on an earlier timeline to experiment with fields and then commit to the right one. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">the free First Rungs web app</a>${APP_SOON}. Free to use.</p>
 <ul class="pchips">${PILLARS.map(([icon, name, , href]) => `<li><a href="${href}">${ui(icon, 20)}${name}</a></li>`).join('')}</ul>
 <p class="actions"><a class="btn primary" href="/questionnaire/">Find the field that fits your child</a> <a class="btn secondary" href="#browse">Find a ladder</a></p>
 <p class="hint">Free. About five minutes. No names.</p>
@@ -947,7 +948,7 @@ ${gates.has(c.id) ? gateBadge(gates.get(c.id)) : ''}${notes.has(c.id) ? noteBadg
   return cds.length ? `<section class="candos" aria-labelledby="cd-h">${secHead('cd-h', 'can-dos', 'Can-dos', checks.length && !sharedCheck ? `<button type="button" class="showall" data-show-checks hidden aria-pressed="false">${ui('mentor-check', 20)}<span>Show all mentor checks</span></button>` : '')}
 ${['head', 'hands', 'heart'].filter((f) => cds.some((c) => c.facet === f)).map((f) => `<div class="fblock ${f}"><h3>${ui(`facet-${f}`, 28)}<span>${FACET[f]} <small>${FACET_LONG[f]}</small></span></h3><ul class="cdlist">${cds.filter((c) => c.facet === f).map(card).join('')}</ul></div>`).join('')}
 ${sharedCheck ? `<p class="shared-check">${ui('mentor-check', 20)}<span><b>How a mentor checks it</b> ${inline(sharedCheck)}</span></p>` : ''}
-<p class="hint">Record these can-dos in <a href="/apps/">a mobile app</a>. Parents check rungs up to 30 themselves; above 30, you ask a mentor you trust to check them.${l && hasGuide(l) ? ` <a href="/ladders/${l.id}/mentor-guide/#${esc(cds[0].id)}">Mentor guide for the whole ladder</a>` : ''}</p></section>` : '';
+<p class="hint">Record these can-dos in <a href="/apps/">the First Rungs web app</a>${APP_SOON}. Parents check rungs up to 30 themselves; above 30, you ask a mentor you trust to check them.${l && hasGuide(l) ? ` <a href="/ladders/${l.id}/mentor-guide/#${esc(cds[0].id)}">Mentor guide for the whole ladder</a>` : ''}</p></section>` : '';
 };
 const tellSection = (l, r) => {
   const secs = bodySections(r.body);
@@ -1257,8 +1258,8 @@ ${tableWrap(`<table><tr><td></td><th scope="col">Authored</th><th scope="col">Re
 <h2 id="status">Evidence and status</h2><p>A rung can be parent-attested, mentor-attested or credentialed, and adopters show which honestly. Every ladder is labelled <a href="/glossary/#status">Draft, Under review or Expert reviewed</a>, and remains a Draft until named experts review it.</p>
 <h2 id="mentor-checks">Mentor Checks</h2><p>Every can-do comes with a one-line \u201chow a mentor checks it\u201d. With a Mentor Check, a parent asks a coach, teacher, neighbour or relative they trust to use those lines: watch, ask, then say yes or not yet. The parent chooses the mentor; First Rungs never matches mentors with children and never carries messages between them.</p>
 ${checkSteps()}
-<h2 id="records">Portable records</h2><p>A Mentor Check comes back as a signed record that belongs to the family. It lives in <a href="/apps/">a mobile app</a> the family chooses, can move to any other app that follows the standard, and can be deleted at any time. First Rungs never holds it. <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
-<h2 id="parents">For parents and caregivers</h2><p>Help your child choose a field early, climb past its first rungs before their first job, and ask someone you trust to confirm each step. Pick a ladder that fits what your child already loves, read a few rungs together, agree on the one they're on, and aim at the next. Every rung lists free and low-cost ways to learn. Keep your child's record in <a href="/apps/">a mobile app</a>: you confirm the first rungs yourself, up to rung 30, and above that you ask a mentor you trust, through the app, to check each step.</p><p>You are your child's first mentor. Ask a master in the field once your child is moving on their own: a master's time is a significant favor, and most masters are glad to give it to a young person who is self-driven and persistent.</p>
+<h2 id="records">Portable records</h2><p>A Mentor Check comes back as a signed record that belongs to the family. It lives on the family's own device in <a href="/apps/">the First Rungs web app</a>${APP_SOON}, can move to any other app that follows the standard, and can be deleted at any time. First Rungs never holds it. <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
+<h2 id="parents">For parents and caregivers</h2><p>Help your child choose a field early, climb past its first rungs before their first job, and ask someone you trust to confirm each step. Pick a ladder that fits what your child already loves, read a few rungs together, agree on the one they're on, and aim at the next. Every rung lists free and low-cost ways to learn. Keep your child's record in <a href="/apps/">the First Rungs web app</a>${APP_SOON}: you confirm the first rungs yourself, up to rung 30, and above that you ask a mentor you trust, through the app, to check each step.</p><p>You are your child's first mentor. Ask a master in the field once your child is moving on their own: a master's time is a significant favor, and most masters are glad to give it to a young person who is self-driven and persistent.</p>
 <h2 id="mentors">For mentors and teachers</h2><p>A clear rubric for every step. Your checks matter most on the climb to mastery: watch, ask, then record yes or not yet. There are no feeds and no strangers. A learner who can say "I'm on this rung; help me reach the next" hands you a ready plan, and each can-do's one-line check tells you what to look for. When a family asks you for a <a href="/mentor-checks/">Mentor Check</a>, you open their link in a simple mentor app; nothing to sign up for.</p>
 <h2 id="programs">For schools and programs</h2><p>First Rungs is a free, open standard. A school, college, apprenticeship, club or training program may use any ladder as a shared measuring stick without asking permission.</p>
 ${adoptWays()}
@@ -1544,7 +1545,7 @@ write('mentor-checks', page({ title: 'Mentor Checks', desc: 'Someone you trust c
 <h2>What a Mentor Check is</h2><p>Every can-do has a one-line “how a mentor checks it”. In a Mentor Check, a coach, teacher, neighbour, relative or another parent, chosen by the child's parent, uses that line to watch or ask, then says <strong>yes</strong> or <strong>not yet</strong>. The result is a mentor-attested record that belongs to the family.</p>
 <h2>How a rung gets checked</h2>
 ${checkSteps()}
-<h2 id="records">The record stays with the family</h2><p>The result comes back signed, so anyone can tell it hasn't been changed. It lives in <a href="/apps/">a mobile app</a> the family chooses, can move to any other app that follows the standard, and can be deleted at any time.</p>
+<h2 id="records">The record stays with the family</h2><p>The result comes back signed, so anyone can tell it hasn't been changed. It lives on the family's own device in <a href="/apps/">the First Rungs web app</a>${APP_SOON}, can move to any other app that follows the standard, and can be deleted at any time.</p>
 <h2>What First Rungs never does</h2>
 <ul><li>Find, match or vet mentors. <strong>Parents choose who mentors their child, and are responsible for that choice.</strong> To look for a mentor, start with <a href="/mentor-programs/">established programs that screen their own adults</a>.</li>
 <li>Let mentors and children message each other. Everything goes through the parent.</li>
