@@ -1,0 +1,70 @@
+id: co-op-teaching
+name: Co-op Teaching
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: co-op-teaching
+summary: "Teaching in a home education co-op, hybrid program or microschool: from helping a co-op teacher, to teaching a lesson, leading a class for a term, coordinating a co-op, and training the parents and helpers who teach in it."
+why_it_matters: Home education co-ops run on parents and older students who teach each other's children. A young person who learns to plan a lesson, hold a room and care for every learner in it gains the first skills of teaching and of leading a community.
+scope: "Teaching groups of children from several families in a co-op, hybrid program, microschool, library or club setting: assisting, planning and teaching lessons and term-long classes, working with other families, coordinating a co-op's classes and volunteers, and training co-op teachers. State rules differ and change; the ladder points to official and legal guidance and never summarizes law. Co-ops are named neutrally; no curriculum or approach is favored. Teaching one's own children belongs to Home Education, one-to-one help to Tutoring, and teaching as a profession to Teaching and Tutoring."
+rungs:
+  - slug: class-helper
+    name: Class Helper
+  - slug: teaching-a-lesson
+    name: Teaching a Lesson
+  - slug: leading-a-class
+    name: Leading a Class for a Term
+  - slug: coordinating-a-co-op
+    name: Coordinating a Co-op
+  - slug: training-co-op-teachers
+    name: Training Co-op Teachers
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - teaching-a-skill
+    - tutoring
+  feeds:
+    - home-education
+    - teaching
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Homeschool groups
+    publisher: Home School Legal Defense Association (HSLDA)
+    url: https://hslda.org/explore/homeschool-groups
+    used_for: what co-ops, support groups and umbrella schools are, and how co-ops stay within homeschool law (rungs 4 and 5)
+  - title: State homeschool laws
+    publisher: HSLDA
+    url: https://hslda.org/legal
+    used_for: pointing to state-by-state legal guidance without summarizing it (rung 4)
+  - title: State regulation of private and home schools
+    publisher: US Department of Education
+    url: https://www.ed.gov/birth-grade-12-education/education-choice/state-regulation-of-private-and-home-schools
+    used_for: official state-by-state regulation pointers (rung 4)
+  - title: Homeschool Hub
+    publisher: Johns Hopkins University Institute for Education Policy
+    url: https://education.jhu.edu/edpolicy/policy-research-initiatives/homeschool-hub/
+    used_for: research on home education, including co-ops and hybrid programs (rungs 4 and 5)
+  - title: The Science of Learning
+    publisher: Deans for Impact
+    url: https://www.deansforimpact.org/tools-and-resources/the-science-of-learning
+    used_for: how learning works, for lesson and class planning (rungs 2 and 3)
+  - title: "Make It Stick: The Science of Successful Learning (Brown, Roediger and McDaniel)"
+    publisher: Harvard University Press
+    url: https://www.degruyterbrill.com/document/doi/10.4159/9780674419377/html
+    used_for: retrieval practice and spacing in class design (rungs 3 and 5)
+  - title: Classroom management
+    publisher: Edutopia (George Lucas Educational Foundation)
+    url: https://www.edutopia.org/topic/classroom-management
+    used_for: routines and holding a room (rungs 1 to 3)
+  - title: Home Education field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/home-education/
+    used_for: the ratified Safety Gates for teaching other families' children and running a learning community
+license: CC-BY-4.0
