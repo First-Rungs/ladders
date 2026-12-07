@@ -418,7 +418,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-1029.00,"Dentists, All Other Specialists",covered,dentistry,direct,,,
 29-1031.00,Dietitians and Nutritionists,covered,nutrition,direct,,,
 29-1041.00,Optometrists,new,medicine,partial,,optometry-and-vision-care,Optometry is its own licensed field
-29-1051.00,Pharmacists,planned,chemistry,partial,pharmacy,,
+29-1051.00,Pharmacists,covered,pharmacy;chemistry,direct,,,
 29-1071.00,Physician Assistants,covered,medicine,direct,,,
 29-1071.01,Anesthesiologist Assistants,new,medicine,partial,,allied-health-technology,Clinical technical role; needs allied-health technology field
 29-1081.00,Podiatrists,covered,medicine,direct,,,Foot and ankle specialty
@@ -486,7 +486,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-2042.00,Emergency Medical Technicians,covered,emergency-medical-services,direct,,,
 29-2043.00,Paramedics,covered,emergency-medical-services,direct,,,
 29-2051.00,Dietetic Technicians,covered,nutrition,direct,,,
-29-2052.00,Pharmacy Technicians,planned,,none,pharmacy,,
+29-2052.00,Pharmacy Technicians,covered,pharmacy,direct,,,
 29-2053.00,Psychiatric Technicians,covered,nursing;psychology,direct,,,Direct patient support role
 29-2055.00,Surgical Technologists,new,medicine,partial,,allied-health-technology,Clinical technical role; needs allied-health technology field
 29-2056.00,Veterinary Technologists and Technicians,new,veterinary-medicine,partial,,veterinary-technology,Animal care support role
@@ -520,7 +520,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 31-9092.00,Medical Assistants,covered,medical-assisting,direct,,,
 31-9093.00,Medical Equipment Preparers,covered,allied-health-technology,direct,,,Sterile processing and equipment prep
 31-9094.00,Medical Transcriptionists,covered,health-administration;health-informatics,direct,,,
-31-9095.00,Pharmacy Aides,planned,,none,pharmacy,,
+31-9095.00,Pharmacy Aides,covered,pharmacy,direct,,,
 31-9096.00,Veterinary Assistants and Laboratory Animal Caretakers,new,veterinary-medicine;animal-training-and-care,partial,,veterinary-technology,Animal care support role
 31-9097.00,Phlebotomists,covered,medical-assisting,direct,,,
 31-9099.00,"Healthcare Support Workers, All Other",new,medicine,partial,,allied-health-technology,Residual healthcare role
