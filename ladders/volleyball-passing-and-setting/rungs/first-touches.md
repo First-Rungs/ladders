@@ -7,7 +7,7 @@ can_dos:
 - id: volleyball-passing-and-setting-1-head-1
   facet: head
   text: Can show the platform for a forearm pass (arms straight, hands together, thumbs side by side) and the window of the hands for a set, and say which ball each one is for.
-  mentor_check: Ask them to show both shapes and say when each is used.
+  mentor_check: Ask the learner to show both shapes and say when each is used.
 - id: volleyball-passing-and-setting-1-hands-1
   facet: hands
   text: Can forearm pass a gentle toss back to a partner a few steps away several times in a row.
@@ -54,7 +54,7 @@ A parent or coach watches a partner drill (parent-attested or mentor-attested).
 Swings the arms at the ball; slaps the ball with open palms; gives up after one miss.
 
 ## How a mentor checks it
-- `volleyball-passing-and-setting-1-head-1`: Ask them to show both shapes and say when each is used.
+- `volleyball-passing-and-setting-1-head-1`: Ask the learner to show both shapes and say when each is used.
 - `volleyball-passing-and-setting-1-hands-1`: Toss ten easy balls and watch the returns.
 - `volleyball-passing-and-setting-1-hands-2`: Watch a run of self-sets.
 - `volleyball-passing-and-setting-1-heart-1`: Watch a short partner drill.

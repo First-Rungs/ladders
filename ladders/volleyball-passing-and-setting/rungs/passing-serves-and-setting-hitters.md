@@ -7,7 +7,7 @@ can_dos:
 - id: volleyball-passing-and-setting-3-head-1
   facet: head
   text: Can name the handling faults a referee calls on a set (a lift or a double contact) and find them in the league's current rulebook.
-  mentor_check: Ask them to show where the rule is and describe a clean set.
+  mentor_check: Ask the learner to show where the rule is and describe a clean set.
 - id: volleyball-passing-and-setting-3-hands-1
   facet: hands
   text: Can pass an overhand serve in serve-receive to the target, from more than one spot in the rotation.
@@ -56,7 +56,7 @@ The coach's account of practice and scrimmages (mentor-attested).
 Passes only easy tosses; sets are called for double contacts; dwells on errors.
 
 ## How a mentor checks it
-- `volleyball-passing-and-setting-3-head-1`: Ask them to show where the rule is and describe a clean set.
+- `volleyball-passing-and-setting-3-head-1`: Ask the learner to show where the rule is and describe a clean set.
 - `volleyball-passing-and-setting-3-hands-1`: Run serve-receive and watch which passes reach the target.
 - `volleyball-passing-and-setting-3-hands-2`: Watch sets in a hitting drill.
 - `volleyball-passing-and-setting-3-heart-1`: Watch after a missed pass in a drill.
