@@ -1,0 +1,96 @@
+id: worship-music-leadership
+name: Worship Music Leadership
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: worship-music-leadership
+summary: "Leading the music of a faith community's gatherings: from singing or playing reliably in a worship ensemble, to leading a section, leading a congregation's song, directing a music ministry through the year, and training the next worship musicians."
+why_it_matters: In many communities the music of weekly worship is led by volunteers, and it holds people together in grief and in celebration. A young person who learns to serve the people singing, rather than to perform for them, learns the heart of musical leadership.
+scope: "Music in gatherings for worship, prayer or meditation in any tradition: choirs, cantors, organists and keyboard players, praise and worship bands, instrumental ensembles and chanting traditions. Preparing and leading music for a service, rehearsing volunteers, choosing music with clergy or leaders, and following music copyright licensing. It never teaches doctrine or favors a tradition; the organizations named are examples, and no endorsement is implied. Musicianship itself (technique, reading, theory) belongs to Music Performance and its skills, conducting technique to Conducting, and the wider leadership of a faith community to Faith Leadership and Ministry."
+rungs:
+  - slug: serving-in-the-ensemble
+    name: Serving in the Ensemble
+  - slug: section-lead
+    name: Section Lead
+  - slug: leading-congregational-song
+    name: Leading Congregational Song
+  - slug: directing-a-music-ministry
+    name: Directing a Music Ministry
+  - slug: training-worship-musicians
+    name: Training Worship Musicians
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - music-performance
+    - choir-singing
+  feeds:
+    - religious-ministry
+    - conducting
+    - music-performance
+entry_prerequisites:
+  - ladder: music-performance
+    rung: 20
+external_standard: null
+credential_crosswalk:
+  - credential: Service Playing Certificate (SPC)
+    issuer: American Guild of Organists
+    rung: 3
+    url: https://www.agohq.org/certification/
+    note: For organists; evidence for leading congregational song from the organ.
+  - credential: Choir Master (ChM)
+    issuer: American Guild of Organists
+    rung: 5
+    url: https://www.agohq.org/certification/
+    note: Evidence of the choir training and service-planning depth expected of a director who trains others.
+  - credential: Voice for Life awards
+    issuer: Royal School of Church Music
+    rung: 2
+    url: https://www.rscm.org.uk/learn-with-us/voice-for-life-and-singing-awards/
+    note: A structured singing scheme for choir members; its higher awards are evidence for a section lead.
+sources:
+  - title: Certification
+    publisher: American Guild of Organists
+    url: https://www.agohq.org/certification/
+    used_for: the five AGO levels (Service Playing Certificate, Colleague, Choir Master, Associate, Fellow) as anchors for rungs 3 to 5
+  - title: Voice for Life and singing awards
+    publisher: Royal School of Church Music
+    url: https://www.rscm.org.uk/learn-with-us/voice-for-life-and-singing-awards/
+    used_for: a structured path for choir singers (rungs 1 and 2)
+  - title: RSCM courses
+    publisher: Royal School of Church Music
+    url: https://www.rscm.org.uk/learn-with-us/rscm-courses/
+    used_for: training for choir trainers and worship leaders (rungs 4 and 5)
+  - title: Choristers Guild
+    publisher: Choristers Guild
+    url: https://www.choristersguild.org/
+    used_for: leading children's and youth choirs in congregations (rungs 4 and 5)
+  - title: The Hymn Society in the United States and Canada
+    publisher: The Hymn Society
+    url: https://thehymnsociety.org/
+    used_for: congregational song as a field of study and practice (rungs 3 and 4)
+  - title: Cantors Assembly
+    publisher: Cantors Assembly
+    url: https://www.cantors.org/
+    used_for: an example from the Jewish cantorial tradition (rungs 3 to 5)
+  - title: American Conference of Cantors
+    publisher: American Conference of Cantors
+    url: https://accantors.org/
+    used_for: a second example from the Jewish cantorial tradition
+  - title: Calvin Institute of Christian Worship
+    publisher: Calvin University
+    url: https://worship.calvin.edu/
+    used_for: planning worship music with clergy and teams (rung 4)
+  - title: CCLI
+    publisher: Christian Copyright Licensing International
+    url: https://ccli.com/
+    used_for: an example of congregational copyright licensing for printing, projecting and streaming songs (rung 4)
+  - title: Hymnary.org
+    publisher: Calvin Institute of Christian Worship and partners
+    url: https://hymnary.org/
+    used_for: finding texts, tunes and their rights status (rungs 3 and 4)
+license: CC-BY-4.0
