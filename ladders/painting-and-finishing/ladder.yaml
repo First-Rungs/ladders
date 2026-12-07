@@ -1,0 +1,161 @@
+id: painting-and-finishing
+name: Painting and Finishing (trade)
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: painting-a-room
+summary: >
+  Protecting and finishing surfaces with paint, coatings and wallcovering:
+  from a careful craft project, through painting a room and apprenticeship, to
+  finished residential, commercial and industrial coating work, leading crews
+  and inspection, and setting finishing standards that others learn to meet.
+why_it_matters: >
+  Paint and coatings protect homes, bridges, ships and machines from weather
+  and rust, and the trade offers paid apprenticeships and work in every town.
+  Spray robots now coat some factory parts, so the valuable skills are surface
+  preparation, judgment on site, finish quality, safety with chemicals and
+  heights, and leading the work.
+who_masters:
+  summary: >
+    People who master painting and finishing tend to check every detail, follow
+    through, think before acting with chemicals and heights, and keep at slow
+    preparation until the surface is right. The work is hands-on, with an eye
+    for colour and finish. Each habit is practised on the rungs, from a craft
+    project to leading coating work, not given.
+  habits:
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: At rung 20 the learner cuts a clean line at the ceiling, and at rung 60 measures coating thickness against the specification.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: At rung 20 the learner cleans every brush and roller after painting, and at rung 70 brings a crew's job to the finish on schedule.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: At rung 30 the learner reads the safety data sheet before opening a product, and at rung 60 checks the air before entering a tank.
+  - habit: Sticking with hard problems
+    work_style: 1.D.1.h
+    how_it_grows: At rung 40 the learner keeps sanding and patching until the wall is smooth, and at rung 80 works out why a coating failed.
+  - habit: Setting a high bar
+    work_style: 1.D.1.b
+    how_it_grows: At rung 50 the learner redoes a section that shows lap marks, and at rung 100 sets the finish standards others train to.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [47-2141.00, 47-2142.00, 47-3014.00, 51-9123.00, 51-9124.00, 51-7021.00]
+workforce_entry:
+  rung: 40
+  roles:
+  - apprentice painter
+  - painter helper
+  - coating operator
+  basis:
+    method: rung-text
+    note: Apprentice painters, helpers and coating operators are hired to prepare surfaces and apply finishes under a journey-level painter or supervisor, with safety training, which is what rung 40 describes. Producing finished work on one's own is rung 50.
+scope: >
+  Painting and finishing as a trade: surface preparation (cleaning, patching,
+  sanding, caulking, abrasive blasting), primers, paints, stains and specialty
+  coatings, brush, roller and spray application, wallcovering, colour and
+  finish, lead-safe work practices, safety data sheets and respiratory
+  protection, ladders, scaffolds and lifts, industrial and protective
+  coatings, coating machines and spray booths, coating inspection, estimating
+  and leading crews. Calibration: 100 is master level, a master-craftsperson
+  with top coating credentials (such as AMPP's senior coating inspector or
+  protective coatings specialist) who sets finishing standards and trains the
+  people who teach the trade. The journey-level card, like a base license,
+  sits at rung 70. Neighbours: painting as art is Drawing and Painting;
+  drywall finishing is Drywall and Plastering; furniture making is
+  Cabinetmaking and Furniture; car refinishing is Collision Repair. No rung is
+  tied to an age; federal and state law set every minimum, and the stricter
+  rule applies. Beyond 100 (a note, not a rung): owning a large contracting firm, writing
+  state or national coating specifications, research and national standards for
+  coatings.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - painting-a-room
+  - occupational-safety
+  feeds:
+  - carpentry
+  - management
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: OSHA 10-Hour Construction card
+  issuer: OSHA Outreach Training Program
+  rung: 30
+  url: https://www.osha.gov/training/outreach
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: EPA Lead Renovation, Repair and Painting (RRP) certified renovator
+  issuer: U.S. Environmental Protection Agency (accredited training providers)
+  rung: 40
+  url: https://www.epa.gov/lead/renovation-repair-and-painting-program
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Painting and decorating apprenticeship (registered)
+  issuer: International Union of Painters and Allied Trades (Finishing Trades Institute) or another registered sponsor
+  rung: 40
+  url: https://www.iupat.org/
+  note: About this rung at entry; the journey card at 70. Proposal until a maintainer confirms.
+- credential: Coating Application Specialist (CAS)
+  issuer: Association for Materials Protection and Performance (AMPP)
+  rung: 60
+  url: https://ampp.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Journey-level card in a registered painting apprenticeship
+  issuer: International Union of Painters and Allied Trades (Finishing Trades Institute) or another registered sponsor
+  rung: 70
+  url: https://www.iupat.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Coating Inspector (Level 1 and 2)
+  issuer: Association for Materials Protection and Performance (AMPP)
+  rung: 80
+  url: https://ampp.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Senior Certified Coating Inspector or Protective Coatings Specialist
+  issuer: Association for Materials Protection and Performance (AMPP)
+  rung: 100
+  url: https://ampp.org/
+  note: About this rung only together with a record of training instructors or leading coating programs. Proposal until a maintainer confirms.
+sources:
+- title: Painters, Construction and Maintenance (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/construction-and-extraction/painters-construction-and-maintenance.htm
+  used_for: first job and why it matters
+- title: Painters, Construction and Maintenance (47-2141.00)
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/47-2141.00
+  used_for: who masters it and the tasks of rungs 40 to 70
+- title: International Union of Painters and Allied Trades
+  publisher: IUPAT
+  url: https://www.iupat.org/
+  used_for: rungs 40 to 90 (apprenticeship through the Finishing Trades Institute)
+- title: Painting Contractors Association
+  publisher: PCA
+  url: https://www.pcapainted.org/
+  used_for: rungs 50 to 90 (contracting and standards)
+- title: Association for Materials Protection and Performance
+  publisher: AMPP
+  url: https://ampp.org/
+  used_for: defining rungs 60 to 100 (coating application and inspection)
+- title: Lead Renovation, Repair and Painting Program
+  publisher: U.S. Environmental Protection Agency
+  url: https://www.epa.gov/lead/renovation-repair-and-painting-program
+  used_for: rungs 20 and 40
+- title: Scaffolding
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/scaffolding
+  used_for: rung 40 Safety Gate
+- title: Walking-working surfaces (ladders)
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/walking-working-surfaces
+  used_for: rung 20 Safety Gate
+- title: Confined spaces
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/confined-spaces
+  used_for: rung 60 Safety Gate
+license: CC-BY-4.0

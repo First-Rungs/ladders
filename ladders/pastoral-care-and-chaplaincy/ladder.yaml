@@ -1,0 +1,86 @@
+id: pastoral-care-and-chaplaincy
+name: Pastoral Care and Volunteer Chaplaincy
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: religious-ministry
+summary: Offering spiritual and emotional care to people who are ill, grieving, in crisis or alone, from listening well to a friend, through visiting with a faith community's team and serving as a trained pastoral care volunteer, to volunteer chaplaincy in hospitals and disasters, and training and supervising other caregivers.
+why_it_matters: People facing illness, loss or disaster often want someone to sit with them and listen, whatever their faith or none. Faith communities, hospitals, hospices and disaster responders rely on trained volunteers for this care, and on experienced ones to train the next.
+scope: 'Lay and volunteer spiritual care in every tradition: listening and presence, visiting the sick, homebound and grieving through a faith community''s care team, trained one-to-one care programs, volunteer chaplaincy in hospitals, hospices, prisons and disasters under professional chaplains, and training and supervising lay caregivers. It serves people of every faith and none, follows each person''s own beliefs and wishes, never presses a belief, and never gives medical, psychological or legal advice. Each tradition''s own care programs are cited side by side as examples. Clinical settings follow their own rules for volunteers. Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): the top rung is a master practitioner who trains others, a lay care trainer or volunteer chaplaincy supervisor. Rungs 1 and 2 cover what a young person can do now (listening well, and visiting with an adult on a care team); clinical and disaster settings are adult roles. No rung is tied to an age.
+  Neighbours: Faith Leadership and Ministry is the field ladder this skill counts toward and holds ordained and professional chaplaincy (clinical pastoral education, board certification). Hospice and End-of-Life Volunteering holds hospice volunteering in general; Crisis Line Volunteering holds crisis support by phone and text; Disaster Relief Volunteering holds disaster relief.'
+rungs:
+- slug: caring-listener
+  name: Caring Listener
+- slug: visiting-companion
+  name: Visiting Companion
+- slug: trained-pastoral-care-volunteer
+  name: Trained Pastoral Care Volunteer
+- slug: volunteer-chaplain
+  name: Volunteer Chaplain
+- slug: pastoral-care-trainer
+  name: Pastoral Care Trainer
+counts_toward:
+- ladder: religious-ministry
+  rung: 50
+- ladder: religious-ministry
+  rung: 60
+related_ladders:
+  builds_on:
+  - religious-ministry
+  - hospice-volunteering
+  feeds:
+  - religious-ministry
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Stephen Minister training (one example of a congregation's lay care program)
+  issuer: Stephen Ministries (Christian congregations)
+  rung: 3
+  url: https://www.stephenministries.org/stephenministry/default.cfm/917
+  note: One tradition's example; Jewish bikur cholim programs and other traditions' visitor trainings fit the same rung. A proposal until a maintainer confirms it.
+- credential: Disaster spiritual care training
+  issuer: National Disaster Interfaith Network (NDIN)
+  rung: 4
+  url: https://n-din.org/programs/trainings-workshops-seminars/
+  note: A proposal until the issuer or a maintainer confirms it.
+- credential: One unit of Clinical Pastoral Education (extended or summer unit)
+  issuer: ACPE accredited centers
+  rung: 4
+  url: https://acpe.edu/
+  note: Supervised spiritual care education with patients; the Faith Leadership and Ministry ladder places full CPE and certification above this. A proposal until a maintainer confirms it.
+- credential: Stephen Leader (trains and supervises Stephen Ministers)
+  issuer: Stephen Ministries
+  rung: 5
+  url: https://www.stephenministries.org/stephenministry/default.cfm/917
+  note: One tradition's example of a lay care trainer. A proposal until a maintainer confirms it.
+sources:
+- title: What Is Stephen Ministry?
+  publisher: Stephen Ministries
+  url: https://www.stephenministries.org/stephenministry/default.cfm/917
+  used_for: rungs 3 and 5 (one-to-one lay care in congregations, trained lay caregivers and the Stephen Leaders who equip them; an example from one tradition); opened 7 Dec 2026
+- title: Bikur Cholim (visiting the sick)
+  publisher: Bikur Cholim network
+  url: https://www.bikurcholim.net/
+  used_for: rungs 2 and 3 (an example from the Jewish tradition of organized visiting)
+- title: National Disaster Interfaith Network (trainings)
+  publisher: National Disaster Interfaith Network
+  url: https://n-din.org/
+  used_for: rung 4 (disaster spiritual care training); reused from Faith Leadership and Ministry
+- title: ACPE (Clinical Pastoral Education)
+  publisher: ACPE, The Standard for Spiritual Care and Education
+  url: https://acpe.edu/
+  used_for: rung 4 (a first unit of supervised clinical pastoral education); reused from Faith Leadership and Ministry
+- title: Association of Professional Chaplains
+  publisher: Association of Professional Chaplains
+  url: https://www.apchaplains.org/
+  used_for: rungs 4 and 5 (professional chaplains who supervise volunteer chaplains)
+- title: Spiritual Care Association
+  publisher: Spiritual Care Association
+  url: https://www.spiritualcareassociation.org/
+  used_for: rungs 4 and 5 (spiritual care education and standards)
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+license: CC-BY-4.0

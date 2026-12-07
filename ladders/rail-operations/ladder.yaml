@@ -1,0 +1,122 @@
+id: rail-operations
+name: Rail Operations
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: railroading
+summary: >-
+  Running trains safely: from staying safe and legal around tracks, through how signals, dispatching and operating rules move trains, volunteer work at a heritage railroad and first jobs as a conductor or track trainee, to the top of the field: a rail operations leader with master's-level knowledge who plans and directs train operations across a network and builds its safety system.
+why_it_matters: >-
+  Railroads and transit systems move freight and people with less fuel and land than roads, and every move depends on crews, dispatchers and maintainers who follow rules exactly. As trains gain automatic protection and more automation, the people who plan, judge and improve operations matter more.
+workforce_entry:
+  rung: 40
+  roles:
+  - conductor trainee
+  - track laborer
+  - signal trainee
+  basis:
+    method: rung-text
+    note: 'Rung 40 is the first paid job: hired by a railroad or transit agency as a conductor trainee, track laborer or signal trainee and trained by the employer. Federal conductor certification is rung 50.'
+scope: >-
+  Freight, passenger and transit rail operations in the United States: track safety, operating rules, signals and train control, train and engine crews (conductor, locomotive engineer), yard work, dispatching, signal and track maintenance as it touches operations, and operations management and safety systems. Federal rules (49 CFR, from the Federal Railroad Administration) and the railroad's own operating rulebook govern the work; First Rungs points to them and restates none. Other countries have their own rules. The Railroading skill ladder (history, signals and models) builds toward the lower rungs; railway civil and signal engineering belong to Civil and Electrical Engineering; trucking, buses and other ground transport belong to Ground Transportation Operations. No learner goes onto railroad track or property except in a role a railroad assigns. Master level: first job at 40, certified conductor at 50, certified locomotive engineer or yardmaster at 60, operating supervisor at 70, terminal or division manager at 80, network operations and safety leader at 90, and 100 is master's-level practice. Beyond 100 (a note, not a rung): chief operating officer of a railroad or transit system.
+who_masters:
+  summary: >-
+    People who master rail operations tend to be dependable, careful and exact. They check every detail of a move before making it, keep calm when something goes wrong and follow the rules even when no one is watching. They usually enjoy practical, hands-on work with big machines and clear procedures, and the rungs build each of these habits by practice.
+  habits:
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Keeping to a volunteer crew's schedule at rung 30, reporting on time for every call at 40 and running a terminal's daily plan at 80 make reliability a habit.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: Stopping, looking and listening at every crossing at rung 10, a job briefing before every move at 40 and planning a track-work window at 70 make checking for risks routine.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Reading a timetable and signal aspects at rung 20, checking a train's paperwork at 50 and auditing crews against the rules at 70 train the eye for detail.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: Reporting a close call at rung 40, testing their own crew honestly at 70 and leading a fair investigation at 90 build trust.
+  - habit: Steady under pressure
+    work_style: 1.D.4.a
+    how_it_grows: Working through a practice emergency at rung 50, handling an unplanned stop as an engineer at 60 and directing recovery from a derailment at 90 build calm.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 53-4011.00
+    - 53-4031.00
+    - 53-4022.00
+    - 53-4013.00
+    - 53-4041.00
+    - 49-9097.00
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - railroading
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Conductor certification (49 CFR Part 242)
+  issuer: Federal Railroad Administration, through each railroad's approved program
+  rung: 50
+  url: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-II/part-242
+  note: Required to work as a conductor; given by the employing railroad.
+- credential: Locomotive engineer certification (49 CFR Part 240)
+  issuer: Federal Railroad Administration, through each railroad's approved program
+  rung: 60
+  url: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-II/part-240
+  note: Required to operate a locomotive; given by the employing railroad.
+sources:
+- title: 49 CFR Part 242, Qualification and Certification of Conductors
+  publisher: Federal Railroad Administration (eCFR)
+  url: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-II/part-242
+  used_for: rung 50
+- title: 49 CFR Part 240, Qualification and Certification of Locomotive Engineers
+  publisher: Federal Railroad Administration (eCFR)
+  url: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-II/part-240
+  used_for: rung 60
+- title: 49 CFR Part 214, Railroad Workplace Safety (roadway worker protection)
+  publisher: Federal Railroad Administration (eCFR)
+  url: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-II/part-214
+  used_for: rungs 40 and 70
+- title: 49 CFR Part 236, signal and train control systems (including positive train control)
+  publisher: Federal Railroad Administration (eCFR)
+  url: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-II/part-236
+  used_for: rungs 20 and 80
+- title: 49 CFR Part 270, System Safety Program
+  publisher: Federal Railroad Administration (eCFR)
+  url: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-II/part-270
+  used_for: rungs 90 and 100
+- title: Rail Transportation and Engineering Center (RailTEC)
+  publisher: University of Illinois Urbana-Champaign
+  url: https://railtec.illinois.edu/
+  used_for: graduate study in rail operations and capacity at rungs 90 and 100
+- title: 'Operation Lifesaver: rail safety for young people'
+  publisher: Operation Lifesaver, Inc.
+  url: https://oli.org/kids
+  used_for: rungs 0 and 10 (already cited across the repo)
+- title: Railroad Conductors and Yardmasters
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/53-4031.00
+  used_for: rungs 40 to 60
+- title: Heritage Rail Alliance
+  publisher: Heritage Rail Alliance
+  url: https://heritagerail.org/
+  used_for: heritage and tourist railroads where volunteers start at rung 30
+license: CC-BY-4.0
