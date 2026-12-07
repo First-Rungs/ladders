@@ -34,7 +34,7 @@ next:
   rung: 80
 safety:
 - can_do: becoming-a-mother-4-hands-1
-  why: Working with other families in person, and with their children, is working for clients. Only through an established organization, after its background check, its training on child protection, confidentiality and mandated reporting, and with a named supervisor; never alone with another family's child out of staff sight. Home visits only as trained staff of a home visiting program, following its safety procedures, and never by a learner who is still a minor. This is the ratified Parenting rung 70 gate, as on Fatherhood rung 4.
+  why: Working with other families in person, and with their children, is working for clients. Only through an established organization, after its background check, its training on child protection, confidentiality and mandated reporting, and with a named supervisor; never alone with another family's child out of staff sight. Home visits only as trained staff of a home visiting program, following its safety procedures, and never by a learner who is still a minor. The program, state law and the employer set the minimum staff age. This is the ratified Parenting rung 70 gate, as on Fatherhood rung 4.
   tier: gate
 - can_do: becoming-a-mother-4-hands-2
   why: Teaching baby care to parents from outside the family in person is the same client work as hands-1, under the same organization, supervisor and checks (the ratified Parenting rung 70 gate). The learner teaches on a practice doll; a parent's own baby stays in that parent's care. This follows the Fatherhood rung 4 hands-2 gate (held for Jordan, 7 Dec 2026) but uses dolls only, so it adds no new terms.
