@@ -97,6 +97,7 @@ export const LADDER_IDS = new Set([
   'canoeing',
   'car-detailing',
   'carpentry',
+  'casa-advocacy',
   'catapults-and-trebuchets',
   'cello',
   'ceramics',

@@ -14,6 +14,7 @@
 
 
 
+- 7 Dec 2026: Callings A: Court Advocacy for Children (casa-advocacy) 0.1.0 draft reference skill ladder, unpaid callings U21, PR https://github.com/First-Rungs/ladders/pull/852 (catalog row included; review pending). Web: about 8 link checks, 2 page reads.
 ## Mon 7 Dec 2026 — Callings B: U49 Budgeting checked (PR #840)
 - Existing skill ladder covers household budgeting; Personal Finance holds the master level. Queue ticked; no ladder change. needs review: #840. Web: none.
 - 7 Dec 2026: Stream wave-left: Sports Officiating (sports-officiating) 1.0.0 draft skill ladder, 4 rungs, 13 can-dos; counts toward Soccer 35, Basketball 30 and Volleyball 30 (officiating route); rung 2 applies the Volleyball 30 helper and official gate merged on main (nothing new). PR #804, Independent Review: PASS WITH FIXES (docs/reviews/sports-officiating.md). Web use: link checks only.
