@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: General Construction and Site Work (general-construction) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; first job at 50; new catalog, breadth, field-interests (RCI) and traits rows; new icon; six new Safety Gates (10 to 60) held for Jordan. PR #815, Independent Review pending. Web use: about 17 link checks.
+- 7 Dec 2026: Stream wave-left: General Construction and Site Work (general-construction) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; first job at 50; new catalog, breadth, field-interests (RCI) and traits rows; new icon; six new Safety Gates (10 to 60) held for Jordan. PR #815, Independent Review: PASS WITH FIXES (docs/reviews/general-construction.md). Web use: about 17 link checks.
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 
