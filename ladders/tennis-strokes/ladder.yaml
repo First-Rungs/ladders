@@ -1,0 +1,56 @@
+id: tennis-strokes
+name: Tennis Strokes
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: tennis-strokes
+summary: >-
+  The strokes of tennis: the forehand, backhand, serve, return, volley and overhead, from a first rally with a slower ball to using each stroke on purpose in a match.
+why_it_matters: >-
+  Strokes are what a player practises most, and they are what let a player rally, compete and keep enjoying the game for a lifetime. Choosing which stroke to hit, and where, is the player's own judgment in every point.
+scope: >-
+  The groundstrokes, serve, return of serve, volley and overhead, learned in a youth or adult program, with a coach or at a public court a parent agrees to. Young learners usually start with the slower red, orange and green balls and shorter courts the USTA's youth tennis uses, then move to the yellow ball. Match strategy beyond stroke choice, ratings and tournament play belong to the Tennis field ladder; coaching and officiating belong to their own ladders. Counts toward Tennis rung 30 (NTRP 2.5, short rallies at slow pace). First Rungs copies no program's or coach's text; the ITF Rules of Tennis are pointed to, never restated.
+rungs:
+- slug: forehand-and-ready-position
+  name: Forehand and Ready Position
+- slug: backhand-and-first-rallies
+  name: Backhand and First Rallies
+- slug: serve-and-return
+  name: Serve and Return
+- slug: volley-and-overhead
+  name: Volley and Overhead
+- slug: strokes-in-match-play
+  name: Strokes in Match Play
+counts_toward:
+- ladder: tennis
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - tennis
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Youth tennis (Net Generation)
+  publisher: USTA
+  url: https://www.usta.com/en/home/play/youth-tennis.html
+  used_for: red, orange and green ball play as the young learner's start at rungs 1 and 2
+- title: 'Improve your game: tips and instruction'
+  publisher: USTA
+  url: https://www.usta.com/en/home/improve.html
+  used_for: the order of strokes (groundstrokes, serve and return, net play)
+- title: Rules of Tennis
+  publisher: International Tennis Federation
+  url: https://www.itftennis.com/en/about-us/governance/rules-and-regulations/
+  used_for: service and line-call rules at rungs 3 and 5, pointed to and never restated
+- title: Understanding NTRP ratings
+  publisher: USTA
+  url: https://www.usta.com/en/home/coach-organize/tennis-tool-center/run-usta-programs/national/understanding-ntrp-ratings.html
+  used_for: the Tennis rung 30 (NTRP 2.5) this ladder counts toward
+license: CC-BY-4.0
