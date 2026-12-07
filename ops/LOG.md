@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Mon 7 Dec 2026 — Callings B: Civil Air Patrol Service 0.1.0 draft reference skill ladder (unpaid callings U50, PR #878)
+- Reference skill ladder, Technology, five rungs: Cadet Program phases and awards to the Spaatz Award, then adult member service and training (ruling 8b). Civil Air Patrol and the ladder id added to VOICE_ALLOW. Safety lines point to ratified Aviation (Piloting), Search and Rescue Basics and Emergency Management gates; no new gate. needs review: #878. Web: 0 searches, 5 page reads, about 20 link checks.
+
 ## Mon 7 Dec 2026 — Callings B: Trail and Park Stewardship 1.0.0 draft (unpaid callings U38, PR #873)
 - New skill ladder, Outdoors, four rungs, 16 can-dos; top rung plans projects with land managers and trains crew leaders (ruling 8b). Catalog row, icon, dossier. Gates carry ratified Conservation 15, 35 and 90 and Forestry 60; crosscut saw sentence held for Jordan. needs review: #873. Web: 0 searches, 1 PDF read, about 15 link checks.
 
