@@ -1,0 +1,164 @@
+id: pharmacy
+name: Pharmacy
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: pharmacy
+summary: >
+  Getting the right medicine to the right person safely: from reading a
+  medicine label with a parent, through pharmacy support, technician training
+  and certification, to licensed pharmacist practice, specialist clinical care
+  and leading pharmacy practice and the training of pharmacists.
+why_it_matters: >
+  Medicines help almost every family, and mistakes with them cause real harm.
+  Pharmacy technicians are a common first job in health care and many go on to
+  become pharmacists. Robots now count and fill many prescriptions, so the
+  valuable skills are checking, judgment, counselling patients and managing
+  how medicines are used.
+who_masters:
+  summary: >
+    People who master pharmacy tend to check every detail, follow through, keep
+    honesty in their records, think before acting and dig into why a medicine
+    works. They also tend to notice what a worried patient needs. The work is
+    orderly and scientific, with a caring side. Each habit is practised on the
+    rungs, from a medicine label at home to leading a pharmacy, not given.
+  habits:
+  - habit: Noticing what others need
+    work_style: 1.D.2.c
+    how_it_grows: At rung 20 the learner helps a grandparent keep a clear medicine list, and at rung 80 counsels a confused patient until they understand their medicines.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: At rung 40 the learner reports a counting error at once, and at rung 90 leads an open review of a medication error.
+  - habit: Digging deeper
+    work_style: 1.D.1.c
+    how_it_grows: At rung 20 the learner looks up how a medicine works, and at rung 90 reads the research behind a therapy before recommending it.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: At rung 40 the learner checks each prescription's name, strength and quantity, and at rung 60 follows every step of sterile compounding.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: At rung 10 the learner never takes a medicine without checking with an adult, and at rung 80 stops a dispense when an interaction looks dangerous.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [29-2052.00, 31-9095.00, 29-1051.00, 19-1042.00, 25-1071.00, 11-9111.00]
+workforce_entry:
+  rung: 40
+  roles:
+  - pharmacy technician trainee
+  - pharmacy aide
+  basis:
+    method: rung-text
+    note: Pharmacy technician trainees and aides are hired to work under a pharmacist's supervision after registering with the state board where required, which is what rung 40 describes. National technician certification is rung 50.
+scope: >
+  Pharmacy practice in community, hospital, long-term care and specialty
+  pharmacies: medicine safety and labels, how medicines work, pharmacy law and
+  privacy, prescription processing, counting and filling, pharmacy
+  calculations, inventory and controlled substances, insurance, non-sterile
+  and sterile compounding, automated dispensing, patient counselling,
+  immunizations, medication therapy management, clinical pharmacy, and leading
+  pharmacy practice and education. Calibration (licensed field, ruled 4 Dec
+  2026): 100 is master-level practice, a board-certified pharmacist who leads
+  practice and trains pharmacists; the pharmacist license (a Doctor of
+  Pharmacy degree, the national and state exams) sits at 80, and national
+  technician certification at 50. Neighbours: the science of medicines is
+  Chemistry and Biology; physicians' care is Medicine; nursing care is
+  Nursing; clinic support is Medical Assisting; laboratories are Allied Health
+  Technology. Beyond 100 (a note, not a rung): research in pharmaceutical
+  sciences and national drug policy.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - chemistry
+  - biology
+  - first-aid
+  feeds:
+  - medicine
+  - health-administration
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Pharmacy technician registration or trainee license
+  issuer: The state board of pharmacy
+  rung: 40
+  url: https://nabp.pharmacy/
+  note: About this rung; the state board sets the rules. Proposal until a maintainer confirms.
+- credential: Certified Pharmacy Technician (CPhT)
+  issuer: Pharmacy Technician Certification Board (PTCB)
+  rung: 50
+  url: https://www.ptcb.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Exam for the Certification of Pharmacy Technicians (ExCPT)
+  issuer: National Healthcareer Association
+  rung: 50
+  url: https://www.nhanow.com/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Compounded Sterile Preparation Technician (CSPT)
+  issuer: Pharmacy Technician Certification Board (PTCB)
+  rung: 60
+  url: https://www.ptcb.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Pharmacy intern license
+  issuer: The state board of pharmacy
+  rung: 70
+  url: https://nabp.pharmacy/
+  note: About this rung while in an accredited Doctor of Pharmacy program. Proposal until a maintainer confirms.
+- credential: Doctor of Pharmacy (PharmD), the NAPLEX and the state law exam (MPJE), and the pharmacist license
+  issuer: ACPE-accredited schools; National Association of Boards of Pharmacy; state boards
+  rung: 80
+  url: https://nabp.pharmacy/
+  note: 'About this rung: the base license. Proposal until a maintainer confirms.'
+- credential: Postgraduate residency (PGY1 and PGY2)
+  issuer: ASHP-accredited residency programs
+  rung: 90
+  url: https://www.ashp.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Board certification (for example Board Certified Pharmacotherapy Specialist)
+  issuer: Board of Pharmacy Specialties
+  rung: 90
+  url: https://www.bpsweb.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+sources:
+- title: Pharmacy Technicians (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm
+  used_for: first job and why it matters
+- title: Pharmacy Technicians (29-2052.00)
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/29-2052.00
+  used_for: who masters it and the tasks of rungs 40 to 60
+- title: Pharmacy Technician Certification Board
+  publisher: PTCB
+  url: https://www.ptcb.org/
+  used_for: rungs 50 and 60
+- title: National Association of Boards of Pharmacy
+  publisher: NABP
+  url: https://nabp.pharmacy/
+  used_for: rungs 40, 70 and 80 (licensure)
+- title: Accreditation Council for Pharmacy Education
+  publisher: ACPE
+  url: https://www.acpe-accredit.org/
+  used_for: rungs 60 to 80 (accredited programs)
+- title: ASHP
+  publisher: American Society of Health-System Pharmacists
+  url: https://www.ashp.org/
+  used_for: rung 90 (residencies)
+- title: Board of Pharmacy Specialties
+  publisher: BPS
+  url: https://www.bpsweb.org/
+  used_for: defining rungs 90 and 100
+- title: Compounding
+  publisher: United States Pharmacopeia
+  url: https://www.usp.org/compounding
+  used_for: rung 60 (sterile and hazardous compounding standards)
+- title: Drugs
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/drugs
+  used_for: rungs 10 to 40 (medicine safety and labels)
+license: CC-BY-4.0
