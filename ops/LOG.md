@@ -1,5 +1,6 @@
 # Operations log (newest first)
 
+- 7 Dec 2026: Callings A: Community Emergency Response (cert) 0.1.0 draft reference skill ladder, unpaid callings U16, PR https://github.com/First-Rungs/ladders/pull/824 (catalog row included; review pending). Web: 10 link checks, 1 page read.
 - 7 Dec 2026: Site & Repo: /ladders shows the 123 catalogued-but-not-yet-written ladders as "Coming" in their category (collapsed list, unlinked, each with an anonymous Request button using the existing /api/request and allowlist), a "Coming" filter beside Field and Skill, and the count in each category heading; tests/coming-ladders.test.mjs. Checked at 375 and 1100 px. Items (a), (b), (c), (f) and most of (d) were already live; next is (e): /mentors, /parents, /programs, /license, /trademark, /news. Branch site/coming-ladders. No web use.
 - 7 Dec 2026: Stream wave-left: QUEUE 62 to 64 (data-science, welding, teaching) marked done with the PRs that shipped them (#201, #352, #254); the duplicate brick-building line in ops/parallel-200/wave2-batch-07.md ticked (already merged as #313). PR #795. No web use.
 
