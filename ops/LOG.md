@@ -2,9 +2,15 @@
 
 - 7 Dec 2026: Callings B review: U42 sports-officiating checked against the live ladder (landed in #804) and ticked; covers the calling through competitive games and mentoring a new official; an instructor or assessor rung noted as a follow-up. Web: none.
 
+## Mon 7 Dec 2026 — Callings B: Service Club Leadership 1.0.0 draft (unpaid callings U44, PR #876)
+- New skill ladder, Leadership & service, five rungs, 20 can-dos; member to club president, top rung trains club officers (ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2, Mentoring 70 and the live Planning a Service Project 4; no new gate. needs review: #876. Web: 1 search, about 15 link checks.
+
+
+
 
 ## Mon 7 Dec 2026 — Callings B: Community Organizing and Advocacy 1.0.0 draft (unpaid callings U47, PR #881)
 - New skill ladder, Leadership & service, four rungs, 16 can-dos; nonpartisan methods; top rung builds coalitions and trains organizers (ruling 8b). Catalog row, icon, dossier. One gate applies ratified Community Volunteering 2; parent notes on media and petitions; no new gate. needs review: #881. Web: 0 searches, about 15 link checks.
+- 7 Dec 2026: Callings A: Fundraising (fundraising) 1.0.0 draft skill ladder, unpaid callings U27, PR https://github.com/First-Rungs/ladders/pull/864 (catalog row included; review pending; no new gate). Web: about 8 link checks, 1 page read.
 - 7 Dec 2026: Stream wave-left: Rail Operations (rail-operations) 1.0.0 draft field ladder, 11 rungs, 37 can-dos; first job at 40; FRA conductor 50 and engineer 60; field-interests RCE with traits rows; shares the Railroading icon; two new Safety Gates (30, 40) held for Jordan. PR #805, Independent Review: PASS WITH FIXES (docs/reviews/rail-operations.md). Web use: about 30 link checks, no searches.
 - U42 sports-officiating skipped by Callings B: its ladder is still being drafted in PR #804 (wave-left), so there is no live ladder to check yet; the U42 line stays open for a later run once #804 lands.
 
