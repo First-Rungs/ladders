@@ -72,6 +72,7 @@ export const LADDER_IDS = new Set([
   'blogging',
   'bmx-riding',
   'board-game-strategy',
+  'board-service',
   'boilermaking',
   'book-discussion',
   'book-reviewing',

@@ -8,6 +8,7 @@
 - New skill ladder, Leadership & service, four rungs, 16 can-dos; nonpartisan methods; top rung builds coalitions and trains organizers (ruling 8b). Catalog row, icon, dossier. One gate applies ratified Community Volunteering 2; parent notes on media and petitions; no new gate. needs review: #881. Web: 0 searches, about 15 link checks.
 - U42 sports-officiating skipped by Callings B: its ladder is still being drafted in PR #804 (wave-left), so there is no live ladder to check yet; the U42 line stays open for a later run once #804 lands.
 
+- 7 Dec 2026: Callings A: Board Service (board-service) 1.0.0 draft skill ladder, unpaid callings U25, PR https://github.com/First-Rungs/ladders/pull/861 (catalog row included; review pending; no gates). Web: about 8 link checks, 2 page reads.
 ## Mon 7 Dec 2026 — Callings B: Citizen Science 1.0.0 draft (unpaid callings U37, PR #879)
 - New skill ladder, Sciences & math, four rungs, 15 can-dos; top rung leads and trains observers (Master Naturalist depth; ruling 8b). Catalog row, icon, dossier. Gate carries ratified Conservation 20 for water sampling; parent notes on location privacy; no new gate. needs review: #879. Web: 0 searches, about 15 link checks.
 
