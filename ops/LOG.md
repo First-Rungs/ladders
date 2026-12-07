@@ -1,13 +1,18 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Opportunity Research: Baseball and Softball article (articles/baseball-and-softball.md; pay, growth and high-school-to-NCAA charts; BLS Handbook May 2025 wages and 2025–35 projections, NCAA/NFHS 2024–25 counts, MLB ABS Challenge System release). PR #883, Independent Review: PASS WITH FIXES (docs/reviews/baseball-and-softball-article.md). Open needs-review PRs from other threads were not reviewed this run. Web: 7 searches and 10 fetches by the drafter, 12 web calls by the reviewer.
+## Mon 7 Dec 2026 — Callings B: U49 Budgeting checked (PR #840)
+- Existing skill ladder covers household budgeting; Personal Finance holds the master level. Queue ticked; no ladder change. needs review: #840. Web: none.
+
 ## Mon 7 Dec 2026 — Callings B: Interfaith Cooperation 1.0.0 draft (unpaid callings U32, PR #862)
 - New skill ladder, Leadership & service, four rungs, 15 can-dos; top rung builds lasting interfaith cooperation and trains facilitators (ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2 and the live Planning a Service Project 4; no new gate. needs review: #862. Web: 0 searches, about 10 link checks.
 
 
+- 7 Dec 2026: Opportunity Research: Baseball and Softball article (articles/baseball-and-softball.md; pay, growth and high-school-to-NCAA charts; BLS Handbook May 2025 wages and 2025–35 projections, NCAA/NFHS 2024–25 counts, MLB ABS Challenge System release). PR #883, Independent Review: PASS WITH FIXES (docs/reviews/baseball-and-softball-article.md). Open needs-review PRs from other threads were not reviewed this run. Web: 7 searches and 10 fetches by the drafter, 12 web calls by the reviewer.
+
 ## Mon 7 Dec 2026 — Callings B: U48 Emergency Preparedness checked (PR #839)
 - Existing skill ladder covers the family plan to Preparedness Leader; CERT is U16; Emergency Management holds the trainer level. Queue ticked; no ladder change. needs review: #839. Web: none.
 
+- 7 Dec 2026: Callings A: Search and Rescue (search-and-rescue) 1.0.0 draft field ladder, unpaid callings U17, PR https://github.com/First-Rungs/ladders/pull/845 (catalog rows included; Search and Rescue Basics 1.0.1 counts toward rung 30; review pending; three new Safety Gates held). Web: about 15 link checks, 2 page reads.
 ## Mon 7 Dec 2026 — Callings B: Docent and Interpretive Guiding 1.0.0 draft (unpaid callings U40, PR #874)
 - New skill ladder, Heritage & history, four rungs, 16 can-dos; top rung trains docents (NAI CIT; ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2 and Teaching and Tutoring; no new gate. needs review: #874. Web: 1 search, 3 page reads, about 15 link checks.
 
