@@ -41,7 +41,7 @@ ways_to_learn:
 The learner races with tactics and helps lead the team.
 
 ## What it looks like
-At the league championship the learner settles into the pack for the first mile, uses the long hill to pass three runners and finishes strong; in training they lead the freshmen around the course.
+At the league championship the learner settles into the pack for the first mile, uses the long hill to pass three runners and finishes strong; in training the learner leads newer runners around the course.
 
 ## Evidence
 Championship results, splits and the coach's account (mentor-attested or credentialed).

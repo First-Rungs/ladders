@@ -11,7 +11,7 @@ can_dos:
 - id: cross-country-running-1-hands-1
   facet: hands
   text: Can run an easy loop on grass or a park trail without stopping, at a pace where they can still talk, with an adult running or riding along.
-  mentor_check: Run the loop with them.
+  mentor_check: Run the loop with the learner.
 - id: cross-country-running-1-heart-1
   facet: heart
   text: Can finish the loop at their own pace and say how it felt.
@@ -54,7 +54,7 @@ Sprints and then walks; looks at their feet and trips; stops after a minute.
 
 ## How a mentor checks it
 - `cross-country-running-1-head-1`: Ask on a walk of the loop.
-- `cross-country-running-1-hands-1`: Run the loop with them.
+- `cross-country-running-1-hands-1`: Run the loop with the learner.
 - `cross-country-running-1-heart-1`: Ask after the run.
 
 ## Safety

@@ -7,7 +7,7 @@ can_dos:
 - id: cross-country-running-3-head-1
   facet: head
   text: Can explain how a cross country team is scored and the race rules the league uses, from the current rulebook.
-  mentor_check: Ask them to score a sample team result and find the rule.
+  mentor_check: Ask the learner to score a sample team result and find the rule.
 - id: cross-country-running-3-hands-1
   facet: hands
   text: Can finish every race of a school or club cross country season, with their own warm-up and cool-down.
@@ -28,7 +28,7 @@ next:
   rung: racing-on-a-plan
 safety:
 - can_do: cross-country-running-3-hands-2
-  why: 'Applies two existing gates and adds none. Running on paths and roads without a parent alongside follows the ratified Running and Athletics rung 25 route gate: routes the coach and parent approve, by daylight, in a group, no headphones in traffic. Training in heat follows the program''s written heat plan, with practices built up gradually at the start of the season, water at hand and runs cut short or cancelled when the coach''s heat guidance says so. The coach is the qualified adult who sets the routes and the plan.'
+  why: 'This applies the approved Running and Athletics rung 25 Safety Gate (running-and-athletics-25-hands-1) and adds nothing to it. The learner runs on paths and roads without a parent alongside only after that gate is affirmed: a parent and a mentor have followed the learner on real runs on the routes, including the busiest crossing, and agree the learner is ready. The learner then runs only routes the parent has approved, by daylight, with a partner where the parent asks, with no headphones in traffic, and any run is cancelled in storms, heavy heat or poor air. On team runs the coach is the qualified adult who sets the routes, keeps the group together and follows the program''s written heat plan.'
   tier: gate
 credentials: []
 ways_to_learn:
@@ -59,10 +59,10 @@ Season results and the coach's account (mentor-attested).
 Misses races; runs training routes alone; leaves before teammates finish.
 
 ## How a mentor checks it
-- `cross-country-running-3-head-1`: Ask them to score a sample team result and find the rule.
+- `cross-country-running-3-head-1`: Ask the learner to score a sample team result and find the rule.
 - `cross-country-running-3-hands-1`: Ask the coach or look at the season results.
 - `cross-country-running-3-hands-2`: Ask the coach how the learner keeps to the routes and the group.
 - `cross-country-running-3-heart-1`: Watch the finish of a race.
 
 ## Safety
-- `cross-country-running-3-hands-2` (Safety Gate): Applies two existing gates and adds none. Running on paths and roads without a parent alongside follows the ratified Running and Athletics rung 25 route gate: routes the coach and parent approve, by daylight, in a group, no headphones in traffic. Training in heat follows the program's written heat plan, with practices built up gradually at the start of the season, water at hand and runs cut short or cancelled when the coach's heat guidance says so. The coach is the qualified adult who sets the routes and the plan.
+- `cross-country-running-3-hands-2` (Safety Gate): This applies the approved Running and Athletics rung 25 Safety Gate (running-and-athletics-25-hands-1) and adds nothing to it. The learner runs on paths and roads without a parent alongside only after that gate is affirmed: a parent and a mentor have followed the learner on real runs on the routes, including the busiest crossing, and agree the learner is ready. The learner then runs only routes the parent has approved, by daylight, with a partner where the parent asks, with no headphones in traffic, and any run is cancelled in storms, heavy heat or poor air. On team runs the coach is the qualified adult who sets the routes, keeps the group together and follows the program's written heat plan.

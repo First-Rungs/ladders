@@ -7,7 +7,7 @@ can_dos:
 - id: cross-country-running-2-head-1
   facet: head
   text: Can describe the signs of heat illness (dizziness, cramps, headache, confusion) and say why runners build up running in heat gradually.
-  mentor_check: Ask them to list the signs and what to do.
+  mentor_check: Ask the learner to list the signs and what to do.
 - id: cross-country-running-2-hands-1
   facet: hands
   text: Can run up and down a hill with short steps up and relaxed control down, and keep going at the top.
@@ -56,7 +56,7 @@ A parent or coach watches and times a run (parent-attested or mentor-attested).
 Walks every hill; goes out fast and fades; hides a sore shin.
 
 ## How a mentor checks it
-- `cross-country-running-2-head-1`: Ask them to list the signs and what to do.
+- `cross-country-running-2-head-1`: Ask the learner to list the signs and what to do.
 - `cross-country-running-2-hands-1`: Watch a hill repeat.
 - `cross-country-running-2-hands-2`: Time the first and last parts of the loop.
 - `cross-country-running-2-heart-1`: Ask a parent or coach about the week.

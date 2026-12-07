@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Cross Country Running (cross-country-running) 1.0.0 draft skill ladder, 4 rungs, 14 can-dos; counts toward Running and Athletics 30; one parent note, one gate applying the ratified Running and Athletics 25 route gate and the program heat plan (nothing new). PR #801, Independent Review pending. Web use: link checks only.
+- 7 Dec 2026: Stream wave-left: Cross Country Running (cross-country-running) 1.0.0 draft skill ladder, 4 rungs, 14 can-dos; counts toward Running and Athletics 30; one parent note, one gate applying the ratified Running and Athletics 25 route gate and the program heat plan (nothing new). PR #801, Independent Review: PASS WITH FIXES (docs/reviews/cross-country-running.md). Web use: link checks only.
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 
