@@ -1,5 +1,10 @@
 # Operations log (newest first)
 
+- 7 Dec 2026: Small fixes (branch fix-7dec/interest-profiles): questionnaire interest profiles for the six field ladders without one (American Football, Baseball and Softball, Cosmetology and Barbering, Emergency Communications and Dispatch, Sculpture, Wood Products Manufacturing); nine careers added to catalog/careers.csv. Web: none.
+
+- 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
+
+
 ## Mon 7 Dec 2026 — Callings B: Worship Music Leadership 1.0.0 draft (unpaid callings U30, PR #800)
 - New skill ladder, Arts, five rungs, 21 can-dos; top rung trains other worship musicians (ruling 8b); AGO and RSCM anchors; neutral across traditions. Catalog row, icon, dossier. Gates apply ratified Conducting 15 and 80; no new gate. needs review: #800. Web: 0 searches, 4 page reads, about 15 link checks.
 
@@ -904,3 +909,6 @@
 - 6 Dec 2026: /api/request throttle (branch api/request-throttle): per-visitor limits using a salted IP hash with no raw IP kept (one counted request per page per day, 20 an hour, 100 a day, 429 with Retry-After), concurrent presses collapsed into one GitHub write, button shows "Please try again later" on 429, tests. Protects the forms' shared GITHUB_TOKEN. PR #788.
 - 6 Dec 2026: Independent review of #788 (/api/request throttle): PASS (reviewer added a test for the allowlist and the 429 path), docs/reviews/request-throttle.md. The "Please try again later" label is routine error text; merged.
 - 7 Dec 2026: Painting and Finishing (trade) (`painting-and-finishing`) 1.0.0 draft field ladder (career gaps G12), 11 rungs, 44 can-dos; maps 6 careers on /careers/; 3 new Safety Gates held for Jordan. PR @@PR@@. Web use: link checks by curl only.
+
+- 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
+- 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.

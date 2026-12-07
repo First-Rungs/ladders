@@ -63,6 +63,10 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
   - 40-hands-2, scaffolds and aerial lifts on jobs: training by a qualified person, guardrails or fall protection, a competent person inspecting, within youth-labor rules. Options: (a) approve as written; (b) ground-level work only until rung 50. Recommendation: (a), apprenticeships train on scaffolds in the first year.
   - 60-hands-1, abrasive blasting, two-part industrial coatings and confined spaces: the employer's training, the required respiratory protection, permit-required confined spaces only under the permit program with an attendant, never as a minor. Options: (a) approve as written; (b) leave blasting and confined spaces out of the ladder. Recommendation: (a), the work is central to industrial coatings and the gate restates OSHA's rules.
 
+- **Food and Beverage Service (draft field ladder `food-and-beverage-service`, career gaps G1, PR #802): 2 new Safety Gates. Held for Jordan.**
+  - 30-hands-1, first shifts in a food service operation: training first, a named supervisor on site, within federal and state youth-labor rules (the stricter applies), no slicers, fryers or other hot or sharp equipment unless trained and allowed. Options: (a) approve as written; (b) also keep minors out of kitchens entirely until rung 50. Recommendation: (a), it defers to the law and the employer, as Wood Products 45 does for first plant shifts.
+  - 50-hands-1, serving or handling alcohol: only where state law allows the learner, after the responsible beverage service training the state or employer requires, a manager on duty. Options: (a) approve as written; (b) move all alcohol service to rung 60. Recommendation: (a), state law already sets who may serve.
+
 ## Parked (Jordan: not now)
 Jordan's answer on 6 Dec 2026 was "not now". Not raised in digests until he brings them back.
 - Legal review (no adviser named).
