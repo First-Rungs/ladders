@@ -20,7 +20,7 @@ glazing,Glazing,field,authored,Trades & making,,47-2121.00,46,y: Glazier (RAPIDS
 sheet-metal,Sheet Metal,field,authored,Trades & making,,47-2211.00,46,y: Sheet Metal Worker (RAPIDS 0510),,,3,
 ironworking,Structural Ironworking,field,authored,Trades & making,,47-2221.00,46,y: Structural Steel Worker (RAPIDS 0669),,,3,
 boilermaking,Boilermaking,field,authored,Trades & making,,47-2011.00,46,y: Boilermaker I (RAPIDS 0040),,,3,
-heavy-equipment-operation,Heavy Equipment Operation,field,authored,Trades & making,,47-2073.00,49,y: Operating Engineer (RAPIDS 0365HY),,,3,Autonomous equipment emerging
+heavy-equipment-operation,Heavy Equipment Operation,field,authored,Trades & making,,47-2073.00,49,y: Operating Engineer (RAPIDS 0365HY),,,3,"Career gaps G8 (7 Dec 2026); operating engineers, industrial truck, crane, paving, pile driver, hoist, dredge and surface mining equipment operators and highway maintenance workers; autonomous and remote-controlled equipment emerging; Safety Gates (ride-on machines; site visits; training at the controls; live job sites; cranes)"
 construction-management,Construction Management,field,authored,Trades & making,,11-9021.00,46;52,n,,,2,
 building-inspection,Building Inspection,field,authored,Trades & making,,47-4011.00,46,"y: Inspector, Building (RAPIDS 0941)",,,3,
 automotive-technology,Automotive Technology,field,authored,Trades & making,,49-3023.00,47,y: Automobile Mechanic (RAPIDS 0023),merit badge: Automotive Maintenance,,2,ASE certifications map upper rungs
@@ -39,6 +39,7 @@ jewelry-making,Jewelry Making,field,authored,Trades & making,,51-9071.00,48,y: J
 precision-instruments-and-horology,"Precision Instruments, Watches and Clocks",field,authored,Trades & making,,49-9064.00;49-9061.00,47,y: Watch Repairer (RAPIDS 0616),,,3,Added for ops/parallel-200 wave three batch 08 (catalog/coverage/new-ladders.csv)
 glassworking,Glassworking,field,authored,Trades & making,,51-9195.04,50;48,y: Glass Blower (RAPIDS 0219),,,3,
 culinary-arts,Culinary Arts,field,authored,Food & farming,,35-1011.00;35-2014.00,12,y: Cook (Any Ind) (RAPIDS 0090),merit badge: Cooking; 4-H: Foods,,1,Deep-domain parent (smoothie-making counts toward it); strong youth on-ramp; kitchen automation pressures entry line-cook work
+food-security-volunteering,Food Bank and Meal Service,skill,authored,Food & farming,culinary-arts,,,n,,,1,Unpaid calling U28; skill ladder counting toward Culinary Arts; the second most common US volunteer activity (CEV 2017); food safety via Food Handling; 100 = a master practitioner who trains others (adult-calling ruling 8b); Safety Gate (meal delivery)
 baking-and-pastry,Baking and Pastry,field,authored,Food & farming,,51-3011.00,12,y: Baker (Bake Produce) (RAPIDS 0028),merit badge: Cooking; 4-H: Foods,,2,
 butchery,Butchery and Meat Cutting,field,authored,Food & farming,,51-3021.00,12,y: Meat Cutter (RAPIDS 0316),,,3,
 printing-and-bookbinding,Printing and Bookbinding,field,authored,Trades & making,,51-5112.00;51-5113.00,10;48,y: Bookbinder (RAPIDS 0047),merit badge: Graphic Arts,,3,
