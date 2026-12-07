@@ -30,7 +30,7 @@ next:
   rung: lead-teacher
 safety:
 - can_do: religious-education-teaching-2-hands-1
-  why: Teaching other people's children in a program. Only inside the organized program, after its youth protection training and the screening it requires for teachers, with a second screened adult present or within sight as the program's rules set, and never alone with a child out of other adults' sight. A learner who is still a minor teaches only with an adult teacher in charge and present. This is the ratified Teaching and Tutoring gate, as on Faith Leadership and Ministry rung 40.
+  why: Teaching other people's children in a program. Only inside the organized program, after its youth protection training and the screening it requires for teachers, with a second screened adult present or within sight as the program's rules set, and never alone with a child out of other adults' sight. A learner who is still a minor teaches only with an adult teacher in charge and present. This follows the ratified Teaching and Tutoring gate, as on Faith Leadership and Ministry rung 40, with terms for an adult teacher (screening and a second screened adult) added and held for Jordan, 7 Dec 2026.
   tier: gate
 credentials: []
 ways_to_learn:
@@ -79,7 +79,7 @@ The program coordinator or an experienced teacher who observes the class checks 
 
 ## Safety
 
-- `religious-education-teaching-2-hands-1` (Safety Gate): teaching only inside the program, after its youth protection training and screening, with a second adult present or within sight; a minor teaches only with an adult teacher present. The ratified Teaching and Tutoring gate.
+- `religious-education-teaching-2-hands-1` (Safety Gate): teaching only inside the program, after its youth protection training and screening, with a second adult present or within sight; a minor teaches only with an adult teacher present. Follows the ratified Teaching and Tutoring gate; the adult-teacher terms are held for Jordan.
 
 ## Credentials
 

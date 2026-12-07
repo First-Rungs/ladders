@@ -26,7 +26,10 @@ prerequisites:
 next:
 - ladder: religious-education-teaching
   rung: program-coordinator
-safety: []
+safety:
+- can_do: religious-education-teaching-3-hands-1
+  why: Teaching other people's children through a term. The same terms as the rung 2 gate (2-hands-1), so only inside the organized program, after its youth protection training and the screening it requires for teachers, with a second screened adult present or within sight as the program's rules set, and never alone with a child out of other adults' sight; a learner who is still a minor teaches only with an adult teacher in charge and present. Held for Jordan with the rung 2 gate.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book
@@ -74,7 +77,7 @@ The program coordinator or the community's education director checks each can-do
 
 ## Safety
 
-No new Safety Gate on this rung. Teaching follows the rung 2 gate.
+- `religious-education-teaching-3-hands-1` (Safety Gate): teaching through a term under the same terms as the rung 2 gate (program only, training and screening, a second screened adult, never alone with a child). Held for Jordan with the rung 2 gate.
 
 ## Credentials
 
