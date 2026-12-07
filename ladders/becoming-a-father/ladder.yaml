@@ -1,0 +1,198 @@
+id: becoming-a-father
+name: Fatherhood
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: becoming-a-father
+summary: >
+  Getting ready for and growing into fatherhood, in every family form: from
+  helping with a baby in the family, through being ready to care for a newborn
+  and sharing fully in a young child's daily care, to supporting other fathers
+  in a program and training the coaches and facilitators who lead fatherhood
+  programs.
+why_it_matters: >
+  Children do better when the fathers and father figures in their lives are
+  involved from the start, and the care a baby needs can be learned long before
+  a person becomes a father. Communities also need experienced fathers who can
+  welcome new fathers and teach what they have learned.
+scope: >
+  Preparing for and taking up the work of a father or father figure, mostly in
+  the first years of a child's life: what a newborn needs, safe sleep and
+  coping with crying, newborn care and first aid, sharing a young child's
+  daily care, working as a team with the child's other parent or caregivers
+  (in one home or two), looking after one's own wellbeing and noticing when
+  the other parent is struggling, and, at the top, supporting and training
+  others in fatherhood programs. Written for every family form: biological,
+  adoptive, step, foster and kinship fathers, young fathers, single fathers,
+  fathers who live apart from their children, and grandfathers, uncles, older
+  brothers and others who father a child in practice. It never says that a
+  father's role outranks a mother's or any other parent's: every rung treats
+  the child's parents and caregivers as equal partners. It never says what a
+  family should be and takes no side on contested parenting philosophies. It
+  gives no medical advice and never teaches a procedure: the American Academy
+  of Pediatrics, the CDC, the child's doctor and the courses named on each rung
+  do. No evidence asks a learner to share private details about a child or a
+  family, and nothing recorded identifies a child.
+  Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): fatherhood is
+  climbed mostly as an adult, so the top rung is a master practitioner who
+  trains others, at any stage of life: a facilitator who leads a fatherhood
+  program and trains and mentors new coaches or facilitators. The first two
+  rungs cover what a young person can do now (helping with a baby or a younger
+  sibling in the family, then being ready to care for a newborn alone for a
+  few hours). Rungs 3 to 5 ask for regular care of a young child as a father or
+  father figure. No rung is tied to an age.
+  Neighbours: Parenting is the field ladder this skill counts toward, and it
+  holds raising children from birth through the teenage years, parent
+  education as a profession and the full Certified Family Life Educator path;
+  this ladder stays with the start of fatherhood and with fatherhood programs.
+  Babysitting holds caring for other families' children; its Trusted Sitter
+  rung covers the newborn care on rung 2 here. Family Caregiving holds caring
+  for an aging, ill or disabled relative. First aid and CPR are the First Aid
+  skill ladder. Becoming a Mother is a planned sister skill ladder under
+  Parenting (queued); the two share the same baby care, safety gates and
+  respect for every parent, and each speaks to its own readers. Mentoring one
+  young person outside a program is the Mentoring ladder.
+rungs:
+  - slug: baby-helper
+    name: Baby Helper
+  - slug: ready-for-a-newborn
+    name: Ready for a Newborn
+  - slug: hands-on-father
+    name: Hands-On Father
+  - slug: father-mentor
+    name: Father Mentor
+  - slug: fatherhood-trainer
+    name: Fatherhood Trainer
+counts_toward:
+  - ladder: parenting
+    rung: 10
+  - ladder: parenting
+    rung: 25
+  - ladder: parenting
+    rung: 50
+  - ladder: parenting
+    rung: 70
+  - ladder: parenting
+    rung: 80
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [babysitting, first-aid]
+  feeds: [parenting, mentoring]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Newborn care class at a hospital or community center (Stanford Medicine Children's Health Newborn Care class, example)
+    issuer: Hospitals and community childbirth education programs
+    rung: 2
+    url: https://www.stanfordchildrens.org/en/classes/community/after-birth.html
+    note: Any hospital or community newborn care class with hands-on holding, diapering and dressing practice meets the class can-do on rung 2. Proposal until a maintainer confirms.
+  - credential: Boot Camp for New Dads workshop (as a dad-to-be)
+    issuer: Boot Camp for New Dads
+    rung: 2
+    url: https://www.bootcampfornewdads.org/find-boot-camp-near-you
+    note: A single fathers-only workshop before the baby arrives, with new fathers and their babies in the room; supports rung 2 alongside a newborn care class. Not rated by the California Evidence-Based Clearinghouse. Proposal until the issuer or a maintainer confirms.
+  - credential: Adult and Pediatric First Aid/CPR/AED certificate
+    issuer: American Red Cross
+    rung: 2
+    url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+    note: Must be current and cover babies. Required at rung 2 and kept current above it.
+  - credential: Babysitting skill ladder, Trusted Sitter rung
+    issuer: First Rungs
+    rung: 2
+    url: https://firstrungs.org/ladders/babysitting/
+    note: Covers the baby care, safe sleep and first aid can-dos on rung 2; the newborn care class and crying plan are still needed.
+  - credential: 24/7 Dad program, completed as a participant
+    issuer: National Fatherhood Initiative
+    rung: 3
+    url: https://store.fatherhood.org/shop-by-program/24-7-dad/
+    note: A group program for fathers and father figures; meets the program can-do on rung 3. Not rated by the California Evidence-Based Clearinghouse. Any comparable fatherhood or co-parenting program fits. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Boot Camp for New Dads, returning as a veteran dad with the baby
+    issuer: Boot Camp for New Dads
+    rung: 4
+    url: https://www.bootcampfornewdads.org/the-boot-camp-experience
+    note: Veteran dads bring their babies back to workshops and show dads-to-be how they care for them; this is the program role closest to rung 4. Proposal until the issuer or a maintainer confirms.
+  - credential: Effective Facilitation Certificate
+    issuer: National Fatherhood Initiative
+    rung: 4
+    url: https://www.fatherhood.org/championing-fatherhood/effective-facilitation-certificate-blog
+    note: An on-demand course for people who facilitate or help facilitate fatherhood programs; supports rungs 4 and 5. Proposal until the issuer or a maintainer confirms.
+  - credential: Facilitator training for 24/7 Dad, InsideOut Dad or Understanding Dad
+    issuer: National Fatherhood Initiative
+    rung: 5
+    url: https://store.fatherhood.org/trainings/
+    note: Training to facilitate NFI's programs (on demand, or one or two days of custom training); supports the lead-a-program can-do on rung 5. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Boot Camp for New Dads Master Coach certification
+    issuer: Boot Camp for New Dads
+    rung: 5
+    url: https://www.bootcampfornewdads.org/master-coach-training
+    note: The program's highest coach certification, earned at its national training; a Master Coach may train new coaches for a licensed site. About rung 5 for the training can-do. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Boot Camp for New Dads (program summary)
+    publisher: California Evidence-Based Clearinghouse for Child Welfare
+    url: https://www.cebc4cw.org/program/boot-camp-for-new-dads
+    used_for: rungs 2, 4 and 5 (dads-to-be, veteran dads with their babies, trained coaches, Master Coaches who train coaches for a licensed site; not rated)
+  - title: 24/7 Dad (program summary)
+    publisher: California Evidence-Based Clearinghouse for Child Welfare
+    url: https://www.cebc4cw.org/program/24-7-dad
+    used_for: rungs 3 and 5 (group program for custodial and noncustodial fathers, facilitator training options; not rated)
+  - title: Father Involvement Interventions (topic area)
+    publisher: California Evidence-Based Clearinghouse for Child Welfare
+    url: https://www.cebc4cw.org/topic/father-involvement-interventions
+    used_for: rung 5 (how fatherhood programs are rated, and that most are not yet rated)
+  - title: Master Coach Training; The Boot Camp Experience
+    publisher: Boot Camp for New Dads
+    url: https://www.bootcampfornewdads.org/master-coach-training
+    used_for: defining rung 5 (the highest coach certification) and rung 4 (veteran fathers at every workshop)
+  - title: NFI trainings and certificates; Effective Facilitation Certificate
+    publisher: National Fatherhood Initiative
+    url: https://store.fatherhood.org/trainings/
+    used_for: rungs 4 and 5 (facilitator training for NFI programs; certificates in facilitation and father engagement)
+  - title: 24/7 Dad program page
+    publisher: National Fatherhood Initiative
+    url: https://store.fatherhood.org/shop-by-program/24-7-dad/
+    used_for: rung 3 (a program for new and experienced fathers, noncustodial fathers and father figures)
+  - title: National Responsible Fatherhood Clearinghouse
+    publisher: U.S. Department of Health and Human Services, Administration for Children and Families
+    url: https://www.fatherhood.gov/
+    used_for: named as a leading institution for fathers and fatherhood programs (tips for young fathers, co-parenting); the site refused this run's proxy and web reader, so no can-do rests on its wording
+  - title: "New Dads & Partners: How Your Involvement Matters"
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/ages-stages/baby/pages/A-Special-Message-to-Fathers.aspx
+    used_for: rungs 2 and 3 (preparing before the birth, skin-to-skin care, sharing night care and feeding support, noticing the other parent's mood)
+  - title: "Childhood Looks Better When Dad is in It: AAP Report Explained"
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/family-life/family-dynamics/Pages/Childhood-Looks-Better-When-Dad-is-in-It.aspx
+    used_for: rungs 3 and 5 (research on father involvement, fathers' own health and depression, fathers who live apart from their children; explains the AAP clinical report on fathers' roles)
+  - title: "Positive Parenting Tips: Infants"
+    publisher: CDC
+    url: https://www.cdc.gov/child-development/positive-parenting-tips/infants.html
+    used_for: rungs 1 and 2 (what a baby needs in the first year, never shaking a baby, back to sleep, rear-facing car seat)
+  - title: A Parent's Guide to Safe Sleep
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/A-Parents-Guide-to-Safe-Sleep.aspx
+    used_for: the rung 2 Safety Gate (the ratified Parenting rung 25 gate)
+  - title: Period of PURPLE Crying
+    publisher: National Center on Shaken Baby Syndrome
+    url: https://www.dontshake.org/purple-crying
+    used_for: rung 2 (early increased infant crying and preventing abusive head trauma; named and cited, never copied)
+  - title: Help for Dads
+    publisher: Postpartum Support International
+    url: https://www.postpartum.net/get-help/help-for-dads/
+    used_for: rung 3 (fathers' perinatal depression and anxiety, the helpline and support group for dads) and its wellbeing note
+  - title: Car Seats, Information for Families
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx
+    used_for: the rung 3 car seat can-do and its Safety Gate (the ratified Parenting rung 50 gate)
+  - title: Newborn Classes
+    publisher: Stanford Medicine Children's Health
+    url: https://www.stanfordchildrens.org/en/classes/community/after-birth.html
+    used_for: rung 2 (an example of a hospital newborn care class with hands-on practice)
+  - title: Mandated Reporting
+    publisher: Child Welfare Information Gateway
+    url: https://www.childwelfare.gov/topics/safety-and-risk/mandated-reporting/
+    used_for: rung 4 (reporting duties differ by state)
+license: CC-BY-4.0
