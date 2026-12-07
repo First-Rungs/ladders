@@ -249,6 +249,7 @@ export const LADDER_IDS = new Set([
   'forensic-science',
   'forestry',
   'fossil-hunting',
+  'foster-and-adoptive-parenting',
   'fpv-flying',
   'french',
   'friendship-bracelets',
