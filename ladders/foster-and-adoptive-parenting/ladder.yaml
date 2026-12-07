@@ -1,0 +1,90 @@
+id: foster-and-adoptive-parenting
+name: Foster, Adoptive and Kinship Parenting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: parenting
+summary: 'Caring for children who cannot live with their birth parents, as a foster, adoptive or kinship parent: from understanding foster care and adoption and helping a family that fosters, through licensing and pre-service training, to years of trauma-informed care alongside a child''s birth family, and at the top training and mentoring new resource parents.'
+why_it_matters: Hundreds of thousands of children in the United States are in foster care, and millions more are raised by grandparents and other relatives. Every one of them needs a steady adult who understands what they have lived through, keeps them connected to the people who matter to them, and works with the adults around them toward a safe, lasting home.
+scope: 'Foster parenting, adoption from foster care and other adoption, kinship care by grandparents and other relatives, and guardianship: how the child welfare system works, why children enter care, reunification as the first goal for most children, pre-service training and licensing, trauma-informed care, supporting a child''s connections to birth family, siblings, culture and community, working with caseworkers, courts and schools, the Indian Child Welfare Act and tribal connections, supporting a young person toward adulthood, and training and mentoring other resource parents. "Resource parent" is the child welfare term for foster, adoptive and kinship caregivers. Rules differ by state and tribe: this ladder points to the Child Welfare Information Gateway and each state''s own licensing agency and never summarizes or interprets the law. It gives no legal, medical or clinical advice. No evidence asks a learner to share any detail of a child''s story or case, and nothing recorded identifies
+  a child; a child in care has a right to privacy about why they are in care. Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): this calling is climbed as an adult, so the top rung is a master practitioner who trains others: an experienced resource parent who co-trains pre-service classes and mentors new resource parents. Rungs 1 and 2 cover what a young person can do now (understanding foster care and adoption, and helping a family that fosters, including their own). Rungs 3 to 5 are adults only, as licensing requires. No rung is tied to an age. Neighbours: Parenting is the field ladder this skill counts toward, and it holds raising children in general. Grandparenting and Kinship Care (queued) holds grandparents'' and relatives'' care outside the child welfare system; Counseling and Social Work holds child welfare casework and therapy; Court Advocacy for Children (CASA) holds volunteer advocacy in court; Babysitting and First Aid hold short-term care and first aid.'
+rungs:
+- slug: understands-foster-care
+  name: Understands Foster Care and Adoption
+- slug: foster-family-helper
+  name: Foster Family Helper
+- slug: licensed-resource-parent
+  name: Licensed Resource Parent
+- slug: seasoned-resource-parent
+  name: Seasoned Resource Parent
+- slug: resource-parent-trainer
+  name: Resource Parent Trainer
+counts_toward:
+- ladder: parenting
+  rung: 50
+- ladder: parenting
+  rung: 60
+- ladder: parenting
+  rung: 70
+related_ladders:
+  builds_on:
+  - parenting
+  - babysitting
+  - first-aid
+  feeds:
+  - parenting
+  - mentoring
+  - counseling-and-social-work
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Pre-service training for foster, adoptive and kinship parents (for example the National Training and Development Curriculum, NTDC, or the state's own curriculum)
+  issuer: State and tribal child welfare agencies and licensed private agencies
+  rung: 3
+  url: https://ntdctraining.org/
+  note: Each state sets which pre-service curriculum it uses and how many hours it requires. NTDC is a free, trauma-informed curriculum funded by the Children's Bureau and led by Spaulding for Children; it is one example. A proposal until a maintainer confirms it.
+- credential: Foster home license or approval, or adoptive home study approval
+  issuer: State or tribal licensing agency, or a licensed child-placing agency
+  rung: 3
+  url: https://www.childwelfare.gov/topics/permanency/foster-care/
+  note: The license or approval itself; rules differ by state and tribe. A proposal until a maintainer confirms it.
+- credential: Adult and Pediatric First Aid/CPR/AED certificate
+  issuer: American Red Cross
+  rung: 3
+  url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+  note: Many states require first aid and CPR for licensed resource parents; kept current.
+sources:
+- title: Foster Care; Adoption; Kinship Care; Reunifying Families (topic pages)
+  publisher: Child Welfare Information Gateway, Children's Bureau
+  url: https://www.childwelfare.gov/topics/permanency/foster-care/
+  used_for: rungs 1 to 4 (how foster care works, reunification as a primary goal, kinship care, adoption from foster care, state-by-state rules)
+- title: Adoption and Foster Care Analysis and Reporting System (AFCARS) data
+  publisher: Children's Bureau, Administration for Children and Families
+  url: https://www.acf.hhs.gov/cb/data-research/adoption-fostercare
+  used_for: why it matters (national foster care counts)
+- title: National Training and Development Curriculum for foster, adoptive and kinship parents
+  publisher: Spaulding for Children and partners, funded by the Children's Bureau
+  url: https://ntdctraining.org/
+  used_for: rungs 3 and 5 (a free, trauma-informed pre-service curriculum); the site refused this run's reader, so no can-do rests on its wording
+- title: About ICWA
+  publisher: National Indian Child Welfare Association
+  url: https://www.nicwa.org/about-icwa/
+  used_for: rung 3 (the Indian Child Welfare Act and tribal connections)
+- title: Grandfamilies and kinship families
+  publisher: Generations United
+  url: https://www.gu.org/explore-our-topics/grandfamilies/
+  used_for: rungs 1 and 3 (relatives raising children, in and outside the child welfare system)
+- title: Mandated Reporting
+  publisher: Child Welfare Information Gateway
+  url: https://www.childwelfare.gov/topics/safety-and-risk/mandated-reporting/
+  used_for: rung 5 (reporting duties differ by state)
+- title: Casey Family Programs
+  publisher: Casey Family Programs
+  url: https://www.casey.org/
+  used_for: rung 4 (research and practice resources on permanency and supporting young people)
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+license: CC-BY-4.0
