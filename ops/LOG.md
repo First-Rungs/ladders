@@ -2,6 +2,8 @@
 
 - 7 Dec 2026: Callings A: Motherhood (becoming-a-mother) 1.0.0 draft skill ladder, unpaid callings U9, PR https://github.com/First-Rungs/ladders/pull/808 (catalog row included; review pending; gates follow Fatherhood's held decision). U8 skipped: already merged by the Ladder Factory (#794). Web: about 12 link checks, 5 page reads.
 
+- 7 Dec 2026: Jordan's ruling, 2:08 AM, recorded: UI and UX are one ladder (queue item 67, from website review #563; he chose option (a)). `ux-design` keeps its id, is renamed "UX and UI Design" and gains visual interface design can-dos (layout, type, color, components, design systems) in minor version 2.1.0, no can-do IDs changed (PR #803). Queue item 67 ticked; the ruling removed from ops/FOR-JORDAN.md Rulings and the #563 reply draft updated. Branch fix-7dec/ruling-ux-ui. Web: none.
+
 - 7 Dec 2026: Small fixes (branch fix-7dec/interest-profiles): questionnaire interest profiles for the six field ladders without one (American Football, Baseball and Softball, Cosmetology and Barbering, Emergency Communications and Dispatch, Sculpture, Wood Products Manufacturing); nine careers added to catalog/careers.csv. Web: none.
 
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
