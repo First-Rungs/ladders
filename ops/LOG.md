@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Mon 7 Dec 2026 — Callings B: Service Club Leadership 1.0.0 draft (unpaid callings U44, PR #876)
+- New skill ladder, Leadership & service, five rungs, 20 can-dos; member to club president, top rung trains club officers (ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2, Mentoring 70 and the live Planning a Service Project 4; no new gate. needs review: #876. Web: 1 search, about 15 link checks.
+
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 
