@@ -148,7 +148,8 @@ test('page tops follow the one pattern', () => {
     const html = fs.readFileSync(f, 'utf8');
     if (rel === 'app' || rel === 'design-system') continue;
     const depth = rel ? rel.split(path.sep).length : 0;
-    assert.equal(/class="crumbs"/.test(html), depth >= 2, `/${rel}/ has a breadcrumb only if it is below the top level`);
+    // /field-of-the-week/ is the one top-level page with a breadcrumb, Home › Field of the week (Jordan, 7 Dec 2026).
+    assert.equal(/class="crumbs"/.test(html), depth >= 2 || rel === 'field-of-the-week', `/${rel}/ has a breadcrumb only if it is below the top level`);
     assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `/${rel}/ has one h1`);
     assert.doesNotMatch(html, /class="(tagline|fkind|phd|h-sm)"/, `/${rel}/ uses .eyebrow and .subhead, not an older label`);
     if (!/^(contribute\/guide|governance|conduct|questionnaire\/method|app|design-system)$/.test(rel.split(path.sep).join('/'))) { const top = html.slice(html.indexOf('</h1>')).split(/<h2[\s>]/)[0]; assert.match(top, /<p class="lede"/, `/${rel}/ has a lede between its h1 and its first section`); }
