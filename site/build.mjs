@@ -28,6 +28,8 @@ const root = path.resolve(here, '..');
 // FR_SITE_OUT lets tests build into a temporary folder.
 const out = process.env.FR_SITE_OUT ? path.resolve(process.env.FR_SITE_OUT) : path.join(here, 'dist');
 const REPO = 'https://github.com/First-Rungs/ladders';
+// The public First Rungs Facebook group, for experts and parents (created 7 Dec 2026). No LinkedIn page yet.
+const FACEBOOK_GROUP = 'https://www.facebook.com/groups/1682104017051578';
 const SITE_URL = 'https://firstrungs.org';
 // The one-line description of First Rungs (also the GitHub repo description): the homepage and the site share image.
 const SITE_LINE = 'Open capability ladders from 0 to 100, so young people start work already past the first rungs of the field they choose.';
@@ -439,7 +441,7 @@ ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
 <nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>${FOW_BAR_MARK}
 <main id="main"><div class="wrap">${wide ? '' : '<div class="col">'}${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}${wide ? '' : '</div>'}</div></main>
-<footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
+<footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p><p class="fsocial"><a href="${FACEBOOK_GROUP}" rel="noopener" aria-label="First Rungs Facebook group" title="First Rungs Facebook group">${ui('facebook', 20)}</a></p></div></footer>
 <script>${THEME_JS}${FOW.cur ? FOW_JS : ''}</script>${SITE_UI_MARK}
 </body></html>`;
 }
@@ -1465,6 +1467,7 @@ ${needsTable(NEEDS.slice(0, 10), { esc, ui, caption: 'Top ten ladders needing co
 <h2>More ways to help</h2>
 <ul class="waysto">
 <li id="nominate">${ui('nominate', 28)}<span><a href="/contribute/nominate/"><b>Nominate an expert</b></a> Someone who should review or maintain a ladder, or yourself. Ladder Maintainers make the invitation.</span></li>
+<li id="facebook">${ui('facebook', 28)}<span><a href="${FACEBOOK_GROUP}" rel="noopener"><b>Join the Facebook group</b></a> A public group where experts and parents talk about the ladders and ask questions.</span></li>
 <li>${ui('contribute', 28)}<span><a href="/contribute/suggest/"><b>Suggest a change</b></a> Spotted something wrong on a rung? Every rung page links here too.</span></li>
 <li>${ui('ladder-field', 28)}<span><a href="/contribute/new-ladder/"><b>Propose a new ladder</b></a> A field or skill with no ladder yet.</span></li>
 <li>${ui('credentials', 28)}<span><a href="/contribute/credential/"><b>Map a credential</b></a> Run a program, badge, certificate or license? Map it to a rung.</span></li>
@@ -1503,7 +1506,8 @@ ${connectors.length ? `<ol class="rvlist">${connectors.map(connectorItem).join('
 </ul>
 <p>The decision to review is the expert's own. A referral counts once for each expert, however many ladders they review.</p>
 <p class="actions"><a class="btn primary" href="/ladders/">Find a field's ladder to share</a> <a class="btn secondary" href="/contribute/nominate/">Nominate an expert instead</a></p>
-<p class="hint">Prefer not to reach out yourself? <a href="/contribute/nominate/">Nominate an expert</a>, and a Ladder Maintainer makes the invitation. Read <a href="/contribute/#credit">how credit works</a>.</p>` }));
+<p class="hint">Prefer not to reach out yourself? <a href="/contribute/nominate/">Nominate an expert</a>, and a Ladder Maintainer makes the invitation. Read <a href="/contribute/#credit">how credit works</a>.</p>
+<p class="helpline">${ui('facebook', 20)}<span><a href="${FACEBOOK_GROUP}" rel="noopener">Join the Facebook group</a>, a public group where experts and parents talk about the ladders.</span></p>` }));
 write('contribute/maintain', page({ title: 'Become a Ladder Maintainer', desc: 'How an expert reviewer becomes one of a field\'s Ladder Maintainers.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
 <h1>Become a Ladder Maintainer</h1><p class="lede">You have reviewed a ladder. If you practice the field at master's level, you can help look after it.</p>
 ${videoBlock('maintainer', 'Become a Ladder Maintainer: a short orientation')}
