@@ -28,7 +28,7 @@ next:
   rung: local-disaster-responder
 safety:
 - can_do: disaster-relief-volunteering-2-hands-1
-  why: Real response work is done only as a trained member of an organization, inside its minimum-age, training and supervision rules, and only when the organization assigns the learner. A learner never self-deploys to a disaster. This is the ratified Emergency Management rung 35 gate.
+  why: Real response work is done only as a trained member of an organization, inside its minimum-age, training and supervision rules, and only when the organization assigns the learner. A learner never self-deploys to a disaster. For youth protection, a learner working in a shelter or reception center works with their own team, under the organization's adult supervisors, is never alone with an adult or a child they do not know, and does not work night shifts or in restricted areas unless the organization's rules allow it. This is the ratified Emergency Management rung 35 gate.
   tier: gate
 credentials: []
 ways_to_learn:

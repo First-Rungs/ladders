@@ -99,7 +99,7 @@ U15. [ ] religious-education-teaching (skill, Leadership & service). Religious E
 U16. [ ] cert (skill, Leadership & service). Community Emergency Response (CERT).
 U17. [ ] search-and-rescue (field, Outdoors). Search and Rescue.
 U18. [ ] emergency-radio-communications (skill, Technology). Emergency Radio Communications.
-U19. [x] disaster-relief-volunteering (skill, Leadership & service). Disaster Relief Volunteering. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/847 (draft 1.0.0, 5 rungs, 21 can-dos; counts toward Emergency Management 35 and 50; Independent Review pending; two new Safety Gates in FOR-JORDAN).
+U19. [x] disaster-relief-volunteering (skill, Leadership & service). Disaster Relief Volunteering. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/847 (draft 1.0.0, 5 rungs, 21 can-dos; counts toward Emergency Management 35 and 50; Independent Review: PASS WITH FIXES, docs/reviews/disaster-relief-volunteering.md; two new Safety Gates wait on Jordan).
 U20. [ ] emergency-medical-services (field, Health & care; existing: emergency-medical-services). Emergency Medical Services.
 U21. [ ] casa-advocacy (skill, Leadership & service). Court Advocacy for Children (CASA).
 U22. [ ] hospice-volunteering (skill, Health & care). Hospice and End-of-Life Volunteering.
