@@ -584,6 +584,7 @@ export const LADDER_IDS = new Set([
   'songwriting',
   'spanish',
   'special-education',
+  'special-needs-caregiving',
   'speech-giving',
   'speech-language-pathology',
   'speedcubing',
