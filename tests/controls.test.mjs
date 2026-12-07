@@ -23,7 +23,7 @@ test('controls: one line tall, never wrapping, level in a row', () => {
 
 test('/contribute/ has the ladder picker in an .sbox and ways to get the word out', () => {
   const html = fs.readFileSync(path.join(dist, 'contribute', 'index.html'), 'utf8');
-  assert.match(html, /<div class="sbox"><select class="f" id="pick-ladder"/);
+  assert.match(html, /<div class="sbox"><span class="select-box"><select class="f" id="pick-ladder"/);
   assert.match(html, /id="host"[\s\S]*?href="https:\/\/www\.linkedin\.com\/in\//, 'host or write about First Rungs links to the founder profile');
   assert.match(html, /id="share"[\s\S]*?data-share-copy/, 'share row with copy link');
   assert.ok(!/<script[^>]+src="https?:\/\/(?!plausible)/.test(html), 'no third-party share script');
