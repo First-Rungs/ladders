@@ -17,7 +17,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 5. [x] `building-maintenance-and-services` Building Maintenance, Cleaning and Facility Services (field, authored; Trades & making; new-ladders row 43; **likely Safety Gate:** cleaning chemicals, ladders, power equipment, youth-labor rules) · PR https://github.com/First-Rungs/ladders/pull/760 · Independent Review PASS WITH FIXES (docs/reviews/building-maintenance-and-services.md: youth-labor wording at 40 and 50 matched to 29 CFR 570, rung 100 recalibrated, SMA link); merged as Draft, gates at 25, 30, 40, 50 and 60 held for Jordan
 6. [x] `rail-operations` Rail Operations (field, authored; Transportation & logistics; new-ladders row 53; **likely Safety Gate:** railroad property and track, Operation Lifesaver rules) · PR https://github.com/First-Rungs/ladders/pull/805 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
 7. [x] `appliance-and-equipment-repair` Appliance and Equipment Repair (field, authored; Trades & making; new-ladders row 63; **likely Safety Gate:** mains electricity, refrigerants, gas appliances) · PR https://github.com/First-Rungs/ladders/pull/806 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
-8. [ ] `sustainability-and-esg` Sustainability and ESG (field, authored; Business & money; new-ladders row 73; **likely Safety Gate:** none expected)
+8. [x] `sustainability-and-esg` Sustainability and ESG (field, authored; Business & money; new-ladders row 73; **likely Safety Gate:** none expected) · PR https://github.com/First-Rungs/ladders/pull/807 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
 
 ## Held for Jordan
 
@@ -43,5 +43,6 @@ Ruled by Jordan 6 Dec 2026, 8:46 AM: every gate below that was held after the ea
 - `soil-science`: PR #733, Independent Review PASS WITH FIXES, merged as Draft, field ladder, 14 rungs, 52 can-dos, gates at 25, 40 and 50
 - `intelligence-and-national-security`: PR #759, merged as Draft after Independent Review PASS WITH FIXES, field ladder, 14 rungs, 52 can-dos, gate at 60, parent notes at 15, 25 and 30
 - `building-maintenance-and-services`: PR #760, merged as Draft after Independent Review PASS WITH FIXES, field ladder, 14 rungs, 51 can-dos, gates at 25, 30, 40, 50 and 60, parent notes at 10 and 15
+- `sustainability-and-esg`: PR #807, merged as Draft after Independent Review PASS WITH FIXES, field ladder, 11 rungs, 36 can-dos, no gates
 - `appliance-and-equipment-repair`: PR #806, merged as Draft after Independent Review PASS WITH FIXES, field ladder, 11 rungs, 35 can-dos, new gates at 20, 30, 40 and 50 held for Jordan; NASTeC credential removed (domain now unrelated)
 - `rail-operations`: PR #805, merged as Draft after Independent Review PASS WITH FIXES, field ladder, 11 rungs, 37 can-dos, new gates at 30 and 40 held for Jordan; rung 10 reuses the Railroading crossing gate
