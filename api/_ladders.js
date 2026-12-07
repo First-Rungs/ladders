@@ -279,6 +279,7 @@ export const LADDER_IDS = new Set([
   'greek-and-roman-mythology',
   'ground-school',
   'ground-transportation-operations',
+  'ground-transportation-operations-field',
   'guitar',
   'guitar-chords',
   'gunsmithing',

@@ -944,6 +944,12 @@
 
 - 6 Dec 2026: /api/request throttle (branch api/request-throttle): per-visitor limits using a salted IP hash with no raw IP kept (one counted request per page per day, 20 an hour, 100 a day, 429 with Retry-After), concurrent presses collapsed into one GitHub write, button shows "Please try again later" on 429, tests. Protects the forms' shared GITHUB_TOKEN. PR #788.
 - 6 Dec 2026: Independent review of #788 (/api/request throttle): PASS (reviewer added a test for the allowlist and the 429 path), docs/reviews/request-throttle.md. The "Please try again later" label is routine error text; merged.
+- 7 Dec 2026: Ground Transportation Operations (`ground-transportation-operations-field`) 1.0.0 draft field ladder (career gaps G5), 11 rungs, 44 can-dos; maps 9 careers on /careers/; 2 new Safety Gates held for Jordan. PR #841. Web use: link checks by curl only.
+
+- 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
+- 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+- 7 Dec 2026: Independent review of #841 (Ground Transportation Operations field, G5): PASS WITH FIXES (rungs 80 to 100 recalibrated), docs/reviews/ground-transportation-operations-field.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+
 - 7 Dec 2026: Recorded Jordan's growth direction (docs only, branch docs/growth-sequence-7dec): warm-first order and the YouTube channel starting with a Ladder Maintainer episode in docs/GROWTH.md and ops/FOR-JORDAN.md; planned video buttons and interview prompt, blocked on the channel, the Kit account and legal review, with interviewer ages per page (8 to 12 fields, 11 to 14 general careers, 15 to 18 specialized careers), in docs/VIDEOS.md and ops/QUEUE.md.
 
 - 7 Dec 2026: Office Administration (`office-administration`) 1.0.0 draft field ladder (career gaps G4), 11 rungs, 44 can-dos; maps 26 careers on /careers/. PR #834. Web use: link checks by curl only.
