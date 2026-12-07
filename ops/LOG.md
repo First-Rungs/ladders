@@ -6,6 +6,7 @@
 ## Mon 7 Dec 2026 — Callings B: Co-op Teaching 1.0.0 draft (unpaid callings U33, PR #867)
 - New skill ladder, Family & home, five rungs, 20 can-dos; top rung trains co-op teachers (ruling 8b). Catalog row, icon, dossier. Gates carry the ratified Home Education 40 and 80 gates word for word; no new gate. needs review: #867. Web: 0 searches, 2 page reads, about 10 link checks.
 
+- 7 Dec 2026: Callings A: Religious Education Teaching (religious-education-teaching) 1.0.0 draft skill ladder, unpaid callings U15, PR https://github.com/First-Rungs/ladders/pull/823 (catalog row included; review pending; no new gate). Web: about 15 link checks, 4 page reads.
 ## Mon 7 Dec 2026 — Callings B: Grandparenting and Kinship Care 1.0.0 draft (unpaid callings U35, PR #868)
 - New skill ladder, Family & home, five rungs, 20 can-dos; top rung supports and trains kinship families (ruling 8b). Catalog row, icon, dossier. One gate applies ratified Mentoring 70; parent notes elsewhere; no new gate. needs review: #868. Web: 0 searches, about 25 link checks.
 
