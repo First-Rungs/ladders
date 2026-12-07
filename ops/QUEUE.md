@@ -95,7 +95,7 @@ U11. [x] firefighting (field, Leadership & service; broaden: firefighting). Fire
 U12. [x] foster-and-adoptive-parenting (skill, Family & home). Foster, Adoptive and Kinship Parenting. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/814 (draft 1.0.0, 5 rungs, 23 can-dos; counts toward Parenting 50, 60, 70; Independent Review: PASS WITH FIXES, docs/reviews/foster-and-adoptive-parenting.md; three new Safety Gates wait on Jordan).
 U13. [x] dementia-caregiving (skill, Family & home). Dementia Caregiving. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/816 (draft 1.0.0, 5 rungs, 22 can-dos; counts toward Family Caregiving 60 and 70; Independent Review: PASS WITH FIXES, docs/reviews/dementia-caregiving.md; gates follow approved Family Caregiving gates, two added lines wait on Jordan).
 U14. [x] special-needs-caregiving (skill, Family & home). Caring for a Child with Special Health Care Needs. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/821 (draft 1.0.0, 5 rungs, 21 can-dos; counts toward Family Caregiving 50, 70 and Parenting 60; Independent Review: PASS WITH FIXES, docs/reviews/special-needs-caregiving.md; one new Safety Gate and one added line wait on Jordan).
-U15. [ ] religious-education-teaching (skill, Leadership & service). Religious Education Teaching.
+U15. [x] religious-education-teaching (skill, Leadership & service). Religious Education Teaching. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/823 (draft 1.0.0, 5 rungs, 21 can-dos; counts toward Faith Leadership and Ministry 30, 50 and Teaching 30; Independent Review: PASS WITH FIXES, docs/reviews/religious-education-teaching.md; adult-teacher gate terms and rung 4 wait on Jordan).
 U16. [ ] cert (skill, Leadership & service). Community Emergency Response (CERT).
 U17. [ ] search-and-rescue (field, Outdoors). Search and Rescue.
 U18. [ ] emergency-radio-communications (skill, Technology). Emergency Radio Communications.
@@ -128,7 +128,7 @@ U44. [ ] service-club-leadership (skill, Leadership & service). Service Club Lea
 U45. [ ] habitat-building (skill, Trades & making). Home Building for Others.
 U46. [ ] charitable-giving (skill, Business & money). Charitable Giving and Philanthropy.
 U47. [ ] community-organizing (skill, Leadership & service). Community Organizing and Advocacy.
-U48. [ ] emergency-preparedness (skill, Leadership & service; existing: emergency-preparedness). Emergency Preparedness.
+U48. [x] emergency-preparedness (skill, Leadership & service; existing: emergency-preparedness). Emergency Preparedness. Checked 7 Dec by Callings B: the live skill ladder (draft 1.0.0) covers household preparedness up to a Preparedness Leader rung that runs projects and teaches a younger group; CERT is U16 and Emergency Management holds the trainer level; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/839.
 U49. [ ] budgeting (skill, Business & money; existing: budgeting). Budgeting.
 U50. [ ] civil-air-patrol-service (skill, Technology). Civil Air Patrol Service.
 
