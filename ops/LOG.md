@@ -1,6 +1,9 @@
 # Operations log (newest first)
 
 
+## Mon 7 Dec 2026 — Callings B: Civil Air Patrol Service 0.1.0 draft reference skill ladder (unpaid callings U50, PR #878)
+- Reference skill ladder, Technology, five rungs: Cadet Program phases and awards to the Spaatz Award, then adult member service and training (ruling 8b). Civil Air Patrol and the ladder id added to VOICE_ALLOW. Safety lines point to ratified Aviation (Piloting), Search and Rescue Basics and Emergency Management gates; no new gate. needs review: #878. Web: 0 searches, 5 page reads, about 20 link checks.
+
 ## Mon 7 Dec 2026 — Callings B: Trail and Park Stewardship 1.0.0 draft (unpaid callings U38, PR #873)
 - New skill ladder, Outdoors, four rungs, 16 can-dos; top rung plans projects with land managers and trains crew leaders (ruling 8b). Catalog row, icon, dossier. Gates carry ratified Conservation 15, 35 and 90 and Forestry 60; crosscut saw sentence held for Jordan. needs review: #873. Web: 0 searches, 1 PDF read, about 15 link checks.
 - 7 Dec 2026: Stream wave-left: Rail Operations (rail-operations) 1.0.0 draft field ladder, 11 rungs, 37 can-dos; first job at 40; FRA conductor 50 and engineer 60; field-interests RCE with traits rows; shares the Railroading icon; two new Safety Gates (30, 40) held for Jordan. PR #805, Independent Review: PASS WITH FIXES (docs/reviews/rail-operations.md). Web use: about 30 link checks, no searches.
@@ -13,6 +16,7 @@
 
 
 
+- 7 Dec 2026: Callings A: Court Advocacy for Children (casa-advocacy) 0.1.0 draft reference skill ladder, unpaid callings U21, PR https://github.com/First-Rungs/ladders/pull/852 (catalog row included; review pending). Web: about 8 link checks, 2 page reads.
 ## Mon 7 Dec 2026 — Callings B: U49 Budgeting checked (PR #840)
 - Existing skill ladder covers household budgeting; Personal Finance holds the master level. Queue ticked; no ladder change. needs review: #840. Web: none.
 - 7 Dec 2026: Stream wave-left: Sports Officiating (sports-officiating) 1.0.0 draft skill ladder, 4 rungs, 13 can-dos; counts toward Soccer 35, Basketball 30 and Volleyball 30 (officiating route); rung 2 applies the Volleyball 30 helper and official gate merged on main (nothing new). PR #804, Independent Review: PASS WITH FIXES (docs/reviews/sports-officiating.md). Web use: link checks only.

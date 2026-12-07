@@ -203,6 +203,7 @@ export const VOICE_ALLOW = [
   /\bArt for Kids Hub\b/g, /\bPBS KIDS\b/g, /\bKids Eat Right\b/g, /\bMachine Learning for Kids\b/g, /\bKids Workshops\b/g,
   /\bWoodshop for Kids\b/g, /\bMade for Kids\b/g, /\bPublic Speaking for Kids\b/g, /\bSwim Lessons for Kids\b/g, /\bKids sewing projects\b/g,
   /\bChinmaya Mission\b/g,
+  /\bCivil Air Patrol\b/g, /\bcivil-air-patrol-service\b/g,
 ];
 // kind: 'prose' (Markdown, YAML: quoted text passes) or 'code' (JS, JSON: string literals are copy, so quotes don't exempt).
 // The founding supporter is named only in the README credit line, on /about (Supporters), and as an entry in
