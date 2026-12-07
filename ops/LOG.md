@@ -2,6 +2,8 @@
 
 - 7 Dec 2026: Cleanup (B, sports consistency): feeds back-links for Cross Country Running (Running and Athletics) and Sports Officiating (Soccer, Basketball, Volleyball); Soccer rung 35 refereeing now applies the approved Volleyball rung 30 gate, as Volleyball 30 and Sports Officiating do; Volleyball field-traits career set aligned with Tennis (who_masters rewritten); Sports Officiating 1.1.0 adds a top rung that trains and assesses officials (ruling 8b), and its dead U.S. Soccer link is replaced. Web use: 1 search, about 12 link checks.
 
+- 7 Dec 2026: Brand: icons batch 5 (PR #858, merged): drew 25 icons for the unclaimed unpaid-callings queue items, career gaps G3, G8, G11 and priority 3 building-inspection and diesel-and-heavy-equipment-mechanics; while the batch waited, Ladder Factory PRs for 16 of those ladders landed or opened with their own icons, so those drawings were withdrawn and 10 shipped (hospice-volunteering, crisis-line-volunteering, election-work, board-service, school-and-parent-group-leadership, fundraising, food-security-volunteering, pastoral-care-and-chaplaincy, building-inspection, diesel-and-heavy-equipment-mechanics). Sheet brand/sheets/batch-5.png. Icons drawn so far (all threads): 416 ladder icons + 17 family icons; 605 / 698 catalog and repo ladders covered on main with pairings (93 priority-3 gaps). Independent Review: PASS WITH FIXES (docs/reviews/brand-icons-batch-5.md). For the Coordinator: the Brand thread and the Ladder Factory now draw icons for the same queue items in parallel; future Brand runs should draw only catalog rows not in ops/QUEUE.md. No copy this run (VOICE.md, launch copy and announcement already done). Web use: none.
+
 
 
 
