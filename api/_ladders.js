@@ -682,4 +682,5 @@ export const LADDER_IDS = new Set([
   'wrestling',
   'writing',
   'yoga',
+  'youth-group-leadership',
 ]);
