@@ -1,5 +1,6 @@
 # Operations log (newest first)
 
+- 7 Dec 2026: Stream wave-left: Podiatry (podiatry) 1.0.0 draft field ladder, 11 rungs, 38 can-dos; doctoral exception by precedent (100 = graduating DPM, school at 70); every gate applies a ratified Medicine gate; field-interests ISR with traits rows; new icon. PR #PRNUM, Independent Review pending. Web use: 1 search, 1 fetch, about 25 link checks.
 - 7 Dec 2026: Site & Repo: /ladders shows the 123 catalogued-but-not-yet-written ladders as "Coming" in their category (collapsed list, unlinked, each with an anonymous Request button using the existing /api/request and allowlist), a "Coming" filter beside Field and Skill, and the count in each category heading; tests/coming-ladders.test.mjs. Checked at 375 and 1100 px. Items (a), (b), (c), (f) and most of (d) were already live; next is (e): /mentors, /parents, /programs, /license, /trademark, /news. Branch site/coming-ladders. No web use.
 - 7 Dec 2026: Stream wave-left: QUEUE 62 to 64 (data-science, welding, teaching) marked done with the PRs that shipped them (#201, #352, #254); the duplicate brick-building line in ops/parallel-200/wave2-batch-07.md ticked (already merged as #313). PR #795. No web use.
 
