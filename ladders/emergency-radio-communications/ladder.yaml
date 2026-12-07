@@ -1,0 +1,80 @@
+id: emergency-radio-communications
+name: Emergency Radio Communications
+kind: reference
+size: skill
+status: draft
+version: 0.1.0
+icon: amateur-radio
+summary: Passing messages by amateur radio for hospitals, emergency managers and relief agencies when normal communications fail, from joining an Amateur Radio Emergency Service (ARES) group to leading one and signing off other communicators' training. The levels are ARRL's ARES training plan; First Rungs only places them on four named rungs.
+why_it_matters: When storms, fires or power failures take down phones and the internet, trained radio volunteers keep messages moving for the agencies that need them. The FCC sets no lower limit on how young a licensee may be, so a young person can start serving early and grow into the leader who trains others.
+scope: 'Emergency and public service communications by licensed radio amateurs in ARES, as ARRL''s ARES Standardized Training Plan Task Book (version 3.0, July 2024) sets out: the Basic, Intermediate and Advanced levels, and the ARES Emergency Coordinator who leads a local group and signs off its members'' levels. First Rungs never teaches radio operation or message handling; the local ARES group, ARRL''s courses and FEMA''s online incident command courses do. Every level needs an FCC amateur licence (Technician or higher), which belongs to the Amateur Radio ladder. A communicator serves only when the ARES group is activated by the agency it serves, within the group''s own rules on who may deploy and where; minors follow the group''s and served agency''s rules for youth. Dispatch and 911 work belong to Emergency Communications and Dispatch; disaster response broadly to Emergency Management. Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): the top rung is a master practitioner
+  who trains others, the Emergency Coordinator who evaluates and signs off other communicators'' task books.'
+rungs:
+- slug: ares-basic
+  name: ARES Basic
+- slug: ares-intermediate
+  name: ARES Intermediate
+- slug: ares-advanced
+  name: ARES Advanced
+- slug: ares-emergency-coordinator
+  name: ARES Emergency Coordinator
+counts_toward:
+- ladder: emergency-communications
+  rung: 40
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - amateur-radio
+  - emergency-preparedness
+  feeds:
+  - emergency-communications
+  - emergency-management
+  - search-and-rescue
+entry_prerequisites:
+- ladder: amateur-radio
+  rung: first-licence
+external_standard:
+- name: ARES Standardized Training Plan Task Book (version 3.0, July 2024) and the ARRL Field Organization
+  publisher: ARRL, the national association for amateur radio
+  url: https://www.arrl.org/ares
+  note: The task book has three skill levels, each signed off by an Emergency Coordinator who meets or exceeds that level. Basic needs a Technician licence or higher, membership of an ARES group, IS-100, IS-700 and a basic EmComm course. Intermediate adds IS-200, IS-800 and IS-802, an intermediate EmComm course, regular net, exercise and public service participation, serving as net control, and practical skills such as writing an ICS-213 message and assembling a 24-hour deployment kit. Advanced adds FEMA leadership, planning and volunteer management courses, an advanced EmComm course, the AUXCOMM course and ICS-300, preparing for leadership roles. Local groups may add tasks. The Emergency Coordinator is an ARRL Field Organization appointment. Placements are First Rungs' own.
+  level_mapping:
+  - external_level: Level 1, Basic
+    rung: 1
+    url: https://www.arrl.org/ares
+  - external_level: Level 2, Intermediate
+    rung: 2
+    url: https://www.arrl.org/ares
+  - external_level: Level 3, Advanced
+    rung: 3
+    url: https://www.arrl.org/ares
+  - external_level: ARES Emergency Coordinator (ARRL Field Organization appointment)
+    rung: 4
+    url: https://www.arrl.org/ares
+    note: an appointment, not a course; the coordinator signs off members' task book levels
+credential_crosswalk: []
+sources:
+- title: ARES Standardized Training Plan Task Book, version 3.0, July 2024
+  publisher: ARRL
+  url: https://www.arrl.org/files/file/ARES%20Taskbook%20July%202024%20(improved).pdf
+  used_for: every rung (the three levels, their required courses, participation and skills, and that an EC who meets or exceeds a level signs it off); opened 7 Dec 2026
+- title: Amateur Radio Emergency Service (ARES)
+  publisher: ARRL
+  url: https://www.arrl.org/ares
+  used_for: scope (who may join, registering with the local Emergency Coordinator, readiness for deployment)
+- title: Emergency Communications Training
+  publisher: ARRL
+  url: https://www.arrl.org/emergency-communications-training
+  used_for: rungs 1 to 3 (ARRL's emergency communications courses)
+- title: IS-100.C and IS-700.B
+  publisher: FEMA Emergency Management Institute
+  url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en
+  used_for: rung 1 (the incident command courses the task book requires)
+- title: Getting Licensed
+  publisher: ARRL
+  url: https://www.arrl.org/getting-licensed
+  used_for: the licence prerequisite (Amateur Radio ladder); reused from Amateur Radio
+license: CC-BY-4.0
