@@ -62,6 +62,10 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
   - 50-hands-2, driving a commercial vehicle for work: the license class and endorsements, a medical certificate, the employer's road test, the drug and alcohol testing program, and the federal and state minimums (higher across state lines); school bus drivers also meet the state's school bus training and background check. Options: (a) approve as written; (b) also require a year of clean licensed driving before rung 50. Recommendation: (a), employers and insurers already set experience rules and the law sets the minimums.
   - 60-hands-2, carrying hazardous materials: the hazmat endorsement with its security threat assessment, employer hazmat training and the federal minimum. Options: (a) approve as written; (b) leave hazmat out of the ladder. Recommendation: (a), it only restates what the law requires.
 
+- **Food and Beverage Service (draft field ladder `food-and-beverage-service`, career gaps G1, PR #802): 2 new Safety Gates. Held for Jordan.**
+  - 30-hands-1, first shifts in a food service operation: training first, a named supervisor on site, within federal and state youth-labor rules (the stricter applies), no slicers, fryers or other hot or sharp equipment unless trained and allowed. Options: (a) approve as written; (b) also keep minors out of kitchens entirely until rung 50. Recommendation: (a), it defers to the law and the employer, as Wood Products 45 does for first plant shifts.
+  - 50-hands-1, serving or handling alcohol: only where state law allows the learner, after the responsible beverage service training the state or employer requires, a manager on duty. Options: (a) approve as written; (b) move all alcohol service to rung 60. Recommendation: (a), state law already sets who may serve.
+
 ## Parked (Jordan: not now)
 Jordan's answer on 6 Dec 2026 was "not now". Not raised in digests until he brings them back.
 - Legal review (no adviser named).
