@@ -3,9 +3,14 @@
 ## Mon 7 Dec 2026 — Callings B: Service Club Leadership 1.0.0 draft (unpaid callings U44, PR #876)
 - New skill ladder, Leadership & service, five rungs, 20 can-dos; member to club president, top rung trains club officers (ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2, Mentoring 70 and the live Planning a Service Project 4; no new gate. needs review: #876. Web: 1 search, about 15 link checks.
 
+## Mon 7 Dec 2026 — Callings B: Interfaith Cooperation 1.0.0 draft (unpaid callings U32, PR #862)
+- New skill ladder, Leadership & service, four rungs, 15 can-dos; top rung builds lasting interfaith cooperation and trains facilitators (ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2 and the live Planning a Service Project 4; no new gate. needs review: #862. Web: 0 searches, about 10 link checks.
+
+
 ## Mon 7 Dec 2026 — Callings B: U48 Emergency Preparedness checked (PR #839)
 - Existing skill ladder covers the family plan to Preparedness Leader; CERT is U16; Emergency Management holds the trainer level. Queue ticked; no ladder change. needs review: #839. Web: none.
 
+- 7 Dec 2026: Callings A: Search and Rescue (search-and-rescue) 1.0.0 draft field ladder, unpaid callings U17, PR https://github.com/First-Rungs/ladders/pull/845 (catalog rows included; Search and Rescue Basics 1.0.1 counts toward rung 30; review pending; three new Safety Gates held). Web: about 15 link checks, 2 page reads.
 ## Mon 7 Dec 2026 — Callings B: Docent and Interpretive Guiding 1.0.0 draft (unpaid callings U40, PR #874)
 - New skill ladder, Heritage & history, four rungs, 16 can-dos; top rung trains docents (NAI CIT; ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2 and Teaching and Tutoring; no new gate. needs review: #874. Web: 1 search, 3 page reads, about 15 link checks.
 
