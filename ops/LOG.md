@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Sustainability and ESG (sustainability-and-esg) 1.0.0 draft field ladder, 11 rungs, 36 can-dos; first job at 70; field-interests ICE with traits rows; shares the Sustainability Practices icon; no Safety Gates. PR #PRNUM, Independent Review pending. Web use: about 30 link checks.
+- 7 Dec 2026: Stream wave-left: Sustainability and ESG (sustainability-and-esg) 1.0.0 draft field ladder, 11 rungs, 36 can-dos; first job at 70; field-interests ICE with traits rows; shares the Sustainability Practices icon; no Safety Gates. PR #807, Independent Review pending. Web use: about 30 link checks.
 - 7 Dec 2026: Stream wave-left: QUEUE 62 to 64 (data-science, welding, teaching) marked done with the PRs that shipped them (#201, #352, #254); the duplicate brick-building line in ops/parallel-200/wave2-batch-07.md ticked (already merged as #313). PR #795. No web use.
 
 ## Mon 7 Dec 2026 — Ladder Factory: Fatherhood 1.0.0 draft (unpaid callings U8; PRs #793 catalog, #794 ladder)

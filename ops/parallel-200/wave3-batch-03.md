@@ -17,7 +17,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 5. [x] `building-maintenance-and-services` Building Maintenance, Cleaning and Facility Services (field, authored; Trades & making; new-ladders row 43; **likely Safety Gate:** cleaning chemicals, ladders, power equipment, youth-labor rules) · PR https://github.com/First-Rungs/ladders/pull/760 · Independent Review PASS WITH FIXES (docs/reviews/building-maintenance-and-services.md: youth-labor wording at 40 and 50 matched to 29 CFR 570, rung 100 recalibrated, SMA link); merged as Draft, gates at 25, 30, 40, 50 and 60 held for Jordan
 6. [ ] `rail-operations` Rail Operations (field, authored; Transportation & logistics; new-ladders row 53; **likely Safety Gate:** railroad property and track, Operation Lifesaver rules)
 7. [ ] `appliance-and-equipment-repair` Appliance and Equipment Repair (field, authored; Trades & making; new-ladders row 63; **likely Safety Gate:** mains electricity, refrigerants, gas appliances)
-8. [x] `sustainability-and-esg` Sustainability and ESG (field, authored; Business & money; new-ladders row 73; **likely Safety Gate:** none expected) · PR https://github.com/First-Rungs/ladders/pull/PRNUM (drafted 7 Dec 2026 by stream wave-left) · review: pending
+8. [x] `sustainability-and-esg` Sustainability and ESG (field, authored; Business & money; new-ladders row 73; **likely Safety Gate:** none expected) · PR https://github.com/First-Rungs/ladders/pull/807 (drafted 7 Dec 2026 by stream wave-left) · review: pending
 
 ## Held for Jordan
 
