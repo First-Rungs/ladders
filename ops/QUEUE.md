@@ -120,7 +120,7 @@ U36. [ ] partnership-and-marriage (skill, Family & home). Partnership and Marria
 U37. [ ] citizen-science (skill, Sciences & math). Citizen Science.
 U38. [ ] trail-stewardship (skill, Outdoors). Trail and Park Stewardship.
 U39. [x] horticulture-and-gardening (field, Food & farming; existing: horticulture-and-gardening). Horticulture and Gardening (Master Gardener). Checked 7 Dec by Callings B: the live field ladder (draft 1.0.1) already anchors Extension Master Gardener certification at rung 60 and Junior Master Gardener at 30, and its rungs 90 and 100 cover training volunteers and teaching the public, so it meets ruling 8b; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/837.
-U40. [ ] docent-and-interpretation (skill, Heritage & history). Docent and Interpretive Guiding.
+U40. [x] docent-and-interpretation (skill, Heritage & history). Docent and Interpretive Guiding. Ladder PR https://github.com/First-Rungs/ladders/pull/874 (draft 1.0.0; Callings B; no new Safety Gate).
 U41. [ ] animal-shelter-volunteering (skill, Outdoors). Animal Shelter Volunteering.
 U42. [ ] sports-officiating (skill, Athletics; existing: sports-officiating). Sports Officiating.
 U43. [x] community-volunteering (skill, Leadership & service; existing: community-volunteering). Community Volunteering. Checked 7 Dec by Callings B: the live skill ladder (draft 1.0.0) covers volunteering from helping beside a parent to leading a few newer volunteers; it is the general on-ramp, and training others sits in Leadership and the specific calling ladders; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/838.
@@ -140,7 +140,7 @@ G1. [x] food-and-beverage-service (field, new). Food and Beverage Service: 5 car
 G2. [x] supply-chain-and-logistics (field). Supply Chain and Logistics: 21 careers, about 1,019,800 openings a year; the most careers of any gap, from stockers and freight movers to logisticians and supply chain managers. PR #828.
 G3. [ ] retail-and-customer-service (field). Retail and Customer Service: 3 careers, about 827,200 openings a year; cashiers and customer service representatives, two of the largest first jobs.
 G4. [x] office-administration (field). Office Administration: 13 careers, about 629,600 openings a year; receptionists, general office clerks and administrative assistants. PR #834.
-G5. [ ] ground-transportation-operations (field, new). Ground Transportation Operations: 8 careers, about 507,600 openings a year; truck, bus, delivery and shuttle drivers; live only as a skill ladder, so Catalog & Taxonomy first decides: promote it or add a field parent with a new id.
+G5. [x] ground-transportation-operations (field, new). Ground Transportation Operations: 8 careers, about 507,600 openings a year; truck, bus, delivery and shuttle drivers; live only as a skill ladder, so Catalog & Taxonomy first decides: promote it or add a field parent with a new id. PR #841.
 G6. [ ] manufacturing-technology (field). Manufacturing Technology: 18 careers, about 233,600 openings a year; team assemblers, production workers and machine operators across the production group.
 G7. [ ] medical-assisting (field). Medical Assisting: 2 careers, about 127,700 openings a year; medical assistants and phlebotomists, a common first job in health care.
 G8. [ ] heavy-equipment-operation (field). Heavy Equipment Operation: 10 careers, about 126,500 openings a year; operating engineers, industrial truck operators, crane and paving equipment operators.
