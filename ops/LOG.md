@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Mon 7 Dec 2026 — Callings B: Citizen Science 1.0.0 draft (unpaid callings U37, PR #879)
+- New skill ladder, Sciences & math, four rungs, 15 can-dos; top rung leads and trains observers (Master Naturalist depth; ruling 8b). Catalog row, icon, dossier. Gate carries ratified Conservation 20 for water sampling; parent notes on location privacy; no new gate. needs review: #879. Web: 0 searches, about 15 link checks.
+
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 

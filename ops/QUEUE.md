@@ -117,7 +117,7 @@ U33. [ ] co-op-teaching (skill, Family & home). Co-op Teaching.
 U34. [ ] tutoring (skill, Leadership & service; existing: tutoring). Tutoring.
 U35. [ ] grandparenting (skill, Family & home). Grandparenting and Kinship Care.
 U36. [ ] partnership-and-marriage (skill, Family & home). Partnership and Marriage.
-U37. [ ] citizen-science (skill, Sciences & math). Citizen Science.
+U37. [x] citizen-science (skill, Sciences & math). Citizen Science. Ladder PR https://github.com/First-Rungs/ladders/pull/879 (draft 1.0.0; Callings B; no new Safety Gate).
 U38. [ ] trail-stewardship (skill, Outdoors). Trail and Park Stewardship.
 U39. [ ] horticulture-and-gardening (field, Food & farming; existing: horticulture-and-gardening). Horticulture and Gardening (Master Gardener).
 U40. [ ] docent-and-interpretation (skill, Heritage & history). Docent and Interpretive Guiding.
