@@ -26,7 +26,7 @@ next:
   rung: pantry-and-meal-volunteer
 safety:
 - can_do: food-security-volunteering-1-hands-1
-  why: Serving with adults outside the family at an organization. Only through an established food bank or pantry with a named coordinator and a youth volunteer policy, with a parent's permission and a parent on the shift until the organization's rules allow otherwise. This is the ratified Community Volunteering rung 2 gate.
+  why: Serving with adults outside the family at an organization. Only through an established food bank or pantry with a named coordinator and a youth volunteer policy, with a parent's permission and a parent on the shift until the organization's rules allow otherwise. The learner is never alone and out of sight with one adult volunteer or with a person being served, never goes to anyone's home and never accepts a ride or an online contact from organization adults unless the parent arranges it. This is the ratified Community Volunteering rung 2 gate.
   tier: gate
 credentials: []
 ways_to_learn:
