@@ -33,7 +33,7 @@ ways_to_learn:
   title: The Emergency Food Assistance Program (USDA Food and Nutrition Service)
   url: https://www.fns.usda.gov/tefap/emergency-food-assistance-program
   sponsor: false
-- kind: website
+- kind: program
   title: SNAP (USDA Food and Nutrition Service)
   url: https://www.fns.usda.gov/snap/supplemental-nutrition-assistance-program
   sponsor: false
