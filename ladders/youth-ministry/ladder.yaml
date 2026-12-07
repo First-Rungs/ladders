@@ -1,0 +1,74 @@
+id: youth-ministry
+name: Youth Ministry
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: youth-ministry
+summary: "Leading young people in a faith community's youth program: from serving as a peer leader in a youth group, to leading a small group, coordinating a youth program with safe-environment policies, and training the adults and teens who lead it."
+why_it_matters: Young people stay connected to a community when trusted adults and older peers know them by name. Youth ministry teaches a young person to welcome, listen, plan and protect, the same habits that leading any group of young people requires.
+scope: "Leading young people's programs in a faith community of any tradition: youth groups, small groups, service projects, retreats and events. The relational and organizational work: welcoming, listening, small-group leading, planning, working with parents, safe-environment policies and youth protection, and training leaders. It does not teach doctrine or favor a tradition; content of teaching belongs to each community and to Religious Education. Organizations named are examples, and no endorsement is implied. Mentoring one young person belongs to Mentoring; leading a whole faith community belongs to Faith Leadership and Ministry."
+rungs:
+  - slug: peer-leader
+    name: Peer Leader
+  - slug: small-group-leader
+    name: Small-Group Leader
+  - slug: youth-program-coordinator
+    name: Youth Program Coordinator
+  - slug: training-youth-leaders
+    name: Training Youth Leaders
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - community-volunteering
+    - mentoring
+  feeds:
+    - religious-ministry
+    - mentoring
+    - leadership
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Safeguarding Youth Training
+    issuer: Scouting America
+    rung: 2
+    url: https://www.scouting.org/training/youth-protection/
+    note: An example of a recognized youth protection course; communities often use their own or a provider such as Praesidium or MinistrySafe.
+sources:
+  - title: Youth protection training
+    publisher: Scouting America
+    url: https://www.scouting.org/training/youth-protection/
+    used_for: youth protection practice for adult leaders (rungs 2 to 4)
+  - title: Praesidium
+    publisher: Praesidium
+    url: https://www.praesidiuminc.com/
+    used_for: an example of abuse-prevention training and policies used by youth-serving organizations (rungs 3 and 4)
+  - title: MinistrySafe
+    publisher: MinistrySafe
+    url: https://ministrysafe.com/
+    used_for: an example of safe-environment training and screening for ministries (rungs 3 and 4)
+  - title: Mandated reporting
+    publisher: Child Welfare Information Gateway (US Department of Health and Human Services)
+    url: https://www.childwelfare.gov/topics/safety-and-risk/mandated-reporting/
+    used_for: who must report suspected abuse and how state laws differ (rungs 2 to 4)
+  - title: Developmental Relationships Framework
+    publisher: Search Institute
+    url: https://searchinstitute.org/developmental-relationships
+    used_for: what strong adult-youth relationships look like (rungs 1 and 2)
+  - title: Fuller Youth Institute
+    publisher: Fuller Theological Seminary
+    url: https://fulleryouthinstitute.org/
+    used_for: research on keeping young people connected to congregations (rungs 3 and 4)
+  - title: National Federation for Catholic Youth Ministry
+    publisher: NFCYM
+    url: https://nfcym.org/
+    used_for: an example of a tradition's youth ministry training and standards
+  - title: NFTY
+    publisher: Union for Reform Judaism
+    url: https://www.nfty.org/
+    used_for: an example of a teen-led youth movement in another tradition (rung 1)
+license: CC-BY-4.0
