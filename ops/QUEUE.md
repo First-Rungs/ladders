@@ -102,7 +102,7 @@ U18. [ ] emergency-radio-communications (skill, Technology). Emergency Radio Com
 U19. [ ] disaster-relief-volunteering (skill, Leadership & service). Disaster Relief Volunteering.
 U20. [ ] emergency-medical-services (field, Health & care; existing: emergency-medical-services). Emergency Medical Services.
 U21. [ ] casa-advocacy (skill, Leadership & service). Court Advocacy for Children (CASA).
-U22. [ ] hospice-volunteering (skill, Health & care). Hospice and End-of-Life Volunteering.
+U22. [x] hospice-volunteering (skill, Health & care). Hospice and End-of-Life Volunteering. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/856 (draft 1.0.0, 5 rungs, 20 can-dos; counts toward Family Caregiving 60 and 70; Independent Review pending; no new gate, all follow approved Gerontology and Family Caregiving gates).
 U23. [ ] crisis-line-volunteering (skill, Health & care). Crisis Line Volunteering.
 U24. [ ] election-work (skill, Leadership & service). Election Work.
 U25. [ ] board-service (skill, Leadership & service). Board Service.
