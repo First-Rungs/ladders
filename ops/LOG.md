@@ -1,5 +1,7 @@
 # Operations log (newest first)
 
+- 7 Dec 2026: Cleanup (D): ops/FOR-JORDAN.md Money and accounts: the Resend thank-you email set-up steps removed (Jordan set up Resend on 6 Dec: domain verified, RESEND_API_KEY and THANKS_FROM set) and replaced by one check on THANKS_REPLY_TO. Web use: none. needs review: #892.
+
 - 7 Dec 2026: Cleanup (C, data refresh): tools/field-riasec.mjs rerun (255 fields, all with profiles; Food and Beverage Service and Human Resources rows refreshed) and the questionnaire coverage figures re-measured in docs/QUESTIONNAIRE.md (q2: 255 of 255 fields reach a top ten over 20,000 random answer sets); job-by-job AI bands added to the 8 opportunities articles of wave 5 part 2 (#758); career-gap analysis rerun with new tools/career-gaps.mjs (reproduces the 6 Dec figures): 21 mapping fixes, 82 careers still with no field ladder (69 need one of 30 candidates, 13 left for review), G16 to G30 queued by yearly openings (G24 water-and-wastewater-treatment is a new id). Web use: none.
 
 - 7 Dec 2026: Cleanup (B, sports consistency): feeds back-links for Cross Country Running (Running and Athletics) and Sports Officiating (Soccer, Basketball, Volleyball); Soccer rung 35 refereeing now applies the approved Volleyball rung 30 gate, as Volleyball 30 and Sports Officiating do; Volleyball field-traits career set aligned with Tennis (who_masters rewritten); Sports Officiating 1.1.0 adds a top rung that trains and assesses officials (ruling 8b), and its dead U.S. Soccer link is replaced. Web use: 1 search, about 12 link checks.
