@@ -103,7 +103,7 @@ U19. [ ] disaster-relief-volunteering (skill, Leadership & service). Disaster Re
 U20. [ ] emergency-medical-services (field, Health & care; existing: emergency-medical-services). Emergency Medical Services.
 U21. [ ] casa-advocacy (skill, Leadership & service). Court Advocacy for Children (CASA).
 U22. [ ] hospice-volunteering (skill, Health & care). Hospice and End-of-Life Volunteering.
-U23. [x] crisis-line-volunteering (skill, Health & care). Crisis Line Volunteering. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/857 (draft 1.0.0, 5 rungs, 19 can-dos; lower rungs mental health literacy for teens, crisis line roles adults only; counts_toward waits for Counseling and Social Work; Independent Review pending; two new Safety Gates in FOR-JORDAN).
+U23. [x] crisis-line-volunteering (skill, Health & care). Crisis Line Volunteering. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/857 (draft 1.0.0, 5 rungs, 19 can-dos; lower rungs mental health literacy for teens, crisis line roles adults only; counts_toward waits for Counseling and Social Work; Independent Review: PASS, docs/reviews/crisis-line-volunteering.md; two new Safety Gates in FOR-JORDAN).
 U24. [ ] election-work (skill, Leadership & service). Election Work.
 U25. [ ] board-service (skill, Leadership & service). Board Service.
 U26. [ ] school-and-parent-group-leadership (skill, Leadership & service). School and Parent Group Leadership.
