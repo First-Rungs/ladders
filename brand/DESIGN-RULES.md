@@ -47,6 +47,7 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 ## Fields
 
 - Every text field, search field, text area and select uses the one field style: `--input-*` tokens, a hairline border, `--input-radius`, and at least `--size-touch` tall. A search box is a field plus a primary button beside it (`.sbox`); it has no border, corner or type size of its own.
+- Every dropdown is the one Select (`/design-system/#c-select`): a native `<select class="f">` inside `<span class="select-box">`, with `appearance: none` and the chevron-down UI icon drawn in the text color. It keeps the native picker on phones and for screen readers. No option is ever cut short: filter rows wrap so each select keeps the width of its longest option, a select beside a button takes the whole row on phones with the button below, and option labels stay short. `npm run check` fails on a bare `<select>`. A type-to-find list of hundreds of choices is a combobox instead (the compare page).
 
 ## Buttons
 
@@ -60,7 +61,7 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 
 ## Text width
 
-- One measure. Running text, ledes, lists of steps, notes, search boxes and results, quiz panels, videos (except the full-width home video, `.vid.full`), dialogs and the climb card stop at `--layout-measure` (680px). Anything wider than text (diagrams, stat lines) stops at the content column, `--layout-content`; grids use the whole container. The only other widths are graphic sizes: grid tiles (`--size-grid-*`) and chart figures (`--size-chart`), which keep chart labels near body size.
+- One measure. Running text, ledes, lists of steps, notes, search boxes and results, quiz panels, videos (except the full-width home video, `.vid.full`), dialogs and the climb card stop at `--layout-measure` (680px). Anything wider than text (diagrams, stat lines) stops at the content column, `--layout-content`; grids use the whole container. Data tables with action links (the ladders-needing-contributors and institutions tables) use the whole container too; their links never break inside themselves (`white-space: nowrap`), and below `breakpoint.md` their rows stack as cards. The only other widths are graphic sizes: grid tiles (`--size-grid-*`) and chart figures (`--size-chart`), which keep chart labels near body size.
 
 ## Page tops and headings
 
