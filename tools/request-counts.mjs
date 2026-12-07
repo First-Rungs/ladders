@@ -11,6 +11,15 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const COUNTS_FILE = (root = ROOT) => path.join(root, 'catalog', 'request-counts.json');
 export const KINDS = ['ladder', 'career'];
+// The last 8 weeks' totals, for the Field of the week demand score (tools/field-of-week.mjs): same shape, plus `since`.
+export const RECENT_FILE = (root = ROOT) => path.join(root, 'catalog', 'request-counts-8w.json');
+export const RECENT_DAYS = 56;
+// The day files (by name, YYYY-MM-DD.json) that fall in the RECENT_DAYS days up to and including `now`.
+export const recentSince = (now) => new Date(now.getTime() - (RECENT_DAYS - 1) * 86400000).toISOString().slice(0, 10);
+export function loadRecentCounts(root = ROOT) {
+  try { const j = JSON.parse(fs.readFileSync(RECENT_FILE(root), 'utf8')); return { as_of: null, since: null, ...j, ladder: j.ladder || {}, career: j.career || {} }; }
+  catch { return { as_of: null, since: null, ladder: {}, career: {} }; }
+}
 const EMPTY = () => ({ as_of: null, ladder: {}, career: {} });
 
 // Approximate count for a page: nothing at 0, "A few requests" under 5, then rounded down ("120+ requests").
@@ -66,14 +75,17 @@ export async function refreshRequestCounts({ root = ROOT, env = process.env, fet
       if (!list.ok) { log(`request counts: GitHub answered ${list.status}; skipped`); return { status: 'error', code: list.status }; }
       files = (await list.json()).filter((f) => f && f.type === 'file' && DAY_FILE.test(f.name));
     }
-    const days = [];
+    const days = [], recent = [], since = recentSince(now);
     for (const f of files) {
       const r = await fetchFn(`https://api.github.com/repos/${repo}/contents/requests/${f.name}`, { headers: { ...gh(token), Accept: 'application/vnd.github.raw+json' }, signal: AbortSignal.timeout(10000) });
       if (!r.ok) { log(`request counts: could not read ${f.name} (${r.status}); skipped`); return { status: 'error', code: r.status }; }
-      days.push(JSON.parse(await r.text()));
+      const day = JSON.parse(await r.text());
+      days.push(day);
+      if (f.name.slice(0, 10) >= since) recent.push(day);
     }
     const counts = { as_of: now.toISOString().slice(0, 10), ...sumDays(days) };
     fs.writeFileSync(COUNTS_FILE(root), `${JSON.stringify(counts, null, 2)}\n`);
+    fs.writeFileSync(RECENT_FILE(root), `${JSON.stringify({ as_of: counts.as_of, since, ...sumDays(recent) }, null, 2)}\n`);
     const total = KINDS.reduce((m, k) => m + Object.values(counts[k]).reduce((a, b) => a + b, 0), 0);
     log(`request counts: ${total} requests on ${Object.keys(counts.ladder).length + Object.keys(counts.career).length} pages, from ${days.length} days`);
     return { status: 'ok', counts };

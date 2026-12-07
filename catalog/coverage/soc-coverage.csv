@@ -35,16 +35,16 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 11-9039.00,"Education Administrators, All Other",new,teaching;leadership,partial,,education-administration,
 11-9041.00,Architectural and Engineering Managers,planned,mechanical-engineering;civil-engineering;project-management,partial,management,,
 11-9041.01,Biofuels/Biodiesel Technology and Product Development Managers,planned,mechanical-engineering,partial,energy-systems,,
-11-9051.00,Food Service Managers,planned,culinary-arts,partial,hospitality-management,,
+11-9051.00,Food Service Managers,covered,hospitality-management;culinary-arts,direct,,,
 11-9071.00,Gambling Managers,covered,gaming-and-recreation-operations,direct,,,
 11-9072.00,"Entertainment and Recreation Managers, Except Gambling",covered,tourism-recreation-and-sport-management,direct,,,
-11-9081.00,Lodging Managers,planned,,none,hospitality-management,,
+11-9081.00,Lodging Managers,covered,hospitality-management,direct,,,
 11-9111.00,Medical and Health Services Managers,covered,health-administration,direct,,,
 11-9121.00,Natural Sciences Managers,planned,biology;chemistry;physics,partial,management,,
 11-9121.01,Clinical Research Coordinators,planned,biology;nursing,partial,public-health,,Clinical trials coordination needs research-regulatory field
 11-9121.02,Water Resource Specialists,planned,environmental-science;conservation-and-natural-resources,partial,environmental-engineering,,
 11-9131.00,Postmasters and Mail Superintendents,covered,postal-and-courier-services,direct,,,
-11-9141.00,"Property, Real Estate, and Community Association Managers",planned,,none,real-estate,,
+11-9141.00,"Property, Real Estate, and Community Association Managers",covered,real-estate,direct,,,
 11-9151.00,Social and Community Service Managers,planned,leadership,partial,nonprofit-and-community-service,,
 11-9161.00,Emergency Management Directors,covered,emergency-management,direct,,,
 11-9171.00,Funeral Home Managers,new,,none,,funeral-service,
@@ -62,8 +62,8 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 13-1021.00,"Buyers and Purchasing Agents, Farm Products",covered,supply-chain-and-logistics;crop-farming;livestock-and-ranching,direct,,,
 13-1022.00,"Wholesale and Retail Buyers, Except Farm Products",covered,supply-chain-and-logistics;sales,direct,,,Procurement needs purchasing field
 13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",covered,supply-chain-and-logistics;sales,direct,,,Procurement needs purchasing field
-13-1031.00,"Claims Adjusters, Examiners, and Investigators",planned,,none,insurance-and-risk,,
-13-1032.00,"Insurance Appraisers, Auto Damage",planned,automotive-technology,partial,insurance-and-risk,,Needs auto damage appraisal and insurance
+13-1031.00,"Claims Adjusters, Examiners, and Investigators",covered,insurance-and-risk,direct,,,
+13-1032.00,"Insurance Appraisers, Auto Damage",covered,insurance-and-risk;automotive-technology,direct,,,Needs auto damage appraisal and insurance
 13-1041.00,Compliance Officers,covered,law,partial,,,
 13-1041.01,Environmental Compliance Inspectors,planned,environmental-science,partial,law,,
 13-1041.03,Equal Opportunity Representatives and Officers,planned,,none,human-resources,,
@@ -92,13 +92,13 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 13-1199.06,Online Merchants,planned,sales;entrepreneurship;web-development,partial,e-commerce,,
 13-1199.07,Security Management Specialists,new,cybersecurity;occupational-safety,partial,,security-management,
 13-2011.00,Accountants and Auditors,covered,accounting,direct,,,
-13-2022.00,Appraisers of Personal and Business Property,planned,finance-and-investing,partial,real-estate,,
-13-2023.00,Appraisers and Assessors of Real Estate,planned,finance-and-investing,partial,real-estate,,
+13-2022.00,Appraisers of Personal and Business Property,covered,real-estate;finance-and-investing,partial,,,
+13-2023.00,Appraisers and Assessors of Real Estate,covered,real-estate;finance-and-investing,direct,,,
 13-2031.00,Budget Analysts,covered,accounting;finance-and-investing,direct,,,
 13-2041.00,Credit Analysts,covered,finance-and-investing;accounting,direct,,,
 13-2051.00,Financial and Investment Analysts,covered,finance-and-investing;accounting,direct,,,
 13-2052.00,Personal Financial Advisors,covered,finance-and-investing;personal-finance,direct,,,
-13-2053.00,Insurance Underwriters,planned,finance-and-investing;mathematics,partial,insurance-and-risk,,
+13-2053.00,Insurance Underwriters,covered,insurance-and-risk;finance-and-investing;mathematics,direct,,,
 13-2054.00,Financial Risk Specialists,covered,finance-and-investing;mathematics,direct,,,
 13-2061.00,Financial Examiners,covered,accounting;finance-and-investing,direct,,,
 13-2071.00,Credit Counselors,covered,personal-finance,direct,,,
@@ -375,7 +375,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 27-1023.00,Floral Designers,planned,,none,floral-design,,
 27-1024.00,Graphic Designers,covered,graphic-design;ux-design,direct,,,
 27-1025.00,Interior Designers,planned,,none,interior-design,,
-27-1026.00,Merchandise Displayers and Window Trimmers,planned,graphic-design,partial,retail-and-customer-service,,Visual merchandising
+27-1026.00,Merchandise Displayers and Window Trimmers,covered,retail-and-customer-service;graphic-design,partial,,,Visual merchandising
 27-1027.00,Set and Exhibit Designers,covered,technical-theater;architecture,direct,,,
 27-1029.00,"Designers, All Other",covered,graphic-design;industrial-design,direct,,,
 27-2011.00,Actors,covered,theater-acting,direct,,,
@@ -418,18 +418,18 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-1029.00,"Dentists, All Other Specialists",covered,dentistry,direct,,,
 29-1031.00,Dietitians and Nutritionists,covered,nutrition,direct,,,
 29-1041.00,Optometrists,new,medicine,partial,,optometry-and-vision-care,Optometry is its own licensed field
-29-1051.00,Pharmacists,planned,chemistry,partial,pharmacy,,
+29-1051.00,Pharmacists,covered,pharmacy;chemistry,direct,,,
 29-1071.00,Physician Assistants,covered,medicine,direct,,,
 29-1071.01,Anesthesiologist Assistants,new,medicine,partial,,allied-health-technology,Clinical technical role; needs allied-health technology field
 29-1081.00,Podiatrists,covered,medicine,direct,,,Foot and ankle specialty
-29-1122.00,Occupational Therapists,planned,medicine,partial,physical-therapy-and-rehabilitation,,
-29-1122.01,"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",planned,,none,physical-therapy-and-rehabilitation,,
-29-1123.00,Physical Therapists,planned,medicine,partial,physical-therapy-and-rehabilitation,,
+29-1122.00,Occupational Therapists,covered,physical-therapy-and-rehabilitation;medicine,direct,,,
+29-1122.01,"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",covered,physical-therapy-and-rehabilitation,partial,,,
+29-1123.00,Physical Therapists,covered,physical-therapy-and-rehabilitation;medicine,direct,,,
 29-1124.00,Radiation Therapists,planned,medicine,partial,medical-imaging,,Radiation oncology technology
-29-1125.00,Recreational Therapists,planned,,none,physical-therapy-and-rehabilitation,,
+29-1125.00,Recreational Therapists,covered,physical-therapy-and-rehabilitation,direct,,,
 29-1126.00,Respiratory Therapists,new,nursing;medicine,partial,,allied-health-technology,Respiratory care is allied-health clinical technology
 29-1127.00,Speech-Language Pathologists,planned,,none,speech-language-pathology,,
-29-1128.00,Exercise Physiologists,planned,fitness-and-strength,partial,physical-therapy-and-rehabilitation,,
+29-1128.00,Exercise Physiologists,covered,fitness-and-strength;physical-therapy-and-rehabilitation,partial,,,
 29-1129.00,"Therapists, All Other",planned,psychology,partial,counseling-and-social-work,,
 29-1129.01,Art Therapists,planned,psychology,partial,counseling-and-social-work,,
 29-1129.02,Music Therapists,planned,psychology,partial,counseling-and-social-work,,
@@ -486,7 +486,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-2042.00,Emergency Medical Technicians,covered,emergency-medical-services,direct,,,
 29-2043.00,Paramedics,covered,emergency-medical-services,direct,,,
 29-2051.00,Dietetic Technicians,covered,nutrition,direct,,,
-29-2052.00,Pharmacy Technicians,planned,,none,pharmacy,,
+29-2052.00,Pharmacy Technicians,covered,pharmacy,direct,,,
 29-2053.00,Psychiatric Technicians,covered,nursing;psychology,direct,,,Direct patient support role
 29-2055.00,Surgical Technologists,new,medicine,partial,,allied-health-technology,Clinical technical role; needs allied-health technology field
 29-2056.00,Veterinary Technologists and Technicians,new,veterinary-medicine,partial,,veterinary-technology,Animal care support role
@@ -501,7 +501,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-2099.05,Ophthalmic Medical Technologists,new,medicine,partial,,optometry-and-vision-care,Eye-care technologist work
 29-2099.08,Patient Representatives,covered,health-administration,direct,,,Patient access and records
 29-9021.00,Health Information Technologists and Medical Registrars,covered,health-informatics;health-administration,direct,,,
-29-9091.00,Athletic Trainers,planned,fitness-and-strength,partial,physical-therapy-and-rehabilitation,,
+29-9091.00,Athletic Trainers,covered,fitness-and-strength;physical-therapy-and-rehabilitation,partial,,,
 29-9092.00,Genetic Counselors,planned,biology,partial,genetics-and-molecular-biology,,Genetics plus counseling
 29-9093.00,Surgical Assistants,new,medicine,partial,,allied-health-technology,Clinical technical role; needs allied-health technology field
 29-9099.00,"Healthcare Practitioners and Technical Workers, All Other",new,medicine,partial,,allied-health-technology,Residual healthcare role
@@ -511,18 +511,18 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 31-1131.00,Nursing Assistants,covered,nursing,direct,,,Direct patient support role
 31-1132.00,Orderlies,covered,nursing,direct,,,Direct patient support role
 31-1133.00,Psychiatric Aides,covered,nursing,direct,,,Direct patient support role
-31-2011.00,Occupational Therapy Assistants,planned,,none,physical-therapy-and-rehabilitation,,
-31-2012.00,Occupational Therapy Aides,planned,,none,physical-therapy-and-rehabilitation,,
-31-2021.00,Physical Therapist Assistants,planned,,none,physical-therapy-and-rehabilitation,,
-31-2022.00,Physical Therapist Aides,planned,,none,physical-therapy-and-rehabilitation,,
+31-2011.00,Occupational Therapy Assistants,covered,physical-therapy-and-rehabilitation,direct,,,
+31-2012.00,Occupational Therapy Aides,covered,physical-therapy-and-rehabilitation,direct,,,
+31-2021.00,Physical Therapist Assistants,covered,physical-therapy-and-rehabilitation,direct,,,
+31-2022.00,Physical Therapist Aides,covered,physical-therapy-and-rehabilitation,direct,,,
 31-9011.00,Massage Therapists,new,fitness-and-strength,partial,,complementary-and-integrative-health,Massage is distinct manual therapy
 31-9091.00,Dental Assistants,covered,dentistry,direct,,,Dental support path; needs hygiene or assisting field
-31-9092.00,Medical Assistants,planned,,none,medical-assisting,,
+31-9092.00,Medical Assistants,covered,medical-assisting,direct,,,
 31-9093.00,Medical Equipment Preparers,covered,allied-health-technology,direct,,,Sterile processing and equipment prep
 31-9094.00,Medical Transcriptionists,covered,health-administration;health-informatics,direct,,,
-31-9095.00,Pharmacy Aides,planned,,none,pharmacy,,
+31-9095.00,Pharmacy Aides,covered,pharmacy,direct,,,
 31-9096.00,Veterinary Assistants and Laboratory Animal Caretakers,new,veterinary-medicine;animal-training-and-care,partial,,veterinary-technology,Animal care support role
-31-9097.00,Phlebotomists,planned,,none,medical-assisting,,
+31-9097.00,Phlebotomists,covered,medical-assisting,direct,,,
 31-9099.00,"Healthcare Support Workers, All Other",new,medicine,partial,,allied-health-technology,Residual healthcare role
 31-9099.01,Speech-Language Pathology Assistants,planned,,none,speech-language-pathology,,
 31-9099.02,Endoscopy Technicians,new,medicine,partial,,allied-health-technology,Clinical technical role; needs allied-health technology field
@@ -555,7 +555,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 33-9099.00,"Protective Service Workers, All Other",covered,law-enforcement,direct,,,
 33-9099.02,Retail Loss Prevention Specialists,covered,security-management,direct,,,
 35-1011.00,Chefs and Head Cooks,covered,culinary-arts,direct,,,
-35-1012.00,First-Line Supervisors of Food Preparation and Serving Workers,planned,culinary-arts,partial,hospitality-management,,
+35-1012.00,First-Line Supervisors of Food Preparation and Serving Workers,covered,hospitality-management;culinary-arts,direct,,,
 35-2011.00,"Cooks, Fast Food",covered,culinary-arts,direct,,,
 35-2012.00,"Cooks, Institution and Cafeteria",covered,culinary-arts,direct,,,
 35-2013.00,"Cooks, Private Household",covered,culinary-arts,direct,,,
@@ -606,8 +606,8 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 39-5092.00,Manicurists and Pedicurists,new,,none,,,Review 6 Dec 2026: cosmetology does not clearly prepare for this career; Catalog & Taxonomy to name a field ladder (nail technology; Cosmetology leaves nail work to the Nail Art skill ladder)
 39-5093.00,Shampooers,covered,cosmetology,direct,,,
 39-5094.00,Skincare Specialists,new,,none,,,Review 6 Dec 2026: cosmetology does not clearly prepare for this career; Catalog & Taxonomy to name a field ladder (esthetics; Cosmetology leaves skin care to an esthetics ladder)
-39-6011.00,Baggage Porters and Bellhops,planned,,none,hospitality-management,,
-39-6012.00,Concierges,planned,,none,hospitality-management,,
+39-6011.00,Baggage Porters and Bellhops,covered,hospitality-management,direct,,,
+39-6012.00,Concierges,covered,hospitality-management,direct,,,
 39-7011.00,Tour Guides and Escorts,new,outdoor-leadership-and-guiding;history,partial,,tourism-recreation-and-sport-management,guiding covers part; tourism field needed
 39-7012.00,Travel Guides,new,outdoor-leadership-and-guiding;history,partial,,tourism-recreation-and-sport-management,guiding covers part; tourism field needed
 39-9011.00,Childcare Workers,covered,early-childhood-and-childcare,direct,,,
@@ -616,12 +616,12 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 39-9032.00,Recreation Workers,covered,outdoor-leadership-and-guiding,direct,,,recreation programming and leadership
 39-9041.00,Residential Advisors,planned,leadership,partial,counseling-and-social-work,,
 39-9099.00,"Personal Care and Service Workers, All Other",covered,personal-and-household-services,direct,,,
-41-1011.00,First-Line Supervisors of Retail Sales Workers,planned,sales;leadership,partial,retail-and-customer-service,,
+41-1011.00,First-Line Supervisors of Retail Sales Workers,covered,retail-and-customer-service;sales;leadership,direct,,,
 41-1012.00,First-Line Supervisors of Non-Retail Sales Workers,covered,sales;leadership,direct,,,
-41-2011.00,Cashiers,planned,,none,retail-and-customer-service,,
+41-2011.00,Cashiers,covered,retail-and-customer-service,direct,,,
 41-2012.00,Gambling Change Persons and Booth Cashiers,covered,gaming-and-recreation-operations,direct,,,
-41-2021.00,Counter and Rental Clerks,planned,sales,partial,retail-and-customer-service,,
-41-2022.00,Parts Salespersons,planned,sales;automotive-technology,partial,retail-and-customer-service,,
+41-2021.00,Counter and Rental Clerks,covered,retail-and-customer-service;sales,direct,,,
+41-2022.00,Parts Salespersons,covered,retail-and-customer-service;sales;automotive-technology,partial,,,
 41-2031.00,Retail Salespersons,covered,sales,direct,,,
 41-3011.00,Advertising Sales Agents,covered,sales,direct,,,
 41-3021.00,Insurance Sales Agents,covered,sales,direct,,,
@@ -633,8 +633,8 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",covered,sales,direct,,,
 41-9011.00,Demonstrators and Product Promoters,covered,sales,direct,,,
 41-9012.00,Models,new,,none,,stunt-and-circus-performance,
-41-9021.00,Real Estate Brokers,planned,sales,partial,real-estate,,
-41-9022.00,Real Estate Sales Agents,planned,sales,partial,real-estate,,
+41-9021.00,Real Estate Brokers,covered,real-estate;sales,direct,,,
+41-9022.00,Real Estate Sales Agents,covered,real-estate;sales,direct,,,
 41-9031.00,Sales Engineers,covered,mechanical-engineering;electrical-engineering;sales,direct,,,technical selling needs engineering plus sales
 41-9041.00,Telemarketers,covered,sales,direct,,,
 41-9091.00,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",covered,sales,direct,,,
@@ -649,21 +649,21 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 43-3041.00,Gambling Cage Workers,covered,gaming-and-recreation-operations,direct,,,
 43-3051.00,Payroll and Timekeeping Clerks,planned,accounting,partial,human-resources,,
 43-3061.00,Procurement Clerks,covered,supply-chain-and-logistics;accounting,direct,,,
-43-3071.00,Tellers,planned,accounting,partial,retail-and-customer-service,,
+43-3071.00,Tellers,covered,retail-and-customer-service;accounting,partial,,,
 43-3099.00,"Financial Clerks, All Other",covered,office-administration;accounting,partial,,,
 43-4011.00,Brokerage Clerks,covered,office-administration;finance-and-investing,partial,,,
 43-4021.00,Correspondence Clerks,covered,office-administration;writing,direct,,,
 43-4031.00,"Court, Municipal, and License Clerks",planned,civics-and-government,partial,public-administration,,
 43-4041.00,"Credit Authorizers, Checkers, and Clerks",covered,office-administration;finance-and-investing,partial,,,
-43-4051.00,Customer Service Representatives,planned,,none,retail-and-customer-service,,
+43-4051.00,Customer Service Representatives,covered,retail-and-customer-service,direct,,,
 43-4061.00,"Eligibility Interviewers, Government Programs",planned,civics-and-government,partial,public-administration,,
 43-4071.00,File Clerks,covered,office-administration;archives-and-records,direct,,,
-43-4081.00,"Hotel, Motel, and Resort Desk Clerks",planned,,none,hospitality-management,,
+43-4081.00,"Hotel, Motel, and Resort Desk Clerks",covered,hospitality-management,direct,,,
 43-4111.00,"Interviewers, Except Eligibility and Loan",covered,office-administration,direct,,,
 43-4121.00,"Library Assistants, Clerical",planned,archives-and-records,partial,library-science,,
 43-4131.00,Loan Interviewers and Clerks,covered,office-administration;finance-and-investing,partial,,,
 43-4141.00,New Accounts Clerks,covered,office-administration;finance-and-investing,partial,,,
-43-4151.00,Order Clerks,planned,sales,partial,retail-and-customer-service,,
+43-4151.00,Order Clerks,covered,retail-and-customer-service;sales,direct,,,
 43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",planned,,none,human-resources,,
 43-4171.00,Receptionists and Information Clerks,covered,office-administration,direct,,,
 43-4181.00,Reservation and Transportation Ticket Agents and Travel Clerks,covered,tourism-recreation-and-sport-management,direct,,,
@@ -687,7 +687,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 43-9021.00,Data Entry Keyers,covered,office-administration,direct,,,
 43-9022.00,Word Processors and Typists,covered,office-administration;writing,direct,,,
 43-9031.00,Desktop Publishers,covered,graphic-design,direct,,,
-43-9041.00,Insurance Claims and Policy Processing Clerks,planned,,none,insurance-and-risk,,
+43-9041.00,Insurance Claims and Policy Processing Clerks,covered,insurance-and-risk,direct,,,
 43-9051.00,"Mail Clerks and Mail Machine Operators, Except Postal Service",covered,office-administration,direct,,,
 43-9061.00,"Office Clerks, General",covered,office-administration,direct,,,
 43-9071.00,"Office Machine Operators, Except Computer",covered,office-administration,direct,,,
@@ -730,8 +730,8 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 47-2121.00,Glaziers,planned,,none,glazing,,
 47-2131.00,"Insulation Workers, Floor, Ceiling, and Wall",covered,flooring-and-insulation,direct,,,
 47-2132.00,"Insulation Workers, Mechanical",new,plumbing,partial,,flooring-and-insulation,
-47-2141.00,"Painters, Construction and Maintenance",planned,,none,painting-and-finishing,,
-47-2142.00,Paperhangers,planned,,none,painting-and-finishing,,
+47-2141.00,"Painters, Construction and Maintenance",covered,painting-and-finishing,direct,,,
+47-2142.00,Paperhangers,covered,painting-and-finishing,direct,,,
 47-2151.00,Pipelayers,new,plumbing,partial,,general-construction,
 47-2152.00,"Plumbers, Pipefitters, and Steamfitters",covered,plumbing,direct,,,
 47-2152.04,Solar Thermal Installers and Technicians,planned,plumbing,partial,solar-installation,,
@@ -744,7 +744,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 47-3011.00,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",planned,,none,masonry,,
 47-3012.00,Helpers--Carpenters,covered,carpentry,direct,,,
 47-3013.00,Helpers--Electricians,covered,electrical-trade,direct,,,
-47-3014.00,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",planned,,none,painting-and-finishing,,
+47-3014.00,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",covered,painting-and-finishing,direct,,,
 47-3015.00,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",covered,plumbing,direct,,,
 47-3016.00,Helpers--Roofers,planned,,none,roofing,,
 47-3019.00,"Helpers, Construction Trades, All Other",new,carpentry,partial,,general-construction,
@@ -887,7 +887,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-6093.00,Upholsterers,planned,,none,upholstery,,
 51-6099.00,"Textile, Apparel, and Furnishings Workers, All Other",covered,textile-and-apparel-manufacturing,direct,,,
 51-7011.00,Cabinetmakers and Bench Carpenters,covered,cabinetmaking-and-furniture;carpentry,direct,,,
-51-7021.00,Furniture Finishers,planned,cabinetmaking-and-furniture,partial,painting-and-finishing,,
+51-7021.00,Furniture Finishers,covered,cabinetmaking-and-furniture;painting-and-finishing,partial,,,
 51-7031.00,"Model Makers, Wood",covered,cabinetmaking-and-furniture;manufacturing-technology,partial,,,Pattern and model work in wood
 51-7032.00,"Patternmakers, Wood",covered,cabinetmaking-and-furniture;manufacturing-technology,partial,,,Pattern and model work in wood
 51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",covered,cabinetmaking-and-furniture;manufacturing-technology,partial,,,Woodworking machine operation
@@ -921,8 +921,8 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-9082.00,Medical Appliance Technicians,covered,prosthetics-and-orthotics;dental-and-optical-technology,direct,,,
 51-9083.00,Ophthalmic Laboratory Technicians,covered,dental-and-optical-technology,direct,,,
 51-9111.00,Packaging and Filling Machine Operators and Tenders,covered,paper-and-packaging,partial,,,
-51-9123.00,"Painting, Coating, and Decorating Workers",planned,,none,painting-and-finishing,,
-51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",planned,,none,painting-and-finishing,,
+51-9123.00,"Painting, Coating, and Decorating Workers",covered,painting-and-finishing,direct,,,
+51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",covered,painting-and-finishing,direct,,,
 51-9141.00,Semiconductor Processing Technicians,planned,electronics,partial,semiconductor-technology,,
 51-9151.00,Photographic Process Workers and Processing Machine Operators,planned,photography,partial,printing-and-bookbinding,,Photo lab processing
 51-9161.00,Computer Numerically Controlled Tool Operators,planned,3d-fabrication,partial,machining,,
@@ -950,15 +950,15 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 53-2021.00,Air Traffic Controllers,covered,air-transport-operations,direct,,,
 53-2022.00,Airfield Operations Specialists,covered,air-transport-operations,direct,,,
 53-2031.00,Flight Attendants,covered,air-transport-operations,direct,,,
-53-3011.00,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",new,emergency-medical-services,partial,,ground-transportation-operations,Driving plus patient transport
-53-3031.00,Driver/Sales Workers,new,,none,,ground-transportation-operations,
-53-3032.00,Heavy and Tractor-Trailer Truck Drivers,new,,none,,ground-transportation-operations,
-53-3033.00,Light Truck Drivers,new,,none,,ground-transportation-operations,
-53-3051.00,"Bus Drivers, School",new,,none,,ground-transportation-operations,
-53-3052.00,"Bus Drivers, Transit and Intercity",new,,none,,ground-transportation-operations,
-53-3053.00,Shuttle Drivers and Chauffeurs,new,,none,,ground-transportation-operations,
-53-3054.00,Taxi Drivers,new,,none,,ground-transportation-operations,
-53-3099.00,"Motor Vehicle Operators, All Other",new,,none,,ground-transportation-operations,
+53-3011.00,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",covered,emergency-medical-services;ground-transportation-operations-field,partial,,,Driving plus patient transport
+53-3031.00,Driver/Sales Workers,covered,ground-transportation-operations-field,direct,,,
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,covered,ground-transportation-operations-field,direct,,,
+53-3033.00,Light Truck Drivers,covered,ground-transportation-operations-field,direct,,,
+53-3051.00,"Bus Drivers, School",covered,ground-transportation-operations-field,direct,,,
+53-3052.00,"Bus Drivers, Transit and Intercity",covered,ground-transportation-operations-field,direct,,,
+53-3053.00,Shuttle Drivers and Chauffeurs,covered,ground-transportation-operations-field,direct,,,
+53-3054.00,Taxi Drivers,covered,ground-transportation-operations-field,direct,,,
+53-3099.00,"Motor Vehicle Operators, All Other",covered,ground-transportation-operations-field,direct,,,
 53-4011.00,Locomotive Engineers,new,,none,,rail-operations,
 53-4013.00,"Rail Yard Engineers, Dinkey Operators, and Hostlers",new,,none,,rail-operations,
 53-4022.00,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",new,,none,,rail-operations,
@@ -970,14 +970,14 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 53-5022.00,Motorboat Operators,covered,seamanship-and-boating,direct,,,
 53-5031.00,Ship Engineers,planned,,none,marine-engineering,,
 53-6011.00,Bridge and Lock Tenders,new,,none,,maritime-operations,Bridge and lock tending
-53-6021.00,Parking Attendants,planned,,none,retail-and-customer-service,,
-53-6031.00,Automotive and Watercraft Service Attendants,planned,automotive-technology,partial,retail-and-customer-service,,Fuel and fluid service
+53-6021.00,Parking Attendants,covered,retail-and-customer-service,partial,,,
+53-6031.00,Automotive and Watercraft Service Attendants,covered,retail-and-customer-service;automotive-technology,partial,,,Fuel and fluid service
 53-6032.00,Aircraft Service Attendants,covered,air-transport-operations,direct,,,
 53-6041.00,Traffic Technicians,covered,civil-engineering,direct,,,Traffic engineering support
 53-6051.00,Transportation Inspectors,covered,quality-and-inspection,partial,,,Safety inspection of vehicles and systems
 53-6051.01,Aviation Inspectors,covered,aviation-maintenance,direct,,,
 53-6051.07,"Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation",covered,quality-and-inspection,partial,,,Safety inspection of vehicles and systems
-53-6061.00,Passenger Attendants,planned,,none,hospitality-management,,
+53-6061.00,Passenger Attendants,covered,hospitality-management,partial,,,
 53-6099.00,"Transportation Workers, All Other",covered,supply-chain-and-logistics,partial,,,
 53-7011.00,Conveyor Operators and Tenders,covered,supply-chain-and-logistics,direct,,,
 53-7021.00,Crane and Tower Operators,planned,,none,heavy-equipment-operation,,
