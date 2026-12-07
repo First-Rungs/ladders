@@ -7,7 +7,7 @@ can_dos:
 - id: volleyball-serving-1-head-1
   facet: head
   text: Can point out where the server stands and say that the serve must clear the net and land inside the court lines.
-  mentor_check: Ask them to show the service area and say what makes a good serve.
+  mentor_check: Ask the learner to show the service area and say what makes a good serve.
 - id: volleyball-serving-1-hands-1
   facet: hands
   text: Can serve underhand over a net set at the program's height so that some serves land in the court.
@@ -50,7 +50,7 @@ A parent or coach watches a serving drill (parent-attested or mentor-attested).
 Tosses the ball high and chases it; steps over the end line; stops after a miss.
 
 ## How a mentor checks it
-- `volleyball-serving-1-head-1`: Ask them to show the service area and say what makes a good serve.
+- `volleyball-serving-1-head-1`: Ask the learner to show the service area and say what makes a good serve.
 - `volleyball-serving-1-hands-1`: Watch ten serves and note those that land in.
 - `volleyball-serving-1-heart-1`: Watch a serving drill after a miss.
 

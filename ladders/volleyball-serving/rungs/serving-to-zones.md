@@ -7,7 +7,7 @@ can_dos:
 - id: volleyball-serving-3-head-1
   facet: head
   text: Can explain the difference between a float serve and a topspin serve and when each troubles a passer.
-  mentor_check: Ask them to explain and show the contact for each.
+  mentor_check: Ask the learner to explain and show the contact for each.
 - id: volleyball-serving-3-hands-1
   facet: hands
   text: Can serve to a zone the coach names, short or deep, line or cross court.
@@ -56,7 +56,7 @@ The coach's account of practice and matches (mentor-attested).
 One kind of serve only; serves land wherever they land; ignores the coach's target.
 
 ## How a mentor checks it
-- `volleyball-serving-3-head-1`: Ask them to explain and show the contact for each.
+- `volleyball-serving-3-head-1`: Ask the learner to explain and show the contact for each.
 - `volleyball-serving-3-hands-1`: Name zones and watch where serves land.
 - `volleyball-serving-3-hands-2`: Watch a run of serves of each kind.
 - `volleyball-serving-3-heart-1`: Ask the coach.

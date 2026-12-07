@@ -7,7 +7,7 @@ can_dos:
 - id: volleyball-serving-4-head-1
   facet: head
   text: Can choose a target from what they saw of the other team's passers and rotation, and explain the choice.
-  mentor_check: After a set, ask why they served where they did.
+  mentor_check: After a set, ask the learner why they served where they did.
 - id: volleyball-serving-4-hands-1
   facet: hands
   text: Can serve tough serves in a full season of matches while keeping service errors low, including at close scores.
@@ -28,8 +28,8 @@ ways_to_learn:
   url: https://usavolleyball.org/membership/
   sponsor: false
 - kind: video
-  title: NCAA women's volleyball, Division I (NCAA.com)
-  url: https://www.ncaa.com/sports/volleyball-women/d1
+  title: USA Volleyball on YouTube
+  url: https://www.youtube.com/@USAVolleyball
   sponsor: false
 - kind: course
   title: USA Volleyball Coach Academy (online courses)
@@ -50,7 +50,7 @@ A season of matches and the coach's account (mentor-attested).
 Misses serves at big moments; serves soft to avoid errors; no routine.
 
 ## How a mentor checks it
-- `volleyball-serving-4-head-1`: After a set, ask why they served where they did.
+- `volleyball-serving-4-head-1`: After a set, ask the learner why they served where they did.
 - `volleyball-serving-4-hands-1`: Ask the coach, or watch matches and note errors at close scores.
 - `volleyball-serving-4-heart-1`: Watch the routine during a tight set.
 
