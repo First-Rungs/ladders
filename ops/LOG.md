@@ -2,12 +2,16 @@
 
 - 7 Dec 2026: Stream wave-left: Tennis Strokes (tennis-strokes) 1.0.0 draft skill ladder, 5 rungs, 18 can-dos; counts toward Tennis 30 (NTRP 2.5); no Safety Gates. PR #799, Independent Review: PASS WITH FIXES (docs/reviews/tennis-strokes.md). Web use: link checks only.
 
+## Mon 7 Dec 2026 — Callings B: Co-op Teaching 1.0.0 draft (unpaid callings U33, PR #867)
+- New skill ladder, Family & home, five rungs, 20 can-dos; top rung trains co-op teachers (ruling 8b). Catalog row, icon, dossier. Gates carry the ratified Home Education 40 and 80 gates word for word; no new gate. needs review: #867. Web: 0 searches, 2 page reads, about 10 link checks.
+
 ## Mon 7 Dec 2026 — Callings B: Grandparenting and Kinship Care 1.0.0 draft (unpaid callings U35, PR #868)
 - New skill ladder, Family & home, five rungs, 20 can-dos; top rung supports and trains kinship families (ruling 8b). Catalog row, icon, dossier. One gate applies ratified Mentoring 70; parent notes elsewhere; no new gate. needs review: #868. Web: 0 searches, about 25 link checks.
 
 ## Mon 7 Dec 2026 — Callings B: U34 Tutoring checked, 1.0.1 (PR #869)
 - Existing skill ladder covers the calling; patch 1.0.1 adds Reading Partners as a literacy anchor (source and way to learn at rung 3). needs review: #869. Web: 0 searches, 1 page read, about 5 link checks.
 
+- 7 Dec 2026: Callings A: Dementia Caregiving (dementia-caregiving) 1.0.0 draft skill ladder, unpaid callings U13, PR https://github.com/First-Rungs/ladders/pull/816 (catalog row included; review pending; no new gate, one added line held). Web: about 25 link checks, 2 page reads.
 ## Mon 7 Dec 2026 — Callings B: U43 Community Volunteering checked (PR #838)
 - Existing skill ladder covers the calling as the general on-ramp; training others sits in Leadership and the specific calling ladders. Queue ticked; no ladder change. needs review: #838. Web: none.
 
