@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Mon 7 Dec 2026 — Callings B: Home Building for Others 1.0.0 draft (unpaid callings U45, PR #880)
+- New skill ladder, Trades & making, four rungs, 15 can-dos; top rung supervises build days and trains crew leaders (ruling 8b). Catalog row, icon, dossier. Gates carry ratified Carpentry 10, 15 and 40, Community Volunteering 2 and Conservation 90 crew-lead wording; no new gate. needs review: #880. Web: 0 searches, 1 page read, about 12 link checks.
+
 - 7 Dec 2026: Callings B review: U42 sports-officiating checked against the live ladder (landed in #804) and ticked; covers the calling through competitive games and mentoring a new official; an instructor or assessor rung noted as a follow-up. Web: none.
 
 ## Mon 7 Dec 2026 — Callings B: Service Club Leadership 1.0.0 draft (unpaid callings U44, PR #876)
