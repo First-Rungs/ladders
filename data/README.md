@@ -9,9 +9,13 @@ Do not edit by hand.
   (O*NET dropped Work Values after 30.2 and advises using 30.2's). FILES.txt lists the full release.
 - data/bls/ep-occupational-projections-2025-35.csv: from the BLS Employment Projections table "Occupational
   projections, 2025-35, and worker characteristics, 2025" (https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm),
-  line items only: SOC code, employment change percent 2025-35, annual average openings 2025-35 (thousands) and
-  median annual wage 2025 (from OEWS May 2025; blank where BLS prints a dash). Transcribed from the web table on
-  2026-12-06 because bls.gov refuses file downloads from these sessions. Public domain.
+  line items only: SOC code, employment change percent 2025-35, annual average openings 2025-35 (thousands),
+  median annual wage 2025 (from OEWS May 2025; blank where BLS prints a dash), typical education needed for entry,
+  work experience in a related occupation and typical on-the-job training (BLS's own category names). Transcribed
+  from the web table on 2026-12-06; the three education and training columns and the 45-1011 row were added on
+  2026-12-07 from the same table (BLS copy of 2026-12-06), because bls.gov refuses file downloads from these
+  sessions. tools/career-data.mjs copies them to the education, experience and training columns of
+  catalog/career-data.csv. Public domain.
 - Still to add by hand: data/bls/oews-national-may<YYYY>.xlsx (OEWS national, for the lowest and highest tenth
   of pay), data/bls/ep-occupation.xlsx and data/bls/ep-onet-crosswalk.xlsx, each with its sheets as CSV.
 - data/gss/satjob-by-occ10.csv: counts of answers to the job satisfaction question (SATJOB) by occupation
