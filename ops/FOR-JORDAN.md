@@ -60,6 +60,10 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
 
 - **Motherhood (draft skill ladder `becoming-a-mother`, unpaid callings U9): no gate of its own; two gates follow Fatherhood's held decision. Held for Jordan.** (2-hands-1, 3-hands-1, 3-hands-2 and 4-hands-1 reuse the ratified Parenting rung 25, 50 and 70 gates.) (1) 4-hands-2, teaching baby care to new or expectant parents in a program session: the Parenting rung 70 terms, practice doll only (Fatherhood's option (b)). (2) 5-hands-1 carries the same added line as Fatherhood 5-hands-1 (babies in sessions stay in their own parent's care; "licensed or authorized" organization). Options: (a) approve as written, together with Fatherhood; (b) align 4-hands-2 with whatever you rule for Fatherhood 4-hands-2. Recommendation: (a). Dolls only is the narrower choice and fits peer support roles such as WIC peer counselors. Full text: ladders/becoming-a-mother/rungs/mother-mentor.md and motherhood-trainer.md.
 
+- **Food and Beverage Service (draft field ladder `food-and-beverage-service`, career gaps G1, PR #802): 2 new Safety Gates. Held for Jordan.**
+  - 30-hands-1, first shifts in a food service operation: training first, a named supervisor on site, within federal and state youth-labor rules (the stricter applies), no slicers, fryers or other hot or sharp equipment unless trained and allowed. Options: (a) approve as written; (b) also keep minors out of kitchens entirely until rung 50. Recommendation: (a), it defers to the law and the employer, as Wood Products 45 does for first plant shifts.
+  - 50-hands-1, serving or handling alcohol: only where state law allows the learner, after the responsible beverage service training the state or employer requires, a manager on duty. Options: (a) approve as written; (b) move all alcohol service to rung 60. Recommendation: (a), state law already sets who may serve.
+
 ## Parked (Jordan: not now)
 Jordan's answer on 6 Dec 2026 was "not now". Not raised in digests until he brings them back.
 - Legal review (no adviser named).
