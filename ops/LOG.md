@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Commercial Maritime Operations (maritime-operations) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; licensed field, officer license at 70; first job at 50; field-interests RCE with traits rows; shares the Seamanship and Boating icon; rungs 10 and 20 apply ratified gates; three new Safety Gates held for Jordan. PR #829, Independent Review pending. Web use: about 18 link checks.
+- 7 Dec 2026: Stream wave-left: Commercial Maritime Operations (maritime-operations) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; licensed field, officer license at 70; first job at 50; field-interests RCE with traits rows; shares the Seamanship and Boating icon; rungs 10 and 20 apply ratified gates; three new Safety Gates held for Jordan. PR #829, Independent Review: PASS WITH FIXES (docs/reviews/maritime-operations.md). Web use: about 18 link checks.
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 
