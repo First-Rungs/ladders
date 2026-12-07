@@ -1,0 +1,142 @@
+id: becoming-a-mother
+name: Motherhood
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: parenting
+summary: 'Getting ready for and growing into motherhood, in every family form: from helping with a baby in the family, through being ready to care for a newborn and sharing fully in a young child''s daily care, to supporting other mothers in a program and training the facilitators who lead programs for new mothers.'
+why_it_matters: The first months with a baby shape a child's start and a mother's own health, and much of the care a baby needs can be learned long before a person becomes a mother. Communities also need experienced mothers who can welcome new mothers, notice when one is struggling and teach what they have learned.
+scope: 'Preparing for and taking up the work of a mother or mother figure, mostly in the first years of a child''s life: what a newborn needs, safe sleep and coping with crying, feeding a baby by breast, bottle or both, newborn care and first aid, recovery and mental health after a birth or an adoption, sharing a young child''s daily care, working as a team with the child''s other parent or caregivers (in one home or two), and, at the top, supporting and training others in programs for new mothers. Written for every family form: birth, adoptive, step, foster and kinship mothers, young mothers, single mothers, mothers who live apart from their children, and grandmothers, aunts, older sisters and others who mother a child in practice. It never says that a mother''s role outranks a father''s or any other parent''s, never ranks one way of feeding a baby above another, never says what a family should be, and takes no side on contested parenting philosophies. Pregnancy, birth, feeding problems
+  and recovery are medical care: this ladder gives no medical advice and never teaches a procedure; the learner''s own clinician, the American College of Obstetricians and Gynecologists, the American Academy of Pediatrics, the child''s doctor and the courses named on each rung do. No evidence asks a learner to share private details about a child, a pregnancy or a family, and nothing recorded identifies a child. Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): motherhood is climbed mostly as an adult, so the top rung is a master practitioner who trains others, at any stage of life: a certified facilitator who leads a program for new mothers and trains new facilitators. The first two rungs cover what a young person can do now (helping with a baby or a younger sibling in the family, then being ready to care for a newborn alone for a few hours). Rungs 3 to 5 ask for regular care of a young child as a mother or mother figure. No rung is tied to an age. Neighbours: Parenting is the
+  field ladder this skill counts toward, and it holds raising children from birth through the teenage years, parent education as a profession and the full Certified Family Life Educator path. Fatherhood is the sister skill ladder; the two share the same baby care, Safety Gates and respect for every parent, and each speaks to its own readers. Babysitting holds caring for other families'' children; its Trusted Sitter rung covers the newborn care on rung 2 here. Midwifery, nursing, doula work and lactation consulting are professions with their own ladders or credentials (Nursing; the International Board Certified Lactation Consultant credential). First aid and CPR are the First Aid skill ladder. Foster, adoptive and kinship parenting has its own queued skill ladder.'
+rungs:
+- slug: baby-helper
+  name: Baby Helper
+- slug: ready-for-a-newborn
+  name: Ready for a Newborn
+- slug: hands-on-mother
+  name: Hands-On Mother
+- slug: mother-mentor
+  name: Mother Mentor
+- slug: motherhood-trainer
+  name: Motherhood Trainer
+counts_toward:
+- ladder: parenting
+  rung: 10
+- ladder: parenting
+  rung: 25
+- ladder: parenting
+  rung: 50
+- ladder: parenting
+  rung: 70
+- ladder: parenting
+  rung: 80
+related_ladders:
+  builds_on:
+  - babysitting
+  - first-aid
+  feeds:
+  - parenting
+  - mentoring
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Newborn care class at a hospital or community center (Stanford Medicine Children's Health Newborn Care class, example)
+  issuer: Hospitals and community childbirth education programs
+  rung: 2
+  url: https://www.stanfordchildrens.org/en/classes/community/after-birth.html
+  note: Any hospital or community newborn care class with hands-on holding, diapering and dressing practice meets the class can-do on rung 2. The same class meets Fatherhood rung 2. Proposal until a maintainer confirms.
+- credential: Adult and Pediatric First Aid/CPR/AED certificate
+  issuer: American Red Cross
+  rung: 2
+  url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+  note: Must be current and cover babies. Required at rung 2 and kept current above it.
+- credential: Babysitting skill ladder, Trusted Sitter rung
+  issuer: First Rungs
+  rung: 2
+  url: https://firstrungs.org/ladders/babysitting/
+  note: Covers the baby care, safe sleep and first aid can-dos on rung 2; the newborn care class, feeding plan and crying plan are still needed.
+- credential: Mothers and Babies program, completed as a participant (group or one-on-one)
+  issuer: Northwestern University Mothers and Babies program, through local implementing agencies
+  rung: 3
+  url: https://www.mothersandbabiesprogram.org/parents/
+  note: A program for pregnant people and new parents on managing stress and preventing postpartum depression; one way to meet the program can-do on rung 3. Any comparable parenting or new-parent program fits. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+- credential: WIC breastfeeding peer counselor (program training)
+  issuer: USDA WIC, through state and local WIC agencies
+  rung: 4
+  url: https://wicbreastfeeding.fns.usda.gov/peer-counseling
+  note: Mothers who have breastfed are trained by WIC to support other mothers; one route to rung 4 for a learner who breastfed. Proposal until the issuer or a maintainer confirms.
+- credential: La Leche League Leader (accredited volunteer)
+  issuer: La Leche League USA
+  rung: 4
+  url: https://lllusa.org/interested-in-becoming-a-leader/
+  note: An accredited volunteer who leads breastfeeding support meetings after a period of reading, observing meetings and workshops with other Leaders. LLL sets its own prerequisites, including personal breastfeeding experience and support for its philosophy, so it is one route among several, not a requirement. Proposal until the issuer or a maintainer confirms.
+- credential: Mothers and Babies Facilitator Certificate
+  issuer: Northwestern University Mothers and Babies program
+  rung: 5
+  url: https://www.mothersandbabiesprogram.org/providers/mb-training/
+  note: Awarded after the program's training, a first year of delivery with monthly consultation and its evaluation requirements; valid three years. Supports the lead-a-program can-do on rung 5. Proposal until the issuer or a maintainer confirms.
+- credential: Mothers and Babies Trainer
+  issuer: Northwestern University Mothers and Babies program
+  rung: 5
+  url: https://www.mothersandbabiesprogram.org/providers/mb-training/
+  note: Certified facilitators who meet every requirement may be trained as trainers who train others in their own program. Supports the training can-do on rung 5. Proposal until the issuer or a maintainer confirms.
+sources:
+- title: Mothers and Babies training (steps to the Facilitator Certificate and Trainer role)
+  publisher: Northwestern University Mothers and Babies program
+  url: https://www.mothersandbabiesprogram.org/providers/mb-training/
+  used_for: defining rung 5 (online introduction, live training, a year of delivery with consultation, the three-year Facilitator Certificate, eligibility to train others in the program)
+- title: Mothers and Babies (home page and parents' page)
+  publisher: Northwestern University Mothers and Babies program
+  url: https://www.mothersandbabiesprogram.org/
+  used_for: rung 3 (an evidence-based program for pregnant people and new parents to manage stress and prevent postpartum depression)
+- title: Interested in Becoming a Leader?
+  publisher: La Leche League USA
+  url: https://lllusa.org/interested-in-becoming-a-leader/
+  used_for: rung 4 (how a volunteer peer supporter is accredited; its prerequisites, named as one route among several)
+- title: WIC Breastfeeding Support, Peer Counseling
+  publisher: USDA Food and Nutrition Service, WIC
+  url: https://wicbreastfeeding.fns.usda.gov/peer-counseling
+  used_for: rung 4 (mothers trained to support other mothers)
+- title: Having a Baby; Postpartum Depression; Breastfeeding Your Baby (patient FAQs)
+  publisher: American College of Obstetricians and Gynecologists
+  url: https://www.acog.org/womens-health/faqs/postpartum-depression
+  used_for: rungs 2 and 3 (prenatal and postpartum care belong to a clinician; signs of postpartum depression and when to call); cited, never copied
+- title: Postpartum depression
+  publisher: Office on Women's Health, U.S. Department of Health and Human Services
+  url: https://womenshealth.gov/mental-health/mental-health-conditions/postpartum-depression
+  used_for: rung 3 (baby blues compared with postpartum depression; that it can follow an adoption too; where to get help)
+- title: Breastfeeding; Formula Feeding (ages and stages)
+  publisher: American Academy of Pediatrics (HealthyChildren.org)
+  url: https://www.healthychildren.org/English/ages-stages/baby/breastfeeding/Pages/default.aspx
+  used_for: rung 2 (a feeding plan by breast, bottle or both, with the baby's doctor)
+- title: Positive Parenting Tips, Infants
+  publisher: CDC
+  url: https://www.cdc.gov/child-development/positive-parenting-tips/infants.html
+  used_for: rungs 1 and 2 (what a baby needs in the first year, never shaking a baby, back to sleep); reused from Fatherhood
+- title: A Parent's Guide to Safe Sleep
+  publisher: American Academy of Pediatrics (HealthyChildren.org)
+  url: https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/A-Parents-Guide-to-Safe-Sleep.aspx
+  used_for: the rung 2 Safety Gate (the ratified Parenting rung 25 gate)
+- title: Period of PURPLE Crying
+  publisher: National Center on Shaken Baby Syndrome
+  url: https://www.dontshake.org/purple-crying
+  used_for: rung 2 (early increased infant crying and preventing abusive head trauma; named and cited, never copied)
+- title: Car Seats, Information for Families
+  publisher: American Academy of Pediatrics (HealthyChildren.org)
+  url: https://www.healthychildren.org/English/safety-prevention/on-the-go/Pages/Car-Safety-Seats-Information-for-Families.aspx
+  used_for: the rung 3 car seat can-do and its Safety Gate (the ratified Parenting rung 50 gate)
+- title: Newborn Classes
+  publisher: Stanford Medicine Children's Health
+  url: https://www.stanfordchildrens.org/en/classes/community/after-birth.html
+  used_for: rung 2 (an example of a hospital newborn care class with hands-on practice)
+- title: Mandated Reporting
+  publisher: Child Welfare Information Gateway
+  url: https://www.childwelfare.gov/topics/safety-and-risk/mandated-reporting/
+  used_for: rung 4 (reporting duties differ by state)
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+license: CC-BY-4.0
