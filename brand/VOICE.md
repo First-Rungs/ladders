@@ -15,7 +15,7 @@ Use them word for word.
 - **Tagline (ruled 6 Dec 2026, revised):** Automation is taking out the first career rungs.
 - **Descriptor (ruled 6 Dec 2026, 10:45 AM; also the homepage hero line):** Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery.
 - **Homepage title (ruled 7 Dec 2026, 12:27 PM; also og:title and twitter:title):** First Rungs · Get past the first rungs before the first job
-- **Default share description (ruled 7 Dec 2026, 12:27 PM; og:description):** Many of today's entry-level jobs are being automated. Open capability ladders from 0 to 100 help parents and expert mentors get young people past the first rungs of the field they choose.
+- **Default share description (7 Dec 2026, drawn from the ruled stakes paragraph; og:description):** Many of today's entry-level jobs are being automated. Open capability ladders from 0 to 100 help parents and expert mentors get young people past the first rungs of the field they choose.
 - **Purpose line (ruled 6 Dec 2026):** AI and robotics are taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.
 - **Rallying line:** Find what you were born to do. (About page only; never added to the lockup.)
 

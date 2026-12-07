@@ -47,6 +47,8 @@ const HERO_STAKES = "Many of today's entry-level jobs are being automated, and m
 const HERO_QUESTION = 'What was your child born to do?';
 // The homepage and share-preview title, and the default share description (ruled 7 Dec 2026, 12:27 PM).
 const HOME_TITLE = `First Rungs · ${HERO_H1}`;
+// Whether the First Rungs web app is published (site/app.json); the home hero and /apps/ say "coming soon" until it is.
+const APP_LIVE = JSON.parse(fs.readFileSync(path.join(here, 'app.json'), 'utf8')).publish === true;
 const SHARE_DESC = 'Many of today\'s entry-level jobs are being automated. Open capability ladders from 0 to 100 help parents and expert mentors get young people past the first rungs of the field they choose.';
 // Zones on every 0–100 field track (Jordan, 4 Dec 2026; Explore renamed Foundations, 6 Dec 2026): build the foundations of the chosen field,
 // commit to it, climb to master level. The key 'explore' stays as the CSS and token name.
@@ -752,7 +754,7 @@ write('', page({ wide: true, desc: SHARE_DESC, body: `
 <p class="lede stakes">${esc(HERO_STAKES)}</p>
 <p class="hero-q">${HERO_QUESTION}</p>
 <p class="descriptor">${DESCRIPTOR}</p>
-<p class="lede">Children need more assistance on an earlier timeline to experiment with fields and then commit to the right one. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">the free First Rungs web app</a>. Free to use.</p>
+<p class="lede">Children need more assistance on an earlier timeline to experiment with fields and then commit to the right one. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">the First Rungs web app</a>${APP_LIVE ? '' : ' (coming soon)'}. Free to use.</p>
 <ul class="pchips">${PILLARS.map(([icon, name, , href]) => `<li><a href="${href}">${ui(icon, 20)}${name}</a></li>`).join('')}</ul>
 <p class="actions"><a class="btn primary" href="/questionnaire/">Find the field that fits your child</a> <a class="btn secondary" href="#browse">Find a ladder</a></p>
 <p class="hint">Free. About five minutes. No names.</p>
@@ -1356,7 +1358,6 @@ ${formHtml('adopt', FORMS.adopt)}` }));
 
 // ---------- /apps/: apps built on First Rungs (Jordan, 6 Dec 2026) ----------
 // The First Rungs app first (docs/FAMILY-APP.md), linked only once site/app.json publishes it; then community/apps.yaml.
-const APP_LIVE = JSON.parse(fs.readFileSync(path.join(here, 'app.json'), 'utf8')).publish === true;
 const APP_USES = { feed: ['The ladder feed', '/developers/'], 'learner-record': ['Learner records', `${REPO}/blob/main/docs/LEARNER-RECORD.md`], 'mentor-checks': ['Mentor Checks', '/developers/mentor-checks/'], 'climb-card': ['Climb Cards', '/card/demo/'] };
 const APP_STATUS = { listed: 'Listed', 'under-review': 'Under review' };
 const apps = (YAML.parse(fs.readFileSync(path.join(root, 'community', 'apps.yaml'), 'utf8'))?.apps || [])

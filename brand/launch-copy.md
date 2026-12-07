@@ -17,7 +17,7 @@ For `<meta name="description">` and `og:description` (`desc` in `page()`). Each 
 
 | Page | Description |
 |---|---|
-| Home | Many of today's entry-level jobs are being automated. Open capability ladders from 0 to 100 help parents and expert mentors get young people past the first rungs of the field they choose. (Ruled 7 Dec 2026; also the default share description. Over 155 characters by Jordan's choice.) |
+| Home | Many of today's entry-level jobs are being automated. Open capability ladders from 0 to 100 help parents and expert mentors get young people past the first rungs of the field they choose. (7 Dec 2026, drawn from the ruled stakes paragraph; also the default share description. Over 155 characters so share previews carry the whole line.) |
 | /how-it-works | How First Rungs works: field ladders from 0 to 100, short skill ladders, can-dos a mentor can check, and records the family keeps. |
 | /about | First Rungs is an open standard of capability ladders for young people, so they start work past the first rungs of their field. Why it exists and who runs it. |
 | /contribute | Review a ladder, suggest a change, nominate an expert or map a credential. No account needed, and every reviewer is credited by name. |
