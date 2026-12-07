@@ -1,0 +1,169 @@
+id: manufacturing-technology
+name: Manufacturing Technology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: manufacturing-technology
+summary: >
+  Making products well and safely at scale: from assembling a kit from
+  instructions, through safe shop work and production shifts, to setting up,
+  programming and improving automated production, leading plants and designing
+  production systems that others learn to run.
+why_it_matters: >
+  Factories make the things every family uses, from food and medicine to cars
+  and phones, and production work employs millions. Robots and automated lines
+  now do much of the repetitive work, so the valuable skills are setting up
+  and fixing machines, keeping quality and safety high, improving processes
+  and leading the people and robots on the floor.
+who_masters:
+  summary: >
+    People who master manufacturing tend to follow through, check details, think
+    before acting around machines, set a high bar for quality and take the lead
+    when a line goes down. The work is hands-on and orderly, with an
+    enterprising side. Each habit is practised on the rungs, from a kit at the
+    kitchen table to leading a plant, not given.
+  habits:
+  - habit: Taking the lead
+    work_style: 1.D.1.i
+    how_it_grows: At rung 50 the learner leads a kaizen event on their own cell, and at rung 70 leads a production team through a shift.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: At rung 30 the learner checks guards and wears the right protection before using any machine, and at rung 50 locks out a machine before clearing a jam.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: At rung 40 the learner checks parts against the drawing and records the results, and at rung 60 traces a defect to its root cause.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: At rung 40 the learner meets every shift's count and handoff, and at rung 80 sees a process change through to stable results.
+  - habit: Setting a high bar
+    work_style: 1.D.1.b
+    how_it_grows: At rung 20 the learner remakes a part until it meets the measurement, and at rung 90 sets the quality standards a plant is judged on.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [51-2092.00, 51-1011.00, 11-3051.00, 17-3026.00, 51-9023.00, 51-9032.00]
+workforce_entry:
+  rung: 40
+  roles:
+  - production worker
+  - team assembler
+  - machine operator
+  basis:
+    method: rung-text
+    note: Production workers, team assemblers and machine operators are hired for safe, reliable work to instructions and quality checks, with on-the-job training, which is what rung 40 describes. Machine setup and cell improvement is rung 50.
+scope: >
+  Making products in factories and plants of every kind: assembly, machine
+  operation and setup, materials and processes (mixing, cutting, forming,
+  heat, coating, bonding), work instructions and quality checks, shop and
+  machine safety, lockout and tagout, lean production and continuous
+  improvement, automation, robots and programmable controllers, production
+  planning, supervision, manufacturing engineering technology and plant
+  management. Calibration: 100 is master level, a highly capable professional
+  with master's-level depth in manufacturing or industrial engineering and top
+  professional certification (such as SME's Certified Manufacturing Engineer),
+  who designs production systems and trains their leaders. Neighbours: metal
+  cutting is Machining; joining metal is Welding; inspection as a career is
+  Quality and Inspection; wood products are Wood Products Manufacturing;
+  designing products is Industrial and Product Design; robots as a hobby and
+  science are Robotics; electronics assembly overlaps Electronics. Beyond 100
+  (a note, not a rung): research and national standards in manufacturing.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - 3d-fabrication
+  - robotics
+  - occupational-safety
+  feeds:
+  - machining
+  - quality-and-inspection
+  - management
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Certified Production Technician (CPT)
+  issuer: Manufacturing Skill Standards Council (MSSC)
+  rung: 40
+  url: https://www.msscusa.org/certification/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: OSHA 10-Hour General Industry card
+  issuer: OSHA Outreach Training Program
+  rung: 30
+  url: https://www.osha.gov/training/outreach
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Manufacturing Associate (CMfgA) and Certified Manufacturing Technologist (CMfgT)
+  issuer: SME
+  rung: 60
+  url: https://www.sme.org/training/certifications/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Robot operator and programming certifications
+  issuer: FANUC America (example of a robot maker's program)
+  rung: 60
+  url: https://www.fanucamerica.com/support/training
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Six Sigma Green Belt (CSSGB)
+  issuer: ASQ
+  rung: 70
+  url: https://www.asq.org/cert/six-sigma-green-belt
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Manufacturing Engineer (CMfgE)
+  issuer: SME
+  rung: 80
+  url: https://www.sme.org/training/certifications/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Master's degree in manufacturing or industrial engineering from an accredited program
+  issuer: Universities (ABET-accredited programs)
+  rung: 100
+  url: https://www.abet.org/
+  note: About this rung for knowledge depth, together with a record of designing production systems and training leaders. Proposal until a maintainer confirms.
+sources:
+- title: Assemblers and Fabricators (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/production/assemblers-and-fabricators.htm
+  used_for: first job and why it matters
+- title: Team Assemblers (51-2092.00)
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/51-2092.00
+  used_for: who masters it and the tasks of rungs 40 to 60
+- title: MSSC certifications
+  publisher: Manufacturing Skill Standards Council
+  url: https://www.msscusa.org/certification/
+  used_for: rung 40 (Certified Production Technician)
+- title: SME certifications
+  publisher: SME
+  url: https://www.sme.org/training/certifications/
+  used_for: defining rungs 60 and 80
+- title: Six Sigma Green Belt certification
+  publisher: ASQ
+  url: https://www.asq.org/cert/six-sigma-green-belt
+  used_for: rung 70
+- title: Machine guarding
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/machine-guarding
+  used_for: rungs 30 and 40 Safety Gates
+- title: Control of hazardous energy (lockout/tagout)
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/control-hazardous-energy
+  used_for: rung 50 Safety Gate
+- title: Robotics
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/robotics
+  used_for: rung 60 Safety Gate
+- title: Child labor
+  publisher: Wage and Hour Division, U.S. Department of Labor
+  url: https://www.dol.gov/agencies/whd/child-labor
+  used_for: Safety Gates at rungs 40 and 50 (machines closed to minors)
+- title: The Manufacturing Institute
+  publisher: The Manufacturing Institute
+  url: https://themanufacturinginstitute.org/
+  used_for: rungs 20 to 50 (youth and entry programs)
+- title: ABET
+  publisher: ABET
+  url: https://www.abet.org/
+  used_for: defining rung 100
+license: CC-BY-4.0
