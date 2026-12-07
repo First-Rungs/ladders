@@ -30,7 +30,7 @@ next:
     rung: 80
 safety:
   - can_do: youth-ministry-4-hands-1
-    why: Training the adults who work with young people is youth protection work. Screening, background checks, training on youth protection and mandated reporting, and the program's own safety policies must be in place before any match, as state law requires; the learner runs the program inside an established organization. This applies the ratified Mentoring rung 80 gate.
+    why: Training the adults who work with young people is youth protection work. Screening, background checks, training on youth protection and mandated reporting, and the program's own safety policies must be in place before any volunteer serves, as state law requires; the learner runs the program inside an established organization. This applies the ratified Mentoring rung 80 gate.
     tier: gate
 credentials: []
 ways_to_learn:
@@ -71,4 +71,4 @@ Programs depend on the learner alone; training is a single talk with no follow-u
 - `youth-ministry-4-heart-1`: Ask how they would respond to a concern about a long-serving volunteer.
 
 ## Safety
-- `youth-ministry-4-hands-1` (Safety Gate): Training the adults who work with young people is youth protection work. Screening, background checks, training on youth protection and mandated reporting, and the program's own safety policies must be in place before any match, as state law requires; the learner runs the program inside an established organization. This applies the ratified Mentoring rung 80 gate.
+- `youth-ministry-4-hands-1` (Safety Gate): Training the adults who work with young people is youth protection work. Screening, background checks, training on youth protection and mandated reporting, and the program's own safety policies must be in place before any volunteer serves, as state law requires; the learner runs the program inside an established organization. This applies the ratified Mentoring rung 80 gate.

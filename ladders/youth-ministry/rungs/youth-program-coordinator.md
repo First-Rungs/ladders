@@ -35,8 +35,8 @@ safety:
     why: Running a program that matches adults with young people is youth protection work. Screening, background checks, training on youth protection and mandated reporting, and the program's own safety policies must be in place before any adult volunteer serves, as state law requires; the learner runs the program inside an established organization. This applies the ratified Mentoring rung 80 gate.
     tier: gate
   - can_do: youth-ministry-3-hands-2
-    why: Events away from the usual building follow the organization's own trip and transport rules; backcountry or water activities follow their own ladders' Safety Gates and qualified leaders.
-    tier: note
+    why: "Events away from the usual building, including overnight ones, run under the organization's youth protection, trip and transport rules, with registered adult chaperones and a parent's permission for every young person; backcountry, camping or water activities follow their own ladders' Safety Gates and qualified leaders. This applies the approved chaperoned overnight program pattern on Civics and Government rung 50."
+    tier: gate
 credentials: []
 ways_to_learn:
   - kind: website
@@ -78,4 +78,4 @@ Plans alone without teen leaders; lets a volunteer serve before screening; leave
 
 ## Safety
 - `youth-ministry-3-hands-1` (Safety Gate): Running a program that matches adults with young people is youth protection work. Screening, background checks, training on youth protection and mandated reporting, and the program's own safety policies must be in place before any adult volunteer serves, as state law requires; the learner runs the program inside an established organization. This applies the ratified Mentoring rung 80 gate.
-- `youth-ministry-3-hands-2` (parent note): Events away from the usual building follow the organization's own trip and transport rules; backcountry or water activities follow their own ladders' Safety Gates and qualified leaders.
+- `youth-ministry-3-hands-2` (Safety Gate): Events away from the usual building, including overnight ones, run under the organization's youth protection, trip and transport rules, with registered adult chaperones and a parent's permission for every young person; backcountry, camping or water activities follow their own ladders' Safety Gates and qualified leaders. This applies the approved chaperoned overnight program pattern on Civics and Government rung 50.

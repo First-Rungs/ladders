@@ -6,7 +6,7 @@
 
 **Counts toward.** Not claimed. Mentoring rung 0 to 20 and Faith Leadership and Ministry rung 0 to 20 include can-dos this ladder does not teach (for example greeting and ushering at gatherings), so no field rung is met whole under the strict rule.
 
-**Safety.** 1-hands-2 (helping lead younger children) applies the ratified Teaching and Tutoring gate; 2-hands-1 (small groups of minors) applies the ratified Mentoring rung 50 gate; 3-hands-1 and 4-hands-1 (running and training for a youth program) apply the ratified Mentoring rung 80 gate. Parent notes on group messaging and photos. No new gate.
+**Safety.** 1-hands-2 (helping lead younger children) applies the ratified Teaching and Tutoring gate; 2-hands-1 (small groups of minors) applies the ratified Mentoring rung 50 gate; 3-hands-1 and 4-hands-1 (running and training for a youth program) apply the ratified Mentoring rung 80 gate. 3-hands-2 (events away from the building, including overnight) applies the approved chaperoned overnight program pattern on Civics and Government rung 50 (raised from a parent note by the Independent Review). Parent notes on group messaging and photos (1-hands-1) and on mandated reporting law (2-head-1). No new gate.
 
 **Automation check.** No can-do is work AI now does routinely; the ladder is about trusted relationships and protection.
 
