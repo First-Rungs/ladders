@@ -3,12 +3,16 @@
 ## Mon 7 Dec 2026 — Callings B: Co-op Teaching 1.0.0 draft (unpaid callings U33, PR #867)
 - New skill ladder, Family & home, five rungs, 20 can-dos; top rung trains co-op teachers (ruling 8b). Catalog row, icon, dossier. Gates carry the ratified Home Education 40 and 80 gates word for word; no new gate. needs review: #867. Web: 0 searches, 2 page reads, about 10 link checks.
 
+## Mon 7 Dec 2026 — Callings B: U34 Tutoring checked, 1.0.1 (PR #869)
+- Existing skill ladder covers the calling; patch 1.0.1 adds Reading Partners as a literacy anchor (source and way to learn at rung 3). needs review: #869. Web: 0 searches, 1 page read, about 5 link checks.
+
 ## Mon 7 Dec 2026 — Callings B: U43 Community Volunteering checked (PR #838)
 - Existing skill ladder covers the calling as the general on-ramp; training others sits in Leadership and the specific calling ladders. Queue ticked; no ladder change. needs review: #838. Web: none.
 
 ## Mon 7 Dec 2026 — Callings B: U39 Horticulture and Gardening checked (PR #837)
 - Existing field ladder covers the calling: Extension Master Gardener already at rung 60 in the crosswalk, training and teaching at 90 and 100. Queue ticked; no ladder change. needs review: #837. Web: none.
 
+- 7 Dec 2026: Callings A: Firefighting 1.1.0 names the volunteer path (five new can-dos, no ID changes), unpaid callings U11, PR https://github.com/First-Rungs/ladders/pull/812 (review pending). Web: 6 link checks, 1 page read.
 - 7 Dec 2026: Stream wave-left: Tennis (tennis) 0.1.0 draft reference field ladder: USTA NTRP 1.5 to 6.0 on rungs 10 to 100 and the ITF World Tennis Number's starting end, light rung pages, no can-dos; field-interests RSE (sport careers, as Volleyball) with field-traits and field-riasec rows; workforce_entry unset (sport field). PR #798, Independent Review: PASS WITH FIXES (docs/reviews/tennis.md). Web use: 3 fetches, 1 search, link checks.
 
 - 7 Dec 2026: Callings A: Youth Group Leadership (youth-group-leadership) 1.0.0 draft skill ladder, unpaid callings U10, PR https://github.com/First-Rungs/ladders/pull/809 (catalog row included; review pending; one new Safety Gate held). Web: about 25 link checks, 4 page reads.
@@ -945,3 +949,4 @@
 
 - 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
 - 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+- 7 Dec 2026: Restored CRLF line endings in catalog/coverage/soc-coverage.csv (the Office Administration merge, #834, rewrote the file with LF; no row changed). Keeps every open branch that edits the file mergeable. Branch gaps/coverage-crlf.

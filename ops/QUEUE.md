@@ -91,7 +91,7 @@ U7. [x] coaching (field, Athletics; broaden: coaching). Coaching. Ladder PR http
 U8. [x] becoming-a-father (skill, Family & home). Fatherhood. Catalog row PR https://github.com/First-Rungs/ladders/pull/793; ladder PR https://github.com/First-Rungs/ladders/pull/794 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/becoming-a-father.md; one new Safety Gate waits on Jordan).
 U9. [x] becoming-a-mother (skill, Family & home). Motherhood. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/808 (draft 1.0.0, 5 rungs, 28 can-dos; sister of Fatherhood; Independent Review: PASS WITH FIXES, docs/reviews/becoming-a-mother.md; two gates follow Fatherhood's held decision, in FOR-JORDAN).
 U10. [x] youth-group-leadership (skill, Leadership & service). Youth Group Leadership. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/809 (draft 1.0.0, 5 rungs, 22 can-dos; counts toward Leadership 40 and 55; Independent Review: PASS WITH FIXES, docs/reviews/youth-group-leadership.md; two new Safety Gates (adult group leader, overnight trips) wait on Jordan).
-U11. [ ] firefighting (field, Leadership & service; broaden: firefighting). Firefighting.
+U11. [x] firefighting (field, Leadership & service; broaden: firefighting). Firefighting. Broadened in PR https://github.com/First-Rungs/ladders/pull/812 (Firefighting 1.1.0: five new can-dos naming the volunteer path at 50, 70, 80, 90 and 100; family left as Public safety & law; Independent Review: PASS WITH FIXES, docs/reviews/firefighting-1-1-0.md; one new Safety Gate (50-hands-4) waits on Jordan).
 U12. [ ] foster-and-adoptive-parenting (skill, Family & home). Foster, Adoptive and Kinship Parenting.
 U13. [ ] dementia-caregiving (skill, Family & home). Dementia Caregiving.
 U14. [ ] special-needs-caregiving (skill, Family & home). Caring for a Child with Special Health Care Needs.
@@ -114,7 +114,7 @@ U30. [x] worship-music-leadership (skill, Arts). Worship Music Leadership. Ladde
 U31. [x] youth-ministry (skill, Leadership & service). Youth Ministry. Ladder PR https://github.com/First-Rungs/ladders/pull/810 (draft 1.0.0; Callings B; no new Safety Gate).
 U32. [ ] interfaith-service (skill, Leadership & service). Interfaith Cooperation.
 U33. [x] co-op-teaching (skill, Family & home). Co-op Teaching. Ladder PR https://github.com/First-Rungs/ladders/pull/867 (draft 1.0.0; Callings B; no new Safety Gate).
-U34. [ ] tutoring (skill, Leadership & service; existing: tutoring). Tutoring.
+U34. [x] tutoring (skill, Leadership & service; existing: tutoring). Tutoring. Checked 7 Dec by Callings B: the live skill ladder covers volunteer tutoring, and training other tutors sits in Teaching and Tutoring (which it counts toward and feeds). Patch 1.0.1 adds Reading Partners as a literacy tutoring anchor. PR https://github.com/First-Rungs/ladders/pull/869.
 U35. [ ] grandparenting (skill, Family & home). Grandparenting and Kinship Care.
 U36. [ ] partnership-and-marriage (skill, Family & home). Partnership and Marriage.
 U37. [ ] citizen-science (skill, Sciences & math). Citizen Science.
