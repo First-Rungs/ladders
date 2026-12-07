@@ -12,6 +12,12 @@
 
 
 - 7 Dec 2026: Callings B review: the two held Safety Gate questions (Partnership and Marriage #872, Animal Shelter Volunteering #875) copied into ops/FOR-JORDAN.md on main so they reach the morning digest; both PRs reviewed and left open until Jordan rules.
+- 7 Dec 2026: Stream wave-left: Logging and Forest Operations (logging-and-forestry-operations) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; no chainsaw or felling below 50; first job at 50 for adults only (HO 4); field-interests RCI with traits rows; shares the Forestry icon; four new Safety Gates held for Jordan. PR #830, Independent Review: PASS WITH FIXES (docs/reviews/logging-and-forestry-operations.md). Web use: about 20 link checks.
+
+
+
+
+
 - 7 Dec 2026: Stream wave-left: Leather and Footwear Production (leather-and-footwear) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; first job at 50; field-interests RCA with traits rows; shares the Leathercraft icon; rung 20 applies the ratified Leathercraft gate; three new Safety Gates held for Jordan. PR #827, Independent Review: PASS WITH FIXES (docs/reviews/leather-and-footwear.md). Web use: about 25 link checks.
 - 7 Dec 2026: Stream wave-left: Process and Plant Operations (process-plant-operations) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; first job at 50; field-interests RCI with traits rows; new icon; three new Safety Gates (40, 50, 60) held for Jordan. PR #826, Independent Review: PASS WITH FIXES (docs/reviews/process-plant-operations.md). Web use: about 16 link checks.
 - 7 Dec 2026: Stream wave-left: Podiatry (podiatry) 1.0.0 draft field ladder, 11 rungs, 38 can-dos; doctoral exception by precedent (100 = graduating DPM, school at 70); every gate applies a Medicine gate merged on main; field-interests ISR with traits rows; new icon. PR #825, Independent Review: PASS WITH FIXES (docs/reviews/podiatry.md). Web use: 1 search, 1 fetch, about 25 link checks.
