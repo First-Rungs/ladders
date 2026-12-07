@@ -11,11 +11,12 @@ Reviewed 7 Dec 2026 by the Callings A Independent Review run (did not write the 
 4. **Content and neutrality.** Organizations (Red Cross, Medical Reserve Corps, National VOAD members) are examples; nobody self-deploys; medical and mental health care stay with licensed members. 5-heart-1 asks for fair help to everyone, including people who are undocumented. No Patrol Family words; no founding-supporter mention.
 5. **Sources.** Red Cross (youth, volunteering, Disaster Action Team), NCTSN Psychological First Aid guide, National VOAD, FEMA IS-288.A and IS-700.B and Open Library resolve; ASPR's MRC page and ready.gov refuse automated readers.
 6. **Automation check.** 5-head-2 sets rules for AI tools and apps holding client information.
-7. **Safety tiers.** 1-hands-1 matches the ratified Community Volunteering rung 2 gate. 2-hands-1 was labelled the ratified Emergency Management rung 35 gate but had dropped its youth protection sentence. The new rung 3 gate's text is about responding to home fires (3-hands-1) but was attached to 3-hands-2 (shelter work), leaving the home-fire can-do ungated. 4-hands-1 (deployment) is new and held. Fixed (below).
+7. **Safety tiers.** 1-hands-1 was labelled the ratified Community Volunteering rung 2 gate but kept only its first sentences. 2-hands-1 was labelled the ratified Emergency Management rung 35 gate but had dropped its youth protection sentence. The new rung 3 gate's text is about responding to home fires (3-hands-1) but was attached to 3-hands-2 (shelter work), leaving the home-fire can-do ungated. 4-hands-1 (deployment) is new and held. Fixed (below).
 8. **Catalog, FOR-JORDAN, QUEUE, LOG.** catalog.csv row (skill, Leadership & service); `api/_ladders.js` lists the id; icon shares Emergency Management's. U19 ticked; one LOG line.
 
 ## Fixes made
 - 2-hands-1: restored the ratified Emergency Management rung 35 youth protection sentence.
+- 1-hands-1: restored the rest of the ratified Community Volunteering rung 2 terms (a parent on site for first shifts; never alone with one adult or a person served; no home visits, rides or online contact unless the parent arranges it).
 - Rung 3: moved the new home-fire gate from 3-hands-2 to 3-hands-1, and gave 3-hands-2 (shelter work) the ratified Emergency Management rung 35 terms; Safety section and the FOR-JORDAN item updated to match.
 
 ## Follow-ups (do not block a Draft merge)

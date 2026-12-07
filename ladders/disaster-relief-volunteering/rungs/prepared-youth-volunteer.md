@@ -26,7 +26,7 @@ next:
   rung: trained-disaster-volunteer
 safety:
 - can_do: disaster-relief-volunteering-1-hands-1
-  why: Serving with adults outside the family at an organization. Only through an established relief organization with a named adult coordinator and a youth volunteer policy, with a parent's permission and the parent holding the coordinator's contact. This is the ratified Community Volunteering rung 2 gate.
+  why: Serving with adults outside the family at an organization. Only through an established relief organization with a named adult coordinator and a youth volunteer policy, with a parent's permission and the parent holding the coordinator's contact. A parent or another adult the family knows stays on site for the first shifts, until the parent has met the coordinator and confirmed the learner is ready. The learner is never alone and out of sight with one adult volunteer or with a person being served, never goes to anyone's home and never accepts a ride or an online contact from organization adults unless the parent arranges it. This is the ratified Community Volunteering rung 2 gate.
   tier: gate
 credentials: []
 ways_to_learn:
