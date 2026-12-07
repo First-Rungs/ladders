@@ -91,7 +91,7 @@ U7. [x] coaching (field, Athletics; broaden: coaching). Coaching. Ladder PR http
 U8. [x] becoming-a-father (skill, Family & home). Fatherhood. Catalog row PR https://github.com/First-Rungs/ladders/pull/793; ladder PR https://github.com/First-Rungs/ladders/pull/794 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/becoming-a-father.md; one new Safety Gate waits on Jordan).
 U9. [ ] becoming-a-mother (skill, Family & home). Motherhood.
 U10. [ ] youth-group-leadership (skill, Leadership & service). Youth Group Leadership.
-U11. [x] firefighting (field, Leadership & service; broaden: firefighting). Firefighting. Broadened in PR https://github.com/First-Rungs/ladders/pull/812 (Firefighting 1.1.0: five new can-dos naming the volunteer path at 50, 70, 80, 90 and 100; family left as Public safety & law; Independent Review pending).
+U11. [x] firefighting (field, Leadership & service; broaden: firefighting). Firefighting. Broadened in PR https://github.com/First-Rungs/ladders/pull/812 (Firefighting 1.1.0: five new can-dos naming the volunteer path at 50, 70, 80, 90 and 100; family left as Public safety & law; Independent Review: PASS WITH FIXES, docs/reviews/firefighting-1-1-0.md; one new Safety Gate (50-hands-4) waits on Jordan).
 U12. [ ] foster-and-adoptive-parenting (skill, Family & home). Foster, Adoptive and Kinship Parenting.
 U13. [ ] dementia-caregiving (skill, Family & home). Dementia Caregiving.
 U14. [ ] special-needs-caregiving (skill, Family & home). Caring for a Child with Special Health Care Needs.
