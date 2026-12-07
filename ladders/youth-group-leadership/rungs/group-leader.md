@@ -34,7 +34,7 @@ next:
   rung: 55
 safety:
 - can_do: youth-group-leadership-3-hands-1
-  why: Leading other families' children is youth protection work. Only as a registered or approved leader of an established organization, after its screening, background check and youth protection training; two screened adults present at every activity, no one-to-one contact out of other adults' sight, messages to a member copied to a parent or another leader; a current first aid and CPR certificate. A learner who is still a minor never serves as the adult in charge. This follows the approved Mentoring rung 50 and Outdoor Leadership and Guiding rung 50 gates.
+  why: Leading other families' children is youth protection work. Only as a registered or approved leader of an established organization, after its screening, background check and youth protection training; two screened adults present at every activity, no one-to-one contact out of other adults' sight, messages to a member copied to a parent or another leader; a current first aid and CPR certificate. A learner who is still a minor never serves as the adult in charge. This follows the approved Mentoring rung 50 and Outdoor Leadership and Guiding rung 50 gates; the two-adult term is new, held for Jordan, 7 Dec 2026.
   tier: gate
 credentials: []
 ways_to_learn:
@@ -88,7 +88,7 @@ The organization's unit, club or council staff, or an experienced leader it name
 
 ## Safety
 
-- `youth-group-leadership-3-hands-1` (Safety Gate): leading other families' children only as a screened, trained leader of an established organization, with two adults, no hidden one-to-one contact, copied messages and current first aid; a minor is never the adult in charge. This follows the approved Mentoring rung 50 and Outdoor Leadership and Guiding rung 50 gates.
+- `youth-group-leadership-3-hands-1` (Safety Gate): leading other families' children only as a screened, trained leader of an established organization, with two adults, no hidden one-to-one contact, copied messages and current first aid; a minor is never the adult in charge. This follows the approved Mentoring rung 50 and Outdoor Leadership and Guiding rung 50 gates; the two-adult term is new, held for Jordan, 7 Dec 2026.
 
 ## Credentials
 
