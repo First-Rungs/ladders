@@ -1,0 +1,61 @@
+id: interfaith-service
+name: Interfaith Cooperation
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: interfaith-service
+summary: "Working with people of other faiths and of none for the common good: from learning about neighbors' traditions as a respectful guest, to serving side by side, planning interfaith projects with partner communities, and training others to build lasting cooperation."
+why_it_matters: Communities are stronger when people of different beliefs know and trust each other. A young person who can serve beside people unlike themselves, and keep their own convictions while honoring others', is ready for a varied world.
+scope: "Cooperation across religious and worldview lines in any community: visiting as a guest, interfaith dialogue norms, joint service projects, interfaith councils and campus or youth programs. It teaches respectful knowledge of traditions and the skills of bridge-building; it never teaches doctrine, ranks traditions or presses anyone toward or away from a belief. Organizations named are examples, and no endorsement is implied. General volunteering belongs to Community Volunteering, project planning to Planning a Service Project, resolving disputes to Mediation, and leading one's own faith community to Faith Leadership and Ministry."
+rungs:
+  - slug: a-respectful-guest
+    name: A Respectful Guest
+  - slug: serving-side-by-side
+    name: Serving Side by Side
+  - slug: planning-an-interfaith-project
+    name: Planning an Interfaith Project
+  - slug: building-lasting-cooperation
+    name: Building Lasting Cooperation
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - community-volunteering
+    - planning-a-service-project
+  feeds:
+    - religious-ministry
+    - civics-and-government
+    - leadership
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Interfaith America
+    publisher: Interfaith America
+    url: https://www.interfaithamerica.org/
+    used_for: interfaith cooperation as a civic skill and campus and youth programs (rungs 2 to 4); the site refused the link checker, so pages were not opened and details are unverified
+  - title: Religions for Peace USA
+    publisher: Religions for Peace USA
+    url: https://rfpusa.org/
+    used_for: multireligious councils and joint action (rungs 3 and 4)
+  - title: Parliament of the World's Religions
+    publisher: Council for a Parliament of the World's Religions
+    url: https://parliamentofreligions.org/
+    used_for: interreligious dialogue on a global scale (rung 4)
+  - title: United Religions Initiative
+    publisher: URI
+    url: https://www.uri.org/
+    used_for: local interfaith cooperation circles (rungs 3 and 4)
+  - title: The Interfaith Center of New York
+    publisher: The Interfaith Center of New York
+    url: https://interfaithcenter.org/
+    used_for: an example of training and programs that connect religious leaders and communities (rung 4)
+  - title: Planning a Service Project skill ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/planning-a-service-project/
+    used_for: project planning skills and the safety pattern for a project day (rung 3)
+license: CC-BY-4.0
