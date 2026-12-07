@@ -484,7 +484,7 @@ const SEARCH_JS = `
       function box(el){return el.closest('[data-item]')||el}
       function shown(g){return [].some.call(g.querySelectorAll('[data-text]'),function(e){return !box(e).hidden})}
       items.forEach(function(el){var t=' '+el.getAttribute('data-text').replace(/[^a-z0-9]+/g,' ');var hit=(words.length?words.every(function(w){return t.indexOf(' '+w.replace(/[^a-z0-9]+/g,''))>-1}):mode==='all')&&(k==='all'||el.getAttribute('data-kind')===k);box(el).hidden=!hit;if(hit&&!el.closest('[data-dup]'))n++});
-      if(mode==='all'){[].forEach.call(scope.querySelectorAll('[data-fgroup]'),function(g){var any=shown(g);g.hidden=!any;var c=g.querySelector('.fcard');if(any&&c&&k==='all')c.hidden=false});[].forEach.call(scope.querySelectorAll('[data-group]'),function(g){g.hidden=!shown(g)});[].forEach.call(scope.querySelectorAll('details[data-fgroup]'),function(d){if(filtering)d.open=!d.hidden})}
+      if(mode==='all'){[].forEach.call(scope.querySelectorAll('[data-fgroup]'),function(g){var any=shown(g);g.hidden=!any;var c=g.querySelector('.fcard');if(any&&c&&k==='all')c.hidden=false});[].forEach.call(scope.querySelectorAll('[data-group]'),function(g){g.hidden=!shown(g)});[].forEach.call(scope.querySelectorAll('details[data-fgroup]'),function(d){d.open=!!filtering&&!d.hidden})}
       else{scope.hidden=!words.length}
       if(empty) empty.hidden=!(filtering&&!n);
       if(alt&&scope===alt) alt.hidden=!n;
