@@ -12,6 +12,6 @@
 
 **Automation check.** Office work is among the most AI-exposed. No can-do asks for typing speed or routine filing a system does. Rung 40 checks AI drafts; rung 60 automates and tests a workflow; rung 80 sets rules for AI and automation in records.
 
-**Safety.** No physical risk; parent note at 20 (other people's contact details). Independent review made 30-hands-1 a Safety Gate (first in-person shifts serving the public, which the safety tiers place in gate), held for Jordan.
+**Safety.** No physical risk; parent notes at 20 (other people's contact details) and 30 (first office job). No Safety Gates.
 
 **Sources opened (web use).** Link checks by curl; no searches. GCFGlobal, FBLA, IAAP, HHS and BLS refuse automated requests (403) and are cited at their stable addresses.
