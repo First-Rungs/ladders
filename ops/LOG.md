@@ -6,6 +6,7 @@
 - 7 Dec 2026: Stream wave-left: Rail Operations (rail-operations) 1.0.0 draft field ladder, 11 rungs, 37 can-dos; first job at 40; FRA conductor 50 and engineer 60; field-interests RCE with traits rows; shares the Railroading icon; two new Safety Gates (30, 40) held for Jordan. PR #805, Independent Review: PASS WITH FIXES (docs/reviews/rail-operations.md). Web use: about 30 link checks, no searches.
 - U42 sports-officiating skipped by Callings B: its ladder is still being drafted in PR #804 (wave-left), so there is no live ladder to check yet; the U42 line stays open for a later run once #804 lands.
 
+- 7 Dec 2026: Callings A: Board Service (board-service) 1.0.0 draft skill ladder, unpaid callings U25, PR https://github.com/First-Rungs/ladders/pull/861 (catalog row included; review pending; no gates). Web: about 8 link checks, 2 page reads.
 ## Mon 7 Dec 2026 — Callings B: Citizen Science 1.0.0 draft (unpaid callings U37, PR #879)
 - New skill ladder, Sciences & math, four rungs, 15 can-dos; top rung leads and trains observers (Master Naturalist depth; ruling 8b). Catalog row, icon, dossier. Gate carries ratified Conservation 20 for water sampling; parent notes on location privacy; no new gate. needs review: #879. Web: 0 searches, about 15 link checks.
 
@@ -994,6 +995,8 @@
 
 - 6 Dec 2026: /api/request throttle (branch api/request-throttle): per-visitor limits using a salted IP hash with no raw IP kept (one counted request per page per day, 20 an hour, 100 a day, 429 with Retry-After), concurrent presses collapsed into one GitHub write, button shows "Please try again later" on 429, tests. Protects the forms' shared GITHUB_TOKEN. PR #788.
 - 6 Dec 2026: Independent review of #788 (/api/request throttle): PASS (reviewer added a test for the allowlist and the 429 path), docs/reviews/request-throttle.md. The "Please try again later" label is routine error text; merged.
+- 7 Dec 2026: Retail and Customer Service (`retail-and-customer-service`) 1.0.0 draft field ladder (career gaps G3), 11 rungs, 44 can-dos; maps 10 careers on /careers/; 1 new Safety Gate held for Jordan. PR #854. Web use: link checks by curl only.
+
 - 7 Dec 2026: Pharmacy (`pharmacy`) 1.0.0 draft field ladder (career gaps G11), 11 rungs, 42 can-dos; maps 3 careers on /careers/; 3 new Safety Gates held for Jordan. PR #853. Web use: link checks by curl only.
 
 - 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
@@ -1053,6 +1056,8 @@
 
 - 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
 - 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+- 7 Dec 2026: Independent review of #854 (Retail and Customer Service, G3): PASS WITH FIXES (rungs 90 and 100 recalibrated), docs/reviews/retail-and-customer-service.md. One new Safety Gate held for Jordan. Web use: curl link checks only.
+
 - 7 Dec 2026: Independent review of #836 (Painting and Finishing, G12): PASS WITH FIXES (rung 90 and 100 examples recalibrated), docs/reviews/painting-and-finishing.md. Three new Safety Gates held for Jordan. Web use: curl link checks only.
 
 - 7 Dec 2026: One Select for every dropdown (branch ui/dropdowns): native select.f inside span.select-box with appearance none and the chevron-down icon, matching the search field; documented at /design-system/#c-select and in brand/DESIGN-RULES.md; applied to the ladders-needing-contributors filters ("All needs"), the review picker, every form select, the questionnaire and the institutions sort; npm run check fails on a bare select. Same PR: the ladders-needing-contributors table now uses the full container, How to help links never break inside, and rows stack as cards below 700px. Requested by Jordan on 7 Dec, so not held.
