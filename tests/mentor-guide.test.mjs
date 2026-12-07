@@ -37,7 +37,7 @@ test('every authored ladder with can-dos has a guide holding each can-do ID and 
 
 test('a field guide shows gates, the parent ceiling, a print button and collects nothing', () => {
   const html = fs.readFileSync(guide('ux-design'), 'utf8');
-  assert.match(html, /<h1>User Experience Design<\/h1>/);
+  assert.match(html, /<h1>UX and UI Design<\/h1>/);
   assert.match(html, /class="eyebrow">Mentor guide/);
   assert.match(html, /Safety Gate/, 'gated can-do shows its gate');
   assert.match(html, /Rung 20:[\s\S]*?A parent can check this rung\./);
