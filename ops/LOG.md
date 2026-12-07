@@ -1,5 +1,7 @@
 # Operations log (newest first)
 
+- 6 Dec 2026: Catalog & Taxonomy weekly refresh (branch catalog/2026-12-06): apprenticeship column checked against the official 2020 OA list (Bulletin 2020-64) and 12 later bulletins; 82 field rows n to y, 11 y rows confirmed or corrected (every "code to confirm" filled; unlisted titles dropped), 54 rows added to coverage/apprenticeship-coverage.csv, 185 occupation bulletins since 2020 listed in coverage/apprenticeship-bulletins.csv. Queue item 67 (UI/UX) raised to Jordan as a ruling; no re-rank of the other open items (unpaid callings are Jordan's order; career gaps already ranked by openings). Not done: blocked reference standards, Trail Life and AHG titles, CIP gaps. Web use: about 40 fetches (apprenticeship.gov list, bulletin index and 12 bulletins) and 2 searches.
+
 ## Sun 6 Dec 2026 — Ladder Factory: Coaching 1.0.0 draft (unpaid callings U7, PR #791); U6 checked
 
 - U6 family-life: existing live ladder checked; it covers homemaking from rung 0 to master-level family and consumer sciences practice (teaching and leading family programs at 70 to 100), so nothing to draft. Queue ticked.
