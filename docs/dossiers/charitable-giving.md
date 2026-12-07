@@ -6,7 +6,7 @@
 
 **Counts toward.** Not claimed. Personal Finance rungs 0 to 20 include can-dos this ladder does not teach (for example earning, banking and comparing prices), so nothing is met whole under the strict rule.
 
-**Safety.** Parent notes on 1-hands-1 (money stays with a parent's oversight), 2-hands-1 (online giving and personal data) and 3-hands-1. 4-hands-2 (site visits to grantee organizations) applies the ratified Community Volunteering rung 2 gate. No new gate.
+**Safety.** Parent notes on 1-hands-1 (money stays with a parent's oversight), 2-heart-1 (online giving, callers and personal data) and 3-hands-1. 4-hands-2 (site visits to grantee organizations) applies the ratified Community Volunteering rung 2 gate. No new gate.
 
 **Automation check.** Tools now rate charities and process gifts; the can-dos centre on judgment, choosing with others and teaching.
 

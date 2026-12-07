@@ -27,7 +27,7 @@ next:
   - ladder: charitable-giving
     rung: a-giving-plan
 safety:
-  - can_do: charitable-giving-2-hands-1
+  - can_do: charitable-giving-2-heart-1
     why: Online gifts use a parent's account and payment card with the parent's agreement; the learner gives no personal details to fundraising pages or callers.
     tier: note
 credentials: []
@@ -69,4 +69,4 @@ Gives to the first appeal they see; cannot tell a registered charity from a fund
 - `charitable-giving-2-heart-1`: Ask what they do when asked to give on the spot.
 
 ## Safety
-- `charitable-giving-2-hands-1` (parent note): Online gifts use a parent's account and payment card with the parent's agreement; the learner gives no personal details to fundraising pages or callers.
+- `charitable-giving-2-heart-1` (parent note): Online gifts use a parent's account and payment card with the parent's agreement; the learner gives no personal details to fundraising pages or callers.
