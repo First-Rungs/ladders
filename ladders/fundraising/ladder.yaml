@@ -1,0 +1,65 @@
+id: fundraising
+name: Fundraising
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: sales
+summary: Raising money honestly for a cause, from helping with a youth group's fundraiser, through asking friends and family in a campaign, to leading an organization's appeals and major gifts, and training other volunteers and boards to raise money well.
+why_it_matters: Fundraising is the most common thing American volunteers do, and nearly every school, club, congregation and charity depends on it. A young person who learns to ask honestly, thank generously and account for every dollar builds skills that serve every cause they will ever care about.
+scope: 'Raising money for nonprofits, schools, congregations and community groups: youth fundraisers, peer-to-peer and annual appeals, events, grant proposals, major gifts and campaigns, donor stewardship and acknowledgment, honest money handling and records, fundraising ethics (the donor''s rights, privacy and honest use of gifts), and training volunteers and boards. Tax rules for gifts and acknowledgments come from the IRS and the organization''s accountant; the ladder gives no tax or legal advice. Selling products as a business belongs to Selling and Sales. Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): the top rung is a master practitioner who trains others: an experienced fundraiser who trains volunteers and boards, with the depth of the Certified Fund Raising Executive (CFRE) credential, which itself requires professional practice. Rungs 1 and 2 cover what a young person can do now. No rung is tied to an age. Neighbours: Sales and Leadership are the field ladders this
+  skill counts toward. Selling holds selling as a skill; Planning an Event holds events; Board Service holds a board''s duty to raise money; Charitable Giving and Philanthropy (queued) holds giving.'
+rungs:
+- slug: youth-fundraiser
+  name: Youth Fundraiser
+- slug: campaign-volunteer
+  name: Campaign Volunteer
+- slug: fundraising-lead
+  name: Fundraising Lead
+- slug: campaign-leader
+  name: Campaign Leader
+- slug: fundraising-trainer
+  name: Fundraising Trainer
+counts_toward:
+- ladder: sales
+  rung: 20
+- ladder: leadership
+  rung: 55
+related_ladders:
+  builds_on:
+  - selling
+  - planning-an-event
+  feeds:
+  - sales
+  - nonprofit-and-community-service
+  - board-service
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Certified Fund Raising Executive (CFRE)
+  issuer: CFRE International
+  rung: 5
+  url: https://www.cfre.org/certification/
+  note: A voluntary international credential with requirements in education, professional practice as a fundraiser and professional performance, and a pledge to its accountability standards and the Donor Bill of Rights. It needs paid professional practice, so a volunteer may reach rung 5 without it. A proposal until the issuer or a maintainer confirms it.
+sources:
+- title: CFRE Certification
+  publisher: CFRE International
+  url: https://www.cfre.org/certification/
+  used_for: defining rung 5 (education, practice and performance requirements; ethics and accountability pledges); opened 7 Dec 2026
+- title: Lilly Family School of Philanthropy (including The Fund Raising School)
+  publisher: Indiana University
+  url: https://philanthropy.indianapolis.iu.edu/
+  used_for: rungs 3 to 5 (fundraising education and research on giving)
+- title: Charitable Contributions, Written Acknowledgments
+  publisher: Internal Revenue Service
+  url: https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-contributions-written-acknowledgments
+  used_for: rung 3 (when a donor needs a written acknowledgment); cited, not interpreted
+- title: Association of Fundraising Professionals (Code of Ethical Standards; Donor Bill of Rights)
+  publisher: Association of Fundraising Professionals
+  url: https://afpglobal.org/
+  used_for: rungs 2 to 5 (fundraising ethics); the site refused this run's proxy (unverified)
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+license: CC-BY-4.0

@@ -1,0 +1,117 @@
+id: leather-and-footwear
+name: Leather and Footwear Production
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: leathercraft
+summary: >-
+  Making and repairing shoes and leather goods as a trade and an industry: from caring for shoes and telling leather from synthetics, through hand-making a leather piece and repairing shoes beside a mentor, pattern-making and machine work in a program, a first job in a repair shop or factory and journey-level shoemaking, to the top of the field: a footwear and leather goods leader with master's-level knowledge who develops products, runs production responsibly and trains others.
+why_it_matters: >-
+  Everyone wears shoes, and well-made, repairable footwear and leather goods last for years instead of months. Machines cut and stitch at scale; people who understand fit, materials and construction, and who can repair, improve and source responsibly, are still needed.
+workforce_entry:
+  rung: 50
+  roles:
+  - shoe repairer helper
+  - footwear production worker
+  - leather goods production worker
+  basis:
+    method: rung-text
+    note: 'Rung 50 is the first paid job: a helper in a shoe repair shop or a production worker in a footwear or leather goods factory, after the employer''s training. Journey-level shoe repair or custom shoemaking is rung 60.'
+who_masters:
+  summary: >-
+    People who master leather and footwear production tend to be careful with detail, dependable and patient. They measure and stitch exactly, finish what they start and keep working at a hard fit or a stubborn repair. They usually enjoy hands-on work with tools and materials, with room for design, and the rungs build each habit by practice.
+  habits:
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Even stitches at rung 20, a pattern cut to the line at 40 and inspecting finished pairs at 50 train the eye for detail.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Finishing a leather piece at rung 20, returning every repair on the day promised at 50 and delivering a custom pair at 60 build reliability.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: Cutting away from the body at rung 20, ventilating for cements at 30 and checking machine guards at 50 make checking for hazards routine.
+  - habit: Sticking with hard problems
+    work_style: 1.D.1.h
+    how_it_grows: Remaking a pattern that does not fit at rung 40 and solving a factory's recurring defect at 70 build persistence.
+  - habit: Setting a high bar
+    work_style: 1.D.1.b
+    how_it_grows: Choosing better materials at rung 40, raising first-pass quality at 70 and cutting waste and chemical harm at 90 build ambition for better work.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 51-6042.00
+    - 51-6041.00
+    - 51-6052.00
+    - 51-6031.00
+    - 51-6062.00
+    - 27-1022.00
+scope: >-
+  Footwear and leather goods as a trade and an industry: shoe repair, custom shoemaking, pattern-making, cutting, closing (stitching uppers), lasting and finishing, factory production of shoes, bags, belts and small leather goods, materials and quality testing, product development, and responsible sourcing of leather and tanning. Hand leathercraft as a skill belongs to the Leathercraft skill ladder, which builds toward the lower rungs; fashion design belongs to its own ladder; tanning chemistry belongs partly to Chemistry. OSHA rules (including the chromium standard where chrome-tanned leather is processed) and the federal and state youth-labor rules govern shops and factories; First Rungs points to them and restates none. Master level: first job at 50, journey shoemaker or repairer at 60, product developer or quality lead at 70, production manager or business owner at 80, leading development and production at 90, and 100 is master's-level practice. Beyond 100 (a note, not a rung): leading a footwear brand's or maker's global production.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - leathercraft
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Shoe Repairer or Custom Shoemaker registered apprenticeship
+  issuer: US Department of Labor registered programs
+  rung: 60
+  url: https://www.apprenticeship.gov/apprenticeship-occupations
+  note: RAPIDS 0514 and 0812; few programs run today.
+sources:
+- title: Shoe and Leather Workers and Repairers
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/51-6041.00
+  used_for: rungs 50 and 60
+- title: Shoe Service Institute of America
+  publisher: SSIA
+  url: https://www.ssia.info/
+  used_for: shoe repair at rungs 30 to 60
+- title: Footwear Distributors and Retailers of America
+  publisher: FDRA
+  url: https://fdra.org/
+  used_for: the US footwear industry at rungs 70 to 90
+- title: SATRA Technology (footwear and leather testing)
+  publisher: SATRA
+  url: https://www.satra.com/
+  used_for: materials and quality testing at rungs 70 and 80
+- title: Leather Working Group
+  publisher: Leather Working Group
+  url: https://www.leatherworkinggroup.com/
+  used_for: responsible tanning and sourcing at rungs 80 and 90
+- title: Chromium (VI) standard, 29 CFR 1910.1026
+  publisher: OSHA (eCFR)
+  url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-Z/section-1910.1026
+  used_for: the scope note and rung 90
+- title: Fashion Institute of Technology (footwear and accessories design)
+  publisher: FIT, State University of New York
+  url: https://www.fitnyc.edu/
+  used_for: degree study at rungs 70 to 100
+- title: How Shoes Are Made, Wade Motawi
+  publisher: Open Library search
+  url: https://openlibrary.org/search?q=How+Shoes+are+Made+Motawi
+  used_for: the shape of rungs 40 to 70
+- title: Handmade Shoes for Men, László Vass and Magda Molnár
+  publisher: Open Library search
+  url: https://openlibrary.org/search?q=Handmade+Shoes+for+Men+Vass
+  used_for: custom shoemaking at rung 60
+license: CC-BY-4.0

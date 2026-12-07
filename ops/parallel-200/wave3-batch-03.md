@@ -15,15 +15,17 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 3. [x] `soil-science` Soil Science (field, authored; Food & farming; new-ladders row 23; soil science and agronomy; **likely Safety Gate:** soil pits and trenches, field equipment, lab chemicals) · PR https://github.com/First-Rungs/ladders/pull/733 · Independent Review PASS WITH FIXES (docs/reviews/soil-science.md: APSS stays at 70 here and 80 on Conservation, each the ladder's bachelor's rung; crosswalk note corrected); merged as Draft, gates at 25, 40 and 50 held for Jordan
 4. [x] `intelligence-and-national-security` Intelligence and National Security (field, authored; Public safety & law; new-ladders row 33; analysis from open sources only below adult rungs; **likely Safety Gate:** none expected; legal limits on collecting information about people) · PR https://github.com/First-Rungs/ladders/pull/759 · Independent Review PASS WITH FIXES (docs/reviews/intelligence-and-national-security.md: rung 100 recalibrated to a small team and a workshop); merged as Draft, gate at 60 held for Jordan
 5. [x] `building-maintenance-and-services` Building Maintenance, Cleaning and Facility Services (field, authored; Trades & making; new-ladders row 43; **likely Safety Gate:** cleaning chemicals, ladders, power equipment, youth-labor rules) · PR https://github.com/First-Rungs/ladders/pull/760 · Independent Review PASS WITH FIXES (docs/reviews/building-maintenance-and-services.md: youth-labor wording at 40 and 50 matched to 29 CFR 570, rung 100 recalibrated, SMA link); merged as Draft, gates at 25, 30, 40, 50 and 60 held for Jordan
-6. [ ] `rail-operations` Rail Operations (field, authored; Transportation & logistics; new-ladders row 53; **likely Safety Gate:** railroad property and track, Operation Lifesaver rules)
-7. [ ] `appliance-and-equipment-repair` Appliance and Equipment Repair (field, authored; Trades & making; new-ladders row 63; **likely Safety Gate:** mains electricity, refrigerants, gas appliances)
-8. [ ] `sustainability-and-esg` Sustainability and ESG (field, authored; Business & money; new-ladders row 73; **likely Safety Gate:** none expected)
+6. [x] `rail-operations` Rail Operations (field, authored; Transportation & logistics; new-ladders row 53; **likely Safety Gate:** railroad property and track, Operation Lifesaver rules) · PR https://github.com/First-Rungs/ladders/pull/805 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
+7. [x] `appliance-and-equipment-repair` Appliance and Equipment Repair (field, authored; Trades & making; new-ladders row 63; **likely Safety Gate:** mains electricity, refrigerants, gas appliances) · PR https://github.com/First-Rungs/ladders/pull/806 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
+8. [x] `sustainability-and-esg` Sustainability and ESG (field, authored; Business & money; new-ladders row 73; **likely Safety Gate:** none expected) · PR https://github.com/First-Rungs/ladders/pull/807 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
 
 ## Held for Jordan
 
 Safety Gates and rulings from this batch, each as a concrete question with 2 to 3 options and a recommendation, in the ops/FOR-JORDAN.md format.
 
 Ruled by Jordan 6 Dec 2026, 8:46 AM: every gate below that was held after the earlier approvals is approved as written (option (a)), and has moved out of this section. Record: `ops/ratified/held-safety-gates-2026-12-06.csv`. Items: Special Education, Health Informatics, Soil Science, Intelligence and National Security, Building Maintenance, Cleaning and Facility Services.
+
+Ruled by Jordan 7 Dec 2026, 9:13 AM: every gate held here after the 6 Dec approvals is approved as written (option (a)), and has moved out of this section. Record: `ops/ratified/held-safety-gates-2026-12-06.csv`. Items: Appliance and Equipment Repair, Rail Operations.
 
 ## Follow-ups for the consolidation pass
 
@@ -40,3 +42,6 @@ Ruled by Jordan 6 Dec 2026, 8:46 AM: every gate below that was held after the ea
 - `soil-science`: PR #733, Independent Review PASS WITH FIXES, merged as Draft, field ladder, 14 rungs, 52 can-dos, gates at 25, 40 and 50
 - `intelligence-and-national-security`: PR #759, merged as Draft after Independent Review PASS WITH FIXES, field ladder, 14 rungs, 52 can-dos, gate at 60, parent notes at 15, 25 and 30
 - `building-maintenance-and-services`: PR #760, merged as Draft after Independent Review PASS WITH FIXES, field ladder, 14 rungs, 51 can-dos, gates at 25, 30, 40, 50 and 60, parent notes at 10 and 15
+- `sustainability-and-esg`: PR #807, merged as Draft after Independent Review PASS WITH FIXES, field ladder, 11 rungs, 36 can-dos, no gates
+- `appliance-and-equipment-repair`: PR #806, merged as Draft after Independent Review PASS WITH FIXES, field ladder, 11 rungs, 35 can-dos, new gates at 20, 30, 40 and 50 held for Jordan; NASTeC credential removed (domain now unrelated)
+- `rail-operations`: PR #805, merged as Draft after Independent Review PASS WITH FIXES, field ladder, 11 rungs, 37 can-dos, new gates at 30 and 40 held for Jordan; rung 10 reuses the Railroading crossing gate

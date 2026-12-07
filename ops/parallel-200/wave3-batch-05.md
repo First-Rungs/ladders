@@ -11,15 +11,17 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 1. [!] `physician-assistant` Physician Assistant (field, authored; Health & care; coverage row 5; licensed master's-entry profession that Medicine's scope leaves out; Safety Gates reuse the Medicine rungs 40 to 100 gates) · needs review: [PR #722](https://github.com/First-Rungs/ladders/pull/722) (drafted 6 Dec; `checks` green; no Agent tool in this run, so no Independent Review yet)
 2. [!] `education-administration` Education Administration (field, authored; Education, moved from the coverage row's Leadership & service; coverage row 15; school, district and college leadership; Safety Gates at 50 for student records and work with students, see Held for Jordan) · needs review: [PR #729](https://github.com/First-Rungs/ladders/pull/729) (drafted 6 Dec; `checks` green; no Independent Review yet)
 3. [!] `petroleum-engineering` Petroleum Engineering (field, authored; Technology; coverage row 25; drilling, reservoir and production engineering, plus carbon storage and geothermal; Safety Gates reuse Chemistry 25 and Mining, Quarrying, Oil and Gas Operations 45 and 50) · needs review: [PR #735](https://github.com/First-Rungs/ladders/pull/735) (drafted 6 Dec; no Independent Review yet)
-4. [ ] `funeral-service` Funeral Service (field, authored; Health & care; coverage row 35; mortuary science and funeral direction; **likely Safety Gate:** embalming chemicals, care of the deceased, families in grief)
-5. [ ] `general-construction` General Construction and Site Work (field, authored; Trades & making; coverage row 45; **likely Safety Gate:** power tools, heights, trenches, site work)
-6. [ ] `plastics-and-rubber-processing` Plastics and Rubber Processing (field, authored; Trades & making; coverage row 55; **likely Safety Gate:** hot moulding machines, fumes)
-7. [ ] `glass-and-ceramics-production` Glass and Ceramics Production (field, authored; Trades & making; coverage row 65; **likely Safety Gate:** kilns, furnaces, hot glass, silica dust)
-8. [ ] `communication-studies` Communication and Media Studies (field, authored; Language & communication; coverage row 75; **likely Safety Gate:** none expected)
+4. [x] `funeral-service` Funeral Service (field, authored; Health & care; coverage row 35; mortuary science and funeral direction; **likely Safety Gate:** embalming chemicals, care of the deceased, families in grief) · PR https://github.com/First-Rungs/ladders/pull/811 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
+5. [x] `general-construction` General Construction and Site Work (field, authored; Trades & making; coverage row 45; **likely Safety Gate:** power tools, heights, trenches, site work) · PR https://github.com/First-Rungs/ladders/pull/815 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
+6. [x] `plastics-and-rubber-processing` Plastics and Rubber Processing (field, authored; Trades & making; coverage row 55; **likely Safety Gate:** hot moulding machines, fumes) · PR https://github.com/First-Rungs/ladders/pull/817 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
+7. [x] `glass-and-ceramics-production` Glass and Ceramics Production (field, authored; Trades & making; coverage row 65; **likely Safety Gate:** kilns, furnaces, hot glass, silica dust) · PR https://github.com/First-Rungs/ladders/pull/820 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
+8. [x] `communication-studies` Communication and Media Studies (field, authored; Language & communication; coverage row 75; **likely Safety Gate:** none expected) · PR https://github.com/First-Rungs/ladders/pull/822 (drafted 7 Dec 2026 by stream wave-left) · review: PASS
 
 ## Held for Jordan
 
 Ruled by Jordan 6 Dec 2026, 8:46 AM: every gate below that was held after the earlier approvals is approved as written (option (a)), and has moved out of this section. Record: `ops/ratified/held-safety-gates-2026-12-06.csv`. Items: Education Administration, Physician Assistant.
+
+Ruled by Jordan 7 Dec 2026, 9:13 AM: every gate held here after the 6 Dec approvals is approved as written (option (a)), and has moved out of this section. Record: `ops/ratified/held-safety-gates-2026-12-06.csv`. Items: Glass and Ceramics Production, Plastics and Rubber Processing, General Construction and Site Work, Funeral Service.
 
 ## Follow-ups
 

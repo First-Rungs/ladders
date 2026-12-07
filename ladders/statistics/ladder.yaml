@@ -1,0 +1,167 @@
+id: statistics
+name: Statistics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Learning from data when answers vary and nothing is certain: from asking a
+  question and counting the answers, through school inference and regression,
+  to the top of the field, where a statistician designs studies, chooses and
+  checks models, reasons about cause and says honestly how sure a result is.
+why_it_matters: >
+  Medicine, public policy, science, sport and business all decide with data,
+  and software now computes the numbers in seconds. Someone still has to
+  design the study, judge whether the method fits, and say what the result
+  can and cannot support; that is the statistician's work.
+workforce_entry:
+  rung: 80
+  roles: [statistical assistant, research assistant, junior statistical analyst]
+  basis:
+    method: job-data
+    note: >-
+      Rung 80 is the depth of a strong graduating statistics major, and entry
+      statistical assistant and research assistant roles usually ask for a
+      bachelor's degree, so a typical first hire in statistics starts here.
+      Statistician roles more often ask for a master's degree, which is rung
+      100.
+    sources:
+      - title: Statistical Assistants (43-9111.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/43-9111.00
+      - title: Statisticians (15-2041.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/15-2041.00
+who_masters:
+  summary: >
+    People who master statistics tend to ask why a method works, stay at ease
+    with answers that carry a margin of doubt, check every detail and report
+    what the data show rather than what anyone hoped. The work is
+    investigative and orderly, and it rewards independence and achievement.
+    Each of these habits is practised on the rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 30 the learner explains why a simulation settles down as trials grow, at rung 70 derives an estimator instead of trusting a formula, and at rung 100 compares methods by their assumptions.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 40 the learner shuffles labels to test a difference without a formula, at rung 70 builds a bootstrap interval where no formula fits, and at rung 90 fits a Bayesian model when a standard one falls short.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 20 the learner explains why another sample would give other answers, at rung 50 states conclusions with intervals, and at rung 100 tests how much a causal answer changes when its assumptions fail.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner records every answer as given, at rung 60 writes analyses another person can rerun exactly, and at rung 100 can trace any number in a report back to the raw data.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 30 the learner says when the data do not support a claim, at rung 60 writes the planned analysis down before seeing the outcome, and at rung 100 keeps to an honest result when pressed for a stronger one.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [15-2041.00, 15-2041.01, 19-3022.00, 19-1041.00, 15-2011.00, 15-2051.00]
+scope: >
+  The science of learning from data in the presence of variation and
+  uncertainty: statistical questions, designing how data are collected
+  (samples, surveys, experiments and observational studies), probability as
+  the language of chance, exploring and modelling data, estimation and
+  testing, Bayesian inference, causal reasoning, communicating uncertainty,
+  reproducible statistical computing and the ethics of statistical practice.
+  Proof and probability theory studied for their own sake belong to
+  Mathematics; this ladder asks for mathematical statistics only as far as a
+  statistician uses it. Building data pipelines, databases, production
+  machine learning and analytics products belongs to Data Science and
+  Analytics and to Databases and Data Engineering. Fields that apply these
+  methods, such as epidemiology, econometrics and actuarial work, belong to
+  their own fields; Economics has its own ladder. Data and Statistics Basics (statistics-basics)
+  counts toward rung 20. Software and AI tools now compute summaries, fit
+  models and draft reports; the can-dos ask the learner to choose, check,
+  judge and explain that work. Rung 50 is the depth of AP Statistics, rung 80
+  a strong graduating statistics major, and rung 100 a graduate of a leading
+  master's program in statistics.
+  Beyond 100 (a note, not a rung): the ASA's PStat and the Royal Statistical
+  Society's CStat, which ask for about five years of statistical work after
+  the degree; doctoral research; and years of leading statistical work for an
+  organization.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [mathematics]
+  feeds: [data-science, economics]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: AP Statistics exam
+    issuer: College Board
+    rung: 50
+    url: https://apcentral.collegeboard.org/courses/ap-statistics
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Exam P (Probability)
+    issuer: Society of Actuaries
+    rung: 70
+    url: https://www.soa.org/education/exam-req/edu-exam-p-detail/
+    note: About this rung for probability only; it does not test design, modelling or communication. Proposal until a maintainer confirms.
+  - credential: Graduate Statistician (GradStat)
+    issuer: Royal Statistical Society
+    rung: 80
+    url: https://rss.org.uk/membership/professional-development/gradstat/
+    note: About this rung; recognizes a statistics-based degree or equal training. Proposal until the issuer or a maintainer confirms.
+  - credential: Graduate Statistician (GStat)
+    issuer: American Statistical Association
+    rung: 100
+    url: https://www.amstat.org/your-career/accreditation
+    note: About this rung; recognizes an advanced degree in statistics or a related field, with no work experience required. Proposal until the issuer or a maintainer confirms.
+  - credential: Accredited Professional Statistician (PStat)
+    issuer: American Statistical Association
+    rung: 100
+    url: https://www.amstat.org/your-career/accreditation
+    note: Past this rung; asks for an advanced degree and at least five years of statistical work, so it marks practice beyond 100.
+  - credential: Chartered Statistician (CStat)
+    issuer: Royal Statistical Society
+    rung: 100
+    url: https://rss.org.uk/membership/professional-development/chartered-statistician/routes-to-achieving-chartered-statistician/
+    note: Past this rung; asks for an accredited or equal degree and at least five years of statistical work, so it marks practice beyond 100.
+sources:
+  - title: Curriculum Guidelines for Undergraduate Programs in Statistical Science (2014)
+    publisher: American Statistical Association
+    url: https://www.amstat.org/education/curriculum-guidelines-for-undergraduate-programs-in-statistical-science-
+    used_for: rungs 60 to 80 (methods and theory, data handling, computing, mathematical foundations and statistical practice of a graduating major)
+  - title: Statistics, MS, learning outcomes
+    publisher: University of Iowa
+    url: https://catalog.registrar.uiowa.edu/liberal-arts-sciences/statistics-actuarial-science/statistics-ms
+    used_for: defining rung 100 (theory behind common methods, choosing methods for the data, spotting poor practice, helping non-statisticians, communicating results)
+  - title: Statistics (MS), learning outcomes
+    publisher: Stanford University
+    url: https://bulletin.stanford.edu/programs/graduate/statistics/master-of-science/learning-outcomes
+    used_for: rungs 90 and 100 (probability, theoretical and applied statistics, independent work, consulting)
+  - title: Accreditation (PStat and GStat)
+    publisher: American Statistical Association
+    url: https://www.amstat.org/your-career/accreditation
+    used_for: placing GStat at 100 and PStat past 100
+  - title: Graduate Statistician and routes to Chartered Statistician
+    publisher: Royal Statistical Society
+    url: https://rss.org.uk/membership/professional-development/chartered-statistician/routes-to-achieving-chartered-statistician/
+    used_for: placing GradStat at 80 and CStat past 100
+  - title: AP Statistics, course and exam
+    publisher: College Board
+    url: https://apcentral.collegeboard.org/courses/ap-statistics
+    used_for: rung 50 (the units and the four skill categories, revised for 2026-27)
+  - title: Pre-K-12 Guidelines for Assessment and Instruction in Statistics Education II (GAISE II)
+    publisher: American Statistical Association and National Council of Teachers of Mathematics
+    url: https://www.amstat.org/docs/default-source/amstat-documents/gaiseiiprek-12_full.pdf
+    used_for: rungs 10 to 50 (the investigation cycle and the three levels, from describing one group to reasoning about samples, models and variation)
+  - title: GAISE College Report (2016)
+    publisher: American Statistical Association
+    url: https://www.amstat.org/docs/default-source/amstat-documents/gaisecollege_full.pdf
+    used_for: rungs 50 and 60 (an introductory college course built on statistical thinking and real data)
+  - title: Ethical Guidelines for Statistical Practice
+    publisher: American Statistical Association
+    url: https://www.amstat.org/your-career/ethical-guidelines-for-statistical-practice
+    used_for: the heart can-dos at rungs 80 and 100
+  - title: Statisticians (15-2041.00) and Statistical Assistants (43-9111.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/15-2041.00
+    used_for: the first job at 80 and the work of rungs 80 to 100
+license: CC-BY-4.0
