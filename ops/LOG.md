@@ -1,5 +1,6 @@
 # Operations log (newest first)
 
+- 7 Dec 2026: Callings B review: the two held Safety Gate questions (Partnership and Marriage #872, Animal Shelter Volunteering #875) copied into ops/FOR-JORDAN.md on main so they reach the morning digest; both PRs reviewed and left open until Jordan rules.
 ## Mon 7 Dec 2026 — Callings B: Home Building for Others 1.0.0 draft (unpaid callings U45, PR #880)
 - New skill ladder, Trades & making, four rungs, 15 can-dos; top rung supervises build days and trains crew leaders (ruling 8b). Catalog row, icon, dossier. Gates carry ratified Carpentry 10, 15 and 40, Community Volunteering 2 and Conservation 90 crew-lead wording; no new gate. needs review: #880. Web: 0 searches, 1 page read, about 12 link checks.
 
