@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Mon 7 Dec 2026 — Callings B: U49 Budgeting checked (PR #840)
+- Existing skill ladder covers household budgeting; Personal Finance holds the master level. Queue ticked; no ladder change. needs review: #840. Web: none.
+
 - 7 Dec 2026: Small fixes (branch fix-7dec/interest-profiles): questionnaire interest profiles for the six field ladders without one (American Football, Baseball and Softball, Cosmetology and Barbering, Emergency Communications and Dispatch, Sculpture, Wood Products Manufacturing); nine careers added to catalog/careers.csv. Web: none.
 
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.

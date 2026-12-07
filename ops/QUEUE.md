@@ -129,7 +129,7 @@ U45. [ ] habitat-building (skill, Trades & making). Home Building for Others.
 U46. [ ] charitable-giving (skill, Business & money). Charitable Giving and Philanthropy.
 U47. [ ] community-organizing (skill, Leadership & service). Community Organizing and Advocacy.
 U48. [ ] emergency-preparedness (skill, Leadership & service; existing: emergency-preparedness). Emergency Preparedness.
-U49. [ ] budgeting (skill, Business & money; existing: budgeting). Budgeting.
+U49. [x] budgeting (skill, Business & money; existing: budgeting). Budgeting. Checked 7 Dec by Callings B: the live skill ladder (draft 1.0.0) covers household budgeting up to a shared household budget and counts toward Personal Finance 20, which holds the master level; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/840.
 U50. [ ] civil-air-patrol-service (skill, Technology). Civil Air Patrol Service.
 
 ## Career gaps (from docs/coverage/career-gaps.md, 6 Dec 2026)
