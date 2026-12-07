@@ -3,7 +3,7 @@ name: Ground Transportation Operations
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.1.0
 summary: >
   How goods and people move over land, and the safe habits of the people who
   move them: staying safe around trucks, buses, trains, forklifts and work
@@ -56,6 +56,8 @@ rungs:
 counts_toward:
   - ladder: occupational-safety
     rung: 25
+  - ladder: ground-transportation-operations-field
+    rung: 40
 maintainers: []
 contributors_and_reviewers:
   - name: First Rungs

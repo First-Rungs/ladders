@@ -1,0 +1,137 @@
+id: general-construction
+name: General Construction and Site Work
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: general-construction
+summary: >-
+  Building and preparing sites: from a first project with hand tools beside an adult, through supervised community builds, a construction class and safety training, a first job as a construction laborer and journey-level craft work in concrete, grading, pipe and fencing, to the top of the field: a master builder with master's-level knowledge who directs site work and general construction across projects and trains the next crews.
+why_it_matters: >-
+  Every road, school, house and water line starts with site work and general construction crews. Machines now grade by satellite and lay block by robot; the people who plan the work, judge it, keep crews safe and fix what machines cannot are still needed on every site.
+workforce_entry:
+  rung: 50
+  roles:
+  - construction laborer
+  - construction craft laborer apprentice
+  - construction helper
+  basis:
+    method: rung-text
+    note: 'Rung 50 is the first paid job on a construction site: a laborer, helper or registered Construction Craft Laborer apprentice, after the employer''s safety training. Rung 40 is a pre-apprenticeship or school construction program.'
+who_masters:
+  summary: >-
+    People who master general construction tend to be dependable, careful and persistent. They show up ready, check the plans and the ground before they dig or pour, and keep working through heat, cold and long days with their crew. They usually enjoy hands-on work outdoors, and the rungs build each habit by practice.
+  habits:
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Finishing a backyard project at rung 20, keeping a volunteer build schedule at 30 and showing up for every shift at 50 make reliability a habit.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: Checking tools before use at rung 10, calling 811 before digging at 20 and confirming trench protection at 60 make checking for hazards routine.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Measuring twice at rung 10, reading plans and grade stakes at 40 and checking forms before a pour at 60 train the eye for detail.
+  - habit: Sticking with hard work
+    work_style: 1.D.1.h
+    how_it_grows: Digging post holes in hard ground at rung 20, a full summer on site at 50 and a long pour that cannot stop at 60 build persistence.
+  - habit: Working well with others
+    work_style: 1.D.2.d
+    how_it_grows: Sharing jobs on a volunteer build at rung 30, working as a crew at 50 and leading one at 70 grow teamwork.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 47-2061.00
+    - 47-2151.00
+    - 47-4031.00
+    - 47-2051.00
+    - 47-2073.00
+    - 47-1011.00
+scope: >-
+  General construction labor and site work: site preparation, layout, excavation and trenching, concrete placement and finishing, pipe laying, fencing, paving support, rigging signals, equipment operation as trained, and leading crews and sites. Licensed trades belong to their own ladders (Carpentry, Electrical Trade, Plumbing, Masonry, Welding); planning and managing whole projects belongs to Construction Management; this ladder asks the learner to know those limits. OSHA's construction standards and the federal and state youth-labor rules govern the work; First Rungs points to them and restates none. Master level: first job at 50, journey-level craft laborer at 60, crew lead at 70, site superintendent at 80, leading site work across projects at 90, and 100 is master's-level practice. Beyond 100 (a note, not a rung): leading a construction company or a public works department.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - construction-management
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: OSHA 10-Hour Construction (Outreach Training Program)
+  issuer: OSHA-authorized trainers
+  rung: 40
+  url: https://www.osha.gov/training/outreach
+  note: A safety awareness card, not a certification.
+- credential: NCCER Core Curriculum
+  issuer: NCCER
+  rung: 40
+  url: https://www.nccer.org/
+  note: The common start of NCCER craft programs. About this rung.
+- credential: Construction Craft Laborer registered apprenticeship (RAPIDS 0661)
+  issuer: US Department of Labor registered programs (for example LIUNA training funds)
+  rung: 60
+  url: https://www.apprenticeship.gov/apprenticeship-occupations
+  note: Journey-level on completion.
+- credential: OSHA 30-Hour Construction
+  issuer: OSHA-authorized trainers
+  rung: 70
+  url: https://www.osha.gov/training/outreach
+  note: For supervisors.
+- credential: Certified Construction Manager (CCM)
+  issuer: Construction Management Association of America
+  rung: 100
+  url: https://www.cmaanet.org/certification
+  note: At or beyond this rung; needs years of experience.
+sources:
+- title: Safety and Health Regulations for Construction, 29 CFR 1926 (Subpart P, Excavations; Subpart M, Fall Protection)
+  publisher: OSHA (eCFR)
+  url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-P
+  used_for: rungs 50 to 70
+- title: Child Labor Regulations, 29 CFR Part 570
+  publisher: US Department of Labor (eCFR)
+  url: https://www.ecfr.gov/current/title-29/subtitle-A/part-570
+  used_for: the gates at 30 to 50
+- title: NCCER curricula and credentials
+  publisher: NCCER
+  url: https://www.nccer.org/
+  used_for: rungs 40 to 60
+- title: LIUNA (Laborers' International Union of North America) training
+  publisher: LIUNA
+  url: https://www.liuna.org/
+  used_for: the construction craft laborer path at rungs 50 and 60
+- title: Construction Laborers
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/47-2061.00
+  used_for: rungs 50 and 60
+- title: Youth programs
+  publisher: Habitat for Humanity
+  url: https://www.habitat.org/volunteer/near-you/youth-programs
+  used_for: rung 30
+- title: ACE Mentor Program
+  publisher: ACE Mentor Program of America
+  url: https://www.acementor.org/
+  used_for: rungs 30 and 40
+- title: CPWR, The Center for Construction Research and Training
+  publisher: CPWR
+  url: https://www.cpwr.com/
+  used_for: construction safety research at rungs 70 to 90
+- title: Building Construction Illustrated, Francis D. K. Ching
+  publisher: Wiley (Open Library search)
+  url: https://openlibrary.org/search?q=Building+Construction+Illustrated+Ching
+  used_for: the shape of rungs 20 to 60
+license: CC-BY-4.0
