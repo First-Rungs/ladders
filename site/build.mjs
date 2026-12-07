@@ -264,6 +264,20 @@ const families = [...new Set(ladders.map((l) => l.family))].sort((a, b) => a.loc
     return { name, slug: familySlug(name), fields, loose, skillCount: grouped.length + loose.length, ladders: [...fields, ...grouped, ...loose] };
   })
   .filter((f) => f.ladders.length);
+// Coming (SITE-PLAN /ladders): catalog rows with no ladder in ladders/ yet. Listed in their category on /ladders,
+// not linked (there is no page yet), each with a "Request" button (kind "ladder"; catalog IDs are in api/_ladders.js).
+const comingLadders = (() => {
+  const f = path.join(root, 'catalog', 'catalog.csv');
+  if (!fs.existsSync(f)) return [];
+  const [head, ...rows] = fs.readFileSync(f, 'utf8').trim().split(/\r?\n/);
+  const cols = splitCsvRow(head);
+  const seen = new Set();
+  return rows.filter(Boolean).map((r) => Object.fromEntries(splitCsvRow(r).map((v, i) => [cols[i], v])))
+    .filter((r) => /^[a-z0-9-]+$/.test(r.id || '') && r.name && !byId[r.id] && !seen.has(r.id) && seen.add(r.id))
+    .map((r) => ({ id: r.id, name: r.name, size: r.size === 'skill' ? 'skill' : 'field', family: r.family || 'More ladders' }))
+    .sort(byName);
+})();
+for (const f of families) f.coming = comingLadders.filter((c) => c.family === f.name);
 // Foundations (Jordan, 6 Dec 2026): the field ladders every career page draws on, shown as a category first on the homepage
 // and on /ladders. Each also stays in its own category, so it appears twice; the copy carries data-dup and is not counted twice.
 // Foundations & life skills (Jordan, 6 Dec 2026): catalog/foundations.csv (id, group foundation|life-skill, reason) is the one list;
@@ -440,7 +454,9 @@ const fieldCard = (f) => {
 };
 const fieldGroup = (f) => { const skills = groupedUnder(f); return `<li class="fgroup" data-fgroup>${fieldCard(f)}${skills.length ? `<ul class="chips" aria-label="Skill ladders that count toward ${esc(f.name)}">${skills.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul>` : ''}</li>`; };
 const foundationPart = (title, list) => { const fl = list.filter((l) => l.size === 'field'); const sk = list.filter((l) => l.size === 'skill'); return `<div data-group data-dup><p class="subhead">${title}</p>${fl.length ? `<ul class="fgroups">${fl.map((x) => `<li class="fgroup" data-fgroup>${fieldCard(x)}</li>`).join('')}</ul>` : ''}${sk.length ? `<div data-fgroup><ul class="chips loose">${sk.map((x) => `<li data-item>${skillChip(x)}</li>`).join('')}</ul></div>` : ''}</div>`; };
-const familyBody = (f) => f.foundation ? `<p class="hint">Foundations are prerequisites, to some degree, for a successful career in any field. Life skills are the ones everyone needs. Each ladder here also appears in its own category.</p>${foundationPart('Foundations', f.found)}${foundationPart('Life skills', f.life)}` : `${f.fields.length ? `<ul class="fgroups">${f.fields.map(fieldGroup).join('')}</ul>` : ''}${f.loose.length ? `<div data-fgroup><p class="subhead">${f.fields.length ? 'More skill ladders' : 'Skill ladders'}</p><ul class="chips loose">${f.loose.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul></div>` : ''}`;
+const comingItem = (c) => `<li data-item class="reqitem"><span class="chip soon" data-text="${esc(`${c.name} ${c.family} coming`.toLowerCase().replace(/\s+/g, ' '))}" data-kind="coming">${ui(`ladder-${c.size}`, 20)}<span><b>${esc(c.name)}</b><small>${c.size === 'field' ? 'Field ladder' : 'Skill ladder'} · Coming, not written yet</small></span></span>${requestButton('ladder', c.id, { label: 'Request', name: c.name, small: true })}</li>`;
+const comingPart = (f) => (f.coming && f.coming.length ? `<details data-fgroup class="coming"><summary class="subhead">${ui('chevron-right', 16)}Coming <span class="count">${f.coming.length}</span></summary><ul class="chips loose">${f.coming.map(comingItem).join('')}</ul></details>` : '');
+const familyBody = (f) => f.foundation ? `<p class="hint">Foundations are prerequisites, to some degree, for a successful career in any field. Life skills are the ones everyone needs. Each ladder here also appears in its own category.</p>${foundationPart('Foundations', f.found)}${foundationPart('Life skills', f.life)}` : `${f.fields.length ? `<ul class="fgroups">${f.fields.map(fieldGroup).join('')}</ul>` : ''}${f.loose.length ? `<div data-fgroup><p class="subhead">${f.fields.length ? 'More skill ladders' : 'Skill ladders'}</p><ul class="chips loose">${f.loose.map((s) => `<li data-item>${skillChip(s)}</li>`).join('')}</ul></div>` : ''}${comingPart(f)}`;
 // First job (workforce_entry, docs/FIRST-JOB.md): the rung where a typical entry-level hire in the field stands.
 const firstJob = (l) => (l.size === 'field' && l.workforce_entry && l.rungsData.some((r) => r.rung === l.workforce_entry.rung) ? l.workforce_entry : null);
 const isFirstJob = (l, n) => Number.isInteger(n) && firstJob(l)?.rung === n;
@@ -481,7 +497,7 @@ const SEARCH_JS = `
       function box(el){return el.closest('[data-item]')||el}
       function shown(g){return [].some.call(g.querySelectorAll('[data-text]'),function(e){return !box(e).hidden})}
       items.forEach(function(el){var t=' '+el.getAttribute('data-text').replace(/[^a-z0-9]+/g,' ');var hit=(words.length?words.every(function(w){return t.indexOf(' '+w.replace(/[^a-z0-9]+/g,''))>-1}):mode==='all')&&(k==='all'||el.getAttribute('data-kind')===k);box(el).hidden=!hit;if(hit&&!el.closest('[data-dup]'))n++});
-      if(mode==='all'){[].forEach.call(scope.querySelectorAll('[data-fgroup]'),function(g){var any=shown(g);g.hidden=!any;var c=g.querySelector('.fcard');if(any&&c&&k==='all')c.hidden=false});[].forEach.call(scope.querySelectorAll('[data-group]'),function(g){g.hidden=!shown(g)})}
+      if(mode==='all'){[].forEach.call(scope.querySelectorAll('[data-fgroup]'),function(g){var any=shown(g);g.hidden=!any;var c=g.querySelector('.fcard');if(any&&c&&k==='all')c.hidden=false});[].forEach.call(scope.querySelectorAll('[data-group]'),function(g){g.hidden=!shown(g)});[].forEach.call(scope.querySelectorAll('details[data-fgroup]'),function(d){d.open=!!filtering&&!d.hidden})}
       else{scope.hidden=!words.length}
       if(empty) empty.hidden=!(filtering&&!n);
       if(alt&&scope===alt) alt.hidden=!n;
@@ -495,7 +511,7 @@ const SEARCH_JS = `
   });
 })();`;
 // Kind filter on /ladders/: All (default), Field, Skill. Works with the search words; state kept in ?kind=.
-const KIND_FILTER = `<fieldset class="kindfilter" hidden><legend class="vh">Show</legend>${[['all', 'All ladders'], ['field', 'Field ladders'], ['skill', 'Skill ladders']].map(([v, t], i) => `<label><input type="radio" name="kind" value="${v}"${i ? '' : ' checked'}><span>${v === 'all' ? '' : ui(`ladder-${v}`, 16)}${t}</span></label>`).join('')}</fieldset>`;
+const KIND_FILTER = `<fieldset class="kindfilter" hidden><legend class="vh">Show</legend>${[['all', 'All ladders'], ['field', 'Field ladders'], ['skill', 'Skill ladders'], ['coming', 'Coming']].map(([v, t], i) => `<label><input type="radio" name="kind" value="${v}"${i ? '' : ' checked'}><span>${v === 'all' ? '' : ui(v === 'coming' ? 'not-yet' : `ladder-${v}`, 16)}${t}</span></label>`).join('')}</fieldset>`;
 const searchBox = ({ mode, scope, empty, status, label, action, placeholder = 'Try skiing, cooking, robots, writing', noun = ['ladder matches', 'ladders match'], kinds = false, alt = '' }) => `<form class="search" role="search" data-search="${mode}" data-scope="${scope}"${alt ? ` data-alt="${alt}"` : ''} data-empty="${empty}" data-status="${status}" data-noun1="${noun[0]}" data-noun2="${noun[1]}" action="${action}" method="get">
 <label for="q-${scope}">${label}</label><div class="sbox"><input id="q-${scope}" type="search" name="q" autocomplete="off" placeholder="${placeholder}"><button type="submit">Search</button></div>${kinds ? KIND_FILTER : ''}<p class="hint" id="${status}" role="status" aria-live="polite"></p></form>`;
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
@@ -745,10 +761,11 @@ write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>L
 ${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/', kinds: true, alt: 'skill-az' })}
 <nav class="famjump" aria-label="Categories" data-hide-flat>${shownFamilies.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
 <p class="hint" id="all-empty" hidden>No ladder matches that yet. <a href="/contribute/new-ladder/">Propose a new one</a>.</p>
-<div id="all-ladders">${shownFamilies.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg(f, 36)}${esc(f.name)} <span class="count">${[f.fields.length ? plural(f.fields.length, 'field', 'field') : '', f.skillCount ? plural(f.skillCount, 'skill', 'skill') : ''].filter(Boolean).join(' · ')}</span></h2>
+<div id="all-ladders">${shownFamilies.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg(f, 36)}${esc(f.name)} <span class="count">${[f.fields.length ? plural(f.fields.length, 'field', 'field') : '', f.skillCount ? plural(f.skillCount, 'skill', 'skill') : '', f.coming && f.coming.length ? `${f.coming.length} coming` : ''].filter(Boolean).join(' · ')}</span></h2>
 ${familyBody(f)}</section>`).join('')}</div>
 <section id="skill-az" class="skill-az" hidden aria-labelledby="h-skill-az"><h2 id="h-skill-az">Skill ladders, A to Z</h2><ul class="chips loose">${ladders.filter((l) => l.size === 'skill').sort(byName).map((l) => `<li data-item>${skillChip(l)}</li>`).join('')}</ul></section>
-<script>${SEARCH_JS}</script>` }));
+${comingLadders.length ? `<p class="hint">${comingLadders.length} ladders in the <a href="${REPO}/blob/main/catalog/catalog.csv">catalog</a> are coming and not written yet. Requests are anonymous and counted only as totals; they help decide which are written first. To write one, <a href="/contribute/new-ladder/">propose it</a>.</p>` : ''}
+<script>${SEARCH_JS}</script>${comingLadders.length ? `<script>${REQUEST_JS}</script>` : ''}` }));
 
 // ---------- rung-page pieces ----------
 // Safety tiers: an entry without a tier, or with tier "gate", is a Safety Gate; tier "note" is a parent note.
