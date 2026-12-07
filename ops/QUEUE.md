@@ -127,7 +127,7 @@ U43. [ ] community-volunteering (skill, Leadership & service; existing: communit
 U44. [ ] service-club-leadership (skill, Leadership & service). Service Club Leadership.
 U45. [ ] habitat-building (skill, Trades & making). Home Building for Others.
 U46. [ ] charitable-giving (skill, Business & money). Charitable Giving and Philanthropy.
-U47. [ ] community-organizing (skill, Leadership & service). Community Organizing and Advocacy.
+U47. [x] community-organizing (skill, Leadership & service). Community Organizing and Advocacy. Ladder PR https://github.com/First-Rungs/ladders/pull/881 (draft 1.0.0; Callings B; no new Safety Gate).
 U48. [ ] emergency-preparedness (skill, Leadership & service; existing: emergency-preparedness). Emergency Preparedness.
 U49. [ ] budgeting (skill, Business & money; existing: budgeting). Budgeting.
 U50. [ ] civil-air-patrol-service (skill, Technology). Civil Air Patrol Service.
