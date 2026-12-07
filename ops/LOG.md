@@ -14,6 +14,9 @@
 - 7 Dec 2026: Callings B review: the two held Safety Gate questions (Partnership and Marriage #872, Animal Shelter Volunteering #875) copied into ops/FOR-JORDAN.md on main so they reach the morning digest; both PRs reviewed and left open until Jordan rules.
 - 7 Dec 2026: Stream wave-left: Commercial Maritime Operations (maritime-operations) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; licensed field, officer license at 70; first job at 50; field-interests RCE with traits rows; shares the Seamanship and Boating icon; rungs 10 and 20 apply ratified gates; three new Safety Gates held for Jordan. PR #829, Independent Review: PASS WITH FIXES (docs/reviews/maritime-operations.md). Web use: about 18 link checks.
 
+- 7 Dec 2026: Stream wave-left: Logging and Forest Operations (logging-and-forestry-operations) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; no chainsaw or felling below 50; first job at 50 for adults only (HO 4); field-interests RCI with traits rows; shares the Forestry icon; four new Safety Gates held for Jordan. PR #830, Independent Review: PASS WITH FIXES (docs/reviews/logging-and-forestry-operations.md). Web use: about 20 link checks.
+
+
 
 
 
