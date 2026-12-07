@@ -236,6 +236,7 @@ onet_soc,title
 29-1031.00,Dietitians and Nutritionists
 29-1051.00,Pharmacists
 29-1071.00,Physician Assistants
+29-1081.00,Podiatrists
 29-1123.00,Physical Therapists
 29-1127.00,Speech-Language Pathologists
 29-1128.00,Exercise Physiologists
@@ -249,7 +250,9 @@ onet_soc,title
 29-1215.00,Family Medicine Physicians
 29-1216.00,General Internal Medicine Physicians
 29-1221.00,"Pediatricians, General"
+29-1229.06,Sports Medicine Physicians
 29-1241.00,"Ophthalmologists, Except Pediatric"
+29-1242.00,"Orthopedic Surgeons, Except Pediatric"
 29-1292.00,Dental Hygienists
 29-2011.00,Medical and Clinical Laboratory Technologists
 29-2042.00,Emergency Medical Technicians
@@ -409,16 +412,25 @@ onet_soc,title
 51-6021.00,"Pressers, Textile, Garment, and Related Materials"
 51-6031.00,Sewing Machine Operators
 51-6041.00,Shoe and Leather Workers and Repairers
+51-6042.00,Shoe Machine Operators and Tenders
 51-6051.00,"Sewers, Hand"
 51-6052.00,"Tailors, Dressmakers, and Custom Sewers"
 51-7011.00,Cabinetmakers and Bench Carpenters
 51-7021.00,Furniture Finishers
 51-7042.00,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing"
+51-8011.00,Nuclear Power Reactor Operators
+51-8013.00,Power Plant Operators
+51-8021.00,Stationary Engineers and Boiler Operators
 51-8031.00,Water and Wastewater Treatment Plant and System Operators
+51-8091.00,Chemical Plant and System Operators
+51-8092.00,Gas Plant Operators
+51-8093.00,"Petroleum Pump System Operators, Refinery Operators, and Gaugers"
+51-9011.00,Chemical Equipment Operators and Tenders
 51-9012.00,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders"
 51-9023.00,"Mixing and Blending Machine Setters, Operators, and Tenders"
 51-9032.00,"Cutting and Slicing Machine Setters, Operators, and Tenders"
 51-9041.00,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders"
+51-9051.00,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders"
 51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers"
 51-9071.00,Jewelers and Precious Stone and Metal Workers
 51-9081.00,Dental Laboratory Technicians
@@ -428,6 +440,7 @@ onet_soc,title
 51-9151.00,Photographic Process Workers and Processing Machine Operators
 51-9161.00,Computer Numerically Controlled Tool Operators
 51-9162.00,Computer Numerically Controlled Tool Programmers
+51-9195.04,"Glass Blowers, Molders, Benders, and Finishers"
 51-9195.05,"Potters, Manufacturing"
 51-9196.00,"Paper Goods Machine Setters, Operators, and Tenders"
 51-9197.00,Tire Builders
@@ -481,6 +494,9 @@ onet_soc,title
 53-7021.00,Crane and Tower Operators
 53-7051.00,Industrial Truck and Tractor Operators
 53-7065.00,Stockers and Order Fillers
+53-7071.00,Gas Compressor and Gas Pumping Station Operators
+53-7072.00,"Pump Operators, Except Wellhead Pumpers"
+53-7073.00,Wellhead Pumpers
 53-7081.00,Refuse and Recyclable Material Collectors
 47-4041.00,Hazardous Materials Removal Workers
 47-4071.00,Septic Tank Servicers and Sewer Pipe Cleaners
