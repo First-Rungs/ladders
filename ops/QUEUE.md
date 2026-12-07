@@ -155,7 +155,7 @@ G15. [x] physical-therapy-and-rehabilitation (field). Physical and Occupational 
 
 Rerun 7 Dec 2026 (tools/career-gaps.mjs, docs/coverage/career-gaps.md) after G1 to G15 and the wave-three ladders landed: 82 careers still have no live field ladder (69 need one of 30 unwritten field ladders; 13 name a live ladder whose fit is not clear). The next fifteen by yearly openings follow; not yet approved by Jordan.
 
-G16. [ ] butchery (field). Butchery and Meat Cutting: 2 careers, about 24,700 openings a year; meat, poultry and fish cutters and trimmers, slaughterers and meat packers.
+G16. [x] butchery (field). Butchery and Meat Cutting: 2 careers, about 24,700 openings a year; meat, poultry and fish cutters and trimmers, slaughterers and meat packers. Taken by the Ladder Factory, 7 Dec: draft 1.0.0, 11 rungs, 56 can-dos; first job at 50; Fleischermeister at 100; Independent Review PASS WITH FIXES (docs/reviews/butchery.md); seven new Safety Gates held for Jordan. Follow-ups: Knife Skills could count toward rung 20 and Food Handling toward rung 40.
 G17. [ ] library-science (field). Library Science: 3 careers, about 23,700 openings a year; librarians and media collections specialists, library technicians, library science teachers.
 G18. [ ] medical-imaging (field). Medical Imaging: 4 careers, about 22,100 openings a year; radiologic and MRI technologists, diagnostic medical sonographers, nuclear medicine technologists.
 G19. [ ] printing-and-bookbinding (field). Printing and Bookbinding: 2 careers, about 14,400 openings a year; printing press operators, print binding and finishing workers.

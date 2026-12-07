@@ -1,0 +1,230 @@
+id: butchery
+name: Butchery and Meat Cutting
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Turning animals raised for food into safe, well-cut meat with skill and
+  respect: from handling raw meat safely at home, through knowing every cut and
+  grading meat like a judge, to breaking whole carcasses as a journey-level
+  meat cutter, and at the top running a butcher's shop or cutting room that
+  makes its own cured products, keeps a food safety plan and trains apprentices.
+why_it_matters: >
+  Meat feeds most households, and it is only as safe, fairly priced and
+  respectfully used as the people who cut it. Machines now do much of the
+  repetitive cutting in large plants, so the butchers who climb are the ones
+  who can judge a carcass, set the specification, keep food safe and teach the
+  craft.
+workforce_entry:
+  rung: 50
+  roles: [apprentice meat cutter, meat trimmer, meat counter clerk]
+  basis:
+    method: job-data
+    note: >-
+      Entry meat cutting and trimming jobs ask for little formal schooling and
+      train on the job, so a new hire is expected to bring safe knife habits,
+      food safety, knowledge of the cuts and a careful attitude, which is the
+      set rung 50 completes. Cutting retail cuts to the shop's standard as an
+      apprentice is rung 60.
+    sources:
+      - title: Butchers and Meat Cutters (51-3021.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/51-3021.00
+      - title: Meat, Poultry, and Fish Cutters and Trimmers (51-3022.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/51-3022.00
+who_masters:
+  summary: >
+    People who master butchery tend to follow through on every order, check
+    each cut and label, think before they act around blades and machines, deal
+    honestly with customers about what they are buying and stay steady through
+    a busy cutting day. The work is hands-on and orderly, with a business side,
+    and it rewards a supportive team and good working relationships. Each of
+    these habits is practised on the rungs, not given.
+  habits:
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner keeps raw meat cold and apart from other food every time a meal is made, at rung 60 cuts and wraps every order on the board before the shop opens, and at rung 100 keeps a shop's daily food safety records without a gap.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner names a retail cut, its species and its primal, at rung 60 cuts the shop's retail range to its written specification, and at rung 70 checks a portioning machine's output against the specification and adjusts it.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 20 the learner sets up a steady board and cuts away from the body, at rung 60 checks the guards on a band saw before every use, and at rung 80 stops the line when a control point is missed.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 40 the learner keeps meat for halal, kosher and other food rules apart exactly as the customer asked, at rung 60 tells a customer the true grade and origin of a cut, and at rung 100 labels every product truthfully even when a looser claim would sell better.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 50 the learner keeps working clean and careful when the counter is busy, and at rung 90 keeps a cutting crew safe and on time through the holiday rush.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-3021.00, 51-3022.00, 51-3023.00, 51-3092.00, 51-1011.00, 45-2011.00]
+scope: >
+  The craft and trade of turning livestock, poultry, game and fish into meat:
+  food safety and sanitation, the anatomy of meat animals, the cuts of beef,
+  pork, lamb, poultry and fish, knife work and sharpening, grading and
+  evaluating carcasses and cuts, grinding, sausage making, curing and smoking,
+  humane handling and slaughter, cutting-room and shop operations, costing and
+  yield, labelling, regulation and food safety plans (HACCP), and training
+  apprentices. Raising and showing animals belong to Livestock and Ranching,
+  Showing Livestock and Animal Science; hunting and field dressing belong to
+  Hunting and Game Management; cooking meat for service belongs to Culinary
+  Arts; food chemistry and product development at research depth belong to Food
+  Science. The skill ladders Food Safety and Handling and Knife Skills overlap
+  the lower rungs. The lower rungs are safe in a home kitchen with an adult;
+  slaughter and processing-plant work appear only at adult workplace rungs.
+  Federal youth-labor rules bar minors from running or cleaning power-driven
+  meat machines and from most slaughtering and meat-packing work, and the
+  stricter of federal and state rules always applies. Machines now do much of
+  the repetitive cutting, portioning, grading and packing in large plants; the
+  upper can-dos ask the learner to set up, check, judge and improve that work.
+  Calibration: 100 is master level, a master butcher (in Germany the
+  Fleischermeister) who runs a shop or cutting room, makes its products,
+  keeps its food safety plan and trains apprentices; a graduate of a meat
+  science master's program reaches the same rung by the academic route. A
+  completed meat cutter apprenticeship sits at 70.
+  Beyond 100 (a note, not a rung): the Institute of Meat's Master Butcher
+  accreditation in the United Kingdom, held by few butchers after long
+  careers; owning several shops or a processing plant; research and teaching
+  in meat science.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [culinary-arts]
+  feeds: [food-science]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H meat science project and meats judging contests
+    issuer: Texas 4-H (Texas A&M AgriLife Extension)
+    rung: 30
+    url: https://texas4-h.tamu.edu/projects/meat-science
+    note: About this rung for cut identification and judging; state 4-H programs run similar contests. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Meats Evaluation and Technology Career Development Event
+    issuer: National FFA Organization
+    rung: 40
+    url: https://www.ffa.org/participate/cdes/meats-evaluation-and-technology/
+    note: About this rung for grading and evaluation. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ServSafe Food Handler
+    issuer: National Restaurant Association
+    rung: 40
+    url: https://www.servsafe.com/ServSafe-Food-Handler
+    note: About this rung; some states and localities ask food workers for a food handler card. Proposal until a maintainer confirms.
+  - credential: Butcher apprenticeship (Level 2)
+    issuer: Skills England (apprenticeship standard ST0078)
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0078-v1-4
+    note: About this rung; an English apprenticeship for a working butcher who cuts, prepares and sells meat. Proposal until a maintainer confirms.
+  - credential: Meat Cutter registered apprenticeship (RAPIDS 0316), completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026). Programs are run by employers and joint committees. Proposal until a maintainer confirms.
+  - credential: Journeyperson Meat Cutter
+    issuer: Saskatchewan Apprenticeship and Trade Certification Commission
+    rung: 70
+    url: https://saskapprenticeship.ca/wp-content/uploads/2025/03/Meat-Cutter_Provincial-Journeyperson-Examination-Information_2025.pdf
+    note: About this rung; a three-year apprenticeship and a provincial journeyperson examination. Proposal until a maintainer confirms.
+  - credential: Fleischer/Fleischerin (journeyman butcher, Gesellenprüfung)
+    issuer: German chambers of crafts and of industry and commerce (training regulation by BIBB)
+    rung: 70
+    url: https://www.bibb.de/dienst/berufesuche/profile/apprenticeship/loli0978
+    note: About this rung; a three-year dual apprenticeship covering cutting, sausage, curing and food law. Proposal until a maintainer confirms.
+  - credential: ServSafe Manager (Certified Food Protection Manager)
+    issuer: National Restaurant Association
+    rung: 70
+    url: https://www.servsafe.com/ServSafe-Manager
+    note: About this rung for food safety supervision. Proposal until a maintainer confirms.
+  - credential: Advanced butcher apprenticeship (Level 3)
+    issuer: Skills England (apprenticeship standard ST0077)
+    rung: 80
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0077-v1-2
+    note: About this rung; for butchers who run a shop, department or processing operation and supervise staff. Proposal until a maintainer confirms.
+  - credential: HACCP certificate course accredited by the International HACCP Alliance
+    issuer: Michigan State University Extension (one of several accredited providers)
+    rung: 80
+    url: https://www.canr.msu.edu/courses/hazard-analysis-and-critical-control-point-haccp-certificate-training
+    note: About this rung; meat and poultry plants under federal inspection need a HACCP plan written or reviewed by someone with this training. Proposal until a maintainer confirms.
+  - credential: Fleischermeister/Fleischermeisterin (master butcher)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://bibb.de/dienst/berufesuche/de/index_berufesuche.php/regulation/fleischermeister2012.pdf
+    note: About this rung; the master examination covers a planned, costed and documented product project, a technical interview, food technology and food law, order processing and running the business. Proposal until a maintainer confirms.
+  - credential: Master of Science in Meat Science
+    issuer: Iowa State University (one of several meat science graduate programs)
+    rung: 100
+    url: https://www.ans.iastate.edu/meat-science
+    note: About this rung by the academic route; it adds research depth in muscle biology, processing and food safety rather than shop craft. Proposal until a maintainer confirms.
+  - credential: Master Butcher (M.Inst.M)
+    issuer: Institute of Meat (United Kingdom)
+    rung: 100
+    url: https://www.craftbutchers.co.uk/institute-of-meat/
+    note: Past this rung; a multi-stage assessment that recognizes long, high-level careers, so it marks practice beyond 100.
+sources:
+  - title: Verordnung über die Meisterprüfung im Fleischer-Handwerk (FleiMstrV, 2012)
+    publisher: Federal Institute for Vocational Education and Training (BIBB), regulation text
+    url: https://bibb.de/dienst/berufesuche/de/index_berufesuche.php/regulation/fleischermeister2012.pdf
+    used_for: defining rung 100 (a planned, costed and documented product project, the technical interview, food technology and food law, order processing, running the business)
+  - title: Fleischer/Fleischerin (Ausbildung)
+    publisher: Federal Institute for Vocational Education and Training (BIBB)
+    url: https://www.bibb.de/dienst/berufesuche/profile/apprenticeship/loli0978
+    used_for: rung 70 (the journeyman butcher's competences)
+  - title: Advanced butcher (ST0077), apprenticeship standard
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0077-v1-2
+    used_for: rungs 80 and 90 (running a shop or department, curing and smoking, HACCP and food safety supervision, supervising staff)
+  - title: Butcher (ST0078), apprenticeship standard
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0078-v1-4
+    used_for: rung 60
+  - title: Meat Cutter, Provincial Journeyperson Examination Information (2025)
+    publisher: Saskatchewan Apprenticeship and Trade Certification Commission
+    url: https://saskapprenticeship.ca/wp-content/uploads/2025/03/Meat-Cutter_Provincial-Journeyperson-Examination-Information_2025.pdf
+    used_for: rung 70 (term of the apprenticeship and the weight of cutting, sanitation and marketing in the journeyperson examination)
+  - title: Meat Cutter / Meat Processor competency model (December 2025)
+    publisher: Minnesota Department of Labor and Industry
+    url: https://www.dli.mn.gov/sites/default/files/pdf/ag-meat-cutter.pdf
+    used_for: rungs 50 to 80 (on-the-job competences and related instruction of a US meat cutter, from sanitation and trimming to slaughter, HACCP and supervision)
+  - title: Meat Science graduate program
+    publisher: Iowa State University, Department of Animal Science
+    url: https://www.ans.iastate.edu/meat-science
+    used_for: rungs 90 and 100 by the academic route (muscle biology, fresh meat quality, processing technology, microbiology and food safety)
+  - title: Graduate certificates and the Master of Agriculture with a meat industry emphasis
+    publisher: Texas A&M University, Department of Animal Science
+    url: https://animalscience.tamu.edu/graduate-certificates
+    used_for: rung 100 (meat industry leadership and management at master's level)
+  - title: Intercollegiate Meat Judging Program
+    publisher: American Meat Science Association
+    url: https://meatscience.org/students/meat-judging-program
+    used_for: rungs 80 and 90 (evaluating carcasses and cuts for quality and lean yield)
+  - title: Meats Evaluation and Technology CDE
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cdes/meats-evaluation-and-technology/
+    used_for: rung 40
+  - title: Meat Science project
+    publisher: Texas 4-H (Texas A&M AgriLife Extension)
+    url: https://texas4-h.tamu.edu/projects/meat-science
+    used_for: rungs 20 to 40 (identifying cuts, judging quality and safe handling)
+  - title: Iowa State excels at the American Cured Meat Championships (2024)
+    publisher: Iowa State University, Department of Animal Science
+    url: https://www.ans.iastate.edu/news/2024/iowa-state-excels-acmc
+    used_for: rung 90 (cured and smoked products judged against the trade's best)
+  - title: Young Worker Safety in Restaurants eTool
+    publisher: Occupational Safety and Health Administration
+    url: https://www.osha.gov/etools/young-workers-restaurant-safety
+    used_for: the Safety Gates (youth-labor limits on power-driven meat machines)
+  - title: Butchers and Meat Cutters (51-3021.00); Meat, Poultry, and Fish Cutters and Trimmers (51-3022.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/51-3021.00
+    used_for: the first job at 50 and the work of rungs 50 to 70
+  - title: Temple Grandin's livestock handling and welfare resources
+    publisher: Temple Grandin (Colorado State University)
+    url: https://www.grandin.com/
+    used_for: the heart and head can-dos on humane handling at rungs 40, 80 and 100
+license: CC-BY-4.0

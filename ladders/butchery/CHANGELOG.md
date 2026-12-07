@@ -1,0 +1,4 @@
+# Changelog
+
+## 1.0.0 (7 Dec 2026)
+- First draft (career gaps queue item G16): field ladder, Food & farming, 11 rungs (0 to 100), 56 can-dos. 100 = a master butcher who runs a shop or cutting room, makes and costs its products, keeps its food safety plan and trains apprentices (the German Fleischermeister; a meat science master's degree by the academic route); 70 = a completed meat cutter apprenticeship (US Registered Apprenticeship, Saskatchewan journeyperson, German journeyman butcher); 40 = FFA Meats Evaluation depth; lower rungs are home-kitchen safe. First job at 50 (apprentice meat cutter, meat trimmer, meat counter clerk). New Safety Gates at 20, 30, 50, 60, 70 and 80 (knives on raw meat, home grinders, hand cutting at work, power-driven meat machines as adults only, carcass breaking, smokehouses and curing agents, humane slaughter), held for Jordan. New icon: a cleaver over a steak.
