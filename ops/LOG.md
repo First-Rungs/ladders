@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Mon 7 Dec 2026 — Callings B: U34 Tutoring checked, 1.0.1 (PR #869)
+- Existing skill ladder covers the calling; patch 1.0.1 adds Reading Partners as a literacy anchor (source and way to learn at rung 3). needs review: #869. Web: 0 searches, 1 page read, about 5 link checks.
+
 ## Mon 7 Dec 2026 — Callings B: U43 Community Volunteering checked (PR #838)
 - Existing skill ladder covers the calling as the general on-ramp; training others sits in Leadership and the specific calling ladders. Queue ticked; no ladder change. needs review: #838. Web: none.
 
