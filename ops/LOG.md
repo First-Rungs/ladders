@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Taxidermy (taxidermy) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; no real specimens below 30; first job at 50; license and federal permit at 60; field-interests RIC with traits rows; new icon; three new Safety Gates held for Jordan. PR #831, Independent Review pending. Web use: about 16 link checks.
+- 7 Dec 2026: Stream wave-left: Taxidermy (taxidermy) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; no real specimens below 30; first job at 50; license and federal permit at 60; field-interests RIC with traits rows; new icon; three new Safety Gates held for Jordan. PR #831, Independent Review: PASS WITH FIXES (docs/reviews/taxidermy.md). Web use: about 16 link checks.
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 
