@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Logging and Forest Operations (logging-and-forestry-operations) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; no chainsaw or felling below 50; first job at 50 for adults only (HO 4); field-interests RCI with traits rows; shares the Forestry icon; four new Safety Gates held for Jordan. PR #PRNUM, Independent Review pending. Web use: about 20 link checks.
+- 7 Dec 2026: Stream wave-left: Logging and Forest Operations (logging-and-forestry-operations) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; no chainsaw or felling below 50; first job at 50 for adults only (HO 4); field-interests RCI with traits rows; shares the Forestry icon; four new Safety Gates held for Jordan. PR #830, Independent Review pending. Web use: about 20 link checks.
 ## Mon 7 Dec 2026 — Callings B: Worship Music Leadership 1.0.0 draft (unpaid callings U30, PR #800)
 - New skill ladder, Arts, five rungs, 21 can-dos; top rung trains other worship musicians (ruling 8b); AGO and RSCM anchors; neutral across traditions. Catalog row, icon, dossier. Gates apply ratified Conducting 15 and 80; no new gate. needs review: #800. Web: 0 searches, 4 page reads, about 15 link checks.
 
