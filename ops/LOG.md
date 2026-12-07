@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Cleanup (A, links and wording): Field of the week breadcrumb separator now "/" as on the rest of the site; Graphic Design 1.0.2 scope points to UX and UI Design (feeds id fixed to ux-design). Checked and already done on main (no change): USA Weightlifting, IAEM, Suzuki and ASTA (Violin, Cello, String Orchestra) and baseball pitching gate and snare drum note (#744); NBRC and the video category count, seventeen (#756). Web use: none.
+- 7 Dec 2026: Cleanup (A, links and wording): Field of the week breadcrumb separator now "/" as on the rest of the site; Graphic Design 1.0.2 scope points to UX and UI Design (feeds id fixed to ux-design). Checked and already done on main (no change): USA Weightlifting, IAEM, Suzuki and ASTA (Violin, Cello, String Orchestra) and baseball pitching gate and snare drum note (#744); NBRC and the video category count, seventeen (#756). Web use: none. needs review: #889.
 
 
 
