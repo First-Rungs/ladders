@@ -6,7 +6,7 @@
 
 **Counts toward.** Not claimed. Music Performance rungs 0 to 20 are the entry prerequisite, not taught here, and Conducting 0 to 15 ask for beat patterns this ladder does not teach, so no field rung is met whole under the strict rule (docs/reviews/lawn-care.md). Related ladders list where it leads.
 
-**Safety.** 3-hands-2 and 4-hands-2 (leading groups that include younger children) apply the ratified Conducting rung 15 gate; 4-hands-2 and 5-hands-1 (an adult directing or training minors) apply the ratified Conducting rung 80 gate. Parent note on 4-hands-3 for recording and streaming services, following the ratified Conducting rung 60 recording note. No new gate.
+**Safety.** 3-hands-1 (rehearsing a team that may include younger children) applies the ratified Conducting rung 15 gate; 4-hands-2 and 5-hands-1 (an adult recruiting, directing or training minors) apply the ratified Conducting rung 80 gate, with the rung 15 rule kept for a learner who is still a minor. Parent note on 4-head-1 for recording and streaming services, following the ratified Conducting rung 60 recording note. No new gate.
 
 **Automation check.** Software now prints, projects and arranges music and can generate backing tracks; the can-dos centre on leading live people, choosing with judgment and training others, which AI does not do.
 

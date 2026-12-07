@@ -40,7 +40,7 @@ safety:
 credentials: []
 ways_to_learn:
   - kind: course
-    title: "Royal School of Church Music: courses for choir trainers and worship leaders"
+    title: "Royal School of Church Music: courses for church musicians and leaders of worship"
     url: https://www.rscm.org.uk/learn-with-us/rscm-courses/
     sponsor: false
   - kind: website

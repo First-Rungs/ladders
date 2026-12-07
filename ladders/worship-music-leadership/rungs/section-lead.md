@@ -34,7 +34,7 @@ ways_to_learn:
     url: https://www.rscm.org.uk/learn-with-us/voice-for-life-and-singing-awards/
     sponsor: false
   - kind: course
-    title: "Royal School of Church Music: courses for singers and choir trainers"
+    title: "Royal School of Church Music: courses for church musicians"
     url: https://www.rscm.org.uk/learn-with-us/rscm-courses/
     sponsor: false
   - kind: website
