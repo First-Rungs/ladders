@@ -165,7 +165,23 @@ footer p{margin:0 0 var(--space-1-5)}
 
 /* articles and tables */
 figure.chart{margin:var(--space-5) 0;max-width:var(--size-chart);color:var(--text)}figure.chart svg{display:block;width:100%;height:auto}
-.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}.tablewrap table{min-width:var(--size-table-min)}.article p em,.article figcaption{color:var(--text-muted);font-size:var(--font-size-xs)}
+/* Wide tables (/design-system/#c-table): the table scrolls sideways inside its .tablewrap, never the page. Cells keep a
+   readable width, the first column stays put, and SITE_UI_JS adds .tw-more (fade the right edge: there is more) and
+   .tw-moved (a rule beside the first column once the rest has scrolled under it). .stack tables turn into cards on phones. */
+.tablewrap{--tw-bg:var(--bg);position:relative;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;margin:0 0 var(--space-4)}
+.tablewrap table{margin:0}
+.tablewrap:not(.stack) :is(th,td){min-width:var(--size-stat-min)}
+.tablewrap:not(.stack) tr>:first-child{position:sticky;left:0;z-index:var(--z-base);background:var(--tw-bg)}
+.tablewrap.std-side tr>:first-child{min-width:0;width:1%;white-space:nowrap}
+.tablewrap.tw-moved:not(.stack) tr>:first-child{box-shadow:inset calc(var(--border-hairline) * -1) 0 0 var(--border-strong)}
+.tw-more{-webkit-mask-image:linear-gradient(to right,black calc(100% - var(--space-10)),transparent);mask-image:linear-gradient(to right,black calc(100% - var(--space-10)),transparent)}
+:where(.tablewrap.stack) table{min-width:var(--size-table-min)}
+/* The institutions table keeps its sticky heading row where it fits (a scroll box would hold it), and scrolls below that. */
+@media (min-width: token(breakpoint.lg)){.insttable.tablewrap{overflow-x:visible}}
+html,body{overflow-x:clip}
+.tw-hint{display:none}
+@media (max-width: token(breakpoint.sm)){.tablewrap.tw-more:not(.tw-moved)>.tw-hint{display:block;position:absolute;top:var(--space-1);right:var(--space-10);z-index:var(--z-menu);pointer-events:none;padding:var(--space-0-5) var(--space-2-5);border:var(--border-hairline) solid var(--border-strong);border-radius:var(--radius-pill);background:var(--surface-raised);color:var(--text);box-shadow:var(--shadow-menu);font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);white-space:nowrap}}
+.article p em,.article figcaption{color:var(--text-muted);font-size:var(--font-size-xs)}
 table{border-collapse:collapse;width:100%;font-size:var(--font-size-sm)}td,th{border-bottom:var(--border-hairline) solid var(--border);padding:var(--space-2) var(--space-1-5);text-align:left;vertical-align:top}[hidden]{display:none!important}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)}
 
@@ -174,7 +190,7 @@ table{border-collapse:collapse;width:100%;font-size:var(--font-size-sm)}td,th{bo
 .skip{position:absolute;left:-100vw;top:var(--space-2);background:var(--bg);padding:var(--space-2) var(--space-3-5);border:var(--border-thick) solid var(--focus-ring);border-radius:var(--radius-md);z-index:var(--z-skip)}.skip:focus{left:var(--space-3)}
 
 /* buttons */
-.btn{display:inline-block;white-space:nowrap;padding:var(--button-padding-y) var(--button-padding-x);border-radius:var(--button-radius);font-weight:var(--font-weight-bold);text-decoration:none;border:var(--border-thick) solid var(--button-border);margin:0 var(--space-2) var(--space-2-5) 0;min-height:var(--size-touch)}
+.btn{display:inline-block;max-width:100%;white-space:nowrap;padding:var(--button-padding-y) var(--button-padding-x);border-radius:var(--button-radius);font-weight:var(--font-weight-bold);text-decoration:none;border:var(--border-thick) solid var(--button-border);margin:0 var(--space-2) var(--space-2-5) 0;min-height:var(--size-touch)}
 button.btn{font:inherit;font-weight:var(--font-weight-bold);cursor:pointer}
 /* Small size and the danger style: one button, two sizes, primary or secondary (brand/DESIGN-RULES.md, Buttons). */
 .btn.sm{padding:var(--space-2) var(--space-3-5);font-size:var(--font-size-sm)}
@@ -516,6 +532,7 @@ fieldset.qi legend{font-weight:var(--font-weight-bold);padding:0 var(--space-1)}
   details::details-content{content-visibility:visible;display:block}
   .cando,.mg-item{break-inside:avoid}
   [data-print],.mg-tools{display:none!important}
+  .totop{display:none!important}
   .mg-rung h2{break-after:avoid}
 }
 
@@ -537,7 +554,7 @@ fieldset.qi legend{font-weight:var(--font-weight-bold);padding:0 var(--space-1)}
   .steps-track .sname{position:absolute;width:var(--border-hairline);height:var(--border-hairline);overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   .rhead{gap:var(--space-3-5)}.rico{width:var(--rung-head-icon-circle-sm);height:var(--rung-head-icon-circle-sm);right:calc(var(--rung-head-icon-circle-sm) / -2);bottom:calc(var(--rung-head-icon-circle-sm) / -3)}.rmark{margin:0 calc(var(--rung-head-icon-circle-sm) / 2) var(--space-2) 0}.rbig.wide{font-size:var(--rung-head-num-size-sm-wide);padding-right:calc(var(--space-2) + var(--rung-head-icon-circle-sm) / 3)}.rhead .rpos>svg.ui{display:none}.rbig{min-width:var(--rung-head-box-sm);height:var(--rung-head-box-sm);font-size:var(--rung-head-num-size-sm);padding:0 var(--space-2)}.rcard{padding:var(--space-3)}
   .pn a{font-size:var(--font-size-xs)}.sechead{margin-top:var(--space-8)}.rbody .sum{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-  .instsort{display:block}.insttable thead{position:absolute;width:var(--border-hairline);height:var(--border-hairline);overflow:hidden;clip:rect(0 0 0 0)}.insttable table,.insttable tbody,.insttable tr,.insttable td,.insttable tbody th{display:block;width:100%}
+  .instsort{display:block}.insttable thead{position:absolute;width:var(--border-hairline);height:var(--border-hairline);overflow:hidden;clip:rect(0 0 0 0)}.insttable table{min-width:0}.insttable table,.insttable tbody,.insttable tr,.insttable td,.insttable tbody th{display:block;width:100%;box-sizing:border-box}
   .insttable tr{border:var(--border-hairline) solid var(--border);border-radius:var(--radius-md);padding:var(--space-2) var(--space-3);margin-bottom:var(--space-3);background:var(--surface)}
   .insttable td,.insttable tbody th{border:0;padding:var(--space-0-5) 0;display:grid;grid-template-columns:var(--tell-label-width) 1fr;gap:var(--space-2);text-align:left}.insttable td.num{text-align:left}
   .insttable td::before,.insttable tbody th::before{content:attr(data-label);color:var(--text-muted);font-size:var(--font-size-xs);font-weight:var(--font-weight-regular)}
@@ -651,7 +668,7 @@ form.needsf{display:flex;flex-wrap:wrap;gap:var(--space-2) var(--space-3);align-
 }
 @media (max-width: token(breakpoint.md)){
   .needs table{min-width:0}.needs thead{position:absolute;width:var(--border-hairline);height:var(--border-hairline);overflow:hidden;clip:rect(0 0 0 0)}
-  .needs table,.needs tbody,.needs tr,.needs td,.needs tbody th{display:block;width:100%}
+  .needs table,.needs tbody,.needs tr,.needs td,.needs tbody th{display:block;width:100%;box-sizing:border-box}
   .needs tr{border:var(--border-hairline) solid var(--border);border-radius:var(--radius-md);padding:var(--space-2) var(--space-3);margin-bottom:var(--space-3);background:var(--surface)}
   .needs td,.needs tbody th{border:0;padding:var(--space-0-5) 0;display:grid;grid-template-columns:var(--tell-label-width) 1fr;gap:var(--space-2);text-align:left}.needs td.num{text-align:left}
   .needs td::before,.needs tbody th::before{content:attr(data-label);color:var(--text-muted);font-size:var(--font-size-xs);font-weight:var(--font-weight-regular)}
@@ -732,3 +749,13 @@ a.cmp-sub{color:var(--link)}
 @media (hover: hover) and (pointer: fine){.fow-arrows{display:flex;justify-content:flex-end;gap:var(--space-2);margin:0 0 var(--space-2)}.fow-rowwrap.fits .fow-arrows{display:none}}
 .fow-feature{max-width:var(--layout-measure)}.fow-feature .eyebrow{margin:var(--space-6) 0 var(--space-2)}
 .crumbs .sep{margin:0 var(--space-1)}
+/* Back to top (/design-system/#c-totop): one floating button, bottom right, shown after about one and a half screens of
+   scrolling (SITE_UI_JS). Fixed, so showing it never moves the page. It clears the iPhone home bar and toolbar
+   (safe-area insets) and steps aside (.is-dodge) when a form button or the Field of the week close button is under it.
+   Not on the Climb Card or the mentor guide (a print view), and never printed. */
+.totop{position:fixed;right:var(--space-4);bottom:var(--space-6);right:calc(var(--space-4) + env(safe-area-inset-right));bottom:calc(var(--space-6) + env(safe-area-inset-bottom));z-index:var(--z-menu);display:inline-flex;align-items:center;justify-content:center;width:var(--size-touch);height:var(--size-touch);padding:0;border:var(--border-hairline) solid var(--border-strong);border-radius:var(--radius-pill);background:var(--surface-raised);color:var(--text);box-shadow:var(--shadow-menu);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(var(--space-2));transition:opacity var(--motion-duration-base) var(--motion-easing-standard),transform var(--motion-duration-base) var(--motion-easing-standard),visibility 0s linear var(--motion-duration-base)}
+.totop.is-on{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.totop.is-on.is-dodge{opacity:0;visibility:hidden;transform:translateY(var(--space-2));transition-delay:0s,0s,var(--motion-duration-base)}
+.totop:hover{border-color:var(--accent);color:var(--accent-icon)}
+.totop svg{display:block}
+@media (max-width: token(breakpoint.sm)){.totop{right:var(--space-3);right:calc(var(--space-3) + env(safe-area-inset-right))}p.actions .btn{white-space:normal}}
