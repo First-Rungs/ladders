@@ -6,7 +6,7 @@
 
 **Counts toward.** Not claimed. Faith Leadership and Ministry rungs 0 to 20 include greeting and ushering at one's own community's gatherings, and Leadership 0 to 20 include can-dos this ladder does not teach, so nothing is met whole under the strict rule.
 
-**Safety.** 2-hands-1 (serving with adults outside the family) applies the ratified Community Volunteering rung 2 gate; 3-hands-2 (running a project day) applies the live Planning a Service Project rung 4 gate. Parent note on 1-hands-1 (visiting places of worship with the family). No new gate.
+**Safety.** 2-hands-1 (serving with adults outside the family) applies the ratified Community Volunteering rung 2 gate; 3-hands-2 (running a project day) applies the live Planning a Service Project rung 4 gate. Parent notes on 1-hands-1 (visiting places of worship with the family), 3-hands-1 (recruiting through approved channels, following Planning a Service Project rung 4) and 4-hands-2 (public responses and events with minors). No new gate.
 
 **Automation check.** No can-do is work AI does routinely; the ladder is about relationships across difference.
 
