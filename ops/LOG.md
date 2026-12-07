@@ -964,6 +964,8 @@
 
 - 6 Dec 2026: /api/request throttle (branch api/request-throttle): per-visitor limits using a salted IP hash with no raw IP kept (one counted request per page per day, 20 an hour, 100 a day, 429 with Retry-After), concurrent presses collapsed into one GitHub write, button shows "Please try again later" on 429, tests. Protects the forms' shared GITHUB_TOKEN. PR #788.
 - 6 Dec 2026: Independent review of #788 (/api/request throttle): PASS (reviewer added a test for the allowlist and the 429 path), docs/reviews/request-throttle.md. The "Please try again later" label is routine error text; merged.
+- 7 Dec 2026: Painting and Finishing (trade) (`painting-and-finishing`) 1.0.0 draft field ladder (career gaps G12), 11 rungs, 44 can-dos; maps 6 careers on /careers/; 3 new Safety Gates held for Jordan. PR #836. Web use: link checks by curl only.
+
 - 7 Dec 2026: Real Estate (`real-estate`) 1.0.0 draft field ladder (career gaps G14), 11 rungs, 43 can-dos; maps 5 careers on /careers/; 1 new Safety Gate held for Jordan. PR #843. Web use: link checks by curl only.
 
 - 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
@@ -993,6 +995,8 @@
 
 - 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
 - 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+- 7 Dec 2026: Independent review of #836 (Painting and Finishing, G12): PASS WITH FIXES (rung 90 and 100 examples recalibrated), docs/reviews/painting-and-finishing.md. Three new Safety Gates held for Jordan. Web use: curl link checks only.
+
 - 7 Dec 2026: One Select for every dropdown (branch ui/dropdowns): native select.f inside span.select-box with appearance none and the chevron-down icon, matching the search field; documented at /design-system/#c-select and in brand/DESIGN-RULES.md; applied to the ladders-needing-contributors filters ("All needs"), the review picker, every form select, the questionnaire and the institutions sort; npm run check fails on a bare select. Same PR: the ladders-needing-contributors table now uses the full container, How to help links never break inside, and rows stack as cards below 700px. Requested by Jordan on 7 Dec, so not held.
 - 7 Dec 2026: Independent review of ui/dropdowns (One Select; wide ladders-needing-contributors table): PASS WITH FIXES (stacked cards keep need chips and How to help links in clean columns; the review picker gives the select the whole row on phones; the select check accepts a wrapper with other attributes), docs/reviews/ui-dropdowns.md.
 
