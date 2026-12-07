@@ -1,10 +1,10 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Sports Officiating (sports-officiating) 1.0.0 draft skill ladder, 4 rungs, 13 can-dos; counts toward Soccer 35, Basketball 30 and Volleyball 30 (officiating route); rung 2 applies the Volleyball 30 helper and official gate merged on main (nothing new). PR #804, Independent Review: PASS WITH FIXES (docs/reviews/sports-officiating.md). Web use: link checks only.
 
 
 ## Mon 7 Dec 2026 — Callings B: U49 Budgeting checked (PR #840)
 - Existing skill ladder covers household budgeting; Personal Finance holds the master level. Queue ticked; no ladder change. needs review: #840. Web: none.
+- 7 Dec 2026: Stream wave-left: Sports Officiating (sports-officiating) 1.0.0 draft skill ladder, 4 rungs, 13 can-dos; counts toward Soccer 35, Basketball 30 and Volleyball 30 (officiating route); rung 2 applies the Volleyball 30 helper and official gate merged on main (nothing new). PR #804, Independent Review: PASS WITH FIXES (docs/reviews/sports-officiating.md). Web use: link checks only.
 
 ## Mon 7 Dec 2026 — Callings B: Interfaith Cooperation 1.0.0 draft (unpaid callings U32, PR #862)
 - New skill ladder, Leadership & service, four rungs, 15 can-dos; top rung builds lasting interfaith cooperation and trains facilitators (ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2 and the live Planning a Service Project 4; no new gate. needs review: #862. Web: 0 searches, about 10 link checks.
