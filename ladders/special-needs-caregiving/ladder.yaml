@@ -1,0 +1,94 @@
+id: special-needs-caregiving
+name: Caring for a Child with Special Health Care Needs
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: family-caregiving
+summary: Caring for and standing up for a child with a disability or a chronic health condition, from understanding and including a brother, sister or classmate, through helping with a sibling's daily care, to coordinating a child's health care and services, leading school planning meetings, and training other families to do the same.
+why_it_matters: Millions of children in the United States have a special health care need, and their families carry most of the work of care, coordination and advocacy. A young person who learns to include and help a sibling can grow into the parent, caregiver or trained family leader who makes the systems work for a child.
+scope: 'Raising and caring for a child or young person with a disability, a chronic illness or another special health care need, in every family form: understanding and including the child, daily care and routines, keeping a care plan and emergency information, working with a medical home and the child''s care team, finding services and support, learning clinical care tasks only as the child''s clinicians teach and sign them off, school planning under the Individuals with Disabilities Education Act (IEP) and Section 504, planning the move to adult life, the family''s own wellbeing and siblings'' needs, and supporting and training other families. The ladder uses disability-affirming language, keeps the child''s own voice and choices at the center, and never treats a child as a burden or a problem to fix. It gives no medical, legal or educational advice: the child''s clinicians, the family''s Parent Training and Information Center or Family-to-Family Health Information Center, and the laws
+  themselves as their agencies explain them do. No evidence asks a learner to share a child''s diagnosis, records or plans, and nothing recorded identifies a child. Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): this calling is climbed mostly as an adult, so the top rung is a master practitioner who trains others: an experienced parent or caregiver who supports other families one to one and trains the support parents and family leaders who follow. Rungs 1 and 2 cover what a young person can do now (understanding and including a sibling or classmate, then helping with a sibling''s daily care). No rung is tied to an age. Neighbours: Family Caregiving and Parenting are the field ladders this skill counts toward. Disability Awareness holds respectful words, access and inclusion in general; Special Education holds teaching as a profession; Nursing holds clinical care; First Aid holds first aid.'
+rungs:
+- slug: includes-and-understands
+  name: Includes and Understands
+- slug: family-care-helper
+  name: Family Care Helper
+- slug: care-coordinator
+  name: Care Coordinator
+- slug: education-advocate
+  name: Education Advocate
+- slug: family-support-trainer
+  name: Family Support Trainer
+counts_toward:
+- ladder: family-caregiving
+  rung: 50
+- ladder: family-caregiving
+  rung: 70
+- ladder: parenting
+  rung: 60
+related_ladders:
+  builds_on:
+  - disability-awareness
+  - first-aid
+  - parenting
+  feeds:
+  - family-caregiving
+  - parenting
+  - special-education
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Sibshop participant, then helper
+  issuer: Sibling Support Project (local Sibshop programs)
+  rung: 2
+  url: https://siblingsupport.org/sibshops/
+  note: Peer support workshops for brothers and sisters of children with special needs; a way to meet the sibling can-dos, not a requirement. A proposal until a maintainer confirms it.
+- credential: Parent Center workshop on IEPs and Section 504, completed
+  issuer: Parent Training and Information Centers and Community Parent Resource Centers (found through the Center for Parent Information and Resources)
+  rung: 4
+  url: https://www.parentcenterhub.org/find-your-center/
+  note: Every state has at least one federally funded Parent Center that trains families on special education. A proposal until a maintainer confirms it.
+- credential: Trained volunteer support parent
+  issuer: Parent to Parent USA member organizations
+  rung: 5
+  url: https://www.p2pusa.org/
+  note: Member organizations train experienced parents to support newly matched parents one to one. A proposal until the issuer or a maintainer confirms it.
+sources:
+- title: Parent to Parent USA
+  publisher: Parent to Parent USA
+  url: https://www.p2pusa.org/
+  used_for: defining rung 5 (trained volunteer support parents matched one to one with other parents through member organizations)
+- title: Center for Parent Information and Resources (Parent Center Hub), Find Your Parent Center; IEP overview
+  publisher: Center for Parent Information and Resources, funded by the US Department of Education
+  url: https://www.parentcenterhub.org/find-your-center/
+  used_for: rungs 4 and 5 (Parent Centers that train families on special education; how IEPs work)
+- title: Family Voices, find help (Family-to-Family Health Information Centers)
+  publisher: Family Voices
+  url: https://familyvoices.org/findhelp/
+  used_for: rungs 3 and 5 (family-led centers that help families of children and youth with special health care needs); the site refused this run's reader, so no can-do rests on its wording
+- title: Children and Youth with Special Health Care Needs
+  publisher: Maternal and Child Health Bureau, HRSA
+  url: https://mchb.hrsa.gov/programs-impact/focus-areas/children-youth-special-health-care-needs-cyshcn
+  used_for: scope (the federal definition of children and youth with special health care needs); the page refused this run's proxy (unverified)
+- title: Medical Home
+  publisher: American Academy of Pediatrics
+  url: https://www.aap.org/en/practice-management/medical-home/
+  used_for: rung 3 (family-centered, coordinated primary care)
+- title: Chronic conditions (HealthyChildren.org)
+  publisher: American Academy of Pediatrics
+  url: https://www.healthychildren.org/English/health-issues/conditions/chronic/Pages/default.aspx
+  used_for: rung 3 (living with a chronic condition, for families)
+- title: Sibshops
+  publisher: Sibling Support Project
+  url: https://siblingsupport.org/sibshops/
+  used_for: rungs 1 and 2 (siblings' own needs and peer support)
+- title: Understood
+  publisher: Understood.org
+  url: https://www.understood.org/
+  used_for: rung 4 (plain explanations of IEPs and 504 plans for families)
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+license: CC-BY-4.0
