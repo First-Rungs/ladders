@@ -1,5 +1,7 @@
 # Operations log (newest first)
 
+- 7 Dec 2026: Callings B review: U42 sports-officiating checked against the live ladder (landed in #804) and ticked; covers the calling through competitive games and mentoring a new official; an instructor or assessor rung noted as a follow-up. Web: none.
+
 ## Mon 7 Dec 2026 — Callings B: Service Club Leadership 1.0.0 draft (unpaid callings U44, PR #876)
 - New skill ladder, Leadership & service, five rungs, 20 can-dos; member to club president, top rung trains club officers (ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2, Mentoring 70 and the live Planning a Service Project 4; no new gate. needs review: #876. Web: 1 search, about 15 link checks.
 
