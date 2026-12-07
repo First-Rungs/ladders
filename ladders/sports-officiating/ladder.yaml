@@ -1,0 +1,78 @@
+id: sports-officiating
+name: Sports Officiating
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: sports-officiating
+summary: >-
+  Refereeing and officiating team sports: from knowing the rules and signals and keeping score, through a governing body's entry course and first games with a mentor, to managing competitive games fairly and calmly with a crew.
+why_it_matters: >-
+  No game happens without officials, and many youth leagues are short of them. Officiating builds rules knowledge, quick fair judgment and composure under pressure, and it is paid work many teens can start with training.
+scope: >-
+  Officiating soccer, basketball and volleyball, the three sports whose field ladders this counts toward, and other team sports by the same path: rules and signals, scorekeeping and clock work, a governing body's entry course (for example U.S. Soccer's Grassroots referee course, a USA Volleyball region's junior official training or a local basketball officials' association), first games with an assignor and a mentor, and game management with a crew. Each governing body sets its own course, minimum age, license levels and fees; First Rungs names none of them as rules and points to the body. Counts toward Soccer rung 35, Basketball rung 30 and Volleyball rung 30, for the officiating route only. Officiating a game for other people's children follows the ratified Volleyball rung 30 helper and official gate (an assignor and an adult responsible for the venue; abuse of a young official reported at once); this ladder adds no new gate. Coaching belongs to Coaching.
+rungs:
+- slug: rules-signals-and-the-table
+  name: Rules, Signals and the Table
+- slug: first-games-with-a-mentor
+  name: First Games with a Mentor
+- slug: managing-the-game
+  name: Managing the Game
+- slug: competitive-games-and-a-crew
+  name: Competitive Games and a Crew
+counts_toward:
+- ladder: soccer
+  rung: 35
+- ladder: basketball
+  rung: 30
+- ladder: volleyball
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - soccer
+  - basketball
+  - volleyball
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Grassroots Referee license
+  issuer: U.S. Soccer (through state referee programs)
+  rung: 2
+  url: https://www.ussoccer.com/referees
+  note: Entry license for small-sided youth games; course, age and fees set by U.S. Soccer and the state program.
+- credential: Junior or regional referee and scorer certification
+  issuer: USA Volleyball regions
+  rung: 2
+  url: https://usavolleyball.org/resources-for-officials/
+  note: Requirements set by each region.
+sources:
+- title: Referees
+  publisher: U.S. Soccer
+  url: https://www.ussoccer.com/referees
+  used_for: the Grassroots referee path at rungs 2 to 4
+- title: Resources for officials
+  publisher: USA Volleyball
+  url: https://usavolleyball.org/resources-for-officials/
+  used_for: junior and regional referee and scorer training at rungs 1 and 2
+- title: Laws of the Game
+  publisher: The IFAB
+  url: https://theifab.com/laws
+  used_for: pointed to for soccer rules; never restated
+- title: Basketball rules
+  publisher: NFHS
+  url: https://www.nfhs.org/sports/basketball/rules/
+  used_for: pointed to for school basketball rules; never restated
+- title: National Association of Sports Officials
+  publisher: NASO
+  url: https://www.naso.org/
+  used_for: officials' education, game management and the problem of abuse of officials at rungs 3 and 4
+- title: U.S. Center for SafeSport
+  publisher: U.S. Center for SafeSport
+  url: https://uscenterforsafesport.org/
+  used_for: safeguarding training where a program requires it of officials
+license: CC-BY-4.0
