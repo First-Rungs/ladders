@@ -15,7 +15,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 5. [x] `general-construction` General Construction and Site Work (field, authored; Trades & making; coverage row 45; **likely Safety Gate:** power tools, heights, trenches, site work) · PR https://github.com/First-Rungs/ladders/pull/815 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
 6. [x] `plastics-and-rubber-processing` Plastics and Rubber Processing (field, authored; Trades & making; coverage row 55; **likely Safety Gate:** hot moulding machines, fumes) · PR https://github.com/First-Rungs/ladders/pull/817 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
 7. [x] `glass-and-ceramics-production` Glass and Ceramics Production (field, authored; Trades & making; coverage row 65; **likely Safety Gate:** kilns, furnaces, hot glass, silica dust) · PR https://github.com/First-Rungs/ladders/pull/820 (drafted 7 Dec 2026 by stream wave-left) · review: PASS WITH FIXES
-8. [ ] `communication-studies` Communication and Media Studies (field, authored; Language & communication; coverage row 75; **likely Safety Gate:** none expected)
+8. [x] `communication-studies` Communication and Media Studies (field, authored; Language & communication; coverage row 75; **likely Safety Gate:** none expected) · PR https://github.com/First-Rungs/ladders/pull/822 (drafted 7 Dec 2026 by stream wave-left) · review: PASS
 
 ## Held for Jordan
 
