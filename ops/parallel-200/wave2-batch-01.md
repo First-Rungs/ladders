@@ -24,7 +24,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 12. [x] `flag-football` Flag Football (skill, authored; Athletics; counts toward: american-football (this batch)) · PR #746 · review: PASS WITH FIXES
 13. [x] `throwing-and-catching` Throwing and Catching (skill, authored; Athletics; counts toward: american-football (this batch), baseball-and-softball (this batch)) · PR #748 · review: PASS (gates held for Jordan)
 14. [x] `volleyball` Volleyball (field, authored; Athletics; parent of: volleyball-passing-and-setting, volleyball-serving, sports-officiating) · PR #750 · review: PASS WITH FIXES (rung 25 gate held for Jordan)
-15. [x] `volleyball-passing-and-setting` Volleyball Passing and Setting (skill, authored; Athletics; counts toward: volleyball (this batch)) · PR https://github.com/First-Rungs/ladders/pull/PRNUM (drafted 7 Dec 2026 by stream wave-left) · review: pending
+15. [x] `volleyball-passing-and-setting` Volleyball Passing and Setting (skill, authored; Athletics; counts toward: volleyball (this batch)) · PR https://github.com/First-Rungs/ladders/pull/796 (drafted 7 Dec 2026 by stream wave-left) · review: pending
 16. [ ] `volleyball-serving` Volleyball Serving (skill, authored; Athletics; counts toward: volleyball (this batch))
 17. [ ] `tennis` Tennis (field, reference; Athletics; parent of: tennis-strokes; reference: map USTA NTRP; ITF World Tennis Number side by side, no can-dos, version 0.1.0; may gain light rung pages after the pending reference ruling)
 18. [ ] `tennis-strokes` Tennis Strokes (skill, authored; Athletics; counts toward: tennis (this batch))
