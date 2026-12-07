@@ -48,6 +48,10 @@ ways_to_learn:
   title: 4-H programs (clubs, camps and projects)
   url: https://4-h.org/programs/
   sponsor: false
+- kind: program
+  title: 'Reading Partners: become a volunteer literacy tutor (an example of a structured literacy tutoring program)'
+  url: https://readingpartners.org/volunteer/
+  sponsor: false
 - kind: article
   title: The Science of Learning (Deans for Impact)
   url: https://www.deansforimpact.org/tools-and-resources/the-science-of-learning
