@@ -6,7 +6,7 @@
 
 **Counts toward.** Not claimed. Conservation and Natural Resources rungs 0 to 10 include can-dos this ladder does not teach (for example naming local habitats and food webs), so no rung is met whole under the strict rule.
 
-**Safety.** 1-hands-1 carries the ratified Conservation rung 15 workday gate; 2-hands-1 the ratified Conservation rung 35 crew gate; 3-hands-1 the ratified Conservation rung 90 crew-lead gate; 4-hands-2 (saw work) the ratified Forestry rung 60 gate, with crosscut saws named beside chainsaws as the land manager's sawyer program treats them. If the reviewer judges naming crosscut saws an extension, it is the one item to hold for Jordan. No other new gate.
+**Safety.** 1-hands-1 carries the ratified Conservation rung 15 workday gate; 2-hands-1 the ratified Conservation rung 35 crew gate; 3-hands-1 the ratified Conservation rung 90 crew-lead gate; 4-hands-2 (chainsaw clearing) the ratified Forestry rung 60 gate word for word. The draft also named crosscut saws under that gate; the Independent Review narrowed the can-do to chainsaw work and left crosscut saws to the land manager's sawyer program, unrated, so no new gate element remains.
 
 **Automation check.** No can-do is work AI or robots do routinely on trails.
 

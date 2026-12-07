@@ -14,7 +14,7 @@ can_dos:
     mentor_check: Read the plan and ask the land manager.
   - id: trail-stewardship-4-hands-2
     facet: hands
-    text: Can clear downed trees from a trail as an adult under the land manager's sawyer program.
+    text: Can clear downed trees from a trail with a chainsaw as an adult under the land manager's sawyer program.
     mentor_check: Ask the land manager for the sawyer certification and watch a session.
   - id: trail-stewardship-4-hands-3
     facet: hands
@@ -34,7 +34,7 @@ next:
     rung: 40
 safety:
   - can_do: trail-stewardship-4-hands-2
-    why: Safety Gate. Chainsaw work, tree felling, climbing trees with ropes and work on a wildland or prescribed fire are adult work. A learner who is a minor watches from outside the work zone and does not take part. As an adult, the learner runs a chainsaw only after a recognised chainsaw safety course, in full protective gear (helmet with face and ear protection, chaps or chainsaw trousers, gloves and boots), and fells trees only under a qualified faller who sets which trees they may cut. This is the ratified Forestry rung 60 gate; on trails, crosscut saw work is treated the same way, under the land manager's sawyer program.
+    why: Safety Gate. Chainsaw work, tree felling, climbing trees with ropes and work on a wildland or prescribed fire are adult work. A learner who is a minor watches from outside the work zone and does not take part. As an adult, the learner runs a chainsaw only after a recognised chainsaw safety course, in full protective gear (helmet with face and ear protection, chaps or chainsaw trousers, gloves and boots), and fells trees only under a qualified faller who sets which trees they may cut. This is the ratified Forestry rung 60 gate.
     tier: gate
 credentials: []
 ways_to_learn:
@@ -72,4 +72,4 @@ Plans work the land manager has not approved; crews stop when the learner is awa
 - `trail-stewardship-4-heart-1`: Ask volunteers and the land manager.
 
 ## Safety
-- `trail-stewardship-4-hands-2` (Safety Gate): Safety Gate. Chainsaw work, tree felling, climbing trees with ropes and work on a wildland or prescribed fire are adult work. A learner who is a minor watches from outside the work zone and does not take part. As an adult, the learner runs a chainsaw only after a recognised chainsaw safety course, in full protective gear (helmet with face and ear protection, chaps or chainsaw trousers, gloves and boots), and fells trees only under a qualified faller who sets which trees they may cut. This is the ratified Forestry rung 60 gate; on trails, crosscut saw work is treated the same way, under the land manager's sawyer program.
+- `trail-stewardship-4-hands-2` (Safety Gate): Safety Gate. Chainsaw work, tree felling, climbing trees with ropes and work on a wildland or prescribed fire are adult work. A learner who is a minor watches from outside the work zone and does not take part. As an adult, the learner runs a chainsaw only after a recognised chainsaw safety course, in full protective gear (helmet with face and ear protection, chaps or chainsaw trousers, gloves and boots), and fells trees only under a qualified faller who sets which trees they may cut. This is the ratified Forestry rung 60 gate.
