@@ -127,7 +127,7 @@ U43. [x] community-volunteering (skill, Leadership & service; existing: communit
 U44. [ ] service-club-leadership (skill, Leadership & service). Service Club Leadership.
 U45. [ ] habitat-building (skill, Trades & making). Home Building for Others.
 U46. [x] charitable-giving (skill, Business & money). Charitable Giving and Philanthropy. Ladder PR https://github.com/First-Rungs/ladders/pull/877 (draft 1.0.0; Callings B; no new Safety Gate).
-U47. [ ] community-organizing (skill, Leadership & service). Community Organizing and Advocacy.
+U47. [x] community-organizing (skill, Leadership & service). Community Organizing and Advocacy. Ladder PR https://github.com/First-Rungs/ladders/pull/881 (draft 1.0.0; Callings B; no new Safety Gate).
 U48. [x] emergency-preparedness (skill, Leadership & service; existing: emergency-preparedness). Emergency Preparedness. Checked 7 Dec by Callings B: the live skill ladder (draft 1.0.0) covers household preparedness up to a Preparedness Leader rung that runs projects and teaches a younger group; CERT is U16 and Emergency Management holds the trainer level; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/839.
 U49. [x] budgeting (skill, Business & money; existing: budgeting). Budgeting. Checked 7 Dec by Callings B: the live skill ladder (draft 1.0.0) covers household budgeting up to a shared household budget and counts toward Personal Finance 20, which holds the master level; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/840.
 U50. [x] civil-air-patrol-service (skill, Technology). Civil Air Patrol Service. Ladder PR https://github.com/First-Rungs/ladders/pull/878 (draft 0.1.0 reference skill ladder; Callings B; Civil Air Patrol added to VOICE_ALLOW; no new Safety Gate).
