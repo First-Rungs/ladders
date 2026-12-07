@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Mon 7 Dec 2026 — Callings B: Partnership and Marriage 1.0.0 draft (unpaid callings U36, PR #872)
+- New skill ladder, Family & home, five rungs, 20 can-dos; relationship education, not therapy; top rung trains mentor couples (ruling 8b). Catalog row, icon, dossier. Rung 5 gate applies ratified Mentoring 70 with an added domestic violence screening sentence, held for Jordan. needs review: #872. Web: 0 searches, about 15 link checks.
+
 - 7 Dec 2026: Cleanup (D): ops/FOR-JORDAN.md Money and accounts: the Resend thank-you email set-up steps removed (Jordan set up Resend on 6 Dec: domain verified, RESEND_API_KEY and THANKS_FROM set) and replaced by one check on THANKS_REPLY_TO. Web use: none. needs review: #892.
 
 - 7 Dec 2026: Cleanup (C, data refresh): tools/field-riasec.mjs rerun (255 fields, all with profiles; Food and Beverage Service and Human Resources rows refreshed) and the questionnaire coverage figures re-measured in docs/QUESTIONNAIRE.md (q2: 255 of 255 fields reach a top ten over 20,000 random answer sets); job-by-job AI bands added to the 8 opportunities articles of wave 5 part 2 (#758); career-gap analysis rerun with new tools/career-gaps.mjs (reproduces the 6 Dec figures): 21 mapping fixes, 82 careers still with no field ladder (69 need one of 30 candidates, 13 left for review), G16 to G30 queued by yearly openings (G24 water-and-wastewater-treatment is a new id). Web use: none.
