@@ -993,6 +993,8 @@
 
 - 6 Dec 2026: /api/request throttle (branch api/request-throttle): per-visitor limits using a salted IP hash with no raw IP kept (one counted request per page per day, 20 an hour, 100 a day, 429 with Retry-After), concurrent presses collapsed into one GitHub write, button shows "Please try again later" on 429, tests. Protects the forms' shared GITHUB_TOKEN. PR #788.
 - 6 Dec 2026: Independent review of #788 (/api/request throttle): PASS (reviewer added a test for the allowlist and the 429 path), docs/reviews/request-throttle.md. The "Please try again later" label is routine error text; merged.
+- 7 Dec 2026: Manufacturing Technology (`manufacturing-technology`) 1.0.0 draft field ladder (career gaps G6), 11 rungs, 44 can-dos; maps 29 careers on /careers/; 2 new Safety Gates held for Jordan. PR #855. Web use: link checks by curl only.
+
 - 7 Dec 2026: Retail and Customer Service (`retail-and-customer-service`) 1.0.0 draft field ladder (career gaps G3), 11 rungs, 44 can-dos; maps 10 careers on /careers/; 1 new Safety Gate held for Jordan. PR #854. Web use: link checks by curl only.
 
 - 7 Dec 2026: Pharmacy (`pharmacy`) 1.0.0 draft field ladder (career gaps G11), 11 rungs, 42 can-dos; maps 3 careers on /careers/; 3 new Safety Gates held for Jordan. PR #853. Web use: link checks by curl only.
@@ -1054,6 +1056,8 @@
 
 - 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
 - 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+- 7 Dec 2026: Independent review of #855 (Manufacturing Technology, G6): PASS WITH FIXES (rungs 90 and 100 recalibrated), docs/reviews/manufacturing-technology.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+
 - 7 Dec 2026: Independent review of #854 (Retail and Customer Service, G3): PASS WITH FIXES (rungs 90 and 100 recalibrated), docs/reviews/retail-and-customer-service.md. One new Safety Gate held for Jordan. Web use: curl link checks only.
 
 - 7 Dec 2026: Independent review of #836 (Painting and Finishing, G12): PASS WITH FIXES (rung 90 and 100 examples recalibrated), docs/reviews/painting-and-finishing.md. Three new Safety Gates held for Jordan. Web use: curl link checks only.
