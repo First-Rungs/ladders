@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Mon 7 Dec 2026 — Callings B: Citizen Science 1.0.0 draft (unpaid callings U37, PR #879)
+- New skill ladder, Sciences & math, four rungs, 15 can-dos; top rung leads and trains observers (Master Naturalist depth; ruling 8b). Catalog row, icon, dossier. Gate carries ratified Conservation 20 for water sampling; parent notes on location privacy; no new gate. needs review: #879. Web: 0 searches, about 15 link checks.
+
 ## Mon 7 Dec 2026 — Callings B: Civil Air Patrol Service 0.1.0 draft reference skill ladder (unpaid callings U50, PR #878)
 - Reference skill ladder, Technology, five rungs: Cadet Program phases and awards to the Spaatz Award, then adult member service and training (ruling 8b). Civil Air Patrol and the ladder id added to VOICE_ALLOW. Safety lines point to ratified Aviation (Piloting), Search and Rescue Basics and Emergency Management gates; no new gate. needs review: #878. Web: 0 searches, 5 page reads, about 20 link checks.
 
