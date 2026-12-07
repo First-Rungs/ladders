@@ -73,11 +73,14 @@ The weekly ask (element 1) and the newsletter (element 5) point to the same fiel
 
 ## How the Field of the week is chosen
 
-The field is the top of the "Ladders needing contributors" ranking (/contribute/ladders-needing-contributors/): ladders that are not yet Expert reviewed, have no named Ladder Maintainer, or both, ranked by how many career pages list them. A field reaches more young people's futures the more careers depend on it, so its review matters most.
+Community demand comes first and the "Ladders needing contributors" ranking second (Jordan, 7 Dec 2026). This way, interviews with children and teens can be lined up in the fields people ask for.
 
+- **Demand score** for each field ladder: request-button presses in the last 8 weeks for the field ladder, its skill ladders and the careers whose main ladder it is. The counts are totals only, from the same private intake counts the site builds from (`catalog/request-counts-8w.json`, written by `tools/request-counts.mjs`). Once the interview sign-up exists, each interview application for the field counts 3 points. The hook is ready: `catalog/interview-counts.json` (`{ "field": { "<ladder id>": n } }`), read by `loadInterviewCounts`.
+- **Order:** fields with at least 5 demand points come first, highest score first. Ties go to the better needs-contributors rank. Every field under 5 points follows in needs-contributors order: ladders that are not yet Expert reviewed, have no named Ladder Maintainer, or both, ranked by how many career pages list them. While demand is low, this is the same as the needs ranking alone.
 - Only field ladders are featured. A skill ladder is reviewed with its field.
-- A field featured in the 8 weeks before is skipped, and the next field in the ranking is taken.
-- `node tools/field-of-week.mjs` prints the pick for the coming week. `node tools/field-of-week.mjs --add --seek "<who First Rungs is looking for>"` adds the row.
+- A field featured in the 8 weeks before is skipped, however high its demand, and the next field in the order is taken. Writing's one-day run on 6 Dec 2026 does not count: its row was moved to 13 Dec.
+- `node tools/field-of-week.mjs` prints the top 5 candidates for the coming week, each with its demand score, demand rank and needs-contributors rank, so the choice is visible.
+- `node tools/field-of-week.mjs --add --seek "<who First Rungs is looking for>"` adds the row for the top candidate.
 - The run that adds the row writes `who_we_seek` by hand: the exact practitioners, by their field's own titles and credentials, plural, without names. `notes` records the rank and what the ladder needs.
 - **The pick is locked once its week starts.** The ranking is recomputed only when the next week's row is added, so a later change in the ranking takes effect the following week. The one exception: in the first days of a week the Coordinator may switch that week's pick, recording why in `notes` (7 Dec 2026: Public Speaking overtook Writing, 666 to 661 career pages, after the career-gap mappings; Writing moved to the next week, and since it was shown for one day only the 8-week skip does not apply to it).
 - `catalog/field-of-week.csv` columns: `week_start` (a Sunday, YYYY-MM-DD), `ladder_id`, `who_we_seek`, `notes`. The site shows the row whose week has started most recently. `npm test` checks every row and the rendered section.

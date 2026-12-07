@@ -4,11 +4,12 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { readFow, currentFow, pickFow, recentlyFeatured, weekStartOn, fowSection, fowWeeks, fowItem, fowBanner, fowHeadJs, bannerLine, weekLabel, FOW_JS, FOW_DISMISS_KEY, FOW_COLUMNS, DATE } from '../site/field-of-week.mjs';
 import { hasMaintainer } from '../site/needs-contributors.mjs';
-import { loadLadders } from '../tools/field-of-week.mjs';
+import { loadLadders, demandScores, rankCandidates, loadInterviewCounts, DEMAND_MIN, INTERVIEW_WEIGHT } from '../tools/field-of-week.mjs';
 import { FORMS } from '../api/_forms.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -44,6 +45,43 @@ test('pick rule: top field ladder of the ranking, skipping fields featured in th
   assert.equal(pickFow([fake('s', 'skill')], [], '2026-12-06'), null);
   assert.equal(weekStartOn('2026-12-06'), '2026-12-06');
   assert.equal(weekStartOn('2026-12-07'), '2026-12-13');
+});
+
+const needRow = (id, rank, size = 'field') => ({ ladder: { id, size, name: id }, rank, careers: 100 - rank });
+const D = (o) => Object.fromEntries(Object.entries(o).map(([k, score]) => [k, { requests: score, interviews: 0, score }]));
+
+test('demand score: presses for the field, its skill ladders and its careers, plus 3 × interview applications', () => {
+  const byId = { f: { id: 'f', size: 'field' }, g: { id: 'g', size: 'field' }, s: { id: 's', size: 'skill', counts_toward: [{ ladder: 'f', rung: 20 }] } };
+  const careers = [{ onet_soc: '11-1111.00', primary: 'f' }, { onet_soc: '22-2222.00', primary: 'g' }];
+  const recent = { ladder: { f: 2, s: 3, g: 1 }, career: { '11-1111.00': 4, '22-2222.00': 1 } };
+  const d = demandScores({ fields: [byId.f, byId.g], byId, careers, recent, interviews: { g: 2 } });
+  assert.deepEqual(d.f, { requests: 9, interviews: 0, score: 9 });
+  assert.deepEqual(d.g, { requests: 2, interviews: 2, score: 2 + INTERVIEW_WEIGHT * 2 });
+  assert.equal(INTERVIEW_WEIGHT, 3);
+  assert.deepEqual(loadInterviewCounts(fs.mkdtempSync(path.join(os.tmpdir(), 'fr-int-'))), {}, 'no interview sign-up yet: nothing counted');
+});
+
+test('pick order: demand first (ties by needs rank), fields under the minimum by needs rank', () => {
+  const needs = [needRow('a', 1), needRow('s', 2, 'skill'), needRow('b', 2), needRow('c', 3), needRow('d', 4)];
+  const ids = (demand, rows = []) => rankCandidates({ needs, rows, weekStart: '2026-12-20', demand }).map((c) => c.ladder.id);
+  assert.deepEqual(ids(D({ c: 7, d: 12 })), ['d', 'c', 'a', 'b'], 'demand leads');
+  assert.deepEqual(ids(D({ c: 6, b: 6 })), ['b', 'c', 'a', 'd'], 'a tie goes to the better needs rank');
+  assert.deepEqual(ids(D({ d: DEMAND_MIN - 1, c: 1 })), ['a', 'b', 'c', 'd'], 'below the minimum: the needs ranking, as before');
+  assert.deepEqual(ids({}), ['a', 'b', 'c', 'd'], 'no demand data: the needs ranking');
+  assert.equal(DEMAND_MIN, 5);
+  const top = rankCandidates({ needs, rows: [], weekStart: '2026-12-20', demand: D({ d: 12 }) })[0];
+  assert.equal(top.demandRank, 1); assert.equal(top.needsRank, 4);
+});
+
+test('pick order keeps the skip rule: a field featured in the 8 weeks before is passed over, however high its demand', () => {
+  const needs = [needRow('a', 1), needRow('b', 2), needRow('c', 3)];
+  const demand = D({ c: 50 });
+  const ids = (rows) => rankCandidates({ needs, rows, weekStart: '2026-12-20', demand }).map((x) => x.ladder.id);
+  assert.deepEqual(ids([{ week_start: '2026-12-13', ladder_id: 'c' }]), ['a', 'b']);
+  assert.deepEqual(ids([{ week_start: '2026-10-25', ladder_id: 'c' }]), ['a', 'b'], '8 weeks back still counts');
+  assert.deepEqual(ids([{ week_start: '2026-10-18', ladder_id: 'c' }]), ['c', 'a', 'b'], '9 weeks back no longer counts');
+  // Writing's one-day run on 6 Dec was moved to 13 Dec, so the CSV holds only the week it is really featured.
+  assert.ok(!rows.some((r) => r.ladder_id === 'writing' && r.week_start === '2026-12-06'));
 });
 
 test('the entry on show is the newest week that has started', () => {

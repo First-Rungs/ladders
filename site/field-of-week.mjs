@@ -27,7 +27,7 @@ export function recentlyFeatured(rows, weekStart) {
   return new Set(rows.filter((r) => t(r.week_start) >= from && t(r.week_start) < t(weekStart)).map((r) => r.ladder_id));
 }
 
-// The pick for weekStart: the highest-ranked field ladder in the needs ranking not featured in the last 8 weeks.
+// The needs-only pick (the fallback when demand is low; tools/field-of-week.mjs rankCandidates puts demand first).
 export function pickFow(needs, rows, weekStart) {
   const skip = recentlyFeatured(rows, weekStart);
   const r = needs.find((x) => x.ladder.size === 'field' && !skip.has(x.ladder.id));
