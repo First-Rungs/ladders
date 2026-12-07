@@ -31,7 +31,7 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
 
 ## Money and accounts
 - **Create the First Rungs YouTube channel and Kit newsletter account, under First Rungs' own email (Jordan, 7 Dec 2026).** Episode 1 features one confirmed Ladder Maintainer; the video buttons and interview prompt wait on both accounts and legal review (docs/GROWTH.md, docs/VIDEOS.md).
-- **Social links (hold on PR #376): resolved for Facebook, 7 Dec 2026.** You created the public First Rungs Facebook group (https://www.facebook.com/groups/1682104017051578); the footer, /contribute/ and /contribute/connectors/ now link to it (branch site/facebook-group, replaces #376, which can be closed). LinkedIn stays out until a First Rungs LinkedIn page exists; nothing to do until then.
+- Facebook group: done, 7 Dec 2026. The footer, /contribute/ and /contribute/connectors/ link to the public First Rungs Facebook group you created (https://www.facebook.com/groups/1682104017051578); the old social-links PR #376 is closed as superseded. LinkedIn waits until a First Rungs LinkedIn page exists. Nothing to do.
 - Hosting: Vercel (Jordan's personal team, project `ladders`), DNS at Namecheap; live since 4 Dec. Nothing to do.
 - **Check one Vercel setting for the thank-you email (Resend is set up, 6 Dec).** Replies to thank-you emails go nowhere until `THANKS_REPLY_TO` is set. Steps:
   1. vercel.com → project **ladders** → **Settings** → **Environment Variables**. If `THANKS_REPLY_TO` is listed for Production with the value `conduct@firstrungs.org`, stop here: nothing to do.
