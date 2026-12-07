@@ -63,6 +63,18 @@ The rules every page and the app follow, beyond the tokens. The design system pa
 
 - One measure. Running text, ledes, lists of steps, notes, search boxes and results, quiz panels, videos (except the full-width home video, `.vid.full`), dialogs and the climb card stop at `--layout-measure` (680px). Anything wider than text (diagrams, stat lines) stops at the content column, `--layout-content`; grids use the whole container. Data tables with action links (the ladders-needing-contributors and institutions tables) use the whole container too; their links never break inside themselves (`white-space: nowrap`), and below `breakpoint.md` their rows stack as cards. The only other widths are graphic sizes: grid tiles (`--size-grid-*`) and chart figures (`--size-chart`), which keep chart labels near body size.
 
+## Tables
+
+- Every table sits in one `.tablewrap` (`tableWrap()` in site/build.mjs; `/design-system/#c-table`): a labelled region with `tabindex="0"` that scrolls sideways on its own. The page itself is never wider than the screen; `html` and `body` clip sideways overflow as a backstop, and `tools/page-width.mjs` (run in CI) fails if a sampled page is wider than a 375px phone.
+- Cells keep at least `--size-stat-min`, so text is never squeezed to a word per line. The first column (Rung, or the row label) stays put while the rest scrolls. While more of the table lies to the right, its right edge fades and, on phones, a "Scroll →" pill sits over its top right until the reader scrolls; the fade goes at the end.
+- Tables read one row at a time (ladders needing contributors, institutions, the design system's token tables) add `.stack`: on phones their rows become cards instead of scrolling (below `breakpoint.md`; institutions below `breakpoint.sm`). Between there and where they fit, they scroll like any other table.
+
+## Back to top
+
+- Every page but the Climb Card and the mentor guide (a print view) has one back-to-top button, fixed at the bottom right. It appears once the reader is about one and a half screens down. It is a `<button>` with `aria-label="Back to top"` and the arrow-up icon, drawn from tokens in both themes.
+- It scrolls smoothly to the top, or jumps there when the device asks for reduced motion, and then moves focus to the logo link.
+- It stays clear of the iPhone home bar and toolbar (safe-area insets), steps aside while a form button or the Field of the week close button is under it, is never printed, and never moves the page.
+
 ## Page tops and headings
 
 - Every page opens the same way: the breadcrumb, an optional eyebrow (`.eyebrow`, the one small uppercase label above a title), one `h1`, then one lede (`.lede`) before the first section. Ladder and rung pages may set their status lines (reviewers, "counts toward") between the title and the lede. Pages rendered from a repository document (the contributing guide, governance, the code of conduct, the questionnaire method) open with the document's own text instead of a lede. The home page title is the single larger `h1`, followed by the brand descriptor line before its lede; every other page, ladder pages and the app included, uses the standard `h1`.

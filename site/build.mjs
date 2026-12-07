@@ -81,7 +81,14 @@ function table(rows) {
   const cells = (r) => r.replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
   const body = rows.filter((r) => !/^\|[\s:|-]+\|$/.test(r));
   const [head, ...rest] = body;
-  return `<table><tr>${cells(head).map((c) => `<th>${inline(c)}</th>`).join('')}</tr>${rest.map((r) => `<tr>${cells(r).map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</table>`;
+  return tableWrap(`<table><tr>${cells(head).map((c) => `<th scope="col">${inline(c)}</th>`).join('')}</tr>${rest.map((r) => `<tr>${cells(r).map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</table>`, `Table: ${cells(head).map((c) => c.replace(/[*_`\[\]]|\([^)]*\)/g, '')).filter(Boolean).join(', ')}`);
+}
+// Wide tables (/design-system/#c-table, brand/DESIGN-RULES.md "Tables"): every table sits in one .tablewrap, a labelled,
+// focusable region that scrolls sideways on its own, so the page is never wider than the screen. The first column stays
+// put while the rest scrolls; SITE_UI_JS fades the right edge while there is more to see. `stack` marks the tables whose
+// rows become cards on phones (ladders needing contributors, the design system's token tables): no scrolling there.
+function tableWrap(html, label, cls = '') {
+  return `<div class="tablewrap${cls ? ` ${cls}` : ''}" role="region" tabindex="0" aria-label="${String(label).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')}">${html}</div>`;
 }
 // ---------- analytics: Plausible (cookieless, no personal data), off when no script ID ----------
 // site/analytics.json {"plausibleScriptId": "<id>" | null}; the PLAUSIBLE_SCRIPT_ID env var overrides it.
@@ -147,7 +154,7 @@ function write(rel, html) {
   html = markNav(rel, html);
   const file = path.join(out, rel, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html.replace(SOCIAL_MARK, () => socialTags(rel)).replace(FOW_BAR_MARK, () => (isCardPath(rel) ? '' : FOW.bar)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) || isVideoJoinPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
+  fs.writeFileSync(file, html.replace(SOCIAL_MARK, () => socialTags(rel)).replace(FOW_BAR_MARK, () => (isCardPath(rel) ? '' : FOW.bar)).replace(SITE_UI_MARK, () => (isCardPath(rel) || isPrintViewPath(rel) ? '' : SITE_UI)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) || isVideoJoinPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
 }
 const FACET = { head: 'Head', hands: 'Hands', heart: 'Heart' };
 const FACET_LONG = { head: 'what they know', hands: 'what they can do', heart: 'how they carry it' };
@@ -225,6 +232,28 @@ const FOW = (() => {
   return { today, weeks, cur, bar: cur ? fowBanner({ ...cur, esc, ui }) : '', head: cur ? `<script>${fowHeadJs(cur.entry.week_start)}</script>` : '' };
 })();
 const FOW_BAR_MARK = '<!--@FOWBAR-->';
+// Site UI script, one small script on every page (site/styles.css "Wide tables" and "Back to top"; /design-system/):
+// 1. Each .tablewrap and the compare table's .cmpwrap gets .tw-more while more of it lies to the right (the edge fades)
+//    and .tw-moved once scrolled (a rule beside the sticky first column); on phones a "Scroll →" pill shows until then.
+// 2. The back-to-top button shows after about one and a half screens, steps aside (.is-dodge) when a form button or the
+//    Field of the week close button is under it, scrolls smoothly to the top (instantly with reduced motion) and moves
+//    focus to the logo link. The Climb Card and the mentor guide (a print view) leave it out.
+const SITE_UI_MARK = '<!--@SITEUI-->';
+const SITE_UI_JS = `(function(){var d=document,w=window;
+function tw(el){var x=el.scrollWidth-el.clientWidth,l=el.scrollLeft;el.classList.toggle('tw-more',x>1&&l<x-1);el.classList.toggle('tw-moved',l>1)}
+function hook(el){if(el._tw)return;el._tw=1;if(el.classList.contains('tablewrap')&&!el.classList.contains('stack')){var s=d.createElement('span');s.className='tw-hint';s.setAttribute('aria-hidden','true');s.textContent='Scroll \\u2192';el.appendChild(s)}tw(el);el.addEventListener('scroll',function(){tw(el)},{passive:true});if(w.MutationObserver&&el.classList.contains('cmpwrap'))new MutationObserver(function(){tw(el)}).observe(el,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden']})}
+function all(){[].forEach.call(d.querySelectorAll('.tablewrap,.cmpwrap'),function(el){el._tw?tw(el):hook(el)})}
+all();w.addEventListener('resize',all);w.addEventListener('load',all);
+var b=d.querySelector('body>.totop');if(!b)return;
+var rm=w.matchMedia?w.matchMedia('(prefers-reduced-motion: reduce)'):{matches:false},q=0;
+function hit(r){var g=8,o=d.querySelectorAll('form button,form input[type=submit],form .btn,.actions .btn,.fowbar-x,.sharerow .btn,button.send');for(var i=0;i<o.length;i++){var e=o[i].getBoundingClientRect();if(e.width&&e.right>r.left-g&&e.left<r.right+g&&e.bottom>r.top-g&&e.top<r.bottom+g)return true}return false}
+function upd(){q=0;var on=w.pageYOffset>w.innerHeight*1.5;b.classList.toggle('is-on',on);b.classList.toggle('is-dodge',on&&hit(b.getBoundingClientRect()))}
+function ask(){if(!q)q=(w.requestAnimationFrame||setTimeout)(upd)}
+w.addEventListener('scroll',ask,{passive:true});w.addEventListener('resize',ask);upd();
+b.addEventListener('click',function(){w.scrollTo({top:0,left:0,behavior:rm.matches?'auto':'smooth'});var h=d.querySelector('header.site .brand');if(h)try{h.focus({preventScroll:true})}catch(e){h.focus()}});
+})();`;
+const SITE_UI = `<button class="totop" type="button" aria-label="Back to top">${svgIcon('ui/arrow-up.svg', 20, 'ui arrow-up')}</button><script>${SITE_UI_JS}</script>`;
+const isPrintViewPath = (rel) => /^ladders\/[^/]+\/mentor-guide$/.test(rel);
 // Preload the two body weights so the text is set in Atkinson at first paint: without it the font swap re-wraps the
 // Field of the week bar on narrow screens (3 lines to 2 at 375 px) and shifts the page under it.
 const FONT_PRELOAD = [400, 700].map((w) => `<link rel="preload" href="/fonts/atkinson-hyperlegible-next-latin-${w}-normal.woff2" as="font" type="font/woff2" crossorigin>`).join('');
@@ -405,7 +434,7 @@ ${THEME_TOGGLE}
 <nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>${FOW_BAR_MARK}
 <main id="main"><div class="wrap">${wide ? '' : '<div class="col">'}${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}${wide ? '' : '</div>'}</div></main>
 <footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
-<script>${THEME_JS}${FOW.cur ? FOW_JS : ''}</script>
+<script>${THEME_JS}${FOW.cur ? FOW_JS : ''}</script>${SITE_UI_MARK}
 </body></html>`;
 }
 // Minutes a review takes: about 4 a rung, never under 10 (also on the review page), shown as a friendly phrase
@@ -432,7 +461,7 @@ const standardsTable = (l) => {
     return `<tr><td>${r ? `<a href="/ladders/${l.id}/${r.key}/">${n}</a>` : n}</td>${stds.map((s) => `<td>${levelsAt(s, n).map((m) => levelLink(s, m)).join(', ') || '<span class="hint">no level here</span>'}</td>`).join('')}</tr>`;
   }).join('');
   return `<h2>The standards, side by side</h2><p>Each level name links to its publisher. The placements are First Rungs' own; the descriptions belong to the publishers, so read them there.</p>
-<table><tr><th>Rung</th>${stds.map((s) => `<th><a href="${esc(s.url)}">${esc(s.name)}</a></th>`).join('')}</tr>${rows}</table>
+${tableWrap(`<table><tr><th scope="col">Rung</th>${stds.map((s) => `<th scope="col"><a href="${esc(s.url)}">${esc(s.name)}</a></th>`).join('')}</tr>${rows}</table>`, `The standards, side by side: ${stds.length} standards`, 'std-side')}
 ${stds.filter((s) => s.note).map((s) => `<p class="hint"><strong>${esc(s.name)}.</strong> ${inline(s.note)}</p>`).join('')}`;
 };
 const searchText = (l) => esc(`${l.name} ${plainLine(l)} ${l.summary} ${l.family}`.toLowerCase().replace(/\s+/g, ' '));
@@ -1002,7 +1031,7 @@ ${ladderPeople(l)}
       figs.push(`<figure class="chart" aria-label="${esc(alt)}">${themeSvg(fs.readFileSync(f, 'utf8'))}</figure>`);
       return `\n@@FIG${figs.length - 1}@@\n`;
     });
-    const html = md(text, 0).replace(/<p>@@FIG(\d+)@@<\/p>/g, (m, n) => figs[n]).replace(/<table>/g, '<div class="tablewrap"><table>').replace(/<\/table>/g, '</table></div>');
+    const html = md(text, 0).replace(/<p>@@FIG(\d+)@@<\/p>/g, (m, n) => figs[n]);
     const title = l.article.data.title || `What ${l.name} opens up`;
     write(`ladders/${l.id}/opportunities`, page({ title, desc: `Jobs, pay, growth and how AI is changing the first rungs: what the ${l.name} ladder opens up.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 ${l.article.data.status === 'draft' ? `<div class="banner"><strong>Draft.</strong> Numbers as of ${esc(l.article.data.numbers_as_of || '')}. Not yet reviewed by named experts. Work in this field? <a href="/contribute/nominate/?ladder=${l.id}">Offer to review it</a>.</div>` : ''}<h1>${esc(title)}</h1><p class="lede">Jobs, pay, growth and how AI is changing the first rungs: what the ${esc(l.name)} ladder opens up.</p><div class="article">${html}</div>
@@ -1030,7 +1059,7 @@ ${l.size === 'field' ? `<p class="actions"><a class="btn secondary" href="/compa
 
     // Reference rungs: standards and credentials in one table, the caveat once.
     const refTable = isRef && (stds.length || (r.credentials || []).length) ? `<section aria-labelledby="std-h">${secHead('std-h', 'credentials', 'Standards and credentials at this rung')}
-<table class="stdtable"><tr><th scope="col">Standard or exam</th><th scope="col">At this rung</th></tr>${stds.map((s) => { const ms = levelsAt(s, r.rung); return `<tr><td><a href="${esc(s.url)}">${esc(s.name)}</a></td><td>${ms.length ? ms.map((m) => `${levelLink(s, m)}${m.note ? ` <span class="hint">(${inline(m.note)})</span>` : ''}`).join('; ') : '<span class="hint">no level here</span>'}</td></tr>`; }).join('')}${(r.credentials || []).map((c) => `<tr><td>${c.url ? `<a href="${esc(c.url)}">${esc(c.credential)}</a>` : esc(c.credential)}</td><td><span class="hint">Credential from</span> ${esc(c.issuer)}</td></tr>`).join('')}</table>
+${tableWrap(`<table class="stdtable"><tr><th scope="col">Standard or exam</th><th scope="col">At this rung</th></tr>${stds.map((s) => { const ms = levelsAt(s, r.rung); return `<tr><td><a href="${esc(s.url)}">${esc(s.name)}</a></td><td>${ms.length ? ms.map((m) => `${levelLink(s, m)}${m.note ? ` <span class="hint">(${inline(m.note)})</span>` : ''}`).join('; ') : '<span class="hint">no level here</span>'}</td></tr>`; }).join('')}${(r.credentials || []).map((c) => `<tr><td>${c.url ? `<a href="${esc(c.url)}">${esc(c.credential)}</a>` : esc(c.credential)}</td><td><span class="hint">Credential from</span> ${esc(c.issuer)}</td></tr>`).join('')}</table>`, 'Standards and credentials at this rung')}
 <p class="hint">Placements are First Rungs' own; read each level's description at its publisher.</p></section>` : '';
 
     // How to tell: looks like, not yet, evidence, as three labelled rows.
@@ -1211,9 +1240,9 @@ ${ZONE_DIAGRAM}
 <li><b>Master, 90 to 100.</b> Master level: what a highly capable 24-year-old professional can do. Starting early means getting there sooner.</li></ul>
 <p><strong>Skill ladders are steps.</strong> A skill ladder covers one skill within a field, about the size of a single badge or course, and each one counts toward a rung on that field's ladder, so the climb toward mastery never starts over.</p>
 <h2 id="ladders">Ladders</h2><p>Every ladder makes two choices, and every rung is written so an observer can answer yes or no.</p>
-<table><tr><th></th><th>Authored</th><th>Reference</th></tr>
-<tr><th>Field ladder</th><td>First Rungs writes it, 0 to 100</td><td>A leading institution's standard, mapped to 0 to 100</td></tr>
-<tr><th>Skill ladder</th><td>First Rungs writes it, 3 to 5 named rungs</td><td>An existing short credential, mapped to a field rung</td></tr></table>
+${tableWrap(`<table><tr><td></td><th scope="col">Authored</th><th scope="col">Reference</th></tr>
+<tr><th scope="row">Field ladder</th><td>First Rungs writes it, 0 to 100</td><td>A leading institution's standard, mapped to 0 to 100</td></tr>
+<tr><th scope="row">Skill ladder</th><td>First Rungs writes it, 3 to 5 named rungs</td><td>An existing short credential, mapped to a field rung</td></tr></table>`, 'Ladder sizes and kinds')}
 <h2 id="sizes">Field ladders and skill ladders</h2><p><strong>Field ladders</strong> are the size of a working life. They always run from 0, knowing nothing, to 100, master level: what a highly capable 24-year-old can do, with master's-degree depth in knowledge fields or master-craftsperson skill in the trades. A 70 means the same depth of mastery in every field.</p>
 <p><strong>Skill ladders</strong> are the size of a single badge or course: one skill within the field, in a few named rungs, like skiing the whole mountain. Each counts toward a rung of a field ladder, its path to mastery, so nothing is climbed twice.</p>
 <h2 id="kinds">Authored and reference</h2><p>Where no one has defined a field well, First Rungs writes the ladder. Where a leading institution already has a strong standard, we map our scale to theirs and point to them. We never rewrite or copy their work. See <a href="/institutions/">every institution our ladders point to</a>.</p>
@@ -1672,7 +1701,7 @@ write('maintainers', page({ title: 'Ladder Maintainers', crumbs: HOME, body: `
 <h1>Ladder Maintainers</h1><p class="lede">Each field has two or three Ladder Maintainers, who are peers. Being a Ladder Maintainer is a status kept by staying active.</p>
 <h2 id="lead">${esc(LEAD_MAINTAINER.title)}</h2><p><a href="/about/#lead-maintainer">${esc(LEAD_MAINTAINER.name)}</a> is the ${esc(LEAD_MAINTAINER.title)}. He ${LEAD_DUTY}. <a href="/governance/">How First Rungs is run</a></p>
 <h2 id="by-ladder">Ladder Maintainers by ladder</h2>
-<table><tr><th>Ladder</th><th>Maintainers</th></tr>${ladders.map((l) => `<tr><td><a href="/ladders/${l.id}/">${esc(l.name)}</a></td><td>${(l.maintainers || []).length ? l.maintainers.map((m) => esc(typeof m === 'string' ? m : m?.name)).join(', ') : 'None yet. <a href="/contribute/nominate/">Nominate someone, or yourself</a>.'}</td></tr>`).join('')}</table>
+${tableWrap(`<table><tr><th scope="col">Ladder</th><th scope="col">Maintainers</th></tr>${ladders.map((l) => `<tr><td><a href="/ladders/${l.id}/">${esc(l.name)}</a></td><td>${(l.maintainers || []).length ? l.maintainers.map((m) => esc(typeof m === 'string' ? m : m?.name)).join(', ') : 'None yet. <a href="/contribute/nominate/">Nominate someone, or yourself</a>.'}</td></tr>`).join('')}</table>`, 'Ladder Maintainers by ladder')}
 <p>Emeritus Ladder Maintainers are thanked here by name once there are any. Read <a href="/governance/">how Ladder Maintainers are chosen</a>, or <a href="/contribute/maintain/">become a Ladder Maintainer</a>.</p>` }));
 
 write('about', page({ title: 'About', crumbs: HOME, body: `
@@ -1760,7 +1789,7 @@ let instRowHtml, instThead;
 <p class="lede">Leading institutions already set the bar in their fields. Our ladders point to ${n(totalCreds)} credentials from ${n(institutions.length)} of them: badges, certificates, exams and awards a young person can earn on the way past entry level in their field.</p>
 <p class="hint">We point to these institutions; they have not reviewed, approved or endorsed First Rungs.</p>
 <form class="search" role="search" action="/institutions/" method="get"><label for="inst-q">Search the institutions</label><div class="sbox"><input id="inst-q" type="search" name="q" autocomplete="off" placeholder="Try Scouting, chess, Utah, university"><button type="submit">Search</button></div><p class="hint" id="inst-status" role="status" aria-live="polite"></p></form>
-<div class="insttable"><table id="inst-table"><caption class="vh">Institutions ranked by credentials pointed to. Select a column heading to sort.</caption>
+<div class="insttable tablewrap stack" role="region" tabindex="0" aria-label="Institutions our ladders point to"><table id="inst-table"><caption class="vh">Institutions ranked by credentials pointed to. Select a column heading to sort.</caption>
 ${instThead}
 <tbody>${institutions.map(rowHtml).join('')}</tbody></table></div>
 <p class="hint" id="inst-empty" hidden>No institution matches that. Try a shorter word.</p>
@@ -2029,7 +2058,7 @@ self.addEventListener('fetch', (e) => {
     esc, inline, md, table, ui, svgIcon, root, iconDir, ladders, byId, families, groupedUnder, ZONES, zoneOf, TAGLINE, DESCRIPTOR,
     demoLadder, demoRung, kindChip, refChip, draftChip, draftBanner, rungBar, rungTrack, fieldCard, fieldGroup, skillChip, familyTiles,
     rungNav, rungHead, rungList, rungJump, accordion, whoMastersBlock, canDosSection, tellSection, credsList, credentialItems, bodySections, waysList, gateBadge, searchBox, resultItem, field, FORMS, COMMON,
-    citation, term, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, adoptersBand, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions,
+    citation, term, FOUNDER_FIGURE, trustBand, madeBand, peopleStrip, adoptersBand, STAT_LINE, pillarList, madeLine, checkSteps, THEME_TOGGLE, HEADER_HTML, instRowHtml, instThead, institutions, standardsTable,
     cardExample: readExample('climb-card.example.json'), cardMismatched: readExample('climb-card.mismatched.example.json'),
   });
   write('design-system', page({ title: 'Design system', desc: 'First Rungs design system reference.', wide: true,
