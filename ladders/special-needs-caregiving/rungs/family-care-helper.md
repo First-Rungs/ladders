@@ -28,7 +28,7 @@ next:
   rung: care-coordinator
 safety:
 - can_do: special-needs-caregiving-2-hands-2
-  why: A child with special health care needs can have a medical emergency (a seizure, breathing trouble, a blocked tube, low blood sugar). The parent agrees beforehand, stays reachable and leaves written notes and the emergency plan; the learner holds a current first aid and CPR certificate and does no clinical task (medicines, tube feeds, suctioning, insulin or seizure medicine) unless the child's clinician has trained and signed off the learner for that task and the parent agrees. This follows the approved Parenting rung 50 and Family Caregiving rung 30 gates, with the clinical-task line from the research row ("clinical tasks need clinician sign-off").
+  why: A child with special health care needs can have a medical emergency (a seizure, breathing trouble, a blocked tube, low blood sugar). The parent agrees beforehand, stays reachable and leaves written notes and the emergency plan; the learner holds a current first aid and CPR certificate and does no clinical task (medicines, tube feeds, suctioning, insulin or seizure medicine) unless the child's clinician has trained and signed off the learner for that task and the parent agrees. This follows the approved Parenting rung 50 and Family Caregiving rung 30 gates, with an added line on clinical tasks, held for Jordan, 7 Dec 2026.
   tier: gate
 - can_do: special-needs-caregiving-2-hands-1
   why: Parents show the routines and set what the learner may help with. Feeding, lifting and positioning follow what the child's therapist or nurse has shown the family.
