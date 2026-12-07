@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Tennis Strokes (tennis-strokes) 1.0.0 draft skill ladder, 5 rungs, 18 can-dos; counts toward Tennis 30 (NTRP 2.5); no Safety Gates. PR #PRNUM, Independent Review pending. Web use: link checks only.
+- 7 Dec 2026: Stream wave-left: Tennis Strokes (tennis-strokes) 1.0.0 draft skill ladder, 5 rungs, 18 can-dos; counts toward Tennis 30 (NTRP 2.5); no Safety Gates. PR #799, Independent Review pending. Web use: link checks only.
 - 7 Dec 2026: Stream wave-left: QUEUE 62 to 64 (data-science, welding, teaching) marked done with the PRs that shipped them (#201, #352, #254); the duplicate brick-building line in ops/parallel-200/wave2-batch-07.md ticked (already merged as #313). PR #795. No web use.
 
 ## Mon 7 Dec 2026 — Ladder Factory: Fatherhood 1.0.0 draft (unpaid callings U8; PRs #793 catalog, #794 ladder)
