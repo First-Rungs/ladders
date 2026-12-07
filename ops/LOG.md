@@ -1,6 +1,11 @@
 # Operations log (newest first)
 
 - 7 Dec 2026: Callings A: Food Bank and Meal Service (food-security-volunteering) 1.0.0 draft skill ladder, unpaid callings U28, PR https://github.com/First-Rungs/ladders/pull/865 (catalog row included; review pending; one new Safety Gate held). Web: about 10 link checks, 1 page read.
+
+## Mon 7 Dec 2026 — Callings B: Youth Ministry 1.0.0 draft (unpaid callings U31, PR #810)
+- New skill ladder, Leadership & service, four rungs, 17 can-dos; top rung trains youth leaders and writes safe-environment policies (ruling 8b); youth protection throughout; neutral across traditions. Catalog row, icon, dossier. Gates apply ratified Teaching and Tutoring and Mentoring 50 and 80; no new gate. needs review: #810. Web: 0 searches, about 12 link checks.
+
+
 - 7 Dec 2026: Stream wave-left: Volleyball Serving (volleyball-serving) 1.0.0 draft skill ladder, 4 rungs, 14 can-dos; counts toward Volleyball 15 (serving strand); no Safety Gates. PR #797, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-serving.md). Web use: none beyond link checks.
 - 7 Dec 2026: Small fixes (branch fix-7dec/interest-profiles): questionnaire interest profiles for the six field ladders without one (American Football, Baseball and Softball, Cosmetology and Barbering, Emergency Communications and Dispatch, Sculpture, Wood Products Manufacturing); nine careers added to catalog/careers.csv. Web: none.
 
