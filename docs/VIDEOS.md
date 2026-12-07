@@ -47,7 +47,7 @@ Status: planned. **Blocked on three things:** the First Rungs YouTube channel ex
    - Field ladder pages, and their skill ladders: **ages 8 to 12** (the 8 to 10 and 11 to 12 bands).
    - General career pages: **ages 11 to 14** (11 to 12 and 13 to 14).
    - Specialized career pages: **ages 15 to 18** (15 to 16 and 17 to 18).
-   - **Specialized** is defined from the BLS typical entry-level education: a bachelor's degree or higher, or a required license or certification, is specialized; every other career is general. This depends on the BLS education column in `data/bls/ep-occupational-projections-2025-35.csv`, which is being restored separately.
+   - **Specialized** is defined from the BLS typical entry-level education: a bachelor's degree or higher, or a required license, is specialized; every other career is general. This depends on the BLS education column in `data/bls/ep-occupational-projections-2025-35.csv`, which is being restored separately.
    - The range appears in the prompt, for example: "Does your child (ages 8–12) want to interview an expert in Writing on camera? Apply here."
    - The sign-up form's age-band question offers only that page's two bands.
 

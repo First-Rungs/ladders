@@ -14,7 +14,7 @@ The unit of growth is the field, not the audience. A week in which one licensed 
 
 Growth runs in three stages, in this order. A stage starts only when the one before it is done.
 
-1. **Expert reviews from people Jordan knows personally.** A dozen or more reviews, from experts Jordan knows, on any ladders where they are genuine experts in the field. Who is asked stays with Jordan and out of this repository (see "Public repository" below).
+1. **Expert reviews from people Jordan knows personally.** A dozen or more reviews from experts Jordan knows. Each expert reviews only a field they actually work in. Who is asked stays with Jordan and out of this repository (see "Public repository" below).
 2. **Then share First Rungs publicly** on Facebook, LinkedIn, X and other networks, from First Rungs' own accounts or from Jordan's own accounts when he chooses to post.
 3. **Only after the site shows traction, approach experts Jordan does not know well.** This includes the weekly "Is this right?" ask in the field's own places (element 1), which waits for this stage.
 
