@@ -95,7 +95,7 @@ U11. [ ] firefighting (field, Leadership & service; broaden: firefighting). Fire
 U12. [ ] foster-and-adoptive-parenting (skill, Family & home). Foster, Adoptive and Kinship Parenting.
 U13. [ ] dementia-caregiving (skill, Family & home). Dementia Caregiving.
 U14. [ ] special-needs-caregiving (skill, Family & home). Caring for a Child with Special Health Care Needs.
-U15. [ ] religious-education-teaching (skill, Leadership & service). Religious Education Teaching.
+U15. [x] religious-education-teaching (skill, Leadership & service). Religious Education Teaching. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/823 (draft 1.0.0, 5 rungs, 21 can-dos; counts toward Faith Leadership and Ministry 30, 50 and Teaching 30; Independent Review pending; no new gate, rung 4 waits on the held Faith Leadership 90 gate).
 U16. [ ] cert (skill, Leadership & service). Community Emergency Response (CERT).
 U17. [ ] search-and-rescue (field, Outdoors). Search and Rescue.
 U18. [ ] emergency-radio-communications (skill, Technology). Emergency Radio Communications.
