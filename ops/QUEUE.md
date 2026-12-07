@@ -73,7 +73,7 @@
 64. [x] teaching (field). Live: Teaching and Tutoring, merged in https://github.com/First-Rungs/ladders/pull/254 (ops/parallel-200 batch 08). Parent of tutoring and teaching-a-skill; feeds Leadership; icon exists.
 65. [x] machining (field, "Machining and CNC"; catalog priority 2, taken by the Ladder Factory when the queue ran out, 5 Dec). PR https://github.com/First-Rungs/ladders/pull/526 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/machining.md; Safety Gates at 25 and 35 wait on Jordan).
 66. [x] aviation-maintenance (field, "Aviation Maintenance"; catalog priority 2, taken by the Ladder Factory when the queue ran out, 6 Dec). FAA A&P certificate anchors the licensed rungs (base license near 70–80, master-level practice at 100, per the licensed-fields ruling); icon exists. Draft 1.0.0; Independent Review: FIX AND RESUBMIT, then PASS, docs/reviews/aviation-maintenance.md; nine Safety Gates approved as written by Jordan, 6 Dec 2026 (option (a)).
-67. [~] (Raised to Jordan as a ruling in ops/FOR-JORDAN.md by Catalog & Taxonomy, 6 Dec 2026; recommendation: one ladder, renamed "UX and UI Design", id unchanged.) **UI/UX scope question (from website review #563).** The reviewer of User Experience Design suggests combining UX and UI into one UI/UX field ladder, since designers now do both. Scope decision for Catalog & Taxonomy (and Jordan if it renames a live ladder); the review's one removal is applied in PR https://github.com/First-Rungs/ladders/pull/625.
+67. [x] Ruled by Jordan, 7 Dec 2026, 2:08 AM: UI and UX are one ladder; `ux-design` renamed "UX and UI Design" with visual interface design can-dos in a minor version, no can-do IDs changed. PR https://github.com/First-Rungs/ladders/pull/803. **UI/UX scope question (from website review #563).** The reviewer of User Experience Design suggests combining UX and UI into one UI/UX field ladder, since designers now do both. Scope decision for Catalog & Taxonomy (and Jordan if it renames a live ladder); the review's one removal is applied in PR https://github.com/First-Rungs/ladders/pull/625.
 
 Items 4–23 come from the catalog's first pass; items 24–43 from the second pass (4 Dec); items 45–64 from the third pass (4 Dec) (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
 
@@ -89,7 +89,7 @@ U5. [x] religious-ministry (field, Leadership & service; broaden: religious-mini
 U6. [x] family-life (field, Family & home; existing: family-life). Family Life and Home Management. Checked 6 Dec by the Ladder Factory: the live ladder (draft 1.0.0) already covers homemaking from rung 0 to master-level family and consumer sciences practice, with teaching and leading family programs at 70 to 100, so it meets ruling 8b; nothing to draft. The research note's plainer public name ("Homemaking and Family Life") would rename a live ladder and is left for Catalog & Taxonomy to raise if wanted.
 U7. [x] coaching (field, Athletics; broaden: coaching). Coaching. Ladder PR https://github.com/First-Rungs/ladders/pull/791 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/coaching.md; five new Safety Gates wait on Jordan).
 U8. [x] becoming-a-father (skill, Family & home). Fatherhood. Catalog row PR https://github.com/First-Rungs/ladders/pull/793; ladder PR https://github.com/First-Rungs/ladders/pull/794 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/becoming-a-father.md; one new Safety Gate waits on Jordan).
-U9. [ ] becoming-a-mother (skill, Family & home). Motherhood.
+U9. [x] becoming-a-mother (skill, Family & home). Motherhood. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/808 (draft 1.0.0, 5 rungs, 28 can-dos; sister of Fatherhood; Independent Review: PASS WITH FIXES, docs/reviews/becoming-a-mother.md; two gates follow Fatherhood's held decision, in FOR-JORDAN).
 U10. [ ] youth-group-leadership (skill, Leadership & service). Youth Group Leadership.
 U11. [ ] firefighting (field, Leadership & service; broaden: firefighting). Firefighting.
 U12. [ ] foster-and-adoptive-parenting (skill, Family & home). Foster, Adoptive and Kinship Parenting.
@@ -111,7 +111,7 @@ U27. [ ] fundraising (skill, Business & money). Fundraising.
 U28. [ ] food-security-volunteering (skill, Food & farming). Food Bank and Meal Service.
 U29. [ ] pastoral-care-and-chaplaincy (skill, Health & care). Pastoral Care and Volunteer Chaplaincy.
 U30. [x] worship-music-leadership (skill, Arts). Worship Music Leadership. Ladder PR https://github.com/First-Rungs/ladders/pull/800 (draft 1.0.0; Callings B; no new Safety Gate).
-U31. [ ] youth-ministry (skill, Leadership & service). Youth Ministry.
+U31. [x] youth-ministry (skill, Leadership & service). Youth Ministry. Ladder PR https://github.com/First-Rungs/ladders/pull/810 (draft 1.0.0; Callings B; no new Safety Gate).
 U32. [ ] interfaith-service (skill, Leadership & service). Interfaith Cooperation.
 U33. [ ] co-op-teaching (skill, Family & home). Co-op Teaching.
 U34. [ ] tutoring (skill, Leadership & service; existing: tutoring). Tutoring.
@@ -119,7 +119,7 @@ U35. [x] grandparenting (skill, Family & home). Grandparenting and Kinship Care.
 U36. [ ] partnership-and-marriage (skill, Family & home). Partnership and Marriage.
 U37. [ ] citizen-science (skill, Sciences & math). Citizen Science.
 U38. [ ] trail-stewardship (skill, Outdoors). Trail and Park Stewardship.
-U39. [ ] horticulture-and-gardening (field, Food & farming; existing: horticulture-and-gardening). Horticulture and Gardening (Master Gardener).
+U39. [x] horticulture-and-gardening (field, Food & farming; existing: horticulture-and-gardening). Horticulture and Gardening (Master Gardener). Checked 7 Dec by Callings B: the live field ladder (draft 1.0.1) already anchors Extension Master Gardener certification at rung 60 and Junior Master Gardener at 30, and its rungs 90 and 100 cover training volunteers and teaching the public, so it meets ruling 8b; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/837.
 U40. [ ] docent-and-interpretation (skill, Heritage & history). Docent and Interpretive Guiding.
 U41. [ ] animal-shelter-volunteering (skill, Outdoors). Animal Shelter Volunteering.
 U42. [ ] sports-officiating (skill, Athletics; existing: sports-officiating). Sports Officiating.
@@ -134,12 +134,12 @@ U50. [ ] civil-air-patrol-service (skill, Technology). Civil Air Patrol Service.
 
 ## Career gaps (from docs/coverage/career-gaps.md, 6 Dec 2026)
 
-Field ladders that would take the most careers off the "No ladder yet" list on /careers/, ranked by yearly openings (BLS). Not yet approved by Jordan as a block; the Factory takes them after the unpaid callings unless he reorders. Items marked "new" need a catalog row (and breadth and interest-profile rows) in a separate small PR first. Ladders reserved in ops/parallel-200 wave three are not repeated here.
+Field ladders that would take the most careers off the "No ladder yet" list on /careers/, ranked by yearly openings (BLS). Approved by Jordan as a block on 7 Dec 2026 ("Do all of this right now"); built by the career gaps stream, branch prefix `gaps/`. Items marked "new" need a catalog row (and breadth and interest-profile rows) in a separate small PR first. Ladders reserved in ops/parallel-200 wave three are not repeated here.
 
-G1. [ ] food-and-beverage-service (field, new). Food and Beverage Service: 5 careers, about 1,501,700 openings a year; most yearly openings of any gap (fast food and counter workers, waiters, hosts); needs a catalog row first, or Catalog & Taxonomy widens hospitality-management instead.
-G2. [ ] supply-chain-and-logistics (field). Supply Chain and Logistics: 21 careers, about 1,019,800 openings a year; the most careers of any gap, from stockers and freight movers to logisticians and supply chain managers.
+G1. [x] food-and-beverage-service (field, new). Food and Beverage Service: 5 careers, about 1,501,700 openings a year; most yearly openings of any gap (fast food and counter workers, waiters, hosts); needs a catalog row first, or Catalog & Taxonomy widens hospitality-management instead. PR #802.
+G2. [x] supply-chain-and-logistics (field). Supply Chain and Logistics: 21 careers, about 1,019,800 openings a year; the most careers of any gap, from stockers and freight movers to logisticians and supply chain managers. PR #828.
 G3. [ ] retail-and-customer-service (field). Retail and Customer Service: 3 careers, about 827,200 openings a year; cashiers and customer service representatives, two of the largest first jobs.
-G4. [ ] office-administration (field). Office Administration: 13 careers, about 629,600 openings a year; receptionists, general office clerks and administrative assistants.
+G4. [x] office-administration (field). Office Administration: 13 careers, about 629,600 openings a year; receptionists, general office clerks and administrative assistants. PR #834.
 G5. [ ] ground-transportation-operations (field, new). Ground Transportation Operations: 8 careers, about 507,600 openings a year; truck, bus, delivery and shuttle drivers; live only as a skill ladder, so Catalog & Taxonomy first decides: promote it or add a field parent with a new id.
 G6. [ ] manufacturing-technology (field). Manufacturing Technology: 18 careers, about 233,600 openings a year; team assemblers, production workers and machine operators across the production group.
 G7. [ ] medical-assisting (field). Medical Assisting: 2 careers, about 127,700 openings a year; medical assistants and phlebotomists, a common first job in health care.
