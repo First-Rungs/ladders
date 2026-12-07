@@ -183,7 +183,7 @@ test('built /field-of-the-week/: breadcrumb, the full feature with resolving lin
   const weeks = fowWeeks(rows, today()).filter((r) => byId[r.ladder_id]);
   if (!weeks.length) { assert.ok(!fs.existsSync(path.join(dist, 'field-of-the-week', 'index.html'))); return; }
   const page = read('field-of-the-week');
-  assert.match(page, /<nav class="crumbs" aria-label="Breadcrumb"><a href="\/">Home<\/a> <span class="sep" aria-hidden="true">›<\/span> <span aria-current="page">Field of the week<\/span><\/nav>/);
+  assert.match(page, /<nav class="crumbs" aria-label="Breadcrumb"><a href="\/">Home<\/a> <span class="sep" aria-hidden="true">\/<\/span> <span aria-current="page">Field of the week<\/span><\/nav>/);
   assert.ok(page.includes('<h1>Field of the week</h1>'));
   const entry = weeks[0];
   const sec = page.match(/<section class="fow fow-feature"[\s\S]*?<\/section>/);
