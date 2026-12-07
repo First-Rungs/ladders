@@ -1,0 +1,5 @@
+[
+  {"id": "pay", "data": "pay.csv", "title": "Middle pay, May 2025", "format": "usd", "note": "Median yearly wage: half earn more, half earn less. Source: BLS Occupational Outlook Handbook, May 2025 wages."},
+  {"id": "growth", "data": "growth.csv", "title": "Expected change in jobs, 2025 to 2035", "format": "pct0", "note": "Projected percent change in the number of jobs; the Handbook rounds to whole percents. Source: BLS Occupational Outlook Handbook and Employment Projections 2025–35 (released 27 Aug 2026)."},
+  {"id": "pathway", "data": "pathway.csv", "title": "Players in high school and in NCAA college play, 2024–25", "format": "num", "note": "Participants in the 2024–25 school year. Sources: NFHS High School Athletics Participation Survey and NCAA Sports Sponsorship and Participation Rates Report, as given on the NCAA's Probability of Competing Beyond High School page (updated March 2026)."}
+]

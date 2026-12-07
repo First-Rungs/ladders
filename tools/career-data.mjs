@@ -121,7 +121,9 @@ if (epFile) {
 // Without the EP workbook: the BLS web table "Occupational projections, 2025-35, and worker characteristics, 2025",
 // line items transcribed to data/bls/ep-occupational-projections-2025-35.csv (change percent, openings in thousands,
 // median annual wage 2025 from OEWS May 2025). Pay from it is the median only; the tenths need the OEWS workbook.
+// Also its typical education for entry, work experience in a related occupation and on-the-job training (BLS categories).
 const epWeb = path.join(blsDir, 'ep-occupational-projections-2025-35.csv');
+const prep = {};
 if (fs.existsSync(epWeb)) {
   const [head, ...rows] = csvRows(fs.readFileSync(epWeb, 'utf8')).filter((r) => r.length > 1);
   const at = (r, k) => clean(r[head.indexOf(k)] ?? '');
@@ -131,6 +133,9 @@ if (fs.existsSync(epWeb)) {
     const pct = at(r, 'employment_change_pct_2025_35'); const op = at(r, 'annual_openings_2025_35_thousands'); const wage = at(r, 'median_annual_wage_2025');
     if (!epFile && /^-?\d+(\.\d+)?$/.test(pct)) { outlook[code] = { pct: Number(pct), openings: /^\d+(\.\d+)?$/.test(op) ? Math.round(Number(op) * 1000) : '' }; outlookPeriod = '2025-35'; }
     if (!oewsFile && /^\d+$/.test(wage)) { pay[code] = { p10: null, median: Number(wage), p90: null, hourly: false, topcoded: false }; payYear = '2025'; }
+    // BLS education and training categories, as printed in the same table (2025).
+    const edu = at(r, 'typical_education_needed_for_entry');
+    if (edu) prep[code] = { education: edu, experience: at(r, 'work_experience_in_a_related_occupation'), training: at(r, 'typical_on_the_job_training') };
   }
 }
 // EP publishes some occupations only as a group whose code ends in 0 (29-2010 covers 29-2011 and 29-2012).
@@ -230,6 +235,8 @@ for (const c of [...codes].sort()) {
   const row = { onet_soc: c, job_zone: z || '', zone_note: z ? ZONE_NOTE[z] : '', values: v };
   const p = pay[soc7(c)] || (!oewsFile ? pay[epGroup(soc7(c))] : null);
   if (p) Object.assign(row, { wage_p10: p.p10 ?? '', wage_median: p.median, wage_p90: p.p90 ?? '', wage_year: payYear, wage_hourly: p.hourly ? 'y' : '', wage_topcoded: p.topcoded ? 'y' : '' });
+  const pr = prep[soc7(c)] || prep[epGroup(soc7(c))] || prep[EP_AGGREGATE[soc7(c)]?.[0]];
+  if (pr) Object.assign(row, pr);
   const o = outlook[soc7(c)] || outlook[epGroup(soc7(c))] || outlook[EP_AGGREGATE[soc7(c)]?.[0]];
   if (o) Object.assign(row, { outlook_pct: o.pct, outlook_period: outlookPeriod, openings: o.openings });
   const st = sat[c];
