@@ -1,0 +1,71 @@
+id: docent-and-interpretation
+name: Docent and Interpretive Guiding
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: docent-and-interpretation
+summary: "Helping visitors connect with the meaning of a place or collection: from telling the story of one object as a junior docent, to leading tours, designing interpretive programs for any audience, and training the docents and guides who lead them."
+why_it_matters: Museums, parks, zoos and historic sites rely on volunteer docents and guides to bring their collections to life. A young person who learns to research a story, read an audience and speak to strangers with warmth gains skills that serve teaching, history and every public-facing field.
+scope: "Volunteer and front-line interpretation at museums, historic sites, zoos, aquariums, gardens, parks and libraries: researching objects and places, guided tours and talks, theme-based interpretive programs, adapting for different audiences, and training docents. It follows the host institution's facts and policies. Organizations named are examples, and no endorsement is implied. Collections care and exhibit design belong to Museum Curation, historical research to History, and public speaking skills to Public Speaking."
+rungs:
+  - slug: telling-one-objects-story
+    name: Telling One Object's Story
+  - slug: leading-a-tour
+    name: Leading a Tour
+  - slug: interpretive-guide
+    name: Interpretive Guide
+  - slug: training-docents
+    name: Training Docents
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - storytelling
+    - public-speaking
+  feeds:
+    - museum-curation
+    - history
+    - public-speaking
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Certified Interpretive Guide (CIG)
+    issuer: National Association for Interpretation
+    rung: 3
+    url: https://www.interpnet.com/NAI/nai/_prof_development/cig.aspx
+    note: The entry certification for front-line interpreters.
+  - credential: Certified Interpretive Trainer (CIT)
+    issuer: National Association for Interpretation
+    rung: 4
+    url: https://nai-us.org/nai/_prof_development/Professional_Certifications.aspx
+    note: For experienced interpreters who regularly train others.
+sources:
+  - title: Certified Interpretive Guide course
+    publisher: National Association for Interpretation
+    url: https://www.interpnet.com/NAI/nai/_prof_development/cig.aspx
+    used_for: the entry certification for interpretive guides (rung 3)
+  - title: Professional certifications
+    publisher: National Association for Interpretation
+    url: https://nai-us.org/nai/_prof_development/Professional_Certifications.aspx
+    used_for: the Certified Interpretive Trainer, Heritage Interpreter, Planner and Manager credentials (rung 4)
+  - title: "Certification: Certified Interpretive Guide (CIG)"
+    publisher: My Next Move (US Department of Labor)
+    url: https://www.mynextmove.org/profile/certinfo/2075-A
+    used_for: an independent listing of the CIG credential (rung 3)
+  - title: Education and interpretation
+    publisher: American Alliance of Museums
+    url: https://www.aam-us.org/topic/education-interpretation/
+    used_for: museum education and interpretation practice (rungs 2 to 4)
+  - title: Programs
+    publisher: American Association for State and Local History
+    url: https://www.aaslh.org/programs/
+    used_for: interpretation at historic sites and local history organizations (rungs 2 to 4)
+  - title: National Association for Interpretation
+    publisher: NAI
+    url: https://nai-us.org/
+    used_for: interpretation as a profession and field (all rungs)
+license: CC-BY-4.0
