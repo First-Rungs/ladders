@@ -18,6 +18,8 @@
 - 7 Dec 2026: Stream wave-left: Cross Country Running (cross-country-running) 1.0.0 draft skill ladder, 4 rungs, 14 can-dos; counts toward Running and Athletics 30; one parent note, one gate applying the ratified Running and Athletics 25 route gate and the program heat plan (nothing new). PR #801, Independent Review: PASS WITH FIXES (docs/reviews/cross-country-running.md). Web use: link checks only.
 
 
+- 7 Dec 2026: Opportunity Research: Baseball and Softball article (articles/baseball-and-softball.md; pay, growth and high-school-to-NCAA charts; BLS Handbook May 2025 wages and 2025–35 projections, NCAA/NFHS 2024–25 counts, MLB ABS Challenge System release). PR #883, Independent Review: PASS WITH FIXES (docs/reviews/baseball-and-softball-article.md). Open needs-review PRs from other threads were not reviewed this run. Web: 7 searches and 10 fetches by the drafter, 12 web calls by the reviewer.
+
 - 7 Dec 2026: Callings A: Emergency Radio Communications (emergency-radio-communications) 0.1.0 draft reference skill ladder, unpaid callings U18, PR https://github.com/First-Rungs/ladders/pull/846 (catalog row included; review pending). Web: about 10 link checks, 3 page reads.
 ## Mon 7 Dec 2026 — Callings B: U48 Emergency Preparedness checked (PR #839)
 - Existing skill ladder covers the family plan to Preparedness Leader; CERT is U16; Emergency Management holds the trainer level. Queue ticked; no ladder change. needs review: #839. Web: none.
