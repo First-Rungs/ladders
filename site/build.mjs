@@ -41,10 +41,15 @@ const FEATURED = ['skiing', 'snowboarding'];
 const TAGLINE = 'Automation is taking out the first career rungs.';
 // One line for the lockup, footer, share images and the homepage hero (ruled 6 Dec 2026, 10:45 AM).
 const DESCRIPTOR = 'Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery.';
-// The homepage hero eyebrow (ruled 6 Dec).
-const HERO_EYEBROW = 'Get past the first rungs before the first job';
-// The homepage and share-preview title (ruled 6 Dec).
-const HOME_TITLE = 'First Rungs · Explore fields extra young, then commit to early mastery.';
+// The homepage hero (Jordan, 7 Dec 2026, 12:27 PM): the H1, then the stakes, then the role question.
+const HERO_H1 = 'Get past the first rungs before the first job';
+const HERO_STAKES = "Many of today's entry-level jobs are being automated, and more every year. Many more will be automated away by the time your child becomes an adult. Parents and expert mentors can get young people past those first rungs before they ever apply for a job.";
+const HERO_QUESTION = 'What was your child born to do?';
+// The homepage and share-preview title, and the default share description (ruled 7 Dec 2026, 12:27 PM).
+const HOME_TITLE = `First Rungs · ${HERO_H1}`;
+// Whether the First Rungs web app is published (site/app.json); the home hero and /apps/ say "coming soon" until it is.
+const APP_LIVE = JSON.parse(fs.readFileSync(path.join(here, 'app.json'), 'utf8')).publish === true;
+const SHARE_DESC = 'Many of today\'s entry-level jobs are being automated. Open capability ladders from 0 to 100 help parents and expert mentors get young people past the first rungs of the field they choose.';
 // Zones on every 0–100 field track (Jordan, 4 Dec 2026; Explore renamed Foundations, 6 Dec 2026): build the foundations of the chosen field,
 // commit to it, climb to master level. The key 'explore' stays as the CSS and token name.
 const ZONES = [['explore', 'Foundations', 0, 50], ['commit', 'Commit', 50, 80], ['master', 'Master', 90, 100]];
@@ -420,8 +425,8 @@ function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
 <meta name="description" content="${esc(desc || SITE_LINE)}">
 <meta property="og:site_name" content="First Rungs"><meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title ? `${title} · First Rungs` : HOME_TITLE)}">
-<meta property="og:description" content="${esc(shareText(desc || SITE_LINE))}">
-<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : HOME_TITLE)}"><meta name="twitter:description" content="${esc(shareText(desc || SITE_LINE))}">${SOCIAL_MARK}
+<meta property="og:description" content="${esc(shareText(desc || SHARE_DESC))}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : HOME_TITLE)}"><meta name="twitter:description" content="${esc(shareText(desc || SHARE_DESC))}">${SOCIAL_MARK}
 <meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
 <script>${THEME_HEAD_JS}</script>${FOW.head}
 ${FONT_PRELOAD}<link rel="icon" href="${FAVICON}">
@@ -743,12 +748,13 @@ const fowFeature = (() => {
   return fowSection({ entry, ladder, skills: groupedUnder(ladder).filter((s) => s.status !== 'expert-reviewed'), careers, need: NEEDS.find((r) => r.ladder.id === ladder.id) || null, esc, ui, id: 'this-week', cls: 'fow fow-feature' });
 })();
 
-write('', page({ wide: true, desc: SITE_LINE, body: `
+write('', page({ wide: true, desc: SHARE_DESC, body: `
 <section class="hero2"><div>
-<p class="eyebrow">${HERO_EYEBROW}</p>
-<h1>What was your child born to do?</h1>
+<h1>${HERO_H1}</h1>
+<p class="lede stakes">${esc(HERO_STAKES)}</p>
+<p class="hero-q">${HERO_QUESTION}</p>
 <p class="descriptor">${DESCRIPTOR}</p>
-<p class="lede">AI and robotics are taking over entry-level work. Children need more assistance on an earlier timeline to experiment with fields and then commit to the right one. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">a mobile app</a>. Free to use.</p>
+<p class="lede">Children need more assistance on an earlier timeline to experiment with fields and then commit to the right one. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">the First Rungs web app</a>${APP_LIVE ? '' : ' (coming soon)'}. Free to use.</p>
 <ul class="pchips">${PILLARS.map(([icon, name, , href]) => `<li><a href="${href}">${ui(icon, 20)}${name}</a></li>`).join('')}</ul>
 <p class="actions"><a class="btn primary" href="/questionnaire/">Find the field that fits your child</a> <a class="btn secondary" href="#browse">Find a ladder</a></p>
 <p class="hint">Free. About five minutes. No names.</p>
@@ -1352,7 +1358,6 @@ ${formHtml('adopt', FORMS.adopt)}` }));
 
 // ---------- /apps/: apps built on First Rungs (Jordan, 6 Dec 2026) ----------
 // The First Rungs app first (docs/FAMILY-APP.md), linked only once site/app.json publishes it; then community/apps.yaml.
-const APP_LIVE = JSON.parse(fs.readFileSync(path.join(here, 'app.json'), 'utf8')).publish === true;
 const APP_USES = { feed: ['The ladder feed', '/developers/'], 'learner-record': ['Learner records', `${REPO}/blob/main/docs/LEARNER-RECORD.md`], 'mentor-checks': ['Mentor Checks', '/developers/mentor-checks/'], 'climb-card': ['Climb Cards', '/card/demo/'] };
 const APP_STATUS = { listed: 'Listed', 'under-review': 'Under review' };
 const apps = (YAML.parse(fs.readFileSync(path.join(root, 'community', 'apps.yaml'), 'utf8'))?.apps || [])
