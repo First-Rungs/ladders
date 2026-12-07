@@ -104,7 +104,7 @@ U20. [x] emergency-medical-services (field, Health & care; existing: emergency-m
 U21. [x] casa-advocacy (skill, Leadership & service). Court Advocacy for Children (CASA). Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/852 (reference skill ladder, draft 0.1.0: the CASA/GAL volunteer model from pre-service training to peer coordinator; adults only; Independent Review: PASS WITH FIXES, docs/reviews/casa-advocacy.md; no gates, reference ladder).
 U22. [x] hospice-volunteering (skill, Health & care). Hospice and End-of-Life Volunteering. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/856 (draft 1.0.0, 5 rungs, 20 can-dos; counts toward Family Caregiving 60 and 70; Independent Review: PASS WITH FIXES, docs/reviews/hospice-volunteering.md; no new gate, all follow approved Gerontology and Family Caregiving gates).
 U23. [x] crisis-line-volunteering (skill, Health & care). Crisis Line Volunteering. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/857 (draft 1.0.0, 5 rungs, 19 can-dos; lower rungs mental health literacy for teens, crisis line roles adults only; counts_toward waits for Counseling and Social Work; Independent Review: PASS, docs/reviews/crisis-line-volunteering.md; two new Safety Gates in FOR-JORDAN).
-U24. [ ] election-work (skill, Leadership & service). Election Work.
+U24. [x] election-work (skill, Leadership & service). Election Work. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/859 (draft 1.0.0, 5 rungs, 17 can-dos; counts toward Civics and Government 30; Independent Review: PASS WITH FIXES, docs/reviews/election-work.md; one new Safety Gate (poll work) waits on Jordan).
 U25. [ ] board-service (skill, Leadership & service). Board Service.
 U26. [ ] school-and-parent-group-leadership (skill, Leadership & service). School and Parent Group Leadership.
 U27. [ ] fundraising (skill, Business & money). Fundraising.
@@ -146,7 +146,7 @@ G7. [x] medical-assisting (field). Medical Assisting: 2 careers, about 127,700 o
 G8. [ ] heavy-equipment-operation (field). Heavy Equipment Operation: 10 careers, about 126,500 openings a year; operating engineers, industrial truck operators, crane and paving equipment operators.
 G9. [ ] human-resources (field). Human Resources: 9 careers, about 118,000 openings a year; HR specialists and managers, labor relations and compensation work.
 G10. [x] hospitality-management (field). Hospitality and Food Service Management: 5 careers, about 56,000 openings a year; lodging and hotel desk work, concierges and passenger attendants. PR #851.
-G11. [ ] pharmacy (field). Pharmacy: 2 careers, about 49,800 openings a year; pharmacy technicians and aides.
+G11. [x] pharmacy (field). Pharmacy: 2 careers, about 49,800 openings a year; pharmacy technicians and aides. PR #853.
 G12. [x] painting-and-finishing (field). Painting and Finishing (trade): 5 careers, about 41,800 openings a year; construction painters and coating and spraying operators. PR #836.
 G13. [x] insurance-and-risk (field). Insurance and Risk: 2 careers, about 38,400 openings a year; claims adjusters and insurance claims clerks. PR #842.
 G14. [x] real-estate (field). Real Estate: 1 career, about 36,900 openings a year; property, real estate and community association managers. PR #843.
