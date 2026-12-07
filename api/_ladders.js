@@ -59,6 +59,7 @@ export const LADDER_IDS = new Set([
   'beading',
   'beat-making',
   'becoming-a-father',
+  'becoming-a-mother',
   'beekeeping',
   'bicycle-mechanics',
   'bike-repair',

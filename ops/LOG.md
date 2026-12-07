@@ -6,6 +6,7 @@
 - New skill ladder, Leadership & service, four rungs, 17 can-dos; top rung trains youth leaders and writes safe-environment policies (ruling 8b); youth protection throughout; neutral across traditions. Catalog row, icon, dossier. Gates apply ratified Teaching and Tutoring and Mentoring 50 and 80; no new gate. needs review: #810. Web: 0 searches, about 12 link checks.
 
 
+- 7 Dec 2026: Callings A: Motherhood (becoming-a-mother) 1.0.0 draft skill ladder, unpaid callings U9, PR https://github.com/First-Rungs/ladders/pull/808 (catalog row included; review pending; gates follow Fatherhood's held decision). U8 skipped: already merged by the Ladder Factory (#794). Web: about 12 link checks, 5 page reads.
 - 7 Dec 2026: Stream wave-left: Volleyball Serving (volleyball-serving) 1.0.0 draft skill ladder, 4 rungs, 14 can-dos; counts toward Volleyball 15 (serving strand); no Safety Gates. PR #797, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-serving.md). Web use: none beyond link checks.
 - 7 Dec 2026: Small fixes (branch fix-7dec/interest-profiles): questionnaire interest profiles for the six field ladders without one (American Football, Baseball and Softball, Cosmetology and Barbering, Emergency Communications and Dispatch, Sculpture, Wood Products Manufacturing); nine careers added to catalog/careers.csv. Web: none.
 
