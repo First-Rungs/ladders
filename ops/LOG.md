@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Glass and Ceramics Production (glass-and-ceramics-production) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; first job at 50; new catalog, breadth, field-interests (RCI) and traits rows; shares the Ceramics icon; rung 20 applies ratified Ceramics gates; four new Safety Gates held for Jordan. PR #820, Independent Review pending. Web use: about 15 link checks.
+- 7 Dec 2026: Stream wave-left: Glass and Ceramics Production (glass-and-ceramics-production) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; first job at 50; new catalog, breadth, field-interests (RCI) and traits rows; shares the Ceramics icon; rung 20 applies ratified Ceramics gates; four new Safety Gates held for Jordan. PR #820, Independent Review: PASS WITH FIXES (docs/reviews/glass-and-ceramics-production.md). Web use: about 15 link checks.
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 
