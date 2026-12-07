@@ -92,10 +92,10 @@ U8. [x] becoming-a-father (skill, Family & home). Fatherhood. Catalog row PR htt
 U9. [x] becoming-a-mother (skill, Family & home). Motherhood. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/808 (draft 1.0.0, 5 rungs, 28 can-dos; sister of Fatherhood; Independent Review: PASS WITH FIXES, docs/reviews/becoming-a-mother.md; two gates follow Fatherhood's held decision, in FOR-JORDAN).
 U10. [x] youth-group-leadership (skill, Leadership & service). Youth Group Leadership. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/809 (draft 1.0.0, 5 rungs, 22 can-dos; counts toward Leadership 40 and 55; Independent Review: PASS WITH FIXES, docs/reviews/youth-group-leadership.md; two new Safety Gates (adult group leader, overnight trips) wait on Jordan).
 U11. [x] firefighting (field, Leadership & service; broaden: firefighting). Firefighting. Broadened in PR https://github.com/First-Rungs/ladders/pull/812 (Firefighting 1.1.0: five new can-dos naming the volunteer path at 50, 70, 80, 90 and 100; family left as Public safety & law; Independent Review: PASS WITH FIXES, docs/reviews/firefighting-1-1-0.md; one new Safety Gate (50-hands-4) waits on Jordan).
-U12. [ ] foster-and-adoptive-parenting (skill, Family & home). Foster, Adoptive and Kinship Parenting.
-U13. [ ] dementia-caregiving (skill, Family & home). Dementia Caregiving.
-U14. [ ] special-needs-caregiving (skill, Family & home). Caring for a Child with Special Health Care Needs.
-U15. [ ] religious-education-teaching (skill, Leadership & service). Religious Education Teaching.
+U12. [x] foster-and-adoptive-parenting (skill, Family & home). Foster, Adoptive and Kinship Parenting. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/814 (draft 1.0.0, 5 rungs, 23 can-dos; counts toward Parenting 50, 60, 70; Independent Review: PASS WITH FIXES, docs/reviews/foster-and-adoptive-parenting.md; three new Safety Gates wait on Jordan).
+U13. [x] dementia-caregiving (skill, Family & home). Dementia Caregiving. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/816 (draft 1.0.0, 5 rungs, 22 can-dos; counts toward Family Caregiving 60 and 70; Independent Review: PASS WITH FIXES, docs/reviews/dementia-caregiving.md; gates follow approved Family Caregiving gates, two added lines wait on Jordan).
+U14. [x] special-needs-caregiving (skill, Family & home). Caring for a Child with Special Health Care Needs. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/821 (draft 1.0.0, 5 rungs, 21 can-dos; counts toward Family Caregiving 50, 70 and Parenting 60; Independent Review: PASS WITH FIXES, docs/reviews/special-needs-caregiving.md; one new Safety Gate and one added line wait on Jordan).
+U15. [x] religious-education-teaching (skill, Leadership & service). Religious Education Teaching. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/823 (draft 1.0.0, 5 rungs, 21 can-dos; counts toward Faith Leadership and Ministry 30, 50 and Teaching 30; Independent Review: PASS WITH FIXES, docs/reviews/religious-education-teaching.md; adult-teacher gate terms and rung 4 wait on Jordan).
 U16. [ ] cert (skill, Leadership & service). Community Emergency Response (CERT).
 U17. [ ] search-and-rescue (field, Outdoors). Search and Rescue.
 U18. [ ] emergency-radio-communications (skill, Technology). Emergency Radio Communications.
@@ -113,14 +113,14 @@ U29. [ ] pastoral-care-and-chaplaincy (skill, Health & care). Pastoral Care and 
 U30. [x] worship-music-leadership (skill, Arts). Worship Music Leadership. Ladder PR https://github.com/First-Rungs/ladders/pull/800 (draft 1.0.0; Callings B; no new Safety Gate).
 U31. [x] youth-ministry (skill, Leadership & service). Youth Ministry. Ladder PR https://github.com/First-Rungs/ladders/pull/810 (draft 1.0.0; Callings B; no new Safety Gate).
 U32. [ ] interfaith-service (skill, Leadership & service). Interfaith Cooperation.
-U33. [ ] co-op-teaching (skill, Family & home). Co-op Teaching.
+U33. [x] co-op-teaching (skill, Family & home). Co-op Teaching. Ladder PR https://github.com/First-Rungs/ladders/pull/867 (draft 1.0.0; Callings B; no new Safety Gate).
 U34. [x] tutoring (skill, Leadership & service; existing: tutoring). Tutoring. Checked 7 Dec by Callings B: the live skill ladder covers volunteer tutoring, and training other tutors sits in Teaching and Tutoring (which it counts toward and feeds). Patch 1.0.1 adds Reading Partners as a literacy tutoring anchor. PR https://github.com/First-Rungs/ladders/pull/869.
-U35. [ ] grandparenting (skill, Family & home). Grandparenting and Kinship Care.
+U35. [x] grandparenting (skill, Family & home). Grandparenting and Kinship Care. Ladder PR https://github.com/First-Rungs/ladders/pull/868 (draft 1.0.0; Callings B; no new Safety Gate).
 U36. [ ] partnership-and-marriage (skill, Family & home). Partnership and Marriage.
 U37. [ ] citizen-science (skill, Sciences & math). Citizen Science.
 U38. [ ] trail-stewardship (skill, Outdoors). Trail and Park Stewardship.
 U39. [x] horticulture-and-gardening (field, Food & farming; existing: horticulture-and-gardening). Horticulture and Gardening (Master Gardener). Checked 7 Dec by Callings B: the live field ladder (draft 1.0.1) already anchors Extension Master Gardener certification at rung 60 and Junior Master Gardener at 30, and its rungs 90 and 100 cover training volunteers and teaching the public, so it meets ruling 8b; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/837.
-U40. [ ] docent-and-interpretation (skill, Heritage & history). Docent and Interpretive Guiding.
+U40. [x] docent-and-interpretation (skill, Heritage & history). Docent and Interpretive Guiding. Ladder PR https://github.com/First-Rungs/ladders/pull/874 (draft 1.0.0; Callings B; no new Safety Gate).
 U41. [ ] animal-shelter-volunteering (skill, Outdoors). Animal Shelter Volunteering.
 U42. [ ] sports-officiating (skill, Athletics; existing: sports-officiating). Sports Officiating.
 U43. [x] community-volunteering (skill, Leadership & service; existing: community-volunteering). Community Volunteering. Checked 7 Dec by Callings B: the live skill ladder (draft 1.0.0) covers volunteering from helping beside a parent to leading a few newer volunteers; it is the general on-ramp, and training others sits in Leadership and the specific calling ladders; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/838.
@@ -140,7 +140,7 @@ G1. [x] food-and-beverage-service (field, new). Food and Beverage Service: 5 car
 G2. [x] supply-chain-and-logistics (field). Supply Chain and Logistics: 21 careers, about 1,019,800 openings a year; the most careers of any gap, from stockers and freight movers to logisticians and supply chain managers. PR #828.
 G3. [ ] retail-and-customer-service (field). Retail and Customer Service: 3 careers, about 827,200 openings a year; cashiers and customer service representatives, two of the largest first jobs.
 G4. [x] office-administration (field). Office Administration: 13 careers, about 629,600 openings a year; receptionists, general office clerks and administrative assistants. PR #834.
-G5. [ ] ground-transportation-operations (field, new). Ground Transportation Operations: 8 careers, about 507,600 openings a year; truck, bus, delivery and shuttle drivers; live only as a skill ladder, so Catalog & Taxonomy first decides: promote it or add a field parent with a new id.
+G5. [x] ground-transportation-operations (field, new). Ground Transportation Operations: 8 careers, about 507,600 openings a year; truck, bus, delivery and shuttle drivers; live only as a skill ladder, so Catalog & Taxonomy first decides: promote it or add a field parent with a new id. PR #841.
 G6. [ ] manufacturing-technology (field). Manufacturing Technology: 18 careers, about 233,600 openings a year; team assemblers, production workers and machine operators across the production group.
 G7. [ ] medical-assisting (field). Medical Assisting: 2 careers, about 127,700 openings a year; medical assistants and phlebotomists, a common first job in health care.
 G8. [ ] heavy-equipment-operation (field). Heavy Equipment Operation: 10 careers, about 126,500 openings a year; operating engineers, industrial truck operators, crane and paving equipment operators.
