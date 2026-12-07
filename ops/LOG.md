@@ -1,5 +1,6 @@
 # Operations log (newest first)
 
+- 7 Dec 2026: Callings A: Foster, Adoptive and Kinship Parenting (foster-and-adoptive-parenting) 1.0.0 draft skill ladder, unpaid callings U12, PR https://github.com/First-Rungs/ladders/pull/814 (catalog row included; review pending; three new Safety Gates held). Web: about 20 link checks, 3 page reads.
 - 7 Dec 2026: Stream wave-left: QUEUE 62 to 64 (data-science, welding, teaching) marked done with the PRs that shipped them (#201, #352, #254); the duplicate brick-building line in ops/parallel-200/wave2-batch-07.md ticked (already merged as #313). PR #795. No web use.
 
 ## Mon 7 Dec 2026 — Ladder Factory: Fatherhood 1.0.0 draft (unpaid callings U8; PRs #793 catalog, #794 ladder)
