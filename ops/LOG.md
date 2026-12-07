@@ -3,9 +3,13 @@
 ## Mon 7 Dec 2026 — Callings B: Service Club Leadership 1.0.0 draft (unpaid callings U44, PR #876)
 - New skill ladder, Leadership & service, five rungs, 20 can-dos; member to club president, top rung trains club officers (ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2, Mentoring 70 and the live Planning a Service Project 4; no new gate. needs review: #876. Web: 1 search, about 15 link checks.
 
+## Mon 7 Dec 2026 — Callings B: U48 Emergency Preparedness checked (PR #839)
+- Existing skill ladder covers the family plan to Preparedness Leader; CERT is U16; Emergency Management holds the trainer level. Queue ticked; no ladder change. needs review: #839. Web: none.
+
 ## Mon 7 Dec 2026 — Callings B: Docent and Interpretive Guiding 1.0.0 draft (unpaid callings U40, PR #874)
 - New skill ladder, Heritage & history, four rungs, 16 can-dos; top rung trains docents (NAI CIT; ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2 and Teaching and Tutoring; no new gate. needs review: #874. Web: 1 search, 3 page reads, about 15 link checks.
 
+- 7 Dec 2026: Callings A: Community Emergency Response (cert) 0.1.0 draft reference skill ladder, unpaid callings U16, PR https://github.com/First-Rungs/ladders/pull/824 (catalog row included; review pending). Web: 10 link checks, 1 page read.
 ## Mon 7 Dec 2026 — Callings B: Co-op Teaching 1.0.0 draft (unpaid callings U33, PR #867)
 - New skill ladder, Family & home, five rungs, 20 can-dos; top rung trains co-op teachers (ruling 8b). Catalog row, icon, dossier. Gates carry the ratified Home Education 40 and 80 gates word for word; no new gate. needs review: #867. Web: 0 searches, 2 page reads, about 10 link checks.
 
@@ -951,6 +955,12 @@
 
 - 6 Dec 2026: /api/request throttle (branch api/request-throttle): per-visitor limits using a salted IP hash with no raw IP kept (one counted request per page per day, 20 an hour, 100 a day, 429 with Retry-After), concurrent presses collapsed into one GitHub write, button shows "Please try again later" on 429, tests. Protects the forms' shared GITHUB_TOKEN. PR #788.
 - 6 Dec 2026: Independent review of #788 (/api/request throttle): PASS (reviewer added a test for the allowlist and the 429 path), docs/reviews/request-throttle.md. The "Please try again later" label is routine error text; merged.
+- 7 Dec 2026: Insurance and Risk (`insurance-and-risk`) 1.0.0 draft field ladder (career gaps G13), 11 rungs, 43 can-dos; maps 4 careers on /careers/; 1 new Safety Gate held for Jordan. PR #842. Web use: link checks by curl only.
+
+- 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
+- 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+- 7 Dec 2026: Independent review of #842 (Insurance and Risk, G13): PASS WITH FIXES (rungs 80 to 100 recalibrated), docs/reviews/insurance-and-risk.md. One new Safety Gate held for Jordan. Web use: curl link checks only.
+
 - 7 Dec 2026: Ground Transportation Operations (`ground-transportation-operations-field`) 1.0.0 draft field ladder (career gaps G5), 11 rungs, 44 can-dos; maps 9 careers on /careers/; 2 new Safety Gates held for Jordan. PR #841. Web use: link checks by curl only.
 
 - 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
@@ -968,4 +978,9 @@
 
 - 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
 - 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+- 7 Dec 2026: One Select for every dropdown (branch ui/dropdowns): native select.f inside span.select-box with appearance none and the chevron-down icon, matching the search field; documented at /design-system/#c-select and in brand/DESIGN-RULES.md; applied to the ladders-needing-contributors filters ("All needs"), the review picker, every form select, the questionnaire and the institutions sort; npm run check fails on a bare select. Same PR: the ladders-needing-contributors table now uses the full container, How to help links never break inside, and rows stack as cards below 700px. Requested by Jordan on 7 Dec, so not held.
+- 7 Dec 2026: Independent review of ui/dropdowns (One Select; wide ladders-needing-contributors table): PASS WITH FIXES (stacked cards keep need chips and How to help links in clean columns; the review picker gives the select the whole row on phones; the select check accepts a wrapper with other attributes), docs/reviews/ui-dropdowns.md.
+
 - 7 Dec 2026: Restored CRLF line endings in catalog/coverage/soc-coverage.csv (the Office Administration merge, #834, rewrote the file with LF; no row changed). Keeps every open branch that edits the file mergeable. Branch gaps/coverage-crlf.
+- 7 Dec 2026: Career pages and /compare/ show BLS Employment Projections typical education to enter, work experience needed and on-the-job training (experience and training hidden when "None" on career pages; on /compare/ when "None" in every column). Branch fix-7dec/career-education; coordinator-approved. PR #882.
+- 7 Dec 2026: Independent review of #882 (BLS entry rows): PASS WITH FIXES (projection period added to the career-page tiles), docs/reviews/career-education.md.

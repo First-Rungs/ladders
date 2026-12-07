@@ -35,6 +35,8 @@
 //  11 first job       workforce_entry (optional) is on field ladders only, its rung is one of the
 //                     ladder's rungs, and its roles and note pass the wording and voice checks.
 //                     See docs/FIRST-JOB.md.
+//  select            every <select> in site/ and api/ source is the design system's Select:
+//                     class "f" inside <span class="select-box"> (/design-system/#c-select).
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -541,6 +543,30 @@ export function runChecks(root, { baseRef = null, cwd = process.cwd() } = {}) {
   return { ladders: ladders.map((l) => l.id), errors };
 }
 
+// ---------- the one Select (design system #c-select) ----------
+// Every <select> written by site and app source is the standard: class "f" (the field style) and inside
+// <span class="select-box"> (appearance: none plus the chevron-down icon). A bare <select> shows the
+// browser's own grey box and arrow. Returns ["file:line: message"].
+export function selectProblems(text, label = 'source') {
+  const out = [];
+  for (const m of text.matchAll(/<select\b[^>]*>/g)) {
+    const at = `${label}:${text.slice(0, m.index).split('\n').length}`;
+    if (!/\bclass=(["'])(?:[^"']*\s)?f(?:\s[^"']*)?\1/.test(m[0])) out.push(`${at}: <select> without class "f"; use the Select in /design-system/#c-select`);
+    if (!/<span\b[^>]*\bclass=(["'])(?:[^"']*\s)?select-box(?:\s[^"']*)?\1[^>]*>\s*$/.test(text.slice(Math.max(0, m.index - 160), m.index))) out.push(`${at}: <select> not inside <span class="select-box">; use the Select in /design-system/#c-select`);
+  }
+  return out;
+}
+export const SELECT_SOURCES = ['site', 'api'];
+export function checkSelects(root) {
+  const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+    ['node_modules', '.git', 'dist'].includes(e.name) ? [] : e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
+  const errs = [];
+  for (const dir of SELECT_SOURCES.map((d) => path.join(root, d)).filter((d) => fs.existsSync(d))) {
+    for (const f of walk(dir).filter((f) => /\.(mjs|js|html)$/.test(f))) errs.push(...selectProblems(fs.readFileSync(f, 'utf8'), path.relative(root, f)));
+  }
+  return errs;
+}
+
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isMain) {
   const roots = process.argv.slice(2);
@@ -571,6 +597,10 @@ if (isMain) {
     }
     for (const m of perrs) console.log(`  x community/contributors.yaml [people] ${m}`);
     total += perrs.length;
+  }
+  // The one Select: no bare <select> in site or app source.
+  if (process.argv.length <= 2) {
+    for (const m of checkSelects(process.cwd())) { console.log(`  x ${m} [select]`); total++; }
   }
   // Leftover merge-conflict markers anywhere in tracked text (ops/, docs/, ladders/, site/, tools/).
   const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
