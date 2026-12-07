@@ -1,0 +1,188 @@
+id: ground-transportation-operations-field
+name: Ground Transportation Operations
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: ground-transportation-operations
+summary: >
+  Moving people and goods safely by road: from being safe around traffic and
+  big vehicles, through safe licensed driving and commercial driver training,
+  to professional truck, bus and delivery driving, training drivers, running
+  fleet safety and designing safe transportation operations that others learn
+  to lead.
+why_it_matters: >
+  Trucks, buses and delivery vans carry almost everything a family uses and
+  millions of people to school and work, and driving is one of the largest
+  sources of jobs that need no degree. It is also among the most dangerous
+  work. Driver-assistance and self-driving systems are arriving, so the
+  valuable skills are safe judgment, care for passengers and cargo, and
+  leading the people and systems that keep roads safe.
+who_masters:
+  summary: >
+    People who master ground transportation tend to follow through on every run,
+    think before acting, keep composure in traffic and bad weather, check the
+    details of every inspection and keep honest logs. The work is hands-on and
+    orderly, with a service side for passengers and customers. Each habit is
+    practised on the rungs, from crossing near a bus to running fleet safety,
+    not given.
+  habits:
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: At rung 10 the learner stays out of a truck's blind spots on a bike, and at rung 60 slows and plans ahead for ice and steep grades.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: At rung 50 the learner finishes every scheduled route on time and reports any delay at once, and at rung 80 keeps a fleet's maintenance and inspections current.
+  - habit: Keeping composure
+    work_style: 1.D.4.b
+    how_it_grows: At rung 30 the learner stays calm when another driver is aggressive, and at rung 60 handles an unruly passenger or a breakdown by the procedure.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: At rung 40 the learner completes a full pre-trip inspection, and at rung 70 audits other drivers' inspections and logs.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: At rung 50 the learner records hours and defects as they are, and at rung 80 builds a safety culture where drivers report near misses.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [53-3032.00, 53-3033.00, 53-3051.00, 53-3052.00, 53-3053.00, 53-3031.00]
+workforce_entry:
+  rung: 50
+  roles:
+  - delivery driver
+  - truck driver
+  - school bus driver
+  basis:
+    method: credential
+    note: Delivery, truck and bus driving jobs start with the license the vehicle needs (a regular license for light delivery vans, a commercial driver's license with endorsements for trucks and buses), the employer's road test and a medical card, which is what rung 50 asks. Federal and state rules set the minimums.
+    sources:
+    - title: Commercial driver's license
+      publisher: Federal Motor Carrier Safety Administration
+      url: https://www.fmcsa.dot.gov/registration/commercial-drivers-license
+    - title: Heavy and Tractor-trailer Truck Drivers (Occupational Outlook Handbook)
+      publisher: U.S. Bureau of Labor Statistics
+      url: https://www.bls.gov/ooh/transportation-and-material-moving/heavy-and-tractor-trailer-truck-drivers.htm
+scope: >
+  Driving people and goods for a living by road: traffic safety, licensed
+  driving, commercial driver's licenses and endorsements, vehicle inspection,
+  hours of service and logs, cargo securement, passenger safety and service,
+  school and transit buses, delivery and route driving, hazardous materials,
+  driving in hard conditions, crash procedures, driver training, fleet safety
+  and compliance, transit and trucking operations, and the oversight of
+  driver-assistance and automated vehicles. Calibration: 100 is master level,
+  a highly capable professional with master's-level depth in transportation
+  management or safety and top professional recognition (such as a certified
+  director of safety with a record of leading fleets), who designs safe
+  transportation operations and trains their leaders. The skill ladder Ground
+  Transportation Operations (rungs on hazards, jobs, inspections and first
+  training at the controls) counts toward rung 40. Neighbours: everyday
+  driving is the Safe Driving skill; warehouses and freight planning are
+  Supply Chain and Logistics; forklifts and construction equipment are Heavy
+  Equipment Operation; rail is Rail Operations; flying is Aviation Piloting;
+  repairing vehicles is Automotive Technology and Diesel Technology. No rung
+  is tied to an age; federal and state law set every minimum, and the stricter
+  rule applies. Beyond 100 (a note, not a rung): directing a national carrier's or a city
+  transit agency's operations, graduate teaching, research and national policy
+  on transportation safety.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - ground-transportation-operations
+  - safe-driving
+  - occupational-safety
+  feeds:
+  - supply-chain-and-logistics
+  - management
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Driver's license (after the state's graduated licensing steps)
+  issuer: The learner's state driver licensing agency
+  rung: 30
+  url: https://www.nhtsa.gov/road-safety/teen-driving
+  note: About this rung. The state sets every step and minimum. Proposal until a maintainer confirms.
+- credential: Defensive driving course
+  issuer: National Safety Council
+  rung: 30
+  url: https://www.nsc.org/safety-training/defensive-driving
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Commercial learner's permit and entry-level driver training
+  issuer: State licensing agency; a provider on the FMCSA Training Provider Registry
+  rung: 40
+  url: https://www.fmcsa.dot.gov/registration/commercial-drivers-license/entry-level-driver-training-eldt
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Commercial driver's license (Class A or B) with endorsements the job needs (P passenger, S school bus)
+  issuer: State licensing agency under FMCSA rules
+  rung: 50
+  url: https://www.fmcsa.dot.gov/registration/commercial-drivers-license
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Hazardous materials endorsement (with the TSA security threat assessment)
+  issuer: State licensing agency and the Transportation Security Administration
+  rung: 60
+  url: https://www.tsa.gov/for-industry/hazmat-endorsement
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Director of Safety (CDS)
+  issuer: North American Transportation Management Institute (NATMI)
+  rung: 80
+  url: https://www.natmi.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Master's degree in transportation management (Mineta Transportation Institute, San José State University, as an example)
+  issuer: Universities
+  rung: 100
+  url: https://transweb.sjsu.edu/
+  note: About this rung for knowledge depth, together with a record of leading safe operations and training leaders. Proposal until a maintainer confirms.
+sources:
+- title: Heavy and Tractor-trailer Truck Drivers (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/transportation-and-material-moving/heavy-and-tractor-trailer-truck-drivers.htm
+  used_for: first job and why it matters
+- title: Heavy and Tractor-Trailer Truck Drivers (53-3032.00)
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/53-3032.00
+  used_for: who masters it and the tasks of rungs 50 to 70
+- title: Commercial driver's license
+  publisher: Federal Motor Carrier Safety Administration
+  url: https://www.fmcsa.dot.gov/registration/commercial-drivers-license
+  used_for: rungs 40 to 60
+- title: Entry-level driver training
+  publisher: Federal Motor Carrier Safety Administration
+  url: https://www.fmcsa.dot.gov/registration/commercial-drivers-license/entry-level-driver-training-eldt
+  used_for: rung 40
+- title: Hours of service
+  publisher: Federal Motor Carrier Safety Administration
+  url: https://www.fmcsa.dot.gov/regulations/hours-of-service
+  used_for: rungs 40 to 70
+- title: Our Roads, Our Safety
+  publisher: Federal Motor Carrier Safety Administration
+  url: https://www.fmcsa.dot.gov/ourroads
+  used_for: rungs 10 and 20 (sharing the road with trucks and buses)
+- title: Teen driving
+  publisher: National Highway Traffic Safety Administration
+  url: https://www.nhtsa.gov/road-safety/teen-driving
+  used_for: rung 30
+- title: Hazmat endorsement
+  publisher: Transportation Security Administration
+  url: https://www.tsa.gov/for-industry/hazmat-endorsement
+  used_for: rung 60
+- title: North American Transportation Management Institute
+  publisher: NATMI
+  url: https://www.natmi.org/
+  used_for: rungs 70 and 80
+- title: American Public Transportation Association
+  publisher: APTA
+  url: https://www.apta.com/
+  used_for: rungs 60 to 90 (transit)
+- title: School bus safety
+  publisher: National Highway Traffic Safety Administration
+  url: https://www.nhtsa.gov/road-safety/school-bus-safety
+  used_for: rungs 10 and 50 (school buses)
+- title: Mineta Transportation Institute
+  publisher: San José State University
+  url: https://transweb.sjsu.edu/
+  used_for: defining rung 100
+license: CC-BY-4.0
