@@ -34,10 +34,10 @@ next:
   rung: dementia-care-guide
 safety:
 - can_do: dementia-caregiving-3-hands-1
-  why: Personal care can injure the person and the learner (falls in the bathroom, scalds, lifting). The learner gives it only after a nurse, physical therapist or occupational therapist has taught the method for that person and watched the learner do it, with the main caregiver's agreement; a learner who is still a minor does not bathe or toilet an adult. This follows the approved Family Caregiving rung 40 and 60 gates.
+  why: Personal care can injure the person and the learner (falls in the bathroom, scalds, lifting). The learner gives it only after a nurse, physical therapist or occupational therapist has taught the method for that person and watched the learner do it, with the main caregiver's agreement. No lifting a person's full weight; mechanical lifts only after training on that lift; if the person starts to fall, guide them down and call for help instead of catching them. A learner who is still a minor does not bathe or toilet an adult (a term added here, held for Jordan). This follows the approved Family Caregiving rung 40 and 60 gates.
   tier: gate
 - can_do: dementia-caregiving-3-hands-2
-  why: Days of main care for a person with dementia carry real risk for both people. Another adult in the family shares the care and stays reachable; the person's doctor or care team knows who is giving care; the learner holds a current first aid and CPR certificate; medicines only as the main caregiver and prescriber have set them out (a minor never measures or gives medicines). This is the approved Family Caregiving rung 50 gate.
+  why: Days of main care for a person with dementia carry real risk for both people. Another adult in the family shares the care and stays reachable; the person's doctor or care team knows who is giving care; the learner holds a current first aid and CPR certificate; moving follows the 3-hands-1 gate (Family Caregiving rung 40); medicines are given only as the prescriber and pharmacist direct, never changed, added or skipped by the learner, and a minor never measures or gives medicines. A learner who is still a minor never carries main care alone overnight. This is the approved Family Caregiving rung 50 gate.
   tier: gate
 - can_do: dementia-caregiving-3-head-2
   why: 'Safety and legal note: the plan is made with the person (as far as they can take part), the family and the person''s doctor. Driving and firearms decisions follow the doctor''s advice and state law; the plan never has the learner handle a firearm. First Rungs gives no medical or legal advice.'
@@ -94,8 +94,8 @@ The person's main caregiver, or a nurse or social worker on the care team, check
 
 ## Safety
 
-- `dementia-caregiving-3-hands-1` (Safety Gate): personal care only after a clinician has taught it for that person; a minor does not bathe or toilet an adult. Follows the approved Family Caregiving rung 40 and 60 gates.
-- `dementia-caregiving-3-hands-2` (Safety Gate): days of main care with another adult reachable, the care team informed, a current certificate and medicines only as set out. The approved Family Caregiving rung 50 gate.
+- `dementia-caregiving-3-hands-1` (Safety Gate): personal care only after a clinician has taught it for that person; no lifting a person's full weight; a minor does not bathe or toilet an adult (held for Jordan). Follows the approved Family Caregiving rung 40 and 60 gates.
+- `dementia-caregiving-3-hands-2` (Safety Gate): days of main care with another adult reachable, the care team informed, a current certificate, moving by the rung 40 method, medicines only as the prescriber directs, and no main care alone overnight for a minor. The approved Family Caregiving rung 50 gate.
 - `dementia-caregiving-3-head-2` (parent note): the safety plan follows the doctor's advice and state law; the learner never handles a firearm.
 
 ## Credentials

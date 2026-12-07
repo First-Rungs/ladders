@@ -34,7 +34,7 @@ next:
   rung: 100
 safety:
 - can_do: dementia-caregiving-5-hands-1
-  why: Leading caregiver classes means meeting people outside the family in person and holding private information. Only as staff, a contractor or a trained volunteer of an organization licensed or approved to run the program, after its background check and training on confidentiality. This is the approved Family Caregiving rung 80 gate.
+  why: Leading caregiver classes means meeting people outside the family in person and holding private information. Only as staff, a contractor or a trained volunteer of an organization licensed or approved to run the program, after its background check and training on confidentiality and reporting abuse or neglect. This is the approved Family Caregiving rung 80 gate.
   tier: gate
 credentials: []
 ways_to_learn:

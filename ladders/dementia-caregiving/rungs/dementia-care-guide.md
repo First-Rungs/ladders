@@ -28,7 +28,7 @@ next:
   rung: dementia-care-trainer
 safety:
 - can_do: dementia-caregiving-4-hands-2
-  why: Leading caregiver groups means meeting people outside the family in person and hearing private information. Only as a volunteer or staff member of an organization that runs the group, after its training on confidentiality and reporting, with a trained leader present. This is the approved Family Caregiving rung 70 gate.
+  why: Leading caregiver groups means meeting people outside the family in person and hearing private information. Only as a volunteer or staff member of an organization that runs the group, after its training on confidentiality and reporting, with a trained leader present at every meeting. This is the approved Family Caregiving rung 70 gate.
   tier: gate
 credentials: []
 ways_to_learn:
@@ -77,7 +77,7 @@ The volunteer coordinator or the trained group leader checks each can-do.
 
 ## Safety
 
-- `dementia-caregiving-4-hands-2` (Safety Gate): co-leading caregiver groups only through the organization that runs them, after its confidentiality and reporting training, with a trained leader present. The approved Family Caregiving rung 70 gate.
+- `dementia-caregiving-4-hands-2` (Safety Gate): co-leading caregiver groups only through the organization that runs them, after its confidentiality and reporting training, with a trained leader present at every meeting. The approved Family Caregiving rung 70 gate.
 
 ## Credentials
 

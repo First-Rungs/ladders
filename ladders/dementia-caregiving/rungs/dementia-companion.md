@@ -28,7 +28,7 @@ next:
   rung: dementia-care-partner
 safety:
 - can_do: dementia-caregiving-2-hands-2
-  why: Staying with an adult who needs care, with no other adult at home, carries real risk (a fall, a sudden illness, the person leaving the house). The main caregiver agrees beforehand, stays reachable by phone and leaves written notes; the learner holds a current first aid and CPR certificate, keeps outside doors as the caregiver sets, and calls the caregiver or emergency services at once if the person cannot be found. This is the approved Family Caregiving rung 30 gate, with the wandering line added from the Alzheimer's Association's guidance.
+  why: Staying with an adult who needs care, with no other adult at home, carries real risk (a fall, a sudden illness, the person leaving the house). The main caregiver agrees beforehand, stays reachable by phone and leaves written notes; the learner holds a current first aid and CPR certificate, keeps outside doors as the caregiver sets, and calls the caregiver or emergency services at once if the person cannot be found. The learner does not lift the person, help them bathe or give medicines on these shifts; a neighbour or relative nearby is named as backup. The shift is short and the main caregiver decides when the learner is ready. This is the approved Family Caregiving rung 30 gate, with the wandering line added from the Alzheimer's Association's guidance.
   tier: gate
 credentials: []
 ways_to_learn:
@@ -77,4 +77,4 @@ The family member who leads the person's care checks each can-do.
 
 ## Safety
 
-- `dementia-caregiving-2-hands-2` (Safety Gate): staying alone with a person with dementia only with the main caregiver's agreement and written notes, the caregiver reachable, a current first aid certificate, doors kept as set and a call at once if the person cannot be found. This is the approved Family Caregiving rung 30 gate.
+- `dementia-caregiving-2-hands-2` (Safety Gate): staying alone with a person with dementia only with the main caregiver's agreement and written notes, the caregiver reachable, a current first aid certificate, doors kept as set and a call at once if the person cannot be found; no lifting, bathing or medicines on these short shifts, and a nearby backup named. This is the approved Family Caregiving rung 30 gate.

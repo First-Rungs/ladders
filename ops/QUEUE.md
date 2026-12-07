@@ -93,7 +93,7 @@ U9. [ ] becoming-a-mother (skill, Family & home). Motherhood.
 U10. [ ] youth-group-leadership (skill, Leadership & service). Youth Group Leadership.
 U11. [ ] firefighting (field, Leadership & service; broaden: firefighting). Firefighting.
 U12. [ ] foster-and-adoptive-parenting (skill, Family & home). Foster, Adoptive and Kinship Parenting.
-U13. [x] dementia-caregiving (skill, Family & home). Dementia Caregiving. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/816 (draft 1.0.0, 5 rungs, 22 can-dos; counts toward Family Caregiving 60 and 70; Independent Review pending; gates follow approved Family Caregiving gates, one added wandering line in FOR-JORDAN).
+U13. [x] dementia-caregiving (skill, Family & home). Dementia Caregiving. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/816 (draft 1.0.0, 5 rungs, 22 can-dos; counts toward Family Caregiving 60 and 70; Independent Review: PASS WITH FIXES, docs/reviews/dementia-caregiving.md; gates follow approved Family Caregiving gates, two added lines wait on Jordan).
 U14. [ ] special-needs-caregiving (skill, Family & home). Caring for a Child with Special Health Care Needs.
 U15. [ ] religious-education-teaching (skill, Leadership & service). Religious Education Teaching.
 U16. [ ] cert (skill, Leadership & service). Community Emergency Response (CERT).
