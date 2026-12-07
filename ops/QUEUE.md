@@ -88,7 +88,7 @@ U4. [x] home-education (field, Family & home). Home Education. Ladder PR https:/
 U5. [x] religious-ministry (field, Leadership & service; broaden: religious-ministry). Faith Leadership and Ministry. Ladder PR https://github.com/First-Rungs/ladders/pull/790 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/religious-ministry.md; five new Safety Gates wait on Jordan).
 U6. [x] family-life (field, Family & home; existing: family-life). Family Life and Home Management. Checked 6 Dec by the Ladder Factory: the live ladder (draft 1.0.0) already covers homemaking from rung 0 to master-level family and consumer sciences practice, with teaching and leading family programs at 70 to 100, so it meets ruling 8b; nothing to draft. The research note's plainer public name ("Homemaking and Family Life") would rename a live ladder and is left for Catalog & Taxonomy to raise if wanted.
 U7. [x] coaching (field, Athletics; broaden: coaching). Coaching. Ladder PR https://github.com/First-Rungs/ladders/pull/791 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/coaching.md; five new Safety Gates wait on Jordan).
-U8. [ ] becoming-a-father (skill, Family & home). Fatherhood.
+U8. [x] becoming-a-father (skill, Family & home). Fatherhood. Catalog row PR https://github.com/First-Rungs/ladders/pull/793; ladder PR https://github.com/First-Rungs/ladders/pull/794 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/becoming-a-father.md; one new Safety Gate waits on Jordan).
 U9. [ ] becoming-a-mother (skill, Family & home). Motherhood.
 U10. [ ] youth-group-leadership (skill, Leadership & service). Youth Group Leadership.
 U11. [ ] firefighting (field, Leadership & service; broaden: firefighting). Firefighting.
