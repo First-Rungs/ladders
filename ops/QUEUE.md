@@ -150,7 +150,7 @@ G11. [ ] pharmacy (field). Pharmacy: 2 careers, about 49,800 openings a year; ph
 G12. [ ] painting-and-finishing (field). Painting and Finishing (trade): 5 careers, about 41,800 openings a year; construction painters and coating and spraying operators.
 G13. [ ] insurance-and-risk (field). Insurance and Risk: 2 careers, about 38,400 openings a year; claims adjusters and insurance claims clerks.
 G14. [ ] real-estate (field). Real Estate: 1 career, about 36,900 openings a year; property, real estate and community association managers.
-G15. [ ] physical-therapy-and-rehabilitation (field). Physical and Occupational Therapy: 6 careers, about 35,000 openings a year; physical and occupational therapy assistants and aides, recreational therapists.
+G15. [x] physical-therapy-and-rehabilitation (field). Physical and Occupational Therapy: 6 careers, about 35,000 openings a year; physical and occupational therapy assistants and aides, recreational therapists.
 
 ## Protocol work
 

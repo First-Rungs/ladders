@@ -1,0 +1,178 @@
+id: physical-therapy-and-rehabilitation
+name: Physical and Occupational Therapy
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: physical-therapy-and-rehabilitation
+summary: >
+  Helping people move, do daily tasks and take part in life after injury,
+  illness or disability: from moving safely and helping a relative with an
+  everyday task, through clinic volunteering and aide work, to licensed
+  assistant and therapist practice, specialist care and training the next
+  therapists.
+why_it_matters: >
+  Physical, occupational and recreational therapy help people walk again after
+  a stroke, return to work after an injury and live well with disability, and
+  the need grows as the population ages. Wearables, robots and AI
+  documentation now support the work, so the valuable skills are hands-on
+  care, close observation, motivating people and judging what each person
+  needs.
+who_masters:
+  summary: >
+    People who master physical and occupational therapy tend to notice what
+    others need, stay hopeful with patients through slow progress, work closely
+    with care teams, reach out to people and follow through. The work is social
+    and hands-on, with a scientific side. Each habit is practised on the rungs,
+    from helping a grandparent with a task to leading a rehabilitation service,
+    not given.
+  habits:
+  - habit: Noticing what others need
+    work_style: 1.D.2.c
+    how_it_grows: At rung 20 the learner adapts a game so a child with a disability can join, and at rung 80 sets goals around what each patient wants to do again.
+  - habit: Staying positive under pressure
+    work_style: 1.D.2.e
+    how_it_grows: At rung 40 the learner encourages a patient through a tiring session, and at rung 80 keeps hope realistic through a long recovery.
+  - habit: Working well with others
+    work_style: 1.D.2.d
+    how_it_grows: At rung 40 the learner follows the therapist's directions exactly, and at rung 90 leads a care team's plan for a complex patient.
+  - habit: Reaching out to people
+    work_style: 1.D.2.f
+    how_it_grows: At rung 30 the learner greets every patient in the clinic by name, and at rung 60 builds trust with families who help at home.
+  - habit: Being straightforward
+    work_style: 1.D.2.b
+    how_it_grows: At rung 60 the learner tells the therapist plainly when a patient is not improving, and at rung 80 explains a prognosis honestly.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [31-2021.00, 31-2011.00, 31-2022.00, 29-1125.00, 29-1123.00, 29-1122.00]
+workforce_entry:
+  rung: 40
+  roles:
+  - physical therapy aide
+  - occupational therapy aide
+  - rehabilitation aide
+  basis:
+    method: rung-text
+    note: Therapy aides are hired with on-the-job training to prepare treatment areas and help patients under a licensed therapist's direction, which is what rung 40 describes. The licensed assistant (PTA or OTA) is rung 60 and the licensed therapist rung 80.
+scope: >
+  Physical, occupational and recreational therapy and rehabilitation in
+  hospitals, clinics, schools, homes and communities: anatomy, physiology and
+  movement science, safe handling and transfers, therapeutic exercise, gait
+  and balance, activities of daily living and adaptive equipment, therapeutic
+  recreation, low vision and mobility rehabilitation basics, documentation and
+  privacy, plans of care, evaluation and treatment planning, technology in
+  rehabilitation, specialist practice, and leading and teaching
+  rehabilitation. Calibration (licensed field, ruled 4 Dec 2026): 100 is
+  master-level practice, a board-certified clinical specialist who leads
+  rehabilitation practice and trains therapists; the therapist license (a
+  doctoral or master's degree and the national exam) sits at 80, the assistant
+  license at 60, and the recreational therapist certification at 70.
+  Neighbours: physicians' care is Medicine; nursing is Nursing; athletic
+  training and exercise are Fitness and Strength Training; speech therapy is
+  Speech-Language Pathology; prosthetics is Prosthetics and Orthotics; mental
+  health counselling is Psychology and Counseling. Beyond 100 (a note, not a
+  rung): research in rehabilitation science.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - first-aid
+  - biology
+  - fitness-and-strength
+  feeds:
+  - medicine
+  - gerontology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: First aid and CPR with AED certificate
+  issuer: American Red Cross or American Heart Association
+  rung: 20
+  url: https://www.redcross.org/take-a-class/first-aid
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Physical therapist assistant license (NPTE-PTA and state license)
+  issuer: Federation of State Boards of Physical Therapy and the state board
+  rung: 60
+  url: https://www.fsbpt.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Occupational Therapy Assistant (COTA) and state license
+  issuer: National Board for Certification in Occupational Therapy and the state board
+  rung: 60
+  url: https://www.nbcot.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Therapeutic Recreation Specialist (CTRS)
+  issuer: National Council for Therapeutic Recreation Certification
+  rung: 70
+  url: https://www.nctrc.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Physical therapist license (DPT and NPTE)
+  issuer: Federation of State Boards of Physical Therapy and the state board
+  rung: 80
+  url: https://www.fsbpt.org/
+  note: 'About this rung: the base therapist license. Proposal until a maintainer confirms.'
+- credential: Occupational Therapist Registered (OTR) and state license
+  issuer: National Board for Certification in Occupational Therapy and the state board
+  rung: 80
+  url: https://www.nbcot.org/
+  note: 'About this rung: the base therapist license. Proposal until a maintainer confirms.'
+- credential: Board-certified clinical specialist (for example orthopaedic or neurologic)
+  issuer: American Board of Physical Therapy Specialties
+  rung: 90
+  url: https://specialization.apta.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Board and specialty certifications
+  issuer: American Occupational Therapy Association
+  rung: 90
+  url: https://www.aota.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+sources:
+- title: Physical Therapist Assistants and Aides (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/healthcare/physical-therapist-assistants-and-aides.htm
+  used_for: first job and why it matters
+- title: Physical Therapist Assistants (31-2021.00)
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/31-2021.00
+  used_for: who masters it and the tasks of rungs 40 to 70
+- title: American Physical Therapy Association
+  publisher: APTA
+  url: https://www.apta.org/
+  used_for: rungs 30 to 100
+- title: American Occupational Therapy Association
+  publisher: AOTA
+  url: https://www.aota.org/
+  used_for: rungs 30 to 100
+- title: Federation of State Boards of Physical Therapy
+  publisher: FSBPT
+  url: https://www.fsbpt.org/
+  used_for: rungs 60 and 80 (licensing exams)
+- title: National Board for Certification in Occupational Therapy
+  publisher: NBCOT
+  url: https://www.nbcot.org/
+  used_for: rungs 60 and 80
+- title: Commission on Accreditation in Physical Therapy Education
+  publisher: CAPTE
+  url: https://www.capteonline.org/
+  used_for: rungs 50 to 80 (accredited programs)
+- title: Accreditation Council for Occupational Therapy Education
+  publisher: ACOTE
+  url: https://acoteonline.org/
+  used_for: rungs 50 to 80 (accredited programs)
+- title: American Board of Physical Therapy Specialties
+  publisher: APTA Specialist Certification
+  url: https://specialization.apta.org/
+  used_for: defining rungs 90 and 100
+- title: National Council for Therapeutic Recreation Certification
+  publisher: NCTRC
+  url: https://www.nctrc.org/
+  used_for: rung 70 (recreational therapy)
+- title: Special Olympics
+  publisher: Special Olympics
+  url: https://www.specialolympics.org/
+  used_for: rung 20 (adapted sport volunteering)
+license: CC-BY-4.0

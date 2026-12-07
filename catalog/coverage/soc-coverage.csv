@@ -422,14 +422,14 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-1071.00,Physician Assistants,covered,medicine,direct,,,
 29-1071.01,Anesthesiologist Assistants,new,medicine,partial,,allied-health-technology,Clinical technical role; needs allied-health technology field
 29-1081.00,Podiatrists,covered,medicine,direct,,,Foot and ankle specialty
-29-1122.00,Occupational Therapists,planned,medicine,partial,physical-therapy-and-rehabilitation,,
-29-1122.01,"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",planned,,none,physical-therapy-and-rehabilitation,,
-29-1123.00,Physical Therapists,planned,medicine,partial,physical-therapy-and-rehabilitation,,
+29-1122.00,Occupational Therapists,covered,physical-therapy-and-rehabilitation;medicine,direct,,,
+29-1122.01,"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",covered,physical-therapy-and-rehabilitation,partial,,,
+29-1123.00,Physical Therapists,covered,physical-therapy-and-rehabilitation;medicine,direct,,,
 29-1124.00,Radiation Therapists,planned,medicine,partial,medical-imaging,,Radiation oncology technology
-29-1125.00,Recreational Therapists,planned,,none,physical-therapy-and-rehabilitation,,
+29-1125.00,Recreational Therapists,covered,physical-therapy-and-rehabilitation,direct,,,
 29-1126.00,Respiratory Therapists,new,nursing;medicine,partial,,allied-health-technology,Respiratory care is allied-health clinical technology
 29-1127.00,Speech-Language Pathologists,planned,,none,speech-language-pathology,,
-29-1128.00,Exercise Physiologists,planned,fitness-and-strength,partial,physical-therapy-and-rehabilitation,,
+29-1128.00,Exercise Physiologists,covered,fitness-and-strength;physical-therapy-and-rehabilitation,partial,,,
 29-1129.00,"Therapists, All Other",planned,psychology,partial,counseling-and-social-work,,
 29-1129.01,Art Therapists,planned,psychology,partial,counseling-and-social-work,,
 29-1129.02,Music Therapists,planned,psychology,partial,counseling-and-social-work,,
@@ -501,7 +501,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-2099.05,Ophthalmic Medical Technologists,new,medicine,partial,,optometry-and-vision-care,Eye-care technologist work
 29-2099.08,Patient Representatives,covered,health-administration,direct,,,Patient access and records
 29-9021.00,Health Information Technologists and Medical Registrars,covered,health-informatics;health-administration,direct,,,
-29-9091.00,Athletic Trainers,planned,fitness-and-strength,partial,physical-therapy-and-rehabilitation,,
+29-9091.00,Athletic Trainers,covered,fitness-and-strength;physical-therapy-and-rehabilitation,partial,,,
 29-9092.00,Genetic Counselors,planned,biology,partial,genetics-and-molecular-biology,,Genetics plus counseling
 29-9093.00,Surgical Assistants,new,medicine,partial,,allied-health-technology,Clinical technical role; needs allied-health technology field
 29-9099.00,"Healthcare Practitioners and Technical Workers, All Other",new,medicine,partial,,allied-health-technology,Residual healthcare role
@@ -511,10 +511,10 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 31-1131.00,Nursing Assistants,covered,nursing,direct,,,Direct patient support role
 31-1132.00,Orderlies,covered,nursing,direct,,,Direct patient support role
 31-1133.00,Psychiatric Aides,covered,nursing,direct,,,Direct patient support role
-31-2011.00,Occupational Therapy Assistants,planned,,none,physical-therapy-and-rehabilitation,,
-31-2012.00,Occupational Therapy Aides,planned,,none,physical-therapy-and-rehabilitation,,
-31-2021.00,Physical Therapist Assistants,planned,,none,physical-therapy-and-rehabilitation,,
-31-2022.00,Physical Therapist Aides,planned,,none,physical-therapy-and-rehabilitation,,
+31-2011.00,Occupational Therapy Assistants,covered,physical-therapy-and-rehabilitation,direct,,,
+31-2012.00,Occupational Therapy Aides,covered,physical-therapy-and-rehabilitation,direct,,,
+31-2021.00,Physical Therapist Assistants,covered,physical-therapy-and-rehabilitation,direct,,,
+31-2022.00,Physical Therapist Aides,covered,physical-therapy-and-rehabilitation,direct,,,
 31-9011.00,Massage Therapists,new,fitness-and-strength,partial,,complementary-and-integrative-health,Massage is distinct manual therapy
 31-9091.00,Dental Assistants,covered,dentistry,direct,,,Dental support path; needs hygiene or assisting field
 31-9092.00,Medical Assistants,planned,,none,medical-assisting,,
