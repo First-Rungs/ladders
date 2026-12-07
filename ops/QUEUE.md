@@ -147,7 +147,7 @@ G8. [ ] heavy-equipment-operation (field). Heavy Equipment Operation: 10 careers
 G9. [ ] human-resources (field). Human Resources: 9 careers, about 118,000 openings a year; HR specialists and managers, labor relations and compensation work.
 G10. [ ] hospitality-management (field). Hospitality and Food Service Management: 5 careers, about 56,000 openings a year; lodging and hotel desk work, concierges and passenger attendants.
 G11. [ ] pharmacy (field). Pharmacy: 2 careers, about 49,800 openings a year; pharmacy technicians and aides.
-G12. [x] painting-and-finishing (field). Painting and Finishing (trade): 5 careers, about 41,800 openings a year; construction painters and coating and spraying operators.
+G12. [x] painting-and-finishing (field). Painting and Finishing (trade): 5 careers, about 41,800 openings a year; construction painters and coating and spraying operators. PR #836.
 G13. [ ] insurance-and-risk (field). Insurance and Risk: 2 careers, about 38,400 openings a year; claims adjusters and insurance claims clerks.
 G14. [ ] real-estate (field). Real Estate: 1 career, about 36,900 openings a year; property, real estate and community association managers.
 G15. [ ] physical-therapy-and-rehabilitation (field). Physical and Occupational Therapy: 6 careers, about 35,000 openings a year; physical and occupational therapy assistants and aides, recreational therapists.
