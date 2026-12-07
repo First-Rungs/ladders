@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Communication and Media Studies (communication-studies) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; first job at 70; new catalog, breadth, field-interests (EAS) and traits rows; new icon; no Safety Gates, two parent notes. PR #PRNUM, Independent Review pending. Web use: about 18 link checks.
+- 7 Dec 2026: Stream wave-left: Communication and Media Studies (communication-studies) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; first job at 70; new catalog, breadth, field-interests (EAS) and traits rows; new icon; no Safety Gates, two parent notes. PR #822, Independent Review pending. Web use: about 18 link checks.
 - 7 Dec 2026: Stream wave-left: QUEUE 62 to 64 (data-science, welding, teaching) marked done with the PRs that shipped them (#201, #352, #254); the duplicate brick-building line in ops/parallel-200/wave2-batch-07.md ticked (already merged as #313). PR #795. No web use.
 
 ## Mon 7 Dec 2026 — Ladder Factory: Fatherhood 1.0.0 draft (unpaid callings U8; PRs #793 catalog, #794 ladder)
