@@ -1,0 +1,142 @@
+id: search-and-rescue
+name: Search and Rescue
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: search-and-rescue-basics
+summary: Finding and helping people who are lost, hurt or stranded outdoors, from knowing how to stay found, through training and serving on an organized search and rescue team, to leading field teams, technical rescues and whole search operations, and at the top training and evaluating the people who do this work.
+why_it_matters: Every year thousands of people are lost or injured in parks, forests, mountains and rural country, and most are found by trained volunteer teams working with sheriffs, parks and emergency services. Search and rescue gives a young person outdoor skill, discipline and a way to serve, and communities need experienced searchers who can lead and train the next ones.
+who_masters:
+  summary: People who master search and rescue tend to follow through on every call-out, stay steady under pressure and keep their composure when a search turns hard, stick with long searches through night and weather, and adjust the plan calmly when conditions change. The work is practical and hands-on, with an orderly, rule-keeping side and a strong pull to help people. Each habit is practised on the rungs, from staying with a buddy on a trail to commanding searches, not given.
+  habits:
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: At rung 30 the learner keeps a ready pack and answers the team's call-out rules, and at rung 40 works an assigned segment to the end and reports it honestly.
+  - habit: Steady under pressure
+    work_style: 1.D.4.a
+    how_it_grows: At rung 10 the learner stays calm and keeps to the plan when they feel lost in a practice, and at rung 50 cares for an injured subject at dusk within the team's protocols.
+  - habit: Keeping composure
+    work_style: 1.D.4.b
+    how_it_grows: At rung 20 the learner treats a missing person's family with respect, and at rung 90 gives the family honest updates through a long search.
+  - habit: Sticking with hard problems
+    work_style: 1.D.1.h
+    how_it_grows: At rung 40 the learner searches through the night with the team, and at rung 80 keeps planning honest operational periods as a search goes into its second and third days.
+  - habit: Adjusting to change
+    work_style: 1.D.1.f
+    how_it_grows: At rung 60 the learner turns a field team back when weather passes the team's limits, and at rung 70 changes a rescue plan that puts rescuers at too much risk.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 33-9092.00
+    - 33-2011.00
+    - 29-2042.00
+    - 33-3031.00
+    - 45-4011.00
+    - 11-9161.00
+workforce_entry:
+  rung: 60
+  roles:
+  - seasonal search and rescue technician (park)
+  - search and rescue coordinator assistant
+  basis:
+    method: rung-text
+    note: Most land search and rescue in the United States is done by volunteer teams, but some national and state parks, counties and resorts pay seasonal search and rescue technicians and coordinators. Rung 60 (a field team leader with Wilderness First Responder or higher and SARTECH I or the team's leader qualification) is the work those first paid roles ask for; volunteers serve from rung 40.
+scope: 'Land search and rescue in wilderness, rural and park settings: staying found and lost person behavior, how searches are organized under the Incident Command System, field search techniques, navigation and radio, wilderness medicine as a rescuer, team readiness, leading field teams, one technical rescue specialty (rope, swiftwater, snow and avalanche, or search dog work), search planning and management, incident command of search operations, and training and evaluating searchers. National anchors are the National Association for Search and Rescue (NASAR) SARTECH certifications (III, II and I), the Mountain Rescue Association, NFPA 2500 for technical search and rescue, and FEMA''s incident command courses. Real searches happen only as a member of an organized team under the authority having jurisdiction (most often a sheriff or a park), within each team''s own rules on who may serve and in which roles; nobody self-deploys. Medical care is given only at the level of a current certification
+  and under the team''s medical protocols. Each technical discipline is learned and signed off only with qualified instructors to its own standard. Calibration (ruled by Jordan, 6 Dec 2026, unpaid callings 8b): most search and rescue in the United States is done by volunteers, so 100 is a master practitioner who trains others: a search manager and incident commander who designs a team''s training, evaluates searchers for certification and mentors the next leaders. Rungs 0 to 30 cover what a young person can do now (staying found, how searches work, and youth team training). No rung is tied to an age. Neighbours: Search and Rescue Basics is the skill ladder under this field (its five rungs count toward rung 30). Wilderness Skills and Map and Compass hold travel and navigation; First Aid and Emergency Medical Services hold medical care; Climbing holds rope work as a sport; Emergency Management holds disaster response broadly; Outdoor Leadership and Guiding holds leading trips; Amateur Radio
+  holds licensed radio work; ski patrol and avalanche rescue at ski areas are their own field.'
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+counts_toward: []
+related_ladders:
+  builds_on:
+  - search-and-rescue-basics
+  - wilderness-skills
+  - map-and-compass
+  - first-aid
+  feeds:
+  - emergency-management
+  - emergency-medical-services
+  - outdoor-leadership-and-guiding
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Search and Rescue merit badge
+  issuer: Scouting America
+  rung: 20
+  url: https://www.scouting.org/merit-badges/search-and-rescue
+  note: Covers incident command, staying found, lost person behavior and a practice search. A proposal until the issuer or a maintainer confirms it.
+- credential: IS-100.C and IS-700.B
+  issuer: FEMA Emergency Management Institute
+  rung: 30
+  url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en
+  note: Free online incident command courses most teams ask of trainees. A proposal until a maintainer confirms it.
+- credential: SARTECH III (Search and Rescue Technician III)
+  issuer: National Association for Search and Rescue (NASAR)
+  rung: 40
+  url: https://www.onetonline.org/link/certinfo/7721-B
+  note: NASAR's beginning certification for anyone who responds to and works on searches. NASAR sets its own eligibility rules. A proposal until the issuer or a maintainer confirms it.
+- credential: Wilderness First Responder
+  issuer: Wilderness medicine schools (for example NOLS Wilderness Medicine)
+  rung: 50
+  url: https://www.nols.edu/courses/wm/wilderness-first-responder-wfr/
+  note: The usual medical standard for field team members who lead or work far from help; an EMT license with wilderness training also fits. A proposal until a maintainer confirms it.
+- credential: SARTECH II, then SARTECH I
+  issuer: National Association for Search and Rescue (NASAR)
+  rung: 50
+  url: https://www.onetonline.org/link/certinfo/7721-B
+  note: SARTECH II (an experienced field searcher, about rung 50) and SARTECH I (a field team leader, about rung 60) are NASAR's higher levels; NASAR's own pages refused this run's reader, so the levels are named and linked to the SARTECH III record. A proposal until the issuer or a maintainer confirms it.
+- credential: Technician-level technical rescue in one discipline (rope, swiftwater, or snow and ice), trained to NFPA 2500
+  issuer: Accredited technical rescue training providers and teams (Mountain Rescue Association accreditation for mountain rescue teams)
+  rung: 70
+  url: https://www.nfpa.org/codes-and-standards/nfpa-2500-standard-development/2500
+  note: NFPA 2500 sets operations and technician levels for technical search and rescue disciplines. A proposal until a maintainer confirms it.
+sources:
+- title: SARTECH III certification record (certifying body National Association for Search and Rescue)
+  publisher: O*NET OnLine, US Department of Labor
+  url: https://www.onetonline.org/link/certinfo/7721-B
+  used_for: rung 40 (the beginning level for search and rescue personnel, its exam, and that its holders work within NASAR's standards); NASAR's own pages refused this run's reader
+- title: Mountain Rescue Association
+  publisher: Mountain Rescue Association
+  url: https://mra.org/
+  used_for: rungs 30 to 100 (the volunteer team model and accreditation of mountain rescue teams); reused from Search and Rescue Basics
+- title: NFPA 2500, Standard for Operations and Training for Technical Search and Rescue Incidents and Life Safety Rope and Equipment for Emergency Services
+  publisher: National Fire Protection Association
+  url: https://www.nfpa.org/codes-and-standards/nfpa-2500-standard-development/2500
+  used_for: rung 70 (operations and technician levels in technical rescue disciplines)
+- title: Committee F32 on Search and Rescue
+  publisher: ASTM International
+  url: https://www.astm.org/committee-f32
+  used_for: rungs 80 to 100 (consensus standards for search and rescue training and operations exist and are written by practitioners)
+- title: Lost Person Behavior (Robert J. Koester)
+  publisher: dbS Productions (Open Library record)
+  url: https://openlibrary.org/works/OL2763486W
+  used_for: rungs 20 and 80 (lost person behavior categories and statistics used in search planning)
+- title: Wilderness First Responder
+  publisher: NOLS Wilderness Medicine
+  url: https://www.nols.edu/courses/wm/wilderness-first-responder-wfr/
+  used_for: rung 50 (the field medical standard)
+- title: IS-100.C, IS-700.B and the ICS courses
+  publisher: FEMA Emergency Management Institute
+  url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en
+  used_for: rungs 30, 60, 80 and 90 (incident command training)
+- title: Search and Rescue merit badge
+  publisher: Scouting America
+  url: https://www.scouting.org/merit-badges/search-and-rescue
+  used_for: rungs 10 and 20 (youth scope); cited, never copied
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+license: CC-BY-4.0
