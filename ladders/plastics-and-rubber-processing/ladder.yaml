@@ -1,0 +1,119 @@
+id: plastics-and-rubber-processing
+name: Plastics and Rubber Processing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: plastics-and-rubber-processing
+summary: >-
+  Turning polymers into useful parts: from sorting plastics and learning how they behave, through forming and molding small parts with a teacher, a first job running molding or extrusion machines and process technician work, to the top of the field: a polymer processing leader with master's-level knowledge who designs processes, chooses materials, raises recycled content and trains others.
+why_it_matters: >-
+  Plastic and rubber parts are in cars, medical devices, food packaging and almost every product, and making them well, with less waste and more recycled material, is a real problem to solve. Robots tend many machines now; people who set up processes, judge quality and fix defects are still needed.
+workforce_entry:
+  rung: 50
+  roles:
+  - molding machine operator
+  - extrusion operator
+  - production associate
+  basis:
+    method: rung-text
+    note: 'Rung 50 is the first paid job: running injection molding, extrusion or rubber production machines after the employer''s training. Setting up and troubleshooting processes as a process technician is rung 60.'
+who_masters:
+  summary: >-
+    People who master plastics and rubber processing tend to be careful with detail, dependable and cautious around machines. They notice small defects, keep records exactly and work through a stubborn process problem step by step. They usually enjoy practical, hands-on work with machines and materials, and the rungs build each habit by practice.
+  habits:
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Reading resin codes at rung 10, measuring parts against a drawing at 40 and spotting a short shot or sink mark at 50 train the eye for detail.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Finishing a class molding project at rung 30, keeping production records every shift at 50 and closing a defect investigation at 70 make reliability a habit.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: Waiting for hot material to cool at rung 20, checking guards before running a press at 50 and locking out a machine before a mold change at 60 make checking for hazards routine.
+  - habit: Setting a high bar
+    work_style: 1.D.1.b
+    how_it_grows: Improving a part's quality at rung 40, cutting scrap at 70 and raising recycled content at 90 build ambition for better work.
+  - habit: Sticking with hard problems
+    work_style: 1.D.1.h
+    how_it_grows: Tracing an intermittent defect at rung 60 and running a designed experiment to fix a process at 80 build persistence.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 51-4072.00
+    - 51-4021.00
+    - 51-9041.00
+    - 51-9197.00
+    - 17-2131.00
+    - 51-1011.00
+scope: >-
+  Processing thermoplastics, thermosets and rubber into parts and products: injection molding, extrusion, blow molding, thermoforming, compression and rubber molding, compounding, tire building, finishing and assembly, quality control, and the process and materials engineering behind them, including recycling and recycled content. Polymer chemistry belongs to Chemistry; machining molds belongs to Machining; additive work belongs to the 3D Printing and 3D Fabrication ladders; craft work with polymer clay belongs to Polymer Clay. OSHA's machine guarding and lockout rules and the federal and state youth-labor rules govern the plant floor; First Rungs points to them and restates none. Master level: first job at 50, process technician at 60, senior technician at 70, process engineer at 80, leading manufacturing engineering at 90, and 100 is master's-level practice. Beyond 100 (a note, not a rung): leading research or operations for a major polymer processor.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - chemistry
+  - 3d-printing
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: NIMS credentials (machining and industrial technology)
+  issuer: National Institute for Metalworking Skills
+  rung: 60
+  url: https://www.nims-skills.org/credentials
+  note: Named only as a nearby industrial-technology credential; whether any NIMS credential covers plastics processing is unverified (the site could not be read from this network). Proposal until a maintainer confirms.
+- credential: Extruder Operator (Plastics) or Injection-Molding-Machinist Operator registered apprenticeship
+  issuer: US Department of Labor registered programs
+  rung: 60
+  url: https://www.apprenticeship.gov/apprenticeship-occupations
+  note: RAPIDS 0185 and 0246.
+sources:
+- title: About plastics
+  publisher: Plastics Industry Association
+  url: https://www.plasticsindustry.org/about-plastics/
+  used_for: processes and careers at rungs 10 to 60
+- title: Society of Plastics Engineers
+  publisher: SPE
+  url: https://www.4spe.org/
+  used_for: rungs 70 to 100
+- title: Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/51-4072.00
+  used_for: rungs 50 and 60
+- title: Machine guarding, 29 CFR 1910.212
+  publisher: OSHA (eCFR)
+  url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-O/section-1910.212
+  used_for: the gates at 50 and 60
+- title: Control of hazardous energy (lockout/tagout), 29 CFR 1910.147
+  publisher: OSHA (eCFR)
+  url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-J/section-1910.147
+  used_for: the rung 60 gate
+- title: 'Plastics: material-specific data'
+  publisher: US Environmental Protection Agency
+  url: https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/plastics-material-specific-data
+  used_for: recycling at rungs 10 and 90
+- title: Rubber Division
+  publisher: American Chemical Society Rubber Division
+  url: https://www.rubber.org/
+  used_for: rubber compounding and processing at rungs 70 and 80
+- title: Plastics Engineering, R. J. Crawford
+  publisher: Butterworth-Heinemann (Open Library search)
+  url: https://openlibrary.org/search?q=Plastics+Engineering+Crawford
+  used_for: the shape of rungs 40 to 100
+license: CC-BY-4.0
