@@ -1,0 +1,50 @@
+id: volleyball-passing-and-setting
+name: Volleyball Passing and Setting
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: volleyball
+summary: >-
+  The ball-control skills of volleyball: the forearm pass and the overhead set, from keeping a soft ball up with a partner to passing a served ball to the target and setting the hitter the team needs in real games.
+why_it_matters: >-
+  Passing and setting turn a rally into an attack. Every player passes, and the setter's choice of hitter is a quick judgment of the court that no machine makes for the team.
+scope: >-
+  The forearm pass (bump) and the overhead set with the hands, in practice and in indoor six-a-side or sand doubles play, learned in a school, recreation or junior club program with a coach. Serving belongs to the Volleyball Serving skill ladder; attacking, blocking, team systems and officiating belong to the Volleyball field ladder. Floor moves for digging (sprawls, rolls and dives) are not asked for on any rung of this ladder; they are learned only as the coach introduces them in practice, on the field ladder. Counts toward Volleyball rung 15 for the passing and setting strand only (the passing and setting can-dos of rungs 0 to 15). USA Volleyball's coach resources and the NFHS rules are used for the order of skills and as pointers only; First Rungs copies none of their text. Knee pads and court shoes as the program advises.
+rungs:
+- slug: first-touches
+  name: First Touches
+- slug: passing-to-a-target
+  name: Passing to a Target
+- slug: passing-serves-and-setting-hitters
+  name: Passing Serves and Setting Hitters
+- slug: passing-and-setting-in-games
+  name: Passing and Setting in Games
+counts_toward:
+- ladder: volleyball
+  rung: 15
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - volleyball
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: 'Resources for coaches: IMPACT, Coach Academy, lesson plans and drills'
+  publisher: USA Volleyball
+  url: https://usavolleyball.org/resources-for-coaches/
+  used_for: the order of passing and setting skills (cited by the live Volleyball ladder; not reopened)
+- title: Volleyball rules publications
+  publisher: NFHS
+  url: https://www.nfhs.org/sports/volleyball/rules
+  used_for: handling faults (lift, double contact) at rungs 2 to 4, pointed to and never restated
+- title: Try Volleyball
+  publisher: USA Volleyball
+  url: https://usavolleyball.org/try-volleyball/
+  used_for: introductory clinics at rung 1
+license: CC-BY-4.0
