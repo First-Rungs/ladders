@@ -921,6 +921,9 @@
 
 - 6 Dec 2026: /api/request throttle (branch api/request-throttle): per-visitor limits using a salted IP hash with no raw IP kept (one counted request per page per day, 20 an hour, 100 a day, 429 with Retry-After), concurrent presses collapsed into one GitHub write, button shows "Please try again later" on 429, tests. Protects the forms' shared GITHUB_TOKEN. PR #788.
 - 6 Dec 2026: Independent review of #788 (/api/request throttle): PASS (reviewer added a test for the allowlist and the 429 path), docs/reviews/request-throttle.md. The "Please try again later" label is routine error text; merged.
+- 7 Dec 2026: Office Administration (`office-administration`) 1.0.0 draft field ladder (career gaps G4), 11 rungs, 44 can-dos; maps 26 careers on /careers/. PR #834. Web use: link checks by curl only.
+- 7 Dec 2026: Independent review of #834 (Office Administration, G4): PASS WITH FIXES (30-hands-1 raised from parent note to Safety Gate, held for Jordan; rungs 90 and 100 recalibrated), docs/reviews/office-administration.md. Web use: curl link checks only.
+
 - 7 Dec 2026: Supply Chain and Logistics (`supply-chain-and-logistics`) 1.0.0 draft field ladder (career gaps G2), 11 rungs, 44 can-dos; maps 29 careers on /careers/; 1 new Safety Gate held for Jordan. PR #828. Web use: link checks by curl only.
 - 7 Dec 2026: Independent review of #828 (Supply Chain and Logistics, G2): PASS WITH FIXES (rungs 80 to 100 examples recalibrated), docs/reviews/supply-chain-and-logistics.md. One new Safety Gate held for Jordan. Web use: curl link checks only.
 
