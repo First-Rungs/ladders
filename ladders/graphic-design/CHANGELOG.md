@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (7 Dec 2026)
+- Scope: one-line pointer to the UX and UI Design ladder for interface design and design systems as a career of their own (from the ux-design 2.1.0 review). The `feeds` link now uses that ladder's id (`ux-design`; the old `user-experience-design` id did not exist). No change to any rung or can-do.
+
 ## 1.0.1 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 

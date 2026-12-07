@@ -1,5 +1,9 @@
 # Changelog — Web Development
 
+## 1.1.1 — 7 Dec 2026
+
+Patch: the `feeds` link now uses the UX and UI Design ladder's id (`ux-design`; the old `user-experience-design` id did not exist). No change to any rung or can-do.
+
 ## 1.1.0 — 5 Dec 2026
 
 Minor version: wording changes and new can-dos only; no can-do ID changed or was removed. From Independent Review follow-ups 1, 2, 3 and 5 (docs/reviews/web-development.md).
