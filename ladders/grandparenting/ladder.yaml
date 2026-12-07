@@ -1,0 +1,78 @@
+id: grandparenting
+name: Grandparenting and Kinship Care
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: grandparenting
+summary: "The care that grandparents and other relatives give across generations: from learning a family's story and helping elders, to helping care for younger relatives, being a steady grandparent who supports the parents, raising a relative's child in kinship care, and helping other kinship families."
+why_it_matters: Grandparents and other relatives raise or help raise many children, and the bond between generations steadies families through hard times. A young person who learns their family's story and helps both elders and little ones learns what it means to belong to a family across time.
+scope: "Care and connection across generations within a family: learning and keeping family history, helping elders, helping care for younger relatives, grandparenting that supports the parents' role, kinship care when a relative raises a child whose parents cannot, and supporting other kinship families. The ladder points to official kinship care resources and kinship navigator programs and never gives legal or benefits advice. Parenting one's own children belongs to Parenting, licensed foster and adoptive care to Foster, Adoptive and Kinship Parenting, care of an ill or disabled adult relative to Family Caregiving, and family history research to Family History."
+rungs:
+  - slug: learning-from-elders
+    name: Learning From Elders
+  - slug: caring-across-generations
+    name: Caring Across Generations
+  - slug: a-steady-grandparent
+    name: A Steady Grandparent
+  - slug: kinship-caregiver
+    name: Kinship Caregiver
+  - slug: supporting-kinship-families
+    name: Supporting Kinship Families
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - family-life
+  feeds:
+    - parenting
+    - family-caregiving
+    - family-life
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Grandfamilies and kinship families
+    publisher: Generations United
+    url: https://www.gu.org/explore-our-topics/grandfamilies/
+    used_for: the number and needs of grandfamilies and kinship families, and support groups (rungs 4 and 5)
+  - title: GrandFamilies.org
+    publisher: Generations United
+    url: https://www.grandfamilies.org/
+    used_for: state-by-state laws and policies on kinship care, pointed to and never summarized (rung 4)
+  - title: Kinship care
+    publisher: Child Welfare Information Gateway (US Department of Health and Human Services)
+    url: https://www.childwelfare.gov/topics/permanency/kinship-care/
+    used_for: kinship care, kinship navigator programs and support for kinship caregivers (rungs 4 and 5)
+  - title: Kinship care and the child welfare system
+    publisher: Child Welfare Information Gateway
+    url: https://www.childwelfare.gov/resources/kinship-care-and-child-welfare-system/
+    used_for: formal and informal kinship care, explained for caregivers (rung 4)
+  - title: Grandparents
+    publisher: AARP
+    url: https://www.aarp.org/families/grandparents/
+    used_for: grandparenting and grandfamily resources (rungs 3 and 4)
+  - title: National Training and Development Curriculum
+    publisher: NTDC
+    url: https://ntdcportal.org/
+    used_for: themes of trauma-informed care for foster, adoptive and kinship caregivers (rungs 4 and 5)
+  - title: Family life
+    publisher: HealthyChildren.org (American Academy of Pediatrics)
+    url: https://www.healthychildren.org/English/family-life/family-dynamics/Pages/default.aspx
+    used_for: family dynamics and caring for children (rungs 2 and 3)
+  - title: A parent's guide to safe sleep
+    publisher: HealthyChildren.org (American Academy of Pediatrics)
+    url: https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx
+    used_for: current safe sleep practice for grandparents caring for babies (rung 3)
+  - title: StoryCorps app
+    publisher: StoryCorps
+    url: https://www.storycorps.org/participate/storycorps-app/
+    used_for: recording a conversation with an elder (rung 1)
+  - title: FamilySearch
+    publisher: FamilySearch
+    url: https://www.familysearch.org/en/
+    used_for: free family history records (rung 1)
+license: CC-BY-4.0
