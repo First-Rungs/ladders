@@ -1,0 +1,83 @@
+id: cert
+name: Community Emergency Response (CERT)
+kind: reference
+size: skill
+status: draft
+version: 0.1.0
+icon: emergency-management
+summary: Helping one's neighbourhood, school or workplace in the first hours of a disaster as a trained volunteer, from learning what Community Emergency Response Teams do to teaching the course and running a local program. The levels are FEMA's CERT courses; First Rungs only places them side by side on five named rungs.
+why_it_matters: In a large disaster, professional responders cannot reach everyone at once, and neighbours are often the first help. A young person who trains with a local CERT program learns to keep themselves safe, help others within clear limits and support the responders who arrive, and can later teach others to do the same.
+scope: 'The national Community Emergency Response Team program of FEMA, as local sponsors (cities, counties, schools, colleges and workplaces) deliver it: the online introduction, CERT Basic Training and its Teen CERT and Campus CERT forms, active membership with supplemental training and exercises, the CERT Program Manager course and the CERT Train-the-Trainer course. First Rungs never teaches CERT skills. Every skill (fire suppression with small extinguishers, light search and rescue, disaster medical operations, cribbing) is learned and practised in a sponsor''s course under its instructors, and a member serves only when the local sponsor activates the team, within its own rules on who may serve and in which roles. Household preparedness belongs to the Emergency Preparedness ladder; disaster response as a profession to Emergency Management; first aid to First Aid; search and rescue beyond CERT''s light search to Search and Rescue Basics. Calibration (ruled by Jordan, 6 Dec 2026, unpaid
+  callings 8b): the top rung is a master practitioner who trains others, the CERT Train-the-Trainer level.'
+rungs:
+- slug: introduction-to-cert
+  name: Introduction to CERT
+- slug: cert-basic-training
+  name: CERT Basic Training
+- slug: active-cert-member
+  name: Active CERT Member
+- slug: cert-program-manager
+  name: CERT Program Manager
+- slug: cert-trainer
+  name: CERT Trainer
+counts_toward:
+- ladder: emergency-management
+  rung: 30
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - emergency-preparedness
+  - first-aid
+  feeds:
+  - emergency-management
+  - search-and-rescue-basics
+  - disaster-relief-volunteering
+entry_prerequisites: []
+external_standard:
+- name: Community Emergency Response Team (CERT) program and courses
+  publisher: FEMA (Federal Emergency Management Agency) and its Emergency Management Institute
+  url: https://www.fema.gov/CERT
+  note: FEMA writes the CERT curriculum and runs the national program; local sponsors teach the courses and manage their teams. Teen CERT and Campus CERT are the Basic Training adapted for schools and colleges. Course codes follow FEMA's Emergency Management Institute (E for on campus, L for regional delivery). Placements are First Rungs' own.
+  level_mapping:
+  - external_level: IS-317.A, Introduction to Community Emergency Response Teams (online)
+    rung: 1
+    url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-317.a&lang=en
+  - external_level: CERT Basic Training (including Teen CERT and Campus CERT)
+    rung: 2
+    url: https://www.fema.gov/CERT
+  - external_level: 'Active membership: supplemental training modules and exercises with a local CERT'
+    rung: 3
+    url: https://www.fema.gov/CERT
+    note: Not a single FEMA course; the sponsor sets the training and exercise record.
+  - external_level: CERT Program Manager (E/L 0427)
+    rung: 4
+    url: https://training.fema.gov/emicourses/emicatalog.aspx?cid=E0427&ctype=R
+  - external_level: CERT Train-the-Trainer (E/L 0428)
+    rung: 5
+    url: https://training.fema.gov/emicourses/emicatalog.aspx?cid=E0428&ctype=R
+credential_crosswalk: []
+sources:
+- title: IS-317.A, Introduction to Community Emergency Response Teams
+  publisher: FEMA Emergency Management Institute
+  url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-317.a&lang=en
+  used_for: rung 1 (what CERTs are and do and do not do, how they fit the Incident Command System; a prerequisite some sponsors set for Basic Training)
+- title: Community Emergency Response Team (CERT)
+  publisher: FEMA
+  url: https://www.fema.gov/CERT
+  used_for: rungs 2 and 3 (the national program, Basic Training, Teen CERT and Campus CERT); the page refused this run's proxy and is reused from the Emergency Management ladder
+- title: E/L 0427, CERT Program Manager (course catalog entry)
+  publisher: FEMA Emergency Management Institute
+  url: https://training.fema.gov/emicourses/emicatalog.aspx?cid=E0427&ctype=R
+  used_for: rung 4; the catalog page loads its text with scripts this run could not read (unverified course details)
+- title: E/L 0428, CERT Train-the-Trainer (course catalog entry)
+  publisher: FEMA Emergency Management Institute
+  url: https://training.fema.gov/emicourses/emicatalog.aspx?cid=E0428&ctype=R
+  used_for: rung 5; the catalog page loads its text with scripts this run could not read (unverified course details)
+- title: IS-100.C and IS-700.B
+  publisher: FEMA Emergency Management Institute
+  url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en
+  used_for: rung 3 (incident command courses many sponsors ask active members to take); reused from Emergency Management
+license: CC-BY-4.0
