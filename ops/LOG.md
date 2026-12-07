@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Sports Officiating (sports-officiating) 1.0.0 draft skill ladder, 4 rungs, 13 can-dos; counts toward Soccer 35, Basketball 30 and Volleyball 30 (officiating route); rung 2 applies the ratified Volleyball 30 helper and official gate (nothing new). PR #804, Independent Review pending. Web use: link checks only.
+- 7 Dec 2026: Stream wave-left: Sports Officiating (sports-officiating) 1.0.0 draft skill ladder, 4 rungs, 13 can-dos; counts toward Soccer 35, Basketball 30 and Volleyball 30 (officiating route); rung 2 applies the Volleyball 30 helper and official gate merged on main (nothing new). PR #804, Independent Review: PASS WITH FIXES (docs/reviews/sports-officiating.md). Web use: link checks only.
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 

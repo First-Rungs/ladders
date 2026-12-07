@@ -19,7 +19,7 @@ can_dos:
 - id: sports-officiating-4-heart-1
   facet: heart
   text: Can keep their integrity when a call is unpopular, declining games where they have a conflict of interest.
-  mentor_check: Ask how they handle a game involving a friend's team.
+  mentor_check: Ask the learner how they handle a game involving a friend's team.
 prerequisites:
 - ladder: sports-officiating
   rung: managing-the-game
@@ -57,7 +57,7 @@ Takes only easy games; ignores feedback; officiates a game where they have a con
 - `sports-officiating-4-head-1`: Read the self-review.
 - `sports-officiating-4-hands-1`: Ask the assignor or look at the game log.
 - `sports-officiating-4-hands-2`: Ask the newer official.
-- `sports-officiating-4-heart-1`: Ask how they handle a game involving a friend's team.
+- `sports-officiating-4-heart-1`: Ask the learner how they handle a game involving a friend's team.
 
 ## Safety
 No Safety Gate and no parent note.
