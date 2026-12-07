@@ -6,7 +6,7 @@
 
 **Counts toward.** Not claimed. Animal Training and Care rungs 0 to 15 include can-dos this ladder does not teach (for example caring for and training the family's own pet), so nothing is met whole under the strict rule.
 
-**Safety.** 2-hands-1 carries the ratified Animal Training and Care rung 40 shelter gate word for word; 3-hands-1 (fostering) and 4-hands-1 apply it with the ratified rung 35 gate for other people's animals. Parent notes on 1-hands-1 and on foster animals living with family pets. No new gate.
+**Safety.** 2-hands-1 carries the ratified Animal Training and Care rung 40 shelter gate word for word; 3-hands-1 (fostering) and 4-hands-1 apply it with the ratified rung 35 gate for other people's animals. Parent notes on 1-hands-1 and on foster animals living with family pets. One element of the 3-hands-1 foster gate (a parent or guardian as foster caregiver of record while the learner is a minor) is held for Jordan in ops/FOR-JORDAN.md; otherwise one foster gate element held for Jordan; otherwise no new gate.
 
 **Automation check.** No can-do is work AI or robots do routinely; the ladder is about hands-on care.
 
