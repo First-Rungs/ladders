@@ -517,12 +517,12 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 31-2022.00,Physical Therapist Aides,planned,,none,physical-therapy-and-rehabilitation,,
 31-9011.00,Massage Therapists,new,fitness-and-strength,partial,,complementary-and-integrative-health,Massage is distinct manual therapy
 31-9091.00,Dental Assistants,covered,dentistry,direct,,,Dental support path; needs hygiene or assisting field
-31-9092.00,Medical Assistants,planned,,none,medical-assisting,,
+31-9092.00,Medical Assistants,covered,medical-assisting,direct,,,
 31-9093.00,Medical Equipment Preparers,covered,allied-health-technology,direct,,,Sterile processing and equipment prep
 31-9094.00,Medical Transcriptionists,covered,health-administration;health-informatics,direct,,,
 31-9095.00,Pharmacy Aides,planned,,none,pharmacy,,
 31-9096.00,Veterinary Assistants and Laboratory Animal Caretakers,new,veterinary-medicine;animal-training-and-care,partial,,veterinary-technology,Animal care support role
-31-9097.00,Phlebotomists,planned,,none,medical-assisting,,
+31-9097.00,Phlebotomists,covered,medical-assisting,direct,,,
 31-9099.00,"Healthcare Support Workers, All Other",new,medicine,partial,,allied-health-technology,Residual healthcare role
 31-9099.01,Speech-Language Pathology Assistants,planned,,none,speech-language-pathology,,
 31-9099.02,Endoscopy Technicians,new,medicine,partial,,allied-health-technology,Clinical technical role; needs allied-health technology field

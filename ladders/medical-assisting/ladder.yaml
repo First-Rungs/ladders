@@ -1,0 +1,175 @@
+id: medical-assisting
+name: Medical Assisting
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: medical-assisting
+summary: >
+  Supporting patients and clinicians in clinics and medical offices: from
+  first aid and body basics, through training as a medical assistant or
+  phlebotomist, to clinical and front-office work, leading clinic teams,
+  teaching new medical assistants and designing how care teams work.
+why_it_matters: >
+  Medical assistants and phlebotomists are among the most common first jobs in
+  health care, and many nurses, physician assistants and doctors started
+  there. Clinics need people who are careful, kind and quick to learn, and as
+  AI scribes and scheduling tools spread, the valuable skills are safe hands-
+  on care, judgment and keeping patients at ease.
+who_masters:
+  summary: >
+    People who master medical assisting tend to check every detail, follow
+    through, think before acting with needles and medicines, work closely with
+    the care team and notice what a worried patient needs. The work is orderly
+    and hands-on, with a curious, scientific side. Each habit is practised on
+    the rungs, from a first aid kit to leading a clinic team, not given.
+  habits:
+  - habit: Noticing what others need
+    work_style: 1.D.2.c
+    how_it_grows: At rung 30 the learner helps a lost visitor find their way, and at rung 50 puts an anxious patient at ease before a blood draw.
+  - habit: Working well with others
+    work_style: 1.D.2.d
+    how_it_grows: At rung 50 the learner keeps the clinician's schedule moving by rooming patients on time, and at rung 70 coordinates a clinic's care team.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: At rung 40 the learner labels every specimen correctly in the lab, and at rung 60 checks orders, allergies and doses before every procedure.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: At rung 40 the learner follows each step of infection control, and at rung 50 stops and asks when an order looks wrong.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: At rung 50 the learner finishes every patient's charting before leaving, and at rung 70 keeps the clinic's supplies and safety checks current.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [31-9092.00, 31-9097.00, 43-6013.00, 31-9093.00, 31-1131.00, 29-2012.00]
+workforce_entry:
+  rung: 50
+  roles:
+  - medical assistant
+  - phlebotomist
+  basis:
+    method: credential
+    note: Medical assistants and phlebotomists are usually hired after a training program and a national certification such as the CMA, RMA, CCMA or a phlebotomy technician certification, which sits at rung 50.
+    sources:
+    - title: Medical Assistants (Occupational Outlook Handbook)
+      publisher: U.S. Bureau of Labor Statistics
+      url: https://www.bls.gov/ooh/healthcare/medical-assistants.htm
+    - title: Certified Medical Assistant
+      publisher: American Association of Medical Assistants
+      url: https://www.aama-ntl.org/
+scope: >
+  Medical assisting and phlebotomy in clinics, medical offices, labs and
+  hospitals: medical terms, anatomy and physiology for the work, infection
+  control, vital signs, rooming patients, specimen collection and
+  venipuncture, point-of-care tests, injections and medicines where state law
+  allows, the electronic health record, scheduling, insurance and coding
+  basics, privacy, patient education, clinic workflow and leading clinic
+  support teams. Calibration: 100 is master level, a highly capable
+  professional with master's-level depth in health care administration or
+  health professions education and the top credentials of the field, who
+  designs how care teams work and trains the people who teach medical
+  assistants. Neighbours: nursing is Nursing; physician care is Medicine;
+  laboratory science is Allied Health Technology; billing and records are
+  Health Administration and Health Informatics; pharmacy technicians are
+  Pharmacy; emergency care is Emergency Medical Services. Beyond 100 (a note,
+  not a rung): national standards and research on care teams.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - first-aid
+  - cpr
+  - biology
+  feeds:
+  - nursing
+  - health-administration
+  - allied-health-technology
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: First aid and CPR with AED certificate
+  issuer: American Red Cross or American Heart Association
+  rung: 20
+  url: https://www.redcross.org/take-a-class/first-aid
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Basic Life Support (BLS) for health care providers
+  issuer: American Heart Association
+  rung: 40
+  url: https://cpr.heart.org/en/courses/basic-life-support-course-options
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Medical Assistant (CMA)
+  issuer: American Association of Medical Assistants
+  rung: 50
+  url: https://www.aama-ntl.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Registered Medical Assistant (RMA)
+  issuer: American Medical Technologists
+  rung: 50
+  url: https://americanmedtech.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Clinical Medical Assistant (CCMA); Certified Phlebotomy Technician (CPT)
+  issuer: National Healthcareer Association
+  rung: 50
+  url: https://www.nhanow.com/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Medical Practice Executive (CMPE)
+  issuer: Medical Group Management Association (MGMA)
+  rung: 90
+  url: https://www.mgma.com/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Master's degree in health care administration or health professions education
+  issuer: Universities
+  rung: 100
+  url: https://www.caahep.org/
+  note: About this rung for knowledge depth, together with a record of designing care-team practice and training educators. Proposal until a maintainer confirms.
+sources:
+- title: Medical Assistants (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/healthcare/medical-assistants.htm
+  used_for: first job and why it matters
+- title: Medical Assistants (31-9092.00)
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/31-9092.00
+  used_for: who masters it and the tasks of rungs 40 to 70
+- title: American Association of Medical Assistants
+  publisher: AAMA
+  url: https://www.aama-ntl.org/
+  used_for: rung 50 (CMA)
+- title: American Medical Technologists
+  publisher: AMT
+  url: https://americanmedtech.org/
+  used_for: rung 50 (RMA)
+- title: National Healthcareer Association
+  publisher: NHA
+  url: https://www.nhanow.com/
+  used_for: rung 50 (CCMA and phlebotomy)
+- title: Commission on Accreditation of Allied Health Education Programs
+  publisher: CAAHEP
+  url: https://www.caahep.org/
+  used_for: rung 40 (accredited programs)
+- title: Accrediting Bureau of Health Education Schools
+  publisher: ABHES
+  url: https://www.abhes.org/
+  used_for: rung 40 (accredited programs)
+- title: Bloodborne pathogens
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/bloodborne-pathogens
+  used_for: rungs 40 and 50 Safety Gates
+- title: Clinical Laboratory Improvement Amendments
+  publisher: Centers for Medicare & Medicaid Services
+  url: https://www.cms.gov/medicare/quality/clinical-laboratory-improvement-amendments
+  used_for: rungs 60 and 70 (waived tests)
+- title: HOSA-Future Health Professionals
+  publisher: HOSA
+  url: https://hosa.org/
+  used_for: rungs 20 to 50
+- title: Medical Group Management Association
+  publisher: MGMA
+  url: https://www.mgma.com/
+  used_for: rungs 80 to 100
+license: CC-BY-4.0
