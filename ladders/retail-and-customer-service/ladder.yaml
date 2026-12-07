@@ -1,0 +1,137 @@
+id: retail-and-customer-service
+name: Retail and Customer Service
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: retail-and-customer-service
+summary: >
+  Serving customers well in stores, at counters and through contact centers:
+  from paying and counting change, through cashiering, selling and solving
+  customers' problems, to leading a store or a service team and designing the
+  customer experience of a whole company.
+why_it_matters: >
+  Retail and customer service are among the largest first jobs, and the skills
+  they teach (handling money, listening, solving problems, staying calm with
+  an upset person) are wanted in every field. Self-checkout and AI chat now
+  take routine questions, so people who handle the hard cases, lead teams and
+  design good service are worth more than before.
+who_masters:
+  summary: >
+    People who master retail and customer service tend to reach out to people,
+    stay positive and composed with an upset customer, notice what someone
+    needs, follow through and work well with a team. The work is organised and
+    enterprising, with a strong social side. Each habit is practised on the
+    rungs, from a school store to leading customer experience, not given.
+  habits:
+  - habit: Reaching out to people
+    work_style: 1.D.2.f
+    how_it_grows: At rung 20 the learner greets every customer at a school store, and at rung 50 builds regular customers who ask for them by name.
+  - habit: Staying positive under pressure
+    work_style: 1.D.2.e
+    how_it_grows: At rung 40 the learner stays friendly through a long line, and at rung 60 keeps a shift team steady through a holiday rush.
+  - habit: Noticing what others need
+    work_style: 1.D.2.c
+    how_it_grows: At rung 40 the learner asks questions to find what a customer is really after, and at rung 80 maps where customers struggle and fixes it.
+  - habit: Keeping composure
+    work_style: 1.D.4.b
+    how_it_grows: At rung 50 the learner calms an angry customer without arguing, and at rung 70 coaches staff to do the same.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: At rung 30 the learner balances their cash drawer every shift, and at rung 50 calls a customer back when they said they would.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [41-2011.00, 43-4051.00, 41-2031.00, 41-1011.00, 41-2021.00, 43-4151.00]
+workforce_entry:
+  rung: 30
+  roles:
+  - cashier
+  - retail sales associate
+  - stock associate
+  basis:
+    method: rung-text
+    note: Cashiers and sales associates are hired for reliable attendance, accurate cash handling and courtesy, then trained on the job, which is what rung 30 describes. Customer service representative work, solving problems by phone or chat, is rung 40.
+scope: >
+  Serving customers in stores, at counters and rental desks, and by phone,
+  chat and email: cash and payments, selling and product knowledge, returns
+  and policies, problem solving and complaints, accessibility, loss prevention
+  basics, merchandising and inventory on the sales floor, leading a shift,
+  managing a store or contact center, and customer experience design.
+  Calibration: 100 is master level, a highly capable professional with
+  master's-level depth in retail management or customer experience and top
+  professional recognition (such as the Certified Customer Experience
+  Professional with a record of leading it), who sets customer experience
+  strategy and trains its leaders. Neighbours: selling as a profession is
+  Sales; marketing is Marketing; serving food is Food and Beverage Service;
+  warehouses are Supply Chain and Logistics; running a business is
+  Entrepreneurship and Management. Beyond 100 (a note, not a rung): leading customer experience for a national company, graduate teaching, research
+  on service and leading national retail or service standards.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - customer-service
+  - money-basics
+  - public-speaking
+  feeds:
+  - sales
+  - management
+  - marketing
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: RISE Up Customer Service and Sales credential
+  issuer: NRF Foundation
+  rung: 40
+  url: https://nrffoundation.org/riseup
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: RISE Up Retail Industry Fundamentals credential
+  issuer: NRF Foundation
+  rung: 30
+  url: https://nrffoundation.org/riseup
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: HDI Customer Service Representative certification
+  issuer: HDI
+  rung: 50
+  url: https://www.thinkhdi.com/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Customer Experience Professional (CCXP)
+  issuer: Customer Experience Professionals Association
+  rung: 80
+  url: https://www.cxpa.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+sources:
+- title: Cashiers (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/sales/cashiers.htm
+  used_for: first job and why it matters
+- title: Customer Service Representatives (43-4051.00)
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/43-4051.00
+  used_for: who masters it and the tasks of rungs 40 to 60
+- title: RISE Up credentials
+  publisher: NRF Foundation
+  url: https://nrffoundation.org/riseup
+  used_for: rungs 30 and 40
+- title: HDI
+  publisher: HDI
+  url: https://www.thinkhdi.com/
+  used_for: rungs 50 to 70 (support center standards)
+- title: Certified Customer Experience Professional
+  publisher: Customer Experience Professionals Association
+  url: https://www.cxpa.org/
+  used_for: defining rungs 80 to 100
+- title: ADA.gov
+  publisher: U.S. Department of Justice
+  url: https://www.ada.gov/
+  used_for: rung 50 (serving customers with disabilities)
+- title: DECA
+  publisher: DECA Inc.
+  url: https://www.deca.org/
+  used_for: rungs 20 to 50 (a high school program in marketing and retail)
+license: CC-BY-4.0
