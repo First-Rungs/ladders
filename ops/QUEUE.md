@@ -68,12 +68,12 @@
 60. [x] web-development (field). Builds on software-development (live); icon exists. PR https://github.com/First-Rungs/ladders/pull/111 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/web-development.md; Safety Gate at 20, 40, 60 waits on Jordan).
 60a. [x] **Web Development 1.1.0 (minor).** PR https://github.com/First-Rungs/ladders/pull/180 (draft 1.1.0; Independent Review: PASS WITH FIXES, docs/reviews/web-development-1-1.md). Independent Review follow-up 1: rewrite the senior can-dos that repeat Software Development's (all of 100; 90 mentoring and migration; 70 shipping and review; 60 full-stack) around web-specific work, or point to Software Development; also make 40 heart-1 a true heart can-do and retitle 50 away from "junior developer". Wording only, no ID changes; see docs/reviews/web-development.md.
 61. [x] cybersecurity (field). CTFs and CyberPatriot at the bottom; icon exists; ethics and legal limits as Safety Gates. PR https://github.com/First-Rungs/ladders/pull/112 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/cybersecurity.md; testing-rule Safety Gate, shared with Artificial Intelligence rung 80, waits on Jordan).
-62. [~] data-science (field). Claimed by ops/parallel-200 batch 08. Parent of statistics-basics; icon exists.
-63. [~] welding (field). Claimed by ops/parallel-200 batch 09. AWS certifications anchor the trade; icon exists; Safety Gates for hot work.
-64. [~] teaching (field). Claimed by ops/parallel-200 batch 08. Parent of tutoring and teaching-a-skill; feeds Leadership; icon exists.
+62. [x] data-science (field). Live: Data Science and Analytics, merged in https://github.com/First-Rungs/ladders/pull/201 (ops/parallel-200 batch 08). Parent of statistics-basics; icon exists.
+63. [x] welding (field). Live: Welding, merged in https://github.com/First-Rungs/ladders/pull/352 (ops/parallel-200 batch 09). AWS certifications anchor the trade; icon exists; Safety Gates for hot work.
+64. [x] teaching (field). Live: Teaching and Tutoring, merged in https://github.com/First-Rungs/ladders/pull/254 (ops/parallel-200 batch 08). Parent of tutoring and teaching-a-skill; feeds Leadership; icon exists.
 65. [x] machining (field, "Machining and CNC"; catalog priority 2, taken by the Ladder Factory when the queue ran out, 5 Dec). PR https://github.com/First-Rungs/ladders/pull/526 (draft 1.0.0; Independent Review: PASS WITH FIXES, docs/reviews/machining.md; Safety Gates at 25 and 35 wait on Jordan).
 66. [x] aviation-maintenance (field, "Aviation Maintenance"; catalog priority 2, taken by the Ladder Factory when the queue ran out, 6 Dec). FAA A&P certificate anchors the licensed rungs (base license near 70–80, master-level practice at 100, per the licensed-fields ruling); icon exists. Draft 1.0.0; Independent Review: FIX AND RESUBMIT, then PASS, docs/reviews/aviation-maintenance.md; nine Safety Gates approved as written by Jordan, 6 Dec 2026 (option (a)).
-67. [~] (Raised to Jordan as a ruling in ops/FOR-JORDAN.md by Catalog & Taxonomy, 6 Dec 2026; recommendation: one ladder, renamed "UX and UI Design", id unchanged.) **UI/UX scope question (from website review #563).** The reviewer of User Experience Design suggests combining UX and UI into one UI/UX field ladder, since designers now do both. Scope decision for Catalog & Taxonomy (and Jordan if it renames a live ladder); the review's one removal is applied in PR https://github.com/First-Rungs/ladders/pull/625.
+67. [x] Ruled by Jordan, 7 Dec 2026, 2:08 AM: UI and UX are one ladder; `ux-design` renamed "UX and UI Design" with visual interface design can-dos in a minor version, no can-do IDs changed. PR https://github.com/First-Rungs/ladders/pull/803. **UI/UX scope question (from website review #563).** The reviewer of User Experience Design suggests combining UX and UI into one UI/UX field ladder, since designers now do both. Scope decision for Catalog & Taxonomy (and Jordan if it renames a live ladder); the review's one removal is applied in PR https://github.com/First-Rungs/ladders/pull/625.
 
 Items 4–23 come from the catalog's first pass; items 24–43 from the second pass (4 Dec); items 45–64 from the third pass (4 Dec) (`catalog/NOTES.md` gives the reason for each). The weekly catalog refresh may reorder them.
 
@@ -110,7 +110,7 @@ U26. [ ] school-and-parent-group-leadership (skill, Leadership & service). Schoo
 U27. [ ] fundraising (skill, Business & money). Fundraising.
 U28. [ ] food-security-volunteering (skill, Food & farming). Food Bank and Meal Service.
 U29. [ ] pastoral-care-and-chaplaincy (skill, Health & care). Pastoral Care and Volunteer Chaplaincy.
-U30. [ ] worship-music-leadership (skill, Arts). Worship Music Leadership.
+U30. [x] worship-music-leadership (skill, Arts). Worship Music Leadership. Ladder PR https://github.com/First-Rungs/ladders/pull/800 (draft 1.0.0; Callings B; no new Safety Gate).
 U31. [ ] youth-ministry (skill, Leadership & service). Youth Ministry.
 U32. [ ] interfaith-service (skill, Leadership & service). Interfaith Cooperation.
 U33. [ ] co-op-teaching (skill, Family & home). Co-op Teaching.
@@ -134,9 +134,9 @@ U50. [ ] civil-air-patrol-service (skill, Technology). Civil Air Patrol Service.
 
 ## Career gaps (from docs/coverage/career-gaps.md, 6 Dec 2026)
 
-Field ladders that would take the most careers off the "No ladder yet" list on /careers/, ranked by yearly openings (BLS). Not yet approved by Jordan as a block; the Factory takes them after the unpaid callings unless he reorders. Items marked "new" need a catalog row (and breadth and interest-profile rows) in a separate small PR first. Ladders reserved in ops/parallel-200 wave three are not repeated here.
+Field ladders that would take the most careers off the "No ladder yet" list on /careers/, ranked by yearly openings (BLS). Approved by Jordan as a block on 7 Dec 2026 ("Do all of this right now"); built by the career gaps stream, branch prefix `gaps/`. Items marked "new" need a catalog row (and breadth and interest-profile rows) in a separate small PR first. Ladders reserved in ops/parallel-200 wave three are not repeated here.
 
-G1. [ ] food-and-beverage-service (field, new). Food and Beverage Service: 5 careers, about 1,501,700 openings a year; most yearly openings of any gap (fast food and counter workers, waiters, hosts); needs a catalog row first, or Catalog & Taxonomy widens hospitality-management instead.
+G1. [x] food-and-beverage-service (field, new). Food and Beverage Service: 5 careers, about 1,501,700 openings a year; most yearly openings of any gap (fast food and counter workers, waiters, hosts); needs a catalog row first, or Catalog & Taxonomy widens hospitality-management instead. PR #802.
 G2. [ ] supply-chain-and-logistics (field). Supply Chain and Logistics: 21 careers, about 1,019,800 openings a year; the most careers of any gap, from stockers and freight movers to logisticians and supply chain managers.
 G3. [ ] retail-and-customer-service (field). Retail and Customer Service: 3 careers, about 827,200 openings a year; cashiers and customer service representatives, two of the largest first jobs.
 G4. [ ] office-administration (field). Office Administration: 13 careers, about 629,600 openings a year; receptionists, general office clerks and administrative assistants.

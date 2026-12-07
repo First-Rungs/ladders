@@ -1,4 +1,10 @@
-# Changelog — User Experience Design
+# Changelog — UX and UI Design
+
+## 2.1.0 — 7 Dec 2026
+
+- Renamed from "User Experience Design" to "UX and UI Design" by Jordan's ruling of 7 Dec 2026 (UI and UX are one ladder; queue item 67, from expert review [issue 563](https://github.com/First-Rungs/ladders/issues/563)). The id `ux-design` and every can-do ID stay the same.
+- Scope now includes visual interface design: layout and grids, type for screens, color and contrast, components and states, and design systems with their tokens. Print, illustration, typeface design and brand identity stay with Graphic Design.
+- Added seven can-dos: `ux-design-10-head-3` (visual hierarchy), `ux-design-20-hands-3` (grid, spacing and a small type and color set), `ux-design-40-hands-3` (type scale and color roles with WCAG AA contrast), `ux-design-60-hands-3` (finished visual design in a design system, with states and phone and desktop layouts), `ux-design-70-head-3` (visual perception principles; judging AI-generated visuals), `ux-design-80-hands-3` (design-system tokens and themes), `ux-design-90-hands-3` (running a design system across teams). New sources: Apple Human Interface Guidelines, Material Design 3, Design Tokens Community Group.
 
 ## 2.0.1 — 6 Dec 2026
 
