@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Mon 7 Dec 2026 — Callings B: Grandparenting and Kinship Care 1.0.0 draft (unpaid callings U35, PR #868)
+- New skill ladder, Family & home, five rungs, 20 can-dos; top rung supports and trains kinship families (ruling 8b). Catalog row, icon, dossier. One gate applies ratified Mentoring 70; parent notes elsewhere; no new gate. needs review: #868. Web: 0 searches, about 25 link checks.
+
 ## Mon 7 Dec 2026 — Callings B: U34 Tutoring checked, 1.0.1 (PR #869)
 - Existing skill ladder covers the calling; patch 1.0.1 adds Reading Partners as a literacy anchor (source and way to learn at rung 3). needs review: #869. Web: 0 searches, 1 page read, about 5 link checks.
 

@@ -115,7 +115,7 @@ U31. [x] youth-ministry (skill, Leadership & service). Youth Ministry. Ladder PR
 U32. [ ] interfaith-service (skill, Leadership & service). Interfaith Cooperation.
 U33. [ ] co-op-teaching (skill, Family & home). Co-op Teaching.
 U34. [x] tutoring (skill, Leadership & service; existing: tutoring). Tutoring. Checked 7 Dec by Callings B: the live skill ladder covers volunteer tutoring, and training other tutors sits in Teaching and Tutoring (which it counts toward and feeds). Patch 1.0.1 adds Reading Partners as a literacy tutoring anchor. PR https://github.com/First-Rungs/ladders/pull/869.
-U35. [ ] grandparenting (skill, Family & home). Grandparenting and Kinship Care.
+U35. [x] grandparenting (skill, Family & home). Grandparenting and Kinship Care. Ladder PR https://github.com/First-Rungs/ladders/pull/868 (draft 1.0.0; Callings B; no new Safety Gate).
 U36. [ ] partnership-and-marriage (skill, Family & home). Partnership and Marriage.
 U37. [ ] citizen-science (skill, Sciences & math). Citizen Science.
 U38. [ ] trail-stewardship (skill, Outdoors). Trail and Park Stewardship.

@@ -272,6 +272,7 @@ export const LADDER_IDS = new Set([
   'goalkeeping',
   'goat-raising',
   'golf',
+  'grandparenting',
   'graphic-design',
   'greek-and-roman-mythology',
   'ground-school',
