@@ -1,5 +1,6 @@
 # Operations log (newest first)
 
+- 7 Dec 2026: Callings A: Board Service (board-service) 1.0.0 draft skill ladder, unpaid callings U25, PR https://github.com/First-Rungs/ladders/pull/861 (catalog row included; review pending; no gates). Web: about 8 link checks, 2 page reads.
 - 7 Dec 2026: Stream wave-left: Volleyball Serving (volleyball-serving) 1.0.0 draft skill ladder, 4 rungs, 14 can-dos; counts toward Volleyball 15 (serving strand); no Safety Gates. PR #797, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-serving.md). Web use: none beyond link checks.
 - 7 Dec 2026: Small fixes (branch fix-7dec/interest-profiles): questionnaire interest profiles for the six field ladders without one (American Football, Baseball and Softball, Cosmetology and Barbering, Emergency Communications and Dispatch, Sculpture, Wood Products Manufacturing); nine careers added to catalog/careers.csv. Web: none.
 
