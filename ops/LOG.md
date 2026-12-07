@@ -1,5 +1,6 @@
 # Operations log (newest first)
 
+- 7 Dec 2026: Callings A: Pastoral Care and Volunteer Chaplaincy (pastoral-care-and-chaplaincy) 1.0.0 draft skill ladder, unpaid callings U29, PR https://github.com/First-Rungs/ladders/pull/866 (catalog row included; review pending; no new gate). Web: about 9 link checks, 2 page reads.
 ## Mon 7 Dec 2026 — Callings B: Youth Ministry 1.0.0 draft (unpaid callings U31, PR #810)
 - New skill ladder, Leadership & service, four rungs, 17 can-dos; top rung trains youth leaders and writes safe-environment policies (ruling 8b); youth protection throughout; neutral across traditions. Catalog row, icon, dossier. Gates apply ratified Teaching and Tutoring and Mentoring 50 and 80; no new gate. needs review: #810. Web: 0 searches, about 12 link checks.
 
