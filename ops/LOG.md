@@ -7,6 +7,7 @@
 - New skill ladder, Leadership & service, four rungs, 15 can-dos; top rung builds lasting interfaith cooperation and trains facilitators (ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2 and the live Planning a Service Project 4; no new gate. needs review: #862. Web: 0 searches, about 10 link checks.
 
 
+- 7 Dec 2026: Callings A: Emergency Radio Communications (emergency-radio-communications) 0.1.0 draft reference skill ladder, unpaid callings U18, PR https://github.com/First-Rungs/ladders/pull/846 (catalog row included; review pending). Web: about 10 link checks, 3 page reads.
 ## Mon 7 Dec 2026 — Callings B: U48 Emergency Preparedness checked (PR #839)
 - Existing skill ladder covers the family plan to Preparedness Leader; CERT is U16; Emergency Management holds the trainer level. Queue ticked; no ladder change. needs review: #839. Web: none.
 
