@@ -1,3 +1,4 @@
+key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 11-1011.00,Chief Executives,planned,leadership;entrepreneurship,partial,management,,Needs executive management field beyond leadership
 11-1011.03,Chief Sustainability Officers,planned,environmental-science;leadership,partial,management,,
 11-1021.00,General and Operations Managers,planned,leadership;entrepreneurship,partial,management,,Needs executive management field beyond leadership
@@ -942,7 +943,7 @@
 53-1042.00,"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",covered,supply-chain-and-logistics;leadership,direct,,,
 53-1042.01,Recycling Coordinators,covered,waste-and-hazardous-materials,direct,,,
 53-1043.00,First-Line Supervisors of Material-Moving Machine and Vehicle Operators,covered,supply-chain-and-logistics;leadership,direct,,,
-53-1044.00,First-Line Supervisors of Passenger Attendants,planned,leadership,partial,supply-chain-and-logistics,,
+53-1044.00,First-Line Supervisors of Passenger Attendants,planned,leadership,partial,hospitality-management,,
 53-1049.00,"First-Line Supervisors of Transportation Workers, All Other",covered,supply-chain-and-logistics;leadership,partial,,,
 53-2011.00,"Airline Pilots, Copilots, and Flight Engineers",covered,aviation-piloting,direct,,,
 53-2012.00,Commercial Pilots,covered,aviation-piloting,direct,,,
@@ -1014,4 +1015,3 @@
 55-3016.00,Infantry,planned,,none,military-service,,
 55-3018.00,Special Forces,planned,,none,military-service,,
 55-3019.00,"Military Enlisted Tactical Operations and Air/Weapons Specialists and Crew Members, All Other",planned,,none,military-service,,
-key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
