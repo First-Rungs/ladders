@@ -269,6 +269,7 @@ export const LADDER_IDS = new Set([
   'french',
   'friendship-bracelets',
   'fundraising',
+  'funeral-service',
   'futsal',
   'game-design-basics',
   'game-development',
