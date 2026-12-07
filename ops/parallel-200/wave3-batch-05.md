@@ -14,7 +14,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 4. [ ] `funeral-service` Funeral Service (field, authored; Health & care; coverage row 35; mortuary science and funeral direction; **likely Safety Gate:** embalming chemicals, care of the deceased, families in grief)
 5. [ ] `general-construction` General Construction and Site Work (field, authored; Trades & making; coverage row 45; **likely Safety Gate:** power tools, heights, trenches, site work)
 6. [ ] `plastics-and-rubber-processing` Plastics and Rubber Processing (field, authored; Trades & making; coverage row 55; **likely Safety Gate:** hot moulding machines, fumes)
-7. [x] `glass-and-ceramics-production` Glass and Ceramics Production (field, authored; Trades & making; coverage row 65; **likely Safety Gate:** kilns, furnaces, hot glass, silica dust) · PR https://github.com/First-Rungs/ladders/pull/PRNUM (drafted 7 Dec 2026 by stream wave-left) · review: pending
+7. [x] `glass-and-ceramics-production` Glass and Ceramics Production (field, authored; Trades & making; coverage row 65; **likely Safety Gate:** kilns, furnaces, hot glass, silica dust) · PR https://github.com/First-Rungs/ladders/pull/820 (drafted 7 Dec 2026 by stream wave-left) · review: pending
 8. [ ] `communication-studies` Communication and Media Studies (field, authored; Language & communication; coverage row 75; **likely Safety Gate:** none expected)
 
 ## Held for Jordan
