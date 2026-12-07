@@ -2,7 +2,8 @@
 // Usage: node site/build.mjs  → writes site/dist/
 // Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
 import { ladderNeeds, needsTable, needsFilters, NEEDS_JS, NEEDS_PAGE_SIZE } from './needs-contributors.mjs';
-import { readFow, currentFow, fowSection } from './field-of-week.mjs';
+import { readFow, fowSection, fowWeeks, fowBanner, fowHeadJs, fowHomeSection, fowRow, FOW_JS, FOW_PATH } from './field-of-week.mjs';
+import { hasMaintainer } from './needs-contributors.mjs';
 import { careerProfiles } from './careers.mjs';
 import { creditSection, CREDIT_LINE, MAINTAIN_CREDIT } from './credit.mjs';
 import fs from 'node:fs';
@@ -146,7 +147,7 @@ function write(rel, html) {
   html = markNav(rel, html);
   const file = path.join(out, rel, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html.replace(SOCIAL_MARK, () => socialTags(rel)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) || isVideoJoinPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
+  fs.writeFileSync(file, html.replace(SOCIAL_MARK, () => socialTags(rel)).replace(FOW_BAR_MARK, () => (isCardPath(rel) ? '' : FOW.bar)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) || isVideoJoinPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
 }
 const FACET = { head: 'Head', hands: 'Hands', heart: 'Heart' };
 const FACET_LONG = { head: 'what they know', hands: 'what they can do', heart: 'how they carry it' };
@@ -212,6 +213,21 @@ const bodySections = (body) => {
 const wordCount = (s) => String(s || '').split(/\s+/).filter(Boolean).length;
 const splitSentences = (s) => String(s || '').trim().split(/(?<=[.!?])\s+(?=[A-Z"'(])/);
 const byId = Object.fromEntries(ladders.map((l) => [l.id, l]));
+// Field of the week (site/field-of-week.mjs, catalog/field-of-week.csv): which weeks have started is decided by the
+// build date (UTC; FR_TODAY=YYYY-MM-DD pins it, for tests and previews), so a build is deterministic for its day.
+// Each week's status (maintainer found or not) comes from its ladder's `maintainers`.
+const FOW = (() => {
+  const f = path.join(root, 'catalog', 'field-of-week.csv');
+  const today = process.env.FR_TODAY || new Date().toISOString().slice(0, 10);
+  const rows = fs.existsSync(f) ? readFow(fs.readFileSync(f, 'utf8')) : [];
+  const weeks = fowWeeks(rows, today).filter((r) => byId[r.ladder_id]).map((entry) => ({ entry, ladder: byId[entry.ladder_id], found: hasMaintainer(byId[entry.ladder_id]) }));
+  const cur = weeks[0] || null;
+  return { today, weeks, cur, bar: cur ? fowBanner({ ...cur, esc, ui }) : '', head: cur ? `<script>${fowHeadJs(cur.entry.week_start)}</script>` : '' };
+})();
+const FOW_BAR_MARK = '<!--@FOWBAR-->';
+// Preload the two body weights so the text is set in Atkinson at first paint: without it the font swap re-wraps the
+// Field of the week bar on narrow screens (3 lines to 2 at 375 px) and shifts the page under it.
+const FONT_PRELOAD = [400, 700].map((w) => `<link rel="preload" href="/fonts/atkinson-hyperlegible-next-latin-${w}-normal.woff2" as="font" type="font/woff2" crossorigin>`).join('');
 ladders.sort((a, b) => (FEATURED.indexOf(a.id) + 1 || 99) - (FEATURED.indexOf(b.id) + 1 || 99) || a.name.localeCompare(b.name));
 
 // ---------- families (catalog/catalog.csv `family` column) ----------
@@ -378,18 +394,18 @@ function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
 <meta property="og:description" content="${esc(shareText(desc || SITE_LINE))}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : HOME_TITLE)}"><meta name="twitter:description" content="${esc(shareText(desc || SITE_LINE))}">${SOCIAL_MARK}
 <meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
-<script>${THEME_HEAD_JS}</script>
-<link rel="icon" href="${FAVICON}">
+<script>${THEME_HEAD_JS}</script>${FOW.head}
+${FONT_PRELOAD}<link rel="icon" href="${FAVICON}">
 <style>${CSS}${css}</style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap"><a class="brand" href="/">${MARK}first rungs</a>
 <div class="hright"><nav class="top" aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav>
 ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
-<nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>
+<nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>${FOW_BAR_MARK}
 <main id="main"><div class="wrap">${wide ? '' : '<div class="col">'}${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}${wide ? '' : '</div>'}</div></main>
 <footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p></div></footer>
-<script>${THEME_JS}</script>
+<script>${THEME_JS}${FOW.cur ? FOW_JS : ''}</script>
 </body></html>`;
 }
 // Minutes a review takes: about 4 a rung, never under 10 (also on the review page), shown as a friendly phrase
@@ -687,15 +703,15 @@ const adoptersBand = (list = adopters) => `<section class="hsec adopters-sec" ar
 
 // Ladders needing contributors (site/needs-contributors.mjs), used by the Field of the week and /contribute/.
 const NEEDS = ladderNeeds({ root, ladders, byId });
-// Field of the week (site/field-of-week.mjs, catalog/field-of-week.csv, docs/GROWTH.md): the row whose week has started.
-const fowBand = (() => {
-  const f = path.join(root, 'catalog', 'field-of-week.csv');
-  if (!fs.existsSync(f)) return '';
-  const entry = currentFow(readFow(fs.readFileSync(f, 'utf8')), new Date().toISOString().slice(0, 10));
-  const ladder = entry && byId[entry.ladder_id];
-  if (!ladder) return '';
+// Field of the week (site/field-of-week.mjs, catalog/field-of-week.csv, docs/GROWTH.md; redesign 7 Dec 2026): the home page
+// has a short section with a row of every week so far; this week's full feature lives on /field-of-the-week/.
+const fowCard = (l) => ladderCard(l);
+const fowBand = FOW.cur ? fowHomeSection({ weeks: FOW.weeks, card: fowCard, esc, ui }) : '';
+const fowFeature = (() => {
+  if (!FOW.cur) return '';
+  const { entry, ladder } = FOW.cur;
   const careers = ((careerProfiles({ root, byId }) || {}).careers || []).filter((c) => c.primary === ladder.id).map((c) => ({ slug: c.slug, name: c.name }));
-  return fowSection({ entry, ladder, skills: groupedUnder(ladder).filter((s) => s.status !== 'expert-reviewed'), careers, need: NEEDS.find((r) => r.ladder.id === ladder.id) || null, esc, ui });
+  return fowSection({ entry, ladder, skills: groupedUnder(ladder).filter((s) => s.status !== 'expert-reviewed'), careers, need: NEEDS.find((r) => r.ladder.id === ladder.id) || null, esc, ui, id: 'this-week', cls: 'fow fow-feature' });
 })();
 
 write('', page({ wide: true, desc: SITE_LINE, body: `
@@ -732,6 +748,14 @@ ${fowBand}
 
 ${adoptersBand()}
 <script>${SEARCH_JS}</script>` }));
+
+// /field-of-the-week/: a child of home. This week's full feature, then every week so far with its status (anchor per week).
+if (FOW.cur) write(FOW_PATH.replace(/^\/|\/$/g, ''), page({ wide: true, title: 'Field of the week', desc: `Field of the week: ${FOW.cur.ladder.name}. Each week First Rungs asks practitioners in one field to review its ladder and help look after it.`, crumbs: `<a href="/">Home</a> <span class="sep" aria-hidden="true">\u203a</span> <span aria-current="page">Field of the week</span>`, body: `<h1>Field of the week</h1>
+<p class="lede">Each week First Rungs asks practitioners in one field to review its ladder and help look after it.</p>
+${fowFeature}
+<section class="hsec fow-all" aria-labelledby="fow-all-h"><h2 id="fow-all-h">Every field of the week</h2>
+<p class="sub">Newest first. A check marks a field whose ladder now has a Ladder Maintainer.</p>
+${fowRow({ weeks: FOW.weeks, card: fowCard, esc, ui, anchor: true, id: 'fow-row-all' })}</section>` }));
 
 write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>Ladders</h1>
 <p class="lede">What each field and skill takes, from knowing nothing to master level.</p>
@@ -1241,8 +1265,8 @@ function field(key, f) {
   const id = `cf-${key}`;
   let input;
   if (f.type === 'textarea') input = `<textarea id="${id}" name="${key}" maxlength="${f.max || 4000}" rows="4"${req}></textarea>`;
-  else if (f.type === 'ladder') input = `<select id="${id}" name="${key}"${req} class="f"><option value="">Choose a ladder</option>${ladderOpts}</select>`;
-  else if (f.type === 'select') input = `<select id="${id}" name="${key}"${req} class="f"><option value="">Choose one</option>${f.options.map((o) => `<option>${esc(o)}</option>`).join('')}</select>`;
+  else if (f.type === 'ladder') input = `<span class="select-box"><select id="${id}" name="${key}"${req} class="f"><option value="">Choose a ladder</option>${ladderOpts}</select></span>`;
+  else if (f.type === 'select') input = `<span class="select-box"><select id="${id}" name="${key}"${req} class="f"><option value="">Choose one</option>${f.options.map((o) => `<option>${esc(o)}</option>`).join('')}</select></span>`;
   else input = `<input id="${id}" type="${f.type === 'email' ? 'email' : f.type === 'url' ? 'url' : 'text'}" name="${key}" maxlength="${f.max || 200}"${req}>`;
   return `<label class="f" for="${id}">${esc(f.label)}${f.required ? '' : ` <span class="hint opt">(${f.recommended ? 'recommended' : 'optional'})</span>`}</label>${hint}${input}`;
 }
@@ -1383,9 +1407,9 @@ ${formHtml('video-join', VJ)}` }));
 // Ladders needing contributors (site/needs-contributors.mjs): ranked by career pages that list them; top ten on /contribute/.
 const NEEDS_PATH = '/contribute/ladders-needing-contributors/';
 const needsHow = 'A ladder is listed when it is not yet Expert reviewed, has no named Ladder Maintainer, or both. Ladders are ranked by how many career pages list them, as the main field ladder, a Foundations or Life Skills ladder, a supporting ladder, or a skill ladder that counts toward the main field ladder. Ties are ordered by category, then by name.';
-write('contribute/ladders-needing-contributors', page({ title: 'Ladders needing contributors', desc: 'Every First Rungs ladder that needs an expert review or a Ladder Maintainer, ranked by how many career pages list it.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `
+write('contribute/ladders-needing-contributors', page({ wide: true, title: 'Ladders needing contributors', desc: 'Every First Rungs ladder that needs an expert review or a Ladder Maintainer, ranked by how many career pages list it.', crumbs: `${HOME} / <a href="/contribute/">Contribute</a>`, body: `<div class="needs-wide">
 <h1>Ladders needing contributors</h1><p class="lede">${n(NEEDS.length)} of ${n(ladders.length)} ladders need an expert review, a Ladder Maintainer, or both. The ladders listed on the most career pages come first.</p>
-<p>${needsHow} An expert review goes through the ladder rung by rung; a Ladder Maintainer looks after it afterwards (<a href="/contribute/maintain/">how reviewers become Ladder Maintainers</a>).</p>
+<p>${needsHow} An expert review goes through the ladder rung by rung; a Ladder Maintainer looks after it afterwards (<a href="/contribute/maintain/">how reviewers become Ladder Maintainers</a>).</p></div>
 ${needsFilters(NEEDS, { esc })}
 ${needsTable(NEEDS, { esc, ui, caption: 'Ladders needing contributors, ranked by career pages', id: 'needs-table' })}
 <p class="hint" id="needs-empty" hidden>No ladder matches that. Try a shorter word or another category.</p>
@@ -1398,7 +1422,7 @@ write('contribute', page({ title: 'Contribute', crumbs: HOME, body: `
 <h1>Help build First Rungs</h1><p class="lede">Everything is public and open, every reviewer is credited by name, and you don't need an account for any of it.</p>
 <h2 id="review">${ui('contribute', 24)}Review a ladder</h2><p>Know a field well? Go through a ladder rung by rung: keep, change or remove each can-do, and say what's missing. Reviews count toward a ladder becoming Expert reviewed. Helping can take as little as five minutes, such as a suggested change to one rung.</p>
 ${videoBlock('reviewer', 'Review a ladder: a short orientation')}
-<form id="pick" class="pick" hidden><label class="f" for="pick-ladder">Pick a ladder to review</label><div class="sbox"><select class="f" id="pick-ladder" name="ladder"><option value="">Choose a ladder</option>${ladderOpts}</select><button type="submit">Start review</button></div></form>
+<form id="pick" class="pick" hidden><label class="f" for="pick-ladder">Pick a ladder to review</label><div class="sbox"><span class="select-box"><select class="f" id="pick-ladder" name="ladder"><option value="">Choose a ladder</option>${ladderOpts}</select></span><button type="submit">Start review</button></div></form>
 <details class="about"><summary>All ${ladders.length} ladders</summary><ul class="picklist">${ladders.slice().sort(byName).map((l) => `<li><a href="/ladders/${l.id}/review/">${esc(l.name)}</a> <span class="hint">${l.rungsData.length} rungs · about ${Math.max(10, l.rungsData.length * 4)} min</span></li>`).join('')}</ul></details>
 <h2 id="needs">${ui('nominate', 24)}Ladders needing contributors</h2><p>These ten ladders are listed on the most career pages, and each needs an expert review, a Ladder Maintainer, or both.</p>
 ${needsTable(NEEDS.slice(0, 10), { esc, ui, caption: 'Top ten ladders needing contributors' })}
@@ -1682,7 +1706,7 @@ const INST_JS = `
   var input=document.getElementById('inst-q'), status=document.getElementById('inst-status'), empty=document.getElementById('inst-empty');
   var rank=function(r){return +r.getAttribute('data-rank')};
   var pick=document.createElement('p'); pick.className='instsort';
-  pick.innerHTML='<label for="inst-sort">Sort by</label> <select id="inst-sort"></select>';
+  pick.innerHTML='<label for="inst-sort">Sort by</label><span class="select-box"><select class="f" id="inst-sort"></select></span>';
   var sel=pick.querySelector('select'); input.form.appendChild(pick);
   function sortBy(key,dir){
     var th=t.tHead.querySelector('[data-key="'+key+'"]'), num=!!th.getAttribute('data-num'), m=dir==='ascending'?1:-1;
