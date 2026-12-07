@@ -1,0 +1,67 @@
+id: casa-advocacy
+name: Court Advocacy for Children (CASA)
+kind: reference
+size: skill
+status: draft
+version: 0.1.0
+icon: law
+summary: Speaking up for the best interests of a child in a court case about abuse or neglect, as a trained Court Appointed Special Advocate (CASA) or volunteer guardian ad litem (GAL), from pre-service training to coaching other advocates. The steps are those of the National CASA/GAL Association's network of local programs; First Rungs only places them on four named rungs.
+why_it_matters: Children in abuse and neglect cases often have no one in court whose only job is to know them and speak for their best interests. Trained community volunteers do that work in courts across the country, and experienced advocates coach the new ones.
+scope: 'Volunteer advocacy for children in dependency (abuse and neglect) court cases through a local CASA or volunteer GAL program in the National CASA/GAL Association''s network, under the program''s standards and state law: screening and pre-service training, swearing-in by the court, case work (visiting the child, gathering information, writing reports and recommendations for the court), continuing in-service training, and coaching other advocates as a peer coordinator. This is adult work: programs screen and train adult volunteers and courts appoint them. A young person can learn how child welfare courts work through the Child Welfare Information Gateway and the first rung of the Foster, Adoptive and Kinship Parenting ladder; this reference ladder starts at pre-service training. First Rungs never teaches advocacy or law; the program''s training does, and the court and the program set every rule. Nothing recorded identifies a child or a case. Calibration (ruled by Jordan, 6 Dec 2026,
+  unpaid callings 8b): the top rung is a master practitioner who trains others, the peer coordinator who coaches and supervises other advocates. Attorney guardians ad litem and child welfare casework belong to the Law and Counseling and Social Work ladders.'
+rungs:
+- slug: pre-service-training
+  name: Pre-Service Training
+- slug: sworn-advocate
+  name: Sworn Advocate
+- slug: experienced-advocate
+  name: Experienced Advocate
+- slug: peer-coordinator
+  name: Peer Coordinator
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - foster-and-adoptive-parenting
+  feeds:
+  - law
+  - counseling-and-social-work
+  - mentoring
+entry_prerequisites: []
+external_standard:
+- name: CASA/GAL volunteer advocate model and program standards
+  publisher: National CASA/GAL Association for Children, with state CASA/GAL organizations and local programs
+  url: https://nationalcasagal.org/our-work/the-casa-gal-model/
+  note: Local programs in the network screen volunteers, deliver pre-service training to the Association's standards, have the court swear them in, assign them to children's cases with a supervisor, and require continuing in-service training each year. Experienced volunteers may serve as peer coordinators who coach and supervise other advocates. Hours, titles and state rules differ; the Association's own pages refused this run's reader, so the mapping is general. Placements are First Rungs' own.
+  level_mapping:
+  - external_level: Screening and pre-service training completed
+    rung: 1
+    url: https://nationalcasagal.org/advocate-for-children/be-a-casa-gal-volunteer/
+  - external_level: Sworn in by the court and assigned a first case
+    rung: 2
+    url: https://nationalcasagal.org/our-work/the-casa-gal-model/
+  - external_level: Experienced advocate with continuing in-service training
+    rung: 3
+    url: https://nationalcasagal.org/our-work/the-casa-gal-model/
+  - external_level: Peer coordinator (coaches and supervises other advocates)
+    rung: 4
+    url: https://nationalcasagal.org/our-work/the-casa-gal-model/
+    note: where the local program uses the peer coordinator model
+credential_crosswalk: []
+sources:
+- title: National CASA/GAL Association for Children (home page; the CASA/GAL model; be a volunteer)
+  publisher: National CASA/GAL Association for Children
+  url: https://nationalcasagal.org/
+  used_for: every rung (the network and its volunteer model); the model and volunteer pages refused this run's reader (unverified)
+- title: About GAL/CASA (Indiana State Office of GAL/CASA)
+  publisher: Indiana Office of Judicial Administration
+  url: https://www.in.gov/courts/iocs/galcasa/about/
+  used_for: rungs 1 and 2, as an example of a state program (what volunteers do in court cases, pre-service training of new volunteers, certified local programs, and the history of the CASA model since 1977)
+- title: How the Child Welfare System Works; Courts
+  publisher: Child Welfare Information Gateway
+  url: https://www.childwelfare.gov/resources/how-child-welfare-system-works/
+  used_for: scope (how child welfare courts work, for learners before rung 1)
+license: CC-BY-4.0
