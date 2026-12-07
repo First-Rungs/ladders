@@ -1,0 +1,64 @@
+id: animal-shelter-volunteering
+name: Animal Shelter Volunteering
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: animal-shelter-volunteering
+summary: "Caring for homeless animals as a shelter or rescue volunteer: from helping a shelter with a family, to serving as a trained volunteer with handling levels, fostering animals at home, and leading and training other volunteers."
+why_it_matters: Shelters and rescues depend on volunteers to care for animals waiting for homes. A young person who learns to follow a shelter's rules, read an animal's stress and do the unglamorous work reliably learns responsibility, patience and care.
+scope: "Volunteering with animal shelters and rescue groups: supply drives and enrichment, orientation and shelter rules, cleaning and care, handling and socializing assigned animals by level, adoption events, fostering animals at home under the shelter's care plan, and leading and training volunteers. Medical care stays with veterinary staff. Organizations named are examples, and no endorsement is implied. Animal training as a craft belongs to Animal Training and Care; pet care at home to Pet Care and Dog Care and Training; veterinary work to Veterinary Medicine."
+rungs:
+  - slug: helping-the-shelter
+    name: Helping the Shelter
+  - slug: shelter-volunteer
+    name: Shelter Volunteer
+  - slug: foster-caregiver
+    name: Foster Caregiver
+  - slug: volunteer-leader
+    name: Volunteer Leader
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - pet-care
+    - dog-care
+  feeds:
+    - animal-training-and-care
+    - veterinary-medicine
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Volunteers
+    publisher: ASPCApro (ASPCA)
+    url: https://www.aspcapro.org/programs-operations/volunteers
+    used_for: how shelters build and run volunteer programs (rungs 2 and 4)
+  - title: Foster care
+    publisher: ASPCApro (ASPCA)
+    url: https://www.aspcapro.org/adoption-placement/foster-care
+    used_for: shelter foster programs (rung 3)
+  - title: Foster animal health care
+    publisher: ASPCApro (ASPCA)
+    url: https://www.aspcapro.org/topics-shelter-medicine/foster-animal-health-care
+    used_for: what foster caregivers watch for and report (rung 3)
+  - title: Volunteer
+    publisher: Best Friends Animal Society
+    url: https://bestfriends.org/volunteer
+    used_for: volunteer roles with a national animal welfare organization (rungs 1 and 2)
+  - title: Foster
+    publisher: Best Friends Animal Society
+    url: https://bestfriends.org/foster
+    used_for: fostering animals at home (rung 3)
+  - title: Guidelines for Standards of Care in Animal Shelters
+    publisher: Association of Shelter Veterinarians
+    url: https://www.sheltervet.org/guidelines
+    used_for: standards of care, sanitation and animal welfare in shelters (rungs 2 to 4)
+  - title: ASPCA
+    publisher: ASPCA
+    url: https://www.aspca.org/
+    used_for: pet care and animal welfare information (rung 1)
+license: CC-BY-4.0

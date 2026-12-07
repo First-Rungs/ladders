@@ -18,6 +18,7 @@ export const LADDER_IDS = new Set([
   'american-football',
   'american-sign-language',
   'animal-science',
+  'animal-shelter-volunteering',
   'animal-training-and-care',
   'animation',
   'apiculture',
