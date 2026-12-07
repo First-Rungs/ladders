@@ -94,7 +94,7 @@ U10. [ ] youth-group-leadership (skill, Leadership & service). Youth Group Leade
 U11. [ ] firefighting (field, Leadership & service; broaden: firefighting). Firefighting.
 U12. [ ] foster-and-adoptive-parenting (skill, Family & home). Foster, Adoptive and Kinship Parenting.
 U13. [ ] dementia-caregiving (skill, Family & home). Dementia Caregiving.
-U14. [ ] special-needs-caregiving (skill, Family & home). Caring for a Child with Special Health Care Needs.
+U14. [x] special-needs-caregiving (skill, Family & home). Caring for a Child with Special Health Care Needs. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/821 (draft 1.0.0, 5 rungs, 21 can-dos; counts toward Family Caregiving 50, 70 and Parenting 60; Independent Review pending; one new Safety Gate (clinical tasks) in FOR-JORDAN).
 U15. [ ] religious-education-teaching (skill, Leadership & service). Religious Education Teaching.
 U16. [ ] cert (skill, Leadership & service). Community Emergency Response (CERT).
 U17. [ ] search-and-rescue (field, Outdoors). Search and Rescue.
