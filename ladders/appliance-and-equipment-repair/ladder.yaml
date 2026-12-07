@@ -76,11 +76,6 @@ credential_crosswalk:
   rung: 50
   url: https://www.epa.gov/section608/section-608-technician-certification-0
   note: Required by law to open a refrigerant circuit; Type I covers small appliances such as household refrigerators.
-- credential: Appliance technician certification
-  issuer: NASTeC (National Appliance Service Technician Certification)
-  rung: 60
-  url: https://www.nastec.org/
-  note: About this rung. Program names and requirements unverified from this network; proposal until the issuer or a maintainer confirms.
 - credential: Electronics technician certifications
   issuer: ETA International
   rung: 60
@@ -95,10 +90,6 @@ sources:
   publisher: O*NET OnLine
   url: https://www.onetonline.org/link/summary/49-9031.00
   used_for: rungs 40 to 70
-- title: NASTeC appliance technician certification
-  publisher: NASTeC
-  url: https://www.nastec.org/
-  used_for: rung 60 (name only; unverified)
 - title: Repair Café
   publisher: Repair Café International Foundation
   url: https://www.repaircafe.org/en/

@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Appliance and Equipment Repair (appliance-and-equipment-repair) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; first job at 40; EPA 608 at 50; field-interests RCI with traits rows; new icon; four new Safety Gates (20 to 50) held for Jordan. PR #806, Independent Review pending. Web use: 1 fetch (failed), about 17 link checks.
+- 7 Dec 2026: Stream wave-left: Appliance and Equipment Repair (appliance-and-equipment-repair) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; first job at 40; EPA 608 at 50; field-interests RCI with traits rows; new icon; four new Safety Gates (20 to 50) held for Jordan. PR #806, Independent Review: PASS WITH FIXES (docs/reviews/appliance-and-equipment-repair.md). Web use: 1 fetch (failed), about 17 link checks.
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 
