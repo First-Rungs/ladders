@@ -87,6 +87,19 @@ export const outlookTile = (f, soc = '') => {
   return `<li><b>Job outlook${period}</b>${p > 0 ? '+' : ''}${p}% change${f.openings ? `; about ${n(Number(f.openings))} openings a year` : ''}</li>`;
 };
 
+// Education, work experience and on-the-job training to enter, in BLS Employment Projections' own words
+// (catalog/career-data.csv). A blank value shows no tile; "None" hides the experience and training tiles but
+// not education (Jordan, 7 Dec 2026).
+export const PREP_TILES = [['education', 'Typical education to enter', true], ['experience', 'Work experience needed', false], ['training', 'On-the-job training', false]];
+export const prepTiles = (f) => {
+  const e = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  return PREP_TILES.map(([k, label, keepNone]) => {
+    const v = String(f[k] ?? '').trim();
+    if (!v || (!keepNone && v.toLowerCase() === 'none')) return '';
+    return `<li><b>${label} (BLS Employment Projections)</b>${e(v)}</li>`;
+  }).filter(Boolean).join('\n');
+};
+
 // "Build experience before the job": shown only when the career has experience items. A public page shows no
 // empty section (Coordinator, 6 Dec 2026); the lede mentions experience only when the section is there.
 export const experienceSection = (c, l, { esc, expItem }) => (c.experience?.length ? `<h2 id="experience">4. Build experience before the job</h2>
@@ -248,7 +261,7 @@ ${bandBar(lo, hi, `${l.name}: target rungs ${lo} to ${hi} of 100`)}
     const lo = money(f.wage_p10 ?? '', hourly), hi = money(f.wage_p90 ?? '', hourly);
     return `<li><b>Pay${f.wage_year ? ` (BLS OEWS, May ${esc(f.wage_year)})` : ' (BLS OEWS)'}</b>Middle ${mid}${lo && hi ? `; lowest tenth ${lo}, highest tenth ${hi}${f.wage_topcoded === 'y' ? ' or more' : ''}` : ''}</li>`;
   };
-  const BLS_CREDIT = (f) => (f.wage_median || f.outlook_pct ? ' Pay from the U.S. Bureau of Labor Statistics (BLS) Occupational Employment and Wage Statistics; outlook from BLS Employment Projections; both public domain.' : '');
+  const BLS_CREDIT = (f) => (f.wage_median || f.outlook_pct || f.education ? ' Pay from the U.S. Bureau of Labor Statistics (BLS) Occupational Employment and Wage Statistics; outlook, typical education, work experience and on-the-job training from BLS Employment Projections; both public domain.' : '');
 
   for (const c of data.careers) {
     const l = byId[c.primary];
@@ -275,7 +288,7 @@ ${a.overall_band ? `<li><b>${term('Automation Risk', AUTO_DEF)}</b>${esc(AUTO_RI
 ${t.styles ? `<li><b>Work habits O*NET rates highest</b>${esc(t.styles.split(';').join(', '))}</li>` : ''}
 ${t.values ? `<li><b>What the work rewards</b>${esc(t.values.split(';').join(', '))}</li>` : ''}
 ${payTile(f, c.onet_soc)}
-${outlookTile(f, c.onet_soc)}${blsGroup(c.onet_soc) && (f.wage_median || f.outlook_pct) ? `\n<li><b>About these figures</b>Figures are for the BLS group &ldquo;${esc(blsGroup(c.onet_soc))}&rdquo;, which includes this job.</li>` : ''}
+${outlookTile(f, c.onet_soc)}${prepTiles(f) ? `\n${prepTiles(f)}` : ''}${blsGroup(c.onet_soc) && (f.wage_median || f.outlook_pct || f.education) ? `\n<li><b>About these figures</b>Figures are for the BLS group &ldquo;${esc(blsGroup(c.onet_soc))}&rdquo;, which includes this job.</li>` : ''}
 </ul>
 <p class="actions"><a class="btn secondary" href="/compare/?kind=careers&amp;c=${c.slug}">Compare with other careers</a></p>
 ${REQUEST_JS ? `<div class="reqrow">${requestButton('career', c.onet_soc, { label: 'I want this career' })}<p class="hint">A request tells First Rungs which careers people want built out first. Requests are anonymous and counted only as totals.</p></div>` : ''}

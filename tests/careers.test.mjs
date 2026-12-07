@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { parseCsv } from '../site/questionnaire.mjs';
-import { outlookTile, experienceSection, noBlsOutlook, EP_AGGREGATE } from '../site/careers.mjs';
+import { outlookTile, experienceSection, noBlsOutlook, EP_AGGREGATE, prepTiles } from '../site/careers.mjs';
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const expItem = (x) => `<li>${esc(x.title)}</li>`;
@@ -49,4 +49,23 @@ test('career-data.csv carries the aggregate outlook for every career it covers, 
     if (noBlsOutlook(r.onet_soc)) assert.equal(r.outlook_pct, '', r.onet_soc);
   }
   assert.ok(joined >= 13);
+});
+
+test('BLS entry tiles: education always shows; experience and training hide when "None"; blanks show nothing', () => {
+  const all = prepTiles({ education: "Bachelor's degree", experience: '5 years or more', training: 'Moderate-term on-the-job training' });
+  assert.match(all, /<b>Typical education to enter \(BLS Employment Projections\)<\/b>Bachelor's degree/);
+  assert.match(all, /<b>Work experience needed \(BLS Employment Projections\)<\/b>5 years or more/);
+  assert.match(all, /<b>On-the-job training \(BLS Employment Projections\)<\/b>Moderate-term on-the-job training/);
+  const none = prepTiles({ education: 'None', experience: 'None', training: 'None' });
+  assert.match(none, /Typical education to enter/);
+  assert.doesNotMatch(none, /Work experience needed|On-the-job training/);
+  assert.equal(prepTiles({ education: '', experience: '', training: '' }), '');
+  assert.equal(prepTiles({}), '');
+});
+
+test('every career-data.csv row with BLS entry columns yields an education tile', () => {
+  const rows = parseCsv(readFileSync('catalog/career-data.csv', 'utf8'));
+  const withEd = rows.filter((r) => r.education);
+  assert.ok(withEd.length > 500);
+  for (const r of withEd) assert.match(prepTiles(r), /Typical education to enter/, r.onet_soc);
 });
