@@ -4,9 +4,7 @@ slug: adult-member-service
 order: 5
 rung: 5
 title: Adult Member Service and Training
-prerequisites:
-  - ladder: civil-air-patrol-service
-    rung: executive-phase
+prerequisites: []
 next:
   - ladder: emergency-management
     rung: 50
