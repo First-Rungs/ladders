@@ -101,8 +101,8 @@ U17. [x] search-and-rescue (field, Outdoors). Search and Rescue. Catalog, breadt
 U18. [x] emergency-radio-communications (skill, Technology). Emergency Radio Communications. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/846 (reference skill ladder, draft 0.1.0: ARRL ARES task book Basic, Intermediate, Advanced and Emergency Coordinator on four rungs; counts toward Emergency Communications and Dispatch 40; Independent Review: PASS, docs/reviews/emergency-radio-communications.md; no gates, reference ladder).
 U19. [x] disaster-relief-volunteering (skill, Leadership & service). Disaster Relief Volunteering. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/847 (draft 1.0.0, 5 rungs, 21 can-dos; counts toward Emergency Management 35 and 50; Independent Review: PASS WITH FIXES, docs/reviews/disaster-relief-volunteering.md; two new Safety Gates wait on Jordan).
 U20. [x] emergency-medical-services (field, Health & care; existing: emergency-medical-services). Emergency Medical Services. Checked 7 Dec by Callings A: the live ladder (draft 2.0.1) already covers volunteer squads on the same rungs (EMR through a volunteer fire department or school at rung 50, EMT at 60, paramedic at 70 to 80, leading a crew and teaching new paramedics at 90, an EMS leader who trains others at 100, which meets ruling 8b), so nothing to draft. Record PR https://github.com/First-Rungs/ladders/pull/849 (Independent Review: PASS, docs/reviews/u20-ems-existing.md).
-U21. [ ] casa-advocacy (skill, Leadership & service). Court Advocacy for Children (CASA).
-U22. [ ] hospice-volunteering (skill, Health & care). Hospice and End-of-Life Volunteering.
+U21. [x] casa-advocacy (skill, Leadership & service). Court Advocacy for Children (CASA). Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/852 (reference skill ladder, draft 0.1.0: the CASA/GAL volunteer model from pre-service training to peer coordinator; adults only; Independent Review: PASS WITH FIXES, docs/reviews/casa-advocacy.md; no gates, reference ladder).
+U22. [x] hospice-volunteering (skill, Health & care). Hospice and End-of-Life Volunteering. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/856 (draft 1.0.0, 5 rungs, 20 can-dos; counts toward Family Caregiving 60 and 70; Independent Review: PASS WITH FIXES, docs/reviews/hospice-volunteering.md; no new gate, all follow approved Gerontology and Family Caregiving gates).
 U23. [ ] crisis-line-volunteering (skill, Health & care). Crisis Line Volunteering.
 U24. [ ] election-work (skill, Leadership & service). Election Work.
 U25. [ ] board-service (skill, Leadership & service). Board Service.
@@ -130,7 +130,7 @@ U46. [x] charitable-giving (skill, Business & money). Charitable Giving and Phil
 U47. [ ] community-organizing (skill, Leadership & service). Community Organizing and Advocacy.
 U48. [x] emergency-preparedness (skill, Leadership & service; existing: emergency-preparedness). Emergency Preparedness. Checked 7 Dec by Callings B: the live skill ladder (draft 1.0.0) covers household preparedness up to a Preparedness Leader rung that runs projects and teaches a younger group; CERT is U16 and Emergency Management holds the trainer level; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/839.
 U49. [x] budgeting (skill, Business & money; existing: budgeting). Budgeting. Checked 7 Dec by Callings B: the live skill ladder (draft 1.0.0) covers household budgeting up to a shared household budget and counts toward Personal Finance 20, which holds the master level; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/840.
-U50. [ ] civil-air-patrol-service (skill, Technology). Civil Air Patrol Service.
+U50. [x] civil-air-patrol-service (skill, Technology). Civil Air Patrol Service. Ladder PR https://github.com/First-Rungs/ladders/pull/878 (draft 0.1.0 reference skill ladder; Callings B; Civil Air Patrol added to VOICE_ALLOW; no new Safety Gate).
 
 ## Career gaps (from docs/coverage/career-gaps.md, 6 Dec 2026)
 
@@ -142,7 +142,7 @@ G3. [ ] retail-and-customer-service (field). Retail and Customer Service: 3 care
 G4. [x] office-administration (field). Office Administration: 13 careers, about 629,600 openings a year; receptionists, general office clerks and administrative assistants. PR #834.
 G5. [x] ground-transportation-operations (field, new). Ground Transportation Operations: 8 careers, about 507,600 openings a year; truck, bus, delivery and shuttle drivers; live only as a skill ladder, so Catalog & Taxonomy first decides: promote it or add a field parent with a new id. PR #841.
 G6. [ ] manufacturing-technology (field). Manufacturing Technology: 18 careers, about 233,600 openings a year; team assemblers, production workers and machine operators across the production group.
-G7. [ ] medical-assisting (field). Medical Assisting: 2 careers, about 127,700 openings a year; medical assistants and phlebotomists, a common first job in health care.
+G7. [x] medical-assisting (field). Medical Assisting: 2 careers, about 127,700 openings a year; medical assistants and phlebotomists, a common first job in health care. PR #848.
 G8. [ ] heavy-equipment-operation (field). Heavy Equipment Operation: 10 careers, about 126,500 openings a year; operating engineers, industrial truck operators, crane and paving equipment operators.
 G9. [ ] human-resources (field). Human Resources: 9 careers, about 118,000 openings a year; HR specialists and managers, labor relations and compensation work.
 G10. [ ] hospitality-management (field). Hospitality and Food Service Management: 5 careers, about 56,000 openings a year; lodging and hotel desk work, concierges and passenger attendants.

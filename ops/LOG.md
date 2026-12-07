@@ -3,6 +3,11 @@
 ## Mon 7 Dec 2026 — Callings B: Service Club Leadership 1.0.0 draft (unpaid callings U44, PR #876)
 - New skill ladder, Leadership & service, five rungs, 20 can-dos; member to club president, top rung trains club officers (ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2, Mentoring 70 and the live Planning a Service Project 4; no new gate. needs review: #876. Web: 1 search, about 15 link checks.
 
+
+## Mon 7 Dec 2026 — Callings B: Civil Air Patrol Service 0.1.0 draft reference skill ladder (unpaid callings U50, PR #878)
+- Reference skill ladder, Technology, five rungs: Cadet Program phases and awards to the Spaatz Award, then adult member service and training (ruling 8b). Civil Air Patrol and the ladder id added to VOICE_ALLOW. Safety lines point to ratified Aviation (Piloting), Search and Rescue Basics and Emergency Management gates; no new gate. needs review: #878. Web: 0 searches, 5 page reads, about 20 link checks.
+
+- 7 Dec 2026: Callings A: Hospice and End-of-Life Volunteering (hospice-volunteering) 1.0.0 draft skill ladder, unpaid callings U22, PR https://github.com/First-Rungs/ladders/pull/856 (catalog row included; review pending; no new gate). Web: about 12 link checks, 1 page read.
 ## Mon 7 Dec 2026 — Callings B: Trail and Park Stewardship 1.0.0 draft (unpaid callings U38, PR #873)
 - New skill ladder, Outdoors, four rungs, 16 can-dos; top rung plans projects with land managers and trains crew leaders (ruling 8b). Catalog row, icon, dossier. Gates carry ratified Conservation 15, 35 and 90 and Forestry 60; crosscut saw sentence held for Jordan. needs review: #873. Web: 0 searches, 1 PDF read, about 15 link checks.
 
@@ -14,6 +19,7 @@
 
 
 
+- 7 Dec 2026: Callings A: Court Advocacy for Children (casa-advocacy) 0.1.0 draft reference skill ladder, unpaid callings U21, PR https://github.com/First-Rungs/ladders/pull/852 (catalog row included; review pending). Web: about 8 link checks, 2 page reads.
 ## Mon 7 Dec 2026 — Callings B: U49 Budgeting checked (PR #840)
 - Existing skill ladder covers household budgeting; Personal Finance holds the master level. Queue ticked; no ladder change. needs review: #840. Web: none.
 - 7 Dec 2026: Stream wave-left: Sports Officiating (sports-officiating) 1.0.0 draft skill ladder, 4 rungs, 13 can-dos; counts toward Soccer 35, Basketball 30 and Volleyball 30 (officiating route); rung 2 applies the Volleyball 30 helper and official gate merged on main (nothing new). PR #804, Independent Review: PASS WITH FIXES (docs/reviews/sports-officiating.md). Web use: link checks only.
@@ -981,6 +987,12 @@
 
 - 6 Dec 2026: /api/request throttle (branch api/request-throttle): per-visitor limits using a salted IP hash with no raw IP kept (one counted request per page per day, 20 an hour, 100 a day, 429 with Retry-After), concurrent presses collapsed into one GitHub write, button shows "Please try again later" on 429, tests. Protects the forms' shared GITHUB_TOKEN. PR #788.
 - 6 Dec 2026: Independent review of #788 (/api/request throttle): PASS (reviewer added a test for the allowlist and the 429 path), docs/reviews/request-throttle.md. The "Please try again later" label is routine error text; merged.
+- 7 Dec 2026: Medical Assisting (`medical-assisting`) 1.0.0 draft field ladder (career gaps G7), 11 rungs, 44 can-dos; maps 2 careers on /careers/; 1 new Safety Gate held for Jordan. PR #848. Web use: link checks by curl only.
+
+- 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
+- 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+- 7 Dec 2026: Independent review of #848 (Medical Assisting, G7): PASS WITH FIXES (rungs 80 to 100 recalibrated), docs/reviews/medical-assisting.md. One new Safety Gate held for Jordan. Web use: curl link checks only.
+
 - 7 Dec 2026: Physical and Occupational Therapy (`physical-therapy-and-rehabilitation`) 1.0.0 draft field ladder (career gaps G15), 11 rungs, 43 can-dos; maps 10 careers on /careers/. PR #844. Web use: link checks by curl only.
 
 - 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
