@@ -975,6 +975,10 @@
 
 - 7 Dec 2026: Food and Beverage Service (`food-and-beverage-service`) 1.0.0 draft field ladder (career gaps G1), 11 rungs, 44 can-dos; maps 7 careers on /careers/; 2 new Safety Gates held for Jordan. PR #802. Web use: link checks by curl only.
 - 7 Dec 2026: Independent review of #802 (Food and Beverage Service, G1): PASS WITH FIXES (rungs 90 and 100 recalibrated, Master Sommelier past 100; catalog row lists all mapped careers), docs/reviews/food-and-beverage-service.md. Two new Safety Gates held for Jordan. Web use: curl link checks only.
+- 7 Dec 2026: Field of the week redesign (Jordan): announcement bar under the header on every page (dismissible per week), short home section with a scrollable row of weeks and maintainer status, new /field-of-the-week/ page with the full feature. Coordinator switch: Public Speaking is the field for the week of 6 Dec (666 vs 661 career pages); Writing moves to 13 Dec. Pick locked once its week starts. Jordan designed and approved it (7 Dec 2026); PR #835.
+- 7 Dec 2026: Field of the week pick is now demand first (request presses in the last 8 weeks for the field, its skill ladders and careers, plus 3x interview applications once the sign-up exists), needs-contributors rank second; under 5 points falls back to the needs ranking. tools/field-of-week.mjs prints the top 5 candidates (PR #835).
+- 7 Dec 2026: Independent review of #835 (Field of the week redesign): PASS WITH FIXES (status pill on the card corner, equal card sizes and title wrapping, font preload against the bar's layout shift, demand-first hint), docs/reviews/fotw-redesign.md. Jordan designed and approved it; not held.
+
 - 7 Dec 2026: Independent review of #843 (Real Estate, G14): PASS WITH FIXES (30-hands-1 to the ratified Community Volunteering gate; rungs 80 to 100 recalibrated), docs/reviews/real-estate.md. One new Safety Gate held for Jordan. Web use: curl link checks only.
 
 - 7 Dec 2026: Insurance and Risk (`insurance-and-risk`) 1.0.0 draft field ladder (career gaps G13), 11 rungs, 43 can-dos; maps 4 careers on /careers/; 1 new Safety Gate held for Jordan. PR #842. Web use: link checks by curl only.
