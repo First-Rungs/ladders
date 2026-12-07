@@ -1,5 +1,6 @@
 # Operations log (newest first)
 
+- 7 Dec 2026: Callings B review: U42 sports-officiating checked against the live ladder (landed in #804) and ticked; covers the calling through competitive games and mentoring a new official; an instructor or assessor rung noted as a follow-up. Web: none.
 ## Mon 7 Dec 2026 — Callings B: Community Organizing and Advocacy 1.0.0 draft (unpaid callings U47, PR #881)
 - New skill ladder, Leadership & service, four rungs, 16 can-dos; nonpartisan methods; top rung builds coalitions and trains organizers (ruling 8b). Catalog row, icon, dossier. One gate applies ratified Community Volunteering 2; parent notes on media and petitions; no new gate. needs review: #881. Web: 0 searches, about 15 link checks.
 - U42 sports-officiating skipped by Callings B: its ladder is still being drafted in PR #804 (wave-left), so there is no live ladder to check yet; the U42 line stays open for a later run once #804 lands.
