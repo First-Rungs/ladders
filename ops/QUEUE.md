@@ -96,7 +96,7 @@ U12. [ ] foster-and-adoptive-parenting (skill, Family & home). Foster, Adoptive 
 U13. [ ] dementia-caregiving (skill, Family & home). Dementia Caregiving.
 U14. [ ] special-needs-caregiving (skill, Family & home). Caring for a Child with Special Health Care Needs.
 U15. [ ] religious-education-teaching (skill, Leadership & service). Religious Education Teaching.
-U16. [x] cert (skill, Leadership & service). Community Emergency Response (CERT). Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/824 (reference skill ladder, draft 0.1.0: FEMA's CERT courses on five rungs from IS-317.A to Train-the-Trainer; counts toward Emergency Management 30; Independent Review pending; no gates, reference ladder).
+U16. [x] cert (skill, Leadership & service). Community Emergency Response (CERT). Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/824 (reference skill ladder, draft 0.1.0: FEMA's CERT courses on five rungs from IS-317.A to Train-the-Trainer; counts toward Emergency Management 30; Independent Review: PASS, docs/reviews/cert.md; no gates, reference ladder).
 U17. [ ] search-and-rescue (field, Outdoors). Search and Rescue.
 U18. [ ] emergency-radio-communications (skill, Technology). Emergency Radio Communications.
 U19. [ ] disaster-relief-volunteering (skill, Leadership & service). Disaster Relief Volunteering.
