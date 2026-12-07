@@ -1,14 +1,15 @@
 id: ux-design
-name: User Experience Design
+name: UX and UI Design
 kind: authored
 size: field
 status: draft
-version: 2.0.1
+version: 2.1.0
 icon: ux-design
 summary: >
   Understanding the people a product or service is for, and designing how it
-  works for them: from noticing what makes everyday things hard to use, to
-  researching, prototyping and testing with real people, to leading
+  works and looks for them: from noticing what makes everyday things hard to
+  use, to researching, prototyping, giving interfaces a clear visual design and
+  testing with real people, to leading
   human-centered design for whole products and services while judging the
   work of people and AI tools alike.
 why_it_matters: >
@@ -50,17 +51,23 @@ workforce_entry:
     method: rung-text
     note: "Rung 50 is the level at which a learner can do work that an entry-level designer would do, carrying a design project from research to handoff. Designing on a product team as an intern or junior designer is rung 60."
 scope: >
-  User research (interviews, observation, surveys, analytics and usability
-  testing), interaction design and prototyping, information architecture,
-  interface writing, usability evaluation and measurement, accessibility and
-  inclusion as design practice, service design, designing for AI features,
-  research ethics and honest design. Visual and graphic design, typography
-  and brand identity belong to Graphic Design, which hands user research "as
-  its own field" to this ladder; building interfaces in code belongs to Web
-  Development and Software Development; building AI systems belongs to
-  Artificial Intelligence. Where Graphic Design also asks for wireframes,
-  usability tests and design-system components (its rungs 50 to 100), this
-  ladder asks for the research, interaction and measurement behind them.
+  One ladder for UX and UI design (ruled 7 Dec 2026), as O*NET files both
+  under Web and Digital Interface Designers (15-1255.00) and the Department of
+  Labor's User Experience Designer apprenticeship uses that same code. User
+  research (interviews, observation, surveys, analytics and usability
+  testing), interaction design and prototyping, visual interface design
+  (layout and grids, type for screens, color and contrast, components, states
+  and design systems with their tokens), information architecture, interface
+  writing, usability evaluation and measurement, accessibility and inclusion
+  as design practice, service design, designing for AI features, research
+  ethics and honest design. Graphic design beyond the interface, such as
+  print, illustration, typeface design and brand identity, belongs to Graphic
+  Design, which hands user research "as its own field" to this ladder;
+  building interfaces in code belongs to Web Development and Software
+  Development; building AI systems belongs to Artificial Intelligence. Where
+  Graphic Design also asks for wireframes, usability tests and design-system
+  components (its rungs 50 to 100), the two ladders overlap on purpose: a
+  designer may climb either toward interface work.
   Beyond 100 (a note, not a rung): principal and distinguished design and
   research roles built over many years, such as leading design across a
   company or a government, shaping international standards for human-centered
@@ -168,6 +175,18 @@ sources:
     publisher: O*NET OnLine, U.S. Department of Labor
     url: https://www.onetonline.org/link/summary/15-1255.00
     used_for: the occupation and typical education behind rung 70
+  - title: Human Interface Guidelines
+    publisher: Apple
+    url: https://developer.apple.com/design/human-interface-guidelines/
+    used_for: visual interface design strand (layout, type, color, components and states, rungs 20 to 60); no wording reused
+  - title: Material Design 3
+    publisher: Google
+    url: https://m3.material.io/
+    used_for: an open design system with tokens, components and states (rungs 40 to 90); no wording reused
+  - title: Design Tokens Community Group
+    publisher: W3C Community Group
+    url: https://www.designtokens.org/
+    used_for: design-system foundations as tokens (rungs 80 and 90)
   - title: Technovation Girls and the Congressional App Challenge
     publisher: Technovation; the Congressional App Challenge
     url: https://technovation.org/

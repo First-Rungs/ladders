@@ -12,7 +12,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 1. [x] `mechanical-engineering` Mechanical Engineering (field, authored; Technology; parent of: simple-machines, brick-building, rc-cars, rube-goldberg-machines, catapults-and-trebuchets, engineering-design-process; youth sources: merit badge: Engineering; 4-H: Engineering; **likely Safety Gate:** shop tools) — merged: [#300](https://github.com/First-Rungs/ladders/pull/300), review PASS WITH FIXES
 2. [x] `simple-machines` Simple Machines (skill, authored; Technology; counts toward: mechanical-engineering (this batch)) — merged: [#307](https://github.com/First-Rungs/ladders/pull/307), review PASS WITH FIXES
-3. [ ] `brick-building` Brick Building and Construction Sets (skill, authored; Technology; counts toward: mechanical-engineering (this batch); **wording:** name no toy brand)
+3. [x] `brick-building` Brick Building and Construction Sets (skill, authored; Technology; counts toward: mechanical-engineering (this batch); **wording:** name no toy brand) — duplicate line: already merged as [#313](https://github.com/First-Rungs/ladders/pull/313) (see the line below); ticked 7 Dec 2026 by stream wave-left
 
 2. [x] `simple-machines` Simple Machines (skill, authored; Technology; counts toward: mechanical-engineering (this batch)) — merged: [#307](https://github.com/First-Rungs/ladders/pull/307), review PASS WITH FIXES
 3. [x] `brick-building` Brick Building and Construction Sets (skill, authored; Technology; counts toward: mechanical-engineering (this batch); **wording:** name no toy brand) — merged: [#313](https://github.com/First-Rungs/ladders/pull/313), review PASS WITH FIXES
