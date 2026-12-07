@@ -1,0 +1,162 @@
+id: human-resources
+name: Human Resources
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: human-resources
+summary: >
+  Helping an organization find, pay, develop and treat its people fairly: from
+  sharing work fairly at home, through organizing volunteers and HR support
+  work, to recruiting, compensation, employee relations and HR leadership, and
+  designing the people systems that others learn to run.
+why_it_matters: >
+  Every organization with employees needs people who hire fairly, pay
+  correctly, follow employment law and help people do their best work. AI now
+  screens résumés, answers policy questions and runs payroll, so the valuable
+  skills are judgment, fairness, handling hard conversations and checking that
+  the tools treat people right.
+who_masters:
+  summary: >
+    People who master human resources tend to follow through, keep honesty and
+    confidences, reach out to people, notice what others need and stay composed
+    in hard conversations. The work is enterprising and organised, with a strong
+    social side. Each habit is practised on the rungs, from a fair chore chart
+    to leading a people function, not given.
+  habits:
+  - habit: Reaching out to people
+    work_style: 1.D.2.f
+    how_it_grows: At rung 20 the learner recruits and thanks a team of volunteers, and at rung 50 builds trust with employees across a site.
+  - habit: Noticing what others need
+    work_style: 1.D.2.c
+    how_it_grows: At rung 40 the learner helps a new hire through a confusing first week, and at rung 70 arranges accommodations that let an employee keep working.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: At rung 30 the learner keeps personnel records confidential, and at rung 70 runs a workplace investigation fairly and records it as it happened.
+  - habit: Keeping composure
+    work_style: 1.D.4.b
+    how_it_grows: At rung 50 the learner stays calm with an upset employee, and at rung 70 handles a termination with respect.
+  - habit: Taking the lead
+    work_style: 1.D.1.i
+    how_it_grows: At rung 60 the learner leads a pay review, and at rung 90 leads the people function of an organization.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [13-1071.00, 11-3121.00, 13-1141.00, 13-1075.00, 43-4161.00, 11-3131.00]
+workforce_entry:
+  rung: 40
+  roles:
+  - human resources assistant
+  - recruiting coordinator
+  - HR coordinator
+  basis:
+    method: rung-text
+    note: HR assistants and coordinators are hired to support recruiting, onboarding, records and benefits with a working knowledge of employment law and strict confidentiality, which is what rung 40 describes. The HR generalist is rung 50.
+scope: >
+  Human resources work in any organization: recruiting and selection,
+  onboarding, employment records and privacy, employment and labor law,
+  compensation, benefits and payroll basics, job analysis, performance
+  management, training and development, employee and labor relations,
+  workplace investigations, accommodations, workplace safety programs, HR
+  information systems and analytics, the fair use of AI in hiring and HR,
+  organization design and HR leadership. Calibration: 100 is master level, a
+  highly capable professional with master's-level depth in human resources or
+  labor relations and top certification (such as SHRM-SCP or SPHR), who
+  designs people systems and trains their leaders. Neighbours: leading teams
+  is Leadership and Management; teaching is Teaching; law as a profession is
+  Law; office support is Office Administration; payroll accounting is
+  Accounting. Beyond 100 (a note, not a rung): research and national policy on
+  work and employment.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - leadership
+  - public-speaking
+  feeds:
+  - management
+  - law
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Associate Professional in Human Resources (aPHR)
+  issuer: HR Certification Institute (HRCI)
+  rung: 40
+  url: https://www.hrci.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: SHRM Certified Professional (SHRM-CP)
+  issuer: SHRM
+  rung: 50
+  url: https://www.shrm.org/credentials
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Professional in Human Resources (PHR)
+  issuer: HR Certification Institute (HRCI)
+  rung: 60
+  url: https://www.hrci.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Compensation Professional (CCP)
+  issuer: WorldatWork
+  rung: 60
+  url: https://worldatwork.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: SHRM Senior Certified Professional (SHRM-SCP)
+  issuer: SHRM
+  rung: 80
+  url: https://www.shrm.org/credentials
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Senior Professional in Human Resources (SPHR)
+  issuer: HR Certification Institute (HRCI)
+  rung: 80
+  url: https://www.hrci.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Master's degree in human resources or industrial and labor relations (Cornell ILR as an example)
+  issuer: Universities
+  rung: 100
+  url: https://www.ilr.cornell.edu/
+  note: About this rung for knowledge depth, together with a record of designing people systems and training HR leaders. Proposal until a maintainer confirms.
+sources:
+- title: Human Resources Specialists (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/business-and-financial/human-resources-specialists.htm
+  used_for: first job and why it matters
+- title: Human Resources Specialists (13-1071.00)
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/13-1071.00
+  used_for: who masters it and the tasks of rungs 40 to 70
+- title: SHRM credentials
+  publisher: SHRM
+  url: https://www.shrm.org/credentials
+  used_for: rungs 50 and 80
+- title: HR Certification Institute
+  publisher: HRCI
+  url: https://www.hrci.org/
+  used_for: rungs 40, 60 and 80
+- title: U.S. Equal Employment Opportunity Commission
+  publisher: EEOC
+  url: https://www.eeoc.gov/
+  used_for: rungs 20 to 80 (fair treatment and discrimination law)
+- title: Fair Labor Standards Act
+  publisher: Wage and Hour Division, U.S. Department of Labor
+  url: https://www.dol.gov/agencies/whd/flsa
+  used_for: rungs 40 to 60 (pay and hours)
+- title: I-9 Central
+  publisher: U.S. Citizenship and Immigration Services
+  url: https://www.uscis.gov/i-9-central
+  used_for: rung 40 (employment eligibility forms)
+- title: WorldatWork
+  publisher: WorldatWork
+  url: https://worldatwork.org/
+  used_for: rung 60 (compensation)
+- title: Association for Talent Development
+  publisher: ATD
+  url: https://www.td.org/
+  used_for: rungs 60 to 90 (training and development)
+- title: ILR School
+  publisher: Cornell University
+  url: https://www.ilr.cornell.edu/
+  used_for: defining rung 100
+license: CC-BY-4.0
