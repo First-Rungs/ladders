@@ -61,6 +61,10 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
 - **Insurance and Risk (draft field ladder `insurance-and-risk`, career gaps G13, PR @@PR@@): 1 new Safety Gate. Held for Jordan.**
   - 60-hands-1, field inspections of damaged property: the employer's field safety training, no damaged roof or building without fall protection and a structural all-clear, disaster areas only when authorities allow, never alone in an unsafe area. Options: (a) approve as written; (b) desk claims only until rung 70. Recommendation: (a), field inspection is core adjuster work and the gate follows employer and OSHA practice.
 
+- **Food and Beverage Service (draft field ladder `food-and-beverage-service`, career gaps G1, PR #802): 2 new Safety Gates. Held for Jordan.**
+  - 30-hands-1, first shifts in a food service operation: training first, a named supervisor on site, within federal and state youth-labor rules (the stricter applies), no slicers, fryers or other hot or sharp equipment unless trained and allowed. Options: (a) approve as written; (b) also keep minors out of kitchens entirely until rung 50. Recommendation: (a), it defers to the law and the employer, as Wood Products 45 does for first plant shifts.
+  - 50-hands-1, serving or handling alcohol: only where state law allows the learner, after the responsible beverage service training the state or employer requires, a manager on duty. Options: (a) approve as written; (b) move all alcohol service to rung 60. Recommendation: (a), state law already sets who may serve.
+
 ## Parked (Jordan: not now)
 Jordan's answer on 6 Dec 2026 was "not now". Not raised in digests until he brings them back.
 - Legal review (no adviser named).
