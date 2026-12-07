@@ -240,6 +240,7 @@ export const LADDER_IDS = new Set([
   'flute',
   'fly-fishing',
   'folk-and-social-dance',
+  'food-and-beverage-service',
   'food-and-nutrition',
   'food-handling',
   'food-preservation',
@@ -679,7 +680,9 @@ export const LADDER_IDS = new Set([
   'word-games',
   'world-cuisines',
   'world-geography',
+  'worship-music-leadership',
   'wrestling',
   'writing',
   'yoga',
+  'youth-ministry',
 ]);
