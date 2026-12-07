@@ -130,7 +130,7 @@ U46. [ ] charitable-giving (skill, Business & money). Charitable Giving and Phil
 U47. [ ] community-organizing (skill, Leadership & service). Community Organizing and Advocacy.
 U48. [ ] emergency-preparedness (skill, Leadership & service; existing: emergency-preparedness). Emergency Preparedness.
 U49. [ ] budgeting (skill, Business & money; existing: budgeting). Budgeting.
-U50. [ ] civil-air-patrol-service (skill, Technology). Civil Air Patrol Service.
+U50. [x] civil-air-patrol-service (skill, Technology). Civil Air Patrol Service. Ladder PR https://github.com/First-Rungs/ladders/pull/878 (draft 0.1.0 reference skill ladder; Callings B; Civil Air Patrol added to VOICE_ALLOW; no new Safety Gate).
 
 ## Career gaps (from docs/coverage/career-gaps.md, 6 Dec 2026)
 

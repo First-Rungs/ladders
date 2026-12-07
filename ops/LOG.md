@@ -1,5 +1,8 @@
 # Operations log (newest first)
 
+## Mon 7 Dec 2026 — Callings B: Civil Air Patrol Service 0.1.0 draft reference skill ladder (unpaid callings U50, PR #878)
+- Reference skill ladder, Technology, five rungs: Cadet Program phases and awards to the Spaatz Award, then adult member service and training (ruling 8b). Civil Air Patrol and the ladder id added to VOICE_ALLOW. Safety lines point to ratified Aviation (Piloting), Search and Rescue Basics and Emergency Management gates; no new gate. needs review: #878. Web: 0 searches, 5 page reads, about 20 link checks.
+
 - 7 Dec 2026: Small fixes (branch fix-7dec/interest-profiles): questionnaire interest profiles for the six field ladders without one (American Football, Baseball and Softball, Cosmetology and Barbering, Emergency Communications and Dispatch, Sculpture, Wood Products Manufacturing); nine careers added to catalog/careers.csv. Web: none.
 
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
