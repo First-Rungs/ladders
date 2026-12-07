@@ -1,0 +1,63 @@
+id: service-club-leadership
+name: Service Club Leadership
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: service-club-leadership
+summary: "Leading a community service club: from an active member who serves on projects, to chairing a committee, serving as an officer, leading the club as its president, and training the officers of other clubs."
+why_it_matters: Service clubs bring neighbors together to meet community needs year after year, and their teen clubs give young people real offices with real responsibility. A young person who learns to run a meeting, keep the books honest and lead peers toward a goal is learning leadership by doing it.
+scope: "Membership and leadership in community service clubs and their youth clubs (such as Rotary's Interact, Lions' Leo Clubs and Kiwanis' Key Club), and similar civic and fraternal service organizations: serving on projects, committees, officer roles (secretary, treasurer, vice president), the presidency, meetings and parliamentary procedure, club finances under adult oversight, membership, and training officers at district level. Organizations named are examples, and no endorsement is implied. General volunteering belongs to Community Volunteering, project planning to Planning a Service Project, and nonprofit management to the field ladders."
+rungs:
+  - slug: active-member
+    name: Active Member
+  - slug: committee-chair
+    name: Committee Chair
+  - slug: club-officer
+    name: Club Officer
+  - slug: club-president
+    name: Club President
+  - slug: training-club-leaders
+    name: Training Club Leaders
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+    - community-volunteering
+    - planning-a-service-project
+  feeds:
+    - leadership
+    - civics-and-government
+    - public-speaking
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+  - title: Club President Officer Guide
+    publisher: Key Club International (Kiwanis)
+    url: https://www.keyclub.org/resources/club-president-officer-guide/
+    used_for: the duties of a youth service club president (rung 4); the site refused the link checker, so it was found by search and not opened
+  - title: Club officer elections agenda (2026)
+    publisher: Key Club International
+    url: https://www.keyclub.org/wp-content/uploads/2026/08/KC-Club-Officer-Elections-Agenda-2026.pdf
+    used_for: officer elections in a youth service club (rung 3); the earlier elections manual link is gone, replaced by the Independent Review with Key Club's current elections agenda (resolves)
+  - title: Leo club leadership
+    publisher: Lions Clubs International
+    url: https://www.lionsclubs.org/resources-for-members/resource-center/leo-club-leadership
+    used_for: Leo club officer roles (rungs 3 and 4); found by search, not opened
+  - title: Club officers
+    publisher: Lions Clubs International
+    url: https://lionsclubs.org/en/resources-for-members/resource-center/club-officers
+    used_for: managing a club and its officer roles (rungs 3 to 5); found by search, not opened
+  - title: Robert's Rules of Order
+    publisher: The Robert's Rules Association
+    url: https://www.robertsrules.com/
+    used_for: parliamentary procedure for club meetings (rungs 2 to 4)
+  - title: Planning a Service Project skill ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/planning-a-service-project/
+    used_for: project planning and its Safety Gates (rungs 1 and 2)
+license: CC-BY-4.0
