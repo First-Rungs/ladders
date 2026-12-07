@@ -4,6 +4,8 @@
 
 
 - 7 Dec 2026: Callings B review: the two held Safety Gate questions (Partnership and Marriage #872, Animal Shelter Volunteering #875) copied into ops/FOR-JORDAN.md on main so they reach the morning digest; both PRs reviewed and left open until Jordan rules.
+- 7 Dec 2026: Stream wave-left: Sustainability and ESG (sustainability-and-esg) 1.0.0 draft field ladder, 11 rungs, 36 can-dos; first job at 70; field-interests ICE with traits rows; shares the Sustainability Practices icon; no Safety Gates. PR #807, Independent Review: PASS WITH FIXES (docs/reviews/sustainability-and-esg.md). Web use: about 30 link checks.
+
 - 7 Dec 2026: Stream wave-left: Taxidermy (taxidermy) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; no real specimens below 30; first job at 50; license and federal permit at 60; field-interests RIC with traits rows; new icon; three new Safety Gates held for Jordan. PR #831, Independent Review: PASS WITH FIXES (docs/reviews/taxidermy.md). Web use: about 16 link checks.
 - 7 Dec 2026: Stream wave-left: Appliance and Equipment Repair (appliance-and-equipment-repair) 1.0.0 draft field ladder, 11 rungs, 35 can-dos; first job at 40; EPA 608 at 50; field-interests RCI with traits rows; new icon; four new Safety Gates (20 to 50) held for Jordan. PR #806, Independent Review: PASS WITH FIXES (docs/reviews/appliance-and-equipment-repair.md). Web use: 1 fetch (failed), about 17 link checks.
 ## Mon 7 Dec 2026 — Callings B: Home Building for Others 1.0.0 draft (unpaid callings U45, PR #880)
