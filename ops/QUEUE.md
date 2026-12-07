@@ -98,7 +98,7 @@ U14. [ ] special-needs-caregiving (skill, Family & home). Caring for a Child wit
 U15. [ ] religious-education-teaching (skill, Leadership & service). Religious Education Teaching.
 U16. [ ] cert (skill, Leadership & service). Community Emergency Response (CERT).
 U17. [ ] search-and-rescue (field, Outdoors). Search and Rescue.
-U18. [ ] emergency-radio-communications (skill, Technology). Emergency Radio Communications.
+U18. [x] emergency-radio-communications (skill, Technology). Emergency Radio Communications. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/846 (reference skill ladder, draft 0.1.0: ARRL ARES task book Basic, Intermediate, Advanced and Emergency Coordinator on four rungs; counts toward Emergency Communications and Dispatch 40; Independent Review pending; no gates, reference ladder).
 U19. [ ] disaster-relief-volunteering (skill, Leadership & service). Disaster Relief Volunteering.
 U20. [ ] emergency-medical-services (field, Health & care; existing: emergency-medical-services). Emergency Medical Services.
 U21. [ ] casa-advocacy (skill, Leadership & service). Court Advocacy for Children (CASA).
