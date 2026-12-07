@@ -21,10 +21,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 
 Ruled by Jordan 6 Dec 2026, 8:46 AM: every gate below that was held after the earlier approvals is approved as written (option (a)), and has moved out of this section. Record: `ops/ratified/held-safety-gates-2026-12-06.csv`. Items: Education Administration, Physician Assistant.
 
-- **Glass and Ceramics Production (PR #820): four new Safety Gates, rungs 30, 40, 50 and 60 (`glass-and-ceramics-production-30-hands-1` to `-60-hands-1`); rung 20 reuses the approved Ceramics gates.** Question, options and recommendation (a) in ops/FOR-JORDAN.md. Merged as Draft with the gate text in place; Independent Review agrees with (a).
-- **Plastics and Rubber Processing (PR #817): four new Safety Gates, rungs 20, 30, 50 and 60 (`plastics-and-rubber-processing-20-hands-1`, `-30-hands-1`, `-50-hands-1`, `-60-hands-1`).** Question, options and recommendation (a) in ops/FOR-JORDAN.md. Merged as Draft with the gate text in place; Independent Review agrees with (a).
-- **General Construction and Site Work (PR #815): six new Safety Gates, rungs 10 to 60 (`general-construction-10-hands-1` to `-60-hands-1`).** Question, options and recommendation (a) in ops/FOR-JORDAN.md. Merged as Draft with the gate text in place; Independent Review agrees with (a).
-- **Funeral Service (PR #811): three new Safety Gates, rungs 40, 50 and 60 (`funeral-service-40-hands-1`, `-50-hands-1`, `-60-hands-1`).** Question, options and recommendation (a) in ops/FOR-JORDAN.md. Merged as Draft with the gate text in place; Independent Review agrees with (a).
+Ruled by Jordan 7 Dec 2026, 9:13 AM: every gate held here after the 6 Dec approvals is approved as written (option (a)), and has moved out of this section. Record: `ops/ratified/held-safety-gates-2026-12-06.csv`. Items: Glass and Ceramics Production, Plastics and Rubber Processing, General Construction and Site Work, Funeral Service.
 
 ## Follow-ups
 
