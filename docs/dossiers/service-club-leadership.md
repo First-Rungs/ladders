@@ -6,7 +6,7 @@
 
 **Counts toward.** Not claimed. Leadership rungs 0 to 30 include can-dos this ladder does not teach in the same terms, so no rung is met whole under the strict rule; Leadership is the natural next step.
 
-**Safety.** 1-hands-1 applies the ratified Community Volunteering rung 2 gate; 2-hands-1 (chairing a project) applies the live Planning a Service Project rung 4 gate. Parent note on 3-hands-2 (club money stays in the club's account under its adult adviser). No new gate.
+**Safety.** 1-hands-1 applies the ratified Community Volunteering rung 2 gate; 2-hands-1 (chairing a project) applies the live Planning a Service Project rung 4 gate. 5-hands-2 (adults supporting youth club officers) applies the ratified Mentoring rung 70 gate. Parent note on 3-hands-2 (club money stays in the club's account under its adult adviser). No new gate.
 
 **Automation check.** No can-do is work AI does routinely; minutes and budgets can be drafted by tools, but running the meeting and leading people cannot.
 

@@ -41,8 +41,8 @@ ways_to_learn:
     url: https://www.robertsrules.com/
     sponsor: false
   - kind: program
-    title: "Key Club International: officer elections manual"
-    url: https://www.keyclub.org/wp-content/uploads/sites/19/2021/02/KC-Election-of-Key-Club-Officers-and-manual-.pdf
+    title: "Key Club International: club officer elections agenda"
+    url: https://www.keyclub.org/wp-content/uploads/2026/08/KC-Club-Officer-Elections-Agenda-2026.pdf
     sponsor: false
 ---
 

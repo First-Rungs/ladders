@@ -27,7 +27,7 @@ next:
   - ladder: service-club-leadership
     rung: club-officer
 safety:
-  - can_do: service-club-leadership-2-hands-2
+  - can_do: service-club-leadership-2-hands-1
     why: The qualified adult who approved the safety plan is on site for the whole project day. Tools follow their own Safety Gates. Work with younger children or vulnerable people follows the host organization's youth protection rules. This applies the live Planning a Service Project rung 4 gate.
     tier: gate
 credentials: []
@@ -65,4 +65,4 @@ Does the project alone; reports nothing back; misses the club's deadlines.
 - `service-club-leadership-2-heart-1`: Ask a committee member.
 
 ## Safety
-- `service-club-leadership-2-hands-2` (Safety Gate): The qualified adult who approved the safety plan is on site for the whole project day. Tools follow their own Safety Gates. Work with younger children or vulnerable people follows the host organization's youth protection rules. This applies the live Planning a Service Project rung 4 gate.
+- `service-club-leadership-2-hands-1` (Safety Gate): The qualified adult who approved the safety plan is on site for the whole project day. Tools follow their own Safety Gates. Work with younger children or vulnerable people follows the host organization's youth protection rules. This applies the live Planning a Service Project rung 4 gate.
