@@ -1,6 +1,6 @@
 # Operations log (newest first)
 
-- 7 Dec 2026: Stream wave-left: Leather and Footwear Production (leather-and-footwear) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; first job at 50; field-interests RCA with traits rows; shares the Leathercraft icon; rung 20 applies the ratified Leathercraft gate; three new Safety Gates held for Jordan. PR #827, Independent Review pending. Web use: about 25 link checks.
+- 7 Dec 2026: Stream wave-left: Leather and Footwear Production (leather-and-footwear) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; first job at 50; field-interests RCA with traits rows; shares the Leathercraft icon; rung 20 applies the ratified Leathercraft gate; three new Safety Gates held for Jordan. PR #827, Independent Review: PASS WITH FIXES (docs/reviews/leather-and-footwear.md). Web use: about 25 link checks.
 - 7 Dec 2026: Stream wave-left: Volleyball Passing and Setting (volleyball-passing-and-setting) 1.0.0 draft skill ladder, 4 rungs, 15 can-dos; counts toward Volleyball 15 (passing and setting strand); no Safety Gates. PR #796, Independent Review: PASS WITH FIXES (docs/reviews/volleyball-passing-and-setting.md). Web use: 3 link checks.
 
 
