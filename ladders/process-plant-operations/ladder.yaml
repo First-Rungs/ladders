@@ -1,0 +1,137 @@
+id: process-plant-operations
+name: Process and Plant Operations
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: process-plant-operations
+summary: >-
+  Running the plants that make power, clean water, fuels and chemicals: from tracing where tap water and electricity come from, through how pumps, valves and controls work, a process technology program and a first job as an operator trainee, to field and control room operation and shift leadership, and at the top of the field a plant operations leader with master's-level knowledge who runs a plant safely and builds its process safety system.
+why_it_matters: >-
+  Every city depends on plants that run day and night: power stations, water and wastewater plants, refineries and chemical plants. Control systems automate much of the work, and the operators who understand the process, catch what the alarms miss and act calmly in an upset keep people safe.
+workforce_entry:
+  rung: 50
+  roles:
+  - operator trainee
+  - field operator helper
+  - utility operator
+  basis:
+    method: rung-text
+    note: 'Rung 50 is the first paid job: an operator trainee or helper in a power, water, chemical or refining plant, usually hired after a process technology program or with the employer''s training. Qualified field operator is rung 60.'
+who_masters:
+  summary: >-
+    People who master process and plant operations tend to be cautious, dependable and careful with detail. They follow procedures exactly, notice small changes in a reading and stay steady when an alarm sounds at three in the morning. They usually enjoy practical, hands-on work with machines and clear rules, and the rungs build each habit by practice.
+  habits:
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: Following a tour's rules at rung 30, a permit and lockout before every job at 60 and a management-of-change review at 90 make checking for hazards routine.
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Reading the home meters every week at rung 10, completing every round at 60 and running a shift to its end at 80 build reliability.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Reading a P&ID at rung 40, logging readings exactly at 50 and spotting a drifting trend on the control screen at 70 train the eye for detail.
+  - habit: Steady under pressure
+    work_style: 1.D.4.a
+    how_it_grows: A simulated upset at rung 40, a real trip at 70 and leading a shift through an emergency at 80 build calm.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: Logging a missed reading truthfully at rung 50, reporting a near miss at 60 and leading an open incident review at 90 build trust.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 51-8013.00
+    - 51-8021.00
+    - 51-8091.00
+    - 51-8092.00
+    - 51-8093.00
+    - 51-9011.00
+    - 51-8011.00
+    - 53-7071.00
+    - 53-7072.00
+    - 53-7073.00
+scope: >-
+  Operating continuous and batch process plants: power generation, water and wastewater treatment, chemical plants, refineries, gas plants and pipelines' pumping and compressor stations, with boilers, pumps, compressors, heat exchangers, reactors, columns and their control systems. Designing the processes belongs to Chemical Engineering; maintaining instruments and electrical systems to their trades; nuclear reactor operation is named but its license belongs to the Nuclear Regulatory Commission; mining and oil and gas extraction belong to their own ladders. OSHA's Process Safety Management standard, EPA and state operator certification rules and the federal and state youth-labor rules govern the work; First Rungs points to them and restates none. Master level: first job at 50, field operator at 60, control room operator at 70, shift supervisor at 80, operations and process safety leader at 90, and 100 is master's-level practice. Beyond 100 (a note, not a rung): plant manager of a large or high-hazard facility.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - chemistry
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Associate degree in process technology
+  issuer: Colleges aligned with the North American Process Technology Alliance
+  rung: 40
+  url: https://www.naptaonline.org/
+  note: A common route into refining and chemical operations.
+- credential: Chemical Operator III or Power-Plant Operator registered apprenticeship
+  issuer: US Department of Labor registered programs
+  rung: 60
+  url: https://www.apprenticeship.gov/apprenticeship-occupations
+  note: RAPIDS 0791 and 0440.
+- credential: Water or wastewater treatment operator certification
+  issuer: State certification programs (under EPA guidelines for drinking water)
+  rung: 70
+  url: https://www.epa.gov/dwcapacity
+  note: Grades and requirements differ by state.
+- credential: Certified Control Systems Technician (CCST)
+  issuer: ISA
+  rung: 70
+  url: https://www.isa.org/certification/ccst
+  note: For operators who move into controls. About this rung.
+- credential: Reactor operator license
+  issuer: US Nuclear Regulatory Commission
+  rung: 80
+  url: https://www.nrc.gov/reactors/operator-licensing.html
+  note: Only for nuclear plant control room operators.
+sources:
+- title: Process Safety Management of Highly Hazardous Chemicals, 29 CFR 1910.119
+  publisher: OSHA (eCFR)
+  url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119
+  used_for: rungs 60 to 100
+- title: North American Process Technology Alliance
+  publisher: NAPTA
+  url: https://www.naptaonline.org/
+  used_for: rung 40
+- title: Chemical Plant and System Operators
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/51-8091.00
+  used_for: rungs 50 to 70
+- title: US Chemical Safety and Hazard Investigation Board (investigations and videos)
+  publisher: CSB
+  url: https://www.csb.gov/
+  used_for: rungs 40 to 90
+- title: Drinking water operator certification and capacity
+  publisher: US Environmental Protection Agency
+  url: https://www.epa.gov/dwcapacity
+  used_for: rung 70
+- title: American Water Works Association
+  publisher: AWWA
+  url: https://www.awwa.org/
+  used_for: water operations at rungs 10 to 70
+- title: ISA (International Society of Automation)
+  publisher: ISA
+  url: https://www.isa.org/
+  used_for: control systems and alarm management at rungs 70 and 90
+- title: Operator licensing
+  publisher: US Nuclear Regulatory Commission
+  url: https://www.nrc.gov/reactors/operator-licensing.html
+  used_for: the nuclear note at rung 80
+license: CC-BY-4.0
