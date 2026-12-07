@@ -1,0 +1,185 @@
+id: real-estate
+name: Real Estate
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: real-estate
+summary: >
+  Helping people buy, sell, rent, value and manage property fairly: from
+  describing homes and neighbourhoods, through leasing, licensed sales,
+  property management and appraisal, to leading brokerages and property
+  portfolios and training the people who will lead them.
+why_it_matters: >
+  A home is the largest purchase most families make, and renters depend on
+  good property managers every month. Real estate offers careers in sales,
+  management and valuation in every town. Listing sites and AI valuation tools
+  now do routine work, so the valuable skills are honest advice, fair dealing,
+  negotiation, local judgment and managing property well.
+who_masters:
+  summary: >
+    People who master real estate tend to keep honesty in their dealings, check
+    details, trust their practised skill, set a high bar and work without every
+    answer in hand. The work is enterprising and organised, with a strong people
+    side. Each habit is practised on the rungs, from comparing neighbourhoods to
+    leading a brokerage, not given.
+  habits:
+  - habit: Trusting practised skill
+    work_style: 1.D.1.g
+    how_it_grows: At rung 40 the learner leads a showing for a renter, and at rung 60 negotiates a sale with confidence built on research.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: At rung 50 the learner discloses every known defect, and at rung 70 keeps clients' money in trust accounts exactly as the law requires.
+  - habit: Working without a full answer
+    work_style: 1.D.1.d
+    how_it_grows: At rung 50 the learner prices a home with few recent sales nearby and explains the range, and at rung 80 judges a development with an uncertain market.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: At rung 50 the learner checks every date and figure in a contract, and at rung 70 audits agents' files.
+  - habit: Reaching out to people
+    work_style: 1.D.2.f
+    how_it_grows: At rung 40 the learner answers every tenant's request promptly, and at rung 90 builds the relationships a brokerage runs on.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers: [11-9141.00, 41-9022.00, 41-9021.00, 13-2023.00, 13-2022.00, 23-2093.00]
+workforce_entry:
+  rung: 40
+  roles:
+  - leasing consultant
+  - property management assistant
+  - real estate assistant
+  basis:
+    method: rung-text
+    note: Leasing consultants and property management and real estate assistants are hired to show units, process applications under fair housing rules and handle tenants' and clients' requests under licensed staff, which is what rung 40 describes. The licensed salesperson is rung 50.
+scope: >
+  Real estate work: homes, neighbourhoods and markets, renting and buying,
+  fair housing, contracts, disclosure, title and closing, mortgages for
+  clients, leasing and tenant relations, residential and commercial sales,
+  property and community association management, appraisal and valuation,
+  investment analysis, development feasibility, brokerage management and the
+  fair use of AI valuation and screening tools. Calibration: 100 is master
+  level, a highly capable professional with master's-level depth in real
+  estate (for example a master's in real estate development or an equal) and
+  top designations (such as IREM's Certified Property Manager, CCIM or the
+  Certified General appraiser credential), who leads real estate enterprises
+  and trains their leaders. The salesperson license is an entry license with a
+  pre-licensing course and exam, so it sits at 50; the broker license, like a
+  base professional license, sits at 70. Neighbours: building is Carpentry,
+  Construction Management and Civil Engineering; design is Architecture;
+  lending and investing are Finance and Investing; law is Law; selling in
+  general is Sales. Beyond 100 (a note, not a rung): research and national
+  housing policy.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - budgeting
+  - sales
+  feeds:
+  - finance-and-investing
+  - entrepreneurship
+  - law
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Real estate salesperson license
+  issuer: The state real estate commission (see ARELLO)
+  rung: 50
+  url: https://www.arello.org/
+  note: 'About this rung: an entry license. Proposal until a maintainer confirms.'
+- credential: Appraiser trainee credential
+  issuer: The state appraiser board (criteria from The Appraisal Foundation)
+  rung: 50
+  url: https://www.appraisalfoundation.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Accredited Residential Manager (ARM)
+  issuer: Institute of Real Estate Management (IREM)
+  rung: 60
+  url: https://www.irem.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Manager of Community Associations (CMCA)
+  issuer: Community Association Managers International Certification Board (through CAI)
+  rung: 60
+  url: https://www.caionline.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Real estate broker license
+  issuer: The state real estate commission (see ARELLO)
+  rung: 70
+  url: https://www.arello.org/
+  note: 'About this rung: the base professional license. Proposal until a maintainer confirms.'
+- credential: Certified Residential appraiser
+  issuer: The state appraiser board (criteria from The Appraisal Foundation)
+  rung: 70
+  url: https://www.appraisalfoundation.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Property Manager (CPM)
+  issuer: Institute of Real Estate Management (IREM)
+  rung: 80
+  url: https://www.irem.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified Commercial Investment Member (CCIM)
+  issuer: CCIM Institute
+  rung: 80
+  url: https://www.ccim.com/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Certified General appraiser
+  issuer: The state appraiser board (criteria from The Appraisal Foundation)
+  rung: 80
+  url: https://www.appraisalfoundation.org/
+  note: About this rung. Proposal until the issuer or a maintainer confirms.
+- credential: Master's degree in real estate (MIT Center for Real Estate as an example)
+  issuer: Universities
+  rung: 100
+  url: https://mitcre.mit.edu/
+  note: About this rung for knowledge depth, together with a record of leading real estate businesses and training leaders. Proposal until a maintainer confirms.
+sources:
+- title: Property, Real Estate, and Community Association Managers (Occupational Outlook Handbook)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/ooh/management/property-real-estate-and-community-association-managers.htm
+  used_for: first job and why it matters
+- title: Property, Real Estate, and Community Association Managers (11-9141.00)
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/11-9141.00
+  used_for: who masters it and the tasks of rungs 40 to 70
+- title: Association of Real Estate License Law Officials
+  publisher: ARELLO
+  url: https://www.arello.org/
+  used_for: rungs 50 and 70 (state licensing)
+- title: Institute of Real Estate Management
+  publisher: IREM
+  url: https://www.irem.org/
+  used_for: rungs 60 and 80
+- title: The Appraisal Foundation
+  publisher: The Appraisal Foundation
+  url: https://www.appraisalfoundation.org/
+  used_for: rungs 50 to 80 (appraiser qualification criteria)
+- title: Community Associations Institute
+  publisher: CAI
+  url: https://www.caionline.org/
+  used_for: rung 60
+- title: CCIM Institute
+  publisher: CCIM Institute
+  url: https://www.ccim.com/
+  used_for: rung 80
+- title: National Association of Realtors
+  publisher: NAR
+  url: https://www.nar.realtor/
+  used_for: rungs 50 to 90 (code of ethics)
+- title: Fair housing
+  publisher: U.S. Department of Housing and Urban Development
+  url: https://www.hud.gov/program_offices/fair_housing_equal_opp
+  used_for: rungs 30 to 80
+- title: Owning a home
+  publisher: Consumer Financial Protection Bureau
+  url: https://www.consumerfinance.gov/owning-a-home/
+  used_for: rungs 20 to 50
+- title: MIT Center for Real Estate
+  publisher: Massachusetts Institute of Technology
+  url: https://mitcre.mit.edu/
+  used_for: defining rung 100
+license: CC-BY-4.0
