@@ -837,9 +837,9 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-2092.00,Team Assemblers,covered,manufacturing-technology,direct,,,
 51-2099.00,"Assemblers and Fabricators, All Other",covered,manufacturing-technology,direct,,,
 51-3011.00,Bakers,covered,baking-and-pastry,direct,,,
-51-3021.00,Butchers and Meat Cutters,planned,culinary-arts,partial,butchery,,
-51-3022.00,"Meat, Poultry, and Fish Cutters and Trimmers",planned,,none,butchery,,
-51-3023.00,Slaughterers and Meat Packers,planned,,none,butchery,,
+51-3021.00,Butchers and Meat Cutters,covered,butchery;culinary-arts,direct,,,
+51-3022.00,"Meat, Poultry, and Fish Cutters and Trimmers",covered,butchery,direct,,,
+51-3023.00,Slaughterers and Meat Packers,covered,butchery,direct,,,
 51-3091.00,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",new,baking-and-pastry;food-science,partial,,food-processing,Industrial-scale food machine operation
 51-3092.00,Food Batchmakers,new,food-science;culinary-arts,partial,,food-processing,
 51-3093.00,Food Cooking Machine Operators and Tenders,new,food-science,partial,,food-processing,
