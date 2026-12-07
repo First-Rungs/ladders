@@ -26,7 +26,10 @@ prerequisites:
 next:
 - ladder: board-service
   rung: board-member
-safety: []
+safety:
+- can_do: board-service-1-hands-1
+  why: Serving with adults outside the family at an organization. The learner serves only through an established organization that has a named adult coordinator or staff contact and a written youth policy, with a parent's permission and the parent holding that contact's details. A parent or another adult the family knows comes to the first meetings, until the parent has met the contact and confirmed the learner is ready. The learner is never alone and out of sight with one adult board member, never goes to anyone's home and never accepts a ride or an online contact from organization adults unless the parent arranges it. This is the ratified Community Volunteering rung 2 gate, applied to a youth seat on a board.
+  tier: gate
 credentials: []
 ways_to_learn:
 - kind: book
@@ -70,4 +73,4 @@ The board's chair or the adult advisor checks each can-do.
 
 ## Safety
 
-No Safety Gate on this rung.
+- `board-service-1-hands-1` (Safety Gate): a youth seat only through an organization with a named contact and youth policy, with a parent's permission, a parent at the first meetings, and never alone with one adult. The ratified Community Volunteering rung 2 gate.

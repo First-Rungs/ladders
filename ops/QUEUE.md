@@ -105,7 +105,7 @@ U21. [ ] casa-advocacy (skill, Leadership & service). Court Advocacy for Childre
 U22. [ ] hospice-volunteering (skill, Health & care). Hospice and End-of-Life Volunteering.
 U23. [ ] crisis-line-volunteering (skill, Health & care). Crisis Line Volunteering.
 U24. [ ] election-work (skill, Leadership & service). Election Work.
-U25. [x] board-service (skill, Leadership & service). Board Service. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/861 (draft 1.0.0, 5 rungs, 20 can-dos; counts toward Leadership 55 and 70; Independent Review pending; no Safety Gates).
+U25. [x] board-service (skill, Leadership & service). Board Service. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/861 (draft 1.0.0, 5 rungs, 20 can-dos; counts toward Leadership 55 and 70; Independent Review: PASS WITH FIXES, docs/reviews/board-service.md; one ratified gate applied, nothing new for Jordan).
 U26. [ ] school-and-parent-group-leadership (skill, Leadership & service). School and Parent Group Leadership.
 U27. [ ] fundraising (skill, Business & money). Fundraising.
 U28. [ ] food-security-volunteering (skill, Food & farming). Food Bank and Meal Service.
