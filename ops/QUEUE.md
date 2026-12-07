@@ -98,7 +98,7 @@ U14. [x] special-needs-caregiving (skill, Family & home). Caring for a Child wit
 U15. [x] religious-education-teaching (skill, Leadership & service). Religious Education Teaching. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/823 (draft 1.0.0, 5 rungs, 21 can-dos; counts toward Faith Leadership and Ministry 30, 50 and Teaching 30; Independent Review: PASS WITH FIXES, docs/reviews/religious-education-teaching.md; adult-teacher gate terms and rung 4 wait on Jordan).
 U16. [x] cert (skill, Leadership & service). Community Emergency Response (CERT). Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/824 (reference skill ladder, draft 0.1.0: FEMA's CERT courses on five rungs from IS-317.A to Train-the-Trainer; counts toward Emergency Management 30; Independent Review: PASS, docs/reviews/cert.md; no gates, reference ladder).
 U17. [x] search-and-rescue (field, Outdoors). Search and Rescue. Catalog, breadth, interest and trait rows and ladder PR https://github.com/First-Rungs/ladders/pull/845 (field ladder, draft 1.0.0, 11 rungs, 43 can-dos; first job at 60; Search and Rescue Basics now counts toward rung 30; Independent Review: PASS WITH FIXES, docs/reviews/search-and-rescue.md; three new Safety Gates wait on Jordan).
-U18. [ ] emergency-radio-communications (skill, Technology). Emergency Radio Communications.
+U18. [x] emergency-radio-communications (skill, Technology). Emergency Radio Communications. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/846 (reference skill ladder, draft 0.1.0: ARRL ARES task book Basic, Intermediate, Advanced and Emergency Coordinator on four rungs; counts toward Emergency Communications and Dispatch 40; Independent Review: PASS, docs/reviews/emergency-radio-communications.md; no gates, reference ladder).
 U19. [ ] disaster-relief-volunteering (skill, Leadership & service). Disaster Relief Volunteering.
 U20. [ ] emergency-medical-services (field, Health & care; existing: emergency-medical-services). Emergency Medical Services.
 U21. [ ] casa-advocacy (skill, Leadership & service). Court Advocacy for Children (CASA).
@@ -129,7 +129,7 @@ U45. [ ] habitat-building (skill, Trades & making). Home Building for Others.
 U46. [ ] charitable-giving (skill, Business & money). Charitable Giving and Philanthropy.
 U47. [ ] community-organizing (skill, Leadership & service). Community Organizing and Advocacy.
 U48. [x] emergency-preparedness (skill, Leadership & service; existing: emergency-preparedness). Emergency Preparedness. Checked 7 Dec by Callings B: the live skill ladder (draft 1.0.0) covers household preparedness up to a Preparedness Leader rung that runs projects and teaches a younger group; CERT is U16 and Emergency Management holds the trainer level; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/839.
-U49. [ ] budgeting (skill, Business & money; existing: budgeting). Budgeting.
+U49. [x] budgeting (skill, Business & money; existing: budgeting). Budgeting. Checked 7 Dec by Callings B: the live skill ladder (draft 1.0.0) covers household budgeting up to a shared household budget and counts toward Personal Finance 20, which holds the master level; nothing to draft. PR https://github.com/First-Rungs/ladders/pull/840.
 U50. [ ] civil-air-patrol-service (skill, Technology). Civil Air Patrol Service.
 
 ## Career gaps (from docs/coverage/career-gaps.md, 6 Dec 2026)
@@ -149,7 +149,7 @@ G10. [ ] hospitality-management (field). Hospitality and Food Service Management
 G11. [ ] pharmacy (field). Pharmacy: 2 careers, about 49,800 openings a year; pharmacy technicians and aides.
 G12. [ ] painting-and-finishing (field). Painting and Finishing (trade): 5 careers, about 41,800 openings a year; construction painters and coating and spraying operators.
 G13. [x] insurance-and-risk (field). Insurance and Risk: 2 careers, about 38,400 openings a year; claims adjusters and insurance claims clerks. PR #842.
-G14. [ ] real-estate (field). Real Estate: 1 career, about 36,900 openings a year; property, real estate and community association managers.
+G14. [x] real-estate (field). Real Estate: 1 career, about 36,900 openings a year; property, real estate and community association managers. PR #843.
 G15. [ ] physical-therapy-and-rehabilitation (field). Physical and Occupational Therapy: 6 careers, about 35,000 openings a year; physical and occupational therapy assistants and aides, recreational therapists.
 
 ## Protocol work
