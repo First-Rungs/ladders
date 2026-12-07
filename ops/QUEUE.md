@@ -110,7 +110,7 @@ U26. [ ] school-and-parent-group-leadership (skill, Leadership & service). Schoo
 U27. [ ] fundraising (skill, Business & money). Fundraising.
 U28. [ ] food-security-volunteering (skill, Food & farming). Food Bank and Meal Service.
 U29. [ ] pastoral-care-and-chaplaincy (skill, Health & care). Pastoral Care and Volunteer Chaplaincy.
-U30. [ ] worship-music-leadership (skill, Arts). Worship Music Leadership.
+U30. [x] worship-music-leadership (skill, Arts). Worship Music Leadership. Ladder PR https://github.com/First-Rungs/ladders/pull/800 (draft 1.0.0; Callings B; no new Safety Gate).
 U31. [ ] youth-ministry (skill, Leadership & service). Youth Ministry.
 U32. [ ] interfaith-service (skill, Leadership & service). Interfaith Cooperation.
 U33. [ ] co-op-teaching (skill, Family & home). Co-op Teaching.
