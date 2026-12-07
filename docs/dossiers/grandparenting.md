@@ -6,7 +6,7 @@
 
 **Counts toward.** Not claimed. Parenting rungs 0 to 20 and Family Life rungs 0 to 15 include can-dos this ladder does not teach, so no field rung is met whole under the strict rule.
 
-**Safety.** 5-hands-1 (supporting other kinship families) applies the ratified Mentoring rung 70 gate. Parent notes on 2-hands-1 (helping care for younger relatives), 3-hands-1 (safe sleep, car seats and medicines when grandparents care for grandchildren) and 4-hands-1 (legal and benefits questions go to official and qualified sources). Caring for one's own relatives is family life, so no gate is needed below rung 5. No new gate.
+**Safety.** 5-hands-1 (supporting other kinship families) applies the ratified Mentoring rung 70 gate. Parent notes on 1-hands-1 (accounts and sharing for a recording app; added by the Independent Review), 2-hands-1 (helping care for younger relatives), 3-hands-1 (safe sleep, car seats and medicines when grandparents care for grandchildren) and 4-hands-1 (legal and benefits questions go to official and qualified sources). Caring for one's own relatives is family life, so no gate is needed below rung 5. No new gate.
 
 **Automation check.** No can-do is work AI does routinely; the ladder is about family bonds and care.
 

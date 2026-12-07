@@ -24,7 +24,10 @@ prerequisites: []
 next:
   - ladder: grandparenting
     rung: caring-across-generations
-safety: []
+safety:
+  - can_do: grandparenting-1-hands-1
+    why: A recording app such as StoryCorps needs an account and can publish recordings online. A parent sets up any account, and a recording is shared beyond the family only with the elder's agreement and the parent's.
+    tier: note
 credentials: []
 ways_to_learn:
   - kind: tool
@@ -58,3 +61,6 @@ Visits only when made to; does not listen to the elder's stories; helps only whe
 - `grandparenting-1-hands-1`: Listen to or read the recording or notes.
 - `grandparenting-1-hands-2`: Ask the elder or a parent.
 - `grandparenting-1-heart-1`: Ask the elder how the learner spends time with them.
+
+## Safety
+- `grandparenting-1-hands-1` (parent note): A recording app such as StoryCorps needs an account and can publish recordings online. A parent sets up any account, and a recording is shared beyond the family only with the elder's agreement and the parent's.
