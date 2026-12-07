@@ -1,0 +1,133 @@
+id: maritime-operations
+name: Commercial Maritime Operations
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: seamanship-and-boating
+summary: >-
+  Working on commercial vessels: from water safety and knowing how ships move the world's goods, through crewing small boats and training aboard youth training ships, a first Coast Guard credential and job as an ordinary seaman or wiper, able seaman and engine ratings, to a licensed deck or engine officer, and at the top of the field a senior ship's officer with master's-level knowledge who runs a vessel's navigation or engineering and trains crews.
+why_it_matters: >-
+  Ships carry most of the world's trade, and tugs, ferries, barges and research vessels keep ports and rivers working. Vessels are gaining automation and remote monitoring; the mariners who stand watch, judge weather and risk, and keep crews safe at sea remain essential.
+workforce_entry:
+  rung: 50
+  roles:
+  - ordinary seaman
+  - deckhand
+  - wiper
+  basis:
+    method: rung-text
+    note: 'Rung 50 is the first paid job aboard: an entry rating (ordinary seaman, deckhand or wiper) with a Merchant Mariner Credential and basic safety training. Licensed officers start at 70.'
+who_masters:
+  summary: >-
+    People who master commercial maritime work tend to be dependable, cautious and exact. They stand every watch fully, think through risks before a maneuver and stay calm when weather or an emergency turns bad. They usually enjoy practical work with ships, engines and clear procedures, and the rungs build each habit by practice.
+  habits:
+  - habit: Following through
+    work_style: 1.D.3.c
+    how_it_grows: Keeping a training ship's watch at rung 30, standing every watch at 50 and keeping the vessel's logs at 70 make reliability a habit.
+  - habit: Thinking before acting
+    work_style: 1.D.3.a
+    how_it_grows: Wearing a life jacket every time at rung 10, staying clear of lines under strain at 50 and planning a passage at 70 make checking for risks routine.
+  - habit: Attention to detail
+    work_style: 1.D.3.b
+    how_it_grows: Reading a chart at rung 20, logging engine readings at 50 and checking a stability calculation at 80 train the eye for detail.
+  - habit: Steady under pressure
+    work_style: 1.D.4.a
+    how_it_grows: Drills aboard a training ship at rung 30, a man-overboard drill as able seaman at 60 and handling a real emergency as officer of the watch at 80 build calm.
+  - habit: Honesty in the work
+    work_style: 1.D.3.d
+    how_it_grows: Logging sea time truthfully at rung 50 and reporting a near miss or a pollution incident at 70 build trust.
+  basis:
+    method: onet-careers
+    onet_release: '31.0'
+    careers:
+    - 53-5011.00
+    - 53-5021.00
+    - 53-5022.00
+    - 53-6011.00
+    - 53-5031.00
+    - 53-6051.00
+scope: >-
+  Deck and engine work on commercial vessels: cargo ships, tankers, tugs and barges, ferries, offshore supply and research vessels, on oceans, coasts, the Great Lakes and inland rivers, with locks and bridges that serve them. The US Coast Guard issues the Merchant Mariner Credential and its ratings and officer endorsements, following US law and the international STCW convention; First Rungs points to them and restates none. Recreational and small-boat skills belong to Seamanship and Boating, which builds toward the lower rungs; shipbuilding to Shipbuilding and Ship Repair; naval service and fishing to their own ladders. Licensed field: the first officer license (third mate or third assistant engineer) sits at 70, and 100 is senior officer practice with master's-level knowledge. Beyond 100 (a note, not a rung): the master's (captain's) or chief engineer's license for unlimited vessels, which needs years of sea time.
+rungs:
+- 0
+- 10
+- 20
+- 30
+- 40
+- 50
+- 60
+- 70
+- 80
+- 90
+- 100
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on:
+  - seamanship-and-boating
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+- credential: Merchant Mariner Credential with an entry rating (ordinary seaman or wiper) and STCW basic training
+  issuer: US Coast Guard National Maritime Center
+  rung: 50
+  url: https://www.ecfr.gov/current/title-46/chapter-I/subchapter-B/part-12
+  note: With a TWIC card from TSA for most vessels; ratings under 46 CFR Part 12.
+- credential: Able Seaman or Qualified Member of the Engine Department endorsement
+  issuer: US Coast Guard National Maritime Center
+  rung: 60
+  url: https://www.ecfr.gov/current/title-46/chapter-I/subchapter-B/part-12
+  note: Needs sea time and exams; Able Seaman is also a registered apprenticeship (RAPIDS 1043).
+- credential: Third Mate or Third Assistant Engineer (officer endorsement)
+  issuer: US Coast Guard National Maritime Center
+  rung: 70
+  url: https://www.ecfr.gov/current/title-46/chapter-I/subchapter-B/part-11
+  note: Often earned through a maritime academy degree; officer endorsements under 46 CFR Part 11.
+- credential: Second Mate or Second Assistant Engineer
+  issuer: US Coast Guard National Maritime Center
+  rung: 90
+  url: https://www.ecfr.gov/current/title-46/chapter-I/subchapter-B/part-11
+  note: After sea time as a third officer.
+- credential: Chief Mate or First Assistant Engineer
+  issuer: US Coast Guard National Maritime Center
+  rung: 100
+  url: https://www.ecfr.gov/current/title-46/chapter-I/subchapter-B/part-11
+  note: At or beyond this rung; the master's and chief engineer's licenses are past 100.
+sources:
+- title: 46 CFR Part 12, Requirements for Rating Endorsements
+  publisher: US Coast Guard (eCFR)
+  url: https://www.ecfr.gov/current/title-46/chapter-I/subchapter-B/part-12
+  used_for: rungs 50 and 60
+- title: 46 CFR Part 11, Requirements for Officer Endorsements
+  publisher: US Coast Guard (eCFR)
+  url: https://www.ecfr.gov/current/title-46/chapter-I/subchapter-B/part-11
+  used_for: rungs 70 to 100
+- title: International Convention on Standards of Training, Certification and Watchkeeping for Seafarers (STCW)
+  publisher: International Maritime Organization
+  url: https://www.imo.org/en/OurWork/HumanElement/Pages/STCW-Convention.aspx
+  used_for: rungs 50 to 100
+- title: Sailors and Marine Oilers
+  publisher: O*NET OnLine
+  url: https://www.onetonline.org/link/summary/53-5011.00
+  used_for: rungs 50 and 60
+- title: US Naval Sea Cadet Corps
+  publisher: US Naval Sea Cadet Corps
+  url: https://www.seacadets.org/
+  used_for: youth training afloat at rung 30
+- title: SUNY Maritime College
+  publisher: State University of New York
+  url: https://www.sunymaritime.edu/
+  used_for: academy route to the officer license at rungs 60 to 100
+- title: American Merchant Seaman's Manual
+  publisher: Cornell Maritime Press (Open Library search)
+  url: https://openlibrary.org/search?q=American+Merchant+Seaman%27s+Manual
+  used_for: the shape of rungs 40 to 70
+- title: Merchant Mariner Credential (National Maritime Center)
+  publisher: US Coast Guard
+  url: https://www.dco.uscg.mil/nmc/
+  used_for: credential process (blocked from this network)
+license: CC-BY-4.0
