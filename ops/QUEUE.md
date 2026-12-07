@@ -96,7 +96,7 @@ U12. [x] foster-and-adoptive-parenting (skill, Family & home). Foster, Adoptive 
 U13. [x] dementia-caregiving (skill, Family & home). Dementia Caregiving. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/816 (draft 1.0.0, 5 rungs, 22 can-dos; counts toward Family Caregiving 60 and 70; Independent Review: PASS WITH FIXES, docs/reviews/dementia-caregiving.md; gates follow approved Family Caregiving gates, two added lines wait on Jordan).
 U14. [x] special-needs-caregiving (skill, Family & home). Caring for a Child with Special Health Care Needs. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/821 (draft 1.0.0, 5 rungs, 21 can-dos; counts toward Family Caregiving 50, 70 and Parenting 60; Independent Review: PASS WITH FIXES, docs/reviews/special-needs-caregiving.md; one new Safety Gate and one added line wait on Jordan).
 U15. [x] religious-education-teaching (skill, Leadership & service). Religious Education Teaching. Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/823 (draft 1.0.0, 5 rungs, 21 can-dos; counts toward Faith Leadership and Ministry 30, 50 and Teaching 30; Independent Review: PASS WITH FIXES, docs/reviews/religious-education-teaching.md; adult-teacher gate terms and rung 4 wait on Jordan).
-U16. [ ] cert (skill, Leadership & service). Community Emergency Response (CERT).
+U16. [x] cert (skill, Leadership & service). Community Emergency Response (CERT). Catalog row and ladder PR https://github.com/First-Rungs/ladders/pull/824 (reference skill ladder, draft 0.1.0: FEMA's CERT courses on five rungs from IS-317.A to Train-the-Trainer; counts toward Emergency Management 30; Independent Review: PASS, docs/reviews/cert.md; no gates, reference ladder).
 U17. [ ] search-and-rescue (field, Outdoors). Search and Rescue.
 U18. [ ] emergency-radio-communications (skill, Technology). Emergency Radio Communications.
 U19. [ ] disaster-relief-volunteering (skill, Leadership & service). Disaster Relief Volunteering.
@@ -112,7 +112,7 @@ U28. [ ] food-security-volunteering (skill, Food & farming). Food Bank and Meal 
 U29. [ ] pastoral-care-and-chaplaincy (skill, Health & care). Pastoral Care and Volunteer Chaplaincy.
 U30. [x] worship-music-leadership (skill, Arts). Worship Music Leadership. Ladder PR https://github.com/First-Rungs/ladders/pull/800 (draft 1.0.0; Callings B; no new Safety Gate).
 U31. [x] youth-ministry (skill, Leadership & service). Youth Ministry. Ladder PR https://github.com/First-Rungs/ladders/pull/810 (draft 1.0.0; Callings B; no new Safety Gate).
-U32. [ ] interfaith-service (skill, Leadership & service). Interfaith Cooperation.
+U32. [x] interfaith-service (skill, Leadership & service). Interfaith Cooperation. Ladder PR https://github.com/First-Rungs/ladders/pull/862 (draft 1.0.0; Callings B; no new Safety Gate).
 U33. [x] co-op-teaching (skill, Family & home). Co-op Teaching. Ladder PR https://github.com/First-Rungs/ladders/pull/867 (draft 1.0.0; Callings B; no new Safety Gate).
 U34. [x] tutoring (skill, Leadership & service; existing: tutoring). Tutoring. Checked 7 Dec by Callings B: the live skill ladder covers volunteer tutoring, and training other tutors sits in Teaching and Tutoring (which it counts toward and feeds). Patch 1.0.1 adds Reading Partners as a literacy tutoring anchor. PR https://github.com/First-Rungs/ladders/pull/869.
 U35. [x] grandparenting (skill, Family & home). Grandparenting and Kinship Care. Ladder PR https://github.com/First-Rungs/ladders/pull/868 (draft 1.0.0; Callings B; no new Safety Gate).
@@ -148,7 +148,7 @@ G9. [ ] human-resources (field). Human Resources: 9 careers, about 118,000 openi
 G10. [ ] hospitality-management (field). Hospitality and Food Service Management: 5 careers, about 56,000 openings a year; lodging and hotel desk work, concierges and passenger attendants.
 G11. [ ] pharmacy (field). Pharmacy: 2 careers, about 49,800 openings a year; pharmacy technicians and aides.
 G12. [ ] painting-and-finishing (field). Painting and Finishing (trade): 5 careers, about 41,800 openings a year; construction painters and coating and spraying operators.
-G13. [ ] insurance-and-risk (field). Insurance and Risk: 2 careers, about 38,400 openings a year; claims adjusters and insurance claims clerks.
+G13. [x] insurance-and-risk (field). Insurance and Risk: 2 careers, about 38,400 openings a year; claims adjusters and insurance claims clerks. PR #842.
 G14. [ ] real-estate (field). Real Estate: 1 career, about 36,900 openings a year; property, real estate and community association managers.
 G15. [ ] physical-therapy-and-rehabilitation (field). Physical and Occupational Therapy: 6 careers, about 35,000 openings a year; physical and occupational therapy assistants and aides, recreational therapists.
 
