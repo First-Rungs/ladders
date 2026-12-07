@@ -4,6 +4,7 @@
 ## Mon 7 Dec 2026 — Callings B: U49 Budgeting checked (PR #840)
 - Existing skill ladder covers household budgeting; Personal Finance holds the master level. Queue ticked; no ladder change. needs review: #840. Web: none.
 
+- 7 Dec 2026: Callings A: Disaster Relief Volunteering (disaster-relief-volunteering) 1.0.0 draft skill ladder, unpaid callings U19, PR https://github.com/First-Rungs/ladders/pull/847 (catalog row included; review pending; two new Safety Gates held). Web: about 10 link checks, 2 page reads.
 ## Mon 7 Dec 2026 — Callings B: Interfaith Cooperation 1.0.0 draft (unpaid callings U32, PR #862)
 - New skill ladder, Leadership & service, four rungs, 15 can-dos; top rung builds lasting interfaith cooperation and trains facilitators (ruling 8b). Catalog row, icon, dossier. Gates apply ratified Community Volunteering 2 and the live Planning a Service Project 4; no new gate. needs review: #862. Web: 0 searches, about 10 link checks.
 - 7 Dec 2026: Stream wave-left: Cross Country Running (cross-country-running) 1.0.0 draft skill ladder, 4 rungs, 14 can-dos; counts toward Running and Athletics 30; one parent note, one gate applying the ratified Running and Athletics 25 route gate and the program heat plan (nothing new). PR #801, Independent Review: PASS WITH FIXES (docs/reviews/cross-country-running.md). Web use: link checks only.
