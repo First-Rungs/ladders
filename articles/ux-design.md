@@ -1,15 +1,15 @@
 ---
 ladder: ux-design
-title: What reaching User Experience Design 100 opens up
+title: What reaching UX and UI Design 100 opens up
 status: draft
 numbers_as_of: December 2026
 ---
 
-# What reaching User Experience Design 100 opens up
+# What reaching UX and UI Design 100 opens up
 
 **Draft — numbers as of December 2026.** Pay figures are for May 2025 and job forecasts cover 2025 to 2035, the newest the U.S. Bureau of Labor Statistics (BLS) had published when this was written. Every number links to where it came from. This is a picture of the work, not career advice.
 
-[Rung 100 on the User Experience Design ladder](/ladders/ux-design/100/) is master level: what a highly capable designer and researcher can do after a master's degree in human-computer interaction and early professional practice. They lead teams on open problems, study how real people use a product, design beyond the screen and judge the work of people and AI tools alike. BLS does not publish a job called "UX designer." It counts most of this work under *web and digital interface designers*, a computer job, and counts nearby work among designers and business researchers.
+[Rung 100 on the UX and UI Design ladder](/ladders/ux-design/100/) is master level: what a highly capable designer and researcher can do after a master's degree in human-computer interaction and early professional practice. They lead teams on open problems, study how real people use a product, design beyond the screen and judge the work of people and AI tools alike. BLS does not publish a job called "UX designer." It counts most of this work under *web and digital interface designers*, a computer job, and counts nearby work among designers and business researchers.
 
 ## The big picture
 
@@ -53,8 +53,8 @@ Design for screens and research into what people want are expected to grow faste
 
 ## Degrees and credentials
 
-- **Master's degrees.** BLS does not list a master's degree as the usual way into these jobs. The User Experience Design ladder places a master's degree in human-computer interaction (examples are Carnegie Mellon's MHCI and the University of Washington's MHCI+D) at about rung 100 for knowledge depth, and asks for led practice beside it.
-- **The ladder's own crosswalk.** The User Experience Design ladder maps credentials to rungs: the Google UX Design Professional Certificate (about rung 50), the Nielsen Norman Group UX Certification (about rung 60), a bachelor's degree in human-computer interaction, interaction design, cognitive science or design, and the IAAP Certified Professional in Accessibility Core Competencies for the accessibility can-do (about rung 70), the Nielsen Norman Group UX Master Certification (about rung 80), and a master's degree in human-computer interaction (about rung 100). These are proposals until the issuers confirm them. See the [User Experience Design ladder page](/ladders/ux-design/).
+- **Master's degrees.** BLS does not list a master's degree as the usual way into these jobs. The UX and UI Design ladder places a master's degree in human-computer interaction (examples are Carnegie Mellon's MHCI and the University of Washington's MHCI+D) at about rung 100 for knowledge depth, and asks for led practice beside it.
+- **The ladder's own crosswalk.** The UX and UI Design ladder maps credentials to rungs: the Google UX Design Professional Certificate (about rung 50), the Nielsen Norman Group UX Certification (about rung 60), a bachelor's degree in human-computer interaction, interaction design, cognitive science or design, and the IAAP Certified Professional in Accessibility Core Competencies for the accessibility can-do (about rung 70), the Nielsen Norman Group UX Master Certification (about rung 80), and a master's degree in human-computer interaction (about rung 100). These are proposals until the issuers confirm them. See the [UX and UI Design ladder page](/ladders/ux-design/).
 
 ## How AI and robots are changing the first rungs
 
