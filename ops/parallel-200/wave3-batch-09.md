@@ -17,7 +17,7 @@ Status marks: `[ ]` not started · `[~]` claimed (PR open) · `[x]` merged · `[
 5. [ ] `leather-and-footwear` Leather and Footwear Production (field, authored; Trades & making; new-ladders row 49; production-scale footwear and leather goods, beside the craft ladder leatherwork; **likely Safety Gate:** knives, skiving and stitching machines, tanning chemicals)
 6. [ ] `maritime-operations` Commercial Maritime Operations (field, authored; Transportation & logistics, moved from the coverage row's Technology; new-ladders row 59; deck and engine work on commercial vessels, beside seamanship-and-boating; credentials from the U.S. Coast Guard (Merchant Mariner Credential) and STCW; **likely Safety Gate:** water, vessels underway, deck machinery)
 7. [ ] `logging-and-forestry-operations` Logging and Forest Operations (field, authored; Food & farming; new-ladders row 69; harvesting work beside forestry; **likely Safety Gate:** chainsaws, felling, logging machinery; logging is a hazardous occupation closed to minors under federal youth-labor rules)
-8. [ ] `taxidermy` Taxidermy (field, authored; Trades & making; new-ladders row 79; **likely Safety Gate:** blades, preservation chemicals, wildlife and salvage law (legal risk))
+8. [x] `taxidermy` Taxidermy (field, authored; Trades & making; new-ladders row 79; **likely Safety Gate:** blades, preservation chemicals, wildlife and salvage law (legal risk)) · PR https://github.com/First-Rungs/ladders/pull/PRNUM (drafted 7 Dec 2026 by stream wave-left) · review: pending
 
 ## Held for Jordan
 

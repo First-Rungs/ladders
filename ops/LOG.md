@@ -1,5 +1,6 @@
 # Operations log (newest first)
 
+- 7 Dec 2026: Stream wave-left: Taxidermy (taxidermy) 1.0.0 draft field ladder, 11 rungs, 33 can-dos; no real specimens below 30; first job at 50; license and federal permit at 60; field-interests RIC with traits rows; new icon; three new Safety Gates held for Jordan. PR #PRNUM, Independent Review pending. Web use: about 16 link checks.
 ## Mon 7 Dec 2026 — Callings B: Worship Music Leadership 1.0.0 draft (unpaid callings U30, PR #800)
 - New skill ladder, Arts, five rungs, 21 can-dos; top rung trains other worship musicians (ruling 8b); AGO and RSCM anchors; neutral across traditions. Catalog row, icon, dossier. Gates apply ratified Conducting 15 and 80; no new gate. needs review: #800. Web: 0 searches, 4 page reads, about 15 link checks.
 
