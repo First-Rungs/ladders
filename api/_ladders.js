@@ -115,6 +115,7 @@ export const LADDER_IDS = new Set([
   'choir-singing',
   'citizenship',
   'civics-and-government',
+  'civil-air-patrol-service',
   'civil-engineering',
   'clarinet',
   'climbing',
