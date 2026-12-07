@@ -17,7 +17,7 @@ Reviewed by the Independent Review for the career gaps stream (did not write the
 - **Rungs 90 and 100 were high (fixed).** "Leads forty stores" and "leads customer experience for a national company and teaches a graduate course" are late-career roles. Now: district manager for five stores (90, can-dos adjusted); a master's graduate setting a regional retailer's CX strategy (100, hands-1 adjusted). The rest goes to "Beyond 100". IDs unchanged.
 
 ## Safety
-- 20-hands-1 is a parent note (selling at a school event with an adult nearby). The safety tiers put meeting the public in person in gate; here the adult in charge stays nearby at an organized school event, so the ratified Community Volunteering gate would apply. It is left as a note because no new gate is created either way; flagged for the coordinator as a consistency point (Office Administration 30 and Real Estate 30 were raised to gates in review).
+- **20-hands-1 raised from parent note to gate (fixed).** Selling to the public at an event means meeting people outside the family in person, which the safety tiers place in gate. It now applies the ratified Community Volunteering gate, so it is not new (consistent with the same fix in Office Administration and Real Estate).
 - **New, held for Jordan (in ops/FOR-JORDAN.md):** 30-hands-1, first store shifts serving the public (training, named supervisor, never the only worker, youth-labor rules, never chase a shoplifter). Sound and consistent with the other first-shift gates; agree with (a). Gates ratify with the ladder and do not block a Draft.
 
 ## Originality
