@@ -92,11 +92,16 @@ credential_crosswalk:
   rung: 50
   url: https://www.nols.edu/courses/wm/wilderness-first-responder-wfr/
   note: The usual medical standard for field team members who lead or work far from help; an EMT license with wilderness training also fits. A proposal until a maintainer confirms it.
-- credential: SARTECH II, then SARTECH I
+- credential: SARTECH II (Search and Rescue Technician II)
   issuer: National Association for Search and Rescue (NASAR)
   rung: 50
   url: https://www.onetonline.org/link/certinfo/7721-B
-  note: SARTECH II (an experienced field searcher, about rung 50) and SARTECH I (a field team leader, about rung 60) are NASAR's higher levels; NASAR's own pages refused this run's reader, so the levels are named and linked to the SARTECH III record. A proposal until the issuer or a maintainer confirms it.
+  note: An experienced field searcher. NASAR's own pages refused this run's reader, so the level is named and linked to the SARTECH III record. A proposal until the issuer or a maintainer confirms it.
+- credential: SARTECH I (Search and Rescue Technician I)
+  issuer: National Association for Search and Rescue (NASAR)
+  rung: 60
+  url: https://www.onetonline.org/link/certinfo/7721-B
+  note: A field team (crew) leader, matching 60-hands-2. NASAR's own pages refused this run's reader, so the level is named and linked to the SARTECH III record. A proposal until the issuer or a maintainer confirms it.
 - credential: Technician-level technical rescue in one discipline (rope, swiftwater, or snow and ice), trained to NFPA 2500
   issuer: Accredited technical rescue training providers and teams (Mountain Rescue Association accreditation for mountain rescue teams)
   rung: 70
