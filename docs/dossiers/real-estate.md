@@ -10,6 +10,6 @@
 
 **Automation check.** Automated valuation, rent pricing and tenant screening tools are common. Rung 60 checks their results; rung 80 tests them for unfair results and sets rules for their use.
 
-**Safety.** Parent note at 30 (open house help). New, held for Jordan: 40-hands-1 (showing properties to people outside the family).
+**Safety.** 30-hands-1 (open house help) applies the ratified Community Volunteering gate (raised from a parent note in independent review). New, held for Jordan: 40-hands-1 (showing properties to people outside the family).
 
 **Sources opened (web use).** Link checks by curl; no searches.
