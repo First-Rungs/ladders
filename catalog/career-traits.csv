@@ -414,6 +414,7 @@ onet_soc,title,onet_release,values_release,styles,interests,values,note
 51-7011.00,Cabinetmakers and Bench Carpenters,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Perseverance;Achievement Orientation,R:7;I:2.05;A:2.5;S:1.11;E:1.23;C:3.38,Relationships;Support;Achievement,
 51-7021.00,Furniture Finishers,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Perseverance;Achievement Orientation,R:7;I:1.45;A:2.93;S:1.25;E:1;C:2.87,Support;Relationships;Working Conditions,
 51-7042.00,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",31.0,30.2,Attention to Detail;Dependability;Cautiousness;Achievement Orientation;Stress Tolerance,R:7;I:2.38;A:1.13;S:1.2;E:1.02;C:4.14,Support;Independence;Working Conditions,
+51-8011.00,Nuclear Power Reactor Operators,31.0,30.2,Cautiousness;Attention to Detail;Integrity;Dependability;Stress Tolerance,R:5.4;I:3.12;A:1;S:2.07;E:2.6;C:5.14,Support;Working Conditions;Achievement,
 51-8013.00,Power Plant Operators,31.0,30.2,Cautiousness;Attention to Detail;Dependability;Stress Tolerance;Self-Control,R:6.84;I:2.84;A:1;S:1.25;E:1.94;C:5.11,Support;Relationships;Independence,
 51-8021.00,Stationary Engineers and Boiler Operators,31.0,30.2,Dependability;Cautiousness;Attention to Detail;Integrity;Stress Tolerance,R:7;I:3.16;A:1;S:1.1;E:1.22;C:4.4,Support;Relationships;Working Conditions,
 51-8031.00,Water and Wastewater Treatment Plant and System Operators,31.0,30.2,Attention to Detail;Cautiousness;Dependability;Integrity;Stress Tolerance,R:6.75;I:2.55;A:1;S:1.57;E:1.62;C:4.6,Support;Independence;Achievement,
@@ -442,6 +443,9 @@ onet_soc,title,onet_release,values_release,styles,interests,values,note
 53-5022.00,Motorboat Operators,31.0,30.2,Dependability;Cautiousness;Integrity;Attention to Detail;Self-Control,R:6.54;I:2.22;A:1.12;S:1.99;E:3.19;C:3.66,Relationships;Support;Independence,
 53-5031.00,Ship Engineers,31.0,30.2,Dependability;Attention to Detail;Cautiousness;Stress Tolerance;Leadership Orientation,R:6.44;I:3.54;A:1;S:1.76;E:3.73;C:4.91,Relationships;Support;Independence,
 53-6041.00,Traffic Technicians,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Integrity;Stress Tolerance,R:4.87;I:4.38;A:1.4;S:1.93;E:1.96;C:4.47,Independence;Relationships;Support,
+53-7071.00,Gas Compressor and Gas Pumping Station Operators,31.0,30.2,Dependability;Cautiousness;Attention to Detail;Stress Tolerance;Integrity,R:6.27;I:2.3;A:1;S:1.51;E:1.49;C:4.83,Support;Independence;Working Conditions,
+53-7072.00,"Pump Operators, Except Wellhead Pumpers",31.0,30.2,Dependability;Cautiousness;Attention to Detail;Stress Tolerance;Self-Control,R:6.68;I:2.27;A:1;S:1.28;E:1.46;C:4.5,Support;Relationships;Independence,
+53-7073.00,Wellhead Pumpers,31.0,30.2,Cautiousness;Dependability;Attention to Detail;Stress Tolerance;Perseverance,R:6.92;I:2.26;A:1;S:1.11;E:1.77;C:4.29,Support;Relationships;Working Conditions,
 55-1016.00,Infantry Officers,31.0,30.2,,,,no Work Styles data for this code in this release
 55-3016.00,Infantry,31.0,30.2,,,,no Work Styles data for this code in this release
 15-1211.01,Health Informatics Specialists,31.0,30.2,Attention to Detail;Dependability;Integrity;Intellectual Curiosity;Cautiousness,R:2.84;I:6.29;A:1.99;S:4.52;E:2.08;C:4.71,Achievement;Support;Independence,
