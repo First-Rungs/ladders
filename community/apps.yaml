@@ -11,6 +11,9 @@
 #   tagline   (optional) its own one-line tagline
 #   banner    (optional) a 3:1 banner in its own brand, site/public/orgs/<file>
 #   banner_alt (optional) the banner's alternative text
+#   logo      (optional) a square logo in its own brand, unchanged,
+#             site/public/orgs/<file>; shown on a small dark tile when there is no banner
+#   logo_alt  (optional) the logo's alternative text; defaults to the name
 #   platforms (optional) where it runs, for example [iPhone, Android, Web]
 #   uses      (required) which parts of First Rungs it uses, any of:
 #             feed (the ladder feed), learner-record, mentor-checks, climb-card
@@ -25,11 +28,14 @@
 #
 # The founding supporter: listed by Jordan's rulings of 6 Dec 2026 as a featured
 # app, with its own branding on the card banner. tests/check.test.mjs keeps its
-# name to the name, maker and url fields here.
+# name to the name, maker and url fields here, and to its own logo file in
+# site/public/orgs/. Its logo and tagline are its own (7 Dec 2026), quoted as-is.
 apps:
   - name: Patrol Family
     maker: Patrol Family
+    tagline: "Raise high-agency kids."
     url: https://patrolfamily.com
+    logo: patrol-family-mark.svg
     relation: Founding supporter of First Rungs.
     uses: [feed]
     data: Run by its maker as a service, under its own privacy policy.

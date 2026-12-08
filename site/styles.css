@@ -640,6 +640,9 @@ nav.top a::before,.brand::before,.crumbs a::before,a.kchip::before,.sortbtn::bef
 .orgbanner{display:block;width:100%;aspect-ratio:3/1;object-fit:cover;background:var(--surface-sunken);border-bottom:var(--border-hairline) solid var(--border)}
 .orgbanner.plain{display:flex;align-items:center;justify-content:center;gap:var(--space-2);background:var(--accent-soft);color:var(--accent);font-size:var(--font-size-xl);font-weight:var(--font-weight-bold)}
 .orgbanner.plain .mark{height:var(--size-icon-xl);width:auto}
+.orgbanner.haslogo{display:flex;align-items:center;justify-content:center;background:var(--org-logo-band)}
+.orglogo{display:flex;align-items:center;justify-content:center;width:var(--org-logo-tile);height:var(--org-logo-tile);border-radius:var(--org-logo-radius);background:var(--org-logo-tile-bg);border:var(--border-hairline) solid var(--org-logo-tile-border)}
+.orglogo img{display:block;width:var(--org-logo-icon);height:var(--org-logo-icon)}
 .orgbody{display:flex;flex-direction:column;gap:var(--space-1-5);padding:var(--space-4) var(--space-5);flex:1}
 .orgbody p{margin:0;color:var(--text-muted);font-size:var(--font-size-sm)}
 .orgmeta{font-size:var(--font-size-xs);font-weight:var(--font-weight-bold);color:var(--eyebrow);text-transform:uppercase;letter-spacing:var(--font-letter-spacing-wide)}

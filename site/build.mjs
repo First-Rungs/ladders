@@ -726,9 +726,13 @@ ${peopleStrip()}</section>`;
 const ADOPTER_ROLE_LABEL = { adopter: 'Adopter', backer: 'Backer', 'adopter and backer': 'Adopter and backer' };
 // Organization card (Jordan, 6 Dec 2026): a distinct component from contributor cards. The banner shows the organization's
 // own brand (an image it supplied, site/public/orgs/<file>, 3:1); the name, tagline and link rows are its own words.
-// The frame, type and layout stay First Rungs'. Without a banner, a plain First Rungs band with the initials.
+// The frame, type and layout stay First Rungs'. Without a banner, its own logo (unchanged) on a small dark tile in both
+// themes, so a mark drawn for dark backgrounds stays legible (7 Dec 2026). Without either, a plain First Rungs band with the initials.
 const urlLabel = (o) => o.url_label || String(o.url).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
-const orgCard = (o, { meta = '', extra = '', link = true } = {}) => `<li class="orgcard">${o.banner ? `<img class="orgbanner" src="/orgs/${esc(o.banner)}" alt="${esc(o.banner_alt || '')}" width="600" height="200" loading="lazy" decoding="async">` : `<span class="orgbanner plain" aria-hidden="true">${o.bannerHtml || esc(initials(o.name))}</span>`}<div class="orgbody">${meta ? `<span class="orgmeta">${meta}</span>` : ''}<b class="orgname">${esc(o.name)}</b>${o.tagline ? `<span class="orgtag">${esc(o.tagline)}</span>` : ''}${extra}${link && o.url ? `<a class="orgurl" href="${esc(o.url)}" rel="noopener">${esc(urlLabel(o))}${o.url_label ? '' : vh(`, website of ${esc(o.name)}`)}</a>` : ''}</div></li>`;
+const orgVisual = (o) => o.banner ? `<img class="orgbanner" src="/orgs/${esc(o.banner)}" alt="${esc(o.banner_alt || '')}" width="600" height="200" loading="lazy" decoding="async">`
+  : o.logo ? `<span class="orgbanner haslogo"><span class="orglogo"><img src="/orgs/${esc(o.logo)}" alt="${esc(o.logo_alt || o.name)}" width="48" height="48" loading="lazy" decoding="async"></span></span>`
+  : `<span class="orgbanner plain" aria-hidden="true">${o.bannerHtml || esc(initials(o.name))}</span>`;
+const orgCard = (o, { meta = '', extra = '', link = true } = {}) => `<li class="orgcard">${orgVisual(o)}<div class="orgbody">${meta ? `<span class="orgmeta">${meta}</span>` : ''}<b class="orgname">${esc(o.name)}</b>${o.tagline ? `<span class="orgtag">${esc(o.tagline)}</span>` : ''}${extra}${link && o.url ? `<a class="orgurl" href="${esc(o.url)}" rel="noopener">${esc(urlLabel(o))}${o.url_label ? '' : vh(`, website of ${esc(o.name)}`)}</a>` : ''}</div></li>`;
 const adopterCard = (a) => orgCard(a, { meta: esc(ADOPTER_ROLE_LABEL[a.role]) + (a.relation ? ` · ${esc(a.relation)}` : '') });
 const adoptCard = `<li class="orgcard join"><span class="orgbanner plain" aria-hidden="true">+</span><div class="orgbody"><b class="orgname">Adopt First Rungs</b><span class="orgtag">Use the ladders in your school, program or app. Free and open, with no permission needed.</span><a class="orgurl" href="/adopt/">How to adopt</a></div></li>`;
 const ADOPTERS_HINT = 'A listing is credit only. Adopters and backers have no say in what the ladders contain, and First Rungs has not reviewed or endorsed their programs.';
