@@ -1,0 +1,286 @@
+id: medical-imaging
+name: Medical Imaging
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Making the pictures of the inside of the body that physicians use to find
+  and follow disease and injury: from naming the bones and making shadows and
+  echoes on purpose, through supporting technologists as an imaging assistant
+  and imaging patients as a student in an accredited program, to the registry
+  credential of one modality (radiography, sonography, nuclear medicine or MRI),
+  a second modality, leadership of a section's quality and safety, and at the
+  top master's-level practice that leads an imaging service, works beside
+  radiologists on advanced procedures and teaches the next technologists.
+why_it_matters: >
+  Most diagnoses in modern hospitals depend on an image, and every image
+  depends on a technologist who positions the patient, keeps the dose as low
+  as the picture needs and keeps metal out of the magnet. Software and AI now
+  set exposures, reconstruct images and flag findings, so the young people who
+  climb are the ones who can judge that work, keep patients safe and decide
+  how new tools are used.
+workforce_entry:
+  rung: 50
+  roles: [imaging assistant]
+  basis:
+    method: credential
+    note: >-
+      Rung 50 is the first paid work in the field itself: an imaging assistant
+      screens, prepares and helps position patients under a registered
+      technologist without making images, the role ARRT's Imaging Assistant
+      credential recognizes for people with a high school diploma. Most
+      employers hire technologists only after an accredited program and the
+      registry credential, which is rung 70.
+    sources:
+      - title: Imaging Assistant, Magnetic Resonance
+        publisher: American Registry of Radiologic Technologists (ARRT)
+        url: https://www.arrt.org/pages/earn-arrt-credentials/credential-options/imaging-assistant-magnetic-resonance
+      - title: Radiologic and MRI Technologists, How to Become One (Occupational Outlook Handbook)
+        publisher: US Bureau of Labor Statistics
+        url: https://www.bls.gov/ooh/healthcare/radiologic-technologists.htm
+who_masters:
+  summary: >
+    People who master medical imaging tend to notice what each patient needs,
+    work closely with a team around that patient, say plainly what they did,
+    check every detail and think about risk before they act. The work is
+    hands-on and investigative, with clear procedures and a strong helping
+    side, and it rewards good working relationships and supportive
+    supervision. Each of these habits is practised on the rungs, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 20 the learner names what might worry a person before a scan, at rung 50 explains the exam to a nervous patient and stops when they hesitate, and at rung 80 prepares a frightened patient or parent and checks they understood.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 50 the learner hands every screening form to the technologist before the patient goes in, at rung 60 works beside technologists on clinical rotation, and at rung 80 precepts students from an accredited program.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: At rung 30 the learner keeps names out of shared images, at rung 60 reports their own wrong marker or extra exposure at once, and at rung 90 opens their own decisions to review after an incident.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 50 the learner confirms two identifiers and every screening answer, at rung 60 critiques each image for positioning and artifacts, and at rung 90 runs a section's quality control records.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 40 the learner learns the MRI safety zones, at rung 50 steps out before every exposure, and at rung 70 stops an exam when an implant or pregnancy has not been checked.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [29-2034.00, 29-2032.00, 29-2033.00, 29-2035.00, 25-1071.00, 29-2031.00]
+scope: >
+  Diagnostic medical imaging and the technologists who make the images:
+  radiography and fluoroscopy, computed tomography, mammography, bone
+  densitometry, interventional radiography, diagnostic medical sonography
+  (general, breast and vascular), nuclear medicine and molecular imaging, and
+  magnetic resonance imaging, with radiation protection, MR safety, contrast,
+  image quality, quality control and the judgment of automated and AI tools.
+  Rungs 0 to 40 are shared across the modalities; from 50 the learner works in
+  one, and the can-dos name examples from several. This ladder says what a
+  learner can do and points to the accredited programs, registries and state
+  licenses that teach, check and permit it; it never teaches a clinical
+  procedure. Care of real patients and use of imaging equipment happen only
+  inside an employer's training, an accredited program, or under the learner's
+  own credential and license, and federal youth-labor rules keep workers under
+  18 out of rooms where ionizing radiation is used. Neighbours: echocardiography
+  and the cardiac catheterization lab belong to Allied Health Technology (whose
+  cardiovascular technologists are one of this field's six careers because many
+  of them image the heart with ultrasound); reading images and making diagnoses
+  belong to Medicine (radiologists); radiation therapy and medical dosimetry,
+  which treat rather than image, are named here only as neighbouring careers;
+  medical physics belongs to Physics; the science of radiation at home and in
+  school to Nuclear Science Basics. Calibration (ruled for licensed fields):
+  the registry credential of one modality after an accredited program (ARRT,
+  ARDMS or NMTCB), with a state license where required, sits at 70; a second
+  modality and teaching students at 80; leadership of a section's quality and
+  safety at 90; and 100 is master's-level practice, such as ARRT's Registered
+  Radiologist Assistant after a master's-level program or a master's degree in
+  radiologic or imaging sciences, with leadership of an imaging service's
+  clinical practice and teaching in an accredited program. Software and AI now
+  set exposures, suggest protocols, reconstruct images and flag urgent
+  findings, so from rung 60 up the can-dos ask the learner to check, judge and
+  decide how those tools are used. Beyond 100 (a note, not a rung): directing
+  an accredited program, a doctorate and research in imaging science, and
+  leading imaging services across a health system.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [first-aid, physics, nuclear-science-basics]
+  feeds: [allied-health-technology, medicine]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Adult and Pediatric First Aid/CPR/AED certificate
+    issuer: American Red Cross
+    rung: 30
+    url: https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid-cpr-aed/LP-00005000.html
+    note: Either this or the AHA Heartsaver card meets the rung's certificate can-do (same as Allied Health Technology 30).
+  - credential: Heartsaver First Aid CPR AED course completion card
+    issuer: American Heart Association
+    rung: 30
+    url: https://cpr.heart.org/en/cpr-courses-and-kits/heartsaver/heartsaver-first-aid-cpr-aed-training
+    note: Either this or the Red Cross certificate meets the rung's certificate can-do.
+  - credential: Imaging Assistant, Magnetic Resonance (I.A.(MR))
+    issuer: American Registry of Radiologic Technologists (ARRT)
+    rung: 50
+    url: https://www.arrt.org/pages/earn-arrt-credentials/credential-options/imaging-assistant-magnetic-resonance
+    note: A support credential for MR safety, patient care, positioning and help with contrast; holders do not scan. ARRT asks for a high school diploma or GED, structured education and clinical tasks verified by a registered technologist, and sets its own minimum age. One route through the rung 50 gate; an employer's documented imaging aide training is another.
+  - credential: BLS Provider course completion card
+    issuer: American Heart Association
+    rung: 50
+    url: https://cpr.heart.org/en/cpr-courses-and-kits/healthcare-professional/basic-life-support-bls-training
+    note: The professional CPR card employers and programs expect (same place as Nursing and Allied Health Technology). Required at this rung.
+  - credential: Limited-scope radiography permit or license (state-issued; some states use ARRT's limited scope examination)
+    issuer: Each state's radiation control or licensing agency
+    rung: 60
+    url: https://www.arrt.org/
+    note: About this rung. In some states a person trained in a short course may take X-rays of a few body parts, often in clinics, under a narrower license than a registered technologist's. Rules differ widely by state. Proposal until a maintainer confirms.
+  - credential: Registered Technologist in Radiography, R.T.(R)(ARRT)
+    issuer: American Registry of Radiologic Technologists (ARRT)
+    rung: 70
+    url: https://www.arrt.org/pages/earn-arrt-credentials/credential-options/radiography
+    note: Primary pathway, after an ARRT-recognized educational program with at least an associate degree; most states license radiographers. Programs are accredited by JRCERT, among others ARRT recognizes. Meets the rung's credential can-do with the state license where required.
+  - credential: Registered Technologist in Magnetic Resonance Imaging, R.T.(MR)(ARRT), primary pathway
+    issuer: American Registry of Radiologic Technologists (ARRT)
+    rung: 70
+    url: https://www.arrt.org/pages/earn-arrt-credentials/credential-options/mri
+    note: Primary pathway after an MRI program; the same credential earned by a registered technologist through the postprimary pathway sits at 80. Few states license MRI technologists.
+  - credential: Registered Diagnostic Medical Sonographer (RDMS)
+    issuer: American Registry for Diagnostic Medical Sonography (ARDMS), part of Inteleos
+    rung: 70
+    url: https://www.inteleos.org/certification/registered-diagnostic-medical-sonographer/
+    note: Earned with the Sonography Principles and Instrumentation exam and a specialty exam, usually after a CAAHEP-accredited program; ARRT's R.T.(S) is an alternative. A second specialty sits at 80.
+  - credential: Certified Nuclear Medicine Technologist (CNMT)
+    issuer: Nuclear Medicine Technology Certification Board (NMTCB)
+    rung: 70
+    url: https://www.nmtcb.org/
+    note: Usually after a JRCNMT-accredited program; ARRT's R.T.(N) is an alternative. NMTCB's specialty credentials (such as PET and nuclear cardiology; not opened, labels only) sit about 80.
+  - credential: Computed Tomography, R.T.(CT)(ARRT), postprimary pathway
+    issuer: American Registry of Radiologic Technologists (ARRT)
+    rung: 80
+    url: https://www.arrt.org/pages/earn-arrt-credentials/credential-options/computed-tomography
+    note: Needs an ARRT credential (or another recognized credential) in a supporting discipline, structured education and documented clinical procedures. One example that meets the rung's second-modality can-do.
+  - credential: Mammography, R.T.(M)(ARRT), postprimary pathway
+    issuer: American Registry of Radiologic Technologists (ARRT)
+    rung: 80
+    url: https://www.arrt.org/pages/earn-arrt-credentials/credential-options/mammography
+    note: Mammography practice in the United States also follows the FDA's Mammography Quality Standards Act rules. One example that meets the rung's second-modality can-do.
+  - credential: MR Safety Officer (MRSO) certification
+    issuer: International Board of Magnetic Resonance Safety (formerly ABMRS)
+    rung: 90
+    url: https://ibmrs.org/
+    note: About this rung for technologists who lead MR safety in a department. Eligibility not opened; label only. Proposal until a maintainer confirms.
+  - credential: Registered Radiologist Assistant, R.R.A.(ARRT)
+    issuer: American Registry of Radiologic Technologists (ARRT)
+    rung: 100
+    url: https://www.arrt.org/pages/earn-arrt-credentials/credential-options/registered-radiologist-assistant
+    note: Needs ARRT radiography credentials, an ARRT-recognized radiologist assistant program and, for programs finished from 1 January 2023, a master's or doctoral degree, plus clinical experience (two years for programs finished from 1 January 2025). One route that meets the rung's master's-level can-do.
+  - credential: Master's degree in radiologic or imaging sciences
+    issuer: Colleges and universities (example, Weber State University)
+    rung: 100
+    url: https://www.weber.edu/master-radiologic-sciences/radiologist-assistant.html
+    note: About this rung for knowledge depth, finished or in its final term, with leadership of an imaging service's clinical practice and teaching. Proposal until a maintainer confirms.
+sources:
+  - title: Credential options, including Imaging Assistant, Radiography, CT, MRI, Mammography and Registered Radiologist Assistant
+    publisher: American Registry of Radiologic Technologists (ARRT)
+    url: https://www.arrt.org/pages/earn-arrt-credentials/credential-options/radiography
+    used_for: the registry credential at 70, postprimary credentials at 80 and the support role at 50; cited, never copied
+  - title: Imaging Assistant, Magnetic Resonance
+    publisher: American Registry of Radiologic Technologists (ARRT)
+    url: https://www.arrt.org/pages/earn-arrt-credentials/credential-options/imaging-assistant-magnetic-resonance
+    used_for: the first job at 50 (screening, patient care, positioning and contrast support without scanning; high school diploma; tasks verified by a registered technologist)
+  - title: Education requirements, Registered Radiologist Assistant
+    publisher: American Registry of Radiologic Technologists (ARRT)
+    url: https://www.arrt.org/pages/earn-arrt-credentials/initial-requirements/r-r-a-requirements/education-requirements-r-r-a
+    used_for: defining rung 100 (master's or doctoral degree from 2023, radiologist assistant program, radiography credential, clinical experience)
+  - title: Computed Tomography, postprimary pathway
+    publisher: American Registry of Radiologic Technologists (ARRT)
+    url: https://www.arrt.org/pages/earn-arrt-credentials/credential-options/computed-tomography
+    used_for: rung 80 (a second modality through the postprimary pathway; balancing image quality with dose)
+  - title: Ethics requirements
+    publisher: American Registry of Radiologic Technologists (ARRT)
+    url: https://www.arrt.org/pages/earn-arrt-credentials/initial-requirements/ethics/ethics-requirements
+    used_for: rungs 50 to 70 (ethics as part of every ARRT credential)
+  - title: ASRT Practice Standards for Medical Imaging and Radiation Therapy
+    publisher: American Society of Radiologic Technologists
+    url: https://www.asrt.org/main/standards-and-regulations/professional-practice/practice-standards
+    used_for: rungs 70 to 100 (scope of practice, protocols, quality and the advanced practitioner)
+  - title: Registered Diagnostic Medical Sonographer (RDMS)
+    publisher: American Registry for Diagnostic Medical Sonography (ARDMS), part of Inteleos
+    url: https://www.inteleos.org/certification/registered-diagnostic-medical-sonographer/
+    used_for: the sonography registry credential at 70 and specialties at 80
+  - title: Nuclear Medicine Technology Certification Board
+    publisher: NMTCB
+    url: https://www.nmtcb.org/
+    used_for: the nuclear medicine registry credential at 70
+  - title: Joint Review Committee on Education in Radiologic Technology
+    publisher: JRCERT
+    url: https://www.jrcert.org/
+    used_for: accredited radiography and MRI programs (rungs 60 and 70)
+  - title: Find an accredited program
+    publisher: Commission on Accreditation of Allied Health Education Programs (CAAHEP)
+    url: https://www.caahep.org/students/find-an-accredited-program
+    used_for: accredited sonography programs (rungs 60 and 70)
+  - title: Joint Review Committee on Educational Programs in Nuclear Medicine Technology
+    publisher: JRCNMT
+    url: https://www.jrcnmt.org/
+    used_for: accredited nuclear medicine programs (rungs 60 and 70)
+  - title: ACR Manual on MR Safety
+    publisher: American College of Radiology
+    url: https://edge.sitecorecloud.io/americancoldf5f-acrorgf92a-productioncb02-3650/media/ACR/Files/Clinical/Radiology-Safety/Manual-on-MR-Safety.pdf
+    used_for: MRI safety zones and personnel levels (rungs 40, 50 and 90); cited, never copied
+  - title: International Board of Magnetic Resonance Safety (formerly ABMRS)
+    publisher: IBMRS
+    url: https://ibmrs.org/
+    used_for: MR Safety Officer certification (rung 90)
+  - title: Mammography Quality Standards Act and Program
+    publisher: US Food and Drug Administration
+    url: https://www.fda.gov/radiation-emitting-products/mammography-quality-standards-act-mqsa-and-mqsa-program
+    used_for: rung 90 (regulated quality control in mammography)
+  - title: 10 CFR Part 35, Medical use of byproduct material
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/10/part-35
+    used_for: rung 90 (radioactive materials rules in nuclear medicine)
+  - title: Image Gently and Image Wisely
+    publisher: Alliance for Radiation Safety in Pediatric Imaging; ACR, RSNA, AAPM and ASRT
+    url: https://www.imagewisely.org/
+    used_for: rungs 50 to 90 (keeping dose as low as the image needs, in adults and children)
+  - title: Artificial intelligence-enabled medical devices list
+    publisher: US Food and Drug Administration
+    url: https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices
+    used_for: the automation check (most cleared AI devices are radiology tools; rungs 60 to 100)
+  - title: AI Central
+    publisher: American College of Radiology Data Science Institute
+    url: https://aicentral.org/
+    used_for: the automation check (AI products for triage, detection and protocoling; rungs 80 to 100)
+  - title: Master of Science in Radiologic Sciences, Radiologist Assistant emphasis
+    publisher: Weber State University
+    url: https://www.weber.edu/master-radiologic-sciences/radiologist-assistant.html
+    used_for: rung 100 (a master's-level radiologist assistant program preparing advanced practitioners who work beside radiologists)
+  - title: Radiologic and MRI Technologists (Occupational Outlook Handbook)
+    publisher: US Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/healthcare/radiologic-technologists.htm
+    used_for: entry education (associate degree), licensing and certification (rungs 60 and 70)
+  - title: Radiologic Technologists and Technicians (29-2034.00)
+    publisher: O*NET OnLine (US Department of Labor)
+    url: https://www.onetonline.org/link/summary/29-2034.00
+    used_for: tasks of the work at rungs 50 to 80
+  - title: Fact Sheet 43, child labor provisions for nonagricultural occupations
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
+    used_for: the hazardous occupations order on ionizing radiation, named on rungs 40 to 100
+  - title: Personal annual radiation dose calculator
+    publisher: US Nuclear Regulatory Commission
+    url: https://www.nrc.gov/facilities-safety/radiation-protection/radiation-all-around-us/personal-annual-radiation-dose-calculator
+    used_for: rung 30 (everyday radiation compared with an X-ray)
+  - title: Science education topics (X-rays, CT, ultrasound, MRI, nuclear medicine)
+    publisher: National Institute of Biomedical Imaging and Bioengineering
+    url: https://www.nibib.nih.gov/science-education/science-topics/medical-x-rays
+    used_for: the modalities in plain words (rungs 10 to 30)
+  - title: Allied Health Technology and Medicine (First Rungs field ladders)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/allied-health-technology/
+    used_for: calibration of rungs 30 to 100 and the reused Safety Gate wording
+license: CC-BY-4.0
