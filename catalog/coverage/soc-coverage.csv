@@ -478,10 +478,10 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-2012.00,Medical and Clinical Laboratory Technicians,planned,biology,partial,medical-laboratory-science,,
 29-2012.01,Histology Technicians,planned,biology,partial,medical-laboratory-science,,
 29-2031.00,Cardiovascular Technologists and Technicians,planned,medicine,partial,medical-imaging,,Cardiac ultrasound and testing
-29-2032.00,Diagnostic Medical Sonographers,planned,,none,medical-imaging,,
-29-2033.00,Nuclear Medicine Technologists,planned,,none,medical-imaging,,
-29-2034.00,Radiologic Technologists and Technicians,planned,,none,medical-imaging,,
-29-2035.00,Magnetic Resonance Imaging Technologists,planned,,none,medical-imaging,,
+29-2032.00,Diagnostic Medical Sonographers,covered,medical-imaging,direct,,,
+29-2033.00,Nuclear Medicine Technologists,covered,medical-imaging,direct,,,
+29-2034.00,Radiologic Technologists and Technicians,covered,medical-imaging,direct,,,
+29-2035.00,Magnetic Resonance Imaging Technologists,covered,medical-imaging,direct,,,
 29-2036.00,Medical Dosimetrists,planned,physics,partial,medical-imaging,,Radiation treatment planning
 29-2042.00,Emergency Medical Technicians,covered,emergency-medical-services,direct,,,
 29-2043.00,Paramedics,covered,emergency-medical-services,direct,,,
