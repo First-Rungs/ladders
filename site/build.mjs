@@ -440,7 +440,7 @@ ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
 <nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>${FOW_BAR_MARK}
 <main id="main"><div class="wrap">${wide ? '' : '<div class="col">'}${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}${wide ? '' : '</div>'}</div></main>
-<footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> / <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p><p class="fsocial"><a href="${FACEBOOK_GROUP}" rel="noopener" aria-label="First Rungs Facebook group" title="First Rungs Facebook group">${ui('facebook', 20)}</a></p></div></footer>
+<footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="/license/">License: CC BY 4.0 / Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p><p class="fsocial"><a href="${FACEBOOK_GROUP}" rel="noopener" aria-label="First Rungs Facebook group" title="First Rungs Facebook group">${ui('facebook', 20)}</a></p></div></footer>
 <script>${THEME_JS}${FOW.cur ? FOW_JS : ''}</script>${SITE_UI_MARK}
 </body></html>`;
 }
@@ -1023,6 +1023,7 @@ ${sources.length ? `<details class="about"><summary>Sources consulted <span clas
 <details class="about"><summary>Credits <span class="count">(${people.length + (l.maintainers || []).length})</span></summary><ul>${people.map((c) => `<li>${esc(c.name)}, ${esc(c.role)}</li>`).join('')}</ul><p><strong>Ladder Maintainers:</strong> ${(l.maintainers || []).length ? l.maintainers.map((m) => esc(typeof m === 'string' ? m : m?.name)).join(', ') : 'none yet; we are looking for them.'}</p></details>
 <details class="about"><summary>Changelog <span class="count">· v${esc(l.version)}</span></summary>${l.changelog ? md(l.changelog, 1) : ''}<p class="hint">Developers: <a href="${REPO}/tree/main/ladders/${l.id}">source files</a> and <a href="/developers/">file format</a>.</p></details>
 <h2 id="cite">Cite this ladder</h2><p class="cite">${esc(citation(l))}</p>
+<p class="hint"><a href="/feed/v1/ladders/${l.id}.json" download="${l.id}.json">Download JSON</a>: the whole ladder in one file, free to reuse under the <a href="/license/">license</a>.</p>
 <p class="hint">Cite the version you used. Can-do IDs do not change within a major version; see <a href="/glossary/#version">versions</a> and <a href="/how-it-works/#programs">For schools and programs</a>.</p>
 <h2>Help improve it</h2><p class="helprow"><a href="/ladders/${l.id}/review/">${ui('contribute', 20)}Review this ladder</a><a href="/contribute/suggest/?ladder=${l.id}">${ui('contribute', 20)}Suggest a change</a><a href="/contribute/nominate/?ladder=${l.id}">${ui('nominate', 20)}Nominate an expert</a></p>
 ${LEAD_LINE}
@@ -1867,6 +1868,27 @@ write('terms', page({ title: 'Terms of use', desc: 'First Rungs is information, 
 <h2 id="privacy">Privacy and analytics</h2><p>To see which pages people find useful, First Rungs counts visits with <a href="https://plausible.io/data-policy">Plausible Analytics</a>. Plausible uses no cookies and collects no personal data: it doesn't identify you, follow you to other sites, or store your IP address. We see only totals, such as how many people opened a page and which site sent them.</p>
 <ul><li><strong>Climb Card pages are never tracked.</strong> Pages under /card/ load no analytics and no other outside script, so a child's card link is never recorded.</li>
 <li><strong>The site holds nothing that identifies a child.</strong> Mentor Checks and Climb Cards stay with the family and their apps, never with First Rungs. Parent questionnaire answers stay in your browser unless you choose to share them for research, without names (<a href="/privacy/#questionnaire">Privacy</a>).</li></ul>` }));
+
+// ---------- /license/: what the two licenses allow and how to credit (docs/SITE-PLAN.md) ----------
+{
+  const ex = ladders.find((l) => l.id === 'skiing') || ladders[0];
+  write('license', page({ title: 'License', desc: 'Ladders are CC BY 4.0 and code is Apache 2.0: use them free, credit First Rungs and link firstrungs.org.', crumbs: HOME, body: `
+<h1>License</h1><p class="lede">Every ladder is free to use, copy, adapt and share, for any purpose, as long as you credit First Rungs. You do not need to ask.</p>
+<h2>Two licenses</h2>
+<ul><li><strong>Ladders and written content</strong> (every ladder, rung page, template and document) are licensed <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International (CC BY 4.0)</a>. Full text in the repository: <a href="${REPO}/blob/main/LICENSE">LICENSE</a>.</li>
+<li><strong>Schemas, tools, the website's code and other code</strong> are licensed <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a>. Full text: <a href="${REPO}/blob/main/LICENSE-CODE">LICENSE-CODE</a>.</li></ul>
+<p>Contributions are licensed the same way (<a href="/contribute/">contribute</a>).</p>
+<h2 id="credit">How to credit</h2>
+<p>Name First Rungs, the ladder and its version, link to firstrungs.org, name the license, and say if you changed anything. Every ladder page ends with a ready citation. For example:</p>
+<p class="cite">${esc(citation(ex))}</p>
+<p>If you adapt a ladder, add a line such as “Adapted from First Rungs; changes are ours.” Do not suggest that First Rungs reviewed, approved or endorses your program or product (<a href="/terms/">terms</a>).</p>
+<h2 id="data">Download the data</h2>
+<p>Each ladder page has a <strong>Download JSON</strong> link: the whole ladder, every rung and can-do with its permanent ID, in one file. All ladders are listed at <a href="/feed/v1/index.json">/feed/v1/index.json</a>; see the <a href="/developers/">developer page</a> for the version contract. The same license applies to the files.</p>
+<h2>What the licenses do not cover</h2>
+<ul><li><strong>Other people's work.</strong> Ladders link to institutions, standards, books, courses and tools. Those belong to their owners and keep their own terms; First Rungs points to them and never copies them.</li>
+<li><strong>Career data from O*NET</strong> is used under its own CC BY 4.0 terms from the U.S. Department of Labor, Employment and Training Administration, credited where it appears.</li>
+<li><strong>The First Rungs name and logo.</strong> CC BY 4.0 does not grant trademark rights. You may say that you use First Rungs ladders; please do not use the name or logo in a way that suggests your program is First Rungs or is endorsed by it.</li></ul>` }));
+}
 
 fs.mkdirSync(out, { recursive: true });
 fs.cpSync(path.join(here, 'public'), out, { recursive: true });
