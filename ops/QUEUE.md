@@ -171,6 +171,13 @@ G28. [ ] interior-design (field). Interior Design: 1 career, about 7,700 opening
 G29. [ ] floral-design (field). Floral Design: 1 career, about 5,200 openings a year; floral designers.
 G30. [ ] glazing (field). Glazing: 1 career, about 3,900 openings a year; glaziers.
 
+## Experiences catalog and mastery arc (Jordan, 7 Dec 2026)
+- [ ] E1. Experiences schema (`schema/experience.schema.json`) and check rules, per docs/EXPERIENCES.md. Independent review.
+- [ ] E2. Pilot batch: 20 experiences from the founder's donated catalog, rewritten in First Rungs' voice and linked to rungs (Skiing, Snowboarding, Wilderness Skills, Family History, Reading). Held until Jordan's written contribution (docs/EXPERIENCES.md, "Before the import").
+- [ ] E3. Experiences on ladder and rung pages, and in the feed. After E2 passes review.
+- [ ] E4. Early-start flag on field ladders (`early_start: true`; music performance, gymnastics, some languages first), shown on /mastery-arc/ and ladder pages.
+- [ ] E5. Intro video (docs/VIDEOS.md, "FirstRungs.org intro video"): script JSON and render, after Jordan picks narration.
+
 ## Protocol work
 
 1. [~] **The First Rungs app, a minimal reference app (parent and mentor sides):** spec docs/FAMILY-APP.md, learner record and parent checks docs/LEARNER-RECORD.md (Jordan, 5 Dec). Jordan ruled 6 Dec that it is a minimal reference app: it shows the protocols working end to end and leaves everything else to apps built on First Rungs (docs/FAMILY-APP.md section 1). Order of work in docs/FAMILY-APP.md section 10. Claimed by the app thread.
