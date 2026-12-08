@@ -41,15 +41,14 @@ writeCareerIds(root);
 const FEATURED = ['skiing', 'snowboarding'];
 // The ruled lockup (brand/VOICE.md): tagline and descriptor travel together, word for word.
 const TAGLINE = 'Automation is taking out the first career rungs.';
-// One line for the lockup, footer, share images and the homepage hero (ruled 6 Dec 2026, 10:45 AM).
+// One line for the lockup, footer and share images (ruled 6 Dec 2026, 10:45 AM; left the homepage hero 7 Dec 2026, 5:26 PM).
 const DESCRIPTOR = 'Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery.';
-// The homepage hero (Jordan, 7 Dec 2026, 12:27 PM): the H1, then the stakes, then the role question.
+// The homepage hero (Jordan, 7 Dec 2026, 5:26 PM): the H1, then one lede sentence pair, the buttons and the note.
 const HERO_H1 = 'Get past the first rungs before the first job';
-const HERO_STAKES = "Many of today's entry-level jobs are being automated, and more every year. Many more will be automated away by the time your child becomes an adult. Parents and expert mentors can get young people past those first rungs before they ever apply for a job.";
-const HERO_QUESTION = 'What was your child born to do?';
+const HERO_LEDE = 'Many entry-level jobs will be automated before your child grows up. Be their first career mentor: explore fields together, then find the expert who takes them to mastery.';
 // The homepage and share-preview title, and the default share description (ruled 7 Dec 2026, 12:27 PM).
 const HOME_TITLE = `First Rungs · ${HERO_H1}`;
-// Whether the First Rungs web app is published (site/app.json); the home hero and /apps/ say "coming soon" until it is.
+// Whether the First Rungs web app is published (site/app.json); /how-it-works/ and /apps/ say "coming soon" until it is.
 const APP_LIVE = JSON.parse(fs.readFileSync(path.join(here, 'app.json'), 'utf8')).publish === true;
 const APP_SOON = APP_LIVE ? '' : ' (coming soon)';
 const SHARE_DESC = 'Many of today\'s entry-level jobs are being automated. Open capability ladders from 0 to 100 help parents and expert mentors get young people past the first rungs of the field they choose.';
@@ -758,11 +757,7 @@ const fowFeature = (() => {
 write('', page({ wide: true, desc: SHARE_DESC, body: `
 <section class="hero2"><div>
 <h1>${HERO_H1}</h1>
-<p class="lede stakes">${esc(HERO_STAKES)}</p>
-<p class="hero-q">${HERO_QUESTION}</p>
-<p class="descriptor">${DESCRIPTOR}</p>
-<p class="lede">Children need more assistance on an earlier timeline to experiment with fields and then commit to the right one. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">the free First Rungs web app</a>${APP_SOON}. Free to use.</p>
-<ul class="pchips">${PILLARS.map(([icon, name, , href]) => `<li><a href="${href}">${ui(icon, 20)}${name}</a></li>`).join('')}</ul>
+<p class="lede">${esc(HERO_LEDE)}</p>
 <p class="actions"><a class="btn primary" href="/questionnaire/">Find the field that fits your child</a> <a class="btn secondary" href="#browse">Find a ladder</a></p>
 <p class="hint">Free. About five minutes. No names.</p>
 </div><div class="hero-art" aria-hidden="true">${HERO_ICONS.map((id) => `<span class="tile">${iconImg(byId[id], 32)}</span>`).join('')}</div></section>
@@ -1241,6 +1236,7 @@ const ZONE_DIAGRAM = `<figure class="diagram zonediagram">${zoneSvg('dg-wide', 7
 
 write('how-it-works', page({ title: 'How it works', crumbs: HOME, body: `
 <h1>How First Rungs works</h1><p class="lede">${PURPOSE}</p>
+<p>Children need more assistance on an earlier timeline to experiment with fields and then commit to the right one. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">the First Rungs web app</a>${APP_SOON}. Free to use.</p>
 <p>First Rungs has three parts: ladders that describe what mastery takes, Mentor Checks so that someone you trust can confirm each step, and records the family keeps in an app of its choice.</p>
 <p>Terms such as rung, can-do and Safety Gate are defined in the <a href="/glossary/">glossary</a>.</p>
 ${pillarList()}
