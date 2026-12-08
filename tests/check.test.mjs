@@ -278,6 +278,11 @@ test('the founding supporter is named only in the four ruled places', () => {
     }
   };
   walk('');
+  // Its own logo file (supplied 7 Dec 2026, shown on its adopters-row and /apps/ cards) names it in its aria-label.
+  // Only a file that an adopters.yaml or apps.yaml entry for it uses as its logo may do so.
+  const own = new Set(['adopters', 'apps'].flatMap((k) => (YAML.parse(fs.readFileSync(path.join(root, 'community', `${k}.yaml`), 'utf8'))?.[k] || [])
+    .filter((e) => e.name === name && e.logo).map((e) => `site/public/orgs/${e.logo}`)));
+  for (const f of Object.keys(found).filter((f) => own.has(f))) delete found[f];
   assert.deepEqual(Object.keys(found).sort(), ['README.md', 'community/adopters.yaml', 'community/apps.yaml', 'site/build.mjs']);
   assert.equal(found['README.md'].length, 1, 'README: the credit line only');
   assert.deepEqual(found['site/build.mjs'], [`<p>${name}: founding supporter.</p>`], '/about: the Supporters line only');
@@ -294,6 +299,7 @@ test('adopters and backers: consented entries with their own name, tagline and l
     assert.ok(['adopter', 'backer', 'adopter and backer'].includes(a.role), `${a.name}: role`);
     assert.ok(!a.tagline || a.tagline.length <= 90, `${a.name}: tagline is at most 90 characters`);
     if (a.banner) assert.ok(fs.existsSync(path.join(root, 'site', 'public', 'orgs', a.banner)), `${a.name}: banner file exists`);
+    if (a.logo) assert.ok(fs.existsSync(path.join(root, 'site', 'public', 'orgs', a.logo)), `${a.name}: logo file exists`);
   }
 });
 
@@ -306,6 +312,7 @@ test('apps directory: consented entries with known protocol parts, a data line, 
     for (const u of a.uses || []) assert.ok(['feed', 'learner-record', 'mentor-checks', 'climb-card'].includes(u), `${a.name}: uses ${u}`);
     assert.deepEqual(voiceProblems(a.data), [], `${a.name}: data line is in the First Rungs voice`);
     if (a.banner) assert.ok(fs.existsSync(path.join(root, 'site', 'public', 'orgs', a.banner)), `${a.name}: banner file exists`);
+    if (a.logo) assert.ok(fs.existsSync(path.join(root, 'site', 'public', 'orgs', a.logo)), `${a.name}: logo file exists`);
   }
 });
 

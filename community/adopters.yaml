@@ -12,6 +12,11 @@
 #              1200 by 400 pixels); without one the card shows a plain band
 #   banner_alt (optional) alternative text, only when the banner carries words that matter;
 #              otherwise the banner is decorative (the name follows it)
+#   logo       (optional) a square logo it supplied, unchanged, saved as
+#              site/public/orgs/<file> (svg, png or webp); used when there is no
+#              banner, shown on a small dark tile in both themes so a mark drawn
+#              for dark backgrounds stays legible. Never recolored.
+#   logo_alt   (optional) the logo's alternative text; defaults to the name
 #   role       (required) adopter, backer, or "adopter and backer"
 #   relation   (optional) any tie to First Rungs a reader should know,
 #              for example "Founding supporter" (disclosed on the card)
@@ -27,10 +32,14 @@
 # The founding supporter: listed by Jordan's rulings of 6 Dec 2026 (as an adopter,
 # its own branding on the card banner). Also credited on /about (Supporters)
 # and in the README credit line. tests/check.test.mjs keeps its name to the
-# name and url fields here.
+# name and url fields here, and to its own logo file in site/public/orgs/.
+# Its logo and tagline are its own, supplied by Jordan on 7 Dec 2026; the
+# tagline is quoted as-is.
 adopters:
   - name: Patrol Family
+    tagline: "Raise high-agency kids."
     url: https://patrolfamily.com
+    logo: patrol-family-mark.svg
     role: adopter
     relation: Founding supporter
     consent: true
