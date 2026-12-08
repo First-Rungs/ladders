@@ -1,5 +1,7 @@
 # Operations log (newest first)
 
+- 7 Dec 2026: Library Science (`library-science`) 1.0.0 draft field ladder (Ladder Factory, career gaps G17), 11 rungs, 53 can-dos; first job at 40 (library page, library aide, circulation clerk); ALA-APA LSSC and the Level 3 library assistant apprenticeship at 60, Praxis School Librarian at 90, ALA-accredited MLIS / AASL-CAEP school librarian / CILIP Chartership at 100; new icon (card catalogue); field-interests row CSI. One new Safety Gate (40-hands-1, desk work as page, aide or clerk) held for Jordan; three gates reuse ratified wording. Independent Review PASS WITH FIXES (gate wording restored to ratified text; disclosure of three added lines in 60-hands-2), docs/reviews/library-science.md. Web use: drafting 9 searches + 12 fetches (+17 Open Library API lookups), review 5 source downloads; link checks by curl.
+
 ## Mon 7 Dec 2026 — Callings B: Animal Shelter Volunteering 1.0.0 draft (unpaid callings U41, PR #875)
 - New skill ladder, Outdoors, four rungs, 15 can-dos; top rung leads and trains shelter volunteers (ruling 8b). Catalog row, icon, dossier. Gates carry ratified Animal Training and Care 35 and 40; fostering parent-of-record sentence held for Jordan. needs review: #875. Web: 0 searches, about 15 link checks.
 
