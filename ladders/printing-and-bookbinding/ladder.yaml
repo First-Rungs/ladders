@@ -1,0 +1,240 @@
+id: printing-and-bookbinding
+name: Printing and Bookbinding
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Turning words and pictures into printed sheets and finished books: from a
+  first stamp print and a sewn booklet, through hand-set type and a hardcover
+  binding, to running presses and bindery lines at journey level, managing
+  colour and quality, and at the top leading a print works or bindery that
+  designs, costs and makes master work and trains apprentices.
+why_it_matters: >
+  Books, packaging, labels, signs and many records still have to be printed
+  and bound, and the old ones have to be kept. Presses, finishing lines and
+  software now do much of the routine work, so the printers and binders who
+  climb are the ones who can set up and judge that work, manage colour, solve
+  faults, bind and repair by hand, and teach the craft.
+workforce_entry:
+  rung: 50
+  roles: [press assistant, bindery worker, print finishing assistant]
+  basis:
+    method: job-data
+    note: >-
+      Entry press and bindery jobs usually ask for a high school diploma and
+      train on the job for some months, so a new helper is expected to bring
+      careful handling of printed work, job tickets, paper sums and the youth
+      safety rules, which is the set rung 50 completes. Making ready and running
+      a press or bindery machine as an apprentice is rung 60.
+    sources:
+      - title: Printing Press Operators (51-5112.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/51-5112.00
+      - title: Print Binding and Finishing Workers (51-5113.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/51-5113.00
+      - title: Print operative (ST0962), apprenticeship standard
+        publisher: Skills England
+        url: https://skillsengland.education.gov.uk/apprenticeships/st0962-v1-2
+who_masters:
+  summary: >
+    People who master printing and bookbinding tend to check every sheet and
+    every stitch, finish what they promised by the date it was promised, think
+    before they reach toward a blade or a running press, and keep at a fault
+    until they find its cause. The work is hands-on and orderly, with room for
+    design in fine binding and fine press work, and it rewards independence,
+    achievement and a supportive shop. Each of these habits is practised on the
+    rungs, not given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner checks a proof letter by letter before printing, at rung 50 checks the first copies against the job ticket, and at rung 80 proves a press calibration or bindery setup with measurements and test copies.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 40 the learner delivers a school club's print job on the agreed date, at rung 70 takes jobs from file to finished copies without supervision, and at rung 80 keeps a shift on schedule.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 20 the learner carves away from the holding hand, at rung 40 names the hazards of a guillotine and how they are controlled, and at rung 60 locks out a machine before clearing every jam.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 20 the learner undoes and resews a section sewn out of order, at rung 70 traces press and bindery faults to their causes, and at rung 90 brings an edition up to exhibition standard.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: At rung 70 the learner binds a fine book by hand, at rung 90 passes an outside quality audit, and at rung 100 makes and documents a master project to a customer's brief.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-5112.00, 51-5113.00, 51-5111.00, 51-1011.00, 25-4013.00, 27-1012.00]
+scope: >
+  The trade and craft of printing and of binding and finishing printed work:
+  relief and letterpress, offset lithography, flexography, gravure, screen and
+  digital printing; preparing and checking files for press; colour, colour
+  measurement and colour management (ICC profiles, G7, ISO 12647); folding,
+  stitching, sewing, perfect and case binding, cutting and other finishing;
+  hand bookbinding from simple sewn books to fine binding; book repair and
+  conservation in outline; job tickets, estimating, scheduling, quality,
+  safety, environmental rules and running a shop; and training apprentices.
+  Design of the pages, type and images belongs to Graphic Design, which feeds
+  this ladder; printing on packaging at production scale and converting belong
+  to Paper and Packaging; signs and wide-format work to Sign Making; archives
+  and preservation policy to Archives and Records and Library Science. The
+  skill ladders Paper Crafts (a first stitched booklet), Calligraphy and
+  Lettering and Comic Making (minicomics) overlap the lower rungs. Rungs 0 to
+  40 work with stamps, blocks, hand tools, hand presses and school print-shop
+  equipment with an adult; from rung 60 the learner works mainly in the
+  pressroom or the bindery, and each hands can-do names both. Federal
+  youth-labor rules (Hazardous Occupations Order 12) bar minors in jobs from
+  operating or cleaning guillotine cutters, wire stitchers, hand-fed platen
+  presses and other power-driven paper-products machines, and the stricter of
+  federal and state rules always applies. Presses, finishing lines and
+  software now automate plate making, make-ready, colour control, inspection
+  and scheduling; the upper can-dos ask the learner to set up, check, judge
+  and improve that work.
+  Calibration: 100 is master level, a master bookbinder (in Germany the
+  Buchbindermeister, whose examination is a designed, planned, costed and
+  documented customer project: a one-off binding, a new product, a
+  machine-made binding or a repair) or a master printer (the Industriemeister
+  Printmedien, Bachelor Professional in Print), who runs a print works or
+  bindery and trains apprentices; a graduate of a master's program in print
+  media reaches the same rung by the academic route. A completed
+  apprenticeship (Bookbinder or Offset-Press Operator registered
+  apprenticeship, the English Print technician apprenticeship) or a two-year
+  bookbinding diploma sits at 70.
+  Beyond 100 (a note, not a rung): Fellowship of Designer Bookbinders, elected
+  on work of the highest standard in design and technique; leading a large
+  printing plant or a library or museum conservation department; teaching
+  and research in print media.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [graphic-design]
+  feeds: [paper-and-packaging, archives-and-records]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Graphic Arts merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/graphic-arts/
+    note: About this rung for knowing the printing processes and producing a printed piece. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: SkillsUSA Championships, graphic communications and related print contests
+    issuer: SkillsUSA
+    rung: 50
+    url: https://www.skillsusa.org/competitions/
+    note: About this rung for career and technical students who prepare, print and finish a job against a standard. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Print operative apprenticeship (Level 2, ST0962)
+    issuer: Skills England
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0962-v1-2
+    note: About this rung; a two-year English apprenticeship with pre-press, press and post-press options. Proposal until a maintainer confirms.
+  - credential: Print technician apprenticeship (Level 3, ST0309)
+    issuer: Skills England
+    rung: 70
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0309-v1-2
+    note: About this rung; the technician-level English apprenticeship with pre-press, press and post-press options. Proposal until a maintainer confirms.
+  - credential: Bookbinder (RAPIDS 0047) or Offset-Press Operator I (RAPIDS 0361) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026). Programs are run by employers and joint committees. Proposal until a maintainer confirms.
+  - credential: Diploma of Bookbinding
+    issuer: North Bennet Street School
+    rung: 70
+    url: https://nbss.edu/full-time-programs/bookbinding/
+    note: About this rung; a two-year full-time program in making, repairing and conserving books whose graduates work in binderies and conservation labs. Proposal until a maintainer confirms.
+  - credential: G7 Professional
+    issuer: Idealliance
+    rung: 80
+    url: https://idealliance.org/idealliance-certifies-25-g7-experts-as-part-of-the-globally-recognized-g7-print-standard/
+    note: About this rung for calibrating presses and proofers to the G7 method. Proposal until a maintainer confirms.
+  - credential: G7 Expert
+    issuer: Idealliance
+    rung: 90
+    url: https://idealliance.org/idealliance-certifies-25-g7-experts-as-part-of-the-globally-recognized-g7-print-standard/
+    note: About this rung for leading G7 qualification and colour across a print supply chain. Proposal until a maintainer confirms.
+  - credential: Licentiate of Designer Bookbinders
+    issuer: Designer Bookbinders
+    rung: 90
+    url: https://www.designerbookbinders.org.uk/
+    note: About this rung; elected on submitted work that shows promise in design and technique. Fellowship, the society's highest standard, sits past 100. Proposal until a maintainer confirms.
+  - credential: Buchbindermeister/Buchbindermeisterin (master bookbinder)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/buchbmstrv_2006/
+    note: About this rung; the master examination is a designed, planned, costed and documented customer project with a technical interview, a situational task, business and law, and trainer qualification. Proposal until a maintainer confirms.
+  - credential: Geprüfter Industriemeister Printmedien (Bachelor Professional in Print)
+    issuer: German chambers of industry and commerce (IHK)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/impmedbaproprfprv/
+    note: About this rung for print production; it covers media production, leadership and organisation, a project with a technical interview, and trainer qualification. Proposal until a maintainer confirms.
+  - credential: Print and Graphic Media Science MS
+    issuer: Rochester Institute of Technology (one of several graduate programs)
+    rung: 100
+    url: https://www.rit.edu/study/print-and-graphic-media-science-ms
+    note: About this rung by the academic route; it adds research depth in print, colour management, imaging and business rather than shop craft. Proposal until a maintainer confirms.
+sources:
+  - title: Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Buchbinder-Handwerk (BuchbMstrV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/buchbmstrv_2006/
+    used_for: defining rung 100 (the master project types, running the business, training apprentices, materials, machines, historic techniques and repair)
+  - title: Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss Geprüfter Industriemeister oder Geprüfte Industriemeisterin Fachrichtung Printmedien
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/impmedbaproprfprv/
+    used_for: defining rung 100 for print production (media production, leadership and organisation, project work, trainer qualification) and rung 90
+  - title: Bookbinding program
+    publisher: North Bennet Street School
+    url: https://nbss.edu/full-time-programs/bookbinding/
+    used_for: rungs 70 and 100 (historic and modern structures, enclosures, cloth and leather binding, repair and conservation)
+  - title: Fellows and Licentiates
+    publisher: Designer Bookbinders
+    url: https://www.designerbookbinders.org.uk/
+    used_for: rungs 90 and beyond 100 (fine binding judged on design and technique)
+  - title: Standards of Excellence handouts
+    publisher: Guild of Book Workers
+    url: https://guildofbookworkers.org/standards-handouts
+    used_for: rungs 70 to 100 (the level of fine binding and conservation craft the field holds up)
+  - title: Print technician (ST0309), apprenticeship standard
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0309-v1-2
+    used_for: rung 70
+  - title: Print operative (ST0962), apprenticeship standard
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0962-v1-2
+    used_for: rungs 50 and 60 (typical entry titles, job instructions, pre-press, press and post-press options)
+  - title: Idealliance certifies 25 G7 Experts as part of the globally recognized G7 print standard
+    publisher: Idealliance
+    url: https://idealliance.org/idealliance-certifies-25-g7-experts-as-part-of-the-globally-recognized-g7-print-standard/
+    used_for: rungs 80 and 90 (G7 Professional and G7 Expert in colour management)
+  - title: Print and Graphic Media Science MS
+    publisher: Rochester Institute of Technology
+    url: https://www.rit.edu/study/print-and-graphic-media-science-ms
+    used_for: rung 100 by the academic route
+  - title: Printing Press Operators (51-5112.00); Print Binding and Finishing Workers (51-5113.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/51-5112.00
+    used_for: the first job at 50 and the work of rungs 50 to 70
+  - title: Occupations involved in the operation of balers, compactors, and paper-products machines (Order 12), 29 CFR 570.63
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.63
+    used_for: the Safety Gates (youth-labor limits on guillotine cutters, wire stitchers, hand-fed platen presses and other paper-products machines)
+  - title: Control of Hazardous Energy (Lockout/Tagout)
+    publisher: Occupational Safety and Health Administration
+    url: https://www.osha.gov/control-hazardous-energy
+    used_for: the rung 60 Safety Gate
+  - title: Graphic Arts merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/graphic-arts/
+    used_for: rung 30 (cited only; the pamphlet is not copied)
+  - title: Hamilton Wood Type and Printing Museum
+    publisher: Hamilton Wood Type and Printing Museum
+    url: https://woodtype.org/
+    used_for: rungs 10 to 30 (hand printing and type for young learners)
+  - title: Center for Book Arts
+    publisher: Center for Book Arts
+    url: https://centerforbookarts.org/
+    used_for: rungs 20 to 40 (book arts classes)
+license: CC-BY-4.0

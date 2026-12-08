@@ -868,9 +868,9 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-4193.00,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",covered,metal-production,direct,,,
 51-4194.00,"Tool Grinders, Filers, and Sharpeners",covered,machining,direct,,,
 51-4199.00,"Metal Workers and Plastic Workers, All Other",covered,manufacturing-technology,direct,,,
-51-5111.00,Prepress Technicians and Workers,planned,graphic-design,partial,printing-and-bookbinding,,
-51-5112.00,Printing Press Operators,planned,,none,printing-and-bookbinding,,
-51-5113.00,Print Binding and Finishing Workers,planned,,none,printing-and-bookbinding,,
+51-5111.00,Prepress Technicians and Workers,covered,graphic-design;printing-and-bookbinding,partial,,,
+51-5112.00,Printing Press Operators,covered,printing-and-bookbinding,direct,,,
+51-5113.00,Print Binding and Finishing Workers,covered,printing-and-bookbinding,direct,,,
 51-6011.00,Laundry and Dry-Cleaning Workers,covered,personal-and-household-services,direct,,,
 51-6021.00,"Pressers, Textile, Garment, and Related Materials",covered,textile-and-apparel-manufacturing,direct,,,
 51-6031.00,Sewing Machine Operators,new,tailoring-and-sewing,partial,,textile-and-apparel-manufacturing,Industrial sewing machine production
