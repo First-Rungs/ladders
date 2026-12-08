@@ -71,6 +71,8 @@ One newsletter carries the weekly rhythm: new ladders, ladders newly Expert revi
 
 ### 6. Field of the week (announcement bar, home page, /field-of-the-week/)
 
+**Paused, 7 Dec 2026 (Jordan Clive).** The bar, the home section and /field-of-the-week/ are hidden by `site/field-of-week.json` (`"paused": true`), not deleted: `catalog/field-of-week.csv` keeps its rows (Public Speaking from 6 Dec, Writing from 13 Dec) and the Sunday run may keep adding them. The order is now: line up about two dozen experts from the founder's own network, publish the first weekly expert video, and only then ask visitors to vote on and nominate experts for the next field (expect roughly 90-9-1: most browse, some vote, few contribute). Lift the pause by setting `"paused": false` once the first video is out. `FR_FOW_PREVIEW=1` shows it in previews.
+
 **Built.** Redesigned 7 Dec 2026 (Jordan):
 
 - **Announcement bar.** A slim bar under the header on every page: "Field of the week: <field>. We're looking for a maintainer." with "See how to help" to /field-of-the-week/. Once the field's ladder has a named Ladder Maintainer, it reads "Maintainer found. Thank you!". A visitor can dismiss it; the dismissal is kept for that week only (localStorage), so the next week's field shows again.

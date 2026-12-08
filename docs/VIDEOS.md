@@ -51,6 +51,24 @@ Status: planned. **Blocked on three things:** the First Rungs YouTube channel ex
    - The range appears in the prompt, for example: "Does your child (ages 8–12) want to interview an expert in Writing on camera? Apply here."
    - The sign-up form's age-band question offers only that page's two bands.
 
+## FirstRungs.org intro video: the mastery arc (plan, 7 Dec 2026)
+
+Status: planned (queue E5). Ruled by Jordan Clive, 7 Dec 2026: the mastery arc (docs/MASTERY-ARC.md, /mastery-arc/) is the spine of the FirstRungs.org intro video. Once rendered, it becomes the home page video, and the visitor orientation below moves to /how-it-works/. Narration: the synthesized voice, like the three orientation videos, so it renders from a script file (`video/intro.json`) and stays in step with the site; Jordan may record it in his own voice instead. Credits on the end card: Côté, Bloom, Montessori.
+
+Running time: about 110 seconds.
+
+| Scene | On screen | Narration (draft) |
+|---|---|---|
+| hook (10 s) | "What was your child born to do?" | What was your child born to do? Finding out takes years, and the years start early. |
+| why (12 s) | The 0 to 100 field ladder; the lowest rungs fade. | Entry-level work is being automated in many careers. The work that is left rewards real mastery. So the climb toward mastery has to start before the first job. |
+| absorb (10 s) | Phase 1 of 4, Absorb, ages 0 to 3: a young child surrounded by words, music and places. | It starts with absorbing the world. In the first years, a child takes in language, movement, music and people. There are no fields yet. |
+| explore (14 s) | Explore, ages 4 to 11: several ladder icons, each lit only at its lowest rungs; no check marks. | Then comes exploring. A child tries a range of fields, on their lowest rungs, for the enjoyment of it. Notice which ones your child returns to on their own. |
+| narrow (14 s) | Narrow, ages 12 to 15: three ladders remain; skill ladders climbed inside them toward rung 50; a mentor appears. | Then narrowing. Your child chooses a few fields and climbs skill ladders inside them. Mentors invest in young people who keep climbing. |
+| commit (14 s) | Commit, ages 16 to 18: one ladder climbs past 50 toward 100; expert mentors line up beside it. | Then committing. One field gets a deep investment, and the first step is finding the right expert mentors. A commitment can be re-opened later. |
+| per field (12 s) | One young person, three fields in three different phases at once; "Ages are typical, not gates." | The phases are set field by field. A teenager can be committed to music, narrowing in engineering and exploring cooking, all at once. |
+| tools (14 s) | Ladders, Mentor Checks and the family's record, with their icons. | At every phase, First Rungs gives you the ladder for the field, Mentor Checks from people you trust, and a record your family keeps. |
+| cta (10 s) | "Explore fields with your child", a Find a ladder button and firstrungs.org/mastery-arc. | Explore fields with your child, and be their first career mentor before finding the right expert to help them toward mastery. Start at firstrungs.org. |
+
 ## Visitor orientation: welcome to First Rungs
 
 Audience and goal: a new visitor to the homepage; what First Rungs is for and how the site is organized (categories, field and skill ladders, rungs and can-dos, the three parts). It describes the site at the level of ideas, not page layout, so it stays true as pages change. Call to action: find a ladder.

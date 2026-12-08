@@ -7,7 +7,7 @@ import path from 'node:path';
 import os from 'node:os';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { readFow, currentFow, pickFow, recentlyFeatured, weekStartOn, fowSection, fowWeeks, fowItem, fowBanner, fowHeadJs, bannerLine, weekLabel, FOW_JS, FOW_DISMISS_KEY, FOW_COLUMNS, DATE } from '../site/field-of-week.mjs';
+import { readFow, currentFow, pickFow, recentlyFeatured, weekStartOn, fowSection, fowWeeks, fowItem, fowBanner, fowHeadJs, bannerLine, weekLabel, FOW_JS, FOW_DISMISS_KEY, FOW_COLUMNS, DATE, fowPaused } from '../site/field-of-week.mjs';
 import { hasMaintainer } from '../site/needs-contributors.mjs';
 import { loadLadders, demandScores, rankCandidates, loadInterviewCounts, DEMAND_MIN, INTERVIEW_WEIGHT } from '../tools/field-of-week.mjs';
 import { FORMS } from '../api/_forms.js';
@@ -107,6 +107,8 @@ test('the section states who is sought and the five contributions, each as a lin
 const build = () => { if (!fs.existsSync(path.join(dist, 'index.html'))) execFileSync('node', [path.join(ROOT, 'site', 'build.mjs')], { stdio: 'ignore' }); };
 const read = (rel) => fs.readFileSync(path.join(dist, rel, 'index.html'), 'utf8');
 const today = () => process.env.FR_TODAY || new Date().toISOString().slice(0, 10);
+// What the build shows: nothing while the pause switch (site/field-of-week.json) is on.
+const liveWeeks = () => (fowPaused(ROOT) ? [] : fowWeeks(rows, today()));
 
 test('row order: weeks that have started, newest first; future weeks left out', () => {
   const rs = readFow('week_start,ladder_id,who_we_seek,notes\n2026-12-20,c,x,\n2026-12-06,a,y,\n2026-12-13,b,z,\n');
@@ -146,7 +148,7 @@ test('banner: one line, a link to /field-of-the-week/, a dismiss button; storage
 
 test('built site: the bar sits under the header on every page except the Climb Card', () => {
   build();
-  const cur = fowWeeks(rows, today()).find((r) => byId[r.ladder_id]);
+  const cur = liveWeeks().find((r) => byId[r.ladder_id]);
   for (const rel of ['', 'ladders', 'contribute', `ladders/${rows[0].ladder_id}`]) {
     const html = read(rel);
     if (!cur) { assert.ok(!html.includes('class="fowbar"')); continue; }
@@ -160,7 +162,7 @@ test('built site: the bar sits under the header on every page except the Climb C
 test('built home page: a short section with the row of weeks (newest first, status from maintainers) and a link to all weeks', () => {
   build();
   const home = read('');
-  const weeks = fowWeeks(rows, today()).filter((r) => byId[r.ladder_id]);
+  const weeks = liveWeeks().filter((r) => byId[r.ladder_id]);
   const sec = home.match(/<section class="hsec fow-home"[\s\S]*?<\/section>/);
   if (!weeks.length) { assert.equal(sec, null); return; }
   assert.ok(sec, 'the home page has the Field of the week section');
@@ -180,7 +182,7 @@ test('built home page: a short section with the row of weeks (newest first, stat
 
 test('built /field-of-the-week/: breadcrumb, the full feature with resolving links, the row with an anchor per week, in the sitemap', () => {
   build();
-  const weeks = fowWeeks(rows, today()).filter((r) => byId[r.ladder_id]);
+  const weeks = liveWeeks().filter((r) => byId[r.ladder_id]);
   if (!weeks.length) { assert.ok(!fs.existsSync(path.join(dist, 'field-of-the-week', 'index.html'))); return; }
   const page = read('field-of-the-week');
   assert.match(page, /<nav class="crumbs" aria-label="Breadcrumb"><a href="\/">Home<\/a> <span class="sep" aria-hidden="true">\/<\/span> <span aria-current="page">Field of the week<\/span><\/nav>/);
@@ -218,4 +220,18 @@ test('row layout: both statuses sit on the card corner (absolute), so every card
   }
   assert.doesNotMatch(css, /\.fow-item\.found [^{]*\{[^}]*padding/, 'no padding only on found cards (it made their titles wrap differently)');
   assert.match(css, /\.fow-item\{flex:0 0 [^;]+;/, 'every item has the same fixed width');
+});
+
+test('pause switch: site/field-of-week.json hides the feature unless FR_FOW_PREVIEW=1; a missing or broken file never pauses', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fow-pause-'));
+  fs.mkdirSync(path.join(dir, 'site'));
+  assert.equal(fowPaused(dir, {}), false, 'no file: not paused');
+  fs.writeFileSync(path.join(dir, 'site', 'field-of-week.json'), '{"paused": true}');
+  assert.equal(fowPaused(dir, {}), true);
+  assert.equal(fowPaused(dir, { FR_FOW_PREVIEW: '1' }), false, 'preview shows it anyway');
+  fs.writeFileSync(path.join(dir, 'site', 'field-of-week.json'), '{"paused": false}');
+  assert.equal(fowPaused(dir, {}), false);
+  fs.writeFileSync(path.join(dir, 'site', 'field-of-week.json'), 'not json');
+  assert.equal(fowPaused(dir, {}), false);
+  fs.rmSync(dir, { recursive: true, force: true });
 });

@@ -2,6 +2,8 @@
 // (week_start, ladder_id, who_we_seek, notes). Each row is picked from the top of the "Ladders needing contributors"
 // ranking (site/needs-contributors.mjs), skipping fields featured in the 8 weeks before; tools/field-of-week.mjs adds it.
 // The home page shows the row whose week has started most recently. Apache-2.0.
+import fs from 'node:fs';
+import path from 'node:path';
 import { parseCsv } from './questionnaire.mjs';
 
 export const FOW_COLUMNS = ['week_start', 'ladder_id', 'who_we_seek', 'notes'];
@@ -79,6 +81,14 @@ export function fowSection({ entry, ladder, skills = [], careers = [], need = nu
 // week so far (newest first), and /field-of-the-week/ with this week's full feature, the same row, and an anchor per week.
 // A week's status comes from the repo's maintainer data: its ladder's `maintainers` (site/needs-contributors.mjs).
 export const FOW_PATH = '/field-of-the-week/';
+
+// Pause switch (Jordan, 7 Dec 2026): site/field-of-week.json {"paused": true} hides the bar, the home section and
+// /field-of-the-week/ on every build. Nothing is deleted: catalog/field-of-week.csv keeps its rows and the Sunday run
+// keeps adding them. FR_FOW_PREVIEW=1 shows it anyway, for previews. Lift the pause by setting "paused": false.
+export function fowPaused(root, env = process.env) {
+  if (env.FR_FOW_PREVIEW === '1') return false;
+  try { return JSON.parse(fs.readFileSync(path.join(root, 'site', 'field-of-week.json'), 'utf8')).paused === true; } catch (e) { return false; }
+}
 export const FOW_DISMISS_KEY = 'fr-fow-dismissed';
 
 // Every week that has started by `today`, newest first (the row's order).
