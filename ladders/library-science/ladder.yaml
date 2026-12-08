@@ -1,0 +1,199 @@
+id: library-science
+name: Library Science
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Connecting people with the information, books and ideas they need: from
+  borrowing a first book and finding it by call number, through shelving,
+  desk work and the reference interview as a library page and assistant, to
+  cataloguing, building collections and teaching research as a technician, and
+  at the top planning and leading library services as a professional
+  librarian with a master's degree.
+why_it_matters: >
+  Libraries are among the few places that serve everyone free of charge and
+  keep what each person reads private. Search tools and AI now answer quick
+  questions and suggest catalogue records, so the young people who climb are
+  the ones who can find out what a person really needs, judge sources and
+  machine output, organize knowledge so others can find it, and lead a library
+  for its whole community.
+workforce_entry:
+  rung: 40
+  roles: [library page, library aide, circulation clerk]
+  basis:
+    method: job-data
+    note: >-
+      Libraries hire high school students and other new workers as pages,
+      aides and clerks with little formal training, expecting them to shelve
+      accurately, work the desk under supervision, follow privacy rules and
+      treat every patron with courtesy, which is the set rung 40 completes.
+      Answering everyday questions as a library assistant is rung 50, and the
+      technician's work is rung 60.
+    sources:
+      - title: Becoming a Library Assistant or Technician
+        publisher: American Library Association
+        url: https://www.ala.org/educationcareers/careers/paths/assistant
+      - title: Library Technicians (25-4031.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/25-4031.00
+who_masters:
+  summary: >
+    People who master library science tend to work closely with colleagues,
+    reach out to the people they serve, dig into questions until they find the
+    real answer, check every detail of a record and notice what each patron
+    needs. The work is orderly and helpful, with a strong investigative side,
+    and it rewards good working relationships and room to use one's own
+    judgment. Each of these habits is practised on the rungs, not given.
+  habits:
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 30 the learner keeps every volunteer shift and works beside library staff, at rung 40 helps run a story time with the staff member in charge, and at rung 90 trains staff and volunteers on a new service.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 10 the learner asks staff for help, at rung 60 plans and publicizes a program for a chosen group, and at rung 100 builds partnerships that bring in people the library has not yet served.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 50 the learner asks open questions until a patron's real need is clear and checks machine answers against sources, at rung 80 judges research on library practice, and at rung 100 completes a research project of their own.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner puts books in exact call-number order, at rung 60 catches errors in a batch of copied or machine-suggested records, and at rung 80 writes original records to the library's standard.
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 30 the learner suggests books from what a reader says they enjoyed, at rung 70 adapts service for patrons of different languages, cultures and abilities, and at rung 80 studies a community's needs before planning for it.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [25-4022.00, 25-4031.00, 25-1082.00, 43-4121.00, 25-4011.00, 25-9031.00]
+scope: >
+  The organized work of libraries of every kind (public, school, academic and
+  special): using and caring for a library, classification and call numbers,
+  circulation and patron privacy, readers' advisory, the reference interview,
+  information literacy and judging sources, cataloguing and metadata,
+  collection development and weeding, library programs for children, teens and
+  adults, copyright and licensing, intellectual freedom, evaluation and
+  community needs assessment, management, technology and the ethics of the
+  profession. Reading itself belongs to Reading; a student's own research
+  practice to Research and Citation; archival records, appraisal and finding
+  aids to Archives and Records; museum objects to Museum Curation and
+  Conservation; classroom teaching to Teaching; building and running the
+  databases and systems underneath to Information Systems and Databases and
+  Data Engineering. Lower rungs are safe in any library with a parent; work
+  with the public and with other people's children follows the ratified
+  volunteering and teaching Safety Gates. Search tools and AI now answer quick
+  factual questions and suggest catalogue records, so from rung 50 up the
+  can-dos ask the learner to interview, check, correct and decide where people
+  must review machine work.
+  Calibration: 100 is master level, a professional librarian holding a
+  master's degree from a library and information science program accredited by
+  the American Library Association (or recognized by AASL and CAEP for school
+  librarians), ready to plan and lead services; Chartership with CILIP in the
+  United Kingdom sits at the same rung. A library technician with an associate
+  degree, certificate or support staff certification sits at 60.
+  Beyond 100 (a note, not a rung): directing a large library system, national
+  leadership in the profession, research and teaching in a library school, and
+  Fellowship of CILIP.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [reading, research-and-citation]
+  feeds: [archives-and-records, teaching, museum-curation]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Associate degree or certificate in library technology
+    issuer: Community and technical colleges (described by the American Library Association)
+    rung: 60
+    url: https://www.ala.org/educationcareers/careers/paths/assistant
+    note: About this rung; programs vary widely and many employers train on the job instead. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Library Support Staff Certification (LSSC)
+    issuer: ALA-Allied Professional Association
+    rung: 60
+    url: https://ala-apa.org/lssc/
+    note: About this rung; earned with required and elective competency sets by people already working in libraries. ALA-APA proposed a redesigned, course-based support staff certificate in 2025, so check the current form. Proposal until a maintainer confirms.
+  - credential: Library, information and archive services assistant apprenticeship (Level 3, ST0664)
+    issuer: Skills England
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0664-v1-1
+    note: About this rung; an English apprenticeship of about eighteen months for front-line library, information and archive staff. A revised version replaces it for new starts from 10 December 2026. Proposal until a maintainer confirms.
+  - credential: Praxis School Librarian (5312)
+    issuer: ETS
+    rung: 90
+    url: https://praxis.ets.org/test/school-librarian-5312.html
+    note: About this rung; many states require it, with a recognized preparation program, for school librarian certification. Proposal until a maintainer confirms.
+  - credential: Master's degree from an ALA-accredited library and information studies program (MLIS, MLS, MSLIS or similar)
+    issuer: American Library Association Committee on Accreditation (directory of programs)
+    rung: 100
+    url: https://www.ala.org/educationcareers/accreditedprograms/directory
+    note: About this rung; the usual professional credential for librarians in the United States and Canada. Proposal until a maintainer confirms.
+  - credential: School librarian master's program recognized under the ALA/AASL/CAEP School Librarian Preparation Standards
+    issuer: American Association of School Librarians and the Council for the Accreditation of Educator Preparation
+    rung: 100
+    url: https://www.ala.org/aasl/about/ed/recognition
+    note: About this rung by the school librarian route; state certification rules vary. Proposal until a maintainer confirms.
+  - credential: Chartered Member of CILIP (MCLIP)
+    issuer: Chartered Institute of Library and Information Professionals (United Kingdom)
+    rung: 100
+    url: https://www.cilip.org.uk/learn-develop/professional-registration/
+    note: About this rung; professional registration by portfolio against CILIP's Professional Knowledge and Skills Base. Fellowship (FCLIP) marks practice past 100. Proposal until a maintainer confirms.
+sources:
+  - title: ALA's Core Competences of Librarianship (2022, adopted by ALA Council January 2023)
+    publisher: American Library Association
+    url: https://www.ala.org/sites/default/files/educationcareers/content/2022%20ALA%20Core%20Competences%20of%20Librarianship_FINAL.pdf
+    used_for: defining rung 100 and the upper rungs (ethics and intellectual freedom, information resources, organization of knowledge, reference and user services, research and evidence-based practice, social justice, management, technology, lifelong learning)
+  - title: 2023 ALA Standards for Accreditation of Master's Programs in Library and Information Studies (announcement)
+    publisher: American Library Association, Committee on Accreditation
+    url: https://www.ala.org/news/press-releases/2023/12/coa-announces-2023-ala-standards-accreditation-master-s-programs-library-and
+    used_for: rung 100 (the accredited master's degree as the professional credential)
+  - title: ALA/AASL/CAEP School Librarian Preparation Standards (2019)
+    publisher: American Association of School Librarians
+    url: https://www.ala.org/aasl/about/ed/recognition
+    used_for: rungs 70 to 100 by the school librarian route (learners and learning, planning instruction, reading engagement and information literacy, organization and access, leadership and advocacy)
+  - title: Teen Services Competencies for Library Staff
+    publisher: Young Adult Library Services Association (YALSA)
+    url: https://www.ala.org/yalsa/guidelines/yacompetencies
+    used_for: rungs 60 and 90 (programs for teens, youth engagement, equity of access, outcomes and assessment)
+  - title: Competencies for Librarians Serving Children in Libraries
+    publisher: Association for Library Service to Children (ALSC)
+    url: https://www.ala.org/alsc/edcareeers/alsccorecomps
+    used_for: rungs 40 and 90 (story time and children's services)
+  - title: Framework for Information Literacy for Higher Education
+    publisher: Association of College and Research Libraries (ACRL)
+    url: https://www.ala.org/acrl/standards/ilframework
+    used_for: rungs 50 and 70 (judging sources and teaching research)
+  - title: Guidelines for Behavioral Performance of Reference and Information Service Providers
+    publisher: Reference and User Services Association (RUSA)
+    url: https://www.ala.org/rusa/resources/guidelines/guidelinesbehavioral
+    used_for: rung 50 (the reference interview)
+  - title: Library Bill of Rights
+    publisher: American Library Association
+    url: https://www.ala.org/advocacy/intfreedom/librarybill
+    used_for: rungs 30, 60 and 80 (service to everyone, challenges to materials, intellectual freedom)
+  - title: Code of Ethics of the American Library Association
+    publisher: American Library Association
+    url: https://www.ala.org/tools/ethics
+    used_for: rungs 40 and 100 (patron privacy and professional ethics)
+  - title: Library Support Staff Certification (LSSC)
+    publisher: ALA-Allied Professional Association
+    url: https://ala-apa.org/lssc/
+    used_for: rung 60 (the support staff competency sets)
+  - title: Library, information and archive services assistant (ST0664), apprenticeship standard
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0664-v1-1
+    used_for: rungs 50 and 60 (front-line duties from lending and research help to cataloguing and collection care)
+  - title: Library Technicians (25-4031.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/25-4031.00
+    used_for: the first job at 40 and the work of rungs 40 to 60
+  - title: Becoming a Library Assistant or Technician
+    publisher: American Library Association
+    url: https://www.ala.org/educationcareers/careers/paths/assistant
+    used_for: the first job at 40 (high school students hired as assistants and trained on the job)
+  - title: Professional Knowledge and Skills Base (PKSB)
+    publisher: Chartered Institute of Library and Information Professionals (CILIP)
+    url: https://www.cilip.org.uk/learn-develop/professional-knowledge-skills-base-pksb/
+    used_for: calibration of rungs 60 to 100 against United Kingdom professional registration
+license: CC-BY-4.0
