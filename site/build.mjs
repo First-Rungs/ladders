@@ -1879,7 +1879,7 @@ write('terms', page({ title: 'Terms of use', desc: 'First Rungs is information, 
 <li><strong>Schemas, tools, the website's code and other code</strong> are licensed <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a>. Full text: <a href="${REPO}/blob/main/LICENSE-CODE">LICENSE-CODE</a>.</li></ul>
 <p>Contributions are licensed the same way (<a href="/contribute/">contribute</a>).</p>
 <h2 id="credit">How to credit</h2>
-<p>Name First Rungs, the ladder and its version, link to firstrungs.org, name the license, and say if you changed anything. Every ladder page ends with a ready citation. For example:</p>
+<p>Name First Rungs, the ladder and its version, link to firstrungs.org, name the license and link to it (creativecommons.org/licenses/by/4.0), and say if you changed anything. Every ladder page ends with a ready citation. For example:</p>
 <p class="cite">${esc(citation(ex))}</p>
 <p>If you adapt a ladder, add a line such as “Adapted from First Rungs; changes are ours.” Do not suggest that First Rungs reviewed, approved or endorses your program or product (<a href="/terms/">terms</a>).</p>
 <h2 id="data">Download the data</h2>
