@@ -2,7 +2,7 @@
 // Usage: node site/build.mjs  → writes site/dist/
 // Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
 import { ladderNeeds, needsTable, needsFilters, NEEDS_JS, NEEDS_PAGE_SIZE } from './needs-contributors.mjs';
-import { readFow, fowSection, fowWeeks, fowBanner, fowHeadJs, fowHomeSection, fowRow, FOW_JS, FOW_PATH } from './field-of-week.mjs';
+import { readFow, fowSection, fowWeeks, fowBanner, fowHeadJs, fowHomeSection, fowRow, FOW_JS, FOW_PATH, fowPaused } from './field-of-week.mjs';
 import { hasMaintainer } from './needs-contributors.mjs';
 import { careerProfiles } from './careers.mjs';
 import { creditSection, CREDIT_LINE, MAINTAIN_CREDIT } from './credit.mjs';
@@ -240,7 +240,7 @@ const FOW = (() => {
   const f = path.join(root, 'catalog', 'field-of-week.csv');
   const today = process.env.FR_TODAY || new Date().toISOString().slice(0, 10);
   const rows = fs.existsSync(f) ? readFow(fs.readFileSync(f, 'utf8')) : [];
-  const weeks = fowWeeks(rows, today).filter((r) => byId[r.ladder_id]).map((entry) => ({ entry, ladder: byId[entry.ladder_id], found: hasMaintainer(byId[entry.ladder_id]) }));
+  const weeks = fowPaused(root) ? [] : fowWeeks(rows, today).filter((r) => byId[r.ladder_id]).map((entry) => ({ entry, ladder: byId[entry.ladder_id], found: hasMaintainer(byId[entry.ladder_id]) }));
   const cur = weeks[0] || null;
   return { today, weeks, cur, bar: cur ? fowBanner({ ...cur, esc, ui }) : '', head: cur ? `<script>${fowHeadJs(cur.entry.week_start)}</script>` : '' };
 })();
@@ -1243,7 +1243,7 @@ const ZONE_DIAGRAM = `<figure class="diagram zonediagram">${zoneSvg('dg-wide', 7
 <figcaption>${ZONE_DIAGRAM_LABEL} The green line is one young person's climb in the field they chose.</figcaption></figure>`;
 
 // Audience text (ruled copy, 4 to 7 Dec 2026), shared by /how-it-works/ and the /parents/, /mentors/ and /programs/ pages.
-const FOR_PARENTS = `<p>Help your child choose a field early, climb past its first rungs before their first job, and ask someone you trust to confirm each step. Pick a ladder that fits what your child already loves, read a few rungs together, agree on the one they're on, and aim at the next. Every rung lists free and low-cost ways to learn. Keep your child's record in <a href="/apps/">the First Rungs web app</a>${APP_SOON}: you confirm the first rungs yourself, up to rung 30, and above that you ask a mentor you trust, through the app, to check each step.</p><p>You are your child's first mentor. Ask a master in the field once your child is moving on their own: a master's time is a significant favor, and most masters are glad to give it to a young person who is self-driven and persistent.</p>`;
+const FOR_PARENTS = `<p>Help your child choose a field early, climb past its first rungs before their first job, and ask someone you trust to confirm each step. Pick a ladder that fits what your child already loves, read a few rungs together, agree on the one they're on, and aim at the next. Every rung lists free and low-cost ways to learn. <a href="/mastery-arc/">The mastery arc</a> suggests when to explore and when to commit to one field. Keep your child's record in <a href="/apps/">the First Rungs web app</a>${APP_SOON}: you confirm the first rungs yourself, up to rung 30, and above that you ask a mentor you trust, through the app, to check each step.</p><p>You are your child's first mentor. Ask a master in the field once your child is moving on their own: a master's time is a significant favor, and most masters are glad to give it to a young person who is self-driven and persistent.</p>`;
 const FOR_MENTORS = `<p>A clear rubric for every step. Your checks matter most on the climb to mastery: watch, ask, then record yes or not yet. There are no feeds and no strangers. A learner who can say "I'm on this rung; help me reach the next" hands you a ready plan, and each can-do's one-line check tells you what to look for. When a family asks you for a <a href="/mentor-checks/">Mentor Check</a>, you open their link in a simple mentor app; nothing to sign up for.</p>`;
 const FOR_PROGRAMS = `<p>First Rungs is a free, open standard. A school, college, apprenticeship, club or training program may use any ladder as a shared measuring stick without asking permission.</p>`;
 write('how-it-works', page({ title: 'How it works', crumbs: HOME, body: `
@@ -1259,6 +1259,7 @@ ${ZONE_DIAGRAM}
 <ul class="zonelist"><li><b>Foundations, 0 to 50.</b> The knowledge and habits the chosen field rests on.</li>
 <li><b>Commit, 50 to 80.</b> Go deep in that field and climb past entry level, with mentors you trust checking each step.</li>
 <li><b>Master, 90 to 100.</b> Master level: what a highly capable 24-year-old professional can do. Starting early means getting there sooner.</li></ul>
+<p>How a young person moves through a field over the years, from exploring to committing to one field and climbing it, is described in <a href="/mastery-arc/">the mastery arc</a>.</p>
 <p><strong>Skill ladders are steps.</strong> A skill ladder covers one skill within a field, about the size of a single badge or course, and each one counts toward a rung on that field's ladder, so the climb toward mastery never starts over.</p>
 <h2 id="ladders">Ladders</h2><p>Every ladder makes two choices, and every rung is written so an observer can answer yes or no.</p>
 ${tableWrap(`<table><tr><td></td><th scope="col">Authored</th><th scope="col">Reference</th></tr>
@@ -1336,6 +1337,35 @@ ${audienceLinks([
   ['evidence', 'License and credit', 'CC BY 4.0 for ladders, Apache 2.0 for code, and how to credit.', '/license/'],
 ])}
 ${STATUS_NOTE}` }));
+// /mastery-arc/: published guidance, not part of the standard (Jordan, 7 Dec 2026; docs/MASTERY-ARC.md holds the same text).
+const ARC = [
+  ['Absorb', '0 to 3', 'Takes in the world: language, movement, music, people, places. There are no fields yet.', 'A rich, varied, safe environment, and adults who talk, read, sing and play with the child.'],
+  ['Explore', '4 to 11', 'Tries a range of fields on the lower rungs of their ladders and skill ladders, for the enjoyment of it, to find the ones worth narrowing to.', 'Variety and repeat exposure. Notice which fields your child returns to unprompted. No rung check-offs shown to the child.'],
+  ['Narrow', '12 to 15', 'Chooses a few fields and climbs skill ladders inside them, toward rung 50.', 'Mentors. Young people earn a mentor’s investment by showing persistence on the rungs they have already climbed.'],
+  ['Commit', '16 to 18', 'Invests deeply in one field and climbs past entry level toward master level.', 'First, line up the right expert mentors. A commitment can be re-opened later: it is a deep investment, not a vow.'],
+];
+write('mastery-arc', page({ title: 'The mastery arc', desc: 'How a young person comes to master a field: absorb the world, explore a range of fields, narrow to a few, then commit to one and climb it toward master level. Guidance for parents, mentors and programs.', crumbs: HOME, body: `
+<h1>The mastery arc</h1><p class="lede">How a young person comes to master a field: absorb the world, explore a range of fields, narrow to a few, then commit to one and climb it toward master level.</p>
+<p>The mastery arc is guidance for parents and caregivers, mentors and programs. It is not part of the standard: no ladder, rung or can-do depends on it.</p>
+${tableWrap(`<table><tr><th scope="col">Phase</th><th scope="col">Typical ages</th><th scope="col">What the young person does</th><th scope="col">What helps</th></tr>
+${ARC.map(([name, ages, does, helps]) => `<tr><th scope="row">${name}</th><td>${ages}</td><td>${does}</td><td>${helps}</td></tr>`).join('\n')}</table>`, 'The four phases of the mastery arc')}
+<h2 id="rules">How to use it</h2>
+<ul><li><b>One phase per field, not per child.</b> A 13-year-old may be committed to music performance, narrowing in engineering and exploring cooking, all at once. Skill ladders are climbed inside a field.</li>
+<li><b>Ages are typical, not gates.</b> Committing early is fine when your child chose the field after real exploration. Before about 16, committing to one field never means giving up exploring others.</li>
+<li><b>Explore is measured by enjoyment and repeat exposure,</b> not by rungs. While your child explores a field, keep rung check-offs out of sight; you may still note what they have done.</li>
+<li><b>Narrow and Commit use the ladders in full:</b> rungs, can-dos and <a href="/mentor-checks/">Mentor Checks</a>.</li>
+<li><b>Some fields reward an early start,</b> such as music performance, gymnastics and some languages. In those fields, narrowing may sensibly begin sooner.</li></ul>
+<h2 id="ladders">How the arc meets a field ladder</h2>
+${tableWrap(`<table><tr><th scope="col">Ladder zone</th><th scope="col">Rungs</th><th scope="col">Where it usually falls on the arc</th></tr>
+<tr><th scope="row">Foundations</th><td>0 to 50</td><td>Explore (the lower rungs of a range of fields) and Narrow (a few fields, toward 50)</td></tr>
+<tr><th scope="row">Commit</th><td>50 to 80</td><td>Commit, with mentors checking each step</td></tr>
+<tr><th scope="row">Master</th><td>90 to 100</td><td>Commit, carried on into the young adult years</td></tr></table>`, 'How the mastery arc meets the zones of a field ladder')}
+<p>See <a href="/how-it-works/#explore-commit-master">Foundations, commit, master</a>.</p>
+<h2 id="adopters">For apps and programs</h2><p>An app or program that follows the arc keeps one phase per field for each young person, set by the young person with their parent or caregiver. It shows Explore as variety and time spent, and Narrow and Commit as rungs climbed. First Rungs holds no data about children; the record stays with the family.</p>
+<h2 id="lineage">Where the ideas come from</h2><p>The wording is First Rungs’ own. The ideas behind it come from three bodies of work, which deserve the credit:</p>
+<ul><li><b>Jean Côté’s Developmental Model of Sport Participation</b>, with its sampling, specializing and investment years. Côté, J. (1999). The influence of the family in the development of talent in sport. <i>The Sport Psychologist</i>, 13(4), 395–417. Côté, J., Baker, J., and Abernethy, B. (2007). Practice and play in the development of sport expertise. In <i>Handbook of Sport Psychology</i> (3rd ed.), 184–202. Wiley.</li>
+<li><b>Benjamin Bloom’s study of talent development</b> in 120 people who reached world class in six fields. Bloom, B. S. (Ed.). (1985). <i>Developing Talent in Young People</i>. Ballantine Books.</li>
+<li><b>Maria Montessori’s absorbent mind</b> in the first years of life. Montessori, M. (1949). <i>The Absorbent Mind</i>.</li></ul>` }));
 
 // ---------- contribute: hub, forms (no account needed), and docs pages ----------
 const ladderOpts = ladders.map((l) => `<option value="${esc(l.id)}">${esc(l.name)}</option>`).join('');
