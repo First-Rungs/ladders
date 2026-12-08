@@ -8,7 +8,8 @@ The four pages already carry their main copy in `site/build.mjs`. This file supp
 
 - Lockup: first rungs · Automation is taking out the first career rungs. · Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery.
 - Purpose line: AI and robotics are taking over the entry-level work that used to be the first rungs of a career. First Rungs helps young people climb past those rungs in the field they choose, so they start work already past entry level.
-- Headline: What was your child born to do?
+- Homepage H1 and lede (ruled 7 Dec 2026, 5:26 PM): Get past the first rungs before the first job. Many entry-level jobs will be automated before your child grows up. Be their first career mentor: explore fields together, then find the expert who takes them to mastery.
+- Headline question (visitor video only since 7 Dec 2026, 5:26 PM): What was your child born to do?
 - Rallying line (About page only): Find what you were born to do.
 
 ## Page descriptions
@@ -17,7 +18,7 @@ For `<meta name="description">` and `og:description` (`desc` in `page()`). Each 
 
 | Page | Description |
 |---|---|
-| Home | Many of today's entry-level jobs are being automated. Open capability ladders from 0 to 100 help parents and expert mentors get young people past the first rungs of the field they choose. (7 Dec 2026, drawn from the ruled stakes paragraph; also the default share description. Over 155 characters so share previews carry the whole line.) |
+| Home | Many of today's entry-level jobs are being automated. Open capability ladders from 0 to 100 help parents and expert mentors get young people past the first rungs of the field they choose. (7 Dec 2026, drawn from the 12:27 PM stakes paragraph, which has since left the hero; kept by the 5:26 PM ruling; also the default share description. Over 155 characters so share previews carry the whole line.) |
 | /how-it-works | How First Rungs works: field ladders from 0 to 100, short skill ladders, can-dos a mentor can check, and records the family keeps. |
 | /about | First Rungs is an open standard of capability ladders for young people, so they start work past the first rungs of their field. Why it exists and who runs it. |
 | /contribute | Review a ladder, suggest a change, nominate an expert or map a credential. No account needed, and every reviewer is credited by name. |
