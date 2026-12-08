@@ -183,7 +183,7 @@ C4. [x] hvac-refrigeration (field, Trades & making; catalog priority 3, taken by
 
 ## Experiences catalog and mastery arc (Jordan, 7 Dec 2026)
 - [ ] E1. Experiences schema (`schema/experience.schema.json`) and check rules, per docs/EXPERIENCES.md. Independent review.
-- [ ] E2. Pilot batch: 20 experiences from the founder's donated catalog, rewritten in First Rungs' voice and linked to rungs (Skiing, Snowboarding, Wilderness Skills, Family History, Reading). Held until Jordan's written contribution (docs/EXPERIENCES.md, "Before the import").
+- [ ] E2. Pilot batch: 20 experiences from the founder's donated catalog, rewritten in First Rungs' voice and linked to rungs (Skiing, Snowboarding, Wilderness Skills, Family History, Reading). Held until the catalog owner's written grant (docs/EXPERIENCES.md, "Before the import").
 - [ ] E3. Experiences on ladder and rung pages, and in the feed. After E2 passes review.
 - [ ] E4. Early-start flag on field ladders (`early_start: true`; music performance, gymnastics, some languages first), shown on /mastery-arc/ and ladder pages.
 - [ ] E5. Intro video (docs/VIDEOS.md, "FirstRungs.org intro video"): script JSON and render, after Jordan picks narration.

@@ -1350,9 +1350,9 @@ write('mastery-arc', page({ title: 'The mastery arc', desc: 'How a young person 
 ${tableWrap(`<table><tr><th scope="col">Phase</th><th scope="col">Typical ages</th><th scope="col">What the young person does</th><th scope="col">What helps</th></tr>
 ${ARC.map(([name, ages, does, helps]) => `<tr><th scope="row">${name}</th><td>${ages}</td><td>${does}</td><td>${helps}</td></tr>`).join('\n')}</table>`, 'The four phases of the mastery arc')}
 <h2 id="rules">How to use it</h2>
-<ul><li><b>One phase per field, not per child.</b> A 13-year-old may be committed to music performance, narrowing in engineering and exploring cooking, all at once. Skill ladders are climbed inside a field.</li>
+<ul><li><b>One phase per field, not per child.</b> A 13-year-old may be committed to music performance, narrowing in engineering and exploring cooking, all at once. Skill ladders are climbed inside a field; they do not have phases of their own.</li>
 <li><b>Ages are typical, not gates.</b> Committing early is fine when your child chose the field after real exploration. Before about 16, committing to one field never means giving up exploring others.</li>
-<li><b>Explore is measured by enjoyment and repeat exposure,</b> not by rungs. While your child explores a field, keep rung check-offs out of sight; you may still note what they have done.</li>
+<li><b>Explore is measured by enjoyment and repeat exposure,</b> not by rungs. While your child explores a field, keep rung check-offs out of your child’s sight; you may still note what they have done.</li>
 <li><b>Narrow and Commit use the ladders in full:</b> rungs, can-dos and <a href="/mentor-checks/">Mentor Checks</a>.</li>
 <li><b>Some fields reward an early start,</b> such as music performance, gymnastics and some languages. In those fields, narrowing may sensibly begin sooner.</li></ul>
 <h2 id="ladders">How the arc meets a field ladder</h2>
@@ -1363,9 +1363,9 @@ ${tableWrap(`<table><tr><th scope="col">Ladder zone</th><th scope="col">Rungs</t
 <p>See <a href="/how-it-works/#explore-commit-master">Foundations, commit, master</a>.</p>
 <h2 id="adopters">For apps and programs</h2><p>An app or program that follows the arc keeps one phase per field for each young person, set by the young person with their parent or caregiver. It shows Explore as variety and time spent, and Narrow and Commit as rungs climbed. First Rungs holds no data about children; the record stays with the family.</p>
 <h2 id="lineage">Where the ideas come from</h2><p>The wording is First Rungs’ own. The ideas behind it come from three bodies of work, which deserve the credit:</p>
-<ul><li><b>Jean Côté’s Developmental Model of Sport Participation</b>, with its sampling, specializing and investment years. Côté, J. (1999). The influence of the family in the development of talent in sport. <i>The Sport Psychologist</i>, 13(4), 395–417. Côté, J., Baker, J., and Abernethy, B. (2007). Practice and play in the development of sport expertise. In <i>Handbook of Sport Psychology</i> (3rd ed.), 184–202. Wiley.</li>
-<li><b>Benjamin Bloom’s study of talent development</b> in 120 people who reached world class in six fields. Bloom, B. S. (Ed.). (1985). <i>Developing Talent in Young People</i>. Ballantine Books.</li>
-<li><b>Maria Montessori’s absorbent mind</b> in the first years of life. Montessori, M. (1949). <i>The Absorbent Mind</i>.</li></ul>` }));
+<ul><li><b>Jean Côté’s Developmental Model of Sport Participation</b>, with its sampling, specializing and investment years. Côté, J. (1999). The influence of the family in the development of talent in sport. <i>The Sport Psychologist</i>, 13(4), 395–417. Côté, J., Baker, J., and Abernethy, B. (2007). Practice and play in the development of sport expertise. In G. Tenenbaum and R. C. Eklund (Eds.), <i>Handbook of Sport Psychology</i> (3rd ed., pp. 184–202). Wiley.</li>
+<li><b>Benjamin Bloom’s study of talent development</b> in 120 people who reached world class in six fields, and its early, middle and later years. Bloom, B. S. (Ed.). (1985). <i>Developing Talent in Young People</i>. Ballantine Books.</li>
+<li><b>Maria Montessori’s absorbent mind</b> in the first years of life. Montessori, M. (1949). <i>The Absorbent Mind</i>. Theosophical Publishing House.</li></ul>` }));
 
 // ---------- contribute: hub, forms (no account needed), and docs pages ----------
 const ladderOpts = ladders.map((l) => `<option value="${esc(l.id)}">${esc(l.name)}</option>`).join('');
