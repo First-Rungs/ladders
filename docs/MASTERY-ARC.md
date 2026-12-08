@@ -39,4 +39,4 @@ The arc is First Rungs' own wording. It draws on three bodies of work, which des
 
 - **Jean Côté's Developmental Model of Sport Participation**, with its sampling, specializing and investment years. Côté, J. (1999). The influence of the family in the development of talent in sport. *The Sport Psychologist*, 13(4), 395–417. Côté, J., Baker, J., & Abernethy, B. (2007). Practice and play in the development of sport expertise. In G. Tenenbaum & R. C. Eklund (Eds.), *Handbook of Sport Psychology* (3rd ed., pp. 184–202). Wiley.
 - **Benjamin Bloom's study of talent development** in 120 people who reached world class in six fields, and its early, middle and later years. Bloom, B. S. (Ed.). (1985). *Developing Talent in Young People*. Ballantine Books.
-- **Maria Montessori's absorbent mind** in the first years of life. Montessori, M. (1949). *The Absorbent Mind*.
+- **Maria Montessori's absorbent mind** in the first years of life. Montessori, M. (1949). *The Absorbent Mind*. Theosophical Publishing House.

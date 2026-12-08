@@ -222,7 +222,7 @@ test('row layout: both statuses sit on the card corner (absolute), so every card
   assert.match(css, /\.fow-item\{flex:0 0 [^;]+;/, 'every item has the same fixed width');
 });
 
-test('pause switch: site/field-of-week.json hides the feature unless FR_FOW_PREVIEW=1; a missing or broken file never pauses', () => {
+test('pause switch: site/field-of-week.json hides the feature unless FR_FOW_PREVIEW=1; no file never pauses, a broken file fails closed', () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fow-pause-'));
   fs.mkdirSync(path.join(dir, 'site'));
   assert.equal(fowPaused(dir, {}), false, 'no file: not paused');
@@ -232,6 +232,8 @@ test('pause switch: site/field-of-week.json hides the feature unless FR_FOW_PREV
   fs.writeFileSync(path.join(dir, 'site', 'field-of-week.json'), '{"paused": false}');
   assert.equal(fowPaused(dir, {}), false);
   fs.writeFileSync(path.join(dir, 'site', 'field-of-week.json'), 'not json');
-  assert.equal(fowPaused(dir, {}), false);
+  assert.equal(fowPaused(dir, {}), true, 'a broken file keeps the pause on');
+  fs.writeFileSync(path.join(dir, 'site', 'field-of-week.json'), '{}');
+  assert.equal(fowPaused(dir, {}), true, 'only an explicit false lifts it');
   fs.rmSync(dir, { recursive: true, force: true });
 });

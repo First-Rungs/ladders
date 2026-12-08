@@ -20,7 +20,7 @@ import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
 import { parseCsv } from '../site/questionnaire.mjs';
 import { ladderNeeds } from '../site/needs-contributors.mjs';
-import { readFow, weekStartOn, recentlyFeatured, FOW_COLUMNS, DATE } from '../site/field-of-week.mjs';
+import { readFow, weekStartOn, recentlyFeatured, FOW_COLUMNS, DATE, fowPaused } from '../site/field-of-week.mjs';
 import { careerProfiles } from '../site/careers.mjs';
 import { loadRecentCounts, refreshRequestCounts } from './request-counts.mjs';
 
@@ -94,6 +94,11 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const pick = list[0].ladder;
   const rank = list[0].need;
   console.log(`Pick: ${pick.name} (${pick.id}).`);
+  if (args.includes('--add') && fowPaused(ROOT)) {
+    // Paused (site/field-of-week.json, Jordan 7 Dec 2026): add no rows, so the 8-week skip rule is not spent on hidden weeks.
+    console.log('Field of the week is paused (site/field-of-week.json); no row added.');
+    process.exit(0);
+  }
   if (args.includes('--add')) {
     const seek = (opt('--seek') || '').trim();
     if (!seek) { console.error('--add needs --seek "<who First Rungs is looking for in this field>"'); process.exit(1); }
