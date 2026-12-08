@@ -7,7 +7,7 @@ Authoritative sources (read only if you need more than this page):
 - Ladder Template & Authoring Process: https://claude.ai/artifact/8uN3cJfGtLCzo3QWUrP3AY (node 87f9f0cd-36f9, container 3fff9db7-f3d9-4018-9ef0-5ba961dd4491)
 
 ## What First Rungs is
-Open source standard (firstrungs.org, GitHub org First-Rungs, repo `ladders`) of capability ladders for every field, 0 to 100, for children and teens of K–12 age, their parents and caregivers, and mentors; usable as a measuring stick for any school, college, apprenticeship or training program. Thesis: AI and robots are taking the first rungs of more careers every year; First Rungs helps young people find what they were born to do and climb its first rungs early.
+Open source standard (firstrungs.org, GitHub org First-Rungs, repo `ladders`) of capability ladders for every field, 0 to 100, for children and teens of K–12 age, their parents and caregivers, and mentors; usable as a measuring stick for any school, college, apprenticeship or training program. Thesis: entry-level work is being automated in more careers every year; First Rungs helps young people find what they were born to do and climb its first rungs early.
 
 ## The model (all ruled by Jordan)
 - **Scale:** 0 = knows nothing. **100 = master level**: what a highly capable 24-year-old can do — master's-degree depth in knowledge fields, master-craftsperson (master's license) skill in the trades. Learners can climb past 100.

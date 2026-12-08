@@ -636,9 +636,9 @@ const AUDIENCES = [
 
 // Why First Rungs (Jordan, 6 Dec 2026): the aim is to begin a career already past the first rungs.
 const WHY_POINTS = [
-  ['AI and robots are taking the first rungs.', 'The beginner work that used to teach a trade or a profession is going first.'],
-  ['The work left rewards real mastery.', 'Judging, directing and improving what machines do takes deep skill, not a first try.'],
-  ['The aim is to begin a career already past the first rungs.', 'A young person who chooses a field early and climbs it with mentors the family trusts can start work past entry level.'],
+  ['Entry-level work is being automated.', 'The beginner tasks that used to teach a trade are going first.'],
+  ["What's left rewards mastery.", 'Judging and improving what machines do takes deep skill.'],
+  ['So start early, with mentors.', 'A young person who climbs a field early starts work past entry level.'],
 ];
 
 const FOUNDER_QUOTE = 'The first rungs of many careers are disappearing, and children can\'t wait until their twenties to start climbing toward mastery.';
@@ -1242,7 +1242,7 @@ write('how-it-works', page({ title: 'How it works', crumbs: HOME, body: `
 ${pillarList()}
 <h2 id="for">Who it is for</h2>
 <ul class="paths">${AUDIENCES.map(([icon, who, line, href]) => `<li><a class="path" href="${href}">${ui(icon, 28)}<b>${who}</b><span>${line}</span></a></li>`).join('')}</ul>
-<h2 id="explore-commit-master"><span id="zones"></span>Foundations, commit, master</h2><p>AI and robots are taking the first rungs of the job market, and the work that is left rewards real mastery. The aim is for a young person to start work already past the first rungs of the field they choose. So every field ladder runs all the way to master level, and its 0 to 100 track has three zones.</p>
+<h2 id="explore-commit-master"><span id="zones"></span>Foundations, commit, master</h2><p>Entry-level work is being automated, and the work that is left rewards real mastery. The aim is for a young person to start work already past the first rungs of the field they choose. So every field ladder runs all the way to master level, and its 0 to 100 track has three zones.</p>
 ${ZONE_DIAGRAM}
 <ul class="zonelist"><li><b>Foundations, 0 to 50.</b> The knowledge and habits the chosen field rests on.</li>
 <li><b>Commit, 50 to 80.</b> Go deep in that field and climb past entry level, with mentors you trust checking each step.</li>
@@ -1717,7 +1717,7 @@ ${tableWrap(`<table><tr><th scope="col">Ladder</th><th scope="col">Maintainers</
 write('about', page({ title: 'About', crumbs: HOME, body: `
 <h1>About First Rungs</h1><p class="lede">Find what you were born to do.</p>
 <h2 id="why">Why First Rungs</h2><p>For generations, people learned a trade or a profession in entry-level work: the first rungs of a career. AI and robots now do much of that work, and employers hire fewer beginners to learn on the job. First Rungs exists so that young people do not depend on those rungs. Each ladder shows what a field takes, from knowing nothing to master level, and most field ladders show <a href="/glossary/#first-job">where a first job starts</a>. A young person chooses a field, climbs it with mentors the family trusts, and starts work already past the first rungs.</p>
-<p>AI and robots are taking the first rungs of more careers every year, and climbing higher as they grow more capable. First Rungs is an open source project that defines clear, checkable capability ladders for every field, from knowing nothing to master level, for children and teens, their parents and caregivers, and their mentors. Any school, college, apprenticeship or training program can use them as a measuring stick.</p>
+<p>Entry-level work is being automated, in more careers every year. First Rungs is an open source project that defines clear, checkable capability ladders for every field, from knowing nothing to master level, for children and teens, their parents and caregivers, and their mentors. Any school, college, apprenticeship or training program can use them as a measuring stick.</p>
 <p>It stands on three pillars: <strong>ladders</strong> that show what mastery takes; <strong>Mentor Checks</strong>, an open way for someone a parent trusts to confirm each step; and <strong>portable records</strong> the family keeps, in any app. First Rungs holds nothing that identifies a child: checks travel between the family's app and the mentor's app, never through us. <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
 <p>We point to the leading institutions in every field and never take their credit. Ladders are licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. No accounts, and nothing that identifies a child, are collected on this site. We count visits with cookieless <a href="/terms/#privacy">Plausible Analytics</a>, which collects no personal data, and never on Climb Card pages.</p>
 <h2 id="who">Who we are</h2>
