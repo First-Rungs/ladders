@@ -84,10 +84,14 @@ export const FOW_PATH = '/field-of-the-week/';
 
 // Pause switch (Jordan, 7 Dec 2026): site/field-of-week.json {"paused": true} hides the bar, the home section and
 // /field-of-the-week/ on every build. Nothing is deleted: catalog/field-of-week.csv keeps its rows and the Sunday run
-// keeps adding them. FR_FOW_PREVIEW=1 shows it anyway, for previews. Lift the pause by setting "paused": false.
+// keeps adding them. FR_FOW_PREVIEW=1 shows it anyway, for previews. Lift the pause by setting "paused": false
+// (or deleting the file); only an explicit false lifts it while the file is there.
 export function fowPaused(root, env = process.env) {
   if (env.FR_FOW_PREVIEW === '1') return false;
-  try { return JSON.parse(fs.readFileSync(path.join(root, 'site', 'field-of-week.json'), 'utf8')).paused === true; } catch (e) { return false; }
+  const f = path.join(root, 'site', 'field-of-week.json');
+  if (!fs.existsSync(f)) return false;
+  // A file that is present but unreadable fails closed (paused), so a bad edit never brings the call back by accident.
+  try { return JSON.parse(fs.readFileSync(f, 'utf8')).paused !== false; } catch (e) { return true; }
 }
 export const FOW_DISMISS_KEY = 'fr-fow-dismissed';
 
