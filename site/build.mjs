@@ -1298,7 +1298,7 @@ ${audienceLinks([
 <ul><li><strong>Rungs, not ages.</strong> Rungs are placed by what a learner can do, never by age. See <a href="/glossary/#rungs-not-ages">rungs, not ages</a>.</li>
 <li><strong>Safety first.</strong> Some can-dos carry a Safety Gate: a can-do a qualified adult confirms first. <a href="/safety/">About Safety Gates</a>.</li>
 <li><strong>Parents choose the mentor.</strong> First Rungs never matches mentors with children and never carries messages between them.</li>
-<li><strong>Nothing about your child.</strong> No accounts, and nothing that identifies a child, are collected on this site. <a href="/privacy/">Privacy</a>.</li></ul>
+<li><strong>Nothing that identifies your child.</strong> No accounts, no names and nothing that identifies a child are collected on this site. <a href="/privacy/">Privacy</a>.</li></ul>
 ${STATUS_NOTE}` }));
 write('mentors', page({ title: 'For mentors and teachers', desc: AUDIENCES[2][2], crumbs: audienceCrumbs, body: `
 <h1>For mentors and teachers</h1><p class="lede">${AUDIENCES[2][2]}</p>
