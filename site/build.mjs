@@ -22,6 +22,7 @@ import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, dom
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
 import { rankConnectors, reviewerRecords } from '../tools/connectors.mjs';
 import { refreshRequestCounts, loadRequestCounts, requestsFor, formatRequests, REQUEST_JS } from '../tools/request-counts.mjs';
+import { refreshAdoptCounts, loadAdoptCounts, adoptTotal, adoptersLine } from '../tools/adopt-counts.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
@@ -125,6 +126,10 @@ const ANALYTICS_MARK = '<!--@ANALYTICS-->';
 // Totals come from tools/request-counts.mjs (catalog/request-counts.json) and show as approximate counts.
 await refreshRequestCounts({ root });
 const REQUESTS = loadRequestCounts(root);
+// "Count me in" (Jordan, 9 Dec 2026): opt-in, anonymous totals from api/adopt.js, summed by tools/adopt-counts.mjs.
+// One line on /developers/ and in the homepage adopters band; empty, so hidden, until the total is at least 1.
+await refreshAdoptCounts({ root });
+const ADOPTERS_LINE = adoptersLine(adoptTotal(loadAdoptCounts(root)));
 const requestButton = (kind, id, { label, name, small = false }) => {
   const count = formatRequests(requestsFor(REQUESTS, kind, id));
   return `<span class="req${small ? ' sm' : ''}"><button type="button" class="reqbtn" data-req-kind="${kind}" data-req-id="${esc(id)}" aria-pressed="false">${ui('contribute', small ? 16 : 20)}<span data-req-label>${esc(label)}</span>${name ? vh(` for ${esc(name)}`) : ''}</button>${count ? `<span class="reqn">${count}</span>` : ''}</span>`;
@@ -440,7 +445,7 @@ ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
 <nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>${FOW_BAR_MARK}
 <main id="main"><div class="wrap">${wide ? '' : '<div class="col">'}${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}${wide ? '' : '</div>'}</div></main>
-<footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="/license/">License: CC BY 4.0 / Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="${REPO}">Source</a></p><p class="fsocial"><a href="${FACEBOOK_GROUP}" rel="noopener" aria-label="First Rungs Facebook group" title="First Rungs Facebook group">${ui('facebook', 20)}</a></p></div></footer>
+<footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="/license/">License: CC BY 4.0 / Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="/developers/">Developers</a> · <a href="${REPO}">Source</a></p><p class="fsocial"><a href="${FACEBOOK_GROUP}" rel="noopener" aria-label="First Rungs Facebook group" title="First Rungs Facebook group">${ui('facebook', 20)}</a></p></div></footer>
 <script>${THEME_JS}${FOW.cur ? FOW_JS : ''}</script>${SITE_UI_MARK}
 </body></html>`;
 }
@@ -737,6 +742,7 @@ const adoptCard = `<li class="orgcard join"><span class="orgbanner plain" aria-h
 const ADOPTERS_HINT = 'A listing is credit only. Adopters and backers have no say in what the ladders contain, and First Rungs has not reviewed or endorsed their programs.';
 const adoptersBand = (list = adopters) => `<section class="hsec adopters-sec" aria-labelledby="adopters-h"><h2 id="adopters-h">Adopters and backers</h2>
 <p class="sub">Schools, programs and apps that use First Rungs, and the organizations that support it.</p>
+${ADOPTERS_LINE ? `<p class="adopt-count">${esc(ADOPTERS_LINE)}. <a href="/developers/#count-me-in">Count yours in</a></p>` : ''}
 <div class="pstrip orgstrip" role="region" aria-label="Adopters and backers" tabindex="0"><ul>${list.map(adopterCard).join('')}${adoptCard}</ul></div>
 <p class="hint">${ADOPTERS_HINT}</p>
 <p><a href="/apps/">See the apps built on First Rungs</a></p></section>`;
@@ -1430,7 +1436,7 @@ write('apps', page({ wide: true, title: 'Apps', desc: 'Apps built on First Rungs
 <h1>Apps built on First Rungs</h1><p class="lede">Any app can use the ladders and the open protocols. These are the apps that do, so your family can choose the one that fits.</p>
 <ul class="orggrid">${FR_APP_CARD}${apps.map(appCard).join('')}</ul>
 <p class="hint">A listing means First Rungs leadership has checked the app against <a href="/apps/submit/#criteria">its review criteria</a>. It is not an endorsement, and each app's maker is responsible for its own privacy duties. Apps that keep learner records use the open format, so a family can move its records between them.</p>
-<p class="hint">Make an app? <a href="/apps/submit/">Submit it for review</a>.</p>` }));
+<p class="hint">Make an app? <a href="/developers/">Build First Rungs into it</a>, then <a href="/apps/submit/">submit it for review</a>.</p>` }));
 
 write(FORMS.app.page, page({ title: 'Submit an app', desc: 'For app makers: how First Rungs leadership reviews apps built on the ladder feed, learner records and Mentor Checks, and how to submit one.', crumbs: `${HOME} / <a href="/apps/">Apps</a>`, body: `
 <h1>Submit an app</h1><p class="lede">For app makers. Any app can use the ladders and the open protocols without asking. To be listed on <a href="/apps/">Apps built on First Rungs</a>, submit it for review.</p>
@@ -1590,14 +1596,77 @@ docPage('contribute/guide', 'CONTRIBUTING.md', 'Contributing guide', `${HOME} / 
 docPage('conduct', 'CODE_OF_CONDUCT.md', 'Code of conduct', HOME);
 docPage('governance', 'GOVERNANCE.md', 'Governance', HOME);
 
-write('developers', page({ title: 'Developers', crumbs: HOME, body: `
-<h1>Developers</h1><p class="lede">Every ladder is plain files in an open repository, licensed for reuse. Mentor Checks are an open protocol on top.</p>
-<p>Each ladder is a folder with a <code>ladder.yaml</code> header and one Markdown page per rung, checked against open JSON Schemas on every change. Ladders are <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; schemas and code are <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. Can-do IDs are permanent within a major version, so apps and programs can rely on them.</p>
-<h2>Keep your app in sync</h2><p>Every published ladder is available as JSON at <a href="/feed/v1/index.json">/feed/v1/index.json</a>, rebuilt whenever a ladder changes. Poll it daily, compare each ladder's <code>content_hash</code>, and follow the version contract: patch is wording, minor adds can-dos or rungs, major re-scales and ships a map from old can-do IDs to new ones so you can move earned credit. Changes to the feed's format are announced in public at least 30 days ahead. <a href="${REPO}/blob/main/docs/FEED.md">Read the feed guide</a>.</p>
-<h2>Mentor Checks</h2><p>An open protocol lets any app ask a trusted adult to check can-dos and get back a signed record the family keeps. First Rungs holds nothing that identifies a child and runs no server in between.</p>
-<p class="helprow"><a href="/developers/mentor-checks/">${ui('next', 20)}Adopt Mentor Checks in your product</a><a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">${ui('summary', 20)}Read the spec (Draft v0.1)</a><a href="/mentor-checks/">${ui('mentor-check', 20)}How it works for families</a></p>
-<p>Climb Cards show a child's mentor-checked rungs anywhere, with one script tag. <a href="/card/demo/">Demo and widget</a> · <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md#12-climb-card-portable-display">Spec</a>.</p>
-<p><a href="${REPO}">The repository</a> · <a href="${REPO}/blob/main/ladders/README.md">File format</a> · <a href="${REPO}/tree/main/schema">Schemas</a> · <a href="/contribute/guide/">Contributing guide</a></p>` }));
+// ---------- /developers/: one-stop integration kit (dev/integration-kit, 9 Dec 2026) ----------
+// The code shown is the "quickstart" region of docs/examples/family-os-quickstart.mjs, which
+// tests/first-rungs-client.test.mjs runs against local fixtures. The client library is served from
+// clients/js/first-rungs.mjs at /clients/first-rungs.mjs (copied below, after site/public).
+const FAMILY_QS_FILE = 'docs/examples/family-os-quickstart.mjs';
+const familyQs = (() => {
+  const m = fs.readFileSync(path.join(root, FAMILY_QS_FILE), 'utf8').match(/\/\/ #region quickstart\n([\s\S]*?)\/\/ #endregion quickstart/);
+  if (!m) throw new Error(`${FAMILY_QS_FILE}: missing region quickstart`);
+  const lines = m[1].replace(/\n+$/, '').split('\n');
+  const indent = Math.min(...lines.filter((l) => l.trim()).map((l) => l.match(/^ */)[0].length));
+  return lines.map((l) => l.slice(indent)).join('\n').replace(', ...feed', ''); // feed: the example's test hook
+})();
+const CLIENT_URL = 'https://firstrungs.org/clients/first-rungs.mjs';
+const FR_CREDIT = 'Ladders from First Rungs, firstrungs.org, CC BY 4.0';
+const ADOPT_OPTIONS = [['family-system', 'A family system', 'your own family dashboard or app, private'], ['program', 'A school or program', 'a class, club, co-op or training program'], ['public-app', 'A public app', 'an app other families can use'], ['other', 'Something else', '']];
+// The "Count me in" form: posts {type} (and, for a public app, an optional name and URL) to /api/adopt/.
+// Opt-in only; it remembers on this device that it was sent, so a second visit shows the thank-you instead.
+const ADOPT_JS = `(function(){var f=document.getElementById('cmi');if(!f)return;var msg=document.getElementById('cmi-msg'),pub=f.querySelector('.cmi-pub');
+function sync(){var t=(f.querySelector('input[name=type]:checked')||{}).value;pub.disabled=t!=='public-app';pub.hidden=t!=='public-app'}
+function said(t){msg.textContent=t}
+try{if(localStorage.getItem('fr-count-me-in')){said('You are counted. Thank you.')}}catch(e){}
+f.addEventListener('change',sync);sync();
+f.addEventListener('submit',function(e){e.preventDefault();var t=(f.querySelector('input[name=type]:checked')||{}).value;if(!t){said('Choose the kind of use first.');return}
+var b={type:t};if(t==='public-app'){var n=f.elements.name.value.trim(),u=f.elements.url.value.trim();if(n)b.name=n;if(u)b.url=u}
+var btn=f.querySelector('button');btn.disabled=true;said('Sending…');
+fetch('/api/adopt/',{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify(b)}).then(function(r){return r.json().catch(function(){return{}}).then(function(j){
+if(r.ok&&j.ok!==false){try{localStorage.setItem('fr-count-me-in','1')}catch(e){}said(j.name||b.name?'You are counted. Your app goes to First Rungs leadership for review before any listing. Thank you.':'You are counted. Thank you.')}
+else{btn.disabled=false;said(j.error||'This could not be sent just now. Please try again later.')}})}).catch(function(){btn.disabled=false;said('This could not be sent just now. Please try again later.')})})})();`;
+write('developers', page({ title: 'Build First Rungs into your app', desc: 'For developers: the ladder feed, Mentor Checks and portable learner records in one place, with a zero-dependency JavaScript client, a runnable example, schemas and specs.', crumbs: HOME, body: `
+<h1>Build First Rungs into your app</h1>
+<p class="lede">Open ladders, Mentor Checks and portable learner records, for any app a family uses, from a private family dashboard to a public app. Free, with no account, key or permission needed.</p>
+${ADOPTERS_LINE ? `<p class="adopt-count">${esc(ADOPTERS_LINE)}. <a href="#count-me-in">Count yours in</a></p>` : ''}
+<h2 id="pillars">${ui('feed', 24)}Three parts</h2>
+<ul><li><strong>Ladders</strong>: every published ladder as static JSON at <a href="/feed/v1/index.json">/feed/v1/</a>, with permanent can-do IDs and a version contract. <a href="${REPO}/blob/main/docs/FEED.md">Feed guide</a>.</li>
+<li><strong>Mentor Checks</strong>: an open protocol for asking a trusted adult to confirm can-dos and getting back a signed record (Draft v0.1). <a href="/developers/mentor-checks/">Adoption guide</a>.</li>
+<li><strong>Learner records</strong>: one file per child, kept by the family, holding parent checks and Mentor Check records, which moves between apps (Draft v0.1). <a href="${REPO}/blob/main/docs/LEARNER-RECORD.md">Spec</a>.</li></ul>
+<h2 id="quickstart">${ui('next', 24)}Quick start</h2>
+<ol><li><strong>Sync the feed by <code>content_hash</code>.</strong> Fetch <code>index.json</code> at least once a day and fetch a ladder again only when its hash changes. A ladder that leaves the index is withdrawn: hide it, and keep any credit on record.</li>
+<li><strong>Show a ladder with its status.</strong> Every ladder is Draft, Under review or Expert reviewed, and an app that shows a ladder must show its status. A Draft has been checked but not yet reviewed by named experts.</li>
+<li><strong>Keep one learner record per child, on the family's device.</strong> It holds a random ID and a nickname the parent chooses, nothing else about the child. A parent checks can-dos up to the parent ceiling, rung 30, and affirms any Safety Gate first.</li>
+<li><strong>Request Mentor Checks for higher rungs.</strong> Above rung 30, only a Mentor Check counts. Your app signs a request, a mentor the family knows answers it, and the signed record joins the learner record. <a href="/developers/mentor-checks/">How to add Mentor Checks</a>.</li></ol>
+<h3 id="client">The client library</h3>
+<p><a href="${REPO}/blob/main/clients/js/first-rungs.mjs">clients/js/first-rungs.mjs</a> does steps 1 to 3: one file of plain JavaScript with no dependencies, for browsers, Node 18 or newer and Deno. Copy it into your app, or import it from <code>${CLIENT_URL}</code>. There is no package to install. <a href="${REPO}/blob/main/clients/js/README.md">Read the README</a>.</p>
+<pre class="code" tabindex="0" aria-label="Code: quick start"><code>${esc(`import * as fr from '${CLIENT_URL}';\n\n`)}${esc(familyQs.replace(/\b(syncLadders|memoryStore|storedLadder|canDos|newAppKeys|newLearnerRecord|addParentCheck|progress|exportRecord|validate|STATUS_LABEL|CREDIT)\b/g, 'fr.$1'))}</code></pre>
+<p class="hint">This is <a href="${REPO}/blob/main/${FAMILY_QS_FILE}">${FAMILY_QS_FILE}</a>, a runnable example: it syncs two ladders, starts a learner record, adds a parent check, prints progress and writes the record file. Run it with <code>node ${FAMILY_QS_FILE}</code>.</p>
+<h2 id="license">${ui('summary', 24)}License and credit</h2>
+<p>The ladders are <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Wherever your app shows them, show this credit line:</p>
+<p class="credit-line"><code>${FR_CREDIT}</code></p>
+<p>Schemas, examples and code are <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. Using First Rungs does not mean First Rungs has reviewed or endorsed your app, and you may not say that it has.</p>
+<h2 id="reference">${ui('evidence', 24)}Specs, schemas and examples</h2>
+<ul><li>Specs: <a href="${REPO}/blob/main/docs/FEED.md">ladder feed</a>, <a href="${REPO}/blob/main/docs/LEARNER-RECORD.md">learner records and parent checks</a> (Draft v0.1), <a href="${REPO}/blob/main/docs/MENTOR-CHECKS.md">Mentor Checks</a> (Draft v0.1).</li>
+<li>Schemas (JSON Schema 2020-12): <a href="${REPO}/blob/main/schema/learner-record.schema.json">learner record</a>, <a href="${REPO}/blob/main/schema/parent-check.schema.json">parent check</a>, <a href="${REPO}/blob/main/schema/mentor-check-request.schema.json">check request</a>, <a href="${REPO}/blob/main/schema/mentor-check-record.schema.json">check record</a>, <a href="${REPO}/blob/main/schema/climb-card.schema.json">Climb Card</a>, <a href="${REPO}/tree/main/schema">all schemas</a>.</li>
+<li>Examples, signed with throwaway keys: <a href="${REPO}/blob/main/docs/examples/learner-record.example.json">learner record</a>, <a href="${REPO}/blob/main/docs/examples/parent-check.example.json">parent check</a>, <a href="${REPO}/tree/main/docs/examples">all examples</a>.</li>
+<li>Climb Cards show a child's mentor-checked rungs anywhere, with one script tag: <a href="/card/demo/">demo and widget</a>.</li>
+<li>Ladder source files: <a href="${REPO}/blob/main/ladders/README.md">file format</a> and <a href="${REPO}">the repository</a>.</li></ul>
+<h2 id="privacy">${ui('safety', 24)}Privacy</h2>
+<p>First Rungs holds nothing that identifies a child. It runs no account, sync or relay server, and the feed is static files. Learner records live on the family's devices and move only as files the parent chooses to send; never send one to First Rungs. An app that holds learner records follows the <a href="${REPO}/blob/main/docs/LEARNER-RECORD.md#rules-for-apps-that-hold-learner-records">holder rules</a> and the <a href="/developers/mentor-checks/#musts">child safety and privacy duties</a>, including the children's privacy laws that apply to it.</p>
+<h2 id="changes">${ui('feed', 24)}Changes to the feed format</h2>
+<p>First Rungs announces every change to the feed's format at least 30 days before it reaches the live feed, as a public issue whose title starts "Feed format:" (<a href="${REPO}/issues?q=%22Feed+format%3A%22">see them</a>). New fields may be added after notice, so read the fields you need and ignore the rest. A breaking change would ship as <code>/feed/v2/</code> alongside <code>v1</code>. Ladder content follows the <a href="${REPO}/blob/main/docs/FEED.md#the-version-contract">version contract</a>: patch for wording, minor for additions, major for re-scaling with a <code>rescale_map</code>.</p>
+<h2 id="listed">${ui('nominate', 24)}Get listed on Apps</h2>
+<p>A public app can be listed on <a href="/apps/">Apps built on First Rungs</a>. <a href="/apps/submit/">Submit it for review</a> (the form becomes a public issue), or open a pull request that adds it to <a href="${REPO}/blob/main/community/apps.yaml">community/apps.yaml</a>. First Rungs leadership checks it against <a href="/apps/submit/#criteria">the criteria</a> first. A listing is credit only, not an endorsement.</p>
+<h2 id="count-me-in">${ui('contribute', 24)}Count me in</h2>
+<p>Many systems built on First Rungs are private and will never be listed. If you have built it into yours, you can choose to be counted in the public total of systems built on First Rungs, shown on this page once anyone is counted. It is anonymous, and nothing is counted unless you send this. No email and nothing about any child; one count per place per day.</p>
+<form id="cmi" class="cmi"><fieldset><legend class="f">What are you building?</legend>
+${ADOPT_OPTIONS.map(([v, t, d]) => `<label class="check"><input type="radio" name="type" value="${v}" required> ${esc(t)}${d ? ` <span class="hint">(${esc(d)})</span>` : ''}</label>`).join('\n')}</fieldset>
+<fieldset class="cmi-pub" disabled hidden><legend class="hint">Optional, for a public app that wants to be considered for Apps. Reviewed before any listing.</legend>
+<label class="f" for="cmi-name">App name <span class="hint opt">(optional)</span></label><input id="cmi-name" name="name" type="text" maxlength="60">
+<label class="f" for="cmi-url">Its public page <span class="hint opt">(optional)</span></label><input id="cmi-url" name="url" type="url" maxlength="200" placeholder="https://"></fieldset>
+<p><button class="send" type="submit">Count me in</button></p><div id="cmi-msg" role="status"></div></form>
+<p class="hint">From code, the client library's <code>countMeIn({ type })</code> does the same. It is never called automatically.</p>
+<script>${ADOPT_JS}</script>` }));
 
 write('mentor-checks', page({ title: 'Mentor Checks', desc: 'Someone you trust confirms each step: how a mentor a parent chooses checks a child\'s can-dos, with the signed result kept by the family.', crumbs: HOME, body: `
 <h1>Mentor Checks</h1><p class="lede">Someone you trust confirms each step, and the family keeps the record. Checked rungs give a young person a record of real skill when they start work.</p>
@@ -1948,6 +2017,9 @@ write('terms', page({ title: 'Terms of use', desc: 'First Rungs is information, 
 
 fs.mkdirSync(out, { recursive: true });
 fs.cpSync(path.join(here, 'public'), out, { recursive: true });
+// The client library for app makers (/developers/), served as-is so apps can import it.
+fs.mkdirSync(path.join(out, 'clients'), { recursive: true });
+fs.copyFileSync(path.join(root, 'clients', 'js', 'first-rungs.mjs'), path.join(out, 'clients', 'first-rungs.mjs'));
 fs.cpSync(iconDir, path.join(out, 'icons'), { recursive: true });
 // Parent questionnaire, its method page and the privacy notice (site/questionnaire.mjs, docs/QUESTIONNAIRE.md).
 buildQuestionnaire({ page, write, esc, md, ladders, plainLine, summaryOf, root, out, semantic });

@@ -26,21 +26,22 @@ const headers = () => ({
 
 // A store has addMany(day, {key: n}) → 'ok' | 'full' (one read and one write for the whole batch; see
 // coalescingStore in api/_request-throttle.js) and add(day, key) for one. It retries when someone else wrote first.
-export function githubRequestStore({ repo = process.env.INTAKE_REPO || 'First-Rungs/intake', fetchFn = (...a) => fetch(...a) } = {}) {
+// dir and cap let another counter (api/adopt.js: adopt/, ADOPT_DAY_CAP) use the same files-of-totals pattern.
+export function githubRequestStore({ repo = process.env.INTAKE_REPO || 'First-Rungs/intake', fetchFn = (...a) => fetch(...a), dir = REQUEST_DIR, cap = DAY_CAP } = {}) {
   return {
     add(day, key) { return this.addMany(day, { [key]: 1 }); },
     async addMany(day, deltas) {
-      const url = `https://api.github.com/repos/${repo}/contents/${REQUEST_DIR}/${day}.json`;
+      const url = `https://api.github.com/repos/${repo}/contents/${dir}/${day}.json`;
       for (let attempt = 0; attempt < 5; attempt++) {
         const r = await fetchFn(url, { method: 'GET', headers: headers(), signal: AbortSignal.timeout(5000) });
         if (!r.ok && r.status !== 404) throw new Error(`requests read ${r.status}`);
         const j = r.status === 404 ? null : await r.json();
         const counts = j ? JSON.parse(Buffer.from(j.content || '', 'base64').toString('utf8') || '{}') : {};
         const total = Object.values(counts).reduce((a, b) => a + (Number(b) || 0), 0);
-        if (total >= DAY_CAP) return 'full';
+        if (total >= cap) return 'full';
         for (const [key, n] of Object.entries(deltas)) counts[key] = (Number(counts[key]) || 0) + n;
         const sorted = Object.fromEntries(Object.entries(counts).sort(([a], [b]) => a.localeCompare(b)));
-        const body = { message: `Requests ${day}`, content: Buffer.from(`${JSON.stringify(sorted, null, 1)}\n`).toString('base64'), ...(j ? { sha: j.sha } : {}) };
+        const body = { message: `${dir === REQUEST_DIR ? 'Requests' : `Counts (${dir})`} ${day}`, content: Buffer.from(`${JSON.stringify(sorted, null, 1)}\n`).toString('base64'), ...(j ? { sha: j.sha } : {}) };
         const w = await fetchFn(url, { method: 'PUT', headers: headers(), body: JSON.stringify(body), signal: AbortSignal.timeout(8000) });
         if (w.ok) return 'ok';
         if (w.status !== 409 && w.status !== 422) throw new Error(`requests write ${w.status}`);
@@ -52,13 +53,13 @@ export function githubRequestStore({ repo = process.env.INTAKE_REPO || 'First-Ru
 }
 
 // For tests and local runs.
-export function memoryRequestStore() {
+export function memoryRequestStore({ cap = DAY_CAP } = {}) {
   const days = {};
   return {
     add(day, key) { return this.addMany(day, { [key]: 1 }); },
     async addMany(day, deltas) {
       const d = (days[day] ||= {});
-      if (Object.values(d).reduce((a, b) => a + b, 0) >= DAY_CAP) return 'full';
+      if (Object.values(d).reduce((a, b) => a + b, 0) >= cap) return 'full';
       for (const [key, n] of Object.entries(deltas)) d[key] = (d[key] || 0) + n;
       return 'ok';
     },
