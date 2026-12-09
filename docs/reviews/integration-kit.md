@@ -33,3 +33,7 @@ Developer documentation and code built from existing specs; the coordinator clea
 ## Fixes made on the branch
 1. Count me in copy no longer says "the line above", which is hidden at zero. It now says "the public total of systems built on First Rungs, shown on this page once anyone is counted".
 2. The intake issues a named public app opens now respect the website forms' site-wide cap (`siteWideWait`, label `from-website`). Over the cap, the count stands but no issue is opened.
+
+## Follow-up (not in this PR)
+- `site/app/protocol.js` checks the parent ceiling and Safety Gates only against the current ladder. LEARNER-RECORD section 3 says a can-do counts as above the ceiling, or gated, if it is so in either the version the check names or the current feed. The client library's `verifyParentCheck` already checks both. Bring the First Rungs app in line in a separate PR (coordinator, 9 Dec 2026).
+- The coordinator confirmed on 9 Dec that the throttle's in-memory salted IP hash is acceptable. It is never stored and is the existing pattern.
