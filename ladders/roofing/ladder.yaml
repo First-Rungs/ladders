@@ -1,0 +1,238 @@
+id: roofing
+name: Roofing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Building, repairing and replacing the roofs that keep buildings dry: from a
+  paper roof on a tilted tray and a shingled practice panel at ground level,
+  through roofing as a helper and apprentice under fall protection, to leading
+  steep-slope and low-slope roofs at journey level and crew level, and at the
+  top running a roofing business that designs, costs and builds master work
+  and trains apprentices.
+why_it_matters: >
+  Every building depends on its roof, and a roof that fails lets water ruin
+  everything below it. Drones, aerial measurement, estimating software and the
+  first roofing robots now take on some of the measuring and repetitive work,
+  so the roofers who climb are the ones who can judge a roof and its details,
+  direct and check that technology, work safely at height and train the next
+  crew.
+workforce_entry:
+  rung: 50
+  roles: [roofing helper, apprentice roofer, roofing laborer]
+  basis:
+    method: job-data
+    note: >-
+      Roofers and roofers' helpers usually start with no formal credential and
+      learn on the job or through an apprenticeship, so a new hire is expected
+      to bring the steps of a roof job, weather sense and safe crew habits,
+      which is the set rung 50 completes. Federal youth-labor rules
+      (Hazardous Occupations Order 16) keep minors out of all roofing work,
+      ground jobs included, apart from registered apprentices and
+      student-learners, so this first job is held by adults or registered
+      apprentices. Shingling and welding membranes on roofs as an apprentice
+      is rung 60.
+    sources:
+      - title: Roofers (47-2181.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/47-2181.00
+      - title: Helpers--Roofers (47-3016.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/47-3016.00
+      - title: Occupations in roofing operations and on or about a roof (Order 16), 29 CFR 570.67
+        publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+        url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.67
+who_masters:
+  summary: >
+    People who master roofing tend to follow through on every job until the
+    building is dry, check each course, seam and flashing against its line and
+    the manufacturer's rules, think before they act at height and around hot
+    work, keep at a leak until they find where the water really gets in, and
+    take the lead of a crew when the moment comes. The work is hands-on and
+    outdoors, with a business side at the top, and it rewards a supportive
+    employer, good working relationships and independence. Each of these
+    habits is practised on the rungs, not given.
+  habits:
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner sweeps up every nail before calling the job done, at rung 50 arrives ready and works through a hot day, and at rung 70 leads a re-roof from tear-off to final clean-up.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner staggers every joint on a model roof, at rung 60 reads the manufacturer's nailing rules for a high-wind area, and at rung 80 checks an aerial measurement report against the roof itself.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 0 the learner keeps clear of ladders and the ground below roof work, at rung 40 fits a harness on a ground rig before ever working at height, and at rung 80 writes a job's fall protection plan.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner finds and fixes the leak in a model roof, at rung 60 redoes a bad flashing instead of covering it, and at rung 70 traces a leak along the water's path to its real entry point.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 70 the learner refuses a shortcut in front of the crew and the owner, at rung 80 runs a crew and its safety talks, and at rung 100 trains apprentices to journey level.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [47-2181.00, 47-3016.00, 47-2211.00, 47-2231.00, 47-1011.00, 11-9021.00]
+scope: >
+  The trade of building, repairing, maintaining and replacing roofs:
+  steep-slope roofs (asphalt shingles, wood shakes, slate, clay and concrete
+  tile, standing-seam and other metal), low-slope roofs (single-ply
+  thermoplastic and EPDM membranes, modified bitumen, built-up and liquid
+  systems), underlayments, insulation and ventilation, flashings, edges,
+  gutters and roof drainage, leak diagnosis, tear-off and re-roofing, roof
+  condition surveys, estimating, planning jobs, fall protection and hot-work
+  safety, running a business and training apprentices. Roof framing belongs to
+  Carpentry, general site work to General Construction and Site Work (which
+  feeds this ladder), architectural sheet metal to Sheet Metal (planned),
+  rooftop solar electrical work to the electrical ladders, and managing whole
+  projects to Construction Management. Rungs 0 to 30 keep the learner on the
+  ground: models, a practice panel on sawhorses, a ladder with an adult
+  watching, and ground work on a volunteer build; rung 40 is a school or
+  pre-apprenticeship program with mock-ups at low height; from rung 50 the
+  learner works on a crew. From rung 70 the hands can-dos name a steep-slope
+  and a low-slope path, and the mentor checks the path practised. Federal
+  youth-labor rules (Hazardous Occupations Order 16) bar minors from all
+  roofing work and all work on or about a roof, ground jobs included, apart
+  from registered apprentices and student-learners, and younger teens from
+  construction work altogether; the stricter of federal and state rules always
+  applies. OSHA's construction fall protection rules govern all work at
+  height. Drones and infrared cameras, aerial measurement reports, estimating
+  software and the first shingle-laying robots now automate parts of the
+  work; the upper can-dos ask the learner to judge, direct and check that
+  work. Calibration: 100 is master level, a master roofer (in Germany the
+  Dachdeckermeister, whose examination is a customer project such as a slate
+  or tile roof with an integrated valley, a curved tower or a bat-wing dormer,
+  or a low-slope roof with every standard detail, planned, costed, carried
+  out and documented, with business, law and trainer qualification). The
+  United States has no master license for roofers; some states license
+  roofing contractors as businesses, and such a license sits near 90. A
+  completed Roofer registered apprenticeship (RAPIDS 0480), the Red Seal
+  Roofer or an NRCA PROCertified installer certification sits at 70.
+  Beyond 100 (a note, not a rung): consulting on roof design and failures as
+  an IIBEC Registered Roof Consultant; leading a large roofing contractor;
+  writing industry standards; teaching the trade at a national training
+  centre.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [general-construction]
+  feeds: [construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: OSHA 10-hour Construction card (Outreach Training Program)
+    issuer: Occupational Safety and Health Administration
+    rung: 40
+    url: https://www.osha.gov/training/outreach/construction
+    note: About rungs 40 and 50; construction safety awareness, including falls. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Roofing Level 1
+    issuer: NCCER
+    rung: 40
+    url: https://www.nccer.org/craft-catalog/roofing/
+    note: About this rung for roofing safety, fall protection, drawings and substrates in a training program. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Roofing Levels 1 and 2 (full curriculum)
+    issuer: NCCER
+    rung: 60
+    url: https://www.nccer.org/craft-catalog/roofing/
+    note: About this rung; the two-level curriculum, developed with NRCA, covers steep-slope and low-slope systems and prepares for NRCA PROCertification. Proposal until a maintainer confirms.
+  - credential: Roofer apprenticeship standard, Level 2 (ST0270)
+    issuer: Skills England (England)
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0270-v1-1
+    note: About this rung; typically 18 to 24 months, with slating and tiling, waterproof membrane and sheeting and cladding options. Proposal until a maintainer confirms.
+  - credential: Roofer (RAPIDS 0480) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026). Programs are run by joint committees of contractors and the roofers' union and by open-shop sponsors, including the NRCA and NCCER national program. Proposal until a maintainer confirms.
+  - credential: Red Seal Roofer
+    issuer: Red Seal Program (Canadian Council of Directors of Apprenticeship)
+    rung: 70
+    url: https://www.red-seal.ca/eng/trades/roofer.shtml
+    note: About this rung; the interprovincial journeyperson standard for membrane and steep-slope roofing. Proposal until a maintainer confirms.
+  - credential: NRCA PROCertified roof system installer (by system, such as asphalt shingles or thermoplastic)
+    issuer: National Roofing Contractors Association
+    rung: 70
+    url: https://www.nrca.net/procertification
+    note: About this rung; requires installing experience in the system, an employer's attestation, a proctored knowledge exam and a hands-on performance exam watched by a qualified assessor. Proposal until the issuer or a maintainer confirms.
+  - credential: NRCA PROCertified Roofing Foreman (by system)
+    issuer: National Roofing Contractors Association
+    rung: 80
+    url: https://www.nrca.net/procertification/faqs/foremen
+    note: About this rung; for experienced foremen, by installer certification or foreman experience in the system, a supervisor's written confirmation of leadership and safety practice, and a proctored exam. Proposal until the issuer or a maintainer confirms.
+  - credential: World Championship of Young Roofers, national team competitor
+    issuer: International Federation for the Roofing Trade (IFD)
+    rung: 80
+    url: https://professionalroofing.net/articles/article/5512
+    note: About this rung for young roofers who compete in steep-slope, metal, low-slope or facade events every two years. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Registered Roof Observer (RRO)
+    issuer: International Institute of Building Enclosure Consultants
+    rung: 90
+    url: https://iibec.org/rro/
+    note: About this rung for observing roof work in the field against drawings and specifications. Proposal until the issuer or a maintainer confirms.
+  - credential: Dachdeckermeister/Dachdeckermeisterin (master roofer)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/dachdmstrv_2006/
+    note: About this rung; the master examination is a customer project (a steep roof with an integrated valley, a curved tower or a dormer in slate, roofing slabs, clay tiles or thatch, or a low-slope roof with every standard detail), planned, costed, carried out and documented, with a technical interview, a practical task, business and law, and trainer qualification. Proposal until a maintainer confirms.
+sources:
+  - title: Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Dachdecker-Handwerk
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/dachdmstrv_2006/
+    used_for: defining rung 100 (the master project types, the practical task, customer advice, costing, running the business, training apprentices)
+  - title: Roofer (Red Seal Occupational Standard and trade description)
+    publisher: Red Seal Program
+    url: https://www.red-seal.ca/eng/trades/roofer.shtml
+    used_for: rung 70 (the journeyperson scope across membrane and steep-slope roofing)
+  - title: PROCertification
+    publisher: National Roofing Contractors Association
+    url: https://www.nrca.net/procertification
+    used_for: rungs 70 and 80 (installer and foreman certifications)
+  - title: Certifying the industry
+    publisher: Professional Roofing (National Roofing Contractors Association)
+    url: https://professionalroofing.net/articles/article/4396
+    used_for: rungs 70 and 80 (installer experience, the knowledge and hands-on exams, foreman eligibility)
+  - title: Roofing curriculum
+    publisher: NCCER
+    url: https://www.nccer.org/craft-catalog/roofing/
+    used_for: rungs 40 to 60 (safety, fall protection, drawings, substrates, steep-slope and low-slope systems in training)
+  - title: Roofer apprenticeship standard, Level 2 (ST0270)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0270-v1-1
+    used_for: rung 60 (the apprentice's core and options)
+  - title: Paving the way
+    publisher: Professional Roofing (National Roofing Contractors Association)
+    url: https://professionalroofing.net/articles/article/5512
+    used_for: rung 80 (the World Championship of Young Roofers)
+  - title: Registered Roof Observer; Registered Roof Consultant
+    publisher: International Institute of Building Enclosure Consultants
+    url: https://iibec.org/rro/
+    used_for: rung 90 and beyond 100 (field observation and roof consulting)
+  - title: Roofers (47-2181.00); Helpers--Roofers (47-3016.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/47-2181.00
+    used_for: the first job at 50 and the tasks of rungs 50 to 80
+  - title: Apprenticeship Job Finder
+    publisher: U.S. Department of Labor (apprenticeship.gov)
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    used_for: rungs 60 and 70 (Roofer RAPIDS 0480 apprenticeships)
+  - title: Occupations in roofing operations and on or about a roof (Order 16), 29 CFR 570.67
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.67
+    used_for: the rung 50 Safety Gate and the first job (minors kept out of roofing apart from registered apprentices and student-learners)
+  - title: Fall protection in construction, 29 CFR 1926 Subpart M
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-M
+    used_for: the rung 40 and 60 can-dos and the rung 60 Safety Gate
+  - title: Asbestos, 29 CFR 1926.1101
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-Z/section-1926.1101
+    used_for: the rung 70 Safety Gate (old roofing materials that may contain asbestos)
+  - title: Preservation Brief 29, The Repair, Replacement, and Maintenance of Historic Slate Roofs
+    publisher: National Park Service
+    url: https://www.nps.gov/orgs/1739/upload/preservation-brief-29-slate-roofs.pdf
+    used_for: rungs 80 to 100 (historic slate work)
+license: CC-BY-4.0
