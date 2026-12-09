@@ -1,0 +1,272 @@
+id: industrial-maintenance
+name: Industrial Maintenance and Millwright
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Keeping industrial machinery running: from a first toy taken apart and
+  rebuilt, through maintenance rounds as a helper and repairs under lockout as
+  an apprentice, to installing, aligning and troubleshooting machines at
+  journey level, and at the top leading a plant's maintenance and reliability
+  and training the millwrights and mechanics who keep it running.
+why_it_matters: >
+  Every factory, mill, mine, power plant and warehouse stops when its machines
+  stop, and the people who install, repair and improve those machines keep
+  the work, and the jobs that depend on it, going. Sensors, monitoring
+  software and robots now watch machines and flag faults, so the mechanics who
+  climb are the ones who can judge those signals, find the real cause, do the
+  precise hands-on work no machine does for itself, and plan the work of a
+  whole plant.
+workforce_entry:
+  rung: 50
+  roles: [maintenance helper, millwright apprentice, maintenance mechanic apprentice]
+  basis:
+    method: job-data
+    note: >-
+      Maintenance helpers are usually hired with a high school diploma and
+      learn on the job, and millwrights and industrial machinery mechanics
+      usually start through an apprenticeship or long on-the-job training, so
+      a new hire is expected to bring drawings, measuring, preventive
+      maintenance rounds and safe habits around machines, which is the set
+      rung 50 completes. Servicing machines under lockout as an apprentice is
+      rung 60.
+    sources:
+      - title: Helpers, Installation, Maintenance, and Repair Workers (49-9098.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/49-9098.00
+      - title: Millwrights (49-9044.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/49-9044.00
+      - title: Industrial Machinery Mechanics (49-9041.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/49-9041.00
+      - title: Apprenticeship Job Finder
+        publisher: U.S. Department of Labor (apprenticeship.gov)
+        url: https://www.apprenticeship.gov/apprenticeship-job-finder
+who_masters:
+  summary: >
+    People who master industrial maintenance tend to think before they act
+    around stored energy and moving machinery, follow through on every job
+    until the machine is safe and running, check each fit and reading with
+    care, and keep at a fault until they have found its real cause. The work is
+    hands-on and practical, with an orderly side of procedures, records and
+    plans, and it rewards a supportive employer, independence and good working
+    relationships. Each of these habits is practised on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner makes a robot safe before reaching into it, at rung 40 bleeds a circuit to zero before loosening a hose, and at rung 60 locks out and verifies every machine with their own lock and refuses an unsafe lift.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner keeps a care log for weeks, at rung 50 completes every item on a maintenance route, and at rung 70 sees a night breakdown through to a clear handover for the next shift.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner lays out parts in order, at rung 50 measures with a micrometer, and at rung 70 aligns a motor and pump to the manufacturer's tolerance.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner checks the order of parts again when a rebuild does not fit, at rung 70 troubleshoots a stopped machine system by system, and at rung 80 leads a root cause analysis until a repeat failure stops.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 50 the learner records what a maintenance route really found and reports a mistake straight away, at rung 70 writes a handover that says what was and was not fixed, and at rung 90 tells production leaders plainly when a machine must stop.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [49-9041.00, 49-9044.00, 49-9043.00, 49-9098.00, 49-1011.00, 17-3024.00]
+scope: >
+  The trade of installing, maintaining, repairing and improving industrial
+  machinery: mechanical drives (bearings, seals, shafts, couplings, belts,
+  chains and gearboxes), pumps, compressors, fans and conveyors, hydraulic and
+  pneumatic systems, lubrication, the electrical and control side a mechanic
+  troubleshoots (motors, starters, sensors and programmable controllers),
+  measuring and fits, maintenance welding and machining, rigging and moving
+  machinery, setting and grouting bases, precision alignment, condition
+  monitoring (vibration, temperature, oil and ultrasound), preventive and
+  predictive maintenance, root cause analysis, maintenance planning and
+  scheduling, reliability strategy, leading crews and training apprentices.
+  It covers industrial machinery mechanics, maintenance workers on machinery,
+  millwrights and the helpers who assist them. General building maintenance
+  and repair belongs to Building Maintenance, Cleaning and Facility Services;
+  running production equipment and production lines to Manufacturing
+  Technology; process units such as refineries and chemical plants to Process
+  and Plant Operations; wiring that needs an electrician's license to
+  Electrical Trade; making parts on machine tools to Machining and CNC;
+  structural and production welding to Welding; heating, cooling and
+  refrigeration equipment to HVAC and Refrigeration; vehicles, aircraft and
+  mobile equipment to their own mechanic ladders; and the design of machines
+  to Mechanical Engineering. Rungs 0 to 20 use toys, discarded devices,
+  bicycles and construction sets at home with an adult; rung 30 a robotics
+  team, school shop or makerspace; rung 40 a school, college or
+  pre-apprenticeship maintenance lab; from rung 50 the learner works in a
+  plant. Federal youth-labor rules keep younger teens out of maintenance and
+  repair work and keep all minors off power-driven hoists, cranes and
+  forklifts (Hazardous Occupations Order 7) and power-driven metal-forming,
+  punching and shearing machines and power saws, with narrow exemptions for
+  registered apprentices and student-learners on some of them, so most plant
+  work on these rungs is adult work; the stricter of federal and state rules
+  always applies. OSHA's hazardous energy (lockout and tagout) standard
+  governs servicing. Sensors, monitoring software, predictive analytics and
+  robots now watch machines and flag faults; the upper can-dos ask the
+  learner to judge, direct and check that work. Calibration: 100 is master
+  level, the master industrial mechanic who leads a plant's maintenance and
+  reliability (in Germany the Geprüfter Industriemeister in metal, whose
+  examination covers plant engineering, manufacturing and assembly
+  engineering, costs and planning, safety and environment, leading and
+  developing people, quality and trainer qualification), backed in North
+  America by reliability credentials such as SMRP's Certified Maintenance and
+  Reliability Professional and the Vibration Institute's Category III. The
+  United States has no master license for this trade. A completed Millwright
+  (RAPIDS 0335) or Industrial Maintenance Mechanic (RAPIDS 0308) registered
+  apprenticeship, or the Red Seal endorsement for Industrial Mechanic
+  (Millwright) in Canada, sits at 70 as the journey-level credential. Beyond
+  100 (a note, not a rung): leading maintenance and reliability across many
+  plants; writing industry standards for maintenance and condition
+  monitoring; Vibration Institute Category IV; teaching the trade at a
+  national training centre.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [robotics]
+  feeds: [manufacturing-technology, mechanical-engineering]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Industrial Technology Maintenance Level I (Maintenance Operations; Basic Mechanical, Hydraulic and Pneumatic Systems; Electrical Systems and others)
+    issuer: NIMS
+    rung: 40
+    url: https://www.nims-skills.org/credentials
+    note: About this rung; each Level I credential pairs a performance record completed under a sponsor's supervision with a proctored theory exam. Several together sit near rung 50. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Industrial Maintenance Mechanic Level 1 or Millwright Level 1
+    issuer: NCCER
+    rung: 50
+    url: https://www.nccer.org/craft-catalog/industrial-maintenance-mechanic/
+    note: About this rung for safety, tools, drawings, measuring and basic mechanical work in a training program. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Mechatronics certifications (first subjects)
+    issuer: PMMI
+    rung: 50
+    url: https://www.pmmi.org/workforce-development/mechatronics
+    note: About this rung for the first subject tests, such as industrial electricity and mechanical components; the full set of subjects sits nearer rung 70. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Millwright or Industrial Maintenance Mechanic Levels 2 and 3
+    issuer: NCCER
+    rung: 60
+    url: https://www.nccer.org/craft-catalog/millwright/
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Level I Lubrication Analyst or Machinery Lubrication Technician
+    issuer: International Council for Machinery Lubrication
+    rung: 60
+    url: https://www.lubecouncil.org/certifications/
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Vibration Analyst Category I
+    issuer: Vibration Institute
+    rung: 60
+    url: https://www.vi-institute.org/certification/
+    note: About this rung; the first of four analyst categories qualified under ISO 18436-2, for collecting and checking vibration data. Proposal until the issuer or a maintainer confirms.
+  - credential: Millwright (RAPIDS 0335) or Industrial Maintenance Mechanic (RAPIDS 0308) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026). Programs are run by employers, joint committees with the carpenters' and other unions, and open-shop sponsors; terms are commonly about four years. Proposal until a maintainer confirms.
+  - credential: Red Seal endorsement, Industrial Mechanic (Millwright)
+    issuer: Red Seal Program (Canada)
+    rung: 70
+    url: https://www.red-seal.ca/eng/trades/indust-mech-mill.shtml
+    note: About this rung; the interprovincial journeyperson standard for installing, aligning, maintaining, troubleshooting and repairing industrial machinery. Proposal until a maintainer confirms.
+  - credential: Certified Maintenance and Reliability Technician (CMRT)
+    issuer: SMRP Certifying Organization
+    rung: 70
+    url: https://smrp.org/certification
+    note: About this rung; covers maintenance practices, preventive and predictive maintenance, troubleshooting and analysis, and corrective maintenance. Proposal until the issuer or a maintainer confirms.
+  - credential: Vibration Analyst Category II
+    issuer: Vibration Institute
+    rung: 80
+    url: https://www.vi-institute.org/certification/
+    note: About this rung for analysing spectra and diagnosing common machine faults. Proposal until the issuer or a maintainer confirms.
+  - credential: Industrial Mechanic Millwright, national or international competitor
+    issuer: WorldSkills
+    rung: 80
+    url: https://worldskills.org/skills/id/431
+    note: About this rung for young competitors who assemble, align, troubleshoot and repair machinery to a test project under time limits. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Vibration Analyst Category III
+    issuer: Vibration Institute
+    rung: 90
+    url: https://www.vi-institute.org/certification/
+    note: About this rung; with Category IV beyond 100. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Maintenance and Reliability Professional (CMRP)
+    issuer: SMRP Certifying Organization
+    rung: 90
+    url: https://smrp.org/certification
+    note: About rungs 90 to 100; covers business and management, manufacturing process reliability, equipment reliability, organization and leadership, and work management. Proposal until the issuer or a maintainer confirms.
+  - credential: Geprüfter Industriemeister/Geprüfte Industriemeisterin, Fachrichtung Metall (Bachelor Professional)
+    issuer: German chambers of industry and commerce (IHK)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/indmetmeistv_1997/
+    note: About this rung; a cross-discipline part (law, business, planning methods, teamwork, science and technology) and a part on plant, manufacturing and assembly engineering, organisation, and leading and developing people, with trainer qualification. Proposal until a maintainer confirms.
+sources:
+  - title: Verordnung über die Prüfung zum anerkannten Abschluß Geprüfter Industriemeister/Geprüfte Industriemeisterin - Fachrichtung Metall (IndMetMeistV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/indmetmeistv_1997/
+    used_for: defining rung 100 (plant, manufacturing and assembly engineering; costs, planning and safety; leading and developing people; quality; trainer qualification)
+  - title: Industriemeister (Geprüfter)/Industriemeisterin (Geprüfte), Fachrichtung Metall (occupation profile)
+    publisher: Federal Institute for Vocational Education and Training (BIBB)
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/advanced_training/2701114
+    used_for: rung 100 (the master title)
+  - title: Industrial Mechanic (Millwright), trade description and Red Seal Occupational Standard
+    publisher: Red Seal Program (Canada)
+    url: https://www.red-seal.ca/eng/trades/indust-mech-mill.shtml
+    used_for: rungs 50 to 80 (the scope of the journeyperson trade, from rigging and alignment to condition monitoring)
+  - title: Certification (CMRT and CMRP)
+    publisher: SMRP Certifying Organization
+    url: https://smrp.org/certification
+    used_for: rungs 70 to 100 (the technician and professional bodies of knowledge)
+  - title: Vibration analyst certification
+    publisher: Vibration Institute
+    url: https://www.vi-institute.org/certification/
+    used_for: rungs 60 to 90 (the four analyst categories)
+  - title: Industrial Technology Maintenance credentials
+    publisher: NIMS (National Institute for Metalworking Skills)
+    url: https://www.nims-skills.org/credentials
+    used_for: rungs 40 and 50 (the Level I subject areas and how they are earned)
+  - title: Millwright and Industrial Maintenance Mechanic curricula
+    publisher: NCCER
+    url: https://www.nccer.org/craft-catalog/millwright/
+    used_for: rungs 50 to 80 (the levels of craft training)
+  - title: Mechatronics certifications
+    publisher: PMMI
+    url: https://www.pmmi.org/workforce-development/mechatronics
+    used_for: rungs 40 to 70
+  - title: Industrial Mechanic Millwright
+    publisher: WorldSkills
+    url: https://worldskills.org/skills/id/431
+    used_for: rung 80 (the international skill competition)
+  - title: Industrial Machinery Mechanics (49-9041.00); Millwrights (49-9044.00); Maintenance Workers, Machinery (49-9043.00); Helpers, Installation, Maintenance, and Repair Workers (49-9098.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/49-9041.00
+    used_for: the first job at 50 and the tasks of rungs 50 to 80
+  - title: Apprenticeship Job Finder
+    publisher: U.S. Department of Labor (apprenticeship.gov)
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    used_for: rungs 60 and 70 (Millwright RAPIDS 0335 and Industrial Maintenance Mechanic RAPIDS 0308 apprenticeships)
+  - title: The control of hazardous energy (lockout/tagout), 29 CFR 1910.147
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-J/section-1910.147
+    used_for: rungs 40 to 60 and the rung 60 lockout gate
+  - title: Occupations involved in the operation of power-driven hoisting apparatus (Order 7), 29 CFR 570.58
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.58
+    used_for: the rung 50 and 60 Safety Gates (power-driven hoists, cranes and forklifts adults only)
+  - title: Occupations involved in the operations of power-driven metal forming, punching, and shearing machines (Order 8), 29 CFR 570.59
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.59
+    used_for: the rung 50 Safety Gate
+  - title: NFPA 70E, Standard for Electrical Safety in the Workplace
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e
+    used_for: the rung 70 electrical troubleshooting gate
+  - title: FIRST Robotics Competition
+    publisher: FIRST
+    url: https://www.firstinspires.org/robotics/frc
+    used_for: rung 30 (building and maintaining a team machine)
+license: CC-BY-4.0
