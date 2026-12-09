@@ -691,6 +691,7 @@ export const LADDER_IDS = new Set([
   'volleyball-passing-and-setting',
   'volleyball-serving',
   'waste-and-hazardous-materials',
+  'water-and-wastewater-treatment',
   'water-polo',
   'water-skiing-and-wakeboarding',
   'watercolor',
