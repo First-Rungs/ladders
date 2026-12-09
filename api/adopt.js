@@ -13,7 +13,7 @@
 // an hour; and a site-wide daily cap (ADOPT_DAY_CAP). Approximate by design.
 // Other origins may call it (a developer's own app or script), so it answers CORS and accepts a text/plain
 // body, which needs no preflight. Apache-2.0.
-import { tooMany, waitText } from './_guard.js';
+import { tooMany, waitText, siteWideWait } from './_guard.js';
 import { dayOf, githubRequestStore } from './_requests.js';
 import { requestDecision, forgetRequest, coalescingStore } from './_request-throttle.js';
 
@@ -27,13 +27,15 @@ const defaultAdoptStore = () => (store ||= coalescingStore(githubRequestStore({ 
 
 // The one issue a named public app files in the private intake repo, for review before any listing.
 async function githubIntake({ name, url, type }) {
+  // The same site-wide cap as the website forms (api/_guard.js): over it, the count stands but no issue is opened.
+  if (await siteWideWait(INTAKE_REPO(), process.env.GITHUB_TOKEN)) throw new Error('intake busy');
   const r = await fetch(`https://api.github.com/repos/${INTAKE_REPO()}/issues`, {
     method: 'POST',
     headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'Content-Type': 'application/json', 'User-Agent': 'firstrungs.org' },
     body: JSON.stringify({
       title: `[Count me in] ${name}`.slice(0, 120),
       body: `**App:** ${name}\n\n**Public page:** ${url || 'not given'}\n\n**Type:** ${type}\n\n---\nFrom "Count me in" on /developers/. Review against https://firstrungs.org/apps/submit/#criteria and ask the maker to submit the full form before any listing. Never add it to community/apps.yaml without the maker's consent.`,
-      labels: ['app-review', 'count-me-in'],
+      labels: ['app-review', 'count-me-in', 'from-website'],
     }),
     signal: AbortSignal.timeout(8000),
   });

@@ -1658,7 +1658,7 @@ ${ADOPTERS_LINE ? `<p class="adopt-count">${esc(ADOPTERS_LINE)}. <a href="#count
 <h2 id="listed">${ui('nominate', 24)}Get listed on Apps</h2>
 <p>A public app can be listed on <a href="/apps/">Apps built on First Rungs</a>. <a href="/apps/submit/">Submit it for review</a> (the form becomes a public issue), or open a pull request that adds it to <a href="${REPO}/blob/main/community/apps.yaml">community/apps.yaml</a>. First Rungs leadership checks it against <a href="/apps/submit/#criteria">the criteria</a> first. A listing is credit only, not an endorsement.</p>
 <h2 id="count-me-in">${ui('contribute', 24)}Count me in</h2>
-<p>Many systems built on First Rungs are private and will never be listed. If you have built it into yours, you can choose to be counted in the line above. It is anonymous, and nothing is counted unless you send this. No email and nothing about any child; one count per place per day.</p>
+<p>Many systems built on First Rungs are private and will never be listed. If you have built it into yours, you can choose to be counted in the public total of systems built on First Rungs, shown on this page once anyone is counted. It is anonymous, and nothing is counted unless you send this. No email and nothing about any child; one count per place per day.</p>
 <form id="cmi" class="cmi"><fieldset><legend class="f">What are you building?</legend>
 ${ADOPT_OPTIONS.map(([v, t, d]) => `<label class="check"><input type="radio" name="type" value="${v}" required> ${esc(t)}${d ? ` <span class="hint">(${esc(d)})</span>` : ''}</label>`).join('\n')}</fieldset>
 <fieldset class="cmi-pub" disabled hidden><legend class="hint">Optional, for a public app that wants to be considered for Apps. Reviewed before any listing.</legend>
