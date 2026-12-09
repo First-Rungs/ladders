@@ -224,8 +224,8 @@ export function voiceProblems(text, { kind = 'prose', allow = [] } = {}) {
 }
 // Copy outside ladders/ that speaks for First Rungs. brand/VOICE.md is exempt: it lists the words to avoid.
 export const VOICE_FILES = {
-  prose: ['README.md', 'CONTRIBUTING.md', 'GOVERNANCE.md', 'CODE_OF_CONDUCT.md', 'docs/*.md', 'docs/dossiers/*.md', 'articles/*.md', 'templates/**', 'ladders/README.md', 'ladders/*/CHANGELOG.md'],
-  code: ['site/build.mjs', 'site/careers.mjs', 'site/compare.mjs', 'site/design-system.mjs', 'site/questionnaire.mjs', 'api/_forms.js', 'site/public/js/*.js', 'schema/*.json'],
+  prose: ['README.md', 'CONTRIBUTING.md', 'GOVERNANCE.md', 'CODE_OF_CONDUCT.md', 'docs/*.md', 'docs/dossiers/*.md', 'articles/*.md', 'templates/**', 'ladders/README.md', 'ladders/*/CHANGELOG.md', 'clients/js/README.md'],
+  code: ['site/build.mjs', 'site/careers.mjs', 'site/compare.mjs', 'site/design-system.mjs', 'site/questionnaire.mjs', 'api/_forms.js', 'site/public/js/*.js', 'schema/*.json', 'clients/js/*.mjs', 'api/adopt.js'],
 };
 function expand(repoRoot, pattern) {
   const parts = pattern.split('/');

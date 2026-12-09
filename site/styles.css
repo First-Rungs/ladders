@@ -153,6 +153,7 @@ input:focus,textarea:focus,select.f:focus{border-color:var(--input-border-focus)
 textarea{min-height:var(--size-textarea-min);resize:vertical}label.f{display:block;font-weight:var(--font-weight-bold);font-size:var(--font-size-sm);margin-top:var(--space-2)}
 label.check{display:block;margin:var(--space-1) 0 var(--space-3)}
 .hp{position:absolute;left:-100vw}
+.cmi fieldset{border:0;padding:0;margin:0 0 var(--space-3);min-width:0}.cmi fieldset[hidden]{display:none}.cmi legend{padding:0}.adopt-count{font-weight:var(--font-weight-bold)}.credit-line code{overflow-wrap:anywhere}
 button.send{white-space:nowrap;background:var(--button-primary-bg);color:var(--button-primary-text);border:var(--border-thick) solid var(--button-primary-bg);border-radius:var(--button-radius);padding:var(--button-padding-y) var(--button-padding-x);min-height:var(--size-touch);font:inherit;font-weight:var(--font-weight-bold);cursor:pointer}button.send:hover{background:var(--button-primary-bg-hover);border-color:var(--button-primary-bg-hover)}button.send:disabled{opacity:var(--opacity-disabled)}
 .rv-rung{background:var(--card-bg);border:var(--border-hairline) solid var(--card-border);border-radius:var(--card-radius);padding:var(--card-padding);margin:var(--space-4) 0}
 .rv-cd{border-top:var(--border-hairline) solid var(--border);padding:var(--space-3) 0}.rv-cd:first-of-type{border-top:0}.rv-cd p{margin:var(--space-1) 0}
