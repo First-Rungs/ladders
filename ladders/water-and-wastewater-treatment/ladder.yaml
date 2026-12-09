@@ -1,0 +1,271 @@
+id: water-and-wastewater-treatment
+name: Water and Wastewater Treatment
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Making water safe to drink and returning used water clean to rivers and the
+  sea: from tracing where tap water comes from and testing it at home, through
+  plant rounds as an operator trainee and running a shift as a licensed
+  operator, to setting process targets and leading a shift, and at the top
+  leading a treatment plant and training the operators who keep it running.
+why_it_matters: >
+  Every town depends on plants that treat its drinking water and its
+  wastewater every hour of every day, and a mistake can make a whole community
+  sick or harm a river for years. Control systems and automated dosing now run
+  much of the routine work, so the operators who climb are the ones who can
+  judge what the automation shows, find the cause of a problem, act calmly in
+  an upset and lead the people who keep the water safe.
+workforce_entry:
+  rung: 50
+  roles: [operator trainee, operator in training, water treatment plant operator apprentice]
+  basis:
+    method: job-data
+    note: >-
+      Utilities usually hire operators with a high school diploma and train
+      them on the job, and many states let a new hire take the entry operator
+      exam before the experience is complete and hold operator-in-training
+      status, so a new hire is expected to bring the exam knowledge, the
+      hazards of a plant and safe habits on rounds, which is the set rung 50
+      completes. Operating on shift with a first certificate is rung 60.
+    sources:
+      - title: Water and Wastewater Treatment Plant and System Operators (51-8031.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/51-8031.00
+      - title: How to Become a Certified Water or Water Reclamation Operator
+        publisher: Ohio Environmental Protection Agency
+        url: https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/28/documents/opcert/How-to-become-operator-factsheet.pdf
+      - title: Registered apprenticeships for Water and Wastewater Treatment Plant and System Operators
+        publisher: U.S. Department of Labor (apprenticeship.gov)
+        url: https://www.apprenticeship.gov/apprenticeship-occupations/listings?occupationCode=51-8031.00
+who_masters:
+  summary: >
+    People who master water and wastewater treatment tend to think before they
+    act around chemicals, confined spaces and open water, check every reading
+    and sample with care, take the lead when a shift or a plant needs it, keep
+    working through an upset before every fact is known, and record results
+    honestly even when they are bad news. The work is hands-on and orderly,
+    with a strong investigative side in the lab and the process, and it
+    rewards a supportive employer, independence and a sense of achievement.
+    Each of these habits is practised on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 20 the learner tests water only with an adult and simple strips, at rung 50 learns the hazard and rule behind every part of the plant, and at rung 70 reads each line of a confined-space permit before an entry.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 40 the learner follows each lab method step by step, at rung 50 logs every reading as it is taken, and at rung 80 catches an analyzer that has drifted from the bench test.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 80 the learner leads a shift crew through a storm or a power failure, at rung 90 runs an emergency drill with the fire service, and at rung 100 leads a plant and its people.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 60 the learner acts on the first trend that shows a change, at rung 70 diagnoses a process problem from partial data, and at rung 90 prepares a plant for rules that are not yet final.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 40 the learner writes every result and repeat in the lab notebook, at rung 70 reports a result over a limit even when it reflects badly on the shift, and at rung 90 explains a violation to the public plainly.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-8031.00, 47-4071.00, 19-4042.00, 17-3025.00, 51-1011.00, 17-2081.00]
+scope: >
+  The licensed practice of treating drinking water and wastewater and running
+  the systems that carry them: sources and intakes, coagulation, settling,
+  filtration, membranes, disinfection (chlorine, chloramine, ozone and
+  ultraviolet light), fluoridation and corrosion control; screening, grit
+  removal, primary and biological treatment (activated sludge, fixed film and
+  lagoons), nutrient removal, final settling, disinfection and reuse; sludge
+  and biosolids treatment, digesters and dewatering; distribution and
+  collection systems, pumping stations and storage; sampling, the plant
+  laboratory and process control; control systems (SCADA), online analyzers
+  and automated dosing; permits, drinking water rules, reporting and public
+  notice; emergency response, security and cybersecurity; and leading
+  operators and running a plant. Running other process plants, such as power
+  stations, refineries and chemical plants, belongs to Process and Plant
+  Operations, which also names water plants among its settings; this ladder is
+  the field's own path through the state operator grades. Designing
+  treatment plants belongs to Environmental Engineering and Civil
+  Engineering; plumbing inside buildings to Plumbing and Pipefitting; septic
+  tank pumping and sewer pipe cleaning to Waste and Hazardous Materials; the
+  plant's mechanics and electricians to Industrial Maintenance and the
+  electrical trade; field and lab science to Environmental Science and
+  Chemistry. Rungs 0 to 20 use the home, the tap and simple strips with an
+  adult; rung 30 a plant tour and a school or club project; rung 40 a school,
+  college or pre-apprenticeship program with a training lab; from rung 50 the
+  learner works at a plant. Federal youth-labor rules keep younger teens out
+  of work in public utilities and keep minors out of much plant work, and
+  utilities usually hire adults as operators; the stricter of federal and
+  state rules always applies. OSHA's confined-space and process safety
+  standards and EPA's drinking water, discharge permit and risk management
+  rules govern the work; First Rungs points to them and restates none. Control
+  systems, online analyzers and automated dosing now run much of the routine
+  work; the upper can-dos ask the learner to monitor, judge, troubleshoot and
+  improve that control rather than repeat it. Calibration: 100 is master
+  level, the chief operator or superintendent who leads a treatment plant
+  (in Germany the Geprüfter Wassermeister or Geprüfter Abwassermeister, whose
+  examination covers running and monitoring plants, process and quality
+  control, costs, law, safety, leading people and training apprentices). In
+  the United States each state certifies operators in graded classes, most
+  often Class I to Class IV (California uses T1 to T5 for drinking water
+  treatment), many on Water Professionals International's standardized exams
+  (the former Association of Boards of Certification). The operator license
+  is graded, not a single base license, so the grades are spread across the
+  Commit and Master zones: operator-in-training status at 50, Class I at 60,
+  Class II with a completed Water Treatment Plant Operator (RAPIDS 0619) or
+  Wastewater Treatment Plant Operator (RAPIDS 0507) registered apprenticeship
+  at 70 as journey level (the German Umwelttechnologe für Wasserversorgung or
+  für Abwasserbewirtschaftung, a three-year apprenticeship, sits here too),
+  Class III at 80, and the top grade, Class IV or T5, at 90 to 100, with 100
+  the top grade held in responsible charge of a plant and its people. Beyond
+  100 (a note, not a rung): directing a large water or wastewater utility
+  with several plants; writing state or national operating standards;
+  teaching operators at a national training centre.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [environmental-science, chemistry]
+  feeds: [process-plant-operations]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Course certificate, Water Treatment Plant Operation, Volume I, or Operation of Wastewater Treatment Plants, Volume I
+    issuer: Office of Water Programs, California State University, Sacramento
+    rung: 40
+    url: https://www.owp.csus.edu/courses/
+    note: About this rung; home-study operator courses widely used to prepare for state exams. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: U.S. Stockholm Junior Water Prize, state finalist
+    issuer: Water Environment Federation
+    rung: 40
+    url: https://www.wef.org/sjwp
+    note: About this rung for a high school water research project judged at state level. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Operator-in-training status after passing a state's entry operator exam
+    issuer: State operator certification programs
+    rung: 50
+    url: https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/28/documents/opcert/How-to-become-operator-factsheet.pdf
+    note: About this rung; Ohio, for example, lets a candidate pass the exam first and complete the operating experience as an operator in training. Rules differ by state. Proposal until a maintainer confirms.
+  - credential: Class I water treatment, wastewater treatment, distribution or collection operator certification
+    issuer: State operator certification programs (many use Water Professionals International's standardized exams)
+    rung: 60
+    url: https://gowpi.org/services/abc-testing/standardized-exams/
+    note: About this rung; the first certificate after the required operating experience. Proposal until a maintainer confirms.
+  - credential: Water Treatment Plant Operator (RAPIDS 0619) or Wastewater Treatment Plant Operator (RAPIDS 0507) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-occupations/listings?occupationCode=51-8031.00
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026). The National Rural Water Association's state affiliates run competency-based programs of about two years under national guideline standards. Proposal until a maintainer confirms.
+  - credential: Class II water treatment, wastewater treatment, distribution or collection operator certification
+    issuer: State operator certification programs (many use Water Professionals International's standardized exams)
+    rung: 70
+    url: https://gowpi.org/services/abc-testing/standardized-exams/
+    note: About this rung; licensed to run a shift at most plants. Proposal until a maintainer confirms.
+  - credential: Umwelttechnologe/Umwelttechnologin für Wasserversorgung or für Abwasserbewirtschaftung (formerly Fachkraft für Wasserversorgungstechnik or für Abwassertechnik)
+    issuer: German chambers and public-service training bodies, under the federal training regulations
+    rung: 70
+    url: https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/profile/apprenticeship/fkabw23
+    note: About this rung; the three-year apprenticeships renamed and reorganised in 2024. Proposal until a maintainer confirms.
+  - credential: Class III water treatment, wastewater treatment, distribution or collection operator certification
+    issuer: State operator certification programs (many use Water Professionals International's standardized exams)
+    rung: 80
+    url: https://gowpi.org/services/abc-testing/standardized-exams/
+    note: About this rung; Ohio, for example, asks for four years of operating experience before Class III, with reductions for education. Proposal until a maintainer confirms.
+  - credential: Operations Challenge competitor
+    issuer: Water Environment Federation
+    rung: 80
+    url: https://www.weftec.org/exhibition/operations-challenge/
+    note: About this rung for operators who compete in collections, laboratory, maintenance, process control and safety events. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Class IV (top grade) water treatment or wastewater treatment operator certification, or California Water Treatment Operator Grade T5
+    issuer: State operator certification programs; California State Water Resources Control Board
+    rung: 90
+    url: https://www.waterboards.ca.gov/drinking_water/certlic/occupations/DWopcert.html
+    note: About rungs 90 to 100; the top grade, which some states grant only after management experience at a large plant (Ohio asks for two years holding Class III while gaining it). Held in responsible charge of a plant, it anchors 100. Proposal until a maintainer confirms.
+  - credential: Geprüfter Wassermeister/Geprüfte Wassermeisterin or Geprüfter Abwassermeister/Geprüfte Abwassermeisterin
+    issuer: German chambers and public-service training bodies, under the WasserMeistPrV and AbwasserMeistPrV
+    rung: 100
+    url: https://www.gesetze-im-internet.de/wassermeistprv/
+    note: About this rung; running and monitoring plants and processes, quality control, costs and law, safety, leading and developing people, and trainer qualification. Proposal until a maintainer confirms.
+sources:
+  - title: Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss Geprüfter Wassermeister/Geprüfte Wassermeisterin (WasserMeistPrV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/wassermeistprv/
+    used_for: defining rung 100 (planning, running and monitoring plants; costs and contracts; law and safety; leading and developing people; training apprentices)
+  - title: Abwassermeister (Geprüfter)/Abwassermeisterin (Geprüfte), occupation profile and regulation
+    publisher: Federal Institute for Vocational Education and Training (BIBB)
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/advanced_training/65900abw
+    used_for: defining rung 100 (process control and documentation, troubleshooting, data for process optimisation, compliance, leading people)
+  - title: Umwelttechnologe für Abwasserbewirtschaftung and Umwelttechnologe für Wasserversorgung (occupation profiles)
+    publisher: Federal Institute for Vocational Education and Training (BIBB)
+    url: https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/profile/apprenticeship/fkabw23
+    used_for: rung 70 (the three-year apprenticeship as journey level)
+  - title: Operator certification and standardized exams
+    publisher: Water Professionals International (formerly the Association of Boards of Certification)
+    url: https://gowpi.org/certification/professional-operator/operator-certification/
+    used_for: rungs 50 to 90 (operator classes, in-training certification and need-to-know criteria)
+  - title: How to Become a Certified Water or Water Reclamation Operator
+    publisher: Ohio Environmental Protection Agency
+    url: https://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/28/documents/opcert/How-to-become-operator-factsheet.pdf
+    used_for: rungs 50 to 100 (operator-in-training, the experience for Classes I to IV and the management experience for Class IV)
+  - title: Drinking Water Operator Certification Program
+    publisher: California State Water Resources Control Board
+    url: https://www.waterboards.ca.gov/drinking_water/certlic/occupations/DWopcert.html
+    used_for: rungs 60 and 90 (the five treatment grades, T1 to T5)
+  - title: About Operator Certification
+    publisher: U.S. Environmental Protection Agency
+    url: https://www.epa.gov/dwcapacity/about-operator-certification
+    used_for: the scope (state programs under EPA's operator certification guidelines)
+  - title: Water and Wastewater Treatment Plant and System Operators (51-8031.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/51-8031.00
+    used_for: the first job at 50 and the tasks of rungs 50 to 80
+  - title: Registered apprenticeships for Water and Wastewater Treatment Plant and System Operators
+    publisher: U.S. Department of Labor (apprenticeship.gov)
+    url: https://www.apprenticeship.gov/apprenticeship-occupations/listings?occupationCode=51-8031.00
+    used_for: rung 70 (Water Treatment Plant Operator RAPIDS 0619 and Wastewater Treatment Plant Operator RAPIDS 0507)
+  - title: Apprenticeship Program
+    publisher: National Rural Water Association
+    url: https://apprenticeship.nrwa.org/
+    used_for: rungs 50 to 70 (the Water and Wastewater Systems Operation Specialist apprenticeships)
+  - title: Effective Water Utility Management Practices
+    publisher: U.S. Environmental Protection Agency
+    url: https://www.epa.gov/sustainable-water-infrastructure/effective-water-utility-management-practices
+    used_for: rungs 90 and 100 (managing a utility's operations, finances and people)
+  - title: Cybersecurity for the Water Sector
+    publisher: U.S. Environmental Protection Agency
+    url: https://www.epa.gov/waterriskassessment/epa-cybersecurity-water-sector
+    used_for: rung 90 (protecting control systems)
+  - title: Operations Challenge
+    publisher: Water Environment Federation (WEFTEC)
+    url: https://www.weftec.org/exhibition/operations-challenge/
+    used_for: rung 80 (the operators' skills competition)
+  - title: U.S. Stockholm Junior Water Prize
+    publisher: Water Environment Federation
+    url: https://www.wef.org/sjwp
+    used_for: rung 40 (high school water research)
+  - title: Permit-required confined spaces, 29 CFR 1910.146
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-J/section-1910.146
+    used_for: the rung 70 confined-space Safety Gate
+  - title: Process safety management of highly hazardous chemicals, 29 CFR 1910.119
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-H/section-1910.119
+    used_for: the rung 60 chemical feed and disinfection Safety Gate
+  - title: Occupations closed to younger minors, 29 CFR 570.33
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.33
+    used_for: the rung 50 Safety Gate (younger teens out of work in public utilities)
+  - title: Chlorine fact sheet
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/chlorine.html
+    used_for: rungs 50 and 60 (chlorine hazards)
+  - title: Consumer Confidence Reports
+    publisher: U.S. Environmental Protection Agency
+    url: https://www.epa.gov/ccr
+    used_for: rung 20 (reading the local water quality report)
+  - title: The Ghost Map
+    publisher: Steven Johnson (Riverhead Books)
+    url: https://archive.org/details/ghostmapstoryofl0000john
+    used_for: rung 30 (John Snow and the history of water treatment)
+license: CC-BY-4.0
