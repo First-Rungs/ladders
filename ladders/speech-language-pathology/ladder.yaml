@@ -1,0 +1,233 @@
+id: speech-language-pathology
+name: Speech-Language Pathology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Helping people communicate and swallow safely: from hearing the sounds
+  inside words and learning how the voice is made, through phonetics,
+  language development and guided observation, to work as a speech-language
+  pathology assistant, a CAA-accredited master's degree and clinical
+  fellowship, the CCC-SLP and a state license, advanced practice and
+  supervision, and at the top master's-depth practice that leads a service,
+  leads the hardest cases with a team and teaches the next clinicians.
+why_it_matters: >
+  Being understood shapes how a child learns, how an adult works after a
+  stroke and whether a person can eat safely. Speech-language pathologists
+  serve people at every stage of life, in schools, hospitals and homes.
+  Software now transcribes speech, screens for errors and writes therapy
+  materials, so the young people who climb are the ones who can listen
+  closely, judge that work and build trust with the people they serve.
+who_masters:
+  summary: >
+    People who master speech-language pathology tend to notice what each
+    person needs, reach out warmly, stay hopeful through slow progress,
+    listen and record with great care, and work closely with families and
+    teams. The work is social and investigative, with an orderly side, and it
+    rewards good working relationships and the achievement of seeing a person
+    understood. Each of these habits is practised on the rungs, not given.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: At rung 0 the learner waits while a younger child finishes speaking, at rung 30 speaks directly to a person who uses AAC, and at rung 80 sets goals around what each person and family want to be able to do.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 40 the learner volunteers with young people who have communication disabilities, at rung 60 tells each family plainly who they are and who supervises them, and at rung 100 brings a whole team together around a hard case.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: At rung 10 the learner tries again another way when a listener does not understand, at rung 70 takes feedback and shows the change in the next session, and at rung 80 counsels families honestly about slow progress.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 40 the learner transcribes words in the International Phonetic Alphabet, at rung 60 records data on every goal in every session, and at rung 70 marks each place an automatic transcript is wrong.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 60 the learner reports every change to the supervising speech-language pathologist the same day, at rung 90 supervises graduate clinicians and clinical fellows, and at rung 100 leads a team of professionals to one plan.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [29-1127.00, 31-9099.01, 29-1181.00, 25-1071.00, 25-2051.00, 29-1122.00]
+workforce_entry:
+  rung: 60
+  roles: [speech-language pathology assistant]
+  basis:
+    method: credential
+    note: >-
+      Rung 60 is the first paid work in the field itself: a speech-language
+      pathology assistant carries out treatment plans under a speech-language
+      pathologist, the role ASHA's C-SLPA and many states' assistant licenses
+      recognize after an SLPA associate degree or a communication sciences
+      bachelor's degree with supervised fieldwork. Speech-language
+      pathologists are hired after a master's degree, as clinical fellows at
+      rung 70 and fully licensed at rung 80.
+    sources:
+      - title: Education pathways to speech-language pathology assistants certification
+        publisher: American Speech-Language-Hearing Association (ASHA)
+        url: https://www.asha.org/certification/education-pathways-to-speech-language-pathology-assistants-certification/
+      - title: Speech-Language Pathology Assistants (31-9099.01)
+        publisher: O*NET OnLine (US Department of Labor)
+        url: https://www.onetonline.org/link/summary/31-9099.01
+scope: >
+  Speech-language pathology and the assistants who support it, across the
+  lifespan and in schools, hospitals, rehabilitation, skilled nursing, home
+  health, early intervention and private practice: speech sound production,
+  fluency, voice and resonance, receptive and expressive language and
+  literacy, cognitive and social communication, augmentative and alternative
+  communication (AAC), hearing as it affects communication (screening,
+  not diagnosis), and swallowing and feeding, with phonetics, speech science,
+  evidence-based practice, privacy, supervision and the judgment of automated
+  and AI tools. This ladder says what a learner can do and points to the
+  accredited programs, ASHA certification and state licenses that teach,
+  check and permit it; it never teaches a clinical procedure. Work with
+  clients happens only inside organized programs, accredited programs,
+  under a certified or licensed speech-language pathologist, or under the
+  learner's own credential and license. Neighbours: diagnosing and treating
+  hearing loss belongs to audiology, named here only as a neighbouring career;
+  sign language itself to American Sign Language; teaching students with
+  disabilities to Special Education; physical and occupational therapy to
+  Physical and Occupational Therapy; public speaking and speech coaching to
+  Public Speaking; accent and second-language learning to English as an
+  Additional Language. Calibration (ruled for licensed fields): the
+  speech-language pathology assistant credential (ASHA's C-SLPA or a state
+  SLPA license) sits at 60; a CAA-accredited master's degree, the Praxis
+  examination and the clinical fellowship at 70; the CCC-SLP with a full
+  state license, the base license, at 80; advanced practice in one area (at
+  the depth of an ASHA-recognized Board Certified Specialist) with leadership
+  of a section and supervision of students and fellows at 90; and 100 is
+  master's-depth practice at the top of the field that leads a service's
+  clinical practice and its use of new tools, leads complex cases with a team
+  and teaches. Software and AI now transcribe speech, screen for errors,
+  generate therapy materials and predict words on AAC devices, so from rung 60
+  up the can-dos ask the learner to check, judge and decide how those tools
+  are used. Beyond 100 (a note, not a rung): a research doctorate or clinical
+  doctorate, directing an accredited program, and leading services across a
+  state or health system.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [american-sign-language, biology, psychology, disability-awareness, reading]
+  feeds: [special-education, medicine]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Speech-Language Pathology Assistants Certification (C-SLPA)
+    issuer: American Speech-Language-Hearing Association (ASHA)
+    rung: 60
+    url: https://www.asha.org/certification/education-pathways-to-speech-language-pathology-assistants-certification/
+    note: Three education pathways (a two-year SLPA program, a bachelor's degree in communication sciences and disorders with ASHA's SLPA modules, or another degree with SLPA coursework), three one-hour courses (ethics, universal safety precautions, confidentiality), at least 100 hours of clinical fieldwork under an ASHA-certified SLP, and the Assistants Certification Exam. Meets the rung's credential can-do with the state license or registration where one is required.
+  - credential: State license or registration for speech-language pathology assistants
+    issuer: Each state's licensing board (listed on ASHA's state-by-state pages)
+    rung: 60
+    url: https://www.asha.org/advocacy/state/
+    note: Rules, titles and supervision ratios differ by state, and some states do not regulate assistants. Proposal until a maintainer confirms.
+  - credential: Master's degree in speech-language pathology from a CAA-accredited program
+    issuer: Council on Academic Accreditation in Audiology and Speech-Language Pathology (CAA)
+    rung: 70
+    url: https://caa.asha.org/programs/
+    note: ASHA requires at least 400 clock hours of supervised clinical experience (25 of guided observation and 375 of direct contact), most of them in graduate study. About this rung, with the Praxis.
+  - credential: Praxis Speech-Language Pathology test (5331)
+    issuer: ETS, for ASHA and state licensing boards
+    rung: 70
+    url: https://praxis.ets.org/test/speech-language-pathology-5331.html
+    note: The national examination for ASHA certification and most state licenses. From January 2027 PSI, an ETS company, delivers ASHA's national exams; content and passing scores stay the same.
+  - credential: Clinical fellowship (and a state provisional license where one is required)
+    issuer: American Speech-Language-Hearing Association (ASHA) and each state's licensing board
+    rung: 70
+    url: https://www.asha.org/certification/clinical-fellowship/
+    note: At least 36 weeks and 1,260 hours of mentored practice after the degree, under a CCC-SLP mentor. A clinical fellow in the first months stands at 70; finishing the fellowship opens the CCC-SLP at 80.
+  - credential: Certificate of Clinical Competence in Speech-Language Pathology (CCC-SLP)
+    issuer: American Speech-Language-Hearing Association (ASHA)
+    rung: 80
+    url: https://www.asha.org/certification/2020-slp-certification-standards/
+    note: The base certification, with a full state license. ASHA's revised certification standards take effect in 2027; check ASHA's page for the standards that apply. Meets the rung's credential can-do.
+  - credential: State license in speech-language pathology
+    issuer: Each state's licensing board (listed on ASHA's state-by-state pages)
+    rung: 80
+    url: https://www.asha.org/advocacy/state/
+    note: Required for practice in every state; many public schools also need a state school credential. About this rung with the CCC-SLP.
+  - credential: Board Certified Specialist in Child Language, Fluency, Swallowing or AAC (BCS-CL, BCS-F, BCS-S, BCS-AAC)
+    issuer: Specialty boards recognized by ASHA
+    rung: 90
+    url: https://www.asha.org/certification/specialty/
+    note: Needs the CCC-SLP, experience and continuing education in the specialty and a board's exam or portfolio review. One route that meets the rung's advanced-practice can-do; not required to practise in any area. Proposal until a maintainer confirms.
+sources:
+  - title: 2020 Standards and Implementation Procedures for the Certificate of Clinical Competence in Speech-Language Pathology
+    publisher: American Speech-Language-Hearing Association (ASHA)
+    url: https://www.asha.org/certification/2020-slp-certification-standards/
+    used_for: rungs 50 to 90 (the knowledge areas, 400 clinical clock hours with guided observation, CAA accreditation, supervision of students, the clinical fellowship and maintenance; read through ASHA's side-by-side comparison of the 2014 and 2020 standards); cited, never copied
+  - title: A guide to the ASHA clinical fellowship experience
+    publisher: American Speech-Language-Hearing Association (ASHA)
+    url: https://www.asha.org/certification/clinical-fellowship/
+    used_for: rung 70 (36 weeks and 1,260 hours of mentored practice; direct and indirect mentoring)
+  - title: Requirements for ASHA-certified clinical educators, supervisors and clinical fellowship mentors
+    publisher: American Speech-Language-Hearing Association (ASHA)
+    url: https://www.asha.org/certification/supervision-requirements/
+    used_for: rung 90 (nine months of practice after certification and professional development in supervision)
+  - title: Education pathways to speech-language pathology assistants certification
+    publisher: American Speech-Language-Hearing Association (ASHA)
+    url: https://www.asha.org/certification/education-pathways-to-speech-language-pathology-assistants-certification/
+    used_for: the first job and credential at 60
+  - title: Scope of Practice for the Speech-Language Pathology Assistant
+    publisher: American Speech-Language-Hearing Association (ASHA)
+    url: https://www.asha.org/policy/slpa-scope-of-practice/
+    used_for: rung 60 and its Safety Gate (what an assistant may and may not do, including feeding and swallowing and medically fragile clients)
+  - title: Scope of Practice in Speech-Language Pathology
+    publisher: American Speech-Language-Hearing Association (ASHA)
+    url: https://www.asha.org/policy/sp2016-00343/
+    used_for: the field's scope (rungs 70 to 100)
+  - title: Clinical Specialty Certification
+    publisher: American Speech-Language-Hearing Association (ASHA)
+    url: https://www.asha.org/certification/specialty/
+    used_for: rung 90 (the four speech-language Board Certified Specialist boards)
+  - title: Code of Ethics
+    publisher: American Speech-Language-Hearing Association (ASHA)
+    url: https://www.asha.org/code-of-ethics/
+    used_for: rungs 60 to 100
+  - title: Find an accredited graduate program
+    publisher: Council on Academic Accreditation in Audiology and Speech-Language Pathology (CAA)
+    url: https://caa.asha.org/programs/
+    used_for: rung 70
+  - title: Praxis Speech-Language Pathology test (5331)
+    publisher: ETS
+    url: https://praxis.ets.org/test/speech-language-pathology-5331.html
+    used_for: rung 70
+  - title: Planning for the Praxis? Here is what's changing for 2027 exams
+    publisher: National Student Speech Language Hearing Association (NSSLHA)
+    url: https://blog.nsslha.org/2026/06/11/planning-for-the-praxis-here-is-whats-changing-for-2027-exams/
+    used_for: the 2027 move of ASHA's exams to PSI, content unchanged (rung 70 crosswalk note)
+  - title: Speech-Language Pathologists (Occupational Outlook Handbook)
+    publisher: US Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/healthcare/speech-language-pathologists.htm
+    used_for: where to read more on entry and pay; the openings and typical entry education (master's degree for speech-language pathologists) come from the BLS Employment Projections copy in data/bls, as listed in catalog/career-data.csv
+  - title: Speech-Language Pathologists (29-1127.00)
+    publisher: O*NET OnLine (US Department of Labor)
+    url: https://www.onetonline.org/link/summary/29-1127.00
+    used_for: tasks of the work at rungs 70 to 90
+  - title: Speech-Language Pathology Assistants (31-9099.01)
+    publisher: O*NET OnLine (US Department of Labor)
+    url: https://www.onetonline.org/link/summary/31-9099.01
+    used_for: tasks of the assistant at rung 60
+  - title: CDC's developmental milestones (Learn the Signs. Act Early.)
+    publisher: US Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/ncbddd/actearly/milestones/
+    used_for: rung 30 (how talking usually develops and when to ask for help)
+  - title: Voice, speech and language health topics
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://www.nidcd.nih.gov/health/voice-speech-and-language
+    used_for: the disorders in plain words (rungs 0 to 30)
+  - title: Learning and your career
+    publisher: Royal College of Speech and Language Therapists (UK)
+    url: https://www.rcslt.org/learning/learning-and-your-career/
+    used_for: pointed to as the UK professional body for rungs 90 and 100 (home and learning pages checked; its frameworks not opened this run)
+  - title: Speech Pathology Australia
+    publisher: Speech Pathology Australia
+    url: https://speechpathologyaustralia.org.au/
+    used_for: pointed to as Australia's professional body for rung 100 (home page checked; its professional standards not opened this run)
+  - title: Physical and Occupational Therapy, Medical Imaging, Special Education, Medicine and Allied Health Technology (First Rungs field ladders)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/physical-therapy-and-rehabilitation/
+    used_for: calibration of rungs 40 to 100 and the reused Safety Gate wording
+license: CC-BY-4.0

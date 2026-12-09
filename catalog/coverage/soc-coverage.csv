@@ -428,7 +428,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-1124.00,Radiation Therapists,planned,medicine,partial,medical-imaging,,Radiation oncology technology
 29-1125.00,Recreational Therapists,covered,physical-therapy-and-rehabilitation,direct,,,
 29-1126.00,Respiratory Therapists,new,nursing;medicine,partial,,allied-health-technology,Respiratory care is allied-health clinical technology
-29-1127.00,Speech-Language Pathologists,planned,,none,speech-language-pathology,,
+29-1127.00,Speech-Language Pathologists,covered,speech-language-pathology,direct,,,
 29-1128.00,Exercise Physiologists,covered,fitness-and-strength;physical-therapy-and-rehabilitation,partial,,,
 29-1129.00,"Therapists, All Other",planned,psychology,partial,counseling-and-social-work,,
 29-1129.01,Art Therapists,planned,psychology,partial,counseling-and-social-work,,
@@ -524,7 +524,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 31-9096.00,Veterinary Assistants and Laboratory Animal Caretakers,new,veterinary-medicine;animal-training-and-care,partial,,veterinary-technology,Animal care support role
 31-9097.00,Phlebotomists,covered,medical-assisting,direct,,,
 31-9099.00,"Healthcare Support Workers, All Other",new,medicine,partial,,allied-health-technology,Residual healthcare role
-31-9099.01,Speech-Language Pathology Assistants,planned,,none,speech-language-pathology,,
+31-9099.01,Speech-Language Pathology Assistants,covered,speech-language-pathology,direct,,,
 31-9099.02,Endoscopy Technicians,new,medicine,partial,,allied-health-technology,Clinical technical role; needs allied-health technology field
 33-1011.00,First-Line Supervisors of Correctional Officers,covered,criminal-justice-and-corrections;law-enforcement,direct,,,
 33-1012.00,First-Line Supervisors of Police and Detectives,covered,law-enforcement,direct,,,
