@@ -9,7 +9,7 @@ numbers_as_of: December 2026
 
 **Draft — numbers as of December 2026.** Pay figures are for May 2025 and job forecasts cover 2025 to 2035, the newest the U.S. Bureau of Labor Statistics (BLS) had published when this was written. School and college counts are for the 2024–25 school year. Every number links to where it came from. This is a picture of the work, not career advice.
 
-[Rung 100 on the Football (flag and tackle) ladder](/ladders/american-football/100/) is master level: a core role in a top professional league, or on a senior national flag team at a world championship or the Olympic Games, with a hand in building the game plan and in developing younger players. Government statistics do not count football on its own. BLS counts players, coaches and officials across all sports, as *athletes and sports competitors*, *coaches and scouts*, and *umpires, referees and other sports officials*. The ladder sets no first job, because professional play is not an entry-level job. Most people who play at a high level do so alongside other work or study.
+[Rung 100 on the Football (flag and tackle) ladder](/ladders/american-football/100/) is master level: a core role in a top professional league, or on a senior national flag team at a world championship or the Olympic Games, with a hand in building the game plan and in developing younger players. Government statistics do not count football on its own. BLS counts players, coaches and officials across all sports, as *athletes and sports competitors*, *coaches and scouts*, and *umpires, referees and other sports officials*. The ladder sets no first job, because professional play is not an entry-level job. Many people who play at a high level do so alongside other work or study.
 
 ## The big picture
 
@@ -35,7 +35,7 @@ These are the nearest jobs that BLS counts. None is specific to football. Coachi
 
 *Pay, job counts, job change and openings: BLS Occupational Outlook Handbook pages linked in each row (May 2025 wages, 2025–35 projections). The Handbook rounds job change to whole percents. All-jobs pay: [BLS Employment Projections, Table 1.2](https://www.bls.gov/emp/tables/emp-by-detailed-occupation.htm); all-jobs growth: [BLS news release, 27 Aug 2026](https://www.bls.gov/news.release/ecopro.nr0.htm).*
 
-Athletes' pay spreads far more widely than the other two jobs: the top tenth earned more than $742,310 and the lowest tenth less than $26,500. BLS notes that professional athletes "often have short careers with little job security" ([BLS Handbook, Athletes and Sports Competitors](https://www.bls.gov/ooh/entertainment-and-sports/athletes-and-sports-competitors.htm)).
+Of the three jobs, athletes' pay is the most spread out. In May 2025 the top tenth of athletes earned more than $742,310, while the lowest tenth earned less than $26,500. BLS adds that few people earn a full-time living from professional athletics, and that professional athletes "often have short careers with little job security" ([BLS Handbook, Athletes and Sports Competitors](https://www.bls.gov/ooh/entertainment-and-sports/athletes-and-sports-competitors.htm)).
 
 ## Where the jobs are growing
 
@@ -56,7 +56,7 @@ The ladder places college play at about rungs 60 to 70 and professional play at 
 ## How people get there
 
 - **Athletes build skill over years.** BLS lists no formal educational credential and long-term on-the-job training for athletes. It says athletes review videos to improve their technique ([BLS Handbook, Athletes and Sports Competitors](https://www.bls.gov/ooh/entertainment-and-sports/athletes-and-sports-competitors.htm)).
-- **Coaches usually have a bachelor's degree.** BLS lists a bachelor's degree as the typical entry education, though requirements "may vary." It says certification often requires coaches to be at least 18 and trained in CPR and first aid ([BLS Handbook, Coaches and Scouts](https://www.bls.gov/ooh/entertainment-and-sports/coaches-and-scouts.htm)).
+- **Coaches usually have a bachelor's degree.** BLS lists a bachelor's degree as the typical entry education, but says requirements "may vary," from no formal credential to a bachelor's or higher degree. It says certification often requires coaches to be at least 18 and trained in CPR and first aid ([BLS Handbook, Coaches and Scouts](https://www.bls.gov/ooh/entertainment-and-sports/coaches-and-scouts.htm)).
 - **Officials register and pass a rules exam.** BLS lists a high school diploma or equivalent and moderate-term on-the-job training, of up to a year. Officials at high school events typically register with the state or local body that oversees school sports and pass an exam on the rules of the sport ([BLS Handbook, Umpires, Referees, and Other Sports Officials](https://www.bls.gov/ooh/entertainment-and-sports/umpires-referees-and-other-sports-officials.htm)).
 
 ## Degrees and credentials
@@ -66,7 +66,7 @@ The ladder places college play at about rungs 60 to 70 and professional play at 
 
 ## How AI and robots are changing the first rungs
 
-BLS now writes the effects of AI into its ten-year forecasts. Here is what its newest numbers show for the work around sports, and one change already on the field.
+The newest BLS forecasts take account of AI. This section sets out what they show for sports work, and one change football has already made on the field.
 
 - **Sports sit in a group BLS names.** Athletes, coaches and officials are counted in the arts, design, entertainment, sports and media group. BLS says generative AI software "may limit demand for some jobs" in that group ([BLS news release, 27 Aug 2026](https://www.bls.gov/news.release/ecopro.nr0.htm)), and lists it as one of the groups where most of the AI-related changes in its forecasts are concentrated ([BLS fact sheet on AI impacts, Aug 2026](https://www.bls.gov/emp/factsheets/ai-impacts.htm)).
 - **The Handbook pages for these jobs do not name AI.** BLS still expects athletes, coaches and officials each to grow faster than all jobs (table above). The pages do describe video in the work: athletes review game video, and officials in some sports may use video replay to help make the correct call (Handbook pages linked in the table above).
