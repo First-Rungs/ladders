@@ -1,0 +1,5 @@
+[
+  {"id": "pay", "data": "pay.csv", "title": "Middle pay, May 2025", "format": "usd", "note": "Median yearly wage: half earn more, half earn less. Source: BLS Occupational Outlook Handbook, May 2025 wages."},
+  {"id": "growth", "data": "growth.csv", "title": "Expected change in jobs, 2025 to 2035", "format": "pct0", "note": "Projected percent change in the number of jobs; the Handbook rounds to whole percents. Source: BLS Occupational Outlook Handbook and Employment Projections 2025–35 (released 27 Aug 2026)."},
+  {"id": "pathway", "data": "pathway.csv", "title": "Football players in high school, in NCAA college play and chosen in the NFL draft", "format": "num", "note": "High school and college: participants in the 2024–25 school year. Draft: players chosen in the 2025 NFL draft, all from NCAA schools. Source: NCAA, Probability of Competing Beyond High School (NFHS 2024–25 survey; NCAA 2024–25 participation report)."}
+]
