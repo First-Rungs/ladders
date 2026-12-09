@@ -628,10 +628,10 @@ const CHECK_STEPS = [
 const checkSteps = () => `<ol class="made checksteps">${CHECK_STEPS.map(([icon, label, line]) => `<li>${ui(icon, 32)}<span><b>${label}</b><small>${line}</small></span></li>`).join('')}</ol>`;
 // Who it's for: one card per audience (messaging ruled 4 Dec 2026).
 const AUDIENCES = [
-  ['facet-heart', 'Parents and caregivers', 'Help your child choose a field early, climb past its first rungs before their first job, and ask someone you trust to confirm each step.', '/how-it-works/#parents'],
+  ['facet-heart', 'Parents and caregivers', 'Help your child choose a field early, climb past its first rungs before their first job, and ask someone you trust to confirm each step.', '/parents/'],
   ['ladder-skill', 'Children and teens', 'A clear picture of each field, rung by rung, and a record of every rung a mentor has confirmed, kept by the family.', '/ladders/'],
-  ['mentor-check', 'Mentors', 'A clear rubric for every step. Mentor Checks matter most on the climb to mastery: watch, ask, then record yes or not yet.', '/how-it-works/#mentors'],
-  ['feed', 'Schools and programs', 'One open standard for ladders and Mentor Checks, free to adopt, cite and build on. Records stay with the family.', '/how-it-works/#programs'],
+  ['mentor-check', 'Mentors', 'A clear rubric for every step. Mentor Checks matter most on the climb to mastery: watch, ask, then record yes or not yet.', '/mentors/'],
+  ['feed', 'Schools and programs', 'One open standard for ladders and Mentor Checks, free to adopt, cite and build on. Records stay with the family.', '/programs/'],
 ];
 
 // Why First Rungs (Jordan, 6 Dec 2026): the aim is to begin a career already past the first rungs.
@@ -1235,6 +1235,10 @@ ${tick(0, 'start')}${tick(50)}${tick(80)}${W > 500 ? tick(90) : ''}${tick(100, '
 const ZONE_DIAGRAM = `<figure class="diagram zonediagram">${zoneSvg('dg-wide', 760, 24, 736, 'dz-g-w')}${zoneSvg('dg-narrow', 360, 14, 346, 'dz-g-n')}
 <figcaption>${ZONE_DIAGRAM_LABEL} The green line is one young person's climb in the field they chose.</figcaption></figure>`;
 
+// Audience text (ruled copy, 4 to 7 Dec 2026), shared by /how-it-works/ and the /parents/, /mentors/ and /programs/ pages.
+const FOR_PARENTS = `<p>Help your child choose a field early, climb past its first rungs before their first job, and ask someone you trust to confirm each step. Pick a ladder that fits what your child already loves, read a few rungs together, agree on the one they're on, and aim at the next. Every rung lists free and low-cost ways to learn. Keep your child's record in <a href="/apps/">the First Rungs web app</a>${APP_SOON}: you confirm the first rungs yourself, up to rung 30, and above that you ask a mentor you trust, through the app, to check each step.</p><p>You are your child's first mentor. Ask a master in the field once your child is moving on their own: a master's time is a significant favor, and most masters are glad to give it to a young person who is self-driven and persistent.</p>`;
+const FOR_MENTORS = `<p>A clear rubric for every step. Your checks matter most on the climb to mastery: watch, ask, then record yes or not yet. There are no feeds and no strangers. A learner who can say "I'm on this rung; help me reach the next" hands you a ready plan, and each can-do's one-line check tells you what to look for. When a family asks you for a <a href="/mentor-checks/">Mentor Check</a>, you open their link in a simple mentor app; nothing to sign up for.</p>`;
+const FOR_PROGRAMS = `<p>First Rungs is a free, open standard. A school, college, apprenticeship, club or training program may use any ladder as a shared measuring stick without asking permission.</p>`;
 write('how-it-works', page({ title: 'How it works', crumbs: HOME, body: `
 <h1>How First Rungs works</h1><p class="lede">${PURPOSE}</p>
 <p>Children need more assistance on an earlier timeline to experiment with fields and then commit to the right one. Mentors you trust confirm each step, and your family keeps the record in <a href="/apps/">the First Rungs web app</a>${APP_SOON}. Free to use.</p>
@@ -1262,9 +1266,9 @@ ${tableWrap(`<table><tr><td></td><th scope="col">Authored</th><th scope="col">Re
 <h2 id="mentor-checks">Mentor Checks</h2><p>Every can-do comes with a one-line \u201chow a mentor checks it\u201d. With a Mentor Check, a parent asks a coach, teacher, neighbour or relative they trust to use those lines: watch, ask, then say yes or not yet. The parent chooses the mentor; First Rungs never matches mentors with children and never carries messages between them.</p>
 ${checkSteps()}
 <h2 id="records">Portable records</h2><p>A Mentor Check comes back as a signed record that belongs to the family. It lives on the family's own device in <a href="/apps/">the First Rungs web app</a>${APP_SOON}, can move to any other app that follows the standard, and can be deleted at any time. First Rungs never holds it. <a href="/mentor-checks/">How Mentor Checks work</a>.</p>
-<h2 id="parents">For parents and caregivers</h2><p>Help your child choose a field early, climb past its first rungs before their first job, and ask someone you trust to confirm each step. Pick a ladder that fits what your child already loves, read a few rungs together, agree on the one they're on, and aim at the next. Every rung lists free and low-cost ways to learn. Keep your child's record in <a href="/apps/">the First Rungs web app</a>${APP_SOON}: you confirm the first rungs yourself, up to rung 30, and above that you ask a mentor you trust, through the app, to check each step.</p><p>You are your child's first mentor. Ask a master in the field once your child is moving on their own: a master's time is a significant favor, and most masters are glad to give it to a young person who is self-driven and persistent.</p>
-<h2 id="mentors">For mentors and teachers</h2><p>A clear rubric for every step. Your checks matter most on the climb to mastery: watch, ask, then record yes or not yet. There are no feeds and no strangers. A learner who can say "I'm on this rung; help me reach the next" hands you a ready plan, and each can-do's one-line check tells you what to look for. When a family asks you for a <a href="/mentor-checks/">Mentor Check</a>, you open their link in a simple mentor app; nothing to sign up for.</p>
-<h2 id="programs">For schools and programs</h2><p>First Rungs is a free, open standard. A school, college, apprenticeship, club or training program may use any ladder as a shared measuring stick without asking permission.</p>
+<h2 id="parents">For parents and caregivers</h2>${FOR_PARENTS}<p><a href="/parents/">More for parents</a></p>
+<h2 id="mentors">For mentors and teachers</h2>${FOR_MENTORS}<p><a href="/mentors/">More for mentors</a></p>
+<h2 id="programs">For schools and programs</h2>${FOR_PROGRAMS}
 ${adoptWays()}
 <p>To be listed as an adopter, or to back First Rungs, see <a href="/adopt/">Adopt First Rungs</a>.</p>
 <p>Every ladder shows its status. A Draft has been checked by a separate reviewer but not yet by named experts in the field; read it with that in mind. See <a href="/glossary/#status">Draft, Under review and Expert reviewed</a>.</p>
@@ -1273,6 +1277,58 @@ ${adoptWays()}
 <p>${REVIEW_LINE} So far: ${n(ladders.length)} ladders and ${n(canDoCount)} can-dos.</p>
 ${articleList.length ? `<h2 id="articles">Articles</h2><p>What reaching 100 opens up, field by field: the jobs, pay and growth at the top of a ladder, and how AI is changing the first rungs. Every number links to its source.</p><ul class="artlist">${articleList.map(articleItem).join('')}</ul>` : ''}
 <h2>What's not in the standard</h2><p>Lessons, activities and curricula. Families, schools, clubs, co-ops, libraries and apps build those on top, which keeps First Rungs a neutral measuring stick.</p>` }));
+
+// ---------- /parents/, /mentors/, /programs/: one page per audience (docs/SITE-PLAN.md), built from the ruled audience text ----------
+// Each page reuses the /how-it-works/ text and links to tools that already exist; no new claims.
+const audienceLinks = (items) => `<ul class="paths">${items.map(([icon, label, line, href]) => `<li><a class="path" href="${href}">${ui(icon, 28)}<b>${label}</b><span>${line}</span></a></li>`).join('')}</ul>`;
+const guideExample = ladders.find((l) => l.id === 'skiing' && hasGuide(l)) || ladders.find(hasGuide);
+const STATUS_NOTE = '<p>Every ladder shows its status. A Draft has been checked by a separate reviewer but not yet by named experts in the field; read it with that in mind. See <a href="/glossary/#status">Draft, Under review and Expert reviewed</a>.</p>';
+const audienceCrumbs = HOME; // top-level pages carry no breadcrumb (tests/design-system.test.mjs)
+write('parents', page({ title: 'For parents and caregivers', desc: AUDIENCES[0][2], crumbs: audienceCrumbs, body: `
+<h1>For parents and caregivers</h1><p class="lede">${AUDIENCES[0][2]}</p>
+${FOR_PARENTS.replace(`${AUDIENCES[0][2]} `, '')}
+<h2>Where to start</h2>
+${audienceLinks([
+  ['search', 'Find the field that fits', 'Short questions about what your child chooses to do, and ten fields that fit. No names.', '/questionnaire/'],
+  ['ladder-field', 'Browse the ladders', `${n(ladders.length)} ladders, from 0 to 100, by category.`, '/ladders/'],
+  ['nominate', 'Find a mentor program', 'Established programs that screen their own adults.', '/mentor-programs/'],
+  ['mentor-check', 'Mentor Checks', 'Someone you trust confirms each step; the family keeps the record.', '/mentor-checks/'],
+])}
+<h2>Keep in mind</h2>
+<ul><li><strong>Rungs, not ages.</strong> Rungs are placed by what a learner can do, never by age. See <a href="/glossary/#rungs-not-ages">rungs, not ages</a>.</li>
+<li><strong>Safety first.</strong> Some can-dos carry a Safety Gate: a can-do a qualified adult confirms first. <a href="/safety/">About Safety Gates</a>.</li>
+<li><strong>Parents choose the mentor.</strong> First Rungs never matches mentors with children and never carries messages between them.</li>
+<li><strong>Nothing about your child.</strong> No accounts, and nothing that identifies a child, are collected on this site. <a href="/privacy/">Privacy</a>.</li></ul>
+${STATUS_NOTE}` }));
+write('mentors', page({ title: 'For mentors and teachers', desc: AUDIENCES[2][2], crumbs: audienceCrumbs, body: `
+<h1>For mentors and teachers</h1><p class="lede">${AUDIENCES[2][2]}</p>
+${FOR_MENTORS.replace('A clear rubric for every step. Your checks matter most on the climb to mastery: watch, ask, then record yes or not yet. ', '')}
+<h2>Where to start</h2>
+${audienceLinks([
+  ['can-dos', 'Mentor guides', `Every authored ladder has a printable mentor guide: each can-do with its one-line check.${guideExample ? ` For example, ${esc(guideExample.name)}.` : ''}`, guideExample ? `/ladders/${guideExample.id}/mentor-guide/` : '/ladders/'],
+  ['mentor-check', 'How a Mentor Check works', 'Watch, ask, then say yes or not yet. The signed result goes home to the family.', '/mentor-checks/'],
+  ['safety-gate', 'Safety Gates', 'A gated can-do still needs a qualified adult, and the mentor must confirm they are one.', '/safety/'],
+  ['contribute', 'Review a ladder', 'Know a field well? Go through its ladder rung by rung and tell us what to keep, change or remove.', '/contribute/'],
+])}
+<h2>What First Rungs never does</h2>
+<ul><li>Find, match or vet mentors. Parents choose who mentors their child, and are responsible for that choice.</li>
+<li>Let mentors and children message each other. Everything goes through the parent.</li>
+<li>Hold any data about children. Checks travel between the family's app and the mentor's app, never through First Rungs.</li></ul>
+<p>Experts who work at the top of a field can also become its <a href="/maintainers/">Ladder Maintainers</a>.</p>
+${STATUS_NOTE}` }));
+write('programs', page({ title: 'For schools and programs', desc: AUDIENCES[3][2], crumbs: audienceCrumbs, body: `
+<h1>For schools and programs</h1><p class="lede">${AUDIENCES[3][2]}</p>
+${FOR_PROGRAMS}
+<h2>Ways to use First Rungs</h2>
+${adoptWays()}
+<h2>Where to start</h2>
+${audienceLinks([
+  ['feed', 'Adopt First Rungs', 'How to adopt, and how to be listed as an adopter.', '/adopt/'],
+  ['credentials', 'Map a credential', 'Map classes, badges, certificates or apprenticeship steps to rungs.', '/contribute/credential/'],
+  ['summary', 'The ladder feed', 'Every ladder as JSON, with permanent can-do IDs and a version contract.', '/developers/'],
+  ['evidence', 'License and credit', 'CC BY 4.0 for ladders, Apache 2.0 for code, and how to credit.', '/license/'],
+])}
+${STATUS_NOTE}` }));
 
 // ---------- contribute: hub, forms (no account needed), and docs pages ----------
 const ladderOpts = ladders.map((l) => `<option value="${esc(l.id)}">${esc(l.name)}</option>`).join('');
