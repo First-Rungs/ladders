@@ -1,0 +1,278 @@
+id: masonry
+name: Masonry
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Building and repairing with brick, block, stone and pavers: from a block
+  wall that stands and a dry garden wall laid level, through laying brick in
+  mortar to a line and building leads in a training program, to brick, block,
+  stone and paving work as an apprentice and journeyperson, and at the top
+  running a masonry business that designs, costs and builds master work,
+  restores old buildings and trains apprentices.
+why_it_matters: >
+  Brick, block and stone carry and clad homes, schools, churches and
+  chimneys for a century or more, and a wall built wrong lets in water or
+  falls. Estimating software, lift-assist machines and the first bricklaying
+  robots now do part of the work on long straight walls, so the people who
+  climb this trade are the ones who can set out and lead the job, build what
+  machines cannot, repair old masonry with the right mortar and check the
+  machines' courses.
+workforce_entry:
+  rung: 50
+  roles: [mason tender, apprentice bricklayer, paver installer helper]
+  basis:
+    method: job-data
+    note: >-
+      Brickmasons, stonemasons, segmental pavers and masons' helpers usually
+      start with no formal credential beyond a high school diploma and learn
+      on the job or through an apprenticeship (O*NET Job Zone 2), so a new
+      hire is expected to bring the steps of a masonry job, safe site habits
+      and the ability to keep a crew supplied, which is the set rung 50
+      completes. Federal youth-labor rules keep younger teens out of
+      construction work and all minors off power-driven hoists and forklifts
+      (Hazardous Occupations Order 7) and off power-driven saws and abrasive
+      cutting discs (Order 14, with narrow apprentice and student-learner
+      exemptions), so many contractors hire adults or registered apprentices
+      for site work. Laying walls and building leads on the job as an
+      apprentice is rung 60.
+    sources:
+      - title: Brickmasons and Blockmasons (47-2021.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/47-2021.00
+      - title: Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters (47-3011.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/47-3011.00
+      - title: Occupations in the operation of power-driven circular saws, band saws, guillotine shears, chain saws, reciprocating saws, wood chippers, and abrasive cutting discs (Order 14), 29 CFR 570.65
+        publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+        url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.65
+who_masters:
+  summary: >
+    People who master masonry tend to show up and finish the wall they
+    promised in any weather, check every course against the line, level and
+    plumb, think about dust, loads and unbraced walls before they start, keep
+    at a stubborn wall or a hard repair until it is right, and stay steady
+    when a scaffold, a schedule and the weather all press at once. The work
+    is hands-on, built from drawings, specifications and the feel of mortar
+    on a trowel, and it rewards a supportive employer, independence and good
+    working relationships. Each of these habits is practised on the rungs,
+    not given.
+  habits:
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner cleans every tool before the mortar sets, at rung 50 arrives ready for an early start in cold or heat, and at rung 70 refuses to skip ties, flashings or bracing to save time.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner sights every course along the line, at rung 60 checks plumb, level and course height at each course of a lead, and at rung 80 checks every wall before it is signed off.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner asks for help with a load too heavy to lift alone, at rung 50 names each site hazard and its control, and at rung 70 plans bracing and weather protection before the wall goes up.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 0 the learner rebuilds a fallen block wall one change at a time, at rung 40 rebuilds a failed section and asks what to change, and at rung 90 traces a failing wall to its cause and proves the repair.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 60 the learner keeps the same quality on the last course of a long hot day, and at rung 80 stops the crew for an unsafe condition even when the schedule is tight.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [47-2021.00, 47-2022.00, 47-3011.00, 47-4091.00, 49-9045.00, 47-1011.00]
+scope: >
+  The trade of building and repairing with masonry units: brick, concrete
+  block, natural and manufactured stone, glass block and segmental pavers,
+  laid in mortar or dry. It covers setting out walls from drawings, bonds and
+  leads, mortars and grouts, ties, reinforcement, flashing and drainage in
+  brick veneer and reinforced block walls, arches and ornamental brickwork,
+  chimneys and fireplaces, stone walls laid in mortar or dry, dressing and
+  setting stone, segmental paving and retaining walls, refractory linings
+  in furnaces and kilns, repointing and restoring old masonry, estimating,
+  leading crews, running a business and training apprentices. From rung 70
+  the main hands can-do names a brick and block path, a stone path and a
+  paving and hardscape path, and the mentor checks the path practised;
+  refractory work is named as a specialty at rung 80. Neighbours: concrete
+  slabs, flatwork and terrazzo belong to Concrete Finishing; tile and stone
+  floors and wall tile to Tile and Stone Setting; plaster and stucco to
+  Drywall and Plastering; carving stone as an art to Sculpture; garden design
+  to Landscaping; general site work to General Construction and Site Work
+  (which feeds this ladder); and managing whole projects to Construction
+  Management. Rungs 0 to 20 stay at home with toy blocks, dry walls and a
+  small mortar job beside an adult; rung 30 builds a paved path at home and
+  helps on a volunteer build; rung 40 lays brick and block in a training
+  program; from rung 50 the learner works on a crew, and from rung 60 lays
+  walls, works from scaffolds and uses masonry saws on the job. Federal
+  youth-labor rules keep younger teens out of construction work and all
+  minors off power-driven hoists and forklifts (Hazardous Occupations Order
+  7), off power-driven saws and abrasive cutting discs (Order 14) and off
+  roofs (Order 16), apart from the narrow apprentice and student-learner
+  exemptions in Orders 14 and 16; the stricter of federal and state rules
+  always applies. Estimating software, laser layout and scanning,
+  lift-assist machines and bricklaying robots now do part of the work; the
+  upper can-dos ask the learner to check, direct and improve that work.
+  Calibration: 100 is master level, a master mason or master stonemason who
+  runs a masonry business (in Germany the Maurer- und Betonbauermeister,
+  whose examination is a customer building project planned for a permit,
+  detailed, costed and post-costed, and the Steinmetz- und
+  Steinbildhauermeister, whose master project is a profiled stone element, a
+  restored historic stone piece or a stone floor, designed, planned, costed,
+  made and documented; both add business, law and trainer qualification).
+  The United States has no national master license for masons; some states
+  license masonry contractors as businesses, and such a license sits near
+  90. A completed Bricklayer (Construction) (RAPIDS 0052) or Stonemason
+  (RAPIDS 0540R) registered apprenticeship or the Red Seal Bricklayer sits at
+  70. Beyond 100 (a note, not a rung): leading a large masonry contractor,
+  writing masonry codes and standards, master cathedral and heritage
+  stonemasonry, and teaching the trade at a national training centre.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [general-construction]
+  feeds: [construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: OSHA 10-hour Construction card (Outreach Training Program)
+    issuer: Occupational Safety and Health Administration
+    rung: 40
+    url: https://www.osha.gov/training/outreach/construction
+    note: About rungs 40 and 50; construction safety awareness. OSHA says outreach training is not a certification. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Masonry Level 1
+    issuer: NCCER
+    rung: 40
+    url: https://www.nccer.org/craft-catalog/masonry/
+    note: About this rung (masonry safety, tools, mortar, units and laying them). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Initial dry stone walling certificate (Level I)
+    issuer: Dry Stone Walling Association of Great Britain, tested in the United States by The Stone Trust
+    rung: 40
+    url: https://thestonetrust.org/certification/
+    note: About this rung on the stone path. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Masonry Level 2
+    issuer: NCCER
+    rung: 60
+    url: https://www.nccer.org/craft-catalog/masonry/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bricklayer apprenticeship (ST0095), completion
+    issuer: Skills England (England)
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0095-v1-2
+    note: About this rung; the English apprenticeship for bricklayers, placed like Drywall and Plastering's English plasterer standard. Proposal until a maintainer confirms.
+  - credential: Intermediate dry stone walling certificate (Level II)
+    issuer: Dry Stone Walling Association of Great Britain, tested in the United States by The Stone Trust
+    rung: 60
+    url: https://thestonetrust.org/certification/
+    note: About this rung on the stone path. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Concrete Paver Installer
+    issuer: Concrete Masonry and Hardscapes Association
+    rung: 60
+    url: https://www.cmha.org/education-certification/certified-concrete-paver-installer/
+    note: About this rung on the paving path. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bricklayer (Construction) (RAPIDS 0052) or Stonemason (RAPIDS 0540R) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026). Programs are run by joint committees of contractors and the bricklayers' union and by open-shop sponsors. Proposal until a maintainer confirms.
+  - credential: Red Seal Bricklayer
+    issuer: Red Seal Program (Canadian Council of Directors of Apprenticeship)
+    rung: 70
+    url: https://red-seal.ca/eng/trades/bricklayers/description.shtml
+    note: About this rung; the interprovincial journeyperson standard for building and repairing walls, arches, chimneys, fireplaces, furnaces and kilns in brick, block, stone and refractories. Proposal until a maintainer confirms.
+  - credential: Masonry Level 3
+    issuer: NCCER
+    rung: 70
+    url: https://www.nccer.org/craft-catalog/masonry/
+    note: About this rung; the last level of NCCER's masonry curriculum. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: WorldSkills Bricklaying or Stonemasonry, national team competitor
+    issuer: WorldSkills International and national WorldSkills members
+    rung: 80
+    url: https://worldskills.org/what/projects/wsos/2024/events/579/skills/1695
+    note: About this rung for young masons who compete (setting out and building a brick or stone project to drawings, to tight tolerances and on time). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Craft bricklayer apprenticeship (ST1334), completion
+    issuer: Skills England (England)
+    rung: 80
+    url: https://skillsengland.education.gov.uk/apprenticeships/st1334-v1-2
+    note: About this rung; the English craft standard for complex and decorative brickwork. Proposal until a maintainer confirms.
+  - credential: Advanced dry stone walling certificate (Level III)
+    issuer: Dry Stone Walling Association of Great Britain, tested in the United States by The Stone Trust
+    rung: 80
+    url: https://thestonetrust.org/certification/
+    note: About this rung on the stone path. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Master Craftsman dry stone walling certificate (Level IV)
+    issuer: Dry Stone Walling Association of Great Britain, tested in the United States by The Stone Trust
+    rung: 90
+    url: https://thestonetrust.org/certification/
+    note: About this rung; the top level of one specialty on the stone path, not the whole trade or a business, so it sits below 100. Proposal until the issuer or a maintainer confirms.
+  - credential: Maurer- und Betonbauermeister/Maurer- und Betonbauermeisterin (master mason and concrete builder)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/maurerbetonbmstrv/
+    note: About this rung on the brick and block path; the master examination is a customer building project (planning for a permit and for construction, costing, tendering other trades, site planning and post-costing), with a technical interview, a set practical task, business and law, and trainer qualification. Proposal until a maintainer confirms.
+  - credential: Steinmetz- und Steinbildhauermeister/Steinmetz- und Steinbildhauermeisterin (master stonemason and stone sculptor)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/stmstbmstrv_2008/
+    note: About this rung on the stone path; the master project is a profiled stone element, a restored or reconstructed historic stone piece or a laid stone floor, designed, planned, costed, made and documented, with a technical interview, a set task, business and law, and trainer qualification. Proposal until a maintainer confirms.
+sources:
+  - title: Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Maurer- und Betonbauer-Handwerk (MaurerBetonbMstrV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/maurerbetonbmstrv/
+    used_for: defining rung 100 (the customer building project, permit drawings, costing, running the business, training apprentices)
+  - title: Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Steinmetz- und Steinbildhauer-Handwerk (StMStbMstrV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/stmstbmstrv_2008/
+    used_for: defining rung 100 on the stone path (profiled stone, restoration, stone floors, conservation and failure diagnosis)
+  - title: Description of the Bricklayer trade
+    publisher: Red Seal Program
+    url: https://red-seal.ca/eng/trades/bricklayers/description.shtml
+    used_for: rung 70 and the scope (the journeyperson's brick, block, stone, restoration and refractory work, and its hazards)
+  - title: WorldSkills Occupational Standards, Bricklaying and Stonemasonry
+    publisher: WorldSkills International
+    url: https://worldskills.org/what/projects/wsos/2024/events/579/skills/1695
+    used_for: rung 80 (the young mason's competition standard)
+  - title: Bricklayer (ST0095) and Craft bricklayer (ST1334) apprenticeship standards
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0095-v1-2
+    used_for: rungs 60 and 80
+  - title: Masonry curriculum
+    publisher: NCCER
+    url: https://www.nccer.org/craft-catalog/masonry/
+    used_for: rungs 40 to 70
+  - title: Dry stone walling certification (Initial to Master Craftsman)
+    publisher: The Stone Trust, for the Dry Stone Walling Association of Great Britain
+    url: https://thestonetrust.org/certification/
+    used_for: the stone path at rungs 40 to 90
+  - title: Certified Concrete Paver Installer
+    publisher: Concrete Masonry and Hardscapes Association
+    url: https://www.cmha.org/education-certification/certified-concrete-paver-installer/
+    used_for: the paving path at rung 60
+  - title: Technical Notes on brick construction
+    publisher: Brick Industry Association
+    url: https://www.gobrick.com/resources/technical-notes
+    used_for: rungs 20 to 80 (bonds, ties, flashing and drainage, cold and hot weather; cited only)
+  - title: Preservation Brief 2, Repointing Mortar Joints in Historic Masonry Buildings
+    publisher: National Park Service, Technical Preservation Services
+    url: https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf
+    used_for: rungs 70 and 90 (repointing mortar softer than the masonry, matching old joints, conservation records)
+  - title: Brickmasons and Blockmasons (47-2021.00), Stonemasons (47-2022.00), Segmental Pavers (47-4091.00), Helpers (47-3011.00), Refractory Materials Repairers (49-9045.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/47-2021.00
+    used_for: the first job at 50 and the tasks of rungs 50 to 80
+  - title: Apprenticeship Job Finder
+    publisher: U.S. Department of Labor (apprenticeship.gov)
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    used_for: rungs 50 and 70 (Bricklayer and Stonemason apprenticeships)
+  - title: Requirements for masonry construction, 29 CFR 1926.706
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-Q/section-1926.706
+    used_for: the rung 50 and 60 Safety Gates (limited access zone and wall bracing)
+  - title: Respirable crystalline silica, 29 CFR 1926.1153
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-Z/section-1926.1153
+    used_for: the rung 60 and 70 Safety Gates
+  - title: Occupations involved in the operation of power-driven hoisting apparatus (Order 7), 29 CFR 570.58
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.58
+    used_for: the rung 50 and 60 Safety Gates and the first job
+license: CC-BY-4.0
