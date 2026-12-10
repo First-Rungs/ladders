@@ -1,0 +1,239 @@
+id: drywall-and-plaster
+name: Drywall and Plastering
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Building, finishing and plastering the walls and ceilings people live and
+  work inside: from filling a nail hole and casting plaster at home, through
+  patching, hanging and finishing board and laying on plaster in a school
+  program, to hanging, taping, plastering and stucco work as an apprentice
+  and journeyperson, and at the top running a plastering and drywall business
+  that designs, costs and builds master work and trains apprentices.
+why_it_matters: >
+  Almost every room in a modern building is lined with gypsum board or
+  plaster, and its fire, sound and moisture protection depends on how that
+  lining is built and finished. Estimating software, automatic taping tools
+  and the first finishing robots now do part of the work, so the people who
+  climb this trade are the ones who can build what drawings and machines get
+  wrong, judge a surface under hard light, restore old plaster and train the
+  next crew.
+workforce_entry:
+  rung: 50
+  roles: [drywall helper, drywall finisher apprentice, plasterer's helper]
+  basis:
+    method: job-data
+    note: >-
+      Drywall installers, tapers and plasterers usually start with no formal
+      credential and learn on the job or through an apprenticeship (O*NET Job
+      Zone 2), so a new hire is expected to bring the steps of an interior or
+      plaster job, the ability to read a work order and safe site habits,
+      which is the set rung 50 completes. Federal youth-labor rules keep
+      younger teens out of construction work and all minors off power-driven
+      hoists and aerial work platforms (Hazardous Occupations Order 7) and
+      off power-driven saws (Order 14, with narrow apprentice and
+      student-learner exemptions), so many contractors hire adults or
+      registered apprentices for site work. Hanging fire-rated ceilings,
+      running automatic taping tools and laying on base coats of plaster as
+      an apprentice is rung 60.
+    sources:
+      - title: Drywall and Ceiling Tile Installers (47-2081.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/47-2081.00
+      - title: Plasterers and Stucco Masons (47-2161.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/47-2161.00
+      - title: Occupations involved in the operation of power-driven hoisting apparatus (Order 7), 29 CFR 570.58
+        publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+        url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.58
+who_masters:
+  summary: >
+    People who master drywall and plastering tend to finish what they
+    promise on a crowded schedule, look hard at every joint, coat and corner
+    before calling it done, think about dust, heights and wet lime before
+    they start, keep going on a surface until it is truly flat, and work
+    easily alongside a partner and the other trades. The work is hands-on,
+    built from drawings, specifications and the feel of material on a
+    trowel, and it rewards a supportive employer, independence and good
+    working relationships. Each of these habits is practised on the rungs,
+    not given.
+  habits:
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner cleans every tool before the plaster sets, at rung 50 arrives ready at the start time all season, and at rung 70 refuses to leave out a fire-rated layer or a curing time to save a day.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner checks a patch with a light held low along the wall, at rung 60 checks machine-taped joints for misses before the next coat, and at rung 80 reads a finished surface under critical light.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 0 the learner leaves a wet patch alone, at rung 40 wears gloves and goggles for wet plaster every time, and at rung 70 has old joint compound tested before anyone sands it.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 20 the learner redoes a coat that left a ridge, at rung 40 works a plaster panel until a straightedge finds no gap, and at rung 90 traces a crack or stain to its cause and proves the repair.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: At rung 30 the learner carries and holds full sheets with a partner, calling each move, at rung 50 keeps the finishers supplied, and at rung 80 runs a crew alongside the framers, electricians and painters.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [47-2081.00, 47-2082.00, 47-2161.00, 47-3014.00, 47-1011.00, 11-9021.00]
+scope: >
+  The trade of building, finishing and plastering interior walls and
+  ceilings and exterior wall surfaces: light-gauge steel and wood framing for
+  partitions and ceilings, gypsum board of every kind and its fastening,
+  fire-rated and sound-rated assemblies built to their tested designs,
+  suspended and acoustical ceilings, taping and finishing by hand and with
+  automatic tools to the levels of finish the Gypsum Association describes,
+  textures and repairs, gypsum, lime and cement plasters on lath and board,
+  veneer and decorative plasters, exterior stucco and insulated render
+  systems, run and cast mouldings and ornament, conservation of historic
+  plaster, estimating, leading crews, running a business and training
+  apprentices. From rung 70 the main hands can-do names a drywall and
+  ceiling systems path, a finishing path and a plastering and stucco path,
+  and the mentor checks the path practised. Neighbours: framing, doors, trim
+  and cabinets belong to Carpentry, which also hangs board at its edges;
+  paint and wallcovering over a finished wall to Painting and Finishing,
+  whose scope points drywall finishing here; small home patches to the Home
+  Repairs skill ladder; insulation to Flooring and Insulation; brick, block
+  and stone to Masonry; tile to Tile and Stone Setting; concrete slabs to
+  Concrete Finishing; general site work to General Construction and Site
+  Work (which feeds this ladder); and managing whole projects to
+  Construction Management. Rungs 0 and 10 stay at home with filler, icing
+  and plaster casting; rung 20 patches real board with an adult; rung 30
+  hangs board on a practice wall or a volunteer build; rung 40 frames,
+  finishes and plasters in a training program; from rung 50 the learner
+  works on a crew, and from rung 60 at height and with power tools on the
+  job. Federal youth-labor rules keep younger teens out of construction work
+  and all minors off power-driven hoists and aerial work platforms
+  (Hazardous Occupations Order 7), off power-driven saws (Order 14) and off
+  roofs (Order 16), apart from the narrow apprentice and student-learner
+  exemptions in Orders 14 and 16; the stricter of federal and state rules
+  always applies. Estimating and layout software, automatic taping and
+  finishing tools, spray rigs and finishing robots now do part of the work;
+  the upper can-dos ask the learner to check, direct and improve that work.
+  Calibration: 100 is master level, a master plasterer (in Germany the
+  Stuckateurmeister, whose examination is a customer project, either fitting
+  out a room with creative design in plaster and stucco, fire, sound and
+  acoustic construction or decorative surface techniques, or designing a
+  rendered, insulated or ventilated facade, planned, costed, carried out and
+  handed over with an acceptance record, with business, law and trainer
+  qualification). The United States has no national master license for
+  drywall workers or plasterers; some states license drywall or lathing and
+  plastering contractors as businesses, and such a license sits near 90. A
+  completed Plasterer (RAPIDS 0423), Drywall Finisher (RAPIDS 0561) or
+  Drywall Applicator (RAPIDS 0145) registered apprenticeship or the Red Seal
+  Drywall Finisher and Plasterer sits at 70. Beyond 100 (a note, not a
+  rung): leading a large wall and ceiling contractor, writing industry
+  standards and specifications, and teaching the trade at a national
+  training centre.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [general-construction]
+  feeds: [construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Home Repairs merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/home-repairs/
+    note: About this rung (repairs around a home, patching a wall among them). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: OSHA 10-hour Construction card (Outreach Training Program)
+    issuer: Occupational Safety and Health Administration
+    rung: 40
+    url: https://www.osha.gov/training/outreach/construction
+    note: About rungs 40 and 50; construction safety awareness. OSHA says outreach training is not a certification. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Carpentry modules in drywall installation and suspended ceilings
+    issuer: NCCER
+    rung: 40
+    url: https://www.nccer.org/craft-catalog/carpentry/
+    note: About this rung (types of gypsum board and their fastening, fire- and sound-rated walls, suspended ceiling systems). NCCER places these modules inside its Carpentry curriculum. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Plasterer apprenticeship (ST0096), completion
+    issuer: Skills England (England)
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0096-v2-2
+    note: About this rung; the English apprenticeship for solid and fibrous plasterers, placed like Roofing's English roofer standard. Proposal until a maintainer confirms.
+  - credential: Plasterer (RAPIDS 0423), Drywall Finisher (RAPIDS 0561) or Drywall Applicator (RAPIDS 0145) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026). Programs are run by joint committees of contractors and the plasterers', carpenters' and painters' unions and by open-shop sponsors. Proposal until a maintainer confirms.
+  - credential: Red Seal Drywall Finisher and Plasterer
+    issuer: Red Seal Program (Canadian Council of Directors of Apprenticeship)
+    rung: 70
+    url: https://red-seal.ca/eng/trades/drywallplaster/description.shtml
+    note: About this rung; the interprovincial journeyperson standard for preparing surfaces, taping and finishing board, and applying, maintaining and restoring plaster and mouldings. Proposal until a maintainer confirms.
+  - credential: WorldSkills Plastering and Drywall Systems, national team competitor
+    issuer: WorldSkills International and national WorldSkills members
+    rung: 80
+    url: https://worldskills.org/what/projects/wsos/2024/events/579/skills/1685
+    note: About this rung for young plasterers who compete (metal-framed drywall with curves and openings, plastering and decorative mouldings). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Craft plasterer apprenticeship (ST1385), completion
+    issuer: Skills England (England)
+    rung: 80
+    url: https://skillsengland.education.gov.uk/apprenticeship-standards/st1385-v1-0
+    note: About this rung; the English craft standard with solid and fibrous options, approved in 2024. Proposal until a maintainer confirms.
+  - credential: Stuckateurmeister/Stuckateurmeisterin (master plasterer)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/stuckmstrv/
+    note: About this rung; the master examination is a customer project (fitting out a room with creative design, or designing a facade), designed, costed, carried out and handed over with an acceptance record, with a technical interview, a set task, business and law, and trainer qualification. Proposal until a maintainer confirms.
+sources:
+  - title: Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Stuckateur-Handwerk (StuckMstrV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/stuckmstrv/
+    used_for: defining rung 100 (the master project types, customer advice, costing, running the business, training apprentices)
+  - title: Description of the Drywall Finisher and Plasterer Trade
+    publisher: Red Seal Program
+    url: https://red-seal.ca/eng/trades/drywallplaster/description.shtml
+    used_for: rung 70 and the scope (the journeyperson's taping, finishing, plastering and restoration work, and its hazards)
+  - title: WorldSkills Occupational Standards, Plastering and Drywall Systems
+    publisher: WorldSkills International
+    url: https://worldskills.org/what/projects/wsos/2024/events/579/skills/1685
+    used_for: rung 80 (the young worker's competition standard) and the scope
+  - title: Plasterer (ST0096) and Craft plasterer (ST1385) apprenticeship standards
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0096-v2-2
+    used_for: rungs 60 and 80
+  - title: Carpentry curriculum (drywall installation and suspended ceiling modules)
+    publisher: NCCER
+    url: https://www.nccer.org/craft-catalog/carpentry/
+    used_for: rung 40
+  - title: Levels of finish quick reference (GA-214)
+    publisher: Gypsum Association
+    url: https://gypsum.org/ga-214-2017-quick-reference-guide-levels-of-finish/
+    used_for: rungs 30 to 80 (the levels of finish the trade works to; cited only)
+  - title: Drywall and Ceiling Tile Installers (47-2081.00), Tapers (47-2082.00), Plasterers and Stucco Masons (47-2161.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/47-2081.00
+    used_for: the first job at 50 and the tasks of rungs 50 to 80
+  - title: Apprenticeship Job Finder
+    publisher: U.S. Department of Labor (apprenticeship.gov)
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    used_for: rungs 50 and 70 (Plasterer, Drywall Finisher and Drywall Applicator apprenticeships)
+  - title: Preservation Briefs 21 and 23 (historic flat and ornamental plaster)
+    publisher: National Park Service, Technical Preservation Services
+    url: https://www.nps.gov/orgs/1739/upload/preservation-brief-21-flat-plaster.pdf
+    used_for: rungs 70 and 90 (repairing and conserving historic plaster)
+  - title: Occupations involved in the operation of power-driven hoisting apparatus (Order 7), 29 CFR 570.58
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.58
+    used_for: the rung 50 and 60 Safety Gates and the first job
+  - title: Occupations in the operation of power-driven circular saws, band saws, guillotine shears, chain saws, reciprocating saws, wood chippers, and abrasive cutting discs (Order 14), 29 CFR 570.65
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.65
+    used_for: the rung 50 and 60 Safety Gates
+  - title: Respirable crystalline silica, 29 CFR 1926.1153
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-Z/section-1926.1153
+    used_for: the rung 60 Safety Gates
+  - title: Asbestos
+    publisher: U.S. Environmental Protection Agency
+    url: https://www.epa.gov/asbestos
+    used_for: the rung 70 Safety Gate (old joint compound, textured ceilings and plaster)
+license: CC-BY-4.0
