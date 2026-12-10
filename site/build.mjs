@@ -18,6 +18,7 @@ import crypto from 'node:crypto';
 import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds, writeCareerIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
+import { loadNews, newsDate, newsAtom } from './news.mjs';
 import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, domainMaintainers, nameKey, reviewsFor, FOUNDERS, LEAD_MAINTAINER } from '../tools/contributors.mjs';
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
 import { rankConnectors, reviewerRecords } from '../tools/connectors.mjs';
@@ -445,7 +446,7 @@ ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
 <nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>${FOW_BAR_MARK}
 <main id="main"><div class="wrap">${wide ? '' : '<div class="col">'}${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}${wide ? '' : '</div>'}</div></main>
-<footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="/license/">License: CC BY 4.0 / Apache 2.0</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="/developers/">Developers</a> · <a href="${REPO}">Source</a></p><p class="fsocial"><a href="${FACEBOOK_GROUP}" rel="noopener" aria-label="First Rungs Facebook group" title="First Rungs Facebook group">${ui('facebook', 20)}</a></p></div></footer>
+<footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="/license/">License: CC BY 4.0 / Apache 2.0</a> · <a href="/news/">News</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="/developers/">Developers</a> · <a href="${REPO}">Source</a></p><p class="fsocial"><a href="${FACEBOOK_GROUP}" rel="noopener" aria-label="First Rungs Facebook group" title="First Rungs Facebook group">${ui('facebook', 20)}</a></p></div></footer>
 <script>${THEME_JS}${FOW.cur ? FOW_JS : ''}</script>${SITE_UI_MARK}
 </body></html>`;
 }
@@ -2237,6 +2238,25 @@ self.addEventListener('fetch', (e) => {
   const { careerProfiles } = await import('./careers.mjs');
   const { comparePage } = await import('./compare.mjs');
   comparePage({ root, byId, careers: careerProfiles({ root, byId })?.careers || [], page, write, out });
+}
+
+// ---------- /news/: short updates from docs/news/*.md, plus an Atom feed (docs/SITE-PLAN.md) ----------
+{
+  const posts = loadNews(path.join(root, 'docs', 'news'));
+  const feedLink = `<link rel="alternate" type="application/atom+xml" title="First Rungs news" href="/news/feed.xml">`;
+  const time = (p) => `<time datetime="${p.date}">${esc(newsDate(p.date))}</time>`;
+  const newsCrumbs = `${HOME} / <a href="/news/">News</a>`;
+  write('news', page({ title: 'News', desc: 'Short updates from First Rungs: new pages, new tools and changes to the standard.', crumbs: HOME, head: feedLink, body: `
+<h1>News</h1><p class="lede">Short updates: new pages, new tools and changes to the standard. New ladders are listed on <a href="/ladders/">Ladders</a>, and every change is in the <a href="${REPO}/commits/main">repository history</a>.</p>
+${posts.length ? `<ul class="news">${posts.map((p) => `<li><h2><a href="/news/${p.slug}/">${esc(p.title)}</a></h2><p class="hint">${time(p)}</p><p>${esc(p.summary)}</p></li>`).join('')}</ul>` : '<p>No news yet.</p>'}
+<p class="hint mt-l">Follow along in any feed reader: <a href="/news/feed.xml">Atom feed</a>. Posts are built from <a href="${REPO}/tree/main/docs/news">docs/news</a> in the First Rungs repository.</p>` }));
+  for (const p of posts) {
+    write(`news/${p.slug}`, page({ title: p.title, desc: p.summary, crumbs: newsCrumbs, head: feedLink, body: `
+<h1>${esc(p.title)}</h1><p class="lede">${esc(p.summary)}</p><p class="hint">${time(p)}</p>
+${md(p.body)}
+<p class="hint mt-l"><a href="/news/">All news</a> · Built from <a href="${REPO}/blob/main/docs/news/${p.file}">docs/news/${p.file}</a>.</p>` }));
+  }
+  fs.writeFileSync(path.join(out, 'news', 'feed.xml'), newsAtom(posts, { site: SITE_URL, esc, html: (p) => md(p.body).replace(/href="\//g, `href="${SITE_URL}/`) }));
 }
 
 // ---------- /sitemap.xml: every built page that search engines may index (no noindex), careers included ----------

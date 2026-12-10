@@ -762,3 +762,9 @@ a.cmp-sub{color:var(--link)}
 .totop:hover{border-color:var(--accent);color:var(--accent-icon)}
 .totop svg{display:block}
 @media (max-width: token(breakpoint.sm)){.totop{right:var(--space-3);right:calc(var(--space-3) + env(safe-area-inset-right))}p.actions .btn{white-space:normal}}
+/* /news/: the list of posts, newest first */
+.news{list-style:none;padding:0;margin:var(--space-6) 0 0}
+.news li{padding:var(--space-4) 0;border-top:var(--border-hairline) solid var(--border)}
+.news h2{margin:0}
+.news .hint{margin:var(--space-1) 0 var(--space-2)}
+.news p:last-child{margin:0}
