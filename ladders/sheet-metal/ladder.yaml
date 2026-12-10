@@ -1,0 +1,241 @@
+id: sheet-metal
+name: Sheet Metal
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Laying out, cutting, forming, joining and installing sheet metal: from
+  unfolding a box and folding card patterns, through hand and shop-machine
+  work in a school, to fabricating and installing duct, architectural metal
+  and industrial work as an apprentice and journeyperson, and at the top
+  running a sheet metal business that designs, costs and builds master work
+  and trains apprentices.
+why_it_matters: >
+  Every modern building breathes through sheet metal duct and sheds water
+  through sheet metal flashings, gutters and roofs. Detailing software,
+  plasma and laser tables and automated duct lines now draw and cut much of
+  the work, so the sheet metal workers who climb are the ones who can lay out
+  what machines cannot, judge and correct what machines produce, install it
+  safely in real buildings and train the next crew.
+workforce_entry:
+  rung: 50
+  roles: [sheet metal apprentice, sheet metal helper, shop helper]
+  basis:
+    method: job-data
+    note: >-
+      Sheet metal workers usually start with a high school diploma or less
+      and learn through an apprenticeship, so a new hire is expected to bring
+      the steps of a duct job, the ability to read a fitting ticket and safe
+      shop habits, which is the set rung 50 completes. Federal youth-labor
+      rules keep minors off power-driven shears, brakes, rolls and presses
+      (Hazardous Occupations Order 8) and off roofs (Order 16), apart from
+      registered apprentices and student-learners, so many shops hire adults
+      or registered apprentices for this work. Fabricating transitions on
+      power machines and installing duct at height as an apprentice is rung
+      60.
+    sources:
+      - title: Sheet Metal Workers (47-2211.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/47-2211.00
+      - title: Occupations involved in the operation of power-driven metal forming, punching, and shearing machines (Order 8), 29 CFR 570.59
+        publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+        url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.59
+who_masters:
+  summary: >
+    People who master sheet metal tend to check every pattern, cut and seam
+    against the drawing before it moves on, think about what could go wrong
+    before they reach into a machine or climb to a ceiling, stay with a
+    fitting or a leak until it is right, finish what they promise, and take
+    the lead of a crew when the job needs it. The work is hands-on, built
+    from drawings, standards and careful geometry, with a business side at
+    the top, and it rewards a supportive employer, independence and good
+    working conditions. Each of these habits is practised on the rungs, not
+    given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner leaves every seam allowance on a card pattern, at rung 60 checks machine-cut blanks against the ticket before forming them, and at rung 80 finds the errors in a set of shop drawings before parts are cut.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 0 the learner leaves a sharp can lid alone, at rung 30 keeps fingers clear of the shear's blade line even when unwatched, and at rung 80 plans a job's lifts and fall protection before the crew starts.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner redraws a pattern that did not fit, at rung 40 resolders a seam until it holds water, and at rung 90 traces a noisy or starved system to its cause and proves the fix.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner clears every scrap before calling a job done, at rung 50 arrives ready at the start time, and at rung 70 refuses to leave out a damper, seal or support to save time.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 40 the learner speaks up about a missing guard, at rung 80 runs a crew and its safety talks, and at rung 100 trains apprentices to journey level.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [47-2211.00, 51-2041.00, 49-9021.00, 17-3013.00, 47-1011.00, 11-9021.00]
+scope: >
+  The trade of laying out, fabricating, joining, installing and repairing
+  sheet metal products and systems: pattern development (parallel line,
+  radial line and triangulation), hand and machine cutting and forming,
+  seaming, riveting, soldering, brazing and welding of thin metal, HVAC duct
+  and air distribution (fittings, hangers, dampers, sealing and leak
+  testing), architectural sheet metal (flashings, gutters and downspouts,
+  copper and zinc roofing and cladding, cornices and restoration),
+  industrial, food-service and exhaust work, testing, adjusting and
+  balancing air systems, detailing and shop drawings, estimating, running a
+  business and training apprentices. From rung 70 the hands can-dos name an
+  HVAC duct, an architectural and an industrial path, and the mentor checks
+  the path practised; testing and balancing is a specialty at 80 and 90.
+  Neighbours: structural and pipe welding belongs to Welding; heating and
+  cooling equipment, refrigerant circuits and controls to HVAC and
+  Refrigeration (planned); membrane, shingle and tile roof systems to
+  Roofing, which shares metal roofing and flashing work at its edges;
+  machine tools to Machining and CNC; production lines to Manufacturing
+  Technology; drawing in general to CAD and Drafting; general site work to
+  General Construction and Site Work (which feeds this ladder); and managing
+  whole projects to Construction Management. Rungs 0 and 10 use paper and
+  card only; rung 20 adds thin metal and hand tools with an adult; rung 30
+  hand- and foot-operated machines in a school shop; rung 40 power machines
+  and soldering in a training program; from rung 50 the learner works in a
+  shop, and from rung 60 at height and in the field. Federal youth-labor
+  rules keep minors in jobs off power-driven metal forming, punching and
+  shearing machines (Hazardous Occupations Order 8) and out of all work on
+  or about a roof, gutters and flashing included (Order 16), apart from
+  registered apprentices and student-learners, and younger teens out of
+  construction and most manufacturing work; the stricter of federal and
+  state rules always applies. Detailing software, plasma and laser tables,
+  coil lines and automated duct lines now do much of the drawing and
+  cutting; the upper can-dos ask the learner to check, direct and improve
+  that work. Calibration: 100 is master level, a master sheet metal worker
+  (in Germany the Klempnermeister, whose examination is a customer project,
+  either covering a building surface in metal with its fittings and roof
+  drainage or designing and making a creative metal piece or a restoration,
+  planned, costed, carried out and documented, with business, law and
+  trainer qualification). The United States has no national master license
+  for sheet metal workers; some states and cities license sheet metal or
+  mechanical contractors as businesses, and such a license sits near 90. A
+  completed Sheet Metal Worker registered apprenticeship (RAPIDS 0510) or
+  the Red Seal Sheet Metal Worker sits at 70. Beyond 100 (a note, not a
+  rung): leading a large mechanical or architectural metal contractor,
+  writing industry standards, and teaching the trade at a national training
+  centre.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [general-construction]
+  feeds: [construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Metalwork merit badge (sheet metal option)
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/metalwork/
+    note: About this rung for the sheet metal option (metal properties, safety, a hand-made sheet metal project). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: OSHA 10-hour Construction card (Outreach Training Program)
+    issuer: Occupational Safety and Health Administration
+    rung: 40
+    url: https://www.osha.gov/training/outreach/construction
+    note: About rungs 40 and 50; construction safety awareness. OSHA says outreach training is not a certification. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Sheet Metal Level 1
+    issuer: NCCER
+    rung: 40
+    url: https://www.nccer.org/craft-catalog/sheet-metal/
+    note: About this rung (tools and equipment, plasma arc cutting, sheet metal math, layout, parallel line development, installing duct and air distribution accessories). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: SkillsUSA Sheet Metal contest (state or national competitor)
+    issuer: SkillsUSA
+    rung: 50
+    url: https://www.skillsusa.org/
+    note: About this rung for a competitor. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Sheet Metal Levels 1 and 2
+    issuer: NCCER
+    rung: 60
+    url: https://www.nccer.org/craft-catalog/sheet-metal/
+    note: About this rung (adds drawings, radial line development, triangulation, duct fabrication standards, bend allowances and soldering). Proposal until the issuer or a maintainer confirms.
+  - credential: Sheet Metal Worker (RAPIDS 0510) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026). Programs are run by joint committees of contractors and the sheet metal workers' union through the International Training Institute, and by open-shop sponsors. Proposal until a maintainer confirms.
+  - credential: Red Seal Sheet Metal Worker
+    issuer: Red Seal Program (Canadian Council of Directors of Apprenticeship)
+    rung: 70
+    url: https://red-seal.ca/eng/trades/sheetmetalwork/overview.shtml
+    note: About this rung; the interprovincial journeyperson standard for designing, fabricating, installing and repairing sheet metal products and systems. Proposal until a maintainer confirms.
+  - credential: Sheet Metal Levels 1 to 4 (full curriculum)
+    issuer: NCCER
+    rung: 70
+    url: https://www.nccer.org/craft-catalog/sheet-metal/
+    note: About this rung; the four-level curriculum complies with U.S. apprenticeship standards and covers installation, airflow, architectural sheet metal and construction drawings. A training record, not a journey-level card on its own. Proposal until the issuer or a maintainer confirms.
+  - credential: TABB Certified Technician (testing, adjusting and balancing)
+    issuer: International Certification Board (ICB/TABB)
+    rung: 80
+    url: https://www.icbcertified.org/steps-towards-technician-training-and-certification/
+    note: About this rung on the testing path; a proctored written and practical examination taken through a local training centre. Proposal until the issuer or a maintainer confirms.
+  - credential: WorldSkills Construction Metal Work, national team competitor
+    issuer: WorldSkills International and national WorldSkills members
+    rung: 80
+    url: https://worldskills.org/what/projects/wsos/2024/events/579/skills/1710
+    note: About this rung for young metalworkers who compete in the skill that followed Sheet Metal Technology. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: TABB Certified Supervisor (testing, adjusting and balancing)
+    issuer: International Certification Board (ICB/TABB)
+    rung: 90
+    url: https://www.icbcertified.org/steps-towards-supervisor-training-and-certification/
+    note: About this rung on the testing path, for those who lead balancing work and sign its reports. Proposal until the issuer or a maintainer confirms.
+  - credential: Klempnermeister/Klempnermeisterin (master sheet metal worker)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/klempnermstrv/
+    note: About this rung; the master examination is a customer project (covering a building surface in metal with its fittings and roof drainage, or designing and making a creative metal piece or a restoration), planned, costed, carried out and documented, with a technical interview, a set task, business and law, and trainer qualification. Proposal until a maintainer confirms.
+sources:
+  - title: Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Klempner-Handwerk (KlempnerMstrV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/klempnermstrv/
+    used_for: defining rung 100 (the master project types, the set task, customer advice, costing, running the business, training apprentices)
+  - title: Sheet Metal Worker (Red Seal Occupational Standard and trade description)
+    publisher: Red Seal Program
+    url: https://red-seal.ca/eng/trades/sheetmetalwork/description.shtml
+    used_for: rung 70 and the scope (the journeyperson's fabrication, installation and specialties, including TAB)
+  - title: Sheet Metal curriculum
+    publisher: NCCER
+    url: https://www.nccer.org/craft-catalog/sheet-metal/
+    used_for: rungs 40 to 70 (tools, layout methods, duct fabrication standards, soldering, installation and airflow in training)
+  - title: Sheet Metal Workers (47-2211.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/47-2211.00
+    used_for: the first job at 50 and the tasks of rungs 50 to 80
+  - title: Apprenticeship and career paths
+    publisher: International Training Institute for the Sheet Metal and Air Conditioning Industry
+    url: https://www.sheetmetal-iti.org/apprenticeship
+    used_for: rungs 50 to 70 (entry to the apprenticeship and the first-year apprentice)
+  - title: Apprenticeship Job Finder
+    publisher: U.S. Department of Labor (apprenticeship.gov)
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    used_for: rungs 50 and 70 (Sheet Metal Worker RAPIDS 0510 apprenticeships)
+  - title: HVAC Duct Construction Standards, Metal and Flexible; Architectural Sheet Metal Manual
+    publisher: Sheet Metal and Air Conditioning Contractors' National Association (SMACNA)
+    url: https://www.smacna.org/technical-standards
+    used_for: rungs 60 to 90 (the standards a journeyperson works to; cited only)
+  - title: Steps towards technician and supervisor training and certification
+    publisher: International Certification Board (ICB/TABB)
+    url: https://www.icbcertified.org/steps-towards-technician-training-and-certification/
+    used_for: rungs 80 and 90 (testing, adjusting and balancing certifications)
+  - title: WorldSkills Occupational Standards, Construction Metal Work; Sheet Metal Technology (São Paulo 2015)
+    publisher: WorldSkills International
+    url: https://worldskills.org/what/projects/wsos/2024/events/579/skills/1710
+    used_for: rung 80 (the young worker's competition standard)
+  - title: Occupations involved in the operation of power-driven metal forming, punching, and shearing machines (Order 8), 29 CFR 570.59
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.59
+    used_for: the rung 40, 50 and 60 Safety Gates and the first job
+  - title: Occupations in roofing operations and on or about a roof (Order 16), 29 CFR 570.67
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.67
+    used_for: the rung 50 and 60 Safety Gates (gutter, downspout, flashing and rooftop work)
+  - title: Fall protection in construction, 29 CFR 1926 Subpart M
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-M
+    used_for: the rung 60 Safety Gate
+license: CC-BY-4.0
