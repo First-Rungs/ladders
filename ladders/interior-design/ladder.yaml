@@ -1,0 +1,238 @@
+id: interior-design
+name: Interior Design
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Designing the inside of buildings for the people who use them: from noticing
+  how a room works and drawing it to scale, through designing rooms and small
+  spaces from a brief, to the codes, life safety, accessibility, building
+  systems, materials and construction documents of an accredited degree,
+  certified practice, and at the top directing complex interiors from first
+  brief to occupancy, running a studio and adding to what the profession knows.
+why_it_matters: >
+  People spend most of their lives indoors, and the design of a classroom, a
+  hospital room or a home shapes their safety, health and daily ease for years.
+  AI tools now produce layouts, renderings, mood boards and specifications in
+  minutes, so the people who climb this field are the ones who understand the
+  people a space is for, know the codes and the construction, and can judge,
+  correct and take responsibility for that work.
+workforce_entry:
+  rung: 60
+  roles: [junior interior designer, design assistant]
+  basis:
+    method: job-data
+    note: >-
+      Interior designers usually start with a bachelor's degree and some
+      related work (O*NET Job Zone 4), and accredited programs prepare
+      graduates for entry-level practice, which is the set rung 60 completes,
+      so a first full-time design job sits here. Paid internships during the
+      degree start from rung 50. Working on projects toward certification
+      under a certified designer is rung 70.
+    sources:
+      - title: Interior Designers (27-1025.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/27-1025.00
+      - title: Professional Standards 2024
+        publisher: Council for Interior Design Accreditation
+        url: https://www.accredit-id.org/professional-standards
+who_masters:
+  summary: >
+    People who master interior design tend to try many ideas for a space before
+    choosing one, start work before every fact about a client or a building is
+    known and adjust as facts arrive, check every dimension, code and schedule,
+    and finish what they promised to clients and builders. The work joins
+    creating with hands-on drawing, making and orderly documents, and it
+    rewards seeing results, independence and good working conditions. Each of
+    these habits is practised on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 20 the learner tests two furniture layouts before moving anything, at rung 40 sketches several ideas for a space and explains which one they kept, and at rung 100 studies a design question with research and changes practice with the answer.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 30 the learner writes a brief from an interview and designs from it, at rung 60 builds a programme of needs from interviews and research, and at rung 70 keeps a project moving while engineers' and vendors' information is still arriving.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner measures again when walls do not add up, at rung 50 checks exits and accessibility on every plan, and at rung 80 marks up junior designers' drawings before they go out.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 30 the learner changes a room after the person says what does not work, at rung 40 changes a design after a jury's comments, and at rung 70 resolves clashes with other consultants' drawings.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 50 the learner keeps studio deadlines across several projects, at rung 70 records supervised experience accurately, and at rung 90 returns to a finished project to see how it works for the people in it.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-1025.00, 17-1011.00, 17-3011.00, 27-1027.00, 27-1026.00, 27-1021.00]
+scope: >
+  The design of interior spaces in homes and in commercial, public and
+  institutional buildings: understanding the people a space is for, briefs and
+  programming, space planning, colour, light and materials, furniture,
+  fixtures and equipment, codes, life safety and accessibility, building
+  systems and interior construction, construction documents and
+  specifications, sustainability and health, construction administration,
+  research and evaluation, professional practice and running a studio.
+  Decorating and arranging rooms are part of the lower rungs and of
+  residential practice. Neighbours: whole buildings, structure and the
+  building envelope belong to Architecture (whose scope already points
+  interiors in depth here); drafting standards to CAD and Drafting; building
+  and fitting out to Carpentry, Cabinetmaking and Furniture, Painting and
+  Finishing, and Flooring and Insulation; mass-produced furniture and products
+  to Industrial Design; graphics and signs to Graphic Design; stage sets and
+  exhibits to Technical Theater; and running construction to Construction
+  Management. Room Design, Floor Plan Drawing and Architectural Models are
+  skill ladders that build toward rungs 10 to 40 here. Rungs 0 to 30 stay at
+  home with boxes, scale plans and a makeover beside adults; rung 40 designs
+  a small space for a client or jury outside the family; rung 50 is studio
+  work partway through an accredited degree and the first internship;
+  from rung 60 the learner works in a design firm. Layouts, renderings, mood
+  boards, specifications and code checks are now often drafted by AI tools;
+  the upper can-dos ask the learner to direct, check and correct that work and
+  take responsibility for it. Calibration: 100 is master level, a principal
+  designer with a master's depth of study (a master's degree in interior
+  design or interior architecture with a thesis) and certified practice, who
+  directs complex interiors from brief to occupancy and runs a studio. NCIDQ
+  Certification, with state registration or licensure where the state
+  regulates interior design, is the base credential of the profession and
+  sits at 80, after an accredited degree (60) and about two years of
+  supervised work (70). Beyond 100 (a note, not a rung): leading a large
+  design firm, fellowship of a national professional society, the top kitchen
+  and bath master certification, and leading research and teaching in a
+  university program.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [room-design, floor-plan-drawing, architectural-models]
+  feeds: [construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Interior Design project, completion
+    issuer: 4-H (Cooperative Extension)
+    rung: 30
+    url: https://4h.extension.illinois.edu/ways-participate/projects/interior-design
+    note: About rungs 20 and 30 (colour, light, planning a space around needs, floor plans, design boards and budgets). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FCCLA Interior Design STAR event (competitor)
+    issuer: Family, Career and Community Leaders of America
+    rung: 40
+    url: https://fcclainc.org/sites/default/files/Interior%20Design_1.pdf
+    note: About this rung (a design that meets a client's needs, with floor plans and design boards, presented to judges). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: LEED Green Associate
+    issuer: U.S. Green Building Council
+    rung: 50
+    url: https://www.usgbc.org/credentials/leed-green-associate
+    note: About this rung; a first green building credential many interior design students take. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in interior design from a CIDA-accredited program
+    issuer: Accredited colleges and universities (accreditation by the Council for Interior Design Accreditation)
+    rung: 60
+    url: https://www.accredit-id.org/accredited-programs
+    note: About this rung; CIDA's Professional Standards set what such programs prepare graduates for, entry-level practice. Proposal until a maintainer confirms.
+  - credential: NCIDQ Interior Design Fundamentals Exam (IDFX), passed
+    issuer: Council for Interior Design Qualification (CIDQ)
+    rung: 60
+    url: https://www.cidq.org/paths
+    note: About this rung; students in the final year of an interior design degree may sit it. Proposal until a maintainer confirms.
+  - credential: Interior Designer (RAPIDS 0265) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 60
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; an apprenticeable occupation on the Department of Labor's list, with few programs, so check the job finder for one near the learner. Proposal until a maintainer confirms.
+  - credential: LEED AP Interior Design and Construction (ID+C)
+    issuer: U.S. Green Building Council
+    rung: 70
+    url: https://www.usgbc.org/credentials/leed-ap
+    note: About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: NCIDQ Certification (IDFX, IDPX and IDIX passed, with the required education and experience)
+    issuer: Council for Interior Design Qualification (CIDQ)
+    rung: 80
+    url: https://www.cidq.org/paths
+    note: About this rung; the base credential of the profession, placed like a base license (ruled 4 Dec 2026). The usual path is a CIDA-accredited degree and about two years (3,520 hours) of interior design work. Proposal until a maintainer confirms.
+  - credential: Registered, certified or licensed interior designer (in states and provinces that regulate the profession)
+    issuer: State and provincial boards (example, Florida Board of Architecture and Interior Design)
+    rung: 80
+    url: https://www2.myfloridalicense.com/architecture-and-interior-design/
+    note: About this rung; most boards that regulate interior design use the NCIDQ examination, and what a registered designer may sign differs from state to state. Proposal until a maintainer confirms.
+  - credential: BIID Registered Interior Designer
+    issuer: British Institute of Interior Design
+    rung: 80
+    url: https://biid.org.uk/become-member/biid-registered-interior-designer
+    note: About this rung; the United Kingdom's professional standard, after six years of combined education and work and a professional review. Proposal until a maintainer confirms.
+  - credential: Certified Kitchen and Bath Designer (CKBD)
+    issuer: National Kitchen and Bath Association
+    rung: 80
+    url: https://www.nkba.org/certification/
+    note: About this rung for designers who specialize in kitchens and baths. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: WELL AP
+    issuer: International WELL Building Institute
+    rung: 80
+    url: https://www.wellcertified.com/well-ap/
+    note: About this rung (designing for health in buildings). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Lighting Certified (LC)
+    issuer: National Council on Qualifications for the Lighting Professions
+    rung: 90
+    url: https://www.ncqlp.org/
+    note: About this rung for designers who lead lighting design. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Master's degree in interior design or interior architecture (MS, MA or MFA)
+    issuer: Universities (example, Drexel University's CIDA-accredited first-professional MS)
+    rung: 100
+    url: https://catalog.drexel.edu/graduate/collegeofmediaartsanddesign/interiorarchitectureanddesign
+    note: About this rung together with NCIDQ Certification and practice; a first-professional master's with a thesis, or a post-professional MFA or MS after practice. Proposal until a maintainer confirms.
+sources:
+  - title: Professional Standards 2024
+    publisher: Council for Interior Design Accreditation (CIDA)
+    url: https://www.accredit-id.org/professional-standards
+    used_for: rungs 50 and 60 (what an accredited degree prepares a graduate for, from human-centred design and codes to construction documents; cited, never copied)
+  - title: NCIDQ exam eligibility paths and Candidate Handbook
+    publisher: Council for Interior Design Qualification (CIDQ)
+    url: https://www.cidq.org/paths
+    used_for: rungs 60 to 80 (the IDFX in the final year of a degree; the IDPX and IDIX after supervised experience; NCIDQ Certification as the base credential)
+  - title: Interior Architecture and Design MS (Drexel University catalog)
+    publisher: Drexel University
+    url: https://catalog.drexel.edu/graduate/collegeofmediaartsanddesign/interiorarchitectureanddesign
+    used_for: defining rung 100 (a first-professional master's with studios, interior systems and a thesis)
+  - title: MFA in Interior Design (University of North Texas)
+    publisher: University of North Texas
+    url: https://cvad.unt.edu/design/did-mfa.html
+    used_for: defining rung 100 (a post-professional master's built on practice, with research methods, a research agenda and teaching)
+  - title: BIID Registered Interior Designer
+    publisher: British Institute of Interior Design
+    url: https://biid.org.uk/become-member/biid-registered-interior-designer
+    used_for: rung 80 (the United Kingdom's professional standard and its core competencies)
+  - title: Florida Board of Architecture and Interior Design
+    publisher: Florida Department of Business and Professional Regulation
+    url: https://www2.myfloridalicense.com/architecture-and-interior-design/
+    used_for: rung 80 (an example of a state that licenses interior designers)
+  - title: NKBA certifications
+    publisher: National Kitchen and Bath Association
+    url: https://www.nkba.org/certification/
+    used_for: rung 80 and the beyond-100 note (kitchen and bath specialty certifications)
+  - title: Interior Designers (27-1025.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/27-1025.00
+    used_for: the first job at 60 and the tasks of rungs 60 to 90
+  - title: Interior Design STAR event
+    publisher: FCCLA (Family, Career and Community Leaders of America)
+    url: https://fcclainc.org/sites/default/files/Interior%20Design_1.pdf
+    used_for: rung 40 (a youth design for a client with plans and boards, presented to judges)
+  - title: 4-H Interior Design project (example, University of Illinois Extension)
+    publisher: 4-H (Cooperative Extension)
+    url: https://4h.extension.illinois.edu/ways-participate/projects/interior-design
+    used_for: rungs 10 to 30 (colour, light, planning a space around needs, design boards and budgets)
+  - title: ADA Standards for Accessible Design
+    publisher: U.S. Department of Justice
+    url: https://www.ada.gov/law-and-regs/design-standards/
+    used_for: rungs 40 to 80 (accessible routes, clear widths and turning space; cited only)
+  - title: Room Design skill ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/room-design/
+    used_for: calibration of rungs 10 to 30 against the skill ladder's My Space to Room Makeover rungs
+  - title: Architecture field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/architecture/
+    used_for: calibration (accredited degree at 60, base license at 80) and the reused Safety Gates
+license: CC-BY-4.0
