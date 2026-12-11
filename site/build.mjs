@@ -2013,8 +2013,32 @@ write('terms', page({ title: 'Terms of use', desc: 'First Rungs is information, 
 <h2>What the licenses do not cover</h2>
 <ul><li><strong>Other people's work.</strong> Ladders link to institutions, standards, books, courses and tools. Those belong to their owners and keep their own terms; First Rungs points to them and never copies them.</li>
 <li><strong>Career data from O*NET</strong> is used under its own CC BY 4.0 terms from the U.S. Department of Labor, Employment and Training Administration, credited where it appears.</li>
-<li><strong>The First Rungs name and logo.</strong> CC BY 4.0 does not grant trademark rights. You may say that you use First Rungs ladders; please do not use the name or logo in a way that suggests your program is First Rungs or is endorsed by it.</li></ul>` }));
+<li><strong>The First Rungs name and logo.</strong> CC BY 4.0 does not grant trademark rights. You may say that you use First Rungs ladders; please do not use the name or logo in a way that suggests your program is First Rungs or is endorsed by it. See <a href="/trademark/">using the name</a>.</li></ul>` }));
 }
+
+// ---------- /trademark/: how the First Rungs name and mark may be used (docs/SITE-PLAN.md) ----------
+// Restates rules already published on /license/, /terms/ and in brand/VOICE.md; claims no registration
+// (the USPTO search is parked, ops/FOR-JORDAN.md). Draft until the steering group adopts it (GOVERNANCE.md).
+write('trademark', page({ title: 'Using the First Rungs name', desc: 'How you may use the First Rungs name and logo: say you use the ladders, credit them, and never suggest endorsement.', crumbs: HOME, body: `
+<div class="banner">${ui('status-draft', 20)}<p><strong>Draft — pending legal review.</strong> This page is written in plain words and has not yet been reviewed by a lawyer. The <a href="/governance/">steering group</a> looks after the name and may change these rules.</p></div>
+<h1>Using the First Rungs name</h1><p class="lede">The ladders are free to use under their <a href="/license/">license</a>. The name and logo are different: they tell people what really comes from First Rungs, so they stay with First Rungs.</p>
+<h2>You may, without asking</h2>
+<ul><li><strong>Say you use First Rungs ladders</strong>, for example “Our club uses the First Rungs Skiing ladder.”</li>
+<li><strong>Credit a ladder</strong> the way the <a href="/license/#credit">license</a> asks: name First Rungs, the ladder and its version, and link to firstrungs.org.</li>
+<li><strong>Say you adapted a ladder</strong>, with a line such as “Adapted from First Rungs; changes are ours.”</li>
+<li><strong>Write about First Rungs</strong> in news, reviews, research, teaching and talks, naming it as it is.</li>
+<li><strong>Show the app credit line</strong>, “${FR_CREDIT}”, wherever your app shows the ladders (<a href="/developers/">developers</a>), and say your app is built on First Rungs. A listing on <a href="/apps/">Apps built on First Rungs</a> is credit only, not an endorsement.</li>
+<li><strong>Link to firstrungs.org</strong> from your site, app or materials.</li></ul>
+<h2>Please don't</h2>
+<ul><li><strong>Suggest endorsement.</strong> Don't say or suggest that First Rungs reviewed, approved, certified, partners with or endorses your program, product, course or app, unless that is true and written down (<a href="/terms/">terms</a>).</li>
+<li><strong>Name your own work First Rungs.</strong> Don't use “First Rungs”, or a name that could be mistaken for it, as the name of your program, product, app, company, domain or social account. If you publish a changed copy of the ladders, give it its own name.</li>
+<li><strong>Call a changed ladder the First Rungs ladder.</strong> An adapted ladder is yours; say it is adapted from First Rungs.</li>
+<li><strong>Use the logo as your own.</strong> Don't put the First Rungs mark on your materials, change it, or combine it with your own logo.</li>
+</ul>
+<h2>Reaching a rung</h2>
+<p>A rung is not a license, certificate or qualification (<a href="/terms/">terms</a>). Don't present a First Rungs rung or Mentor Check as a credential that First Rungs issued.</p>
+<h2>Not sure?</h2>
+<p>Ask on the <a href="/contribute/">contribute</a> page or open an issue on <a href="${REPO}/issues">GitHub</a>. If you see the name used in a way that misleads people, tell us the same way.</p>` }));
 
 fs.mkdirSync(out, { recursive: true });
 fs.cpSync(path.join(here, 'public'), out, { recursive: true });

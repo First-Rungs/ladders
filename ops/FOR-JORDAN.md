@@ -72,5 +72,6 @@ Jordan's answer on 6 Dec 2026 was "not now". Not raised in digests until he brin
   - Video release for minors and sign-up form need a Utah lawyer's review before launch.
   - Interview video sign-up switches, all off until that review clears (ruling 1A; branch videos/hold-signup): `VIDEO_SIGNUP_OPEN=1` in Vercel, then a redeploy, builds `/videos/join/` and accepts sign-ups (unset, the page is not built and returns 404); `site/video-signup.json` `show_on_pages` adds the per-page sign-up on field ladder and career pages once the switch is set. The newsletter box stays a no-op until a separate First Rungs Kit account exists and `KIT_API_KEY` and `KIT_FORM_ID` are set.
 - USPTO trademark search for FIRST RUNGS.
+  - /trademark/ ("Using the First Rungs name", 11 Dec 2026) is live as Draft, pending legal review: it restates the existing /license/, /terms/ and VOICE.md rules (say you use the ladders, credit them, never suggest endorsement or name your own work First Rungs) and claims no registration. Nothing to do until legal review comes back.
 - GitHub repo description.
 - An optional First Rungs bot GitHub account.
