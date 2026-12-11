@@ -58,7 +58,7 @@ const steps = () => {
 export const STEP_COUNT = 2 + steps().length; // child, item steps, last step
 
 export function buildQuestionnaire(ctx) {
-  const { page, write, esc, md, ladders, plainLine, summaryOf, root, out, semantic } = ctx;
+  const { page, write, esc, md, ladders, plainLine, summaryOf, root, out, semantic, ui } = ctx;
   const { careers, rows } = loadFieldInterests(root);
   const careerData = loadCareerData(root);
   const byId = Object.fromEntries(ladders.map((l) => [l.id, l]));
@@ -164,12 +164,12 @@ ${s.items.map(item).join('\n')}</section>`).join('\n')}
   const doc = fs.readFileSync(path.join(root, 'docs', 'QUESTIONNAIRE.md'), 'utf8').replace(/^# .*\n/, '')
     .replace(/`catalog\/([a-z-]+\.csv)`/g, (m, f) => `[catalog/${f}](https://github.com/First-Rungs/ladders/blob/main/catalog/${f})`)
     .replace(/\[firstrungs\.org\/privacy\]\(\/privacy\/\)/, '[the privacy notice](/privacy/#questionnaire)');
-  write('questionnaire/method', page({ title: 'Questionnaire: method and sources', desc: 'How the First Rungs parent questionnaire matches a child\'s interests to fields, its sources and its limits.', crumbs: '<a href="/">Home</a> / <a href="/questionnaire/">Questionnaire</a>', body: `<div class="banner"><p><strong>Draft.</strong> The questions, weights and field profiles are First Rungs' own and have not yet been reviewed by named experts in vocational psychology.</p></div>
+  write('questionnaire/method', page({ title: 'Questionnaire: method and sources', desc: 'How the First Rungs parent questionnaire matches a child\'s interests to fields, its sources and its limits.', crumbs: '<a href="/">Home</a> / <a href="/questionnaire/">Questionnaire</a>', body: `<div class="banner">${ui('status-draft', 20)}<p><strong>Draft.</strong> The questions, weights and field profiles are First Rungs' own and have not yet been reviewed by named experts in vocational psychology.</p></div>
 <h1>How the questionnaire works</h1>${md(doc, 0)}
 <h2>The six interest types</h2><ul>${TYPES.map((t) => `<li><b>${esc(t.name)}</b> (${esc(t.holland)})</li>`).join('')}</ul>` }));
 
   // ---------- /privacy/ ----------
-  write('privacy', page({ title: 'Privacy', desc: 'What First Rungs keeps and what it never keeps: no names, no accounts, no data that identifies a child.', crumbs: '<a href="/">Home</a>', body: `<div class="banner"><p><strong>Draft, pending legal review.</strong> This notice is written in plain words and has not yet been reviewed by a lawyer. It may change.</p></div>
+  write('privacy', page({ title: 'Privacy', desc: 'What First Rungs keeps and what it never keeps: no names, no accounts, no data that identifies a child.', crumbs: '<a href="/">Home</a>', body: `<div class="banner">${ui('status-draft', 20)}<p><strong>Draft, pending legal review.</strong> This notice is written in plain words and has not yet been reviewed by a lawyer. It may change.</p></div>
 <h1>Privacy</h1><p class="lede">First Rungs holds no names, no accounts and nothing that identifies a child.</p>
 <h2>Visits</h2><p>We count visits with cookieless <a href="https://plausible.io/data-policy">Plausible Analytics</a>, which collects no personal data. Climb Card pages are never counted. More in the <a href="/terms/#privacy">terms of use</a>.</p>
 <h2 id="questionnaire">The parent questionnaire</h2>

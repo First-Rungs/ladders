@@ -2023,7 +2023,7 @@ fs.mkdirSync(path.join(out, 'clients'), { recursive: true });
 fs.copyFileSync(path.join(root, 'clients', 'js', 'first-rungs.mjs'), path.join(out, 'clients', 'first-rungs.mjs'));
 fs.cpSync(iconDir, path.join(out, 'icons'), { recursive: true });
 // Parent questionnaire, its method page and the privacy notice (site/questionnaire.mjs, docs/QUESTIONNAIRE.md).
-buildQuestionnaire({ page, write, esc, md, ladders, plainLine, summaryOf, root, out, semantic });
+buildQuestionnaire({ page, write, esc, md, ladders, plainLine, summaryOf, root, out, semantic, ui });
 // ---------- Climb Cards: /card/ viewer and /card/demo/ (docs/MENTOR-CHECKS.md section 12) ----------
 // The viewer runs only in the browser: noindex, no referrer, no third-party code, and the card in the
 // link fragment never reaches a server. site/public/js/climb-card.js gets its styles, icons and badge
