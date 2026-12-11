@@ -1,0 +1,5 @@
+[
+  {"id": "pay", "data": "pay.csv", "title": "Middle pay, May 2025", "format": "usd", "note": "Median yearly wage: half earn more, half earn less. Source: BLS Occupational Outlook Handbook, May 2025 wages."},
+  {"id": "growth", "data": "growth.csv", "title": "Expected change in jobs, 2025 to 2035", "format": "pct0", "note": "Projected percent change in the number of jobs; the Handbook rounds to whole percents. Source: BLS Occupational Outlook Handbook and Employment Projections 2025–35 (released 27 Aug 2026)."},
+  {"id": "employers", "data": "employers.csv", "title": "Where petroleum engineers work, 2025", "format": "num", "note": "Out of every 100 petroleum engineers, the number employed in each of the five largest industries in 2025; the rest work in other industries. Source: BLS Occupational Outlook Handbook, Petroleum Engineers (Work Environment)."}
+]
