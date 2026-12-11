@@ -4,7 +4,7 @@ kind: authored
 size: skill
 status: draft
 version: 1.0.0
-icon: software-development
+icon: block-coding
 summary: Programming by snapping blocks together, from a first picture sequence that moves a character to games and gadgets that react, keep score, make decisions and are built from named parts.
 why_it_matters: Block languages let a learner build real programs before they can type fast or spell every command. Events, loops, conditions and variables learned in blocks carry straight over to text languages, robots and games, and a finished project gives the learner something to show and share.
 scope: 'Programming in block languages such as ScratchJr, Scratch, MakeCode and Snap!: sequences, events, loops, conditions, variables, custom blocks, physical inputs and outputs on a small board, testing and sharing safely. Coding Basics shares the block rung (events, loops, conditions, variables) and then moves to a first text program; Block Coding stays in block languages and goes further there, with small boards and custom blocks. Text languages belong to Python Basics and Coding Basics; robots to Robot Building; game design craft to Game Design Basics.'
