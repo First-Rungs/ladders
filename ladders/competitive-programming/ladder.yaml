@@ -4,7 +4,7 @@ kind: authored
 size: skill
 status: draft
 version: 1.0.0
-icon: software-development
+icon: competitive-programming
 summary: Solving well-defined programming puzzles against the clock, from short logic tasks and first contest problems to efficient algorithms, proofs and a personal code library used in olympiad-style contests.
 why_it_matters: Contest problems train a learner to read a precise problem, find an idea, prove it works and code it correctly under time pressure. These are the core habits of computer science, and they help in technical interviews, research and any work where an AI tool's answer has to be checked for speed and correctness.
 scope: 'Algorithmic problem solving in timed contests and practice: reading problem statements, input and output formats, testing against samples and edge cases, running-time limits, standard algorithms and data structures, proofs, contest strategy and contest integrity. Building software for users belongs to Software Development; the wider science to Computer Science; security capture-the-flag contests to Cybersecurity.'

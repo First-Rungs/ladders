@@ -20,6 +20,7 @@ Each of the seventeen field families (Athletics split from Outdoors & movement, 
 
 - A skill **shares** its field's icon when the skill is the field's natural first step and the same picture fits both (Bread Baking uses Baking and Pastry's loaf; Sewing Basics uses Tailoring and Sewing's needle; Tutoring and Teaching a Skill use Teaching's board).
 - A skill gets **its own** icon when it is a distinct activity a child would draw differently, or when it counts toward several fields and belongs to none of them (RC Aircraft Building is a plane and a screwdriver, not RC Aviation's plane in flight).
+- A ladder never borrows the icon of a ladder that is neither its field nor one of its skills (Water Polo does not use Swimming's swimmer; Computer Science does not use Software Development's brackets). Ten ladders in one picture tell a parent nothing.
 - Every pairing is recorded in `brand/ICON-MAP.csv` as `ladder_id,icon`.
 
 ## Rendering a contact sheet
