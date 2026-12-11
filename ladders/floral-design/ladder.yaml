@@ -1,0 +1,230 @@
+id: floral-design
+name: Floral Design
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Designing with cut flowers, foliage and plants: from noticing flowers and
+  arranging a jar, through conditioning, wiring and designing to a customer's
+  brief, to the bench work, wedding and sympathy design, events and
+  installations of a working florist, and at the top conceiving major floral
+  work, running a floristry business and training apprentices.
+why_it_matters: >
+  Flowers mark the moments people remember: weddings, births, illnesses and
+  funerals. Online ordering systems, automatic reordering and AI images now
+  handle much of the routine of a flower shop, so the people who climb this
+  field are the ones who know the plant material, can build what an image only
+  shows, serve people with care at hard moments, and run the work so it pays.
+workforce_entry:
+  rung: 50
+  roles: [floral assistant, floral design assistant, florist apprentice]
+  basis:
+    method: job-data
+    note: >-
+      Floral designers usually start with a high school diploma and learn on
+      the job over some months (O*NET Job Zone 2, moderate-term on-the-job
+      training), and the English Level 2 florist apprenticeship starts from the
+      same bench skills, so a first paid job processing flowers and making a
+      shop's everyday designs from recipes sits at rung 50. Designing weddings
+      and sympathy work on one's own is rung 60.
+    sources:
+      - title: Floral Designers (27-1023.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/27-1023.00
+      - title: Florist (Level 2) apprenticeship standard ST0538
+        publisher: Skills England
+        url: https://skillsengland.education.gov.uk/apprenticeships/st0538-v1-0
+who_masters:
+  summary: >
+    People who master floral design tend to try a second way with every
+    design, start the next useful job in a busy shop before anyone asks,
+    change the plan calmly when a flower does not arrive or a venue changes,
+    check every stem, recipe and order, and deliver on time for days that
+    cannot be moved. The work joins making with the hands and creating, and
+    it rewards seeing results, independence and good relationships with
+    customers. Each of these habits is practised on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 30 the learner builds a centrepiece without foam, at rung 40 chooses a style to suit an occasion rather than repeating a favourite, and at rung 90 creates a design with a point of view of their own.
+    - habit: Starting without being asked
+      work_style: 1.D.1.e
+      how_it_grows: At rung 20 the learner sweeps up and returns tools unasked, at rung 50 processes a delivery and rotates stock as soon as it arrives, and at rung 70 plans an event's orders weeks ahead.
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: At rung 40 the learner changes the next design after a critique, at rung 60 resets a wedding plan when the season or budget will not allow the first idea, and at rung 70 replaces a missing flower on the day of an event.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner hides every wire under tape, at rung 50 checks each order against the customer's request, and at rung 80 checks junior florists' work before it goes out.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 30 the learner delivers family flowers on time, at rung 60 clears a venue so nothing is left behind, and at rung 100 trains each apprentice through to the final examination.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [27-1023.00, 27-1026.00, 27-1027.00, 13-1121.00, 27-1012.00, 45-2092.00]
+scope: >
+  Design with cut flowers, foliage, dried material and plants: plant material
+  identification, care and handling from grower to customer, the elements and
+  principles of design, design styles from many traditions, mechanics
+  (including reusable, foam-free mechanics), wiring and taping, hand-tied and
+  wearable designs, everyday, sympathy and wedding work, events and
+  installations, consultation and customer service, pricing, sourcing and
+  sustainability, and running a flower shop or studio. Neighbours: growing
+  flowers and plants, cut flower farming included, belongs to Horticulture and
+  Gardening (whose scope already names Floral Design as a neighbour and lists
+  it in `feeds`); plant science to Botany and Plant Science; event planning
+  as a whole to Planning an Event and Hospitality Management; store work in
+  general and window displays to Retail and Customer Service; running any
+  small business to Entrepreneurship; interiors to Interior Design; sugar
+  flowers to Cake Decorating. Rungs 0 to 30 stay at home
+  and in 4-H with an adult beside the learner; rung 40 designs for customers
+  outside the family and competes in FFA Floriculture; rung 50 is the first job
+  at a florist's bench; from rung 60 the learner designs weddings and
+  sympathy work and installs at venues. Online ordering, automatic stock
+  reordering and AI images of designs are now common; the upper can-dos ask
+  the learner to check, correct and decide on that work. Calibration: 100 is
+  master level, a master florist who leads a business, matched to the German
+  Geprüfter Floristmeister examination (a written concept defended in a
+  professional discussion, a master piece made to it, business, staff and
+  procurement tasks, and a training unit), reached after a three-year florist
+  apprenticeship and at least three years of work. There is no license to
+  practise floristry; certifications are placed as proposals: the AIFD
+  Certified Floral Designer, the Texas Master Florist and the English Senior
+  Florist apprenticeship at 80, accredited membership of AIFD at 90, the
+  German florist apprenticeship at 70, and the English Level 2 florist
+  apprenticeship and the Floral Designer registered apprenticeship at 60.
+  Beyond 100 (a note, not a rung): international competition titles such as
+  the Fleurop-Interflora World Cup, fellowship of the Society of American
+  Florists' American Academy of Floriculture, leading a national design
+  school, and leading research on post-harvest care.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [horticulture-and-gardening]
+  feeds: [entrepreneurship]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: 4-H Floriculture or Floral Design project, completion
+    issuer: 4-H (Cooperative Extension)
+    rung: 30
+    url: https://4h.extension.illinois.edu/ways-participate/projects/floriculture-floral-design
+    note: About rungs 20 and 30 (basic design principles, flower identification, stem care, wearable flowers, wiring and taping). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: FFA Floriculture Career Development Event (competitor)
+    issuer: National FFA Organization
+    rung: 40
+    url: https://www.ffa.org/participate/cdes/floriculture/
+    note: About this rung (identification of plants, supplies, pests and disorders, a written examination and a timed design from given materials). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Floral design certification, Level 1
+    issuer: Texas State Florists' Association
+    rung: 50
+    url: https://tsfa.org/floraldesigncertification
+    note: About this rung; offered to high school students and working florists. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Floral design certification, Level 2
+    issuer: Texas State Florists' Association
+    rung: 60
+    url: https://tsfa.org/floraldesigncertification
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Florist (Level 2) apprenticeship, completion (England)
+    issuer: Apprenticeship training providers under the Skills England standard ST0538
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0538-v1-0
+    note: About this rung; a two-year apprenticeship covering care and conditioning, design principles, wiring and attaching techniques, customer briefs and costing, sympathy, wedding and event work. Proposal until a maintainer confirms.
+  - credential: Floral Designer (RAPIDS 0202) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 60
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; an apprenticeable occupation on the Department of Labor's list, with few programs, so check the job finder for one near the learner. Proposal until a maintainer confirms.
+  - credential: Florist (Florist/Floristin) apprenticeship, final examination passed (Germany)
+    issuer: German chambers of industry and commerce (IHK), under the Verordnung über die Berufsausbildung zum Floristen und zur Floristin (FloristAusbV)
+    rung: 70
+    url: https://www.gesetze-im-internet.de/floristausbv_2025/index.html
+    note: About this rung; a three-year dual apprenticeship whose final examination includes designing and carrying out floral projects. Proposal until a maintainer confirms.
+  - credential: Certified Floral Designer (CFD)
+    issuer: American Institute of Floral Designers
+    rung: 80
+    url: https://aifd.org/becoming-a-cfd/
+    note: About this rung; earned through an approved education program and an online test, or through the Professional Floral Design Evaluation (five designs in a four-hour session). Proposal until the issuer or a maintainer confirms.
+  - credential: Texas Master Florist (TMF)
+    issuer: Texas State Florists' Association
+    rung: 80
+    url: https://tsfa.org/tmfcertification
+    note: About this rung; recommended after three to five years in floristry, with a timed qualifying design, classes in sympathy, wedding and design principles, and a final examination. Proposal until the issuer or a maintainer confirms.
+  - credential: Senior Florist apprenticeship, completion (England)
+    issuer: Apprenticeship training providers under the Skills England standard ST1335
+    rung: 80
+    url: https://skillsengland.education.gov.uk/apprenticeship-standards/st1335-v1-0
+    note: About this rung (leading floristry work and a team). Proposal until a maintainer confirms.
+  - credential: Accredited Member of AIFD (AIFD)
+    issuer: American Institute of Floral Designers
+    rung: 90
+    url: https://aifd.org/become-cfd-and-aifd/
+    note: About this rung; awarded on the same Professional Floral Design Evaluation as the CFD, at a higher score. Proposal until the issuer or a maintainer confirms.
+  - credential: Geprüfter Floristmeister / Geprüfte Floristmeisterin (master florist)
+    issuer: German chambers of industry and commerce (IHK), under the Floristmeister-Fortbildungsprüfungsverordnung (FloristMFPrV, 2019)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/floristmfprv/BJNR222300019.html
+    note: About this rung; open after the florist apprenticeship and at least three years of work, with written business tasks, a concept defended in a professional discussion, a master piece and a training unit. Proposal until a maintainer confirms.
+sources:
+  - title: Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Floristmeister oder Geprüfte Floristmeisterin (FloristMFPrV)
+    publisher: Bundesministerium der Justiz (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/floristmfprv/BJNR222300019.html
+    used_for: defining rung 100 (admission, the eight areas of the examination, the concept, professional discussion, master piece and training unit; cited, never copied)
+  - title: Verordnung über die Berufsausbildung zum Floristen und zur Floristin (FloristAusbV)
+    publisher: Bundesministerium der Justiz (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/floristausbv_2025/index.html
+    used_for: rung 70 (the German florist apprenticeship and its final examination areas)
+  - title: Becoming a Certified Floral Designer (CFD)
+    publisher: American Institute of Floral Designers
+    url: https://aifd.org/becoming-a-cfd/
+    used_for: rungs 80 and 90 (CFD paths, the Professional Floral Design Evaluation and accredited membership)
+  - title: Texas Master Florist certification and floral design certifications
+    publisher: Texas State Florists' Association
+    url: https://tsfa.org/tmfcertification
+    used_for: rungs 50, 60 and 80 (Level 1, Level 2 and Texas Master Florist)
+  - title: Florist (Level 2) apprenticeship standard ST0538
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0538-v1-0
+    used_for: rungs 50 and 60 (care and conditioning, design principles, wiring and attaching, briefs and costing, sympathy, wedding and event work)
+  - title: Senior Florist apprenticeship standard ST1335
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeship-standards/st1335-v1-0
+    used_for: rung 80 (placement only; the page was not read in full)
+  - title: Floral Designers (27-1023.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/27-1023.00
+    used_for: the first job at 50 (Job Zone 2) and the tasks of rungs 50 to 80
+  - title: Floriculture Career Development Event
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cdes/floriculture/
+    used_for: rung 40 (identification, written examination and timed design practicum)
+  - title: 4-H Floriculture, Floral Design project (example, University of Illinois Extension)
+    publisher: 4-H (Cooperative Extension)
+    url: https://4h.extension.illinois.edu/ways-participate/projects/floriculture-floral-design
+    used_for: rungs 10 to 30 (basic design, flower identification, stem care, wearable flowers, wiring and taping)
+  - title: The Professional Florist's Manual for the Care and Handling of Fresh Cut Flowers and Foliage
+    publisher: Mississippi State University Extension
+    url: https://extension.msstate.edu/publications/the-professional-florists-manual-for-the-care-and-handling-fresh-cut-flowers-and-foliage
+    used_for: rungs 20 and 50 (care and handling from grower to customer)
+  - title: Primer for the Eco-Friendly Florist
+    publisher: Mississippi State University Extension
+    url: https://extension.msstate.edu/publications/primer-for-the-eco-friendly-florist
+    used_for: rungs 30 and 90 (foam-free mechanics and sustainable practice)
+  - title: Floral foam adds to microplastic pollution problem
+    publisher: RMIT University
+    url: https://www.rmit.edu.au/news/all-news/2019/dec/floral-foam-microplastic
+    used_for: rungs 30, 70 and 90 (why reusable mechanics replace floral foam)
+  - title: Horticulture and Gardening field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/horticulture-and-gardening/
+    used_for: the scope boundary (growing belongs there) and the reused selling gate
+  - title: Interior Design field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/interior-design/
+    used_for: calibration of a design field's client gates and AI-tool can-dos
+license: CC-BY-4.0
