@@ -1,0 +1,59 @@
+id: chinese-characters
+name: Chinese Characters
+kind: authored
+size: skill
+status: draft
+version: 1.0.0
+icon: chinese-characters
+summary: Reading and writing Chinese characters, from the basic strokes, stroke order and common components, to a first set of everyday characters read with the right tones, to how characters are built from meaning and sound parts and looked up by radical, to reading short texts and typing with a pinyin keyboard while catching the wrong characters a machine picks.
+why_it_matters: Characters are the door into reading and writing Chinese. A learner who sees how they are built stops memorising shapes one by one and starts guessing, checking and remembering whole families of them. Keyboards and camera apps now turn sounds and pictures into characters in a second, so what counts is being able to tell when the machine chose the wrong one.
+scope: 'Chinese characters as a writing system: strokes and stroke order, components and radicals, reading and writing everyday characters with pinyin and tones as support, how characters are built (pictures, signs, combined meanings, and meaning-plus-sound compounds), dictionary lookup by radical and by handwriting, simplified and traditional forms, reading short texts written for beginning learners, handwriting a short note, and typing with a pinyin input method. Listening, speaking, grammar and conversation belong to the Mandarin Chinese field ladder. Brush calligraphy as an art belongs to the Chinese Calligraphy skill ladder. First Rungs does not reproduce or restate any official character or word list (HSK, YCT or others); a learner chooses the characters to practise from a course, a teacher or a book. Finishing this ladder counts toward Mandarin Chinese rung 20 in reading and writing only; the listening and speaking of that rung come from the field ladder''s own learning.'
+rungs:
+- slug: strokes-and-components
+  name: Strokes and Components
+- slug: first-characters
+  name: First Characters
+- slug: how-characters-are-built
+  name: How Characters Are Built
+- slug: reading-and-typing-chinese
+  name: Reading and Typing Chinese
+counts_toward:
+- ladder: mandarin-chinese
+  rung: 20
+maintainers: []
+contributors_and_reviewers:
+- name: First Rungs
+  role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds:
+  - mandarin-chinese
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk: []
+sources:
+- title: Chinese Characters for beginner (汉字)
+  publisher: Peking University, on Coursera
+  url: https://www.coursera.org/learn/hanzi
+  used_for: the order a university course teaches characters in, basic strokes, then derived strokes, then common radicals and components (rungs 1 and 2)
+- title: 國字標準字體筆順學習網 (standard stroke order for national characters)
+  publisher: Ministry of Education, Taiwan
+  url: https://stroke-order.learningweb.moe.edu.tw/
+  used_for: standard stroke order for traditional characters (rung 1)
+- title: Radical and stroke lookup
+  publisher: MDBG Chinese Dictionary
+  url: https://www.mdbg.net/chinese/dictionary?page=radicals
+  used_for: looking up an unknown character by radical and stroke count (rung 3)
+- title: Chinese Characters Etymologies
+  publisher: Zhongwen.com (Rick Harbaugh)
+  url: https://www.zhongwen.com/
+  used_for: how characters grow from components into families (rung 3)
+- title: YCT, the Youth Chinese Test
+  publisher: Chinese Testing International
+  url: https://www.chinesetest.cn/yct
+  used_for: the youth test that rates reading and writing characters (rung 4); its word lists are not reproduced
+- title: HSK
+  publisher: Chinese Testing International
+  url: https://www.chinesetest.cn/hsk
+  used_for: context only; the Mandarin Chinese field ladder maps HSK levels to its rungs, and this ladder never restates HSK character or word lists
+license: CC-BY-4.0
