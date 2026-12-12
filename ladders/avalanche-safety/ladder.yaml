@@ -1,0 +1,242 @@
+id: avalanche-safety
+name: Avalanche Safety
+kind: reference
+size: skill
+status: draft
+version: 0.1.0
+icon: avalanche-safety
+summary: >
+  Knowing, choosing and managing avalanche terrain, from a first awareness
+  session to the professional avalanche courses that ski patrollers, guides,
+  forecasters and avalanche educators take. The levels are the courses of the
+  leading North American avalanche education bodies; First Rungs only places
+  them side by side on five named rungs.
+why_it_matters: >
+  Most people caught in avalanches are skiers, riders, snowshoers and
+  snowmobilers who trigger the slide themselves, and the people in their own
+  group are the only rescue that can arrive in time. A learner who has trained
+  can read the forecast, choose terrain that fits the day, rescue a partner,
+  and later lead others or work in the snow safety profession.
+scope: >
+  Avalanche education as set and taught by recognised bodies in the United
+  States and Canada: awareness, companion rescue, recreational Level 1 and
+  Level 2 courses, and professional avalanche training. First Rungs never
+  teaches avalanche technique. Terrain choice, snowpack observation and rescue
+  are learned in certified courses with qualified instructors, practised with
+  trained partners, and kept current by refreshers and practice every season.
+  Each provider sets its own prerequisites, course lengths and minimum ages;
+  none is stated here as a rule. When the learner may travel in avalanche
+  terrain is not decided on this ladder: the backcountry Safety Gate lives at
+  rung 60 of the Alpine Skiing and Snowboarding field ladders, beside the
+  avalanche line at Wilderness Skills rung 60. Ski and ride technique belongs
+  to those field ladders; winter camping and open-country travel to Wilderness
+  Skills; organised search and rescue to Search and Rescue; guiding clients
+  for pay to Outdoor Leadership and Guiding. Past the top of this ladder (a
+  note, not a rung): AIARE Course Leader, CAA Avalanche Operations Level 3,
+  avalanche search and rescue team leadership, avalanche control blasting,
+  and mountain guide certification.
+rungs:
+  - slug: avalanche-awareness
+    name: Avalanche Awareness
+  - slug: avalanche-rescue
+    name: Avalanche Rescue
+  - slug: recreational-level-1
+    name: Recreational Level 1
+  - slug: recreational-level-2
+    name: Recreational Level 2
+  - slug: avalanche-professional
+    name: Avalanche Professional
+counts_toward:
+  - ladder: skiing-field
+    rung: 60
+  - ladder: snowboarding-field
+    rung: 60
+  - ladder: wilderness-skills
+    rung: 60
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [skiing, snowboarding, map-and-compass]
+  feeds: [skiing-field, snowboarding-field, wilderness-skills, search-and-rescue, outdoor-leadership-and-guiding]
+entry_prerequisites: []
+external_standard:
+  - name: AIARE avalanche courses
+    publisher: American Institute for Avalanche Research and Education (AIARE)
+    url: https://avtraining.org/
+    note: >
+      AIARE writes the most widely used US recreational curriculum and also
+      runs professional courses and trains its own instructors. Its courses
+      are delivered by licensed course providers and follow the American
+      Avalanche Association's guidelines. Avalanche Rescue and AIARE 1 may be
+      taken in either order. Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Avalanche Awareness (in-person events and the free online Avalanche Aware course)
+        rung: 1
+        url: https://avtraining.org/recprogram/
+      - external_level: Avalanche Rescue
+        rung: 2
+        url: https://avtraining.org/aiare-avalanche-rescue/
+      - external_level: AIARE 1
+        rung: 3
+        url: https://avtraining.org/aiare-level-1/
+      - external_level: AIARE 1 Refresher
+        rung: 3
+        url: https://avtraining.org/aiare-1-refresher/
+        note: keeps rung 3 current; not a new level
+      - external_level: AIARE 2
+        rung: 4
+        url: https://avtraining.org/aiare-level-2/
+      - external_level: AIARE PRO 1
+        rung: 5
+        url: https://avtraining.org/aiare-pro-1/
+      - external_level: AIARE PRO Rescue
+        rung: 5
+        url: https://avtraining.org/pro-rescue/
+      - external_level: AIARE PRO 2
+        rung: 5
+        url: https://avtraining.org/aiare-pro-2/
+        note: the operational leader's course, taken after seasons of professional work; the upper end of this rung
+      - external_level: AIARE Instructor Training Course
+        rung: 5
+        url: https://avtraining.org/instructor-training-program/
+        note: asks for PRO 1, the full recreational series and years of backcountry travel; AIARE Course Leader sits past the top
+  - name: Recreational and professional avalanche education guidelines
+    publisher: American Avalanche Association (A3)
+    url: https://www.americanavalancheassociation.org/recreational-avalanche-education
+    note: >
+      A3 sets the US national guidelines for recreational courses and certifies
+      the professional courses; it teaches no course itself. Providers such as
+      AIARE deliver courses to its guidelines. Its Avalanche Search and Rescue
+      (AvSAR) course, for team leaders, is not mapped and sits past the top.
+      Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Avalanche Awareness
+        rung: 1
+        url: https://www.americanavalancheassociation.org/recreational-avalanche-education
+      - external_level: Avalanche Rescue
+        rung: 2
+        url: https://www.americanavalancheassociation.org/recreational-avalanche-education
+      - external_level: Recreational Level 1
+        rung: 3
+        url: https://www.americanavalancheassociation.org/recreational-avalanche-education
+      - external_level: Recreational Level 2
+        rung: 4
+        url: https://www.americanavalancheassociation.org/recreational-avalanche-education
+      - external_level: Pro 1
+        rung: 5
+        url: https://www.americanavalancheassociation.org/professional-avalanche-education
+      - external_level: Pro Rescue
+        rung: 5
+        url: https://www.americanavalancheassociation.org/professional-avalanche-education
+      - external_level: Pro 2
+        rung: 5
+        url: https://www.americanavalancheassociation.org/professional-avalanche-education
+        note: the course for those who supervise avalanche work or lead an operation; the upper end of this rung
+  - name: Avalanche Canada Training
+    publisher: Avalanche Canada
+    url: https://avalanche.ca/training
+    note: >
+      Avalanche Canada sets Canada's national recreational standard and
+      licenses independent providers to teach it. Its Managing Avalanche
+      Terrain course and the AST 1+ package sit between rungs 3 and 4 and are
+      not mapped separately. Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Avy Savvy (free online avalanche tutorial)
+        rung: 1
+        url: https://avysavvy.avalanche.ca/en-ca
+      - external_level: Companion Rescue Skills
+        rung: 2
+        url: https://avalanche.ca/training/companion-rescue
+      - external_level: Avalanche Skills Training 1 (AST 1)
+        rung: 3
+        url: https://avalanche.ca/training
+        note: includes an introduction to companion rescue
+      - external_level: Avalanche Skills Training 2 (AST 2)
+        rung: 4
+        url: https://avalanche.ca/training
+  - name: Industry Training Program (ITP)
+    publisher: Canadian Avalanche Association (CAA)
+    url: https://avalancheassociation.ca/training/
+    note: >
+      The CAA trains Canada's avalanche workers. Its pathway opens with
+      Avalanche Search and Rescue Level 1; that course and an online
+      introduction to avalanche operations are required before Avalanche
+      Operations Level 1, and the AST courses are recommended. Avalanche Operations Level 3 and
+      the specialty courses sit past the top. Placements are First Rungs' own.
+    level_mapping:
+      - external_level: Avalanche Search and Rescue Level 1
+        rung: 5
+        url: https://avalancheassociation.ca/itp/avalanche-search-and-rescue-level-1/
+        note: the professional rescue course taken on the way into Operations Level 1
+      - external_level: Avalanche Operations Level 1
+        rung: 5
+        url: https://avalancheassociation.ca/itp/avalanche-operations-level-1/
+      - external_level: Avalanche Operations Level 2
+        rung: 5
+        url: https://avalancheassociation.ca/itp/avalanche-operations-level-2/
+        note: the next course for avalanche workers with seasons of operational work behind them who now carry more of an operation's decisions; the upper end of this rung
+credential_crosswalk: []
+sources:
+  - title: AIARE Recreational Avalanche Training
+    publisher: American Institute for Avalanche Research and Education
+    url: https://avtraining.org/recprogram/
+    used_for: the AIARE recreational course list, what each course is for and their prerequisites (rungs 1 to 4)
+  - title: Professional Avalanche Training
+    publisher: American Institute for Avalanche Research and Education
+    url: https://avtraining.org/pro/
+    used_for: the AIARE professional courses and the work they lead to (rung 5)
+  - title: AIARE PRO 1
+    publisher: American Institute for Avalanche Research and Education
+    url: https://avtraining.org/aiare-pro-1/
+    used_for: the entry professional course, its audience and its A3-audited certificate (rung 5)
+  - title: AIARE PRO 2
+    publisher: American Institute for Avalanche Research and Education
+    url: https://avtraining.org/aiare-pro-2/
+    used_for: the operational leader's course (rung 5, upper end)
+  - title: AIARE Instructor Training Program
+    publisher: American Institute for Avalanche Research and Education
+    url: https://avtraining.org/instructor-training-program/
+    used_for: the AIARE instructor path and its entry requirements (rung 5; Course Leader past the top)
+  - title: Recreational Avalanche Education
+    publisher: American Avalanche Association
+    url: https://www.americanavalancheassociation.org/recreational-avalanche-education
+    used_for: the US recreational levels and their order (rungs 1 to 4); reused from the Alpine Skiing ladder
+  - title: Professional Avalanche Education
+    publisher: American Avalanche Association
+    url: https://www.americanavalancheassociation.org/professional-avalanche-education
+    used_for: Pro 1, Pro Rescue, Pro 2 and AvSAR and their prerequisites (rung 5)
+  - title: U.S. avalanche course progression
+    publisher: American Avalanche Association (avalanche.org)
+    url: https://avalanche.org/avalanche-courses/
+    used_for: the course order used by Wilderness Skills and Snowboarding (rungs 1 to 4); reused, reopened by status check only
+  - title: North American Public Avalanche Danger Scale
+    publisher: Avalanche.org
+    url: https://avalanche.org/avalanche-encyclopedia/human/resources/north-american-public-avalanche-danger-scale/
+    used_for: the five-level public danger scale every forecast uses (rung 1)
+  - title: Know Before You Go
+    publisher: Know Before You Go
+    url: https://www.kbyg.org/
+    used_for: the free awareness program (rung 1)
+  - title: Avalanche Canada Training
+    publisher: Avalanche Canada
+    url: https://avalanche.ca/training
+    used_for: the Canadian national recreational standard, AST 1, Companion Rescue Skills, Managing Avalanche Terrain and AST 2 (rungs 2 to 4)
+  - title: Avalanche Canada's Training Program (instructing)
+    publisher: Avalanche Canada
+    url: https://avalanche.ca/instructing-ast
+    used_for: who may teach AST courses, namely CAA members at an educator or professional level (rung 5)
+  - title: Industry Training Program
+    publisher: Canadian Avalanche Association
+    url: https://avalancheassociation.ca/training/
+    used_for: the Canadian professional pathway and its order (rung 5)
+  - title: Avalanche Operations Level 1
+    publisher: Canadian Avalanche Association
+    url: https://avalancheassociation.ca/itp/avalanche-operations-level-1/
+    used_for: the entry professional course and its required and recommended courses (rung 5)
+  - title: Avalanche Operations Level 2
+    publisher: Canadian Avalanche Association
+    url: https://avalancheassociation.ca/itp/avalanche-operations-level-2/
+    used_for: the advanced operations course and its entry requirements (rung 5, upper end)
+license: CC-BY-4.0
