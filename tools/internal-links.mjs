@@ -1,6 +1,7 @@
 // No broken internal links. Reads every built page in site/dist and checks that each link, image, script
 // and stylesheet pointing at firstrungs.org resolves: to a built file, a built page (Vercel cleanUrls and
-// trailingSlash, as in vercel.json), a redirect in vercel.json, or a Vercel function in api/. Links to a
+// trailingSlash, as in vercel.json), a redirect in vercel.json whose destination resolves, or a Vercel function
+// in api/. Links to a
 // #fragment on a built page must name an id (or name) on that page. Outside sites are left to
 // tools/linkcheck.mjs, which runs nightly. Offline and quick: no browser, no network.
 // Usage: node site/build.mjs && node tools/internal-links.mjs [--max=<n> broken links to list]
@@ -11,23 +12,39 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
-// Vercel redirect sources ("/a", "/a/:path*", "/a/(.*)") as regular expressions.
+// Vercel redirect sources ("/a", "/a/:path*", "/a/(.*)") as regular expressions. Each carries the
+// redirect's destination and its parameter names, so destinationOf() can say where a link really lands.
 export function redirectMatchers(vercel) {
   return (vercel.redirects || []).map((r) => {
     const src = r.source.replace(/\/$/, '');
+    const names = [];
     const re = src
       .split(/(\/:[a-zA-Z]+\*|\(\.\*\))/)
-      .map((part, i) => (i % 2 ? (part === '(.*)' ? '.*' : '(?:/.*)?') : part.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/:[a-zA-Z]+/g, '[^/]+')))
+      .map((part, i) => {
+        if (i % 2) { names.push(part === '(.*)' ? String(names.length + 1) : part.slice(2, -1)); return part === '(.*)' ? '(.*)' : '(?:/(.*))?'; }
+        return part.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/:([a-zA-Z]+)/g, (_, n) => { names.push(n); return '([^/]+)'; });
+      })
       .join('');
-    return new RegExp(`^${re}/?$`);
+    return Object.assign(new RegExp(`^${re}/?$`), { destination: r.destination, names });
   });
+}
+
+// The path a redirect sends `p` to (":name*", ":name" and "$n" filled in), or null when it leaves the site.
+export function destinationOf(matcher, p) {
+  const m = matcher.exec(p);
+  if (!m || typeof matcher.destination !== 'string' || !matcher.destination.startsWith('/')) return null;
+  const val = {};
+  matcher.names.forEach((n, i) => { val[n] = m[i + 1] ?? ''; });
+  return matcher.destination
+    .replace(/\/:([a-zA-Z]+)\*/g, (_, n) => (val[n] ? `/${val[n]}` : ''))
+    .replace(/:([a-zA-Z]+)|\$(\d+)/g, (_, n, d) => val[n ?? d] ?? '');
 }
 
 // Every href, src and og/twitter image URL on a page, with the attribute's raw value.
 export function linksIn(html) {
   const out = [];
   const body = html.replace(/<!--[\s\S]*?-->/g, '').replace(/<script\b(?![^>]*\bsrc=)[^>]*>[\s\S]*?<\/script>/gi, '');
-  for (const m of body.matchAll(/\s(href|src)\s*=\s*("([^"]*)"|'([^']*)')/gi)) out.push(m[3] ?? m[4]);
+  for (const m of body.matchAll(/\s(href|src|action|poster)\s*=\s*("([^"]*)"|'([^']*)')/gi)) out.push(m[3] ?? m[4]);
   for (const m of body.matchAll(/<meta\b[^>]*\bcontent\s*=\s*"(https:\/\/firstrungs\.org\/[^"]*)"/gi)) out.push(m[1]);
   return out.map((s) => s.replace(/&amp;/g, '&').trim()).filter(Boolean);
 }
@@ -35,7 +52,9 @@ export function linksIn(html) {
 // The ids and names a page offers as #fragment targets.
 export function anchorsIn(html) {
   const ids = new Set();
-  for (const m of html.matchAll(/\s(?:id|name)\s*=\s*("([^"]*)"|'([^']*)')/gi)) ids.add(m[2] ?? m[3]);
+  // Copy each id out of the page: a regex match is a slice that keeps the whole page's text alive, and the
+  // checker caches these sets for thousands of pages (an earlier version needed over 512 MB of heap).
+  for (const m of html.matchAll(/\s(?:id|name)\s*=\s*("([^"]*)"|'([^']*)')/gi)) ids.add(Buffer.from(m[2] ?? m[3]).toString());
   return ids;
 }
 
@@ -72,18 +91,25 @@ export function checkSite(dist, { vercel = {}, apiDir = null } = {}) {
   const isFile = (p) => { try { return fs.statSync(p).isFile(); } catch { return false; } };
   const resolveCache = new Map();
   // The built file a site path serves, or 'redirect' / 'api', or null.
-  const resolve = (p) => {
+  const resolve = (p, hops = 0) => {
     if (resolveCache.has(p)) return resolveCache.get(p);
     let hit = null;
     const rel = p.replace(/^\/+/, '');
     const fsPath = path.join(dist, rel);
-    if (!path.resolve(fsPath).startsWith(path.resolve(dist))) hit = null;
+    const inside = path.relative(path.resolve(dist), path.resolve(fsPath));
+    if (inside.startsWith('..') || path.isAbsolute(inside)) hit = null;
     else if (p.startsWith('/api/')) hit = apis.has(p.slice(5).replace(/\/$/, '')) ? 'api' : null;
     else if (p.endsWith('/') && isFile(path.join(fsPath, 'index.html'))) hit = path.join(fsPath, 'index.html');
     else if (!p.endsWith('/') && isFile(fsPath)) hit = fsPath;
     else if (!p.endsWith('/') && isFile(path.join(fsPath, 'index.html'))) hit = path.join(fsPath, 'index.html'); // trailingSlash adds the slash
     else if (isFile(fsPath.replace(/\/$/, '') + '.html')) hit = fsPath.replace(/\/$/, '') + '.html'; // cleanUrls
-    if (!hit && redirects.some((re) => re.test(p.replace(/\/$/, '') || '/'))) hit = 'redirect';
+    // A redirect counts only when where it lands resolves too (outside destinations are left to linkcheck).
+    const q = p.replace(/\/$/, '') || '/';
+    const r = hit ? null : redirects.find((re) => re.test(q));
+    if (r) {
+      const dest = destinationOf(r, q);
+      hit = dest === null ? 'redirect' : hops < 5 ? resolve(dest, hops + 1) : null;
+    }
     resolveCache.set(p, hit);
     return hit;
   };
