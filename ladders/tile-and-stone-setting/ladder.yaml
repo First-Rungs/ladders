@@ -1,0 +1,256 @@
+id: tile-and-stone-setting
+name: Tile and Stone Setting
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Covering floors, walls, showers, stairs and counters with ceramic,
+  porcelain, glass, mosaic and natural stone: from a first mosaic and a
+  practice board set with thin-set, through setting tile to reference lines
+  in a training program, to tile and stone work as a helper, apprentice and
+  journeyperson, and at the top running a tile and stone business that
+  designs, costs and builds master work, diagnoses failed installations and
+  trains apprentices.
+why_it_matters: >
+  Tile and stone keep water out of bathrooms and kitchens and carry heavy
+  traffic in homes, schools, hospitals and stations for decades, and a floor
+  or shower set wrong cracks, leaks and grows mould behind the wall. Laser
+  layout, digital templating, waterjet and CNC stone machines and the first
+  tile-laying robots now do part of the work, so the people who climb this
+  trade are the ones who can prepare the surface, lay out and set what
+  machines cannot, build showers that stay dry, and check the machines' work.
+workforce_entry:
+  rung: 50
+  roles: [tile helper, tile finisher, apprentice tile setter]
+  basis:
+    method: job-data
+    note: >-
+      Tile and stone setters and their helpers usually start with no formal
+      credential beyond a high school diploma and learn through long-term
+      on-the-job training or an apprenticeship (O*NET Job Zone 2), so a new
+      hire is expected to bring the steps of a tile job, safe site habits and
+      the ability to mix, stage, grout and clean for a setter, which is the
+      set rung 50 completes. Federal youth-labor rules keep younger teens out
+      of construction work and all minors off power-driven hoists and
+      forklifts (Hazardous Occupations Order 7) and off power-driven circular
+      saws and abrasive cutting discs, tile wet saws and grinders among them
+      (Order 14, with narrow apprentice and student-learner exemptions), so
+      many contractors hire adults or registered apprentices for setting.
+      Setting tile and building showers on the job as an apprentice is rung
+      60.
+    sources:
+      - title: Tile and Stone Setters (47-2044.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/47-2044.00
+      - title: Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters (47-3011.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/47-3011.00
+      - title: Occupations in the operation of power-driven circular saws, band saws, guillotine shears, chain saws, reciprocating saws, wood chippers, and abrasive cutting discs (Order 14), 29 CFR 570.65
+        publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+        url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.65
+who_masters:
+  summary: >
+    People who master tile and stone setting tend to finish what they
+    promised on the day they promised it, check every joint, edge and slope
+    against the line and the level, think about dust, water and heavy slabs
+    before they start, keep at a stubborn layout or a failed shower until it
+    is right, and hold their work to a standard higher than the customer
+    asked for. The work is hands-on, built from drawings, product data and
+    the feel of mortar under a trowel, and it rewards a supportive employer,
+    independence and good working relationships. Each of these habits is
+    practised on the rungs, not given.
+  habits:
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner washes every tool before the grout sets, at rung 50 arrives on time with tools ready and keeps pace through the day, and at rung 70 refuses to skip membranes, movement joints or curing time to save a day.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner lifts a tile to check the mortar coverage, at rung 60 holds every line true from room to room, and at rung 80 checks each area before it is signed off.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner plans the layout before the first tile goes down, at rung 50 names each hazard on a tile job and its control, and at rung 70 has old materials checked before anyone tears them out.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 0 the learner starts a crooked pattern again from the corner, at rung 40 redoes a failed section and asks what to change, and at rung 90 traces a failed installation to its cause and proves the repair.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: At rung 20 the learner resets a tile that sits high instead of leaving it, at rung 60 keeps the same care on the last cut of a long day, and at rung 100 builds a master piece and hands it over with a record of the work.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [47-2044.00, 47-3011.00, 47-2022.00, 51-9195.03, 47-2053.00, 47-1011.00]
+scope: >
+  The trade of covering surfaces with tile and stone: ceramic, porcelain,
+  glass and mosaic tile, large-format tile and gauged porcelain panels and
+  slabs, natural stone (marble, granite, slate, limestone and others) and
+  engineered stone, set on floors, walls, ceilings, showers and wet rooms,
+  stairs, countertops, fireplaces, pools and exterior cladding. It covers
+  substrates and surface preparation, layout, thin-set, medium-bed and
+  mortar-bed methods, waterproofing and crack-isolation membranes, movement
+  joints, cutting and fitting, grouts and sealers, stone setting and
+  countertop installation, mosaics and inlays, repair and renovation,
+  inspection and failure diagnosis, estimating, leading crews, running a
+  business and training apprentices. The trade works to the industry's
+  installation standards (in North America the ANSI A108, A118 and A136
+  specifications and the TCNA Handbook for Ceramic, Glass, and Stone Tile
+  Installation); First Rungs points to them and never copies them. From rung
+  70 the main hands can-do names a tile and wet-area path, a large-format
+  porcelain and panel path and a natural stone path, and the mentor checks
+  the path practised; mosaic and inlay work is named as a specialty at rung
+  80. Neighbours: brick, block, stone walls and paving belong to Masonry
+  (whose O*NET helpers code, 47-3011, also covers tile and marble helpers;
+  this ladder lists it among its careers but leaves it mapped to Masonry);
+  poured terrazzo and concrete floors to Concrete Finishing; resilient,
+  wood and carpet floors and subfloor work to Flooring, Insulation and
+  Building Envelope (which feeds this ladder); plaster and backing boards to
+  Drywall and Plastering; mosaic as an art to the arts ladders; stone
+  carving to Sculpture; general site work to General Construction and Site
+  Work (which feeds this ladder); and managing whole projects to
+  Construction Management. Rungs 0 to 30 stay at home with paper patterns,
+  a mosaic, a practice board and a small backsplash beside an adult, plus a
+  volunteer build at 30; rung 40 sets tile and uses a wet saw in a training
+  program; from rung 50 the learner works on a crew, and from rung 60 sets
+  tile and uses tile saws and grinders on the job. Federal youth-labor rules
+  keep younger teens out of construction work and all minors off
+  power-driven hoists and forklifts (Hazardous Occupations Order 7) and off
+  power-driven saws and abrasive cutting discs (Order 14), apart from the
+  narrow apprentice and student-learner exemptions in Order 14; the stricter
+  of federal and state rules always applies. Laser layout, digital
+  templating, estimating software, waterjet and CNC stone machines and
+  tile-laying robots now do part of the work; the upper can-dos ask the
+  learner to check, direct and improve that work. Calibration: 100 is
+  master level, a master tile, slab and mosaic setter who runs a tile and
+  stone business (in Germany the Fliesen-, Platten- und
+  Mosaiklegermeister, whose examination is a customer project in which a
+  tiled surface is designed, planned and costed, its substructure and
+  substrate built, at least two materials, formats and colours set, and the
+  work recorded and handed over, with a set task on finding and documenting
+  defects; it adds business, law and trainer qualification). The United
+  States has no national master license for tile setters; some states
+  license tile contractors as businesses, and such a license sits near 90.
+  A completed Tile Setter (RAPIDS 0573) or Marble Setter (RAPIDS 0313)
+  registered apprenticeship, the Red Seal Tilesetter or the Ceramic Tile
+  Education Foundation's Certified Tile Installer sits at 70. Beyond 100 (a
+  note, not a rung): leading a large tile and stone contractor, writing the
+  installation standards, master restoration of historic tile, mosaic and
+  stone, and teaching the trade at a national training centre.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [general-construction, flooring-and-insulation]
+  feeds: [construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: OSHA 10-hour Construction card (Outreach Training Program)
+    issuer: Occupational Safety and Health Administration
+    rung: 40
+    url: https://www.osha.gov/training/outreach/construction
+    note: About rungs 40 and 50; construction safety awareness. OSHA says outreach training is not a certification. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Wall and floor tiler apprenticeship (ST0368), completion
+    issuer: Skills England (England)
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0368-v1-2
+    note: About this rung; the English Level 2 apprenticeship for tilers (typically 30 months), placed like Masonry's English Bricklayer apprenticeship. Proposal until a maintainer confirms.
+  - credential: Advanced Certification for Tile Installers (ACT), Membranes or Grouts
+    issuer: Ceramic Tile Education Foundation
+    rung: 60
+    url: https://www.ceramictilefoundation.org/advanced-certifications-for-tile-installers
+    note: About this rung; the two ACT areas that tile finishers may earn without first holding the Certified Tile Installer or a union journeyman card. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Tile Setter (RAPIDS 0573) or Marble Setter (RAPIDS 0313) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026). Programs are run by joint committees of contractors and the bricklayers' union, with training through the International Masonry Institute, and by open-shop sponsors. Proposal until a maintainer confirms.
+  - credential: Red Seal Tilesetter
+    issuer: Red Seal Program (Canadian Council of Directors of Apprenticeship)
+    rung: 70
+    url: https://red-seal.ca/eng/trades/tileset/description.shtml
+    note: About this rung; the interprovincial journeyperson standard for setting ceramic, mosaic, glass, porcelain, natural and engineered stone and terrazzo on walls, floors, showers and pools. Proposal until a maintainer confirms.
+  - credential: Certified Tile Installer (CTI)
+    issuer: Ceramic Tile Education Foundation
+    rung: 70
+    url: https://www.ceramictilefoundation.org/certified-tile-installer-cti-program
+    note: About this rung; an online exam and a hands-on test for installers with about two years or more as the lead installer. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Advanced Certification for Tile Installers (ACT), Large Format Tile, Mortar Floors and Walls, Shower Receptors or Gauged Porcelain Tile and Panels
+    issuer: Ceramic Tile Education Foundation, with the International Masonry Institute, the bricklayers' union, the National Tile Contractors Association, the Tile Contractors Association of America and the Tile Council of North America
+    rung: 80
+    url: https://www.ceramictilefoundation.org/advanced-certifications-for-tile-installers
+    note: About this rung; each area is a written test and a field test for installers who already hold the CTI or a union journeyman card. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: WorldSkills Wall and Floor Tiling, national team competitor
+    issuer: WorldSkills International and national WorldSkills members
+    rung: 80
+    url: https://worldskills.org/what/projects/wsos/2026/events/611/skills/2414
+    note: About this rung for young tilers who compete (setting a tiled project to drawings, to tight tolerances and on time). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Fliesen-, Platten- und Mosaiklegermeister/Fliesen-, Platten- und Mosaiklegermeisterin (master tile, slab and mosaic setter)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/fpmmstrv/
+    note: About this rung; the master examination is a customer project (design, planning, costing, the substructure and substrate, the tiled surface and an acceptance record), a technical interview and a set task on finding and documenting defects, with business and law and trainer qualification. Proposal until a maintainer confirms.
+  - credential: Natural Stone Institute Accreditation (for a stone installation or fabrication company)
+    issuer: Natural Stone Institute
+    rung: 100
+    url: https://naturalstoneinstitute.org/accreditation
+    note: About this rung on the natural stone path; it accredits the business the master runs, not a person. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Fliesen-, Platten- und Mosaikleger-Handwerk (FPMMstrV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/fpmmstrv/
+    used_for: defining rung 100 (the customer project, substrates, setting and anchoring techniques, repair concepts, quality records, costing, running the business, training apprentices) and rung 90 (finding and documenting defects)
+  - title: Description of the Tilesetter trade
+    publisher: Red Seal Program
+    url: https://red-seal.ca/eng/trades/tileset/description.shtml
+    used_for: rung 70 and the scope (the journeyperson's materials, surfaces, setting methods, stone and terrazzo work, and its hazards)
+  - title: Certified Tile Installer (CTI) and Advanced Certifications for Tile Installers (ACT)
+    publisher: Ceramic Tile Education Foundation
+    url: https://www.ceramictilefoundation.org/tile-certification-overview-ctef
+    used_for: rungs 60 to 80 (the CTI at journey level; the ACT areas for finishers at 60 and for advanced installers at 80)
+  - title: WorldSkills Occupational Standards, Wall and Floor Tiling
+    publisher: WorldSkills International
+    url: https://worldskills.org/what/projects/wsos/2026/events/611/skills/2414
+    used_for: rung 80 (the young tiler's competition standard)
+  - title: Wall and floor tiler (ST0368) apprenticeship standard
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0368-v1-2
+    used_for: rung 60
+  - title: ANSI A108, A118 and A136 standards for tile installation and materials
+    publisher: Tile Council of North America
+    url: https://tcnatile.com/resource-center/ansi-standards/
+    used_for: rungs 40 to 90 (setting methods, materials, membranes and movement joints; cited only, never copied)
+  - title: Tile and Stone Setters (47-2044.00), Helpers (47-3011.00), Stonemasons (47-2022.00), Stone Cutters and Carvers, Manufacturing (51-9195.03)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/47-2044.00
+    used_for: the first job at 50 and the tasks of rungs 50 to 80
+  - title: Apprenticeship Job Finder
+    publisher: U.S. Department of Labor (apprenticeship.gov)
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    used_for: rungs 50 and 70 (Tile Setter and Marble Setter apprenticeships)
+  - title: International Masonry Institute
+    publisher: International Masonry Institute
+    url: https://imiweb.org/
+    used_for: rungs 50 to 100 (union tile and marble apprenticeship training)
+  - title: Accreditation
+    publisher: Natural Stone Institute
+    url: https://naturalstoneinstitute.org/accreditation
+    used_for: the natural stone path at rungs 70 to 100
+  - title: Respirable crystalline silica, 29 CFR 1926.1153
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-Z/section-1926.1153
+    used_for: the rung 40 to 70 Safety Gates
+  - title: "OSHA/NIOSH Hazard Alert: Worker Exposure to Silica during Countertop Manufacturing, Finishing, and Installation (NIOSH 2026-101)"
+    publisher: Occupational Safety and Health Administration and National Institute for Occupational Safety and Health
+    url: https://www.cdc.gov/niosh/docs/2026-101/default.html
+    used_for: the rung 70 Safety Gate (engineered stone and slab fabrication)
+  - title: Asbestos, 29 CFR 1926.1101
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-Z/section-1926.1101
+    used_for: the rung 50 and 70 Safety Gates (old floor tile, adhesive and plaster)
+  - title: Occupations involved in the operation of power-driven hoisting apparatus (Order 7), 29 CFR 570.58
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.58
+    used_for: the rung 50 to 70 Safety Gates and the first job
+license: CC-BY-4.0
