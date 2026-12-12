@@ -1,0 +1,5 @@
+[
+  {"id": "pay", "data": "pay.csv", "title": "Middle pay, May 2025", "format": "usd", "note": "Median yearly wage: half earn more, half earn less. Source: BLS Occupational Outlook Handbook, May 2025 wages."},
+  {"id": "growth", "data": "growth.csv", "title": "Expected change in jobs, 2025 to 2035", "format": "pct0", "note": "Projected percent change in the number of jobs; the Handbook rounds to whole percents. Source: BLS Occupational Outlook Handbook and Employment Projections 2025–35 (released 27 Aug 2026)."},
+  {"id": "served", "data": "served.csv", "title": "Students ages 3 to 21 served under IDEA, in thousands", "format": "num", "note": "Students ages 3 to 21 served under the Individuals with Disabilities Education Act, in thousands, by school year; NCES rounds to the nearest 100,000 and gives no figure for 2021–22 in its text. Source: NCES, Condition of Education, Students With Disabilities (last updated May 2024)."}
+]
