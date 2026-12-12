@@ -25,6 +25,9 @@ jobs:
           BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
       - name: Build the site
         run: node site/build.mjs
+      # Every internal link, image, script and #fragment on the built site resolves (tools/internal-links.mjs).
+      - name: No broken internal links
+        run: node tools/internal-links.mjs
       # No page wider than a phone (tools/page-width.mjs): wide tables scroll inside themselves, never the page.
       - name: Page width at 375 px (Playwright)
         run: |

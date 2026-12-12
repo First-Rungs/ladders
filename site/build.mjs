@@ -929,7 +929,7 @@ const whoMastersBlock = (l) => {
   const credit = w.basis?.method === 'onet-careers' && rel
     ? `Based on the <a href="https://www.onetcenter.org/database.html">O*NET&reg; ${esc(rel)} Database</a>${vrel ? ` (Work Values from ${esc(vrel)})` : ''} by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. First Rungs averaged the careers this field leads to and wrote the results in its own words; USDOL/ETA has not approved, endorsed or tested these changes. O*NET&reg; is a trademark of USDOL/ETA.`
     : 'Written by First Rungs from the habits this ladder\'s own rungs ask for, because no set of careers describes the field well.';
-  return `<section class="whomasters" aria-labelledby="who-h"><h2 id="who-h">Who masters this field</h2>
+  return `<section class="whomasters" id="who-masters" aria-labelledby="who-h"><h2 id="who-h">Who masters this field</h2>
 <p>${esc(String(w.summary).trim())}</p>
 <ul class="habits">${w.habits.map((h) => `<li><b>${esc(h.habit)}.</b> ${esc(h.how_it_grows)}</li>`).join('')}</ul>
 <p class="hint">${credit} <a href="${REPO}/blob/main/docs/WHO-MASTERS.md">How this is written</a></p></section>`;

@@ -349,7 +349,7 @@ ${wrapTable(['Token', 'Value', 'Try it'], [...durs, ...eases].map(([k, v]) => `<
     const onet = [demoField, ...ladders].find((l) => l.size === 'field' && l.who_masters?.basis?.method === 'onet-careers');
     const authored = ladders.find((l) => l.size === 'field' && l.who_masters?.basis?.method === 'authored');
     // The demo keeps its own heading id so the page has no duplicate IDs.
-    const demo = (l, n) => h.whoMastersBlock(l).replace(/who-h/g, `ds-who-h${n}`);
+    const demo = (l, n) => h.whoMastersBlock(l).replace(/who-h/g, `ds-who-h${n}`).replace(/id="who-masters"/g, `id="ds-who-masters${n}"`);
     if (onet) comp('c-who', 'Who masters this field', `whoMastersBlock(byId['${onet.id}'])${authored ? ` · whoMastersBlock(byId['${authored.id}'])` : ''}`, `<span class="ds-label">Drawn from O*NET careers, with the credit line</span>${demo(onet, 1)}${authored ? `<span class="ds-label">Authored from the ladder's own rungs</span>${demo(authored, 2)}` : ''}`, 'Field ladder pages only, after the track and the mastery block. Habits that grow on the rungs, never gifts (docs/WHO-MASTERS.md).');
   }
   comp('c-acc', 'Section accordion', "accordion(id, icon, title, body, meta)", h.accordion('ds-acc', 'ways-to-learn', 'Ways to learn', h.waysList(waysRung.ways_to_learn || []), `${(waysRung.ways_to_learn || []).length} links`), 'Secondary rung-page sections (How to tell, Safety, Credentials, Ways to learn) fold under their headings. A link to a section anchor opens it.');
