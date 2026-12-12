@@ -1,0 +1,334 @@
+id: hvac-refrigeration
+name: HVAC and Refrigeration
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Installing, servicing and designing the systems that heat, cool, ventilate
+  and refrigerate buildings and food: from reading a thermostat and tracing
+  the refrigeration cycle, through copper work and an HVACR training lab, to
+  diagnosing, installing and commissioning systems as an apprentice and
+  journey-level technician, and at the top running an HVAC and refrigeration
+  business that designs, prices, builds and documents systems and trains
+  apprentices.
+why_it_matters: >
+  Homes, schools, hospitals, data centres and the whole food chain depend on
+  heating, cooling and refrigeration, and the move to heat pumps and new
+  refrigerants is changing the trade fast. Smart thermostats, remote
+  monitoring and fault-detection software now report much of what a
+  technician once found by hand, so the technicians who climb are the ones
+  who can measure, judge what the software says, work safely with
+  refrigerant, electricity and gas in real buildings, and train the next
+  crew.
+workforce_entry:
+  rung: 50
+  roles: [HVAC helper, HVAC apprentice, refrigeration apprentice]
+  basis:
+    method: job-data
+    note: >-
+      Heating, air conditioning and refrigeration mechanics usually start
+      after a high school diploma with a postsecondary certificate program or
+      an apprenticeship and long on-the-job training (O*NET Job Zone 3), so a
+      new helper or apprentice is expected to bring safe copper and brazing
+      habits, basic electrical and refrigeration knowledge, the right to
+      handle refrigerant under EPA's Section 608 rules and care in customers'
+      homes, which is the set rung 50 completes. Federal youth-labor rules
+      keep minors off rooftop work (Hazardous Occupations Order 16) and
+      power-driven hoists (Order 7), apart from the narrow apprentice and
+      student-learner exemptions in Order 16, and keep younger teens out of
+      construction and repair work, so many contractors hire adults or
+      registered apprentices. Diagnosing, brazing and installing on real
+      jobs as an apprentice is rung 60.
+    sources:
+      - title: Heating, Air Conditioning, and Refrigeration Mechanics and Installers (49-9021.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/49-9021.00
+      - title: Occupations in roofing operations and on or about a roof (Order 16), 29 CFR 570.67
+        publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+        url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.67
+who_masters:
+  summary: >
+    People who master heating, cooling and refrigeration tend to think about
+    what could go wrong before they open a refrigerant circuit, a live panel
+    or a gas valve, finish what they promised a customer, check every
+    reading and connection, stay with a stubborn fault until they can prove
+    its cause, and tell the truth about what they found. The work is
+    hands-on, built on measurement, rules and careful records, with a
+    business side at the top, and it rewards a supportive employer, good
+    working relationships and independence. Each of these habits is
+    practised on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 0 the learner keeps away from the outdoor unit's fan and reports a smell of gas, at rung 40 never pressure-tests without a regulator, and at rung 80 plans the lifts, refrigerant handling and isolation before the crew starts.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner keeps a temperature log every day of the planned week, at rung 50 leaves a customer's home as clean as it was found, and at rung 70 writes the commissioning record every new system needs.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner reams every cut and caps every tube end, at rung 40 charges by weight to the nameplate, and at rung 70 spots where an installation does not match the drawings and code.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 30 the learner cuts open a failed joint and makes it again, at rung 60 measures to find the cause of a no-cooling call, and at rung 80 solves the intermittent faults others could not.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 20 the learner records a reading exactly as measured, at rung 60 tells a customer what a repair needs without pushing extra work, and at rung 70 refuses to vent refrigerant or bypass a safety control.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [49-9021.00, 49-9098.00, 49-1011.00, 51-8021.00, 47-2152.00, 17-3027.00]
+scope: >
+  The trade of installing, servicing, repairing, commissioning and designing
+  heating, ventilation, air conditioning and refrigeration systems: the
+  refrigeration cycle and heat transfer, load calculation, copper tubing,
+  brazing and pressure testing, refrigerant recovery, evacuation and
+  charging under EPA's Section 608 rules, electrical controls and motors,
+  gas-fired and electric heating, heat pumps, air distribution and
+  hydronics at the equipment, commercial rooftop units, chillers and
+  building controls, commercial and industrial refrigeration (supermarket,
+  cold storage, ammonia and carbon dioxide plants), commissioning,
+  estimating, running a business and training apprentices. Rungs 0 to 60
+  are shared; from rung 70 the hands can-dos name a residential and light
+  commercial service path, a commercial HVAC path and a commercial and
+  industrial refrigeration path, and the mentor checks the path practised.
+  Neighbours: fabricating and installing duct belongs to Sheet Metal;
+  water, drain and gas piping to Plumbing (which feeds this ladder);
+  building power and wiring beyond the equipment to Electrical Trade;
+  refrigerators and household appliances to Appliance and Equipment Repair;
+  running whole building plants to Process and Plant Operations and
+  Building Maintenance, Cleaning and Facility Services; designing systems as
+  an engineer to Mechanical Engineering; and managing whole projects to
+  Construction Management. Rungs 0 to 20 use the home's own system only to
+  read and measure it and, with an adult, change its filter, with batteries
+  for models; rung 30 adds hand tools
+  and a soldering torch on practice pieces with a qualified adult; rung 40
+  brazing, refrigerant and power in a training program; from rung 50 the
+  learner works for an employer, and from rung 60 handles refrigerant,
+  electricity, gas and work at height on real jobs. Federal youth-labor
+  rules keep minors in jobs off roofs, rooftop units included (Hazardous
+  Occupations Order 16), and power-driven hoists (Order 7), apart from the
+  narrow exemptions for registered apprentices and student-learners in
+  Order 16, and younger teens out of construction and repair work; the
+  stricter of federal and state rules always applies. Smart thermostats,
+  remote monitoring, connected test instruments and fault-detection
+  software now report much of the data; the upper can-dos ask the learner
+  to check, judge and improve that work. Calibration (licensed fields, ruled
+  4 Dec 2026: master level at 100, base license around 70 to 80): 100 is
+  master level, a master refrigeration and air-conditioning installer (in
+  Germany the Kälteanlagenbauermeister, whose examination is a customer
+  project: a refrigeration plant or air-conditioning unit with its controls,
+  planned with a design, a system calculation and a priced offer, then
+  installed, commissioned and documented, a fault-finding task on a
+  refrigeration or air-conditioning system, and business, law and trainer
+  qualification). In the United States, states that license the trade issue
+  a master or contractor license after several years at journey level
+  (Maryland's HVACR master license, for example, follows at least three
+  years as a licensed journeyman) and it sits at about 100. A state journey
+  license (Maryland's follows four years as a licensed apprentice) sits at
+  80. A completed Heating and Air-Conditioner Installer-Servicer registered
+  apprenticeship (RAPIDS 0637), the Red Seal Refrigeration and Air
+  Conditioning Mechanic, England's Level 3 refrigeration, air conditioning
+  and heat pump engineering technician apprenticeship (ST0322) or NATE
+  certification sits at 70. Beyond 100 (a note, not a rung): leading a large
+  mechanical or refrigeration contractor, writing industry standards, and
+  teaching the trade at a national training centre.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [plumbing]
+  feeds: [construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Energy merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/energy/
+    note: About this rung (energy use at home, heat loss and gain, efficiency). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: EPA Section 608 Technician Certification, Type I (small appliances)
+    issuer: U.S. Environmental Protection Agency (through EPA-approved certifying organizations)
+    rung: 40
+    url: https://www.epa.gov/section608/section-608-technician-certification-0
+    note: About this rung; the first federal refrigerant certification, often earned in a high school or college HVACR program. Proposal until a maintainer confirms.
+  - credential: EPA Section 609 technician certification (motor vehicle air conditioning)
+    issuer: U.S. Environmental Protection Agency (through EPA-approved programs)
+    rung: 40
+    url: https://www.epa.gov/mvac/section-609-technician-training-and-certification-programs
+    note: About this rung for learners who also service vehicle air conditioning; Automotive Technology names it too. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: NATE Ready-to-Work Certificate
+    issuer: North American Technician Excellence (NATE)
+    rung: 40
+    url: https://natex.org/technician/take-an-exam/nate-certificates-and-certification-exams
+    note: About rungs 40 and 50; NATE's entry-level certificate for people just entering the field. A certificate, not a NATE certification. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: HVAC Excellence Employment Ready certification
+    issuer: ESCO Group (HVAC Excellence)
+    rung: 40
+    url: https://escogroup.org/certifications/employmentready.aspx
+    note: About rungs 40 and 50; entry certifications for students in training programs. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: HVACR Level 1
+    issuer: NCCER
+    rung: 40
+    url: https://www.nccer.org/craft-catalog/hvacr/
+    note: About this rung (introduction to HVACR, trade mathematics, basic electricity, heating and cooling, air distribution, copper and plastic piping, soldering and brazing). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: OSHA 10-hour Construction card (Outreach Training Program)
+    issuer: Occupational Safety and Health Administration
+    rung: 40
+    url: https://www.osha.gov/training/outreach/construction
+    note: About rungs 40 and 50; construction safety awareness. OSHA says outreach training is not a certification. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: SkillsUSA HVACR contest (state or national competitor)
+    issuer: SkillsUSA
+    rung: 50
+    url: https://www.skillsusa.org/
+    note: About this rung for a competitor. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: EPA Section 608 Technician Certification, Universal (Types I, II and III)
+    issuer: U.S. Environmental Protection Agency (through EPA-approved certifying organizations)
+    rung: 60
+    url: https://www.epa.gov/section608/section-608-technician-certification-0
+    note: About this rung; needed to work on all stationary equipment on one's own. EPA lets an apprentice work without it only while closely and continually supervised by a certified technician. Proposal until a maintainer confirms.
+  - credential: NATE HVAC Support Technician Certificate
+    issuer: North American Technician Excellence (NATE)
+    rung: 60
+    url: https://natex.org/technician/take-an-exam/nate-certificates-and-certification-exams
+    note: About this rung; designed for technicians with six to twelve months in the field. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: HVACR Levels 1 and 2
+    issuer: NCCER
+    rung: 60
+    url: https://www.nccer.org/craft-catalog/hvacr/
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Heating and Air-Conditioner Installer-Servicer (RAPIDS 0637) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026). Programs are run by joint committees of contractors and the United Association, and by open-shop and contractor-association sponsors. Proposal until a maintainer confirms.
+  - credential: Red Seal Refrigeration and Air Conditioning Mechanic
+    issuer: Red Seal Program (Canadian Council of Directors of Apprenticeship)
+    rung: 70
+    url: https://red-seal.ca/eng/trades/refridgacmech/overview.shtml
+    note: About this rung; the interprovincial journeyperson standard for installing, servicing and commissioning heating, ventilation, air conditioning and refrigeration systems. Proposal until a maintainer confirms.
+  - credential: Refrigeration air conditioning and heat pump engineering technician apprenticeship (ST0322, Level 3)
+    issuer: Skills England
+    rung: 70
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0322-v1-3
+    note: About this rung; England's apprenticeship for a fully competent technician who works without immediate supervision. The standard is in revision, with a revised assessment plan for new starts from 13 September 2027. Proposal until a maintainer confirms.
+  - credential: NATE certification (core exam plus an installation or service specialty)
+    issuer: North American Technician Excellence (NATE)
+    rung: 70
+    url: https://natex.org/technician/take-an-exam/nate-certification-exams
+    note: About this rung for the specialty practised. Proposal until the issuer or a maintainer confirms.
+  - credential: HVAC Excellence Professional Level technician certification
+    issuer: ESCO Group (HVAC Excellence)
+    rung: 70
+    url: https://escogroup.org/Certifications/Professional.aspx
+    note: About this rung; written certifications for experienced technicians. Proposal until the issuer or a maintainer confirms.
+  - credential: HVACR Levels 1 to 4 (full curriculum)
+    issuer: NCCER
+    rung: 70
+    url: https://www.nccer.org/craft-catalog/hvacr/
+    note: About this rung; a training record (with a journey-level assessment available), not a license on its own. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Assistant Refrigeration Operator (CARO), industrial path
+    issuer: Refrigerating Engineers and Technicians Association (RETA)
+    rung: 70
+    url: https://www.onetonline.org/link/certinfo/7305-A
+    note: About this rung on the industrial refrigeration path. RETA's own site refuses scripted checks, so the O*NET certification record is linked. Proposal until the issuer or a maintainer confirms.
+  - credential: HVACR journeyman license (Maryland, an example of a state journey license)
+    issuer: Maryland Department of Labor, State Board of Heating, Ventilation, Air-Conditioning and Refrigeration Contractors
+    rung: 80
+    url: https://labor.maryland.gov/license/hvacr/hvacrlicreq.shtml
+    note: About this rung (the base license, ruled 4 Dec 2026 to sit around 70 to 80); Maryland's follows four years and 6,000 hours as a licensed apprentice and an examination. Licensing differs from state to state, and many states license only contractors. Proposal until a maintainer confirms.
+  - credential: STAR HVACR Mastery
+    issuer: National Inspection, Testing and Certification Corporation (United Association STAR program)
+    rung: 80
+    url: https://www.onetonline.org/link/certinfo/7013-B
+    note: About this rung; a mastery examination for experienced technicians. Proposal until the issuer or a maintainer confirms.
+  - credential: WorldSkills Refrigeration and Air Conditioning, national team competitor
+    issuer: WorldSkills International and national WorldSkills members
+    rung: 80
+    url: https://worldskills.org/what/projects/wsos/2024/events/579/skills/1674
+    note: About this rung for young technicians who compete. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: NATE Senior Level Efficiency Analyst
+    issuer: North American Technician Excellence (NATE)
+    rung: 90
+    url: https://natex.org/technician/take-an-exam/nate-certification-exams
+    note: About this rung; open to NATE-certified technicians who already hold two service specialties. Proposal until the issuer or a maintainer confirms.
+  - credential: HVAC Excellence Master Specialist (hands-on)
+    issuer: ESCO Group (HVAC Excellence)
+    rung: 90
+    url: https://escogroup.org/Certifications/MasterSpecialist.aspx
+    note: About this rung; needs at least three years in the field, a related professional-level written certification and a hands-on performance examination. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Industrial Refrigeration Operator (CIRO), industrial path
+    issuer: Refrigerating Engineers and Technicians Association (RETA)
+    rung: 90
+    url: https://www.onetonline.org/link/certinfo/7306-A
+    note: About this rung on the industrial refrigeration path. Proposal until the issuer or a maintainer confirms.
+  - credential: Kälteanlagenbauermeister/Kälteanlagenbauermeisterin (master refrigeration system installer)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/k_lteanlmstrv/BJNR127600015.html
+    note: About this rung; the master examination is a customer project (a refrigeration plant or air-conditioning unit with its controls, designed, calculated, priced, installed, commissioned and documented), a technical interview, a fault-finding task, business and law, and trainer qualification. Proposal until a maintainer confirms.
+  - credential: HVACR master license (Maryland, an example of a state master license)
+    issuer: Maryland Department of Labor, State Board of Heating, Ventilation, Air-Conditioning and Refrigeration Contractors
+    rung: 100
+    url: https://labor.maryland.gov/license/hvacr/hvacrlicreq.shtml
+    note: About this rung; Maryland's follows at least three years as a licensed journeyman and a master examination. Other states' master and contractor licenses differ. Proposal until a maintainer confirms.
+sources:
+  - title: Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Kälteanlagenbauer-Handwerk (KälteanlMstrV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/k_lteanlmstrv/BJNR127600015.html
+    used_for: defining rung 100 (the master project, the fault-finding task, customer advice, costing, running the business, training apprentices)
+  - title: HVACR licensing requirements (apprentice, journeyman, limited, master restricted and master)
+    publisher: Maryland Department of Labor
+    url: https://labor.maryland.gov/license/hvacr/hvacrlicreq.shtml
+    used_for: rungs 80 and 100 (a state journey license and a state master license)
+  - title: Refrigeration and Air Conditioning Mechanic (Red Seal Occupational Standard and trade description)
+    publisher: Red Seal Program
+    url: https://red-seal.ca/eng/trades/refridgacmech/description.shtml
+    used_for: rung 70 and the scope (the journeyperson's installation, service, commissioning and the trade's risks)
+  - title: Refrigeration air conditioning and heat pump engineering technician (ST0322)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0322-v1-3
+    used_for: rung 70 (a fully competent technician working without immediate supervision)
+  - title: HVACR curriculum
+    publisher: NCCER
+    url: https://www.nccer.org/craft-catalog/hvacr/
+    used_for: rungs 40 to 70 (the training program's modules and levels)
+  - title: Section 608 technician certification and its requirements
+    publisher: U.S. Environmental Protection Agency
+    url: https://www.epa.gov/section608/section-608-technician-certification-requirements
+    used_for: rungs 40 to 60 and the Safety Gates (certification types, the apprentice rule, no venting)
+  - title: NATE certificates and certification exams
+    publisher: North American Technician Excellence (NATE)
+    url: https://natex.org/technician/take-an-exam/nate-certification-exams
+    used_for: rungs 40 to 90 (entry certificates, specialty certifications and the senior level)
+  - title: Master Specialist hands-on certifications
+    publisher: ESCO Group (HVAC Excellence)
+    url: https://escogroup.org/Certifications/MasterSpecialist.aspx
+    used_for: rung 90 (experienced technicians proving skill by a hands-on examination)
+  - title: Heating, Air Conditioning, and Refrigeration Mechanics and Installers (49-9021.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/49-9021.00
+    used_for: the first job at 50 and the tasks of rungs 50 to 80
+  - title: WorldSkills Occupational Standards, Refrigeration and Air Conditioning
+    publisher: WorldSkills International
+    url: https://worldskills.org/what/projects/wsos/2024/events/579/skills/1674
+    used_for: rung 80 (the young technician's competition standard)
+  - title: Apprenticeship Job Finder
+    publisher: U.S. Department of Labor (apprenticeship.gov)
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    used_for: rungs 50 and 70 (Heating and Air-Conditioner Installer-Servicer apprenticeships)
+  - title: Occupations in roofing operations and on or about a roof (Order 16), 29 CFR 570.67
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.67
+    used_for: the rung 50 and 60 Safety Gates and the first job (rooftop units)
+  - title: Occupations involved in the operation of power-driven hoisting apparatus (Order 7), 29 CFR 570.58
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.58
+    used_for: the rung 50 and 60 Safety Gates
+  - title: Permit-required confined spaces, 29 CFR 1910.146
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-J/section-1910.146
+    used_for: the rung 70 Safety Gate
+license: CC-BY-4.0
