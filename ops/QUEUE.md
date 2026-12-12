@@ -179,6 +179,8 @@ C2. [x] chinese-characters (skill, Language & communication; catalog priority 2,
 
 C3. [x] avalanche-safety (skill, reference, Outdoors; catalog priority 2, taken by the Ladder Factory when the queue ran out, 11 Dec). Avalanche Safety: draft 0.1.0 reference skill ladder, 5 rungs (Avalanche Awareness, Avalanche Rescue, Recreational Level 1, Recreational Level 2, Avalanche Professional) mapping AIARE, A3, Avalanche Canada and the CAA Industry Training Program side by side; no can-dos; counts toward Alpine Skiing, Snowboarding and Wilderness Skills rung 60. Follow-ups: add to those ladders' related_ladders; add backcountry-skiing and ski-patrol-and-mountain-rescue to counts_toward when drafted; recheck A3 Pro 2 prerequisites each season; avalanche professional to confirm before promotion.
 
+C4. [x] hvac-refrigeration (field, Trades & making; catalog priority 3, taken by the Ladder Factory when the queue ran out, 12 Dec; priority 2 is exhausted). HVAC and Refrigeration: draft 1.0.0, 11 rungs, 57 can-dos; first job at 50; journey level at 70, state journey license at 80, Kälteanlagenbauermeister or state master license at 100; existing icon; Independent Review PASS WITH FIXES (docs/reviews/hvac-refrigeration.md).
+
 ## Protocol work
 
 1. [~] **The First Rungs app, a minimal reference app (parent and mentor sides):** spec docs/FAMILY-APP.md, learner record and parent checks docs/LEARNER-RECORD.md (Jordan, 5 Dec). Jordan ruled 6 Dec that it is a minimal reference app: it shows the protocols working end to end and leaves everything else to apps built on First Rungs (docs/FAMILY-APP.md section 1). Order of work in docs/FAMILY-APP.md section 10. Claimed by the app thread.

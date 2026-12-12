@@ -801,7 +801,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 49-3093.00,Tire Repairers and Changers,covered,automotive-technology,direct,,,
 49-9011.00,Mechanical Door Repairers,planned,electrical-trade,partial,industrial-maintenance,,
 49-9012.00,"Control and Valve Installers and Repairers, Except Mechanical Door",planned,plumbing,partial,industrial-maintenance,,
-49-9021.00,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",planned,plumbing;electrical-trade,partial,hvac-refrigeration,,
+49-9021.00,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",covered,hvac-refrigeration,direct,,,
 49-9031.00,Home Appliance Repairers,planned,electrical-trade;electronics,partial,hvac-refrigeration,,
 49-9041.00,Industrial Machinery Mechanics,covered,industrial-maintenance,direct,,,
 49-9043.00,"Maintenance Workers, Machinery",covered,industrial-maintenance,direct,,,
@@ -824,7 +824,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 49-9097.00,Signal and Track Switch Repairers,new,electronics,partial,,rail-operations,
 49-9098.00,"Helpers--Installation, Maintenance, and Repair Workers",covered,industrial-maintenance,direct,,,
 49-9099.00,"Installation, Maintenance, and Repair Workers, All Other",new,carpentry;electrical-trade,partial,,building-maintenance-and-services,
-49-9099.01,Geothermal Technicians,planned,plumbing,partial,hvac-refrigeration,,
+49-9099.01,Geothermal Technicians,covered,hvac-refrigeration;plumbing,partial,,,
 51-1011.00,First-Line Supervisors of Production and Operating Workers,covered,manufacturing-technology;leadership,direct,,,Supervision plus manufacturing know-how
 51-2011.00,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",covered,aviation-maintenance,partial,,,Airframe assembly; A&P path
 51-2021.00,"Coil Winders, Tapers, and Finishers",covered,manufacturing-technology;electronics,direct,,,Winding is hands-on electrical assembly
