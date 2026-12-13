@@ -1,0 +1,340 @@
+id: building-inspection
+name: Building Inspection
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Checking that buildings are safe to build, live and work in: from finding
+  the smoke alarms and the ways out of a home, through measuring stairs,
+  walking a home with a checklist and learning to read the code and plans,
+  to running a permit counter, inspecting houses and then commercial
+  buildings, examining plans and judging alternative designs, and at the top
+  directing building safety for a community or an inspection agency and
+  training inspectors.
+why_it_matters: >
+  Fires, collapses, floods and storms show what happens when buildings are
+  built badly, and the inspector is often the last independent check before
+  people move in. Plan-review software, remote video inspection, drones and
+  scanning now take on part of the routine checking, so the people who climb
+  this field are the ones who know what each rule protects against, can
+  judge the work and the machines' flags on site, and hold a correct call
+  under pressure.
+workforce_entry:
+  rung: 50
+  roles: [permit technician, inspection assistant, building inspector trainee]
+  basis:
+    method: job-data
+    note: >-
+      Construction and Building Inspectors are O*NET Job Zone 3: a high
+      school diploma or its equal, moderate-term training on the job, and
+      often several years of related construction experience, which many
+      inspectors bring from a trade. A new permit technician or inspector
+      trainee is expected to know the permit and inspection process, read
+      plans and the code, keep records straight and serve the public fairly,
+      which is the set rung 50 completes; the ICC Permit Technician
+      certification and the UK's class 1 (trainee) registered building
+      inspector mark the same point. Field inspector trainee posts usually
+      take only adults with a driving licence, and federal youth-labor rules
+      keep younger teens out of construction work apart from office and
+      sales work away from the site, and all minors off roofs, out of deep
+      trenches and from most driving on the job, so the ladder states no
+      ages. Inspecting houses under a certified inspector is rung 60.
+    sources:
+      - title: Construction and Building Inspectors (47-4011.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/47-4011.00
+      - title: Current certification exams (Permit Technician)
+        publisher: International Code Council
+        url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-National-Exams.pdf
+      - title: Registered building inspectors
+        publisher: Building Safety Regulator (GOV.UK)
+        url: https://www.gov.uk/guidance/registered-building-inspectors
+who_masters:
+  summary: >
+    People who master building inspection tend to keep their findings and
+    records honest whoever is pushing, think through what could go wrong
+    before they pass a piece of work, take the lead when a site or a review
+    needs a decision, check each item against the plans and the code, and
+    finish every inspection and report that builders and owners are waiting
+    on. The work is orderly and hands-on, built on codes, plans and
+    measurement, and it rewards an employer who backs the inspector, the
+    independence to make the call, and the satisfaction of a building done
+    right. Each of these habits is practised on the rungs, not given.
+  habits:
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 10 the learner marks a 'no' honestly in their own room, at rung 50 records results only as the inspector calls them, and at rung 70 refuses gifts and declares any conflict before an inspection.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner names the hazard behind each safeguard in a home, at rung 60 sends a structural question back to the engineer instead of deciding it on site, and at rung 100 sets how every new tool's work is checked.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: At rung 30 the learner presents a home report to the family, at rung 80 trains an inspector trainee, and at rung 90 leads the review of a complex building with the fire marshal and the design team.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner measures every step of a stair, at rung 40 cites a code section for each plan comment, and at rung 80 writes comment letters that say exactly what would satisfy each item.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 50 the learner books the next inspection before leaving the site, at rung 60 passes a corrected item promptly, and at rung 100 keeps a department's reviews within their legal time limits.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [47-4011.00, 33-2021.00, 17-3022.00, 13-1041.00, 47-1011.00]
+scope: >
+  Building inspection and code enforcement: permits and plan intake; plan
+  review; inspection of new buildings, additions and alterations during and
+  after construction for structure, fire resistance, means of egress,
+  accessibility, energy and the electrical, plumbing and mechanical trades;
+  fire and life-safety inspection of occupied buildings; special inspection
+  of structural materials (concrete, steel and bolting, welding, soils and
+  masonry); energy inspection and rating; inspection of existing homes and
+  housing; the legal steps of code enforcement; and directing a building
+  department or third-party inspection agency. Rungs 0 to 60 are shared;
+  from rung 70 the main hands can-do names three paths (building and
+  combination inspection with plan review; fire and life-safety inspection;
+  special and energy inspection) and the mentor checks the path practised.
+  Home inspection for buyers is the building and combination path in private
+  practice. The work rests on published codes and standards (in the United
+  States mostly the International Code Council's model codes as each state
+  and town adopts and amends them, with NFPA standards for fire protection);
+  First Rungs points to them and never copies them. Neighbours: building
+  with one's own hands belongs to the trade ladders (Carpentry, Electrical
+  Trade, Plumbing, HVAC and Refrigeration, Structural Ironworking and
+  others), which place inspection beyond their own 100; designing buildings
+  to Architecture and Civil Engineering; running projects to Construction
+  Management; workplace safety programs to Occupational Safety;
+  firefighting and fire investigation to Firefighting; inspecting
+  manufactured products to Quality Assurance, Inspection and Testing.
+  Rungs 0 to 30 stay at home and school with a parent; rung 40 trains in a
+  course and observes on guided site visits; rung 50 works at a permit
+  counter and rides along as an observer; field inspection from rung 60 and
+  opening electrical equipment and witnessing system tests from rung 70 are
+  for adults only, a First Rungs choice. Federal youth-labor rules keep
+  younger teens out of construction work apart from office and sales work
+  away from the site (29 CFR 570.33), and keep all minors out of work on or
+  about a roof (Hazardous Occupations Order 16) and in trenches deeper than
+  that order's shallow limit (Order 17), apart from narrow apprentice and
+  student-learner exemptions, and from driving on the job except as Order 2
+  narrowly allows; the stricter of federal and state rules always applies.
+  Software, remote video and drones now do part of the checking; the upper
+  can-dos ask the learner to judge, direct and check that work.
+  Calibration: inspectors are certified or licensed, so per the
+  licensed-fields ruling (4 Dec 2026) the certified inspector who works
+  independently sits at 70 (ICC Building Inspector or the state's licence,
+  ICC Fire Inspector I, a special inspector or energy certification, a
+  completed Inspector, Building (RAPIDS 0941) apprenticeship, the UK's class
+  2 registered building inspector), and 100 is master level: the person who
+  directs building safety for a community or agency, makes the
+  interpretations others rely on and trains inspectors (the ICC Master Code
+  Professional, the ICC's top designation, earned by stacking inspector,
+  plans examiner and code-official certifications across building, the
+  trades and fire; the ICC Certified Building Official; in England and
+  Wales a class 4 technical manager registered at class 3, which covers
+  higher-risk buildings). Canada's Red Seal program has no building
+  inspector trade. Beyond 100 (a note, not a rung): structural review as a
+  licensed engineer (in Germany the Prüfingenieur or Prüfsachverständiger
+  für Standsicherheit, who needs a civil engineering degree and at least
+  ten years in structural work), the ICC Certified Fire Marshal, writing
+  model codes on code committees, and leading a state building program.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [general-construction]
+  feeds: [construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: OSHA 10-hour Construction card (Outreach Training Program)
+    issuer: Occupational Safety and Health Administration
+    rung: 40
+    url: https://www.osha.gov/training/outreach/construction
+    note: About rungs 40 and 50; construction safety awareness for site visits and ride-alongs. OSHA says outreach training is not a certification. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Certificate of Completion, Technical Training Program
+    issuer: International Code Council
+    rung: 40
+    url: https://www.iccsafe.org/professional-development/technical-training-programs
+    note: About this rung; a building-code course for high schools, colleges and other programs, with certificates of completion in building, energy, electrical, mechanical and plumbing that prepare for the Residential Building Inspector exam. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Permit Technician certification
+    issuer: International Code Council
+    rung: 50
+    url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-National-Exams.pdf
+    note: About this rung; the entry certification for permit counter work. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Registered building inspector, class 1 (trainee) (England and Wales)
+    issuer: Building Safety Regulator
+    rung: 50
+    url: https://www.gov.uk/guidance/registered-building-inspectors
+    note: About this rung; works only under supervision, with no competence assessment to register. An international comparator. Proposal until a maintainer confirms.
+  - credential: Residential Building Inspector (B1)
+    issuer: International Code Council
+    rung: 60
+    url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-National-Exams.pdf
+    note: About this rung for an inspector trainee on houses; many jurisdictions ask for it before an inspector works alone. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Property Maintenance and Housing Inspector
+    issuer: International Code Council
+    rung: 60
+    url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-National-Exams.pdf
+    note: About this rung for code enforcement in existing housing. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Building Inspector (B1 Residential and B2 Commercial Building Inspector), or the state's building inspector licence or certification
+    issuer: International Code Council; state licensing boards
+    rung: 70
+    url: https://www.iccsafe.org/credentialing/combo-designations/
+    note: About this rung on the building and combination path; placed like a base licence (licensed-fields ruling, 4 Dec 2026). States differ in which certification or licence they require. Proposal until a maintainer confirms.
+  - credential: Inspector, Building (RAPIDS 0941) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; an apprenticeable occupation O*NET lists for 47-4011, beside field technician titles for concrete and masonry, soil and asphalt, and steel, weld and fireproofing inspection. Programs are few; most inspectors are trained on the job. Proposal until a maintainer confirms.
+  - credential: Fire Inspector I
+    issuer: International Code Council
+    rung: 70
+    url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-National-Exams.pdf
+    note: About this rung on the fire and life-safety path; fire-service inspectors may instead hold a Fire Inspector qualification to NFPA 1030 through their state's accredited fire training system. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Special inspector certifications (reinforced concrete, structural steel and bolting, structural welding, soils, masonry, spray-applied fireproofing)
+    issuer: International Code Council
+    rung: 70
+    url: https://www.iccsafe.org/professional-development/certifications-and-testing/special-inspector-exams/
+    note: About this rung on the special and energy path. Structural Ironworking places the steel and concrete special inspector certifications at its own 90. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Residential Energy Inspector/Plans Examiner
+    issuer: International Code Council
+    rung: 70
+    url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-National-Exams.pdf
+    note: About this rung on the special and energy path. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: HERS Rater
+    issuer: Residential Energy Services Network (RESNET)
+    rung: 70
+    url: https://www.resnet.us/raters/
+    note: About this rung on the special and energy path, for rating the energy performance of homes. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: National Home Inspector Examination (for state home inspector licences)
+    issuer: Examination Board of Professional Home Inspectors
+    rung: 70
+    url: https://nationalhomeinspectorexam.org/
+    note: About this rung for home inspection in private practice; many states that license home inspectors use this examination, with their own training and field-inspection requirements. Proposal until a maintainer confirms.
+  - credential: Registered building inspector, class 2 (England and Wales)
+    issuer: Building Safety Regulator
+    rung: 70
+    url: https://www.gov.uk/guidance/registered-building-inspectors
+    note: About this rung; works unsupervised on standard buildings after an independent competence assessment against the BICoF, repeated at least every four years. An international comparator. Proposal until a maintainer confirms.
+  - credential: Building Plans Examiner (B3)
+    issuer: International Code Council
+    rung: 80
+    url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-National-Exams.pdf
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Residential Combination Inspector or Commercial Combination Inspector
+    issuer: International Code Council
+    rung: 80
+    url: https://www.iccsafe.org/credentialing/combo-designations/
+    note: About this rung; the building, electrical, mechanical and plumbing inspector certifications for houses (R5) or commercial buildings (C5). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Fire Inspector II
+    issuer: International Code Council
+    rung: 80
+    url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-National-Exams.pdf
+    note: About this rung on the fire and life-safety path. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Commercial Energy Inspector
+    issuer: International Code Council
+    rung: 80
+    url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-National-Exams.pdf
+    note: About this rung on the special and energy path. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Combination Inspector (all eight residential and commercial inspector certifications)
+    issuer: International Code Council
+    rung: 90
+    url: https://www.iccsafe.org/credentialing/combo-designations/
+    note: About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Combination Plans Examiner
+    issuer: International Code Council
+    rung: 90
+    url: https://www.iccsafe.org/credentialing/combo-designations/
+    note: About this rung; the building, electrical, mechanical and plumbing plans examiner certifications. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Registered building inspector, class 3 (England and Wales)
+    issuer: Building Safety Regulator
+    rung: 90
+    url: https://www.gov.uk/guidance/registered-building-inspectors
+    note: About this rung; works unsupervised on all building types, higher-risk buildings included, after an independent competence assessment. An international comparator. Proposal until a maintainer confirms.
+  - credential: Master Code Professional
+    issuer: International Code Council
+    rung: 100
+    url: https://www.iccsafe.org/professional-development/certifications-and-testing/get-certified/mcp/
+    note: About this rung; the Code Council's top designation, earned by stacking certifications across building, electrical, plumbing and mechanical inspection, plan review and code administration. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Building Official
+    issuer: International Code Council
+    rung: 100
+    url: https://www.iccsafe.org/credentialing/combo-designations/
+    note: About this rung; legal, management and building codes and standards modules, completed within eighteen months. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Registered building inspector, class 4 (technical manager), registered at class 3 (England and Wales)
+    issuer: Building Safety Regulator
+    rung: 100
+    url: https://www.gov.uk/guidance/registered-building-inspectors
+    note: About this rung; technical management of building control teams and processes. An international comparator. Proposal until a maintainer confirms.
+sources:
+  - title: Master Code Professional
+    publisher: International Code Council
+    url: https://www.iccsafe.org/professional-development/certifications-and-testing/get-certified/mcp/
+    used_for: defining rung 100 (the top designation across building, the trades, plan review and code administration)
+  - title: Combination designations
+    publisher: International Code Council
+    url: https://www.iccsafe.org/credentialing/combo-designations/
+    used_for: rungs 70 to 100 (Building Inspector, Residential, Commercial and full Combination Inspector, Combination Plans Examiner, Certified Building Official)
+  - title: Current certification exams
+    publisher: International Code Council
+    url: https://www.iccsafe.org/wp-content/uploads/Current-Certification-Exams-National-Exams.pdf
+    used_for: rungs 50 to 80 (Permit Technician, B1, B2, B3, Property Maintenance and Housing, Fire Inspector I and II, energy inspector and plans examiner exams, special inspector and code-official modules)
+  - title: Special inspector certifications
+    publisher: International Code Council
+    url: https://www.iccsafe.org/professional-development/certifications-and-testing/special-inspector-exams/
+    used_for: rung 70 (the special and energy path)
+  - title: Technical Training Program
+    publisher: International Code Council
+    url: https://www.iccsafe.org/professional-development/technical-training-programs
+    used_for: rung 40 (building-code courses for high schools and colleges)
+  - title: Registered building inspectors
+    publisher: Building Safety Regulator (GOV.UK)
+    url: https://www.gov.uk/guidance/registered-building-inspectors
+    used_for: rungs 50, 70, 90 and 100 (the four classes as an international comparator)
+  - title: Building inspector competence framework (BICoF)
+    publisher: Building Safety Regulator (GOV.UK)
+    url: https://www.gov.uk/government/publications/registered-building-inspectors-professional-codes-and-standards/building-inspector-competence-framework-bicof
+    used_for: rungs 70 to 100 (the competence assessed for registration, pointed to only)
+  - title: PrüfVBau § 10, special requirements for Prüfingenieure and Prüfsachverständige für Standsicherheit
+    publisher: Bavarian State Ministry of Justice (gesetze-bayern.de)
+    url: https://www.gesetze-bayern.de/Content/Document/BayPruefVBau-10
+    used_for: the note beyond 100 (a civil engineering degree and at least ten years of structural work)
+  - title: Construction and Building Inspectors (47-4011.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/47-4011.00
+    used_for: the first job at 50, the tasks of rungs 50 to 90 and the apprenticeship titles
+  - title: Fire Inspectors and Investigators (33-2021.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/33-2021.00
+    used_for: the fire and life-safety path from rung 70
+  - title: Energy Auditors (47-4011.01)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/47-4011.01
+    used_for: the special and energy path from rung 70
+  - title: NFPA 1030, Standard for Professional Qualifications for Fire Prevention Program Positions
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-1030-standard-development/1030
+    used_for: the fire and life-safety path (fire inspector qualifications, pointed to only)
+  - title: Apprenticeship Job Finder
+    publisher: U.S. Department of Labor (apprenticeship.gov)
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    used_for: rungs 50 and 70 (Inspector, Building, RAPIDS 0941)
+  - title: Occupations barred to younger teens, 29 CFR 570.33
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.33
+    used_for: the rung 50 and 60 Safety Gates (construction work, with office and sales work away from the site excepted)
+  - title: Occupations in roofing operations and on or about a roof (Order 16), 29 CFR 570.67
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.67
+    used_for: the rung 50 and 60 Safety Gates
+  - title: Occupations in excavation operations (Order 17), 29 CFR 570.68
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.68
+    used_for: the rung 50 and 60 Safety Gates
+  - title: Occupations of motor-vehicle driver and outside helper (Order 2), 29 CFR 570.52
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.52
+    used_for: the rung 50 and 60 Safety Gates
+license: CC-BY-4.0
