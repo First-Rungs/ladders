@@ -1,0 +1,311 @@
+id: ironworking
+name: Structural Ironworking
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Raising the steel frames of buildings, bridges and towers, tying the steel
+  that reinforces concrete, setting architectural and ornamental metal, and
+  rigging the loads that put it all in place: from a first braced model
+  frame and a practice rebar mat, through rigging, fall protection, torch
+  cutting and welding in a training program, to ironwork as a helper,
+  apprentice and journeyworker, and at the top planning, costing and leading
+  complex steel erection and training apprentices to journey level.
+why_it_matters: >
+  Every steel-framed building, steel bridge and reinforced concrete structure
+  stands on ironworkers' work, and a connection bolted wrong, a beam released
+  too soon or a mat of rebar tied out of place can bring a structure down or
+  cost lives on the way up. Building models, laser scanning, automated rebar
+  bending, rebar-tying robots and robotic welding now do part of the work, so
+  the people who climb this trade are the ones who can rig, connect, plumb and
+  tie what machines cannot, keep a crew safe at height and under loads, and
+  check the machines' work.
+workforce_entry:
+  rung: 50
+  roles: [apprentice ironworker, ironworker helper, rebar helper]
+  basis:
+    method: job-data
+    note: >-
+      Structural iron and steel workers, rebar workers and riggers are all
+      O*NET Job Zone 2: a high school diploma or its equal, then a registered
+      apprenticeship or on-the-job training, so a new hire is expected to bring
+      the steps of a steel or rebar job, the site's hazards and the ability to
+      sort, stage and tie from the ground, which is the set rung 50 completes.
+      Ironworker apprenticeships usually take only adults (the New York joint
+      apprenticeship committee's posted minimum requirements are an example),
+      and federal youth-labor rules keep minors off hoists, cranes, forklifts
+      and aerial lifts, and from hooking on, rigging or signalling their lifts,
+      and off power-driven abrasive cutting discs, so the ladder states no ages.
+      Working on the structure at height and welding on the job as an
+      apprentice, and rigging lifts as an adult, is rung 60.
+    sources:
+      - title: Structural Iron and Steel Workers (47-2221.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/47-2221.00
+      - title: Reinforcing Iron and Rebar Workers (47-2171.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/47-2171.00
+      - title: Ironworkers Local 33 JAC, apprenticeship recruitment
+        publisher: New York State Department of Labor
+        url: https://dol.ny.gov/ap/ironworkers-lu-33-jac
+who_masters:
+  summary: >
+    People who master ironwork tend to think through every lift, connection
+    and tie-off before they make it, stay steady when the work is high, heavy
+    and moving, show up and finish what the gang is counting on, check each
+    bolt, bar and weld against the drawing, and keep at a misfit or a
+    stubborn lift until it is right. The work is hands-on and built from
+    drawings, weights and procedures, and it rewards an employer who backs
+    the crew, strong working ties within the gang, and room to work on one's
+    own judgement. Each of these habits is practised on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner names the ways ironworkers are hurt and the control for each, at rung 40 works out a load's weight before rigging it, and at rung 70 refuses a shortcut on tie-off, bolting or rigging when the crew is behind.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: At rung 40 the learner moves along a training beam while staying tied off, at rung 60 rigs and signals real lifts with the crane waiting, and at rung 90 decides calmly when a lift goes ahead, waits or stops.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 40 the learner comes to every session with the right gear, at rung 50 keeps a raising gang supplied through a full day outdoors, and at rung 90 hands over checked work with its records.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner checks a model against its drawing and lifts a tied mat to find loose crossings, at rung 60 reads every bar's size, spacing and cover from the placing drawing, and at rung 80 catches a misfit in the drawings before the steel arrives.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 0 the learner rebuilds a fallen tower with a wider base, at rung 10 loads a frame to failure and builds it stronger, and at rung 90 settles field misfits with the engineer until the steel fits.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [47-2221.00, 47-2171.00, 49-9096.00, 51-2041.00, 53-7021.00, 47-1011.00]
+scope: >
+  The ironworking trade: erecting structural steel (columns, beams, girders,
+  joists, trusses, bracing and metal deck) for buildings, bridges, towers,
+  stadiums and industrial plants; placing and tying reinforcing steel and
+  welded wire, and placing and stressing post-tensioning tendons, in concrete
+  structures; installing ornamental and architectural metal (stairs, rails,
+  canopies, curtain wall and metal doors and windows) and precast concrete;
+  rigging, signalling and moving loads and machinery; bolting, field welding
+  and cutting; erection plans, fall protection and lift plans; inspection;
+  leading gangs and crews, running the ironwork of a project or an erection
+  business, and training apprentices. Rungs 0 to 60 are shared; from rung 70
+  the main hands can-do names four paths (structural steel, reinforcing,
+  ornamental and architectural, and rigging and machinery moving) and the
+  mentor checks the path practised. The trade works to published standards
+  (in North America OSHA's steel erection rule, 29 CFR 1926 Subpart R; the
+  AISC Code of Standard Practice and the RCSC bolting specification; AWS D1.1
+  for structural steel welding and D1.4 for welding reinforcing steel; and
+  the CRSI Manual of Standard Practice and placing guides for rebar); First
+  Rungs points to them and never copies them. Neighbours: welding as a trade
+  and shop fabrication of structural steel belong to Welding (this ladder
+  asks for the field welds and cuts an ironworker makes, and lists the
+  fabricator code 51-2041 among its careers but leaves it with Welding);
+  operating cranes belongs to Heavy Equipment Operation (here the learner
+  rigs and signals, and never runs the crane); formwork belongs to Carpentry;
+  placing and finishing concrete to Concrete Finishing; sheet metal roofing
+  and siding to Sheet Metal; general site work to General Construction and
+  Site Work (which feeds this ladder); structural design to Civil
+  Engineering; and managing whole projects to Construction Management.
+  Rungs 0 to 30 stay with models, knots, a practice rebar mat and a volunteer
+  build; rung 40 rigs at ground level, practises fall protection on a training
+  structure and makes first cuts and welds in a training shop; from rung 50
+  the learner works on a crew at ground level, and from rung 60 works at
+  height and welds on the job as an adult or registered apprentice and rigs
+  and signals real lifts as an adult only. Federal youth-labor rules keep
+  younger teens out of construction work and all minors from operating or
+  tending power-driven hoists, cranes, forklifts and aerial work platforms,
+  hooking on, rigging and signalling lifts included, with no apprentice
+  exemption (Hazardous Occupations Order 7), off power-driven saws and
+  abrasive cutting discs apart from narrow apprentice and student-learner
+  exemptions (Order 14), and off roofs (Order 16); ironworker apprenticeships
+  usually take only adults; the stricter of federal and state rules always
+  applies. Building models, laser scanning, automated rebar bending,
+  rebar-tying robots and robotic welding now do part of the work; the upper
+  can-dos ask the learner to check, direct and improve that work.
+  Calibration: 100 is master level, a master ironworker who plans, costs and
+  leads complex steel erection, runs an erection business or its field
+  operations and trains apprentices (in Germany the Metallbauermeister in the
+  structural metalwork specialty, Konstruktionstechnik, whose examination is
+  a customer project planned, made and documented over several days, a
+  technical interview and a set task on building a metal structure and
+  finding and fixing faults, with business, law and trainer qualification;
+  for the reinforcing path the German master in concrete construction is
+  named on the Masonry ladder). The United States has no master license for
+  ironworkers; a general foreman or superintendent who holds lift director,
+  special inspector or welding inspector certification sits near 90. A
+  completed Structural Steel Worker (RAPIDS 0669) or Reinforcing Metal Worker
+  (RAPIDS 0471) registered apprenticeship or the Red Seal Ironworker
+  (Generalist) or (Reinforcing) sits at 70. Beyond 100 (a note, not a rung):
+  erection engineering as a licensed engineer, leading a large erection
+  contractor, writing the trade's standards, and teaching at a national
+  training centre.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [general-construction, welding]
+  feeds: [construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: OSHA 10-hour Construction card (Outreach Training Program)
+    issuer: Occupational Safety and Health Administration
+    rung: 40
+    url: https://www.osha.gov/training/outreach/construction
+    note: About rungs 40 and 50; construction safety awareness. Ironworker pre-apprenticeships commonly include it with Subpart R steel erection training. OSHA says outreach training is not a certification. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: NCCER Ironworking Level 1 or Reinforcing Ironwork Level 1
+    issuer: NCCER
+    rung: 50
+    url: https://www.nccer.org/craft-catalog/ironworking/
+    note: About this rung; the first level of NCCER's three-level Ironworking curriculum (trade safety, tools, fastening, cranes and rigging, drawings, structural ironworking, oxyfuel cutting, an introduction to arc welding, joists, decking) or its reinforcing curriculum. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Rigger Level I and Certified Signalperson
+    issuer: National Commission for the Certification of Crane Operators (NCCCO)
+    rung: 60
+    url: https://www.nccco.org/rigger
+    note: About this rung; Level I covers routine rigging where the load's weight, centre of gravity and rigging are already known, with a written and a practical exam; Signalperson covers hand and voice signals. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AWS Certified Welder, structural steel to AWS D1.1
+    issuer: American Welding Society
+    rung: 60
+    url: https://www.aws.org/certification-and-education/professional-certification/certified-welder-program/
+    note: About this rung; the structural welding test ironworker apprentices commonly take during the apprenticeship. AWS D1.4 qualification for welding reinforcing steel is a further test on the reinforcing path at about 70. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Steel fixer apprenticeship (ST0271), completion
+    issuer: Skills England (England)
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0271-v1-3
+    note: About this rung; the English Level 2 apprenticeship for steel fixers (typically 18 months), placed like the English Level 2 trade apprenticeships on Masonry and Tile and Stone Setting. England's Level 2 Structural steelwork erector standard (ST0169) has been retired. Proposal until a maintainer confirms.
+  - credential: Structural Steel Worker (RAPIDS 0669) or Reinforcing Metal Worker (RAPIDS 0471) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026). Programs are run by joint committees of contractors and the Iron Workers union, with training supported by IMPACT, and by open-shop sponsors; they typically run three to four years. Proposal until a maintainer confirms.
+  - credential: Red Seal Ironworker (Generalist) or Ironworker (Reinforcing)
+    issuer: Red Seal Program (Canadian Council of Directors of Apprenticeship)
+    rung: 70
+    url: https://red-seal.ca/eng/trades/ironwork_gen/description.shtml
+    note: About this rung; the interprovincial journeyperson standards for the ironworker generalist (structural and ornamental steel, reinforcing, precast, rigging and hoisting, welding and cutting) and the reinforcing ironworker. Proposal until a maintainer confirms.
+  - credential: NCCER Ironworking Level 3 or Reinforcing Ironwork, completion
+    issuer: NCCER
+    rung: 70
+    url: https://www.nccer.org/craft-catalog/ironworking/
+    note: About this rung; the last level covers advanced rigging, precast and tilt-up erection, pre-engineered systems, ornamental ironwork and demolition. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Rigger Level II
+    issuer: National Commission for the Certification of Crane Operators (NCCCO)
+    rung: 70
+    url: https://www.nccco.org/rigger
+    note: About this rung; rigging without supervision, including estimating weight and centre of gravity, choosing lift points and rigging for load angles. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Engineering construction erector rigger apprenticeship (ST0433), completion
+    issuer: Skills England (England)
+    rung: 70
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0433-v1-3
+    note: About this rung on the rigging and erection path; an English Level 3 apprenticeship. Proposal until a maintainer confirms.
+  - credential: WorldSkills Construction Metal Work, national team competitor
+    issuer: WorldSkills International and national WorldSkills members
+    rung: 80
+    url: https://worldskills.org/what/projects/wsos/2024/events/579/skills/1710
+    note: About this rung for young ironworkers and metal builders who compete (building a metal structure to drawings, to tight tolerances and on time). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Lift Director
+    issuer: National Commission for the Certification of Crane Operators (NCCCO)
+    rung: 90
+    url: https://www.onetonline.org/link/certinfo/9671-A
+    note: About this rung; for the person in charge of crane lifts. Linked through O*NET's certification finder because NCCCO's pages refuse automated link checks. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Structural Steel and Bolting Special Inspector, or Reinforced Concrete Special Inspector
+    issuer: International Code Council
+    rung: 90
+    url: https://www.iccsafe.org/professional-development/certifications-and-testing/special-inspector-exams/
+    note: About this rung on the inspection side of the trade. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: AWS Certified Welding Inspector (CWI)
+    issuer: American Welding Society
+    rung: 90
+    url: https://www.aws.org/certification-and-education/professional-certification/certified-welding-inspector/
+    note: About this rung for ironworkers who inspect structural welding; Welding places it at its own scale. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Metallbauermeister/Metallbauermeisterin, Konstruktionstechnik (master metal builder, structural metalwork)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/metallbmstrv_2025/
+    note: About this rung; the 2025 master examination regulation sets a customer project over eight working days (planning, making, checking and documenting), a technical interview and a set task (building a functional metal structure and finding and fixing faults), with business, law and trainer qualification; steel construction is named in the structural metalwork specialty. Proposal until a maintainer confirms.
+  - credential: AISC Certified Erector (for a steel erection company)
+    issuer: American Institute of Steel Construction
+    rung: 100
+    url: https://aisc.org/certification/certified-erectors
+    note: About this rung; it certifies the erection business the master runs, not a person. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Metallbauer-Handwerk (MetallbMstrV 2025)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/metallbmstrv_2025/
+    used_for: defining rung 100 (the customer project, planning and costing, making and checking metal structures, steel construction in the structural metalwork specialty, running the business, training apprentices) and rung 90 (finding and fixing faults)
+  - title: Description of the Ironworker (Generalist) trade
+    publisher: Red Seal Program
+    url: https://red-seal.ca/eng/trades/ironwork_gen/description.shtml
+    used_for: rung 70 and the scope (materials, structures, rigging and hoisting, reinforcing, post-tensioning, ornamental work, welding and cutting, and the trade's hazards)
+  - title: Description of the Ironworker (Reinforcing) trade
+    publisher: Red Seal Program
+    url: https://red-seal.ca/eng/trades/ironwork_reinforce/description.shtml
+    used_for: the reinforcing path at rungs 60 to 80
+  - title: Ironworking, Levels 1 to 3
+    publisher: NCCER
+    url: https://www.nccer.org/craft-catalog/ironworking/
+    used_for: rungs 40 to 70 (the modules of each level)
+  - title: Rigger Level I and Level II certification overview
+    publisher: National Commission for the Certification of Crane Operators (NCCCO)
+    url: https://www.nccco.org/rigger
+    used_for: rungs 40 to 70 (what routine and unsupervised rigging ask)
+  - title: Steel fixer (ST0271) and Engineering construction erector rigger (ST0433) apprenticeship standards
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0271-v1-3
+    used_for: rungs 60 and 70
+  - title: WorldSkills Occupational Standards, Construction Metal Work
+    publisher: WorldSkills International
+    url: https://worldskills.org/what/projects/wsos/2024/events/579/skills/1710
+    used_for: rung 80
+  - title: "Career Outlook: interview with an ironworker"
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/careeroutlook/2024/interview/ironworker.htm
+    used_for: rungs 50 and 60 (an apprentice's first tasks, the classes in welding, drawings and rigging, and the welding test)
+  - title: Ironworkers Local 33 JAC, apprenticeship recruitment
+    publisher: New York State Department of Labor
+    url: https://dol.ny.gov/ap/ironworkers-lu-33-jac
+    used_for: the first job at 50 (an example of an apprenticeship's minimum requirements and the kinds of ironwork it covers)
+  - title: Structural Iron and Steel Workers (47-2221.00), Reinforcing Iron and Rebar Workers (47-2171.00), Riggers (49-9096.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/47-2221.00
+    used_for: the first job at 50 and the tasks of rungs 50 to 80
+  - title: Apprenticeship Job Finder
+    publisher: U.S. Department of Labor (apprenticeship.gov)
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    used_for: rungs 50 and 70 (Structural Steel Worker and Reinforcing Metal Worker apprenticeships)
+  - title: Steel erection, 29 CFR 1926 Subpart R
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-R
+    used_for: the rung 60 and 70 Safety Gates and rungs 70 and 90 (erection plans, connectors, controlled decking zones)
+  - title: Concrete and masonry construction, general requirements, 29 CFR 1926.701
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-Q/section-1926.701
+    used_for: the rung 50 to 70 Safety Gates (impalement on protruding rebar; nobody behind a post-tensioning jack)
+  - title: Signal person qualification, 29 CFR 1926.1428
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-CC/section-1926.1428
+    used_for: the rung 60 rigging and signalling Safety Gate
+  - title: Occupations involved in the operation of power-driven hoisting apparatus (Order 7), 29 CFR 570.58
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.58
+    used_for: the rung 50 and 60 Safety Gates and the first job
+  - title: Occupations in the operation of power-driven circular saws, band saws, guillotine shears, chain saws, reciprocating saws, wood chippers, and abrasive cutting discs (Order 14), 29 CFR 570.65
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.65
+    used_for: the rung 50 and 60 Safety Gates
+  - title: AISC Certified Erectors
+    publisher: American Institute of Steel Construction
+    url: https://aisc.org/certification/certified-erectors
+    used_for: rung 100 (the erection business)
+  - title: Concrete Reinforcing Steel Institute
+    publisher: Concrete Reinforcing Steel Institute
+    url: https://crsi.org/
+    used_for: the reinforcing path (placing and inspection guides, cited only, never copied)
+  - title: IMPACT (Ironworker Management Progressive Action Cooperative Trust)
+    publisher: IMPACT
+    url: https://www.impact-net.org/
+    used_for: rungs 40 to 70 (union apprenticeship and pre-apprenticeship training)
+license: CC-BY-4.0
