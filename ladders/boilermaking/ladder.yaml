@@ -35,8 +35,9 @@ workforce_entry:
       only adults (the New York posting for the Boilermakers Local 5
       apprenticeship is an example), and federal youth-labor rules keep
       minors from rigging and signalling lifts, from most metal-forming
-      machines and abrasive cutting discs, and from radiation work, so the
-      ladder states no ages. Forming, welding, work inside the equipment and
+      machines and abrasive cutting discs, and from radiation exposure above
+      a low yearly limit (First Rungs keeps minors out of radiography work
+      altogether), so the ladder states no ages. Forming, welding, work inside the equipment and
       rigging as an apprentice is rung 60.
     sources:
       - title: Boilermakers (47-2011.00)
@@ -118,7 +119,10 @@ scope: >
   keep minors off power-driven metal-forming, punching and shearing
   machines (Order 8) and power saws and abrasive cutting discs (Order 14)
   apart from narrow apprentice and student-learner exemptions; and keep
-  minors out of radiation work such as weld radiography (Order 6).
+  minors from work with exposure to ionizing radiation above the order's
+  low yearly limit (Order 6). First Rungs goes further: while a minor, the
+  learner stays outside the barricade during weld radiography and does no
+  radiography work.
   Boilermaker apprenticeships usually take only adults; the stricter of
   federal and state rules always applies. Machines now cut, roll, scan and
   weld part of the work; the upper can-dos ask the learner to direct, check
@@ -292,7 +296,7 @@ sources:
   - title: Occupations involving exposure to radioactive substances and to ionizing radiations (Order 6), 29 CFR 570.57
     publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
     url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.57
-    used_for: the rung 50 Safety Gate (weld radiography)
+    used_for: the rung 50 Safety Gate (the yearly exposure limit behind First Rungs' rule on weld radiography)
   - title: Occupations in the operation of power-driven circular saws, band saws, guillotine shears, chain saws, reciprocating saws, wood chippers, and abrasive cutting discs (Order 14), 29 CFR 570.65
     publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
     url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.65
