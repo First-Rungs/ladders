@@ -1,0 +1,304 @@
+id: boilermaking
+name: Boilermaking
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Building, erecting and repairing boilers, pressure vessels, tanks, heat
+  exchangers, stacks and ducts: from a first paper tube and a model tank
+  laid out from a flat pattern, through layout, torch cutting, welding and
+  rigging in a training program, to shop and field work as a helper,
+  apprentice and journeyworker, and at the top taking code vessels and
+  boiler repairs from a customer's order to a tested, documented handover
+  and training apprentices.
+why_it_matters: >
+  Power plants, refineries, chemical plants, paper mills, breweries and
+  water systems run on boilers, vessels and tanks that hold heat and
+  pressure, and a poor weld, a skipped test or a careless entry into a drum
+  can cost lives. Nesting software, CNC plate rolls, laser and plasma
+  tables, 3D scanning and automated and orbital welding now do part of the
+  work, so the people who climb this trade are the ones who can lay out,
+  fit, weld, retube and test what machines cannot, keep a crew safe inside
+  and above the equipment, and check the machines' work against the code.
+workforce_entry:
+  rung: 50
+  roles: [apprentice boilermaker, boilermaker helper, fitter helper]
+  basis:
+    method: job-data
+    note: >-
+      Boilermakers are O*NET Job Zone 2: a high school diploma or its equal,
+      then a registered apprenticeship, so a new hire is expected to bring a
+      helper's knowledge of the shop and the outage, the trade's hazards and
+      the habit of keeping code material tracked and a crew supplied, which
+      is the set rung 50 completes. Boilermaker apprenticeships usually take
+      only adults (the New York posting for the Boilermakers Local 5
+      apprenticeship is an example), and federal youth-labor rules keep
+      minors from rigging and signalling lifts, from most metal-forming
+      machines and abrasive cutting discs, and from radiation work, so the
+      ladder states no ages. Forming, welding, work inside the equipment and
+      rigging as an apprentice is rung 60.
+    sources:
+      - title: Boilermakers (47-2011.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/47-2011.00
+      - title: Boilermakers Northeastern JAC, Local 5, apprenticeship recruitment
+        publisher: New York State Department of Labor
+        url: https://dol.ny.gov/news/boilermakers-northeastern-jac-lu-5-zone-197
+      - title: Boilermaker apprenticeship
+        publisher: International Brotherhood of Boilermakers
+        url: https://www.boilermakers.org/apprenticeship
+who_masters:
+  summary: >
+    People who master boilermaking tend to think through every entry, lift,
+    weld and test before they make it, check each fit-up, mark and record
+    against the drawing and the code, finish what the crew and the plant
+    are counting on, keep their work and their records honest, and stay
+    with a stubborn fit or a hard repair until it is right. The work is
+    hands-on and built from drawings, procedures and codes, and it rewards
+    an employer who backs the crew, strong working ties within it, and
+    steady working conditions earned through skill. Each of these habits is
+    practised on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner names the ways boilermakers are hurt and the control for each, at rung 60 enters a drum only on a posted permit, and at rung 70 raises test pressure only as the procedure allows.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner checks a piece against its own pattern, at rung 50 keeps every plate's heat number with it, and at rung 80 measures machine-cut parts against the drawing before the rest are cut.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 40 the learner comes to every session with the right gear, at rung 50 stays on fire watch for as long as the site requires, and at rung 100 hands over a vessel with its records complete.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 70 the learner refuses a shortcut on a weld, a test or a permit when the job is behind, and at rung 90 stops work that is off code and stands by the call.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 0 the learner remakes a paper tube that came apart, at rung 10 remakes a part that came out short, and at rung 100 works through the faults of a complex repair until it passes its test.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [47-2011.00, 51-4121.00, 51-2041.00, 49-9096.00, 51-9061.00, 47-1011.00]
+scope: >
+  The boilermaking trade: laying out, cutting, forming, fitting and welding
+  plate, shells, heads, cones, nozzles and tubes; building pressure vessels,
+  storage tanks, heat exchangers, stacks, ducts and boiler parts in the
+  shop; erecting, retubing, repairing and maintaining boilers, vessels,
+  towers and exchangers in power plants, refineries and other plants,
+  mostly during outages; rigging and signalling heavy components;
+  hydrostatic and pneumatic testing; code control, inspection and records;
+  leading crews, running outages, a shop or a field operation, and training
+  apprentices. Rungs 0 to 60 are shared; from rung 70 the main hands can-do
+  names two paths (shop fabrication, and field construction and repair) and
+  the mentor checks the path practised. The trade works to published codes
+  (in North America the ASME Boiler and Pressure Vessel Code for new
+  construction and welder qualification, the National Board Inspection Code
+  for boilers and vessels in service, and API standards for refinery
+  vessels and tanks); First Rungs points to them and never copies them.
+  Neighbours: welding as a trade belongs to Welding (this ladder asks for
+  the welds a boilermaker makes, and lists welders among its careers);
+  structural steel erection to Structural Ironworking; pipefitting to
+  Plumbing; ship hulls to Shipbuilding and Ship Repair; light-gauge duct to
+  Sheet Metal; crane operation to Heavy Equipment Operation (here the
+  learner rigs and signals and never runs the crane); running a boiler
+  plant to Process and Plant Operations; pressure-vessel design to
+  Mechanical Engineering; and managing whole projects to Construction
+  Management. Rungs 0 to 20 stay with paper, card and thin sheet at home or
+  school; rung 30 prepares metal in a school shop and makes a guided visit;
+  rung 40 lays out, cuts, welds and rigs in a training program; from rung
+  50 the learner works in a shop or on a field crew at ground level, and
+  from rung 60 forms plate, welds and works inside the equipment and at
+  height as an adult or registered apprentice, enters confined spaces as an
+  adult only, and rigs and signals real lifts as an adult only; pressure
+  tests from rung 70 are for adults only. Federal youth-labor rules keep
+  younger teens out of construction and most manufacturing work; keep all
+  minors from operating or tending power-driven hoists, cranes, forklifts
+  and aerial work platforms, hooking on, rigging and signalling lifts
+  included, with no apprentice exemption (Hazardous Occupations Order 7);
+  keep minors off power-driven metal-forming, punching and shearing
+  machines (Order 8) and power saws and abrasive cutting discs (Order 14)
+  apart from narrow apprentice and student-learner exemptions; and keep
+  minors out of radiation work such as weld radiography (Order 6).
+  Boilermaker apprenticeships usually take only adults; the stricter of
+  federal and state rules always applies. Machines now cut, roll, scan and
+  weld part of the work; the upper can-dos ask the learner to direct, check
+  and improve that work. Calibration: 100 is master level, a master
+  boilermaker who takes vessel, tank and boiler work from a customer's
+  order to a tested, documented handover, runs a shop or field operation
+  and trains apprentices (in Germany the Behälter- und
+  Apparatebauermeister, whose examination is a customer project planned,
+  costed, built, tested and documented over seven working days, a technical
+  interview and a set task in laying out and making a domed head, a conical
+  vessel or a round-to-square transition, or finding faults and planning a
+  repair, with business, law and trainer qualification). The United States
+  has no master license for boilermakers; a general foreman who holds AWS
+  CWI or API 510 certification sits near 90, and a National Board
+  commission marks inspector-level judgement on the inspection path at 100.
+  A completed Boilermaker I (RAPIDS 0040) registered apprenticeship or the
+  Red Seal Boilermaker sits at 70. Beyond 100 (a note, not a rung):
+  pressure-vessel engineering as a licensed engineer, leading a large
+  fabrication or field-construction contractor, serving on code committees,
+  and teaching at a national training centre.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [welding]
+  feeds: [construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: OSHA 10-hour Construction card (Outreach Training Program)
+    issuer: Occupational Safety and Health Administration
+    rung: 40
+    url: https://www.osha.gov/training/outreach/construction
+    note: About rungs 40 and 50; construction safety awareness, commonly part of boilermaker pre-apprenticeship and first-year training. OSHA says outreach training is not a certification. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: NCCER Boilermaking Level 1
+    issuer: NCCER
+    rung: 50
+    url: https://www.nccer.org/craft-catalog/boilermaking/
+    note: About this rung; the first of NCCER's four Boilermaking levels (the craft, safety, tools, materials, oxyfuel cutting, gaskets, base metal preparation and welding basics). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: NCCER Boilermaking Level 2
+    issuer: NCCER
+    rung: 60
+    url: https://www.nccer.org/craft-catalog/boilermaking/
+    note: About this rung (boiler systems and components, valves, hangers and supports, drawings, fasteners, weld symbols, pipe and tube fit-up, air carbon arc gouging). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Welder performance qualification for pressure work (ASME Boiler and Pressure Vessel Code, Section IX)
+    issuer: American Society of Mechanical Engineers (the code); the employer or apprenticeship (the test)
+    rung: 60
+    url: https://www.asme.org/codes-standards/bpvc-standards
+    note: About this rung; the welder test boilermaker apprentices take for plate and tube pressure work, held through the employer or apprenticeship and kept current by continuity records. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Rigger Level I
+    issuer: National Commission for the Certification of Crane Operators (NCCCO)
+    rung: 60
+    url: https://www.nccco.org/rigger
+    note: About this rung; routine rigging where the load's weight, centre of gravity and rigging are known. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Boilermaker I (RAPIDS 0040) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026). Union programs run through the Boilermakers National Apprenticeship Program and its area committees as a four-year apprenticeship; open-shop sponsors also register programs. Boilermaker Fitter (0039) and Boilermaker II (0041) are related registered occupations. Proposal until a maintainer confirms.
+  - credential: Red Seal Boilermaker
+    issuer: Red Seal Program (Canadian Council of Directors of Apprenticeship)
+    rung: 70
+    url: https://red-seal.ca/eng/trades/boilermakers/description.shtml
+    note: About this rung; the interprovincial journeyperson standard for boilermakers (fabricating, erecting, testing, maintaining and repairing boilers, vessels, tanks and related equipment). Proposal until a maintainer confirms.
+  - credential: NCCER Boilermaking Level 4, completion
+    issuer: NCCER
+    rung: 70
+    url: https://www.nccer.org/craft-catalog/boilermaking/
+    note: About this rung; the last level covers trade math with trigonometry, advanced rigging, drawings, stress relieving, quality assurance and codes, and advanced exchangers and towers. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Rigger Level II
+    issuer: National Commission for the Certification of Crane Operators (NCCCO)
+    rung: 70
+    url: https://www.nccco.org/rigger
+    note: About this rung; rigging without supervision, including weight, centre of gravity, lift points and load angles. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AWS Certified Welding Supervisor (CWS)
+    issuer: American Welding Society
+    rung: 80
+    url: https://www.aws.org/certification-and-education/professional-certification/certified-welding-supervisor/
+    note: About this rung for a boilermaker foreman who leads welding crews. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: API 510 Pressure Vessel Inspector
+    issuer: American Petroleum Institute
+    rung: 90
+    url: https://www.api.org/products-and-services/individual-certification-programs/certifications/api510
+    note: About this rung for boilermakers who inspect refinery and chemical-plant vessels in service. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: AWS Certified Welding Inspector (CWI)
+    issuer: American Welding Society
+    rung: 90
+    url: https://www.aws.org/certification-and-education/professional-certification/certified-welding-inspector/
+    note: About this rung for boilermakers who inspect welding; Welding places it at its own scale. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Behälter- und Apparatebauermeister/Behälter- und Apparatebauermeisterin (master tank and apparatus builder)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/behappmstrv/
+    note: About this rung; the 2013 master examination regulation (amended 2022) sets a customer project over seven working days (planning, calculation and costing; making; checking and documenting) on a vessel, apparatus, heat exchanger or plant part, a pipe network or a coppersmith's piece, a technical interview and a set task of up to eight hours (laying out and making a domed head, a conical vessel or a round-to-square transition, or finding faults and making and testing a replacement part), with business, law and trainer qualification. Proposal until a maintainer confirms.
+  - credential: National Board Inservice Inspector or Authorized Inspector Commission
+    issuer: National Board of Boiler and Pressure Vessel Inspectors
+    rung: 100
+    url: https://www.nationalboard.org/Index.aspx?pageID=392
+    note: About this rung on the inspection path; it needs education and experience points (a completed boilermaker apprenticeship counts toward them), employment by a jurisdiction or an authorized or owner-user inspection organization, training and an examination. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Behälter- und Apparatebauer-Handwerk (BehAppMstrV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/behappmstrv/
+    used_for: defining rung 100 (the customer project from enquiry to post-calculation, design and cost calculation, pressure vessels and heat exchangers, testing for function and tightness, documentation, running the business, training apprentices) and rungs 80 and 90 (laying out domed heads, cones and transitions; finding faults and planning repairs)
+  - title: Master tank and apparatus builder (advanced training profile)
+    publisher: Federal Institute for Vocational Education and Training (BIBB)
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/advanced_training/BehApp13
+    used_for: rung 100 (an English-language profile of the master qualification)
+  - title: Description of the Boilermaker trade
+    publisher: Red Seal Program
+    url: https://red-seal.ca/eng/trades/boilermakers/description.shtml
+    used_for: rung 70 and the scope (equipment, workplaces, machines and tools, testing, and the trade's hazards)
+  - title: Red Seal Occupational Standard, Boilermaker
+    publisher: Red Seal Program
+    url: https://www.red-seal.ca/eng/trades/boilermakers/overview.shtml
+    used_for: rung 70 (the journeyperson standard, pointed to only)
+  - title: Boilermaking, Levels 1 to 4
+    publisher: NCCER
+    url: https://www.nccer.org/craft-catalog/boilermaking/
+    used_for: rungs 40 to 80 (the modules of each level)
+  - title: Boilermaker apprenticeship
+    publisher: International Brotherhood of Boilermakers
+    url: https://www.boilermakers.org/apprenticeship
+    used_for: rungs 50 to 70 (the four-year union apprenticeship)
+  - title: Boilermakers National Apprenticeship Program
+    publisher: Boilermakers National Apprenticeship Program (BNAP)
+    url: https://www.bnap.com/
+    used_for: rungs 40 to 70 (union apprenticeship training)
+  - title: Boilermakers Northeastern JAC, Local 5, apprenticeship recruitment
+    publisher: New York State Department of Labor
+    url: https://dol.ny.gov/news/boilermakers-northeastern-jac-lu-5-zone-197
+    used_for: the first job at 50 (an example of an apprenticeship's minimum requirements and the work's physical demands, including confined spaces and heights)
+  - title: Boilermakers (47-2011.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/47-2011.00
+    used_for: the first job at 50 and the tasks of rungs 50 to 80
+  - title: Apprenticeship Job Finder
+    publisher: U.S. Department of Labor (apprenticeship.gov)
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    used_for: rungs 50 and 70 (Boilermaker I apprenticeships)
+  - title: Commissioned Inspectors, and NB-263 Rules for Commissioned Inspectors
+    publisher: National Board of Boiler and Pressure Vessel Inspectors
+    url: https://www.nationalboard.org/Index.aspx?pageID=392
+    used_for: rungs 90 and 100 (the inspection path and its requirements)
+  - title: API 510 Pressure Vessel Inspector
+    publisher: American Petroleum Institute
+    url: https://www.api.org/products-and-services/individual-certification-programs/certifications/api510
+    used_for: rung 90
+  - title: Boiler and Pressure Vessel Code
+    publisher: American Society of Mechanical Engineers
+    url: https://www.asme.org/codes-standards/bpvc-standards
+    used_for: rungs 60 to 100 (code work and welder qualification, pointed to only)
+  - title: Permit-required confined spaces, 29 CFR 1910.146
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-J/section-1910.146
+    used_for: the rung 60 confined-space Safety Gate
+  - title: Confined spaces in construction, 29 CFR 1926 Subpart AA
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1926/subpart-AA
+    used_for: the rung 60 confined-space Safety Gate
+  - title: Occupations involved in the operation of power-driven hoisting apparatus (Order 7), 29 CFR 570.58
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.58
+    used_for: the rung 50 and 60 Safety Gates and the first job
+  - title: Occupations involved in the operation of power-driven metal forming, punching, and shearing machines (Order 8), 29 CFR 570.59
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.59
+    used_for: the rung 50 and 60 Safety Gates (press brakes, bending and plate rolls, punches and squaring shears; apprentice and student-learner exemption)
+  - title: Occupations involving exposure to radioactive substances and to ionizing radiations (Order 6), 29 CFR 570.57
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.57
+    used_for: the rung 50 Safety Gate (weld radiography)
+  - title: Occupations in the operation of power-driven circular saws, band saws, guillotine shears, chain saws, reciprocating saws, wood chippers, and abrasive cutting discs (Order 14), 29 CFR 570.65
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.65
+    used_for: the rung 50 and 60 Safety Gates
+  - title: Occupations barred to younger teens, 29 CFR 570.33
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.33
+    used_for: the rung 50 Safety Gate
+license: CC-BY-4.0
