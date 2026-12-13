@@ -2,7 +2,9 @@
 
 Written by the Independent Review (did not write the draft), on branch `ladder/boilermaking`, 13 Dec 2026. Catalog priority 3, Trades & making.
 
-**Verdict: FIX AND RESUBMIT** (one legal statement about Hazardous Occupations Order 6 overstates the rule, in a held Safety Gate, the scope, the first-job note, the dossier and the FOR-JORDAN item; everything else passes; seven new or adapted Safety Gates held for Jordan)
+**Final verdict (second round): PASS** (first round FIX AND RESUBMIT on Order 6; fixed by the drafter and re-reviewed below, with the recommended aerial-lift line added; seven new or adapted Safety Gates held for Jordan)
+
+First-round verdict: FIX AND RESUBMIT (one legal statement about Hazardous Occupations Order 6 overstates the rule, in a held Safety Gate, the scope, the first-job note, the dossier and the FOR-JORDAN item; everything else passes; seven new or adapted Safety Gates held for Jordan)
 
 ## Checks
 1. **Build and checks.** `npm test -- --test-concurrency=2`: 382 tests, 382 pass, 0 fail. Then, one after another: `npm run check` (650 ladders, all checks passed; the first-job notice lists 48 older ladders, not this one); `node site/build.mjs` (650 ladders, 5201 rung pages); `node tools/internal-links.mjs` (378,863 links on 8,322 pages, none broken). The build left no tracked file changed.
@@ -42,8 +44,27 @@ None. Finding 1 changes a legal statement in a held Safety Gate and in the FOR-J
 ## Safety Gate for Jordan
 Held in ops/FOR-JORDAN.md: seven new or adapted gates on eight can-dos (40-hands-4; 50-hands-1 and -2; 60-hands-1, -2, -3 and -4; 70-hands-2), applied by seven more; six entries reuse ratified wording unchanged. Do not put the item in a digest until finding 1 is fixed (and, ideally, finding 2). After the fix, recommendation (a) is sound: gate (6) is adults only by law, gates (5) for confined spaces and (7) for pressure tests are adults only by First Rungs' choice in line with the ratified Shipbuilding gate, and option (c) would add little since boilermaker apprenticeships usually take only adults.
 
-## Ready to merge
+## Ready to merge (round one)
 No. Resubmit with finding 1 fixed (and finding 2 recommended); a re-review of the rung 50 gate entries and body, the scope sentence, the first-job note, the FOR-JORDAN item and the dossier's First job section is enough. Follow-ups (not in this change): a journey-level boilermaker should review 60 to 80, especially the outage tube work and the shop and field split (dossier open questions); Catalog & Taxonomy to decide on 51-9061 or 47-2152 among the six careers and on the NCCER, Red Seal, ESCO and RAPIDS 0039 to 0041 coverage rows.
 
 ## Web use
 No web searches and no WebFetch. Seven page fetches with curl that were read: 29 CFR 570.57, 570.58, 570.59 and 570.65 on Cornell LII, and the Red Seal Boilermaker description, NCCER's Boilermaking page and O*NET 47-2011.00 for the overlap scan. Plus lightweight link checks: status and title on 26 URLs, five archive.org metadata lookups and two Red Seal retries that timed out.
+
+## Second round (13 Dec 2026)
+
+The drafter fixed finding 1 and made the recommended fix for finding 2 (commit 762e1dfc). Re-reviewed only `git diff 756cc101..HEAD` against 29 CFR 570.57 (Order 6) and 570.58 (Order 7), already read in round one; no new web use.
+
+- **Scope of the fix.** Five files: rungs 050.md and 060.md, ladder.yaml, the dossier and ops/FOR-JORDAN.md. The FOR-JORDAN diff replaces only the boilermaking line; no other item changed. No can-do, ID, credential, link or other gate changed.
+- **Rung 50, both gate entries and the body.** Now "keep minors from work with exposure to ionizing radiation above the order's low yearly limit (Order 6), which weld radiography can exceed". Correct against 570.57(a)(2) (exposure in excess of 0.5 rem per year). The practical rule (outside the barricade whenever radiography is under way) stays. The two entries are identical and equal their `## Safety` lines (checked by script).
+- **ladder.yaml.** The scope says Order 6 bars work with exposure above its low yearly limit and that First Rungs goes further (outside the barricade, no radiography work while a minor); the workforce_entry note says the same; the 570.57 source's `used_for` now reads "the yearly exposure limit behind First Rungs' rule on weld radiography". Correct, and the law and First Rungs' own stricter choice are now told apart. No age stated.
+- **60-hands-3, gate (5).** Adds "scissor lifts and boom lifts for adults only (Hazardous Occupations Order 7 counts them as manlifts and has no apprentice exemption), after the employer's training, with a harness in boom lifts". Correct: 570.58(b) defines manlift to include scissor lifts and boom-type mobile elevating work platforms, (a)(2) bars working from them, and the order has no apprentice exemption. Front matter and body match.
+- **FOR-JORDAN.** Gate (2) now restates Order 6's yearly limit and marks the radiography rule as First Rungs going further; gate (5) adds the scissor and boom lift line. Counts unchanged and correct; recommendation (a) unchanged and sound.
+- **Dossier.** The First job and Safety sections carry the same wording (Order 6 also names the radium and self-luminous-compound workrooms, and has no exemption, both correct), plus a short "Review fix" note.
+
+Checks: `npm run check` (650 ladders, all checks passed). `npm test` was run by the coordinator after commit 762e1dfc (382 of 382 pass); not rerun here, since this round changed nothing but this review.
+
+Fixes made in round two: none. Findings 3 to 5 stand as notes and follow-ups (rung 40 apprenticeship training yard; Welding's crosswalk at 80; the intermittent Red Seal link); a journey-level boilermaker should still review 60 to 80.
+
+**Ready to merge:** yes, as a Draft, once the `checks` run passes. The FOR-JORDAN item may now go into the digest; recommendation (a) is sound.
+
+Web use, round two: none.
