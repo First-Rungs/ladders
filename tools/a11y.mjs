@@ -24,10 +24,13 @@ const dirs = (d) => (fs.existsSync(path.join(dist, d)) ? fs.readdirSync(path.joi
 
 const ladderIds = dirs('ladders');
 const firstOf = (re) => ladderIds.map((id) => `/ladders/${id}/`).find((p) => exists(p) && re.test(read(p)));
-const field = firstOf(/class="ladderviz/);
+const field = firstOf(/class="track[ "]/); // a field ladder: has the 0-to-100 rung track
 const reference = firstOf(/side by side<\/h2>/);
-const skill = ladderIds.map((id) => `/ladders/${id}/`).find((p) => exists(p) && !/class="ladderviz/.test(read(p)) && !/side by side<\/h2>/.test(read(p)));
-const rungOf = (base) => { if (!base) return null; const s = dirs(base).find((n) => /^\d+$/.test(n)); return s ? `${base}${s}/` : null; };
+const skill = ladderIds.map((id) => `/ladders/${id}/`).find((p) => exists(p) && !/class="track[ "]/.test(read(p)) && !/side by side<\/h2>/.test(read(p)));
+const NOT_RUNG = new Set(['mentor-guide', 'review', 'opportunities']);
+const rungOf = (base, pick = () => true) => { if (!base) return null; const s = dirs(base).filter((n) => !NOT_RUNG.has(n)).find(pick); return s ? `${base}${s}/` : null; };
+// On phones a field ladder's in-between rung (5, 15 …) is drawn but not linked on the track; check that page too.
+const minorRungOf = (base) => rungOf(base, (n) => /^\d+$/.test(n) && Number(n) % 10 !== 0);
 const careers = dirs('careers').slice(0, 1).map((c) => `/careers/${c}/`);
 const opps = ladderIds.map((id) => `/ladders/${id}/opportunities/`).filter(exists).slice(0, 1);
 const news = dirs('news').slice(0, 1).map((n) => `/news/${n}/`);
@@ -37,9 +40,12 @@ const pages = [...new Set([
   '/contribute/', '/contribute/guide/', '/contribute/suggest/', '/contribute/nominate/', '/contribute/ladders-needing-contributors/',
   '/parents/', '/mentors/', '/programs/', '/license/', '/privacy/', '/conduct/', '/developers/', '/news/', '/apps/', '/adopt/',
   '/institutions/', '/mentor-programs/', '/questionnaire/', '/field-of-the-week/', '/compare/', '/safety/',
-  field, rungOf(field), field && `${field}mentor-guide/`, field && `${field}review/`,
+  field, rungOf(field, (n) => /^\d+$/.test(n)), minorRungOf(field), field && `${field}mentor-guide/`, field && `${field}review/`,
   skill, rungOf(skill), reference, rungOf(reference), ...opps, ...careers, ...news,
 ].filter(Boolean).filter((p) => exists(p)))];
+
+// Never pass by checking nothing: a missing or partial build fails.
+if (!pages.includes('/') || !field || pages.length < 20) { console.error(`a11y: only ${pages.length} pages found in ${dist}${field ? '' : ' (no field ladder)'}; build the site first (node site/build.mjs).`); process.exit(1); }
 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.xml': 'application/xml' };
 const server = http.createServer((req, res) => {
