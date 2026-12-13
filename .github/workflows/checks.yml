@@ -31,6 +31,9 @@ jobs:
       # No page wider than a phone (tools/page-width.mjs): wide tables scroll inside themselves, never the page.
       - name: Page width at 375 px (Playwright)
         run: |
-          npm i --no-save --no-audit --no-fund playwright@1.63.0
+          npm i --no-save --no-audit --no-fund playwright@1.63.0 axe-core@4.10.3
           npx playwright install --with-deps chromium
           node tools/page-width.mjs
+      # WCAG 2.2 A/AA on one page of every kind, phone, desktop and dark (tools/a11y.mjs, axe-core, offline).
+      - name: Accessibility (axe-core)
+        run: node tools/a11y.mjs

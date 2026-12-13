@@ -108,9 +108,10 @@ pre{overflow-x:auto;background:var(--surface-sunken);border:var(--border-hairlin
 .track .tlabel b{color:var(--text);font-size:var(--font-size-lg);white-space:nowrap}
 .track ol{position:relative;list-style:none;margin:0 var(--space-2) var(--space-10);padding:0;height:var(--rung-track-height-lg);border-radius:var(--radius-pill);background:linear-gradient(90deg,var(--rung-track-fill),var(--rung-track-fill)) no-repeat 0 50% / var(--fill,0%) 50%,var(--zone-rail)}
 .track li{position:absolute;top:50%;left:var(--at);transform:translate(-50%,-50%)}
-.track li a{display:block;width:var(--rung-track-dot-lg);height:var(--rung-track-dot-lg);border-radius:50%;background:var(--bg);border:var(--border-focus) solid var(--rung-track-tick)}
-.track li.feed a{border-color:var(--rung-track-fill)}
-.track li a:hover,.track li.on a{border-color:var(--rung-track-fill);background:var(--rung-track-fill)}
+.track li a,.track li .mdot{display:block;width:var(--rung-track-dot-lg);height:var(--rung-track-dot-lg);border-radius:50%;background:var(--bg);border:var(--border-focus) solid var(--rung-track-tick)}
+.track li .mdot{display:none}
+.track li.feed a,.track li.feed .mdot{border-color:var(--rung-track-fill)}
+.track li a:hover,.track li.on a,.track li.on .mdot{border-color:var(--rung-track-fill);background:var(--rung-track-fill)}
 .track li span{position:absolute;top:calc(100% + var(--space-2));left:50%;transform:translateX(-50%);font-size:var(--rung-track-label-size);font-weight:var(--font-weight-bold);color:var(--text-muted);white-space:nowrap}
 .track li.on span{color:var(--text);display:block!important}
 .track li.minor span{display:none}
@@ -549,7 +550,8 @@ fieldset.qi legend{font-weight:var(--font-weight-bold);padding:0 var(--space-1)}
   .btn{padding:var(--button-padding-y) var(--button-padding-x-mobile)}
   .fgroups{grid-template-columns:1fr}.fcard{padding:var(--space-4)}.fgroup .chips{margin-left:var(--space-4)}
   .track{padding:var(--space-4) var(--space-3) var(--space-3)}.track li.mid span{display:none}.track .tlabel{flex-direction:column;gap:var(--space-1)}
-  .track li a{width:var(--rung-track-dot-md);height:var(--rung-track-dot-md);border-width:var(--border-thick)}
+  .track li a,.track li .mdot{width:var(--rung-track-dot-md);height:var(--rung-track-dot-md);border-width:var(--border-thick)}
+  .track li.minor a{display:none}.track li.minor .mdot{display:block}
   .tell>div{grid-template-columns:1fr;gap:var(--space-1)}.ways{grid-template-columns:1fr}.picklist{columns:1}.rnav{padding:var(--space-3) var(--space-3-5)}
   .steps-track .sname{position:absolute;width:var(--border-hairline);height:var(--border-hairline);overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   .rhead{gap:var(--space-3-5)}.rico{width:var(--rung-head-icon-circle-sm);height:var(--rung-head-icon-circle-sm);right:calc(var(--rung-head-icon-circle-sm) / -2);bottom:calc(var(--rung-head-icon-circle-sm) / -3)}.rmark{margin:0 calc(var(--rung-head-icon-circle-sm) / 2) var(--space-2) 0}.rbig.wide{font-size:var(--rung-head-num-size-sm-wide);padding-right:calc(var(--space-2) + var(--rung-head-icon-circle-sm) / 3)}.rhead .rpos>svg.ui{display:none}.rbig{min-width:var(--rung-head-box-sm);height:var(--rung-head-box-sm);font-size:var(--rung-head-num-size-sm);padding:0 var(--space-2)}.rcard{padding:var(--space-3)}
@@ -625,8 +627,11 @@ a>svg.external-link{margin-left:var(--space-0-5);vertical-align:middle;color:cur
 nav.top a,.brand,.crumbs a,a.kchip,.track li a,.sortbtn,.famjump a,.plink,.pmaint a{position:relative}
 nav.top a::before,.brand::before,.crumbs a::before,a.kchip::before,.sortbtn::before,.famjump a::before,.cid::before,.plink::before,.pmaint a::before{content:"";position:absolute;left:50%;top:50%;width:max(100%,var(--size-touch));height:max(100%,var(--size-touch));transform:translate(-50%,-50%)}
 
-/* Rung-track dots sit closer than 44px apart on phones, so their hit area grows in height only; each dot keeps its own column. */
-.track li a::before{content:"";position:absolute;left:0;top:50%;width:100%;height:max(100%,var(--size-touch));transform:translateY(-50%)}
+/* Rung-track dots sit closer than 44px apart, so their hit area is 44px tall and --size-target-min (24px) wide, centered:
+   each dot keeps its own column. On phones the in-between rungs (5, 15, 55 …) sit only about 15px from their neighbours,
+   too close for any 24px target (WCAG 2.2, 2.5.8), so there they are drawn but not linked (.mdot); the rung list below
+   the track, and Previous/Next on rung pages, link every rung. tools/a11y.mjs checks this. */
+.track li a::before{content:"";position:absolute;left:50%;top:50%;width:max(100%,var(--size-target-min));height:max(100%,var(--size-touch));transform:translate(-50%,-50%)}
 
 /* Reduced motion: people who ask their device for less motion get no transitions or animations, and no smooth scrolling. */
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
