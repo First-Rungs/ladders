@@ -4,7 +4,7 @@ kind: authored
 size: skill
 status: draft
 version: 1.0.0
-icon: game-development
+icon: game-modding
 summary: Changing games that already exist, from custom levels in a built-in editor and safely installed mods to new textures, data changes and scripted mods that add a whole new game mode for other players.
 why_it_matters: Modding is how many game developers start. It lets a learner change a game they already love, see how a professional game is organized and learn scripting, art and design in small steps, while learning to respect licenses, credit others and stay safe with downloads and online communities.
 scope: 'Modifying existing games where the publisher allows it: built-in level and map editors, installing mods safely, resource and texture changes, data and configuration changes, scripted mods through a game''s modding interface, testing, version control, licenses and end-user agreements, crediting and sharing mods through parent-managed accounts. Building whole games belongs to Game Development; building in sandbox worlds to Sandbox World Building; pixel art to Pixel Art. Cheats and hacks that break a game''s rules for other players, or get around copy protection, are out of scope.'
