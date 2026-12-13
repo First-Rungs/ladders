@@ -748,8 +748,8 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 47-3015.00,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",covered,plumbing,direct,,,
 47-3016.00,Helpers--Roofers,covered,roofing,direct,,,
 47-3019.00,"Helpers, Construction Trades, All Other",new,carpentry,partial,,general-construction,
-47-4011.00,Construction and Building Inspectors,planned,carpentry;civil-engineering,partial,building-inspection,,
-47-4011.01,Energy Auditors,planned,electrical-trade,partial,building-inspection,,Also see energy-systems
+47-4011.00,Construction and Building Inspectors,covered,building-inspection;carpentry;civil-engineering,direct,,,
+47-4011.01,Energy Auditors,covered,building-inspection;electrical-trade,partial,,,Also see energy-systems
 47-4021.00,Elevator and Escalator Installers and Repairers,planned,electrical-trade;electronics,partial,mechatronics,,
 47-4031.00,Fence Erectors,new,carpentry,partial,,general-construction,
 47-4041.00,Hazardous Materials Removal Workers,new,occupational-safety,partial,,waste-and-hazardous-materials,
