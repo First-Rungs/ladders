@@ -4,7 +4,7 @@ kind: authored
 size: skill
 status: draft
 version: 1.0.0
-icon: cybersecurity
+icon: cryptography-and-codes
 summary: Hiding and revealing messages, from a first secret alphabet and signalling codes to binary, how messages cross the internet and breaking simple ciphers while learning why modern encryption is far stronger.
 why_it_matters: Codes and ciphers are a playful way into mathematics, computing and security. A learner who has made and broken ciphers understands why passwords and encryption matter, how information becomes bits, and why getting into someone else's account is wrong even when it is easy.
 scope: Codes and signals (such as Morse code and binary letters), classical ciphers (shift, substitution, keyword and grid ciphers), breaking them by hand with frequency analysis, how computers store and send information as bits and packets, and the first ideas of modern encryption and security. Signalling in depth (Morse by key, semaphore, distress signals) belongs to Morse Code and Signals; real security work and testing belong to Cybersecurity; the wider science to Computer Science; secret writing as a craft for stories to Writing.
