@@ -53,6 +53,7 @@ The function authenticates with a GitHub App installed only on `First-Rungs/ladd
 - **No data about children.** No progress tracking, no profiles, no analytics that identify anyone. Cookie-free, privacy-first page counts at most.
 - Links out to institutions are cited, never copied.
 - Sponsors are labelled wherever they appear.
+- **No third-party requests.** Fonts, icons, scripts and images are self-hosted. The only outside load is the cookieless Plausible script (`site/analytics.json`), and never on the Climb Card, the web app, the design system or the video sign-up page. `node tools/outbound.mjs` (a CI step after the site build) fails on anything else.
 
 ## Build order (when approved)
 

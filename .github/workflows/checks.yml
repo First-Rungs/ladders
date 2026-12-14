@@ -28,6 +28,9 @@ jobs:
       # Every internal link, image, script and #fragment on the built site resolves (tools/internal-links.mjs).
       - name: No broken internal links
         run: node tools/internal-links.mjs
+      # No tracking, no third-party requests: only the cookieless Plausible script, never on the private pages (tools/outbound.mjs).
+      - name: No third-party requests
+        run: node tools/outbound.mjs
       # No page wider than a phone (tools/page-width.mjs): wide tables scroll inside themselves, never the page.
       - name: Page width at 375 px (Playwright)
         run: |
