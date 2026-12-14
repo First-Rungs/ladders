@@ -22,8 +22,16 @@ export const PLAUSIBLE_SCRIPT = /^https:\/\/plausible\.io\/js\/pa-[A-Za-z0-9_-]+
 
 // The outside host a URL would load from, or null when it stays on First Rungs (relative, same site, data:, blob:).
 export function outsideHost(raw) {
-  const s = String(raw).replace(/&amp;/g, '&').trim();
-  if (!s || s.includes('${') || s.includes('{{')) return null; // template text, filled in at run time
+  let s = String(raw).replace(/&amp;/g, '&').trim();
+  // Template text, filled in at run time: unknown when the host itself is templated, but a fixed host
+  // followed by a templated path (`https://api.example.org/${id}`) still loads from that host.
+  const t = Math.min(...['${', '{{'].map((k) => s.indexOf(k)).filter((i) => i >= 0));
+  if (Number.isFinite(t)) {
+    const fixed = s.slice(0, t).match(/^([a-z][a-z0-9+.-]*:)?\/\/[^/?#]+[/?#]/i);
+    if (!fixed) return null;
+    s = fixed[0];
+  }
+  if (!s) return null;
   if (/^(data:|blob:|about:|mailto:|tel:|sms:|javascript:|#)/i.test(s)) return null;
   if (!/^([a-z][a-z0-9+.-]*:)?\/\//i.test(s)) return null; // relative path
   let u;
@@ -44,7 +52,7 @@ export function htmlLoads(html) {
   const out = [];
   const push = (kind, url) => { if (url) out.push({ kind, url }); };
   const body = html.replace(/<!--[\s\S]*?-->/g, '');
-  for (const m of body.matchAll(/<(script|link|img|source|video|audio|track|iframe|frame|embed|object|input|form|image|use)\b[^>]*>/gi)) {
+  for (const m of body.matchAll(/<(script|link|img|source|video|audio|track|iframe|frame|embed|object|input|button|form|image|use)\b[^>]*>/gi)) {
     const tag = m[0];
     const name = m[1].toLowerCase();
     if (name === 'script') push('script', attr(tag, 'src'));
@@ -53,7 +61,10 @@ export function htmlLoads(html) {
     else if (name === 'video' || name === 'audio') { push(name, attr(tag, 'src')); push(`${name} poster`, attr(tag, 'poster')); }
     else if (name === 'object') push('object', attr(tag, 'data'));
     else if (name === 'form') push('form action', attr(tag, 'action'));
-    else if (name === 'input') { if (/^image$/i.test(attr(tag, 'type') || '')) push('input image', attr(tag, 'src')); }
+    else if (name === 'input' || name === 'button') {
+      if (name === 'input' && /^image$/i.test(attr(tag, 'type') || '')) push('input image', attr(tag, 'src'));
+      push(`${name} formaction`, attr(tag, 'formaction'));
+    }
     else if (name === 'image' || name === 'use') push(`svg ${name}`, attr(tag, 'href') || attr(tag, 'xlink:href'));
     else push(name, attr(tag, 'src'));
   }
@@ -62,7 +73,8 @@ export function htmlLoads(html) {
     out.push(...jsLoads(m[2]));
   }
   for (const m of body.matchAll(/<style\b[^>]*>([\s\S]*?)<\/style>/gi)) out.push(...cssLoads(m[1]));
-  for (const m of body.matchAll(/\sstyle\s*=\s*(?:"([^"]*)"|'([^']*)')/gi)) out.push(...cssLoads(m[1] ?? m[2]));
+  const unquote = (v) => v.replace(/&quot;|&#0*34;|&#x0*22;/gi, '"').replace(/&#0*39;|&#x0*27;|&apos;/gi, "'");
+  for (const m of body.matchAll(/\sstyle\s*=\s*(?:"([^"]*)"|'([^']*)')/gi)) out.push(...cssLoads(unquote(m[1] ?? m[2])));
   return out;
 }
 
@@ -86,6 +98,7 @@ export function jsLoads(code) {
   for (const m of code.matchAll(new RegExp(String.raw`\.open\(\s*["'][A-Za-z]+["']\s*,\s*` + lit(1), 'g'))) out.push({ kind: 'js XMLHttpRequest', url: m[2] });
   for (const m of code.matchAll(new RegExp(String.raw`\bimport\s+(?:[\w*{}\s,]+\s+from\s+)?` + lit(1), 'g'))) out.push({ kind: 'js import', url: m[2] });
   for (const m of code.matchAll(new RegExp(String.raw`\.src\s*=\s*` + lit(1), 'g'))) out.push({ kind: 'js .src =', url: m[2] });
+  for (const m of code.matchAll(new RegExp(String.raw`\.setAttribute\(\s*["'](?:src|data|poster|srcset)["']\s*,\s*` + lit(1), 'g'))) out.push({ kind: 'js setAttribute', url: m[2] });
   // HTML written by scripts (templates in app.js and the like).
   out.push(...htmlLoads(code).filter((l) => !l.kind.startsWith('js ')));
   return out;

@@ -40,6 +40,16 @@ fetch('/api/request'); fetch(\`\${base}/feed/v1/index.json\`);`;
   assert.deepEqual(jsLoads(code).map((l) => outsideHost(l.url)).filter(Boolean).sort(), ['a.example.org', 'b.example.org', 'c.example.org', 'd.example.org', 'e.example.org', 'f.example.org']);
 });
 
+test('review catches: fixed host with templated path, setAttribute, formaction, entity-quoted inline style', () => {
+  assert.equal(outsideHost('https://api.example.org/${id}'), 'api.example.org');
+  assert.equal(outsideHost('https://${host}/x'), null);
+  assert.equal(outsideHost('https://firstrungs.org/${p}'), null);
+  const js = 'fetch(`https://a.example.org/v1/${id}`); el.setAttribute("src", "https://b.example.org/p.gif");';
+  assert.deepEqual(jsLoads(js).map((l) => outsideHost(l.url)).filter(Boolean).sort(), ['a.example.org', 'b.example.org']);
+  const html = '<button formaction="https://c.example.org/post">Go</button><div style="background:url(&quot;https://d.example.org/a.png&quot;)"></div>';
+  assert.deepEqual(htmlLoads(html).map((l) => outsideHost(l.url)).filter(Boolean).sort(), ['c.example.org', 'd.example.org']);
+});
+
 test('cssLoads reads url() in every quoting style', () => {
   assert.deepEqual(cssLoads(`a{src:url(/f.woff2)} b{x:url("https://h.example.org/1")} c{x:url( 'https://h.example.org/2' )}`).map((l) => l.url),
     ['/f.woff2', 'https://h.example.org/1', 'https://h.example.org/2']);
@@ -50,7 +60,7 @@ test('private pages are the Climb Card, web app, design system and video sign-up
   for (const p of ['/', '/cards/', '/apps/', '/videos/', '/ladders/app/']) assert.ok(!isPrivate(p), p);
 });
 
-test('checkSite allows only the Plausible script, only on public pages', () => {
+test('checkOutbound allows only the Plausible script, only on public pages', () => {
   const dist = mkTmp('fr-outbound-');
   put(dist, 'index.html', `${PLAUSIBLE}<link rel="preload" href="/fonts/a.woff2" as="font">`);
   put(dist, 'ladders/a/index.html', `${PLAUSIBLE}<a href="https://www.osha.gov/">OSHA</a>`);
