@@ -42,7 +42,7 @@ electrical,Electrical Wiring (Inside Wireman),covered,electrical-trade,direct,,,
 electrocardiograph-and-cardiovascular-tech,EKG Technician,covered,medical-imaging,direct,,,,,LT
 electronics-technology,Electronics Technology,covered,electronics,direct,,,,,LT;UTI
 elevator-installation,"Elevator and Escalator Installation, Maintenance",covered,industrial-maintenance;electrical-trade;electronics,direct,,,,,NABTU
-energy-and-power-plant-technology,Power Plant and Energy Technology,planned,electrical-trade,partial,energy-systems,,,,LT;UTI
+energy-and-power-plant-technology,Power Plant and Energy Technology,covered,energy-systems;electrical-trade,partial,,,,,LT;UTI
 environmental-technology,Environmental and Hazardous Waste Technology,covered,waste-and-hazardous-materials;environmental-science,direct,,,,,JC;LT
 esthetics,Esthetics and Skin Care,covered,cosmetology,direct,,,,,LT
 facilities-maintenance,Facilities Maintenance,covered,building-maintenance-and-services,direct,,,,,JC;HBI;ABC
@@ -55,7 +55,7 @@ floor-covering-installation,Floor Covering Installation,covered,flooring-and-ins
 forestry-conservation,Forestry and Conservation Work,covered,forestry;conservation-and-natural-resources,direct,,,,,JC
 general-labor-construction,Construction Craft Laborer,covered,general-construction,direct,,,,,JC;NABTU;HBI;ABC
 glazing,Glazier and Architectural Glass,covered,glazing,direct,,,,,NABTU;ABC
-green-building,Green Building and Energy Auditing,planned,,none,energy-systems,,,,HBI
+green-building,Green Building and Energy Auditing,covered,energy-systems,direct,,,,,HBI
 hardscape-and-paving,Hardscape and Paving,covered,landscaping,direct,,,,,ABC;HBI
 heavy-equipment-mechanics,Heavy Equipment Mechanics,covered,diesel-and-heavy-equipment-mechanics;automotive-technology,direct,,,,,JC;ABC;UTI
 heavy-equipment-operation,Heavy Equipment Operation,covered,heavy-equipment-operation,direct,,,,,JC;NABTU;HBI;ABC;UTI
@@ -104,7 +104,7 @@ pipefitting,Pipefitting,covered,plumbing,direct,,,,,NABTU;ABC
 pipeline-construction,Pipeline Construction,covered,general-construction;welding;plumbing,direct,,,,,NABTU;ABC
 plastering,Plastering,covered,drywall-and-plaster,direct,,,,,NABTU;HBI;ABC
 plumbing,Plumbing,covered,plumbing,direct,,,,,JC;LT;NABTU;HBI;ABC
-power-plant-operations,Power Plant Operations,planned,,none,energy-systems,,,,NABTU
+power-plant-operations,Power Plant Operations,covered,energy-systems;process-plant-operations,direct,,,,,NABTU
 practical-nursing,Licensed Practical Nursing,covered,nursing,direct,,,,,JC;LT
 printing,Printing and Bookbinding,covered,printing-and-bookbinding,direct,,,,,JC
 property-maintenance,Property Maintenance,covered,building-maintenance-and-services,direct,,,,,HBI
@@ -146,7 +146,7 @@ visual-communications,Visual Communications and Graphic Design,covered,graphic-d
 wallcovering,Wallcovering Installation,covered,painting-and-finishing,direct,,,,,NABTU
 water-and-wastewater-treatment,Water and Wastewater Treatment,covered,water-and-wastewater-treatment,direct,,,,,ABC
 waterproofing,Waterproofing,covered,roofing,direct,,,,,NABTU
-weatherization,Weatherization and Energy Efficiency,planned,,none,energy-systems,,,,HBI;ABC;JC
+weatherization,Weatherization and Energy Efficiency,covered,energy-systems,partial,,,,,HBI;ABC;JC
 welding,Welding,covered,welding,direct,,,,,JC;UTI;LT;TWS;NABTU;HBI;ABC
 welding-inspection,Welding Inspection and NDT,covered,quality-and-inspection;welding,direct,,,NDT: inspection methods beyond welding,,TWS;ABC
 wind-turbine-technology,Wind Turbine Technology,planned,electrical-trade,partial,wind-turbine-technology,,,,UTI;ABC

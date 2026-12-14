@@ -10,6 +10,7 @@ onet_soc,title
 11-3031.00,Financial Managers
 11-3031.01,Treasurers and Controllers
 11-3051.00,Industrial Production Managers
+11-3051.06,Hydroelectric Production Managers
 11-3061.00,Purchasing Managers
 11-3071.04,Supply Chain Managers
 11-3121.00,Human Resources Managers
@@ -27,6 +28,7 @@ onet_soc,title
 11-9161.00,Emergency Management Directors
 11-9171.00,Funeral Home Managers
 11-9199.02,Compliance Managers
+11-9199.10,Wind Energy Development Managers
 13-1021.00,"Buyers and Purchasing Agents, Farm Products"
 13-1031.00,"Claims Adjusters, Examiners, and Investigators"
 13-1032.00,"Insurance Appraisers, Auto Damage"
@@ -97,10 +99,13 @@ onet_soc,title
 17-2121.00,Marine Engineers and Naval Architects
 17-2131.00,Materials Engineers
 17-2141.00,Mechanical Engineers
+17-2141.01,Fuel Cell Engineers
 17-2141.02,Automotive Engineers
 17-2151.00,"Mining and Geological Engineers, Including Mining Safety Engineers"
 17-2161.00,Nuclear Engineers
+17-2199.03,"Energy Engineers, Except Wind and Solar"
 17-2199.08,Robotics Engineers
+17-2199.10,Wind Energy Engineers
 17-2199.11,Solar Energy Systems Engineers
 17-3011.00,Architectural and Civil Drafters
 17-3012.00,Electrical and Electronics Drafters
@@ -453,6 +458,7 @@ onet_soc,title
 51-7021.00,Furniture Finishers
 51-7042.00,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing"
 51-8011.00,Nuclear Power Reactor Operators
+51-8012.00,Power Distributors and Dispatchers
 51-8013.00,Power Plant Operators
 51-8021.00,Stationary Engineers and Boiler Operators
 51-8031.00,Water and Wastewater Treatment Plant and System Operators
