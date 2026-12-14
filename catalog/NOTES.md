@@ -160,4 +160,4 @@ Next candidates for the fourth pass: automotive-technology, 3d-fabrication, astr
 
 **Queue.** C10 to C19 added to ops/QUEUE.md in gap-score order (catalogued, unreserved, no open branch). Items 1 to 3 untouched.
 
-**Not done this run (fetch budget):** Trail Life and American Heritage Girls titles; the 12 reference-standard rows marked `not opened`; the other ~154 post-2020 bulletins without a RAPIDS code; catalog rows for the four new fields in GAPS.md.
+**Not done this run (fetch budget):** Trail Life and American Heritage Girls titles; the 12 reference-standard rows marked `not opened`; the other ~154 post-2020 bulletins without a RAPIDS code; catalog rows for the four new fields in GAPS.md. Found by review, pre-existing: duplicate ids `hospitality-management` and `search-and-rescue-basics` in catalog.csv, and 128 older CIP codes that disagree with the CIP map (next week's first job).
