@@ -32,13 +32,13 @@ Columns in the coverage files:
 
 | List | Careers | Covered by a live field ladder | Covered once a catalogued ladder is written | Needs a new field ladder |
 |---|---:|---:|---:|---:|
-| O*NET-SOC 30.0 | 1,016 | 323 (32%) | 471 (46%) | 222 (22%) |
-| ESCO | 3,043 | 957 (31%) | 1,316 (43%) | 770 (25%) |
-| Registered Apprenticeship | 1,468 | 427 (29%) | 727 (50%) | 314 (21%) |
-| NCCER, Red Seal, SkillsUSA | 205 | 75 (37%) | 108 (53%) | 22 (11%) |
-| Trade schools and building trades | 151 | 45 (30%) | 82 (54%) | 24 (16%) |
+| O*NET-SOC 30.0 | 1,016 | 849 (84%) | 146 (14%) | 21 (2%) |
+| ESCO | 3,043 | 2,525 (83%) | 440 (14%) | 78 (3%) |
+| Registered Apprenticeship | 1,468 | 1,316 (90%) | 141 (10%) | 11 (1%) |
+| NCCER, Red Seal, SkillsUSA | 205 | 186 (91%) | 19 (9%) | 0 (0%) |
+| Trade schools and building trades | 151 | 131 (87%) | 19 (13%) | 1 (1%) |
 
-Writing the 106 catalogued field ladders that the gaps point to, plus 60 new field ladders, brings every career
+Writing the 52 catalogued field ladders that the gaps point to, plus 4 new field ladders, brings every career
 in every list to `covered`. The ranked order is in `GAPS.md`.
 
 ## Sources

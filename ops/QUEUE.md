@@ -191,6 +191,26 @@ C8. [x] building-inspection (field, Trades & making; catalog priority 3, next in
 
 C9. [x] diesel-and-heavy-equipment-mechanics (field, Trades & making; catalog priority 3, next in catalog order after building-inspection, taken by the Ladder Factory when the queue ran out, 13 Dec). Diesel and Heavy Equipment Mechanics: bus and truck mechanics and diesel engine specialists (49-3031), mobile heavy equipment mechanics (49-3042), farm equipment mechanics (49-3041). Draft 1.0.0, 11 rungs, 57 can-dos; trucks and buses, construction and mining equipment, and farm equipment paths from rung 70; first job at 50 (lube technician, apprentice diesel technician, shop helper; ASE Entry-Level truck tests, SkillsUSA, AED Foundation); EPA 609 and qualified brake inspector at 60; RAPIDS 0124/0336 completion and Red Seal (Heavy Duty Equipment Technician, Truck and Transport Mechanic, Agricultural Equipment Technician) at 70; ASE Master Medium-Heavy Truck at 80; ASE L2 at 90; Land- und Baumaschinenmechatronikermeister at 100; existing icon; ten new or adapted Safety Gates held for Jordan (Order 7 non-farm; farm choice included), six entries reuse ratified wording; Independent Review PASS WITH FIXES after one resubmit (docs/reviews/diesel-and-heavy-equipment-mechanics.md). Follow-ups: Automotive Technology puts its completed apprenticeship at 80 (here 70); add a Red Seal route at 80-head-1; journey-level technician to review rungs 50–80 and the rung 90 field-service gate.
 
+C10. [ ] counseling-and-social-work (field, Health & care; catalog priority 3). Counseling and Social Work. Reason: ranked by remaining coverage gap (catalog/coverage/GAPS.md rank 1, score 128: 20 O*NET, 62 ESCO and 6 apprenticeship or trade titles with no live field ladder). Ranked by Catalog & Taxonomy, 13 Dec 2026.
+
+C11. [ ] energy-systems (field, Technology; catalog priority 3). Energy Systems. Reason: ranked by remaining coverage gap (catalog/coverage/GAPS.md rank 2, score 89: 13 O*NET, 29 ESCO and 17 apprenticeship or trade titles with no live field ladder). Ranked by Catalog & Taxonomy, 13 Dec 2026.
+
+C12. [ ] military-service (field, Public safety & law; catalog priority 3). Military Service and Leadership. Reason: ranked by remaining coverage gap (catalog/coverage/GAPS.md rank 3, score 87: 19 O*NET, 21 ESCO and 9 apprenticeship or trade titles with no live field ladder). Ranked by Catalog & Taxonomy, 13 Dec 2026.
+
+C13. [ ] public-administration (field, Leadership & service; catalog priority 3). Public Administration. Reason: ranked by remaining coverage gap (catalog/coverage/GAPS.md rank 5, score 66: 3 O*NET, 54 ESCO and 3 apprenticeship or trade titles with no live field ladder). Ranked by Catalog & Taxonomy, 13 Dec 2026.
+
+C14. [ ] mechatronics (field, Technology; catalog priority 3). Mechatronics and Automation. Reason: ranked by remaining coverage gap (catalog/coverage/GAPS.md rank 6, score 55: 3 O*NET, 8 ESCO and 30 apprenticeship or trade titles with no live field ladder). Ranked by Catalog & Taxonomy, 13 Dec 2026.
+
+C15. [ ] medical-laboratory-science (field, Health & care; catalog priority 3). Medical Laboratory Science. Reason: ranked by remaining coverage gap (catalog/coverage/GAPS.md rank 7, score 34: 6 O*NET, 9 ESCO and 6 apprenticeship or trade titles with no live field ladder). Ranked by Catalog & Taxonomy, 13 Dec 2026.
+
+C16. [ ] industrial-engineering (field, Technology; catalog priority 3). Industrial Engineering. Reason: ranked by remaining coverage gap (catalog/coverage/GAPS.md rank 8, score 33: 5 O*NET, 16 ESCO and 2 apprenticeship or trade titles with no live field ladder). Ranked by Catalog & Taxonomy, 13 Dec 2026.
+
+C17. [ ] nonprofit-and-community-service (field, Leadership & service; catalog priority 3). Nonprofit and Community Service. Reason: ranked by remaining coverage gap (catalog/coverage/GAPS.md rank 9, score 31: 4 O*NET, 17 ESCO and 2 apprenticeship or trade titles with no live field ladder). Ranked by Catalog & Taxonomy, 13 Dec 2026.
+
+C18. [ ] mining-engineering (field, Technology; catalog priority 3). Mining Engineering. Reason: ranked by remaining coverage gap (catalog/coverage/GAPS.md rank 10, score 29: 2 O*NET, 23 ESCO and 0 apprenticeship or trade titles with no live field ladder). Ranked by Catalog & Taxonomy, 13 Dec 2026.
+
+C19. [ ] power-line-work (field, Trades & making; catalog priority 3). Power Line Work. Reason: ranked by remaining coverage gap (catalog/coverage/GAPS.md rank 11, score 29: 2 O*NET, 6 ESCO and 11 apprenticeship or trade titles with no live field ladder). Ranked by Catalog & Taxonomy, 13 Dec 2026.
+
 ## Protocol work
 
 1. [~] **The First Rungs app, a minimal reference app (parent and mentor sides):** spec docs/FAMILY-APP.md, learner record and parent checks docs/LEARNER-RECORD.md (Jordan, 5 Dec). Jordan ruled 6 Dec that it is a minimal reference app: it shows the protocols working end to end and leaves everything else to apps built on First Rungs (docs/FAMILY-APP.md section 1). Order of work in docs/FAMILY-APP.md section 10. Claimed by the app thread.
