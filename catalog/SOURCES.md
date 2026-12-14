@@ -52,3 +52,7 @@ coe.int CEFR global scale · usskiandsnowboard.org · abrsm.org · redcross.org 
 
 ## Not opened
 Rows marked "not opened" in reference-standards.csv (JLPT, TOPIK, RAD, Red Cross swim/first aid, AHA, NOLS, USTA, USGA, USA Gymnastics, US Figure Skating, PADI): URL and levels from general knowledge; verify when that ladder is built.
+| NCES CIP 2020, CIPCode2020.csv (official download) | https://nces.ed.gov/ipeds/cipcode/Files/CIPCode2020.csv | Diff of coverage/cip-coverage.csv (no differences) and every six-digit CIP code in catalog.csv (13 Dec 2026) |
+| Apprenticeship.gov, bulletin index CSV export | https://www.apprenticeship.gov/about-us/legislation-regulations-guidance/bulletins | No occupation bulletin after 2027-21 (13 Dec 2026) |
+| DOL OA bulletins 2020-58, 2022-59, 2023-11, 2023-41, 2023-47, 2023-104, 2024-08, 2024-23, 2024-83, 2024-98, 2024-106, 2024-123, 2024-134, 2024-142, 2025-62, 2025-92, 2025-118, 2026-22, 2026-64 | links in coverage/apprenticeship-bulletins.csv | RAPIDS and O*NET-SOC codes (13 Dec 2026) |
+| Council of Europe CEFR level descriptions; FCC Amateur Radio operator class; NAR HPR certification; OSHA Outreach Training Program; American Red Cross Lifeguarding | URLs in reference-standards.csv | url_checked of the formerly blocked rows (13 Dec 2026) |
