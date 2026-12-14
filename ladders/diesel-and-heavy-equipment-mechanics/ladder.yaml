@@ -1,0 +1,291 @@
+id: diesel-and-heavy-equipment-mechanics
+name: Diesel and Heavy Equipment Mechanics
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Keeping trucks, buses, tractors and construction, mining and farm machines
+  running as a trade: from a first walk-around check beside an adult, through
+  oil, filters and grease, stored energy, batteries and a school or college
+  diesel program, to a first shop job, apprentice work on air brakes,
+  hydraulics and heavy tires, journey-level repair of the whole machine, and
+  at the top leading a heavy equipment service business, solving the faults
+  no one else can and training apprentices to journey level.
+why_it_matters: >
+  Freight, food, buildings, roads, mines and farms all depend on diesel
+  trucks and machines that start every morning and stop when they must, and a
+  skipped brake check or a careless hydraulic repair can kill. Telematics,
+  remote diagnostics and predictive-maintenance software now flag many faults
+  before anyone opens a hood, so the technicians who climb are the ones who
+  can test what the software suggests, repair heavy machines safely with
+  their own hands and teach the next technicians.
+workforce_entry:
+  rung: 50
+  roles: [lube technician, apprentice diesel technician, shop helper]
+  basis:
+    method: job-data
+    note: >-
+      Bus and truck mechanics, mobile heavy equipment mechanics and farm
+      equipment mechanics are O*NET Job Zone 3: a high school diploma and
+      career training, an associate degree or an apprenticeship, which is
+      the set rung 50 completes (entry-level truck tests or a program's end
+      tests, a preventive maintenance inspection under a technician, honest
+      records and a safe bay). In non-farm jobs (a dealer, fleet,
+      contractor or repair shop), federal youth-labor rules keep every
+      minor from servicing or repairing cranes, hoists, forklifts,
+      backhoes, front-end loaders and skid-steer loaders (Hazardous
+      Occupations Order 7, no apprentice exemption), so many equipment
+      employers hire adults; hired farm work falls under separate farm
+      rules that bind only younger teens, and First Rungs keeps the same
+      limit there by its own choice. The ladder states no ages. Repairing brakes, hydraulics and heavy
+      tires as an apprentice is rung 60.
+    sources:
+      - title: Bus and Truck Mechanics and Diesel Engine Specialists (49-3031.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/49-3031.00
+      - title: Mobile Heavy Equipment Mechanics, Except Engines (49-3042.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/49-3042.00
+      - title: Entry-Level Certification
+        publisher: ASE Education Foundation
+        url: https://www.aseeducationfoundation.org/schools/entry-level/
+who_masters:
+  summary: >
+    People who master diesel and heavy equipment work tend to think through
+    what a stopped machine can still do before they reach into it, stay with
+    a hard fault until the evidence explains it, finish the repair a fleet,
+    farm or job site is waiting on, and check each step against the maker's
+    procedure. The work is hands-on and methodical, and it rewards an
+    employer who backs the technician with good tools and training, room to
+    work independently, and steady conditions earned through skill. Each of
+    these habits is practised on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner names what a parked machine can still release and refuses to go under anything not blocked, at rung 40 lowers every load before fitting a gauge, and at rung 60 cages a spring brake before touching the chamber.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 40 the learner proves a circuit fault with readings instead of swapping parts, at rung 70 tracks a derate to its cause, and at rung 80 finds the intermittent network faults that take repeated, careful testing.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner keeps a machine's service log for a whole season, at rung 50 writes every defect on the work order, and at rung 70 owns a comeback until it is fixed.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner writes down what a walk-around finds, at rung 60 checks brake adjustment after every job, and at rung 70 records each measurement and torque in an engine overhaul.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 50 the learner writes an honest work order, at rung 60 signs off only what they checked themselves, and at rung 80 refuses to release an unsafe truck or machine and explains why.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [49-3031.00, 49-3042.00, 49-3041.00, 49-3043.00, 49-9041.00, 49-1011.00]
+scope: >
+  The diesel and heavy equipment technician's trade: inspection and
+  preventive maintenance; diesel engines, fuel injection and exhaust
+  aftertreatment; powertrains, final drives and undercarriage; air and
+  hydraulic brakes; mobile hydraulics and electrohydraulic controls;
+  electrical and electronic systems, networks and machine guidance; heating
+  and air conditioning; tires and wheels; failure analysis; leading a shop
+  floor, field service and a service business; and training apprentices. It
+  covers on-highway trucks and buses, construction and mining equipment, and
+  farm machines. Rungs 0 to 60 are shared; from rung 70 the main hands
+  can-do names three paths (trucks and buses, construction and mining
+  equipment, farm equipment) and the mentor checks the path practised.
+  Neighbours: cars and light trucks belong to Automotive Technology; small
+  gasoline engines and outdoor power equipment to Small Engine Repair (which
+  reaches compact diesels and hydraulic drives at its own 80); running the
+  machines to Heavy Equipment Operation (here the learner moves a machine
+  only to test a repair); welding as a trade to Welding; plant machinery to
+  Industrial Maintenance; refrigeration as a trade to HVAC and
+  Refrigeration; driving as a job to the transportation ladders. Farm Shop
+  and Machinery (skill ladder) is the beginner step for farm machines and
+  points here for diesel overhauls, hydraulic repair and electronic
+  diagnostics. Rungs 0 to 20 are home, farm and club work beside an adult,
+  with the machine shut down; rung 30 adds jacks and stands and 12-volt
+  batteries; rung 40 is a school, college or pre-apprenticeship program
+  with gates for lifts, high-pressure fuel and hydraulic testing; rung 50 is
+  the first paid job; from rung 60 air brakes, hydraulic repair and heavy
+  lifting are for adults or registered apprentices, and truck and machine
+  tires and rims are for adults only; from rung 70 moving or road-testing a
+  vehicle or machine is for adults only; high-voltage systems on electrified
+  trucks, buses and machines are never touched below rung 80, and no rung
+  teaches work on an energized high-voltage system. Federal youth-labor
+  rules keep younger teens out of most repair-shop work and, in non-farm
+  jobs (a dealer, fleet, contractor or repair shop), keep every minor from
+  operating, tending, servicing or repairing cranes, hoists, forklifts and
+  other high-lift trucks, which include backhoes, front-end loaders and
+  skid-steer loaders, and aerial lifts (Hazardous Occupations Order 7, no
+  apprentice exemption). Hired farm work falls under separate farm rules
+  (29 CFR 570.71) that bind only younger teens; First Rungs goes further
+  and keeps the same limit for minors in hired farm work too. The stricter
+  of federal and state rules always applies. Telematics, remote diagnostics and predictive-maintenance
+  software now flag many faults; the upper can-dos ask the learner to test,
+  judge and choose those tools rather than follow them. Calibration: 100 is
+  master level, a master technician who leads a heavy equipment, truck or
+  farm machinery service business or department, solves networked faults
+  others could not, plans and commissions additions to machines and trains
+  apprentices (in Germany the Land- und Baumaschinenmechatronikermeister,
+  whose 2024 examination regulation sets a sixteen-hour master project on
+  two systems of networked machines, a technical interview, a four-hour
+  situational task and business, customer and trainer parts). Journey level
+  sits at 70 (a completed Diesel Mechanic, RAPIDS 0124, or Construction
+  Equipment Mechanic, RAPIDS 0336, registered apprenticeship; Red Seal Heavy
+  Duty Equipment Technician, Truck and Transport Mechanic or Agricultural
+  Equipment Technician; several ASE T-series certifications). ASE Master
+  Medium-Heavy Truck Technician status (T2 to T8) sits at 80, as Automotive
+  Technology places ASE Master Automobile Technician at its 80: ASE uses
+  "Master" for this journey-level status; the ladder's own master level is
+  rung 100. Beyond 100 (a note, not a rung): a maker's field service
+  engineer or product support lead, a fleet maintenance director, owning a
+  multi-branch dealer or repair business, and teaching diesel technology.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [farm-mechanics, small-engine-repair]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Farm Mechanics merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/farm-mechanics/
+    note: About this rung for its farm shop, tool care and machine maintenance knowledge. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Agricultural Technology and Mechanical Systems career development event (team member)
+    issuer: National FFA Organization
+    rung: 40
+    url: https://www.ffa.org/participate/cdes/agricultural-technology/
+    note: About this rung for a team member who has prepared for the event's machinery, power and electrical areas in a school agriculture program. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: OSHA 10-Hour General Industry card
+    issuer: U.S. Department of Labor, OSHA Outreach Training Program
+    rung: 40
+    url: https://www.osha.gov/training/outreach
+    note: About rungs 40 and 50; supporting evidence for the rung 50 Safety Gate. OSHA says outreach training is not a certification. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: ASE Entry-Level Certification (Medium/Heavy Truck tests)
+    issuer: ASE Education Foundation
+    rung: 50
+    url: https://www.aseeducationfoundation.org/schools/entry-level/
+    note: About this rung for a student who passes the inspection, maintenance and minor repair test and at least one system test; a single system test shows readiness for rung 40 work in that area. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: SkillsUSA Diesel Equipment Technology (state or national competitor)
+    issuer: SkillsUSA
+    rung: 50
+    url: https://www.skillsusa.org/
+    note: About this rung for a high school or college competitor; a national medalist shows some rung 60 work. The contest page refused automated requests, so its stations are not described here. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Graduate of an AED Foundation accredited heavy equipment technician program
+    issuer: The AED Foundation (accreditation)
+    rung: 50
+    url: https://www.aedfoundation.org/
+    note: About this rung for a certificate or diploma graduate; an associate degree graduate with dealer internships reaches toward rung 60. ASE Education Foundation accredited truck programs sit at the same place. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Section 609 motor vehicle air-conditioning technician certification
+    issuer: EPA-approved training and testing programs (U.S. Environmental Protection Agency)
+    rung: 60
+    url: https://www.epa.gov/mvac/section-609-technician-training-and-certification-programs
+    note: Required before anyone services motor vehicle air conditioning for pay, cabs of trucks and machines included. Mapped to rung 60, as on Automotive Technology; a learner may earn it earlier. Proposal until a maintainer confirms.
+  - credential: Qualified brake inspector (49 CFR 396.25)
+    issuer: The motor carrier or employer, under Federal Motor Carrier Safety Administration rules
+    rung: 60
+    url: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-396/section-396.25
+    note: About this rung; a motor carrier may let only a qualified brake inspector be responsible for brake work on its commercial vehicles, qualified by a recognised apprenticeship or training program, a state or provincial certificate, or at least a year of training and experience. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: ASE Medium-Heavy Truck certifications in several areas (T2 to T8)
+    issuer: National Institute for Automotive Service Excellence (ASE)
+    rung: 70
+    url: https://ase.com/tests/t1-t8/
+    note: About this rung for a technician certified in several areas, such as diesel engines (T2), brakes (T4), electrical and electronic systems (T6) and preventive maintenance inspection (T8). Certification needs a test and work experience. Proposal until the issuer or a maintainer confirms.
+  - credential: Completed registered apprenticeship, Diesel Mechanic (RAPIDS 0124) or Construction Equipment Mechanic (RAPIDS 0336)
+    issuer: U.S. Department of Labor or a state apprenticeship agency
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026), as on Boilermaking and Structural Ironworking. Proposal until a maintainer confirms.
+  - credential: Red Seal Heavy Duty Equipment Technician
+    issuer: Red Seal Program (Canadian Council of Directors of Apprenticeship)
+    rung: 70
+    url: https://red-seal.ca/eng/trades/heavy-duty-equip-tech.shtml
+    note: About this rung; the interprovincial journeyperson standard for technicians who keep construction, forestry, mining and other heavy machines working, in the shop and in the field. Proposal until a maintainer confirms.
+  - credential: Red Seal Truck and Transport Mechanic
+    issuer: Red Seal Program (Canadian Council of Directors of Apprenticeship)
+    rung: 70
+    url: https://red-seal.ca/eng/trades/truck-transp-mech.shtml
+    note: About this rung, on the trucks and buses path. Proposal until a maintainer confirms.
+  - credential: Red Seal Agricultural Equipment Technician
+    issuer: Red Seal Program (Canadian Council of Directors of Apprenticeship)
+    rung: 70
+    url: https://red-seal.ca/eng/trades/agri-equip-tech.shtml
+    note: About this rung, on the farm equipment path. Proposal until a maintainer confirms.
+  - credential: ASE Master Medium-Heavy Truck Technician (T2 to T8)
+    issuer: National Institute for Automotive Service Excellence (ASE)
+    rung: 80
+    url: https://ase.com/tests/t1-t8/
+    note: Experienced journey level, matched to Automotive Technology's placement of ASE Master Automobile Technician at its 80. ASE's T1 to T8 page states that Master Medium-Heavy Truck Technician status needs certification in T2 to T8 and that T1 (gasoline engines) is not required. ASE uses "Master" for this status; the ladder's own master level is rung 100. Proposal until the issuer or a maintainer confirms.
+  - credential: ASE L2 Electronic Diesel Engine Diagnosis Specialist
+    issuer: National Institute for Automotive Service Excellence (ASE)
+    rung: 90
+    url: https://www.onetonline.org/link/certinfo/13183-C
+    note: About this rung for advanced electronic diesel engine diagnosis; the link is O*NET's certification record, since ase.com refuses automated link checks. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Land- und Baumaschinenmechatronikermeister/Land- und Baumaschinenmechatronikermeisterin (master agricultural and construction machinery mechatronics technician)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/landbaumechmstrv/BJNR1150A0024.html
+    note: About this rung; the master examination regulation of 9 September 2024 (in force 1 August 2025) sets a sixteen-hour master project on a simulated customer order (planning, diagnosing and repairing or extending networked mechatronic machines on two systems, and checking and documenting), a technical interview of up to half an hour, a four-hour situational task on systems not used in the project, written parts on customer needs, service delivery and business management, and business, law and trainer qualification. Proposal until a maintainer confirms.
+sources:
+  - title: Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Land- und Baumaschinenmechatroniker-Handwerk (LandBauMechMstrV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/landbaumechmstrv/BJNR1150A0024.html
+    used_for: defining rung 100 (master project on two systems of networked machines, technical interview, situational task, customer, service and business parts); rungs 90 and 100 business and training can-dos; no text reused
+  - title: Heavy Duty Equipment Technician (trade description)
+    publisher: Red Seal Program
+    url: https://red-seal.ca/eng/trades/heavydutyequiptech/description.shtml
+    used_for: rung 70 journey level and the scope (mobile and stationary heavy equipment, field service, many brands, electrified equipment arriving, safety as a priority)
+  - title: Truck and Transport Mechanic; Agricultural Equipment Technician
+    publisher: Red Seal Program
+    url: https://red-seal.ca/eng/trades/truck-transp-mech.shtml
+    used_for: rung 70 paths (trucks and buses; farm equipment)
+  - title: Medium-Heavy Truck certification tests (T1 to T8)
+    publisher: National Institute for Automotive Service Excellence (ASE)
+    url: https://ase.com/tests/t1-t8/
+    used_for: rungs 70 and 80 (test areas; Master Medium-Heavy Truck Technician status means T2 to T8, T1 not required; tests plus work experience)
+  - title: Electronic Diesel Engine Diagnosis Specialist (L2) certification record
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/certinfo/13183-C
+    used_for: rung 90
+  - title: Entry-Level Certification
+    publisher: ASE Education Foundation
+    url: https://www.aseeducationfoundation.org/schools/entry-level/
+    used_for: rung 50 (student tests in truck inspection, maintenance and minor repair and system areas)
+  - title: The AED Foundation
+    publisher: The AED Foundation (Associated Equipment Distributors)
+    url: https://www.aedfoundation.org/
+    used_for: rungs 40 and 50 (accredited college heavy equipment technician programs)
+  - title: Bus and Truck Mechanics and Diesel Engine Specialists (49-3031.00); Mobile Heavy Equipment Mechanics, Except Engines (49-3042.00); Farm Equipment Mechanics and Service Technicians (49-3041.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/49-3031.00
+    used_for: scope and the first job (Job Zone 3, tasks of the three occupations); rungs 50 to 70
+  - title: 29 CFR 570.58, Occupations involved in the operation of power-driven hoisting apparatus (Order 7)
+    publisher: U.S. Government Publishing Office (eCFR)
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.58
+    used_for: the rung 50 and 60 gates (in non-farm employment, minors barred from operating, tending, servicing, repairing or disassembling cranes, hoists, forklifts and other high-lift trucks, which include backhoes, front-end loaders and skid-steer loaders, and from manlifts including aerial lifts and bucket trucks; no apprentice exemption)
+  - title: 29 CFR 1910.177, Servicing multi-piece and single piece rim wheels
+    publisher: U.S. Government Publishing Office (eCFR)
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-N/section-1910.177
+    used_for: the rung 60 tire and rim gate (training, deflation, restraining devices, trajectory, no heat or hammering)
+  - title: 49 CFR 396.25, Qualifications of brake inspectors; 49 CFR 396.19, Inspector qualifications
+    publisher: U.S. Government Publishing Office (eCFR)
+    url: https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-396/section-396.25
+    used_for: rung 60 credential and the air brake gate; rungs 50 and 90 inspection can-dos
+  - title: Section 609 technician training and certification programs
+    publisher: U.S. Environmental Protection Agency
+    url: https://www.epa.gov/mvac/section-609-technician-training-and-certification-programs
+    used_for: rung 60 credential
+  - title: Farm Mechanics merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/farm-mechanics/
+    used_for: rungs 0 to 20 (farm machines, shop tools and maintenance); no wording reused
+  - title: Agricultural Technology and Mechanical Systems career development event
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cdes/agricultural-technology/
+    used_for: rung 40
+license: CC-BY-4.0
