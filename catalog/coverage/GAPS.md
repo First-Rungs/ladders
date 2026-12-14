@@ -47,16 +47,16 @@ with a score under 6 may be better handled by widening a nearby ladder's scope; 
 | 35 | Biomedical Engineering (`biomedical-engineering`) | Write the catalogued ladder | 11 | 2 | 5 | 0 |
 | 36 | Chemical Engineering (`chemical-engineering`) | Write the catalogued ladder | 11 | 1 | 6 | 2 |
 | 37 | Event Planning (`event-planning`) | Write the catalogued ladder | 10 | 1 | 6 | 1 |
-| 38 | Philosophy and Religious Studies (`philosophy-and-religious-studies`) | Write the catalogued ladder | 9 | 1 | 6 | 0 |
-| 39 | Scuba and Diving (`scuba-and-diving`) | Write the catalogued ladder | 9 | 1 | 4 | 1 |
+| 38 | Scuba and Diving (`scuba-and-diving`) | Write the catalogued ladder | 10 | 1 | 4 | 2 |
+| 39 | Philosophy and Religious Studies (`philosophy-and-religious-studies`) | Write the catalogued ladder | 9 | 1 | 6 | 0 |
 | 40 | Locksmithing (`locksmithing`) | Write the catalogued ladder | 8 | 1 | 1 | 3 |
 | 41 | Computer Hardware Engineering (`computer-hardware-engineering`) | Write the catalogued ladder | 6 | 1 | 3 | 0 |
 | 42 | Microbiology (`microbiology`) | Write the catalogued ladder | 6 | 1 | 2 | 1 |
-| 43 | Actuarial Science (`actuarial-science`) | Write the catalogued ladder | 5 | 1 | 2 | 0 |
-| 44 | Court Reporting and Captioning (`court-reporting`) | Add a new field ladder | 5 | 1 | 2 | 0 |
-| 45 | E-commerce (`e-commerce`) | Write the catalogued ladder | 5 | 1 | 1 | 1 |
-| 46 | Landscape Architecture (`landscape-architecture`) | Write the catalogued ladder | 5 | 1 | 2 | 0 |
-| 47 | Technical Writing (`technical-writing`) | Write the catalogued ladder | 5 | 1 | 2 | 0 |
+| 43 | Technical Writing (`technical-writing`) | Write the catalogued ladder | 6 | 1 | 2 | 1 |
+| 44 | Actuarial Science (`actuarial-science`) | Write the catalogued ladder | 5 | 1 | 2 | 0 |
+| 45 | Court Reporting and Captioning (`court-reporting`) | Add a new field ladder | 5 | 1 | 2 | 0 |
+| 46 | E-commerce (`e-commerce`) | Write the catalogued ladder | 5 | 1 | 1 | 1 |
+| 47 | Landscape Architecture (`landscape-architecture`) | Write the catalogued ladder | 5 | 1 | 2 | 0 |
 | 48 | Wildland Fire (`wildland-fire`) | Write the catalogued ladder | 5 | 1 | 0 | 2 |
 | 49 | Cultural Studies (`cultural-studies`) | Write the catalogued ladder | 4 | 1 | 1 | 0 |
 | 50 | Digital Forensics (`digital-forensics`) | Write the catalogued ladder | 4 | 1 | 1 | 0 |

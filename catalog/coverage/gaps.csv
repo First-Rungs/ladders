@@ -36,16 +36,16 @@ rank,action,ladder_id,name,score,onet_soc,esco,apprenticeship,crafts,trade_schoo
 35,write-planned,biomedical-engineering,Biomedical Engineering,11,2,5,0,0,0,17-2031;49-9062,Bioengineers and Biomedical Engineers; Medical Equipment Repairers
 36,write-planned,chemical-engineering,Chemical Engineering,11,1,6,2,0,0,17-2041,Chemical Engineers
 37,write-planned,event-planning,Event Planning,10,1,6,1,0,0,13-1121,"Meeting, Convention, and Event Planners"
-38,write-planned,philosophy-and-religious-studies,Philosophy and Religious Studies,9,1,6,0,0,0,25-1126,"Philosophy and Religion Teachers, Postsecondary"
-39,write-planned,scuba-and-diving,Scuba and Diving,9,1,4,0,0,1,49-9092,Commercial Divers
+38,write-planned,scuba-and-diving,Scuba and Diving,10,1,4,1,0,1,49-9092,Commercial Divers
+39,write-planned,philosophy-and-religious-studies,Philosophy and Religious Studies,9,1,6,0,0,0,25-1126,"Philosophy and Religion Teachers, Postsecondary"
 40,write-planned,locksmithing,Locksmithing,8,1,1,2,0,1,49-9094,Locksmiths and Safe Repairers
 41,write-planned,computer-hardware-engineering,Computer Hardware Engineering,6,1,3,0,0,0,17-2061,Computer Hardware Engineers
 42,write-planned,microbiology,Microbiology,6,1,2,1,0,0,19-1022,Microbiologists
-43,write-planned,actuarial-science,Actuarial Science,5,1,2,0,0,0,15-2011,Actuaries
-44,new-field,court-reporting,Court Reporting and Captioning,5,1,2,0,0,0,27-3092,Court Reporters and Simultaneous Captioners
-45,write-planned,e-commerce,E-commerce,5,1,1,1,0,0,13-1199,Online Merchants
-46,write-planned,landscape-architecture,Landscape Architecture,5,1,2,0,0,0,17-1012,Landscape Architects
-47,write-planned,technical-writing,Technical Writing,5,1,2,0,0,0,27-3042,Technical Writers
+43,write-planned,technical-writing,Technical Writing,6,1,2,1,0,0,27-3042,Technical Writers
+44,write-planned,actuarial-science,Actuarial Science,5,1,2,0,0,0,15-2011,Actuaries
+45,new-field,court-reporting,Court Reporting and Captioning,5,1,2,0,0,0,27-3092,Court Reporters and Simultaneous Captioners
+46,write-planned,e-commerce,E-commerce,5,1,1,1,0,0,13-1199,Online Merchants
+47,write-planned,landscape-architecture,Landscape Architecture,5,1,2,0,0,0,17-1012,Landscape Architects
 48,write-planned,wildland-fire,Wildland Fire,5,1,0,2,0,0,33-2022,Forest Fire Inspectors and Prevention Specialists
 49,write-planned,cultural-studies,Cultural Studies,4,1,1,0,0,0,25-1062,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary"
 50,write-planned,digital-forensics,Digital Forensics,4,1,1,0,0,0,15-1299,Digital Forensics Analysts
