@@ -1,0 +1,284 @@
+id: counseling-and-social-work
+name: Counseling and Social Work
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Helping people and families through hard times and connecting them to what
+  they need: from listening to a friend and getting a trusted adult, through
+  inclusion, mental health literacy, peer-helper training and volunteering
+  under staff, to supervised work in human services and field education, and
+  at the top practising as a licensed master's-level social worker or
+  counselor who assesses, plans, intervenes, evaluates services and handles
+  hard ethical cases well.
+why_it_matters: >
+  Social workers and counselors are there when a family loses its home, a
+  child is unsafe, a student is in crisis or someone is fighting addiction,
+  and the need for them is growing. Software now screens, schedules, finds
+  resources and drafts notes, so the people who climb this field are the ones
+  who can build trust, judge risk, weigh a client's own choices against
+  safety and the law, and change the services and policies that shape
+  people's lives.
+who_masters:
+  summary: >
+    People who master counseling and social work tend to notice what each
+    person needs and to reach out warmly, while staying honest about what
+    they see and what help can do. They usually keep a hopeful, steady manner
+    when progress is slow or setbacks come, and they work closely with
+    families, colleagues and other services. The rungs build each of these
+    habits through practice, from listening to a friend to carrying a
+    caseload under supervision.
+  habits:
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: The learner names feelings on faces at rung 0, says back what a friend feels at rung 10, notices a struggling friend at rung 20, assesses a client's needs with the client at rung 70 and fits the work to each client's culture and history at rung 90.
+    - habit: Being straightforward
+      work_style: 1.D.2.b
+      how_it_grows: The learner explains why some secrets must go to an adult at rung 10, writes notes that separate what they saw from what they think at rung 60, takes dilemmas to supervision at rung 70 and states the limits of the evidence at rung 100.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: The learner reflects on how volunteering changed their views at rung 40, plans how they look after themselves when helping gets heavy at rung 50, takes their own reactions to supervision at rung 80 and keeps advocating for change at rung 100.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: Including a left-out classmate at rung 20 and volunteering with a community organization at rung 30 grow into helping clients reach services at rung 60 and leading groups at rung 90.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: Joining service projects adults run at rung 20 and working under staff at rungs 30 and 40 lead to supervised field work at rungs 70 to 90 and to changing an agency's practice with clients and colleagues at rung 100.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [21-1014.00, 21-1021.00, 21-1011.00, 21-1013.00, 21-1012.00, 21-1093.00, 21-1022.00, 21-1023.00]
+workforce_entry:
+  rung: 60
+  roles: [social and human service assistant, case aide, behavioral health technician]
+  basis:
+    method: job-data
+    note: >-
+      Social and human service assistants, the field's paid entry role, are
+      usually hired with a high school diploma and trained on the job, often
+      after a background check and sometimes with a driving licence; employers
+      that can choose prefer some college in human services, social science or
+      psychology. Rung 60 is that role worked as an adult under a qualified
+      supervisor. Social workers, counselors and therapists themselves enter
+      with a degree and field education, at rungs 70 to 100.
+    sources:
+      - title: Social and human service assistants, Occupational Outlook Handbook
+        publisher: U.S. Bureau of Labor Statistics
+        url: https://www.bls.gov/ooh/community-and-social-service/social-and-human-service-assistants.htm
+      - title: "Social and Human Service Assistants (21-1093.00)"
+        publisher: O*NET OnLine
+        url: https://www.onetonline.org/link/summary/21-1093.00
+scope: >
+  Social work and counseling as helping professions, with four paths from
+  rung 80: children, families and schools (child, family and school social
+  work, child welfare, school counseling); mental health and family
+  counseling (clinical mental health counseling, marriage and family therapy,
+  mental health social work); substance use and recovery (addiction
+  counseling and substance use social work, peer recovery); and health,
+  rehabilitation and disability (healthcare social work, rehabilitation
+  counseling). Community and policy practice runs through every path from
+  rung 70. The entry roles the coverage lists send here (social and human
+  service assistants, case aides, behavioral health aides and technicians,
+  residential advisors and youth workers, career development technicians)
+  sit at rung 60. Three strands run through every rung: care for people
+  (listening, inclusion and, later, engagement and assessment); knowledge of
+  people and the systems around them (mental health literacy, then the
+  psychology, sociology, policy and law the professions require); and
+  service, from projects adults run through volunteering under staff to paid
+  supervised work, field education and licensed practice. Firm rule: the
+  learner never acts as anyone's counselor or caseworker outside a role and
+  a program that allow it. Rungs 0 to 50 are listening, kindness, inclusion,
+  mental health literacy, peer-helper training inside a program, and
+  volunteering under an organization's staff; no rung below 60 counsels,
+  assesses, diagnoses or manages anyone's case. Wellbeing rule: no rung
+  diagnoses, treats or gives clinical advice, and the rungs that touch
+  feelings or mental health say where a parent or caregiver goes for
+  professional help. Safety Gates: rung 30 (volunteering with a community
+  organization), rung 40 (volunteering where people receive care), rung 60
+  (first paid work with clients, as an adult), rungs 70 to 90 (field
+  education with clients in an accredited or approved program under a
+  qualified supervisor) and rung 100 (practice within the licence and the
+  law). Calibration: in the United States the base licence comes in two
+  steps, the bachelor's-level social work licence some states offer (rung
+  70) and the master's-level or associate licence after an accredited
+  master's degree and a national exam (rung 100). The independent clinical
+  licences (LCSW, LPC or LMHC, LMFT, advanced addiction credentials) need
+  two or more years of supervised practice after the master's degree, so
+  they sit beyond 100, like the full licence in the doctoral health fields.
+  Neighbouring ladders: Psychology owns psychological science and the
+  doctoral psychology professions (clinical, counseling, school and
+  neuropsychologists); Creative Arts Therapy owns art, music, dance, drama
+  and recreational therapy; Nursing and Medicine own clinical care,
+  psychiatric nursing and psychiatry; Teaching and Special Education own
+  teaching; Law owns legal advocacy; Pastoral Care and Volunteer Chaplaincy,
+  Religious Ministry and Faith Leadership own spiritual care; Probation and
+  corrections sit with Criminal Justice and Corrections; Nonprofit and
+  Community Service (catalogued) owns running community organizations.
+  Skill ladders that build these rungs: Disability Awareness (rung 20);
+  Crisis Line Volunteering (Trained Peer Helper and Mental Health First Aider
+  toward rung 30; its adult crisis counselor rung sits beside rung 60);
+  Mentoring, Family Caregiving, Parenting, Foster, Adoptive and Kinship
+  Parenting and CASA Advocacy (adult callings that give real practice with
+  families and lead into this field). Beyond 100 (a note, not a rung): the
+  independent clinical licence after supervised post-master's practice
+  (ASWB Clinical exam and LCSW; NCMHCE and LPC or LMHC; the national MFT
+  exam and LMFT; IC&RC Advanced Alcohol and Drug Counselor), supervisor
+  credentials, the licensed clinical mental health counselor registered
+  apprenticeship, specialty credentials (NASW, NBCC), doctoral study (DSW,
+  PhD) and leading an agency, a department or a program of field education.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [disability-awareness, crisis-line-volunteering, mentoring, community-volunteering, family-caregiving, psychology]
+  feeds: [psychology, nonprofit-and-community-service, casa-advocacy, foster-and-adoptive-parenting]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Disabilities Awareness merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/disabilities-awareness/
+    note: The inclusion strand of rung 20 (the catalog's youth source for this field). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: teen Mental Health First Aid (completion)
+    issuer: Mental Health First Aid USA (National Council for Mental Wellbeing)
+    rung: 30
+    url: https://mentalhealthfirstaid.org/organizations/teens/
+    note: A recognized youth training for helping peers and getting a friend to a trusted adult; the peer-helper can-do at rung 30. Proposal until a maintainer confirms.
+  - credential: Mental Health First Aid certification (adult course)
+    issuer: Mental Health First Aid USA (National Council for Mental Wellbeing)
+    rung: 60
+    url: https://mentalhealthfirstaid.org/
+    note: A common requirement or asset for entry roles in human services; signals part of rung 60 only. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in social work (BSW) from a CSWE-accredited program
+    issuer: Accredited universities (Council on Social Work Education accreditation)
+    rung: 70
+    url: https://www.cswe.org/accreditation/directory/
+    note: CSWE's Educational Policy and Accreditation Standards set nine competencies for generalist practice and at least 400 hours of field education for a BSW (opened). Proposal until a maintainer confirms.
+  - credential: ASWB Bachelors exam and the state's bachelor's-level social work licence, where the state offers one
+    issuer: Association of Social Work Boards; state social work boards
+    rung: 70
+    url: https://www.aswb.org/exam/
+    note: ASWB lists BSW graduation plus the Bachelors exam for this licence category (opened); not every state licenses at the bachelor's level. The base licence step that licensed fields place at 70 to 80. Proposal until a maintainer confirms.
+  - credential: Social Worker registered apprenticeship (RAPIDS 4022CB), completion
+    issuer: U.S. Department of Labor, Office of Apprenticeship
+    rung: 70
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202025-170%20New%20Apprenticeable%20Occupation%20Social%20Worker.docx
+    note: A competency-based apprenticeship approved in Bulletin 2025-170 (5 Sep 2025; O*NET 21-1029.00, competency based with a term of about two years and related instruction; opened). The bulletin ties no degree or licence to it; a state may still require a degree for the title or the licence. Proposal until a maintainer confirms.
+  - credential: Alcohol and Drug Counselor (ADC)
+    issuer: IC&RC, through its member boards
+    rung: 80
+    url: https://internationalcredentialing.org/icrc-credentials/credentials/
+    note: The substance use path. IC&RC asks for 300 hours of specific education, supervised work that shrinks with the degree held (6,000 hours with a high school diploma, 4,000 with a bachelor's, 2,000 with a master's) and its exam (opened). Earned after the supervised hours, so it sits at 80 for most learners. State titles differ. Proposal until a maintainer confirms.
+  - credential: Social worker registration in England, through an approved degree or the Social worker (integrated degree) apprenticeship
+    issuer: Social Work England; Skills England (apprenticeship standard ST0510)
+    rung: 80
+    url: https://skillsengland.education.gov.uk/apprenticeship-standards/st0510-v1-1
+    note: England qualifies social workers at bachelor's or master's level with supervised practice and registers them for practice that includes statutory child and adult work; placed at 80 as broader than a US bachelor's licence and short of master's depth. A comparator; proposal until a UK reviewer confirms.
+  - credential: Master's degree in social work (MSW) from a CSWE-accredited program
+    issuer: Accredited universities (Council on Social Work Education accreditation)
+    rung: 100
+    url: https://www.cswe.org/accreditation/directory/
+    note: Specialized practice and at least 900 hours of field education (CSWE standards, opened). Knowledge depth for rung 100; the rung also needs the licence and supervised practice on its page. Proposal until a maintainer confirms.
+  - credential: Master's degree in counseling from a CACREP-accredited program
+    issuer: Accredited universities (CACREP accreditation)
+    rung: 100
+    url: https://www.cacrep.org/directory/
+    note: Clinical mental health, school, marriage, couple and family, addiction, or clinical rehabilitation counseling; a practicum of at least 100 hours and an internship of 600 hours (CACREP standards, opened). Proposal until a maintainer confirms.
+  - credential: ASWB Masters exam and the state's master's-level social work licence (such as the LMSW)
+    issuer: Association of Social Work Boards; state social work boards
+    rung: 100
+    url: https://www.aswb.org/students/
+    note: MSW plus the Masters exam (ASWB, opened). Clinical practice under this licence stays under supervision; the Clinical exam and independent licence follow post-degree supervised experience and sit beyond 100. Proposal until a maintainer confirms.
+  - credential: National Counselor Examination and National Certified Counselor (NCC)
+    issuer: National Board for Certified Counselors
+    rung: 100
+    url: https://www.nbcc.org/certification/ncc
+    note: NBCC's eligibility policy (opened) waives the post-degree experience for graduates of CACREP-accredited programs, so a strong graduate can hold the NCC at 100; others need 3,000 supervised hours over two years. The NCE is also the exam many states use for the associate counselor licence. Proposal until a maintainer confirms.
+  - credential: Certified Rehabilitation Counselor (CRC)
+    issuer: Commission on Rehabilitation Counselor Certification
+    rung: 100
+    url: https://crccertification.com/crc-certification/
+    note: The health, rehabilitation and disability path; students in CACREP-accredited master's programs can apply under CRCC's student category (CRCC verification form found by search; the CRC page could not be opened in this draft). Proposal until a maintainer confirms.
+  - credential: State school counselor certification
+    issuer: State education agencies (listed by the American School Counselor Association)
+    rung: 100
+    url: https://www.schoolcounselor.org/About-School-Counseling/State-Requirements-Programs
+    note: The children, families and schools path; states set the master's and internship requirements. Proposal until a maintainer confirms.
+sources:
+  - title: Educational Policy and Accreditation Standards (2022 EPAS)
+    publisher: Council on Social Work Education
+    url: https://www.cswe.org/sites/default/files/2026-07/2022_EPAS.pdf
+    used_for: rungs 70 to 100 (nine social work competencies; generalist practice at the bachelor's level and specialized practice at the master's level; at least 400 field hours for the BSW and 900 for the MSW); no wording reused
+  - title: Accreditation standards
+    publisher: Council on Social Work Education
+    url: https://www.cswe.org/accreditation/policies-process/2022epas/
+    used_for: rungs 70 to 100 (the standards in force for accredited programs)
+  - title: Becoming a licensed social worker
+    publisher: Association of Social Work Boards
+    url: https://www.aswb.org/students/
+    used_for: rungs 70 and 100 and Beyond 100 (Bachelors, Masters, Advanced Generalist and Clinical exam categories and their eligibility; post-degree supervised experience for independent practice)
+  - title: Section 4, professional practice (2024 standards)
+    publisher: CACREP
+    url: https://www.cacrep.org/section-4-professional-practice/
+    used_for: rungs 80 to 100 (practicum of at least 100 hours with 40 of direct service; internship of 600 hours with 240 of direct service; weekly individual and group supervision)
+  - title: National Certified Counselor certification eligibility policy
+    publisher: National Board for Certified Counselors
+    url: https://nbcc.org/assets/policies/ncc_certification_eligibility_policy.pdf
+    used_for: rung 100 (degree and coursework areas, the NCE or NCMHCE, post-degree experience waived for CACREP graduates)
+  - title: Alcohol and drug counselor credentials
+    publisher: IC&RC
+    url: https://internationalcredentialing.org/icrc-credentials/credentials/
+    used_for: rung 80 (ADC education, supervised hours by degree and exam)
+  - title: New apprenticeable occupation, Social Worker (Bulletin 2025-170)
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202025-170%20New%20Apprenticeable%20Occupation%20Social%20Worker.docx
+    used_for: rung 70 (RAPIDS 4022CB, competency based, related instruction)
+  - title: New apprenticeable occupation, Licensed Clinical Mental Health Counselor (Bulletin 2025-125)
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202025-125-%20New%20Appren%20Occ%20Licensed%20Clinical%20Mental%20Health%20Counselor%20LCMHC_0.docx
+    used_for: Beyond 100 (an apprenticeship route to the independent counselor licence; title read, content not opened)
+  - title: Social workers, Occupational Outlook Handbook
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/community-and-social-service/social-workers.htm
+    used_for: rungs 70 and 100 (BSW for most entry roles, MSW and supervised clinical experience for clinical work)
+  - title: Social and human service assistants, Occupational Outlook Handbook
+    publisher: U.S. Bureau of Labor Statistics
+    url: https://www.bls.gov/ooh/community-and-social-service/social-and-human-service-assistants.htm
+    used_for: rung 60 and workforce_entry (high school diploma and on-the-job training, background checks, typical titles and duties)
+  - title: NASW Code of Ethics
+    publisher: National Association of Social Workers
+    url: https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English
+    used_for: rungs 40 to 100 (ethics as practice); pointed to, never quoted
+  - title: ACA Code of Ethics and ethics resources
+    publisher: American Counseling Association
+    url: https://www.counseling.org/resources/ethics
+    used_for: rungs 40 to 100 (counseling ethics); pointed to, never quoted
+  - title: Global definition of social work
+    publisher: International Federation of Social Workers
+    url: https://www.ifsw.org/what-is-social-work/global-definition-of-social-work/
+    used_for: summary and rung 70 (social work as practice and discipline across individuals, communities and policy)
+  - title: Professional Capabilities Framework
+    publisher: British Association of Social Workers
+    url: https://basw.co.uk/training-cpd/professional-capabilities-framework-pcf
+    used_for: calibration of rungs 70 to 100 against qualifying, first-year and experienced levels in England
+  - title: Social worker (integrated degree) apprenticeship standard ST0510
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeship-standards/st0510-v1-1
+    used_for: rung 80 (England's degree apprenticeship route to registration)
+  - title: Teen Mental Health First Aid
+    publisher: Mental Health First Aid USA
+    url: https://mentalhealthfirstaid.org/organizations/teens/
+    used_for: rung 30 (a recognized youth training in helping peers)
+  - title: Disabilities Awareness merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/disabilities-awareness/
+    used_for: rung 20 (disability and inclusion as a youth starting point)
+  - title: Mandated reporting
+    publisher: Child Welfare Information Gateway
+    url: https://www.childwelfare.gov/topics/safety-and-risk/mandated-reporting/
+    used_for: rungs 40, 60 and 90 (mandated reporting as a duty of helping professionals)
+license: CC-BY-4.0

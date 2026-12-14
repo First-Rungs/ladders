@@ -240,11 +240,11 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 19-3011.01,Environmental Economists,covered,economics;environmental-science,direct,,,
 19-3022.00,Survey Researchers,covered,statistics;data-science;psychology,direct,,,
 19-3032.00,Industrial-Organizational Psychologists,covered,psychology,direct,,,Workplace psychology
-19-3033.00,Clinical and Counseling Psychologists,planned,psychology,partial,counseling-and-social-work,,
-19-3034.00,School Psychologists,planned,psychology;teaching,partial,counseling-and-social-work,,
+19-3033.00,Clinical and Counseling Psychologists,covered,psychology;counseling-and-social-work,partial,,,
+19-3034.00,School Psychologists,covered,psychology;counseling-and-social-work;teaching,partial,,,
 19-3039.00,"Psychologists, All Other",covered,psychology,direct,,,
-19-3039.02,Neuropsychologists,planned,psychology,partial,counseling-and-social-work,,
-19-3039.03,Clinical Neuropsychologists,planned,psychology;medicine,partial,counseling-and-social-work,,
+19-3039.02,Neuropsychologists,covered,psychology;counseling-and-social-work,partial,,,
+19-3039.03,Clinical Neuropsychologists,covered,psychology;counseling-and-social-work;medicine,partial,,,
 19-3041.00,Sociologists,planned,psychology,partial,sociology-and-anthropology,,
 19-3051.00,Urban and Regional Planners,covered,urban-and-regional-planning;civil-engineering;architecture,direct,,,"Land use, transportation and community planning"
 19-3091.00,Anthropologists and Archeologists,covered,archaeology,direct,,,
@@ -271,19 +271,19 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 19-4099.03,Remote Sensing Technicians,planned,earth-science-and-geology;drone-operations,partial,gis-and-mapping,,
 19-5011.00,Occupational Health and Safety Specialists,covered,occupational-safety,direct,,,
 19-5012.00,Occupational Health and Safety Technicians,covered,occupational-safety,direct,,,
-21-1011.00,Substance Abuse and Behavioral Disorder Counselors,planned,psychology,partial,counseling-and-social-work,,Counseling practice needs clinical training beyond psychology
-21-1012.00,"Educational, Guidance, and Career Counselors and Advisors",planned,psychology;teaching,partial,counseling-and-social-work,,Advising/guidance practice
-21-1013.00,Marriage and Family Therapists,planned,psychology,partial,counseling-and-social-work,,Counseling practice needs clinical training beyond psychology
-21-1014.00,Mental Health Counselors,planned,psychology,partial,counseling-and-social-work,,Counseling practice needs clinical training beyond psychology
-21-1015.00,Rehabilitation Counselors,planned,psychology,partial,counseling-and-social-work,,Counseling practice needs clinical training beyond psychology
-21-1019.00,"Counselors, All Other",planned,psychology,partial,counseling-and-social-work,,Counseling practice needs clinical training beyond psychology
-21-1021.00,"Child, Family, and School Social Workers",planned,psychology,partial,counseling-and-social-work,,
-21-1022.00,Healthcare Social Workers,planned,psychology,partial,counseling-and-social-work,,
-21-1023.00,Mental Health and Substance Abuse Social Workers,planned,psychology,partial,counseling-and-social-work,,
-21-1029.00,"Social Workers, All Other",planned,psychology,partial,counseling-and-social-work,,
+21-1011.00,Substance Abuse and Behavioral Disorder Counselors,covered,counseling-and-social-work;psychology,direct,,,Counseling practice needs clinical training beyond psychology
+21-1012.00,"Educational, Guidance, and Career Counselors and Advisors",covered,counseling-and-social-work;psychology;teaching,direct,,,Advising/guidance practice
+21-1013.00,Marriage and Family Therapists,covered,counseling-and-social-work;psychology,direct,,,Counseling practice needs clinical training beyond psychology
+21-1014.00,Mental Health Counselors,covered,counseling-and-social-work;psychology,direct,,,Counseling practice needs clinical training beyond psychology
+21-1015.00,Rehabilitation Counselors,covered,counseling-and-social-work;psychology,direct,,,Counseling practice needs clinical training beyond psychology
+21-1019.00,"Counselors, All Other",covered,counseling-and-social-work;psychology,direct,,,Counseling practice needs clinical training beyond psychology
+21-1021.00,"Child, Family, and School Social Workers",covered,counseling-and-social-work;psychology,direct,,,
+21-1022.00,Healthcare Social Workers,covered,counseling-and-social-work;psychology,direct,,,
+21-1023.00,Mental Health and Substance Abuse Social Workers,covered,counseling-and-social-work;psychology,direct,,,
+21-1029.00,"Social Workers, All Other",covered,counseling-and-social-work;psychology,direct,,,
 21-1091.00,Health Education Specialists,planned,nutrition;biology,partial,public-health,,
 21-1092.00,Probation Officers and Correctional Treatment Specialists,covered,law-enforcement;psychology,direct,,,Corrections casework and supervision
-21-1093.00,Social and Human Service Assistants,planned,psychology,partial,counseling-and-social-work,,
+21-1093.00,Social and Human Service Assistants,covered,counseling-and-social-work;psychology,direct,,,
 21-1094.00,Community Health Workers,planned,psychology,partial,public-health,,
 21-1099.00,"Community and Social Service Specialists, All Other",planned,psychology,partial,nonprofit-and-community-service,,
 21-2011.00,Clergy,covered,religious-ministry,direct,,,
@@ -323,7 +323,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 25-1082.00,"Library Science Teachers, Postsecondary",covered,library-science,direct,,,
 25-1111.00,"Criminal Justice and Law Enforcement Teachers, Postsecondary",covered,criminal-justice-and-corrections;law-enforcement,direct,,,
 25-1112.00,"Law Teachers, Postsecondary",covered,law,direct,,,
-25-1113.00,"Social Work Teachers, Postsecondary",planned,psychology,partial,counseling-and-social-work,,
+25-1113.00,"Social Work Teachers, Postsecondary",covered,counseling-and-social-work;psychology,partial,,,
 25-1121.00,"Art, Drama, and Music Teachers, Postsecondary",covered,drawing-and-painting;theater-acting;music-performance,direct,,,
 25-1122.00,"Communications Teachers, Postsecondary",covered,journalism;public-speaking;broadcasting-and-podcasting,direct,,,
 25-1123.00,"English Language and Literature Teachers, Postsecondary",covered,literature;writing,direct,,,
@@ -430,9 +430,9 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-1126.00,Respiratory Therapists,covered,allied-health-technology;nursing;medicine,direct,,,Respiratory care is allied-health clinical technology
 29-1127.00,Speech-Language Pathologists,covered,speech-language-pathology,direct,,,
 29-1128.00,Exercise Physiologists,covered,fitness-and-strength;physical-therapy-and-rehabilitation,partial,,,
-29-1129.00,"Therapists, All Other",planned,psychology,partial,counseling-and-social-work,,
-29-1129.01,Art Therapists,planned,psychology,partial,counseling-and-social-work,,
-29-1129.02,Music Therapists,planned,psychology,partial,counseling-and-social-work,,
+29-1129.00,"Therapists, All Other",covered,counseling-and-social-work;creative-arts-therapy;psychology,partial,,,
+29-1129.01,Art Therapists,covered,creative-arts-therapy;counseling-and-social-work;psychology,direct,,,
+29-1129.02,Music Therapists,covered,creative-arts-therapy;counseling-and-social-work;psychology,direct,,,
 29-1131.00,Veterinarians,covered,veterinary-medicine,direct,,,
 29-1141.00,Registered Nurses,covered,nursing,direct,,,
 29-1141.01,Acute Care Nurses,covered,nursing,direct,,,
@@ -614,7 +614,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 39-9011.01,Nannies,covered,early-childhood-and-childcare,direct,,,
 39-9031.00,Exercise Trainers and Group Fitness Instructors,covered,fitness-and-strength,direct,,,
 39-9032.00,Recreation Workers,covered,outdoor-leadership-and-guiding,direct,,,recreation programming and leadership
-39-9041.00,Residential Advisors,planned,leadership,partial,counseling-and-social-work,,
+39-9041.00,Residential Advisors,covered,counseling-and-social-work;leadership,direct,,,
 39-9099.00,"Personal Care and Service Workers, All Other",covered,personal-and-household-services,direct,,,
 41-1011.00,First-Line Supervisors of Retail Sales Workers,covered,retail-and-customer-service;sales;leadership,direct,,,
 41-1012.00,First-Line Supervisors of Non-Retail Sales Workers,covered,sales;leadership,direct,,,
