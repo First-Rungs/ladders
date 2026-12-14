@@ -17,10 +17,10 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 11-3031.03,Investment Fund Managers,covered,finance-and-investing,direct,,,
 11-3051.00,Industrial Production Managers,covered,manufacturing-technology,direct,,,
 11-3051.01,Quality Control Systems Managers,covered,quality-and-inspection,direct,,,
-11-3051.02,Geothermal Production Managers,planned,,none,energy-systems,,
-11-3051.03,Biofuels Production Managers,planned,,none,energy-systems,,
-11-3051.04,Biomass Power Plant Managers,planned,,none,energy-systems,,
-11-3051.06,Hydroelectric Production Managers,planned,,none,energy-systems,,
+11-3051.02,Geothermal Production Managers,covered,energy-systems,direct,,,
+11-3051.03,Biofuels Production Managers,covered,energy-systems,direct,,,
+11-3051.04,Biomass Power Plant Managers,covered,energy-systems,direct,,,
+11-3051.06,Hydroelectric Production Managers,covered,energy-systems,direct,,,
 11-3061.00,Purchasing Managers,covered,supply-chain-and-logistics,direct,,,
 11-3071.00,"Transportation, Storage, and Distribution Managers",covered,supply-chain-and-logistics,direct,,,
 11-3071.04,Supply Chain Managers,covered,supply-chain-and-logistics,direct,,,
@@ -34,7 +34,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 11-9033.00,"Education Administrators, Postsecondary",covered,education-administration;teaching;leadership,direct,,,
 11-9039.00,"Education Administrators, All Other",covered,education-administration;teaching;leadership,direct,,,
 11-9041.00,Architectural and Engineering Managers,covered,management;mechanical-engineering;civil-engineering,direct,,,
-11-9041.01,Biofuels/Biodiesel Technology and Product Development Managers,planned,mechanical-engineering,partial,energy-systems,,
+11-9041.01,Biofuels/Biodiesel Technology and Product Development Managers,covered,energy-systems;mechanical-engineering,partial,,,
 11-9051.00,Food Service Managers,covered,hospitality-management;culinary-arts,direct,,,
 11-9071.00,Gambling Managers,covered,gaming-and-recreation-operations,direct,,,
 11-9072.00,"Entertainment and Recreation Managers, Except Gambling",covered,tourism-recreation-and-sport-management,direct,,,
@@ -56,7 +56,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 11-9199.02,Compliance Managers,covered,law,partial,,,
 11-9199.08,Loss Prevention Managers,covered,security-management,partial,,,
 11-9199.09,Wind Energy Operations Managers,planned,,none,wind-turbine-technology,,
-11-9199.10,Wind Energy Development Managers,planned,,none,energy-systems,,
+11-9199.10,Wind Energy Development Managers,covered,energy-systems,direct,,,
 11-9199.11,Brownfield Redevelopment Specialists and Site Managers,planned,environmental-science;civil-engineering,partial,environmental-engineering,,
 13-1011.00,"Agents and Business Managers of Artists, Performers, and Athletes",covered,arts-and-entertainment-management;tourism-recreation-and-sport-management,direct,,,
 13-1021.00,"Buyers and Purchasing Agents, Farm Products",covered,supply-chain-and-logistics;crop-farming;livestock-and-ranching,direct,,,
@@ -172,20 +172,20 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 17-2121.00,Marine Engineers and Naval Architects,planned,mechanical-engineering;seamanship-and-boating,partial,marine-engineering,,
 17-2131.00,Materials Engineers,planned,chemistry;physics;mechanical-engineering,partial,materials-engineering,,
 17-2141.00,Mechanical Engineers,covered,mechanical-engineering,direct,,,
-17-2141.01,Fuel Cell Engineers,planned,mechanical-engineering;chemistry,partial,energy-systems,,
+17-2141.01,Fuel Cell Engineers,covered,energy-systems;mechanical-engineering;chemistry,direct,,,
 17-2141.02,Automotive Engineers,covered,mechanical-engineering;automotive-technology,direct,,,
 17-2151.00,"Mining and Geological Engineers, Including Mining Safety Engineers",planned,earth-science-and-geology;civil-engineering,partial,mining-engineering,,
 17-2161.00,Nuclear Engineers,planned,physics;mechanical-engineering,partial,nuclear-engineering,,
 17-2171.00,Petroleum Engineers,planned,earth-science-and-geology;chemistry;mechanical-engineering,partial,mining-engineering,,Drilling and reservoir engineering
 17-2199.00,"Engineers, All Other",covered,mechanical-engineering;electrical-engineering;civil-engineering,direct,,,
-17-2199.03,"Energy Engineers, Except Wind and Solar",planned,electrical-engineering;mechanical-engineering,partial,energy-systems,,
+17-2199.03,"Energy Engineers, Except Wind and Solar",covered,energy-systems;electrical-engineering;mechanical-engineering,direct,,,
 17-2199.05,Mechatronics Engineers,planned,robotics;mechanical-engineering;electrical-engineering,partial,mechatronics,,
 17-2199.06,Microsystems Engineers,planned,electrical-engineering;physics,partial,semiconductor-technology,,MEMS and microsystems
 17-2199.07,Photonics Engineers,new,physics;electrical-engineering,partial,,photonics-and-optics,Optics and photonics field
 17-2199.08,Robotics Engineers,covered,robotics,direct,,,
 17-2199.09,Nanosystems Engineers,planned,physics;chemistry;electrical-engineering,partial,materials-engineering,,
-17-2199.10,Wind Energy Engineers,planned,mechanical-engineering;electrical-engineering,partial,energy-systems,,
-17-2199.11,Solar Energy Systems Engineers,planned,electrical-engineering,partial,energy-systems,,
+17-2199.10,Wind Energy Engineers,covered,energy-systems;mechanical-engineering;electrical-engineering,direct,,,
+17-2199.11,Solar Energy Systems Engineers,covered,energy-systems;electrical-engineering,direct,,,
 17-3011.00,Architectural and Civil Drafters,covered,cad-and-drafting;architecture,direct,,,
 17-3012.00,Electrical and Electronics Drafters,covered,cad-and-drafting;electronics,direct,,,
 17-3013.00,Mechanical Drafters,covered,cad-and-drafting;mechanical-engineering,direct,,,
@@ -673,7 +673,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 43-5021.00,Couriers and Messengers,covered,postal-and-courier-services,direct,,,
 43-5031.00,Public Safety Telecommunicators,covered,emergency-communications;emergency-management;emergency-medical-services,direct,,,dispatch protocols and call handling
 43-5032.00,"Dispatchers, Except Police, Fire, and Ambulance",covered,supply-chain-and-logistics,direct,,,
-43-5041.00,"Meter Readers, Utilities",planned,,none,energy-systems,,
+43-5041.00,"Meter Readers, Utilities",covered,energy-systems,direct,,,
 43-5051.00,Postal Service Clerks,covered,postal-and-courier-services,direct,,,
 43-5052.00,Postal Service Mail Carriers,covered,postal-and-courier-services,direct,,,
 43-5053.00,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",covered,postal-and-courier-services,direct,,,
@@ -749,7 +749,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 47-3016.00,Helpers--Roofers,covered,roofing,direct,,,
 47-3019.00,"Helpers, Construction Trades, All Other",covered,general-construction;carpentry,direct,,,
 47-4011.00,Construction and Building Inspectors,covered,building-inspection;carpentry;civil-engineering,direct,,,
-47-4011.01,Energy Auditors,covered,building-inspection;electrical-trade,partial,,,Also see energy-systems
+47-4011.01,Energy Auditors,covered,energy-systems;building-inspection;electrical-trade,direct,,,
 47-4021.00,Elevator and Escalator Installers and Repairers,planned,electrical-trade;electronics,partial,mechatronics,,
 47-4031.00,Fence Erectors,covered,general-construction;carpentry,direct,,,
 47-4041.00,Hazardous Materials Removal Workers,covered,waste-and-hazardous-materials;occupational-safety,direct,,,
@@ -894,7 +894,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-7042.00,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",covered,cabinetmaking-and-furniture;manufacturing-technology,partial,,,Woodworking machine operation
 51-7099.00,"Woodworkers, All Other",covered,cabinetmaking-and-furniture;manufacturing-technology,partial,,,Woodworking machine operation
 51-8011.00,Nuclear Power Reactor Operators,covered,process-plant-operations;physics,direct,,,Reactor operation licence path
-51-8012.00,Power Distributors and Dispatchers,planned,electrical-engineering,partial,energy-systems,,
+51-8012.00,Power Distributors and Dispatchers,covered,energy-systems;electrical-engineering,direct,,,
 51-8013.00,Power Plant Operators,covered,process-plant-operations;electrical-engineering,direct,,,
 51-8013.03,Biomass Plant Technicians,covered,process-plant-operations;electrical-engineering,direct,,,
 51-8013.04,Hydroelectric Plant Technicians,covered,process-plant-operations;electrical-engineering,direct,,,
@@ -904,7 +904,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-8092.00,Gas Plant Operators,covered,process-plant-operations;chemistry,direct,,,Plant operation needs process training
 51-8093.00,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",covered,process-plant-operations;chemistry,direct,,,Plant operation needs process training
 51-8099.00,"Plant and System Operators, All Other",covered,process-plant-operations;chemistry,direct,,,Plant operation needs process training
-51-8099.01,Biofuels Processing Technicians,planned,chemistry,partial,energy-systems,,
+51-8099.01,Biofuels Processing Technicians,covered,energy-systems;chemistry,partial,,,
 51-9011.00,Chemical Equipment Operators and Tenders,covered,process-plant-operations;chemistry,direct,,,Plant operation needs process training
 51-9012.00,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",covered,process-plant-operations;chemistry,direct,,,Plant operation needs process training
 51-9021.00,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",covered,manufacturing-technology,direct,,,

@@ -1,0 +1,284 @@
+id: energy-systems
+name: Energy Systems
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Understanding, designing, running and improving the systems that make,
+  store, move and use energy: from noticing what uses energy at home and
+  measuring it, through small solar, wind and battery builds kept apart
+  from building wiring, first paid work and technician-level field work, to
+  bachelor's-level energy engineering on one of three paths, and at the top
+  designing and leading integrated energy systems at master's depth with
+  safety and reliable service first.
+why_it_matters: >
+  Every home, school, hospital and factory depends on energy that is safe,
+  affordable and there when needed, and the way the world makes and uses it
+  is changing faster than at any time in a century. Software now lays out
+  solar arrays, forecasts load and flags waste, so the people who climb this
+  field are the ones who can judge whether a design is safe and sound, keep a
+  grid or a plant running through the unexpected, and prove that a project
+  delivered what it promised.
+who_masters:
+  summary: >
+    People who master energy systems tend to check every reading and
+    calculation, follow through on safety and on the service people depend
+    on, and think before acting around stored energy. They are usually honest
+    about what their measurements show and keep asking how a system could
+    work better. The rungs build each of these habits through practice, from
+    a home energy hunt to leading a project, a plant or a control-room shift.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: The learner lists every device on the home energy hunt at rung 10, checks device labels against meter readings at rung 20, enters field data the lead can trust at rung 50 and checks models against measured data at rung 70.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: Keeping a family energy habit for weeks at rung 10 and tracking bills for months at rung 30 grows into following every safety rule on the job at rung 50 and leading projects to measured results at rung 90.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: The learner stays away from a fallen wire at rung 0, keeps every build off the home's wiring at rung 40, stops and asks when unsure at rung 50 and works under lockout and the site's safety program from rung 60.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner reports fair-test results as measured at rung 30, reports their own mistakes and near misses at rung 60 and explains the gap between predicted and measured savings at rung 90.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: Asking why some devices use more energy at rung 20 leads to explaining what a model leaves out at rung 40 and judging new technologies on the evidence at rung 100.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-2199.03, 51-8012.00, 17-2141.01]
+workforce_entry:
+  rung: 50
+  roles: [energy technician trainee, weatherization crew member, utility meter reader]
+  basis:
+    method: job-data
+    note: >-
+      O*NET places utility meter readers and weatherization installers and
+      technicians in Job Zone 2, hired with a high school diploma and trained
+      on the job, and the Department of Energy's career maps show trainee and
+      technician roles as the way into plants and wind sites. Rung 50 is that
+      first paid work beside a qualified lead; technician work on real systems
+      follows at rung 60 and engineering roles at rung 70.
+    sources:
+      - title: "Meter Readers, Utilities (43-5041.00)"
+        publisher: O*NET OnLine
+        url: https://www.onetonline.org/link/summary/43-5041.00
+      - title: "Weatherization Installers and Technicians (47-4099.03)"
+        publisher: O*NET OnLine
+        url: https://www.onetonline.org/link/summary/47-4099.03
+      - title: Career Map, Power Plant Operator
+        publisher: U.S. Department of Energy
+        url: https://www.energy.gov/cmei/systems/career-map-power-plant-operator
+scope: >
+  Energy systems as a field of engineering and technology: how energy is
+  converted, stored, delivered and used, and how energy systems are designed,
+  operated, managed and improved. Rungs 0 to 60 are shared; from rung 70 the
+  hands can-dos name three paths, and the mentor checks the path practised:
+  renewable generation and storage (energy, solar, wind and fuel cell
+  engineers, battery and storage engineers, geothermal, hydropower and
+  bioenergy, project development); grid and plant operations (power
+  distributors, dispatchers and NERC-certified system operators, power plant
+  and production managers, utility and gas distribution engineering); and
+  energy efficiency and management (energy managers, engineers, analysts,
+  consultants, assessors and auditors, measurement and verification). The
+  entry roles the coverage lists send here (meter readers, weatherization and
+  home performance crews, energy technician trainees, operations assistants)
+  sit at rung 50; energy technicians at rung 60. Neighbours: Solar
+  Installation (catalogued) owns installing solar on roofs and the ground and
+  the NABCEP PV Installation Professional; Wind Turbine Technology
+  (catalogued) owns climbing and servicing turbines; Power Line Work
+  (catalogued) owns building and repairing lines; Electrical Trade owns
+  building wiring; Electrical Engineering and Mechanical Engineering own
+  their whole disciplines, of which power systems and thermal systems are a
+  part; Process and Plant Operations owns operating a plant's equipment as an
+  operator; HVAC and Refrigeration owns heating and cooling equipment;
+  Nuclear Engineering and Petroleum Engineering (both catalogued) own their
+  fields; Sustainability and ESG owns corporate reporting; Building
+  Inspection owns code inspection; Flooring, Insulation and Building
+  Envelope owns installing insulation and air sealing. Skill ladders that
+  build these rungs: Solar Power Projects and Electric Motors (about rungs
+  10 to 30), Basic Circuits (about rung 10), Nuclear Science Basics (the
+  nuclear part of rungs 10 to 40), Sustainability Practices, and Home Energy
+  Auditing (catalogued; about rungs 30 to 50 once drafted). Safety Gates:
+  rung 20 (model turbine blades, the approved Solar Power Projects gate),
+  rung 40 (lithium batteries and never connecting to building wiring, the
+  approved Electrical Engineering rung 35 and Solar Power Projects gates),
+  rung 50 (first paid work in energy) and rungs 60 to 90 (energy field and
+  test work, adults or lawful apprentices only). Rungs 0 to 40 use batteries,
+  small panels and kits, and nothing connects to an outlet or the home's
+  wiring; no rung below 60 touches a real energy system's live parts, roofs
+  or towers. Placement: energy engineering is not licensed for most work;
+  the accredited bachelor's degree and the FE exam sit at 70, NERC
+  certification and the CEM exam (as an Energy Manager in Training) at 80,
+  and 100 is master's-level practice with the CEM where the learner's
+  experience allows it. Beyond 100 (a note, not a rung): the Professional
+  Engineer licence (in most states after four years of engineering
+  experience), plant manager of a large plant, grid operations leadership,
+  doctoral research, and leading an energy program for a city, a utility or
+  a company.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [physics, mathematics, basic-circuits, solar-power-projects, electric-motors, nuclear-science-basics, sustainability-practices, flooring-and-insulation]
+  feeds: [electrical-engineering, mechanical-engineering, process-plant-operations, sustainability-and-esg]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Energy merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/energy/
+    note: The catalog's youth source for this field; energy use, cost and home savings at rung 30. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Energy Industry Fundamentals credential
+    issuer: Center for Energy Workforce Development
+    rung: 50
+    url: https://www.pearson.com/futures/partners/cewd/
+    note: A free online course and credential (EIF 2.0) that shows readiness for utility and energy work; the industry can-do at rung 50. Proposal until a maintainer confirms.
+  - credential: NABCEP associate credential (such as PV Associate)
+    issuer: North American Board of Certified Energy Practitioners
+    rung: 60
+    url: https://www.nabcep.org/certifications/
+    note: Entry-level knowledge of solar and storage systems; the renewable side of rung 60. The board-certified PV Installation Professional belongs to the Solar Installation ladder. Proposal until a maintainer confirms.
+  - credential: BPI Building Analyst or Home Energy Professional certification
+    issuer: Building Performance Institute
+    rung: 60
+    url: https://www.bpi.org/about/faqs/?category=faq-home-energy-professional-hep-certifications
+    note: Field certification for home energy assessment; the efficiency side of rung 60. Proposal until a maintainer confirms.
+  - credential: Energy manager apprenticeship (ST0161, called Junior energy manager before version 1.2), completion
+    issuer: Skills England (England)
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0161-v1-2
+    note: A level 3 apprenticeship of about two years in version 1.1 (opened; version 1.2, now current, renames it Energy manager); a comparator for the efficiency path at technician level. Proposal until a UK reviewer confirms.
+  - credential: Maintenance and operations engineering technician apprenticeship (ST0154), completion
+    issuer: Skills England (England)
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0154-v1-6
+    note: A level 3 apprenticeship of about three years (opened); its plant operations, electrical and other options closed to new starts at the end of 2025, leaving the wind turbine technician option, which ST1455 Wind turbine technician is to replace. A comparator at technician level. Proposal until a UK reviewer confirms.
+  - credential: Bachelor's degree in energy systems, electrical or mechanical engineering, or energy engineering technology (ABET-accredited)
+    issuer: Accredited universities (accreditation by ABET)
+    rung: 70
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    note: CIP 14.4801 energy systems engineering and 15.17 energy systems technology programs. Proposal until a maintainer confirms.
+  - credential: Fundamentals of Engineering (FE) exam
+    issuer: NCEES
+    rung: 70
+    url: https://ncees.org/exams/fe-exam/
+    note: The first step toward the Professional Engineer licence. Proposal until a maintainer confirms.
+  - credential: GWO Basic Safety Training
+    issuer: Global Wind Organisation, through certified training providers
+    rung: 70
+    url: https://globalwindsafety.org/standards/basic-safety-training-standard
+    note: First aid, manual handling, fire awareness, working at height and sea survival modules (opened); needed before field work on wind sites on the renewables path. Proposal until a maintainer confirms.
+  - credential: NERC System Operator Certification
+    issuer: North American Electric Reliability Corporation
+    rung: 80
+    url: https://www.nerc.com/programs/system-operator-certification--credential-maintenance
+    note: Four credentials (Reliability Coordinator; Balancing, Interchange and Transmission; Transmission; Balancing and Interchange) by exam, kept with continuing education hours every three years (SOC Program Manual, opened). The grid and plant operations path. Proposal until a maintainer confirms.
+  - credential: Energy Manager in Training (EMIT), after passing the CEM exam
+    issuer: Association of Energy Engineers
+    rung: 80
+    url: https://www.aeecenter.org/certified-energy-manager/
+    note: For candidates who pass the CEM exam before they have the experience the CEM requires; valid for six years (AEE, opened). The efficiency path. Proposal until a maintainer confirms.
+  - credential: NABCEP board certification in a design or storage specialty
+    issuer: North American Board of Certified Energy Practitioners
+    rung: 80
+    url: https://www.nabcep.org/certifications/
+    note: The renewable generation and storage path, for engineers who design solar and storage systems. Proposal until a maintainer confirms which board certifications fit.
+  - credential: Electrical power protection and plant commissioning engineer apprenticeship (ST0157), completion
+    issuer: Skills England (England)
+    rung: 80
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0157-v1-0
+    note: A level 4 apprenticeship of about three years in testing and commissioning power protection and plant (opened); the grid and plant path. Proposal until a UK reviewer confirms.
+  - credential: Certified Measurement and Verification Professional (CMVP)
+    issuer: Association of Energy Engineers
+    rung: 90
+    url: https://www.aeecenter.org/certified-measurement-verification-professional/
+    note: Measurement and verification of energy savings; the IPMVP (Efficiency Valuation Organization) is the field's main protocol. Proposal until a maintainer confirms.
+  - credential: Master's degree in energy systems or energy engineering
+    issuer: Accredited universities (examples, Stanford University and the University of Massachusetts Lowell)
+    rung: 100
+    url: https://bulletin.stanford.edu/programs/graduate/energy-science-and-engineering/master-of-science/learning-outcomes
+    note: Knowledge depth for rung 100 (program learning outcomes opened for both examples). Proposal until a maintainer confirms.
+  - credential: Certified Energy Manager (CEM)
+    issuer: Association of Energy Engineers
+    rung: 100
+    url: https://www.aeecenter.org/certified-energy-manager/
+    note: The CEM exam plus experience that falls with the degree held, three years with a four-year engineering degree (AEE, opened). A highly capable learner can hold it at about 100; many reach it just past 100. Proposal until a maintainer confirms.
+sources:
+  - title: Becoming a CEM
+    publisher: Association of Energy Engineers
+    url: https://www.aeecenter.org/becoming-a-cem
+    used_for: rungs 80 and 100 (CEM eligibility by degree and years, the exam, Energy Manager in Training); no wording reused
+  - title: System Operator Certification Program Manual (version 4.2)
+    publisher: North American Electric Reliability Corporation
+    url: https://www.nerc.com/programs/system-operator-certification--credential-maintenance
+    used_for: rungs 80 and 100 (the four system operator credentials and their continuing education hours)
+  - title: Energy Science and Engineering MS, learning outcomes
+    publisher: Stanford University
+    url: https://bulletin.stanford.edu/programs/graduate/energy-science-and-engineering/master-of-science/learning-outcomes
+    used_for: defining rung 100 (integrated understanding of energy systems, solving current and new energy problems, independent and team work, communication, original research)
+  - title: MS in Energy Engineering, renewable option, learning outcomes
+    publisher: University of Massachusetts Lowell
+    url: https://www.uml.edu/catalog/graduate/engineering/energy-engineering/learning-outcomes/energy-ms-renewable.aspx
+    used_for: rungs 90 and 100 (assessing renewable systems, measuring efficiency, energy in society)
+  - title: Criteria for Accrediting Engineering Programs, 2025-2026
+    publisher: ABET
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    used_for: rung 70 (accredited bachelor's outcomes)
+  - title: FE exam and PE exam
+    publisher: NCEES
+    url: https://ncees.org/exams/pe-exam/
+    used_for: rung 70 and Beyond 100 (FE at graduation; the PE licence after experience)
+  - title: Certifications
+    publisher: North American Board of Certified Energy Practitioners
+    url: https://www.nabcep.org/certifications/
+    used_for: rungs 60 and 80 (associate credentials and board certifications)
+  - title: Home energy professional certifications
+    publisher: Building Performance Institute
+    url: https://www.bpi.org/about/faqs/?category=faq-home-energy-professional-hep-certifications
+    used_for: rung 60 (efficiency path field certification)
+  - title: Basic Safety Training standard
+    publisher: Global Wind Organisation
+    url: https://globalwindsafety.org/standards/basic-safety-training-standard
+    used_for: rungs 60 to 80 (the five BST modules; wind site field work)
+  - title: Energy manager, formerly Junior energy manager (ST0161); Maintenance and operations engineering technician (ST0154); Electrical power protection and plant commissioning engineer (ST0157)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0157-v1-0
+    used_for: calibration of rungs 60 and 80 against England's apprenticeship levels and durations
+  - title: Energy Industry Fundamentals
+    publisher: Center for Energy Workforce Development, with Pearson
+    url: https://www.pearson.com/futures/partners/cewd/
+    used_for: rung 50 (energy industry readiness)
+  - title: "Meter Readers, Utilities (43-5041.00); Power Distributors and Dispatchers (51-8012.00); Energy Engineers, Except Wind and Solar (17-2199.03)"
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/17-2199.03
+    used_for: rungs 50 to 100 and workforce_entry (job zones and tasks of the field's occupations); no wording reused
+  - title: Wind Career Map; Career Map, Power Plant Operator
+    publisher: U.S. Department of Energy
+    url: https://www.energy.gov/cmei/systems/wind-career-map
+    used_for: rungs 50 to 90 (entry, technician and engineering roles across the renewables and plant paths)
+  - title: "Energy Literacy: Essential Principles and Fundamental Concepts for Energy Education"
+    publisher: U.S. Department of Energy
+    url: https://www.energy.gov/sites/prod/files/2017/07/f35/Energy_Literacy.pdf
+    used_for: rungs 0 to 40 (what young learners should understand about energy)
+  - title: Energy merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/energy/
+    used_for: rung 30 (the catalog's youth source); pointed to, never copied
+  - title: International Performance Measurement and Verification Protocol
+    publisher: Efficiency Valuation Organization
+    url: https://www.evo-world.org/en/products-services-mainmenu-en/protocols/ipmvp
+    used_for: rung 90 (measurement and verification)
+  - title: NFPA 70E and NFPA 855
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-855-standard-development/855
+    used_for: Safety Gates at rungs 60 to 90 (electrical safety in the workplace; stationary energy storage)
+  - title: Electric power generation, transmission and distribution (29 CFR 1910.269) and control of hazardous energy (29 CFR 1910.147)
+    publisher: Occupational Safety and Health Administration
+    url: https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.269
+    used_for: Safety Gates at rungs 50 to 90
+license: CC-BY-4.0
