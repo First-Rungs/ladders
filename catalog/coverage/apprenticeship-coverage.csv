@@ -690,8 +690,8 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note,onet_code,sourc
 0568R,TERRAZZO WORKER (Alternate Title: Terrazzo Installer),covered,tile-and-stone-setting,direct,,,not on the 2020 OA list (Bulletin 2020-64),47-2053.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 0568R-HY,TERRAZZO INSTALLER (Existing Title:  Terrazzo Worker),covered,tile-and-stone-setting,direct,,,,47-2053.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 0568R1-HY,TERRAZZO INSTALLER (Existing Title:  Terrazzo Worker),covered,tile-and-stone-setting,direct,,,not on the 2020 OA list (Bulletin 2020-64),47-2053.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
-0569,COUNSELOR,planned,,none,counseling-and-social-work,,,21-1012.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
-0569CB,BEHAVIORAL HEALTH AIDE (Existing Title: Counselor),planned,,none,counseling-and-social-work,,variant of 0569,29-2053.00,"DOL OA List of Officially Recognized Apprenticeable Occupations, Bulletin 2020-64 (apprenticeship.gov), read 6 Dec 2026"
+0569,COUNSELOR,covered,counseling-and-social-work,direct,,,,21-1012.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
+0569CB,BEHAVIORAL HEALTH AIDE (Existing Title: Counselor),covered,counseling-and-social-work,direct,,,variant of 0569,29-2053.00,"DOL OA List of Officially Recognized Apprenticeable Occupations, Bulletin 2020-64 (apprenticeship.gov), read 6 Dec 2026"
 0570,ELECTRONICS TESTER,covered,electronics,direct,,,,51-9061.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 0571,LANDSCAPE TECHNICIAN,covered,horticulture-and-gardening,direct,,,,37-3011.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 0572,TESTING & REGULATING TECHNICIAN,covered,industrial-maintenance,direct,,,,51-9061.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
@@ -1230,7 +1230,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note,onet_code,sourc
 1054CB,E-COMMERCE SPECIALIST,planned,,none,e-commerce,,,15-1199.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 1055,TELLER (Financial),covered,retail-and-customer-service,direct,,,,43-3071.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 1056CB,FACILITY MANAGER,covered,building-maintenance-and-services,direct,,,,11-9141.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
-1057CB,CAREER DEVELOPMENT TECHNICIAN,planned,,none,counseling-and-social-work,,,13-1071.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
+1057CB,CAREER DEVELOPMENT TECHNICIAN,covered,counseling-and-social-work,partial,,,,13-1071.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 1058CB,PRODUCTION CONTROLLER,covered,supply-chain-and-logistics,direct,,,,11-9161.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 1059,IT GENERALIST,covered,it-and-networking,direct,,,added after the 2020 list,15-1232.00,"DOL OA Bulletin 2025-63 (apprenticeship.gov), read 6 Dec 2026"
 1059CB,IT GENERALIST,covered,it-and-networking,direct,,,,15-1199.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
@@ -1397,7 +1397,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note,onet_code,sourc
 2036CB,PHLEBOTOMIST,covered,allied-health-technology,direct,,,,31-9097.00,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
 2037HY,APPRENTICESHIP AND TRAINING REPRESENTATIVE (Gov Only),planned,,none,public-administration,,military-only title,13-1151.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 2038CB,WIRELESS TECHNICIAN,covered,telecommunications;electronics,direct,,,,49-2021.01,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
-2039,PEER SPECIALIST (Bureau of Prisons Only),planned,,none,counseling-and-social-work,,military-only title,21-1093.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
+2039,PEER SPECIALIST (Bureau of Prisons Only),covered,counseling-and-social-work,direct,,,military-only title,21-1093.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 2040CB,GENERAL INSURANCE ASSOCIATE,covered,insurance-and-risk,direct,,,,43-9041.01,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
 2040HY,GENERAL INSURANCE ASSOCIATE,covered,insurance-and-risk,direct,,,,43-9041.01,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 2041HY,UTILITY LOCATOR/LOCATOR TECHNICIAN,planned,,none,surveying,,,47-4011.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
@@ -1430,7 +1430,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note,onet_code,sourc
 2065CB,MAINTENANCE & CONDITION ASSESSMENT FOREMAN (MCF),covered,industrial-maintenance,direct,,,,49-2021.00,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
 2066CB,MAINTENANCE & CONDITION ASSESSMENT LEAD (MCL),covered,industrial-maintenance,direct,,,,49-2021.00,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
 2067HY,TRADESHOW WORKER,planned,,none,event-planning,,,47-4099.00,"DOL OA List of Officially Recognized Apprenticeable Occupations, Bulletin 2020-64 (apprenticeship.gov), read 6 Dec 2026"
-2068,CERTIFIED DRUG AND ALCOHOL COUNSELOR,planned,,none,counseling-and-social-work,,,21-1011.00,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
+2068,CERTIFIED DRUG AND ALCOHOL COUNSELOR,covered,counseling-and-social-work,direct,,,,21-1011.00,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
 2069HY,AEROSPACE ENGINEER,covered,aerospace-engineering,direct,,,,17-2011.00,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
 2070CB,DIGITAL VIDEO EDITOR (Existing Title: Film or Video Tape Editor),covered,filmmaking,direct,,,,27-4032.00,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
 2071CB,HEARING AID SPECIALIST,covered,optometry-and-vision-care,direct,,,,29-2092.00,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
@@ -1466,7 +1466,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note,onet_code,sourc
 3094CB,FOREST AND CONSERVATION SPECIALISTS,covered,forestry,direct,,,added after the 2020 list,19-4071.00,"DOL OA Bulletin 2025-30 (apprenticeship.gov), read 6 Dec 2026"
 4004,BICYCLE REPAIR TECHNICIAN,covered,bicycle-mechanics,direct,,,added after the 2020 list,49-3091.00,"DOL OA Bulletin 2025-91 (apprenticeship.gov), read 6 Dec 2026"
 4007,CYBERSECURITY ANALYST,covered,cybersecurity,direct,,,added after the 2020 list,15-1212.00,"DOL OA Bulletin 2025-102 (apprenticeship.gov), read 6 Dec 2026"
-4022CB,SOCIAL WORKER,planned,,none,counseling-and-social-work,,added after the 2020 list,21-1029.00,"DOL OA Bulletin 2025-170 (apprenticeship.gov), read 6 Dec 2026"
+4022CB,SOCIAL WORKER,covered,counseling-and-social-work,direct,,,added after the 2020 list,21-1029.00,"DOL OA Bulletin 2025-170 (apprenticeship.gov), read 6 Dec 2026"
 0016CB,INDUSTRIAL DESIGNER,covered,industrial-design,direct,,,"variant of 0016; the bulletin gives O*NET-SOC 15-1231.00, copied as given",15-1231.00,"DOL OA Bulletin 2022-59 (apprenticeship.gov), read 13 Dec 2026"
 0851CB,CORRECTIONAL OFFICER,covered,law-enforcement,direct,,,variant of 0851,33-3012.00,"DOL OA Bulletin 2023-104 (apprenticeship.gov), read 13 Dec 2026"
 1003CB,PARALEGAL/LEGAL ASSISTANT,covered,law,direct,,,variant of 1003,23-2011.00,"DOL OA Bulletin 2023-11 (apprenticeship.gov), read 13 Dec 2026"
