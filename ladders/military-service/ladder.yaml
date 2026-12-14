@@ -1,0 +1,266 @@
+id: military-service
+name: Military Service and Leadership
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: military-service
+summary: >
+  Understanding military service and, for those who choose it, serving and
+  leading well: from hearing a story of service and learning why countries keep
+  armed forces, through structured youth programs, small-team leadership and an
+  informed choice about whether to serve, to initial training, junior
+  leadership and, at the top, leading and developing a small unit with
+  master's-level knowledge of strategy, the history of war and the law of
+  armed conflict.
+why_it_matters: >
+  Armed forces act in a country's name, so citizens need to understand what
+  they are for, who controls them, what the rules of war require and what
+  service costs the people who serve and their families. For those who choose
+  to serve, the work rewards leaders who keep people safe and ready, judge
+  hard cases lawfully and direct new technology without giving up human
+  judgment.
+who_masters:
+  summary: >
+    People who master military service and leadership tend to keep their word
+    and their standards when nobody is watching, to stay steady under pressure
+    and to put the team's task and people before their own comfort. They
+    usually take the lead when it is needed and work closely with people very
+    different from themselves. The rungs build each of these habits through
+    practice, from keeping a youth program's standards to leading a unit.
+  habits:
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner gets ready without a reminder at rung 0, keeps a youth program's attendance and standards for a season at rung 30, keeps a fitness plan at rung 50 and accounts for every item of their element's equipment at rung 80.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner keeps the rules unobserved at rung 40, weighs the honest costs of service at rung 50, reports peers' misconduct at rung 70 and gives a commander candid advice at rung 100.
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: Navigating a day route at rung 40 and leading several teams through a camp at rung 50 lead to meeting initial training's standards at rung 60 and leading through a training year or a deployment at rung 100.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: The learner briefs a small team at rung 40, leads several teams as a senior cadet at rung 50, leads a team at rung 70 and a squad, section or platoon at rung 80, and mentors new leaders at rung 90.
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: Moving together on spoken instructions at rung 20 grows into living and working with people from every background at rung 60 and coordinating with other services, countries and civilian agencies at rung 90.
+  basis:
+    method: authored
+workforce_entry:
+  rung: 60
+  roles: [enlisted service member, reservist]
+  basis:
+    method: job-data
+    note: >-
+      Enlisting needs a high school diploma or its equivalent, an aptitude
+      test, a medical examination and a fitness test, and each service sets
+      its own limits on who may join; recruits are paid from the start of
+      initial training and take up a first assignment when it ends. Rung 60
+      is that training completed and a first assignment worked under
+      supervision. Officers enter through a commission at rung 70.
+    sources:
+      - title: Requirements to join the U.S. military
+        publisher: USA.gov
+        url: https://www.usa.gov/military-requirements
+      - title: "Infantry (55-3016.00)"
+        publisher: O*NET OnLine
+        url: https://www.onetonline.org/link/summary/55-3016.00
+scope: >
+  Military service and leadership as a public, lawful calling, described
+  neutrally and internationally: knowledge of the armed forces and their
+  history, civilian control and the law of armed conflict; discipline,
+  fitness, navigation and first aid; teamwork and small-unit leadership;
+  ethics; and understanding of veterans and service families. The ladder
+  never recruits, recommends service or rates serving above other choices,
+  and rung 50 asks the learner to choose with a parent or mentor whether to
+  serve at all, with civilian national and community service named beside
+  it. Rungs 0 to 50 are for anyone, civilians included; rungs 60 to 100
+  describe service as an adult member of a country's armed forces, reserves
+  or an officer commissioning program, under that country's law and the
+  service's own age, medical and consent rules. No rung teaches weapons
+  handling, tactics or combat skills in instructional detail: First Rungs
+  names the qualifications the services set and never teaches them. Paths:
+  enlisted service with non-commissioned officer education (team leader at
+  70, squad or section leader at 80, staff work and training at 90, senior
+  enlisted leader of a platoon-sized unit at 100) and the officer route
+  (commission with a bachelor's degree at 70, branch qualification and
+  platoon command at 80, staff planning at 90, a platoon-sized unit led
+  through a year or a deployment with master's-level study at 100). The
+  rungs follow US, UK and Canadian institutions side by side; countries with
+  conscription, national service or other structures map their own steps.
+  Safety Gates: rung 30 (joining a cadet or uniformed youth program), rungs
+  40 and 50 (field training, obstacle courses and optional air rifle
+  marksmanship in a youth program), rung 50 (meeting recruiters, admissions
+  officers and service members), rung 60 (training and duty in the armed
+  forces) and rungs 70 to 100 (leading others in training and on duty).
+  Neighbouring ladders: Leadership holds leading people in general; Civics
+  and Government and History hold citizenship and history; International
+  Relations holds security policy and diplomacy; Intelligence and National
+  Security holds intelligence analysis; Law Enforcement, Firefighting,
+  Emergency Management and Search and Rescue hold civilian public safety;
+  Aviation (Piloting), Maritime Operations and Aviation Maintenance hold the
+  flying, seagoing and technical trades the services also train; Map and
+  Compass, First Aid, Fitness and Strength, Camping and Backpacking hold
+  those skills; Civil Air Patrol Service is a reference skill ladder for one
+  cadet program; Bugling holds the calls of ceremony. Beyond 100 (a note, not
+  a rung): company or battery command, senior non-commissioned officer
+  posts, staff college, joint professional military education and command
+  of larger units, built over many years.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [leadership, civics-and-government, history, map-and-compass, first-aid, fitness-and-strength, camping, civil-air-patrol-service]
+  feeds: [international-relations, intelligence-and-national-security, emergency-management, law-enforcement, security-management, leadership]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Military Service and Veterans merit badge (Scouts BSA Test Lab)
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/program-updates/introducing-the-military-service-veterans-badge/
+    note: The catalog's youth source for this field; values, history, stories and heritage of service, in testing in Scouting America's Test Lab when this ladder was drafted. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Civil Air Patrol Cadet Program, first phase achievements
+    issuer: Civil Air Patrol
+    rung: 30
+    url: https://www.gocivilairpatrol.com/programs/cadets
+    note: The Civil Air Patrol Service reference skill ladder maps the whole program; its early achievements sit about here and its cadet officer grades toward rungs 40 to 50. Proposal until a maintainer confirms.
+  - credential: Sea, Army or Air Cadets, first year
+    issuer: Canadian Cadet Organizations
+    rung: 30
+    url: https://www.cadets.ca/
+    note: Canada's national cadet program; a comparator. Proposal until a Canadian reviewer confirms.
+  - credential: Combined Cadet Force, first year
+    issuer: Combined Cadet Force (United Kingdom)
+    rung: 30
+    url: https://combinedcadetforce.org.uk/
+    note: School-based cadets in the United Kingdom; the community Army, Sea and Air Cadet forces are comparable. A comparator; proposal until a UK reviewer confirms.
+  - credential: Junior Reserve Officers' Training Corps, upper-year cadet leadership
+    issuer: U.S. armed services (NJROTC shown; Army, Air and Space Force and Marine Corps JROTC are parallel)
+    rung: 40
+    url: https://www.netc.navy.mil/Commands/Naval-Service-Training-Command/NJROTC/About/Mission/
+    note: A high school citizenship program, not a recruiting program; upper-year cadet leadership roles sit about rungs 40 to 50. The page refuses automated checks (403) and was confirmed by search. Proposal until a maintainer confirms.
+  - credential: First aid certificate
+    issuer: American Red Cross (St John Ambulance and national Red Cross societies are equivalent)
+    rung: 40
+    url: https://www.redcross.org/take-a-class/first-aid
+    note: The first aid can-do at rung 40. Proposal until a maintainer confirms.
+  - credential: Commission through a service academy (United States Military Academy shown; the Naval and Air Force Academies are parallel)
+    issuer: U.S. service academies
+    rung: 70
+    url: https://www.westpoint.edu/academics
+    note: A bachelor's degree with military training and a commission. The base credential of the officer route; it sits at 70 because leading a platoon after branch qualification (80) and master's-level study with a year of command (100) follow it. Proposal until a maintainer confirms.
+  - credential: Commission through a university officer training program (Army ROTC shown; Naval and Air Force ROTC are parallel)
+    issuer: U.S. armed services
+    rung: 70
+    url: https://www.goarmy.com/rotc
+    note: The page is a recruiting site; linked as the program's official description, not as an endorsement. Proposal until a maintainer confirms.
+  - credential: Regular Commissioning Course
+    issuer: Royal Military Academy Sandhurst (British Army)
+    rung: 70
+    url: https://www.army.mod.uk/support-and-training/our-schools-and-colleges/rma-sandhurst/officer-training/
+    note: Forty-four weeks in three terms, from basic soldiering to leadership, academic study and complex exercises (read 14 Dec 2026); branch training follows. Most cadets enter with a degree. The page refuses automated checks (403). Proposal until a UK reviewer confirms.
+  - credential: Bachelor's degree and commission
+    issuer: Royal Military College of Canada
+    rung: 70
+    url: https://www.rmc-cmr.ca/en
+    note: A comparator. Proposal until a Canadian reviewer confirms.
+  - credential: Basic Leader Course (the first course for non-commissioned officers)
+    issuer: U.S. Army (other services run their own first leadership courses)
+    rung: 70
+    url: https://home.army.mil/carson/allservices/blc
+    note: The first course of the Army's non-commissioned officer education system, about three to four weeks (read 14 Dec 2026); the base credential of the enlisted leadership path. The page times out to automated checks. Proposal until a maintainer confirms.
+  - credential: Master's degree in war studies, military studies or a related field (War Studies MA, King's College London, shown)
+    issuer: Universities
+    rung: 100
+    url: https://www.kcl.ac.uk/study/postgraduate-taught/courses/war-studies-ma
+    note: Knowledge depth for rung 100; the rung also asks for a year of command or senior enlisted leadership on its page. Proposal until a maintainer confirms.
+  - credential: Graduate degree at a military graduate school (Naval Postgraduate School shown)
+    issuer: Naval Postgraduate School and other staff and graduate colleges
+    rung: 100
+    url: https://nps.edu/
+    note: Officers usually study at a military graduate school or staff college, if at all, later in a career; a highly capable leader may complete comparable graduate study by rung 100. Proposal until a maintainer confirms.
+sources:
+  - title: "Infantry Officers (55-1016.00)"
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/55-1016.00
+    used_for: the officer path at rungs 70 to 100 (tasks of junior officers who lead small units)
+  - title: "Infantry (55-3016.00)"
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/55-3016.00
+    used_for: rung 60 and workforce_entry (enlisted entry)
+  - title: "First-Line Supervisors of All Other Tactical Operations Specialists (55-2013.00)"
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/55-2013.00
+    used_for: the enlisted leadership path at rungs 70 to 100
+  - title: Requirements to join the U.S. military
+    publisher: USA.gov
+    url: https://www.usa.gov/military-requirements
+    used_for: rung 50 and workforce_entry (diploma, aptitude test, medical and fitness requirements, each service's age limits)
+  - title: ADP 6-22, Army Leadership and the Profession
+    publisher: U.S. Army
+    url: https://armypubs.army.mil/epubs/DR_pubs/DR_a/ARN42975-ADP_6-22-002-WEB-8.pdf
+    used_for: rungs 60 to 100 (leader attributes and competencies, counseling, developing others); no wording reused
+  - title: Officer training at the Royal Military Academy Sandhurst
+    publisher: British Army
+    url: https://www.army.mod.uk/support-and-training/our-schools-and-colleges/rma-sandhurst/officer-training/
+    used_for: rung 70 (the commissioning course and what follows it)
+  - title: Basic Leader Course
+    publisher: U.S. Army, Fort Carson
+    url: https://home.army.mil/carson/allservices/blc
+    used_for: rung 70 (the first non-commissioned officer course)
+  - title: War Studies MA
+    publisher: King's College London
+    url: https://www.kcl.ac.uk/study/postgraduate-taught/courses/war-studies-ma
+    used_for: rung 100 (master's-level study of war, strategy and security)
+  - title: "Young people and IHL: Exploring Humanitarian Law"
+    publisher: International Committee of the Red Cross
+    url: https://www.icrc.org/en/document/exploring-humanitarian-law
+    used_for: rungs 30 and 40 (the rules of war taught to young people)
+  - title: The Geneva Conventions and their commentaries
+    publisher: International Committee of the Red Cross
+    url: https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries
+    used_for: rungs 40 to 100 (the law of armed conflict); pointed to, never quoted
+  - title: Optional Protocol to the Convention on the Rights of the Child on the involvement of children in armed conflict
+    publisher: United Nations Office of the High Commissioner for Human Rights
+    url: https://www.ohchr.org/en/instruments-mechanisms/instruments/optional-protocol-convention-rights-child-involvement-children
+    used_for: the rung 60 Safety Gate (members under 18 kept from direct part in hostilities)
+  - title: Introducing the Military Service and Veterans badge
+    publisher: Scouting America
+    url: https://www.scouting.org/program-updates/introducing-the-military-service-veterans-badge/
+    used_for: rungs 10 to 30 (the youth source the catalog names)
+  - title: Cadet Programs
+    publisher: Civil Air Patrol
+    url: https://www.gocivilairpatrol.com/programs/cadets
+    used_for: rungs 30 to 50
+  - title: Canadian Cadet Organizations
+    publisher: Canadian Cadet Organizations
+    url: https://www.cadets.ca/
+    used_for: rungs 30 to 50 (comparator)
+  - title: Combined Cadet Force
+    publisher: Combined Cadet Force
+    url: https://combinedcadetforce.org.uk/
+    used_for: rungs 30 to 50 (comparator)
+  - title: NJROTC mission
+    publisher: U.S. Navy, Naval Service Training Command
+    url: https://www.netc.navy.mil/Commands/Naval-Service-Training-Command/NJROTC/About/Mission/
+    used_for: rungs 30 to 50 (JROTC as a citizenship program)
+  - title: JROTC three-position air rifle
+    publisher: Civilian Marksmanship Program
+    url: https://thecmp.org/youth/jrotc/
+    used_for: the rung 40 Safety Gate (air rifle marksmanship in cadet programs is a governed youth sport)
+  - title: Military Child Education Coalition
+    publisher: Military Child Education Coalition
+    url: https://militarychild.org/
+    used_for: rung 20 (children in service families)
+  - title: Veterans History Project
+    publisher: Library of Congress
+    url: https://www.loc.gov/programs/veterans-history-project/
+    used_for: rung 10 (recorded stories of service)
+  - title: United Nations Peacekeeping
+    publisher: United Nations
+    url: https://peacekeeping.un.org/en
+    used_for: rungs 70 to 90 (multinational operations)
+license: CC-BY-4.0
