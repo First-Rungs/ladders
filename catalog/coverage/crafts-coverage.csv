@@ -24,9 +24,9 @@ nccer:hvac,HVAC,covered,hvac-refrigeration;plumbing;electrical-trade,direct,,,,,
 nccer:hvacr,HVACR,covered,hvac-refrigeration;plumbing;electrical-trade,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:hydroblasting,Hydroblasting,covered,painting-and-finishing,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:industrial-coating-and-lining-application-specialist,Industrial Coating and Lining Application Specialist,covered,painting-and-finishing,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
-nccer:industrial-maintenance-electrical-instrumentation,Industrial Maintenance Electrical & Instrumentation,planned,electrical-trade;electronics,partial,mechatronics,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
+nccer:industrial-maintenance-electrical-instrumentation,Industrial Maintenance Electrical & Instrumentation,covered,mechatronics;electrical-trade;electronics,partial,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:industrial-maintenance-mechanic,Industrial Maintenance Mechanic,covered,industrial-maintenance,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
-nccer:instrumentation,Instrumentation,planned,electrical-trade;electronics,partial,mechatronics,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
+nccer:instrumentation,Instrumentation,covered,mechatronics;electrical-trade;electronics,partial,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:introduction-to-the-pipeline-industry,Introduction to the Pipeline Industry,covered,process-plant-operations,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:ironworking,Ironworking,covered,ironworking;welding,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:managing-electrical-hazards,Managing Electrical Hazards,covered,electrical-trade;occupational-safety,direct,,,safety-focused electrical module,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
@@ -45,11 +45,11 @@ nccer:pipefitting,Pipefitting,covered,plumbing,direct,,,,,https://nccer.org/medi
 nccer:pipelayer,Pipelayer,covered,heavy-equipment-operation,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:pipeline-abnormal-operating-conditions,Pipeline Abnormal Operating Conditions,covered,process-plant-operations,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:pipeline-corrosion-control,Pipeline Corrosion Control,covered,process-plant-operations,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
-nccer:pipeline-electrical-and-instrumentation,Pipeline Electrical and Instrumentation,planned,electrical-trade;electronics,partial,mechatronics,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
+nccer:pipeline-electrical-and-instrumentation,Pipeline Electrical and Instrumentation,covered,mechatronics;electrical-trade;electronics,partial,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:pipeline-field-and-control-center-operations,Pipeline Field and Control Center Operations,covered,process-plant-operations,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:pipeline-maintenance-and-mechanical,Pipeline Maintenance and Mechanical,covered,industrial-maintenance,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:plumbing,Plumbing,covered,plumbing,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
-nccer:power-generation-i-c-maintenance-technician,Power Generation I&C Maintenance Technician,planned,electrical-trade;electronics,partial,mechatronics,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
+nccer:power-generation-i-c-maintenance-technician,Power Generation I&C Maintenance Technician,covered,mechatronics;electrical-trade;electronics,partial,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:power-generation-maintenance-electrician,Power Generation Maintenance Electrician,covered,electrical-trade,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:power-generation-maintenance-mechanic,Power Generation Maintenance Mechanic,covered,industrial-maintenance,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:power-industry-fundamentals,Power Industry Fundamentals,covered,process-plant-operations,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
@@ -97,7 +97,7 @@ redseal:heavy-equipment-operator-excavator,Heavy Equipment Operator (Excavator),
 redseal:heavy-equipment-operator-tractor-loader-backhoe,Heavy Equipment Operator (Tractor-Loader-Backhoe),covered,heavy-equipment-operation,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
 redseal:industrial-electrician,Industrial Electrician,covered,electrical-trade,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
 redseal:industrial-mechanic-millwright,Industrial Mechanic (Millwright),covered,industrial-maintenance,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
-redseal:instrumentation-and-control-technician,Instrumentation and Control Technician,planned,electrical-trade;electronics,partial,mechatronics,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
+redseal:instrumentation-and-control-technician,Instrumentation and Control Technician,covered,mechatronics;electrical-trade;electronics,partial,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
 redseal:insulator-heat-and-frost,Insulator (Heat and Frost),covered,flooring-and-insulation,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
 redseal:ironworker-generalist,Ironworker (Generalist),covered,ironworking;welding,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
 redseal:ironworker-reinforcing,Ironworker (Reinforcing),covered,ironworking;welding,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
@@ -177,7 +177,7 @@ skillsusa:internet-of-things-iot-smart-home,Internet of Things (IOT) Smart Home,
 skillsusa:internetworking,Internetworking,covered,it-and-networking,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
 skillsusa:marine-service-technology,Marine Service Technology,covered,small-engine-repair;seamanship-and-boating,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
 skillsusa:masonry,Masonry,covered,masonry,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
-skillsusa:mechatronics,Mechatronics,planned,robotics;electronics,partial,mechatronics,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
+skillsusa:mechatronics,Mechatronics,covered,mechatronics;robotics;electronics,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
 skillsusa:medical-assisting,Medical Assisting,covered,medical-assisting,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
 skillsusa:mobile-electronics-installation,Mobile Electronics Installation,covered,electronics,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
 skillsusa:mobile-robotics-technology,Mobile Robotics Technology,covered,robotics,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/

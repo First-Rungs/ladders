@@ -1,0 +1,294 @@
+id: mechatronics
+name: Mechatronics and Automation
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Building, programming and keeping automated machines running: from a first
+  kit machine that moves on command, through training stations and an
+  apprenticeship maintaining automated equipment, to commissioning and
+  troubleshooting whole systems at journey level, and at the top engineering
+  and leading automated production systems and training the technicians who
+  run them.
+why_it_matters: >
+  Automated machines, from packaging lines and warehouse sorters to robot
+  cells and elevators, now do much of the work people once did by hand, and
+  someone has to make them work, keep them safe and improve them. AI tools
+  now suggest programs and fixes and software models whole machines, so the
+  technicians and engineers who climb are the ones who can judge that work,
+  find the real cause of a fault, and decide where automation belongs and
+  where people should stay in charge.
+workforce_entry:
+  rung: 50
+  roles: [mechatronics apprentice, automation technician trainee]
+  basis:
+    method: job-data
+    note: >-
+      Electro-mechanical and mechatronics technicians usually start through
+      career training, an associate degree or an apprenticeship, and the
+      registered Mechatronics Technician apprenticeship begins with safety,
+      drawings and assisting on equipment before installing, troubleshooting
+      and programming, so a new trainee or first-year apprentice is expected
+      to bring drawing reading, fault finding on training stations and safe
+      habits around machines, which is the set rung 50 completes. Maintaining
+      equipment under lockout as an apprentice is rung 60.
+    sources:
+      - title: Electro-Mechanical and Mechatronics Technologists and Technicians (17-3024.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/17-3024.00
+      - title: Work Process Schedule, Mechatronics Technician/Engineer (Basic), RAPIDS 2014CB
+        publisher: U.S. Department of Labor (apprenticeship.gov)
+        url: https://www.apprenticeship.gov/sites/default/files/cb-mechatronics-tech-engineer-basic-2014-v1_0.docx
+      - title: Apprenticeship Job Finder
+        publisher: U.S. Department of Labor (apprenticeship.gov)
+        url: https://www.apprenticeship.gov/apprenticeship-job-finder
+who_masters:
+  summary: >
+    People who master mechatronics tend to dig into why a machine behaves as
+    it does, try new ways to make it work better, think before they act around
+    moving parts and stored energy, and check every wire, setting and line of
+    code. The work is strongly hands-on, with an investigative and orderly
+    side of drawings, programs and records, and it rewards a supportive
+    employer, good working conditions and independence. Each of these habits
+    is practised on the rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 20 the learner names what each sensor cannot detect, at rung 50 works out from the drawings which parts could cause a fault, and at rung 90 explains where a simulation was wrong and why.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 20 the learner changes one thing at a time until a machine works reliably, at rung 80 designs and proves an improvement such as a new servo axis, and at rung 100 decides where automation belongs in a whole system.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner disables a machine and vents its air before reaching in, at rung 40 exhausts a circuit to zero before taking it apart, and at rung 60 refuses to enter a cell that is not locked out or safeguarded.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner labels every wire on a team robot, at rung 40 wires a PLC trainer to its drawing, and at rung 70 checks every input, output and safety device before a new station's first run and every suggested program change before it is loaded.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 50 the learner completes and records every checklist item, at rung 70 sees a night breakdown through to a clear handover, and at rung 90 leads a machine all the way to its acceptance tests.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-2199.05, 17-3024.00, 17-3024.01, 49-2094.00, 47-4021.00, 17-3027.00]
+scope: >
+  Mechatronics and automation: machines that combine mechanics, fluid power
+  (pneumatics and hydraulics), electric drives and motion control, sensors,
+  programmable logic controllers and other controllers, operator screens,
+  industrial networks, machine safety functions and industrial robots working
+  inside automated equipment, from building and wiring through programming,
+  commissioning, troubleshooting and maintaining to designing automated
+  machines and production systems and leading the people who run them. It
+  covers electro-mechanical and mechatronics technicians and technologists,
+  automation technicians, mechatronics engineers and the assemblers and
+  installers of automated equipment. Elevator and escalator work shares the
+  electromechanical core and is counted here in part; its own union
+  apprenticeship and state licenses are not mapped. Neighbours: robots as
+  whole systems, autonomy and mobile robots belong to Robotics; mechanical
+  drives, millwright work, rigging, alignment and condition monitoring to
+  Industrial Maintenance and Millwright; running production lines and plants
+  to Manufacturing Technology; continuous process control in refineries and
+  chemical plants to Process and Plant Operations; circuit boards and
+  electronic design to Electronics; power systems and the wider theory to
+  Electrical Engineering; building wiring that needs an electrician's license
+  to Electrical Trade; the design of machines as mechanisms to Mechanical
+  Engineering. Rungs 0 to 30 use toys, kits, microcontrollers on batteries or
+  USB, and team robots; rung 40 a school, college or pre-apprenticeship
+  mechatronics lab; from rung 50 the learner works in a plant. Nothing below
+  rung 40 connects to the wall supply, and no rung below 70 works on energized
+  machine controls. Federal youth-labor rules keep younger teens out of
+  manufacturing workrooms and maintenance and repair work and keep all minors
+  off power-driven hoists and forklifts and metal-forming, punching and
+  shearing machines, with narrow exemptions for registered apprentices and
+  student-learners on some machines, so most plant work on these rungs is
+  adult work; the stricter of federal and state rules always applies. AI
+  tools now draft PLC code and suggest fixes, software models and
+  commissions machines virtually, and robots do much assembly; the upper
+  can-dos ask the learner to check, judge and direct that work. Calibration:
+  100 is master level, a highly capable mechatronics professional who
+  engineers and leads automated production systems and trains the people who
+  run them: in Germany the Geprüfter Industriemeister, Fachrichtung
+  Mechatronik, reached after the three-and-a-half-year Mechatroniker
+  apprenticeship and work experience, whose examination covers system
+  integration, service, costs and planning, safety and environment, leading
+  and developing people, quality and trainer qualification; or a master's
+  graduate in mechatronics or automation engineering who has led a real
+  system project. The United States has no master license for this field. A
+  completed Mechatronics Technician (RAPIDS 2014) or Electromechanical
+  Technician (RAPIDS 0167) registered apprenticeship, the German Mechatroniker
+  final examination or England's Level 3 mechatronics maintenance technician
+  apprenticeship sits at 70 as the journey-level credential. Beyond 100 (a
+  note, not a rung): ISA's Certified Automation Professional, which asks for
+  years of automation work after a degree, and CCST Level 3; leading
+  automation across many plants; writing machine-safety and automation
+  standards; doctoral research in mechatronics.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [robotics, electronics, microcontrollers]
+  feeds: [industrial-maintenance, manufacturing-technology, electrical-engineering]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Industrial Technology Maintenance Level I (Basic Hydraulic and Pneumatic Systems; Electrical Systems; Electrical Control Systems)
+    issuer: NIMS
+    rung: 40
+    url: https://www.nims-skills.org/credentials
+    note: About this rung; each Level I credential pairs a performance record completed under a sponsor's supervision with a proctored theory exam. Several together sit near rung 50. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Mechatronics certification tests, first subjects (Industrial Electricity 1, Mechanical Components 1, Fluid Power, Programmable Logic Controllers 1)
+    issuer: PMMI
+    rung: 50
+    url: https://www.pmmi.org/workforce-development/mechatronics-certification-tests
+    note: About this rung; the same placement as on Industrial Maintenance and Millwright. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Mechatronic Systems Assistant (SMSCP Level 1)
+    issuer: Siemens
+    rung: 50
+    url: https://assets.new.siemens.com/siemens/assets/api/uuid:be8dbc79-7ff9-45fc-9469-96f5042da5f0/SMSCP-student-certifications.pdf
+    note: About this rung; Siemens centres Level 1 on operating complex mechatronic systems, troubleshooting and foreseeing problems. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Mechatronics certification tests, full set (adding Programmable Logic Controllers 2, Motor and Motor Controls, Industrial Electricity 2, Mechanical Components 2)
+    issuer: PMMI
+    rung: 60
+    url: https://www.pmmi.org/workforce-development/mechatronics-certification-tests
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Robot operator and programming certifications
+    issuer: FANUC America (example of a robot maker's program)
+    rung: 60
+    url: https://www.fanucamerica.com/support/training
+    note: About this rung, as on Manufacturing Technology. Proposal until a maintainer confirms.
+  - credential: Mechatronics Technician (RAPIDS 2014) or Electromechanical Technician (RAPIDS 0167) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026). The national work process schedule for the competency-based Mechatronics Technician program estimates about four years. Proposal until a maintainer confirms.
+  - credential: Mechatroniker/Mechatronikerin, final examination (Abschlussprüfung)
+    issuer: German chambers of industry and commerce (IHK)
+    rung: 70
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/apprenticeship/868686
+    note: About this rung; the three-and-a-half-year dual apprenticeship, examined in two parts on a mechatronic subsystem and a work order with planning and function analysis. Proposal until a maintainer confirms.
+  - credential: Mechatronics maintenance technician apprenticeship (Level 3, England)
+    issuer: Skills England
+    rung: 70
+    url: https://skillsengland.education.gov.uk/apprenticeships/st1326-v1-0
+    note: About this rung; approved for delivery in August 2024. Proposal until a maintainer confirms.
+  - credential: Certified Mechatronic Systems Associate (SMSCP Level 2)
+    issuer: Siemens
+    rung: 70
+    url: https://assets.new.siemens.com/siemens/assets/api/uuid:be8dbc79-7ff9-45fc-9469-96f5042da5f0/SMSCP-student-certifications.pdf
+    note: About this rung; for technicians who manage, investigate, repair and troubleshoot mechatronic systems. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Control Systems Technician (CCST) Level 1
+    issuer: ISA
+    rung: 70
+    url: https://www.isa.org/certification/ccst
+    note: About this rung, as on Process and Plant Operations; ISA asks for five years of combined education and experience. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in mechatronics, electromechanical engineering or engineering technology (accredited program)
+    issuer: Accredited universities and colleges (for example ABET-accredited programs)
+    rung: 70
+    url: https://www.abet.org/
+    note: About this rung, as on Electronics, Electrical Engineering, Mechanical Engineering and Robotics, where the accredited bachelor's degree sits at 70; integrating and improving machines with years of practice is rung 80. Proposal until a maintainer confirms.
+  - credential: Mechatronics, national or international competitor
+    issuer: WorldSkills
+    rung: 80
+    url: https://worldskills.org/what/projects/wsos/2026/events/611/skills/2411
+    note: About this rung for young competitors who build, program, commission and troubleshoot an automated system under time limits. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Mechatronic Systems Professional (SMSCP Level 3)
+    issuer: Siemens
+    rung: 90
+    url: https://assets.new.siemens.com/siemens/assets/api/uuid:be8dbc79-7ff9-45fc-9469-96f5042da5f0/SMSCP-student-certifications.pdf
+    note: About this rung; Level 3 centres on system design, customer requirements and project management. It is a student certification taken through SMSCP partner schools, so whether it belongs at 90 or nearer 80 is open. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Control Systems Technician (CCST) Level 2
+    issuer: ISA
+    rung: 90
+    url: https://www.isa.org/certification/ccst
+    note: About this rung; ISA asks for seven years of combined education and experience. Level 3 (thirteen years) sits beyond 100. Proposal until the issuer or a maintainer confirms.
+  - credential: Geprüfter Industriemeister/Geprüfte Industriemeisterin, Fachrichtung Mechatronik
+    issuer: German chambers of industry and commerce (IHK)
+    rung: 100
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/advanced_training/mech30
+    note: About this rung; a cross-discipline part (law, business, planning methods, teamwork, science and technology) and an action-specific part on technology, organisation, and leading and developing people, with trainer qualification. Proposal until a maintainer confirms.
+  - credential: Master's degree in mechatronics or automation engineering
+    issuer: Universities (for example KTH Royal Institute of Technology)
+    rung: 100
+    url: https://www.kth.se/en/studies/master/mechatronics
+    note: About this rung, with a led system project. Proposal until a maintainer confirms.
+sources:
+  - title: Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Industriemeister/Geprüfte Industriemeisterin - Fachrichtung Mechatronik
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/indmechaausbv/
+    used_for: defining rung 100 (system integration, service, costs and planning, safety and environment, leading and developing people, quality, trainer qualification)
+  - title: Industriemeister (Geprüfter)/Industriemeisterin (Geprüfte), Fachrichtung Mechatronik (occupation profile)
+    publisher: Federal Institute for Vocational Education and Training (BIBB)
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/advanced_training/mech30
+    used_for: rung 100 (the master title)
+  - title: MSc Mechatronics
+    publisher: KTH Royal Institute of Technology
+    url: https://www.kth.se/en/studies/master/mechatronics
+    used_for: rungs 90 and 100 (master's-level outcomes, namely modelling, motion control, embedded and real-time systems, an integrated team capstone)
+  - title: Mechatroniker/Mechatronikerin (occupation profile)
+    publisher: Federal Institute for Vocational Education and Training (BIBB)
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/apprenticeship/868686
+    used_for: rungs 50 to 70 (the apprenticeship's content and examination)
+  - title: Mechatronics maintenance technician (ST1326)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st1326-v1-0
+    used_for: rung 70 (the English Level 3 apprenticeship)
+  - title: Work Process Schedule, Mechatronics Technician/Engineer (Basic), RAPIDS 2014CB
+    publisher: U.S. Department of Labor (apprenticeship.gov)
+    url: https://www.apprenticeship.gov/sites/default/files/cb-mechatronics-tech-engineer-basic-2014-v1_0.docx
+    used_for: rungs 50 to 70 (the apprentice's competencies, from drawings and safety to PLCs, robots and commissioning) and the first job at 50
+  - title: Siemens Mechatronic Systems Certification Program (SMSCP)
+    publisher: Siemens
+    url: https://assets.new.siemens.com/siemens/assets/api/uuid:be8dbc79-7ff9-45fc-9469-96f5042da5f0/SMSCP-student-certifications.pdf
+    used_for: rungs 50, 70 and 90 (the three SMSCP levels)
+  - title: Mechatronics certification tests
+    publisher: PMMI
+    url: https://www.pmmi.org/workforce-development/mechatronics-certification-tests
+    used_for: rungs 50 and 60
+  - title: CCST certification; CAP requirements
+    publisher: ISA (International Society of Automation)
+    url: https://www.isa.org/certification/ccst
+    used_for: rungs 70 and 90 and the note beyond 100 (CCST levels; CAP experience requirements at https://www.isa.org/certification/cap-requirements)
+  - title: WorldSkills Occupational Standard, Mechatronics
+    publisher: WorldSkills International
+    url: https://worldskills.org/what/projects/wsos/2026/events/611/skills/2411
+    used_for: rung 80 (the international skill competition and the work role it describes)
+  - title: Industrial Technology Maintenance credentials
+    publisher: NIMS (National Institute for Metalworking Skills)
+    url: https://www.nims-skills.org/credentials
+    used_for: rungs 40 and 50
+  - title: Electro-Mechanical and Mechatronics Technologists and Technicians (17-3024.00); Mechatronics Engineers (17-2199.05)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/17-2199.05
+    used_for: the first job at 50 and the tasks of rungs 50 to 100
+  - title: The control of hazardous energy (lockout/tagout), 29 CFR 1910.147
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-J/section-1910.147
+    used_for: rungs 40 to 60 and the rung 60 lockout gate
+  - title: Occupations involved in the operation of power-driven hoisting apparatus (Order 7), 29 CFR 570.58
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.58
+    used_for: the rung 50 Safety Gate
+  - title: Occupations involved in the operations of power-driven metal forming, punching, and shearing machines (Order 8), 29 CFR 570.59
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.59
+    used_for: the rung 50 Safety Gate
+  - title: NFPA 70E, Standard for Electrical Safety in the Workplace
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e
+    used_for: the rung 70 energized controls gate
+  - title: NFPA 79, Electrical Standard for Industrial Machinery
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-79-standard-development/79
+    used_for: rung 80 (machine electrical and safety design)
+  - title: ISA/IEC 62443 series of standards
+    publisher: ISA (International Society of Automation)
+    url: https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards
+    used_for: rung 90 (securing machine controls)
+  - title: FIRST Robotics Competition
+    publisher: FIRST
+    url: https://www.firstinspires.org/robotics/frc
+    used_for: rung 30 (building and wiring a team machine)
+license: CC-BY-4.0
