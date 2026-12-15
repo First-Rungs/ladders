@@ -6,8 +6,8 @@ title: "Reading the Grand Staff"
 can_dos:
   - id: piano-first-steps-3-head-1
     facet: head
-    text: "Can read notes on the grand staff, treble clef for the right hand and bass clef for the left, from the C in the bass clef's second space to the C in the treble clef's third space, count dotted rhythms and rests, and explain that middle C sits on a ledger line between the two staves."
-    mentor_check: "Touch notes on the treble and bass staves in turn and have the learner play each one at once; then hear a dotted rhythm counted and ask the learner to write middle C for each hand."
+    text: "Can read notes on the grand staff from the C in the bass clef's second space to the C in the treble clef's third space, count dotted rhythms and rests, explain that middle C sits on a ledger line between the two staves, and show that middle C written on the ledger line below the treble staff and on the ledger line above the bass staff is one and the same key, whichever hand plays it."
+    mentor_check: "Touch notes on the treble and bass staves in turn and have the learner play each one at once, then hear a dotted rhythm counted. Next, lay down two cards, one with middle C on the ledger line below the treble staff and one with it on the ledger line above the bass staff, in either order; the learner plays both with the same finger, then plays them again with the other hand and says what changed: the hand did, while the key and the pitch stayed the same."
   - id: piano-first-steps-3-head-2
     facet: head
     text: "Can read the time signatures 2/4, 3/4 and 4/4, finger numbers written above the notes, slur and staccato marks and the one-sharp key signature of G major."
@@ -61,6 +61,10 @@ ways_to_learn:
     title: "The Royal Conservatory Certificate Program examinations"
     url: https://www.rcmusic.com/learning/examinations
     sponsor: false
+  - kind: tool
+    title: "PlayableNotes piano notes chart, for the adult preparing the middle C cards (made by Nathan Harmon, who suggested this rung's middle C check; the chart and quiz are free with no account, other PlayableNotes tools have paid plans)"
+    url: https://playablenotes.com/piano-notes-chart
+    sponsor: false
 ---
 
 ## Summary
@@ -73,10 +77,10 @@ The learner opens a new piece in G major, points to the F sharp in the key signa
 A teacher or mentor hears the scales, the legato and staccato and a new piece read from the page (mentor-attested). A parent or caregiver can note the practice plan at home (parent-attested). A pass at RCM Preparatory A or B, ABRSM Initial Grade or Trinity Initial on piano reads at about this rung (credentialed), though those exams also ask for things this ladder does not teach in full.
 
 ## Not yet
-Reads bass clef notes as if they were treble clef; needs letter names written in; turns the hand over or lifts the elbow to cross the thumb; plays every note detached whatever the marking; practices by playing the whole piece over and over from the top.
+Reads bass clef notes as if they were treble clef; thinks the treble staff is always for the right hand and the bass staff always for the left, so a left-hand note in treble clef stops them; needs letter names written in; turns the hand over or lifts the elbow to cross the thumb; plays every note detached whatever the marking; practices by playing the whole piece over and over from the top.
 
 ## How a mentor checks it
-- `piano-first-steps-3-head-1`: Touch notes on the treble and bass staves in turn and have the learner play each one at once; then hear a dotted rhythm counted and ask the learner to write middle C for each hand.
+- `piano-first-steps-3-head-1`: Touch notes on the treble and bass staves in turn and have the learner play each one at once, then hear a dotted rhythm counted. Next, lay down two cards, one with middle C on the ledger line below the treble staff and one with it on the ledger line above the bass staff, in either order; the learner plays both with the same finger, then plays them again with the other hand and says what changed: the hand did, while the key and the pitch stayed the same.
 - `piano-first-steps-3-head-2`: Show a short piece and point to each sign, asking what it tells the player.
 - `piano-first-steps-3-hands-1`: Hear C and G major in each hand alone with an eye on the thumb crossing, then give an unseen short piece, a minute to look, and a hands-separate play-through.
 - `piano-first-steps-3-hands-2`: Ask for a piece with slurs and staccato and listen for joined slurs, clean releases and short staccato notes.
