@@ -471,12 +471,12 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-1299.00,"Healthcare Diagnosing or Treating Practitioners, All Other",covered,allied-health-technology;medicine,direct,,,Residual healthcare role
 29-1299.01,Naturopathic Physicians,covered,complementary-and-integrative-health;medicine,direct,,,Naturopathic medicine is a distinct licensed field
 29-1299.02,Orthoptists,covered,optometry-and-vision-care;medicine,direct,,,Orthoptics is eye-care specialty
-29-2011.00,Medical and Clinical Laboratory Technologists,planned,biology,partial,medical-laboratory-science,,
-29-2011.01,Cytogenetic Technologists,planned,biology,partial,medical-laboratory-science,,
-29-2011.02,Cytotechnologists,planned,biology,partial,medical-laboratory-science,,
-29-2011.04,Histotechnologists,planned,biology,partial,medical-laboratory-science,,
-29-2012.00,Medical and Clinical Laboratory Technicians,planned,biology,partial,medical-laboratory-science,,
-29-2012.01,Histology Technicians,planned,biology,partial,medical-laboratory-science,,
+29-2011.00,Medical and Clinical Laboratory Technologists,covered,medical-laboratory-science;biology,direct,,,
+29-2011.01,Cytogenetic Technologists,covered,medical-laboratory-science;biology,partial,,,
+29-2011.02,Cytotechnologists,covered,medical-laboratory-science;biology,partial,,,
+29-2011.04,Histotechnologists,covered,medical-laboratory-science;biology,partial,,,
+29-2012.00,Medical and Clinical Laboratory Technicians,covered,medical-laboratory-science;biology,direct,,,
+29-2012.01,Histology Technicians,covered,medical-laboratory-science;biology,partial,,,
 29-2031.00,Cardiovascular Technologists and Technicians,covered,medical-imaging;medicine,direct,,,Cardiac ultrasound and testing
 29-2032.00,Diagnostic Medical Sonographers,covered,medical-imaging,direct,,,
 29-2033.00,Nuclear Medicine Technologists,covered,medical-imaging,direct,,,
