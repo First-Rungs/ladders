@@ -632,6 +632,9 @@ nav.top a::before,.brand::before,.crumbs a::before,a.kchip::before,.sortbtn::bef
    too close for any 24px target (WCAG 2.2, 2.5.8), so there they are drawn but not linked (.mdot); the rung list below
    the track, and Previous/Next on rung pages, link every rung. tools/a11y.mjs checks this. */
 .track li a::before{content:"";position:absolute;left:50%;top:50%;width:max(100%,var(--size-target-min));height:max(100%,var(--size-touch));transform:translate(-50%,-50%)}
+/* Narrowest phones (320px, or 400% zoom): the track's side padding and inset shrink so the linked dots (every 10th rung)
+   stay at least 24px apart; the look is otherwise unchanged. tools/a11y.mjs checks rung-track pages at 320px. */
+@media (max-width: token(breakpoint.xs)){.track{padding-left:var(--space-2);padding-right:var(--space-2)}.track ol{margin-left:var(--space-1);margin-right:var(--space-1)}}
 
 /* Reduced motion: people who ask their device for less motion get no transitions or animations, and no smooth scrolling. */
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

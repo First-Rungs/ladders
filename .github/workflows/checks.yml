@@ -37,6 +37,6 @@ jobs:
           npm i --no-save --no-audit --no-fund playwright@1.63.0 axe-core@4.10.3
           npx playwright install --with-deps chromium
           node tools/page-width.mjs
-      # WCAG 2.2 A/AA on one page of every kind, phone, desktop and dark (tools/a11y.mjs, axe-core, offline).
+      # WCAG 2.2 A/AA on one page of every kind, phone, desktop and dark, plus rung-track pages at 320 px (tools/a11y.mjs, axe-core, offline).
       - name: Accessibility (axe-core)
         run: node tools/a11y.mjs
