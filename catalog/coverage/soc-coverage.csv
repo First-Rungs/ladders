@@ -229,7 +229,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 19-2031.00,Chemists,covered,chemistry,direct,,,
 19-2032.00,Materials Scientists,planned,chemistry;physics,partial,materials-engineering,,
 19-2041.00,"Environmental Scientists and Specialists, Including Health",covered,environmental-science,direct,,,
-19-2041.01,Climate Change Policy Analysts,planned,environmental-science;economics,partial,public-administration,,Climate policy analysis
+19-2041.01,Climate Change Policy Analysts,covered,public-administration;environmental-science;economics,partial,,,Climate policy analysis
 19-2041.02,Environmental Restoration Planners,covered,environmental-science;conservation-and-natural-resources,direct,,,
 19-2041.03,Industrial Ecologists,covered,environmental-science,direct,,,
 19-2042.00,"Geoscientists, Except Hydrologists and Geographers",covered,earth-science-and-geology,direct,,,
@@ -653,10 +653,10 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 43-3099.00,"Financial Clerks, All Other",covered,office-administration;accounting,partial,,,
 43-4011.00,Brokerage Clerks,covered,office-administration;finance-and-investing,partial,,,
 43-4021.00,Correspondence Clerks,covered,office-administration;writing,direct,,,
-43-4031.00,"Court, Municipal, and License Clerks",planned,civics-and-government,partial,public-administration,,
+43-4031.00,"Court, Municipal, and License Clerks",covered,public-administration;civics-and-government,direct,,,
 43-4041.00,"Credit Authorizers, Checkers, and Clerks",covered,office-administration;finance-and-investing,partial,,,
 43-4051.00,Customer Service Representatives,covered,retail-and-customer-service,direct,,,
-43-4061.00,"Eligibility Interviewers, Government Programs",planned,civics-and-government,partial,public-administration,,
+43-4061.00,"Eligibility Interviewers, Government Programs",covered,public-administration;civics-and-government,direct,,,
 43-4071.00,File Clerks,covered,office-administration;archives-and-records,direct,,,
 43-4081.00,"Hotel, Motel, and Resort Desk Clerks",covered,hospitality-management,direct,,,
 43-4111.00,"Interviewers, Except Eligibility and Loan",covered,office-administration,direct,,,

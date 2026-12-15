@@ -1,0 +1,232 @@
+id: public-administration
+name: Public Administration
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: public-administration
+summary: >
+  Running public organizations and the services they provide: from noticing
+  that shared places need people to keep them going, through reading budgets,
+  watching public bodies decide and serving on youth councils, to serving
+  residents in a public office and, at the top, running a public service from
+  the inside: planning its staff and budget, managing it by its measures,
+  answering its auditors and making sure every group of residents is served
+  alike, with master's-level command of public finance, management,
+  evaluation and ethics.
+why_it_matters: >
+  Every resident depends on public services that someone has to fund, staff,
+  run fairly and improve, and public money and power must be accounted for.
+  As software takes over routine casework and drafting, public bodies need
+  people who can judge, check and direct that work, and who serve every
+  resident and every elected official with the same honesty.
+who_masters:
+  summary: >
+    People who master public administration tend to be scrupulously honest
+    with public money and records, to keep their composure with frustrated
+    residents and demanding officials, and to follow through on the work
+    others depend on. They usually take the lead in getting a service working
+    and reach out readily to the people it serves and the partners it needs.
+    The rungs grow each of these habits through practice, from volunteering
+    in a public service to running one from the inside.
+  habits:
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner reports survey results that cut against their view at rung 40, reports their own mistakes at rung 70, keeps a program's results honest under pressure at rung 80, declines a superior's request that breaks the ethics rules at rung 90 and keeps the published service standard under political pressure at rung 100.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: The learner leads a youth council project to adoption at rung 50, manages a program at rung 80, leads a team across departments at rung 90 and runs a public unit by its measures at rung 100.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: Thanking a public worker at rung 10 and surveying residents at rung 40 grow into serving residents at a counter at rung 60 and working with partner nonprofits and other governments at rung 90.
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: The learner explains a rule calmly to a frustrated person at rung 30, gives every resident the same courtesy at rung 60 and answers officials' and the public's questions on a budget at rung 100.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner checks back on a reported problem at rung 10, finishes every volunteer shift at rung 30, brings each resident's file to a decision-ready state at rung 60 and delivers a service change on schedule at rung 90 and closes every audit finding on a corrective plan at rung 100.
+  basis: {method: onet-careers, onet_release: "31.0", careers: [11-1011.00, 13-1111.00, 13-2031.00, 43-4061.00, 13-2081.00, 13-1041.00, 11-9151.00]}
+workforce_entry:
+  rung: 60
+  roles: [administrative assistant in a public office, eligibility interviewer, public service intern]
+  basis:
+    method: job-data
+    note: >-
+      Front-line public jobs such as eligibility interviewer usually ask for a
+      high school education and some related experience, with the program's
+      rules learned in training on the job, and governments hire students
+      into paid internships. Rung 60 is that work done under a supervisor:
+      building residents' files against a program's rules and checking
+      automated results. Analyst roles that usually ask for a bachelor's
+      degree begin around rung 70.
+    sources:
+      - title: "Eligibility Interviewers, Government Programs (43-4061.00)"
+        publisher: O*NET OnLine
+        url: https://www.onetonline.org/link/summary/43-4061.00
+      - title: Students and recent graduates (Pathways Programs)
+        publisher: USAJOBS, U.S. Office of Personnel Management
+        url: https://www.usajobs.gov/help/working-in-government/unique-hiring-paths/students/
+scope: >
+  Public administration as the work of running public organizations and
+  delivering public services, in towns, counties, states, national
+  governments and other public bodies: how public bodies are organized and
+  held to account; serving residents; public budgeting and finance;
+  managing public programs, projects, people and contracts; purchasing and
+  grants; regulation, licensing and inspection as administrative work;
+  performance measures and program evaluation; digital and automated
+  services; and the ethics of public service. United States institutions
+  come first, with UK, OECD and other comparators side by side; learners
+  elsewhere use their own public bodies at the same rungs. Strictly
+  nonpartisan: no can-do favours any party, candidate or position, and
+  mentors judge accuracy, fairness and conduct, never the side taken.
+  Neighbouring ladders: Civics and Government holds citizenship, elections,
+  constitutions, the legislative process and public policy argument (its
+  rungs 70 to 100 share policy analysis with this ladder, which takes the
+  view from inside the agency that has to carry a policy out); Leadership
+  and Management hold leading and managing people in general; Urban and
+  Regional Planning, Education Administration, Health Administration and
+  Emergency Management hold those public services in their own depth; Law
+  holds legal practice; Accounting and Economics hold accounting and
+  economic analysis; International Relations holds diplomacy; Community
+  Organizing holds organizing residents from outside government. Elected
+  office itself is not a rung of any ladder. Safety Gates: rung 30
+  (volunteering in a public service), rung 40 (surveys and interviews with
+  people; in-person youth civic programs), rung 50 (in-person youth civic
+  programs) and rung 60 (first work with residents' records and with the
+  public in a public office). Beyond 100 (a note, not a rung): directing a
+  department or agency, serving as a city or county manager (the ICMA
+  Credentialed Manager designation asks for several years of senior local
+  government experience after the degree), chief financial officer or
+  budget director, built over many years.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [civics-and-government, leadership, community-volunteering, student-government, office-administration]
+  feeds: [management, urban-and-regional-planning, education-administration, health-administration, emergency-management, project-management, international-relations]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Pathways Programs internship (students and recent graduates in federal agencies)
+    issuer: U.S. Office of Personnel Management
+    rung: 60
+    url: https://www.usajobs.gov/help/working-in-government/unique-hiring-paths/students/
+    note: Paid student internships in federal agencies; state and local governments run their own. An entry route, not a qualification. Proposal until a maintainer confirms.
+  - credential: Certified Public Manager (CPM)
+    issuer: National Certified Public Manager Consortium (accredited state and university programs)
+    rung: 80
+    url: https://www.cpmconsortium.org/
+    note: For working public supervisors and managers; accredited programs require at least 300 hours of structured learning and a capstone project (read 14 Dec 2026). Proposal until a maintainer confirms.
+  - credential: Certified Government Financial Manager (CGFM)
+    issuer: AGA (Association of Government Accountants)
+    rung: 90
+    url: https://www.agacgfm.org/cgfm-certification/certification-process/
+    note: A bachelor's degree, at least two years of professional government financial management work in the United States and three exams (read 14 Dec 2026). The page refuses automated checks (403). Proposal until a maintainer confirms.
+  - credential: Master of Public Administration or Master of Public Policy (NASPAA-accredited program)
+    issuer: Universities, accredited by NASPAA
+    rung: 100
+    url: https://www.naspaa.org/
+    note: The depth marker for rung 100; NASPAA's universal required competencies (leading and managing in public governance, taking part in the policy process, analysis and evidence-based decisions, a public service perspective, and communicating with a diverse public) frame the rung. The rung also asks for real practice. Proposal until a maintainer confirms.
+  - credential: Presidential Management Fellows Program
+    issuer: U.S. Office of Personnel Management
+    rung: 100
+    url: https://www.pmf.gov/
+    note: A two-year federal fellowship for recent advanced-degree graduates; selection sits about rung 100. Proposal until a maintainer confirms.
+  - credential: Local Government Management Fellowship
+    issuer: ICMA
+    rung: 100
+    url: https://icma.org/page/local-government-management-fellowship
+    note: A fellowship placing recent graduates in local government management; selection sits about rung 100. Proposal until a maintainer confirms.
+  - credential: Certified Public Finance Officer (CPFO)
+    issuer: Government Finance Officers Association (GFOA)
+    rung: 100
+    url: https://www.gfoa.org/CPFO
+    note: Seven exams across public finance (accounting and reporting, compensation and benefits, debt, planning and budgeting, treasury and investment, procurement, risk; read 14 Dec 2026). The knowledge matches rung 100's finance can-do; GFOA sets its own eligibility and most holders are experienced finance officers, so many earn it past 100. Proposal until a maintainer confirms.
+sources:
+  - title: "Accreditation Standard 5 guidance: student learning and the universal required competencies"
+    publisher: NASPAA
+    url: https://www.naspaa.org/accreditation/standards-and-guidance/standard-standard-guidance/standard-5-matching-operations
+    used_for: defining rung 100 (the five universal required competencies of accredited MPA and MPP programs); cited, not copied
+  - title: ICMA Practices for Effective Local Government Leadership
+    publisher: ICMA
+    url: https://www.icma.org/sites/default/files/2022-04/18-123%20ICMA%20Practices%20for%20Effective%20Local%20Government%20Leadership.pdf
+    used_for: rungs 70 to 100 (service delivery, financial management and budgeting, staff effectiveness, policy facilitation and implementation, integrity); no wording reused
+  - title: ICMA credentialing eligibility
+    publisher: ICMA
+    url: https://icma.org/page/eligibility-requirements-icma-voluntary-credentialing-program
+    used_for: the beyond-100 note (years of executive experience the Credentialed Manager designation asks for)
+  - title: Content and specifications of the CPFO exams
+    publisher: Government Finance Officers Association
+    url: https://www.gfoa.org/content-and-specifications-of-cpfo-exams
+    used_for: rungs 80 to 100 (public finance) and the CPFO crosswalk entry
+  - title: Best practices
+    publisher: Government Finance Officers Association
+    url: https://www.gfoa.org/best-practices
+    used_for: rungs 70 to 100 (budgeting, controls and financial planning)
+  - title: CGFM certification process
+    publisher: AGA
+    url: https://www.agacgfm.org/cgfm-certification/certification-process/
+    used_for: rung 90 crosswalk
+  - title: Certified Public Manager curriculum and competencies
+    publisher: National Certified Public Manager Consortium
+    url: https://www.cpmconsortium.org/Curriculum
+    used_for: rung 80 (managing work, leading people, public service focus) and the CPM crosswalk entry
+  - title: Policy Profession Standards
+    publisher: Civil Service Policy Profession (UK)
+    url: https://www.gov.uk/government/publications/policy-profession-standards
+    used_for: rungs 80 to 100 (the strategy, democracy and delivery sides of policy work, as an international comparator)
+  - title: Success Profiles
+    publisher: UK Civil Service
+    url: https://www.gov.uk/government/publications/success-profiles
+    used_for: rungs 60 to 90 (how civil service roles are assessed, as a comparator)
+  - title: Skills for a High Performing Civil Service
+    publisher: OECD
+    url: https://www.oecd.org/en/publications/skills-for-a-high-performing-civil-service_9789264280724-en.html
+    used_for: rungs 70 to 100 (policy advice, service delivery, commissioning and contracting, and working across networks as public-sector skill areas)
+  - title: ASPA Code of Ethics
+    publisher: American Society for Public Administration
+    url: https://www.aspanet.org/
+    used_for: the heart can-dos at rungs 50 to 100 (public interest, fairness, integrity); pointed to, never quoted
+  - title: "Eligibility Interviewers, Government Programs (43-4061.00)"
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/43-4061.00
+    used_for: rung 60 and workforce_entry
+  - title: "Management Analysts (13-1111.00)"
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/13-1111.00
+    used_for: rungs 70 and 80 (process studies and program analysis)
+  - title: Students and recent graduates (Pathways Programs)
+    publisher: USAJOBS, U.S. Office of Personnel Management
+    url: https://www.usajobs.gov/help/working-in-government/unique-hiring-paths/students/
+    used_for: rung 60 and workforce_entry (paid student internships in government)
+  - title: Digital Services Playbook
+    publisher: U.S. Digital Service
+    url: https://playbook.usds.gov/
+    used_for: rungs 60 to 90 (checking and directing automated and digital services)
+  - title: Standards for Internal Control in the Federal Government (the Green Book)
+    publisher: U.S. Government Accountability Office
+    url: https://www.gao.gov/greenbook
+    used_for: rung 80 (internal controls on public money); gao.gov refuses automated checks (403), address confirmed by search 14 Dec 2026
+  - title: The Magenta Book
+    publisher: HM Treasury
+    url: https://www.gov.uk/government/publications/the-magenta-book
+    used_for: rung 90 (program evaluation)
+  - title: YMCA Youth and Government
+    publisher: YMCA
+    url: https://www.ymca.org/what-we-do/youth-development/education-leadership/government
+    used_for: rungs 40 and 50 (youth government programs)
+  - title: Youth engagement at NLC
+    publisher: National League of Cities
+    url: https://www.nlc.org/initiative/youth-engagement-at-nlc/
+    used_for: rungs 40 and 50 (city youth councils)
+  - title: Boys State and Boys Nation
+    publisher: The American Legion
+    url: https://www.legion.org/get-involved/youth-programs/boys-state-boys-nation/about-boys-state-boys-nation
+    used_for: rung 50
+  - title: Counties Work
+    publisher: iCivics
+    url: https://ed.icivics.org/resources/game/35917/counties-work
+    used_for: rungs 0 to 20 (public services and who provides them)
+license: CC-BY-4.0
