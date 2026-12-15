@@ -1,0 +1,314 @@
+id: medical-laboratory-science
+name: Medical Laboratory Science
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Testing blood, body fluids and tissue so that clinicians can find, treat and
+  follow disease: from a first labelled test at the kitchen table, through
+  safe bench work at school and first paid work collecting and processing
+  specimens, to certification as a laboratory technician and then a medical
+  laboratory scientist working across chemistry, hematology, microbiology and
+  the blood bank, and at the top master's-level practice that leads a
+  laboratory's quality and science, guides clinicians on testing and teaches
+  the next scientists.
+why_it_matters: >
+  Most medical decisions rest on a laboratory result, and every result rests
+  on a correct sample, a working method and a person who checks it. Analyzers,
+  automated tracks and software now run and release most routine tests, so the
+  people who climb are the ones who can judge that work, catch the result that
+  does not fit, and decide how new tools are used.
+workforce_entry:
+  rung: 50
+  roles: [phlebotomy technician, laboratory assistant]
+  basis:
+    method: credential
+    note: >-
+      Rung 50 is the first paid work in the field itself: collecting blood and
+      receiving, processing and routing specimens under a certified
+      supervisor. Phlebotomy technician certifications such as the PBT(ASCP)
+      ask for a high school diploma and a structured training program with
+      supervised collections, or work experience, and the registered
+      Phlebotomist apprenticeship is a competency-based program of about one
+      year. Testing patient specimens waits for an accredited program (rung
+      60) and a technician or scientist certification (rungs 65 and 70).
+    sources:
+      - title: Phlebotomy Technician, PBT(ASCP)
+        publisher: American Society for Clinical Pathology Board of Certification
+        url: https://ascp.org/boc/explore-credentials/view-all-credentials/PBT
+      - title: Work Process Schedule, Phlebotomist, RAPIDS 2036CB
+        publisher: U.S. Department of Labor (apprenticeship.gov)
+        url: https://www.apprenticeship.gov/sites/default/files/cb-phlebotomist-2036-v1_0.docx
+      - title: Phlebotomists (31-9097.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/31-9097.00
+who_masters:
+  summary: >
+    People who master medical laboratory science tend to think about risk
+    before they act, check every label and number, dig into why a result looks
+    the way it does, record exactly what happened and hold their work to a high
+    standard. The work is investigative and hands-on, with a strong orderly
+    side of procedures, controls and records, and it rewards a supportive
+    workplace, a sense of achievement and independence at the bench. Each of
+    these habits is practised on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner handles every sample as if it could carry infection, at rung 50 keeps needles uncapped and stops after the attempts the procedure allows, and at rung 70 refuses to issue blood for a sample that fails identification checks.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner labels every cup before filling it, at rung 50 checks every tube against its order, and at rung 60 reads the control chart before trusting any patient result.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 60 the learner names what can fool each analyzer, at rung 70 works out why a result does not fit the patient, and at rung 80 says when and why a machine's classification is wrong.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 30 the learner keeps failed runs in the notebook, at rung 60 reports their own labelling slip at once, and at rung 90 opens the section's errors to review.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: At rung 80 the learner holds a new analyzer back until its validation meets the target, at rung 90 prepares a section for its accreditation inspection, and at rung 100 leads an improvement and measures its effect on care.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [29-2011.00, 29-2012.00, 29-2011.01, 29-2011.02, 29-2011.04, 31-9097.00]
+scope: >
+  Clinical laboratory testing of blood, body fluids and tissue for diagnosis
+  and care: specimen collection (phlebotomy) and processing; clinical
+  chemistry; hematology and coagulation; immunology and serology;
+  immunohematology and the blood bank; clinical microbiology; urinalysis and
+  body fluids; molecular diagnostics; quality control, method validation,
+  laboratory information systems and automation; and the rules and
+  accreditation that govern laboratories. Histotechnology, cytotechnology and
+  cytogenetics are named as specialty routes from rung 65 up and counted here
+  in part; their own programs and certifications are not each mapped. This
+  ladder says what a learner can do and points to the accredited programs,
+  certification boards and state licenses that teach, check and permit it; it
+  never teaches a clinical or laboratory procedure. Rungs 0 to 20 use books,
+  pictures, prepared slides and kitchen materials; rung 30 a school lab bench
+  after a teacher's sign-off; rung 40 simulated blood and urine kits in class
+  and a laboratory visit, with no real blood at any rung below 50. Collecting
+  from patients and handling real specimens begin at rung 50 inside an entry
+  role's training and supervision, and testing patient specimens at rung 60
+  inside an accredited program. Neighbours: phlebotomy in clinics and
+  physicians' offices as part of a medical assistant's work belongs to Medical
+  Assisting (phlebotomy as laboratory work, here); point-of-care testing at
+  the bedside to Nursing; reading tissue and making diagnoses to Medicine
+  (pathologists), past this ladder's top; forensic toxicology and DNA casework
+  to Forensic Science; research biology and chemistry to Biology and Chemistry;
+  sterile processing to Allied Health Technology; laboratory data systems in
+  depth to Health Informatics; bench safety at school to Lab Safety and
+  Technique, whose top rung is rung 30's sign-off. Calibration (ruled for
+  licensed fields): a technician-level certification after an accredited
+  associate degree program or a completed Medical and Clinical Laboratory
+  Technician apprenticeship (MLT(ASCP), RAPIDS 0323) sits at 65; the base
+  professional credential, a scientist-level certification after a bachelor's
+  degree and an accredited program (MLS(ASCP), with a state license where one
+  is required; HCPC registration as a biomedical scientist in the United
+  Kingdom; CSMLS certification in Canada; the German state examination for
+  Medizinische Technologen für Laboratoriumsanalytik), sits at 70, as the
+  registered nurse's license does on Nursing; validating new tests and
+  teaching students at 80; specialist certification and section leadership at
+  90; and 100 is master level, a highly capable laboratory scientist with
+  master's-depth study in clinical laboratory or biomedical science (or the
+  IBMS Higher Specialist Diploma) who leads a laboratory's quality and
+  science, advises clinicians on test use, leads improvement and teaches.
+  Analyzers, automated tracks, autoverification, digital cell morphology and
+  automated culture reading now do much routine work, so from rung 60 up the
+  can-dos ask the learner to check, judge and direct that work. Beyond 100 (a
+  note, not a rung): the Doctor of Clinical Laboratory Science, which asks for
+  years of practice after certification; the ASCP Diplomate in Laboratory
+  Management; CLIA technical supervisor and laboratory director roles; the IBMS
+  Advanced Specialist Diploma and consultant practice; and pathology, which is
+  a medical specialty.
+rungs: [0, 10, 20, 30, 40, 50, 60, 65, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [biology, chemistry, lab-safety-and-technique, microscopy]
+  feeds: [medicine, health-informatics, health-administration]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Phlebotomy Technician, PBT(ASCP)
+    issuer: American Society for Clinical Pathology Board of Certification (ASCP BOC)
+    rung: 50
+    url: https://ascp.org/boc/explore-credentials/view-all-credentials/PBT
+    note: About this rung; a high school diploma plus an accredited or structured program with supervised collections, or a year of work as a phlebotomy technician. One route through the rung 50 gate. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Phlebotomy Technician (CPT)
+    issuer: National Healthcareer Association
+    rung: 50
+    url: https://www.nhanow.com/certifications/phlebotomy-technician
+    note: About this rung, as on Medical Assisting. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered Phlebotomy Technician (RPT)
+    issuer: American Medical Technologists
+    rung: 50
+    url: https://americanmedtech.org/
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Phlebotomist registered apprenticeship (RAPIDS 2036CB), completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 50
+    url: https://www.apprenticeship.gov/sites/default/files/cb-phlebotomist-2036-v1_0.docx
+    note: About this rung; a competency-based program of about one year covering collection, specimen processing, waived testing and safety. Proposal until a maintainer confirms.
+  - credential: Healthcare science assistant apprenticeship (Level 2, England)
+    issuer: Skills England
+    rung: 50
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0218-v1-0
+    note: About this rung for laboratory support work in the NHS. Proposal until a maintainer confirms.
+  - credential: BLS Provider course completion card
+    issuer: American Heart Association
+    rung: 50
+    url: https://cpr.heart.org/en/cpr-courses-and-kits/healthcare-professional/basic-life-support-bls-training
+    note: Required at this rung (part of the rung 50 gate), as on Allied Health Technology and Medical Imaging.
+  - credential: Medical Laboratory Technician, MLT(ASCP)
+    issuer: American Society for Clinical Pathology Board of Certification (ASCP BOC)
+    rung: 65
+    url: https://www.ascp.org/boc/explore-credentials/view-all-credentials/MLT
+    note: About this rung; usually after an associate degree and an accredited MLT program. Proposal until the issuer or a maintainer confirms.
+  - credential: Medical Laboratory Technician (MLT)
+    issuer: American Medical Technologists
+    rung: 65
+    url: https://americanmedtech.org/
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: Medical and Clinical Laboratory Technician registered apprenticeship (RAPIDS 0323), completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 65
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202025-28%20New%20NOF%20Medical%20and%20Clinical%20Lab%20Technician.docx
+    note: About this rung; the national occupational framework approved in December 2024 (time-based 3,000 hours, or competency-based about a year and a half) covers specimen handling, hematology, chemistry, immunology, microbiology, urinalysis and blood bank work. Proposal until a maintainer confirms.
+  - credential: Medical Laboratory Scientist, MLS(ASCP)
+    issuer: American Society for Clinical Pathology Board of Certification (ASCP BOC)
+    rung: 70
+    url: https://www.ascp.org/boc/explore-credentials/view-all-credentials/MLS
+    note: About this rung; the main route is a bachelor's degree and a NAACLS-accredited MLS program completed within the last five years. Placed with the base professional license (ruled 4 Dec 2026). Proposal until the issuer or a maintainer confirms.
+  - credential: Medical laboratory scientist or medical technologist certification
+    issuer: American Medical Technologists
+    rung: 70
+    url: https://americanmedtech.org/certification/medical-technologist
+    note: About this rung; AMT is moving its technologist credential to the medical laboratory scientist title. Proposal until the issuer or a maintainer confirms.
+  - credential: Clinical laboratory scientist or technologist license (in states that license laboratory personnel, such as California and New York)
+    issuer: State health or education departments
+    rung: 70
+    url: https://ascls.org/
+    note: About this rung; required only where a state licenses laboratory personnel; rules differ by state. Proposal until a maintainer confirms.
+  - credential: Registration as a biomedical scientist (accredited degree and IBMS Certificate of Competence)
+    issuer: Health and Care Professions Council (HCPC), with the Institute of Biomedical Science (IBMS)
+    rung: 70
+    url: https://www.ibms.org/professional-registration/become-a-biomedical-scientist.html
+    note: About this rung; the protected title in the United Kingdom. Proposal until a maintainer confirms.
+  - credential: Biomedical scientist apprenticeship (Level 6, England), completion
+    issuer: Skills England
+    rung: 70
+    url: https://skillsengland.education.gov.uk/apprenticeships/st1314-v1-1
+    note: About this rung; a typical duration of three years, leading to HCPC registration. Proposal until a maintainer confirms.
+  - credential: General Medical Laboratory Technologist certification
+    issuer: Canadian Society for Medical Laboratory Science (CSMLS)
+    rung: 70
+    url: https://csmls.org/
+    note: About this rung; after an accredited Canadian medical laboratory technology program with clinical placement. Canadian MLTs work across the full scope, so the certification sits with the base license; whether it belongs nearer 65 is open. Proposal until the issuer or a maintainer confirms.
+  - credential: Medizinische Technologin/Medizinischer Technologe für Laboratoriumsanalytik, state examination
+    issuer: German federal states (under the MT-Berufe-Gesetz, in force 1 January 2023)
+    rung: 70
+    url: https://www.bundesgesundheitsministerium.de/themen/gesundheitswesen/gesundheitsberufe/berufe-in-der-medizinischen-technologie.html
+    note: About this rung; three years of training ending in a state examination, with activities reserved to the profession by law. Proposal until a maintainer confirms.
+  - credential: Specialist Diploma (Specialist Portfolio)
+    issuer: Institute of Biomedical Science (IBMS)
+    rung: 80
+    url: https://www.ibms.org/qualifications/specialist/specialist-diplomas.html
+    note: About this rung; for HCPC-registered biomedical scientists early in their careers, in one discipline. Proposal until a maintainer confirms.
+  - credential: Categorical certifications, such as Scientist in Blood Banking, BB(ASCP)
+    issuer: American Society for Clinical Pathology Board of Certification (ASCP BOC)
+    rung: 80
+    url: https://www.ascp.org/boc/explore-credentials/view-all-credentials/BB
+    note: About this rung, as depth in one discipline. Proposal until the issuer or a maintainer confirms.
+  - credential: Specialist in Blood Banking, SBB(ASCP), and the other ASCP specialist certifications
+    issuer: American Society for Clinical Pathology Board of Certification (ASCP BOC)
+    rung: 90
+    url: https://ascp.org/boc/explore-credentials/view-all-credentials/sbb
+    note: About this rung; most routes ask for three years of full-time blood bank work after the degree, so many reach it after the scale's reference point; an accredited SBB program is a faster route. Proposal until the issuer or a maintainer confirms.
+  - credential: General supervisor qualification for high complexity testing (42 CFR 493.1461)
+    issuer: Centers for Medicare & Medicaid Services (CLIA)
+    rung: 90
+    url: https://www.law.cornell.edu/cfr/text/42/493.1461
+    note: About this rung; a qualification, not a credential, for example a bachelor's degree in a laboratory science with at least a year of high complexity testing. Proposal until a maintainer confirms.
+  - credential: Master's degree in clinical laboratory science or biomedical science (for example Rutgers School of Health Professions' MS in Clinical Laboratory Science, for certified laboratory professionals)
+    issuer: Universities
+    rung: 100
+    url: https://shp.rutgers.edu/ms-clinical-laboratory-science/
+    note: About this rung, with a led improvement or research project. Proposal until a maintainer confirms.
+  - credential: Higher Specialist Diploma
+    issuer: Institute of Biomedical Science (IBMS)
+    rung: 100
+    url: https://www.ibms.org/qualifications/higher-and-expert/higher-specialist-diploma.html
+    note: About this rung; a portfolio (including a clinical case study and a management report) and four written papers in one discipline or in leadership and management. Proposal until a maintainer confirms.
+sources:
+  - title: Medical Laboratory Scientist (MLS), Medical Laboratory Technician (MLT), Phlebotomy Technician (PBT) and Specialist in Blood Banking (SBB) eligibility
+    publisher: American Society for Clinical Pathology Board of Certification
+    url: https://www.ascp.org/boc/explore-credentials/view-all-credentials/MLS
+    used_for: rungs 50, 65, 70 and 90 (eligibility routes; ascp.org refuses automated link checks with 403 but loads in a browser)
+  - title: Find a Program
+    publisher: National Accrediting Agency for Clinical Laboratory Sciences (NAACLS)
+    url: https://www.naacls.org/Find-a-Program.aspx
+    used_for: rungs 60 to 70 (accredited MLT and MLS programs)
+  - title: Medical and Clinical Laboratory Technician, new national occupational framework (Bulletin 2025-28, RAPIDS 0323)
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202025-28%20New%20NOF%20Medical%20and%20Clinical%20Lab%20Technician.docx
+    used_for: rung 65 (the apprentice technician's duties and term)
+  - title: Work Process Schedule, Phlebotomist, RAPIDS 2036CB
+    publisher: U.S. Department of Labor (apprenticeship.gov)
+    url: https://www.apprenticeship.gov/sites/default/files/cb-phlebotomist-2036-v1_0.docx
+    used_for: rung 50 and the first job
+  - title: Personnel for nonwaived testing, 42 CFR Part 493 Subpart M
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-493
+    used_for: rungs 65 to 90 (testing personnel, general supervisor and technical supervisor qualifications)
+  - title: Clinical Laboratory Improvement Amendments (CLIA)
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/clia/php/about/index.html
+    used_for: rungs 40 and 65 (what laboratory rules cover)
+  - title: Bloodborne pathogens, 29 CFR 1910.1030
+    publisher: Occupational Safety and Health Administration, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-Z/section-1910.1030
+    used_for: the rung 50 and 60 Safety Gates
+  - title: Biosafety in Microbiological and Biomedical Laboratories
+    publisher: Centers for Disease Control and Prevention and National Institutes of Health
+    url: https://www.cdc.gov/labs/bmbl/index.html
+    used_for: rungs 30 and 60 (biosafety levels and safety cabinets)
+  - title: WHO guidelines on drawing blood, best practices in phlebotomy
+    publisher: World Health Organization
+    url: https://www.who.int/publications/i/item/9789241599221
+    used_for: rung 50 and its gate
+  - title: Laboratory quality management system handbook
+    publisher: World Health Organization
+    url: https://www.who.int/publications/i/item/9789241548274
+    used_for: rungs 60 to 100 (quality control, validation, quality systems)
+  - title: Become a biomedical scientist; Specialist Diplomas; Higher Specialist Diploma
+    publisher: Institute of Biomedical Science (IBMS)
+    url: https://www.ibms.org/qualifications/higher-and-expert/higher-specialist-diploma.html
+    used_for: rungs 70, 80 and 100 (the UK route from registration to higher specialist practice)
+  - title: Biomedical scientist (ST1314) and Healthcare science assistant (ST0218) apprenticeships
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st1314-v1-1
+    used_for: rungs 50 and 70
+  - title: Medical Laboratory Technology certification
+    publisher: Canadian Society for Medical Laboratory Science (CSMLS)
+    url: https://csmls.org/
+    used_for: rung 70 (Canada)
+  - title: Berufe in der medizinischen Technologie
+    publisher: German Federal Ministry of Health
+    url: https://www.bundesgesundheitsministerium.de/themen/gesundheitswesen/gesundheitsberufe/berufe-in-der-medizinischen-technologie.html
+    used_for: rung 70 (Germany)
+  - title: MS in Clinical Laboratory Science; Doctor of Clinical Laboratory Science
+    publisher: Rutgers School of Health Professions
+    url: https://shp.rutgers.edu/doctor-of-clinical-laboratory-science/
+    used_for: defining rung 100 (master's outcomes in advanced laboratory science, leadership, quality, education and research) and the note beyond 100 (the DCLS)
+  - title: Medical and Clinical Laboratory Technologists (29-2011.00); Medical and Clinical Laboratory Technicians (29-2012.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/29-2011.00
+    used_for: the tasks of rungs 50 to 90 and who masters this field
+  - title: Competitive event guidelines (Clinical Lab Science; Phlebotomy)
+    publisher: HOSA-Future Health Professionals
+    url: https://hosa.org/guidelines
+    used_for: rung 40 (youth on-ramp)
+license: CC-BY-4.0
