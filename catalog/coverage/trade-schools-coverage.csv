@@ -66,7 +66,7 @@ hvac-refrigeration,HVAC and Refrigeration,covered,hvac-refrigeration,direct,,,,,
 industrial-coatings,Industrial Coatings and Blasting,covered,painting-and-finishing,direct,,,,,NABTU;ABC
 industrial-electrical,Industrial Electrical and Instrumentation,covered,electrical-trade;electronics,direct,,,,,ABC;NABTU;LT
 industrial-maintenance,Industrial Maintenance,covered,industrial-maintenance,direct,,,,,JC;LT;ABC
-instrumentation-and-controls,Instrumentation and Process Control,planned,electronics,partial,mechatronics,,,,ABC
+instrumentation-and-controls,Instrumentation and Process Control,covered,mechatronics;electronics,partial,,,,,ABC
 insulation,Heat and Frost Insulation,covered,flooring-and-insulation,direct,,,,,NABTU;HBI;ABC
 ironworking-structural,Structural Ironworking,covered,ironworking,direct,,,,,NABTU;ABC
 irrigation,Irrigation Technology,covered,landscaping;horticulture-and-gardening,direct,,,,,ABC;HBI
@@ -78,7 +78,7 @@ manufacturing-technology,Manufacturing Technology,covered,manufacturing-technolo
 marine-technology,Marine Technology (Outboard and Boat Engines),covered,small-engine-repair;automotive-technology;seamanship-and-boating,direct,,,,,UTI
 masonry-bricklaying,Bricklaying and Masonry,covered,masonry,direct,,,,,JC;NABTU;HBI;ABC
 massage-therapy,Massage Therapy,covered,complementary-and-integrative-health,direct,,,,,LT
-mechatronics,Mechatronics and Automation,planned,robotics;electronics,partial,mechatronics,,,,LT;UTI;ABC
+mechatronics,Mechatronics and Automation,covered,mechatronics;robotics;electronics,direct,,,,,LT;UTI;ABC
 medical-assisting,Medical Assisting,covered,medical-assisting;nursing,direct,,,,,JC;LT
 medical-gas-installation,Medical Gas Installation,covered,plumbing,direct,,,,,NABTU
 medical-office-support,Medical Office Support and Billing,covered,medical-assisting,direct,,,,,JC;LT
