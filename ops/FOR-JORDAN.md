@@ -7,6 +7,8 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
 
 - **#563, review of User Experience Design (reviewer: Jordan Clive, i.e. you).** Draft: "Thank you for reviewing all 57 can-dos. We removed ux-design-70-heart-1 as you suggested (PR #625, version 2.0.0) and added a new heart can-do at rung 70 so every rung keeps head, hands and heart. Your idea of one UI/UX field ladder is adopted: the ladder is now UX and UI Design (version 2.1.0, PR #803)." Recommendation: (c) no reply, since the review is yours; PR #625 already says "Closes #563".
 
+- **#955, change to Piano First Steps, rung "Reading the Grand Staff" (from Nathan Harmon, 15 Dec).** Draft: "Thank you, Nathan. You're right that 'treble clef for the right hand' reads like a rule, and it breaks as soon as the left hand plays in treble clef. We've queued a wording fix for piano-first-steps-3-head-1 (same ID, next minor version): the learner shows middle C written two ways, and the mentor check uses your two-card idea, so the learner sees the hand change while the key and pitch stay the same. We'll credit you by name on the ladder. Links on rung pages go through review; if your note chart is added, it will be labelled as your own tool." Recommendation: (a) post as written. Queue item 69.
+
 ## To send in your name
 
 - **Launch announcement (draft, not sent; Brand, 6 Dec 2026).** About 150 words, for a post or email from you once the repo is announced (the conduct@firstrungs.org mailbox now exists). Counts are as of 6 Dec 2026; update them on the day you send. Options: (a) send as written; (b) edit the wording; (c) hold. Recommendation: (b), add one sentence in your own voice about why you started it.

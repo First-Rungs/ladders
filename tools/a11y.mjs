@@ -1,6 +1,6 @@
 // Accessibility audit: runs axe-core (WCAG 2.0, 2.1 and 2.2, levels A and AA) on a sample of built pages
 // in Playwright's Chromium at 375 × 812 (phone) and 1100 × 900 (desktop), in light and dark themes, and
-// fails on any violation. The sample is one page of every kind (the same idea as tools/page-width.mjs).
+// fails on any violation; rung-track pages are checked again at 320 × 640 (the narrowest phones). The sample is one page of every kind (the same idea as tools/page-width.mjs).
 // axe-core is injected from node_modules into each page; nothing is fetched from the network, and every
 // request that does not go to the local test server is aborted.
 // Usage: node site/build.mjs && node tools/a11y.mjs [--quick]
@@ -44,6 +44,11 @@ const pages = [...new Set([
   skill, rungOf(skill), reference, rungOf(reference), ...opps, ...careers, ...news,
 ].filter(Boolean).filter((p) => exists(p)))];
 
+// Pages that draw the 0-to-100 rung track (field ladder, its rungs, and a sample of other field ladders' minor rungs,
+// whose current dot is the tightest case), checked again at 320 px.
+const trackPages = [...new Set([field, rungOf(field, (n) => /^\d+$/.test(n)), minorRungOf(field),
+  ...ladderIds.map((id) => `/ladders/${id}/`).filter((p) => exists(p) && /class="track[ "]/.test(read(p))).slice(1, 6).map(minorRungOf)].filter(Boolean))];
+
 // Never pass by checking nothing: a missing or partial build fails.
 if (!pages.includes('/') || !field || pages.length < 20) { console.error(`a11y: only ${pages.length} pages found in ${dist}${field ? '' : ' (no field ladder)'}; build the site first (node site/build.mjs).`); process.exit(1); }
 
@@ -69,15 +74,18 @@ const RUNS = [
   { name: 'phone', viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true, colorScheme: 'light' },
   { name: 'desktop', viewport: { width: 1100, height: 900 }, isMobile: false, hasTouch: false, colorScheme: 'light' },
   { name: 'phone-dark', viewport: { width: 375, height: 812 }, isMobile: true, hasTouch: true, colorScheme: 'dark' },
-].slice(0, quick ? 1 : 3);
+  // The narrowest phones (320 px, or a 1280 px screen at 400% zoom): only pages with the 0-to-100 rung track,
+  // where the dots sit closest together (breakpoint.xs in site/styles.css keeps them 24 px apart).
+  { name: 'phone-320', viewport: { width: 320, height: 640 }, isMobile: true, hasTouch: true, colorScheme: 'light', only: trackPages },
+].slice(0, quick ? 1 : 4);
 
 const found = new Map(); // rule id → { help, impact, pages: Set, sample }
 for (const run of RUNS) {
-  const { name, ...opts } = run;
+  const { name, only, ...opts } = run;
   const ctx = await browser.newContext({ ...opts, deviceScaleFactor: 1, reducedMotion: 'reduce' });
   const pg = await ctx.newPage();
   await pg.route((u) => !u.href.startsWith(base), (r) => r.abort());
-  for (const p of pages) {
+  for (const p of only || pages) {
     await pg.goto(base + p, { waitUntil: 'load' });
     await pg.waitForTimeout(100);
     await pg.addScriptTag({ content: axeSource });
@@ -96,7 +104,7 @@ for (const run of RUNS) {
 }
 await browser.close();
 server.close();
-console.log(`${pages.length} pages × ${RUNS.length} views (${RUNS.map((r) => r.name).join(', ')}), axe-core WCAG 2.2 A/AA`);
+console.log(`${pages.length} pages × ${RUNS.filter((r) => !r.only).length} views (${RUNS.filter((r) => !r.only).map((r) => r.name).join(', ')})${RUNS.some((r) => r.only) ? ` + ${trackPages.length} rung-track pages at 320 px` : ''}, axe-core WCAG 2.2 A/AA`);
 if (found.size) {
   for (const [id, v] of found) {
     console.error(`\n${id} (${v.impact}): ${v.help}\n  on ${v.pages.size}: ${[...v.pages].slice(0, 6).join('; ')}${v.pages.size > 6 ? ' …' : ''}`);

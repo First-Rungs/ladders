@@ -255,11 +255,12 @@ ${ruleHeads.map((t) => `<h3>${esc(t)}</h3>${md(mdSection(RULES, t), 2)}`).join('
 <div class="ds-lay-row"><span class="ds-lay-bar" style="width:${pct('measure')}%"></span><span>Running text · measure ${esc(lay('measure'))}</span></div>
 </figure>
 <h3>Breakpoints</h3>
-<p>Three breakpoints change the layout, each for one reason. Breakpoints and their uses in every style sheet are listed under <a href="#breakpoints">Breakpoints and z-index</a>.</p>
+<p>Four breakpoints change the layout, each for one reason. Breakpoints and their uses in every style sheet are listed under <a href="#breakpoints">Breakpoints and z-index</a>.</p>
 <ul class="zonelist">
 <li><code>${esc(tk.primitive.get('breakpoint.lg'))}</code> (<code>lg</code>) and narrower: grids of three or four columns drop to two, and the homepage art hides.</li>
 <li><code>${esc(tk.primitive.get('breakpoint.md'))}</code> (<code>md</code>) and narrower: the header's links fold into the Menu button.</li>
 <li><code>${esc(tk.primitive.get('breakpoint.sm'))}</code> (<code>sm</code>) and narrower: phone layout, with the narrower gutter, smaller headings and one-column grids.</li>
+<li><code>${esc(tk.primitive.get('breakpoint.xs'))}</code> (<code>xs</code>) and narrower: the rung track's side padding shrinks so its linked dots stay 24px apart on 320px screens.</li>
 </ul>`;
 
   // ---------- radius ----------
