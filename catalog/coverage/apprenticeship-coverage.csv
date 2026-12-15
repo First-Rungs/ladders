@@ -1319,7 +1319,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note,onet_code,sourc
 1118,COMPOSITE FITTER MECHANIC,planned,,none,composites-fabrication,,,51-2091.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 1118HY,COMPOSITE FITTER MECHANIC (Alternate Title: Composite Technician),planned,,none,composites-fabrication,,variant of 1118,51-2091.00,"DOL OA List of Officially Recognized Apprenticeable Occupations, Bulletin 2020-64 (apprenticeship.gov), read 6 Dec 2026"
 1119,BOILER AND PRESSURE VESSEL INSPECTOR,covered,quality-and-inspection,direct,,,,47-4011.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
-1120,MEDICAID DISABILITY CLAIMS ADJUDICATOR,planned,,none,public-administration,,,23-1021.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
+1120,MEDICAID DISABILITY CLAIMS ADJUDICATOR,covered,public-administration,partial,,,,23-1021.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 1121HY,FIELD TECH CONCRETE/MASONRY INSPECT,covered,building-inspection,direct,,,,47-4011.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 1122HY,FIELD TECH SOIL/ASPHALT INSPECTOR,covered,quality-and-inspection;civil-engineering,direct,,,,47-4011.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 1123HY,FIELD TECH STEEL/WELD/FIREPROOF INSPECT,covered,welding,direct,,,,47-4011.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
@@ -1395,7 +1395,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note,onet_code,sourc
 2035HY,RAILROAD SAFETY INSPECTOR,covered,quality-and-inspection;occupational-safety,direct,,,,53-6051.07,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 2036,PHLEBOTOMIST,covered,allied-health-technology,direct,,,,31-9097.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 2036CB,PHLEBOTOMIST,covered,allied-health-technology,direct,,,,31-9097.00,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
-2037HY,APPRENTICESHIP AND TRAINING REPRESENTATIVE (Gov Only),planned,,none,public-administration,,military-only title,13-1151.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
+2037HY,APPRENTICESHIP AND TRAINING REPRESENTATIVE (Gov Only),covered,public-administration,partial,,,military-only title,13-1151.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 2038CB,WIRELESS TECHNICIAN,covered,telecommunications;electronics,direct,,,,49-2021.01,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 2039,PEER SPECIALIST (Bureau of Prisons Only),covered,counseling-and-social-work,direct,,,military-only title,21-1093.00,"DOL OA List of Apprenticeable Occupations via RAPiDSkills mirror (github workforce-intelligence-network/RAPiDSkills, c.2018)"
 2040CB,GENERAL INSURANCE ASSOCIATE,covered,insurance-and-risk,direct,,,,43-9041.01,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
@@ -1450,7 +1450,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note,onet_code,sourc
 2085CB,CLOUD OPERATIONS SPECIALIST 1,covered,it-and-networking,direct,,,,15-1151.00,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
 2086CB,CLOUD OPERATIONS SPECIALIST 2,covered,it-and-networking,direct,,,,15-1151.00,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
 2087CB,TECHNICAL SALES REPRESENTATIVE (Alternate Title: Technical Sales Specialist),covered,sales,direct,,,,41-4011.00,"DOL OA List of Officially Recognized Apprenticeable Occupations, Bulletin 2020-64 (apprenticeship.gov), read 6 Dec 2026"
-2088HY,DISABILITY ANALYST,planned,,none,public-administration,,,13-1031.02,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
+2088HY,DISABILITY ANALYST,covered,public-administration,partial,,,,13-1031.02,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
 2089,ESTHETICIAN,covered,cosmetology,direct,,,,39-5094.00,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
 2090,MANICURIST,covered,cosmetology,direct,,,,39-5092.00,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
 2091CB,CERTIFIED MASSAGE THERAPIST (CMT),covered,complementary-and-integrative-health,direct,,,,31-9011.00,DOL OA list REV 05/2020 via dlr.sd.gov WIOA Resource 25
