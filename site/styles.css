@@ -549,7 +549,7 @@ fieldset.qi legend{font-weight:var(--font-weight-bold);padding:0 var(--space-1)}
   .famgrid{grid-template-columns:1fr 1fr;gap:var(--space-2)}.fam{flex-direction:column;align-items:flex-start;padding:var(--space-3);gap:var(--space-2)}.fam svg{width:var(--size-icon-md);height:var(--size-icon-md)}.fam b{white-space:normal}
   .btn{padding:var(--button-padding-y) var(--button-padding-x-mobile)}
   .fgroups{grid-template-columns:1fr}.fcard{padding:var(--space-4)}.fgroup .chips{margin-left:var(--space-4)}
-  .track{padding:var(--space-4) var(--space-3) var(--space-3)}.track li.mid span{display:none}.track .tlabel{flex-direction:column;gap:var(--space-1)}
+  .track{padding:var(--space-4) var(--space-3) var(--space-3)}.track li.mid span,.track li.near span{display:none}.track .tlabel{flex-direction:column;gap:var(--space-1)}
   .track li a,.track li .mdot{width:var(--rung-track-dot-md);height:var(--rung-track-dot-md);border-width:var(--border-thick)}
   .track li.minor a{display:none}.track li.minor .mdot{display:block}
   .tell>div{grid-template-columns:1fr;gap:var(--space-1)}.ways{grid-template-columns:1fr}.picklist{columns:1}.rnav{padding:var(--space-3) var(--space-3-5)}
@@ -634,7 +634,7 @@ nav.top a::before,.brand::before,.crumbs a::before,a.kchip::before,.sortbtn::bef
 .track li a::before{content:"";position:absolute;left:50%;top:50%;width:max(100%,var(--size-target-min));height:max(100%,var(--size-touch));transform:translate(-50%,-50%)}
 /* Narrowest phones (320px, or 400% zoom): the track's side padding and inset shrink so the linked dots (every 10th rung)
    stay at least 24px apart; the look is otherwise unchanged. tools/a11y.mjs checks rung-track pages at 320px. */
-@media (max-width: token(breakpoint.xs)){.track{padding-left:var(--space-2);padding-right:var(--space-2)}.track ol{margin-left:var(--space-1);margin-right:var(--space-1)}}
+@media (max-width: token(breakpoint.xs)){.zones{letter-spacing:normal}.track{padding-left:var(--space-2);padding-right:var(--space-2)}.track ol{margin-left:var(--space-1);margin-right:var(--space-1)}}
 
 /* Reduced motion: people who ask their device for less motion get no transitions or animations, and no smooth scrolling. */
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
