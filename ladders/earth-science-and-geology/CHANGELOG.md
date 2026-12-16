@@ -1,5 +1,9 @@
 # Changelog — Earth Science and Geology
 
+## 1.0.1 — 16 Dec 2026
+
+- Lists Mining Engineering (`mining-engineering`) in `feeds`. No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Earth Science and Geology field ladder, rungs 0 to 100 with finer rungs at 5, 15 and 25 (where most learners are) and 35 (a Safety Gate for rock hammers and chisels, dilute acid tests in a school lab, and field trips to outcrops and quarries, following the Physics 35, Chemistry 25 and Robotics 35 patterns). 75 can-dos. 100 is a highly capable geoscientist at research master's depth who designs, carries out and defends original research. Status draft until a working geologist and an experienced Earth science educator review it.

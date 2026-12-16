@@ -174,9 +174,9 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 17-2141.00,Mechanical Engineers,covered,mechanical-engineering,direct,,,
 17-2141.01,Fuel Cell Engineers,covered,energy-systems;mechanical-engineering;chemistry,direct,,,
 17-2141.02,Automotive Engineers,covered,mechanical-engineering;automotive-technology,direct,,,
-17-2151.00,"Mining and Geological Engineers, Including Mining Safety Engineers",planned,earth-science-and-geology;civil-engineering,partial,mining-engineering,,
+17-2151.00,"Mining and Geological Engineers, Including Mining Safety Engineers",covered,mining-engineering;earth-science-and-geology;civil-engineering,direct,,,Geological engineering shared with earth-science-and-geology
 17-2161.00,Nuclear Engineers,planned,physics;mechanical-engineering,partial,nuclear-engineering,,
-17-2171.00,Petroleum Engineers,planned,earth-science-and-geology;chemistry;mechanical-engineering,partial,mining-engineering,,Drilling and reservoir engineering
+17-2171.00,Petroleum Engineers,covered,petroleum-engineering;earth-science-and-geology;chemistry;mechanical-engineering,direct,,,Drilling and reservoir engineering; planned under mining-engineering until the petroleum-engineering ladder
 17-2199.00,"Engineers, All Other",covered,mechanical-engineering;electrical-engineering;civil-engineering,direct,,,
 17-2199.03,"Energy Engineers, Except Wind and Solar",covered,energy-systems;electrical-engineering;mechanical-engineering,direct,,,
 17-2199.05,Mechatronics Engineers,covered,mechatronics;robotics;mechanical-engineering;electrical-engineering,direct,,,
