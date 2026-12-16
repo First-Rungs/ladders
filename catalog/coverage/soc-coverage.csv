@@ -165,10 +165,10 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 17-2081.00,Environmental Engineers,planned,environmental-science;civil-engineering;chemistry,partial,environmental-engineering,,
 17-2111.00,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",covered,occupational-safety,direct,,,
 17-2111.02,Fire-Prevention and Protection Engineers,covered,mechanical-engineering;occupational-safety,direct,,,Fire protection engineering
-17-2112.00,Industrial Engineers,planned,mechanical-engineering;mathematics,partial,industrial-engineering,,
-17-2112.01,Human Factors Engineers and Ergonomists,planned,psychology;industrial-design;ux-design,partial,industrial-engineering,,Human factors and ergonomics
-17-2112.02,Validation Engineers,planned,mechanical-engineering;chemistry,partial,industrial-engineering,,Process and equipment validation
-17-2112.03,Manufacturing Engineers,planned,mechanical-engineering,partial,industrial-engineering,,
+17-2112.00,Industrial Engineers,covered,industrial-engineering;mechanical-engineering;mathematics,direct,,,
+17-2112.01,Human Factors Engineers and Ergonomists,covered,psychology;industrial-design;ux-design;industrial-engineering,partial,,,Human factors and ergonomics
+17-2112.02,Validation Engineers,covered,mechanical-engineering;chemistry;industrial-engineering,partial,,,Process and equipment validation
+17-2112.03,Manufacturing Engineers,covered,industrial-engineering;mechanical-engineering,direct,,,
 17-2121.00,Marine Engineers and Naval Architects,planned,mechanical-engineering;seamanship-and-boating,partial,marine-engineering,,
 17-2131.00,Materials Engineers,planned,chemistry;physics;mechanical-engineering,partial,materials-engineering,,
 17-2141.00,Mechanical Engineers,covered,mechanical-engineering,direct,,,
@@ -196,7 +196,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 17-3024.00,Electro-Mechanical and Mechatronics Technologists and Technicians,covered,mechatronics;electronics;robotics;mechanical-engineering,direct,,,
 17-3024.01,Robotics Technicians,covered,robotics;electronics,direct,,,
 17-3025.00,Environmental Engineering Technologists and Technicians,planned,environmental-science,partial,environmental-engineering,,
-17-3026.00,Industrial Engineering Technologists and Technicians,planned,mechanical-engineering,partial,industrial-engineering,,
+17-3026.00,Industrial Engineering Technologists and Technicians,covered,industrial-engineering;mechanical-engineering,direct,,,
 17-3026.01,Nanotechnology Engineering Technologists and Technicians,planned,physics;chemistry;electronics,partial,semiconductor-technology,,
 17-3027.00,Mechanical Engineering Technologists and Technicians,covered,mechanical-engineering;cad-and-drafting,direct,,,
 17-3027.01,Automotive Engineering Technicians,covered,automotive-technology;mechanical-engineering,direct,,,
