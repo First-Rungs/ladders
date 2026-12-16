@@ -260,7 +260,7 @@ ${ruleHeads.map((t) => `<h3>${esc(t)}</h3>${md(mdSection(RULES, t), 2)}`).join('
 <li><code>${esc(tk.primitive.get('breakpoint.lg'))}</code> (<code>lg</code>) and narrower: grids of three or four columns drop to two, and the homepage art hides.</li>
 <li><code>${esc(tk.primitive.get('breakpoint.md'))}</code> (<code>md</code>) and narrower: the header's links fold into the Menu button.</li>
 <li><code>${esc(tk.primitive.get('breakpoint.sm'))}</code> (<code>sm</code>) and narrower: phone layout, with the narrower gutter, smaller headings and one-column grids.</li>
-<li><code>${esc(tk.primitive.get('breakpoint.xs'))}</code> (<code>xs</code>) and narrower: the rung track's side padding shrinks so its linked dots stay 24px apart on 320px screens.</li>
+<li><code>${esc(tk.primitive.get('breakpoint.xs'))}</code> (<code>xs</code>) and narrower: the rung track's side padding shrinks so its linked dots stay 24px apart on 320px screens, and the zone names lose their wide letter spacing so Commit and Master never touch.</li>
 </ul>`;
 
   // ---------- radius ----------
