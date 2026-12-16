@@ -781,7 +781,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 49-2092.00,"Electric Motor, Power Tool, and Related Repairers",covered,industrial-maintenance;electrical-trade;electronics,direct,,,
 49-2093.00,"Electrical and Electronics Installers and Repairers, Transportation Equipment",covered,industrial-maintenance;electronics,direct,,,
 49-2094.00,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",covered,industrial-maintenance;electronics;electrical-trade,direct,,,
-49-2095.00,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",planned,electrical-trade;electrical-engineering,partial,power-line-work,,
+49-2095.00,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",covered,power-line-work;electrical-engineering;electrical-trade,partial,,,substation and line maintenance in power-line-work; relay and powerhouse repair shared with electrical-engineering
 49-2096.00,"Electronic Equipment Installers and Repairers, Motor Vehicles",covered,automotive-technology;electronics,direct,,,
 49-2097.00,Audiovisual Equipment Installers and Repairers,covered,telecommunications;audio-production;electronics,direct,,,
 49-2098.00,Security and Fire Alarm Systems Installers,covered,telecommunications;electronics;electrical-trade,direct,,,
@@ -807,7 +807,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 49-9043.00,"Maintenance Workers, Machinery",covered,industrial-maintenance,direct,,,
 49-9044.00,Millwrights,covered,industrial-maintenance,direct,,,
 49-9045.00,"Refractory Materials Repairers, Except Brickmasons",covered,masonry,direct,,,
-49-9051.00,Electrical Power-Line Installers and Repairers,planned,electrical-trade,partial,power-line-work,,
+49-9051.00,Electrical Power-Line Installers and Repairers,covered,power-line-work;electrical-trade,direct,,,
 49-9052.00,Telecommunications Line Installers and Repairers,covered,telecommunications;electronics,direct,,,
 49-9061.00,Camera and Photographic Equipment Repairers,covered,precision-instruments-and-horology;photography;electronics,direct,,,
 49-9062.00,Medical Equipment Repairers,planned,electronics,partial,biomedical-engineering,,
