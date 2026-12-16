@@ -1,0 +1,9 @@
+# Changelog — Nonprofit and Community Service
+
+## 1.0.0
+
+- First draft of the Nonprofit and Community Service field ladder, rungs 0 to 100 every 10, 49 can-dos. Running organizations that serve a public purpose rather than owners: volunteering, service projects, how nonprofits are governed and held to account, fundraising and grants, nonprofit finance, leading volunteers, program design and evaluation, advocacy within the law, and leading a nonprofit organization. 100 is a leader with master's-depth study in nonprofit management, public administration or philanthropic studies who leads a nonprofit organization. Status draft until a nonprofit executive director, a fundraiser, a volunteer program leader and a nonprofit management educator review it.
+- First job at 60 (program assistant, volunteer coordinator, development assistant); AmeriCorps service counted as a stipended entry route, not the paid first job. CNP, an NACC-accredited bachelor's degree and BoardSource's Certificate of Nonprofit Board Education at 70; Chartered Institute of Fundraising certificate-level qualifications at 80; CVA at 90; master's in nonprofit management, public administration or philanthropic studies and CFRE at 100 (most meet CFRE's work requirement past 100).
+- Safety: reused word for word, the approved Community Volunteering rung 2 gate (20), Planning a Service Project rung 4 gate (30, 50), the Selling rung 4 gate as carried on Fundraising (40) and the Board Service rung 1 youth seat gate (50), with their parent notes. New or adapted, held for Jordan: the rung 60 gate for first paid work with the people a nonprofit serves and their records, and the rung 70 gate for running a volunteer program.
+- who_masters from O*NET 31.0 (six careers: Social and Community Service Managers, Fundraising Managers, Fundraisers, Social and Human Service Assistants, Chief Executives, Public Relations Specialists).
+- Credit: First Rungs, founding maintainer (drafted with AI).

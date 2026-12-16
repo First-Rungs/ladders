@@ -3,7 +3,7 @@ name: Service Club Leadership
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: service-club-leadership
 summary: "Leading a community service club: from an active member who serves on projects, to chairing a committee, serving as an officer, leading the club as its president, and training the officers of other clubs."
 why_it_matters: Service clubs bring neighbors together to meet community needs year after year, and their teen clubs give young people real offices with real responsibility. A young person who learns to run a meeting, keep the books honest and lead peers toward a goal is learning leadership by doing it.
@@ -32,6 +32,7 @@ related_ladders:
     - leadership
     - civics-and-government
     - public-speaking
+    - nonprofit-and-community-service
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []

@@ -3,7 +3,7 @@ name: Community Volunteering
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: community-volunteering
 summary: >-
   Giving time to a community organization: from helping beside a parent, to finding a trustworthy place to serve, keeping commitments as a regular volunteer, respecting the dignity and privacy of the people served, and bringing friends along and leading a few newer volunteers under the organization's coordinator.
@@ -23,6 +23,8 @@ rungs:
 counts_toward:
 - ladder: leadership
   rung: 20
+- ladder: nonprofit-and-community-service
+  rung: 20
 maintainers: []
 contributors_and_reviewers:
 - name: First Rungs
@@ -32,6 +34,7 @@ related_ladders:
   feeds:
   - leadership
   - planning-a-service-project
+  - nonprofit-and-community-service
   - civics-and-government
 entry_prerequisites: []
 external_standard: null

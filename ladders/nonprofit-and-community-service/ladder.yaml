@@ -1,0 +1,234 @@
+id: nonprofit-and-community-service
+name: Nonprofit and Community Service
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: nonprofit-and-community-service
+summary: >
+  Running the organizations that serve a community without serving owners:
+  from gathering things to give and helping on a shift beside a parent,
+  through volunteering regularly, leading service projects, raising money and
+  sitting on a youth board, to working in a nonprofit program and, at the
+  top, leading a nonprofit organization with master's-level command of its
+  strategy, governance, finances, fundraising, volunteers and evaluation.
+why_it_matters: >
+  Food banks, shelters, youth programs, clinics, arts groups and relief
+  agencies run on people who can plan the work, raise and account for the
+  money, lead volunteers and prove that lives change. As software drafts
+  appeals, grant text and reports, nonprofits need people who can judge and
+  direct that work, keep it honest and keep the people they serve at the
+  centre.
+who_masters:
+  summary: >
+    People who master nonprofit and community service tend to reach out to
+    people readily, to take the lead in getting good work organized, and to
+    stay hopeful when money is short and results come slowly. They usually
+    notice what the people they serve need and are scrupulously honest with
+    gifts, records and results. The rungs grow each of these habits through
+    practice, from a family volunteer shift to leading an organization.
+  habits:
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: Thanking volunteers and donors at rung 10 and recruiting new volunteers at rung 40 grow into building donor relationships at rung 80 and partnerships with other organizations and community members at rung 90.
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: The learner leads a small project at rung 30, a season-long program at rung 50, a volunteer program at rung 70, a strategic plan at rung 90 and an organization at rung 100.
+    - habit: Staying positive under pressure
+      work_style: 1.D.2.e
+      how_it_grows: The learner accepts a no from a donor and keeps the door open at rung 40, reports a disappointing result with the change the program will try at rung 70, and keeps a program funded when one funder is not enough at rung 80.
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: The learner asks the people served what they need at rung 30, drops an activity they say does not help at rung 50, treats every participant with the same respect at rung 60 and gives them a real voice in decisions at rung 100.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: The learner records every gift at rung 40, checks AI drafts against the records at rung 60, tells funders about results that disappoint at rung 70 and publishes what did not work at rung 100.
+  basis: {method: onet-careers, onet_release: "31.0", careers: [11-9151.00, 11-2033.00, 13-1131.00, 21-1093.00, 11-1011.00, 27-3031.00]}
+workforce_entry:
+  rung: 60
+  roles: [program assistant, volunteer coordinator, development assistant]
+  basis:
+    method: job-data
+    note: >-
+      Entry roles in nonprofit programs, such as the human service assistant
+      work O*NET describes, usually ask for a high school education or some
+      college with related experience and training on the job, and
+      fundraising roles start as assistants under a fundraiser. Rung 60 is
+      that work done under a supervisor. AmeriCorps members serve for a
+      living allowance set by federal rules rather than a wage, so a term of
+      service is counted as stipended national service and an entry route at
+      about this rung, not as the paid first job.
+    sources:
+      - title: "Social and Human Service Assistants (21-1093.00)"
+        publisher: O*NET OnLine
+        url: https://www.onetonline.org/link/summary/21-1093.00
+      - title: "Fundraisers (13-1131.00)"
+        publisher: O*NET OnLine
+        url: https://www.onetonline.org/link/summary/13-1131.00
+      - title: "45 CFR 2522.240: financial benefits of AmeriCorps participants (living allowance)"
+        publisher: Legal Information Institute, Cornell Law School
+        url: https://www.law.cornell.edu/cfr/text/45/2522.240
+scope: >
+  Nonprofit and community service as the work of running organizations that
+  serve a public purpose rather than owners: charities, community and
+  voluntary organizations, foundations and other nonprofits, in every cause
+  from food and housing to arts, health and the environment. It holds
+  volunteering as the way into the field; service projects; how nonprofits
+  are founded, governed and held to account; fundraising and grants;
+  nonprofit finance; leading volunteers; program design, outcome measurement
+  and evaluation; nonprofit communications; advocacy within the law; and
+  leading a nonprofit organization. United States institutions come first,
+  with UK and other comparators side by side; learners elsewhere use their
+  own charity law and registers at the same rungs. Strictly nonpartisan: no
+  can-do favours any party, candidate or cause over another. Neighbouring
+  ladders: Leadership holds leading people in general and Management holds
+  managing any organization; Public Administration holds running public
+  bodies and services from inside government; Counseling and Social Work
+  holds direct clinical and casework practice with clients; Community
+  Organizing holds organizing residents for change from outside any one
+  organization; Mentoring holds one-to-one mentoring and mentoring programs;
+  Civics and Government holds citizenship and public policy; Emergency
+  Management holds disaster planning and response; Arts and Entertainment
+  Management holds running arts organizations. Skill ladders that count
+  toward this one: Community Volunteering, Planning a Service Project,
+  Fundraising, Board Service, Charitable Giving, Food Bank and Meal Service
+  and Service Club Leadership. Safety Gates: rung 20 (volunteering at an
+  organization), rung 30 and rung 50 (leading service projects and programs
+  with a partner), rung 40 (door-to-door fundraising), rung 50 (a youth
+  seat on a board), rung 60 (first paid work with the people a nonprofit
+  serves and their records) and rung 70 (running a volunteer program).
+  Beyond 100 (a note, not a rung): leading a large or multi-site
+  organization or a foundation, and fundraising credentials such as the
+  CFRE that ask for years of paid fundraising work, built over many years.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [community-volunteering, planning-a-service-project, service-club-leadership, fundraising, board-service, charitable-giving, leadership, mentoring]
+  feeds: [management, public-administration, project-management, arts-and-entertainment-management, emergency-management, community-organizing]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Certified Nonprofit Professional (CNP)
+    issuer: Nonprofit Leadership Alliance
+    rung: 70
+    url: https://nla1.org/cnp/
+    note: Earned through affiliated college programs, service-year and professional tracks; the credential rests on ten competency areas (nonprofit management and leadership, marketing and communications, fundraising, cultural competency, budgeting and finance, governance and volunteer management, program design, trends and innovation, among others), nonprofit work experience, volunteer service and an exam (read 16 Dec 2026). Proposal until a maintainer confirms.
+  - credential: "Bachelor's degree in nonprofit leadership and management (NACC-accredited program)"
+    issuer: Universities, accredited by the Nonprofit Academic Centers Council
+    rung: 70
+    url: https://www.nonprofit-academic-centers-council.org/accreditation/nacc-accredited-programs/
+    note: The depth marker for rung 70's head can-do. Proposal until a maintainer confirms.
+  - credential: Certificate of Nonprofit Board Education
+    issuer: BoardSource
+    rung: 70
+    url: https://boardsource.org/board-support/training-education/leadership-certificate-programs/certificate-nonprofit-board-education/
+    note: Board member education; the Board Service skill ladder maps it to its board member rung. Proposal until a maintainer confirms.
+  - credential: Fundraising qualifications (certificate level)
+    issuer: Chartered Institute of Fundraising (United Kingdom)
+    rung: 80
+    url: https://www.ciof.org.uk/qualifications/
+    note: The Institute's professional qualifications for working fundraisers; check its current listings for names and levels. Proposal until a maintainer confirms.
+  - credential: Certified in Volunteer Administration (CVA)
+    issuer: Council for Certification in Volunteer Administration
+    rung: 90
+    url: https://www.cvacert.org/
+    note: The international certification for leaders of volunteer programs; O*NET's certification listing gives more than two years of work experience as a requirement (read 16 Dec 2026), so it sits about rung 90. Proposal until a maintainer confirms.
+  - credential: "Master's degree in nonprofit management, public administration with a nonprofit concentration, or philanthropic studies"
+    issuer: Universities (graduate programs following the Nonprofit Academic Centers Council curricular guidelines; NASPAA accredits public administration programs)
+    rung: 100
+    url: https://www.nonprofit-academic-centers-council.org/curricular-guidelines/
+    note: The depth marker for rung 100. The rung also asks for real practice in leading an organization. Proposal until a maintainer confirms.
+  - credential: Certified Fund Raising Executive (CFRE)
+    issuer: CFRE International
+    rung: 100
+    url: https://www.cfre.org/certification/
+    note: Asks for education, months of paid professional fundraising work and funds raised, then an exam across six knowledge domains (read 16 Dec 2026). The knowledge matches rung 100; most holders meet the work requirement past 100. Proposal until a maintainer confirms.
+sources:
+  - title: "Curricular Guidelines for Graduate Study in Nonprofit Leadership, the Nonprofit Sector and Philanthropy (third revised edition, 2015)"
+    publisher: Nonprofit Academic Centers Council
+    url: https://www.nonprofit-academic-centers-council.org/curricular-guidelines/
+    used_for: defining rungs 70 to 100 (the sixteen subject areas, from the sector's scope and ethics to governance, law, finance, fundraising, people, marketing, evaluation and information technology); cited, not copied
+  - title: Certified Nonprofit Professional (CNP) credential and competency areas
+    publisher: Nonprofit Leadership Alliance
+    url: https://nla1.org/cnp/
+    used_for: rungs 60 and 70 (entry-level nonprofit competencies) and the CNP crosswalk entry
+  - title: CFRE certification
+    publisher: CFRE International
+    url: https://www.cfre.org/certification/
+    used_for: rungs 80 to 100 (fundraising) and the CFRE crosswalk entry
+  - title: Certified in Volunteer Administration (CVA)
+    publisher: Council for Certification in Volunteer Administration
+    url: https://www.cvacert.org/
+    used_for: rungs 40, 70 and 90 (the cycle of leading volunteers) and the CVA crosswalk entry
+  - title: "Certification: Certified in Volunteer Administration (CVA)"
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/certinfo/2164-A
+    used_for: the CVA experience requirement (rung 90)
+  - title: Roles and responsibilities of nonprofit boards
+    publisher: BoardSource
+    url: https://boardsource.org/fundamental-topics-of-nonprofit-board-service/roles-responsibilities/
+    used_for: rungs 50, 90 and 100 (board duties and the board and staff partnership)
+  - title: NASPAA
+    publisher: Network of Schools of Public Policy, Affairs, and Administration
+    url: https://www.naspaa.org/
+    used_for: rung 100 (accredited master's programs in public administration, many with nonprofit concentrations)
+  - title: "Social and Community Service Managers (11-9151.00)"
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/11-9151.00
+    used_for: rungs 80 to 100 and who_masters
+  - title: "Fundraising Managers (11-2033.00)"
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/11-2033.00
+    used_for: rungs 80 and 90 and who_masters
+  - title: "Fundraisers (13-1131.00)"
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/13-1131.00
+    used_for: rungs 60 to 80 and workforce_entry
+  - title: "Social and Human Service Assistants (21-1093.00)"
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/21-1093.00
+    used_for: rung 60 and workforce_entry
+  - title: "45 CFR 2522.240: financial benefits of AmeriCorps participants"
+    publisher: Legal Information Institute, Cornell Law School
+    url: https://www.law.cornell.edu/cfr/text/45/2522.240
+    used_for: workforce_entry (AmeriCorps service carries a living allowance, not a wage)
+  - title: About Form 990
+    publisher: Internal Revenue Service
+    url: https://www.irs.gov/forms-pubs/about-form-990
+    used_for: rungs 40 and 80 (reading a charity's public tax return)
+  - title: Lobbying, and the restriction of political campaign intervention by charities
+    publisher: Internal Revenue Service
+    url: https://www.irs.gov/charities-non-profits/charitable-organizations/restriction-of-political-campaign-intervention-by-section-501c3-tax-exempt-organizations
+    used_for: rungs 70 and 90 (advocacy within the law, nonpartisan)
+  - title: Code of Fundraising Practice
+    publisher: Fundraising Regulator (United Kingdom)
+    url: https://www.fundraisingregulator.org.uk/code
+    used_for: rungs 40 and 80 (honest fundraising, as an international comparator)
+  - title: The essential trustee (CC3)
+    publisher: Charity Commission for England and Wales
+    url: https://www.gov.uk/government/publications/the-essential-trustee-what-you-need-to-know-what-you-need-to-do-cc3
+    used_for: rungs 50 and 90 (trustee duties, as an international comparator)
+  - title: NCVO help and guidance
+    publisher: National Council for Voluntary Organisations (United Kingdom)
+    url: https://www.ncvo.org.uk/help-and-guidance/
+    used_for: rungs 70 and 80 (running a voluntary organization, as an international comparator)
+  - title: Community Tool Box
+    publisher: Center for Community Health and Development, University of Kansas
+    url: https://ctb.ku.edu/en/table-of-contents/overview/models-for-community-health-and-development/logic-model-development/main
+    used_for: rungs 30 and 50 (asking about needs; logic models)
+  - title: Youth Service America
+    publisher: Youth Service America
+    url: https://ysa.org/
+    used_for: rungs 10 to 30 (youth service)
+  - title: 4-H programs
+    publisher: National 4-H Council
+    url: https://4-h.org/programs/
+    used_for: rungs 10 to 30 (club community service; the catalog's youth program source)
+  - title: Learning to Give
+    publisher: Learning to Give
+    url: https://www.learningtogive.org/resources/lessons-units
+    used_for: rungs 0 to 20 (giving and service for young learners)
+license: CC-BY-4.0
