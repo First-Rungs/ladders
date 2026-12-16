@@ -1,0 +1,318 @@
+id: power-line-work
+name: Power Line Work
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: power-line-work
+summary: >
+  Building, maintaining and repairing the lines that carry electricity from
+  power plants to homes: from keeping away from every power line and tracing
+  power from plant to plug, through knots, rigging and a training yard, an
+  apprenticeship and journey-level line work, to master-level leadership of
+  a district's line work, storm restoration and the methods crews use to
+  work safely on energized lines.
+why_it_matters: >
+  Every light switch depends on lines that people build, keep up and put
+  back after storms, and the grid is growing as homes, cars and factories
+  move to electricity. Drones, sensors, line robots and outage software now
+  do much of the routine inspection and fault finding, so the lineworkers who
+  climb are the ones who can judge what those tools show, plan safe work
+  and lead crews when the lights go out.
+who_masters:
+  summary: >
+    People who master line work tend to check for danger before every
+    move, stay steady when the weather, the hour and the outage all push
+    against them, and stick with a fault until it is found. They keep their
+    composure, look after their crew and take the lead when a job or a
+    storm needs it. The work is hands-on and outdoors, run by strict
+    procedure, and it rewards an employer that backs its crews with training
+    and fair treatment and gives room to work on one's own. Each of these
+    habits is practised on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "From rung 0 the learner stops and tells an adult about a fallen wire, at rung 40 explains why a line is treated as energized until it is tested and grounded, and at rung 70 refuses to start until the job briefing covers the hazards."
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: "At rung 20 the learner follows the family's outage plan calmly, at rung 50 climbs and works a training pole in cold and wind, and at rung 90 keeps crews rested and safe through a long storm restoration."
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: "At rung 30 the learner practises each knot until it is right every time, and at rung 80 works an outage from the first call to the cause, step by step."
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: "At rung 80 the learner runs a job briefing that crewmates speak up in, at rung 90 runs several crews as foreman, and at rung 100 leads a district's line work and trains the next foremen."
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "At rung 50 the learner shows up on time and fit for the work in all weather, and at rung 60 fixes work the journey lineworker corrects before moving on."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [49-9051.00, 49-2095.00, 49-1011.00, 49-9052.00, 47-2111.00, 51-8012.00]
+workforce_entry:
+  rung: 50
+  roles: ["groundworker", "line helper"]
+  basis:
+    method: rung-text
+    note: >-
+      Rung 50 is the set of skills a utility or line contractor expects of a
+      new groundworker or a graduate of a lineworker pre-apprenticeship
+      program: training-yard climbing, rigging and ground work, safety
+      training and a commercial learner's permit, held by an adult ready to
+      be hired onto a crew. Climbing and building line as a registered
+      apprentice is rung 60.
+scope: >
+  Overhead and underground electric power lines, distribution and
+  transmission: the grid from the substation to the customer's meter, poles,
+  towers, crossarms, insulators and hardware, conductors and cable, setting
+  poles and stringing wire, transformers and their connections, underground
+  cable splicing and terminations, substation and line maintenance,
+  de-energizing, testing and grounding, energized work with rubber gloves and
+  live-line tools, switching under the system operator, troubleshooting
+  outages, storm restoration and leading line crews. It counts O*NET
+  49-9051.00 (electrical power-line installers and repairers) and the
+  apprenticeable occupations Line Erector (RAPIDS 0281), Line
+  Installer-Repairer (0282), Line Repairer (0284) and Cable Splicer (0058)
+  directly, and the substation side of 49-2095.00 in part. Neighbours:
+  Electrical Trade owns building wiring from the meter inward; Electrical
+  Engineering and Energy Systems own the design and operation of power
+  systems and grids, including system operators and dispatchers;
+  Telecommunications and Low-Voltage Systems owns telephone, cable and fiber
+  lines (O*NET 49-9052.00), though line crews and telecom crews share poles
+  and many skills; Forestry and Landscaping own tree care, and line-clearance
+  tree trimming near energized lines is a specialty of arborists trained for
+  it, touched here only as the lineworker needs it; Wind Turbine Technology
+  and Solar Installation (catalogued) own generation equipment; Heavy
+  Equipment Operation owns cranes and earthmoving; Occupational Safety owns
+  safety as a profession.
+
+  Safety: rungs 0 to 40 never take the learner near a real line. Their rule
+  is the one every utility teaches: never touch or go near a fallen or
+  overhead line, treat every wire as energized, keep kites, ladders and
+  climbing away from lines, and call the utility. These rungs use batteries,
+  models, knots and maps; rungs 30 and 40 reuse the approved General
+  Construction rung 10 hand-tool gate for model pole lines. Rung 50 adds a new gate for
+  the training yard (climbing training poles that are never energized,
+  rigging, line equipment run only by trained adults) and a new gate for
+  first paid ground work on a crew, for adults only. Rungs 60 to 100 follow
+  two new gates: line work as a registered apprentice on lines the crew has
+  de-energized, tested and grounded, and energized line work, switching and
+  storm restoration by qualified lineworkers under OSHA's electric power
+  rules (29 CFR 1910.269 and 1926 Subpart V). Climbing poles, bucket trucks,
+  digger derricks and any work near energized lines belong only to gated
+  rungs with qualified adults.
+
+  Placement: line work in the United States is not licensed by states the
+  way building wiring is; the journey-level lineworker certificate from a
+  registered apprenticeship is the field's base credential, so following
+  the ruling for licensed fields (4 Dec 2026) it sits at 70, with Red Seal
+  Powerline Technician in Canada and the Skills England Power industry
+  overhead linesperson standard. The pre-apprenticeship and first groundwork
+  sit at 50; the apprenticeship fills 60 to 70; troubleshooter and lead
+  lineworker sit at 80; foreman at 90. 100 is master level, a highly capable
+  young lineworker with the depth of a general foreman or line
+  superintendent: planning and leading a district's line work and storm
+  restoration, choosing energized-work methods, and training apprentices
+  and foremen. Germany's Geprüfter Netzmeister (IHK, with the electricity
+  field) is the clearest master credential for network work and sits at 100.
+  Drone and helicopter inspections, sensors, outage management software and
+  line robots now do much routine inspection and fault finding, so from
+  rung 80 the can-dos ask the learner to direct that work, judge what it
+  shows and introduce new tools safely. Beyond 100 (a note, not a rung):
+  utility operations director, line construction contractor, lead
+  instructor of an apprenticeship program, and writing the work rules and
+  standards others work to.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [electrical-trade, physics, occupational-safety]
+  feeds: [energy-systems, construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Electricity merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/electricity/
+    note: About this rung (electrical safety at home and outdoors, circuits and how power reaches a home). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Pioneering merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/pioneering/
+    note: About this rung for knots, lashings and simple rigging. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: First Aid/CPR/AED certificate
+    issuer: American Red Cross (or another recognized provider)
+    rung: 40
+    url: https://www.redcross.org/take-a-class/first-aid
+    note: About this rung; line crews keep first aid and CPR current, and many employers ask for it at hire. Proposal until a maintainer confirms.
+  - credential: OSHA 10-Hour Construction card
+    issuer: U.S. Department of Labor, OSHA Outreach Training Program
+    rung: 50
+    url: https://www.osha.gov/training/outreach
+    note: Part of the rung 50 Safety Gates; the card alone opens nothing. Proposal until a maintainer confirms.
+  - credential: Commercial learner's permit
+    issuer: State driver licensing agency (Federal Motor Carrier Safety Administration rules)
+    rung: 50
+    url: https://www.fmcsa.dot.gov/registration/commercial-drivers-license
+    note: About this rung; many employers and pre-apprenticeship programs expect it, and the full commercial driver's license (usually Class A) follows by rung 60. Proposal until a maintainer confirms.
+  - credential: Lineworker pre-apprenticeship certificate (example, Northwest Lineman College Electrical Lineworker Program)
+    issuer: Lineworker colleges, community colleges and utility pre-apprenticeship programs
+    rung: 50
+    url: https://lineman.edu/electrical-lineworker-program-overview
+    note: About this rung; a training-yard program of about one semester. Proposal until the issuer or a maintainer confirms.
+  - credential: NCCER Power Line Worker (Distribution), Level 1
+    issuer: NCCER
+    rung: 50
+    url: https://www.nccer.org/craft-catalog/power-line-worker/
+    note: About this rung; later levels and the Substation and Transmission curricula map to rungs 60 and 70. Proposal until the issuer or a maintainer confirms.
+  - credential: Registered apprenticeship, Line Erector (RAPIDS 0281), Line Repairer (0284), Line Installer-Repairer (0282) or Cable Splicer (0058)
+    issuer: Program sponsors registered with the U.S. Department of Labor or a state apprenticeship agency (example, IBEW-NECA outside line programs under the electrical training ALLIANCE)
+    rung: 60
+    url: https://electricaltrainingalliance.org/training/outsideLineman
+    note: Entry sits at about 50 to 60; rungs 60 and 70 follow the apprenticeship's steps (about 7,000 hours of work processes in New York's outside line worker standard, with related instruction each year). Proposal until a maintainer confirms.
+  - credential: Commercial driver's license (Class A)
+    issuer: State driver licensing agency (Federal Motor Carrier Safety Administration rules)
+    rung: 60
+    url: https://www.fmcsa.dot.gov/registration/commercial-drivers-license
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Journey-level lineworker (certificate of completion of a registered lineworker apprenticeship)
+    issuer: Program sponsor with the U.S. Department of Labor Office of Apprenticeship or a state apprenticeship agency
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: The field's base credential, about this rung. Proposal until a maintainer confirms.
+  - credential: Red Seal Powerline Technician
+    issuer: Red Seal Program (Canadian provinces and territories)
+    rung: 70
+    url: https://red-seal.ca/eng/trades/powerlinetech/description.shtml
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Power industry overhead linesperson (ST1330, distribution or transmission option)
+    issuer: Skills England (apprenticeship standard, England)
+    rung: 70
+    url: https://skillsengland.education.gov.uk/apprenticeship-standards/st1330
+    note: About this rung on completion; the Power network craftsperson standard (ST0156) maps to the same rung for underground cable jointing and substation work. Proposal until a maintainer confirms.
+  - credential: Elektroniker/in für Betriebstechnik (dual vocational training)
+    issuer: Chambers of industry and commerce (IHK), Germany; training regulation described by BIBB
+    rung: 70
+    url: https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/profile/apprenticeship/elbetrieb2018
+    note: About this rung for a graduate working in electricity network operation. Proposal until a maintainer confirms.
+  - credential: Geprüfte/r Netzmonteur/in
+    issuer: Chambers of industry and commerce (IHK), Germany
+    rung: 80
+    url: https://www.ihk.de/dresden/hauptnavigation/fortbildung/fortbildungspruefungen-von-a-bis-z/gepruefter-netzmeister-5918750
+    note: About this rung; a further qualification for experienced network workers and one route into the Netzmeister. Proposal until a maintainer confirms.
+  - credential: Certified Utility Safety Professional (CUSP)
+    issuer: Utility Safety and Ops Leadership Network
+    rung: 90
+    url: https://usoln.org/cusp-certification/
+    note: About this rung for a foreman who also leads safety; eligibility asks for years of utility experience. Proposal until the issuer or a maintainer confirms.
+  - credential: Geprüfte/r Netzmeister/in (field of action electricity)
+    issuer: Chambers of industry and commerce (IHK), Germany
+    rung: 100
+    url: https://www.ihk.de/dresden/hauptnavigation/fortbildung/fortbildungspruefungen-von-a-bis-z/gepruefter-netzmeister-5918750
+    note: About this rung; a master-level further qualification for technical, organizational and leadership work in network operators, after vocational training with practice in the field or the Netzmonteur, with the trainer aptitude exam (AEVO). Proposal until a maintainer confirms.
+sources:
+  - title: Power line safety
+    publisher: Safe Electricity (Energy Education Council)
+    url: https://safeelectricity.org/safety-tips/power-line-safety/
+    used_for: rungs 0 to 20 (the rule to stay away from overhead and fallen lines and call the utility; staying in a vehicle a line has touched); cited, not copied
+  - title: Electrical safety resources
+    publisher: Electrical Safety Foundation (ESFi)
+    url: https://www.esfi.org/
+    used_for: rungs 0 to 40 (home and outdoor electrical safety for families)
+  - title: "Electricity explained: delivery to consumers"
+    publisher: U.S. Energy Information Administration
+    url: https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php
+    used_for: rung 20 (the path from power plant to home)
+  - title: Electricity and Pioneering merit badges
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/electricity/
+    used_for: rung 30 (electrical safety and circuits; knots and rigging from the Pioneering badge); cited, no wording reused
+  - title: Electric power generation, transmission and distribution (29 CFR 1910.269) and Power Transmission and Distribution (29 CFR 1926 Subpart V)
+    publisher: U.S. Department of Labor, OSHA
+    url: https://www.osha.gov/etools/electric-power
+    used_for: rungs 40 to 100 (qualified workers, job briefings, minimum approach distances, de-energizing and grounding, fall protection, insulating equipment); cited by name only, never restated in full
+  - title: NFPA 70E, Standard for Electrical Safety in the Workplace
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e
+    used_for: arc-flash and electrical safety program strand at rungs 70 to 100; cited by name only
+  - title: Electrical Power-Line Installers and Repairers (49-9051.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/49-9051.00
+    used_for: rungs 50 to 80 (tasks of the occupation)
+  - title: First-Line Supervisors of Mechanics, Installers, and Repairers (49-1011.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/49-1011.00
+    used_for: rungs 80 to 100 (directing crews, planning work, training workers)
+  - title: Electrical Lineworker Program overview
+    publisher: Northwest Lineman College
+    url: https://lineman.edu/electrical-lineworker-program-overview
+    used_for: rung 50 (a training-yard pre-apprenticeship of about fifteen weeks)
+  - title: Outside Lineman
+    publisher: electrical training ALLIANCE (IBEW and NECA)
+    url: https://electricaltrainingalliance.org/training/outsideLineman
+    used_for: rungs 60 and 70 (apprentices work under journey-level workers in jointly run outside line programs)
+  - title: Electrical (Outside) Line Worker, time-based work processes
+    publisher: New York State Department of Labor
+    url: https://dol.ny.gov/electrical-outside-line-worker-time
+    used_for: rungs 50 to 70 (the apprenticeship's work processes and their weight, about 7,000 hours in all, from tools and safety, setting poles and stringing wire to transformers, underground, substations and tree trimming; at least 144 hours of related instruction a year)
+  - title: Power Line Worker (Distribution, Substation, Transmission)
+    publisher: NCCER
+    url: https://www.nccer.org/craft-catalog/power-line-worker/
+    used_for: rungs 50 to 70 (curriculum levels)
+  - title: Powerline Technician, trade description
+    publisher: Red Seal Program
+    url: https://red-seal.ca/eng/trades/powerlinetech/description.shtml
+    used_for: rungs 60 to 80 (overhead, underground and substation work, specializations, hazards)
+  - title: Power industry overhead linesperson (ST1330)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeship-standards/st1330
+    used_for: rung 70 (the English level 3 standard, distribution and transmission options, built with the network operators)
+  - title: Power network craftsperson (ST0156)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeship-standards/st0156-v1-1
+    used_for: rung 70 (cable jointing and substation craft in England)
+  - title: Geprüfter Netzmeister
+    publisher: IHK Dresden
+    url: https://www.ihk.de/dresden/hauptnavigation/fortbildung/fortbildungspruefungen-von-a-bis-z/gepruefter-netzmeister-5918750
+    used_for: defining rung 100 (the electricity field of action, admission after vocational training and practice or the Netzmonteur, technical, organizational and leadership parts, the AEVO)
+  - title: Netzmeister
+    publisher: IHK Köln
+    url: https://www.ihk.de/koeln/hauptnavigation/weiterbildung/fortbildungspruefungen/netzmeister-5029442
+    used_for: rungs 90 and 100 (the exam's parts, namely law, business, planning, cooperation, technology, organization, leadership and staff)
+  - title: Elektroniker/-in für Betriebstechnik
+    publisher: Federal Institute for Vocational Education and Training (BIBB)
+    url: https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/profile/apprenticeship/elbetrieb2018
+    used_for: rung 70 (the German vocational training many network workers hold)
+  - title: Certified Utility Safety Professional
+    publisher: Utility Safety and Ops Leadership Network
+    url: https://usoln.org/cusp-certification/
+    used_for: rung 90 (utility safety leadership credential; the page could not be read in full, so eligibility is stated generally and should be confirmed by an expert reviewer)
+  - title: International Lineman's Rodeo
+    publisher: International Lineman's Rodeo Association
+    url: https://www.linemansrodeokc.com/
+    used_for: rungs 40 and 70 (apprentice and journey-level events that show the craft's skills in public)
+  - title: Commercial driver's license
+    publisher: Federal Motor Carrier Safety Administration
+    url: https://www.fmcsa.dot.gov/registration/commercial-drivers-license
+    used_for: rungs 50 and 60 (learner's permit and license)
+  - title: "Fact Sheet #43: Child labor provisions for nonagricultural occupations"
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
+    used_for: youth-labor clauses of the rung 50 gates (power-driven hoisting equipment and driving; no ages stated in rung text)
+  - title: Commercial drone operators (Part 107)
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/uas/commercial_operators
+    used_for: rung 80 (drone inspections are flown by certificated remote pilots; the learner directs and judges the work)
+  - title: General Construction and Site Work field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/general-construction/
+    used_for: the approved rung 10 hand-tool gate reused at rungs 30 and 40, and the rung 40 and 50 gates adapted at rung 50
+  - title: Electrical Trade field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/electrical-trade/
+    used_for: the rung 10 battery note and rung 20 meter note reused at rungs 10, 20 and 30, and the boundary at the customer's meter
+license: CC-BY-4.0

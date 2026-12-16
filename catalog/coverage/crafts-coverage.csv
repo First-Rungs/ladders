@@ -53,9 +53,9 @@ nccer:power-generation-i-c-maintenance-technician,Power Generation I&C Maintenan
 nccer:power-generation-maintenance-electrician,Power Generation Maintenance Electrician,covered,electrical-trade,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:power-generation-maintenance-mechanic,Power Generation Maintenance Mechanic,covered,industrial-maintenance,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:power-industry-fundamentals,Power Industry Fundamentals,covered,process-plant-operations,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
-nccer:power-line-worker-distribution,Power Line Worker: Distribution,planned,electrical-trade,partial,power-line-work,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
-nccer:power-line-worker-substation,Power Line Worker: Substation,planned,electrical-trade,partial,power-line-work,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
-nccer:power-line-worker-transmission,Power Line Worker: Transmission,planned,electrical-trade,partial,power-line-work,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
+nccer:power-line-worker-distribution,Power Line Worker: Distribution,covered,power-line-work,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
+nccer:power-line-worker-substation,Power Line Worker: Substation,covered,power-line-work;electrical-trade,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
+nccer:power-line-worker-transmission,Power Line Worker: Transmission,covered,power-line-work,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:project-management,Project Management,covered,project-management,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:project-supervision,Project Supervision,covered,construction-management;project-management;leadership,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 nccer:reinforcing-ironwork,Reinforcing Ironwork,covered,ironworking;welding,direct,,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
@@ -112,7 +112,7 @@ redseal:oil-heat-system-technician,Oil Heat System Technician,covered,hvac-refri
 redseal:painter-and-decorator,Painter and Decorator,covered,painting-and-finishing,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
 redseal:parts-technician,Parts Technician,covered,supply-chain-and-logistics;automotive-technology,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
 redseal:plumber,Plumber,covered,plumbing,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
-redseal:powerline-technician,Powerline Technician,planned,electrical-trade,partial,power-line-work,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
+redseal:powerline-technician,Powerline Technician,covered,power-line-work,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
 redseal:recreation-vehicle-service-technician,Recreation Vehicle Service Technician,covered,diesel-and-heavy-equipment-mechanics;automotive-technology,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
 redseal:refrigeration-and-air-conditioning-mechanic,Refrigeration and Air Conditioning Mechanic,covered,hvac-refrigeration;plumbing;electrical-trade,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
 redseal:rig-technician,Rig Technician,covered,mining-and-extraction,direct,,,oil and gas drilling rig work,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
