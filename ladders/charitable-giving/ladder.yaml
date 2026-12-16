@@ -3,7 +3,7 @@ name: Charitable Giving and Philanthropy
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: charitable-giving
 summary: "Giving money and goods wisely for the good of others: from setting aside part of what one has to give, to choosing and checking charities, keeping a yearly giving plan, leading a giving circle that makes grants, and teaching others to give well."
 why_it_matters: Generous, thoughtful giving sustains the organizations that feed, heal and teach whole communities. A young person who learns to give from what they have, check where it goes and decide with others how to help is learning stewardship and judgment that last a lifetime.
@@ -29,6 +29,7 @@ related_ladders:
   feeds:
     - personal-finance
     - community-volunteering
+    - nonprofit-and-community-service
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []

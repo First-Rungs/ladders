@@ -3,7 +3,7 @@ name: Planning a Service Project
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: planning-a-service-project
 summary: >
   Planning and leading a service project with the people it serves, from
@@ -38,6 +38,8 @@ rungs:
 counts_toward:
   - ladder: leadership
     rung: 30
+  - ladder: nonprofit-and-community-service
+    rung: 10
 maintainers: []
 contributors_and_reviewers:
   - name: First Rungs
