@@ -82,7 +82,9 @@ test('checkSite checks every vercel.json redirect destination, with its #fragmen
     { source: '/old/:path*', destination: '/adopt/:path*' },
     { source: '/gh', destination: 'https://github.com/First-Rungs' },
     { source: '/bad-id', destination: '/adopt/#front' },
-    { source: '/gone', destination: '/nowhere/' }] } });
+    { source: '/gone', destination: '/nowhere/' },
+    { source: '/q', destination: '/adopt/?from=q#back' },
+    { source: '/no-dest' }] } });
   assert.deepEqual(broken.map((b) => [b.from, b.link]).sort(), [['vercel.json', '/bad-id'], ['vercel.json', '/gone']]);
 });
 

@@ -8,6 +8,15 @@
   "trailingSlash": true,
   "headers": [
     {
+      "source": "/ladders.json",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
       "source": "/feed/(.*)",
       "headers": [
         {

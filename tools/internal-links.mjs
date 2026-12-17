@@ -108,7 +108,7 @@ export function checkSite(dist, { vercel = {}, apiDir = null } = {}) {
     const r = hit ? null : redirects.find((re) => re.test(q));
     if (r) {
       const dest = destinationOf(r, q);
-      hit = dest === null ? 'redirect' : hops < 5 ? resolve(dest.split('#')[0], hops + 1) : null;
+      hit = dest === null ? 'redirect' : hops < 5 ? resolve(dest.split(/[?#]/)[0], hops + 1) : null;
     }
     resolveCache.set(p, hit);
     return hit;
@@ -152,7 +152,8 @@ export function checkSite(dist, { vercel = {}, apiDir = null } = {}) {
     const dest = r.destination.replace(/\/:[a-zA-Z]+\*/g, '');
     if (/[:$]/.test(dest)) continue; // a parameter in the middle of the path: checked when a page links to it
     checked++;
-    const [dp, dh = ''] = dest.split('#');
+    const [dpq, dh = ''] = dest.split('#');
+    const dp = dpq.split('?')[0]; // a ?query does not change which file is served
     const hit = resolve(dp);
     if (!hit) broken.push({ from: 'vercel.json', link: r.source, why: `redirects to ${r.destination}, no such page or file` });
     else if (dh && hit.endsWith('.html') && !anchorsOf(hit).has(dh)) broken.push({ from: 'vercel.json', link: r.source, why: `redirects to ${r.destination}, no such id on that page` });
