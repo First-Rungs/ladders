@@ -5,7 +5,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 0022f466-426c-41a4-ac96-a235c945cf97,air traffic safety technician,covered,air-transport-operations;electronics,direct,,,
 002da35b-7808-43f3-83bf-63596b8b351f,hospitality revenue manager,covered,hospitality-management,direct,,,
 0044c991-c26f-4261-a213-4bd1c0564a4c,medical laboratory assistant,covered,medical-laboratory-science;biology;chemistry,direct,,,
-00634fc4-802a-461b-8af0-499273756f99,asphalt laboratory technician,planned,chemistry;civil-engineering,partial,materials-engineering,,
+00634fc4-802a-461b-8af0-499273756f99,asphalt laboratory technician,covered,materials-engineering;civil-engineering,partial,,,testing lab work at rung 60; asphalt and pavement in civil-engineering
 00674f21-2f8f-4a41-9896-133f7cbe2a6e,primary school teaching assistant,covered,teaching;early-childhood-and-childcare,direct,,,
 006cc1f9-2841-41c3-991a-dc3f2f3bd533,physiotherapist,covered,physical-therapy-and-rehabilitation;fitness-and-strength,direct,,,
 00747307-6341-4266-a061-25416f7c6a96,performing arts theatre instructor,covered,theater-acting,direct,,,
@@ -85,7 +85,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 061f56c6-36eb-4aa7-b5ef-98b7a569da1c,performance video operator,covered,technical-theater;audio-production,direct,,,
 062d666b-8b5f-4ff2-9047-113831eb3e9f,fish and seafood specialised seller,covered,sales,direct,,,
 0633ec3f-91f1-4038-bc29-e0ec4cd7f1e9,oil and gas production manager,covered,petroleum-engineering;mining-and-extraction;earth-science-and-geology,partial,,,"oil and gas production; engineering in petroleum-engineering, operations in mining-and-extraction"
-06351e17-67c4-44bc-adf7-64b73f92c3b5,metallurgical technician,planned,chemistry,partial,materials-engineering,,
+06351e17-67c4-44bc-adf7-64b73f92c3b5,metallurgical technician,covered,materials-engineering;metal-production,partial,,,"metallurgy lab work beside engineers, rung 60"
 06461fc3-1274-40a1-9322-dfc2753f5eea,spinning textile operator,covered,textile-and-apparel-manufacturing,direct,,,
 0663d464-f139-4554-ae87-97aa6c4dad77,resilient floor layer,covered,flooring-and-insulation,direct,,,
 0663da10-e42c-41e8-992c-07d00ac97bea,textile quality technician,covered,textile-and-apparel-manufacturing;tailoring-and-sewing,direct,,,
@@ -508,7 +508,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 27a88c48-1d09-4a8c-a82a-a61ea16476d9,drone pilot,covered,drone-operations,direct,,,
 27c5097e-a2a3-4b2e-82a6-3b874ebfb092,marine cargo inspector,covered,quality-and-inspection,direct,,,
 27e16eef-c7a6-4577-bc3f-727d01ec1958,history teacher secondary school,covered,history;teaching,direct,,,
-27eb624c-6171-4c71-aa71-bb21e83381d4,chemical metallurgist,planned,chemistry,partial,materials-engineering,,
+27eb624c-6171-4c71-aa71-bb21e83381d4,chemical metallurgist,covered,materials-engineering;mining-engineering,partial,,,extractive metallurgy in mining-engineering
 27f92adf-1384-4c01-8ad0-1680ead6abf9,paper cutter operator,covered,paper-and-packaging,direct,,,
 2800e788-57b4-49f7-9c00-6c35e12cfb8e,puppeteer,covered,theater-acting;technical-theater,direct,,,
 2808c7ec-cdb1-4b48-8429-e160a418ed0c,regional development policy officer,covered,public-administration;civics-and-government,partial,,,
@@ -677,7 +677,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 3594efa8-cd69-411e-a345-d88ba756b758,pulp grader,covered,paper-and-packaging,direct,,,
 35bc3847-58ad-46f5-8921-e58acc2762a6,chemical engineering technician,planned,chemistry,partial,chemical-engineering,,
 35bedc78-1c15-4db7-9c6d-c55e9b5c7b54,venue programmer,planned,,none,event-planning,,
-35cf772d-bbc9-4eb4-9ca6-5f982649d436,wood technology engineer,planned,cabinetmaking-and-furniture,partial,materials-engineering,,
+35cf772d-bbc9-4eb4-9ca6-5f982649d436,wood technology engineer,covered,materials-engineering;wood-products-manufacturing,partial,,,wood as an engineering material
 35d41f4f-334b-452e-9e31-99f376302493,optoelectronic engineer,new,electronics;physics,partial,,photonics-and-optics,
 35d4ab0d-5a2a-4ed8-b8ba-7169314168f5,wholesale merchant in computer peripheral equipment and software,covered,sales,direct,,,trading and merchandising
 35e42c87-faf7-465f-abe4-f26717996dd1,religious education teacher at secondary school,planned,teaching,partial,philosophy-and-religious-studies,,
@@ -822,7 +822,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 41a8e7c8-e1d8-4984-9b3c-dbbad1699f83,ceiling installer,covered,drywall-and-plaster,direct,,,
 41beead9-98ad-4c89-b6e0-a14149f4eeab,fuel station specialised seller,covered,sales,direct,,,
 41d4be58-3111-48b5-814a-83117983dd16,derrickhand,covered,mining-and-extraction,direct,,,
-41d609a1-62df-4cec-ac71-6434e545a729,corrosion technician,planned,chemistry;mechanical-engineering,partial,materials-engineering,,
+41d609a1-62df-4cec-ac71-6434e545a729,corrosion technician,covered,materials-engineering;quality-and-inspection,partial,,,corrosion at rung 80; field inspection in quality-and-inspection
 42381741-f3a7-4b26-b35c-da6fad9f1cfd,product development engineering technician,covered,mechanical-engineering;industrial-design,direct,,,
 423f4021-322b-4257-9a4e-d6ee5d166fbc,marine upholsterer,planned,,none,upholstery,,
 425ed170-bf90-42c9-b5bd-148282ed96ff,destination manager,covered,tourism-recreation-and-sport-management;outdoor-leadership-and-guiding,direct,,,
@@ -918,7 +918,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 4a246568-007e-46a8-a151-b98082ed6b50,sole and heel operator,covered,leather-and-footwear,direct,,,
 4a29eab1-5f02-4723-a863-e2d5a0614dfa,healthcare institution manager,covered,allied-health-technology,direct,,,
 4a30b421-2fda-42d6-b7e1-1c31753f061d,insulating tube winder,covered,plastics-and-rubber-processing,direct,,,
-4a375b68-88a0-4e5f-99ce-9b01341dfb81,materials engineer,planned,chemistry;mechanical-engineering,partial,materials-engineering,,
+4a375b68-88a0-4e5f-99ce-9b01341dfb81,materials engineer,covered,materials-engineering,direct,,,
 4a39fddb-17e7-4431-be03-613edab8d1c8,tax compliance officer,covered,public-administration,direct,,,
 4a3f40a8-0587-494c-b8d3-7098b8c5992f,army corporal,covered,military-service;leadership,direct,,,
 4a5b3686-eea4-4ba0-b446-33f7b6a95aed,anatomical pathology technician,covered,medical-laboratory-science;biology,partial,,,
@@ -984,7 +984,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 4ed9ce62-75d4-4b05-80d4-e86528fecdcd,recycling worker,covered,waste-and-hazardous-materials,direct,,,
 4edbde9f-218e-49c7-812f-c45262fb4128,housing support worker,covered,counseling-and-social-work,direct,,,
 4efdf62f-a1d9-450e-aebc-2d6a6110f05d,community artist,covered,drawing-and-painting;nonprofit-and-community-service,partial,,,
-4efee3ed-de09-44c6-bd4a-d9eaafd04683,process metallurgist,planned,chemistry,partial,materials-engineering,,
+4efee3ed-de09-44c6-bd4a-d9eaafd04683,process metallurgist,covered,materials-engineering;metal-production,direct,,,"process and plant trials, rungs 80 to 90"
 4f08cd74-71c6-43aa-88d4-841e5bb677f7,podiatry assistant,covered,physical-therapy-and-rehabilitation;medicine,direct,,,
 4f1bb8b4-3fff-4e68-b427-8c892534a181,hardwood floor layer,covered,flooring-and-insulation;carpentry,direct,,,
 4f2f2539-3e38-4393-9dac-a9a48af7cd32,casting director,covered,tourism-recreation-and-sport-management;filmmaking;theater-acting,direct,,,
@@ -1261,7 +1261,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 650c4c7b-8cd8-4671-a38e-6e37e45e0c8e,"wholesale merchant in machinery, industrial equipment, ships and aircraft",covered,sales;entrepreneurship,direct,,,trading and merchandising
 652b847f-837a-4a08-bd5e-36397fe56455,textile quality manager,covered,quality-and-inspection,direct,,,
 653374a9-a96e-4c5b-849f-62ae67b0ed62,prison instructor,covered,teaching,direct,,,
-654ce97c-9ed1-4614-bc76-36f4a1f67557,synthetic materials engineer,planned,chemistry,partial,materials-engineering,,
+654ce97c-9ed1-4614-bc76-36f4a1f67557,synthetic materials engineer,covered,materials-engineering;plastics-and-rubber-processing,direct,,,
 6565dc02-14e4-4819-b99c-44c352000f43,electronic equipment assembler,covered,electronics,direct,,,
 656674ac-9d4e-4a91-963f-c0b6edfd55a4,bus route supervisor,covered,ground-transportation-operations,direct,,,
 657eeac9-5bb9-449d-a353-aa7d5f47e2b5,colour sampling technician,covered,chemistry,direct,,,
@@ -1824,7 +1824,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 9487f835-b5a9-4742-8ecf-35520911e28c,massage therapist,covered,complementary-and-integrative-health,direct,,,
 949ab84f-5d76-4139-a568-45691b7ebc53,equality and inclusion manager,covered,human-resources;leadership,direct,,,
 949bccd9-e1d2-4c57-b787-53b451aa1354,wicker furniture maker,covered,heritage-crafts,direct,,,
-949ed945-f697-415e-b4c5-51d8abf7cfdf,nanoengineer,planned,chemistry;physics,partial,materials-engineering,,
+949ed945-f697-415e-b4c5-51d8abf7cfdf,nanoengineer,covered,materials-engineering;physics,partial,,,nanoscale materials as a path from rung 60
 949f1dc9-fb19-4212-8ac6-35ce83c88921,prompter,covered,technical-theater,direct,,,
 94adbb11-1c90-4092-ae91-781e8a55865d,shipbroker,covered,supply-chain-and-logistics,direct,,,
 94d94bd0-9ac3-4bd8-81c0-c3fdf551aa16,sculptor,covered,sculpture,direct,,,
@@ -2211,7 +2211,7 @@ b49f95f8-c1c8-428f-9f1f-5f5abae55e51,import export manager in live animals,cover
 b4bff870-5c8f-4c33-b07f-f04d79830633,food service worker,covered,food-and-beverage-service,direct,,,
 b4bff870-5c8f-4c33-b07f-f04d79830633,food service worker,covered,food-and-beverage-service,direct,,,
 b4c6d1b0-929e-48be-9f67-47bd8c30658b,roofer,covered,roofing,direct,,,
-b4e26d7f-475e-4ada-b287-d669de03fb21,rubber technologist,planned,chemistry,partial,materials-engineering,,
+b4e26d7f-475e-4ada-b287-d669de03fb21,rubber technologist,covered,plastics-and-rubber-processing;materials-engineering,partial,,,rubber compounding in plastics-and-rubber-processing
 b4f08f2e-3c97-4484-9094-446a17dad802,motion picture film developer,covered,photography,direct,,,darkroom film processing
 b4f4b21e-7664-45ca-9697-9123cfd8c9ef,pile driving hammer operator,covered,heavy-equipment-operation,direct,,,
 b4ff30f8-073b-4dd8-9128-ecf9d0ff87ba,cattle breeder,covered,livestock-and-ranching;animal-science,direct,,,
@@ -2312,7 +2312,7 @@ bcc2c1db-f969-4355-bebf-4878ff6c2a94,service manager,covered,management;leadersh
 bcde2372-fcf3-4270-8f62-c5583d1bb9ec,fibre optic installer,covered,telecommunications;it-and-networking,direct,,,
 bcead4e9-3697-4831-b62e-ddb83d7d469d,fisheries master,covered,fisheries-and-aquaculture;fishing-and-angling;seamanship-and-boating,direct,,,commercial fishing and vessel command
 bced9b86-d4e7-42f8-bb47-acb2001b9bd0,manicurist,covered,cosmetology,direct,,,
-bcf8f332-c7e1-4a08-8651-28d668290eaf,metallurgist,planned,chemistry,partial,materials-engineering,,
+bcf8f332-c7e1-4a08-8651-28d668290eaf,metallurgist,covered,materials-engineering,direct,,,
 bcffa133-c499-4db4-8e4f-b2d95da3b0fc,farrier,planned,,none,blacksmithing-and-metalsmithing,,
 bd1cd902-1fb1-40b1-abce-bb9ef60805b4,coastguard watch officer,covered,law-enforcement;seamanship-and-boating,direct,,,
 bd206ee9-61d6-45de-a369-0c71b8429efa,wig and hairpiece maker,planned,heritage-crafts,partial,makeup-and-costume,,
@@ -2677,7 +2677,7 @@ dc8ef7da-d2c0-4474-96a0-6d0385eeec1e,webmaster,covered,web-development,direct,,,
 dc90cee4-bf4a-4d62-b729-faf49e62643e,container crane operator,covered,heavy-equipment-operation,direct,,,
 dc97adbe-f807-4ad8-8f3c-c24b3416cdef,digital marketing manager,covered,marketing,direct,,,
 dc9b98da-c389-4caf-a21a-c6f8c530c0bf,shoe repairer,covered,leather-and-footwear,direct,,,
-dca305c8-d665-462c-bdc9-c3a19734ba18,surface engineer,planned,mechanical-engineering,partial,materials-engineering,,
+dca305c8-d665-462c-bdc9-c3a19734ba18,surface engineer,covered,materials-engineering;metal-production,partial,,,coatings and surface treatments
 dce6a68c-8a05-4c26-85d4-6fbc43e7d822,projectionist,covered,filmmaking,direct,,,
 dcfeb6e4-f39d-49fb-96cd-23292fb3e037,optoelectronic engineering technician,planned,electronics;physics,partial,semiconductor-technology,,
 dd25a2b0-add0-4ae2-bd85-bb644e0d0c39,call centre manager,covered,retail-and-customer-service;sales,direct,,,
@@ -2815,7 +2815,7 @@ ea4aff10-4d20-4a2b-886b-299c2bd349f1,offset printer,covered,printing-and-bookbin
 ea4c9aa1-cb9d-4037-a748-ac1305af7129,emergency response worker,covered,emergency-management;emergency-medical-services,direct,,,
 ea6cd713-94ca-4292-9ba9-ca8a4ec3ed5f,dismantling worker,covered,general-construction,direct,,,
 eaba592d-f3f0-4c7d-b7c0-302b7d0212ce,aquaculture recirculation technician,covered,fisheries-and-aquaculture;animal-science;marine-biology,direct,,,aquaculture husbandry specialty
-eb00745b-9abb-4bd8-8291-aade48af029d,material testing technician,planned,chemistry;mechanical-engineering,partial,materials-engineering,,
+eb00745b-9abb-4bd8-8291-aade48af029d,material testing technician,covered,materials-engineering;quality-and-inspection,partial,,,"testing to written standards, rung 60"
 eb198788-0b99-4583-a7c5-0139ff9f91ad,casino gaming manager,covered,gaming-and-recreation-operations,direct,,,
 eb48ccbd-75f2-4799-81be-443034858473,art therapist,covered,creative-arts-therapy;counseling-and-social-work;drawing-and-painting,direct,,,
 eb5df714-15ce-4e31-853c-678d2aba568b,corrugator operator,covered,paper-and-packaging,direct,,,

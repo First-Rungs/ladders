@@ -3,7 +3,7 @@ name: Metal Casting, Forming and Finishing
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: metal-production
 summary: >
   Making metal parts in plants and shops: from sorting cans with a magnet,
@@ -106,7 +106,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [jewelry-making, machining, chemistry]
-  feeds: [welding, quality-and-inspection]
+  feeds: [welding, quality-and-inspection, materials-engineering]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

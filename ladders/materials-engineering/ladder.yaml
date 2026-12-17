@@ -1,0 +1,265 @@
+id: materials-engineering
+name: Materials Engineering
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: materials-engineering
+summary: >
+  Understanding, choosing and improving the materials things are made of:
+  from sorting what bends, breaks and stretches and a first fair test, through
+  a fibreglass panel, heat-treated steel and a degree, to master-level work
+  that engineers metals, polymers, ceramics, composites and electronic and
+  nanoscale materials from their atoms and microstructure to finished parts,
+  joining structure, properties, processing and performance.
+why_it_matters: >
+  Every product, from a phone to a bridge, a battery or a hip implant, is
+  limited by its materials, and the move to clean energy, lighter vehicles
+  and less waste depends on better ones. Databases, simulation and AI tools
+  now suggest new compositions and identify phases faster than people can, so
+  the engineers who climb are the ones who can design the experiments, check
+  what the tools say and stand behind a material that people will rely on.
+who_masters:
+  summary: >
+    People who master materials engineering tend to look for a better alloy,
+    process or test, dig into why a material behaves as it does, think
+    through what could go wrong before they act, check every sample and
+    number, and record results as they happened. The work is hands-on and
+    investigative with an orderly side, and it rewards good working
+    conditions, achievement and independence. Each of these habits is
+    practised on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 20 the learner reinforces a weak material with string or straws and tests the difference, at rung 40 changes steel by heat treating it three ways, and at rung 90 designs a new alloy or polymer by joining models and experiments."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 30 the learner links what they see under a microscope to how atoms bond, at rung 60 explains why a software phase match cannot be right, and at rung 90 works out why a model prediction failed."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "From rung 0 the learner tells an adult about anything sharp or hot, at rung 60 asks before using any instrument they were not trained on, and at rung 100 refuses to approve a material they cannot stand behind."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 10 the learner changes only one thing in a test, at rung 60 prepares and tests samples to a written standard, and at rung 80 qualifies a supplier change on enough samples to trust the statistics."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 10 the learner records a result that proved their guess wrong, at rung 40 keeps spoiled samples in the notebook, and at rung 70 reports a failing test even when a shipment is late."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-2131.00, 19-2032.00, 17-2141.00, 17-2041.00, 51-9061.00, 11-9041.00]
+workforce_entry:
+  rung: 70
+  roles: ["junior materials engineer", "junior metallurgist", "materials test engineer"]
+  basis:
+    method: job-data
+    note: >-
+      Rung 70 is the depth of an accredited bachelor's degree in materials,
+      metallurgical, ceramic or polymer engineering, which O*NET's job zone for
+      materials engineers and materials scientists names as the usual entry
+      requirement, so a typical first engineering hire starts here, as on
+      Mechanical, Marine and Aerospace Engineering. Paid co-op terms and
+      internships in testing and metallurgy labs come earlier, at rung 60,
+      while the learner is still a student.
+    sources:
+      - title: "Materials Engineers (17-2131.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/17-2131.00
+      - title: "Materials Scientists (19-2032.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/19-2032.00
+scope: >
+  The science and engineering of materials: how the structure of metals and
+  alloys, polymers and rubbers, ceramics and glasses, composites, and
+  electronic, magnetic and nanoscale materials sets their properties; how
+  processing (casting, forming, heat treatment, powder processing, polymer
+  processing, coating, additive manufacturing) changes that structure; how
+  materials perform and fail in service (fatigue, creep, corrosion, wear,
+  fracture); and how engineers characterise them (microscopy, diffraction,
+  thermal and mechanical testing), select them for a part, and design new
+  ones with models and experiments. It counts O*NET 17-2131.00 (Materials
+  Engineers) and 19-2032.00 (Materials Scientists) directly and touches
+  17-2199.09 (Nanosystems Engineers). Neighbours, linked and not repeated:
+  chemistry as a science, including lab chemistry and polymer chemistry,
+  belongs to Chemistry; physics as a science to Physics; designing chemical
+  plants and processes to Chemical Engineering (catalogued); hands-on
+  composite layup to Composite Layup; making metal parts in a foundry, mill or
+  heat-treating shop as a trade to Metal Casting, Forming and Finishing;
+  running plastics and rubber lines to Plastics and Rubber Processing;
+  making glass and ceramics in a plant to Glass and Ceramics Production, and
+  studio pottery to Ceramics and Pottery; joining metal to Welding; inspection
+  and nondestructive testing as a career to Quality and Inspection; making
+  chips in a fab to Semiconductor Technology (catalogued); medical devices to
+  Biomedical Engineering (catalogued); mineral processing and extractive
+  metallurgy to Mining Engineering; machines in general to Mechanical
+  Engineering.
+
+  Safety: rungs 0 to 20 use household objects, paper, card, clay and glue;
+  rung 30 reuses the ratified Composite Layup rung 1 epoxy gate; rung 40
+  reuses the Metal Casting, Forming and Finishing rung 35 heat-treating gate
+  and the ratified Chemistry rung 25 lab gate for etching; rung 50 reuses the
+  ratified Composite Layup rung 5 load-test gate and the Chemistry rung 50
+  gate for a learner's own project; rung 60 adds two new gates, one for
+  university and industry materials labs (applied again at 70 and 90) and one
+  for plants, mills, foundries and test houses (applied again at 80). Every
+  material or process change the learner proposes is approved by the
+  responsible engineer before it is used.
+
+  Placement: materials engineering is licensed for work that affects the
+  public in some places, and First Rungs places the base license around 70 to
+  80 in licensed fields (ruling of 4 Dec 2026). As on Mechanical, Marine,
+  Aerospace and Mining Engineering, the license a graduate can hold is the
+  first step, engineer in training after the FE exam, so the accredited
+  bachelor's degree and the FE exam sit at 70, first years solving
+  production problems at 80, leading a materials study at master's-student
+  depth at 90, and 100 is master level: a highly capable engineer with
+  master's depth in materials science and engineering (programs such as
+  MIT's S.M., Stanford's M.S., Imperial College London's MSc and Cambridge's
+  Part III Materials Science). Property databases, automated phase
+  identification, image analysis, thermodynamic and atomistic simulation and
+  AI models now do much of the routine lookup and calculation, so from rung
+  60 up the can-dos ask the learner to check the tool against raw data,
+  combine it with experiments and judge when its result must not be trusted.
+  Beyond 100 (a note, not a rung): the Professional Engineer license in
+  Metallurgical and Materials engineering (NCEES; the exam is given one day a
+  year and is meant for engineers with at least four years of experience
+  after college); Chartered Engineer through the Institute of Materials,
+  Minerals and Mining under the Engineering Council, and P.Eng or CPEng
+  elsewhere; ASNT Level III and corrosion specialist certifications; a
+  doctorate; fellowship of a materials society; and leading a materials
+  research or failure analysis group.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [chemistry, physics, mathematics, composite-layup, metal-production, lab-safety-and-technique, microscopy]
+  feeds: [quality-and-inspection, plastics-and-rubber-processing, glass-and-ceramics-production, mechanical-engineering, aerospace-engineering, project-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Composite Materials merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/composite-materials/
+    note: About this rung (a first composite part made with resin and fibre, and what makes composites different). Cited, never copied; the requirements are Scouting America's. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: ASM Materials Camp, completed
+    issuer: ASM Materials Education Foundation, with host universities such as Drexel University
+    rung: 50
+    url: https://drexel.edu/engineering/academics/high-school-programs/materials-camp/
+    note: About this rung (a week of lectures and labs for students finishing secondary school who already know algebra, chemistry and physics, as Drexel's page describes it). Proposal until the issuer or a maintainer confirms.
+  - credential: Regeneron International Science and Engineering Fair, finalist in Materials Science
+    issuer: Society for Science
+    rung: 50
+    url: https://www.societyforscience.org/isef/
+    note: About this rung (an independent project judged at a national or international fair). The category name is the drafter's understanding and should be confirmed. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in materials, metallurgical, ceramic or polymer engineering (ABET-accredited)
+    issuer: Accredited universities (accreditation by ABET; lead society TMS, and the American Ceramic Society for ceramics programs)
+    rung: 70
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    note: About this rung. ABET's program criteria for materials, metallurgical, ceramics, glass, polymer and biomaterials programs ask for the four elements of the field (structure, properties, processing and performance), selection and design of materials and processes, and experimental, statistical and computational methods. Proposal until a maintainer confirms.
+  - credential: Fundamentals of Engineering (FE) exam
+    issuer: NCEES
+    rung: 70
+    url: https://ncees.org/exams/fe-exam/
+    note: About this rung; graduates take the discipline closest to their degree (NCEES has no separate materials FE exam). The first step toward the PE in Metallurgical and Materials engineering, which sits beyond 100. Proposal until a maintainer confirms.
+  - credential: S.M. in Materials Science and Engineering
+    issuer: Massachusetts Institute of Technology
+    rung: 100
+    url: https://dmse.mit.edu/education/graduate-program/masters-degree-and-requirements/
+    note: About this rung for knowledge depth (a one-to-two-year program of graduate subjects and laboratory research, with physical chemistry of materials and materials evolution and transformations as foundations, and a thesis). Proposal until a maintainer confirms.
+  - credential: M.S. in Materials Science and Engineering
+    issuer: Stanford University
+    rung: 100
+    url: https://bulletin.stanford.edu/programs/graduate/materials-science-and-engineering/master-of-science
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: MSc Advanced Materials Science and Engineering
+    issuer: Imperial College London
+    rung: 100
+    url: https://www.imperial.ac.uk/study/courses/postgraduate-taught/advanced-materials/
+    note: About this rung; accredited by the Institute of Materials, Minerals and Mining, with core modules in characterisation and in theory and simulation of materials, optional modules such as machine learning for materials, and an independent research project. Proposal until a maintainer confirms.
+  - credential: Natural Sciences Tripos Part III Materials Science (MSci)
+    issuer: University of Cambridge
+    rung: 100
+    url: https://www.natsci.tripos.cam.ac.uk/course-structure/part-iii
+    note: About this rung (a fourth, integrated master's year of advanced lectures and a research project). Proposal until a maintainer confirms.
+sources:
+  - title: Composite Materials merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/composite-materials/
+    used_for: rung 30 (a first composite part); cited, no wording reused; the page refuses automated link checks
+  - title: Testing Material Properties; materials science projects and activities
+    publisher: Science Buddies
+    url: https://www.sciencebuddies.org/projects-lessons-activities/materials-science
+    used_for: rungs 0 to 40 (fair tests of material properties for school students)
+  - title: Breaking the Mold; Breaking Beams; Alloy the Way to Mars; Under Pressure
+    publisher: TeachEngineering
+    url: https://www.teachengineering.org/activities/cub_brid_lesson04_activity1
+    used_for: rungs 20 to 40 (strength tests, stress and strain, and choosing alloys, for grades 5 to 12)
+  - title: ASM Materials Camp
+    publisher: Drexel University (with the ASM Materials Education Foundation)
+    url: https://drexel.edu/engineering/academics/high-school-programs/materials-camp/
+    used_for: rung 50 (a week-long hands-on camp for rising juniors and seniors who know algebra, chemistry and physics)
+  - title: ASM Materials Camp for teachers
+    publisher: University of Illinois Urbana-Champaign, Department of Materials Science and Engineering
+    url: https://matse.illinois.edu/outreach/teachers-camp
+    used_for: rungs 20 to 50 (the hands-on materials labs that teachers bring back to school classrooms)
+  - title: Criteria for Accrediting Engineering Programs, 2025-2026 (program criteria for materials, metallurgical, ceramics and similarly named programs)
+    publisher: ABET
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    used_for: rungs 60 and 70 (structure, properties, processing and performance; selection and design; experimental, statistical and computational methods)
+  - title: FE exam; PE Metallurgical and Materials exam
+    publisher: NCEES
+    url: https://ncees.org/exams/pe-exam/metallurgical-and-materials/
+    used_for: the FE exam at 70 and the PE license beyond 100 (as of 17 Dec 2026 the PE exam is computer-based, given one day a year, next on 30 Sep 2027, and meant for engineers with at least four years of experience after college)
+  - title: Master's Degree and Requirements
+    publisher: Massachusetts Institute of Technology, Department of Materials Science and Engineering
+    url: https://dmse.mit.edu/education/graduate-program/masters-degree-and-requirements/
+    used_for: defining rungs 90 and 100 (graduate subjects, laboratory research and a thesis)
+  - title: Advanced Materials Science and Engineering MSc
+    publisher: Imperial College London
+    url: https://www.imperial.ac.uk/study/courses/postgraduate-taught/advanced-materials/
+    used_for: defining rungs 90 and 100 (characterisation, theory and simulation, machine learning for materials, a research project; IOM3 accreditation)
+  - title: Part III (Year Four), Natural Sciences Tripos
+    publisher: University of Cambridge
+    url: https://www.natsci.tripos.cam.ac.uk/course-structure/part-iii
+    used_for: rung 100 (a further master's example)
+  - title: Materials Science and Engineering, Master of Science
+    publisher: Stanford University
+    url: https://bulletin.stanford.edu/programs/graduate/materials-science-and-engineering/master-of-science
+    used_for: rung 100 (a further master's example; link-checked, not read)
+  - title: MIT OpenCourseWare, Department of Materials Science and Engineering courses
+    publisher: Massachusetts Institute of Technology
+    url: https://ocw.mit.edu/courses/3-012-fundamentals-of-materials-science-fall-2005/
+    used_for: rungs 50 to 90 (the subjects of a materials degree, as ways to learn)
+  - title: Chartered status
+    publisher: Institute of Materials, Minerals and Mining (IOM3)
+    url: https://www.iom3.org/membership/chartered-status.html
+    used_for: the note beyond 100
+  - title: Chartered Engineer (CEng)
+    publisher: Engineering Council
+    url: https://www.engc.org.uk/professional-registration/our-professional-titles/chartered-engineer-ceng
+    used_for: the note beyond 100
+  - title: Material Advantage
+    publisher: ACerS, AIST, ASM International and TMS
+    url: https://materialadvantage.org/
+    used_for: rungs 60 to 90 (the student chapters of the field's professional societies)
+  - title: Composite Layup skill ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/composite-layup/
+    used_for: the ratified rung 1 epoxy gate reused at 30 and rung 5 load-test gate reused at 50, and the boundary between hands-on layup and materials engineering
+  - title: Chemistry field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/chemistry/
+    used_for: the ratified rung 25 lab gate reused at 40, the rung 50 gate reused at 50, and the boundary between chemistry and materials
+  - title: Metal Casting, Forming and Finishing field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/metal-production/
+    used_for: the rung 35 heat-treating gate reused at 40, the plant rules adapted in the rung 60 plant gate, and the boundary between the metals trades and materials engineering
+  - title: Materials Engineers (17-2131.00); Materials Scientists (19-2032.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/17-2131.00
+    used_for: the tasks of rungs 60 to 100, the first job and who masters this field
+license: CC-BY-4.0
