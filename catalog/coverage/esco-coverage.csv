@@ -134,7 +134,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 0a5356bc-7f81-4e40-971d-c1dc789c5fb4,nanny,covered,early-childhood-and-childcare,direct,,,
 0a7b874b-e5c0-4dea-8b88-dadba9efee1d,wholesale merchant in perfume and cosmetics,covered,sales,direct,,,trading and merchandising
 0a7e24a8-19bd-4b45-83f0-f05d8fedf62d,riveter,covered,ironworking;welding,direct,,,
-0a94df75-6e31-4277-a326-1b01e56b6cb3,stringed musical instrument maker,planned,heritage-crafts,partial,instrument-making-and-repair,,
+0a94df75-6e31-4277-a326-1b01e56b6cb3,stringed musical instrument maker,covered,instrument-making-and-repair;heritage-crafts,direct,,,
 0a9eb24a-13e7-4847-8f6e-a776771ac96b,textile pattern making machine operator,covered,textile-and-apparel-manufacturing;tailoring-and-sewing,direct,,,
 0ab5c12c-c1c1-4772-8345-aa287d0e391d,ICT test analyst,covered,software-development,direct,,,
 0ab64770-9fd7-4baf-8abf-b1ac0e1538ba,hydraulic forging press worker,covered,metal-production,direct,,,
@@ -321,7 +321,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 1978c6ff-37b4-48f1-9aa6-88b9c568f74f,masseur/masseuse,covered,complementary-and-integrative-health,direct,,,
 1999bdfa-f9c4-4a0b-8565-0305108ca65e,pyrotechnics drying room attendant,covered,process-plant-operations;chemistry,direct,,,
 19c2acbf-766c-4728-b960-b91252a95fd1,domestic appliances shop manager,covered,retail-and-customer-service;sales,direct,,,
-19c2d8bc-aa3d-4b72-b55a-50bf751873fe,harpsichord maker,planned,heritage-crafts,partial,instrument-making-and-repair,,
+19c2d8bc-aa3d-4b72-b55a-50bf751873fe,harpsichord maker,covered,instrument-making-and-repair;heritage-crafts,direct,,,
 19cb84ca-952e-4f33-b31a-c918db074a6e,high rigger,covered,general-construction,direct,,,
 19db5ad1-ffbf-41a0-8746-d3878f0d5dbd,media scientist,covered,communication-studies;journalism,direct,,,
 19f6634f-ec0c-4513-b0d9-d43f9ddeb82d,education welfare officer,covered,counseling-and-social-work;psychology,direct,,,
@@ -759,7 +759,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 3c0c688b-f7ca-40dc-8222-ab011d4e2449,tanning technician,covered,leather-and-footwear;chemistry,direct,,,
 3c1041c1-7a20-41fd-8cb2-529d7f671226,fish and seafood shop manager,covered,retail-and-customer-service;sales,direct,,,
 3c136897-4e0e-41ef-bb57-d8152323b93a,business service manager,covered,management;leadership;entrepreneurship,direct,,,
-3c1b7871-87f9-427b-adcb-fe16be8f9f24,musical instrument technician,planned,music-performance,partial,instrument-making-and-repair,,
+3c1b7871-87f9-427b-adcb-fe16be8f9f24,musical instrument technician,covered,instrument-making-and-repair;music-performance,direct,,,
 3c2da05f-eb24-41f7-8307-46c96660fee0,air traffic controller,covered,air-transport-operations;aviation-piloting,direct,,,ATC needs distinct field
 3c305542-a51b-4b96-8d45-af11ca05eaa2,veterinary medicine lecturer,covered,veterinary-medicine,direct,,,
 3caa57c9-d360-4ce4-8000-34a983666ba7,cellar operator,new,food-science,partial,,food-processing,
@@ -1631,7 +1631,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 82d75f3b-644a-4582-ad6b-a2a1833e44cb,non-destructive testing specialist,covered,quality-and-inspection;mechanical-engineering,direct,,,NDT needs inspection certification
 82dea303-26e1-4bbc-a07c-cff3cac6b50e,hair stylist,covered,cosmetology,direct,,,
 82e37849-30ec-4461-a40e-263d4c984f88,palaeontologist,covered,paleontology;earth-science-and-geology,direct,,,
-82ea66b0-0f9c-44ed-94bc-0c5b829531b3,guitar maker,planned,heritage-crafts,partial,instrument-making-and-repair,,
+82ea66b0-0f9c-44ed-94bc-0c5b829531b3,guitar maker,covered,instrument-making-and-repair;heritage-crafts,direct,,,
 82f90e87-de92-4678-adae-61d3e5f7e1e4,chief information officer,covered,management;software-development;it-and-networking,direct,,,
 82fe0140-7069-47f9-a7d4-d63a611cb5bd,election agent,covered,civics-and-government,direct,,,
 83191970-020d-4350-b2e0-be971533d286,electronics production supervisor,covered,manufacturing-technology;leadership;electronics,direct,,,
@@ -1875,7 +1875,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 97b3cab1-f4f0-41ed-8c80-e65e6c067e95,gas service technician,covered,hvac-refrigeration;plumbing,direct,,,gas fitting
 97d65832-3817-4ded-946b-cfc4a0237b9a,leather production planner,covered,industrial-engineering,partial,,,
 97dadd59-d1cb-4fef-81a7-d92eb15572e2,spot welder,covered,welding,direct,,,
-97dd9a0c-dd6b-416d-9537-655a08dd2895,piano maker,planned,heritage-crafts,partial,instrument-making-and-repair,,
+97dd9a0c-dd6b-416d-9537-655a08dd2895,piano maker,covered,instrument-making-and-repair;heritage-crafts,direct,,,
 980c52f3-0054-45b1-a6f1-20ee8a1e8b9e,clothing shop manager,covered,retail-and-customer-service;sales,direct,,,
 98164d70-93a8-409c-aa9f-7d56314f4d7f,router operator,covered,machining;3d-fabrication,direct,,,
 98358049-fbcd-479e-a644-e92bde5af2e0,activism officer,covered,civics-and-government;nonprofit-and-community-service,partial,,,
@@ -2218,7 +2218,7 @@ b4ff30f8-073b-4dd8-9128-ecf9d0ff87ba,cattle breeder,covered,livestock-and-ranchi
 b50ae5f6-3f67-4cc7-92bb-6cec7214bfc4,motor vehicle engine tester,covered,automotive-technology,direct,,,
 b53209fa-ba54-4a7a-b71c-bcc8014053ec,"import export specialist in machinery, industrial equipment, ships and aircraft",covered,supply-chain-and-logistics,direct,,,
 b55718eb-e8ff-4485-8ad0-bbac32cbd77b,advertising media planner,covered,marketing,direct,,,
-b558a934-9308-48fc-b03b-bea8e23ab085,membranophone musical instruments maker,planned,heritage-crafts,partial,instrument-making-and-repair,,
+b558a934-9308-48fc-b03b-bea8e23ab085,membranophone musical instruments maker,covered,instrument-making-and-repair;heritage-crafts,partial,,,"drum and percussion work as a band instrument shop does it, on the wind and brass path"
 b560456a-bc4d-41a9-94c8-bf8636147246,first aid instructor,covered,emergency-medical-services;teaching,direct,,,teaching first aid
 b567a979-c556-49fa-8b36-8af6cfe97624,stevedore,covered,maritime-operations,direct,,,
 b5b8c259-7557-4f5f-9f56-155b038946c1,surface mine plant operator,covered,heavy-equipment-operation,direct,,,
@@ -2320,7 +2320,7 @@ bd22a34c-1dc2-48df-a254-66e5d03dec12,matrose,covered,seamanship-and-boating,dire
 bd272aee-adc9-4a06-a15c-a73b4b4a46a7,ICT application developer,covered,software-development,direct,,,
 bd2c868c-371b-4958-83b4-012c52bc7faf,stand-up comedian,covered,stunt-and-circus-performance;theater-acting;creative-writing,direct,,,Comedy craft; acting/speaking cover performance
 bd378c4e-f656-46af-a728-fcfb40b113ef,crosscut saw operator,covered,wood-products-manufacturing;cabinetmaking-and-furniture,direct,,,machine woodworking
-bd55e8d7-8bdf-4179-a84b-ed43073f05a1,harp maker,planned,heritage-crafts,partial,instrument-making-and-repair,,
+bd55e8d7-8bdf-4179-a84b-ed43073f05a1,harp maker,covered,instrument-making-and-repair;heritage-crafts,direct,,,
 bd5a2f44-fc06-45fd-909b-3a4001c8b8a3,infantry soldier,covered,military-service;leadership,direct,,,
 bd7c070b-333f-4b9d-a70a-25f135ff931e,furniture carpets and lighting equipment distribution manager,covered,supply-chain-and-logistics,direct,,,
 bd94312f-05c8-455d-a2f6-5490489ac4a4,prop master/prop mistress,covered,technical-theater;heritage-crafts,direct,,,
@@ -2430,7 +2430,7 @@ c5d779f4-345b-4918-872b-a1cbaeb1d9be,dangerous goods driver,covered,ground-trans
 c60ede09-b67b-4173-8991-b9b694149488,employment support worker,covered,counseling-and-social-work;psychology,direct,,,
 c6196b21-20f9-4608-83fb-6f143afc740d,geologist,covered,earth-science-and-geology,direct,,,
 c6239b9e-5973-4b0a-a2ed-4c4b41331e04,adult community care worker,covered,nursing,direct,,,
-c644e6f6-dffc-4d7a-bf36-a384e465937b,keyboard musical instrument maker,planned,heritage-crafts,partial,instrument-making-and-repair,,
+c644e6f6-dffc-4d7a-bf36-a384e465937b,keyboard musical instrument maker,covered,instrument-making-and-repair;heritage-crafts,direct,,,
 c64a6e4e-5b38-4f93-b26d-aded817aeaf3,chief operating officer,covered,management;leadership;entrepreneurship,direct,,,
 c66b4569-09aa-4d8d-93d9-ac9b9176655d,security consultant,covered,security-management;cybersecurity,direct,,,
 c6a26e11-bdf1-47a1-849d-fdcf819d458d,armed forces officer,covered,military-service;leadership,direct,,,
@@ -2445,7 +2445,7 @@ c766198e-5b9c-4c85-9fef-be27c783ab19,tax inspector,covered,public-administration
 c76dda38-938c-404e-8a6d-78c8705eebc0,checkout supervisor,covered,retail-and-customer-service;sales,direct,,,
 c784c2db-e636-429f-8492-3191790a58d7,fitness instructor,covered,fitness-and-strength,direct,,,
 c7ad889f-10fc-4346-b740-bd479ad82b47,community health worker,planned,,none,public-health,,
-c7b31477-88e3-400f-988f-3baa090de173,organ builder,planned,heritage-crafts,partial,instrument-making-and-repair,,
+c7b31477-88e3-400f-988f-3baa090de173,organ builder,covered,instrument-making-and-repair;heritage-crafts,partial,,,pipe organ tuning and repair on the keyboard path; building whole organs is not yet a named specialty
 c7c3f05b-319b-4aa7-891e-78106f875de2,soap tower operator,covered,process-plant-operations;chemistry,direct,,,
 c7ee21d5-9a13-4cf8-a3b9-292eefd37f7a,animal feed supervisor,covered,manufacturing-technology;leadership;animal-science,direct,,,
 c7f5cab7-7cfb-47d7-890c-6b9c00a9eaaf,energy assessor,covered,energy-systems;civil-engineering;electrical-engineering,direct,,,
@@ -2544,7 +2544,7 @@ d07a4984-e775-46a7-b967-a3d0b3a54268,metal polisher,covered,machining,direct,,,
 d07e6a57-a339-4cfd-bf22-a951713148a3,telecommunications equipment maintainer,covered,telecommunications;it-and-networking,direct,,,
 d08b4700-758c-467d-ab77-d5a8029c4070,standalone public buyer,covered,supply-chain-and-logistics;sales,direct,,,procurement
 d0aa0792-4345-474b-9365-686cf4869d2e,software architect,covered,software-development,direct,,,
-d0c923f1-e32b-4838-a109-eac58945dab1,violin maker,planned,heritage-crafts,partial,instrument-making-and-repair,,
+d0c923f1-e32b-4838-a109-eac58945dab1,violin maker,covered,instrument-making-and-repair;heritage-crafts,direct,,,
 d0d7d777-073f-4c33-8f27-1d4a0e8e626f,pulp control operator,covered,process-plant-operations;chemistry,direct,,,
 d0e85fe6-78e3-4218-b21a-99b75438b775,brokerage firm director,covered,finance-and-investing;accounting,direct,,,
 d117ef65-b253-4f04-bc85-353ef853443a,cytotechnologist,covered,medical-laboratory-science;biology,partial,,,
@@ -2920,7 +2920,7 @@ f5332f2d-3119-4194-8b5c-d0a5d97f55ef,advertising sales agent,covered,sales,direc
 f53dbdb1-2f64-42f8-a6a4-0552c40e4f57,flour purifier operator,new,food-science,partial,,food-processing,
 f5576c5b-8d03-4a3d-9cb7-b8c4ac07a7ef,youth centre manager,covered,nonprofit-and-community-service;leadership,direct,,,
 f5596182-70b2-4c18-97ab-f9405bae0385,screen making technician,covered,printing-and-bookbinding;graphic-design,direct,,,
-f569145d-8f87-4f80-b861-45583430d9f4,idiophone musical instruments maker,planned,,none,instrument-making-and-repair,,
+f569145d-8f87-4f80-b861-45583430d9f4,idiophone musical instruments maker,covered,instrument-making-and-repair,partial,,,idiophones are not named on a path yet
 f56e33a3-01bb-46ba-98f4-d47aa242b983,road transport division manager,covered,supply-chain-and-logistics,direct,,,
 f57eb0cb-e67a-419c-9b7b-4abd811b7e2f,move coordinator,covered,supply-chain-and-logistics,direct,,,
 f5aa06b0-745e-4eb1-b050-3e15d11e5eb5,chemical processing supervisor,covered,process-plant-operations;leadership;chemistry,direct,,,
@@ -2955,7 +2955,7 @@ f84dbfe2-fa6b-43ef-97f5-54c3ad9c631f,raw material reception operator,covered,sup
 f874980a-e08f-4a58-bc21-2ff3cf472ec5,rental service representative in cars and light motor vehicles,covered,retail-and-customer-service;sales,direct,,,
 f87779ae-7389-44e7-b155-16e87904857e,gemmologist,covered,jewelry-making;earth-science-and-geology,direct,,,
 f88124d7-ee7e-4d21-9036-0658b496c119,physiotherapy assistant,covered,physical-therapy-and-rehabilitation;fitness-and-strength,direct,,,
-f889dcbd-d058-4177-927f-5fe59d044fa6,electronic musical instrument maker,planned,electronics,partial,instrument-making-and-repair,,
+f889dcbd-d058-4177-927f-5fe59d044fa6,electronic musical instrument maker,covered,electronics;instrument-making-and-repair,partial,,,electronic instruments in electronics; acoustic instrument making in instrument-making-and-repair
 f88fb9dd-5a46-4086-a284-b1992174e55c,eyewear and optical equipment shop manager,covered,retail-and-customer-service;sales,direct,,,
 f89b12a1-689f-4a4f-8695-abb620810f1e,special educational needs teacher primary school,covered,special-education;teaching,direct,,,
 f8ab2e08-d14e-4938-a2cd-c04821556db7,consumer electronics repair technician,covered,electronics,direct,,,
@@ -2969,7 +2969,7 @@ f8f34041-3640-41a9-852e-c5a7574de780,proofreader,planned,writing,partial,editing
 f9116001-8cf5-453c-af51-3adaef7841ef,pre-lasting operator,covered,leather-and-footwear,direct,,,
 f9395e4d-d66f-49ce-a8f5-721991139e79,recreational therapist,covered,physical-therapy-and-rehabilitation;fitness-and-strength,direct,,,
 f9433fdb-dde1-46cf-9e91-b49d243946a7,bioengineer,planned,biology;mechanical-engineering,partial,biomedical-engineering,,
-f96e3735-405c-4ca9-8a86-d37f64ea7164,wind musical instrument maker,planned,heritage-crafts,partial,instrument-making-and-repair,,
+f96e3735-405c-4ca9-8a86-d37f64ea7164,wind musical instrument maker,covered,instrument-making-and-repair;heritage-crafts,direct,,,
 f97dedb0-da68-4fc3-8bcc-3f4025ccacd3,"import export specialist in hides, skins and leather products",covered,supply-chain-and-logistics,direct,,,
 f9cbdeb4-1559-4d45-b2d7-edf8aebe400b,aquaculture quality supervisor,covered,fisheries-and-aquaculture;animal-science;fishing-and-angling,direct,,,Aquaculture
 fa1aef45-49a4-4446-94b4-e2b563d9d025,train attendant,covered,rail-operations,direct,,,

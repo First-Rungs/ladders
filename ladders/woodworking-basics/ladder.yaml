@@ -3,7 +3,7 @@ name: Woodworking Basics
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: woodworking-basics
 summary: >
   Making useful things from wood with hand tools and a first pair of power
@@ -53,6 +53,7 @@ related_ladders:
   - carpentry
   - cabinetmaking-and-furniture
   - woodturning
+  - instrument-making-and-repair
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []
