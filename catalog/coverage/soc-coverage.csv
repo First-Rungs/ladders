@@ -169,7 +169,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 17-2112.01,Human Factors Engineers and Ergonomists,covered,psychology;industrial-design;ux-design;industrial-engineering,partial,,,Human factors and ergonomics
 17-2112.02,Validation Engineers,covered,mechanical-engineering;chemistry;industrial-engineering,partial,,,Process and equipment validation
 17-2112.03,Manufacturing Engineers,covered,industrial-engineering;mechanical-engineering,direct,,,
-17-2121.00,Marine Engineers and Naval Architects,planned,mechanical-engineering;seamanship-and-boating,partial,marine-engineering,,
+17-2121.00,Marine Engineers and Naval Architects,covered,marine-engineering;mechanical-engineering;shipbuilding-and-ship-repair,direct,,,
 17-2131.00,Materials Engineers,planned,chemistry;physics;mechanical-engineering,partial,materials-engineering,,
 17-2141.00,Mechanical Engineers,covered,mechanical-engineering,direct,,,
 17-2141.01,Fuel Cell Engineers,covered,energy-systems;mechanical-engineering;chemistry,direct,,,
@@ -968,7 +968,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 53-5011.00,Sailors and Marine Oilers,covered,maritime-operations;seamanship-and-boating;sailing,direct,,,
 53-5021.00,"Captains, Mates, and Pilots of Water Vessels",covered,maritime-operations;seamanship-and-boating;sailing,direct,,,Mariner licensing needs commercial training
 53-5022.00,Motorboat Operators,covered,seamanship-and-boating,direct,,,
-53-5031.00,Ship Engineers,planned,,none,marine-engineering,,
+53-5031.00,Ship Engineers,covered,maritime-operations;marine-engineering,direct,,,engine officers in maritime-operations; marine engineering design in marine-engineering
 53-6011.00,Bridge and Lock Tenders,covered,maritime-operations,direct,,,Bridge and lock tending
 53-6021.00,Parking Attendants,covered,retail-and-customer-service,partial,,,
 53-6031.00,Automotive and Watercraft Service Attendants,covered,retail-and-customer-service;automotive-technology,partial,,,Fuel and fluid service
