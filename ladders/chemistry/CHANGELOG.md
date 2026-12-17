@@ -1,5 +1,9 @@
 # Changelog — Chemistry
 
+## 1.0.2 — 17 Dec 2026
+
+- `feeds` now names Materials Engineering (`materials-engineering`) in place of the placeholder `materials-science`. No can-do changed.
+
 ## 1.0.1 — 4 Dec 2026
 - Voice: formal wording (no change in meaning).
 

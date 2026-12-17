@@ -170,7 +170,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 17-2112.02,Validation Engineers,covered,mechanical-engineering;chemistry;industrial-engineering,partial,,,Process and equipment validation
 17-2112.03,Manufacturing Engineers,covered,industrial-engineering;mechanical-engineering,direct,,,
 17-2121.00,Marine Engineers and Naval Architects,covered,marine-engineering;mechanical-engineering;shipbuilding-and-ship-repair,direct,,,
-17-2131.00,Materials Engineers,planned,chemistry;physics;mechanical-engineering,partial,materials-engineering,,
+17-2131.00,Materials Engineers,covered,materials-engineering;mechanical-engineering,direct,,,
 17-2141.00,Mechanical Engineers,covered,mechanical-engineering,direct,,,
 17-2141.01,Fuel Cell Engineers,covered,energy-systems;mechanical-engineering;chemistry,direct,,,
 17-2141.02,Automotive Engineers,covered,mechanical-engineering;automotive-technology,direct,,,
@@ -183,7 +183,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 17-2199.06,Microsystems Engineers,planned,electrical-engineering;physics,partial,semiconductor-technology,,MEMS and microsystems
 17-2199.07,Photonics Engineers,new,physics;electrical-engineering,partial,,photonics-and-optics,Optics and photonics field
 17-2199.08,Robotics Engineers,covered,robotics,direct,,,
-17-2199.09,Nanosystems Engineers,planned,physics;chemistry;electrical-engineering,partial,materials-engineering,,
+17-2199.09,Nanosystems Engineers,covered,materials-engineering;physics;electrical-engineering,partial,,,nanoscale materials in materials-engineering; device fabrication in semiconductor-technology (catalogued)
 17-2199.10,Wind Energy Engineers,covered,energy-systems;mechanical-engineering;electrical-engineering,direct,,,
 17-2199.11,Solar Energy Systems Engineers,covered,energy-systems;electrical-engineering,direct,,,
 17-3011.00,Architectural and Civil Drafters,covered,cad-and-drafting;architecture,direct,,,
@@ -227,7 +227,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 19-2012.00,Physicists,covered,physics,direct,,,
 19-2021.00,Atmospheric and Space Scientists,covered,meteorology,direct,,,
 19-2031.00,Chemists,covered,chemistry,direct,,,
-19-2032.00,Materials Scientists,planned,chemistry;physics,partial,materials-engineering,,
+19-2032.00,Materials Scientists,covered,materials-engineering;chemistry;physics,direct,,,
 19-2041.00,"Environmental Scientists and Specialists, Including Health",covered,environmental-science,direct,,,
 19-2041.01,Climate Change Policy Analysts,covered,public-administration;environmental-science;economics,partial,,,Climate policy analysis
 19-2041.02,Environmental Restoration Planners,covered,environmental-science;conservation-and-natural-resources,direct,,,

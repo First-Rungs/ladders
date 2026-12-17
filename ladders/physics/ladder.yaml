@@ -3,7 +3,7 @@ name: Physics
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: physics
 summary: >
   Understanding how matter, energy, forces, fields, waves and time behave,
@@ -88,7 +88,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [mathematics]
-  feeds: [astronomy, engineering, electronics, electrical-trade, nuclear-engineering, materials-science, chemistry, robotics]
+  feeds: [astronomy, engineering, electronics, electrical-trade, nuclear-engineering, materials-engineering, chemistry, robotics]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

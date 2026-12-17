@@ -3,7 +3,7 @@ name: Chemistry
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: chemistry
 summary: >
   Understanding what matter is made of and how it changes, from noticing what
@@ -82,7 +82,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: []
-  feeds: [biology, chemical-engineering, materials-science, environmental-science, culinary-arts]
+  feeds: [biology, chemical-engineering, materials-engineering, environmental-science, culinary-arts]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
