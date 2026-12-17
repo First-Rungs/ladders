@@ -8,6 +8,15 @@
   "trailingSlash": true,
   "headers": [
     {
+      "source": "/ladders.json",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    },
+    {
       "source": "/feed/(.*)",
       "headers": [
         {
@@ -152,6 +161,21 @@
     {
       "source": "/nominate/",
       "destination": "/contribute/nominate/",
+      "permanent": false
+    },
+    {
+      "source": "/sponsors",
+      "destination": "/adopt/#back",
+      "permanent": false
+    },
+    {
+      "source": "/sponsors/",
+      "destination": "/adopt/#back",
+      "permanent": false
+    },
+    {
+      "source": "/ladders.json",
+      "destination": "/feed/v1/index.json",
       "permanent": false
     },
     {

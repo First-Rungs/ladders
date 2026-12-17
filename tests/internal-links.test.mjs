@@ -64,7 +64,34 @@ test('checkSite finds missing pages, files, functions and ids, and accepts what 
 <a href="/old/">redirect, gone</a><a href="/moved/#who-masters">redirect, id</a><a href="/moved/#nope">redirect, no id</a>
 <a href="/api/_forms">private fn</a><a href="/icons/b.svg">missing file</a><a href="https://example.org/nope">outside</a><h2 id="rungs-h"></h2>`);
   const { broken, brokenCount } = checkSite(dist, { vercel: { redirects: [{ source: '/nominate' }, { source: '/old', destination: '/gone/' }, { source: '/moved/:path*', destination: '/ladders/a/:path*' }] }, apiDir: api });
-  assert.deepEqual(broken.map((b) => b.link).sort(), ['#gone', '/api/_forms', '/icons/b.svg', '/ladders/a/#nope', '/ladders/b/', '/old/', '/moved/#nope'].sort());
-  assert.equal(brokenCount, 7);
-  assert.ok(broken.every((b) => b.from === '/'));
+  const fromPage = broken.filter((b) => b.from === '/');
+  assert.deepEqual(fromPage.map((b) => b.link).sort(), ['#gone', '/api/_forms', '/icons/b.svg', '/ladders/a/#nope', '/ladders/b/', '/old/', '/moved/#nope'].sort());
+  // The /old redirect itself is also reported once, from vercel.json.
+  assert.deepEqual(broken.filter((b) => b.from !== '/').map((b) => [b.from, b.link]), [['vercel.json', '/old']]);
+  assert.equal(brokenCount, 8);
+});
+
+test('checkSite checks every vercel.json redirect destination, with its #fragment, even when nothing links to it', () => {
+  const dist = mkTmp('fr-redir-');
+  put(dist, 'adopt/index.html', '<h2 id="back"></h2>');
+  put(dist, 'feed/v1/index.json', '{}');
+  put(dist, 'index.html', '<p>no links</p>');
+  const { broken } = checkSite(dist, { vercel: { redirects: [
+    { source: '/sponsors', destination: '/adopt/#back' },
+    { source: '/ladders.json', destination: '/feed/v1/index.json' },
+    { source: '/old/:path*', destination: '/adopt/:path*' },
+    { source: '/gh', destination: 'https://github.com/First-Rungs' },
+    { source: '/bad-id', destination: '/adopt/#front' },
+    { source: '/gone', destination: '/nowhere/' },
+    { source: '/q', destination: '/adopt/?from=q#back' },
+    { source: '/no-dest' }] } });
+  assert.deepEqual(broken.map((b) => [b.from, b.link]).sort(), [['vercel.json', '/bad-id'], ['vercel.json', '/gone']]);
+});
+
+test('a link to a redirect whose destination has a #fragment resolves to that page', () => {
+  const dist = mkTmp('fr-redir-link-');
+  put(dist, 'adopt/index.html', '<h2 id="back"></h2>');
+  put(dist, 'index.html', '<a href="/sponsors/">sponsors</a>');
+  const { broken } = checkSite(dist, { vercel: { redirects: [{ source: '/sponsors', destination: '/adopt/#back' }] } });
+  assert.deepEqual(broken, []);
 });
