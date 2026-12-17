@@ -1,0 +1,272 @@
+id: instrument-making-and-repair
+name: Musical Instrument Making and Repair
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Making, repairing and restoring acoustic instruments: from hearing what
+  vibrates in an instrument and building a pan pipe or a kit ukulele, through
+  setting up and caring for instruments and building one from plans in a
+  workshop, to repair bench work as a trainee and an independent technician
+  on stringed, keyboard or wind and brass instruments, and at the top running
+  a master workshop that builds, overhauls and restores fine instruments to a
+  customer's commission and trains apprentices.
+why_it_matters: >
+  Every school band, orchestra, church organ and concert hall depends on
+  instruments that play in tune and respond to the player, and many fine
+  instruments are kept playing for centuries by the people who repair them.
+  Electronic tuning devices, computer-controlled carving and fret-dressing
+  machines now do part of the measuring and rough work, so the people who
+  climb this trade are the ones who can judge what an instrument needs, do
+  the handwork no machine can, check the machines' output and make
+  instruments musicians want to play.
+workforce_entry:
+  rung: 50
+  roles: [repair shop trainee, band instrument repair trainee, apprentice piano technician]
+  basis:
+    method: job-data
+    note: >-
+      Musical instrument repairers and tuners usually start with a high school
+      diploma and learn through an apprenticeship or a career training
+      program (O*NET Job Zone 3), and music stores and repair shops hire
+      trainees to clean, restring and set up rental and student instruments
+      under a technician, which is the work rung 50 completes. Federal
+      youth-labor rules keep minors out of most paid work with power-driven
+      woodworking machines (Hazardous Occupations Order 5, with narrow
+      apprentice and student-learner exemptions), so torch, buffing and
+      machine work waits for training at rung 60. Doing the standard repairs
+      of one instrument family as a trainee technician is rung 60.
+    sources:
+      - title: Musical Instrument Repairers and Tuners (49-9063.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/49-9063.00
+      - title: Occupations involved in the operation of power-driven woodworking machines (Order 5), 29 CFR 570.55
+        publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+        url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.55
+who_masters:
+  summary: >
+    People who master instrument making and repair tend to try new ways once
+    the standard way works, check every joint, gap and measurement against
+    the drawing or the specification, and finish what they promised a
+    musician by the day they promised it. They usually think before they cut
+    or heat a part that cannot be replaced, and they keep at a stubborn buzz,
+    leak or wolf note until they find its cause. The work is hands-on and
+    exact, with room for craft and judgement, and it rewards independence and
+    a sense of achievement. Each of these habits is practised on the rungs,
+    not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 10 the learner trims a pan pipe tube a different way when the scale sounds wrong, at rung 80 changes a top's thickness after measuring its tap tones, and at rung 100 designs a new instrument or overhaul to a customer's brief.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner sets a bridge so the twelfth fret plays a true octave, at rung 40 planes a joint until no light shows through it, and at rung 60 checks a tuning or intonation by ear and against the device.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner waits for every glue joint to dry before moving on, at rung 50 records each instrument's condition at intake, and at rung 60 keeps a promised completion date or says early when it will slip.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner changes violin strings one at a time so the sound post stays standing, at rung 70 tells an owner when a repair is not worth its cost, and at rung 90 chooses reversible methods on a historic instrument.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner changes one thing at a time until a buzzing instrument plays, at rung 60 traces a fault to its cause before repairing it, and at rung 90 takes on the faults other technicians could not find.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [49-9063.00, 51-7011.00, 27-1012.00, 51-7021.00, 49-9064.00, 49-1011.00]
+scope: >
+  The trade of making, repairing, restoring and tuning acoustic musical
+  instruments. It covers how instruments make sound and the acoustics behind
+  their design; instrument woods, metals and finishes; hand tools,
+  sharpening and the shop's machines; setups, tuning and regulation;
+  repairs, rebuilds and restoration; making instruments from drawings;
+  protected materials such as ivory and some rosewoods; customer service,
+  estimates, running a workshop and training apprentices. From rung 60 the
+  main hands can-do names three paths, and the mentor checks the path
+  practised: stringed instruments (fretted instruments such as guitars,
+  mandolins and harps, and the violin family and bows), keyboard
+  instruments (piano tuning, regulation, voicing and rebuilding;
+  harpsichords; pipe organ tuning and repair) and wind and brass (woodwind
+  and brass instruments and the drum and percussion work a band instrument
+  shop does). Neighbours: playing an instrument belongs to Music
+  Performance and the instrument ladders such as Guitar, Piano, Violin and
+  Strings, Wind and Brass and Drums and Percussion; general woodworking to
+  Woodworking Basics and Cabinetmaking and Furniture; electronic instruments,
+  amplifiers and audio gear to Electronics and Audio Production; clocks,
+  watches and other fine mechanisms to Precision Instruments, Watches and
+  Clocks; folk craft traditions as a whole to Heritage Crafts. Rungs 0 to 30
+  stay at home or in a club with sound-makers, kits and instrument care;
+  rung 40 builds an instrument from plans in a supervised workshop; from
+  rung 50 the learner works in a repair shop, and from rung 60 uses
+  torches, buffing wheels and shop machines under training. Federal
+  youth-labor rules keep minors out of most paid work with power-driven
+  woodworking machines (Hazardous Occupations Order 5), with narrow
+  exemptions for registered apprentices and student-learners; the stricter
+  of federal and state rules always applies. Electronic tuning devices,
+  computer-controlled carving and fret-dressing machines now do part of the
+  measuring and rough work; the upper can-dos ask the learner to check,
+  direct and improve that work. Calibration: 100 is master level, a master
+  maker and restorer who runs a workshop (in Germany the master craft
+  examinations of the Geigenbauer, Zupfinstrumentenmacher, Klavier- und
+  Cembalobauer, Holzblasinstrumentenmacher and Metallblasinstrumentenmacher
+  trades, each a customer-style master project that is planned, drawn,
+  costed, made or overhauled and documented, with business, law and trainer
+  qualification). The United States has no license for the trade; the Piano
+  Technicians Guild's Registered Piano Technician title, a completed
+  Registered Apprenticeship (Piano Technician RAPIDS 0408, Fretted
+  Instrument Repairer 0215, Wind Instrument Repairer 0357, Violin Maker,
+  Hand 0492, or Pipe Organ Tuner and Repairer 0388) and the three-year
+  violin making programs sit at 70. Beyond 100 (a note, not a rung):
+  election to the American Federation of Violin and Bow Makers or the
+  Entente Internationale des Maîtres Luthiers et Archetiers d'Art, which
+  ask for long professional experience; leading a large maker's workshop;
+  museum conservation of historic instruments; and teaching at a national
+  school of the trade.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [woodworking-basics]
+  feeds: [heritage-crafts]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Band Instrument Repair diploma or AAS
+    issuer: Minnesota State College Southeast
+    rung: 60
+    url: https://www.southeastmn.edu/programs/band-instrument-repair/
+    note: About this rung on the wind and brass path; a two-semester program in repairing woodwind and brass instruments, with a degree option. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Band Instrument Repair Technology certificate or AAS
+    issuer: Renton Technical College
+    rung: 60
+    url: https://rtc.edu/academics/areas-of-study/advanced-manufacturing/band-instrument-repair-technology.php
+    note: About this rung on the wind and brass path. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Basic Piano Technology program, completion
+    issuer: North Bennet Street School
+    rung: 60
+    url: https://nbss.edu/full-time-programs/piano-technology/
+    note: About this rung on the keyboard path; a nine-month program in aural tuning, regulation and in-home repairs of uprights and grands, with optional preparation for the RPT exams. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Registered Piano Technician (RPT)
+    issuer: Piano Technicians Guild
+    rung: 70
+    url: https://www.ptg.org/registered-piano-technician
+    note: About this rung on the keyboard path; three exams (written, tuning against a master tuning and by ear, and a timed technical exam in action assembly, regulation and repairs). The Guild says the title covers service and repair, not rebuilding, which sits at 80. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Piano Technician (RAPIDS 0408), Fretted Instrument Repairer (RAPIDS 0215), Wind Instrument Repairer (RAPIDS 0357), Violin Maker, Hand (RAPIDS 0492) or Pipe Organ Tuner and Repairer (RAPIDS 0388) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026). Few sponsors run these programs. Proposal until a maintainer confirms.
+  - credential: Violin Making and Repair program, completion
+    issuer: North Bennet Street School
+    rung: 70
+    url: https://nbss.edu/full-time-programs/violin-making-repair/
+    note: About this rung on the stringed path; a three-year program in which students build seven violin-family instruments and learn repair, setup and bow rehairing, preparing graduates to work in a shop with little supervision. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Violin making program, completion
+    issuer: Chicago School of Violin Making
+    rung: 70
+    url: https://www.csvm.org/
+    note: About this rung on the stringed path; a three-year program centred on building violin-family instruments, with a trimester of setup, maintenance and repair. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Organ builder apprenticeship (ST0382), completion
+    issuer: Skills England (England)
+    rung: 70
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0382-v1-1
+    note: About this rung on the keyboard path (pipe organs). Proposal until a maintainer confirms.
+  - credential: Advanced Piano Technology program, completion
+    issuer: North Bennet Street School
+    rung: 80
+    url: https://nbss.edu/full-time-programs/piano-technology/
+    note: About this rung on the keyboard path; comprehensive piano service, with students rebuilding grand pianos in small teams. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Geigenbauermeister/Geigenbauermeisterin (master violin maker)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/geigbmstrv/
+    note: About this rung on the stringed path (violin family); the master piece is a varnished, playable violin, viola, cello, double bass or viol with its technical drawing and costing, plus a set practical task, theory, business and law, and trainer qualification. Proposal until a maintainer confirms.
+  - credential: Zupfinstrumentenmachermeister/Zupfinstrumentenmachermeisterin (master maker of plucked instruments)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/zupfmstrv/
+    note: About this rung on the stringed path (fretted instruments and harps); the master piece is a varnished, playable guitar, acoustic bass guitar, lute, mandolin, zither or concert harp with drawing, work report and pre- and post-costing, plus a set practical task, theory, business and law, and trainer qualification. Proposal until a maintainer confirms.
+  - credential: Klavier- und Cembalobauermeister/Klavier- und Cembalobauermeisterin (master piano and harpsichord maker)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/klacbmstrv_2020/
+    note: About this rung on the keyboard path; the master project, set as a customer order, is the general overhaul or the new design of a piano, grand or harpsichord, planned, costed, with parts made from raw material, regulated, tuned, voiced and documented, plus a set task, business and law, and trainer qualification. Proposal until a maintainer confirms.
+  - credential: Holzblasinstrumentenmachermeister/Holzblasinstrumentenmachermeisterin (master woodwind instrument maker)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/holzblmstrv/
+    note: About this rung on the wind and brass path; the master project, set as a customer order, is a new woodwind instrument or a major fitting or repair of body and keywork, planned, drawn, costed, made, played in, tuned and documented. Proposal until a maintainer confirms.
+  - credential: Metallblasinstrumentenmachermeister/Metallblasinstrumentenmachermeisterin (master brass instrument maker)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/metblmstrv/
+    note: About this rung on the wind and brass path; the master project, set as a customer order, is a large brass instrument with at least four valves (or a contrabass trombone), planned, drawn, costed, made, played in, tuned and documented. Proposal until a maintainer confirms.
+sources:
+  - title: Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Geigenbauer-Handwerk (GeigBMstrV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/geigbmstrv/
+    used_for: defining rung 100 on the stringed path (design, making, maintenance and restoration of bowed instruments; the varnished master instrument; the repair tasks of the work sample)
+  - title: Verordnung über die Meisterprüfung in den Teilen I und II im Klavier- und Cembalobauer-Handwerk (KlaCbMstrV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/klacbmstrv_2020/
+    used_for: defining rung 100 on the keyboard path (running the business, customer advice and costing, analysing faults with analog and digital measuring tools, the overhaul or new design master project)
+  - title: Meisterprüfungsverordnung for the Zupfinstrumentenmacher-Handwerk (ZupfMstrV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/zupfmstrv/
+    used_for: defining rung 100 on the stringed path (guitars, lutes, mandolins, zithers and harps)
+  - title: Meisterprüfungsverordnung for the Holzblasinstrumentenmacher-Handwerk (HolzBlMstrV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/holzblmstrv/
+    used_for: defining rung 100 on the wind and brass path (woodwinds)
+  - title: Meisterprüfungsverordnung for the Metallblasinstrumentenmacher-Handwerk (MetBlMstrV)
+    publisher: Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/metblmstrv/
+    used_for: defining rung 100 on the wind and brass path (brass)
+  - title: What is a Registered Piano Technician?
+    publisher: Piano Technicians Guild
+    url: https://www.ptg.org/registered-piano-technician
+    used_for: rung 70 on the keyboard path (the three RPT exams; service and repair, not rebuilding)
+  - title: Piano Technology curriculum
+    publisher: North Bennet Street School
+    url: https://nbss.edu/full-time-programs/piano-technology/curriculum/
+    used_for: rungs 60 to 80 on the keyboard path (aural tuning, regulation, repairs, rebuilding grands)
+  - title: Violin Making and Repair curriculum
+    publisher: North Bennet Street School
+    url: https://nbss.edu/full-time-programs/violin-making-repair/curriculum/
+    used_for: rungs 40 to 80 on the stringed path (tools and sharpening, building, repair, setup, bow rehairing, varnish)
+  - title: Curriculum
+    publisher: Chicago School of Violin Making
+    url: https://www.csvm.org/academics/curriculum
+    used_for: rung 70 on the stringed path
+  - title: Band Instrument Repair AAS
+    publisher: Minnesota State College Southeast
+    url: https://www.southeastmn.edu/programs/band-instrument-repair/band-instrument-repair-aas/
+    used_for: rung 60 on the wind and brass path
+  - title: Organ builder apprenticeship (ST0382)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0382-v1-1
+    used_for: rung 70 on the keyboard path (pipe organs)
+  - title: Applying for membership
+    publisher: American Federation of Violin and Bow Makers
+    url: https://afvbm.org/apply-for-membership/
+    used_for: the note beyond 100 (election after long professional experience and review of the applicant's work)
+  - title: Pre-Convention, Pre-Act and antique musical instruments certificate
+    publisher: U.S. Fish and Wildlife Service
+    url: https://www.fws.gov/service/3-200-88-pre-convention-pre-act-antique-musical-instruments-certificate-cites-mmpa-andor
+    used_for: rungs 80 and 100 (protected materials in instruments)
+  - title: Musical Instrument Repairers and Tuners (49-9063.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/49-9063.00
+    used_for: the first job at 50, the tasks of rungs 50 to 70 and the who masters block (O*NET 31.0)
+  - title: Apprenticeship Job Finder
+    publisher: U.S. Department of Labor (apprenticeship.gov)
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    used_for: rung 70 (the instrument trades' registered apprenticeships)
+  - title: Occupations involved in the operation of power-driven woodworking machines (Order 5), 29 CFR 570.55
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.55
+    used_for: the rung 40 to 70 Safety Gates and the first job
+license: CC-BY-4.0
