@@ -3,7 +3,7 @@ name: Leather and Footwear Production
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: leather-and-footwear
 summary: >-
   Making and repairing shoes and leather goods as a trade and an industry: from caring for shoes and telling leather from synthetics, through hand-making a leather piece and repairing shoes beside a mentor, pattern-making and machine work in a program, a first job in a repair shop or factory and journey-level shoemaking, to the top of the field: a footwear and leather goods leader with master's-level knowledge who develops products, runs production responsibly and trains others.
@@ -48,7 +48,7 @@ who_masters:
     - 51-6062.00
     - 27-1022.00
 scope: >-
-  Footwear and leather goods as a trade and an industry: shoe repair, custom shoemaking, pattern-making, cutting, closing (stitching uppers), lasting and finishing, factory production of shoes, bags, belts and small leather goods, materials and quality testing, product development, and responsible sourcing of leather and tanning. Hand leathercraft as a skill belongs to the Leathercraft skill ladder, which builds toward the lower rungs; fashion design belongs to its own ladder; tanning chemistry belongs partly to Chemistry. OSHA rules (including the chromium standard where chrome-tanned leather is processed) and the federal and state youth-labor rules govern shops and factories; First Rungs points to them and restates none. Master level: first job at 50, journey shoemaker or repairer at 60, product developer or quality lead at 70, production manager or business owner at 80, leading development and production at 90, and 100 is master's-level practice. Beyond 100 (a note, not a rung): leading a footwear brand's or maker's global production.
+  Footwear and leather goods as a trade and an industry: shoe repair, custom shoemaking, pattern-making, cutting, closing (stitching uppers), lasting and finishing, factory production of shoes, bags, belts and small leather goods, materials and quality testing, product development, and responsible sourcing of leather and tanning. Hand leathercraft as a skill belongs to the Leathercraft skill ladder, which builds toward the lower rungs; saddlery, harness and bridle work, hand-made and bespoke leather goods, tooling and carving and the restoration of leather pieces belong to the Leatherwork field ladder; fashion design belongs to its own ladder; tanning chemistry belongs partly to Chemistry. OSHA rules (including the chromium standard where chrome-tanned leather is processed) and the federal and state youth-labor rules govern shops and factories; First Rungs points to them and restates none. Master level: first job at 50, journey shoemaker or repairer at 60, product developer or quality lead at 70, production manager or business owner at 80, leading development and production at 90, and 100 is master's-level practice. Beyond 100 (a note, not a rung): leading a footwear brand's or maker's global production.
 rungs:
 - 0
 - 10
@@ -68,6 +68,7 @@ contributors_and_reviewers:
 related_ladders:
   builds_on:
   - leathercraft
+  - leatherwork
   feeds: []
 entry_prerequisites: []
 external_standard: null

@@ -104,7 +104,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 0763c810-8ac6-4e39-867d-780a11af26e0,plumbing supervisor,covered,plumbing,direct,,,
 076d23f3-a689-4f1a-8b55-ae870c9aaa85,securities analyst,covered,finance-and-investing;accounting,direct,,,
 07b91f36-8272-493a-8e1c-5625e77efe68,dancer,covered,dance,direct,,,
-07ba3429-cccd-435b-a7d0-c02ba962bbd9,bespoke footwear technician,planned,,none,leatherwork,,
+07ba3429-cccd-435b-a7d0-c02ba962bbd9,bespoke footwear technician,covered,leather-and-footwear,direct,,,custom shoemaking at rung 60; shoemaking sits outside leatherwork
 07bd65d7-c13f-443a-bdf6-88903f3822be,judge,covered,law;debate-and-rhetoric,direct,,,
 07c2287f-3caa-4128-b7c8-59801084d931,puppet designer,covered,sculpture;technical-theater,direct,,,
 07d4a2fa-e278-4f32-8cf9-9c01fc660369,flexographic press operator,covered,printing-and-bookbinding,direct,,,
@@ -130,7 +130,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 09c2b506-cefa-4ba3-b868-a9c2bc4fc6f1,golf instructor,planned,,none,golf,,
 09e070ce-0afe-40bb-be90-530e5d42cdbd,domestic energy assessor,covered,energy-systems;civil-engineering,direct,,,
 0a3c2d5b-e1f9-4200-9288-62bf3fed3310,membership administrator,covered,office-administration,direct,,,
-0a5001af-ce4b-4787-92e8-62af70089e53,hand lasting operator,planned,,none,leatherwork,,
+0a5001af-ce4b-4787-92e8-62af70089e53,hand lasting operator,covered,leather-and-footwear,direct,,,
 0a5356bc-7f81-4e40-971d-c1dc789c5fb4,nanny,covered,early-childhood-and-childcare,direct,,,
 0a7b874b-e5c0-4dea-8b88-dadba9efee1d,wholesale merchant in perfume and cosmetics,covered,sales,direct,,,trading and merchandising
 0a7e24a8-19bd-4b45-83f0-f05d8fedf62d,riveter,covered,ironworking;welding,direct,,,
@@ -185,7 +185,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 0deaceea-69d8-4304-bc80-0b3d0491a241,field survey manager,planned,,none,surveying,,
 0e09c42d-bff2-4c35-8e1f-639a6dddaa5d,boring machine operator,covered,machining;3d-fabrication,direct,,,
 0e216d47-fc12-43e9-8953-ad8ba11f4b96,musical conductor,covered,conducting;music-performance;music-composition,direct,,,Conducting ensembles; no conducting ladder
-0e68f523-3206-4896-b725-44150dd22057,leather goods production supervisor,planned,leadership,partial,leatherwork,,
+0e68f523-3206-4896-b725-44150dd22057,leather goods production supervisor,covered,leatherwork;leather-and-footwear,partial,,,leads a workshop at leatherwork rung 90; factory supervision in leather-and-footwear
 0e99c929-364f-4b0a-8a64-2aab42420f00,renewable energy engineer,covered,energy-systems;electrical-engineering;mechanical-engineering,direct,,,
 0ea36a48-a27d-4515-b61f-3cab395cf60f,microelectronics engineering technician,planned,electronics,partial,semiconductor-technology,,
 0ea5fdff-074c-4094-98b9-04432361e4d9,tower crane operator,covered,heavy-equipment-operation,direct,,,
@@ -233,7 +233,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 11df8941-508c-4103-ad40-52cdf9430a59,sociologist,planned,psychology,partial,sociology-and-anthropology,,
 11e6d39e-1295-40e7-8eea-3eb042bc7e34,industrial cook,covered,culinary-arts,direct,,,
 11eb55d3-4dbe-45c5-a6ce-f04ae843c938,clock and watchmaker,covered,precision-instruments-and-horology;heritage-crafts,direct,,,
-1209b85e-80f1-490f-a7e1-6ad220bb956d,footwear product developer,planned,tailoring-and-sewing;industrial-design,partial,leatherwork,,
+1209b85e-80f1-490f-a7e1-6ad220bb956d,footwear product developer,covered,leather-and-footwear;industrial-design,direct,,,
 12142c2c-9b6f-4e4f-8153-f1a51554e4e0,"import export manager in machinery, industrial equipment, ships and aircraft",covered,supply-chain-and-logistics,direct,,,
 1214a616-aaa5-4140-b82e-2cc5028b0fa4,blending plant operator,new,food-science,partial,,food-processing,
 121bd198-af39-4fac-8249-b384910f7bd7,tyre vulcaniser,covered,plastics-and-rubber-processing,direct,,,
@@ -265,7 +265,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 149062d6-6496-4004-9c23-93c78b29b5db,hand brick moulder,covered,masonry;ceramics,direct,,,brick moulding; ceramics clay skills
 14eb2c85-fce5-40b6-bcd0-46ac99994b0d,medical records clerk,covered,allied-health-technology,direct,,,
 15151ba4-fbf2-4fd9-8dde-2abbc6ec362c,horse breeder,covered,equestrian;livestock-and-ranching,direct,,,
-15419750-d6e6-4ab8-a77b-b42794f2e168,orthopaedic footwear technician,planned,,none,leatherwork,,needs orthotics and anatomy knowledge too
+15419750-d6e6-4ab8-a77b-b42794f2e168,orthopaedic footwear technician,covered,leather-and-footwear,partial,,,needs orthotics and anatomy knowledge too
 15502187-a1da-407a-843b-ce991d5f65fe,braiding machine operator,covered,textile-and-apparel-manufacturing,direct,,,
 15620506-fb5d-49cd-87a2-1c9047fb406a,construction painter,covered,painting-and-finishing,direct,,,
 1562c7a3-c7d9-419d-b9b6-db26610bcf84,data warehouse designer,covered,software-development;data-science,direct,,,
@@ -368,7 +368,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 1c9937fe-5eaa-4f7e-ba31-77e6e7db022c,aerospace engineering drafter,covered,cad-and-drafting;aerospace-engineering,direct,,,
 1cd93859-d796-4559-90c4-4b4597cd6e54,industrial firefighter,covered,firefighting;emergency-medical-services,direct,,,
 1ce76c3b-edee-41b4-88c2-5db9b70d8bf0,tanner,covered,leather-and-footwear,direct,,,
-1d188cae-90e9-4950-9666-3e1a9500de50,leather goods hand cutting operator,planned,,none,leatherwork,,
+1d188cae-90e9-4950-9666-3e1a9500de50,leather goods hand cutting operator,covered,leatherwork,direct,,,hand cutting from rung 20; bench hand at 50
 1d196f32-05ca-4ea5-a347-4fccbb3da863,marine electronics technician,covered,electronics,direct,,,
 1d4a4baf-4073-43bd-ac72-ff7d443273ff,disc jockey,covered,audio-production;music-performance,direct,,,
 1d6fbb43-f4c7-4839-8099-55eae5d424a5,fundraising assistant,covered,nonprofit-and-community-service,direct,,,
@@ -472,7 +472,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 24af7ff6-bd84-43a6-8cba-e60776f956f5,pharmaceutical goods distribution manager,covered,supply-chain-and-logistics,direct,,,
 24d378d8-1e16-4667-bdb4-1f4a0f2c6379,diesel engine mechanic,covered,diesel-and-heavy-equipment-mechanics;automotive-technology,direct,,,
 24d39e12-e104-49d3-8224-8b7a5f9b99d1,library manager,covered,library-science,direct,,,
-24e9f120-eae8-411a-8daf-c48e8ae2f5f6,leather goods manual operator,planned,,none,leatherwork,,
+24e9f120-eae8-411a-8daf-c48e8ae2f5f6,leather goods manual operator,covered,leatherwork,direct,,,
 24f1eb3a-e99c-4c38-9bda-ba2ba6bf9fa4,veterinary nurse,covered,veterinary-medicine;nursing,direct,,,
 250d6493-68ab-4d69-ba67-c10293a20f49,photonics engineering technician,new,physics,partial,,photonics-and-optics,
 2515bd46-ccd4-4561-97d1-b9544608a76e,electrical drafter,covered,cad-and-drafting;electrical-engineering,direct,,,
@@ -520,7 +520,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 291da1ab-1f90-426d-bbc5-60d0fa7d608b,travel consultant,covered,tourism-recreation-and-sport-management,direct,,,
 295dbed9-0330-42af-8650-f9296c6eb195,automotive test driver,covered,manufacturing-technology;automotive-technology,direct,,,test driving needs driving skill and vehicle knowledge
 2960c96e-7228-4327-b0a1-85fc13691844,aviation meteorologist,covered,meteorology,direct,,,
-29900d8d-4463-4a6e-b6aa-e97418700245,leather goods CAD patternmaker,planned,tailoring-and-sewing,partial,leatherwork,,
+29900d8d-4463-4a6e-b6aa-e97418700245,leather goods CAD patternmaker,covered,leatherwork;tailoring-and-sewing,partial,,,pattern-making at rungs 40 to 80; checking machine-cut layouts at 80
 29a36f21-da45-4a01-b015-cac4445e5025,soap chipper,covered,process-plant-operations;chemistry,direct,,,
 29a95106-3680-427b-bd1c-3f13d6999241,live animals distribution manager,covered,supply-chain-and-logistics,direct,,,
 29df0797-c66d-4e54-a5e1-45b18cecf052,ice-skating coach,covered,figure-skating,direct,,,
@@ -805,14 +805,14 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 3f7b7ce5-94b6-4e0c-98e7-a4ee5a6accf4,toxicologist,covered,physiology-and-pharmacology;biology;chemistry,direct,,,
 3f863faa-c045-4f05-a419-b19182aea866,drilling engineer,covered,petroleum-engineering;earth-science-and-geology,direct,,,oil and gas well drilling
 3fa31588-2e4d-49c3-b839-4b615cc62742,humanitarian advisor,covered,civics-and-government;nonprofit-and-community-service,partial,,,
-3fa9a480-ceb3-4c2a-8a91-0508e1bb6ba5,footwear CAD patternmaker,planned,cad-and-drafting,partial,leatherwork,,
+3fa9a480-ceb3-4c2a-8a91-0508e1bb6ba5,footwear CAD patternmaker,covered,leather-and-footwear;cad-and-drafting,partial,,,
 3ff2fdf4-af54-4517-873d-73e9353f112e,"computer games, multimedia and software specialised seller",covered,sales,direct,,,
 40260ee8-c94a-4dc8-a562-f9fbc2fe13b1,sewerage maintenance technician,covered,water-and-wastewater-treatment;civil-engineering;plumbing,direct,,,
 403be630-8d1e-43b7-9f07-098aca5bb689,mediator,planned,debate-and-rhetoric,partial,mediation,,
 404a50e9-61ce-448d-a695-bbfc697a0727,government minister,covered,public-administration;civics-and-government;debate-and-rhetoric;leadership,partial,,,
 40517ed4-2769-4283-a15b-4b0d939bd2d3,production supervisor,covered,manufacturing-technology;leadership,direct,,,
 40b77b1b-6f9c-4d25-8b08-8b3cb0aaf7e7,explosives engineer,covered,mining-engineering;chemistry,partial,,,blast design; explosives handling stays with certified blasters
-40d76b2c-b917-4bf1-95b3-191f11472e67,footwear 3D developer,planned,cad-and-drafting,partial,leatherwork,,
+40d76b2c-b917-4bf1-95b3-191f11472e67,footwear 3D developer,covered,leather-and-footwear;cad-and-drafting,partial,,,
 40da2fc6-8cb4-4cd3-8fe3-899715905070,body artist,planned,drawing-and-painting,partial,makeup-and-costume,,
 41519a6e-d4f1-4991-b821-24c54647949d,battery maintenance technician,covered,energy-systems;electrical-engineering;electronics,partial,,,
 41535a7d-f2ed-4937-9b7e-3b14c8c755b3,bleacher operator,covered,paper-and-packaging,direct,,,
@@ -865,7 +865,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 456ed487-02f2-45c9-9213-d0fd8e9a069d,ICT application configurator,covered,software-development,direct,,,
 4588cd69-e6a5-4668-94c7-f02a3d86a649,digital literacy teacher,covered,it-and-networking;teaching,direct,,,
 45a28fe1-30a4-4175-af19-e451ada60858,credit union manager,covered,finance-and-investing;accounting,direct,,,
-45f8504d-24ac-4bcd-8692-a93acc74204c,leather goods quality control laboratory technician,planned,chemistry,partial,leatherwork,,
+45f8504d-24ac-4bcd-8692-a93acc74204c,leather goods quality control laboratory technician,covered,leather-and-footwear;chemistry,partial,,,materials and quality testing in leather-and-footwear
 461959ed-6a80-4c33-a75e-26aaeb52a5a7,drain technician,covered,water-and-wastewater-treatment;plumbing,direct,,,municipal network focus
 46354077-416f-4440-a0c3-dddee9031c05,electricity and energy vocational teacher,covered,electrical-trade;teaching,direct,,,
 463558cd-6e02-43a8-a675-d4e65af70431,herbal therapist,covered,complementary-and-integrative-health;nutrition;botany-and-plant-science,direct,,,
@@ -937,7 +937,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 4b709f9e-6112-4d58-81b0-2d6e6a69d61b,food technologist,covered,food-science,direct,,,
 4b72d306-9781-434d-8522-1fcaf892cdce,non-vessel operating common carrier,covered,supply-chain-and-logistics,direct,,,
 4b759f0e-8fec-4cf5-80d4-d112a9fd4e51,oceanographer,planned,earth-science-and-geology;marine-biology,partial,oceanography,,
-4b8dced3-ac9e-445d-8787-e07daf52e295,leather laboratory technician,planned,chemistry,partial,leatherwork,,
+4b8dced3-ac9e-445d-8787-e07daf52e295,leather laboratory technician,covered,leather-and-footwear;chemistry,partial,,,tanning and leather testing in leather-and-footwear
 4bc4170d-f4df-44e4-a3be-394242ae3017,securities trader,covered,finance-and-investing,direct,,,
 4bdc4e52-1c9c-4d80-898a-18522d905fee,youth offending team worker,covered,counseling-and-social-work;psychology,direct,,,
 4be03a63-0423-4e50-acbf-aec405bb0741,aeronautical information service officer,covered,air-transport-operations;aviation-piloting,direct,,,
@@ -1012,7 +1012,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 50e00fda-ac7c-4bc5-9f19-69a33ff3d6e7,fiscal affairs policy officer,covered,public-administration;economics;finance-and-investing,partial,,,
 511c8e9f-b19e-4ae8-9959-c047e7410441,railway infrastructure inspector,covered,quality-and-inspection;civil-engineering,direct,,,
 511f366c-ba41-4826-9622-8cda6d6e3b91,mail clerk,covered,postal-and-courier-services,direct,,,
-5157706c-3fce-420e-9e7f-863000af5397,leather goods patternmaker,planned,tailoring-and-sewing,partial,leatherwork,,
+5157706c-3fce-420e-9e7f-863000af5397,leather goods patternmaker,covered,leatherwork;tailoring-and-sewing,direct,,,
 517c01aa-e875-4690-bf38-17307a57eafe,sewing machinist,covered,tailoring-and-sewing,direct,,,
 518348e6-0095-4f37-ad46-5ef1b8b5ee2f,textile operations manager,covered,textile-and-apparel-manufacturing,direct,,,
 51c7015c-dc81-4fcb-b15f-619a4656a9fe,electromechanical engineering technician,covered,mechatronics;electrical-engineering;mechanical-engineering,direct,,,
@@ -1421,7 +1421,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 72913ee1-1696-4d74-b26f-681d17887c58,emergency response coordinator,covered,emergency-management,direct,,,
 72add02e-ae39-4dfb-8047-ced4c1a347f5,picture editor,planned,photography;journalism,partial,editing-and-publishing,,
 72bcb223-da77-4ed5-a03a-796fd5ece728,visual arts teacher,covered,drawing-and-painting;teaching,direct,,,
-72d03aad-2003-404e-ae71-a37206e3566b,leather goods artisanal worker,planned,,none,leatherwork,,
+72d03aad-2003-404e-ae71-a37206e3566b,leather goods artisanal worker,covered,leatherwork,direct,,,
 72d1e9ca-294c-4349-90ed-f99541d447d0,specialised goods distribution manager,covered,supply-chain-and-logistics,direct,,,
 72d4b5a3-5458-41e5-8b4e-cb4fb3fd0fbc,"import export specialist in sugar, chocolate and sugar confectionery",covered,supply-chain-and-logistics,direct,,,
 72f4abfe-5337-49be-b9b8-32096fc2ca1f,instrument technician,covered,industrial-maintenance;electronics,direct,,,generic instrument technician; process instrumentation
@@ -1775,7 +1775,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 8edd8bff-cb59-4c9c-ab0f-59e77d18be48,predictive maintenance expert,covered,industrial-maintenance;data-science,direct,,,
 8f10ea9b-bfdf-4a4c-9fa7-b6e02daa93e5,pastry chef,covered,culinary-arts;baking-and-pastry,direct,,,
 8f324afc-6ae8-48f5-af68-0fac08024fd1,exhibition registrar,covered,museum-curation;archives-and-records,direct,,,
-8f592e05-8035-4646-b33e-a4ea2c2314e3,leather goods finishing operator,planned,,none,leatherwork,,
+8f592e05-8035-4646-b33e-a4ea2c2314e3,leather goods finishing operator,covered,leatherwork;leather-and-footwear,direct,,,
 8f654b67-89f8-4669-8c9c-a4875bf22699,laminating machine operator,covered,paper-and-packaging,direct,,,
 8f71761e-6fa5-4237-a240-4d0c7feff026,coking furnace operator,covered,process-plant-operations;chemistry,direct,,,
 8f8455a9-d2ac-4f1c-ac83-4f4aa82b1eb7,orthopaedic supplies specialised seller,covered,sales,direct,,,
@@ -2768,7 +2768,7 @@ e5e3ea36-4ed9-4c57-987c-9974385551a8,vineyard worker,covered,horticulture-and-ga
 e6023abf-ced3-4ac9-9437-cc79e4396e3e,animal assisted therapist,covered,creative-arts-therapy;counseling-and-social-work;animal-training-and-care,partial,,,
 e614861b-4685-4699-a12d-965cdd65ec64,footwear maintenance technician,covered,leather-and-footwear,direct,,,
 e65a9b0e-7347-4f6e-945e-aaeee976ef6e,hotel butler,covered,hospitality-management,direct,,,
-e666c384-2a14-4cd9-981f-7067dc0bb9a9,leather goods hand stitcher,planned,,none,leatherwork,,
+e666c384-2a14-4cd9-981f-7067dc0bb9a9,leather goods hand stitcher,covered,leatherwork,direct,,,
 e6800524-eec2-4c33-af0e-6f36d1d679bc,instrumentation engineer,covered,electronics;electrical-engineering,direct,,,
 e69697d0-2639-4aad-b73a-05e0b98357b1,mine electrical engineer,covered,electrical-engineering,direct,,,
 e6a3ce2e-c0f2-47a7-937a-61ae9abfe1fa,metrology technician,covered,quality-and-inspection;mechanical-engineering;physics,direct,,,

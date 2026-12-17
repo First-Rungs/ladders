@@ -1,0 +1,229 @@
+id: leatherwork
+name: Leatherwork
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: leathercraft
+summary: >
+  Leatherwork as a craft trade: from naming leather and stamping and lacing a
+  first piece, through cutting, hand stitching, finishing and carving, pattern
+  drafting and workshop machines, to a first bench job, an apprenticeship in
+  saddlery, harness or leather goods, journey-level saddle and goods making,
+  bespoke commissions and restoration, and at the top a master saddler or
+  leather craftsperson who designs, costs and makes master work, runs a
+  workshop and trains apprentices.
+why_it_matters: >
+  A saddle that fits keeps a horse sound, and a well-made bridle, harness,
+  bag or belt can be repaired for a lifetime. Laser engravers, computer-cut
+  patterns and die presses now do much of the cutting and marking, so the
+  people who climb this trade are the ones who can design, fit, repair and
+  restore, judge what machines should and should not do, and keep a
+  centuries-old craft alive.
+workforce_entry:
+  rung: 50
+  roles: [saddlery workshop assistant, leather goods bench hand, trainee saddler]
+  basis:
+    method: job-data
+    note: >-
+      Shoe and leather workers and repairers usually start with a high school
+      diploma or less and moderate on-the-job training (O*NET Job Zone 2), and
+      a saddlery or leather goods workshop expects a new hand to bring the
+      hand skills, costing sense and workshop safety habits that rung 50
+      completes. Federal youth-labor rules keep younger teens out of
+      manufacturing work and off most power-driven machines, so the
+      employer's training decides which machines a new hand may use. Making
+      bridles, goods and repairs as an apprentice is rung 60.
+    sources:
+      - title: Shoe and Leather Workers and Repairers (51-6041.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/51-6041.00
+      - title: Occupations that minors 14 and 15 years of age may not be employed in, 29 CFR 570.33
+        publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+        url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.33
+who_masters:
+  summary: >
+    People who master leatherwork tend to check every stitch, edge and
+    measurement before a piece leaves the bench, finish what they promised on
+    the day they promised it, and keep looking for a better pattern, method
+    or design. They set a high bar for their own work and keep at a hard fit
+    or a stubborn repair until it is right. The work is hands-on and creative
+    at once, built from patterns, measurements and the feel of the leather,
+    and it rewards independence and pride in a job well done. Each of these
+    habits is practised on the rungs, not given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner unpicks a crooked stitch line, at rung 30 checks every edge along a whole strap, and at rung 80 checks a machine-cut part against the pattern before it is used.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner finishes the kit they started, at rung 50 hands each job back on the day promised, and at rung 60 records every repair for the next saddler.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 40 the learner drafts a pattern of their own and tests it in a mock-up, and at rung 90 designs a new product or saddle model and judges new machines for the workshop.
+    - habit: Setting a high bar
+      work_style: 1.D.1.b
+      how_it_grows: At rung 30 the learner acts on a judge's comments, at rung 80 enters a national competition, and at rung 100 defends a master piece before master craftspeople.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 40 the learner remakes a pattern that does not fold right, and at rung 70 keeps adjusting a saddle until it fits both horse and rider.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-6041.00, 27-1012.00, 51-6052.00, 51-6092.00, 27-1022.00, 51-1011.00]
+scope: >
+  Leatherwork as a craft trade: saddlery (English and Western saddles,
+  saddle repair, flocking and fitting), bridles and harness, tack repair,
+  leather goods (bags, cases, wallets, belts, holsters and sheaths),
+  stamping, tooling and carving, pattern drafting, hand and machine
+  stitching, edge finishing, dyeing and finishing, bespoke commissions,
+  restoration of old and historic leather, costing, running a workshop and
+  training apprentices. From rung 70 the main hands can-do names a saddlery
+  path, a harness and bridle path and a leather goods path, and the mentor
+  checks the path practised. Neighbours: the Leathercraft skill ladder is the
+  hand-craft step that counts toward rung 30 here; shoemaking, bootmaking,
+  shoe repair, factory production of shoes and leather goods, tanning and
+  leather testing belong to Leather and Footwear Production; vehicle trim,
+  car seats, hoods and furniture upholstery belong to Upholstery (in the
+  catalog), even though the German Sattler trade also covers them; riding
+  and horse care belong to Equestrian; leather among other heritage crafts
+  belongs to Heritage Crafts; fashion design belongs to its own ladder.
+  Rungs 0 to 30 use household leather things, kits and hand tools at home or
+  in a club; rung 40 adds a program's stitching machines and skivers; from
+  rung 50 the learner works in a paid workshop, and from rung 60 uses
+  clicker presses, splitters and laser engravers after training. Federal
+  youth-labor rules keep younger teens out of manufacturing work and off
+  most power-driven machines, and state rules can be stricter. Laser
+  engravers, computer-controlled cutters, pattern software and die presses
+  now do much of the cutting and marking; the upper can-dos ask the learner
+  to direct, check and improve that work. Calibration: 100 is master level,
+  a master saddler or leather craftsperson who runs a workshop (in Germany
+  the Sattler- und Feintäschnermeister, whose master project is a saddle, a
+  set of driving harness or a set of leather goods made to a customer brief,
+  planned, costed, made and documented, with business, law and trainer
+  examinations; in the United Kingdom the Society of Master Saddlers' Master
+  Saddler, which asks for City & Guilds Level 3 Saddle and one other Level 3
+  and seven years in the trade). A completed Saddle Maker (RAPIDS 0487)
+  registered apprenticeship, England's Bespoke saddler apprenticeship or the
+  German Sattler journeyman's examination sits at 70. Beyond 100 (a note,
+  not a rung): the Meilleur Ouvrier de France title in saddlery or fine
+  leather goods, membership of the Traditional Cowboy Arts Association as a
+  saddlemaker, and leading a saddlery or leather house known for its work.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [leathercraft]
+  feeds: [leather-and-footwear]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Leatherwork merit badge, Scouts BSA
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/leatherwork/
+    note: About this rung (a useful article made in several steps, stitching, lacing and care of leather). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Level 2 Saddlery (0084)
+    issuer: City & Guilds, with the Society of Master Saddlers
+    rung: 60
+    url: https://www.cityandguilds.com/qualifications-and-apprenticeships/land-based-services/equine/0084-saddlery
+    note: About this rung (intermediate bridle, harness or saddle work). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: CAP sellier harnacheur, or CAP maroquinerie
+    issuer: French Ministry of Education (described by ONISEP)
+    rung: 60
+    url: https://www.onisep.fr/ressources/univers-formation/formations/lycees/cap-sellier-harnacheur
+    note: About this rung; a two-year first vocational qualification after lower secondary school, at school or by apprenticeship. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Saddle Maker registered apprenticeship (RAPIDS 0487), completed
+    issuer: US Department of Labor registered programs
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: About this rung, placed like a base trade credential; few programs run today. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Bespoke saddler apprenticeship (ST0328), completed
+    issuer: Skills England (England)
+    rung: 70
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0328-v1-1
+    note: About this rung (saddle and bridle making and repair to a customer's measurement). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Level 3 (Advanced) Saddle, Bridle or Harness (0084)
+    issuer: City & Guilds, with the Society of Master Saddlers
+    rung: 70
+    url: https://www.cityandguilds.com/qualifications-and-apprenticeships/land-based-services/equine/0084-saddlery
+    note: One Level 3 discipline about rung 70; a second Level 3 about rung 80. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Sattler/Sattlerin journeyman's examination (Gesellenprüfung), riding sport saddlery or fine leather goods
+    issuer: German chambers of crafts (Handwerkskammern), under the SaAusbV 2005 training regulation
+    rung: 70
+    url: https://www.gesetze-im-internet.de/saausbv_2005/BJNR091300005.html
+    note: About this rung; a three-year apprenticeship. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Sattler- und Feintäschnermeister (master craftsman's examination)
+    issuer: German chambers of crafts (Handwerkskammern), under SattlFeintMstrV
+    rung: 100
+    url: https://www.gesetze-im-internet.de/sattlfeintmstrv/BJNR173300008.html
+    note: About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Master Saddler, Master Harness Maker or Master Bridle Maker (Craft) membership
+    issuer: The Society of Master Saddlers (UK)
+    rung: 100
+    url: https://www.mastersaddlers.co.uk/wp-content/uploads/2024/04/SMS-categories-and-criteria-2024.pdf
+    note: About this rung in skill; the seven years in the trade it asks for means many makers reach it later. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+sources:
+  - title: Sattler- und Feintäschnermeisterverordnung (SattlFeintMstrV)
+    publisher: German Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/sattlfeintmstrv/BJNR173300008.html
+    used_for: defining rung 100 (master's occupational profile and master project), cited, not copied
+  - title: Sattler- und Feintäschnermeister (profile)
+    publisher: Federal Institute for Vocational Education and Training (BIBB)
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/advanced_training/satt6758
+    used_for: rung 100
+  - title: Verordnung über die Berufsausbildung zum Sattler/zur Sattlerin (SaAusbV 2005)
+    publisher: German Federal Ministry of Justice (gesetze-im-internet.de)
+    url: https://www.gesetze-im-internet.de/saausbv_2005/BJNR091300005.html
+    used_for: rungs 60 and 70 (three-year apprenticeship in vehicle, riding sport and fine leather goods branches)
+  - title: Categories of membership and required qualifications (April 2024)
+    publisher: The Society of Master Saddlers (UK)
+    url: https://www.mastersaddlers.co.uk/wp-content/uploads/2024/04/SMS-categories-and-criteria-2024.pdf
+    used_for: rungs 80 to 100 (Level 3 disciplines, flocking, seven years' experience, portfolio and inspection for Master Saddler)
+  - title: Saddlery (0084)
+    publisher: City & Guilds
+    url: https://www.cityandguilds.com/qualifications-and-apprenticeships/land-based-services/equine/0084-saddlery
+    used_for: rungs 60 to 80 (intermediate and advanced bridle, harness and saddle work)
+  - title: Bespoke saddler (ST0328)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0328-v1-1
+    used_for: rungs 50 to 70 (saddle and bridle making and repair, repair viability, costing and records)
+  - title: CAP sellier harnacheur
+    publisher: ONISEP
+    url: https://www.onisep.fr/ressources/univers-formation/formations/lycees/cap-sellier-harnacheur
+    used_for: rung 60
+  - title: Maroquinier / maroquinière (studies and qualifications)
+    publisher: ONISEP
+    url: https://www.onisep.fr/ressources/univers-metier/metiers/maroquinier-maroquiniere
+    used_for: the French leather goods route (CAP, Bac pro métiers du cuir, BNMA maroquinerie de haute facture) at rungs 60 to 80
+  - title: Shoe and Leather Workers and Repairers (51-6041.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/51-6041.00
+    used_for: the first job at rung 50
+  - title: Leatherwork merit badge requirements
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/leatherwork/
+    used_for: rung 30; cited, its title not used
+  - title: 4-H Leathercraft project
+    publisher: University of Wisconsin–Madison Extension
+    url: https://4h.extension.wisc.edu/opportunities/projects/expressive-arts/leathercraft-project/
+    used_for: rungs 10 to 30
+  - title: Leathercraft judging guide
+    publisher: Colorado State University Extension, Colorado 4-H
+    url: https://co4h.colostate.edu/4h-proj-material/colorado-guide-for-leathercraft-judges/
+    used_for: what judges look for at rung 30
+  - title: Traditional Cowboy Arts Association
+    publisher: TCAA
+    url: https://www.tcowboyarts.org/
+    used_for: beyond 100 in Western saddlemaking
+  - title: Leather Conservation Centre
+    publisher: Leather Conservation Centre (UK)
+    url: https://www.leatherconservation.org/
+    used_for: restoration and conservation at rungs 80 to 100
+  - title: Leather Working Group
+    publisher: Leather Working Group
+    url: https://www.leatherworkinggroup.com/
+    used_for: responsible sourcing at rung 90
+license: CC-BY-4.0

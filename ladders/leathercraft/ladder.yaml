@@ -3,7 +3,7 @@ name: Leathercraft
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.1.0
 summary: >
   Making useful things from leather by hand, from telling vegetable-tanned
   and chrome-tanned leather apart and stamping a first piece, through cutting
@@ -29,9 +29,9 @@ scope: >
   dyes, finishes and glues are the default; spirit (alcohol) dyes, solvent
   finishes and solvent contact cement are used only with an adult's
   agreement and good airflow (rung 3). Tanning hides, skiving machines,
-  sewing machines for leather, saddlery and leather as a trade belong to a
-  Leatherwork field ladder (in the catalog, not yet drafted). Finishing this
-  ladder counts toward Heritage Crafts rung 30 as its leather part: the top
+  sewing machines for leather, saddlery and leather as a trade belong to the
+  Leatherwork field ladder, toward whose rung 30 this ladder counts. Finishing this
+  ladder also counts toward Heritage Crafts rung 30 as its leather part: the top
   rung meets that rung's leather can-dos, but not its basketry, wood-carving,
   rope or lashing can-dos, which are climbed on the field ladder (rung 4's
   Credentials section lists them).
@@ -47,6 +47,8 @@ rungs:
 counts_toward:
   - ladder: heritage-crafts
     rung: 30
+  - ladder: leatherwork
+    rung: 30
 maintainers: []
 contributors_and_reviewers:
   - name: First Rungs
@@ -55,6 +57,7 @@ related_ladders:
   builds_on: []
   feeds:
     - heritage-crafts
+    - leatherwork
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

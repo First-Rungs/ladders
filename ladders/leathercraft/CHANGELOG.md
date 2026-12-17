@@ -1,5 +1,9 @@
 # Changelog — Leathercraft
 
+## 1.1.0 (17 Dec 2026)
+
+- Counts toward Leatherwork rung 30 (the new Leatherwork field ladder, draft): the top rung's finished piece, edges, tooling and finish match that rung. Leatherwork added to `feeds`, and the scope note now names the drafted field ladder. No can-do IDs or wording changed.
+
 ## 1.0.0 (5 Dec 2026)
 
 - First version, four named rungs: Leather and Stamping, Cut, Punch and Stitch, Edges, Tooling and Finish, and A Finished Piece. Drafted with AI by parallel drafting thread 05; status draft until a leathercraft teacher, a 4-H leathercraft leader or a saddler reviews it.
