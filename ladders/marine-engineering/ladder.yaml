@@ -1,0 +1,286 @@
+id: marine-engineering
+name: Marine Engineering and Naval Architecture
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: marine-engineering
+summary: >
+  Designing ships, boats, underwater vehicles and offshore structures and the
+  machinery that drives them: from a foil boat that carries coins and a first
+  underwater robot, through model tests, a degree and a first sea trial, to
+  master-level design of ships from the owner's first requirements to trials,
+  joining hull form, stability, hydrodynamics, structures, propulsion and
+  ship systems.
+why_it_matters: >
+  Ships carry most of the world's trade, and the people who design them now
+  have to cut their emissions, make them safer and build new kinds of vessel,
+  from offshore wind ships to uncrewed craft. Design software and AI tools now
+  run much of the routine analysis, so the engineers who climb are the ones
+  who can set the problem, check the tools and stand behind a design that
+  people will sail and work on.
+who_masters:
+  summary: >
+    People who master marine engineering and naval architecture tend to look
+    for a better hull, system or arrangement, take the lead in bringing many
+    specialists to one design, dig into why water, steel and machinery behave
+    as they do, and check every number and every space before anyone sails.
+    The work is hands-on and investigative with an orderly, rule-bound side,
+    and it rewards independence, achievement and good working conditions.
+    Each of these habits is practised on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 10 the learner reshapes a foil boat to carry more, at rung 20 tests two hull shapes against each other, and at rung 90 sets the design approach for a vessel the rules do not yet fully cover."
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: "At rung 40 the learner helps a team design and race a cardboard boat, at rung 90 leads one discipline of a ship design with the yard and the class society, and at rung 100 leads a concept design and briefs the owner."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 30 the learner works out why an underwater robot rolls, at rung 50 asks why a model's resistance climbs at speed, and at rung 80 traces a slow-filling tank on trials back to a valve size."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 40 the learner checks a software displacement by hand, at rung 70 finds a missing weight in a stability run, and at rung 90 checks a simulation's mesh and settings against model tests."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "From rung 0 the learner keeps back from deep water without an adult, at rung 60 asks before entering any space they are not trained for, and at rung 100 refuses to sign off a design they cannot stand behind."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-2121.00, 17-2141.00, 53-5031.00, 17-3013.00, 11-9041.00, 17-2199.10]
+workforce_entry:
+  rung: 70
+  roles: ["junior naval architect", "junior marine engineer", "engineer in training"]
+  basis:
+    method: job-data
+    note: >-
+      Rung 70 is the depth of an accredited bachelor's degree in naval
+      architecture, marine engineering or ocean engineering, the degree that
+      entry engineering posts in design offices, shipyards and classification
+      societies most often ask for, so a typical first hire starts here, as on
+      Mechanical, Civil and Aerospace Engineering. Paid internships and winter
+      work terms come earlier, at rung 60, while the learner is still a student.
+    sources:
+      - title: "Marine Engineers and Naval Architects (17-2121.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/17-2121.00
+scope: >
+  The design and engineering of ships, boats, submarines and underwater
+  vehicles, and offshore and ocean structures: naval architecture (hull form,
+  hydrostatics and stability, resistance and propulsion, seakeeping and
+  manoeuvring, ship structures, arrangements and the design spiral) and
+  marine engineering (propulsion and power plants, auxiliary machinery and
+  ship systems, and their design for lower emissions), with ocean and
+  offshore engineering as a path from rung 60 (offshore platforms, wind
+  support vessels, moorings, underwater vehicles). It counts O*NET
+  17-2121.00 (Marine Engineers and Naval Architects) directly. Neighbours:
+  operating and running ships, including keeping engine room watches as a
+  licensed ship's engineer, belongs to Maritime Operations (this ladder
+  designs what those engineers run; the Third Assistant Engineer
+  endorsement that some maritime academy graduates hold is mapped there,
+  at 70);
+  building, fitting, welding and repairing hulls in a yard belongs to
+  Shipbuilding and Ship Repair, which feeds this ladder; recreational boat
+  handling to Seamanship and Boating; boat engines as a trade to Small Engine
+  Repair; machines in general to Mechanical Engineering; harbours, coastal
+  works and fixed structures on land to Civil Engineering; ocean life to
+  Marine Biology.
+
+  Safety: rungs 0 to 20 use tubs, gutters, foil, clay and model hulls; rung
+  20 reuses the Shipbuilding and Ship Repair rung 15 hand-tool gate; rung 30
+  reuses the Robotics rung 35 soldering gate and adds a new gate for testing
+  models and underwater robots in a pool or tank, applied again to towing
+  tests at rung 50; rung 40 reuses the Shipbuilding and Ship Repair rung 25
+  on-the-water gate for a cardboard boat regatta; rung 60 reuses its rung 50
+  shipyard gate for an engineering intern and adds a new gate for
+  engineering work aboard ships and in yards (ship checks, inclining
+  experiments, machinery tests and sea trials), applied again at 70, 80 and
+  90. Every design the learner writes is approved by the responsible
+  engineer, and by the class society or flag state where the rules require
+  it, before it is built or used.
+
+  Placement: naval architecture and marine engineering are licensed for work
+  that affects the public, and First Rungs places the base license around 70
+  to 80 in licensed fields (ruling of 4 Dec 2026). As on Mechanical, Civil,
+  Aerospace and Mining Engineering, the license a graduate can hold is the
+  first step, engineer in training after the FE exam, so the accredited
+  bachelor's degree and the FE exam sit at 70, first years designing to class
+  rules at 80, leading a design discipline at 90, and 100 is master level: a
+  highly capable engineer with master's depth in naval architecture or marine
+  engineering (programs such as MIT's 2N program, the University of
+  Michigan, University College London, NTNU, Southampton and Strathclyde, and
+  Webb Institute's undergraduate degree below them) who designs ships from
+  concept to trials. Hydrostatics and stability software, hull fairing and
+  optimization, mesh generation, fluid dynamics and finite element codes and
+  AI tools now do much of the routine calculation, so from rung 40 up the
+  can-dos ask the learner to check the tool by hand, set it up, test its
+  inputs and judge when its result must not be trusted.
+  Beyond 100 (a note, not a rung): the Professional Engineer license in Naval
+  Architecture and Marine Engineering (NCEES; the exam is given one day a year
+  and is meant for engineers with at least four years of experience after
+  college); Chartered Engineer through the Royal Institution of Naval
+  Architects or the Institute of Marine Engineering, Science and Technology
+  under the Engineering Council, and P.Eng or CPEng elsewhere; senior
+  surveyor or approval engineer at a classification society; chief engineer
+  of a design office or a navy's ship design work; a doctorate; and writing
+  the rules others design to.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [shipbuilding-and-ship-repair, mechanical-engineering, physics, mathematics, robotics, seamanship-and-boating]
+  feeds: [maritime-operations, project-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Engineering merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/engineering/
+    note: About this rung, as on the other engineering ladders. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: SeaPerch Challenge, team member who completes a build and competes
+    issuer: RoboNation
+    rung: 30
+    url: https://robonation.org/programs/seaperch/
+    note: About this rung (a team-built underwater robot from a kit, piloted through competition tasks). Pool testing follows the rung 30 gate. Proposal until the issuer or a maintainer confirms.
+  - credential: MATE ROV Competition, NAVIGATOR or RANGER class, competing team member
+    issuer: MATE Inspiration for Innovation
+    rung: 40
+    url: https://materovcompetition.org/classes
+    note: About this rung (a team designs and builds its own underwater vehicle to the class rules). The classes run from SCOUT to EXPLORER as students build skill. Proposal until the issuer or a maintainer confirms.
+  - credential: MATE ROV Competition, PIONEER class, competing team member
+    issuer: MATE Inspiration for Innovation
+    rung: 50
+    url: https://materovcompetition.org/classes
+    note: About this rung. Proposal until the issuer or a maintainer confirms.
+  - credential: MATE ROV Competition, EXPLORER class, competing team member
+    issuer: MATE Inspiration for Innovation
+    rung: 60
+    url: https://materovcompetition.org/classes
+    note: About this rung; the most advanced class, entered mostly by college and university teams. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in naval architecture, marine engineering or ocean engineering (ABET-accredited)
+    issuer: Accredited universities (accreditation by ABET)
+    rung: 70
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    note: About this rung (ABET's student outcomes and the program criteria for naval architecture and marine engineering, which add hydrostatics, structures, materials, energy and propulsion systems and instrumentation to fluid mechanics, dynamics and system-level design, as the University of Michigan's ABET page lists them). Webb Institute's dual degree in naval architecture and marine engineering is one example. Proposal until a maintainer confirms.
+  - credential: Fundamentals of Engineering (FE) exam, Mechanical or Other Disciplines
+    issuer: NCEES
+    rung: 70
+    url: https://ncees.org/exams/fe-exam/
+    note: About this rung; graduates take the discipline closest to their degree. The first step toward the Professional Engineer license in Naval Architecture and Marine Engineering, which sits beyond 100. Proposal until a maintainer confirms.
+  - credential: S.M. in Naval Architecture and Marine Engineering (2N program)
+    issuer: Massachusetts Institute of Technology
+    rung: 100
+    url: https://2n.mit.edu/about/
+    note: About this rung for knowledge depth (hydrodynamics, structures and design, total ship engineering, a ship design sequence ending in an original concept design, and a thesis). Proposal until a maintainer confirms.
+  - credential: M.S.E. in Naval Architecture and Marine Engineering
+    issuer: University of Michigan
+    rung: 100
+    url: https://name.engin.umich.edu/
+    note: About this rung. The department's pages refuse automated requests; an expert reviewer should confirm the link and the program. Proposal until a maintainer confirms.
+  - credential: MSc Naval Architecture or MSc Marine Engineering
+    issuer: University College London
+    rung: 100
+    url: https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/naval-architecture-msc-2026
+    note: About this rung; accredited by RINA and IMarEST for the Engineering Council as further learning toward Chartered Engineer, with modules in hydrostatics, stability and survivability, structures, resistance and propulsion, seakeeping and manoeuvring, a group ship design exercise with the marine engineering students and an individual project. Proposal until a maintainer confirms.
+sources:
+  - title: SeaPerch
+    publisher: RoboNation
+    url: https://robonation.org/programs/seaperch/
+    used_for: rung 30 (a team-built underwater robot and its challenge); cited, no wording reused
+  - title: Basic SeaPerch build guide
+    publisher: MIT Sea Grant
+    url: https://seagrant.mit.edu/basic-seaperch-build-guide/
+    used_for: rung 30 (the build steps that need the soldering and pool gates)
+  - title: MATE ROV Competition classes
+    publisher: MATE Inspiration for Innovation
+    url: https://materovcompetition.org/classes
+    used_for: rungs 40 to 60 (competition classes from SCOUT to EXPLORER)
+  - title: Clay Boats; Eureka! Or Buoyancy and Archimedes' Principle; Whatever Floats Your Boat!
+    publisher: TeachEngineering
+    url: https://www.teachengineering.org/activities/cmu-2452-boat-design-constraints-engineering-challenge
+    used_for: rungs 0 to 20 (floating, loading and boat design challenges for school students)
+  - title: Summer Engineering Academy
+    publisher: Webb Institute
+    url: https://www.webb.edu/community-programs/sea/
+    used_for: rung 50 (a two-week design-build-test program for students in grades 8 to 12 that ends in a boat race)
+  - title: Academics
+    publisher: Webb Institute
+    url: https://www.webb.edu/academics/
+    used_for: rungs 60 and 70 (a dual bachelor's degree in naval architecture and marine engineering with required professional work placements)
+  - title: ABET certification (program objectives, student outcomes and program criteria)
+    publisher: University of Michigan, Department of Naval Architecture and Marine Engineering
+    url: https://name.engin.umich.edu/home/academics/abet-certification
+    used_for: rungs 60 and 70 (the subjects an accredited naval architecture or marine engineering degree adds); the page refuses automated link checks and was read through a stored copy
+  - title: Criteria for Accrediting Engineering Programs, 2025-2026
+    publisher: ABET
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    used_for: rung 70 (the accredited bachelor's degree); described from the Michigan page and the drafter's knowledge, to be confirmed by an expert reviewer
+  - title: FE exam; PE Naval Architecture and Marine Engineering exam
+    publisher: NCEES
+    url: https://ncees.org/exams/pe-exam/naval-architecture-and-marine/
+    used_for: the FE exam at 70 and the PE license beyond 100 (as of 17 Dec 2026 the PE exam is computer-based, given one day a year, next on 29 Sep 2027, and meant for engineers with at least four years of experience after college)
+  - title: 2N, Graduate Program in Naval Construction and Engineering
+    publisher: Massachusetts Institute of Technology
+    url: https://2n.mit.edu/about/
+    used_for: defining rungs 90 and 100 (hydrodynamics, structures and design, total ship engineering, an original concept design and a thesis)
+  - title: Naval Architecture MSc
+    publisher: University College London
+    url: https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/naval-architecture-msc-2026
+    used_for: defining rungs 80 to 100 (module list, RINA and IMarEST accreditation for Chartered Engineer further learning); the page refuses automated link checks and was read through a stored copy
+  - title: MSc Maritime Engineering Science, Naval Architecture
+    publisher: University of Southampton
+    url: https://www.southampton.ac.uk/courses/maritime-engineering-science-naval-architecture-masters-msc
+    used_for: rung 100 (a further master's example)
+  - title: MSc Advanced Naval Architecture
+    publisher: University of Strathclyde
+    url: https://www.strath.ac.uk/courses/postgraduatetaught/advancednavalarchitecture/
+    used_for: rung 100 (a further master's example)
+  - title: Department of Marine Technology
+    publisher: Norwegian University of Science and Technology (NTNU)
+    url: https://www.ntnu.edu/imt
+    used_for: rung 100 (a further master's example; program page not read)
+  - title: Accredited university courses and graduate training
+    publisher: Royal Institution of Naval Architects
+    url: https://www.rina.org.uk/Accredited-University-Courses-and-Graduate-Training
+    used_for: rungs 60 to 100 (accredited degrees and graduate training toward chartered status)
+  - title: Chartered Engineer (CEng)
+    publisher: Engineering Council
+    url: https://www.engc.org.uk/professional-registration/our-professional-titles/chartered-engineer-ceng
+    used_for: the note beyond 100
+  - title: Institute of Marine Engineering, Science and Technology
+    publisher: IMarEST
+    url: https://www.imarest.org/
+    used_for: the note beyond 100 (Chartered Engineer through IMarEST)
+  - title: Society of Naval Architects and Marine Engineers
+    publisher: SNAME
+    url: https://sname.org/
+    used_for: rungs 60 to 100 (the professional society for the field in the United States)
+  - title: Rules and guides
+    publisher: American Bureau of Shipping
+    url: https://ww2.eagle.org/en/rules-and-resources/rules-and-guides-v2.html
+    used_for: rungs 70 to 90 (classification rules that structure and systems are designed to)
+  - title: International Association of Classification Societies
+    publisher: IACS
+    url: https://iacs.org.uk/
+    used_for: rung 80 (common structural rules and unified requirements)
+  - title: International Convention for the Safety of Life at Sea (SOLAS), 1974
+    publisher: International Maritime Organization
+    url: https://www.imo.org/en/About/Conventions/Pages/International-Convention-for-the-Safety-of-Life-at-Sea-(SOLAS),-1974.aspx
+    used_for: rungs 60 and 80 (stability, subdivision and safety rules a design meets)
+  - title: Shipbuilding and Ship Repair field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/shipbuilding-and-ship-repair/
+    used_for: the ratified rung 15, 25 and 50 gates reused at 20, 40 and 60, the rung 60 confined-space rules named in the new gate, and the boundary between building and design
+  - title: Maritime Operations field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/maritime-operations/
+    used_for: the boundary between running and designing ships (including the Third Assistant Engineer endorsement, mapped there at 70) and the shipboard rules in the new gate
+  - title: Marine Engineers and Naval Architects (17-2121.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/17-2121.00
+    used_for: the tasks of rungs 60 to 100, the first job and who masters this field
+license: CC-BY-4.0

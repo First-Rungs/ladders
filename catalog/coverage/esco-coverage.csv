@@ -66,7 +66,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 046574a1-9bb3-4a80-8a7b-83dc7db1dae2,bricklaying supervisor,covered,masonry;project-management,direct,,,
 047108c3-f987-40a4-bef0-f2b3407ec16a,medical physics expert,covered,medical-imaging;physics,direct,,,
 0477b9b0-8d2d-4eec-aaad-bac11092e98b,slate mixer,covered,roofing,direct,,,
-04849c5c-9236-4a75-aabb-11c6d03e459c,marine engineering technician,planned,mechanical-engineering,partial,marine-engineering,,
+04849c5c-9236-4a75-aabb-11c6d03e459c,marine engineering technician,covered,marine-engineering;mechanical-engineering,partial,,,"technician work beside engineers, rungs 60 to 70"
 04b52c04-0620-4558-8f89-e252de2963ff,auction house manager,covered,retail-and-customer-service;sales,direct,,,
 04ba4d6c-957d-417f-bf63-5b9e015a9f86,software analyst,covered,software-development,direct,,,
 04f39bfa-bc03-4480-98bc-b18ce4fe4b4b,accounting manager,covered,accounting;finance-and-investing,direct,,,
@@ -711,7 +711,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 38240cc5-d1d9-4de9-9480-29c51da291eb,mechanical engineering drafter,covered,cad-and-drafting;mechanical-engineering,direct,,,
 3826cb92-27f5-40ac-8dad-70af5abd6036,competition policy officer,covered,public-administration;economics;civics-and-government,partial,,,
 38395ab3-766c-4c6c-8d96-430eff19ec8d,car leasing agent,covered,sales,direct,,,
-384ed128-e86e-4dd8-96ff-b6e6657cb027,marine surveyor,planned,seamanship-and-boating,partial,marine-engineering,,
+384ed128-e86e-4dd8-96ff-b6e6657cb027,marine surveyor,covered,marine-engineering;maritime-operations;shipbuilding-and-ship-repair,partial,,,classification and condition surveys sit at 90 and beyond 100
 3880e9e8-bc2b-48d9-8afc-a0f258c1c4b0,police detective,covered,law-enforcement,direct,,,
 388155cc-7ab8-46c7-8051-aefc7b276c84,sports official,covered,coaching;fitness-and-strength,direct,,,
 38a7f453-a7f0-45d2-a74d-5b92506e4a21,computer hardware engineering technician,planned,electronics;computer-science,partial,computer-hardware-engineering,,
@@ -1130,7 +1130,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 5a282a39-5346-454a-b1ef-c1217c50e156,educational researcher,covered,education-administration;teaching,direct,,,
 5a2d0031-5dfd-46e8-8eb4-cf1d03876940,wholesale merchant in dairy products and edible oils,covered,sales,direct,,,trading and merchandising
 5a551d36-0e14-40ab-84a2-7aa9b37dc528,furniture restorer,covered,cabinetmaking-and-furniture,direct,,,
-5a58da2b-2fa0-40d4-a9f5-fead48e7de88,naval architect,planned,mechanical-engineering,partial,marine-engineering,,
+5a58da2b-2fa0-40d4-a9f5-fead48e7de88,naval architect,covered,marine-engineering,direct,,,
 5a596834-bc8f-4273-8d09-006957b60347,construction commercial diver,planned,,none,scuba-and-diving,,
 5a80044b-9b2f-40eb-a210-0c1c3c958e0e,lifeguard instructor,covered,aquatics,direct,,,
 5a8835bf-65c7-48e3-ab2f-7ad98b3fdb59,intellectual property consultant,covered,law,direct,,,
@@ -1179,7 +1179,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 5e4d156a-1f05-4b2c-b0f0-5abb82d52ed6,bank account manager,covered,finance-and-investing;accounting,direct,,,
 5e5522c5-4b09-4586-a8f0-3b6d66d99969,debarker operator,covered,wood-products-manufacturing,direct,,,machine woodworking
 5e5b1b61-1351-4d3b-a293-deb3661715dd,financial controller,covered,accounting,direct,,,
-5e748def-5b90-41e2-aa8b-2ebcc7d25ab0,marine fitter,planned,seamanship-and-boating,partial,marine-engineering,,
+5e748def-5b90-41e2-aa8b-2ebcc7d25ab0,marine fitter,covered,shipbuilding-and-ship-repair,direct,,,yard fitting trade
 5ed024ab-3b6a-4e06-a7fe-8a29f8469a64,boilermaker,covered,boilermaking;welding,direct,,,boilermaking adds plate and vessel fabrication
 5ee264b2-9bc5-40f6-9db3-c87143af6b2d,phlebotomist,covered,medical-laboratory-science;nursing,direct,,,
 5efb2c08-ba3a-4659-a2e4-1883f54e77b6,secondary school teacher,covered,teaching,direct,,,
@@ -1331,7 +1331,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 6afe39e2-2674-45db-b05c-a6cab02fe25b,further education teacher,covered,teaching,direct,,,
 6b0ad7c0-a37f-45c6-a486-ee943a11429e,astrologer,covered,religious-ministry,direct,,,
 6b304370-0112-4881-a1bd-27d8df645d00,police trainer,covered,law-enforcement;teaching,direct,,,
-6b46ea2f-403a-473c-b2e5-9fcf0c2bd634,fisheries assistant engineer,planned,seamanship-and-boating,partial,marine-engineering,,
+6b46ea2f-403a-473c-b2e5-9fcf0c2bd634,fisheries assistant engineer,covered,maritime-operations,partial,,,engine room work aboard
 6b5e5aa6-9bf7-47e6-90d2-4d2187d47d11,immigration policy officer,covered,public-administration;civics-and-government,partial,,,
 6ba25e0f-7fb8-4879-a1f9-d4f8945966be,director of photography,covered,filmmaking;photography,direct,,,
 6c2b32b4-2f62-4288-a359-3406022c3610,"wholesale merchant in sugar, chocolate and sugar confectionery",covered,sales,direct,,,trading and merchandising
@@ -1344,7 +1344,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 6cd08cbe-7611-4d70-8886-6c59c0385442,communication scientist,covered,communication-studies;journalism,direct,,,
 6ce3c372-408b-4c46-86d8-ad6b9255d686,tourism product manager,covered,tourism-recreation-and-sport-management,direct,,,
 6ce5f7e3-a534-4aa2-ab23-255408ddb53a,IoT developer,covered,software-development;electronics,direct,,,
-6ce86c90-36cc-43ef-a1e0-885d8151f976,ship duty engineer,planned,seamanship-and-boating;mechanical-engineering,partial,marine-engineering,,
+6ce86c90-36cc-43ef-a1e0-885d8151f976,ship duty engineer,covered,maritime-operations,direct,,,engine room watches aboard
 6cee3765-2b3b-48b0-af2b-1eb512d071fd,mayor,covered,public-administration;civics-and-government;debate-and-rhetoric;leadership,partial,,,
 6cfba9ca-f9a0-4a50-a8d3-064d88c928b1,event scaffolder,covered,general-construction,direct,,,
 6d03eaef-1ce5-4a1e-bb41-0908e1af1b65,occupational analyst,covered,human-resources;psychology,direct,,,
@@ -1639,7 +1639,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 83588a0e-b63d-4483-a884-06f1e3a1a4be,translation agency manager,covered,translation-and-interpreting,direct,,,
 835d118e-11db-4b11-b055-d78bfe426cac,tool grinder,covered,machining,direct,,,
 836f0a96-7546-4003-9fc8-714fc79199d4,contract engineer,covered,mechanical-engineering;industrial-engineering,partial,,,
-837502a6-57d9-4df4-903a-8a67dd53927f,engine minder,planned,seamanship-and-boating,partial,marine-engineering,,
+837502a6-57d9-4df4-903a-8a67dd53927f,engine minder,covered,maritime-operations,partial,,,engine room rating aboard
 839d738b-8b54-4408-868a-6d8af102d2de,rolling stock assembler,covered,manufacturing-technology;mechanical-engineering,direct,,,
 83b30677-6468-4a04-b20c-15daf6bc8fb5,"import export specialist in computers, peripheral equipment and software",covered,supply-chain-and-logistics,direct,,,
 83dc2d94-9e30-493a-bd93-6346e05fe146,family planning counsellor,covered,counseling-and-social-work;psychology,direct,,,
@@ -1689,7 +1689,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 8801ef16-92a4-4889-8f80-9b78206c7ec0,human rights officer,covered,law;civics-and-government,direct,,,
 880a6cd1-2356-4994-8983-ac364763beaf,parking valet,covered,ground-transportation-operations,direct,,,
 884beda8-d242-4fc3-a097-dc11098a7c3d,textile dyer,covered,textile-and-apparel-manufacturing,direct,,,
-88589d68-b870-440e-8444-32e9935cbbbc,marine mechanic,planned,seamanship-and-boating,partial,marine-engineering,,
+88589d68-b870-440e-8444-32e9935cbbbc,marine mechanic,covered,small-engine-repair;shipbuilding-and-ship-repair,partial,,,boat engines as a trade
 8862c29b-3810-4fbc-85c7-c9ee87535f73,electrical supervisor,covered,electrical-trade,direct,,,
 8870032b-9be3-4fd4-b9fb-1d8d9de33c5f,wash deinking operator,covered,paper-and-packaging,direct,,,
 88721b6c-d2ce-41c6-8878-73c0d3aacf39,firefighter,covered,firefighting;emergency-medical-services,direct,,,
@@ -1939,7 +1939,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 9cee6106-04cf-401a-ae4c-b4b8652d6915,chief conductor,covered,rail-operations,direct,,,
 9d2aae3e-cbfe-409f-86cc-7cef9cd0435a,contact centre supervisor,covered,office-administration,direct,,,
 9db7d74c-b46d-45c0-b611-6bcb7456ecc6,ICT research manager,covered,management;software-development;it-and-networking,direct,,,
-9dbbeb2c-0d51-4c03-8ef6-8dfa7360db22,ship assistant engineer,planned,seamanship-and-boating;mechanical-engineering,partial,marine-engineering,,
+9dbbeb2c-0d51-4c03-8ef6-8dfa7360db22,ship assistant engineer,covered,maritime-operations,direct,,,engine officer aboard
 9deee896-be9b-4aac-b55e-ceff1a7a843a,sewerage systems manager,covered,water-and-wastewater-treatment;environmental-science,direct,,,
 9defc0f8-3eed-4a56-80e1-d534983aff4f,demolition supervisor,covered,construction-management;occupational-safety;project-management,direct,,,
 9e1a31bf-2963-40f4-95af-cedc3fbac537,design and applied arts vocational teacher,covered,graphic-design;industrial-design;teaching,direct,,,
@@ -2390,7 +2390,7 @@ c2efadc4-6f47-4f34-997b-dd80aba609dd,arts education officer,covered,education-ad
 c302791c-6864-4ec5-9a6c-2fca38764f0e,fire inspector,covered,building-inspection;occupational-safety,direct,,,
 c32155d3-9ac5-4e44-8e8b-25c47ad31c38,digester operator,covered,paper-and-packaging,direct,,,
 c332af81-4481-4494-9786-aea1f5c5ffcf,calibration technician,covered,manufacturing-technology;electronics;electrical-engineering,direct,,,
-c36fc197-1f5b-4563-acd8-6f1d06aa1c03,marine engineer,planned,mechanical-engineering,partial,marine-engineering,,
+c36fc197-1f5b-4563-acd8-6f1d06aa1c03,marine engineer,covered,marine-engineering;maritime-operations,direct,,,design in marine-engineering; running machinery aboard in maritime-operations
 c3760388-d070-491a-9c1f-be305a576815,ship pilot dispatcher,covered,maritime-operations,direct,,,
 c37d0026-989b-4705-9bcb-30cccd8308fa,prepared meals nutritionist,covered,nutrition;food-science,direct,,,
 c3959398-a5d7-4b26-abcf-ef7af87e5822,geothermal power plant operator,covered,process-plant-operations,direct,,,
@@ -2509,11 +2509,11 @@ cc937d5f-4072-4fe7-bc23-2c9a465b8754,museum director,covered,management;museum-c
 cc9fcab5-a5c6-4cc9-9606-cbcc2852537f,curator of horticulture,covered,horticulture-and-gardening,direct,,,
 ccbb7213-79f7-489e-9dad-f90091e550d0,import export manager in clothing and footwear,covered,supply-chain-and-logistics,direct,,,
 ccf0becd-247d-4497-9ee7-25a46c1ffb7a,press and stationery specialised seller,covered,sales,direct,,,
-cd19e8d1-6abd-4c99-a9bb-85e7c30aca31,marine chief engineer,planned,seamanship-and-boating;mechanical-engineering,partial,marine-engineering,,
+cd19e8d1-6abd-4c99-a9bb-85e7c30aca31,marine chief engineer,covered,maritime-operations;marine-engineering,partial,,,chief engineer license beyond 100 on maritime-operations
 cd3f5356-a16f-4aca-9d4b-ceba2b2afec5,furniture upholsterer,planned,,none,upholstery,,
 cd4f41a5-87a6-4b3c-8ee3-14e6f457c365,audit supervisor,covered,accounting,direct,,,
 cd7b838c-51f6-41ec-9067-bb974c0f991b,communication manager,covered,marketing,direct,,,
-cd92596c-bd96-4126-8b67-7bf6ed2ca8fb,marine mechatronics technician,planned,robotics;seamanship-and-boating,partial,marine-engineering,,
+cd92596c-bd96-4126-8b67-7bf6ed2ca8fb,marine mechatronics technician,covered,marine-engineering;robotics,partial,,,underwater vehicles and marine systems
 cd94def5-3442-4c2e-ae3d-0761a3008bcb,warehouse order picker,covered,supply-chain-and-logistics,direct,,,
 cdd3d773-75a4-4f35-bd1d-1ac720afcf9d,IT auditor,covered,cybersecurity,direct,,,
 cdef4961-fcc2-4e00-bfe8-4480b33aa6f3,welding coordinator,covered,welding,direct,,,
@@ -2650,7 +2650,7 @@ d9f67d41-5e35-49c1-82a4-05ed94fbc3ab,weights and measures inspector,covered,qual
 d9fb82d0-9b07-4c38-b8e2-d146ff8850b9,floor and wall coverings specialised seller,covered,sales,direct,,,
 da00cd76-22fe-450d-aefc-f4e4a3864171,printed circuit board assembler,covered,electronics,direct,,,
 da4589ce-7534-4cc1-9ce4-cabf9364b87c,localiser,covered,translation-and-interpreting,direct,,,
-da6220cb-21ee-4076-8796-1e922b44c394,vessel engine inspector,planned,seamanship-and-boating,partial,marine-engineering,,
+da6220cb-21ee-4076-8796-1e922b44c394,vessel engine inspector,covered,marine-engineering;maritime-operations,partial,,,"machinery tests and surveys, rungs 80 to 90"
 daa6197d-dba6-49b5-8223-b31b7a126e4e,wax bleacher,covered,process-plant-operations;chemistry,direct,,,
 dab60fc6-c16e-4de7-b969-b323784f5a49,category manager,covered,marketing;sales,direct,,,
 dab9c6dd-8efb-4fe2-8b10-477ef2bcfd8b,mathematics lecturer,covered,mathematics,direct,,,
@@ -2762,7 +2762,7 @@ e53e1bd8-7316-4fab-9338-c6a66f50e5b7,flight operations officer,covered,air-trans
 e54683ca-1fc9-468d-b880-6544ff6b7d0b,refuse collector,covered,waste-and-hazardous-materials,direct,,,
 e55e1a62-eab4-4829-a71e-e0d294cacf6b,lyricist,covered,creative-writing;music-composition,direct,,,
 e575efca-c3e4-43fe-8c46-327d310f795e,underwater construction supervisor,planned,occupational-safety;seamanship-and-boating,partial,scuba-and-diving,,
-e58eadca-e512-4167-96f1-fff980f117e3,vessel engine tester,planned,seamanship-and-boating,partial,marine-engineering,,
+e58eadca-e512-4167-96f1-fff980f117e3,vessel engine tester,covered,marine-engineering;maritime-operations,partial,,,"machinery tests and sea trials, rungs 80 to 90"
 e5a63940-57d3-4065-8713-74b4e2c93063,product and services manager,covered,marketing,direct,,,
 e5e3ea36-4ed9-4c57-987c-9974385551a8,vineyard worker,covered,horticulture-and-gardening,direct,,,
 e6023abf-ced3-4ac9-9437-cc79e4396e3e,animal assisted therapist,covered,creative-arts-therapy;counseling-and-social-work;animal-training-and-care,partial,,,

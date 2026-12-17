@@ -3,7 +3,7 @@ name: Mechanical Engineering
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Designing, analyzing, building and testing machines and mechanical systems,
   from finding the simple machines in a kitchen, through building and tuning
@@ -94,7 +94,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [physics, mathematics, simple-machines, brick-building, chain-reaction-machines, catapults-and-trebuchets, rc-cars, engineering-design-process]
-  feeds: [robotics, aerospace-engineering, automotive-technology, industrial-design, 3d-fabrication]
+  feeds: [robotics, aerospace-engineering, automotive-technology, industrial-design, 3d-fabrication, marine-engineering]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
