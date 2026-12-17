@@ -155,6 +155,21 @@
       "permanent": false
     },
     {
+      "source": "/sponsors",
+      "destination": "/adopt/#back",
+      "permanent": false
+    },
+    {
+      "source": "/sponsors/",
+      "destination": "/adopt/#back",
+      "permanent": false
+    },
+    {
+      "source": "/ladders.json",
+      "destination": "/feed/v1/index.json",
+      "permanent": false
+    },
+    {
       "source": "/video/contributor.mp4",
       "destination": "/video/reviewer.mp4",
       "permanent": true
