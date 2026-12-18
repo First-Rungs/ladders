@@ -47,7 +47,7 @@ ways_to_learn:
   sponsor: false
 - kind: program
   title: Census at School (American Statistical Association)
-  url: https://www.amstat.org/education/census-at-school
+  url: https://ww2.amstat.org/censusatschool/
   sponsor: false
 ---
 

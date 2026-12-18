@@ -55,7 +55,7 @@ ways_to_learn:
   sponsor: false
 - kind: article
   title: Level 1 Introduction to Kayaking skills course outline (American Canoe Association)
-  url: https://americancanoe.org/wp-content/uploads/documents/sei-courses/Level_1_Introduction_to_Kayaking_Skills_Course.pdf
+  url: https://americancanoe.notion.site/Level-1-Introduction-to-Kayaking-Skills-Course-509857e8ba7647ada1551e4e506d84dc
   sponsor: false
 - kind: video
   title: American Red Cross on YouTube

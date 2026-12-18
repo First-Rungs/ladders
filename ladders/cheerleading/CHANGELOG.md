@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (18 Dec 2026)
+
+- Dead link replaced: the National Athletic Trainers' Association cheerleading safety handout, which is gone, is replaced by the American Academy of Pediatrics page on preventing cheerleading injuries. No can-do changed.
+
 ## 1.0.1 (6 Dec 2026)
 
 - Wording only: rungs 0 to 50 are now the Foundations zone (renamed from Explore, ruled 6 Dec 2026). No can-do changed.

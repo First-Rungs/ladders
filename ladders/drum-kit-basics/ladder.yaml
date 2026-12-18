@@ -3,7 +3,7 @@ name: Drum Kit Basics
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: drum-kit-basics
 summary: >
   Playing the drum kit from the first stroke: the parts of the kit and how to
@@ -124,10 +124,10 @@ sources:
     publisher: musictheory.net
     url: https://www.musictheory.net/
     used_for: free lessons and drills on note values, rests and rhythm reading (reused from live ladders)
-  - title: Musicians face higher risk of hearing loss (Noisy Planet)
+  - title: Noise-Induced Hearing Loss
     publisher: National Institute on Deafness and Other Communication Disorders (NIH)
-    url: https://noisyplanet.nidcd.nih.gov/have-you-heard/musicians-face-higher-risk-of-hearing-loss
-    used_for: hearing protection on every rung (loud music damages hearing over time and can cause tinnitus; musicians' earplugs lower the level while keeping the music clear; rest breaks in practice)
+    url: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss
+    used_for: hearing protection on every rung (playing in a band can put hearing at risk; loud sound damages it over time and can cause tinnitus; earplugs protect it)
   - title: Understand noise exposure
     publisher: National Institute for Occupational Safety and Health (CDC)
     url: https://www.cdc.gov/niosh/noise/prevent/understand.html

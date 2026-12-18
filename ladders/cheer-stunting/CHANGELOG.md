@@ -1,5 +1,9 @@
 # Changelog — Cheer Stunting
 
+## 1.0.1 — 18 Dec 2026
+
+- Dead link replaced: the National Athletic Trainers' Association cheerleading safety handout, which is gone, is replaced by the American Academy of Pediatrics page on preventing cheerleading injuries. No can-do changed.
+
 ## 1.0.0
 
 - First version, five named rungs: Roles, Grips and Counts; Thigh Stand and First Dismounts; Prep-Level Stunts; Transitions and Cradles; Extended Stunts and a Routine. Drafted with AI by First Rungs; status draft until a cheer coach with current safety certification reviews it.

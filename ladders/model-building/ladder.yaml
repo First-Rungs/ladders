@@ -3,7 +3,7 @@ name: Scale Model Building
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Building static scale models of aircraft, ships, vehicles, buildings and
   scenery, from a first snap-fit kit or card model to a researched,
@@ -77,7 +77,7 @@ sources:
     used_for: judging practice and categories (rungs 3 and 4)
   - title: ACMI certification seals (AP and CL)
     publisher: The Art and Creative Materials Institute
-    url: https://acmiart.org/acmi-seals
+    url: https://www.acmiart.org/materials-safety
     used_for: choosing water-based, non-toxic paints first and reading caution labels (rungs 1 to 3)
   - title: Classroom art materials safety
     publisher: The Art and Creative Materials Institute

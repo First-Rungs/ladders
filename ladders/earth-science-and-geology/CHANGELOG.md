@@ -1,5 +1,9 @@
 # Changelog — Earth Science and Geology
 
+## 1.0.2 — 18 Dec 2026
+
+- Dead link replaced: the Bureau of Land Management's 2021 Can I Keep This? guide, which is gone, is replaced by its December 2026 edition, which does not mention caves; a National Park Service page on cave law is added to the sources for the cave rule at rung 35. No can-do changed.
+
 ## 1.0.1 — 16 Dec 2026
 
 - Lists Mining Engineering (`mining-engineering`) in `feeds`. No can-do changed.

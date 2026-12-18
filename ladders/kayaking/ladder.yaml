@@ -3,7 +3,7 @@ name: Kayaking
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: kayaking
 summary: >
   Paddling a kayak safely on sheltered flatwater, from the life jacket and the first supervised paddle, through solo paddling, a guided capsize drill, to the strokes, rescue order and assisted-rescue drills of an introductory kayaking course.
@@ -45,8 +45,8 @@ credential_crosswalk:
 - credential: Level 1 Introduction to Kayaking skills course
   issuer: American Canoe Association
   rung: 4
-  url: https://americancanoe.org/wp-content/uploads/documents/sei-courses/Level_1_Introduction_to_Kayaking_Skills_Course.pdf
-  note: Opened in drafting. The ACA's own outline sets calm flat water sheltered from wind, waves and boat traffic, close enough to swim to shore; no paddling experience needed; it says spray skirts are not appropriate for Level 1; topics are trip preparation, boat handling, safety and rescue and technical knowledge. Followed by Level 2 Essentials of Kayak Touring, Level 2 Essentials of River Kayaking and Level 2 Sit-On-Top Surf Kayaking. A proposal until the ACA or a maintainer confirms it.
+  url: https://americancanoe.notion.site/Level-1-Introduction-to-Kayaking-Skills-Course-509857e8ba7647ada1551e4e506d84dc
+  note: Opened in drafting; the current outline (revised October 2025) opened 18 Dec 2026. The ACA's own outline sets calm water protected from current, wind, waves and boat traffic, with easy landing areas close by; no paddling experience needed; it says spray skirts are not appropriate for Level 1; topics are trip preparation, boat handling, safety and rescue and technical knowledge. The ACA's course curriculum page also lists Level 2 Essentials of Kayak Touring and Level 2 Essentials of River Kayaking. A proposal until the ACA or a maintainer confirms it.
 sources:
 - title: Kayaking merit badge
   publisher: Scouting America
@@ -54,8 +54,12 @@ sources:
   used_for: the topics of rungs 1 to 4 (safety and the swimmer test, life jackets and gear, kayak types and parts, paddle use, capsize and rescue skills, solo strokes and manoeuvres; topics cited, never copied)
 - title: Level 1 Introduction to Kayaking skills course
   publisher: American Canoe Association
-  url: https://americancanoe.org/wp-content/uploads/documents/sei-courses/Level_1_Introduction_to_Kayaking_Skills_Course.pdf
-  used_for: the environment and topic areas of rungs 2 to 4 (trip preparation, boat handling, safety and rescue, technical knowledge), the note that spray skirts are not part of Level 1, and the names of the courses that follow it
+  url: https://americancanoe.notion.site/Level-1-Introduction-to-Kayaking-Skills-Course-509857e8ba7647ada1551e4e506d84dc
+  used_for: the environment and topic areas of rungs 2 to 4 (trip preparation, boat handling, safety and rescue, technical knowledge) and the note that spray skirts are not part of Level 1
+- title: Course curriculum (skills courses and instructor criteria by level)
+  publisher: American Canoe Association
+  url: https://americancanoe.org/education/for-aca-instructors/course-curriculum/
+  used_for: the names of the Level 2 courses that come after this ladder
 - title: Level 2 Essentials of Kayak Touring skills course
   publisher: American Canoe Association
   url: https://americancanoe.org/wp-content/uploads/documents/sei-courses/Level_2_Essentials_of_Kayak_Touring_Skills_Course.pdf

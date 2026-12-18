@@ -3,7 +3,7 @@ name: Rock and Mineral Identification
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: rock-and-mineral-identification
 summary: >
   Naming the rocks and minerals where the learner lives, from sorting pebbles
@@ -82,9 +82,9 @@ sources:
   publisher: US National Park Service
   url: https://www.nps.gov/subjects/geology/permits.htm
   used_for: collecting rules (rungs 1, 3 and 4); collecting rocks, minerals and fossils is generally prohibited in national park units; cited from the live Earth Science and Geology ladder
-- title: Can I Keep This? A guide to collecting on public lands
+- title: Can I Keep This? Recreational Collecting on BLM-Managed Lands
   publisher: Bureau of Land Management
-  url: https://www.blm.gov/sites/default/files/docs/2021-10/Can%20I%20Keep%20This%202021%20-%20508%20Final%20Version.pdf
+  url: https://www.blm.gov/sites/default/files/docs/2026-12/can-i-keep-this.pdf
   used_for: collecting rules on public land (rung 4); cited from the live Earth Science and Geology ladder
 - title: Geology merit badge
   publisher: Scouting America

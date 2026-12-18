@@ -3,7 +3,7 @@ name: Clarinet
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: clarinet
 summary: >
   Starting the clarinet: a rented or borrowed B flat clarinet that suits the
@@ -186,9 +186,9 @@ sources:
     publisher: Cal Poly University Bands
     url: https://mband.calpoly.edu/handbook/instrument_hygiene.html
     used_for: a current check of the hygiene notes (reused from Wind and Brass Instruments and Recorder)
-  - title: What Loud Noises Can Do to Your Hearing (Noisy Planet)
-    publisher: National Institute on Deafness and Other Communication Disorders (NIDCD)
-    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+  - title: Noise-Induced Hearing Loss
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss
     used_for: the hearing notes on rung 5 (as on Marching Band and Drum Kit Basics)
   - title: Music Theory Lessons and Exercises
     publisher: musictheory.net

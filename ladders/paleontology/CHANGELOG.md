@@ -1,5 +1,9 @@
 # Changelog — Paleontology
 
+## 1.0.1 — 18 Dec 2026
+
+- Dead link replaced: the Bureau of Land Management's 2021 Can I Keep This? guide, which is gone, is replaced by its December 2026 edition. No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Paleontology field ladder, rungs 0 to 100 with finer rungs at 5, 15 and 25 (where most learners are) and 35 (a Safety Gate for rock hammers and splitting tools, hand preparation in a fossil lab, and digs and trips to quarries, badlands and sea cliffs, following the Earth Science and Geology 35 field pattern with the Robotics 35 tool and Chemistry 25 lab patterns). 73 can-dos. 100 is a highly capable paleontologist at research master's depth who designs, carries out and defends original research and keeps specimens and data in public trust. Status draft until a working paleontologist and an experienced museum educator review it.

@@ -58,8 +58,8 @@ ways_to_learn:
     url: https://www.epa.gov/recycle/composting-home
     sponsor: false
   - kind: program
-    title: Junior Master Gardener (Texas A&M AgriLife Extension, Texas 4-H)
-    url: https://texas4-h.tamu.edu/project_page_jmg
+    title: Junior Master Gardener (international youth gardening program)
+    url: https://jmgkids.us/
     sponsor: false
   - kind: book
     title: Building Soils for Better Crops, chapter on making and using compost (SARE, free)

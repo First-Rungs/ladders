@@ -3,7 +3,7 @@ name: Skating
 kind: reference
 size: field
 status: draft
-version: 0.1.1
+version: 0.1.2
 icon: figure-skating
 summary: >
   Skating on ice, from a first step onto the ice in rental skates to the
@@ -94,23 +94,23 @@ external_standard:
         note: the track for the youngest beginners; it leads into Basic 1
       - external_level: Basic 1
         rung: 10
-        url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+        url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf
       - external_level: Basic 2
         rung: 10
-        url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+        url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf
       - external_level: Basic 3
         rung: 15
-        url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+        url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf
       - external_level: Basic 4
         rung: 15
-        url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+        url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf
       - external_level: Basic 5
         rung: 20
-        url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+        url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf
       - external_level: Basic 6
         rung: 20
-        url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
-        note: the end of the shared Basic levels; the program says skaters move on from here to a chosen discipline
+        url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf
+        note: the last of the shared Basic levels
       - external_level: Pre-Free Skate
         rung: 25
         url: https://learntoskateusa.com/curriculum-detail-free-skate
@@ -312,6 +312,10 @@ sources:
     publisher: Learn to Skate USA
     url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
     used_for: Basic 1 to 6 and their two groups; the helmet in the first equipment check (the helmet note in the scope and on rungs 5 to 25)
+  - title: Snowplow Sam to Basic 6 elements (competition manual)
+    publisher: Learn to Skate USA
+    url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf
+    used_for: the elements named at Snowplow Sam and Basic 1 to 6, for the order of the levels and the crosswalk (level names only; skill lists cited, never copied)
   - title: Free Skate curriculum
     publisher: Learn to Skate USA
     url: https://learntoskateusa.com/curriculum-detail-free-skate

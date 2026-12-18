@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (18 Dec 2026)
+- Dead link replaced: the NIDCD's Noisy Planet page on musicians' hearing (its website is gone) is replaced by the same institute's page on noise-induced hearing loss. No can-do changed.
+
 ## 1.0.0 (6 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable young conductor can do at the start of a career, at the level of a strong master's degree in conducting or early work as an assistant or associate conductor: a public conducting performance with a rehearsal or lecture demonstration, preparing and covering another conductor's concerts, seasons built around a clear idea, and mentoring other leaders.
 - Choral, orchestral and wind band conducting and the leadership of school, church, community and youth ensembles. Thirteen rungs (0 to 100 by tens, with finer rungs 15 and 25 for first leading a group and first leading part of a rehearsal), 63 can-dos across five strands: gesture, score study and musicianship, rehearsal technique, repertoire and programming, and leading people. Rung titles: 0 Watches the leader and joins in; 10 Beats time to music; 15 Leads a simple song for a group; 20 Shows the music with the hands; 25 Leads warm-ups and sectionals under a director; 30 Conducts a short piece with a live ensemble; 40 Plans and runs a rehearsal; 50 Leads an ensemble in concert; 60 Ready to study conducting or music education; 70 Earns a music education degree and teaching license, or its equal; 80 Directs an ensemble of their own; 90 Conducts at graduate depth; 100 Leads ensembles at master level.

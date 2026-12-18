@@ -1,5 +1,9 @@
 # Changelog — Creative Arts Therapy
 
+## 1.0.1 — 18 Dec 2026
+
+- Dead link replaced: the Art and Creative Materials Institute's page on the AP and CL seals now points to its current address, acmiart.org/materials-safety. No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Creative Arts Therapy field ladder (art, music, dance/movement, drama and recreational therapy), rungs 0 to 100 with finer rungs at 5, 15 and 25. 100 is a master's-level creative arts therapist practising under a provisional or entry-level credential with supervision, with a completed thesis or capstone and an evaluated program. Status draft until a credentialed creative arts therapist and a clinical training director review it.

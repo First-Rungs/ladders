@@ -1,5 +1,9 @@
 # Changelog — Scale Model Building
 
+## 1.0.1 — 18 Dec 2026
+
+- Dead link replaced: the Art and Creative Materials Institute's page on the AP and CL seals now points to its current address, acmiart.org/materials-safety. No can-do changed.
+
 ## 1.0.0 — 5 Dec 2026
 
 - First draft, four named rungs: First Kit; Glue, Fill and Paint; Airbrush and Weathering; Scratch-Build and Show. Status draft until an experienced model builder or contest judge reviews it.

@@ -3,7 +3,7 @@ name: Cheerleading
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: cheerleading
 summary: >
   Cheer as a sport and as a school role: leading crowds, motions, jumps,
@@ -147,8 +147,8 @@ sources:
     publisher: American Academy of Pediatrics (HealthyChildren.org)
     url: https://healthychildren.org/English/news/Pages/safety-protections-for-cheerleaders-AAP-updates-policy-recommendations.aspx
     used_for: Safety Gate at 25 and tosses at 40 (certified coaches, surfaces for basket tosses, spotters, concussion awareness, yearly physicals)
-  - title: Cheerleading safety handout
-    publisher: National Athletic Trainers' Association
-    url: https://www.nata.org/sites/default/files/cheerleading-safety-handout.pdf
-    used_for: safety entries (coach certification, spotters, surfaces, ground-first progressions, access to medical care)
+  - title: "Cheerleading Safety: How to Prevent Common Injuries"
+    publisher: American Academy of Pediatrics (HealthyChildren.org)
+    url: https://www.healthychildren.org/English/healthy-living/sports/Pages/Cheerleading.aspx
+    used_for: safety entries (coach certification, spotters, surfaces, skills matched to each athlete's age and level, emergency plans and medical clearance after an injury)
 license: CC-BY-4.0

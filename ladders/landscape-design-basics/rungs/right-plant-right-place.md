@@ -50,8 +50,8 @@ ways_to_learn:
     url: https://epa.gov/earthday/epa-explainshow-read-pesticide-product-label
     sponsor: false
   - kind: program
-    title: Junior Master Gardener (Texas 4-H)
-    url: https://texas4-h.tamu.edu/project_page_jmg
+    title: Junior Master Gardener (international youth gardening program)
+    url: https://jmgkids.us/
     sponsor: false
   - kind: video
     title: Royal Horticultural Society videos

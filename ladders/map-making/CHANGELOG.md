@@ -1,5 +1,9 @@
 # Changelog — Map Making
 
+## 1.0.2 — 18 Dec 2026
+
+- Dead link replaced: the American Statistical Association's Census at School link now points to the program's current address, ww2.amstat.org/censusatschool. No can-do changed.
+
 ## 1.0.1 — 18 Dec 2026
 
 - Lists Surveying (`surveying`) in `feeds`. No can-do changed.

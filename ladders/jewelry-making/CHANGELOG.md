@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (18 Dec 2026)
+- Dead link replaced: Penland School of Craft's metals workshops link now points to its metals studios page. No can-do changed.
+
 ## 1.0.0 (5 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable maker with an MFA in metals or jewelry (for example Cranbrook Academy of Art or SUNY New Paltz) or a Jewelers of America Certified Master Bench Jeweler can do.
 - Fourteen rungs, 59 can-dos: 0 to 100 by tens, plus finer rungs at 5, 15 and 25 because most learners are in the lower rungs. Rung titles: 0 Notices jewelry and what it is made of; 5 Strings first pieces; 10 Finishes beadwork with findings; 15 Shapes wire and makes cold connections; 20 Designs a small set and says honestly what it is made of; 25 Works safely with saw, files, rotary tools, torch and pickle; 30 Fabricates a soldered piece and finishes it; 40 Sets stones and forms metal; 50 Builds a body of work and casts in a studio; 60 Works like an entry-level bench jeweler; 70 Takes commissions and works to a professional bench standard; 80 Builds an original body of work at degree depth; 90 Leads a bench and judges stones and work; 100 Master jeweler and metalsmith.

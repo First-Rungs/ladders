@@ -3,7 +3,7 @@ name: Conservation and Natural Resources
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: conservation-and-natural-resources
 summary: >
   Caring for and managing soil, water, rangeland, fish and wildlife so they
@@ -100,12 +100,12 @@ credential_crosswalk:
   - credential: 4-H Wildlife Habitat Education Program, junior division contest
     issuer: National 4-H Council and land-grant university Extension (example, Mississippi State University Extension)
     rung: 30
-    url: https://extension.msstate.edu/whep
+    url: https://extension.msstate.edu/4-h/wildlife-youth-education/wildlife-habitat-education-program-whep
     note: About this rung, as on Ecology and Wildlife Biology. Proposal until a maintainer confirms. Readiness, not requirement.
   - credential: 4-H Wildlife Habitat Education Program, senior division, state contest placing
     issuer: National 4-H Council and land-grant university Extension (example, Mississippi State University Extension)
     rung: 40
-    url: https://extension.msstate.edu/whep
+    url: https://extension.msstate.edu/4-h/wildlife-youth-education/wildlife-habitat-education-program-whep
     note: About this rung's knowledge can-dos; the crew can-dos need their own evidence. Proposal until a maintainer confirms. Readiness, not requirement.
   - credential: Youth Conservation Corps crew member, season completed
     issuer: US Fish and Wildlife Service (and other federal land agencies)
@@ -115,7 +115,7 @@ credential_crosswalk:
   - credential: 4-H Wildlife Habitat Education Program, national invitational team
     issuer: National 4-H Council and land-grant university Extension (example, Mississippi State University Extension)
     rung: 50
-    url: https://extension.msstate.edu/whep
+    url: https://extension.msstate.edu/4-h/wildlife-youth-education/wildlife-habitat-education-program-whep
     note: About this rung, as on Ecology and Wildlife Biology. Proposal until a maintainer confirms. Readiness, not requirement.
   - credential: Envirothon, state or provincial competition team
     issuer: National Conservation Foundation
@@ -234,7 +234,7 @@ sources:
     used_for: rung 30 (management practices, habitat project, laws); no wording reused
   - title: 4-H Wildlife Habitat Education Program
     publisher: Mississippi State University Extension
-    url: https://extension.msstate.edu/whep
+    url: https://extension.msstate.edu/4-h/wildlife-youth-education/wildlife-habitat-education-program-whep
     used_for: rungs 30 to 50 (habitat, management practices, written and presented management plans)
   - title: NCF-Envirothon
     publisher: National Conservation Foundation

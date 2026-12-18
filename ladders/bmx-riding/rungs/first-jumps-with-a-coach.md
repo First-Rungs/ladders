@@ -53,8 +53,8 @@ ways_to_learn:
     url: https://usacycling.org/try-bmx
     sponsor: false
   - kind: program
-    title: "Coaches certification: certified skateboard educators and skatepark programs (USA Skateboarding)"
-    url: https://usaskateboarding.com/pages/coaches-certification
+    title: "US Skateboard Education Association partnership: certified educators and skatepark programs (USA Skateboarding)"
+    url: https://www.usaskateboarding.com/blogs/news/us-skateboard-education-association-partnership
     sponsor: false
   - kind: article
     title: "BMX: one sport, two amazing worlds (Union Cycliste Internationale)"

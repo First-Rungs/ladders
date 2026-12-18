@@ -3,7 +3,7 @@ name: Data Science and Analytics
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: Asking questions that data can answer and answering them honestly, from counting and graphing at home to running statistical investigations, coding analyses and models, and leading data science work at master level.
 why_it_matters: Decisions in health, business, sport, science and government now run on data. Routine reports and charts are increasingly produced by AI tools, so the field rewards people who can frame the right question, judge whether an analysis is sound, and explain what the data does and does not show.
 who_masters:
@@ -107,7 +107,7 @@ sources:
   used_for: the tasks of professional data science work (rungs 60 to 90)
 - title: Census at School
   publisher: American Statistical Association
-  url: https://www.amstat.org/education/census-at-school
+  url: https://ww2.amstat.org/censusatschool/
   used_for: a classroom survey and public sample a learner can analyse (rungs 20 and 25)
 - title: CODAP (Common Online Data Analysis Platform)
   publisher: Concord Consortium

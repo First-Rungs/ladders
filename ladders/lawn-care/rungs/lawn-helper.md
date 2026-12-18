@@ -44,8 +44,8 @@ ways_to_learn:
     url: https://extension.usu.edu/yardandgarden/
     sponsor: false
   - kind: program
-    title: Junior Master Gardener (Texas A&M AgriLife Extension, Texas 4-H)
-    url: https://texas4-h.tamu.edu/project_page_jmg
+    title: Junior Master Gardener (international youth gardening program)
+    url: https://jmgkids.us/
     sponsor: false
   - kind: video
     title: UC Agriculture and Natural Resources videos

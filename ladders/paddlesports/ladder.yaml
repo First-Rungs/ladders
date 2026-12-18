@@ -3,7 +3,7 @@ name: Paddlesports
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Paddling and rowing small boats safely and well, from a first supervised
   paddle on calm water, through day trips, moving water and rescue training,
@@ -103,13 +103,13 @@ credential_crosswalk:
   - credential: Level 1 Introduction to Canoeing or Introduction to Kayaking skills course
     issuer: American Canoe Association
     rung: 20
-    url: https://americancanoe.org/wp-content/uploads/documents/sei-courses/Level_1_Introduction_to_Kayaking_Skills_Course.pdf
-    note: Opened in review (kayak outline). Flat water sheltered from wind, waves and boat traffic, within swimming distance of shore; covers manoeuvres, safety and rescue and boat-based rescues; no paddling experience needed. ACA says its levels describe the paddling environment. A proposal until the ACA or a maintainer confirms it.
-  - credential: Level 2 Essentials of Canoe Touring or Essentials of Kayak Touring skills course
+    url: https://americancanoe.notion.site/Level-1-Introduction-to-Kayaking-Skills-Course-509857e8ba7647ada1551e4e506d84dc
+    note: Opened 18 Dec 2026 (kayak outline, revised October 2025). Calm water protected from current, wind, waves and boat traffic, with easy landing areas close by; covers manoeuvres, safety and rescue and kayak-based rescues; no paddling experience needed. A proposal until the ACA or a maintainer confirms it.
+  - credential: Level 2 Essentials of Canoeing or Essentials of Kayak Touring skills course
     issuer: American Canoe Association
     rung: 30
-    url: https://americancanoe.org/wp-content/uploads/documents/sei-courses/Level_1_Introduction_to_Kayaking_Skills_Course.pdf
-    note: Named as a Level 2 next step in the Level 1 outline opened in review; the touring course outline itself was not opened. A proposal until the ACA or a maintainer confirms it.
+    url: https://americancanoe.org/education/for-aca-instructors/course-curriculum/
+    note: Both courses are named on the ACA's course curriculum page; the course outlines themselves were not opened. A proposal until the ACA or a maintainer confirms it.
   - credential: Level 2 Essentials of River Canoeing or Essentials of River Kayaking skills course
     issuer: American Canoe Association
     rung: 35
@@ -197,7 +197,7 @@ sources:
     used_for: defining rungs 60 to 100 (instructor, Instructor Trainer and Instructor Trainer Educator roles; cited, never copied)
   - title: Scale of River Difficulty (Safety Code of American Whitewater)
     publisher: American Whitewater
-    url: https://americanwhitewater.org/resources/repository/Scale%20of%20River%20Difficulty%20Safety%20Code%202024.pdf
+    url: https://site-media.americanwhitewater.org/Scale-of-River-Difficulty-Safety-Code-2024.pdf
     used_for: rungs 35 to 100 (the class names, and the point that ratings are rough guides needing a margin in cold, high or remote water)
   - title: Canoeing merit badge
     publisher: Scouting America

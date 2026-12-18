@@ -52,8 +52,8 @@ ways_to_learn:
     url: https://assets.contentstack.io/v3/assets/blteb7d012fc7ebef7f/blt64853bcc80c13cce/698a007d70b4d99a0a54da08/2026_Youth_Nationals_Entry_Packet_2_5_2026.pdf
     sponsor: false
   - kind: program
-    title: "Coach Development and Education Program (USA Judo; what a qualified judo coach holds)"
-    url: https://www.usajudo.com/coaches-and-clubs/coach-development-and-education-program
+    title: "Coach Certification Program (USA Judo; what a qualified judo coach holds)"
+    url: https://www.usajudo.com/coach-resources
     sponsor: false
   - kind: course
     title: "First aid online (American Red Cross)"

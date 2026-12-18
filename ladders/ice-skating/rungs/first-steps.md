@@ -42,7 +42,7 @@ safety:
 credentials:
 - credential: Learn to Skate USA Snowplow Sam
   issuer: Learn to Skate USA
-  url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+  url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf
 ways_to_learn:
 - kind: program
   title: Learn to Skate USA lessons (find a program near you)
@@ -53,8 +53,8 @@ ways_to_learn:
   url: https://www.usfigureskating.org/skate/learn-to-skate
   sponsor: false
 - kind: article
-  title: Learn to Skate USA Basic Skills curriculum
-  url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+  title: Snowplow Sam to Basic 6 elements, from the competition manual (Learn to Skate USA, PDF)
+  url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf
   sponsor: false
 ---
 

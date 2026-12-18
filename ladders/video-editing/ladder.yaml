@@ -3,7 +3,7 @@ name: Video Editing
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: video-editing
 summary: >
   Editing video with free or school tools such as iMovie, Clipchamp, CapCut,
@@ -119,8 +119,8 @@ sources:
     publisher: Described and Captioned Media Program
     url: https://dcmp.org/learn/captioningkey
     used_for: the caption can-do on rung 4 (identifying onscreen and offscreen speakers, captioning sounds needed for understanding, presentation rate)
-  - title: What Loud Noises Can Do to Your Hearing (Noisy Planet)
+  - title: Noise-Induced Hearing Loss
     publisher: National Institute on Deafness and Other Communication Disorders (NIH)
-    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+    url: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss
     used_for: safe headphone listening on rung 4, as on Home Recording
 license: CC-BY-4.0

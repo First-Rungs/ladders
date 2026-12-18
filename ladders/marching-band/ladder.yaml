@@ -3,7 +3,7 @@ name: Marching Band
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: drums-and-percussion
 summary: >
   Marching and playing a wind, brass or percussion instrument in a school or
@@ -150,9 +150,9 @@ sources:
     publisher: National Weather Service
     url: https://www.weather.gov/safety/lightning
     used_for: the lightning notes (indoors when thunder is heard, wait after the last thunder) (reused from live ladders)
-  - title: What loud noises can do to your hearing (Noisy Planet)
+  - title: Noise-Induced Hearing Loss
     publisher: National Institute on Deafness and Other Communication Disorders (NIH)
-    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+    url: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss
     used_for: the hearing notes near the drum line and the brass (reused from live ladders)
   - title: Infection Control and Musical Instruments
     publisher: Louisiana Department of Health, Office of Public Health, Infectious Disease Epidemiology Section

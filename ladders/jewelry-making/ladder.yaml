@@ -3,7 +3,7 @@ name: Jewelry Making
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: jewelry-making
 summary: >
   Designing and making jewelry by hand: from stringing beads and shaping wire,
@@ -161,10 +161,10 @@ sources:
     publisher: American Academy of Pediatrics, HealthyChildren.org
     url: https://www.healthychildren.org/English/health-issues/conditions/allergies-asthma/Pages/nickel-allergy.aspx
     used_for: rung 10 (nickel allergy causes an itchy rash where metal touches the skin, including newly pierced ears; look for nickel-free labels; surgical-grade stainless steel, gold, silver or platinum are safer choices)
-  - title: Metals workshops
+  - title: Metals studios
     publisher: Penland School of Craft
-    url: https://penland.org/?p=1724
-    used_for: ways to learn from rung 30 (beginning to advanced workshops in jewelry and small objects, stone setting, casting, enameling, electroforming and engraving)
+    url: https://penland.org/studios/metals/
+    used_for: ways to learn from rung 30 (workshops from jewelry design to metal fabrication and sculpture, in studios equipped for soldering, enameling, casting and electroforming)
   - title: GemKids videos
     publisher: GIA (Gemological Institute of America)
     url: https://gemkids.gia.edu/videos
