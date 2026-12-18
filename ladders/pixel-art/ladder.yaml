@@ -3,7 +3,7 @@ name: Pixel Art
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.1.0
 icon: pixel-art
 summary: Making pictures one pixel at a time, from a first small character on a grid and limited palettes to shading, animated sprites, seamless tiles and finished art for a game made with a team.
 why_it_matters: Pixel art is a low-cost way into digital art and game making, needing only a free editor. Its tight limits teach shape, colour, light and animation clearly, and pixel artists are a core part of small game teams and game jams.
@@ -26,6 +26,8 @@ maintainers: []
 contributors_and_reviewers:
 - name: First Rungs
   role: founding maintainer (drafted with AI)
+- name: Trey, Founder of SpriteAI.io
+  role: 'suggested the real-size and transparent background check on First Sprites (issue #977)'
 related_ladders:
   builds_on: []
   feeds:
