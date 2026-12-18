@@ -1,0 +1,5 @@
+[
+  {"id": "pay", "data": "pay.csv", "title": "Middle pay, May 2025", "format": "usd", "note": "Median yearly wage: half earn more, half earn less. Sources: BLS Occupational Outlook Handbook (May 2025 wages) and BLS Employment Projections Table 1.2 (all jobs)."},
+  {"id": "growth", "data": "growth.csv", "title": "Expected change in jobs, 2025 to 2035", "format": "pct", "note": "Projected percent change in the number of jobs. Source: BLS Employment Projections Table 1.2, 2025–35 (released 27 Aug 2026)."},
+  {"id": "degree-holders", "data": "degree-holders.csv", "title": "Where engineering graduates work, 2024", "format": "num", "note": "Out of every 100 employed people whose degree is in any branch of engineering, the number in each job group. Rounded by BLS, so the bars add to 99. Source: BLS Occupational Outlook Handbook, Field of Degree: Engineering (2024 Census Bureau data)."}
+]
