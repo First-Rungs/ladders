@@ -50,7 +50,7 @@ credentials:
   url: https://www.scouting.org/merit-badges/kayaking/
 - credential: Level 1 Introduction to Kayaking skills course
   issuer: American Canoe Association
-  url: https://americancanoe.org/wp-content/uploads/documents/sei-courses/Level_1_Introduction_to_Kayaking_Skills_Course.pdf
+  url: https://americancanoe.notion.site/Level-1-Introduction-to-Kayaking-Skills-Course-509857e8ba7647ada1551e4e506d84dc
 ways_to_learn:
 - kind: website
   title: Wearing your life jacket (U.S. Coast Guard Boating Safety)
@@ -62,7 +62,7 @@ ways_to_learn:
   sponsor: false
 - kind: article
   title: Level 1 Introduction to Kayaking skills course outline (American Canoe Association)
-  url: https://americancanoe.org/wp-content/uploads/documents/sei-courses/Level_1_Introduction_to_Kayaking_Skills_Course.pdf
+  url: https://americancanoe.notion.site/Level-1-Introduction-to-Kayaking-Skills-Course-509857e8ba7647ada1551e4e506d84dc
   sponsor: false
 - kind: course
   title: Swim lessons for children and teens (American Red Cross)

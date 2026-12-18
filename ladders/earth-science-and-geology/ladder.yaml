@@ -3,7 +3,7 @@ name: Earth Science and Geology
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: earth-science-and-geology
 summary: >
   Understanding and investigating the solid Earth, from noticing that rocks
@@ -177,10 +177,14 @@ sources:
     publisher: US National Park Service
     url: https://www.nps.gov/subjects/geology/permits.htm
     used_for: collecting rules on rungs 10, 20 and 35 (collecting rocks, minerals and fossils is generally prohibited in national park units; research permits)
-  - title: Can I Keep This? A guide to collecting on public lands
+  - title: Can I Keep This? Recreational Collecting on BLM-Managed Lands
     publisher: Bureau of Land Management
-    url: https://www.blm.gov/sites/default/files/docs/2021-10/Can%20I%20Keep%20This%202021%20-%20508%20Final%20Version.pdf
-    used_for: collecting rules on rungs 20 and 35 (reasonable amounts for personal use, claims, vertebrate fossils and cultural objects need permits, caves protected)
+    url: https://www.blm.gov/sites/default/files/docs/2026-12/can-i-keep-this.pdf
+    used_for: collecting rules on rungs 20 and 35 (reasonable amounts for personal use; nothing from existing mining claims without permission; fossils with skeletons and cultural items left in place)
+  - title: "Caves and Karst Systems: Legal Instruments"
+    publisher: US National Park Service
+    url: https://www.nps.gov/articles/caves-and-karst-systems-legal-instruments.htm
+    used_for: rung 35 (cave features stay in place; federal law protects significant caves on federal lands and their resources)
   - title: Geology merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/geology/

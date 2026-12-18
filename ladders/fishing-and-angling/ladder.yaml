@@ -3,7 +3,7 @@ name: Fishing and Angling
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Fishing well, safely and legally, from a first catch beside an adult, through
   day trips, boats, ice and moving water, to teaching, guiding and running a
@@ -90,7 +90,7 @@ credential_crosswalk:
   - credential: Casting Instructor (CI)
     issuer: Fly Fishers International
     rung: 60
-    url: https://flyfishersinternational.org/Casting/Become-Certified
+    url: https://www.flyfishersinternational.org/Fly-Casting-Education/Become-a-Certified-Instructor
     note: The page names this as the base level of four casting instructor certifications; its requirements were not opened, so the placement is inferred. A proposal until Fly Fishers International or a maintainer confirms it.
   - credential: State or provincial fishing guide license, where the jurisdiction requires one
     issuer: State or provincial fish and wildlife or licensing agency
@@ -105,7 +105,7 @@ credential_crosswalk:
   - credential: Two-Hand Casting Instructor (THCI)
     issuer: Fly Fishers International
     rung: 80
-    url: https://flyfishersinternational.org/Casting/Become-Certified
+    url: https://www.flyfishersinternational.org/Fly-Casting-Education/Become-a-Certified-Instructor
     note: Named on the page as the two-handed certification; requirements not opened. A proposal until Fly Fishers International or a maintainer confirms it.
   - credential: Associate Fisheries Professional (FP-A)
     issuer: American Fisheries Society
@@ -115,7 +115,7 @@ credential_crosswalk:
   - credential: Master Casting Instructor (MCI)
     issuer: Fly Fishers International
     rung: 90
-    url: https://flyfishersinternational.org/Casting/Become-Certified
+    url: https://www.flyfishersinternational.org/Fly-Casting-Education/Become-a-Certified-Instructor
     note: Named on the page as the master level of single-hand instruction; requirements not opened. A proposal until Fly Fishers International or a maintainer confirms it.
   - credential: Certified Fisheries Professional (FP-C)
     issuer: American Fisheries Society
@@ -125,7 +125,7 @@ credential_crosswalk:
   - credential: Master Two-Hand Casting Instructor
     issuer: Fly Fishers International
     rung: 100
-    url: https://flyfishersinternational.org/Casting/Become-Certified
+    url: https://www.flyfishersinternational.org/Fly-Casting-Education/Become-a-Certified-Instructor
     note: Named on the page as the advanced two-handed level; requirements not opened. A proposal until Fly Fishers International or a maintainer confirms it.
 sources:
   - title: Fishing merit badge
@@ -136,9 +136,9 @@ sources:
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/fly-fishing/
     used_for: rungs 25 to 35 (topics only, never copied)
-  - title: Become certified (casting instructor levels)
+  - title: Become a Certified Instructor (casting instructor levels)
     publisher: Fly Fishers International
-    url: https://flyfishersinternational.org/Casting/Become-Certified
+    url: https://www.flyfishersinternational.org/Fly-Casting-Education/Become-a-Certified-Instructor
     used_for: rungs 60 to 100 (the four instructor levels named; requirements not opened)
   - title: AFS Professional Certification
     publisher: American Fisheries Society

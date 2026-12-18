@@ -41,8 +41,8 @@ safety:
 credentials: []
 ways_to_learn:
 - kind: article
-  title: Can I Keep This? A guide to collecting on public lands (Bureau of Land Management)
-  url: https://www.blm.gov/sites/default/files/docs/2021-10/Can%20I%20Keep%20This%202021%20-%20508%20Final%20Version.pdf
+  title: Can I Keep This? Recreational collecting on BLM-managed lands (Bureau of Land Management)
+  url: https://www.blm.gov/sites/default/files/docs/2026-12/can-i-keep-this.pdf
   sponsor: false
 - kind: website
   title: Finding fossils, with collecting rules, ethics and safety (Cincinnati Museum Center)

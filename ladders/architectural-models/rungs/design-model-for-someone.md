@@ -47,7 +47,7 @@ ways_to_learn:
   sponsor: false
 - kind: tool
   title: SketchUp for schools, to plan before building the model
-  url: https://www.sketchup.com/en/plans-and-pricing/sketchup-for-schools
+  url: https://sketchup.trimble.com/en/products/sketchup-for-schools
   sponsor: false
 ---
 

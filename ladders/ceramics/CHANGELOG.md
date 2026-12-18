@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (18 Dec 2026)
+- Dead links replaced: the Art and Creative Materials Institute's page on the AP and CL seals now points to its current address, acmiart.org/materials-safety; Penland School of Craft's clay studio link now points to the page's current address. No can-do changed.
+
 ## 1.0.0 (5 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable ceramic artist or master potter can do at the start of a career, at the depth of an MFA in ceramics (examples, Alfred University and the New York State College of Ceramics, Cranbrook Academy of Art).
 - Fourteen rungs, 70 can-dos: 0 to 100 by tens, plus finer rungs at 5, 15 and 25 because most learners are in the lower rungs. Rung titles: 0 Squeezes, rolls and presses clay; 5 Pinches a pot and joins clay; 10 Builds with coils and slabs; 15 Decorates and glazes, with an adult firing; 20 Makes a sound functional piece; 25 Works safely with clay dust, glazes, wheels and kilns; 30 Throws first forms and finishes a set; 40 Tests glazes and follows a firing; 50 Keeps a serious studio practice; 60 Builds a portfolio and teaches beginners; 70 Works as an emerging potter; 80 Develops clays, glazes and a body of work; 90 Leads a studio and an independent practice; 100 Master potter or ceramic artist.

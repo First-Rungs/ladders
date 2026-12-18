@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.2 (18 Dec 2026)
+- Dead link replaced: Learn to Skate USA's Basic Skills curriculum PDF, which is gone, is replaced by its 2026 list of elements from Snowplow Sam to Basic 6 (the old PDF stays in the sources only, for the first equipment check, until a page that covers it is found). No can-do changed.
+
 ## 0.1.1 (6 Dec 2026)
 - Rung titles, as ruled by Jordan on 6 Dec 2026: rung 0 "Not started" is now "Before the first steps on the ice". Titles only; no IDs, can-dos or placements change.
 

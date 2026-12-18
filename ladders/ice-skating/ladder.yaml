@@ -3,7 +3,7 @@ name: Ice Skating
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: figure-skating
 summary: >
   Ice skating with control and care, from a first step onto the ice and
@@ -58,17 +58,17 @@ credential_crosswalk:
 - credential: Learn to Skate USA Basic 1 and Basic 2
   issuer: Learn to Skate USA
   rung: 2
-  url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+  url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf
   note: Basic 1 holds a first stop and first backward movement, so it sits here with Basic 2 rather than at rung 1. A proposal until Learn to Skate USA or a maintainer confirms it.
 - credential: Learn to Skate USA Basic 3
   issuer: Learn to Skate USA
   rung: 3
-  url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+  url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf
   note: The rung, with the rungs below it, meets Basic 3 in full. A proposal until Learn to Skate USA or a maintainer confirms it.
 - credential: Learn to Skate USA Basic 4, and Basic 5 in part
   issuer: Learn to Skate USA
   rung: 4
-  url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+  url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf
   note: The top rung meets Basic 4 apart from its first two-foot spin, and covers the backward crossovers, a one-foot turn and the hockey stop or T-stop of Basic 5 and Basic 6, but not their spins and hops, which belong to the Skating field ladder with a coach. A proposal until Learn to Skate USA or a maintainer confirms it.
 - credential: Skating merit badge (ice skating)
   issuer: Scouting America
@@ -87,7 +87,11 @@ sources:
 - title: Basic Skills curriculum
   publisher: Learn to Skate USA
   url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
-  used_for: the order of the Basic levels for calibration and the crosswalk, the helmet and skate fit in the first equipment check, and the spins and hops in Basic 4 to 6 that set the counts_toward at 15 (level names only; skill lists cited, never copied)
+  used_for: the helmet and skate fit in the first equipment check
+- title: Snowplow Sam to Basic 6 elements (competition manual)
+  publisher: Learn to Skate USA
+  url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf
+  used_for: the elements named at Snowplow Sam and Basic 1 to 6, for the order of the levels and the crosswalk, and the spins and hops in Basic 4 to 6 that set the counts_toward at 15 (level names only; skill lists cited, never copied)
 - title: Skating merit badge
   publisher: Scouting America
   url: https://www.scouting.org/merit-badges/skating/

@@ -3,7 +3,7 @@ name: Judo
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: judo
 summary: >
   Judo as a beginner learns it in a club: the customs of the dojo, ukemi
@@ -86,10 +86,10 @@ sources:
     publisher: USA Judo
     url: https://usajudo.com/
     used_for: finding a registered club; already cited on the Martial Arts field ladder
-  - title: Coach Development and Education Program
+  - title: Coach Resources (Coach Certification Program)
     publisher: USA Judo
-    url: https://www.usajudo.com/coaches-and-clubs/coach-development-and-education-program
-    used_for: what a qualified judo coach holds, for the Safety Gate's "qualified instructor"; already cited on the Martial Arts field ladder, not refetched
+    url: https://www.usajudo.com/coach-resources
+    used_for: what a qualified judo coach holds, for the Safety Gate's "qualified instructor"; already cited on the Martial Arts field ladder
   - title: Necessary protocol to reduce skin infections in wrestling
     publisher: National Federation of State High School Associations
     url: https://nfhs.org/stories/necessary-protocol-to-reduce-skin-infections-in-wrestling

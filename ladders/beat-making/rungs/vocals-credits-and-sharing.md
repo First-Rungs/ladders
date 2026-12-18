@@ -60,8 +60,8 @@ ways_to_learn:
   url: https://www.interlochen.org/online/programs/introduction-to-beatmaking
   sponsor: false
 - kind: website
-  title: What Loud Noises Can Do to Your Hearing (Noisy Planet, NIDCD)
-  url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+  title: Noise-induced hearing loss (National Institute on Deafness and Other Communication Disorders)
+  url: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss
   sponsor: false
 ---
 

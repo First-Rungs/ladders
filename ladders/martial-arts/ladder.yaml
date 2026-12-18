@@ -3,7 +3,7 @@ name: Martial Arts
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: martial-arts
 summary: >
   Training, competing and teaching in the martial arts and combat sports, such
@@ -143,11 +143,11 @@ credential_crosswalk:
     rung: 70
     url: https://themat.com/how-to-become-a-coach
     note: About rungs 70 to 100; the advanced levels of the National Coaches Education Program. The coach page opened names them but gives no requirements, so this placement is unverified. Proposal until a maintainer confirms.
-  - credential: Coach classification (Coach Development and Education Program)
+  - credential: USA Judo Certified Coach (Coach Certification Program, by level)
     issuer: USA Judo
     rung: 70
-    url: https://www.usajudo.com/coaches-and-clubs/coach-development-and-education-program
-    note: About rungs 70 to 100, by classification level; coaches meet service and education criteria and are reclassified each year. Proposal until a maintainer confirms.
+    url: https://www.usajudo.com/coach-resources
+    note: About rungs 70 to 100, by certification level; a coach is certified at one level before the next, takes online quizzes every year and, if staying at a level, attends an education event at least every two years. Proposal until a maintainer confirms.
   - credential: Coach Level 3 (Elite)
     issuer: USA Karate
     rung: 80
@@ -167,9 +167,9 @@ sources:
     publisher: USA Judo
     url: https://usajudo.com/
     used_for: rungs 0 to 30 (getting started, club finder)
-  - title: Coach Development and Education Program
+  - title: Coach Resources (Coach Certification Program)
     publisher: USA Judo
-    url: https://www.usajudo.com/coaches-and-clubs/coach-development-and-education-program
+    url: https://www.usajudo.com/coach-resources
     used_for: coaching path at 60 to 100
   - title: USA Judo rank promotion recognition policy
     publisher: USA Judo

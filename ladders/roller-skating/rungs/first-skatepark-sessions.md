@@ -47,8 +47,8 @@ safety:
 credentials: []
 ways_to_learn:
   - kind: program
-    title: "Coaches certification: certified skateboard educators and skatepark programs (USA Skateboarding)"
-    url: https://usaskateboarding.com/pages/coaches-certification
+    title: "US Skateboard Education Association partnership: certified educators and skatepark programs (USA Skateboarding)"
+    url: https://www.usaskateboarding.com/blogs/news/us-skateboard-education-association-partnership
     sponsor: false
   - kind: program
     title: Coaches and officials certification requirements, for finding a certified roller sports coach (USA Roller Sports)

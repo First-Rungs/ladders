@@ -3,7 +3,7 @@ name: Double Bass
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: violin-and-strings
 summary: >
   Starting the double bass: a rented or borrowed bass and bow sized by a
@@ -204,9 +204,9 @@ sources:
     publisher: Eastman School of Music, Institute for Music Leadership
     url: https://iml.esm.rochester.edu/polyphonic-archive/article/string-players-and-health/index.html
     used_for: the posture, rest and pain notes in the safety entries (as on Violin and Strings)
-  - title: What Loud Noises Can Do to Your Hearing (Noisy Planet)
-    publisher: National Institute on Deafness and Other Communication Disorders (NIDCD)
-    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+  - title: Noise-Induced Hearing Loss
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss
     used_for: the hearing note for jazz band playing on rung 5 (as on Marching Band and Drum Kit Basics)
   - title: "The Orchestral String Section: An Introduction (film)"
     publisher: Philharmonia Orchestra

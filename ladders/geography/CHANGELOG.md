@@ -1,5 +1,9 @@
 # Changelog — Geography
 
+## 1.0.1 — 18 Dec 2026
+
+- Dead link replaced: the American Statistical Association's Census at School link now points to the program's current address, ww2.amstat.org/censusatschool. No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Geography field ladder, rungs 0 to 100 with finer rungs at 5, 15 and 25 where most learners are. 68 can-dos. 100 is a highly capable geographer and GIS analyst at master's depth who completes and defends original research, directs and tests GIS, remote sensing and AI pipelines, and communicates findings ethically. Status draft until a working geographer and an experienced geography educator review it.

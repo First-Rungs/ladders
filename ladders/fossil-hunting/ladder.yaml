@@ -3,7 +3,7 @@ name: Fossil Hunting
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: paleontology
 summary: >
   Finding, identifying and recording fossils, from looking closely at a fossil
@@ -83,10 +83,10 @@ sources:
   publisher: US National Park Service
   url: https://www.nps.gov/subjects/fossils/fossil-protection.htm
   used_for: the Paleontological Resources Preservation Act, no collecting in national parks, and vertebrate fossils on federal land (rungs 2 and 4); reused from the live Paleontology ladder, not reopened
-- title: Can I Keep This? A guide to collecting on public lands
+- title: Can I Keep This? Recreational Collecting on BLM-Managed Lands
   publisher: Bureau of Land Management
-  url: https://www.blm.gov/sites/default/files/docs/2021-10/Can%20I%20Keep%20This%202021%20-%20508%20Final%20Version.pdf
-  used_for: reasonable amounts of common invertebrate and plant fossils where allowed, vertebrate fossils by permit only (rungs 2 and 4); reused from live ladders, not reopened
+  url: https://www.blm.gov/sites/default/files/docs/2026-12/can-i-keep-this.pdf
+  used_for: reasonable amounts of common invertebrate and plant fossils where allowed; no collecting of fossils with skeletons (rungs 2 and 4)
 - title: Paleontology field ladder, rungs 10 to 35
   publisher: First Rungs
   url: https://firstrungs.org/ladders/paleontology/

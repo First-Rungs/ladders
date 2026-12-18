@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (18 Dec 2026)
+- Dead links replaced: the Art and Creative Materials Institute's page on the AP and CL seals now points to its current address, acmiart.org/materials-safety; Penland School of Craft's metals workshops link now points to its metals studios page; Penland School of Craft's clay studio link now points to the page's current address. No can-do changed.
+
 ## 1.0.0 (5 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable sculptor with an MFA in sculpture (for example Cranbrook Academy of Art or Rhode Island School of Design) can do.
 - Fourteen rungs, 61 can-dos: 0 to 100 by tens, plus finer rungs at 5, 15 and 25 because most learners are in the lower rungs. Rung titles: 0 Squeezes, stacks and shapes things into forms; 5 Joins materials into a form that stands; 10 Models, carves and assembles small forms; 15 Looks at sculpture and makes a relief; 20 Plans a figure on an armature and makes it stand; 25 Works safely with carving tools, plaster, stone and studio dust; 30 Casts from a plaster mold and finishes a sculpture; 40 Models a head from life and works in a series; 50 Builds a sustained investigation in three dimensions; 60 Works across studio processes at foundation level; 70 Works as a studio or fabrication assistant; 80 Makes an original body of work at degree depth; 90 Leads a studio or a commission and teaches; 100 Master sculptor.

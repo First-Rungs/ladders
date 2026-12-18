@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 — 18 Dec 2026
+- Dead link replaced: Learn to Skate USA's Basic Skills curriculum PDF, which is gone, is replaced by its 2026 list of elements from Snowplow Sam to Basic 6. No can-do changed.
+
 ## 1.0.0
 - First draft at master level: 100 = a highly capable professional or national-team player at the start of a working life, playing a key role at the top of the game, reading it deeply and helping develop younger elite players.
 - Fourteen rungs (0 to 100 by tens, plus finer rungs 5, 15 and 25), 72 can-dos. Most of the detail sits at 0 to 30: a first session in full gear, learn-to-play skating and puck pushing, small-area games, cross-ice team play, full games and rules, safe competitive contact, and a full organized season. The puck-skills strand at 10 to 30 is written so a stickhandling and shooting skill ladder can fully meet it.

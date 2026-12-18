@@ -1,5 +1,8 @@
 # Changelog — Databases and Data Engineering
 
+## 1.0.2 (18 Dec 2026)
+- Dead link replaced: the American Statistical Association's Census at School link now points to the program's current address, ww2.amstat.org/censusatschool. No can-do changed.
+
 ## 1.0.1 (6 Dec 2026)
 - Rung titles, as ruled by Jordan on 6 Dec 2026: rung 100 "Master level" is now "Sets the standards for data systems". Titles only; no IDs, can-dos or placements change.
 

@@ -39,8 +39,8 @@ ways_to_learn:
     url: https://nfhs.org/resources/sports/spirit-coaches-responsibilities
     sponsor: false
   - kind: article
-    title: "Cheerleading safety handout (National Athletic Trainers' Association)"
-    url: https://www.nata.org/sites/default/files/cheerleading-safety-handout.pdf
+    title: "Cheerleading safety: how to prevent common injuries (American Academy of Pediatrics, HealthyChildren.org)"
+    url: https://www.healthychildren.org/English/healthy-living/sports/Pages/Cheerleading.aspx
     sponsor: false
   - kind: program
     title: "All star cheer tiers, levels and divisions (U.S. All Star Federation)"

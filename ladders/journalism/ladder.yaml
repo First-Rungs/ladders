@@ -3,7 +3,7 @@ name: Journalism
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: journalism
 summary: >
   Finding out what is true and telling the public about it: from telling who,
@@ -107,7 +107,7 @@ credential_crosswalk:
 sources:
   - title: SPJ Code of Ethics
     publisher: Society of Professional Journalists
-    url: https://www.spj.org/ethicscode.asp
+    url: https://www.spj.org/spj-code-of-ethics/
     used_for: the ethics strand (seek truth and report it, minimise harm, act independently, be accountable and transparent) from rung 25 to 100 (cited, never copied)
   - title: ACEJMC accreditation, professional values and competencies
     publisher: University of Kansas, William Allen White School of Journalism and Mass Communications

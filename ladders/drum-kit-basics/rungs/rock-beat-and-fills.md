@@ -52,8 +52,8 @@ ways_to_learn:
     url: https://musicwill.org/
     sponsor: false
   - kind: article
-    title: "Musicians face higher risk of hearing loss (Noisy Planet, NIDCD)"
-    url: https://noisyplanet.nidcd.nih.gov/have-you-heard/musicians-face-higher-risk-of-hearing-loss
+    title: "Noise-induced hearing loss (National Institute on Deafness and Other Communication Disorders)"
+    url: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss
     sponsor: false
 ---
 

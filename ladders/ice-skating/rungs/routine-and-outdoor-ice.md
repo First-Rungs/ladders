@@ -44,7 +44,7 @@ safety:
 credentials:
 - credential: Learn to Skate USA Basic 4 (two-foot spin excepted)
   issuer: Learn to Skate USA
-  url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
+  url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf
 - credential: Skating merit badge (ice skating)
   issuer: Scouting America
   url: https://www.scouting.org/merit-badges/skating/

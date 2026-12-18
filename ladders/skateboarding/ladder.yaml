@@ -3,7 +3,7 @@ name: Skateboarding and Wheel Sports
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: skateboarding
 summary: >
   Riding a skateboard, roller or inline skates, or a BMX bike with skill,
@@ -51,9 +51,9 @@ workforce_entry:
     method: credential
     note: "Rung 60 is where the learner holds a recognised coaching certification and can teach beginners safely in a city or skatepark program, which is what a paid instructor post asks for. Helping a coach with beginner sessions is rung 50, and running a whole coaching program is rung 70."
     sources:
-      - title: "Coaches Certification"
-        publisher: "USA Skateboarding (US Skateboard Education Association)"
-        url: https://usaskateboarding.com/pages/coaches-certification
+      - title: "US Skateboard Education Association Partnership"
+        publisher: "USA Skateboarding"
+        url: https://www.usaskateboarding.com/blogs/news/us-skateboard-education-association-partnership
 scope: >
   Freestyle wheel sports, where the rider climbs on one set of wheels: a
   skateboard, roller or inline skates, or a BMX bike. Rungs 0 to 30 are
@@ -91,7 +91,7 @@ credential_crosswalk:
   - credential: Certified skateboard educator
     issuer: US Skateboard Education Association (partner of USA Skateboarding)
     rung: 60
-    url: https://usaskateboarding.com/pages/coaches-certification
+    url: https://www.usaskateboarding.com/blogs/news/us-skateboard-education-association-partnership
     note: About this rung (teaching beginners as a professional skateboard educator). The certification's levels and requirements were not on the pages opened; confirm on the issuer's own site. Proposal until a maintainer confirms. Readiness, not requirement.
   - credential: Level 1 Registered Coach
     issuer: USA Roller Sports
@@ -138,14 +138,10 @@ sources:
     publisher: American Academy of Pediatrics (HealthyChildren.org)
     url: https://www.healthychildren.org/English/safety-prevention/at-play/pages/Skateboard-Safety.aspx
     used_for: rungs 0 to 30 and every safety entry (certified helmet, wrist guards, elbow and knee pads; close supervision of young riders; most injuries on roads, sidewalks and parking lots; never skitching; skatepark rules; a class for the basics, including falling; injuries early in learning); cited by topic, never copied
-  - title: Coaches certification
-    publisher: USA Skateboarding
-    url: https://usaskateboarding.com/pages/coaches-certification
-    used_for: the qualified coach at the rung 25 Safety Gate and the certified skateboard educator at rung 60 (US Skateboard Education Association certification; the S.K.A.T.E. Safe skatepark initiative)
   - title: USA Skateboarding and US Skateboard Education Association partnership
     publisher: USA Skateboarding
     url: https://www.usaskateboarding.com/blogs/news/us-skateboard-education-association-partnership
-    used_for: skateboard educators working with city skateparks, camps and after-school programs (rungs 25, 50 and 60)
+    used_for: the qualified coach at the rung 25 Safety Gate and the certified skateboard educator at rung 60 (US Skateboard Education Association certification); skateboard educators working with city skateparks, camps and after-school programs (rungs 25, 50 and 60)
   - title: Coaching (Coach Education and Accreditation System)
     publisher: World Skate
     url: https://www.worldskate.org/skateboarding/about/coaching.html

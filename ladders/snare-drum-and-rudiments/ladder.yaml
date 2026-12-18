@@ -3,7 +3,7 @@ name: Snare Drum and Rudiments
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: drums-and-percussion
 summary: >
   Playing the concert snare drum: the parts of the drum and matched grip,
@@ -93,10 +93,10 @@ sources:
     publisher: Trinity College London
     url: https://www.trinitycollege.com/qualifications/music/grade-exams/percussion
     used_for: snare drum within Trinity's percussion grades at rungs 4 and 5 (cited by the live Drums and Percussion ladder; not reopened)
-  - title: Musicians face higher risk of hearing loss
-    publisher: NIDCD Noisy Planet
-    url: https://noisyplanet.nidcd.nih.gov/have-you-heard/musicians-face-higher-risk-of-hearing-loss
-    used_for: hearing protection at every rung (cited by live drum ladders; not reopened)
+  - title: Noise-Induced Hearing Loss
+    publisher: National Institute on Deafness and Other Communication Disorders (NIH)
+    url: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss
+    used_for: hearing protection at every rung
   - title: Music Standards, Ensemble strand (PDF)
     publisher: NAfME
     url: https://nafme.org/wp-content/uploads/2023/04/2014-Music-Standards-Ensemble-Strand.pdf

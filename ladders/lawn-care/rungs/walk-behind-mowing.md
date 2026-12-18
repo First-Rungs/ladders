@@ -55,8 +55,8 @@ ways_to_learn:
     url: https://4h.extension.wisc.edu/4h-resources/small-engines-curriculum/
     sponsor: false
   - kind: website
-    title: What loud noises can do to your hearing (NIDCD Noisy Planet)
-    url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+    title: Noise-induced hearing loss (National Institute on Deafness and Other Communication Disorders)
+    url: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss
     sponsor: false
   - kind: video
     title: This Old House (YouTube channel)

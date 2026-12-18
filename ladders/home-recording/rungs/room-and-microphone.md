@@ -28,7 +28,7 @@ prerequisites: [{ladder: home-recording, rung: first-recordings}]
 next: [{ladder: home-recording, rung: interface-and-gain}]
 safety:
   - can_do: home-recording-2-hands-1
-    why: "Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (NIDCD Noisy Planet and NIOSH safe listening guidance)."
+    why: "Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound (NIDCD and NIOSH safe listening guidance); for a younger learner an adult sets a volume limit on the device."
     tier: note
 credentials: []
 ways_to_learn:
@@ -70,7 +70,7 @@ Records in the bathroom because it sounds big; the loudest words distort; every 
 - `home-recording-2-heart-1`: Ask a mentor or parent how the learner handles a spoiled take.
 
 ## Safety
-- `home-recording-2-hands-1`: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound; for a younger learner an adult sets a volume limit on the device (NIDCD Noisy Planet and NIOSH safe listening guidance).
+- `home-recording-2-hands-1`: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume, takes listening breaks and moves away from or protects their ears near loud sound (NIDCD and NIOSH safe listening guidance); for a younger learner an adult sets a volume limit on the device.
 
 ## Credentials
 None for this rung.

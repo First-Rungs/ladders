@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 — 18 Dec 2026
+- Dead link replaced: USA Judo's Coach Development and Education Program page, which is gone, is replaced by its Coach Resources page, and the credential now carries the name used there, USA Judo Certified Coach. No can-do changed.
+
 ## 1.0.0
 - First draft at master level: 100 = a highly capable athlete or instructor at the start of a working life, competing at national-team or professional level with senior international results, and/or a senior instructor (around third dan) running an established program and coaching at the elite level of a governing body's coach path.
 - Fourteen rungs (0 to 100 by tens, plus finer rungs 5, 15 and 25), 69 can-dos. Most of the detail sits at 0 to 30, where most learners climb: first class, etiquette, safe falling and a first rank, slow partner drills, rules and forms, the live-practice Safety Gate, and intermediate competition.

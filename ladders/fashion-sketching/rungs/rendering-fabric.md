@@ -39,7 +39,7 @@ ways_to_learn:
   sponsor: false
 - kind: website
   title: What the AP and CL seals on art materials mean (Art and Creative Materials Institute)
-  url: https://acmiart.org/acmi-seals
+  url: https://www.acmiart.org/materials-safety
   sponsor: false
 - kind: book
   title: 'Color and Light: A Guide for the Realist Painter (James Gurney)'

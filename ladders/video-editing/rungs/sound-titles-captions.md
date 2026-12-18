@@ -52,7 +52,7 @@ safety:
 - can_do: video-editing-4-heart-2
   why: Loud sound can damage hearing for good. The learner keeps headphones and
     speakers at a comfortable volume and takes listening breaks; for a younger learner
-    an adult sets a volume limit on the device (NIDCD Noisy Planet guidance, as
+    an adult sets a volume limit on the device (NIDCD guidance, as
     on Home Recording).
   tier: note
 credentials: []
@@ -62,8 +62,8 @@ ways_to_learn:
   url: https://dcmp.org/learn/captioningkey
   sponsor: false
 - kind: website
-  title: What Loud Noises Can Do to Your Hearing (Noisy Planet, NIDCD)
-  url: https://noisyplanet.nidcd.nih.gov/kids-preteens/what-loud-noises-can-do-to-your-hearing
+  title: Noise-induced hearing loss (National Institute on Deafness and Other Communication Disorders)
+  url: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss
   sponsor: false
 - kind: tool
   title: Free Music Archive (music with clear licenses)
@@ -97,7 +97,7 @@ Music drowns the voices; the meter sits in the red; titles flash past too fast t
 - `video-editing-4-heart-2`: Ask the learner to put on headphones at their editing volume while you speak to them.
 
 ## Safety
-- `video-editing-4-heart-2`: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume and takes listening breaks; for a younger learner an adult sets a volume limit on the device (NIDCD Noisy Planet guidance, as on Home Recording).
+- `video-editing-4-heart-2`: Loud sound can damage hearing for good. The learner keeps headphones and speakers at a comfortable volume and takes listening breaks (NIDCD guidance, as on Home Recording); for a younger learner an adult sets a volume limit on the device.
 
 ## Credentials
 None mapped to this rung.

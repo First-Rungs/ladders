@@ -45,8 +45,8 @@ ways_to_learn:
     url: https://usacheer.org/history-of-cheerleading
     sponsor: false
   - kind: article
-    title: "Cheerleading safety handout (National Athletic Trainers' Association)"
-    url: https://www.nata.org/sites/default/files/cheerleading-safety-handout.pdf
+    title: "Cheerleading safety: how to prevent common injuries (American Academy of Pediatrics, HealthyChildren.org)"
+    url: https://www.healthychildren.org/English/healthy-living/sports/Pages/Cheerleading.aspx
     sponsor: false
   - kind: website
     title: "Safety training and resources for cheer coaches and athletes (USA Cheer)"
