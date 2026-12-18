@@ -3,7 +3,7 @@ name: Map and Compass
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: map-and-compass
 summary: Finding the way with a map and compass, from turning a park map to match the land and finding north, through topographic maps and bearings, to navigating off-trail in fog or dark and setting orienteering courses for others.
 why_it_matters: A young person who can find the way without a screen is safer outdoors and freer in it. Reading land against a map builds a habit of checking what you are told against what you can see, and knowing when to stop and turn back.
@@ -32,6 +32,7 @@ related_ladders:
   - wilderness-skills
   - geography
   - gis-and-mapping
+  - surveying
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

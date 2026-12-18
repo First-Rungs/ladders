@@ -13,7 +13,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 0090dd54-057a-4f65-bbe8-f74c4999e8e8,pasta operator,new,food-science,partial,,food-processing,
 00913533-5237-4870-9003-d1cb806603c9,tobacco shop manager,covered,retail-and-customer-service;sales,direct,,,
 009d29de-5872-43be-8d9b-abd27f8c99f1,"rental service representative in other machinery, equipment and tangible goods",covered,retail-and-customer-service;sales,direct,,,
-00ab29a3-6d4a-4df9-b46d-de31069e36e8,mine surveyor,planned,civil-engineering,partial,surveying,,
+00ab29a3-6d4a-4df9-b46d-de31069e36e8,mine surveyor,covered,surveying;mining-engineering,partial,,,surveying skill in full here; mine work and its safety rules in mining-engineering
 00ab5610-e715-428f-99f6-b1e5e469dbcd,food safety specialist,covered,food-science;occupational-safety,direct,,,
 00c8d1cf-24f2-47d1-9f10-765e1c102811,land-based machinery technician,covered,diesel-and-heavy-equipment-mechanics;mechanical-engineering,direct,,,
 00cee175-1376-43fb-9f02-ba3d7a910a58,bus driver,covered,ground-transportation-operations,direct,,,
@@ -182,7 +182,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 0dce2f9b-eda5-4dc4-ba74-36eeed8c9a44,audio describer,covered,translation-and-interpreting;broadcasting-and-podcasting,direct,,,
 0dd7e6cd-2e5a-4fae-9ce0-6a3622d4019f,construction general supervisor,covered,construction-management;carpentry;project-management,direct,,,
 0ddbf393-38f1-4c22-b14c-fe775008f321,chief marketing officer,covered,marketing,direct,,,
-0deaceea-69d8-4304-bc80-0b3d0491a241,field survey manager,planned,,none,surveying,,
+0deaceea-69d8-4304-bc80-0b3d0491a241,field survey manager,covered,sociology-and-anthropology;marketing,partial,,,opinion and data-collection surveys rather than land surveying
 0e09c42d-bff2-4c35-8e1f-639a6dddaa5d,boring machine operator,covered,machining;3d-fabrication,direct,,,
 0e216d47-fc12-43e9-8953-ad8ba11f4b96,musical conductor,covered,conducting;music-performance;music-composition,direct,,,Conducting ensembles; no conducting ladder
 0e68f523-3206-4896-b725-44150dd22057,leather goods production supervisor,covered,leatherwork;leather-and-footwear,partial,,,leads a workshop at leatherwork rung 90; factory supervision in leather-and-footwear
@@ -478,7 +478,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 2515bd46-ccd4-4561-97d1-b9544608a76e,electrical drafter,covered,cad-and-drafting;electrical-engineering,direct,,,
 25206eaa-04da-4fd6-bac7-173d7eb142dc,casting machine operator,covered,metal-production,direct,,,
 2555a1bc-9f30-4371-9499-64793e48cd55,printed circuit board test technician,covered,electronics,direct,,,
-2561879a-dd0a-454e-ae6e-9be6c488eb56,cadastral technician,planned,cad-and-drafting,partial,surveying,,
+2561879a-dd0a-454e-ae6e-9be6c488eb56,cadastral technician,covered,surveying,direct,,,
 25829508-63f3-41c3-affc-ddbb5c077930,physiologist,covered,biology,direct,,,
 258e46f9-0075-4a2e-adae-1ff0477e0f30,data scientist,covered,data-science,direct,,,
 259d9967-2189-4b98-be32-9d3169b02e1b,motorcycle instructor,covered,ground-transportation-operations;teaching,direct,,,
@@ -840,7 +840,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 432cd69f-6323-4147-94f2-342de3cb0a65,optical instrument production supervisor,covered,manufacturing-technology,direct,,,
 4370b117-d9ec-424c-80de-fd92ba740f65,road roller operator,covered,heavy-equipment-operation,direct,,,
 43841fa5-f8ae-43ce-834d-5482ec23ef9e,dairy products maker,new,food-science,partial,,food-processing,dairy production and processing
-439c52ae-23ce-4d1e-bea1-bac135497977,hydrographic surveyor,planned,earth-science-and-geology,partial,surveying,,
+439c52ae-23ce-4d1e-bea1-bac135497977,hydrographic surveyor,covered,surveying;earth-science-and-geology,partial,,,a branch from rung 70; IHO S-5 Category B at 70 and Category A at 90
 43c86ca8-7357-4e8e-9a1c-bae427f61c5e,auger press operator,covered,glass-and-ceramics-production,direct,,,
 43d49e27-302b-439d-bce6-86555527edb5,healthcare inspector,covered,quality-and-inspection,direct,,,compliance inspection field
 43eb6228-8241-47d6-875e-7ccc214291d5,battery test technician,covered,manufacturing-technology;electronics,direct,,,
@@ -1231,7 +1231,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 622b1d5e-bf14-4ec0-b83e-3bfcf8dff624,drill operator,covered,mining-and-extraction,direct,,,
 622ccd55-910f-483d-8661-44c6162156bf,special educational needs itinerant teacher,covered,special-education;teaching,direct,,,
 623958d6-775c-4586-b928-86582d9d1b69,food production planner,covered,supply-chain-and-logistics;food-science;project-management,direct,,,
-624986f9-21ef-4cdf-8cf6-8407a337ec2f,surveying technician,planned,civil-engineering,partial,surveying,,
+624986f9-21ef-4cdf-8cf6-8407a337ec2f,surveying technician,covered,surveying,direct,,,first job at rung 50
 625d316c-2b93-4a9c-ada2-b19efa7c611b,clothing and footwear distribution manager,covered,supply-chain-and-logistics,direct,,,
 6293a718-3fcd-433f-a010-0899821a51b7,bridge inspector,covered,civil-engineering,direct,,,
 6296faea-1909-4943-b0e0-662b43ad855d,immigration officer,covered,law-enforcement,direct,,,border and customs control
@@ -1282,7 +1282,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 6662e56e-bc3d-4d9b-bed2-79d510d7c4ff,wedding planner,planned,,none,event-planning,,
 6667bf29-a3e3-4513-a71b-82c67206045b,residential home young people care worker,covered,counseling-and-social-work,direct,,,
 666846b2-01ce-43f6-8cb7-f3be09fac4a2,ombudsman,covered,law,direct,,,
-668943cc-c454-4a1b-a296-2fcb524a6222,hydrographic surveying technician,planned,earth-science-and-geology,partial,surveying,,
+668943cc-c454-4a1b-a296-2fcb524a6222,hydrographic surveying technician,covered,surveying;earth-science-and-geology,partial,,,a branch from rung 70
 669353c2-3f5a-4bc4-939b-6afb6a0c7d13,metal nibbling operator,covered,machining;3d-fabrication,direct,,,
 66ca3643-e6f3-4c75-9300-40d813185b3e,chiropractic assistant,covered,medical-assisting,direct,,,
 66d22b81-1b5e-42a1-b904-ac67b4a896c6,mineral processing operator,covered,mining-and-extraction;chemistry,partial,,,
@@ -2631,7 +2631,7 @@ d85e041f-8306-476e-a2cd-59baa1e61992,aquaculture harvesting technician,covered,f
 d871af8b-f6d7-4377-b609-d422afe3b5de,drugstore manager,covered,retail-and-customer-service;sales,direct,,,
 d87b1c64-eed1-404c-87de-f9f81c85fbde,cotton gin operator,covered,textile-and-apparel-manufacturing,direct,,,
 d89b23c2-d042-4ca6-a917-109fe5a0b30c,curriculum administrator,covered,education-administration;teaching,direct,,,
-d8e502b4-1be6-4d10-a224-151688f8f0c8,land surveyor,planned,civil-engineering,partial,surveying,,
+d8e502b4-1be6-4d10-a224-151688f8f0c8,land surveyor,covered,surveying;civil-engineering,direct,,,
 d8e5410b-5199-403f-8cbd-d32efb17a296,computer shop manager,covered,retail-and-customer-service;sales,direct,,,
 d8ed1703-9c03-4ea0-83cc-b6169bc54ffd,human resources assistant,covered,human-resources,direct,,,
 d8ff83c0-be8b-47f9-93e3-b13e261e7da5,mud logger,covered,petroleum-engineering;earth-science-and-geology,partial,,,

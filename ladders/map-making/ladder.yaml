@@ -3,7 +3,7 @@ name: Map Making
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: map-making
 summary: Making maps of real places that other people can trust, from a labelled sketch map drawn by hand, through measured maps to scale and thematic maps of data, to finished maps made with free digital tools that credit every source and keep private places off.
 why_it_matters: Every map is a set of choices about what to show and what to leave out, so a young person who makes maps learns to measure carefully, show data honestly and read other people's maps with a critical eye. Mapping software now draws most maps, and the mapmakers who matter are the ones who choose what a map should show, check it against the ground and judge whether it misleads.
@@ -29,6 +29,7 @@ related_ladders:
   feeds:
   - geography
   - gis-and-mapping
+  - surveying
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []
