@@ -35,6 +35,10 @@
 //  11 first job       workforce_entry (optional) is on field ladders only, its rung is one of the
 //                     ladder's rungs, and its roles and note pass the wording and voice checks.
 //                     See docs/FIRST-JOB.md.
+//  12 cut-off text    in ladder.yaml and rung front matter, no unquoted value is followed on its
+//                     line by " #": YAML reads the rest of the line as a comment and drops it.
+//                     Quote the value. The templates' hint style passes (two or more spaces,
+//                     "#", then a space).
 //  select            every <select> in site/ and api/ source is the design system's Select:
 //                     class "f" inside <span class="select-box"> (/design-system/#c-select).
 
@@ -77,6 +81,48 @@ function schemaErrors(validate, data) {
   });
 }
 
+// ---------- cut-off text (check 12) ----------
+// YAML ends an unquoted (plain) value at " #" and reads the rest of the line as a comment, so
+// "title: Fact Sheet #58" loses "#58" without an error. Uses the YAML lexer, so quoted values, block
+// scalars, full-line comments and "#" with no space before it pass. The hints in templates/ also pass,
+// so a copied template still works: two or more spaces, "#", then a space ("order: 1   # position").
+// Returns [{line, value, lost}]. firstLine is the file's line number of the first line of text.
+export function cutOffValues(text, firstLine = 1) {
+  const out = [];
+  let line = firstLine;
+  let plain = null; // the plain value just read, while still on its line
+  let gap = '';
+  let next = false; // the lexer marks an unquoted scalar with \x1f just before it
+  for (const tok of new YAML.Lexer().lex(text)) {
+    if (tok === '\x1f') { next = true; continue; }
+    if (tok === '\x02' || tok === '\x18') continue; // other lexer marks, not source text
+    if (next) { plain = tok.endsWith('\n') ? null : tok; gap = ''; next = false; } // a block scalar ends with its line break
+    else if (/^[ \t]+$/.test(tok)) gap += tok;
+    else {
+      if (tok.startsWith('#') && plain !== null && !(gap.length >= 2 && /^#\s/.test(tok))) out.push({ line, value: plain, lost: tok.trimEnd() });
+      plain = null;
+    }
+    line += tok.split('\n').length - 1;
+  }
+  return out;
+}
+function cutOffProblems(file, text) {
+  let yaml = text.replace(/^\uFEFF/, '');
+  let firstLine = 1;
+  if (file.endsWith('.md')) {
+    const m = /^---[^\n]*\n([\s\S]*?)(?:\r?\n---|$)/.exec(yaml);
+    if (!m) return [];
+    yaml = m[1];
+    firstLine = 2;
+  }
+  const short = (s) => (s.length > 60 ? `${s.slice(0, 57)}...` : s);
+  return cutOffValues(yaml, firstLine).map((c) => ({
+    file: `${file}:${c.line}`,
+    check: 12,
+    msg: `text is cut off at " #": YAML drops "${short(c.lost)}" after the unquoted value "${short(c.value)}"; put the whole value in quotes (a real comment goes on its own line)`,
+  }));
+}
+
 // ---------- reading ----------
 
 function readLadder(dir) {
@@ -87,8 +133,10 @@ function readLadder(dir) {
     out.problems.push({ file: headerPath, check: 1, msg: 'missing ladder.yaml' });
     return out;
   }
+  const headerText = fs.readFileSync(headerPath, 'utf8');
+  out.problems.push(...cutOffProblems(headerPath, headerText));
   try {
-    out.header = YAML.parse(fs.readFileSync(headerPath, 'utf8'));
+    out.header = YAML.parse(headerText);
   } catch (e) {
     out.problems.push({ file: headerPath, check: 1, msg: `ladder.yaml is not valid YAML: ${e.message.split('\n')[0]}` });
   }
@@ -96,8 +144,10 @@ function readLadder(dir) {
   if (fs.existsSync(rungsDir)) {
     for (const f of fs.readdirSync(rungsDir).filter((f) => f.endsWith('.md')).sort()) {
       const file = path.join(rungsDir, f);
+      const text = fs.readFileSync(file, 'utf8');
+      out.problems.push(...cutOffProblems(file, text));
       try {
-        const parsed = matter(fs.readFileSync(file, 'utf8'));
+        const parsed = matter(text);
         out.rungFiles.push({ file, name: f, data: parsed.data, body: parsed.content });
       } catch (e) {
         out.problems.push({ file, check: 1, msg: `front matter is not valid YAML: ${e.message.split('\n')[0]}` });

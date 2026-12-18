@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (18 Dec 2026)
+
+- Text fix: the source title ending "(Fact Sheet #40)" and the rung 70 Safety Gate's note about minors and protective gear are shown whole again (the file format had cut the text off at "#"). No can-do changed.
+
 ## 1.0.0
 - First draft, written on the master scale: 100 means a master apiculturist, with master's-depth knowledge of honey bee biology (for example a master's degree in entomology with an apiculture focus, kept as a label), master-beekeeper skill at the hive and original work that others use, who leads an operation, research programme or inspection service through a hard season.
 - Fourteen rungs, 66 can-dos: 0 to 100 by tens, plus finer rungs at 5, 15 and 25. Rung titles: 0 Notices bees and what they give; 5 Watches bees and other pollinators; 10 Grows food and homes for bees; 15 Joins a beekeepers' club; 20 Opens a hive beside a mentor; 25 Inspects colonies and tracks their health; 30 Keeps a colony through the year; 40 Harvests honey and hive products safely; 50 Works in an apiary and manages colony health; 60 Raises queens and selects better bees; 70 Runs a beekeeping operation; 80 Leads bee health and research work; 90 Advances the craft and teaches others; 100 Masters beekeeping and apiculture.

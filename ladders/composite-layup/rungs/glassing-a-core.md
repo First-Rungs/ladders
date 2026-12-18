@@ -43,7 +43,7 @@ ways_to_learn:
   url: https://www.youtube.com/@flitetest
   sponsor: false
 - kind: book
-  title: Composite Materials Fabrication Handbook #1 (John Wanberg)
+  title: "Composite Materials Fabrication Handbook #1 (John Wanberg)"
   url: https://www.powells.com/book/composite-materials-fabrication-handbook-1-9781929133765
   sponsor: false
 - kind: program

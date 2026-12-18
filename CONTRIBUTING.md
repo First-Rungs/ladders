@@ -43,7 +43,7 @@ Each ladder has its own version in `ladder.yaml`, and a `CHANGELOG.md`.
 
 ## Automatic checks
 
-Every pull request runs `npm run check`. It checks the file format, that field ladders have every rung from 0 to 100 in steps of 10, that each rung has head, hands and heart can-dos with correct IDs, the writing rules and the voice rules, the four required headings, and that reference ladders carry no can-dos. A nightly job checks every link still works.
+Every pull request runs `npm run check`. It checks the file format, that field ladders have every rung from 0 to 100 in steps of 10, that each rung has head, hands and heart can-dos with correct IDs, the writing rules and the voice rules, the four required headings, that reference ladders carry no can-dos, and that no unquoted value in a ladder file is cut off at " #" (put a value that holds " #" in quotes: `title: "Fact Sheet #58"`). A nightly job checks every link still works.
 
 ## How changes are reviewed
 

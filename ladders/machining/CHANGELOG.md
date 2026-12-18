@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (18 Dec 2026)
+
+- Text fix: the source title "Child labor provisions for nonagricultural occupations (Fact Sheet #43)" is shown whole again (the file format had cut the text off at "#"). No can-do changed.
+
 ## 1.0.1 (6 Dec 2026)
 
 - Wording only: rungs 0 to 50 are now the Foundations zone (renamed from Explore, ruled 6 Dec 2026). The rung 50 summary now says the learner "commits" to the field rather than "may commit". No can-do changed.

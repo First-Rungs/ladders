@@ -3,7 +3,7 @@ name: Metal Casting, Forming and Finishing
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: metal-production
 summary: >
   Making metal parts in plants and shops: from sorting cans with a magnet,
@@ -203,7 +203,7 @@ sources:
     publisher: Apprenticeship.gov (U.S. Department of Labor)
     url: https://www.apprenticeship.gov/apprenticeship-occupations
     used_for: rungs 60 and 80; titles Molder, Coremaker, Caster, Heat Treater I and Forging-Press Operator I from catalog/coverage/apprenticeship-coverage.csv (DOL list); not reopened
-  - title: Child labor provisions for nonagricultural occupations (Fact Sheet #43)
+  - title: "Child labor provisions for nonagricultural occupations (Fact Sheet #43)"
     publisher: U.S. Department of Labor, Wage and Hour Division
     url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
     used_for: youth-labor pointers at rungs 35 to 60 (power-driven metal forming, punching and shearing machines; apprentice and student-learner exemptions); already cited by Machining, not reopened

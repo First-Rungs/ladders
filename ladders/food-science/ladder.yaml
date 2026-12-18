@@ -3,7 +3,7 @@ name: Food Science
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: food-science
 summary: >
   The science and technology of food: what food is made of and how it changes,
@@ -198,7 +198,7 @@ sources:
     publisher: U.S. Food and Drug Administration
     url: https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know
     used_for: rung 15 allergens and the allergen safety lines at 30 and 50
-  - title: Fact Sheet #58, child labor rules for cooking and baking
+  - title: "Fact Sheet #58, child labor rules for cooking and baking"
     publisher: U.S. Department of Labor, Wage and Hour Division
     url: https://www.dol.gov/agencies/whd/fact-sheets/58-child-labor-cooking-baking
     used_for: the rung 60 safety note on power-driven food processing machines (as on Culinary Arts)

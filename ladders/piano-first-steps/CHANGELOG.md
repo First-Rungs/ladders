@@ -1,5 +1,9 @@
 # Changelog — Piano First Steps
 
+## 1.1.1 — 18 Dec 2026
+
+- Text fix: Nathan Harmon's credit and the note on the free chart in the sources, both cut off before the issue number, are shown whole again (the file format had cut the text off at "#"). No can-do changed.
+
 ## 1.1.0 — 15 Dec 2026
 
 - `piano-first-steps-3-head-1` (Reading the Grand Staff) no longer pairs the treble clef with the right hand and the bass clef with the left. Read as a rule, that pairing breaks as soon as the left hand reads from the treble staff. The can-do keeps the range (the C in the bass clef's second space to the C in the treble clef's third space), dotted rhythms and rests and middle C on its ledger line, and now asks the learner to show that middle C written below the treble staff and above the bass staff is the same key, whichever hand plays it. Same ID; no rungs added.

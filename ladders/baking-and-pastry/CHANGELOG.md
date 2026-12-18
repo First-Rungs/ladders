@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (18 Dec 2026)
+
+- Text fix: the source title "Fact Sheet #58, child labor rules for cooking and baking" is shown whole again (the file format had cut the text off at "#"). No can-do changed.
+
 ## 1.0.0 (4 Dec 2026)
 - First draft, at master level from the start: 100 is a highly capable pastry professional working at sous-chef level, anchored on ACF Certified Working Pastry Chef and the pastry track of the ACFEF Sous Chef apprenticeship.
 - Twelve rungs: every multiple of 10 plus a finer rung 15, the oven, mixer and knife Safety Gate between no-bake treats and real baking (matching the Culinary Arts rung 15 gate).

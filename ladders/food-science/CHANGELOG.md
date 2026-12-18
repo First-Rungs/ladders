@@ -1,5 +1,9 @@
 # Changelog — Food Science
 
+## 1.0.1 — 18 Dec 2026
+
+- Text fix: the source title "Fact Sheet #58, child labor rules for cooking and baking" is shown whole again (the file format had cut the text off at "#"). No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Food Science field ladder, rungs 0 to 100 with finer rungs 5, 15, 25 and 35, 71 can-dos. Rung 15 applies the Culinary Arts and Baking and Pastry rung 15 gates to heated kitchen experiments, with the house allergen rule; rung 35 applies the Chemistry rung 25 and Biology rung 35 lab gates before food science lab bench work, adding a no-tasting-at-the-bench rule. Neither is a new Safety Gate. 100 is a highly capable food scientist at thesis master's depth, working as a product developer or research and development scientist. Status draft until a food science faculty member and an Extension food specialist review it.

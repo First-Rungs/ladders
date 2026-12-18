@@ -3,7 +3,7 @@ name: Bread Baking
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: baking-and-pastry
 summary: >
   Baking bread well and safely, from a first quick bread made with an adult at
@@ -79,7 +79,7 @@ sources:
     publisher: King Arthur Baking Company
     url: https://www.kingarthurbaking.com/learn/bakeforgood
     used_for: a free school bread program in which students learn the math and science of bread, bake two loaves and give one away, with a sourdough option for high school; the sharing and teaching can-dos at rungs 4 and 5 (a way to learn, not a credential)
-  - title: Fact Sheet #58, youth-labor rules for cooking and baking
+  - title: "Fact Sheet #58, youth-labor rules for cooking and baking"
     publisher: U.S. Department of Labor, Wage and Hour Division
     url: https://www.dol.gov/agencies/whd/fact-sheets/58-child-labor-cooking-baking
     used_for: the scope note that this ladder covers home baking only; commercial mixers and bakery work fall under youth-labor rules (Baking and Pastry rungs 15 and 50)

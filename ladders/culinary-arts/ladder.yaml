@@ -3,7 +3,7 @@ name: Culinary Arts
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: culinary-arts
 summary: >
   Cooking savory food well and safely, from helping in a home kitchen, to
@@ -198,7 +198,7 @@ sources:
     publisher: Wisconsin 4-H, UW–Madison Division of Extension
     url: https://4h.extension.wisc.edu/4h-resources/4-h-cooking-project-curriculum/
     used_for: rungs 0 to 30 (measuring, germs, knife techniques, foodborne illness, methods)
-  - title: Fact Sheet #58, child labor rules for cooking and baking
+  - title: "Fact Sheet #58, child labor rules for cooking and baking"
     publisher: U.S. Department of Labor, Wage and Hour Division
     url: https://www.dol.gov/agencies/whd/fact-sheets/58-child-labor-cooking-baking
     used_for: Safety notes on fryers and power-driven slicers, grinders, mixers and saws (rungs 50 to 70)

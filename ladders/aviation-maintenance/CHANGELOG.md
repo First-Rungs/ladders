@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (18 Dec 2026)
+
+- Text fix: the source title "Child labor provisions for nonagricultural occupations (Fact Sheet #43)" is shown whole again (the file format had cut the text off at "#"). No can-do changed.
+
 ## 1.0.0 (6 Dec 2026)
 - First draft, at master level from the start, under the licensed-fields ruling: the FAA mechanic certificate with airframe and powerplant ratings (the base license, 14 CFR part 65 subpart D) sits at 75, a finer rung of its own; a certificated mechanic working alone at 80; a lead, inspector or specialist at 90; inspection authorization judgment at 100.
 - Fourteen rungs: every multiple of 10 plus three finer rungs, 25 (power and air tools on practice panels, a Safety Gate), 35 (first work on and around a real aircraft under a certificated mechanic, a Safety Gate) and 75 (the base license).

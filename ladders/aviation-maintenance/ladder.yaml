@@ -3,7 +3,7 @@ name: Aviation Maintenance
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: aviation-maintenance
 summary: >
   Keeping aircraft safe to fly: from naming an airplane's parts and keeping
@@ -218,7 +218,7 @@ sources:
     publisher: Federal Aviation Administration
     url: https://www.faa.gov/about/initiatives/maintenance_hf
     used_for: the heart can-dos at rungs 40, 90 and 100 (fatigue, pressure, reporting errors)
-  - title: Child labor provisions for nonagricultural occupations (Fact Sheet #43)
+  - title: "Child labor provisions for nonagricultural occupations (Fact Sheet #43)"
     publisher: U.S. Department of Labor, Wage and Hour Division
     url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
     used_for: youth-labor notes in Safety (hoists, driving, power-driven machinery)
