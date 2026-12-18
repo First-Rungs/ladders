@@ -15,7 +15,7 @@ import { pathToFileURL } from 'node:url';
 export const TITLE = 'Broken links found by the nightly link check';
 export const MAX_BODY = 60000;
 const BOT = 'github-actions[bot]';
-const MAX_FILES = 5;
+const MAX_FILES = 50;
 
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 // Links are shown as code, so GitHub neither opens nor cross-references them.
@@ -62,6 +62,8 @@ export function issueBody({ checked, failures }, { date = new Date().toISOString
 }
 
 export async function fileIssue(report, { repo, token, runUrl, date, fetch: f = fetch }) {
+  // Nothing checked means the check broke, not that every link is fine: fail the run and leave the issue open.
+  if (!report.checked) throw new Error('the report has no checked links');
   const api = async (method, p, body) => {
     const res = await f(`https://api.github.com/repos/${repo}${p}`, {
       method,

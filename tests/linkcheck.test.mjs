@@ -18,6 +18,7 @@ const run = async (pages, urls) => Object.fromEntries((await checkLinks(new Map(
 test('failures sort into dead, not secure and unsure', async () => {
   assert.equal(classify(410), 'dead');
   assert.equal(classify(500), 'unsure');
+  assert.equal(classify('UNABLE_TO_VERIFY_LEAF_SIGNATURE'), 'unsure');
   assert.equal(classify('ERR_INVALID_URL'), 'dead'); // so nothing unsure has an address new URL() would refuse
   assert.deepEqual(await run({
     'https://ok.org/': 200, 'https://ok.org/here': 200, 'https://ok.org/shy': 403, 'https://ok.org/slow': 'timeout',
@@ -34,7 +35,7 @@ test('a site that answers 404 to every robot is unsure, and a 404 that clears on
     ['https://wall.gov/', 'https://wall.gov/page', 'https://ok.org/blip']), { 'https://wall.gov/': 'unsure', 'https://wall.gov/page': 'unsure' });
 });
 
-const fail = (n, kind = 'dead') => ({ url: `https://example.org/${kind}/${n}`, status: 404, kind, where: Array.from({ length: 12 }, (_, i) => `ladders/some-ladder/rungs/${i}.md`) });
+const fail = (n, kind = 'dead') => ({ url: `https://example.org/${kind}/${n}`, status: 404, kind, where: Array.from({ length: 57 }, (_, i) => `ladders/some-ladder/rungs/${i}.md`) });
 
 test('the issue text always fits GitHub\'s limit and says what was left out', () => {
   const body = issueBody({ checked: 9000, failures: [...Array.from({ length: 2000 }, (_, n) => fail(n)), fail(1, 'secure'), fail(1, 'unsure')] });
@@ -70,6 +71,12 @@ test('with no issue one is opened; with nothing broken the issue is closed', asy
   assert.deepEqual(g.writes().map(([m, p]) => [m, p]), [['POST', '/issues']]);
   g = github([{ number: 116, title: TITLE, user: bot }]);
   assert.deepEqual(await fileIssue({ checked: 1, failures: [fail(1, 'unsure')] }, opts(g.f)), { action: 'none broken', closed: [116] });
+});
+
+test('a check that looked at no links fails the run and leaves the issue open', async () => {
+  const g = github([{ number: 116, title: TITLE, user: bot }]);
+  await assert.rejects(fileIssue({ checked: 0, failures: [] }, opts(g.f)), /no checked links/);
+  assert.deepEqual(g.writes(), []);
 });
 
 test('a refusal from GitHub fails the run instead of passing silently', async () => {

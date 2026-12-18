@@ -11,7 +11,8 @@
 // A link that fails is sorted by what a reader would meet:
 //   dead    the page is gone: 404, 410, no such host or a malformed address, twice, on a site whose home page still answers
 //   secure  the site answers with a bad certificate, so a browser shows a warning; or the link is not https
-//   unsure  the site refused the robot (403, 429 …), timed out or was down. Many such pages open fine in a browser.
+//   unsure  the site refused the robot (403, 429 …), timed out, was down, or left out its intermediate certificate
+//           (browsers often fetch it themselves). Many such pages open fine in a browser.
 // Exit code 1 only when a link is dead or not secure.
 
 import fs from 'node:fs';
@@ -70,7 +71,7 @@ async function tryFetch(url, method) {
 }
 
 const GONE = new Set([404, 410, 'ENOTFOUND', 'ERR_INVALID_URL']);
-const NOT_SECURE = /^(ERR_TLS_CERT_ALTNAME_INVALID|CERT_HAS_EXPIRED|DEPTH_ZERO_SELF_SIGNED_CERT|SELF_SIGNED_CERT_IN_CHAIN|UNABLE_TO_VERIFY_LEAF_SIGNATURE)$/;
+const NOT_SECURE = /^(ERR_TLS_CERT_ALTNAME_INVALID|CERT_HAS_EXPIRED|DEPTH_ZERO_SELF_SIGNED_CERT|SELF_SIGNED_CERT_IN_CHAIN)$/;
 
 export function classify(status) {
   if (GONE.has(status)) return 'dead';
