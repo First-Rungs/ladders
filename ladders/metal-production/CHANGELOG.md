@@ -1,5 +1,9 @@
 # Changelog — Metal Casting, Forming and Finishing
 
+## 1.0.2 — 18 Dec 2026
+
+- Text fix: the source title "Child labor provisions for nonagricultural occupations (Fact Sheet #43)" is shown whole again (the file format had cut the text off at "#"). No can-do changed.
+
 ## 1.0.1 — 17 Dec 2026
 
 - Lists Materials Engineering (`materials-engineering`) in `feeds`. No can-do changed.

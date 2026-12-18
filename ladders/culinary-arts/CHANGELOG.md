@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (18 Dec 2026)
+
+- Text fix: the source title "Fact Sheet #58, child labor rules for cooking and baking" is shown whole again (the file format had cut the text off at "#"). No can-do changed.
+
 ## 1.0.1 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 

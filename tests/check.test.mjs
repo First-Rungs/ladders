@@ -7,7 +7,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
-import { runChecks, voiceProblems, checkVoiceFiles } from '../tools/check.mjs';
+import { runChecks, voiceProblems, checkVoiceFiles, cutOffValues } from '../tools/check.mjs';
 import { mkTmp } from './tmpdir.mjs';
 
 const FIX = path.join(path.dirname(fileURLToPath(import.meta.url)), 'fixtures');
@@ -323,4 +323,47 @@ test('check 9 flags the retired lockup and sampling as the goal (ruled 6 Dec 202
   for (const ok of ['Automation is taking out the first career rungs.', 'Explore fields with your child and be their first career mentor before finding the right expert to assist them toward mastery.', 'Check every taster\'s allergies before sharing.', 'This is the top of the Foundations zone.']) {
     assert.deepEqual(voiceProblems(ok), [], `should pass: ${ok}`);
   }
+});
+
+test('check 12 fires on an unquoted value cut off at " #", in a header and in a rung', () => {
+  const dir = tmpCopy(path.join(FIX, 'valid'));
+  const edit = (f, re, to) => {
+    const p = path.join(dir, 'ladders', f);
+    const before = fs.readFileSync(p, 'utf8');
+    const after = before.replace(re, to);
+    assert.notEqual(after, before, `${f} edited`);
+    fs.writeFileSync(p, after);
+    return after.split('\n').findIndex((l) => l.includes('#58')) + 1;
+  };
+  const rung = fs.readdirSync(path.join(dir, 'ladders/example-skill/rungs')).sort()[0];
+  const cut = () => runChecks(path.join(dir, 'ladders')).errors.filter((e) => e.check === 12);
+  const hl = edit('example-field/ladder.yaml', /^name: .*$/m, 'name: Fact Sheet #58, baking');
+  const rl = edit(`example-skill/rungs/${rung}`, /^title: .*$/m, 'title: Fact Sheet #58');
+  const errs = cut();
+  assert.equal(errs.length, 2);
+  assert.ok(errs.some((e) => e.file.endsWith(`example-field/ladder.yaml:${hl}`) && /drops "#58, baking".*"Fact Sheet".*in quotes/.test(e.msg)), JSON.stringify(errs));
+  assert.ok(errs.some((e) => e.file.endsWith(`${rung}:${rl}`) && /drops "#58".*in quotes/.test(e.msg)), JSON.stringify(errs));
+  edit('example-field/ladder.yaml', /^name: .*$/m, 'name: "Fact Sheet #58, baking"');
+  edit(`example-skill/rungs/${rung}`, /^title: .*$/m, "title: 'Fact Sheet #58'");
+  // "#" in the page text under the front matter is not YAML.
+  fs.appendFileSync(path.join(dir, 'ladders/example-skill/rungs', rung), '\n---\n\nNote: see Fact Sheet #58.\n');
+  assert.deepEqual(cut(), []);
+});
+
+test('check 12 reads YAML exactly: what is cut off, and what is not', () => {
+  const lines = (t) => cutOffValues(t).map((c) => c.line);
+  for (const bad of ['a: Book #1', 'a: Book # 1', 'a: Book  #1', 'a: Book\t#1', '- Book #1', 'a: [Book #1\n  ]', 'a: Book #1\r\nb: x\r\n']) {
+    assert.deepEqual(lines(bad), [1], `should flag: ${JSON.stringify(bad)}`);
+  }
+  assert.deepEqual(lines('a: one\r\n# note\r\nb: >\r\n  x #1\r\n  y\r\nc: two\r\n  lines #3\r\n'), [7]);
+  for (const ok of ['a: "Book #1"', "a: 'Book #1'", 'a: "Book #1"   # note', 'a: >\n  Book #1\n  and #2\nb: x', 'a: |-\n  Book #1\n# note', '# Book #1\na: x', 'a: x\n  # Book #1\nb: y', 'a: C#1 and https://example.org/p#x', 'a:   # note\n  b: x', 'a: x   # note', 'a: []  # note']) {
+    assert.deepEqual(lines(ok), [], `should pass: ${JSON.stringify(ok)}`);
+  }
+});
+
+test('check 12 passes the hints in templates/, so a copied template still works', () => {
+  const dir = tmpCopy(path.join(FIX, '..', '..', 'templates'));
+  const { ladders, errors } = runChecks(path.join(dir, 'ladders'));
+  assert.ok(ladders.length >= 3);
+  assert.deepEqual(errors.filter((e) => e.check === 12), []);
 });

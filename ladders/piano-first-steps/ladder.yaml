@@ -3,7 +3,7 @@ name: Piano First Steps
 kind: authored
 size: skill
 status: draft
-version: 1.1.0
+version: 1.1.1
 icon: piano
 summary: >
   A first taste of the piano: the bench set to fit and a rounded hand on
@@ -75,7 +75,7 @@ contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
   - name: Nathan Harmon
-    role: suggested the middle C clef fix on Reading the Grand Staff (issue #955)
+    role: "suggested the middle C clef fix on Reading the Grand Staff (issue #955)"
 related_ladders:
   builds_on: []
   feeds: [piano, music-performance, music-reading]
@@ -203,5 +203,5 @@ sources:
   - title: Piano notes chart
     publisher: PlayableNotes (Nathan Harmon)
     url: https://playablenotes.com/piano-notes-chart
-    used_for: a free chart, listed under rung 3, that the adult can use to check middle C on both staves against one key when preparing the mentor check cards; made by the contributor who suggested the 1.1.0 fix (issue #955); no text used
+    used_for: "a free chart, listed under rung 3, that the adult can use to check middle C on both staves against one key when preparing the mentor check cards; made by the contributor who suggested the 1.1.0 fix (issue #955); no text used"
 license: CC-BY-4.0

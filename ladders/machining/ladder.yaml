@@ -3,7 +3,7 @@ name: Machining and CNC
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: machining
 summary: >
   Cutting metal and other materials into precise parts, safely and to the
@@ -189,7 +189,7 @@ sources:
     publisher: SkillsUSA
     url: https://www.skillsusa.org/
     used_for: rung 60 (strong contest showing, skill only)
-  - title: Child labor provisions for nonagricultural occupations (Fact Sheet #43)
+  - title: "Child labor provisions for nonagricultural occupations (Fact Sheet #43)"
     publisher: U.S. Department of Labor, Wage and Hour Division
     url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
     used_for: youth-labor notes in Safety (manufacturing and power-driven machinery for younger teens; metal-forming, punching and shearing machines; apprentice and student-learner exemptions)

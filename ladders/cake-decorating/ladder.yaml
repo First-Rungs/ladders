@@ -3,7 +3,7 @@ name: Cake Decorating
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: cake-decorating
 summary: >
   Decorating baked cakes and cupcakes well and safely, from frosting cupcakes
@@ -89,7 +89,7 @@ sources:
     publisher: U.S. Food and Drug Administration
     url: https://www.fda.gov/food/buy-store-serve-safe-food/food-allergies-what-you-need-know
     used_for: the major food allergens and reading labels; the allergen card at rung 5 (as on Baking and Pastry 30 and 40)
-  - title: Fact Sheet #58, youth-labor rules for cooking and baking
+  - title: "Fact Sheet #58, youth-labor rules for cooking and baking"
     publisher: U.S. Department of Labor, Wage and Hour Division
     url: https://www.dol.gov/agencies/whd/fact-sheets/58-child-labor-cooking-baking
     used_for: the scope note that this ladder covers home decorating only; bakery work and commercial mixers fall under youth-labor rules (Baking and Pastry rungs 15 and 50)
