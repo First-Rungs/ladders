@@ -245,13 +245,13 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 19-3039.00,"Psychologists, All Other",covered,psychology,direct,,,
 19-3039.02,Neuropsychologists,covered,psychology;counseling-and-social-work,partial,,,
 19-3039.03,Clinical Neuropsychologists,covered,psychology;counseling-and-social-work;medicine,partial,,,
-19-3041.00,Sociologists,planned,psychology,partial,sociology-and-anthropology,,
+19-3041.00,Sociologists,covered,sociology-and-anthropology,direct,,,
 19-3051.00,Urban and Regional Planners,covered,urban-and-regional-planning;civil-engineering;architecture,direct,,,"Land use, transportation and community planning"
-19-3091.00,Anthropologists and Archeologists,covered,archaeology,direct,,,
+19-3091.00,Anthropologists and Archeologists,covered,sociology-and-anthropology;archaeology,direct,,,anthropologists here; archeologists in archaeology
 19-3092.00,Geographers,covered,geography;earth-science-and-geology;data-science,direct,,,
 19-3093.00,Historians,covered,history,direct,,,
 19-3094.00,Political Scientists,covered,civics-and-government;history,direct,,,
-19-3099.00,"Social Scientists and Related Workers, All Other",planned,economics;psychology;history,partial,sociology-and-anthropology,,
+19-3099.00,"Social Scientists and Related Workers, All Other",covered,sociology-and-anthropology;economics;psychology;history,partial,,,catch-all code; social scientists other than those with their own code
 19-3099.01,Transportation Planners,covered,urban-and-regional-planning;civil-engineering;data-science,direct,,,Transportation planning
 19-4012.00,Agricultural Technicians,covered,crop-farming;botany-and-plant-science;livestock-and-ranching,direct,,,
 19-4012.01,Precision Agriculture Technicians,covered,crop-farming;drone-operations;data-science,direct,,,
@@ -263,7 +263,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 19-4044.00,Hydrologic Technicians,covered,earth-science-and-geology;environmental-science,direct,,,
 19-4051.00,Nuclear Technicians,planned,physics,partial,nuclear-engineering,,
 19-4051.02,Nuclear Monitoring Technicians,planned,physics;occupational-safety,partial,nuclear-engineering,,
-19-4061.00,Social Science Research Assistants,planned,psychology;data-science,partial,sociology-and-anthropology,,
+19-4061.00,Social Science Research Assistants,covered,sociology-and-anthropology;psychology;data-science,direct,,,first job at rung 80
 19-4071.00,Forest and Conservation Technicians,covered,forestry;conservation-and-natural-resources,direct,,,
 19-4092.00,Forensic Science Technicians,covered,forensic-science;chemistry;biology,direct,,,
 19-4099.00,"Life, Physical, and Social Science Technicians, All Other",covered,biology;chemistry;physics,direct,,,
@@ -309,14 +309,14 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 25-1052.00,"Chemistry Teachers, Postsecondary",covered,chemistry,direct,,,
 25-1053.00,"Environmental Science Teachers, Postsecondary",covered,environmental-science,direct,,,
 25-1054.00,"Physics Teachers, Postsecondary",covered,physics;astronomy,direct,,,
-25-1061.00,"Anthropology and Archeology Teachers, Postsecondary",planned,archaeology,partial,sociology-and-anthropology,,
+25-1061.00,"Anthropology and Archeology Teachers, Postsecondary",covered,sociology-and-anthropology;archaeology,direct,,,
 25-1062.00,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",planned,,none,cultural-studies,,
 25-1063.00,"Economics Teachers, Postsecondary",covered,economics,direct,,,
 25-1064.00,"Geography Teachers, Postsecondary",covered,geography,direct,,,
 25-1065.00,"Political Science Teachers, Postsecondary",covered,civics-and-government,direct,,,
 25-1066.00,"Psychology Teachers, Postsecondary",covered,psychology,direct,,,
-25-1067.00,"Sociology Teachers, Postsecondary",planned,,none,sociology-and-anthropology,,
-25-1069.00,"Social Sciences Teachers, Postsecondary, All Other",planned,economics;history,partial,sociology-and-anthropology,,
+25-1067.00,"Sociology Teachers, Postsecondary",covered,sociology-and-anthropology,direct,,,
+25-1069.00,"Social Sciences Teachers, Postsecondary, All Other",covered,sociology-and-anthropology;economics;history,partial,,,catch-all code
 25-1071.00,"Health Specialties Teachers, Postsecondary",covered,medicine;nursing;dentistry,direct,,,
 25-1072.00,"Nursing Instructors and Teachers, Postsecondary",covered,nursing,direct,,,
 25-1081.00,"Education Teachers, Postsecondary",covered,teaching,direct,,,

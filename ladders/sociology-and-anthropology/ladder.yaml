@@ -1,0 +1,193 @@
+id: sociology-and-anthropology
+name: Sociology and Anthropology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  The study of how people live together, from noticing the customs of one's own
+  family to designing, carrying out and defending original research on societies
+  and cultures. The learner observes, interviews, surveys, reads data and
+  theory, and writes about people accurately and with their consent.
+why_it_matters: >
+  Schools, hospitals, companies and governments make better decisions when they
+  understand how people actually live. AI tools now transcribe interviews, sort
+  answers and draft surveys in seconds, so the work that matters is asking the
+  right question, earning people's trust in the field, and judging what the
+  evidence shows.
+who_masters:
+  summary: >
+    People who master sociology and anthropology tend to be curious about why
+    others live as they do and slow to decide they already know. They are at
+    ease with people unlike themselves, and careful and honest with what they
+    are told. The work rewards independence and achievement, and these habits
+    are built on the rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 10 the learner finds out why an unfamiliar custom makes sense to the people who keep it, and at rung 40 explains one pattern with three theories.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 70 the learner names an explanation a model cannot rule out, and at rung 90 adapts the fieldwork plan when the field demands it.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: At rung 30 the learner interviews an adult outside the household, and at rung 50 spends several weeks taking part in a community group as a known observer.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 30 the learner reports answers that did not fit the first idea, and at rung 80 holds to the evidence when a client would prefer a different finding.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner writes dated field notes that keep description apart from opinion, and at rung 80 audits machine transcripts and summaries against the recordings.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-3041.00, 19-3091.00, 19-4061.00, 19-3022.00, 25-1061.00, 11-9151.00]
+workforce_entry:
+  rung: 80
+  roles: ["social science research assistant", "program evaluation assistant", "survey research assistant"]
+  basis:
+    method: job-data
+    note: "Rung 80 is the end of a strong bachelor's degree with a finished study, which most research assistant jobs in the social sciences ask for, so a typical first hire starts here. Sociologist and anthropologist posts usually ask for graduate study. Student work on a research team is rung 70."
+    sources:
+      - title: "Social Science Research Assistants (19-4061.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/19-4061.00
+      - title: "Sociologists (19-3041.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/19-3041.00
+scope: >
+  Sociology and cultural (social) anthropology as one field: how groups,
+  institutions and cultures work, and how to study them with people's consent.
+  Five strands run through the rungs: ideas and theory (culture, kinship,
+  institutions, inequality, social change), fieldwork (observation, interviews,
+  participant observation), numbers (surveys, census data, statistical models),
+  ethics (consent, confidentiality, duties to communities) and writing and
+  applied work with partners. Both disciplines are required through rung 60;
+  from rung 70 the learner may lean to one and keeps a working knowledge of the
+  other. On disputed social and political questions the ladder asks for
+  evidence, more than one theory and a fair statement of opposing views, and it
+  takes no side. Of anthropology's other three fields, the ladder asks only for
+  a working overview at rung 60. Archaeology has its own ladder; biological
+  anthropology belongs to Biology and, for human remains in legal cases, to
+  Forensic Science; the study of language as a system is left to a future
+  Linguistics ladder, while how people use language in social life stays here.
+  Neighbouring ladders: Psychology owns the individual mind; Criminal Justice
+  and Corrections owns crime and justice systems; Economics, History, Geography
+  and Civics and Government own their own questions; Statistics owns the
+  mathematics of inference; the Oral History skill ladder owns recorded life
+  stories and their preservation; Counseling and Social Work owns helping people
+  as a practice; Marketing and UX Design own research on customers and products.
+  Beyond 100 (a note, not a rung): doctoral research and a long-term field site
+  of one's own; certification as a sociological practitioner by the Association
+  for Applied and Clinical Sociology, which asks for a graduate degree and
+  documented practice; and leading a research institute or a national survey.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [oral-history, statistics-basics]
+  feeds: [public-administration, urban-and-regional-planning, gerontology, ux-design]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: "Regeneron ISEF-affiliated fair award, Behavioral and Social Sciences category"
+    issuer: "Society for Science"
+    rung: 50
+    url: https://www.societyforscience.org/isef/categories-and-subcategories/
+    note: "The same rung Psychology and the science ladders give an affiliated fair award in their categories. Studies with people follow the Society for Science human participants rules. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "IB Diploma Programme Social and Cultural Anthropology, higher level, score of 6 or 7"
+    issuer: "International Baccalaureate"
+    rung: 60
+    url: https://www.ibo.org/programmes/diploma-programme/curriculum/individuals-and-societies/social-and-cultural-anthropology/
+    note: "A comparative course on human cultures and societies, offered at standard and higher level (the course page was read; the subject guide was not). Placed with the IB higher-level Literature score on the Literature ladder. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "CLEP Introductory Sociology, credit-granting score"
+    issuer: "College Board"
+    rung: 60
+    url: https://clep.collegeboard.org/clep-exams/introductory-sociology
+    note: "Covers a one-semester introductory college course (institutions, social patterns, processes, stratification and the sociological perspective). It shows the sociology knowledge of this rung, not the methods or the anthropology. The College Board offers no AP course in sociology or anthropology. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Human subjects research training"
+    issuer: "CITI Program"
+    rung: 60
+    url: https://about.citiprogram.org/series/human-subjects-research-hsr/
+    note: "Training in research with people, placed at the same rung as on Neuroscience and finished before the fieldwork of rung 70. It records training, not fieldwork skill. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Regeneron ISEF finalist, Behavioral and Social Sciences category"
+    issuer: "Society for Science"
+    rung: 70
+    url: https://www.societyforscience.org/isef/categories-and-subcategories/
+    note: "The same rung Psychology and the science ladders give an ISEF finalist. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Bachelor's degree in sociology or anthropology, with a thesis or capstone project (judged against the QAA subject benchmark statements)"
+    issuer: "Accredited universities"
+    rung: 80
+    url: https://www.qaa.ac.uk/the-quality-code/subject-benchmark-statements/subject-benchmark-statement--sociology
+    note: "The UK benchmark statements for Sociology (2026) and Anthropology (2024) describe what a graduate can do, including planning and completing an independent project. Matches the bachelor's at 80 on Psychology, Geography and History. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Master's degree in applied anthropology (example outcomes, San José State University)"
+    issuer: "Accredited universities"
+    rung: 100
+    url: https://www.sjsu.edu/anthropology/MADegree/Learningobjectives.php
+    note: "One worked example: research methods for clients and partners, models of applied work, ethics, project management and communication. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Master's degree in sociology (example outcomes, University of Colorado Denver)"
+    issuer: "Accredited universities"
+    rung: 100
+    url: https://clas.ucdenver.edu/sociology/sociology-ma-learning-outcomes
+    note: "One worked example: quantitative and qualitative analysis, theory, a comprehensive paper and work on problems in the community. Proposal until a maintainer confirms. Readiness, not requirement."
+sources:
+  - title: "MA in Applied Anthropology, learning objectives"
+    publisher: "San José State University, Department of Anthropology"
+    url: https://www.sjsu.edu/anthropology/MADegree/Learningobjectives.php
+    used_for: "rungs 90 and 100 (research for clients and partners, ethics, project management, communication); cited, never copied"
+  - title: "Graduate Handbook 2025, MA and MS in Applied Anthropology"
+    publisher: "University of North Texas, Department of Anthropology"
+    url: https://class.unt.edu/anthropology/graduate/graduatehandbook_2025.pdf
+    used_for: "rungs 90 and 100 (a thesis or practicum for a client or community partner, with a proposal and ethics review); cited, never copied"
+  - title: "MA in Sociology, learning outcomes"
+    publisher: "University of Colorado Denver, Department of Sociology"
+    url: https://clas.ucdenver.edu/sociology/sociology-ma-learning-outcomes
+    used_for: "rung 100 (theory, quantitative and qualitative analysis, a comprehensive paper); cited, never copied"
+  - title: "Program learning outcomes, School of Arts and Sciences (Anthropology MA)"
+    publisher: "Hunter College, City University of New York"
+    url: https://www.hunter.cuny.edu/office-of-assessment/learning-outcomes-by-program/school-of-arts-and-sciences/
+    used_for: "rungs 60 and 100 (the four fields, a specialism, original research); cited, never copied"
+  - title: "Subject Benchmark Statement: Sociology (2026)"
+    publisher: "Quality Assurance Agency for Higher Education (UK)"
+    url: https://www.qaa.ac.uk/the-quality-code/subject-benchmark-statements/subject-benchmark-statement--sociology
+    used_for: "rungs 80 to 100 (what a bachelor's and a master's graduate can do; working with generative AI); cited, never copied"
+  - title: "Subject Benchmark Statement: Anthropology (2024)"
+    publisher: "Quality Assurance Agency for Higher Education (UK)"
+    url: https://www.qaa.ac.uk/the-quality-code/subject-benchmark-statements/subject-benchmark-statement-anthropology
+    used_for: "rungs 60 to 100 (the breadth of anthropology, the uses and limits of cultural relativism, the independent project, master's study); cited, never copied"
+  - title: "National Standards for High School Sociology"
+    publisher: "American Sociological Association"
+    url: https://www.asanet.org/wp-content/uploads/savvy/ASA%20HS%20Standards%20(Final).pdf
+    used_for: "rungs 30 and 40 (perspective and methods, social structure, social relationships, stratification); cited, never copied"
+  - title: "Principles of Professional Responsibility"
+    publisher: "American Anthropological Association"
+    url: https://americananthro.org/about/anthropological-ethics
+    used_for: "the ethics strand from rung 30 to 100; cited, never copied"
+  - title: "Code of Ethics"
+    publisher: "American Sociological Association"
+    url: https://www.asanet.org/about/ethics/
+    used_for: "named as a way to learn at rung 70; the overview page was checked, not the full code; cited, never copied"
+  - title: "Statement of Ethics and Professional Responsibilities"
+    publisher: "Society for Applied Anthropology"
+    url: https://appliedanthro.org/annual-meeting/information-logistics/meeting-instructions/statement-of-ethics-professional-responsibilities/
+    used_for: "rungs 80 to 100 (duties to the people studied, to communities and to sponsors; the limits of confidentiality); cited, never copied"
+  - title: "Human participants rules"
+    publisher: "Society for Science (Regeneron ISEF)"
+    url: https://www.societyforscience.org/isef/international-rules/human-participants/
+    used_for: "the rule source behind the reused Safety Gate at rungs 30 and 50; cited, never copied"
+  - title: "CLEP Introductory Sociology"
+    publisher: "College Board"
+    url: https://clep.collegeboard.org/clep-exams/introductory-sociology
+    used_for: "the content of a first college course at rung 60; cited, never copied"
+  - title: "Become Certified"
+    publisher: "Association for Applied and Clinical Sociology"
+    url: https://www.aacsnet.net/become-certified/
+    used_for: "the Beyond 100 note; cited, never copied"
+  - title: "Social Science Research Assistants; Sociologists; Anthropologists and Archeologists"
+    publisher: "O*NET OnLine (U.S. Department of Labor)"
+    url: https://www.onetonline.org/link/summary/19-4061.00
+    used_for: "first job at rung 80; cited, never copied"
+license: CC-BY-4.0
