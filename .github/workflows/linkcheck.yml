@@ -16,16 +16,12 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
+      # Exit code 1 means dead or insecure links were found (reported in the issue below), so it does not fail the run;
+      # with no report.json the check itself broke, and the next step fails the run.
       - name: npm run linkcheck
-        id: links
-        run: npm run linkcheck 2>&1 | tee linkcheck.txt
-        shell: bash -o pipefail {0}
-      - name: Open an issue when links break
-        if: failure() && steps.links.outcome == 'failure'
+        run: npm run linkcheck -- --report=report.json || true
+      # One open issue, rewritten each night and closed when nothing is broken (tools/linkcheck-issue.mjs).
+      - name: Update the broken-links issue
+        run: node tools/linkcheck-issue.mjs report.json
         env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh issue create --title "Broken links found by the nightly link check" \
-            --label "broken-link" \
-            --body "$(printf 'The nightly link check found links that no longer resolve.\n\n```\n'; tail -c 60000 linkcheck.txt; printf '\n```\n')" \
-          || gh issue create --title "Broken links found by the nightly link check" --body-file linkcheck.txt
+          GITHUB_TOKEN: ${{ github.token }}
