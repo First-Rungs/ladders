@@ -45,7 +45,7 @@ Everything starts as **draft**, moves to **under review**, and becomes **expert-
 | `ladders/` | The ladders. One folder per ladder. See [ladders/README.md](ladders/README.md). |
 | `schema/` | JSON Schemas for `ladder.yaml`, rung files, and Mentor Check requests and records. |
 | `templates/` | Copyable starting points for a field, skill or reference ladder. |
-| `tools/` | The automatic checks (`npm run check`) and the link check (`npm run linkcheck`). |
+| `tools/` | The automatic checks (`npm run check`) and the link check (`npm run linkcheck`), which runs nightly and keeps one open issue listing the dead links. |
 | `tests/` | Tests proving each check works (`npm test`). |
 | `docs/` | The [feed guide](docs/FEED.md), the [Mentor Checks spec](docs/MENTOR-CHECKS.md) with signed examples and quickstart code, and plans. |
 
