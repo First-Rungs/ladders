@@ -1,0 +1,262 @@
+id: surveying
+name: Surveying
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: surveying
+summary: >
+  Measuring the land and the sea floor and proving where things are, from
+  mapping a yard with a tape, through leveling, traverses and work on a survey
+  crew, to designing, proving and defending a complete survey of a boundary, a
+  building site, a region or a seabed.
+why_it_matters: >
+  Every property line, road, bridge, map and flood level rests on someone's
+  measurements and on their judgment of old evidence. Robotic instruments,
+  drones and AI now collect and draw much of the data, so the surveyors who
+  climb are the ones who can design the control, find the error, weigh the
+  evidence and say honestly how sure they are.
+who_masters:
+  summary: >
+    People who master surveying tend to be exact, patient with old records and
+    curious about why two answers disagree. They check for danger and for
+    blunders before they act, and they report what they find even when nobody
+    wanted it. The work mixes outdoor measurement with orderly records and
+    rewards independence and achievement. These habits are built on the rungs,
+    not given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 10 the learner measures every side twice, at rung 40 finds a swapped digit from the way a traverse closes, and at rung 80 audits machine-made drawings against the field notes."
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 30 the learner reads a deed call by call, at rung 80 traces a parcel through its records before the field work, and at rung 90 reasons through evidence that conflicts."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "From rung 10 the learner leaves a wrong number where it can be seen, at rung 60 stops a job to report their own mistake, and at rung 100 corrects the record in writing."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 60 the learner checks against known marks before, during and after the work, and at rung 80 halts a crew in unsafe conditions while a deadline passes."
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 70 the learner tests a drone or laser model against marks kept out of it, and at rung 90 proves a new tool and writes down when not to use it."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-1022.00, 17-3031.00, 17-1021.00, 17-3022.00, 15-1299.02, 19-2099.01]
+workforce_entry:
+  rung: 50
+  roles: ["survey technician", "rod person", "survey crew assistant"]
+  basis:
+    method: job-data
+    note: "Rung 50 holds what an entry-level crew member brings: instrument basics, layout from a plan, careful notes and an entry-level technician certificate that asks for no experience. O*NET shows a high school diploma as the most common requirement for new survey technicians, with training on the job. Running the instrument on the crew is rung 60, and a surveyor in training with a degree is rung 70."
+    sources:
+      - title: "Surveying and Mapping Technicians (17-3031.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/17-3031.00
+      - title: "Certified Survey Technician Level I, certification details"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/certinfo/7695-A
+scope: >
+  Surveying as one field: land and boundary surveying, control and geodetic
+  surveying, topographic surveying, and construction and engineering surveying,
+  with hydrographic surveying and mine surveying as branches from rung 70. The
+  tools are the tape, level, total station, satellite receiver, laser scanner,
+  drone photogrammetry and, at sea, sonar. Four strands run through the rungs:
+  measuring and checking, computing and error, evidence and law, and field
+  safety and respect for other people's land. All learners meet every strand
+  through rung 80; from rung 90 the learner works in one specialty.
+
+  Two rules hold at every rung. Only a licensed surveyor determines where a
+  boundary lies, and practice work is never presented as a boundary
+  determination. Survey marks are never moved or disturbed; in the United
+  States it is a federal crime to do so willfully to the marks of a government
+  survey.
+
+  Neighbors: finding the way with a map belongs to Map and Compass, and drawing
+  maps for readers to Map Making; spatial analysis, cartography and map
+  databases to GIS and Mapping and to Geography; the design of structures,
+  roads and sites to Civil Engineering; mine planning to Mining Engineering;
+  drafting as a trade to CAD and Drafting; flying drones to Drone Operations;
+  valuing property and quantity surveying to Real Estate and Construction
+  Management.
+
+  Safety: rung 10 uses the Civil Engineering rung 25 gate for measuring
+  outdoors; a gate for practice with survey instruments starts at rung 20 and a
+  gate for work on a survey crew at rung 60.
+
+  Placement: surveying is a licensed field. First Rungs places the base license
+  around 70 to 80 in licensed fields (ruling of 4 Dec 2026). The credential a
+  graduate can hold is surveyor in training (surveyor intern), after a
+  surveying degree and the Fundamentals of Surveying exam, so that sits at 70,
+  as engineer in training does on Civil Engineering and Mining Engineering. 100
+  is master's depth in surveying or geomatics together with the practice to
+  prepare a complete survey that a licensed surveyor can review and seal.
+  Beyond 100 (a note, not a rung): the Professional Surveyor license, also
+  called Professional Land Surveyor (the NCEES exam is meant for surveyors with
+  at least four years of experience, and the NCEES model law still asks for
+  three years after a master's degree); chartered status through RICS or the
+  Chartered Institution of Civil Engineering Surveyors; a doctorate; expert
+  testimony in one's own name; and leading a national geodetic or charting
+  program. Licensing rules differ by state and country.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [map-and-compass, map-making, mathematics, civil-engineering]
+  feeds: [construction-management, mining-engineering]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: "Surveying merit badge"
+    issuer: "Scouting America"
+    rung: 30
+    url: https://www.scouting.org/merit-badges/surveying/
+    note: "Covers instrument set-up, leveling, a drawn map and property deeds, which touch the skills of rungs 20 and 30 here. The can-dos are First Rungs' own and go further on checking readings, so the badge supports them and does not stand in for them. Civil Engineering places it at 25, between its tape-and-compass site plan and its first design project; this ladder has no rung 25. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Trig-Star contest, entered and completed"
+    issuer: "National Society of Professional Surveyors and state surveyors' societies"
+    rung: 40
+    url: https://www.californiasurveyors.org/trig-star
+    note: "A contest in practical trigonometry for high school students; local surveyors run it. It shows the trigonometry of this rung, not the field work. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Certified Survey Technician, Level I"
+    issuer: "National Society of Professional Surveyors"
+    rung: 50
+    url: https://www.nsps.us.com/page/FAQs
+    note: "The entry level of a four-level technician program; no experience is asked for. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Certified Survey Technician, Level II"
+    issuer: "National Society of Professional Surveyors"
+    rung: 60
+    url: https://www.nsps.us.com/page/FAQs
+    note: "Asks for at least a year and a half of experience. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Registered Apprenticeship, surveyor assistant, instrument (RAPIDS 0551)"
+    issuer: "U.S. Department of Labor and its registered program sponsors"
+    rung: 60
+    url: https://www.onetonline.org/link/summary/17-3031.00
+    note: "Completion marks a working instrument operator. O*NET lists the title as approved for Registered Apprenticeship; its length was not confirmed. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Associate degree in surveying or geomatics (ABET-accredited)"
+    issuer: "Accredited colleges (accreditation by ABET)"
+    rung: 60
+    url: https://www.abet.org/wp-content/uploads/2024/11/2025-2026_ANSAC_Criteria.pdf
+    note: "The ABET criteria for associate programs cover modern equipment, error detection and a basic knowledge of land ownership. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Vermessungstechniker (surveying technician), final apprenticeship examination"
+    issuer: "Competent bodies under Germany's vocational training law"
+    rung: 60
+    url: https://www.gesetze-im-internet.de/geoitausbv/BJNR069400010.html
+    note: "A three-year apprenticeship with a surveying or a mine surveying specialism. A strong graduate may stand nearer 70. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Bachelor's degree in surveying, geomatics or surveying engineering (ABET-accredited)"
+    issuer: "Accredited universities (accreditation by ABET; lead society NSPS)"
+    rung: 70
+    url: https://www.abet.org/wp-content/uploads/2024/11/2025-2026_ANSAC_Criteria.pdf
+    note: "The same rung as the accredited degree on Civil Engineering and Mining Engineering. Programs may hold engineering, engineering technology or applied science accreditation. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Fundamentals of Surveying (FS) exam, the step to surveyor in training"
+    issuer: "NCEES"
+    rung: 70
+    url: https://ncees.org/exams/fs-exam/
+    note: "Meant for recent graduates and students close to finishing an accredited surveying degree; the first step toward the professional license, which sits beyond 100. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Category B hydrographic surveying program (IHO S-5B)"
+    issuer: "Programs recognized under the International Hydrographic Organization's standards"
+    rung: 70
+    url: https://iho.int/en/s-5-and-s-8-standards
+    note: "For the hydrographic branch: competence taught at a practical level, with a final field project. The IHO says a program alone does not give competence, which also needs experience. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Certified Survey Technician, Level III"
+    issuer: "National Society of Professional Surveyors"
+    rung: 80
+    url: https://www.nsps.us.com/page/FAQs
+    note: "Asks for at least three and a half years of experience; offered in boundary, construction and computer operation. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Registered Apprenticeship, chief of party (RAPIDS 0053)"
+    issuer: "U.S. Department of Labor and its registered program sponsors"
+    rung: 80
+    url: https://www.onetonline.org/link/summary/17-3031.00
+    note: "O*NET lists the title as approved for Registered Apprenticeship; its length was not confirmed. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Certified Survey Technician, Level IV"
+    issuer: "National Society of Professional Surveyors"
+    rung: 90
+    url: https://www.nsps.us.com/page/FAQs
+    note: "Asks for Level III and at least five and a half years of experience. It shows the management side of this rung; it is a technician certificate and not a license. Proposal until the issuer or a maintainer confirms. Readiness, not requirement."
+  - credential: "Category A hydrographic surveying program (IHO S-5A)"
+    issuer: "Programs recognized under the International Hydrographic Organization's standards (example, University of New Hampshire)"
+    rung: 90
+    url: https://iho.int/en/s-5-and-s-8-standards
+    note: "For the hydrographic branch: competence taught from underlying principles, with a complex field project of at least four weeks. Proposal until a maintainer confirms. Readiness, not requirement."
+  - credential: "Master's degree in geomatics, surveying engineering or geodesy (example, geomatics study in Purdue University's civil engineering master's)"
+    issuer: "Accredited universities"
+    rung: 100
+    url: https://engineering.purdue.edu/CCE/Academics/Graduate/Current/Handbook/Appendix-D-Geomatics
+    note: "One worked example: thirty credit hours with or without a thesis, and an oral exam before a committee. The degree shows the knowledge of this rung; the can-dos also ask for a complete survey prepared for a licensed surveyor. Proposal until a maintainer confirms. Readiness, not requirement."
+sources:
+  - title: "Handbook, Appendix D, Geomatics"
+    publisher: "Purdue University, Lyles School of Civil and Construction Engineering"
+    url: https://engineering.purdue.edu/CCE/Academics/Graduate/Current/Handbook/Appendix-D-Geomatics
+    used_for: "defining rung 100 (thesis and non-thesis master's, oral defense); cited, never copied"
+  - title: "Graduate program brochure, Geodesy and Geomatics Engineering"
+    publisher: "University of New Brunswick"
+    url: https://gge.ext.unb.ca/Study/Graduate/Brochure.pdf
+    used_for: "rungs 90 and 100 (the research fields of a geomatics master's); cited, never copied"
+  - title: "Model Law (August 2025)"
+    publisher: "NCEES"
+    url: https://ncees.org/wp-content/uploads/2025/09/Model-Law_August-2025_web.pdf
+    used_for: "what the practice of surveying covers, the surveyor intern step at 70 and the license beyond 100; cited, never copied"
+  - title: "FS exam"
+    publisher: "NCEES"
+    url: https://ncees.org/exams/fs-exam/
+    used_for: "rung 70; cited, never copied"
+  - title: "PS exam"
+    publisher: "NCEES"
+    url: https://ncees.org/exams/ps-exam/
+    used_for: "the Beyond 100 note; cited, never copied"
+  - title: "Criteria for Accrediting Applied and Natural Science Programs, 2025-2026 (surveying and geomatics program criteria)"
+    publisher: "ABET"
+    url: https://www.abet.org/wp-content/uploads/2024/11/2025-2026_ANSAC_Criteria.pdf
+    used_for: "rungs 60 and 70 (associate and bachelor's curriculum areas); cited, never copied"
+  - title: "Pathway guide, Geospatial surveying (December 2025)"
+    publisher: "RICS"
+    url: https://www.rics.org/content/dam/ricsglobal/documents/join-rics/Geospatial-surveying_December-2025.pdf
+    used_for: "rungs 80 to 100 and the Beyond 100 note (the spread of specialties and the step from doing to advising); cited, never copied"
+  - title: "S-5A, Standards of Competence for Category A Hydrographic Surveyors (edition 2.0.0)"
+    publisher: "International Hydrographic Organization"
+    url: https://iho.int/uploads/user/pubs/standards/s-5/S-5A_Ed%202.0.0_FINAL.pdf
+    used_for: "the hydrographic branch at rung 90; cited, never copied"
+  - title: "S-5B, Standards of Competence for Category B Hydrographic Surveyors (edition 2.0.0)"
+    publisher: "International Hydrographic Organization"
+    url: https://iho.int/uploads/user/pubs/standards/s-5/S-5B_ED%202.0.0_FINAL.pdf
+    used_for: "the hydrographic branch at rung 70; cited, never copied"
+  - title: "2026 Minimum Standard Detail Requirements for ALTA/NSPS Land Title Surveys"
+    publisher: "American Land Title Association and National Society of Professional Surveyors"
+    url: https://oklahoma.gov/content/dam/ok/en/pes/documents/publications/2026_OFFICIAL_FINAL_PDF_ALTA.pdf
+    used_for: "rungs 80 to 100 (evidence, records and measurement uncertainty treated as separate questions); cited, never copied"
+  - title: "Certified Survey Technician, frequently asked questions"
+    publisher: "National Society of Professional Surveyors"
+    url: https://www.nsps.us.com/page/FAQs
+    used_for: "rungs 50, 60, 80 and 90; cited, never copied"
+  - title: "Verordnung über die Berufsausbildung in der Geoinformationstechnologie"
+    publisher: "German Federal Ministry of Justice (gesetze-im-internet.de)"
+    url: https://www.gesetze-im-internet.de/geoitausbv/BJNR069400010.html
+    used_for: "rung 60 (the three-year surveying technician apprenticeship); cited, never copied"
+  - title: "Surveyors (17-1022.00)"
+    publisher: "O*NET OnLine (U.S. Department of Labor)"
+    url: https://www.onetonline.org/link/summary/17-1022.00
+    used_for: "rungs 70 to 100 (records research, boundary evidence, control, reports, training of helpers); cited, never copied"
+  - title: "Surveying and Mapping Technicians (17-3031.00)"
+    publisher: "O*NET OnLine (U.S. Department of Labor)"
+    url: https://www.onetonline.org/link/summary/17-3031.00
+    used_for: "rungs 50 to 80 and the first job; cited, never copied"
+  - title: "Survey marks destroyed or removed, 18 U.S. Code 1858"
+    publisher: "Legal Information Institute, Cornell Law School"
+    url: https://www.law.cornell.edu/uscode/text/18/1858
+    used_for: "the rule at every rung that survey marks are left as found; cited, never copied"
+  - title: "Survey Mark Recovery"
+    publisher: "NOAA National Geodetic Survey"
+    url: https://geodesy.noaa.gov/surveys/mark-recovery/
+    used_for: "rung 40 (finding a public mark and comparing it with its record); cited, never copied"
+  - title: "Surveying merit badge"
+    publisher: "Scouting America"
+    url: https://www.scouting.org/merit-badges/surveying/
+    used_for: "placing rungs 20 and 30; cited, never copied"
+  - title: "Three-way tie marks 2026 Trig-Star contest"
+    publisher: "University of Florida IFAS, School of Forest, Fisheries, and Geomatics Sciences"
+    url: https://blogs.ifas.ufl.edu/ffgs/2026/06/04/three-way-tie-marks-2026-trig-star-contest/
+    used_for: "placing Trig-Star at rung 40; cited, never copied"
+license: CC-BY-4.0

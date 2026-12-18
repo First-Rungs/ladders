@@ -1,5 +1,9 @@
 # Changelog — Map and Compass
 
+## 1.0.2 — 18 Dec 2026
+
+- Lists Surveying (`surveying`) in `feeds`. No can-do changed.
+
 ## 1.0.1 — 4 Dec 2026
 - Voice: formal wording (no change in meaning).
 
