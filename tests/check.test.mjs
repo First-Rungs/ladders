@@ -7,7 +7,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import YAML from 'yaml';
-import { runChecks, voiceProblems, checkVoiceFiles, cutOffValues } from '../tools/check.mjs';
+import { runChecks, voiceProblems, checkVoiceFiles, cutOffValues, checkCommunityYaml } from '../tools/check.mjs';
 import { mkTmp } from './tmpdir.mjs';
 
 const FIX = path.join(path.dirname(fileURLToPath(import.meta.url)), 'fixtures');
@@ -356,9 +356,53 @@ test('check 12 reads YAML exactly: what is cut off, and what is not', () => {
     assert.deepEqual(lines(bad), [1], `should flag: ${JSON.stringify(bad)}`);
   }
   assert.deepEqual(lines('a: one\r\n# note\r\nb: >\r\n  x #1\r\n  y\r\nc: two\r\n  lines #3\r\n'), [7]);
-  for (const ok of ['a: "Book #1"', "a: 'Book #1'", 'a: "Book #1"   # note', 'a: >\n  Book #1\n  and #2\nb: x', 'a: |-\n  Book #1\n# note', '# Book #1\na: x', 'a: x\n  # Book #1\nb: y', 'a: C#1 and https://example.org/p#x', 'a:   # note\n  b: x', 'a: x   # note', 'a: []  # note']) {
+  for (const ok of ['a: "Book #1"', "a: 'Book #1'", 'a: "Book #1"   # note', 'a: >\n  Book #1\n  and #2\nb: x', 'a: |-\n  Book #1\n# note', '# Book #1\na: x', 'a: C#1 and https://example.org/p#x', 'a:   # note\n  b: x', 'a: x   # note', 'a: []  # note']) {
     assert.deepEqual(lines(ok), [], `should pass: ${JSON.stringify(ok)}`);
   }
+});
+
+test('check 12 flags a "#" line under an unquoted value, which YAML drops', () => {
+  const lines = (t) => cutOffValues(t).map((c) => c.line);
+  for (const [bad, at] of [
+    ['a: x\n  # Book #1\nb: y', [2]],
+    ['a: Book\n  two\n  #3 of 4\n', [3]],
+    ['a: Book\r\n  #3\r\nb: x\r\n', [2]],
+    ['a: Book\n\n  #3\n', [3]],
+    ['a: Book\n  #3\n  #4\n', [2, 3]],
+    ['a:\n  Book\n #3\n', [3]],
+    ['a:\n  Book\n  #3\n', [3]],
+    ['a:\n  - Book\n    #3\n', [3]],
+    ['a:\n  - Book\n   #3\n', [3]],
+    ['a:\n  - b: Book\n      #3\n', [3]],
+    ['a:\r\n  -\r\n    Book\r\n   #3\r\n', [4]],
+    ['a:\n  - \n    Book\n   #3\n', [4]],
+    ['a:\n  - # note\n    Book\n   #3\n', [4]],
+    ['a:\n  # note\n    Book\n #3\n', [4]],
+  ]) {
+    assert.deepEqual(lines(bad), at, `should flag: ${JSON.stringify(bad)}`);
+  }
+  assert.equal(cutOffValues('a: Book\n  #3 of 4\n', 10)[0].line, 11);
+  for (const ok of [
+    'a: x\n# note\nb: y', 'a:\n  b: x\n  # note\n  c: y', 'a:\n  b: x\n# note\nc: y',
+    'a:\n  - x\n  # note\n  - y', 'a:\n  - b: x\n    # note\n    c: y', 'a:\n  - b: x\n  # note\n  - b: y',
+    'a: "x\n  #3"\nb: y', 'a: "x"\n  # note\nb: y', 'a: >\n  x\n  #3\nb: y', 'a:\n  # note\n  b: x', 'a: [x, y]\n# note',
+    'a:\n  - x\n  - "y"\n    # note', 'a: >\n# note\nb: y', 'a:\n  b: |\n  # note\n  c: y',
+  ]) {
+    assert.deepEqual(lines(ok), [], `should pass: ${JSON.stringify(ok)}`);
+  }
+});
+
+test('check 12 covers community/*.yaml', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fr-community-'));
+  assert.deepEqual(checkCommunityYaml(dir), []);
+  fs.mkdirSync(path.join(dir, 'community'));
+  fs.writeFileSync(path.join(dir, 'community/contributors.yaml'), 'contributors:\n  - name: A\n    note: from issue #955\n');
+  fs.writeFileSync(path.join(dir, 'community/apps.yaml'), 'apps:\n  - name: "A #1"\n');
+  const errs = checkCommunityYaml(dir);
+  assert.equal(errs.length, 1);
+  assert.equal(errs[0].file, path.join('community', 'contributors.yaml:3'));
+  assert.equal(errs[0].check, 12);
+  assert.deepEqual(checkCommunityYaml(), []);
 });
 
 test('check 12 passes the hints in templates/, so a copied template still works', () => {

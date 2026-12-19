@@ -128,7 +128,7 @@ ways_to_learn:                 # 3+ distinct kinds
 7. Required body headings present: Summary, What it looks like, Evidence, Not yet.
 8. Reference ladders have external_standard and no can_dos.
 
-Checks 9 (voice), 10 (who masters) and 11 (first job) are described where they apply above. Check 12: no unquoted value in ladder.yaml or rung front matter is followed on its line by " #", because YAML drops the rest as a comment; quote the value (`title: "Fact Sheet #58"`). The templates' hints (two or more spaces, "#", a space) pass.
+Checks 9 (voice), 10 (who masters) and 11 (first job) are described where they apply above. Check 12: no unquoted value in ladder.yaml or rung front matter is followed on its line by " #", or runs on to a line that starts with "#", because YAML drops that text as a comment; quote the value (`title: "Fact Sheet #58"`). A real comment under a value lines up with its key or list dash. The check also reads community/*.yaml. The templates' hints (two or more spaces, "#", a space) pass.
 
 ### Parent questionnaire
 - Every new field ladder adds a row to `catalog/field-interests.csv`: a three-letter Holland code from the interest profiles of the occupations it leads to, and six O*NET-SOC careers, each with its title in `catalog/careers.csv`. See docs/QUESTIONNAIRE.md. A field without a row is left out of the questionnaire's matches.
