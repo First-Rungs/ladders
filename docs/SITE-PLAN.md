@@ -1,12 +1,12 @@
 # Site plan: firstrungs.org
 
-> **Ruled 4 Dec 2026:** the site uses the custom static build in `site/build.mjs` (not Astro), deployed by Vercel from main. This page was first written as a plan for an Astro site on Cloudflare Pages; it now records what is built (status as of 17 Dec 2026). Changes still go through a pull request and Independent Review.
+> **Ruled 4 Dec 2026:** the site uses the custom static build in `site/build.mjs` (not Astro), deployed by Vercel from main. This page was first written as a plan for an Astro site on Cloudflare Pages; it now records what is built (status as of 19 Dec 2026). Changes still go through a pull request and Independent Review.
 
 ## Stack (as built)
 
 - **`site/build.mjs`**, a custom static build with no framework. It reads `ladders/*/ladder.yaml` and `ladders/*/rungs/*.md` straight from this repository (validated by `npm run check` against the JSON Schemas in `schema/`) and writes `site/dist/`. No database.
 - **Vercel** hosts it at `firstrungs.org` (`vercel.json`: clean URLs, trailing slashes, headers, redirects). Every merge to `main` deploys; every pull request gets a preview link.
-- Plain HTML and CSS first, very little JavaScript. Fast on a cheap phone. Accessible (WCAG 2.2 AA, `tools/a11y.mjs` in CI). Printable mentor guides. No page wider than a 375 px phone (`tools/page-width.mjs` in CI).
+- Plain HTML and CSS first, very little JavaScript. Fast on a cheap phone. One shared stylesheet, `/css/site.css`, is downloaded once and kept by the browser instead of being repeated in every page, and `tools/page-weight.mjs` (CI) holds each page to a size limit. Accessible (WCAG 2.2 AA, `tools/a11y.mjs` in CI). Printable mentor guides. No page wider than a 375 px phone (`tools/page-width.mjs` in CI).
 - Its own look, words and accounts (brand/DESIGN-RULES.md), separate from any maintainer's brand.
 
 ## Pages
@@ -24,7 +24,7 @@
 | `/mentors`, `/parents`, `/programs` | How each audience uses ladders, with where to start | Live |
 | `/governance`, `/maintainers`, `/reviewers` | Review rules and the people who keep the ladders | Live |
 | `/developers` | Build First Rungs into an app: feed, schemas, IDs, versioning, client | Live |
-| `/ladders.json` | Redirects to the feed index, `/feed/v1/index.json` (every ladder; per-ladder files under `/feed/v1/ladders/`). `vercel.json` also gives `/ladders.json` the feed's `Access-Control-Allow-Origin: *`, so a browser app can follow the redirect (to confirm on the live site after deploy) | Live (redirect) |
+| `/ladders.json` | Redirects to the feed index, `/feed/v1/index.json` (every ladder; per-ladder files under `/feed/v1/ladders/`). `vercel.json` sets `Access-Control-Allow-Origin: *` on `/ladders.json` too, but Vercel does not send it on the redirect (checked live, 19 Dec 2026), so a browser app on another site must fetch `/feed/v1/index.json` directly | Live (redirect) |
 | `/about` | Why First Rungs exists; founding maintainer credit; supporters | Live |
 | `/sponsors` | Redirects to "Back First Rungs" on `/adopt/` (`/adopt/#back`): backers and sponsors are credited and disclosed, never given a say in content. A page of its own waits until First Rungs has a legal home that can take sponsorship | Live (redirect) |
 | `/news` | Short updates from `docs/news/`, with an Atom feed | Live |
