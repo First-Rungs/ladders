@@ -40,8 +40,8 @@ ways_to_learn:
   url: https://www.clas.co.uk/certificate-of-calligraphy/
   sponsor: false
 - kind: program
-  title: Ladder of Progress, assessments from beginner to Fellow (Calligraphy and Lettering Arts Society)
-  url: https://www.clas.co.uk/ladder-of-progress/
+  title: National Diploma in Calligraphy, three levels of assessed work for members (Calligraphy and Lettering Arts Society)
+  url: https://www.clas.co.uk/national-diploma-in-calligraphy/
   sponsor: false
 - kind: book
   title: Butterick's Practical Typography (Matthew Butterick, free online book)

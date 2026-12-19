@@ -3,7 +3,7 @@ name: Telecommunications and Low-Voltage Systems
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: telecommunications
 summary: >
   Installing, testing and designing the cabling and low-voltage systems that
@@ -161,7 +161,7 @@ credential_crosswalk:
   - credential: Certified Technology Specialist (CTS)
     issuer: AVIXA
     rung: 70
-    url: https://www.avixa.org/cts-certification
+    url: https://www.avixa.org/training-certification/certification
     note: The general audiovisual credential; CTS-I sits at 80 and CTS-D at 100. Proposal until the issuer or a maintainer confirms.
   - credential: Certified Fiber Optic Specialist in Testing or Splicing
     issuer: The Fiber Optic Association
@@ -176,7 +176,7 @@ credential_crosswalk:
   - credential: CTS-I (installation)
     issuer: AVIXA
     rung: 80
-    url: https://www.avixa.org/cts-certification
+    url: https://www.avixa.org/training-certification/certification
     note: About this rung. Proposal until the issuer or a maintainer confirms.
   - credential: BICSI Technician
     issuer: BICSI
@@ -196,7 +196,7 @@ credential_crosswalk:
   - credential: CTS-D (design)
     issuer: AVIXA
     rung: 100
-    url: https://www.avixa.org/cts-certification
+    url: https://www.avixa.org/training-certification/certification
     note: About this rung. Proposal until the issuer or a maintainer confirms.
 sources:
   - title: Security and Fire Alarm Systems Installers 49-2098.00
@@ -227,9 +227,9 @@ sources:
     publisher: National Institute for Certification in Engineering Technologies (NICET)
     url: https://www.nicet.org/certification-programs/electrical-and-mechanical-systems/fire-alarm-systems/certification-requirements/
     used_for: experience, exams and verified tasks for Levels I to IV (rungs 60, 70, 100 and beyond)
-  - title: CTS certification
+  - title: Certification Overview
     publisher: AVIXA
-    url: https://www.avixa.org/cts-certification
+    url: https://www.avixa.org/training-certification/certification
     used_for: audiovisual strand (CTS at 70, CTS-I at 80, CTS-D at 100)
   - title: Certified Alarm Technician Level I
     publisher: Electronic Security Association (via O*NET OnLine)

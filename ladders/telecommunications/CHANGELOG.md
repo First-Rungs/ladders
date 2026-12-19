@@ -1,5 +1,9 @@
 # Changelog — Telecommunications and Low-Voltage Systems
 
+## 1.0.1 — 19 Dec 2026
+
+- Dead link replaced: AVIXA's CTS certification page, which is gone, is replaced by its Certification Overview. It describes CTS, CTS-I and CTS-D and says the CTS comes before the other two. No can-do changed.
+
 ## 1.0.0
 
 - First version, a field ladder with rungs 0 to 100 and finer rungs 5, 15, 25, 35 and 45. Drafted with AI by parallel drafting thread 6 (wave three, from catalog/coverage/new-ladders.csv); status draft until a low-voltage technician, cabling designer or fire alarm technician reviews it. Safety Gates at 35 (stepladders, fiber and drills in a training lab) and 45 (job sites), held for the maintainer. Credential crosswalk from BICSI, The Fiber Optic Association, ETA International, NICET, AVIXA, the Electronic Security Association and registered apprenticeship. Who masters this field written with an authored basis until catalog/field-traits.csv has a row for the field.

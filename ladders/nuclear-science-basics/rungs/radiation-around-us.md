@@ -51,7 +51,7 @@ ways_to_learn:
   sponsor: false
 - kind: program
   title: Navigating Nuclear, Measuring Radiation for middle school (American Nuclear Society)
-  url: https://www.navigatingnuclear.com/classroom-resources/middle-school
+  url: https://www.ans.org/nuclear/navigatingnuclear/classresources/middleschool/
   sponsor: false
 ---
 

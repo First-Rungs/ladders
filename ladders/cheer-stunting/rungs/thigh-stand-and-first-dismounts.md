@@ -40,8 +40,8 @@ ways_to_learn:
     url: https://nfhs.org/resources/sports/spirit-coaches-responsibilities
     sponsor: false
   - kind: article
-    title: "Cheerleading safety tips can help reduce injuries (Children's Hospital Colorado)"
-    url: https://childrenscolorado.org/conditions-and-advice/sports-articles/sports-safety/cheerleading-safety-tips-can-help-reduce-injuries/
+    title: "Cheerleading Safety (Nationwide Children's Hospital)"
+    url: https://www.nationwidechildrens.org/research/areas-of-research/center-for-injury-research-and-policy/injury-topics/sports-recreation/cheerleading-safety
     sponsor: false
   - kind: program
     title: "All star cheer tiers, levels and divisions (U.S. All Star Federation)"

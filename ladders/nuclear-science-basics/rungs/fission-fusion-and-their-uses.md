@@ -55,7 +55,7 @@ ways_to_learn:
   sponsor: false
 - kind: program
   title: Navigating Nuclear, Realities of Radiation for high school (American Nuclear Society)
-  url: https://www.navigatingnuclear.com/classroom-resources/high-school
+  url: https://www.ans.org/nuclear/navigatingnuclear/classresources/highschool/
   sponsor: false
 - kind: article
   title: Professions in nuclear medicine (RadiologyInfo.org, Radiological Society of North America and American College of Radiology)

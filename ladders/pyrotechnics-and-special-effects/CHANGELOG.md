@@ -1,5 +1,9 @@
 # Changelog — Pyrotechnics and Special Effects
 
+## 1.0.2 — 19 Dec 2026
+
+- Dead link replaced: the bookshop page for Simon Werrett's Fireworks, which is gone, is replaced by the publisher's own page, from the University of Chicago Press. No can-do changed.
+
 ## 1.0.1 — 18 Dec 2026
 
 - Dead link replaced: the California State Fire Marshal's Filming in California guide now points to the copy its website links to. No can-do changed.

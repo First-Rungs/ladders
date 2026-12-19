@@ -44,8 +44,8 @@ ways_to_learn:
   url: https://www.scalemates.com/books/book.php?id=102476
   sponsor: false
 - kind: article
-  title: Competition Handbook and Judges Guide (IPMS USA)
-  url: https://ipmsusa.org/about/competition-information/ipmsusa-competition-handbook
+  title: Modeler's Guide to IPMS Contests, how models and weathering are judged (IPMS USA)
+  url: https://ipmsusa.org/about/competition-information/ipmsusa-modelers-guide-ipms-contests
   sponsor: false
 - kind: website
   title: Classroom art materials safety (The Art and Creative Materials Institute)

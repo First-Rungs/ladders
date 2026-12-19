@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 — 19 Dec 2026
+- Wording: the titles and source line for the University of Georgia's page no longer call it an approved-program route, because the page does not use those words. The link is the same. No can-do changed.
+
 ## 1.0.1 — 19 Dec 2026
 - Link fixed: the University of Georgia's page on Certified Family Life Education now opens at a secure address. The page is the same. No can-do changed.
 

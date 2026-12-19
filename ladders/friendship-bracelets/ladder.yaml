@@ -3,7 +3,7 @@ name: Friendship Bracelets
 kind: authored
 size: skill
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: friendship-bracelets
 summary: >
   Making knotted, braided and woven bracelets from thread by hand: choosing
@@ -90,6 +90,10 @@ sources:
     publisher: BraceletBook
     url: https://www.braceletbook.com/history
     used_for: rung 2 (the candy stripe as a simple beginner pattern, its example tied from three strands of floss) and rung 4 (knotting arts arising in many places, macramé's spread, and the friendship bracelet as a likely descendant of Central American Indigenous crafts, offered as a suggestion rather than settled fact)
+  - title: Flat Braid Friendship Bracelet
+    publisher: LA County Library
+    url: https://lacountylibrary.org/wp-content/uploads/2025/08/ActivityIdea_Teens_Ages8-18_FlatBraidFriendshipBracelet.pdf
+    used_for: rung 1 (a first braided bracelet, with the strands cut to length, knotted and taped down); cited, never copied
   - title: Unweaving the history of friendship bracelets
     publisher: National Geographic
     url: https://www.nationalgeographic.com/culture/article/history-of-friendship-bracelets

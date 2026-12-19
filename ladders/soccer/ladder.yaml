@@ -3,7 +3,7 @@ name: Soccer
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: soccer
 summary: >
   Playing, coaching and refereeing soccer: from a first session with shin
@@ -151,14 +151,10 @@ sources:
     publisher: U.S. Soccer
     url: https://www.ussoccer.com/soccer-forward/resource-hub/the-concussion-initiative-and-reducing-heading
     used_for: the rung 25 heading gate (where the learner and a parent find U.S. Soccer's current heading and concussion guidance)
-  - title: Concussion initiatives (recognize, remove, evaluate, rest)
-    publisher: U.S. Soccer Learning Center
-    url: https://learning.ussoccer.com/articles/hip/article/concussion-initiatives
-    used_for: concussion signs and removal from play at 15 and 25 (cited, never copied)
   - title: Recognize to Recover (head and brain; environmental conditions)
     publisher: U.S. Soccer
     url: https://www.recognizetorecover.org
-    used_for: concussion return-to-play at 15 and 25; heat, lightning and cold weather guidance at 5, 15 and 30
+    used_for: concussion signs, removal from play, evaluation, rest and return to play at 15 and 25 (cited, never copied); heat, lightning and cold weather guidance at 5, 15 and 30
   - title: HEADS UP to Youth Sports, online concussion training
     publisher: CDC
     url: https://www.cdc.gov/heads-up/training/youth-sports.html
