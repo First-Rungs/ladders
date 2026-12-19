@@ -3,7 +3,7 @@ name: Midwifery
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Caring for people through pregnancy, birth and the weeks after, and for
   their newborns: from knowing how a baby grows and helping with a baby at
@@ -141,10 +141,10 @@ sources:
     publisher: International Confederation of Midwives
     url: https://internationalmidwives.org/resources/essential-competencies-for-midwifery-practice/
     used_for: the scope of midwifery practice across its five categories, anchoring rungs 60 to 100; cited, never copied
-  - title: Core Competencies for Basic Midwifery Practice
-    publisher: American College of Nurse-Midwives
-    url: https://midwife.org/Core-Competencies-for-Basic-Midwifery-Practice
-    used_for: what a new graduate of an ACME-accredited program does (rungs 70 and 100), including primary care and the childbearing family; the current revision is March 2020, while the page at this address still shows the 2007-08 text, so only points common to both are used; cited, never copied
+  - title: Core Competencies for Basic Midwifery Practice (March 2020)
+    publisher: American College of Nurse-Midwives (copy hosted by the University of Arizona College of Nursing)
+    url: https://nursing.arizona.edu/sites/default/files/ACNMCoreCompetenciesMar2020_final%20%283%29.pdf
+    used_for: what a new graduate of an ACME-accredited program does (rungs 70 and 100), including primary care and care before, during and after birth; cited, never copied
   - title: Competencies for Master's Education in Midwifery (revised 2022)
     publisher: American College of Nurse-Midwives
     url: https://midwife.org/wp-content/uploads/2024/10/Competencies-for-Masters-Education-in-Midwifery.pdf

@@ -3,7 +3,7 @@ name: Memory Techniques
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Knowing how memory works and using that knowledge on purpose: paying attention,
   testing oneself instead of rereading, spacing and mixing practice, explaining ideas
@@ -55,9 +55,9 @@ entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []
 sources:
-  - title: Six Strategies for Effective Learning
-    publisher: Yana Weinstein, University of Massachusetts Lowell (hosted by the Schreyer Institute for Teaching Excellence, Penn State)
-    url: https://www.schreyerinstitute.psu.edu/pdf/SixStrategiesEffectiveLearning.YanaWeinstein.2017.pdf
+  - title: "Six Strategies for Effective Learning: A Summary for Teachers"
+    publisher: Megan Sumeracki, The Learning Scientists
+    url: https://www.learningscientists.org/blog/2019/11/28-1
     used_for: the six study strategies (spaced practice, interleaving, retrieval practice, elaborative interrogation, concrete examples, dual coding) behind rungs 2 and 4
   - title: Teaching the science of learning
     publisher: Cognitive Research, Principles and Implications (Weinstein, Madan and Sumeracki)

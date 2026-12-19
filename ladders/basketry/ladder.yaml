@@ -3,7 +3,7 @@ name: Basketry
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: heritage-crafts
 summary: >
   Making baskets by hand, from soaking reed and plaiting a first mat, through
@@ -77,10 +77,10 @@ sources:
     publisher: Michigan State University Extension
     url: https://www.canr.msu.edu/uploads/234/90364/Basketweaving.pdf
     used_for: the order of skills from beginner to advanced (measuring and marking spokes, a simple finished edge, then a rim, then dyeing and more complex work) behind rungs 1, 2 and 4
-  - title: 4-H Reed Craft project rules
-    publisher: Purdue Extension, Dubois County
-    url: https://extension.purdue.edu/county/dubois/4-h-project-rules/4-H-Project-Rules/reedcraft.html
-    used_for: evidence at rungs 2 and 4 (a finished reed basket at each level, more advanced each year, with a craft information card)
+  - title: 4-H Reed Craft exhibit guidelines (PDF)
+    publisher: Purdue Extension, Tipton County
+    url: https://www.extension.purdue.edu/county/tipton/_docs/arts-and-crafts-reed-craft-1.pdf
+    used_for: evidence at rungs 2 and 4 (a finished reed basket suggested at each of three levels, with harder skills at each level and different ones in later years, and a craft information card)
   - title: "The Sweetgrass Basket: An African American Tradition"
     publisher: The Henry Ford
     url: https://www.thehenryford.org/collections/explore/articles/the-sweetgrass-basket-an-african-american-tradition

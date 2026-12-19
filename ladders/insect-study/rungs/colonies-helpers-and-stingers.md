@@ -41,8 +41,8 @@ ways_to_learn:
   url: https://extension.oregonstate.edu/es/catalog/collecting-insects-related-arthropods
   sponsor: false
 - kind: article
-  title: '4-H Activities: How to Make an Insect Collection (LSU AgCenter)'
-  url: https://www.lsuagcenter.com/portals/our_offices/parishes/lafourche/features/4h/activities/how%20to%20make%20an%20insect%20collection
+  title: How to Make a 4-H Insect Collection, questions and answers (Purdue Extension Entomology)
+  url: https://extension.entm.purdue.edu/4hyouth/entomology_project_container.php
   sponsor: false
 - kind: program
   title: Insect Study merit badge (Scouting America)

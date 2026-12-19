@@ -36,8 +36,8 @@ ways_to_learn:
   url: https://www.learningscientists.org/
   sponsor: false
 - kind: article
-  title: Six Strategies for Effective Learning (Yana Weinstein, University of Massachusetts Lowell), a two-page summary for parents
-  url: https://www.schreyerinstitute.psu.edu/pdf/SixStrategiesEffectiveLearning.YanaWeinstein.2017.pdf
+  title: "Six Strategies for Effective Learning: A Summary for Teachers (Megan Sumeracki, The Learning Scientists)"
+  url: https://www.learningscientists.org/blog/2019/11/28-1
   sponsor: false
 - kind: tool
   title: Free downloadable guides and retrieval activities (retrievalpractice.org)

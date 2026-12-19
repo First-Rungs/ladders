@@ -3,7 +3,7 @@ name: Microcontroller Projects
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Programming small single-chip computers to sense and act, from a first
   blinking light through buttons, breadboards and sensors to controlling the
@@ -83,7 +83,7 @@ sources:
     used_for: the topics a beginner meets (digital pins, analog input, pulse-width modulation, transistor motor control, servo motors, multimeters) behind rungs 2 to 4 (cited, never copied)
   - title: Make it, code it (projects for the BBC micro:bit)
     publisher: Micro:bit Educational Foundation
-    url: https://microbit.org/projects/
+    url: https://microbit.org/projects/make-it-code-it/
     used_for: the block-based first programs and built-in inputs of rung 1
   - title: Pulse Width Modulation
     publisher: SparkFun Electronics

@@ -51,8 +51,8 @@ ways_to_learn:
   url: https://www.dharmatrading.com/blogs/t/tie-dye-instructions
   sponsor: false
 - kind: website
-  title: Procion fiber reactive dyes, general information (Dharma Trading Co.)
-  url: https://dharmatrading.com/info/procion_general_info.html
+  title: Fiber reactive dye, general information (Dharma Trading Co.)
+  url: https://www.dharmatrading.com/blogs/a/fiber-reactive-dye-general-information
   sponsor: false
 - kind: article
   title: Procion MX Dye (Fuchsia), Safety Data Sheet (Jacquard Products)

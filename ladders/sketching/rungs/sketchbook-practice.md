@@ -51,8 +51,8 @@ ways_to_learn:
   url: https://www.nps.gov/kefj/learn/education/classrooms/upload/1-Nature-Journal-Tips-and-Tricks_508.pdf
   sponsor: false
 - kind: website
-  title: Sketching in the Museum (Utah Museum of Fine Arts)
-  url: https://umfa.utah.edu/sketching
+  title: Museum policies, with rules for drawing in the galleries (Utah Museum of Fine Arts)
+  url: https://umfa.utah.edu/visit/museum-policies-frequent-questions/
   sponsor: false
 - kind: video
   title: Studio JJK, drawing and comics lessons from author-illustrator Jarrett J. Krosoczka (YouTube channel)

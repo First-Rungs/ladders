@@ -35,7 +35,7 @@ ways_to_learn:
   sponsor: false
 - kind: website
   title: Micro:bit Educational Foundation projects
-  url: https://microbit.org/projects/
+  url: https://microbit.org/projects/make-it-code-it/
   sponsor: false
 - kind: website
   title: Raspberry Pi Foundation projects

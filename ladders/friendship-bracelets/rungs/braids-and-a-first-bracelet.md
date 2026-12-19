@@ -36,8 +36,8 @@ ways_to_learn:
   url: https://4h.extension.wisc.edu/opportunities/projects/expressive-arts/fiber-and-textile-arts
   sponsor: false
 - kind: article
-  title: How do you make a friendship bracelet? (Wonderopolis)
-  url: https://wonderopolis.org/wonder/How-Do-You-Make-a-Friendship-Bracelet
+  title: Unweaving the history of friendship bracelets (National Geographic)
+  url: https://www.nationalgeographic.com/culture/article/history-of-friendship-bracelets
   sponsor: false
 ---
 

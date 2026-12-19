@@ -3,7 +3,7 @@ name: Cake Decorating
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: cake-decorating
 summary: >
   Decorating baked cakes and cupcakes well and safely, from frosting cupcakes
@@ -57,9 +57,9 @@ entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []
 sources:
-  - title: Cake Decorating project rules (Dubois County 4-H, Indiana)
+  - title: Cake Decorating exhibit guidelines (Indiana 4-H, Word document)
     publisher: Purdue University Extension
-    url: https://extension.purdue.edu/county/dubois/4-h-project-rules/4-H-Project-Rules/cake-decorating.html
+    url: https://extension.purdue.edu/4-H/_docs/projects/cake-decorating/cake-decorating-exhibit-guidelines.docx
     used_for: the youth exhibit path (beginner, intermediate and advanced divisions, a skills sheet for the judge, a diagram for cut or tiered cakes, dowels and plates for stacked tiers, fondant and gum paste at the advanced level, a foam or other solid form under every exhibited cake, and why buttercream softens on display); rungs 4 and 5
   - title: 4-H Cooking project curriculum (Cooking 101 to 401)
     publisher: Wisconsin 4-H, UW–Madison Division of Extension

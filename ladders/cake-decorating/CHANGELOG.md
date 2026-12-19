@@ -1,5 +1,9 @@
 # Changelog — Cake Decorating
 
+## 1.0.2 — 19 Dec 2026
+
+- Dead link replaced: the Dubois County 4-H rules, which are gone, are replaced by Indiana 4-H's own cake decorating project page (rungs 4 and 5) and its exhibit guidelines (source). No can-do changed.
+
 ## 1.0.1 — 18 Dec 2026
 
 - Text fix: the source title "Fact Sheet #58, youth-labor rules for cooking and baking" is shown whole again (the file format had cut the text off at "#"). No can-do changed.

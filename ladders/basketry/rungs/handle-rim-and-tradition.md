@@ -50,8 +50,8 @@ ways_to_learn:
     url: "https://www.scouting.org/merit-badges/basketry/"
     sponsor: false
   - kind: program
-    title: "4-H Reed Craft project, with a craft information card on each exhibit (Purdue Extension, Dubois County)"
-    url: "https://extension.purdue.edu/county/dubois/4-h-project-rules/4-H-Project-Rules/reedcraft.html"
+    title: "4-H Reed Craft project, with a craft information card on each exhibit (Purdue Extension, Tipton County)"
+    url: "https://www.extension.purdue.edu/county/tipton/_docs/arts-and-crafts-reed-craft-1.pdf"
     sponsor: false
   - kind: program
     title: "Little/Middle Folk School, Intergenerational Week and adult craft classes, including basketry (John C. Campbell Folk School)"
