@@ -2,7 +2,7 @@
 
 ## 1.0.1 — 19 Dec 2026
 
-- Dead link replaced: LSU AgCenter's insect collection page, which is gone, is replaced by Purdue Extension Entomology's. It asks for an exact date and place on a label but does not mention the collector's name, so the source line no longer does. No can-do changed.
+- Dead link replaced: LSU AgCenter's insect collection page, which is gone, is replaced by Purdue Extension Entomology's. It asks for the same things on a label: an exact date, the place and the collector. No can-do changed.
 
 ## 1.0.0
 
