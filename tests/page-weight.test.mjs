@@ -18,6 +18,9 @@ test('a page links the current shared stylesheet once', () => {
   assert.match(problems('about/index.html', '<p>x</p>')[0], /no shared stylesheet/);
   assert.match(problems('about/index.html', LINK.replace(V, 'old'))[0], /v=old/);
   assert.equal(problems('about/index.html', LINK + LINK).length, 1);
+  assert.match(problems('about/index.html', LINK.replace('stylesheet', 'prefetch'))[0], /no shared stylesheet/, 'a prefetch does not style the page');
+  assert.match(problems('about/index.html', `<!-- ${LINK} -->`)[0], /no shared stylesheet/, 'a commented-out link does not load');
+  assert.match(problems('about/index.html', `${LINK}<link href='/css/extra.css' rel='stylesheet'>`)[0], /extra\.css/, 'a second stylesheet');
   assert.deepEqual(problems('app/index.html', '<style>a{}</style>'), [], 'the app carries its own CSS');
 });
 

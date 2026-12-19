@@ -1,5 +1,5 @@
 // Fast on a cheap phone (docs/SITE-PLAN.md). Reads every built page in site/dist and fails if:
-// - a page does not link the shared stylesheet, /css/site.css?v=<its content hash>, exactly once
+// - a page does not link the shared stylesheet, /css/site.css?v=<its content hash>, exactly once, and no other
 //   (/app/ is the exception: it works offline, so it carries its own CSS);
 // - a page carries more than MAX_INLINE_KB of its own CSS, as when the shared CSS is pasted back into pages;
 // - a page's HTML is over its size limit, gzipped. LIMITS lists the few long index pages that may be larger.
@@ -31,7 +31,9 @@ const kb = (n) => n / 1024;
 export function pageProblems(rel, html, version) {
   const out = [];
   if (!OWN_CSS.has(rel)) {
-    const links = [...html.matchAll(/<link\b[^>]*\bhref="(\/css\/site\.css[^"]*)"[^>]*>/g)].map((m) => m[1]);
+    // Every stylesheet link counts, so a second stylesheet fails too; one inside an HTML comment does not load.
+    const links = [...html.replace(/<!--[\s\S]*?-->/g, '').matchAll(/<link\b[^>]*>/gi)].map((m) => m[0])
+      .filter((t) => /\srel\s*=\s*["']?[^"'>]*\bstylesheet\b/i.test(t)).map((t) => t.match(/\shref\s*=\s*["']?([^"'\s>]+)/i)?.[1] || 'a stylesheet with no href');
     const want = `/css/site.css?v=${version}`;
     if (links.length !== 1 || links[0] !== want) out.push(`links ${links.length ? links.join(', ') : 'no shared stylesheet'}; expected ${want} once`);
     const inline = kb([...html.matchAll(/<style\b[^>]*>([\s\S]*?)<\/style>/gi)].reduce((n, m) => n + Buffer.byteLength(m[1]), 0));

@@ -408,7 +408,7 @@ const MARK = themeSvg(MARK_SVG);
 const FAVICON = `data:image/svg+xml,${encodeURIComponent(MARK_SVG.replace('class="mark"', 'xmlns="http://www.w3.org/2000/svg"'))}`;
 // Site CSS: custom properties generated from brand/tokens.json, then site/styles.css (tokens only; tools/check-tokens.mjs).
 const CSS = `${tokensCss()}\n${applyPlaceholders(fs.readFileSync(path.join(here, 'styles.css'), 'utf8'))}`.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
-// Every page links this one stylesheet (about 110 KB, 16 KB compressed), so a phone downloads it once, not with
+// Every page links this one stylesheet (about 110 KB, 18 KB gzipped), so a phone downloads it once, not with
 // every page. ?v= is its content hash: a changed stylesheet is fetched at once, an unchanged one comes from the
 // browser's cache (Cache-Control in vercel.json). Only /app/ keeps its CSS inline, so it works offline.
 // tools/page-weight.mjs (CI) keeps it this way.
