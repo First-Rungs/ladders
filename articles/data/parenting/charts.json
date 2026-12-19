@@ -1,0 +1,5 @@
+[
+  {"id": "pay", "data": "pay.csv", "title": "Middle pay, May 2025", "format": "usd", "note": "Median yearly wage: half earn more, half earn less. Sources: BLS Occupational Outlook Handbook (May 2025 wages) and BLS Employment Projections Table 1.2 (farm and home management educators; all jobs)."},
+  {"id": "growth", "data": "growth.csv", "title": "Expected change in jobs, 2025 to 2035", "format": "pct", "note": "Projected percent change in the number of jobs. Source: BLS Employment Projections Table 1.2, 2025–35 (released 27 Aug 2026)."},
+  {"id": "childcare-time", "data": "childcare-time.csv", "title": "Average minutes a day spent mainly on caring for children in the household, 2025", "format": "num", "note": "Average minutes per day of primary childcare (hours in the source times 60, rounded) by people aged 18 and over living with children, whether or not they gave care, by the age of the youngest child. Source: BLS American Time Use Survey, 2025, Table 9 (released 25 Jun 2026)."}
+]
