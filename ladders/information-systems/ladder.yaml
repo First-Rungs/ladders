@@ -3,7 +3,7 @@ name: Information Systems
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: information-systems
 summary: >
   Making people, processes, data and technology work together in an
@@ -123,8 +123,8 @@ credential_crosswalk:
   - credential: Entry Certificate in Business Analysis (ECBA)
     issuer: International Institute of Business Analysis (IIBA)
     rung: 60
-    url: https://www.iiba.org/globalassets/certification/files/core-ba-certification-handbook.pdf
-    note: No work experience required, only professional development hours and an exam. Proposal until a maintainer confirms.
+    url: https://www.iiba.org/business-analysis-certifications/ecba/
+    note: No prerequisites (no work experience and no training hours), only an exam. Proposal until a maintainer confirms.
   - credential: ITIL 4 Foundation
     issuer: PeopleCert
     rung: 60
@@ -138,8 +138,8 @@ credential_crosswalk:
   - credential: Certification of Capability in Business Analysis (CCBA)
     issuer: International Institute of Business Analysis (IIBA)
     rung: 90
-    url: https://www.iiba.org/globalassets/certification/files/core-ba-certification-handbook.pdf
-    note: Asks for thousands of hours of business analysis work, about two years full time, so most people earn it near this rung. The CBAP, which asks for about twice that, sits past 100. Proposal until a maintainer confirms.
+    url: https://www.iiba.org/globalassets/certification/ccba/files/ccba-handbook.pdf
+    note: Asks for thousands of hours of business analysis work, about two to three years, so most people earn it near this rung. The CBAP, which asks for about twice that, sits past 100. Proposal until a maintainer confirms.
   - credential: Master's degree in information systems management (example, Carnegie Mellon University MISM)
     issuer: Accredited universities (example, Carnegie Mellon University, Heinz College)
     rung: 100
@@ -162,10 +162,18 @@ sources:
     publisher: Carnegie Mellon University, Heinz College
     url: https://www.heinz.cmu.edu/programs/information-systems-management-master
     used_for: defining rung 100 (technology, management and leadership together; a client capstone project; roles such as business analyst, technology consultant, IT manager and digital transformation leader)
-  - title: Core Business Analysis Certification Handbook (ECBA, CCBA, CBAP)
+  - title: Entry Certificate in Business Analysis (ECBA)
     publisher: International Institute of Business Analysis
-    url: https://www.iiba.org/globalassets/certification/files/core-ba-certification-handbook.pdf
-    used_for: the experience each business analysis certificate asks for, placing ECBA at 60, CCBA at 90 and CBAP past 100
+    url: https://www.iiba.org/business-analysis-certifications/ecba/
+    used_for: no prior experience asked for, placing ECBA at 60
+  - title: CCBA Handbook
+    publisher: International Institute of Business Analysis
+    url: https://www.iiba.org/globalassets/certification/ccba/files/ccba-handbook.pdf
+    used_for: the work hours asked for, placing CCBA at 90
+  - title: CBAP Handbook
+    publisher: International Institute of Business Analysis
+    url: https://www.iiba.org/globalassets/certification/cbap/files/cbap-handbook.pdf
+    used_for: the work hours asked for, about twice those for CCBA, placing CBAP past 100
   - title: Computer Systems Analysts (15-1211.00)
     publisher: O*NET OnLine, U.S. Department of Labor
     url: https://www.onetonline.org/link/summary/15-1211.00

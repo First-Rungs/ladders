@@ -41,7 +41,7 @@ ways_to_learn:
   sponsor: false
 - kind: website
   title: Cosplay and Prop Rules, including how to treat other cosplayers (New York Comic Con)
-  url: https://newyorkcomiccon.com/en-us/about/cosplay-and-prop-rules.html
+  url: https://www.newyorkcomiccon.com/en-us/event-policies/cosplay-and-prop-rules.html
   sponsor: false
 - kind: tool
   title: Krita (free, open source painting program, for reference boards and color chips)

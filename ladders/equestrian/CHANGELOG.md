@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 — 18 Dec 2026
+- Dead link replaced: The British Horse Society's page on its qualifications and Stages now points to its current address. No can-do changed.
+
 ## 1.0.0
 - First draft, written on the master scale. 100 is a trainer and coach who brings horses and riders to national and international level over several seasons, with equine science at master's depth (for example an MSc in equine science with a dissertation), who leads an equine business or program and sets standards others follow. The base professional credential, a recognized instructor credential such as the USHJA Credentialed Instructor or CHA Level 3, sits at 70. The Fellowship of the British Horse Society, certifier and examiner roles and Olympic coaching sit past 100.
 - Fifteen rungs, 70 can-dos: fine-grained at the bottom (0, 5, 10, 15, 20, 25, 30, 35), then 40 to 100 by tens. Rung titles: 0 Notices horses and stays safe near them; 5 Approaches, grooms and leads a calm horse with an instructor beside them; 10 First rides on a lead line (Safety Gate); 15 Rides at the walk on their own and tacks up with a check; 20 Trots in lessons and helps with a horse's daily care; 25 Canters in lessons and keeps a horse's care record; 30 Rides walk, trot and canter with control and finishes a first horse project; 35 Handles horses at the barn without an adult beside them (Safety Gate); 40 Rides and cares for a horse with growing independence; 50 Competes regionally and works as a stable hand under a trainer; 60 Schools green horses and assists teaching under a professional; 70 Certified instructor and trainer; 80 Senior coach, trainer and stable manager; 90 Elite trainer and coach working toward master level; 100 Master equestrian, trainer and equine scientist.

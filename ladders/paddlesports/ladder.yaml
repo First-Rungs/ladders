@@ -3,7 +3,7 @@ name: Paddlesports
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 summary: >
   Paddling and rowing small boats safely and well, from a first supervised
   paddle on calm water, through day trips, moving water and rescue training,
@@ -161,20 +161,20 @@ credential_crosswalk:
     url: https://americancanoe.org/education/for-aca-instructors/how-to-become-an-instructor-trainer/
     note: Opened in review. Needs time as an Instructor Trainer in good standing and courses at the highest certification level, including instructor workshops; ITEs oversee and mentor Instructor Trainer candidates. It sits at the top edge of rung 100 and is usually reached beyond it. A proposal until the ACA or a maintainer confirms it.
   - credential: Paddlesport Instructor, Paddlesport Leader and Paddlesport Touring Leader awards; Coach Award (sheltered water)
-    issuer: British Canoeing Awarding Body
+    issuer: Paddle UK Awarding Body
     rung: 60
-    url: https://www.britishcanoeingawarding.org.uk/which-qualification-is-right-for-me/
-    note: Opened in review. Side reference. Instructor for very sheltered water, Leader for sheltered water, Touring Leader for inland open water and slow rivers up to grade 1. A proposal until British Canoeing or a maintainer confirms it.
+    url: https://paddleuk.org.uk/for-instructors-coaches-or-leaders/
+    note: Side reference. Instructor for very sheltered water; Touring Leader for inland open water and slow rivers up to grade 1. Paddle UK Awarding Body was the British Canoeing Awarding Body until November 2026. A proposal until Paddle UK or a maintainer confirms it.
   - credential: White Water Leader, Canoe Open Water Leader or Sea Kayak Leader; Coach Award (moderate water)
-    issuer: British Canoeing Awarding Body
+    issuer: Paddle UK Awarding Body
     rung: 70
-    url: https://www.britishcanoeingawarding.org.uk/which-qualification-is-right-for-me/
-    note: Opened in review. Side reference; environment definitions are in a separate document not opened. A proposal until British Canoeing or a maintainer confirms it.
+    url: https://paddleuk.org.uk/leader-specifications/
+    note: Side reference; environment definitions are in a separate document not opened. A proposal until Paddle UK or a maintainer confirms it.
   - credential: Advanced White Water Leader or Advanced Sea Kayak Leader; Coach Award (advanced water)
-    issuer: British Canoeing Awarding Body
+    issuer: Paddle UK Awarding Body
     rung: 80
-    url: https://www.britishcanoeingawarding.org.uk/which-qualification-is-right-for-me/
-    note: Opened in review. Side reference. A proposal until British Canoeing or a maintainer confirms it.
+    url: https://paddleuk.org.uk/leader-specifications/
+    note: Side reference. A proposal until Paddle UK or a maintainer confirms it.
   - credential: Coach certification Level 1 (rowing)
     issuer: US Rowing
     rung: 60
@@ -223,10 +223,22 @@ sources:
     publisher: American Canoe Association
     url: https://americancanoe.org/download/5028/sei-courses/23316/level_3_river_canoeing_skills_course.pdf
     used_for: rungs 20 to 90 (course environments and instructor prerequisites; opened in review)
-  - title: Which qualification is right for me
-    publisher: British Canoeing Awarding Body
-    url: https://www.britishcanoeingawarding.org.uk/which-qualification-is-right-for-me/
-    used_for: side reference for rungs 60 to 80 (award names and environments; opened in review)
+  - title: For instructors, coaches and leaders
+    publisher: Paddle UK
+    url: https://paddleuk.org.uk/for-instructors-coaches-or-leaders/
+    used_for: side reference for rungs 60 to 80 (what the instructor, coach and leadership awards are; very sheltered water for the instructor award)
+  - title: Leadership Awards
+    publisher: Paddle UK Awarding Body
+    url: https://paddleuk.org.uk/leader-specifications/
+    used_for: side reference for rungs 60 to 80 (leader award names)
+  - title: Regulated Qualifications
+    publisher: Paddle UK Awarding Body
+    url: https://paddleuk.org.uk/regulated-qualifications-specifications/
+    used_for: side reference for rungs 60 to 80 (coach award names for sheltered, moderate and advanced water)
+  - title: Paddlesport Touring Leader
+    publisher: Paddle Scotland
+    url: https://www.paddlescotland.org.uk/paddlesport-touring-leader-award
+    used_for: side reference for rung 60 (the water a touring leader may lead on)
   - title: Paddlesport qualification pathways
     publisher: Glenmore Lodge
     url: https://www.glenmorelodge.org.uk/outdoor-resources/paddlesport-qualification-pathways/

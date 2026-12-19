@@ -3,7 +3,7 @@ name: Paper, Pulp and Packaging Production
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: paper-and-packaging
 summary: >
   Turning wood and recovered fibre into pulp, paper and board, and paper,
@@ -120,7 +120,7 @@ credential_crosswalk:
   - credential: Bachelor's degree in paper engineering or paper science (example, SUNY ESF B.S. Paper Engineering, ABET-accredited)
     issuer: Accredited universities
     rung: 70
-    url: https://www.esf.edu/catalog/2026-2027/paper-engineering.php
+    url: https://www.esf.edu/catalog/current/paper-engineering.php
     note: About this rung on completion with internships or co-op work. Western Michigan University and Miami University also offer paper programmes. Proposal until a maintainer confirms.
   - credential: Bachelor's degree in packaging (examples, Michigan State University School of Packaging, Clemson University, Rochester Institute of Technology)
     issuer: Accredited universities
@@ -149,7 +149,7 @@ sources:
     used_for: defining rungs 70 to 100 (packaging degrees, life-cycle assessment, recycling and end-of-life, testing and new product development)
   - title: B.S. Paper Engineering (academic catalog)
     publisher: SUNY College of Environmental Science and Forestry
-    url: https://www.esf.edu/catalog/2026-2027/paper-engineering.php
+    url: https://www.esf.edu/catalog/current/paper-engineering.php
     used_for: rung 70 (a chemical-engineering-based paper degree accredited by ABET) and the depth expected at 100
   - title: Pulp and Papermaking Training Path
     publisher: TAPPI

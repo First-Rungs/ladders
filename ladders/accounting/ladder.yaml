@@ -3,7 +3,7 @@ name: Accounting
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: accounting
 summary: >
   Recording, reporting and judging the financial story of an organization: from
@@ -128,7 +128,7 @@ credential_crosswalk:
   - credential: Uniform CPA Examination (all four sections passed)
     issuer: AICPA (exam), NASBA and state boards of accountancy
     rung: 80
-    url: https://discover.aicpa-cima.com/en/cpaexam/
+    url: https://www.aicpa-cima.com/resources/toolkit/cpa-exam
     note: About this rung. Three core sections (AUD, FAR, REG) and one discipline section (BAR, ISC or TCP). Proposal until a maintainer confirms.
   - credential: Certified Public Accountant (CPA) license
     issuer: State boards of accountancy (Uniform Accountancy Act, AICPA and NASBA)
@@ -150,10 +150,10 @@ sources:
     publisher: University of California, Irvine
     url: https://irap.uci.edu/assessment/graduate-programs/graduate-learning-outcomes-per-program/master-of-professional-accountancy-learning-outcomes
     used_for: defining rung 100 (technical depth, information technology, integrating disciplines, communication, analysis, international settings, ethical and professional obligations); no wording reused
-  - title: Understanding the CPA Exam
+  - title: Everything You Need to Know About the CPA Exam
     publisher: AICPA & CIMA
-    url: https://discover.aicpa-cima.com/en/cpaexam/
-    used_for: rung 80 (three core sections and one discipline section; state boards license CPAs)
+    url: https://www.aicpa-cima.com/resources/toolkit/cpa-exam
+    used_for: rung 80 (three core sections and one discipline section; a license also takes education and experience, and requirements differ by jurisdiction)
   - title: 2024 CPA Exam blueprints released
     publisher: Journal of Accountancy (AICPA & CIMA)
     url: https://www.journalofaccountancy.com/news/2023/jan/2024-cpa-exam-blueprints-released.html

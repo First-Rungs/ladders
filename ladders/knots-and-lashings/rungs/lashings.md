@@ -45,8 +45,8 @@ ways_to_learn:
   url: https://www.animatedknots.com/
   sponsor: false
 - kind: article
-  title: Ropecraft info sheet (University of Wyoming Extension, 4-H)
-  url: https://www.uwyo.edu/4-h/projects/_infosheets/ropecraft.pdf
+  title: Ropecraft project sheet (Wisconsin 4-H, adapted from Wyoming 4-H's sheet)
+  url: https://4h.extension.wisc.edu/files/2020/07/Ropecraft-Project-Sheet.pdf
   sponsor: false
 - kind: program
   title: Ropecraft project (Wisconsin 4-H, University of Wisconsin-Madison Extension)

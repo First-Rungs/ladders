@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (18 Dec 2026)
+- Dead link replaced: the National Council on Education for the Ceramic Arts' About page now points to its current address, and the Juried Student Exhibition to its exhibitions page, whose wording on who may enter the note now follows. No can-do changed.
+
 ## 1.0.1 (18 Dec 2026)
 - Dead links replaced: the Art and Creative Materials Institute's page on the AP and CL seals now points to its current address, acmiart.org/materials-safety; Penland School of Craft's clay studio link now points to the page's current address. No can-do changed.
 

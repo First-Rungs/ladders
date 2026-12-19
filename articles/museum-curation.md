@@ -51,7 +51,7 @@ All five jobs are expected to grow at about the pace of all jobs or a little fas
 
 ## Degrees and credentials
 
-- **Ethics.** The [American Alliance of Museums](https://www.aam-us.org/programs/ethics-standards-and-professional-practices/code-of-ethics/) publishes a code of ethics for museums that the ladder draws on.
+- **Ethics.** The [American Alliance of Museums](https://www.aam-us.org/practice/aam-code-of-ethics/) publishes a code of ethics for museums that the ladder draws on.
 - **Conservators.** The [American Institute for Conservation](https://www.culturalheritage.org/about-professional-membership) grants Professional Member status through a peer-reviewed application, and names experienced members as Fellows.
 - **The ladder's own crosswalk.** The Museum Curation and Conservation ladder maps the Collections, Coin Collecting and Stamp Collecting merit badges, Scouts BSA (Scouting America) to about rung 30, and Professional Member of the American Institute for Conservation to about rung 90 for conservators. It places Fellow status beyond rung 100. No degree is mapped to rung 100 yet. These are proposals until the issuers confirm them. See the [Museum Curation and Conservation ladder page](/ladders/museum-curation/).
 
@@ -73,5 +73,5 @@ All accessed 6 December 2026.
 - U.S. Bureau of Labor Statistics. Occupational Outlook Handbook: [Archivists, Curators, and Museum Workers](https://www.bls.gov/ooh/education-training-and-library/curators-museum-technicians-and-conservators.htm); [Historians](https://www.bls.gov/ooh/life-physical-and-social-science/historians.htm); [Anthropologists and Archeologists](https://www.bls.gov/ooh/life-physical-and-social-science/anthropologists-and-archeologists.htm); [Media and Communication Occupations](https://www.bls.gov/ooh/media-and-communication/home.htm?external_link=true). May 2025 wages, 2025–35 projections.
 - U.S. Bureau of Labor Statistics. [Employment Projections — 2025–2035 (news release)](https://www.bls.gov/news.release/ecopro.nr0.htm). 27 August 2026.
 - U.S. Bureau of Labor Statistics. [Super Intelligence (SI) exposure categories](https://www.bls.gov/emp/publications/ai-exposure-categories.htm). Employment Projections program, page last updated 30 November 2026.
-- American Alliance of Museums. [Code of Ethics for Museums](https://www.aam-us.org/programs/ethics-standards-and-professional-practices/code-of-ethics/).
+- American Alliance of Museums. [Code of Ethics for Museums](https://www.aam-us.org/practice/aam-code-of-ethics/).
 - American Institute for Conservation. [Professional membership and Fellows](https://www.culturalheritage.org/about-professional-membership).

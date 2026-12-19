@@ -3,7 +3,7 @@ name: Beekeeping and Apiculture
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: beekeeping
 summary: >
   Keeping honey bees and caring for pollinators as a craft, a trade and a
@@ -192,10 +192,10 @@ sources:
     publisher: Xerces Society for Invertebrate Conservation
     url: https://www.xerces.org/pollinator-conservation
     used_for: native bees, bloom through the season, nesting sites and avoiding pesticides (rungs 5 and 10)
-  - title: USDA-ARS Bee Labs
-    publisher: Bee Health (Extension Foundation)
-    url: https://bee-health.extension.org/?p=21
-    used_for: federal bee research laboratories as next steps for breeding and research (rungs 60, 80 and 100); not opened while drafting
+  - title: Protecting Our Pollinators
+    publisher: USDA Agricultural Research Service
+    url: https://aglab.ars.usda.gov/fuel-your-curiosity/insects/protecting-our-pollinators
+    used_for: federal bee research laboratories as next steps for breeding and research (rungs 60, 80 and 100)
   - title: Botulism Prevention
     publisher: Centers for Disease Control and Prevention
     url: https://www.cdc.gov/botulism/prevention/index.html

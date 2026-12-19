@@ -33,8 +33,8 @@ safety:
 credentials: []
 ways_to_learn:
 - kind: tool
-  title: The Mineral Identification Key (Mineralogical Society of America; identification kit and properties)
-  url: https://msaweb.org/msa/Collectors_Corner/id/mineral_id_keyi2.htm
+  title: Mineral ID Key (Mineralogical Society of America; identification kit and properties)
+  url: https://msaweb.org/mineral-id-key/
   sponsor: false
 - kind: article
   title: How do geologists identify minerals? (Utah Geological Survey)

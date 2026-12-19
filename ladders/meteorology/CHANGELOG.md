@@ -1,5 +1,9 @@
 # Changelog — Meteorology
 
+## 1.0.1 — 18 Dec 2026
+
+- Dead link replaced: the SciJinks website, which NOAA has retired, is replaced by NOAA's own SciJinks page, which leads to its articles, games and videos. No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Meteorology field ladder, rungs 0 to 100 with finer rungs at 5, 15 and 25 (where most learners are) and 35 (a Safety Gate before reporting severe weather as a trained spotter or helping at a weather balloon launch). 73 can-dos. 100 is a highly capable meteorologist at master's depth who forecasts, directs and tests models and AI tools, and defends original research. Status draft until a working meteorologist and an experienced earth science educator review it.

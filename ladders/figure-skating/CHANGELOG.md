@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.3 (18 Dec 2026)
+- Dead links replaced: Learn to Skate USA's Free Skate curriculum page now points to its current Free Skate page, and the level names to a copy of its Free Skate curriculum kept by the City of Boise's ice rink, which also replaces the 2019 Free Skate update. No placement changed. No can-do changed.
+
 ## 0.1.2 (18 Dec 2026)
 - Dead link replaced: Learn to Skate USA's Basic Skills curriculum PDF, which is gone, is replaced by its 2026 list of elements from Snowplow Sam to Basic 6 (the old PDF stays in the sources only, for the first equipment check, until a page that covers it is found). No can-do changed.
 

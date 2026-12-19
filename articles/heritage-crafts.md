@@ -54,7 +54,7 @@ BLS says most artists spend much of their time selling their work and building a
 
 ## Degrees and credentials
 
-- **Apprenticeships in living traditions.** State arts agencies run folk and traditional arts apprenticeships that pair a master artist with an apprentice; programs differ by state. One example is the [Pennsylvania Council on the Arts](https://www.pa.gov/services/coa/apply-for-a-folk-and-traditional-arts-apprenticeship).
+- **Apprenticeships in living traditions.** State arts agencies run folk and traditional arts apprenticeships that pair a master or mentor artist with an apprentice; programs differ by state. One example is the Maryland State Arts Council's [Folklife Apprenticeship](https://www.msac.org/programs/maryland-traditions/folklife-apprenticeship).
 - **Graduate study.** Programs in folk studies and museum studies, such as [Western Kentucky University's MA in Folk Studies](https://www.wku.edu/fsa/folkstudies/masters.php) and the [Cooperstown Graduate Program](https://www.oneonta.edu/ACADEMICS/CGP/curriculum/courseworkcollections.html) (SUNY Oneonta), teach the documentation side of the craft.
 - **Honours.** The [National Endowment for the Arts](https://www.arts.gov/honors/heritage) awards National Heritage Fellowships to master folk and traditional artists. The ladder places such honours beyond rung 100.
 - **The ladder's own crosswalk.** The Heritage Crafts ladder maps the Basketry merit badge, Scouts BSA (Scouting America) to about rung 20, and the Leatherwork, Wood Carving and Pioneering (lashing and rope-making parts) merit badges to about rung 30. It maps completing a state folk and traditional arts apprenticeship as an apprentice to about rung 60. At rung 100 it maps serving as the master artist in such an apprenticeship, and an MA in museum studies with material culture and collections coursework (for documentation depth). These are proposals until the issuers confirm them. See the [Heritage Crafts ladder page](/ladders/heritage-crafts/).
@@ -79,6 +79,6 @@ All accessed 6 December 2026.
 - U.S. Bureau of Labor Statistics. [Employment Projections — 2025–2035 (news release)](https://www.bls.gov/news.release/ecopro.nr0.htm). 27 August 2026.
 - U.S. Bureau of Labor Statistics. [Super Intelligence (SI) exposure categories](https://www.bls.gov/emp/publications/ai-exposure-categories.htm). Employment Projections program, page last updated 30 November 2026.
 - National Endowment for the Arts. [National Heritage Fellowships](https://www.arts.gov/honors/heritage).
-- Pennsylvania Council on the Arts. [Folk and Traditional Arts Apprenticeship](https://www.pa.gov/services/coa/apply-for-a-folk-and-traditional-arts-apprenticeship).
+- Maryland State Arts Council. [Folklife Apprenticeship](https://www.msac.org/programs/maryland-traditions/folklife-apprenticeship).
 - Western Kentucky University. [MA in Folk Studies](https://www.wku.edu/fsa/folkstudies/masters.php).
 - SUNY Oneonta, Cooperstown Graduate Program. [Coursework: collections](https://www.oneonta.edu/ACADEMICS/CGP/curriculum/courseworkcollections.html).

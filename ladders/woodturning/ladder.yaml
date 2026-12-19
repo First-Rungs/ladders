@@ -3,7 +3,7 @@ name: Woodturning
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: woodturning
 summary: >
   Shaping wood on a lathe safely and well: getting ready and checking the
@@ -70,10 +70,10 @@ sources:
   publisher: American Association of Woodturners
   url: https://www.woodturner.org/Woodturner/Gregory/DiscoverWTGetStarted.aspx
   used_for: the beginner order (lathe anatomy, then spindles) and the advice to learn from a local chapter
-- title: Chapters and Events
+- title: AAW Chapters
   publisher: American Association of Woodturners
-  url: https://www.woodturner.org/Woodturner/LearningPortals/DiscoverWTChapterEve.aspx
-  used_for: local chapters as the place to find demonstrations, mentors and critique (top rung)
+  url: https://www.woodturner.org/chapters/
+  used_for: the directory of local chapters, as a way to meet other turners (top rung)
 - title: Woodcraft Continues Support as AAW Youth Program Returns After Two-Year Break
   publisher: Woodcraft
   url: https://www.woodcraft.com/blogs/press-releases/woodcraft-supports-aaw-youth-program

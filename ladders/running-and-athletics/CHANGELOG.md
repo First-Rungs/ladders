@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (18 Dec 2026)
+- Dead link replaced: World Athletics' coaches page now points to its current address. The credential takes the page's name, Coaching Education and Certification System (CECS), and the three level notes say only what the new page says. No can-do changed.
+
 ## 1.0.1 (7 Dec 2026)
 - Related ladders: `feeds` now lists Cross Country Running, which counts toward rung 30 (back-link). No change to any rung or can-do.
 

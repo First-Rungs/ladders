@@ -3,7 +3,7 @@ name: Equestrian
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: equestrian
 summary: >
   Caring for, handling, riding and training horses: from staying safe near a
@@ -115,7 +115,7 @@ credential_crosswalk:
   - credential: BHS Stage 1
     issuer: The British Horse Society
     rung: 25
-    url: https://bhs.org.uk/bhs-professional-qualifications-careers/bhs-qualifications-and-stages
+    url: https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/
     note: International reference. The BHS's starting care and riding stage. About this rung. Proposal until a maintainer confirms.
   - credential: USPC C-1 certification
     issuer: United States Pony Clubs
@@ -130,7 +130,7 @@ credential_crosswalk:
   - credential: BHS Stage 2
     issuer: The British Horse Society
     rung: 30
-    url: https://bhs.org.uk/bhs-professional-qualifications-careers/bhs-qualifications-and-stages
+    url: https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/
     note: International reference. About this rung to rung 40. Proposal until a maintainer confirms.
   - credential: USPC C-2 certification
     issuer: United States Pony Clubs
@@ -232,7 +232,7 @@ sources:
     used_for: the base professional instructor credential at rung 70 (coursework, teaching hours, Safe Sport, live teaching exam)
   - title: BHS qualifications and stages
     publisher: The British Horse Society
-    url: https://bhs.org.uk/bhs-professional-qualifications-careers/bhs-qualifications-and-stages
+    url: https://www.bhs.org.uk/bhs-professional-qualifications-and-careers/bhs-qualifications-and-stages/
     used_for: international reference for Stages 1 and 2 (rungs 25 and 30)
   - title: Become a coach (coaching pathway)
     publisher: The British Horse Society

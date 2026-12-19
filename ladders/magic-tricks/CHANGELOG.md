@@ -1,5 +1,9 @@
 # Changelog — Magic Tricks
 
+## 1.0.2 (18 Dec 2026)
+
+- Dead link replaced: The Magic Circle's Young Magicians Club page now points to its current address (rungs), and the source to the club's own website. No can-do changed.
+
 ## 1.0.1 (6 Dec 2026)
 
 - Wording only: the "why it matters" line no longer calls this ladder a "taster" or a first taste; it is a skill ladder that counts toward a field ladder (ruled 6 Dec 2026, brand/VOICE.md). No can-do changed.

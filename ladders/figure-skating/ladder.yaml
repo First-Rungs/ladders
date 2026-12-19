@@ -3,7 +3,7 @@ name: Skating
 kind: reference
 size: field
 status: draft
-version: 0.1.2
+version: 0.1.3
 icon: figure-skating
 summary: >
   Skating on ice, from a first step onto the ice in rental skates to the
@@ -113,26 +113,26 @@ external_standard:
         note: the last of the shared Basic levels
       - external_level: Pre-Free Skate
         rung: 25
-        url: https://learntoskateusa.com/curriculum-detail-free-skate
+        url: https://idahoiceworld.cityofboise.org/media/1400/curriculum_freeskate-1.pdf
       - external_level: Free Skate 1
         rung: 25
-        url: https://learntoskateusa.com/curriculum-detail-free-skate
+        url: https://idahoiceworld.cityofboise.org/media/1400/curriculum_freeskate-1.pdf
       - external_level: Free Skate 2
         rung: 25
-        url: https://learntoskateusa.com/curriculum-detail-free-skate
+        url: https://idahoiceworld.cityofboise.org/media/1400/curriculum_freeskate-1.pdf
       - external_level: Free Skate 3
         rung: 30
-        url: https://learntoskateusa.com/curriculum-detail-free-skate
+        url: https://idahoiceworld.cityofboise.org/media/1400/curriculum_freeskate-1.pdf
       - external_level: Free Skate 4
         rung: 30
-        url: https://learntoskateusa.com/curriculum-detail-free-skate
+        url: https://idahoiceworld.cityofboise.org/media/1400/curriculum_freeskate-1.pdf
         note: placed beside the Pre-Preliminary tests (First Rungs' placement; the program states no test equivalent)
       - external_level: Free Skate 5
         rung: 40
-        url: https://learntoskateusa.com/curriculum-detail-free-skate
+        url: https://idahoiceworld.cityofboise.org/media/1400/curriculum_freeskate-1.pdf
       - external_level: Free Skate 6
         rung: 40
-        url: https://learntoskateusa.com/curriculum-detail-free-skate
+        url: https://idahoiceworld.cityofboise.org/media/1400/curriculum_freeskate-1.pdf
         note: the top of the Learn to Skate USA free skate levels; placed beside the Preliminary tests (First Rungs' placement)
   - name: U.S. Figure Skating tests, standard track (skating skills and singles)
     publisher: U.S. Figure Skating
@@ -316,12 +316,12 @@ sources:
     publisher: Learn to Skate USA
     url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf
     used_for: the elements named at Snowplow Sam and Basic 1 to 6, for the order of the levels and the crosswalk (level names only; skill lists cited, never copied)
+  - title: Free Skate
+    publisher: Learn to Skate USA
+    url: https://learntoskateusa.com/free_skate
+    used_for: the seven Free Skate levels and the route from them into an Aspire program or a U.S. Figure Skating club
   - title: Free Skate curriculum
-    publisher: Learn to Skate USA
-    url: https://learntoskateusa.com/curriculum-detail-free-skate
-    used_for: the Free Skate levels and the route from them into U.S. Figure Skating membership
-  - title: Free Skate update
-    publisher: Learn to Skate USA
-    url: https://www.learntoskateusa.com/media/1266/free-skate-update-7-2-19.pdf
+    publisher: Learn to Skate USA (copy at Idaho IceWorld, City of Boise)
+    url: https://idahoiceworld.cityofboise.org/media/1400/curriculum_freeskate-1.pdf
     used_for: the Free Skate level names (Pre-Free Skate, Free Skate 1 to 6)
 license: CC-BY-4.0

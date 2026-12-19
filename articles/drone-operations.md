@@ -53,7 +53,7 @@ These are small jobs. Aerospace engineering and operations technicians, the fast
 
 ## Degrees and credentials
 
-- **University programs.** Some universities offer degrees in uncrewed aircraft, such as the [Kansas State University Salina bachelor's in Uncrewed Aircraft Systems Flight and Operations](https://www.salina.k-state.edu/academics/degree-options/uas-flight/) and the [Embry-Riddle Aeronautical University M.S. in Uncrewed Systems](https://erau.edu/degrees/master/unmanned-systems).
+- **University programs.** Some universities offer degrees in uncrewed aircraft, such as the [Kansas State University Salina bachelor's in Uncrewed Aircraft Systems Flight and Operations](https://www.salina.k-state.edu/academics/degree-options/uas-flight/) and the [Embry-Riddle Aeronautical University M.S. in Uncrewed Systems](https://erau.edu/degrees/master/uncrewed-systems).
 - **Mapping certification.** The [American Society for Photogrammetry and Remote Sensing](https://www.asprs.org/certification) offers certification with an uncrewed aircraft specialty, which requires years of professional experience.
 - **The ladder's own crosswalk.** The Drone Operations ladder maps credentials and degrees to rungs, from the FAA's Recreational UAS Safety Test (TRUST) (about rung 15) and the Aviation merit badge, Scouting America (about rung 20), through the FAA Remote Pilot Certificate (about rung 50), a bachelor's degree in uncrewed aircraft flight and operations (about rung 70) and ASPRS certification at the Technologist level (about rung 80), to a master's degree in uncrewed systems (about rung 100). These mappings are proposals until the issuers confirm them. See the [Drone Operations ladder page](/ladders/drone-operations/).
 
@@ -78,5 +78,5 @@ All accessed 6 December 2026.
 - U.S. Bureau of Labor Statistics. [Super Intelligence (SI) exposure categories](https://www.bls.gov/emp/publications/ai-exposure-categories.htm). Employment Projections program, page last updated 30 November 2026.
 - Federal Aviation Administration. [Certificated Remote Pilots, Part 107](https://www.faa.gov/uas/commercial_operators).
 - Kansas State University Salina. [Uncrewed Aircraft Systems Flight and Operations](https://www.salina.k-state.edu/academics/degree-options/uas-flight/).
-- Embry-Riddle Aeronautical University. [Master of Science in Uncrewed Systems](https://erau.edu/degrees/master/unmanned-systems).
+- Embry-Riddle Aeronautical University. [Master of Science in Uncrewed Systems](https://erau.edu/degrees/master/uncrewed-systems).
 - American Society for Photogrammetry and Remote Sensing. [ASPRS Certification Program](https://www.asprs.org/certification).

@@ -3,7 +3,7 @@ name: Flooring, Insulation and Building Envelope
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: flooring-and-insulation
 summary: >
   Installing floors and the insulation and air sealing that keep buildings
@@ -103,10 +103,10 @@ sources:
   publisher: Building Performance Institute
   url: https://www.bpi.org/about/faqs/?category=faq-home-energy-professional-hep-certifications
   used_for: Energy Auditor, Quality Control Inspector, Retrofit Installer Technician and Crew Leader (rungs 70, 80 and beyond 100)
-- title: Heat and frost insulator apprenticeship
-  publisher: Wisconsin Department of Workforce Development
-  url: https://dwd.wisconsin.gov/apprenticeship/occupations/heat-n-frost-insulator.htm
-  used_for: about four years, on-the-job and related instruction hours, first aid and OSHA training (rungs 50 to 70)
+- title: Standards for the Heat and Frost Insulators and Asbestos Workers (2010)
+  publisher: California Division of Apprenticeship Standards
+  url: https://www.dir.ca.gov/das/MITC/MITC/HeatFrost/Heatfrostinsulatorsasbestosworkers%20.pdf
+  used_for: four years, on-the-job and related instruction hours, asbestos and lead awareness and OSHA training (rungs 50 to 70)
 - title: Lead Renovation, Repair and Painting Program rules
   publisher: U.S. Environmental Protection Agency
   url: https://www.epa.gov/lead/lead-renovation-repair-and-painting-program-rules

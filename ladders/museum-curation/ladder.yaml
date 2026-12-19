@@ -3,7 +3,7 @@ name: Museum Curation and Conservation
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: museum-curation
 summary: >
   Collecting, caring for, researching and showing objects so that people can
@@ -101,7 +101,7 @@ credential_crosswalk:
 sources:
   - title: Code of Ethics for Museums
     publisher: American Alliance of Museums
-    url: https://www.aam-us.org/programs/ethics-standards-and-professional-practices/code-of-ethics/
+    url: https://www.aam-us.org/practice/aam-code-of-ethics/
     used_for: the ethics strand from rung 50 to 100 (cited, never copied)
   - title: Code of Ethics for Collections Professionals
     publisher: American Alliance of Museums

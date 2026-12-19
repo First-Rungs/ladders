@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (18 Dec 2026)
+
+- Dead link replaced: the Bee Health page on federal bee laboratories (its website is gone) is replaced by the USDA Agricultural Research Service's own page, which lists them. No can-do changed.
+
 ## 1.0.1 (18 Dec 2026)
 
 - Text fix: the source title ending "(Fact Sheet #40)" and the rung 70 Safety Gate's note about minors and protective gear are shown whole again (the file format had cut the text off at "#"). No can-do changed.

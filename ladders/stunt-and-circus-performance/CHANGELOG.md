@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 — 18 Dec 2026
+- Dead link replaced: The Magic Circle's Young Magicians Club page now points to its current address. No can-do changed.
+
 ## 1.0.0
 - First draft at master level: 100 = a highly capable professional at the start of a working life, a featured artist in a major circus company or a trusted performer on a film stunt team, who creates new work and keeps the people around them safe.
 - Fourteen rungs (0 to 100 by tens, plus finer rungs 5, 15 and 25), 64 can-dos. Rungs 0 to 10 hold skills that are safe at home or in a library or class (scarf and ball juggling, a floor line, clowning, magic); rung 5 is a first circus class and safe falling; rung 15 the first partner balances and low aerial work with a coach; rung 25 the Safety Gate for height and two-high balances; rung 30 a youth circus show and screen action faked by camera.

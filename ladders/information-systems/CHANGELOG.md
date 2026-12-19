@@ -1,5 +1,9 @@
 # Changelog — Information Systems
 
+## 1.0.3 — 18 Dec 2026
+
+- Dead link replaced: the International Institute of Business Analysis's joint handbook, which is gone, is replaced by its ECBA page, its separate CCBA and CBAP handbooks and its list of handbooks. Crosswalk notes follow them: the ECBA has no prerequisites, and the CCBA's work hours are about two to three years. No can-do changed.
+
 ## 1.0.2 — 18 Dec 2026
 
 - Dead link replaced: the American Statistical Association's Census at School link now points to the program's current address, ww2.amstat.org/censusatschool. No can-do changed.

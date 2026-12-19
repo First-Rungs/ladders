@@ -3,7 +3,7 @@ name: Heritage Crafts
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: heritage-crafts
 summary: >
   Traditional hand crafts learned from people and carried for communities:
@@ -101,29 +101,29 @@ credential_crosswalk:
     url: https://www.scouting.org/merit-badges/pioneering/
     note: About this rung for its lashings and three-strand rope only; its towers, bridges and anchoring belong to the Knots and Lashings skill ladder. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Folk and traditional arts apprenticeship, completed as apprentice
-    issuer: State arts agencies (example, Pennsylvania Council on the Arts)
+    issuer: State arts agencies (example, Maryland State Arts Council)
     rung: 60
-    url: https://www.pa.gov/services/coa/apply-for-a-folk-and-traditional-arts-apprenticeship
-    note: About this rung (a year-long partnership with a master artist in a community tradition; programs differ by state). Proposal until a maintainer confirms.
+    url: https://www.msac.org/programs/maryland-traditions/folklife-apprenticeship
+    note: About this rung (a one-year partnership with a master or mentor artist in a community tradition; programs differ by state). Proposal until a maintainer confirms.
   - credential: MA in museum studies with material culture and collections coursework
     issuer: Accredited universities (example, Cooperstown Graduate Program, SUNY Oneonta)
     rung: 100
     url: https://www.oneonta.edu/ACADEMICS/CGP/curriculum/courseworkcollections.html
     note: About this rung for documentation depth; rung 100 also asks for master-level making. Proposal until a maintainer confirms.
   - credential: Folk and traditional arts apprenticeship, serving as master artist
-    issuer: State arts agencies (example, Pennsylvania Council on the Arts)
+    issuer: State arts agencies (example, Maryland State Arts Council)
     rung: 100
-    url: https://www.pa.gov/services/coa/apply-for-a-folk-and-traditional-arts-apprenticeship
-    note: About this rung (recognized by the tradition and the agency as a master who can teach techniques, artistry and cultural context). Proposal until a maintainer confirms.
+    url: https://www.msac.org/programs/maryland-traditions/folklife-apprenticeship
+    note: About this rung (recognized by the community that carries the tradition and able to pass on its skills and knowledge; some states, Maryland among them, say mentor artist). Proposal until a maintainer confirms.
 sources:
   - title: National Heritage Fellowships
     publisher: National Endowment for the Arts
     url: https://www.arts.gov/honors/heritage
     used_for: setting the Beyond 100 note (the nation's highest honor in folk and traditional arts, for artistic excellence and lifetime achievement)
-  - title: Folk and Traditional Arts Apprenticeship
-    publisher: Pennsylvania Council on the Arts
-    url: https://www.pa.gov/services/coa/apply-for-a-folk-and-traditional-arts-apprenticeship
-    used_for: rungs 60 and 100 (a one-year master and apprentice partnership; traditions passed on in families and communities by practice with elders and masters)
+  - title: Folklife Apprenticeship
+    publisher: Maryland State Arts Council (Maryland Traditions)
+    url: https://www.msac.org/programs/maryland-traditions/folklife-apprenticeship
+    used_for: rungs 60 and 100 (a one-year partnership in which a mentor artist passes on their knowledge of a living cultural tradition to an apprentice artist)
   - title: Collections and material culture coursework, Cooperstown Graduate Program
     publisher: SUNY Oneonta
     url: https://www.oneonta.edu/ACADEMICS/CGP/curriculum/courseworkcollections.html

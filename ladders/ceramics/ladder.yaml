@@ -3,7 +3,7 @@ name: Ceramics and Pottery
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: ceramics
 summary: >
   Making things from clay and fire: from first pinch pots and coils, to sound
@@ -102,8 +102,8 @@ credential_crosswalk:
   - credential: Selection for the NCECA Juried Student Exhibition
     issuer: National Council on Education for the Ceramic Arts (NCECA)
     rung: 80
-    url: https://nceca.net/about-us
-    note: About this rung (a national juried show of student ceramic work, most often from BFA and MFA students). Proposal until a maintainer confirms. Readiness, not requirement.
+    url: https://nceca.net/exhibitions
+    note: About this rung (a juried show of work by undergraduate, post-baccalaureate and graduate students). Proposal until a maintainer confirms. Readiness, not requirement.
   - credential: MFA in ceramics
     issuer: Accredited art schools and universities (examples, Alfred University and the New York State College of Ceramics; Cranbrook Academy of Art)
     rung: 100
@@ -124,7 +124,7 @@ sources:
     used_for: rungs 40 to 90 (the range of electric, gas, wood and salt kilns, glaze room and spray booth a university program uses; kilns built by faculty and students)
   - title: About NCECA
     publisher: National Council on Education for the Ceramic Arts
-    url: https://nceca.net/about-us
+    url: https://nceca.net/about-us-1
     used_for: rungs 80 to 100 and Beyond 100 (the professional body; annual conference, Juried Student Exhibition, fellowships)
   - title: Long-term residencies
     publisher: Archie Bray Foundation for the Ceramic Arts

@@ -45,8 +45,8 @@ ways_to_learn:
   url: https://www.finewoodworking.com/
   sponsor: false
 - kind: program
-  title: Find a local woodturning chapter, with demonstrations and members who mentor (American Association of Woodturners)
-  url: https://www.woodturner.org/Woodturner/LearningPortals/DiscoverWTChapterEve.aspx
+  title: Find a local woodturning chapter (American Association of Woodturners)
+  url: https://www.woodturner.org/chapters/
   sponsor: false
 ---
 
