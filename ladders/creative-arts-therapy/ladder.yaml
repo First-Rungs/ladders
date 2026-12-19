@@ -3,7 +3,7 @@ name: Creative Arts Therapy
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 summary: >
   Using art, music, dance and movement, drama and recreation to help people
   reach health, learning and emotional goals: from making things and naming
@@ -124,7 +124,7 @@ credential_crosswalk:
   - credential: Music Therapist-Board Certified (MT-BC)
     issuer: Certification Board for Music Therapists
     rung: 70
-    url: https://www.musictherapy.org/about/requirements
+    url: https://www.musictherapy.org/how-to-become-a-music-therapist/
     note: Earned after a bachelor's degree from an AMTA-approved program with at least 1,200 hours of clinical training, including a supervised internship, and the national board exam (AMTA requirements and education standards, opened). The entry credential for practice, so it sits where licensed fields place the base license. Proposal until a maintainer confirms.
   - credential: Certified Therapeutic Recreation Specialist (CTRS)
     issuer: National Council for Therapeutic Recreation Certification
@@ -159,17 +159,17 @@ sources:
     publisher: Art Therapy Credentials Board
     url: https://atcb.org/atr-required-education
     used_for: rungs 80 and 100 (graduate education for registration)
-  - title: Educational requirements for music therapists
+  - title: How to Become a Music Therapist
     publisher: American Music Therapy Association
-    url: https://www.musictherapy.org/about/requirements
-    used_for: rungs 50 to 70 (bachelor's entry, 1,200 clinical training hours, the CBMT board exam and the MT-BC)
+    url: https://www.musictherapy.org/how-to-become-a-music-therapist/
+    used_for: rungs 50 to 70 (entry through an undergraduate or graduate program, clinical coursework and an internship, the national exam of the Certification Board for Music Therapists and the MT-BC)
   - title: Standards for education and clinical training
     publisher: American Music Therapy Association
-    url: https://musictherapy.org/members/edctstan
-    used_for: rungs 50 to 100 (musical, clinical and music therapy foundations; functional piano, guitar, percussion and voice; pre-internship and internship supervision; master's-level advanced competencies and a culminating project)
+    url: https://www.musictherapy.org/standards-for-education-and-clinical-training/
+    used_for: rungs 50 to 100 (at least 1,200 hours of clinical training; musical, clinical and music therapy foundations; functional piano, guitar, percussion and voice; pre-internship and internship supervision; master's-level advanced competencies and a culminating project)
   - title: Code of ethics
     publisher: American Music Therapy Association
-    url: https://musictherapy.org/about/ethics
+    url: https://www.musictherapy.org/code-of-ethics/
     used_for: rungs 60 to 100 (ethics as a practice requirement)
   - title: Become a dance/movement therapist
     publisher: American Dance Therapy Association

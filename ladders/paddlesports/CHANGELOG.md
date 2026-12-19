@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.3 — 19 Dec 2026
+- The Paddle UK leader awards and Coach Awards at rungs 70 and 80 are now listed separately, each with a link to its own page. No placement changed. No can-do changed.
+
 ## 1.0.2 — 18 Dec 2026
 - Dead link replaced: the British Canoeing Awarding Body's guide to its qualifications is gone, and the body became the Paddle UK Awarding Body in November 2026. Its awards at rungs 60 to 80 now carry the new name and point to Paddle UK's pages. The note at rung 60 no longer says which water the Paddlesport Leader award covers, because the new pages opened do not. No can-do changed.
 

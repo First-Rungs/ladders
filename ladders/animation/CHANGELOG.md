@@ -1,5 +1,9 @@
 # Changelog — Animation
 
+## 1.0.1 — 19 Dec 2026
+
+- Dead link replaced: the GOBELINS Paris master's in character animation now points to the school's current page, and takes the name used there, Master in Character Animation and Animated Filmmaking. No placement changed. No can-do changed.
+
 ## 1.0.0
 
 - First draft, written on the master scale: 100 means what a highly capable animator can do at the start of a career: make festival-quality animated films with a voice of their own and lead a production across the pipeline as director, at the depth of an MFA in animation (CalArts, USC, UCLA, GOBELINS and others) or a working studio artist.

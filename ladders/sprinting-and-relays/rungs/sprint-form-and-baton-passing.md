@@ -44,9 +44,9 @@ ways_to_learn:
     title: "Track and field and cross country rules changes, including relay exchange zones (NFHS)"
     url: https://www.nfhs.org/resources/sports/track-and-field-cross-country-rules-changes
     sponsor: false
-  - kind: video
-    title: "Sprinting, running and relay film and activity cards, World Athletics \"Kids' Athletics\""
-    url: https://worldathletics.org/kids-athletics/teaching-athletics/sprinting-running-relay
+  - kind: tool
+    title: "Activity cards at three levels, with sprint, run and relay cards, World Athletics \"Kids' Athletics\""
+    url: https://www.worldathletics.org/en/organisation/development-centre/kids-athletics/teaching-athletics
     sponsor: false
   - kind: course
     title: "HEADS UP to Youth Sports, free online concussion training (CDC; written for coaches)"

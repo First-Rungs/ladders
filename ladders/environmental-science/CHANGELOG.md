@@ -1,5 +1,9 @@
 # Changelog — Environmental Science
 
+## 1.0.2 — 19 Dec 2026
+
+- Dead links replaced: the US Department of Energy's Energy Saver website, which is gone, is replaced by its Energy Saver Guide (PDF), and Cal Poly's MS in Environmental Sciences and Management now points to its page in the current catalog. No can-do changed.
+
 ## 1.0.1 — 18 Dec 2026
 
 - Dead link replaced: the SciJinks website, which NOAA has retired, is replaced by NOAA's own SciJinks page, which leads to its articles, games and videos. No can-do changed.

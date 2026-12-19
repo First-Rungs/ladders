@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (19 Dec 2026)
+- Dead link replaced: GIA's Graduate Gemologist page now points to its current address. No can-do changed.
+
 ## 1.0.1 (18 Dec 2026)
 - Dead link replaced: Penland School of Craft's metals workshops link now points to its metals studios page. No can-do changed.
 

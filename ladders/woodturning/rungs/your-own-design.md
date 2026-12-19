@@ -45,7 +45,7 @@ ways_to_learn:
   sponsor: false
 - kind: program
   title: 'Turning to the Future: woodturning resources for teachers and instructors, most for AAW members (American Association of Woodturners)'
-  url: https://www.woodturner.org/Woodturner/Students-and-Teachers/Students-and-Teachers.aspx
+  url: https://www.woodturner.org/educators
   sponsor: false
 - kind: article
   title: 7 Things I Learned While Doing Youth Turning Workshops (Fine Woodworking)

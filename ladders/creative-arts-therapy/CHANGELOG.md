@@ -1,5 +1,9 @@
 # Changelog — Creative Arts Therapy
 
+## 1.0.2 — 19 Dec 2026
+
+- Dead links replaced: the American Music Therapy Association's pages on becoming a music therapist and on education and clinical training now point to its new site, and the 1,200 hours of training are credited to the standards that state them. Its code of ethics and standards of clinical practice, whose old addresses led to other pages, now link directly. No can-do changed.
+
 ## 1.0.1 — 18 Dec 2026
 
 - Dead link replaced: the Art and Creative Materials Institute's page on the AP and CL seals now points to its current address, acmiart.org/materials-safety. No can-do changed.

@@ -3,7 +3,7 @@ name: Sustainability Practices
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Using water, energy, food and materials carefully at home and at school,
   measured rather than guessed: from everyday habits and sorting waste by the
@@ -74,10 +74,10 @@ sources:
     publisher: US Environmental Protection Agency (WaterSense)
     url: https://www.epa.gov/watersense/fix-leak-week
     used_for: rung 2 (checking for leaks with a meter read before and after a period of no use, the toilet food colouring test, common causes such as worn flappers and dripping taps)
-  - title: Energy Saver
+  - title: "Energy Saver Guide: Tips on Saving Money and Energy in Your Home"
     publisher: US Department of Energy
-    url: https://www.energy.gov/energysaver/energy-saver
-    used_for: rung 3 (home energy uses, home energy assessments looking at energy, comfort and safety before changes)
+    url: https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf
+    used_for: rung 3 (home energy uses, home energy assessments and a whole-house plan that weighs energy, comfort, health and safety before changes)
   - title: Recycling
     publisher: US Environmental Protection Agency
     url: https://www.epa.gov/recycle

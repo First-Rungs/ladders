@@ -1,5 +1,9 @@
 # Changelog — Dental, Optical and Prosthetic Technology
 
+## 1.0.2 — 19 Dec 2026
+
+- Dead links replaced: the ABO and NCLE Advanced certification page now points to the issuer's current Advanced Exams page, and the note says a degree in opticianry can stand in for the recertification period, though not for basic certification. The Why Be Certified page, which is gone, is replaced by the issuer's Master Designation page, added to the sources. No can-do changed.
+
 ## 1.0.1 — 18 Dec 2026
 
 - Dead link replaced: the ABO and NCLE Basic certification page, which is gone, is replaced by the issuer's current Basic Exams page, which links its Basic Exam Handbook. The crosswalk note no longer gives a minimum age, because neither the page nor the 2026 handbook does. No can-do changed.

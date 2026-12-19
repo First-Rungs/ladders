@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 — 19 Dec 2026
+- Dead link replaced: the rest of the links to USA Skateboarding's coaches certification page, which is gone (rungs 0 to 20), are replaced by the Chill Foundation's skateboarding program, which gives young people lessons with the gear provided. No can-do changed.
+
 ## 1.0.1 — 18 Dec 2026
 - Dead link replaced: USA Skateboarding's coaches certification page, which is gone, is replaced by its page on the US Skateboard Education Association partnership and certification on the ladder and at rung 60, retitled to match it at rungs 40, 50 and 60, and removed from rungs 25 and 30, which already list that page (rungs 0 to 20 keep the old link until another checked program is found). No can-do changed.
 

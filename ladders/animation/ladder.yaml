@@ -3,7 +3,7 @@ name: Animation
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: animation
 summary: >
   Making drawings, puppets and models seem alive: from flipping a flipbook and
@@ -111,10 +111,10 @@ credential_crosswalk:
     rung: 100
     url: https://calarts.edu/academics/programs-and-degrees/mfa-experimental-animation
     note: About this rung when the thesis film is festival quality; the degree alone is not the rung. Proposal until a maintainer confirms.
-  - credential: Master of Arts in Character Animation and Animated Filmmaking
+  - credential: Master in Character Animation and Animated Filmmaking
     issuer: GOBELINS Paris
     rung: 100
-    url: https://www.gobelins.fr/faq/master-arts-character-animation-and-animated-filmmaking
+    url: https://www.gobelins-school.com/animated-filmmaking/degree-programmes/ca50-master-character-animation-animated-filmmaking
     note: About this rung for a graduate whose end-of-studies film is festival quality. Proposal until a maintainer confirms.
 sources:
   - title: MFA Experimental Animation
@@ -129,9 +129,9 @@ sources:
     publisher: University of California, Los Angeles, School of Theater, Film and Television
     url: https://animation.filmtv.ucla.edu/program/curriculum
     used_for: rungs 60 to 100 (a first year in hand-crafted animation, a second in computer animation, a thesis year with a committee; writing for animation, life drawing, layout, stop-motion, character animation and directing)
-  - title: Master of Arts in Character Animation and Animated Filmmaking
+  - title: Master in Character Animation and Animated Filmmaking
     publisher: GOBELINS Paris
-    url: https://www.gobelins.fr/faq/master-arts-character-animation-and-animated-filmmaking
+    url: https://www.gobelins-school.com/animated-filmmaking/degree-programmes/ca50-master-character-animation-animated-filmmaking
     used_for: rungs 70 to 100 (script, storyboard and complex character animation; directing; an end-of-studies film made in studio-like conditions with mixed teams; demo reel and portfolio; studio roles from layout and compositing to director)
   - title: Committees and groups
     publisher: The Animation Guild, IATSE Local 839

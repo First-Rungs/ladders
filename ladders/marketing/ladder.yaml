@@ -3,7 +3,7 @@ name: Marketing
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: marketing
 summary: >
   Understanding customers and bringing the right offering to them honestly:
@@ -131,13 +131,13 @@ credential_crosswalk:
   - credential: Master's degree in marketing (MS) or an MBA with a marketing concentration
     issuer: Accredited universities
     rung: 100
-    url: https://catalog.depaul.edu/programs/marketing-ms
-    note: One worked example of master's program outcomes (applying marketing concepts to business problems, analysis and decisions, communication, ethical judgment; core courses in marketing management, market research, analytics, strategy and consumer behavior); rung 100 also needs the demonstrated practice on its page. Proposal until a maintainer confirms.
+    url: https://catalog.depaul.edu/programs/marketing-analysis-ms/
+    note: One worked example of master's program outcomes (DePaul University's MS in Marketing Analysis, a quantitative approach, with outcomes in analysis and decisions, communication, ethical judgment; core courses in marketing management, market research, analytical tools and strategy, with consumer behavior as an elective); rung 100 also needs the demonstrated practice on its page. Proposal until a maintainer confirms.
 sources:
-  - title: MS in Marketing, learning outcomes and core courses
+  - title: MS in Marketing Analysis, learning outcomes and core courses
     publisher: DePaul University
-    url: https://catalog.depaul.edu/programs/marketing-ms
-    used_for: one worked example, not the standard, used to define rungs 90 and 100 (marketing concepts applied to business problems, analysis, communication, ethics; market research, analytics, strategy, consumer behavior); no wording reused
+    url: https://catalog.depaul.edu/programs/marketing-analysis-ms/
+    used_for: one worked example, not the standard, used to define rungs 90 and 100 (analysis of complex business problems, communication, ethics; market research, analytical tools, strategy, and consumer behavior as an elective); no wording reused
   - title: Professional Certified Marketer (PCM) certifications
     publisher: American Marketing Association
     url: https://www.ama.org/pcm/

@@ -41,17 +41,17 @@ safety:
   tier: gate
 credentials: []
 ways_to_learn:
-- kind: video
-  title: 'Getting Started: Anatomy of a Wood Lathe and Spin a Spindle videos (American Association of Woodturners)'
-  url: https://www.woodturner.org/Woodturner/Gregory/DiscoverWTGetStarted.aspx
+- kind: website
+  title: 'Getting Started: which two cuts to practice first, and how to find instruction (American Association of Woodturners)'
+  url: https://www.woodturner.org/getting-started
   sponsor: false
 - kind: article
-  title: 'Safety When Instructing: face shield, start-up checks, speeds and the line of fire (American Association of Woodturners)'
-  url: https://www.woodturner.org/common/Uploaded%20files/Safety/20200730Safey%20When%20Instructing.pdf
+  title: 'Teaching Safely: face shield, start-up checks, speeds and the line of fire (American Association of Woodturners)'
+  url: https://www.woodturner.org/teaching-safely
   sponsor: false
 - kind: program
   title: 'Turning to the Future: woodturning resources for teachers and instructors, most for AAW members (American Association of Woodturners)'
-  url: https://www.woodturner.org/Woodturner/Students-and-Teachers/Students-and-Teachers.aspx
+  url: https://www.woodturner.org/educators
   sponsor: false
 - kind: book
   title: Turning Wood with Richard Raffan (Richard Raffan)

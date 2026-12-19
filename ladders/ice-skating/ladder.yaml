@@ -3,7 +3,7 @@ name: Ice Skating
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: figure-skating
 summary: >
   Ice skating with control and care, from a first step onto the ice and
@@ -84,10 +84,10 @@ sources:
   publisher: Learn to Skate USA
   url: https://learntoskateusa.com/node/4
   used_for: the Snowplow Sam and Basic tracks as the place a learner takes lessons (ways to learn on every rung)
-- title: Basic Skills curriculum
+- title: The First Day of Skating (2024 guide)
   publisher: Learn to Skate USA
-  url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
-  used_for: the helmet and skate fit in the first equipment check
+  url: https://learntoskateusa.com/sites/default/files/2025-05/2024_LTS_FirstDayofSkating.pdf
+  used_for: a helmet for every beginning skater, helmet fit and skate fit
 - title: Snowplow Sam to Basic 6 elements (competition manual)
   publisher: Learn to Skate USA
   url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf

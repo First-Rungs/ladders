@@ -35,9 +35,9 @@ next:
 safety: []
 credentials: []
 ways_to_learn:
-  - kind: video
-    title: "Rotational throw film and activity cards, World Athletics \"Kids' Athletics\""
-    url: https://worldathletics.org/kids-athletics/teaching-athletics/rotational-throw
+  - kind: tool
+    title: "Activity cards at three levels, with throwing games at Level 1, World Athletics \"Kids' Athletics\""
+    url: https://www.worldathletics.org/en/organisation/development-centre/kids-athletics/teaching-athletics
     sponsor: false
   - kind: program
     title: "USATF RunJumpThrow, an introductory running, jumping and throwing program (USA Track & Field with Hershey)"

@@ -39,13 +39,13 @@ safety:
     tier: gate
 credentials: []
 ways_to_learn:
-  - kind: video
-    title: "Rotational throw film and activity cards, World Athletics \"Kids' Athletics\""
-    url: https://worldathletics.org/kids-athletics/teaching-athletics/rotational-throw
+  - kind: tool
+    title: "Activity cards at three levels, with rotational throw cards at Levels 2 and 3, World Athletics \"Kids' Athletics\""
+    url: https://www.worldathletics.org/en/organisation/development-centre/kids-athletics/teaching-athletics
     sponsor: false
-  - kind: website
-    title: "Precision discus activity card, World Athletics \"Kids' Athletics\""
-    url: https://worldathletics.org/kids-athletics/teaching-athletics/precision-discus
+  - kind: tool
+    title: "Precision discus activity card, in the Level 2 athletics skills set, World Athletics \"Kids' Athletics\" (PDF)"
+    url: https://images.worldathletics.org/image/private/fl_attachment/prd/ynbas6hj8spakwybe3de.pdf
     sponsor: false
   - kind: website
     title: "Athletics throws safety checklist for schools (Manitoba Education)"

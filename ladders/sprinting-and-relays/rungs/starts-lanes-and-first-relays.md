@@ -43,9 +43,9 @@ safety:
     tier: note
 credentials: []
 ways_to_learn:
-  - kind: video
-    title: "Sprinting, running and relay film and activity cards, World Athletics \"Kids' Athletics\""
-    url: https://worldathletics.org/kids-athletics/teaching-athletics/sprinting-running-relay
+  - kind: tool
+    title: "Activity cards at three levels, with sprint, run and relay cards, World Athletics \"Kids' Athletics\""
+    url: https://www.worldathletics.org/en/organisation/development-centre/kids-athletics/teaching-athletics
     sponsor: false
   - kind: program
     title: "USATF RunJumpThrow, an introductory running, jumping and throwing program (USA Track & Field with Hershey)"

@@ -45,9 +45,9 @@ ways_to_learn:
     title: "USATF RunJumpThrow, a running, jumping and throwing program for beginners (USA Track & Field)"
     url: https://usatf.org/runjumpthrow-new/home/about-us
     sponsor: false
-  - kind: video
-    title: "Sprinting, running and relay: teaching films and activity cards (World Athletics, \"Kids' Athletics\")"
-    url: https://worldathletics.org/kids-athletics/teaching-athletics/sprinting-running-relay
+  - kind: tool
+    title: "Activity cards at three levels, with running, relay and run-over-obstacles cards (World Athletics, \"Kids' Athletics\")"
+    url: https://www.worldathletics.org/en/organisation/development-centre/kids-athletics/teaching-athletics
     sponsor: false
   - kind: website
     title: "Korey Stringer Institute: heat safety in sport (University of Connecticut)"
