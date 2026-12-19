@@ -33,7 +33,7 @@ credentials: []
 ways_to_learn:
 - kind: article
   title: Creating a manga character, a classroom guide by manga artist Chie Kutsuwada (Scottish Book Trust)
-  url: https://www.scottishbooktrust.com/uploads/store/mediaupload/7597/file/Creating%20a%20manga%20character%20resource%20May%202023.pdf
+  url: https://www.scottishbooktrust.com/resources/using-manga-in-schools-and-libraries/
   sponsor: false
 - kind: book
   title: Making Comics (Scott McCloud), including its chapters on faces, expressions and manga

@@ -38,8 +38,8 @@ ways_to_learn:
   url: https://web-japan.org/trends/11_fashion/fas202009_traditional-craft-braid.html
   sponsor: false
 - kind: article
-  title: How do you make a friendship bracelet? (Wonderopolis)
-  url: https://wonderopolis.org/wonder/How-Do-You-Make-a-Friendship-Bracelet
+  title: Unweaving the history of friendship bracelets (National Geographic)
+  url: https://www.nationalgeographic.com/culture/article/history-of-friendship-bracelets
   sponsor: false
 - kind: website
   title: History of knotting, macramé and friendship bracelets (BraceletBook)

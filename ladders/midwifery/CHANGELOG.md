@@ -1,5 +1,9 @@
 # Changelog — Midwifery
 
+## 1.0.1 — 19 Dec 2026
+
+- Dead link replaced: the American College of Nurse-Midwives' page with the older core competencies is gone. The links now open the March 2020 revision, in a copy hosted by the University of Arizona College of Nursing, and the source line no longer warns about the older text. No can-do changed.
+
 ## 1.0.0
 
 - First version, a field ladder with rungs 0 to 100 and finer rungs 15, 25 and 65. Drafted with AI by parallel drafting thread 07 (wave three, from catalog/coverage/new-ladders.csv); status draft until a midwife and a midwifery educator review it.

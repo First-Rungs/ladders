@@ -40,7 +40,7 @@ ways_to_learn:
   sponsor: false
 - kind: website
   title: Make it, code it, projects for the BBC micro:bit (Micro:bit Educational Foundation)
-  url: https://microbit.org/projects/
+  url: https://microbit.org/projects/make-it-code-it/
   sponsor: false
 - kind: tool
   title: Tinkercad, free browser-based design tool with a circuits simulator (Autodesk)

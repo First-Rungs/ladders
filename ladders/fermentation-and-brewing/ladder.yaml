@@ -3,7 +3,7 @@ name: Fermentation and Brewing
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: fermentation-and-brewing
 summary: >
   The science and craft of fermentation: the yeasts and bacteria that make
@@ -198,8 +198,8 @@ credential_crosswalk:
   - credential: WBA Master Brewer Program
     issuer: Siebel Institute of Technology and Doemens Academy (World Brewing Academy)
     rung: 90
-    url: https://siebelinstitute.com/courses/advanced-level/wba-master-brewer-program
-    note: A full-time twenty-week program in Chicago and Munich for brewers moving into head brewer and manager roles. Proposal until the issuer or a maintainer confirms.
+    url: https://www.siebelinstitute.com/images/uploads/Siebel-Institute-WBA-Academic-Catalog-072026.pdf
+    note: A twenty-week program in Montreal and Munich that prepares brewers for roles such as head brewer and production manager. Proposal until the issuer or a maintainer confirms.
   - credential: WSET Level 4 Diploma in Wines
     issuer: Wine & Spirit Education Trust
     rung: 90
@@ -256,9 +256,9 @@ sources:
     publisher: Chartered Institute of Brewers and Distillers
     url: https://www.cibd.org.uk/learning-qualifications/brewing-qualifications/
     used_for: brewing credential placements at rungs 60 to 100; cited, not copied
-  - title: WBA Master Brewer Program
+  - title: World Brewing Academy academic catalog, July 2026 (Master Brewer Program)
     publisher: Siebel Institute of Technology
-    url: https://siebelinstitute.com/courses/advanced-level/wba-master-brewer-program
+    url: https://www.siebelinstitute.com/images/uploads/Siebel-Institute-WBA-Academic-Catalog-072026.pdf
     used_for: rung 90 (head brewer and manager preparation)
   - title: Cicerone certifications
     publisher: Cicerone Certification Program

@@ -1,5 +1,9 @@
 # Changelog — Friendship Bracelets
 
+## 1.0.2 (19 Dec 2026)
+
+- Dead link replaced: Wonderopolis's friendship bracelet page, which is gone, is replaced by National Geographic's history of the bracelets. It does not mention wearing a bracelet until it wears through, so the source line no longer does. No can-do changed.
+
 ## 1.0.1 (18 Dec 2026)
 
 - Dead link replaced: New Mexico 4-H's macramé project guide, which is gone, is replaced by the New Mexico 4-H catalog that describes the project. The source line now says only what the catalog says. No can-do changed.

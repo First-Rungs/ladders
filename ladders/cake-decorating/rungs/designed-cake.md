@@ -47,8 +47,8 @@ safety:
 credentials: []
 ways_to_learn:
   - kind: program
-    title: "Cake Decorating project rules, Dubois County 4-H (Purdue University Extension)"
-    url: https://extension.purdue.edu/county/dubois/4-h-project-rules/4-H-Project-Rules/cake-decorating.html
+    title: "Cake Decorating project, with its exhibit guidelines and skills chart, Indiana 4-H (Purdue University Extension)"
+    url: https://extension.purdue.edu/4-H/projects/4-h-project-cake-decorating.html
     sponsor: false
   - kind: website
     title: "Food Allergies: What You Need to Know (U.S. Food and Drug Administration)"

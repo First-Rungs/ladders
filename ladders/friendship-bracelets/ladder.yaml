@@ -3,7 +3,7 @@ name: Friendship Bracelets
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: friendship-bracelets
 summary: >
   Making knotted, braided and woven bracelets from thread by hand: choosing
@@ -90,10 +90,10 @@ sources:
     publisher: BraceletBook
     url: https://www.braceletbook.com/history
     used_for: rung 2 (the candy stripe as a simple beginner pattern, its example tied from three strands of floss) and rung 4 (knotting arts arising in many places, macramé's spread, and the friendship bracelet as a likely descendant of Central American Indigenous crafts, offered as a suggestion rather than settled fact)
-  - title: How do you make a friendship bracelet?
-    publisher: Wonderopolis
-    url: https://wonderopolis.org/wonder/How-Do-You-Make-a-Friendship-Bracelet
-    used_for: rung 4 (bracelets as handmade tokens of friendship, the custom of wearing one until it wears through, and knots and patterns commonly credited to Indigenous makers in Central America); the custom is also why rung 1 teaches tying a bracelet on loosely and cutting it off when needed
+  - title: Unweaving the history of friendship bracelets
+    publisher: National Geographic
+    url: https://www.nationalgeographic.com/culture/article/history-of-friendship-bracelets
+    used_for: rungs 1 and 4 (bracelets made and given as tokens of friendship) and rung 4 (an origin no one knows exactly, with possible roots in Mayan weaving in Central America)
   - title: Kumihimo, intricate and highly functional braided cords from Japan
     publisher: Web Japan (Ministry of Foreign Affairs of Japan)
     url: https://web-japan.org/trends/11_fashion/fas202009_traditional-craft-braid.html

@@ -1,5 +1,9 @@
 # Changelog — Basketry
 
+## 1.0.1 (19 Dec 2026)
+
+- Dead link replaced: the Dubois County 4-H reed craft rules, which are gone, are replaced by Tipton County's. The source line now says the baskets are suggestions, as the new guidelines do. No can-do changed.
+
 ## 1.0.0 (5 Dec 2026)
 
 - First version, four named rungs: First Weaves, A Reed Basket, Twining and Coiling, and Handle, Rim and Tradition. Drafted with AI by parallel drafting thread 05; status draft until a basketry teacher, a 4-H reed craft leader or a tradition bearer reviews it.

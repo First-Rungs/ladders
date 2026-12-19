@@ -3,7 +3,7 @@ name: Insects and Their Lives
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: Finding, watching and identifying insects, from telling an insect from a spider to identifying a range of local insects by order and species, knowing their life cycles, habitats, food webs and seasons, sending checked records to community science projects and running a fair test that leaves the insects unharmed.
 why_it_matters: Insects are the largest group of animals and the easiest to study close up, in any yard, park or schoolyard, so a young person who watches them carefully learns to observe, record honestly and test ideas. Apps now suggest an insect's name from a photo; the learner who can check that suggestion against a key, keep honest records and protect the insects is the one entomology and ecology need.
 scope: 'Watching, raising and identifying insects outdoors and at home: insect body parts and how insects differ from spiders and other arthropods, the main insect orders, complete and incomplete metamorphosis, raising a common insect through its life cycle, social and solitary insects, pollinators, decomposers, predators and pests, field guides, keys and identification apps, a labelled reference collection (photographs, or specimens only where collecting is allowed), community science surveys, a first fair test with live insects, and the ethics of collecting. Stinging insects, venomous spiders and stinging caterpillars are recognised and left alone, never handled. Beekeeping is its own skill ladder. Population ecology, survey design, habitat management and wildlife law in depth belong to the Ecology and Wildlife Biology field ladder; lab work and dissection belong to Biology from its rung 35 gate; pest control with pesticides belongs to Horticulture and Gardening. The top rung meets every can-do of Ecology and Wildlife Biology rung 20 for insects and every can-do of Biology rung 30.'
@@ -47,10 +47,10 @@ sources:
   publisher: Oregon State University Extension Service
   url: https://extension.oregonstate.edu/es/catalog/collecting-insects-related-arthropods
   used_for: collecting methods, permission and permits to collect, the hazards of chemical killing jars, and freezing as the alternative (rung 3 and the Safety Gate); cited, never copied
-- title: '4-H Activities: How to Make an Insect Collection'
-  publisher: LSU AgCenter (Louisiana 4-H)
-  url: https://www.lsuagcenter.com/portals/our_offices/parishes/lafourche/features/4h/activities/how%20to%20make%20an%20insect%20collection
-  used_for: a 4-H insect collection project (labels with date, place and collector; sorting by order); cited, never copied
+- title: How to Make a 4-H Insect Collection
+  publisher: Purdue Extension Entomology (Indiana 4-H)
+  url: https://extension.entm.purdue.edu/4hyouth/entomology_project_container.php
+  used_for: a 4-H insect collection project (labels with an exact date and place; insects grouped by order); cited, never copied
 - title: Monarch Larva Monitoring Project
   publisher: Monarch Joint Venture (developed at the University of Minnesota)
   url: https://mlmp.org/

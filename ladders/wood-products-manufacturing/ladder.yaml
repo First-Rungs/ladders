@@ -3,7 +3,7 @@ name: Wood Products Manufacturing
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: wood-products-manufacturing
 summary: >
   Making wood products at industrial scale: from noticing what is made of
@@ -179,8 +179,8 @@ credential_crosswalk:
   - credential: MS or Master of Forestry in Sustainable Biomaterials
     issuer: Virginia Tech (one example)
     rung: 100
-    url: https://sbio.vt.edu/students/graduate.html
-    note: Thesis MS or coursework Master of Forestry; areas include wood composites, timber engineering, lumber drying and processing, and lean manufacturing. Proposal until a maintainer confirms.
+    url: https://sbio.vt.edu/graduate.html
+    note: Thesis MS or coursework Master of Forestry, awarded in Forestry and Forest Products; areas run from wood science through processing, manufacturing, marketing and management, with laboratories for wood-based composites. Proposal until a maintainer confirms.
 sources:
   - title: Woodworking Machine Setters, Operators, and Tenders, Except Sawing 51-7042.00
     publisher: O*NET OnLine
@@ -216,8 +216,8 @@ sources:
     used_for: defining rung 100
   - title: Sustainable Biomaterials graduate programs
     publisher: Virginia Tech
-    url: https://sbio.vt.edu/students/graduate.html
-    used_for: defining rung 100 (wood composites, timber engineering, drying and processing, lean manufacturing)
+    url: https://sbio.vt.edu/graduate.html
+    used_for: defining rung 100 (wood science, wood-based composites, processing, manufacturing, marketing and management)
   - title: About SWST
     publisher: Society of Wood Science and Technology
     url: https://www.swst.org/wp/?p=169

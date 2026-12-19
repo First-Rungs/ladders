@@ -61,8 +61,8 @@ ways_to_learn:
   url: https://extension.missouri.edu/programs/missouri-4-h/4-h-projects-opportunities/4-h-opportunities/4-h-fashion-revue
   sponsor: false
 - kind: website
-  title: Procion fiber reactive dyes, general information (Dharma Trading Co.)
-  url: https://dharmatrading.com/info/procion_general_info.html
+  title: Fiber reactive dye, general information (Dharma Trading Co.)
+  url: https://www.dharmatrading.com/blogs/a/fiber-reactive-dye-general-information
   sponsor: false
 ---
 

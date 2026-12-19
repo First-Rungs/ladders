@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (19 Dec 2026)
+- Link fixed: the University of Georgia's page on Certified Family Life Education now opens at a secure address. The page is the same. No can-do changed.
+
 ## 1.0.0 (6 Dec 2026)
 - First draft (unpaid callings queue item U1). Field ladder, Family & home, rungs 0 to 100 with a finer rung at 25 for caring for a baby alone.
 - Calibrated under the adult-callings ruling (6 Dec 2026, 8b): 100 is a master practitioner who trains others in parenting education, at any stage of life; the lower rungs cover what a young person can do now, and no rung is tied to an age.

@@ -41,8 +41,8 @@ safety:
 credentials: []
 ways_to_learn:
 - kind: article
-  title: Six Strategies for Effective Learning (Yana Weinstein, University of Massachusetts Lowell)
-  url: https://www.schreyerinstitute.psu.edu/pdf/SixStrategiesEffectiveLearning.YanaWeinstein.2017.pdf
+  title: "Six Strategies for Effective Learning: A Summary for Teachers (Megan Sumeracki, The Learning Scientists)"
+  url: https://www.learningscientists.org/blog/2019/11/28-1
   sponsor: false
 - kind: website
   title: Retrieval Practice (Pooja K. Agarwal, cognitive scientist), with tips for students

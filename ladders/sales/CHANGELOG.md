@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (19 Dec 2026)
+- Dead link replaced: Girl Scouts of the USA's page on the five skills of the Cookie Program, which is gone, is replaced by its guide for volunteers, which names the same five skills. On rung 10 it is now listed as an article. No can-do changed.
+
 ## 1.0.0 (5 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable sales professional and leader can do at the start of a career, at the depth of a master's degree in sales leadership (example, University of Houston, C. T. Bauer College of Business) joined to real results leading sellers.
 - Fourteen rungs, 67 can-dos: 0 to 100 by tens, plus finer rungs at 5, 15 and 25 because most learners are in the lower rungs. Rung titles: 0 Tells others about something they like; 5 Helps at a stand or bake sale with an adult; 10 Sells for a cause with an adult; 15 Listens first and sells what they made; 20 Runs a sales drive with a plan and records; 25 Sells to strangers safely, online and at work; 30 Works a sales counter or student store; 40 Plans and makes a researched sales call; 50 Sells through a full cycle and keeps a pipeline; 60 Carries a territory as a new sales professional; 70 Manages key accounts; 80 Leads a sales team; 90 Designs a sales organization and its operations; 100 Master sales professional and leader.

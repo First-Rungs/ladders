@@ -63,7 +63,7 @@ ways_to_learn:
   sponsor: false
 - kind: article
   title: GPS Accuracy (GPS.gov)
-  url: https://www.gps.gov/systems/gps/performance/accuracy/
+  url: https://www.gps.gov/gps-accuracy
   sponsor: false
 ---
 

@@ -3,7 +3,7 @@ name: Sales
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: sales
 summary: >
   Selling as a profession: from telling the truth about something one likes
@@ -89,7 +89,7 @@ credential_crosswalk:
   - credential: Girl Scout Cookie Program (taking part)
     issuer: Girl Scouts of the USA
     rung: 10
-    url: https://my.girlscouts.org/content/getyourgirlpower/en/cookies/five-skills.html
+    url: https://www.girlscouts.org/content/dam/gsusa/forms-and-documents/cookies/volunteer-cookie-resources/Cookie_WhyCookieProgramMatters.pdf
     note: About this rung (goal setting, decisions, money, people skills and business ethics in a sale for a cause, with adults). Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Salesmanship merit badge
     issuer: Scouting America
@@ -163,9 +163,9 @@ sources:
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/salesmanship
     used_for: youth source for rungs 10 to 30 (knowing the product, a sales plan, a fundraiser or retail project with records, follow-up); no wording or structure reused, never used as this ladder's title
-  - title: Five skills (Girl Scout Cookie Program)
+  - title: Why the Girl Scout Cookie Program matters (PDF)
     publisher: Girl Scouts of the USA
-    url: https://my.girlscouts.org/content/getyourgirlpower/en/cookies/five-skills.html
+    url: https://www.girlscouts.org/content/dam/gsusa/forms-and-documents/cookies/volunteer-cookie-resources/Cookie_WhyCookieProgramMatters.pdf
     used_for: rungs 5 to 20 (goal setting, decision making, money management, people skills and business ethics in a youth sale)
   - title: JA Company Program
     publisher: Junior Achievement USA

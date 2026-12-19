@@ -45,8 +45,8 @@ ways_to_learn:
   url: https://www.inaturalist.org/
   sponsor: false
 - kind: article
-  title: '4-H Activities: How to Make an Insect Collection (LSU AgCenter), the insect orders'
-  url: https://www.lsuagcenter.com/portals/our_offices/parishes/lafourche/features/4h/activities/how%20to%20make%20an%20insect%20collection
+  title: How to Make a 4-H Insect Collection, with notes on grouping by order (Purdue Extension Entomology)
+  url: https://extension.entm.purdue.edu/4hyouth/entomology_project_container.php
   sponsor: false
 ---
 
