@@ -47,7 +47,7 @@ credential_crosswalk:
 - credential: ABO Basic Certification
   issuer: American Board of Opticianry and National Contact Lens Examiners (ABO-NCLE)
   rung: 50
-  url: https://drive.google.com/file/d/1ESs7U_SYE-eYnf8ZIo4p3HGkbV2wWXok/view
+  url: https://www.abo-ncle.org/ABONCLE/ABONCLE/ABO_NCLE/Basic-Exams.aspx
   note: Entry certification for opticians who fit and dispense eyeglasses; candidates need a high school diploma or equivalent, with possible exceptions for high school students in dual programs, and some states license opticians separately. Proposal until a maintainer confirms.
 - credential: NBEO Part I, Applied Basic Science
   issuer: National Board of Examiners in Optometry
@@ -77,9 +77,9 @@ sources:
   publisher: National Board of Examiners in Optometry
   url: https://www.optometry.org/exams
   used_for: the national exams for licensure (rungs 60 to 80)
-- title: ABO-NCLE Basic Exam Handbook (2025)
+- title: ABO-NCLE Basic Exams, with the Basic Exam Handbook
   publisher: American Board of Opticianry and National Contact Lens Examiners
-  url: https://drive.google.com/file/d/1ESs7U_SYE-eYnf8ZIo4p3HGkbV2wWXok/view
+  url: https://www.abo-ncle.org/ABONCLE/ABONCLE/ABO_NCLE/Basic-Exams.aspx
   used_for: the optician's entry bar (rung 50)
 - title: Certified Ophthalmic Assistant
   publisher: IJCAHPO

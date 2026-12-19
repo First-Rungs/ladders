@@ -2,7 +2,7 @@
 
 ## 1.0.1 — 18 Dec 2026
 
-- Dead link replaced: the ABO Basic Certification page, which is gone, is replaced by the issuer's 2025 Basic Exam Handbook (crosswalk and sources) and its home page (rung 50). The crosswalk note no longer gives a minimum age, because the 2025 handbook does not. No can-do changed.
+- Dead link replaced: the ABO Basic Certification page, which is gone, is replaced by the issuer's current Basic Exams page, which links its Basic Exam Handbook. The crosswalk note no longer gives a minimum age, because neither the page nor the 2026 handbook does. No can-do changed.
 
 ## 1.0.0 — 5 Dec 2026
 
