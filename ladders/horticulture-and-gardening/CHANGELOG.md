@@ -1,5 +1,8 @@
 # Changelog — Horticulture and Gardening
 
+## 1.0.2 — 19 Dec 2026
+- Dead link replaced: the Texas 4-H page for Junior Master Gardener, which is gone, is replaced by Mississippi State University Extension's guidelines for volunteer leaders, which set out how a young person becomes certified. The note says only what they say. No placement changed. No can-do changed.
+
 ## 1.0.1 — 4 Dec 2026
 - Voice: formal wording (no change in meaning).
 

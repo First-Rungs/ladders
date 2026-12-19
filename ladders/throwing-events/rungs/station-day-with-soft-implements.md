@@ -40,9 +40,9 @@ ways_to_learn:
     title: "USATF RunJumpThrow, an introductory running, jumping and throwing program (USA Track & Field with Hershey)"
     url: https://usatf.org/runjumpthrow-new/home/about-us
     sponsor: false
-  - kind: website
-    title: "Precision discus activity card, World Athletics \"Kids' Athletics\""
-    url: https://worldathletics.org/kids-athletics/teaching-athletics/precision-discus
+  - kind: tool
+    title: "Precision discus activity card, in the Level 2 athletics skills set, World Athletics \"Kids' Athletics\" (PDF)"
+    url: https://images.worldathletics.org/image/private/fl_attachment/prd/ynbas6hj8spakwybe3de.pdf
     sponsor: false
   - kind: video
     title: "USATF (YouTube channel)"

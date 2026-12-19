@@ -3,7 +3,7 @@ name: Paddlesports
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 summary: >
   Paddling and rowing small boats safely and well, from a first supervised
   paddle on calm water, through day trips, moving water and rescue training,
@@ -165,15 +165,25 @@ credential_crosswalk:
     rung: 60
     url: https://paddleuk.org.uk/for-instructors-coaches-or-leaders/
     note: Side reference. Instructor for very sheltered water; Touring Leader for inland open water and slow rivers up to grade 1. Paddle UK Awarding Body was the British Canoeing Awarding Body until November 2026. A proposal until Paddle UK or a maintainer confirms it.
-  - credential: White Water Leader, Canoe Open Water Leader or Sea Kayak Leader; Coach Award (moderate water)
+  - credential: White Water Leader, Canoe Open Water Leader or Sea Kayak Leader
     issuer: Paddle UK Awarding Body
     rung: 70
     url: https://paddleuk.org.uk/leader-specifications/
     note: Side reference; environment definitions are in a separate document not opened. A proposal until Paddle UK or a maintainer confirms it.
-  - credential: Advanced White Water Leader or Advanced Sea Kayak Leader; Coach Award (advanced water)
+  - credential: Coach Award (moderate water)
+    issuer: Paddle UK Awarding Body
+    rung: 70
+    url: https://paddleuk.org.uk/regulated-qualifications-specifications/
+    note: Side reference; environment definitions are in a separate document not opened. A proposal until Paddle UK or a maintainer confirms it.
+  - credential: Advanced White Water Leader or Advanced Sea Kayak Leader
     issuer: Paddle UK Awarding Body
     rung: 80
     url: https://paddleuk.org.uk/leader-specifications/
+    note: Side reference. A proposal until Paddle UK or a maintainer confirms it.
+  - credential: Coach Award (advanced water)
+    issuer: Paddle UK Awarding Body
+    rung: 80
+    url: https://paddleuk.org.uk/regulated-qualifications-specifications/
     note: Side reference. A proposal until Paddle UK or a maintainer confirms it.
   - credential: Coach certification Level 1 (rowing)
     issuer: US Rowing

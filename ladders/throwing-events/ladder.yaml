@@ -3,7 +3,7 @@ name: Shot Put and Discus
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: throwing-events
 summary: >
   The shot put and the discus as a beginner learns them: throwing games
@@ -63,10 +63,10 @@ entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []
 sources:
-  - title: Rotational throw (teaching athletics film and activity cards)
+  - title: Teaching Athletics (activity cards at three levels, with throwing cards)
     publisher: World Athletics
-    url: https://worldathletics.org/kids-athletics/teaching-athletics/rotational-throw
-    used_for: throwing for distance with a turning movement as an early skill across the three program levels (rungs 1 and 3)
+    url: https://www.worldathletics.org/en/organisation/development-centre/kids-athletics/teaching-athletics
+    used_for: throwing games at Level 1, and throwing for distance with a turning movement from Level 2 (rungs 1 and 3)
   - title: Field event safety tips for shot put, discus and javelin officiating
     publisher: NFHS
     url: https://nfhs.org/stories/field-event-safety-tips-for-shot-put-discus-and-javelin-officiating

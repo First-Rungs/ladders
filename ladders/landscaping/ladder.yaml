@@ -3,7 +3,7 @@ name: Landscaping and Grounds
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: landscaping
 summary: >
   Building and keeping the grounds around homes, schools, parks and
@@ -95,8 +95,8 @@ credential_crosswalk:
   - credential: Junior Master Gardener certification
     issuer: Junior Master Gardener program (Cooperative Extension, Texas A&M AgriLife)
     rung: 30
-    url: https://texas4-h.tamu.edu/project_page_jmg
-    note: About this rung for plant care, soils and water, as Horticulture and Gardening also places it; the yard-keeping and mowing can-dos need their own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    url: https://4h.extension.msstate.edu/sites/default/files/2024-02/is1626.pdf
+    note: About this rung for plant care, as Horticulture and Gardening also places it; the yard-keeping and mowing can-dos need their own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: Gardening merit badge
     issuer: Scouting America
     rung: 30

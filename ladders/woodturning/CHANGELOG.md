@@ -1,5 +1,8 @@
 # Changelog — Woodturning
 
+## 1.0.2 — 19 Dec 2026
+- Dead links replaced: five old American Association of Woodturners pages now point to its new site: Teaching Safely, Woodturning Safety, Getting Started, Educators and the Woodturning FUNdamentals library. Getting Started is now listed as a website, because the two videos named before are not on it, and the FUNdamentals title says its articles are for members. The Teaching Safely source line now credits it with the safety entries for work at the lathe only, not those on saws, grinders and oily rags. No safety entry changed. No can-do changed.
+
 ## 1.0.1 — 18 Dec 2026
 - Dead link replaced: the American Association of Woodturners' chapters page now points to its current chapter directory. Titles no longer mention demonstrations or mentors, which the directory page does not describe. No can-do changed.
 

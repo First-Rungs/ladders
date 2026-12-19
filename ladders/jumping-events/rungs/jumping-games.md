@@ -35,9 +35,9 @@ next:
 safety: []
 credentials: []
 ways_to_learn:
-  - kind: website
-    title: "Hop, step, jump relay activity card, World Athletics \"Kids' Athletics\""
-    url: https://worldathletics.org/kids-athletics/teaching-athletics/hop-step-jump
+  - kind: tool
+    title: "Hop, step, jump relay activity card, in the Level 2 fundamental movement set, World Athletics \"Kids' Athletics\" (PDF)"
+    url: https://images.worldathletics.org/image/private/fl_attachment/prd/qkuus1czfz8ikhqax6uc.pdf
     sponsor: false
   - kind: program
     title: "USATF RunJumpThrow, an introductory running, jumping and throwing program (USA Track & Field with Hershey)"

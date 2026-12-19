@@ -3,7 +3,7 @@ name: Animal Training and Care
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Caring for companion and working animals and teaching them, humanely, to
   live and work well with people: from gentle care of a family pet, through
@@ -143,13 +143,13 @@ credential_crosswalk:
   - credential: Certified Behavior Consultant Canine, Knowledge Assessed (CBCC-KA)
     issuer: Certification Council for Professional Dog Trainers (CCPDT)
     rung: 90
-    url: https://www.ccpdt.org/wp-content/uploads/2025/11/CBCC-KA-Handbook-2026.pdf
-    note: Behavior consulting credential (experience requirements and exam in the candidate handbook). Working toward it is rung 90; holding it, with master's depth, meets rung 100.
+    url: https://www.ccpdt.org/certification/dog-behavior-consultant/examination/
+    note: Behavior consulting credential, earned by a 200-question exam; the page points to the candidate handbook for the rest. Working toward it is rung 90; holding it, with master's depth, meets rung 100.
   - credential: IAABC certified behavior consultant credential
     issuer: International Association of Animal Behavior Consultants (IAABC)
     rung: 100
-    url: https://iaabc.org/certified-credentials
-    note: Suggested minimums of four years and 500 hours of behavior consulting and 400 hours of coursework, seminars and mentorship, with detailed case studies. Work to this standard, not necessarily the credential, meets rung 100.
+    url: https://iaabc.org/en/credentials
+    note: Earned by an exam that includes case studies. At least three years of experience and 400 hours of education are recommended, not checked. Work to this standard, not necessarily the credential, meets rung 100.
   - credential: Master's degree in applied animal behaviour and animal welfare (for example the University of Edinburgh MSc)
     issuer: Universities
     rung: 100
@@ -164,18 +164,18 @@ sources:
     publisher: CCPDT
     url: https://www.ccpdt.org/wp-content/uploads/2024/12/CPDT-KA-Handbook-2025.pdf
     used_for: the knowledge areas of a professional trainer (rungs 60 and 70)
-  - title: CBCC-KA candidate handbook
+  - title: Behavior Consultant Examination (CBCC-KA)
     publisher: CCPDT
-    url: https://www.ccpdt.org/wp-content/uploads/2025/11/CBCC-KA-Handbook-2026.pdf
+    url: https://www.ccpdt.org/certification/dog-behavior-consultant/examination/
     used_for: the behavior consulting credential (rungs 90 and 100)
-  - title: Certified credentials
+  - title: Credentials for Animal Trainers and Behavior Consultants
     publisher: International Association of Animal Behavior Consultants (IAABC)
-    url: https://iaabc.org/certified-credentials
-    used_for: defining rung 100 (experience, coursework and full case studies expected of a certified behavior consultant)
-  - title: Accredited credentials
+    url: https://iaabc.org/en/credentials
+    used_for: defining rung 100 (complex cases such as fear, anxiety and aggression; the experience and education recommended for a certified behavior consultant)
+  - title: Application Handbook (2025)
     publisher: IAABC
-    url: https://iaabc.org/accredited-credentials
-    used_for: the step below certification (rung 80)
+    url: https://iaabc.org/upload/media/iaabc-application-handbook-2025.pdf
+    used_for: the accreditations for trainers and shelter professionals, with less experience and education recommended than for certification (rung 80), and the case studies in the certification exam (rung 100)
   - title: Certified Applied Animal Behaviorist program (ACAAB and CAAB requirements)
     publisher: Animal Behavior Society
     url: https://www.animalbehaviorsociety.org/web/committees-applied-behavior-caab.php

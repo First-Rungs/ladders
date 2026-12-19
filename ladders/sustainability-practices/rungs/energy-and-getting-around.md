@@ -40,9 +40,9 @@ safety:
     tier: note
 credentials: []
 ways_to_learn:
-  - kind: website
-    title: Energy Saver (US Department of Energy)
-    url: https://www.energy.gov/energysaver/energy-saver
+  - kind: book
+    title: "Energy Saver Guide: tips on saving money and energy at home (US Department of Energy, free PDF)"
+    url: https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf
     sponsor: false
   - kind: program
     title: Eco-Schools USA (National Wildlife Federation)

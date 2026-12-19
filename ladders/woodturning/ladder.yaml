@@ -3,7 +3,7 @@ name: Woodturning
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: woodturning
 summary: >
   Shaping wood on a lathe safely and well: getting ready and checking the
@@ -54,22 +54,22 @@ entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []
 sources:
-- title: Safety When Instructing
+- title: Teaching Safely
   publisher: American Association of Woodturners
-  url: https://www.woodturner.org/common/Uploaded%20files/Safety/20200730Safey%20When%20Instructing.pdf
-  used_for: the Safe at the Lathe rung and every safety entry (face shield, no gloves or loose clothing, start-up checks, speeds, tool rest removed for sanding, the line of fire); cited, never copied
+  url: https://www.woodturner.org/teaching-safely
+  used_for: the Safe at the Lathe rung and the safety entries for work at the lathe (face shield, no gloves or loose clothing, start-up checks, speeds, tool rest removed for sanding, the line of fire); cited, never copied
 - title: Woodturning Safety
   publisher: American Association of Woodturners
-  url: https://www.woodturner.org/Woodturner/Resources/SAfety-MAterials/Safety.aspx
-  used_for: learning lathe procedures from an instructor, the manual and warning labels before turning
-- title: 'Students and Teachers: Turning to the Future'
+  url: https://www.woodturner.org/safety
+  used_for: learning safe lathe procedures from an instructor, a video or a book, and following the lathe's manual and warning labels
+- title: 'Educators: Turning to the Future'
   publisher: American Association of Woodturners
-  url: https://www.woodturner.org/Woodturner/Students-and-Teachers/Students-and-Teachers.aspx
+  url: https://www.woodturner.org/educators
   used_for: the youth and school pathway (teaching guides, student projects, safety resources, Woodturning FUNdamentals)
 - title: Getting Started
   publisher: American Association of Woodturners
-  url: https://www.woodturner.org/Woodturner/Gregory/DiscoverWTGetStarted.aspx
-  used_for: the beginner order (lathe anatomy, then spindles) and the advice to learn from a local chapter
+  url: https://www.woodturner.org/getting-started
+  used_for: the beginner order (the lathe's parts and the safety habits, then beads and coves) and the advice to learn from a local chapter
 - title: AAW Chapters
   publisher: American Association of Woodturners
   url: https://www.woodturner.org/chapters/

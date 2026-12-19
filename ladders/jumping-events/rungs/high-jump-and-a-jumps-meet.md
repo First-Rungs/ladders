@@ -35,9 +35,9 @@ safety:
     tier: gate
 credentials: []
 ways_to_learn:
-  - kind: website
-    title: "Scissor high jump activity card, World Athletics \"Kids' Athletics\""
-    url: https://worldathletics.org/kids-athletics/teaching-athletics/scissor-high-jump
+  - kind: tool
+    title: "Scissor high jump activity card, in the Level 3 set, World Athletics \"Kids' Athletics\" (PDF)"
+    url: https://images.worldathletics.org/image/private/fl_attachment/prd/tr7htclcomlnbeg4ctnv.pdf
     sponsor: false
   - kind: program
     title: "USATF youth: find a local club, Junior Olympic and youth championships (USA Track & Field)"

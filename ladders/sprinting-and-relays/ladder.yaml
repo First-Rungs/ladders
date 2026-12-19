@@ -3,7 +3,7 @@ name: Sprinting and Relays
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: running-and-athletics
 summary: >
   Running fast over short distances and running as a relay team: running
@@ -59,9 +59,9 @@ entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []
 sources:
-  - title: Sprinting, running and relay (teaching athletics film and activity cards)
+  - title: Teaching Athletics (activity cards at three levels, with sprint, run and relay cards)
     publisher: World Athletics
-    url: https://worldathletics.org/kids-athletics/teaching-athletics/sprinting-running-relay
+    url: https://www.worldathletics.org/en/organisation/development-centre/kids-athletics/teaching-athletics
     used_for: running for speed and as a team as a beginner's progression, and the three program levels used for the order of rungs 1 to 3
   - title: USATF RunJumpThrow, about the program
     publisher: USA Track & Field

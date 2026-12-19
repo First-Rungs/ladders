@@ -3,7 +3,7 @@ name: Hurdles
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: hurdles
 summary: >
   Sprint hurdling as a young athlete learns it in a recreational or club
@@ -84,10 +84,10 @@ sources:
     publisher: NFHS
     url: https://www.nfhs.org/resources/sports/track-and-field-cross-country-rules-changes
     used_for: where school rules for hurdle races are found (rungs 2 and 4; pointed to, never restated; cited by the live Sprinting and Relays ladder, not reopened)
-  - title: Sprinting, running and relay (teaching athletics film and activity cards)
+  - title: Teaching Athletics (activity cards at three levels, with running, relay and run-over-obstacles cards)
     publisher: World Athletics
-    url: https://worldathletics.org/kids-athletics/teaching-athletics/sprinting-running-relay
-    used_for: games-based running and relay activities for beginners (rung 1; cited by the live Sprinting and Relays ladder, not reopened; the "Kids' Athletics" hurdles page could not be opened)
+    url: https://www.worldathletics.org/en/organisation/development-centre/kids-athletics/teaching-athletics
+    used_for: games-based running, relay and run-over-obstacles activities for beginners (rung 1)
   - title: Korey Stringer Institute
     publisher: University of Connecticut
     url: https://koreystringer.institute.uconn.edu/

@@ -3,7 +3,7 @@ name: Jewelry Making
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: jewelry-making
 summary: >
   Designing and making jewelry by hand: from stringing beads and shaping wire,
@@ -108,7 +108,7 @@ credential_crosswalk:
   - credential: Graduate Gemologist (GG) diploma
     issuer: GIA (Gemological Institute of America)
     rung: 90
-    url: https://www.gia.edu/graduate-gemologist
+    url: https://www.gia.edu/gem-education/program-graduate-gemologist
     note: About this rung for gemology (identifying diamonds, colored stones, simulants, treatments and lab-grown stones, and grading with GIA systems); it is a gemology credential, not a bench credential, and meets only the head can-dos of rung 90. Proposal until the issuer or a maintainer confirms.
   - credential: JA Certified Master Bench Jeweler (CMBJ)
     issuer: Jewelers of America
@@ -139,7 +139,7 @@ sources:
     used_for: rungs 30 to 60 and the crosswalk at 60 (a full-time, on-campus program; fabrication in base and precious metals, soldering, stone setting, finishes, common repairs, safe tool use and metallurgy; careers from bench jeweler to stone setter)
   - title: Graduate Gemologist program
     publisher: GIA (Gemological Institute of America)
-    url: https://www.gia.edu/graduate-gemologist
+    url: https://www.gia.edu/gem-education/program-graduate-gemologist
     used_for: rungs 40 and 90 (gem identification, natural, treated and lab-grown stones, diamond and colored stone grading)
   - title: Guides for the Jewelry, Precious Metals, and Pewter Industries (16 CFR Part 23)
     publisher: U.S. Federal Trade Commission, via the Legal Information Institute, Cornell Law School

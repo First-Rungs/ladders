@@ -3,7 +3,7 @@ name: Long, Triple and High Jump
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: jumping-events
 summary: >
   The horizontal and vertical jumps of track and field as a beginner learns
@@ -61,13 +61,13 @@ entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []
 sources:
-  - title: Hop, step, jump (activity card)
+  - title: Hop, step, jump (activity card in the Level 2 fundamental movement set)
     publisher: World Athletics
-    url: https://worldathletics.org/kids-athletics/teaching-athletics/hop-step-jump
+    url: https://images.worldathletics.org/image/private/fl_attachment/prd/qkuus1czfz8ikhqax6uc.pdf
     used_for: hop, step and jump as an early rhythm game (rungs 1 and 3)
-  - title: Scissor high jump (activity card)
+  - title: Scissor high jump (activity card in the Level 3 set)
     publisher: World Athletics
-    url: https://worldathletics.org/kids-athletics/teaching-athletics/scissor-high-jump
+    url: https://images.worldathletics.org/image/private/fl_attachment/prd/tr7htclcomlnbeg4ctnv.pdf
     used_for: the scissors technique over a rising barrier as the first high jump (rung 4)
   - title: Long and triple jump, activity guidelines
     publisher: Queensland Department of Education

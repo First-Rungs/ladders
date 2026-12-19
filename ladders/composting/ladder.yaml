@@ -3,7 +3,7 @@ name: Composting
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: composting
 summary: >
   Turning kitchen scraps and yard waste into finished compost: from sorting
@@ -84,8 +84,8 @@ sources:
     publisher: University of Minnesota Extension
     url: https://extension.umn.edu/garden-and-home/yard-and-garden/lawns-and-landscapes-in-minnesota/mowing-practices-for-healthy-lawns
     used_for: clippings from herbicide-treated lawns kept out of mulch and compost (rungs 1 and 2); reused from the reviewed Lawn Care ladder, where the review opened it
-  - title: Junior Master Gardener and 4-H plant and garden projects
-    publisher: Cooperative Extension (Texas A&M AgriLife Extension, Texas 4-H; University of Minnesota Extension)
-    url: https://texas4-h.tamu.edu/project_page_jmg
-    used_for: youth programs that include composting and service in school and community gardens (ways to learn only; no credential placed)
+  - title: "Mississippi 4-H Junior Master Gardener Program: Guidelines for Volunteer Leaders"
+    publisher: Mississippi State University Extension
+    url: https://4h.extension.msstate.edu/sites/default/files/2024-02/is1626.pdf
+    used_for: a youth gardening program with community service projects; it does not name composting (ways to learn only; no credential placed)
 license: CC-BY-4.0

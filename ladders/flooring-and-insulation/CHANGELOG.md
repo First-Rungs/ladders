@@ -1,5 +1,9 @@
 # Changelog — Flooring, Insulation and Building Envelope
 
+## 1.0.2 — 19 Dec 2026
+
+- Dead link replaced: the US Department of Energy's Energy Saver website, which is gone, is replaced by its Energy Saver Guide (PDF). No can-do changed.
+
 ## 1.0.1 — 18 Dec 2026
 
 - Dead link replaced: Wisconsin's heat and frost insulator apprenticeship page, which is gone, is replaced by California's training standards for the same trade. First aid leaves the source line, because the new page does not mention it. No can-do changed.

@@ -51,16 +51,16 @@ ways_to_learn:
   url: https://openlibrary.org/works/OL18548555W
   sponsor: false
 - kind: website
-  title: Woodturning FUNdamentals, learning portal for new turners (American Association of Woodturners)
-  url: https://www.woodturner.org/Woodturner/Woodturner/Resources/Woodturning-Fundamentals--Publication-/About.aspx
+  title: Woodturning FUNdamentals, articles and projects for new turners, for AAW members (American Association of Woodturners)
+  url: https://library.woodturner.org/woodturning-fundamentals/
   sponsor: false
 - kind: program
   title: Find a local woodturning chapter (American Association of Woodturners)
   url: https://www.woodturner.org/chapters/
   sponsor: false
 - kind: article
-  title: 'Safety When Instructing: face shield, start-up checks, speeds and the line of fire (American Association of Woodturners)'
-  url: https://www.woodturner.org/common/Uploaded%20files/Safety/20200730Safey%20When%20Instructing.pdf
+  title: 'Teaching Safely: face shield, start-up checks, speeds and the line of fire (American Association of Woodturners)'
+  url: https://www.woodturner.org/teaching-safely
   sponsor: false
 ---
 

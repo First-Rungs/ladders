@@ -46,9 +46,9 @@ safety:
   tier: gate
 credentials: []
 ways_to_learn:
-- kind: video
-  title: 'Getting Started: Anatomy of a Wood Lathe and Spin a Spindle videos (American Association of Woodturners)'
-  url: https://www.woodturner.org/Woodturner/Gregory/DiscoverWTGetStarted.aspx
+- kind: website
+  title: 'Getting Started: which two cuts to practice first, and how to find instruction (American Association of Woodturners)'
+  url: https://www.woodturner.org/getting-started
   sponsor: false
 - kind: book
   title: Turning Wood with Richard Raffan (Richard Raffan)
@@ -59,8 +59,8 @@ ways_to_learn:
   url: https://www.woodturner.org/chapters/
   sponsor: false
 - kind: website
-  title: Woodturning FUNdamentals, learning portal for new turners (American Association of Woodturners)
-  url: https://www.woodturner.org/Woodturner/Woodturner/Resources/Woodturning-Fundamentals--Publication-/About.aspx
+  title: Woodturning FUNdamentals, articles and projects for new turners, for AAW members (American Association of Woodturners)
+  url: https://library.woodturner.org/woodturning-fundamentals/
   sponsor: false
 ---
 

@@ -3,7 +3,7 @@ name: Environmental Science
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: environmental-science
 summary: >
   Understanding and measuring how air, water, soil, climate and people affect
@@ -152,7 +152,7 @@ credential_crosswalk:
   - credential: Master's degree in environmental sciences and management (example learning objectives, Cal Poly)
     issuer: Accredited universities
     rung: 100
-    url: https://catalog.calpoly.edu/collegesandprograms/collegeofagriculturefoodenvironmentalsciences/naturalresourcesmanagementenvironmentalsciences/msenvironmentalsciencesmanagement
+    url: https://catalog.calpoly.edu/agriculture-food-environmental-sciences/natural-resources-management-environmental-sciences/environmental-sciences-management-ms/
     note: A second example (opened; research methods, a plan for a knowledge gap carried to completion as a thesis or professional project, applying science to managing environmental problems, ethical reasoning, and how environmental, economic and social systems interact). A proposal until a maintainer confirms.
 sources:
   - title: M.S. in Environmental Science
@@ -161,7 +161,7 @@ sources:
     used_for: rungs 90 and 100, as one worked example of master's outcomes; cited, never copied
   - title: MS in Environmental Sciences and Management, program learning objectives
     publisher: California Polytechnic State University, San Luis Obispo
-    url: https://catalog.calpoly.edu/collegesandprograms/collegeofagriculturefoodenvironmentalsciences/naturalresourcesmanagementenvironmentalsciences/msenvironmentalsciencesmanagement
+    url: https://catalog.calpoly.edu/agriculture-food-environmental-sciences/natural-resources-management-environmental-sciences/environmental-sciences-management-ms/
     used_for: rungs 90 and 100, as a second worked example (ethics, applying science to management, social and economic systems)
   - title: Applying for the Qualified Environmental Professional (QEP) credential
     publisher: Board for Global EHS Credentialing

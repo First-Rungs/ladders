@@ -1,5 +1,8 @@
 # Changelog — Composting
 
+## 1.0.2 — 19 Dec 2026
+- Dead link replaced: the Texas 4-H page for Junior Master Gardener in the sources, which is gone, is replaced by Mississippi State University Extension's guidelines for volunteer leaders. They do not name composting, and the source line now says so. No can-do changed.
+
 ## 1.0.1 — 18 Dec 2026
 - Dead link replaced: the Texas 4-H page for Junior Master Gardener in the ways to learn, which is gone, is replaced by the program's own website, jmgkids.us (the old link stays in the sources until a page that covers composting is checked). No can-do changed.
 

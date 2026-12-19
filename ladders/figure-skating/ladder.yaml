@@ -3,7 +3,7 @@ name: Skating
 kind: reference
 size: field
 status: draft
-version: 0.1.3
+version: 0.1.4
 icon: figure-skating
 summary: >
   Skating on ice, from a first step onto the ice in rental skates to the
@@ -144,10 +144,8 @@ external_standard:
       note because competition levels and many clubs still use them (the
       test structure page itself still speaks of juvenile to senior levels).
       U.S. Figure Skating's test structure page confirms the renaming and the
-      Gold Medalist title, but its own chart of names could not be read; the
-      names and former names below come from two clubs' notices (Skate
-      Louisville and the Washington Figure Skating Club), which agree, and
-      are unverified against U.S. Figure Skating's own text. A skater
+      Gold Medalist title, and its 2023 flyer, Testing Structure Updates,
+      lists the names and former names below. A skater
       passing the final test in a pathway becomes a U.S. Figure Skating Gold
       Medalist. A skater can be a level higher in one discipline than the
       other; place each on its own. The placements are First Rungs', not U.S.
@@ -181,13 +179,10 @@ external_standard:
     url: https://www.usfigureskating.org/skate/test-structure
     note: >
       The partnered tests use the same metal names from Bronze up and are
-      placed at the same rungs as the singles tests of the same name. These
-      names are unverified: one club notice lists pairs and free dance as
-      renamed from Pre-Juvenile to Senior into Pre-Bronze to Gold, but the
-      same notice also says dance and pairs test names are not changing, and
-      U.S. Figure Skating's own chart could not be read. Pattern dance tests
-      and the first pairs test (Pre-Bronze Pairs, formerly Pre-Juvenile
-      Pairs, per that notice) are not mapped in this draft (see the
+      placed at the same rungs as the singles tests of the same name. U.S.
+      Figure Skating's 2023 flyer, Testing Structure Updates, lists these
+      names and the former ones, and starts both pairs and free dance at
+      Bronze. Pattern dance tests are not mapped in this draft (see the
       dossier). Pairs lifts, throws and twists are taught only by a
       qualified pairs coach.
     level_mapping:
@@ -229,10 +224,9 @@ external_standard:
       Bronze, Silver and Gold, then the Intermediate, Novice, Junior and
       Senior levels above them. The adult levels share some names with the
       standard track but are not the same tests; an adult Bronze is not a
-      standard Bronze. The order is confirmed by an adult-skater guide and a
-      club notice that says the adult names did not change in the renaming,
-      not by U.S. Figure Skating's own text. Placed by their order in the
-      adult track only, and the
+      standard Bronze. The order is confirmed by U.S. Figure Skating's 2023
+      flyer, Testing Structure Updates, and by an adult-skater guide. Placed
+      by their order in the adult track only, and the
       least certain column here; proposal until the issuer or a maintainer
       confirms.
     level_mapping:
@@ -284,14 +278,14 @@ sources:
     publisher: U.S. Figure Skating
     url: https://www.usfigureskating.org/skate/test-structure
     used_for: the test tracks (skating skills, singles, pairs, ice dance, adult), tests as the gate to competition, and the Gold Medalist title for the final test in a pathway
-  - title: Test chart with new names
-    publisher: Skate Louisville (skatelouisville.org), a local skating program
-    url: https://www.skatelouisville.org/assets/docs/parent-resources/2023-test-chart-new-names.pdf
-    used_for: the former and new level names of the standard, pairs and free dance tests, and the adult and adaptive level names; unverified against U.S. Figure Skating's own chart, which could not be read; confirm before promotion
+  - title: Testing Structure Updates (flyer, 29 June 2023)
+    publisher: U.S. Figure Skating (a copy on the Sport Ngin file host)
+    url: https://cdn1.sportngin.com/attachments/document/3a20-3042122/skating_skills_flier.pdf
+    used_for: the former and new level names of the standard, pairs and free dance tests, and the adult and adaptive level names
   - title: New test names
     publisher: Washington Figure Skating Club, a member club
     url: https://www.washingtonfsc.org/new-test-names/
-    used_for: a second club's list of the renamed skating skills and singles levels (agreeing with the Skate Louisville chart), the note that adult test names did not change, and the unclear pairs and dance names
+    used_for: a club's list of the renamed skating skills and singles levels (agreeing with U.S. Figure Skating's flyer) and the note that adult test names did not change
   - title: U.S. Figure Skating tests for adults, how the levels work
     publisher: Adults Skate Too
     url: https://adultsskatetoo.com/pages/understanding-usfs-testing-levels
@@ -308,10 +302,10 @@ sources:
     publisher: Learn to Skate USA
     url: https://learntoskateusa.com/node/4
     used_for: the Learn to Skate USA tracks (Snowplow Sam, Basic Skills, Free Skate, Ice Dance, Hockey, Speed Skating and others)
-  - title: Basic Skills curriculum
+  - title: The First Day of Skating (2024 guide)
     publisher: Learn to Skate USA
-    url: https://learntoskateusa.com/media/1087/curriculum_basicskills.pdf
-    used_for: Basic 1 to 6 and their two groups; the helmet in the first equipment check (the helmet note in the scope and on rungs 5 to 25)
+    url: https://learntoskateusa.com/sites/default/files/2025-05/2024_LTS_FirstDayofSkating.pdf
+    used_for: a helmet for every beginning skater, first on its list of what to wear (the helmet note in the scope and on rungs 5 to 25)
   - title: Snowplow Sam to Basic 6 elements (competition manual)
     publisher: Learn to Skate USA
     url: https://learntoskateusa.com/sites/default/files/2026-08/Elements%20-%20Snowplow%20Sam-Basic%206.pdf

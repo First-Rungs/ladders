@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.4 (19 Dec 2026)
+- Dead links replaced: Skate Louisville's chart of test names, which is gone, is replaced by U.S. Figure Skating's own 2023 flyer, Testing Structure Updates. The flyer confirms the standard, pairs, free dance and adult level names, so the notes no longer call them unverified, and it starts pairs at Bronze. Learn to Skate USA's old Basic Skills PDF is replaced as the source for the helmet by its guide, The First Day of Skating. No placement changed. No can-do changed.
+
 ## 0.1.3 (18 Dec 2026)
 - Dead links replaced: Learn to Skate USA's Free Skate curriculum page now points to its current Free Skate page, and the level names to a copy of its Free Skate curriculum kept by the City of Boise's ice rink, which also replaces the 2019 Free Skate update. No placement changed. No can-do changed.
 

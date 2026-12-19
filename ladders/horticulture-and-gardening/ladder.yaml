@@ -3,7 +3,7 @@ name: Horticulture and Gardening
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: horticulture-and-gardening
 summary: >
   Growing plants for food, beauty and use, from watering a first seed in a
@@ -88,8 +88,8 @@ credential_crosswalk:
   - credential: Junior Master Gardener certification
     issuer: Junior Master Gardener program (Cooperative Extension, Texas A&M AgriLife)
     rung: 30
-    url: https://texas4-h.tamu.edu/project_page_jmg
-    note: About this rung for the intermediate and middle school curricula (plant growth and propagation, soil and water), earned with a service project; the preschool and elementary curricula sit at 10 to 20. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+    url: https://4h.extension.msstate.edu/sites/default/files/2024-02/is1626.pdf
+    note: About this rung for the curricula for older learners, earned with group and individual activities and a community service project; the curricula for younger learners sit at 10 to 20. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: 4-H horticulture or gardening project, county or state fair exhibit
     issuer: National 4-H Council and land-grant university Extension
     rung: 30
@@ -204,10 +204,10 @@ sources:
     publisher: Utah State University Extension
     url: https://extension.usu.edu/mastergardener/
     used_for: placing Extension Master Gardener at 60 (college-level course from Extension specialists, then volunteer service before certification)
-  - title: Junior Master Gardener project page
-    publisher: Texas A&M AgriLife Extension (Texas 4-H)
-    url: https://texas4-h.tamu.edu/project_page_jmg
-    used_for: rungs 0 to 30 (curricula by grade band, service-learning before certification)
+  - title: "Mississippi 4-H Junior Master Gardener Program: Guidelines for Volunteer Leaders"
+    publisher: Mississippi State University Extension
+    url: https://4h.extension.msstate.edu/sites/default/files/2024-02/is1626.pdf
+    used_for: rungs 0 to 30 (curricula by grade band, a community service project before certification)
   - title: 4-H Horticulture Project
     publisher: University of Minnesota Extension
     url: https://extension.umn.edu/projects-and-more/4-h-gardening-project

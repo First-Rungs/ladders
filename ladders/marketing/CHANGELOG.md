@@ -1,5 +1,9 @@
 # Changelog — Marketing
 
+## 1.0.2 (19 Dec 2026)
+
+- Dead link replaced: DePaul University no longer lists its MS in Marketing; its MS in Marketing Analysis is now the worked example, and the note and source line follow its outcomes and courses. No placement changed. No can-do changed.
+
 ## 1.0.1 (6 Dec 2026)
 
 - Wording only: rungs 0 to 50 are now the Foundations zone (renamed from Explore, ruled 6 Dec 2026). No can-do changed.
