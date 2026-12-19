@@ -31,6 +31,9 @@ jobs:
       # No tracking, no third-party requests: only the cookieless Plausible script, never on the private pages (tools/outbound.mjs).
       - name: No third-party requests
         run: node tools/outbound.mjs
+      # Fast on a cheap phone: one cached stylesheet for every page, and a compressed size limit per page (tools/page-weight.mjs).
+      - name: Page weight
+        run: node tools/page-weight.mjs
       # No page wider than a phone (tools/page-width.mjs): wide tables scroll inside themselves, never the page.
       - name: Page width at 375 px (Playwright)
         run: |

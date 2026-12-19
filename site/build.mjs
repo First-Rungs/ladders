@@ -408,6 +408,12 @@ const MARK = themeSvg(MARK_SVG);
 const FAVICON = `data:image/svg+xml,${encodeURIComponent(MARK_SVG.replace('class="mark"', 'xmlns="http://www.w3.org/2000/svg"'))}`;
 // Site CSS: custom properties generated from brand/tokens.json, then site/styles.css (tokens only; tools/check-tokens.mjs).
 const CSS = `${tokensCss()}\n${applyPlaceholders(fs.readFileSync(path.join(here, 'styles.css'), 'utf8'))}`.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
+// Every page links this one stylesheet (about 110 KB, 18 KB gzipped), so a phone downloads it once, not with
+// every page. ?v= is its content hash: a changed stylesheet is fetched at once, an unchanged one comes from the
+// browser's cache (Cache-Control in vercel.json). Only /app/ keeps its CSS inline, so it works offline.
+// tools/page-weight.mjs (CI) keeps it this way.
+const CSS_V = crypto.createHash('sha256').update(CSS).digest('hex').slice(0, 10);
+const CSS_LINK = `<link rel="stylesheet" href="/css/site.css?v=${CSS_V}">`;
 // Theme: set before first paint from the saved choice, else the system setting.
 const THEME_HEAD_JS = `(function(){var t;try{t=localStorage.getItem('fr-theme')}catch(e){}if(t!=='light'&&t!=='dark'){try{t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch(e){t='light'}}document.documentElement.setAttribute('data-theme',t)})();`;
 const THEME_JS = `
@@ -438,7 +444,7 @@ function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
 <meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
 <script>${THEME_HEAD_JS}</script>${FOW.head}
 ${FONT_PRELOAD}<link rel="icon" href="${FAVICON}">
-<style>${CSS}${css}</style></head><body>
+${CSS_LINK}${css ? `<style>${css}</style>` : ''}</head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap"><a class="brand" href="/">${MARK}first rungs</a>
 <div class="hright"><nav class="top" aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav>
@@ -567,6 +573,8 @@ const familyTiles = (hrefBase, list = families) => `<ul class="famgrid">${list.m
 const articleList = ladders.filter((l) => l.article).sort(byName);
 const articleItem = (l) => `<li>${iconImg(l, 28)}<span><a href="/ladders/${l.id}/opportunities/"><b>${esc(l.article.data.title || `What ${l.name} opens up`)}</b></a><small>Jobs, pay, growth and how AI is changing the first rungs${l.article.data.status === 'draft' ? ' · Draft' : ''}${l.article.data.numbers_as_of ? ` · numbers as of ${esc(l.article.data.numbers_as_of)}` : ''}</small></span></li>`;
 fs.rmSync(out, { recursive: true, force: true });
+fs.mkdirSync(path.join(out, 'css'), { recursive: true });
+fs.writeFileSync(path.join(out, 'css', 'site.css'), CSS);
 
 // Share images (site/og.mjs): one for the site, one per ladder, drawn fresh on every build.
 {
