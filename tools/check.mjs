@@ -101,7 +101,7 @@ export function cutOffValues(text, firstLine = 1) {
   for (const tok of new YAML.Lexer().lex(text)) {
     if (tok === '\x1f') { next = true; continue; }
     if (tok === '\x02' || tok === '\x18') continue; // other lexer marks, not source text
-    if (next) { plain = tok.endsWith('\n') ? null : tok; gap = ''; next = false; above = null; start = line - firstLine + 1; } // a block scalar ends with its line break
+    if (next) { plain = !tok || tok.endsWith('\n') ? null : tok; gap = ''; next = false; above = null; start = line - firstLine + 1; } // a block scalar is empty or ends with its line break
     else if (/^[ \t]+$/.test(tok)) gap += tok;
     else {
       if (tok.startsWith('#') && plain !== null && !(gap.length >= 2 && /^#\s/.test(tok))) out.push({ line, value: plain, lost: tok.trimEnd() });
@@ -121,7 +121,7 @@ function parentColumn(src, i) {
   if (dashes) return lead.trimEnd().length - 1; // a list item
   for (let j = i - 1; j >= 0; j--) { // the value has a line of its own: its key is above
     if (!src[j].trim() || /^\s*#/.test(src[j])) continue;
-    return Math.min(/^(\s*(?:-\s+)*)/.exec(src[j])[1].length, lead.length - 1);
+    return Math.min(/^(\s*(?:-\s+(?=[^\s#]))*)/.exec(src[j])[1].length, lead.length - 1);
   }
   return lead.length - 1;
 }
@@ -138,7 +138,7 @@ function cutOffProblems(file, text) {
   return cutOffValues(yaml, firstLine).map((c) => ({
     file: `${file}:${c.line}`,
     check: 12,
-    msg: `text is cut off at " #": YAML drops "${short(c.lost)}" after the unquoted value "${short(c.value)}"; put the whole value in quotes (a real comment goes on its own line, lined up with the key)`,
+    msg: `text is cut off at " #": YAML drops "${short(c.lost)}" after the unquoted value "${short(c.value)}"; put the whole value in quotes (a real comment goes on its own line, lined up with the key or list dash)`,
   }));
 }
 

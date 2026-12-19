@@ -374,6 +374,10 @@ test('check 12 flags a "#" line under an unquoted value, which YAML drops', () =
     ['a:\n  - Book\n    #3\n', [3]],
     ['a:\n  - Book\n   #3\n', [3]],
     ['a:\n  - b: Book\n      #3\n', [3]],
+    ['a:\r\n  -\r\n    Book\r\n   #3\r\n', [4]],
+    ['a:\n  - \n    Book\n   #3\n', [4]],
+    ['a:\n  - # note\n    Book\n   #3\n', [4]],
+    ['a:\n  # note\n    Book\n #3\n', [4]],
   ]) {
     assert.deepEqual(lines(bad), at, `should flag: ${JSON.stringify(bad)}`);
   }
@@ -382,6 +386,7 @@ test('check 12 flags a "#" line under an unquoted value, which YAML drops', () =
     'a: x\n# note\nb: y', 'a:\n  b: x\n  # note\n  c: y', 'a:\n  b: x\n# note\nc: y',
     'a:\n  - x\n  # note\n  - y', 'a:\n  - b: x\n    # note\n    c: y', 'a:\n  - b: x\n  # note\n  - b: y',
     'a: "x\n  #3"\nb: y', 'a: "x"\n  # note\nb: y', 'a: >\n  x\n  #3\nb: y', 'a:\n  # note\n  b: x', 'a: [x, y]\n# note',
+    'a:\n  - x\n  - "y"\n    # note', 'a: >\n# note\nb: y', 'a:\n  b: |\n  # note\n  c: y',
   ]) {
     assert.deepEqual(lines(ok), [], `should pass: ${JSON.stringify(ok)}`);
   }
