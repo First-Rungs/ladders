@@ -1,5 +1,9 @@
 # Changelog — Creative Arts Therapy
 
+## 1.0.4 — 19 Dec 2026
+
+- Link fixed: the North American Drama Therapy Association's scope of practice, rung 80, now opens at a secure address. No can-do changed.
+
 ## 1.0.3 — 19 Dec 2026
 
 - Dead link replaced: the Art Therapy Credentials Board's page on required education is gone. Rungs 80 and 100 link its page on the provisional and full credentials, and the source is its 2026 standards for the provisional credential, which is now required first. No can-do changed.

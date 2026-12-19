@@ -3,7 +3,7 @@ name: Photo and Document Preservation
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: photo-and-document-preservation
 summary: Keeping family and community photos and papers safe for the next generations, from handling, storing and labelling them without harm, to scanning masters and access copies with descriptions, to rehousing a collection and knowing when to call a conservator, to a written preservation plan with digital copies, checks and a next keeper.
 why_it_matters: Most family photos and papers sit in damp boxes, sticky albums or a single phone, one leak or failed drive from being lost. A young person who can rescue, scan and plan for them saves things no one else can replace, and learns to care for what others made.
@@ -40,9 +40,9 @@ sources:
   publisher: Library of Congress
   url: https://www.loc.gov/preservation/care/
   used_for: handling and storage (rungs 1 and 4)
-- title: How do I care for photographs?
+- title: Caring for Belongings (guide How Do I Care for Photographs)
   publisher: American Institute for Conservation
-  url: https://culturalheritage.org/docs/default-source/resources/outreach/how-do-i/care-for-photographs
+  url: https://www.culturalheritage.org/resources/public/caring
   used_for: agents of damage, handling and labelling photos (rungs 1 and 3), cited, never copied
 - title: Selecting enclosures
   publisher: Image Permanence Institute, Rochester Institute of Technology

@@ -3,7 +3,7 @@ name: Paddlesports
 kind: authored
 size: field
 status: draft
-version: 1.0.3
+version: 1.0.4
 summary: >
   Paddling and rowing small boats safely and well, from a first supervised
   paddle on calm water, through day trips, moving water and rescue training,
@@ -148,8 +148,8 @@ credential_crosswalk:
   - credential: Level 5 Advanced Whitewater Canoeing or Advanced Whitewater Kayaking instructor
     issuer: American Canoe Association
     rung: 90
-    url: https://americancanoe.org/wp-content/uploads/documents/sei-courses/Level_5_Advanced_Whitewater_Canoeing_Instructor_Criteria.pdf
-    note: Opened in review (canoe criteria). Class III-IV water; needs Level 4 Whitewater instructor certification, Level 4 courses taught and an ACA Level 4 Swiftwater Rescue course, with wilderness first aid strongly suggested. A proposal until the ACA or a maintainer confirms it.
+    url: https://americancanoe.org/aca-river-kayak-2026-instructor-certification-prerequisite-changes/
+    note: "The link is the ACA's notice of its kayak requirements from 1 October 2026: Class III-IV water; a Level 4 Whitewater Kayak Instructor who holds the Level 5 Skills Award and has completed an ACA Level 4 Swiftwater Rescue course or higher, with wilderness first aid strongly suggested. The canoe criteria, read in an earlier review, were similar but are no longer at their old address. A proposal until the ACA or a maintainer confirms it."
   - credential: Instructor Trainer (IT)
     issuer: American Canoe Association
     rung: 90

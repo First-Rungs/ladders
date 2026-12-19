@@ -36,8 +36,8 @@ ways_to_learn:
   url: https://4h.extension.wisc.edu/opportunities/projects/expressive-arts/fiber-and-textile-arts
   sponsor: false
 - kind: article
-  title: Unweaving the history of friendship bracelets (National Geographic)
-  url: https://www.nationalgeographic.com/culture/article/history-of-friendship-bracelets
+  title: Flat Braid Friendship Bracelet, a one-page activity sheet (LA County Library)
+  url: https://lacountylibrary.org/wp-content/uploads/2025/08/ActivityIdea_Teens_Ages8-18_FlatBraidFriendshipBracelet.pdf
   sponsor: false
 ---
 

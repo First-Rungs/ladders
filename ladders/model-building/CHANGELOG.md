@@ -1,5 +1,9 @@
 # Changelog — Scale Model Building
 
+## 1.0.2 — 19 Dec 2026
+
+- Dead link replaced: the IPMS USA Competition Handbook page is gone. Rung 3 now links the society's Modeler's Guide to IPMS Contests, already used at rung 4, which explains how models and their weathering are judged. The two source entries are now one. No can-do changed.
+
 ## 1.0.1 — 18 Dec 2026
 
 - Dead link replaced: the Art and Creative Materials Institute's page on the AP and CL seals now points to its current address, acmiart.org/materials-safety. No can-do changed.

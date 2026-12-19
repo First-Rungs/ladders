@@ -1,5 +1,9 @@
 # Changelog — Friendship Bracelets
 
+## 1.0.3 (19 Dec 2026)
+
+- Rung 1 now links a one-page how-to from LA County Library for a flat braided bracelet, in place of National Geographic's history, which stays on rung 4. No can-do changed.
+
 ## 1.0.2 (19 Dec 2026)
 
 - Dead link replaced: Wonderopolis's friendship bracelet page, which is gone, is replaced by National Geographic's history of the bracelets. It does not mention wearing a bracelet until it wears through, so the source line no longer does. No can-do changed.

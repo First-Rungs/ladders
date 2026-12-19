@@ -3,7 +3,7 @@ name: Scale Model Building
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 summary: >
   Building static scale models of aircraft, ships, vehicles, buildings and
   scenery, from a first snap-fit kit or card model to a researched,
@@ -70,11 +70,7 @@ sources:
   - title: Modeler's Guide to IPMS Contests
     publisher: International Plastic Modelers' Society / USA
     url: https://ipmsusa.org/about/competition-information/ipmsusa-modelers-guide-ipms-contests
-    used_for: how a modeler prepares for and enters a contest (rung 4)
-  - title: IPMS USA Competition Handbook
-    publisher: International Plastic Modelers' Society / USA
-    url: https://ipmsusa.org/about/competition-information/ipmsusa-competition-handbook
-    used_for: judging practice and categories (rungs 3 and 4)
+    used_for: how a modeler prepares for and enters a contest (rung 4); judging practice, classes and categories (rungs 3 and 4)
   - title: ACMI certification seals (AP and CL)
     publisher: The Art and Creative Materials Institute
     url: https://www.acmiart.org/materials-safety

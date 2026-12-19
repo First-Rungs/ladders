@@ -32,8 +32,8 @@ ways_to_learn:
   url: https://www.loc.gov/preservation/care/
   sponsor: false
 - kind: article
-  title: How do I care for photographs? (American Institute for Conservation)
-  url: https://culturalheritage.org/docs/default-source/resources/outreach/how-do-i/care-for-photographs
+  title: Caring for Belongings, with the guide How Do I Care for Photographs (American Institute for Conservation)
+  url: https://www.culturalheritage.org/resources/public/caring
   sponsor: false
 - kind: website
   title: Selecting enclosures (Image Permanence Institute, Rochester Institute of Technology)

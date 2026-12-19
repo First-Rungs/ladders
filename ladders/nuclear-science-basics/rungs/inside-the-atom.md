@@ -41,7 +41,7 @@ ways_to_learn:
   sponsor: false
 - kind: website
   title: Navigating Nuclear classroom resources, Amazing Atoms (American Nuclear Society)
-  url: https://www.navigatingnuclear.com/classroom-resources/elementary-school/
+  url: https://www.ans.org/nuclear/navigatingnuclear/classresources/elementaryschool/
   sponsor: false
 - kind: book
   title: Physics, the chapters on atomic and nuclear physics (OpenStax, Rice University; free high school textbook)

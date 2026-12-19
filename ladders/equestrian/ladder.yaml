@@ -3,7 +3,7 @@ name: Equestrian
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: equestrian
 summary: >
   Caring for, handling, riding and training horses: from staying safe near a
@@ -258,10 +258,10 @@ sources:
     publisher: Penn State Extension
     url: https://extension.psu.edu/how-hard-is-your-head
     used_for: the helmet rule at rung 10 and after (riding helmets certified to ASTM/SEI, fit, replacement after a fall)
-  - title: Why young riders should wear helmets that meet safety standards
+  - title: "Concussions: Signs, Symptoms, and Helmet Safety (video)"
     publisher: US Equestrian
-    url: https://usef.org/media/equestrian-weekly/why-young-riders-should-wear-helmets-that-meet
-    used_for: the helmet rule at rung 10 (pointer for parents and caregivers)
+    url: https://www.usef.org/learning-center/videos/concussions-signs-symptoms-helmet-safety
+    used_for: why riders wear a helmet, concussion signs and what to do after a fall, at rung 10 (pointer for parents and caregivers; the page says a helmet maker, Charles Owen, brings the video)
   - title: Equine activity liability statutes, state compilation
     publisher: National Agricultural Law Center
     url: https://nationalaglawcenter.org/state-compilations/equineactivity/

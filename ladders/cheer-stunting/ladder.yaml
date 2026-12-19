@@ -3,7 +3,7 @@ name: Cheer Stunting
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: cheer-stunting
 summary: >
   Partner stunting in a coached cheer program, from learning the stunt-group
@@ -84,10 +84,10 @@ sources:
     publisher: U.S. All Star Federation
     url: https://www.usasf.net/files/USASF_Cheer_Age_Grid_25-26.pdf
     used_for: all star tier and level labels at rung 5 (already cited by the Cheerleading ladder)
-  - title: Cheerleading safety tips can help reduce injuries
-    publisher: Children's Hospital Colorado
-    url: https://childrenscolorado.org/conditions-and-advice/sports-articles/sports-safety/cheerleading-safety-tips-can-help-reduce-injuries/
-    used_for: trained spotters rather than spotters who are only present, no stunts on wet grass or turf, mats for new skills, basics before harder stunts (safety notes)
+  - title: Cheerleading Safety
+    publisher: Nationwide Children's Hospital, Center for Injury Research and Policy
+    url: https://www.nationwidechildrens.org/research/areas-of-research/center-for-injury-research-and-policy/injury-topics/sports-recreation/cheerleading-safety
+    used_for: stunts only on spring floors or thick landing mats and never over hard surfaces, practised lifting and falling, coaches trained and certified in cheer safety, concussion signs and an emergency plan (safety notes)
   - title: Safety protections for cheerleaders
     publisher: American Academy of Pediatrics (HealthyChildren.org)
     url: https://healthychildren.org/English/news/Pages/safety-protections-for-cheerleaders-AAP-updates-policy-recommendations.aspx

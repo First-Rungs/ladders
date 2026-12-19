@@ -1,5 +1,9 @@
 # Changelog — Optometry and Vision Care
 
+## 1.0.2 — 19 Dec 2026
+
+- Dead link replaced: the Exploratorium's cow's eye dissection now points to its current address, with the steps to watch and the instructions to download. No can-do changed.
+
 ## 1.0.1 — 18 Dec 2026
 
 - Dead link replaced: the ABO Basic Certification page, which is gone, is replaced by the issuer's current Basic Exams page, which links its Basic Exam Handbook. The crosswalk note no longer gives a minimum age, because neither the page nor the 2026 handbook does. No can-do changed.

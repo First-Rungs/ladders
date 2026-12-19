@@ -1,5 +1,9 @@
 # Changelog — Cheer Stunting
 
+## 1.0.2 — 19 Dec 2026
+
+- Dead link replaced: Children's Hospital Colorado's cheerleading safety tips, which are gone, are replaced by Nationwide Children's Hospital's page. It covers mats, hard surfaces, falling technique and coach training, so the source line now says that. It does not cover wet grass or how spotters are trained; the American Academy of Pediatrics page already listed covers wet surfaces and spotters. No can-do changed.
+
 ## 1.0.1 — 18 Dec 2026
 
 - Dead link replaced: the National Athletic Trainers' Association cheerleading safety handout, which is gone, is replaced by the American Academy of Pediatrics page on preventing cheerleading injuries. No can-do changed.

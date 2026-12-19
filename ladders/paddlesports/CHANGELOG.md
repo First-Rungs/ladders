@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.4 — 19 Dec 2026
+- Dead link replaced: the ACA's Level 5 Advanced Whitewater Canoeing criteria are gone. Rung 90 now links the ACA's notice of its 2026 kayak instructor requirements, and the note gives them: from 1 October 2026 a kayak candidate needs the Level 5 Skills Award. No placement changed. No can-do changed.
+
 ## 1.0.3 — 19 Dec 2026
 - The Paddle UK leader awards and Coach Awards at rungs 70 and 80 are now listed separately, each with a link to its own page. No placement changed. No can-do changed.
 
