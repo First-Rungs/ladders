@@ -86,6 +86,8 @@ function schemaErrors(validate, data) {
 // "title: Fact Sheet #58" loses "#58" without an error. Uses the YAML lexer, so quoted values, block
 // scalars, full-line comments and "#" with no space before it pass. The hints in templates/ also pass,
 // so a copied template still works: two or more spaces, "#", then a space ("order: 1   # position").
+// It also drops a line that starts with "#" under an unquoted value. Such a line set deeper than the value's
+// key (or list dash) reads as the value's next line, so it is flagged; a real comment lines up with the key.
 // Returns [{line, value, lost}]. firstLine is the file's line number of the first line of text.
 export function cutOffValues(text, firstLine = 1) {
   const out = [];
@@ -93,18 +95,35 @@ export function cutOffValues(text, firstLine = 1) {
   let plain = null; // the plain value just read, while still on its line
   let gap = '';
   let next = false; // the lexer marks an unquoted scalar with \x1f just before it
+  let above = null; // the plain value that ended on an earlier line, with nothing but "#" lines since
+  let start = 1; // line of text where the plain value starts
+  const src = text.split('\n');
   for (const tok of new YAML.Lexer().lex(text)) {
     if (tok === '\x1f') { next = true; continue; }
     if (tok === '\x02' || tok === '\x18') continue; // other lexer marks, not source text
-    if (next) { plain = tok.endsWith('\n') ? null : tok; gap = ''; next = false; } // a block scalar ends with its line break
+    if (next) { plain = tok.endsWith('\n') ? null : tok; gap = ''; next = false; above = null; start = line - firstLine + 1; } // a block scalar ends with its line break
     else if (/^[ \t]+$/.test(tok)) gap += tok;
     else {
       if (tok.startsWith('#') && plain !== null && !(gap.length >= 2 && /^#\s/.test(tok))) out.push({ line, value: plain, lost: tok.trimEnd() });
+      else if (tok.startsWith('#') && above && src[line - firstLine].indexOf('#') > above.parent) out.push({ line, value: above.value, lost: tok.trimEnd() });
+      if (plain !== null && /^\r?\n/.test(tok)) above = { value: plain, parent: parentColumn(src, start - 1) };
+      else if (!tok.startsWith('#') && !/^[\r\n]/.test(tok)) above = null;
       plain = null;
     }
     line += tok.split('\n').length - 1;
   }
   return out;
+}
+// Column of the key or list dash that holds the unquoted value starting on src[i].
+function parentColumn(src, i) {
+  const [lead, dashes] = /^\s*((?:-\s+)*)/.exec(src[i]);
+  if (/^[^\s[{].*?:\s+\S/.test(src[i].slice(lead.length))) return lead.length; // key and value on one line
+  if (dashes) return lead.trimEnd().length - 1; // a list item
+  for (let j = i - 1; j >= 0; j--) { // the value has a line of its own: its key is above
+    if (!src[j].trim() || /^\s*#/.test(src[j])) continue;
+    return Math.min(/^(\s*(?:-\s+)*)/.exec(src[j])[1].length, lead.length - 1);
+  }
+  return lead.length - 1;
 }
 function cutOffProblems(file, text) {
   let yaml = text.replace(/^\uFEFF/, '');
@@ -119,8 +138,13 @@ function cutOffProblems(file, text) {
   return cutOffValues(yaml, firstLine).map((c) => ({
     file: `${file}:${c.line}`,
     check: 12,
-    msg: `text is cut off at " #": YAML drops "${short(c.lost)}" after the unquoted value "${short(c.value)}"; put the whole value in quotes (a real comment goes on its own line)`,
+    msg: `text is cut off at " #": YAML drops "${short(c.lost)}" after the unquoted value "${short(c.value)}"; put the whole value in quotes (a real comment goes on its own line, lined up with the key)`,
   }));
+}
+
+// community/*.yaml holds names and credits too.
+export function checkCommunityYaml(repoRoot = process.cwd()) {
+  return expand(repoRoot, 'community/*.yaml').flatMap((f) => cutOffProblems(f, fs.readFileSync(path.join(repoRoot, f), 'utf8')));
 }
 
 // ---------- reading ----------
@@ -648,6 +672,10 @@ if (isMain) {
     }
     for (const m of perrs) console.log(`  x community/contributors.yaml [people] ${m}`);
     total += perrs.length;
+  }
+  // 12 cut-off text in community/*.yaml.
+  if (process.argv.length <= 2) {
+    for (const e of checkCommunityYaml(process.cwd())) { console.log(`  x ${e.file} [check ${e.check}] ${e.msg}`); total++; }
   }
   // The one Select: no bare <select> in site or app source.
   if (process.argv.length <= 2) {
