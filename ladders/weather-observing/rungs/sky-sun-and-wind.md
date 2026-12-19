@@ -32,8 +32,8 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: website
-  title: SciJinks, weather science for students (NOAA and NASA)
-  url: https://scijinks.gov/
+  title: SciJinks, weather science for students (NOAA)
+  url: https://www.nesdis.noaa.gov/about/k-12-education/scijinks
   sponsor: false
 - kind: video
   title: Crash Course Kids (Complexly)

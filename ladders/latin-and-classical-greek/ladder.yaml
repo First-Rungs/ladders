@@ -3,7 +3,7 @@ name: Latin and Classical Greek
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: latin-and-classical-greek
 summary: >
   Reading the languages of ancient Rome and Greece: from noticing Latin mottos
@@ -78,7 +78,7 @@ credential_crosswalk:
   - credential: National Latin Exam, Introduction to Latin
     issuer: American Classical League and National Junior Classical League
     rung: 20
-    url: https://www.nle.org/Exams/What-is-the-National-Latin-Exam
+    url: https://www.nle.org/what-is-the-national-latin-exam
     note: About this rung for a strong result. Beginning sits at about 30, Intermediate at about 40, Advanced Prose or Poetry at about 50. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
   - credential: National Greek Exam, Introduction
     issuer: American Classical League and National Junior Classical League
@@ -93,7 +93,7 @@ credential_crosswalk:
 sources:
   - title: What is the National Latin Exam
     publisher: American Classical League and National Junior Classical League
-    url: https://www.nle.org/Exams/What-is-the-National-Latin-Exam
+    url: https://www.nle.org/what-is-the-national-latin-exam
     used_for: the eight National Latin Exam levels (rungs 20 to 50)
   - title: National Greek Exam
     publisher: American Classical League

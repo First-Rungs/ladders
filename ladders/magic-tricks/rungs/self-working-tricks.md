@@ -40,7 +40,7 @@ ways_to_learn:
     sponsor: false
   - kind: program
     title: The Young Magicians Club (The Magic Circle)
-    url: https://themagiccircle.co.uk/join-us/the-young-magicians-club
+    url: https://themagiccircle.co.uk/for-magicians/the-young-magicians-club/
     sponsor: false
   - kind: website
     title: Society of American Magicians, including its youth assemblies (encyclopedia article)

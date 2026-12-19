@@ -46,8 +46,8 @@ ways_to_learn:
   url: https://www.braceletbook.com/history
   sponsor: false
 - kind: program
-  title: 4-H Macramé I and Advanced project guide (New Mexico State University Extension)
-  url: https://aces.nmsu.edu/4h/projects/documents/macrame-greentop-fixed.pdf
+  title: 4-H Macramé I and Advanced, a project in the New Mexico 4-H catalog (New Mexico State University Extension)
+  url: https://torranceextension.nmsu.edu/documents/4-H-Proj-and-Curriculum-Catalog-2022-2023_8-50X11_accessible_reduced-size_revised-Dec-2022.pdf
   sponsor: false
 ---
 

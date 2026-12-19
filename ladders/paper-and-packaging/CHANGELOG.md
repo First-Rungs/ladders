@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 — 18 Dec 2026
+- Dead link replaced: SUNY ESF's paper engineering page now points to the address of its current catalog. No can-do changed.
+
 ## 1.0.0
 - First draft, written on the master scale: 100 means a recognised master practitioner, a packaging or paper engineer with master's-depth knowledge (for example a master's degree from Michigan State University's School of Packaging or a paper science programme, kept as a label) and industry experience, who leads a new packaging system or a major mill or converting change to steady production, adds original work others use, and sets a standard of safe and clean work. Managing a whole mill or plant sits beyond 100.
 - Fourteen rungs, 56 can-dos: 0 to 100 by tens, plus finer rungs at 5, 15 and 25. Rung titles: 0 Notices paper and packages everywhere; 5 Takes a box apart and folds one back; 10 Makes recycled paper by hand; 15 Tests which paper is strongest; 20 Designs a package that protects; 25 Sees a mill or box plant at work; 30 Designs and prints a carton; 40 Studies production in a school or college lab; 50 Starts work on a line or a degree; 60 Sets up and runs a line; 70 Works as a technologist or journeyworker; 80 Develops products and improves processes; 90 Leads development and teaches others; 100 Masters paper, pulp and packaging production.

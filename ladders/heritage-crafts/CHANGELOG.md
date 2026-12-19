@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (18 Dec 2026)
+- Dead link replaced: the Pennsylvania Council on the Arts apprenticeship page is gone and the state has ended that program's funding, so the example of a state folk arts apprenticeship is now Maryland's Folklife Apprenticeship. Notes on the two apprenticeship credentials follow the new page. No can-do changed.
+
 ## 1.0.0 (5 Dec 2026)
 - First draft, written on the master scale: 100 means a master craftsperson in a heritage craft who also documents its tradition at the depth of a master's degree in folklore, museum studies or material culture and serves as a master artist for apprentices.
 - Fourteen rungs, 63 can-dos: 0 to 100 by tens, plus finer rungs at 5, 15 and 25 because most learners are in the lower rungs. Rung titles: 0 Notices handmade things and who made them; 5 Weaves, laces and twists a first piece; 10 Finishes a small traditional piece with help; 15 Learns a craft from a person and records what they learned; 20 Makes a sound, useful piece in one craft; 25 Uses carving knives and leather tools safely; 30 Completes a project in a second craft and its care; 40 Learns a regional tradition and documents a maker; 50 Keeps a serious practice in one heritage craft; 60 Apprentices to a master and teaches beginners; 70 Works as a professional heritage craftsperson; 80 Teaches the craft at a craft school and documents it at depth; 90 Leads apprentices and safeguards a tradition; 100 Master craftsperson in a heritage craft and its tradition.

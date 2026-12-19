@@ -3,7 +3,7 @@ name: Friendship Bracelets
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: friendship-bracelets
 summary: >
   Making knotted, braided and woven bracelets from thread by hand: choosing
@@ -78,10 +78,10 @@ sources:
     publisher: First Rungs
     url: https://github.com/First-Rungs/ladders/tree/main/ladders/fiber-arts
     used_for: the counts_toward placement and the can-do by can-do match on the bracelet strand
-  - title: 4-H Macramé I and Advanced, project guide (400.C-11)
+  - title: New Mexico 4-H Project and Curriculum Catalog 2022-2023, Macramé I and Advanced
     publisher: New Mexico State University Cooperative Extension Service, New Mexico 4-H
-    url: https://aces.nmsu.edu/4h/projects/documents/macrame-greentop-fixed.pdf
-    used_for: the youth project shape behind rungs 2 to 4 (basic knots and terms first, small articles using them, more knots and variations next, then design principles, the history of the craft and an original piece, with teaching and giving as service); cited, never copied
+    url: https://torranceextension.nmsu.edu/documents/4-H-Proj-and-Curriculum-Catalog-2022-2023_8-50X11_accessible_reduced-size_revised-Dec-2022.pdf
+    used_for: the youth project shape behind rungs 2 to 4 (three levels of knot tying that build skill and accuracy, with items to exhibit and leadership and citizenship activities); cited, never copied
   - title: 4-H Fiber and Textile Arts project
     publisher: University of Wisconsin–Madison Extension, Wisconsin 4-H
     url: https://4h.extension.wisc.edu/opportunities/projects/expressive-arts/fiber-and-textile-arts

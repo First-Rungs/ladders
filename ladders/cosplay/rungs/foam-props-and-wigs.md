@@ -55,7 +55,7 @@ ways_to_learn:
   sponsor: false
 - kind: website
   title: Cosplay and Prop Rules (New York Comic Con)
-  url: https://newyorkcomiccon.com/en-us/about/cosplay-and-prop-rules.html
+  url: https://www.newyorkcomiccon.com/en-us/event-policies/cosplay-and-prop-rules.html
   sponsor: false
 - kind: website
   title: What the AP and CL seals on art materials mean (Art and Creative Materials Institute)

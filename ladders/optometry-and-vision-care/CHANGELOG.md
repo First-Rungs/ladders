@@ -1,5 +1,9 @@
 # Changelog — Optometry and Vision Care
 
+## 1.0.1 — 18 Dec 2026
+
+- Dead link replaced: the ABO Basic Certification page, which is gone, is replaced by the issuer's current Basic Exams page, which links its Basic Exam Handbook. The crosswalk note no longer gives a minimum age, because neither the page nor the 2026 handbook does. No can-do changed.
+
 ## 1.0.0 — 5 Dec 2026
 
 - First version, field ladder with rungs 0 and 10 to 100. Drafted with AI; status draft until an optometrist or optician reviews it. Added from the degree and career coverage list. Never teaches a clinical procedure, a drug or a dose. Shares the Medicine icon until it has its own.

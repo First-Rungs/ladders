@@ -3,7 +3,7 @@ name: Running and Track and Field
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: running-and-athletics
 summary: >
   Running, jumping and throwing well and safely, from playing and running for
@@ -103,11 +103,11 @@ credential_crosswalk:
     rung: 60
     url: https://www.usatf.org/programs/coaches/coaching-education/overview-usatf-cecs
     note: "Prepares coaches of junior, high school and club athletes; minimum ages and prerequisites are set by USATF. A proposal until the issuer or a maintainer confirms it."
-  - credential: "Coach Education and Certification System, Level I"
+  - credential: "Coaching Education and Certification System (CECS), Level I"
     issuer: "World Athletics"
     rung: 60
-    url: https://worldathletics.org/development/education/coaches
-    note: "World Athletics Level I (coaches of teenagers, all event groups). A proposal until the issuer or a maintainer confirms it."
+    url: https://www.worldathletics.org/en/organisation/our-organisation/our-people/coaches
+    note: "World Athletics Level I (coaches of teenage athletes). A proposal until the issuer or a maintainer confirms it."
   - credential: "Coaching Track and Field (certificate of completion)"
     issuer: "NFHS Learning Center with USATF"
     rung: 60
@@ -133,16 +133,16 @@ credential_crosswalk:
     rung: 80
     url: https://www.usatf.org/programs/coaches/coaching-education/overview-usatf-cecs
     note: "Requires a current Level 1 and coaching experience; one event group, and a comprehensive training plan; minimum age set by USATF. A proposal until the issuer or a maintainer confirms it."
-  - credential: "Coach Education and Certification System, Level II"
+  - credential: "Coaching Education and Certification System (CECS), Level II"
     issuer: "World Athletics"
     rung: 80
-    url: https://worldathletics.org/development/education/coaches
-    note: "World Athletics Level II (one of five event groups, short training cycles in an annual plan). A proposal until the issuer or a maintainer confirms it."
-  - credential: "Coach Education and Certification System, Level III"
+    url: https://www.worldathletics.org/en/organisation/our-organisation/our-people/coaches
+    note: "World Athletics Level II (coaches of under-20 athletes). A proposal until the issuer or a maintainer confirms it."
+  - credential: "Coaching Education and Certification System (CECS), Level III"
     issuer: "World Athletics"
     rung: 90
-    url: https://worldathletics.org/development/education/coaches
-    note: "World Athletics Level III (advanced performance coaches, multi-year plans for elite performance). A proposal until the issuer or a maintainer confirms it."
+    url: https://www.worldathletics.org/en/organisation/our-organisation/our-people/coaches
+    note: "World Athletics Level III (coaches of emerging senior athletes at international level). A proposal until the issuer or a maintainer confirms it."
   - credential: "Level 3 coach"
     issuer: "USATF"
     rung: 100
@@ -191,9 +191,9 @@ sources:
     publisher: USTFCCCA Track and Field Academy
     url: https://www.ustfccca.org/track-and-field-academy/masters-endorsement-program
     used_for: rungs 70 and 100 (Specialist Certification, mentorship and published article; event areas)
-  - title: Coaches education and certification
+  - title: Coaching education and certification system
     publisher: World Athletics
-    url: https://worldathletics.org/development/education/coaches
+    url: https://www.worldathletics.org/en/organisation/our-organisation/our-people/coaches
     used_for: rungs 60, 80 and 90 (Levels I to III as the international reference)
   - title: CSCS exam description
     publisher: NSCA

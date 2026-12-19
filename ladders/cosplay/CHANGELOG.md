@@ -1,5 +1,9 @@
 # Changelog — Cosplay
 
+## 1.0.2 (18 Dec 2026)
+
+- Dead link replaced: New York Comic Con's Cosplay and Prop Rules now point to their current address, and the source line follows their present wording on props. No can-do changed.
+
 ## 1.0.1 (18 Dec 2026)
 
 - Dead link replaced: the Art and Creative Materials Institute's page on the AP and CL seals now points to its current address, acmiart.org/materials-safety. No can-do changed.

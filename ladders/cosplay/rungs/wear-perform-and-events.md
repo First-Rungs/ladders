@@ -58,7 +58,7 @@ ways_to_learn:
   sponsor: false
 - kind: website
   title: Cosplay and Prop Rules (New York Comic Con)
-  url: https://newyorkcomiccon.com/en-us/about/cosplay-and-prop-rules.html
+  url: https://www.newyorkcomiccon.com/en-us/event-policies/cosplay-and-prop-rules.html
   sponsor: false
 - kind: article
   title: Heat and outdoor workers, signs of heat illness and what to do (U.S. Centers for Disease Control and Prevention)

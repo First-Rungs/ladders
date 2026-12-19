@@ -55,8 +55,8 @@ ways_to_learn:
   url: https://www.woodturner.org/Woodturner/Woodturner/Resources/Woodturning-Fundamentals--Publication-/About.aspx
   sponsor: false
 - kind: program
-  title: Find a local woodturning chapter, with demonstrations and members who mentor (American Association of Woodturners)
-  url: https://www.woodturner.org/Woodturner/LearningPortals/DiscoverWTChapterEve.aspx
+  title: Find a local woodturning chapter (American Association of Woodturners)
+  url: https://www.woodturner.org/chapters/
   sponsor: false
 - kind: article
   title: 'Safety When Instructing: face shield, start-up checks, speeds and the line of fire (American Association of Woodturners)'

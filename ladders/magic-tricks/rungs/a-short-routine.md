@@ -44,7 +44,7 @@ ways_to_learn:
     sponsor: false
   - kind: program
     title: The Young Magicians Club (The Magic Circle)
-    url: https://themagiccircle.co.uk/join-us/the-young-magicians-club
+    url: https://themagiccircle.co.uk/for-magicians/the-young-magicians-club/
     sponsor: false
   - kind: video
     title: National Theatre (videos on voice, presence and performing)

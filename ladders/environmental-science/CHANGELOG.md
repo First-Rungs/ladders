@@ -1,5 +1,9 @@
 # Changelog — Environmental Science
 
+## 1.0.1 — 18 Dec 2026
+
+- Dead link replaced: the SciJinks website, which NOAA has retired, is replaced by NOAA's own SciJinks page, which leads to its articles, games and videos. No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Environmental Science field ladder, rungs 0 to 100 with finer rungs at 5, 15 and 25 (where most learners are). Rung 25 is a Safety Gate before reagent test kits and sampling with a monitoring group without a parent beside the learner, following the Chemistry 25 and Swimming and Aquatics patterns. 74 can-dos. 100 is a highly capable environmental scientist at master's depth who designs, carries out and defends original research and weighs risk and policy evidence honestly. Status draft until a working environmental scientist and an experienced environmental science educator review it.
