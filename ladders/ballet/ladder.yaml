@@ -3,7 +3,7 @@ name: Ballet
 kind: reference
 size: skill
 status: draft
-version: 0.1.0
+version: 0.1.1
 icon: ballet
 summary: >
   Classical ballet technique as the leading ballet examination syllabi measure
@@ -178,13 +178,15 @@ external_standard:
         note: ballet technique near Dance rung 80. Mapped by level name; proposal until the issuer or a maintainer confirms.
   - name: ISTD Cecchetti Classical Ballet examinations
     publisher: Imperial Society of Teachers of Dancing (ISTD)
-    url: https://www.istd.org/documents/cecchetti-grades-vocational-class-examinations-and-cecchetti/istd-cecchetti-specification-v2.0.pdf
+    url: https://www.istd.org/documents/cecchetti-classical-ballet-syllabus-outline-july-2024/syllabus-outline-cecchetti-classical-ballet-july-2024.pdf
     note: >
       Class examinations (Pre-Primary, Primary, Standards 1 to 6), graded
       examinations (Grades 1 to 6) and vocational graded examinations
       (Intermediate Foundation to Advanced 2), as listed in ISTD's Cecchetti
-      specification. Placed in step with ISTD's Imperial Classical Ballet;
-      the Standards are a parallel class exam route and are not mapped.
+      syllabus outline (July 2024), which also lists Senior Certificates 1
+      and 2 and Performance Awards. Placed in step with ISTD's Imperial
+      Classical Ballet; the Standards are a parallel class exam route, and
+      they, the Senior Certificates and the Performance Awards are not mapped.
       Mapped by level name; proposal until the issuer or a maintainer
       confirms.
     level_mapping:
@@ -324,9 +326,9 @@ sources:
     publisher: Imperial Society of Teachers of Dancing
     url: https://www.istd.org/dance/dance-genres/imperial-classical-ballet/imperial-classical-ballet-exams-and-qualifications/
     used_for: ISTD Imperial Classical Ballet level names and order only (class exams from Pre-Primary, graded exams Primary to Grade 6, vocational Intermediate Foundation to Advanced 2)
-  - title: Cecchetti Classical Ballet specification (class, graded and vocational graded examinations)
+  - title: Syllabus outline of Cecchetti Classical Ballet examinations (July 2024; class, graded and vocational graded)
     publisher: Imperial Society of Teachers of Dancing
-    url: https://www.istd.org/documents/cecchetti-grades-vocational-class-examinations-and-cecchetti/istd-cecchetti-specification-v2.0.pdf
+    url: https://www.istd.org/documents/cecchetti-classical-ballet-syllabus-outline-july-2024/syllabus-outline-cecchetti-classical-ballet-july-2024.pdf
     used_for: ISTD Cecchetti level names and order only
   - title: National Training Curriculum, frequently asked questions
     publisher: American Ballet Theatre

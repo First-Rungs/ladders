@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 (19 Dec 2026)
+
+- Dead link replaced: the University of Florida's fact sheet on its Master Beekeeper Program, withdrawn from its old address, now points to the university's archive copy from 2013. The source line says it is a historical copy. The level notes match it and stay as they were. No can-do changed.
+
 ## 1.0.2 (18 Dec 2026)
 
 - Dead link replaced: the Bee Health page on federal bee laboratories (its website is gone) is replaced by the USDA Agricultural Research Service's own page, which lists them. No can-do changed.

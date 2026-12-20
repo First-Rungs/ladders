@@ -52,8 +52,8 @@ ways_to_learn:
     url: https://www.cdc.gov/healthy-pets/about/reptiles-and-amphibians.html
     sponsor: false
   - kind: program
-    title: "4-H Pets project, Pets 1 to 3 (Washington State University Extension)"
-    url: https://extension.wsu.edu/yakima/4-h-pets-project/
+    title: "4-H Pets project, Pets 1 to 3 (University of Missouri Extension, Missouri 4-H)"
+    url: https://extension.missouri.edu/programs/missouri-4-h/4-h-projects-opportunities/4-h-projects/pets-projects
     sponsor: false
   - kind: website
     title: "Resources for pet owners (American Veterinary Medical Association)"
