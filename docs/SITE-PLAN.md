@@ -6,7 +6,7 @@
 
 - **`site/build.mjs`**, a custom static build with no framework. It reads `ladders/*/ladder.yaml` and `ladders/*/rungs/*.md` straight from this repository (validated by `npm run check` against the JSON Schemas in `schema/`) and writes `site/dist/`. No database.
 - **Vercel** hosts it at `firstrungs.org` (`vercel.json`: clean URLs, trailing slashes, headers, redirects). Every merge to `main` deploys; every pull request gets a preview link.
-- Plain HTML and CSS first, very little JavaScript. Fast on a cheap phone. One shared stylesheet, `/css/site.css`, is downloaded once and kept by the browser instead of being repeated in every page, and `tools/page-weight.mjs` (CI) holds each page to a size limit. Accessible (WCAG 2.2 AA, `tools/a11y.mjs` in CI). Printable mentor guides. No page wider than a 375 px phone (`tools/page-width.mjs` in CI).
+- Plain HTML and CSS first, very little JavaScript. Fast on a cheap phone. One shared stylesheet, `/css/site.css`, is downloaded once and kept by the browser instead of being repeated in every page, the home page and `/ladders/` likewise share one file of icons, `/icons/sprite.svg`, and `tools/page-weight.mjs` (CI) holds each page to a size limit. Accessible (WCAG 2.2 AA, `tools/a11y.mjs` in CI). Printable mentor guides. No page wider than a 375 px phone (`tools/page-width.mjs` in CI).
 - Its own look, words and accounts (brand/DESIGN-RULES.md), separate from any maintainer's brand.
 
 ## Pages

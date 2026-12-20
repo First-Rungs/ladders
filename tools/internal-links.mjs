@@ -2,8 +2,8 @@
 // and stylesheet pointing at firstrungs.org resolves: to a built file, a built page (Vercel cleanUrls and
 // trailingSlash, as in vercel.json), a redirect in vercel.json whose destination resolves, or a Vercel function
 // in api/. Every internal redirect destination in vercel.json must resolve too. Links to a
-// #fragment on a built page must name an id (or name) on that page. Outside sites are left to
-// tools/linkcheck.mjs, which runs nightly. Offline and quick: no browser, no network.
+// #fragment on a built page, or in a built SVG such as /icons/sprite.svg, must name an id (or name)
+// there. Outside sites are left to tools/linkcheck.mjs, which runs nightly. Offline and quick: no browser, no network.
 // Usage: node site/build.mjs && node tools/internal-links.mjs [--max=<n> broken links to list]
 // FR_SITE_OUT=<dir> checks another build folder. Apache-2.0.
 import fs from 'node:fs';
@@ -142,7 +142,7 @@ export function checkSite(dist, { vercel = {}, apiDir = null } = {}) {
       if (t.bad) { broken.push({ from, link: raw, why: 'not a valid URL' }); continue; }
       const hit = resolve(t.path);
       if (!hit) { broken.push({ from, link: raw, why: 'no such page or file' }); continue; }
-      if (t.hash && t.hash !== 'top' && !isState(t.hash) && hit.endsWith('.html') && !anchorsOf(hit).has(t.hash)) broken.push({ from, link: raw, why: 'no such id on that page' });
+      if (t.hash && t.hash !== 'top' && !isState(t.hash) && /\.(html|svg)$/.test(hit) && !anchorsOf(hit).has(t.hash)) broken.push({ from, link: raw, why: 'no such id on that page' });
     }
   }
   // Every redirect in vercel.json lands on something that exists (and its #fragment on an id there), even
