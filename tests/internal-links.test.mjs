@@ -95,3 +95,11 @@ test('a link to a redirect whose destination has a #fragment resolves to that pa
   const { broken } = checkSite(dist, { vercel: { redirects: [{ source: '/sponsors', destination: '/adopt/#back' }] } });
   assert.deepEqual(broken, []);
 });
+
+test('an icon in a shared SVG file must exist there', () => {
+  const dist = mkTmp('fr-sprite-');
+  fs.mkdirSync(path.join(dist, 'icons'));
+  fs.writeFileSync(path.join(dist, 'icons', 'sprite.svg'), '<svg><symbol id="chess"/></svg>');
+  fs.writeFileSync(path.join(dist, 'index.html'), '<svg><use href="/icons/sprite.svg?v=1#chess"/></svg><svg><use href="/icons/sprite.svg?v=1#gone"/></svg>');
+  assert.deepEqual(checkSite(dist).broken.map((b) => b.link), ['/icons/sprite.svg?v=1#gone']);
+});
