@@ -44,8 +44,8 @@ safety:
 credentials: []
 ways_to_learn:
 - kind: article
-  title: How Polymer Hit the Big Time, polymer clay in museum collections (American Craft Council)
-  url: https://craftcouncil.org/magazine/article/how-polymer-hit-big-time
+  title: How Polymer Hit the Big Time, polymer clay in museum collections (American Craft magazine, 2011; PDF at the Polymer Art Archive)
+  url: https://polymerartarchive.com/polymer/wp-content/uploads/American-Craft-fall-2011.pdf
   sponsor: false
 - kind: website
   title: 'Smarthistory: art history essays and videos'

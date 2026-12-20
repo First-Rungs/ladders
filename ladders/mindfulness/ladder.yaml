@@ -3,7 +3,7 @@ name: Mindfulness and Focus
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Noticing where attention goes and bringing it back on purpose: slow breathing and
   grounding, a body scan, noticing and naming emotions, knowing what stress does in the
@@ -87,10 +87,10 @@ sources:
     publisher: Mindfulness in Schools Project
     url: https://mindfulnessinschools.org/
     used_for: school mindfulness curricula taught by trained teachers, as an example of youth programs (cited, not endorsed)
-  - title: Mindful Schools
-    publisher: Mindful Schools
-    url: https://www.mindfulschools.org/
-    used_for: mindfulness courses and a K-12 curriculum for educators, mostly paid, as an example (cited, not endorsed; opened by the review)
+  - title: The Basics of Mindfulness for Educators
+    publisher: Greater Good Science Center, University of California, Berkeley
+    url: https://ggsc.berkeley.edu/what_we_do/event/the_basics_of_mindfulness_mini_course
+    used_for: a short paid mindfulness course for educators, as an example (cited, not endorsed)
   - title: Health advisory on social media use in adolescence
     publisher: American Psychological Association
     url: https://www.apa.org/topics/social-media-internet/health-advisory-adolescent-social-media-use

@@ -48,7 +48,7 @@ ways_to_learn:
     sponsor: false
   - kind: program
     title: Global Youth Service Day (Youth Service America)
-    url: https://gysd.org/
+    url: https://ysa.org/days/gysd/
     sponsor: false
 ---
 

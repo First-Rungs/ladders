@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (20 Dec 2026)
+- Two dead links replaced on rung 70: the Association of American Medical Colleges moved its pages on what the MCAT exam covers and on applying with AMCAS, and the links now open the new addresses. No can-do changed.
+
 ## 1.0.1 (6 Dec 2026)
 - Scope note: records the ruling of 6 Dec 2026 on where 100 sits in Medicine, Veterinary Medicine and Dentistry (100 is the graduating doctor, school entry at 70, the full license past 100). No change to rungs or can-dos.
 

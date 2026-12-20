@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 — 20 Dec 2026
+- Dead link replaced on rungs 0 and 10: National Agriculture in the Classroom's listing of a film on cotton is replaced by the California Foundation for Agriculture in the Classroom's fact sheet, which follows cotton from the field through the gin and into thread. It says little about weaving. No can-do changed.
+
 ## 1.0.0
 - First draft, written on the master scale: 100 means a recognised master practitioner, a highly capable textile technologist with master's-depth knowledge (for example NC State's M.S. Textiles, kept as a label) and early industry experience who leads a product line or development program to production, adds something original that others use, and sets a standard of fair, safe and clean work. Managing a whole plant sits beyond 100.
 - Fourteen rungs, 58 can-dos: 0 to 100 by tens, plus finer rungs at 5, 15 and 25 because most learners are in the lower rungs. Rung titles: 0 Notices what clothes are made of; 5 Takes fabric apart to see how it is built; 10 Turns fiber into yarn; 15 Makes fabric by weaving, knitting and felting; 20 Colors and finishes cloth with an adult; 25 Makes a small batch on a home machine; 30 Tests fabric and knows the industry; 40 Studies production in a school lab and on visits; 50 Runs a small production cell to a standard; 60 Controls quality and directs automated tools; 70 Works as a textile technologist or supervisor; 80 Develops products and improves processes; 90 Leads development and teaches others; 100 Masters textile and apparel manufacturing.

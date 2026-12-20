@@ -3,7 +3,7 @@ name: Mathematics
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: mathematics
 summary: >
   Thinking with number, shape, change and chance: from counting a handful of
@@ -132,7 +132,7 @@ credential_crosswalk:
   - credential: Bachelor's degree in mathematics or applied mathematics
     issuer: Accredited colleges and universities (program guidance, MAA CUPM Curriculum Guide)
     rung: 80
-    url: https://www.maa.org/programs/faculty-and-departments/curriculum-department-guidelines-recommendations/cupm/2015-cupm-curriculum-guide/overview-of-majors
+    url: https://maa.org/resource/cupm-guide/
     note: About this rung when the program includes analysis, algebra, an upper-level sequence and a substantial project, as CUPM recommends. Proposal until a maintainer confirms.
   - credential: Mathematical Contest in Modeling or Interdisciplinary Contest in Modeling, Meritorious Winner or higher
     issuer: COMAP
@@ -191,10 +191,10 @@ sources:
     publisher: National Association of Math Circles
     url: https://mathcircles.org/
     used_for: rungs 40 to 60 and 100 (math circles as local communities where learners meet mathematicians; proof and problem solving outside school)
-  - title: 2015 CUPM Curriculum Guide to Majors in the Mathematical Sciences, overview of majors
+  - title: CUPM Curriculum Guide to Majors in the Mathematical Sciences
     publisher: Mathematical Association of America
-    url: https://www.maa.org/programs/faculty-and-departments/curriculum-department-guidelines-recommendations/cupm/2015-cupm-curriculum-guide/overview-of-majors
-    used_for: rungs 70 and 80 (calculus and linear algebra, proof with rising difficulty, data and computing, complementary viewpoints, depth in one area, a substantial project presented in writing and orally, communicating with varied audiences)
+    url: https://maa.org/resource/cupm-guide/
+    used_for: rungs 70 and 80 (calculus and linear algebra, proof with rising difficulty, data and computing, complementary viewpoints, depth in one area, a substantial project presented in writing and orally, communicating with varied audiences); these were read in the 2015 edition's overview of majors, whose own page is gone, and this page links that edition
   - title: The Mathematical Contest in Modeling and Interdisciplinary Contest in Modeling
     publisher: COMAP
     url: https://www.contest.comap.com/undergraduate/contests/

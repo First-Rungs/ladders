@@ -3,7 +3,7 @@ name: Supply Chain and Logistics
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: supply-chain-and-logistics
 summary: >
   Getting goods to the people who need them: from keeping a household's
@@ -112,7 +112,7 @@ credential_crosswalk:
 - credential: Customs broker license
   issuer: U.S. Customs and Border Protection
   rung: 70
-  url: https://www.cbp.gov/trade/programs-administration/customs-brokers/license
+  url: https://www.ecfr.gov/current/title-19/chapter-I/part-111
   note: About this rung for the customs path only. Proposal until the issuer or a maintainer confirms.
 - credential: Certified Supply Chain Professional (CSCP)
   issuer: Association for Supply Chain Management (ASCM)
@@ -154,10 +154,10 @@ sources:
   publisher: Occupational Safety and Health Administration
   url: https://www.osha.gov/powered-industrial-trucks
   used_for: rung 40 Safety Gate (forklift training)
-- title: Customs broker license
-  publisher: U.S. Customs and Border Protection
-  url: https://www.cbp.gov/trade/programs-administration/customs-brokers/license
-  used_for: rung 70 (customs path)
+- title: 19 CFR Part 111, Customs Brokers
+  publisher: U.S. Customs and Border Protection, in the Electronic Code of Federal Regulations
+  url: https://www.ecfr.gov/current/title-19/chapter-I/part-111
+  used_for: rung 70, customs path (who needs the license, the examination, the application and how the license is issued)
 - title: MIT Center for Transportation & Logistics
   publisher: Massachusetts Institute of Technology
   url: https://scm.mit.edu/

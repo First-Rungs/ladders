@@ -35,8 +35,8 @@ ways_to_learn:
   url: https://www2.hse.ie/babies-children/disabilities/handwriting/posture-pencil-grasp/
   sponsor: false
 - kind: website
-  title: 'Helping left-handed writers (Surrey County Council)'
-  url: https://www.surreycc.gov.uk/schools-and-learning/schools/at-school/extra-support-for-your-child/helping-your-child-at-school/helping-left-handed-writers
+  title: 'Handwriting Development, with two pages on left-handed grip and paper position (NHS children''s occupational therapists, South Warwickshire, PDF)'
+  url: https://informationdirectory.redcar-cleveland.gov.uk/sites/default/files/2025-04/handwriting_development.pdf
   sponsor: false
 - kind: article
   title: 'Stages of writing (Reading Rockets)'

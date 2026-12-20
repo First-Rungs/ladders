@@ -36,8 +36,8 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: website
-  title: MyPlate (U.S. Department of Agriculture)
-  url: https://www.myplate.gov/
+  title: 'A Guide to Healthy Food and Eating Well, with the five food groups explained (Nemours KidsHealth, for parents)'
+  url: https://www.nemours.org/kidshealth/parents/articles/myplate.html
   sponsor: false
 - kind: website
   title: Kids Eat Right (Academy of Nutrition and Dietetics)

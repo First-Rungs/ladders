@@ -28,8 +28,8 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: website
-  title: Make a Plan, Healthy Eating on a Budget (USDA MyPlate)
-  url: https://www.myplate.gov/eat-healthy/healthy-eating-budget/make-plan
+  title: Planning Meals for a Family (Clemson Cooperative Extension, Home and Garden Information Center)
+  url: https://hgic.clemson.edu/factsheet/planning-meals-for-a-family/
   sponsor: false
 - kind: program
   title: 4-H Cooking Project Curriculum (Wisconsin 4-H)

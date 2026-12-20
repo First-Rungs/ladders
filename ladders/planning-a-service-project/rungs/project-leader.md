@@ -54,8 +54,8 @@ ways_to_learn:
     url: https://www.ted.com/talks/derek_sivers_how_to_start_a_movement
     sponsor: false
   - kind: program
-    title: Global Youth Service Day project registration and impact reports (Youth Service America)
-    url: https://gysd.org/
+    title: Global Youth Service Day, where a project can be registered and service hours recorded (Youth Service America)
+    url: https://ysa.org/days/gysd/
     sponsor: false
   - kind: website
     title: K-12 Service-Learning Standards for Quality Practice (National Youth Leadership Council, via the Wisconsin Department of Public Instruction)
