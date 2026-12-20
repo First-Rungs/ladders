@@ -1,5 +1,9 @@
 # Changelog — Literature
 
+## 1.0.2 (19 Dec 2026)
+
+- Dead link replaced: Stanford's comparative literature learning outcomes now point to the doctoral program's page in the current bulletin. The title and the source line say so; the outcomes used are the same. No can-do changed.
+
 ## 1.0.1
 
 - Scope note: the boundary with Reading is ruled (6 Dec 2026, option A). Reading keeps the first steps of literary study; Literature is the fuller ladder for advanced literary study. No change to rungs or can-dos.

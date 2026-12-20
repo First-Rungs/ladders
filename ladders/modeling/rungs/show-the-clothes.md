@@ -40,8 +40,8 @@ ways_to_learn:
   url: https://extension.missouri.edu/programs/missouri-4-h/4-h-projects-opportunities/4-h-opportunities/4-h-fashion-revue
   sponsor: false
 - kind: article
-  title: Stage fright and how to handle it (KidsHealth, Nemours)
-  url: https://kidshealth.org/en/teens/stage-fright.html
+  title: Five ways to handle nerves before a performance (Nemours KidsHealth)
+  url: https://www.nemours.org/kidshealth/teens/articles/nerves.html
   sponsor: false
 - kind: video
   title: National Theatre (videos on movement, stage presence and working backstage)

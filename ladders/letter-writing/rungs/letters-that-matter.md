@@ -35,7 +35,7 @@ ways_to_learn:
   sponsor: false
 - kind: article
   title: Email etiquette (Purdue Online Writing Lab)
-  url: https://owl.purdue.edu/owl/general_writing/email_etiquette/index.html
+  url: https://owl.purdue.edu/owl/general_writing/academic_writing/email_etiquette.html
   sponsor: false
 - kind: website
   title: Letters of Note (a newsletter of letters from history, by Shaun Usher; some letters are for older readers, so a parent or mentor picks them)

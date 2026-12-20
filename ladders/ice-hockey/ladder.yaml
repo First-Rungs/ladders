@@ -3,7 +3,7 @@ name: Ice Hockey
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: ice-hockey
 summary: >
   Playing, coaching and officiating ice hockey: from a first session on the
@@ -117,14 +117,10 @@ credential_crosswalk:
     url: https://www.usahockey.com/page/show/902067-officiating-program-information
     note: About this rung, beside the rung 50 can-do on working entry-level games as a registered official. The page opened shows Levels 1 to 4, Level 1 as the entry level for new officials, online education modules at Levels 2 to 4, and SafeSport training and background screening by age. It does not say which games each level may work. Levels 2 to 4 are placed in the scope (about 60 to 80). Proposal until USA Hockey or a maintainer confirms.
 sources:
-  - title: Official rules (rulebook PDF, including Section Three on equipment)
+  - title: Official rules and casebook, 2025-29 (PDF, including Section Three on equipment)
     publisher: USA Hockey
-    url: https://portal.usahockey.com/forms/cx/usah-rulebook.pdf
-    used_for: gear on every rung (HECC-certified helmet and full facemask for every player below the adult classifications, a colored internal mouthpiece in the older youth classifications, hockey skates only) and the body checking limits at rung 40 (none in the younger youth classifications or in girls' and women's play; a local body may bar it in any classification). This edition may be older than the current rules; see the dossier.
-  - title: Playing rules and casebook
-    publisher: USA Hockey
-    url: https://cdn1.sportngin.com/attachments/document/787c-3383243/2025-29_USAH_Playing_Rules___Casebook.pdf
-    used_for: competitive contact encouraged in every classification and the focus of a legal check on gaining the puck (rungs 25 and 40); rules knowledge at 10 to 30
+    url: https://cdn3.sportngin.com/attachments/document/4f1a-3442850/2025-29_USAH_Playing_Rules___Casebook.pdf
+    used_for: gear on every rung (HECC-certified helmet, full facemask and neck laceration protector for every player below the adult classifications, a colored internal mouthpiece from 12 and under to the oldest youth and girls' classifications, hockey skates only); the body checking limits at rung 40 (none in the 12 and under youth classification and below or in girls' and women's play; a local body may bar it in any classification); competitive contact encouraged in every classification and the focus of a legal check on gaining the puck (rungs 25 and 40); rules knowledge at 10 to 30
   - title: Declaration of Player Safety, Fair Play and Respect
     publisher: USA Hockey
     url: https://cdn2.sportngin.com/attachments/document/46f4-3383428/USAH_Playing_Rules_Declaration_of_Player_Safety_2025-29.pdf
@@ -133,10 +129,10 @@ sources:
     publisher: USA Hockey
     url: https://www.usahockey.com/news_article/show/1183619
     used_for: banned hits (from behind, to the head, against defenseless players) and contact aimed at winning the puck (rungs 25 and 40)
-  - title: Playing rule changes
+  - title: Rule book and resources
     publisher: USA Hockey
-    url: https://www.usahockey.com/2025-29-usah-rule-changes
-    used_for: the four-season rule cycle, which is why rung pages name the rule rather than a classification
+    url: https://www.usahockey.com/rulesandresources
+    used_for: the current edition of the rules, 2025-29; the rules can change with each edition, which is why rung pages name the rule rather than a classification
   - title: USA Hockey rulebook online (body checking rule page)
     publisher: USA Hockey
     url: https://www.usahockeyrulebook.com/page/show/1084648-rule-604-body-checking
