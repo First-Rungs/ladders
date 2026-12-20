@@ -28,7 +28,8 @@ Replies post under Jordan's GitHub account, so each needs his yes. Options: (a) 
   > Jordan Clive
 
 ## Rulings
-- None open.
+
+- **Open 11 web pages so two link-fix pull requests can merge (#995 and #996, 13 ladders; Site & Repo, 20 Dec 2026).** The reviewer must read each new page before its link goes in, but overnight the page requests wait for a permission nobody is there to give. This has now stopped three runs. Until it is done, those ladders keep their old links, and three hockey ladders link a 2013-17 rulebook. Options: (a) start a Claude session in this project while you are at the screen, paste "Independently review First-Rungs/ladders pull requests 995 and 996: open each page under 'Could not confirm' in docs/reviews/dead-links-6-held.md and docs/reviews/dead-links-7.md, fix or pass, then merge what passes", and choose Allow when it asks to open a page; (b) open the pages yourself from those two lists (https://github.com/First-Rungs/ladders/blob/main/docs/reviews/dead-links-6-held.md and https://github.com/First-Rungs/ladders/blob/main/docs/reviews/dead-links-7.md) and reply here with any that do not match; (c) leave them open. Recommendation: (a), starting with #996, which has the hockey rulebook.
 
 ## Promotion beyond Draft
 - None yet. Leadership 1.0.0 passed independent review (draft). Skiing and Snowboarding are ratified for adopter use but stay draft until an expert reviews them.

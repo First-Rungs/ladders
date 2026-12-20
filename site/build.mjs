@@ -202,36 +202,48 @@ const svgIcon = (rel, size, cls = 'ico') => {
   if (!svgCache.has(rel)) svgCache.set(rel, themeSvg(fs.readFileSync(path.join(iconDir, rel), 'utf8')).replace(/<title>[\s\S]*?<\/title>/, '').trim());
   return svgCache.get(rel).replace('<svg', `<svg class="${cls}" width="${size}" height="${size}" aria-hidden="true" focusable="false"`);
 };
-// One shared file of every icon, /icons/sprite.svg, for the two longest index pages. Those draw the same icons
-// many times over, so there each icon after the first SPRITE_KEEP points into this file instead of repeating its drawing.
-// The file is downloaded once and kept by the browser. Same-origin <use> inherits color and --accent-icon, so the
-// icons follow the theme as the inline ones do. Every other page keeps its icons inline: the file
-// (about 47 KB gzipped) is bigger than what it would save a first-time visitor there (measured 20 Dec 2026).
+// One shared file of icons, /icons/sprite.svg, for the two longest index pages. They draw most icons more than once and
+// share nearly all of them, so there each icon after the first SPRITE_KEEP points into this file instead of repeating its
+// drawing. The file is downloaded once and kept by the browser. Same-origin <use> inherits color and --accent-icon, so the
+// icons follow the theme as the inline ones do. As Vercel sends it (brotli, measured 20 Dec 2026), a first visit to the home
+// page alone weighs about the same as before; /ladders/ and every later view are lighter. Every other page keeps its icons
+// inline: the file (about 43 KB compressed) is bigger than what it would save there.
 const SPRITE_PAGES = new Set(['', 'ladders']); // the home page and /ladders/
 const SPRITE_KEEP = 40; // the first icons on those pages (menu, first screen) stay inline, so they draw at once
+const SPRITE_MARK = '/icons/sprite.svg?v=@SPRITE@'; // the hash is filled in by writeSprite, once both pages are written
 const spriteIds = new Map(); // an icon's themed drawing, from its viewBox on -> its id in the file
-const SPRITE = (() => {
+{
   const files = [['', iconDir], ['ui/', path.join(iconDir, 'ui')]].flatMap(([dir, d]) => fs.readdirSync(d).filter((f) => f.endsWith('.svg')).sort().map((f) => dir + f));
   const seen = new Set();
-  const symbols = files.map((rel) => {
+  for (const rel of files) {
     const id = rel.replace(/\.svg$/, '').replace('/', '-');
     if (seen.has(id)) throw new Error(`icons/: two icons would share the id "${id}" in /icons/sprite.svg`);
     seen.add(id);
     const drawing = svgIcon(rel, 0).match(/^<svg class="ico" width="0" height="0" aria-hidden="true" focusable="false"([\s\S]*)<\/svg>$/)[1];
     if (!spriteIds.has(drawing)) spriteIds.set(drawing, id);
-    return `<symbol id="${id}"${drawing.replace(' xmlns="http://www.w3.org/2000/svg"', '')}</symbol>`;
-  });
-  return `<svg xmlns="http://www.w3.org/2000/svg">${symbols.join('\n')}</svg>\n`;
-})();
-const SPRITE_URL = `/icons/sprite.svg?v=${crypto.createHash('sha256').update(SPRITE).digest('hex').slice(0, 10)}`;
+  }
+}
+const spriteUsed = new Set(); // the drawings those pages point at: only these go in the file
 const ICON_RE = /(<svg class="[^"]*" width="\d+" height="\d+" aria-hidden="true" focusable="false")((?:(?!<\/svg>)[\s\S])*)<\/svg>/g;
 function shareIcons(rel, html) {
   if (!SPRITE_PAGES.has(rel)) return html;
   let n = 0;
   return html.replace(ICON_RE, (all, open, drawing) => {
     const id = spriteIds.get(drawing);
-    return ++n <= SPRITE_KEEP || !id ? all : `${open}><use href="${SPRITE_URL}#${id}"/></svg>`;
+    if (++n <= SPRITE_KEEP || !id) return all;
+    spriteUsed.add(drawing);
+    return `${open}><use href="${SPRITE_MARK}#${id}"/></svg>`;
   });
+}
+function writeSprite() {
+  const symbols = [...spriteIds].filter(([drawing]) => spriteUsed.has(drawing)).map(([drawing, id]) => `<symbol id="${id}"${drawing.replace(' xmlns="http://www.w3.org/2000/svg"', '')}</symbol>`);
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg">${symbols.join('\n')}</svg>\n`;
+  fs.writeFileSync(path.join(out, 'icons', 'sprite.svg'), svg);
+  const url = SPRITE_MARK.replace('@SPRITE@', crypto.createHash('sha256').update(svg).digest('hex').slice(0, 10));
+  for (const rel of SPRITE_PAGES) {
+    const file = path.join(out, rel, 'index.html');
+    fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replaceAll(SPRITE_MARK, url));
+  }
 }
 // UI icons (icons/ui/<name>.svg, drawn to brand/ICONS.md), with a built-in fallback until the set lands.
 const uiIcon = (name, fallback, size = 20) => fs.existsSync(path.join(iconDir, 'ui', `${name}.svg`)) ? svgIcon(`ui/${name}.svg`, size, name) : themeSvg(fallback).replace('<svg', `<svg class="${name}" width="${size}" height="${size}" aria-hidden="true" focusable="false"`);
@@ -2061,7 +2073,7 @@ fs.cpSync(path.join(here, 'public'), out, { recursive: true });
 fs.mkdirSync(path.join(out, 'clients'), { recursive: true });
 fs.copyFileSync(path.join(root, 'clients', 'js', 'first-rungs.mjs'), path.join(out, 'clients', 'first-rungs.mjs'));
 fs.cpSync(iconDir, path.join(out, 'icons'), { recursive: true });
-fs.writeFileSync(path.join(out, 'icons', 'sprite.svg'), SPRITE);
+writeSprite();
 // Parent questionnaire, its method page and the privacy notice (site/questionnaire.mjs, docs/QUESTIONNAIRE.md).
 buildQuestionnaire({ page, write, esc, md, ladders, plainLine, summaryOf, root, out, semantic, ui });
 // ---------- Climb Cards: /card/ viewer and /card/demo/ (docs/MENTOR-CHECKS.md section 12) ----------
