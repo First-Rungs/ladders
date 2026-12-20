@@ -3,7 +3,7 @@ name: Statistics
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Learning from data when answers vary and nothing is certain: from asking a
   question and counting the answers, through school inference and regression,
@@ -89,7 +89,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [mathematics]
-  feeds: [data-science, economics]
+  feeds: [data-science, economics, public-health]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

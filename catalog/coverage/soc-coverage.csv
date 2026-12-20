@@ -41,7 +41,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 11-9081.00,Lodging Managers,covered,hospitality-management,direct,,,
 11-9111.00,Medical and Health Services Managers,covered,health-administration,direct,,,
 11-9121.00,Natural Sciences Managers,covered,management;biology;chemistry,direct,,,
-11-9121.01,Clinical Research Coordinators,planned,biology;nursing,partial,public-health,,Clinical trials coordination needs research-regulatory field
+11-9121.01,Clinical Research Coordinators,covered,public-health;biology;nursing,direct,,,study coordination from rung 70; CCRC and CCRP at 90; the science of each trial belongs to medicine and biology
 11-9121.02,Water Resource Specialists,planned,environmental-science;conservation-and-natural-resources,partial,environmental-engineering,,
 11-9131.00,Postmasters and Mail Superintendents,covered,postal-and-courier-services,direct,,,
 11-9141.00,"Property, Real Estate, and Community Association Managers",covered,real-estate,direct,,,
@@ -220,7 +220,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 19-1031.02,Range Managers,covered,conservation-and-natural-resources;livestock-and-ranching,direct,,,
 19-1031.03,Park Naturalists,covered,ecology-and-wildlife-biology;conservation-and-natural-resources;teaching,direct,,,
 19-1032.00,Foresters,covered,forestry,direct,,,
-19-1041.00,Epidemiologists,planned,biology;data-science,partial,public-health,,
+19-1041.00,Epidemiologists,covered,public-health;statistics,direct,,,applied epidemiology from rung 60; foundational CSTE tier at 80; MPH at 100
 19-1042.00,"Medical Scientists, Except Epidemiologists",covered,medicine;biology;chemistry,direct,,,Biomedical research
 19-1099.00,"Life Scientists, All Other",covered,biology,direct,,,
 19-2011.00,Astronomers,covered,astronomy,direct,,,
@@ -281,10 +281,10 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 21-1022.00,Healthcare Social Workers,covered,counseling-and-social-work;psychology,direct,,,
 21-1023.00,Mental Health and Substance Abuse Social Workers,covered,counseling-and-social-work;psychology,direct,,,
 21-1029.00,"Social Workers, All Other",covered,counseling-and-social-work;psychology,direct,,,
-21-1091.00,Health Education Specialists,planned,nutrition;biology,partial,public-health,,
+21-1091.00,Health Education Specialists,covered,public-health;nutrition,direct,,,CHES at 70
 21-1092.00,Probation Officers and Correctional Treatment Specialists,covered,law-enforcement;psychology,direct,,,Corrections casework and supervision
 21-1093.00,Social and Human Service Assistants,covered,counseling-and-social-work;psychology,direct,,,
-21-1094.00,Community Health Workers,planned,psychology,partial,public-health,,
+21-1094.00,Community Health Workers,covered,public-health,direct,,,first job at rung 50; RAPIDS 2002CB completion at 60
 21-1099.00,"Community and Social Service Specialists, All Other",covered,psychology;nonprofit-and-community-service,partial,,,
 21-2011.00,Clergy,covered,religious-ministry,direct,,,
 21-2021.00,"Directors, Religious Activities and Education",covered,religious-ministry,direct,,,

@@ -1,0 +1,253 @@
+id: public-health
+name: Public Health
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: public-health
+summary: >
+  Protecting and improving the health of whole communities: from teaching a
+  younger child to wash their hands and tracing a made-up outbreak on paper,
+  through community health work, case interviews and data analysis on a
+  public health team, to master's-level practice that investigates outbreaks,
+  evaluates programs, weighs policies and takes a population's health problem
+  from question to action.
+why_it_matters: >
+  Clean water, safe food, vaccines and the work that finds and stops an
+  outbreak keep more people alive than any single treatment, and they depend
+  on people who can count carefully, earn a community's trust and say what
+  the evidence shows. Software and AI now draft health messages, run routine
+  analyses and raise surveillance alerts, so the people who climb are the ones
+  who can check that work, judge which signals matter and bring communities
+  into the decisions.
+who_masters:
+  summary: >
+    People who master public health tend to follow through on what they
+    promise, record what they find honestly and work well with people very
+    different from themselves. They notice what a community needs, keep going
+    when the facts are not all in, and step forward to lead when a problem
+    needs it. The work is investigative and social with a strong orderly side,
+    and it rewards relationships, independence and a sense of achievement.
+    Each of these habits is practised on the rungs, not given.
+  habits:
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "At rung 10 the learner checks a younger child's handwashing every day for a week, at rung 50 logs every referral before the shift ends, and at rung 70 delivers a product the placement organization goes on to use."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 20 the learner reports how many people answered a survey, at rung 60 tells the supervisor about their own mistake the same day, and at rung 100 tells decision-makers what the evidence shows when it is unwelcome."
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: "At rung 40 the learner changes a project after hearing from the people it is for, at rung 50 arranges an interpreter in the language a person prefers, and at rung 70 brings findings back to the community in its own languages."
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: "At rung 30 the learner names a likely source from incomplete case data, at rung 80 recommends control measures before the source is proven and explains a risk without false reassurance."
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: "At rung 30 the learner teaches a short lesson to a class, at rung 90 leads one part of an investigation or assessment and briefs decision-makers, and at rung 100 teaches a method to newer staff."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [21-1091.00, 19-1041.00, 21-1094.00, 11-9121.01, 19-2041.00, 11-9111.00]
+workforce_entry:
+  rung: 50
+  roles: ["community health worker apprentice", "outreach worker", "health education assistant"]
+  basis:
+    method: credential
+    note: >-
+      Rung 50 is the first paid work in the field itself: outreach, health
+      messages and referrals under a supervisor, after community health worker
+      core training. The national framework for the Community Health Worker
+      registered apprenticeship asks for a high school diploma or equivalent
+      and fluency in the community's language, and runs one to two years. Many
+      employers ask for more: most O*NET respondents for community health
+      workers report a bachelor's degree, and health education and
+      epidemiology posts start from a degree at rung 70.
+    sources:
+      - title: "Bulletin 2025-25, new National Occupational Framework: Community Health Worker (RAPIDS 2002CB)"
+        publisher: U.S. Department of Labor, Office of Apprenticeship
+        url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202025-25%20New%20NOF%20Community%20Health%20Worker.docx
+      - title: Community Health Workers (21-1094.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/21-1094.00
+scope: >
+  Public health as a field: protecting and improving the health of
+  populations through health education and promotion, community health work,
+  epidemiology and surveillance, outbreak investigation, program planning and
+  evaluation, public health law, policy and ethics, community health
+  assessment, and the operations of population and clinical research (study
+  coordination). Three strands run through every rung: people and
+  communities (teaching, outreach, listening, trust), data and evidence
+  (counting, surveys, analysis, study design) and systems and policy (what
+  health departments do, law, programs, partnerships). The entry roles the
+  coverage lists send here (community health workers and outreach workers,
+  health education assistants, research assistants) sit at rungs 50 and 60;
+  health education specialists and entry epidemiologists from 70; clinical
+  research coordinators from 70, with certification at 90. This ladder says
+  what a learner can do and points to the programs, certification boards and
+  agencies that teach, check and permit it; it never teaches a clinical
+  procedure. Rungs 0 to 30 use books, soap and water, paper case studies and
+  classroom surveys; rung 40 public data and volunteering at community health
+  events in non-clinical roles; paid work with community members begins at
+  rung 50 inside an employer's training and supervision, and case
+  interviews, outbreak field work and research consent are adult work under
+  the rung 60 gate. Neighbours: treating patients belongs to Medicine,
+  Nursing and Emergency Medical Services (public health nursing is a nursing
+  specialty, preventive medicine a medical one); bystander care to First Aid;
+  diet and community nutrition to Nutrition; measuring air, water and soil to
+  Environmental Science, and workplace safety to Occupational Safety
+  (environmental and occupational health are shared, with inspection and
+  measurement in depth there); statistical theory to Statistics; managing
+  health services and health information to Health Administration and Health
+  Informatics; counseling and case management to Counseling and Social Work;
+  the science behind a drug or device in a clinical trial to Medicine,
+  Pharmacy and Biology. The rungs follow US programs and credentials, with
+  others named where they were checked. Calibration: 50 is a school leaver
+  ready for community health work; 60 a completed community health worker
+  apprentice, research assistant or public health student on a team; 70 a
+  public health graduate who can sit the CHES exam (CEPH-accredited
+  bachelor's); 80 foundational applied epidemiology, as the Council of State
+  and Territorial Epidemiologists' 2023 competencies describe it for people
+  completing academic programs or early in their careers; 90 leading one
+  part of public health work, the CPH exam on its student pathway and, for
+  research coordinators, the CCRC or CCRP after the hours they require; and
+  100 is master level, a highly capable practitioner with an MPH from a
+  CEPH-accredited school or program (its foundational competencies, applied
+  practice experiences and integrative learning experience) or equal depth.
+  Software now drafts health messages, runs routine analyses and raises
+  alerts, so from rung 50 up the can-dos ask the learner to check, judge and
+  decide how that work is used. Beyond 100 (a note, not a rung): the MCHES,
+  which asks for five years of work in the field; the CDC Epidemic
+  Intelligence Service, a two-year post-doctoral program; the intermediate
+  and higher tiers of applied epidemiology, which assume years of practice;
+  the CPH on its work-experience pathway; and the Doctor of Public Health.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [nutrition, biology, statistics-basics, community-volunteering, first-aid]
+  feeds: [medicine, nursing, health-administration, health-informatics]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Public Health merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/public-health/
+    note: About this rung; the badge's topics (how diseases spread, vaccines, what a health department does) support rung 30 and do not stand in for it. scouting.org refuses automated link checks with 403. Proposal until the issuer or a maintainer confirms.
+  - credential: Community health worker core skills training completion (state-approved where the state has one)
+    issuer: State health departments and approved training providers
+    rung: 50
+    url: https://www.c3project.org/roles-competencies
+    note: About this rung; states that certify community health workers set their own training hours and approval. The link is the national C3 Project's consensus roles and skills, which many trainings follow. Proposal until a maintainer confirms.
+  - credential: Community Health Worker registered apprenticeship (RAPIDS 2002CB), admission
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 50
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202025-25%20New%20NOF%20Community%20Health%20Worker.docx
+    note: About this rung; the national framework approved in November 2024 is competency-based over one to two years and asks for a high school diploma or equivalent and fluency in the community's language. Proposal until a maintainer confirms.
+  - credential: Community Health Worker registered apprenticeship (RAPIDS 2002CB), completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 60
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202025-25%20New%20NOF%20Community%20Health%20Worker.docx
+    note: About this rung, with state community health worker certification where the state offers one. Proposal until a maintainer confirms.
+  - credential: Certified in Public Health Essentials (CPHE), in development
+    issuer: National Board of Public Health Examiners
+    rung: 60
+    url: https://www.nbphe.org/certified-in-public-health-essentials/
+    note: About this rung; announced for people early in a public health career, open after a year of public health work or a public health degree. Not yet offered when checked (20 Dec 2026). Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Health Education Specialist (CHES)
+    issuer: National Commission for Health Education Credentialing (NCHEC)
+    rung: 70
+    url: https://www.nchec.org/ches-exam-eligibility
+    note: About this rung; eligibility rests on a bachelor's or higher degree with a health education major or a set amount of health education coursework. Placed with the base professional credential. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in public health from a CEPH-accredited school, program or standalone baccalaureate program
+    issuer: Council on Education for Public Health (CEPH), accrediting colleges and universities
+    rung: 70
+    url: https://ceph.org/about/org-info/who-we-accredit/accredited/
+    note: About this rung, with a cumulative capstone or applied experience as CEPH's bachelor's criteria require. Proposal until a maintainer confirms.
+  - credential: Certified in Disease Intervention (CDI)
+    issuer: National Board of Public Health Examiners
+    rung: 80
+    url: https://www.nbphe.org/certified-in-disease-intervention/cdi-eligibility/
+    note: About this rung; asks for at least a year in a role whose main purpose is infectious disease intervention (case interviews, contact tracing, partner services). Proposal until the issuer or a maintainer confirms.
+  - credential: Certified in Public Health (CPH), student or alumni pathway
+    issuer: National Board of Public Health Examiners
+    rung: 90
+    url: https://www.nbphe.org/certified-in-public-health/cph-eligibility-requirements/
+    note: About this rung; students in CEPH-accredited graduate schools and programs may sit the exam and are provisionally certified until they graduate. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Clinical Research Coordinator (CCRC)
+    issuer: Association of Clinical Research Professionals (ACRP)
+    rung: 90
+    url: https://acrpnet.org/certification/crc-certification
+    note: About this rung on the research path; asks for 3,000 hours of verifiable clinical research work, part of which an approved education program can replace. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Clinical Research Professional (CCRP)
+    issuer: Society of Clinical Research Associates (SOCRA)
+    rung: 90
+    url: https://socra.org/?p=2357
+    note: About this rung on the research path; most candidates qualify with two years of full-time clinical research work in the last five years. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Public Health (MPH) from a CEPH-accredited school or program
+    issuer: Council on Education for Public Health (CEPH), accrediting colleges and universities
+    rung: 100
+    url: https://ceph.org/documents/505/2024.Criteria.pdf
+    note: About this rung; at least 42 semester credits, with assessed foundational competencies, applied practice experiences and an integrative learning experience. Proposal until a maintainer confirms.
+  - credential: Certified in Public Health (CPH)
+    issuer: National Board of Public Health Examiners
+    rung: 100
+    url: https://www.nbphe.org/certified-in-public-health/cph-eligibility-requirements/
+    note: About this rung, fully certified after the CEPH-accredited master's degree. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: Accreditation Criteria, Schools of Public Health and Public Health Programs (2024)
+    publisher: Council on Education for Public Health (CEPH)
+    url: https://ceph.org/documents/505/2024.Criteria.pdf
+    used_for: defining rung 100 (MPH foundational competencies, applied practice experiences, integrative learning experience, length) and rung 70 (bachelor's cumulative and experiential activities)
+  - title: 2023 Applied Epidemiology Competencies
+    publisher: Council of State and Territorial Epidemiologists (CSTE)
+    url: https://aecs.cste.org/wp-content/uploads/2025/08/2023-Applied-Epidemiology-Competencies-_revisions_v1-1.pdf
+    used_for: rungs 80 to 100 (the foundational tier) and the note beyond 100 (intermediate and higher tiers)
+  - title: Core Competencies for Public Health Professionals (2021)
+    publisher: Council on Linkages Between Academia and Public Health Practice (Public Health Foundation)
+    url: https://www.phf.org/programs/corecompetencies/Pages/About_the_Core_Competencies_for_Public_Health_Professionals.aspx
+    used_for: rungs 70 to 100 (eight domains of public health practice)
+  - title: CHES exam eligibility; MCHES exam
+    publisher: National Commission for Health Education Credentialing (NCHEC)
+    url: https://www.nchec.org/ches-exam-eligibility
+    used_for: rung 70 (CHES) and the note beyond 100 (MCHES, five years in the field)
+  - title: CPH eligibility requirements; CDI eligibility; Certified in Public Health Essentials
+    publisher: National Board of Public Health Examiners (NBPHE)
+    url: https://www.nbphe.org/certified-in-public-health/cph-eligibility-requirements/
+    used_for: rungs 60 (CPHE), 80 (CDI), 90 and 100 (CPH)
+  - title: Fellow eligibility and requirements, Epidemic Intelligence Service
+    publisher: Centers for Disease Control and Prevention
+    url: https://www.cdc.gov/eis/php/participants/eligibility.html
+    used_for: the note beyond 100 (a two-year post-doctoral program; cdc.gov refuses automated link checks with 403, read through a stored copy)
+  - title: Bulletin 2025-25, National Occupational Framework, Community Health Worker (RAPIDS 2002CB)
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202025-25%20New%20NOF%20Community%20Health%20Worker.docx
+    used_for: rungs 50 and 60 and the first job
+  - title: C3 Project findings, roles and competencies
+    publisher: Community Health Worker Core Consensus (C3) Project
+    url: https://www.c3project.org/roles-competencies
+    used_for: rungs 50 and 60 (community health worker roles and skills)
+  - title: CCRC certification
+    publisher: Association of Clinical Research Professionals (ACRP)
+    url: https://acrpnet.org/certification/crc-certification
+    used_for: rung 90 (research path)
+  - title: CCRP candidate eligibility
+    publisher: Society of Clinical Research Associates (SOCRA)
+    url: https://socra.org/?p=2357
+    used_for: rung 90 (research path)
+  - title: Health Education Specialists (21-1091.00); Epidemiologists (19-1041.00); Community Health Workers (21-1094.00); Clinical Research Coordinators (11-9121.01)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/19-1041.00
+    used_for: the tasks of rungs 50 to 90, the first job and who masters this field
+  - title: Competitive event guidelines (Epidemiology, Health Education, Public Health)
+    publisher: HOSA-Future Health Professionals
+    url: https://hosa.org/guidelines/
+    used_for: rung 40 (youth on-ramp)
+  - title: Public Health merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/public-health/
+    used_for: rung 30 (youth on-ramp; scouting.org refuses automated link checks with 403 and was not read this run)
+license: CC-BY-4.0
