@@ -54,8 +54,8 @@ ways_to_learn:
     url: https://folkways.si.edu/musical-rhythms-to-learn-love-and-share/music/article/smithsonian
     sponsor: false
   - kind: course
-    title: "Afro-Cuban Drums (Berklee Online; paid, for credit or not): clave, cascara, tumbao and Afro-Cuban styles, taught on the drum set with conga, timbales and bell parts adapted to it; a further step after this ladder"
-    url: https://online.berklee.edu/courses/afro-cuban-drums
+    title: "Percussion lessons with Luis Conte (ArtistWorks; paid): conga and bongo technique and Latin rhythms, from basic to advanced, taught by a Cuban percussionist; a further step after this ladder"
+    url: https://artistworks.com/luis-conte
     sponsor: false
   - kind: article
     title: "Noise-induced hearing loss (National Institute on Deafness and Other Communication Disorders)"

@@ -3,7 +3,7 @@ name: Carpentry
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: carpentry
 summary: >
   Building with wood and the materials around it, safely and true: from
@@ -162,14 +162,10 @@ sources:
     publisher: Colorado State University Extension 4-H
     url: https://co4h.colostate.edu/4h-project/4-h-woodworking-project
     used_for: rungs 10 to 40 (tool order from hand saw and drill to circular saw, router, jointer and planer)
-  - title: SkillsUSA Carpentry contest description
-    publisher: Salt Lake Community College (SkillsUSA contest categories)
-    url: https://slcc.edu/skillsusa/contest-categories/building-construction-trades.aspx
-    used_for: rungs 50 and 60 (walls, rafters, fascia and soffit, sheathing and siding, stairs; judged on accuracy, plan reading, workmanship and safe tool use)
-  - title: NAHB support for SkillsUSA carpentry students
-    publisher: National Association of Home Builders
-    url: https://www.nahb.org/blog/2022/02/nahb-announces-support-for-skillsusa-carpentry-students
-    used_for: confirming the national Carpentry contest content
+  - title: State contests by cluster, 2024-2025 (Carpentry, PDF)
+    publisher: SkillsUSA Florida
+    url: https://www.skillsusafl.org/wp-content/uploads/2024/08/Contests-by-Cluster-2024-2025.pdf
+    used_for: rungs 50 and 60 (walls, rafters, fascia and soffit, sheathing and siding, knowledge of stairs; judged on accuracy, plan reading, workmanship and safe tool use); a state association's general description, which does not mark Carpentry as a Florida-only contest
   - title: Carpentry curriculum (General Carpentry, Advanced Carpentry Frame & Finish, Form Carpentry)
     publisher: NCCER
     url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/carpentry

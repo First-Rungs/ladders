@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (20 Dec 2026)
+- Dead links replaced: Salt Lake Community College's SkillsUSA contest page and a home builders' association post, both gone, are replaced by SkillsUSA Florida's contest descriptions, which describe the same Carpentry contest. No can-do changed.
+
 ## 1.0.1 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 

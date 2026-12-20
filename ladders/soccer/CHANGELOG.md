@@ -1,3 +1,6 @@
+## 1.0.3 (20 Dec 2026)
+- Dead link replaced: Eastern Pennsylvania Youth Soccer's overview of the coaching licenses, which is gone, is replaced by the Arizona Soccer Association's course descriptions. The license notes follow the new page: A-Youth and A-Senior both come after the B, and the Pro course is by application, not by invitation only. No can-do or level moved.
+
 ## 1.0.2 (19 Dec 2026)
 - Dead link removed: U.S. Soccer's Learning Center page on concussion is gone. Its Recognize to Recover page, already linked at rungs 15 and 25, gives the same steps, and the source line now credits it. No can-do changed.
 

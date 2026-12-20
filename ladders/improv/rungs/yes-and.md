@@ -32,8 +32,8 @@ ways_to_learn:
     url: https://openlibrary.org/works/OL33003W
     sponsor: false
   - kind: program
-    title: Improv classes for young students (The Second City Training Center, Chicago, one example)
-    url: https://secondcity.com/classes/chicago/kids-and-teens-improv
+    title: Improv class for elementary school students (The Second City Training Center, Chicago, one example; paid)
+    url: https://www.secondcity.com/classes/chicago/improv/improv-ages-7-10-chicago-chi
     sponsor: false
   - kind: video
     title: National Theatre (videos on acting, voice and making theater)

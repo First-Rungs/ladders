@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.3 (20 Dec 2026)
+- Dead link replaced in part: US Chess's rating distribution chart, which is gone, is replaced by its Frequently Asked Questions page for the National Master title at 2200 and how rare it is. That page does not list the over-the-board rating classes, and the note on the classes now says the chart they were read from has been taken down. No can-do or level moved.
+
 ## 0.1.2 (6 Dec 2026)
 - Rung titles, as ruled by Jordan on 6 Dec 2026: rung 0 "Not started" is now "Before the first games". Titles only; no IDs, can-dos or placements change.
 

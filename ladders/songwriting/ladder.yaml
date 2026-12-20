@@ -3,7 +3,7 @@ name: Songwriting
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: music-composition
 summary: >
   Writing original songs with words and music: catching a hook, crafting
@@ -100,10 +100,10 @@ sources:
     publisher: BMI
     url: https://www.bmi.com/news/entry/top-songwriting-workshop-questions-and-their-answers
     used_for: co-writing practice at rung 5 (agreeing on each writer's share before or at the session, rough demos); a songwriter-educator's Q and A hosted by a performing rights organization
-  - title: Nashville Songwriters Association International, online video library
+  - title: Services overview
     publisher: Nashville Songwriters Association International (NSAI)
-    url: https://www.nashvillesongwriters.com/online-video-library
-    used_for: the professional association for songwriters that the ladder points to for workshops and feedback sessions (rung 5); the video library is members-only
+    url: https://www.nashvillesongwriters.com/node/295
+    used_for: the professional association for songwriters that the ladder points to for song feedback, song evaluations and one-to-one mentoring (rung 5); these are for paying members
   - title: Music merit badge
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/music/

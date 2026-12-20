@@ -3,7 +3,7 @@ name: Chess
 kind: reference
 size: field
 status: draft
-version: 0.1.2
+version: 0.1.3
 icon: chess
 summary: >
   Playing chess, from learning how the pieces move to the strength of a
@@ -76,7 +76,8 @@ external_standard:
       The spine of this ladder. US Chess names rating classes in 200-point
       bands, from Class J (below 200) up through Classes I to A, Expert
       (2000 to 2199), Master (2200 to 2399) and Senior Master (2400 and up),
-      as listed on its rating distribution chart. First Rungs puts one class
+      as listed on its rating distribution chart, read in drafting and in
+      review and since taken down. First Rungs puts one class
       on each rung from Class F up, and two classes on each of rungs 10 and
       20, where beginners move fast. The lowest possible rating is 100. The
       class names and bands are US Chess's; the placements on rungs are First
@@ -207,10 +208,10 @@ sources:
     publisher: US Chess Federation
     url: https://new.uschess.org/sites/default/files/media/documents/us_chess_rating_system_specs-2026-04-06.pdf
     used_for: the rating floor of 100, provisional and established ratings, and the Life Master rating floor
-  - title: USCF rating distribution chart (archived page, data from November 2004)
+  - title: Frequently Asked Questions
     publisher: US Chess Federation
-    url: https://uschess.org/archive/ratings/ratedist.php
-    used_for: the rating class names and bands (Class J to Senior Master), and how rare 2200 and up is (defining rung 100)
+    url: https://new.uschess.org/frequently-asked-questions-faqs
+    used_for: the National Master title, awarded on reaching a rating of 2200, and how rare it is (fewer than one in a hundred rated players; defining rung 100); it does not list the over-the-board rating classes
   - title: FIDE Title Regulations, effective 1 January 2024
     publisher: FIDE
     url: https://handbook.fide.com/chapter/B012024
@@ -234,5 +235,5 @@ sources:
   - title: Chess title
     publisher: Wikipedia
     url: https://en.wikipedia.org/wiki/Chess_title
-    used_for: a secondary summary for the National Master title (earned on reaching 2200, kept for life), not yet confirmed on a US Chess page
+    used_for: a secondary summary for the National Master title (earned on reaching 2200, kept for life); US Chess's own page confirms the 2200, not that the title is kept for life
 license: CC-BY-4.0
