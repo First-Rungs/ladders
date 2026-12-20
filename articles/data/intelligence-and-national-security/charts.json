@@ -1,0 +1,5 @@
+[
+  {"id": "pay", "data": "pay.csv", "title": "Middle pay, May 2025", "format": "usd", "note": "Median yearly wage: half earn more, half earn less. Sources: BLS Occupational Outlook Handbook (May 2025 wages) and BLS Employment Projections Table 1.2 (all jobs). O*NET reports intelligence analysts' pay under detectives and criminal investigators."},
+  {"id": "growth", "data": "growth.csv", "title": "Expected change in jobs, 2025 to 2035", "format": "pct", "note": "Projected percent change in the number of jobs. Source: BLS Employment Projections Table 1.2, 2025–35 (released 27 Aug 2026)."},
+  {"id": "federal-pay", "data": "federal-pay.csv", "title": "Federal base pay by grade, January 2026", "format": "usd", "note": "General Schedule yearly base pay at step 1, before locality pay. Source: U.S. Office of Personnel Management, Salary Table 2026-GS."}
+]
