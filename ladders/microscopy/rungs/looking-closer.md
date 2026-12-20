@@ -31,8 +31,8 @@ safety:
 credentials: []
 ways_to_learn:
 - kind: article
-  title: DOTS Microscope Activity Plan, a handheld digital microscope and a leaf (Wisconsin 4-H Youth Development, University of Wisconsin-Madison Extension)
-  url: https://fyi.extension.wisc.edu/environmentaleducation/files/2024/10/DOTS-Microscope-Activity-Plan-2024.pdf
+  title: Explore Nature, a group activity that looks at leaves, seeds, soil and pond water with a magnifying glass or a field microscope (Purdue Extension 4-H)
+  url: https://www.extension.purdue.edu/4-H/_docs/volunteer/resources-and-development/stem/1a-explore-nature-activity.pdf
   sponsor: false
 - kind: program
   title: K-12 education and Project MICRO (Microscopy Society of America)

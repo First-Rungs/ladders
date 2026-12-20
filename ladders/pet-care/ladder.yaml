@@ -3,7 +3,7 @@ name: Pet Care
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: pet-care
 summary: Looking after a small companion animal at home, from being gentle and safe around pets and helping with daily jobs, through choosing a pet and setting up its home, to running its care for weeks, keeping a month's record and making its life better.
 why_it_matters: A pet depends on its people every day. Caring for one teaches a young person routine, observation, hygiene and kindness to a creature that cannot speak for itself, and it is the first step toward animal care, training and veterinary work.
@@ -75,9 +75,9 @@ sources:
   url: https://www.avma.org/resources-tools/pet-owners
   used_for: routine veterinary care and choosing a pet (rungs 3 and 5)
 - title: 4-H Pets project (Pets 1, 2 and 3)
-  publisher: Washington State University Extension
-  url: https://extension.wsu.edu/yakima/4-h-pets-project/
-  used_for: the youth progression (choosing a suitable pet, feeding, housing, observing behavior) behind rungs 2 to 5; cited, never copied
+  publisher: University of Missouri Extension, Missouri 4-H
+  url: https://extension.missouri.edu/programs/missouri-4-h/4-h-projects-opportunities/4-h-projects/pets-projects
+  used_for: the youth progression (choosing a suitable pet and getting to know it, housing, daily care, then keeping it healthy) behind rungs 2 to 5; cited, never copied
 - title: 4-H Companion Animals
   publisher: Utah State University Extension
   url: https://extension.usu.edu/utah4h/programs/companion-animals.php

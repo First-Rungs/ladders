@@ -48,8 +48,8 @@ ways_to_learn:
     url: https://www.merckvetmanual.com/
     sponsor: false
   - kind: program
-    title: "4-H Pets project, Pets 1 to 3 (Washington State University Extension)"
-    url: https://extension.wsu.edu/yakima/4-h-pets-project/
+    title: "4-H Pets project, Pets 1 to 3 (University of Missouri Extension, Missouri 4-H)"
+    url: https://extension.missouri.edu/programs/missouri-4-h/4-h-projects-opportunities/4-h-projects/pets-projects
     sponsor: false
   - kind: website
     title: "Small Mammals (Centers for Disease Control and Prevention)"

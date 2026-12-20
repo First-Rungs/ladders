@@ -30,8 +30,8 @@ safety: []
 credentials: []
 ways_to_learn:
 - kind: video
-  title: All About Peyote Stitch, video tutorial with instructions (Fire Mountain Gems and Beads; a bead retailer)
-  url: https://www.firemountaingems.com/learn/categories/essential-resources/how-tos/822W-video-tutorial-with-instructions.html
+  title: How to Create an Even and Odd Count Peyote Stitch, video tutorial with instructions (Fire Mountain Gems and Beads; a bead retailer)
+  url: https://www.firemountaingems.com/learn/categories/essential-resources/how-tos/H11S-video-tutorial-with-instructions.html
   sponsor: false
 - kind: book
   title: 'Creative Bead Weaving: A Contemporary Guide to Classic Off-Loom Stitches (Carol Wilcox Wells)'

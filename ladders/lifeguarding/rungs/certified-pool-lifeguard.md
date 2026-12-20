@@ -21,8 +21,8 @@ ways_to_learn:
     url: https://www.redcross.org/take-a-class/lifeguarding/lifeguard-training/lifeguard-certification
     sponsor: false
   - kind: program
-    title: Become a Certified YMCA Lifeguard (YMCA of San Francisco)
-    url: https://ymcasf.org/lifeguarding
+    title: Start your aquatics career with the Y, lifeguard courses (YMCA of Greater Seattle)
+    url: https://www.seattleymca.org/programs/swim/training-certification-classes
     sponsor: false
   - kind: website
     title: International Lifeguard Training Program (Ellis & Associates)
