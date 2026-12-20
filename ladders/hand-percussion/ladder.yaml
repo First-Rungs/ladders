@@ -3,7 +3,7 @@ name: Hand Drums and Percussion
 kind: authored
 size: skill
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: hand-percussion
 summary: >
   Playing hand drums and small percussion: the djembe, the conga, the cajón
@@ -130,10 +130,10 @@ sources:
     publisher: Peru.info (Marca Perú, PromPerú)
     url: https://peru.info/en-us/talent/news/6/25/peruvian-cajon--the-history-and-importance-of-one-of-the-most-surprising-instruments-in-the-world
     used_for: rung 3 and scope (the cajón made by Africans enslaved in colonial Lima when their drums were banned, its modern form given by the Afro-Peruvian musician Porfirio Vásquez, and its standing as Peruvian national cultural heritage); facts only
-  - title: Cajón lessons from a master
-    publisher: Goshen College (Peru study-service term)
-    url: https://www.goshen.edu/peru/?p=21047
-    used_for: a second check on the cajón's Peruvian origin and its place in Afro-Peruvian music; facts only
+  - title: Cajón (Grinnell College Musical Instrument Collection)
+    publisher: Grinnell College
+    url: https://omeka-s.grinnell.edu/s/MusicalInstruments/item/3327
+    used_for: a second check on the cajón's place in Afro-Peruvian music and its standing as part of Peru's cultural heritage; facts only
   - title: Noise-Induced Hearing Loss
     publisher: National Institute on Deafness and Other Communication Disorders (NIH)
     url: https://www.nidcd.nih.gov/health/noise-induced-hearing-loss

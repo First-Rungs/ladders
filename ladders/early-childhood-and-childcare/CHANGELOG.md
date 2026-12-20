@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.2 (20 Dec 2026)
+- Dead link replaced on five rungs and in the sources: NAEYC's old page of developmentally appropriate practice resources is replaced by the contents page of its position statement, which also lists the fourth edition of the book and links the other position statements. Titles now say what the link opens. No can-do changed.
+
 ## 1.1.1 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 

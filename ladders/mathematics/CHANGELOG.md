@@ -1,5 +1,9 @@
 # Changelog — Mathematics
 
+## 1.0.1 — 20 Dec 2026
+
+- Dead link replaced in part: the Mathematical Association of America's overview of majors, whose page is gone, is replaced by the association's page for the whole Curriculum Guide, which links the 2015 edition. The new page does not set out the recommendations itself, and the source line says so. No can-do or placement changed.
+
 ## 1.0.0 — 4 Dec 2026
 
 - First draft of the Mathematics field ladder, rungs 0 to 100 in steps of 10, 65 can-dos. 100 is what a highly capable mathematician with a master's degree can do at the start of a career: command two core areas, pose and settle conjectures, defend a thesis or expository paper, apply advanced mathematics to a real problem for people in another field, and teach a college section. Status draft until a university mathematician and an experienced K-12 or math-circle teacher review it.

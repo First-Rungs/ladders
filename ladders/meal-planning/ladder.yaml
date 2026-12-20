@@ -3,7 +3,7 @@ name: Meal Planning
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: meal-planning
 summary: Planning meals that are balanced, affordable and safe, from one meal for oneself to a week of meals for a household, with a shopping list, a budget, a prep schedule and a plan for leftovers.
 why_it_matters: Every household decides what to eat every day, and most food waste and food-budget strain start with no plan. A young person who can plan a week of meals that people like, that fits the budget and that respects everyone's needs takes real work off the family and keeps the skill for life.
@@ -37,10 +37,10 @@ sources:
   publisher: U.S. Department of Agriculture and U.S. Department of Health and Human Services
   url: https://realfood.gov/
   used_for: food groups and whole versus highly processed foods as the basis for balance at every rung (cited, never copied)
-- title: Make a Plan (Healthy Eating on a Budget)
-  publisher: USDA MyPlate
-  url: https://www.myplate.gov/eat-healthy/healthy-eating-budget/make-plan
-  used_for: writing meals for the week, checking the freezer, cupboards and refrigerator first, a list by store section or food group, cooking extra for later meals (rungs 2 and 3)
+- title: Planning Meals for a Family (HGIC 4200)
+  publisher: Clemson Cooperative Extension, Home and Garden Information Center
+  url: https://hgic.clemson.edu/factsheet/planning-meals-for-a-family/
+  used_for: writing meals for the week, checking the freezer, cupboards and refrigerator first, keeping a grocery list, cooking extra for later meals (rungs 2 and 3)
 - title: Mastering Mealtime, How Meal Planning Can Save Time and Money
   publisher: University of Illinois Extension, Eat.Move.Save.
   url: https://eat-move-save.extension.illinois.edu/blog/mastering-mealtime-how-meal-planning-can-save-time-and-money
@@ -48,7 +48,7 @@ sources:
 - title: Food Waste Prevention Part 2, Meal Planning
   publisher: Utah State University Extension, Nutrition
   url: https://extension.usu.edu/nutrition/research/food-waste-part-2.php
-  used_for: inventory before choosing meals, listing only what is missing, planning leftovers into later meals (rungs 3 and 4)
+  used_for: inventory before choosing meals, listing only what is missing, planning leftovers into later meals; organizing the grocery list by store section or food group (rungs 3 and 4)
 - title: Meal Planning, Shopping and Budgeting (nutrition education materials)
   publisher: USDA SNAP-Ed Connection
   url: https://snaped.fns.usda.gov/resources/nutrition-education-materials/meal-planning-shopping-and-budgeting

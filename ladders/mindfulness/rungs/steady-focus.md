@@ -54,9 +54,9 @@ ways_to_learn:
   title: '.b (Mindfulness in Schools Project), a school mindfulness curriculum taught by trained teachers; ask whether your school offers one'
   url: https://mindfulnessinschools.org/
   sponsor: false
-- kind: website
-  title: 'Mindful Schools, courses and a school curriculum for educators (mostly paid); a parent or teacher can look at it first'
-  url: https://www.mindfulschools.org/
+- kind: course
+  title: 'The Basics of Mindfulness for Educators (Greater Good Science Center, University of California, Berkeley), a short paid online course for a teacher or school counselor, not for the learner'
+  url: https://ggsc.berkeley.edu/what_we_do/event/the_basics_of_mindfulness_mini_course
   sponsor: false
 - kind: program
   title: '4-H programs, including health and wellness (National 4-H Council)'

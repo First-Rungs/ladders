@@ -1,5 +1,8 @@
 # Changelog — Entrepreneurship
 
+## 1.0.2 — 20 Dec 2026
+- Dead link replaced: the source for Future Business Leaders of America's high school competitive events now opens its current page, which lists Entrepreneurship and Business Plan. No can-do changed.
+
 ## 1.0.1 — 4 Dec 2026
 - Voice: formal wording (no change in meaning).
 

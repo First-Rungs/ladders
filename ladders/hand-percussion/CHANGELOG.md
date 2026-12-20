@@ -1,5 +1,9 @@
 # Changelog — Hand Drums and Percussion
 
+## 1.0.3 — 20 Dec 2026
+
+- Dead link replaced: Goshen College's page on cajón lessons in Peru, used only as a second check on the instrument's history, is replaced by Grinnell College's entry for the cajón in its instrument collection. No can-do changed.
+
 ## 1.0.2 — 20 Dec 2026
 
 - Dead link replaced: Berklee Online's Afro-Cuban Drums course page, which is gone, is replaced by ArtistWorks' online percussion lessons with Luis Conte, also paid. The new page names conga, bongo and Latin rhythms, not clave, cascara or tumbao, so the entries no longer do. No can-do changed.

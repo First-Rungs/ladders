@@ -47,9 +47,9 @@ ways_to_learn:
   title: Paint, paste, play dough, puppets and paper maché (University of Alaska Fairbanks Cooperative Extension Service)
   url: https://uaf.edu/ces/publications/database/community-economic-development/paint-paste-paper.php
   sponsor: false
-- kind: article
-  title: The art of paper filigree (Missouri Folk Arts Program, University of Missouri)
-  url: https://mofolkarts.missouri.edu/2017/08/18/the-art-of-paper-filigree-by-lisa-palmer-ste-genevieve
+- kind: video
+  title: Paper Quilling, an episode of Crafts From the Past with written steps (Iowa PBS)
+  url: https://www.iowapbs.org/shows/craftspast/episode/7659/paper-quilling
   sponsor: false
 - kind: website
   title: How to make a simple pamphlet stitch book (Fairfax County Public Library)

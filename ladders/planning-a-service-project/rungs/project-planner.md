@@ -49,8 +49,8 @@ ways_to_learn:
     url: https://openlibrary.org/works/OL17885967W
     sponsor: false
   - kind: program
-    title: Global Youth Service Day planning resources (Youth Service America)
-    url: https://gysd.org/
+    title: Toolkits and trainings for planning a service project (Youth Service America)
+    url: https://ysa.org/programs/resources/
     sponsor: false
 ---
 

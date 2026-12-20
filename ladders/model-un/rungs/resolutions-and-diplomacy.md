@@ -46,8 +46,8 @@ ways_to_learn:
   url: https://www.nmun.org/
   sponsor: false
 - kind: course
-  title: "Gandhi-King Global Academy: free self-paced courses on conflict analysis, negotiation and mediation (United States Institute of Peace)"
-  url: https://www.usip.org/academy
+  title: "Conflict series 3, From Conflict to Peace: a free self-paced introduction to negotiation and mediation (UNITAR, the United Nations Institute for Training and Research)"
+  url: https://event.unitar.org/full-catalog/conflict-series-3-conflict-peace-ptp202603-1
   sponsor: false
 - kind: video
   title: "Open to Debate: recorded public debates on contested questions, including foreign policy"

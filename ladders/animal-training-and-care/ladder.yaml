@@ -3,7 +3,7 @@ name: Animal Training and Care
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 summary: >
   Caring for companion and working animals and teaching them, humanely, to
   live and work well with people: from gentle care of a family pet, through
@@ -204,10 +204,10 @@ sources:
     publisher: Purdue University Center for Canine Welfare
     url: https://caninewelfare.centers.purdue.edu/resource/how-to-find-a-behavior-expert
     used_for: when trainers refer cases on (rungs 60 and 90)
-  - title: Certification for animal training and behavior professionals
-    publisher: Cooperative Extension, Companion Animals community
-    url: https://companion-animals.extension.org/certification-for-animal-training-behavior-professionals
-    used_for: overview of the credential landscape (rungs 50 to 100)
+  - title: Behavioral Help for Your Pet
+    publisher: American Society for the Prevention of Cruelty to Animals (ASPCA)
+    url: https://www.aspca.org/pet-care/general-pet-care/behavioral-help-your-pet
+    used_for: overview of the credentials held by certified dog trainers, applied animal behaviorists and veterinary behaviorists (rungs 50 to 100)
   - title: Fear Free and Fear Free Shelters
     publisher: Fear Free
     url: https://www.fearfree.com/

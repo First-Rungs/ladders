@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (20 Dec 2026)
+- Dead link replaced: Customs and Border Protection's page on the customs broker license is replaced by the federal regulation on customs brokers (19 CFR Part 111), which sets out the examination, the application and the license. No can-do or placement changed.
+
 ## 1.0.0 (7 Dec 2026)
 - First draft (career gaps queue item G2). Field ladder, Transportation & logistics, rungs 0 to 100 every 10.
 - Maps the 21 careers from "No ladder yet" on /careers/ (stockers to supply chain managers), plus buyers and purchasing agents, procurement clerks and first-line supervisors of material movers that were waiting for this ladder.

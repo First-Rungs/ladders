@@ -55,8 +55,8 @@ ways_to_learn:
     url: https://www.cdc.gov/healthy-pets/
     sponsor: false
   - kind: article
-    title: "Finding the right pet sitter (Pet Sitters International)"
-    url: https://petsit.com/finding-the-right-pet-sitter
+    title: "How to find the right pet sitter for your dog (American Kennel Club)"
+    url: https://www.akc.org/expert-advice/home-living/how-to-select-a-pet-sitter/
     sponsor: false
   - kind: program
     title: "4-H Companion Animals (Utah State University Extension)"

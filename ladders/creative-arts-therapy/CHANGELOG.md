@@ -1,5 +1,9 @@
 # Changelog — Creative Arts Therapy
 
+## 1.0.5 — 20 Dec 2026
+
+- Dead link replaced on rungs 30 and 40: McGraw Hill's page for The Art Therapy Sourcebook is replaced by the book's Open Library record. No can-do changed.
+
 ## 1.0.4 — 19 Dec 2026
 
 - Link fixed: the North American Drama Therapy Association's scope of practice, rung 80, now opens at a secure address. No can-do changed.

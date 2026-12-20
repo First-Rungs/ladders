@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 — 20 Dec 2026
+- Dead link replaced: Cooperative Extension's overview of animal training and behavior certifications is replaced by the ASPCA's page that compares trainers, certified dog trainers, applied animal behaviorists and veterinary behaviorists. The new page does not cover the certified behavior consultant credential, which the ladder links on its own. No can-do changed.
+
 ## 1.0.1 — 19 Dec 2026
 - Dead links replaced: the CCPDT's CBCC-KA handbook PDF, which is gone, is replaced by its page on the exam; the IAABC's two credential pages by its current Credentials page, and as a source by its 2025 Application Handbook. The IAABC now recommends at least three years of experience, not four years and 500 hours, and the note says so. No placement changed. No can-do changed.
 

@@ -3,7 +3,7 @@ name: Pet Sitting
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Looking after other people's pets as a small, trusted service: from caring
   for the family's own pet, through visits to a neighbor's pet with a parent,
@@ -108,9 +108,9 @@ sources:
     publisher: ASPCA
     url: https://www.aspca.org/pet-care/aspca-poison-control
     used_for: the poison line an adult calls, listed on the emergency card (rung 3)
-  - title: Finding the right pet sitter
-    publisher: Pet Sitters International
-    url: https://petsit.com/finding-the-right-pet-sitter
+  - title: How to Find the Right Pet Sitter for Your Dog
+    publisher: American Kennel Club
+    url: https://www.akc.org/expert-advice/home-living/how-to-select-a-pet-sitter/
     used_for: what owners look for in a sitter (a meeting with the pet first, a written services agreement, references), which shapes rungs 2, 4 and 5; cited, never copied
   - title: 4-H (companion animal and entrepreneurship projects)
     publisher: National 4-H Council
