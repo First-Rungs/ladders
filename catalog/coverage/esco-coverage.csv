@@ -1210,7 +1210,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 60bc7374-9fa1-4bbd-b936-2676fca0bfb6,financial trader,covered,finance-and-investing,direct,,,
 60d77070-2cf4-4883-b44d-91e8ce54db86,water conservation technician supervisor,covered,construction-management;plumbing;environmental-science,direct,,,
 60f7eb23-a7ea-4cbe-98a5-1248291f62d5,librarian,covered,library-science;archives-and-records,direct,,,
-61053604-8091-4a8e-9c63-5151051722e3,healthcare consultant,planned,medicine,partial,public-health,,
+61053604-8091-4a8e-9c63-5151051722e3,healthcare consultant,covered,health-administration;public-health;medicine,partial,,,advice on running health services in health-administration; population health and program evaluation in public-health
 610bee9f-d7f0-4b18-918e-f2a4a91f8912,stone driller,covered,mining-and-extraction,direct,,,stone working
 612430b3-dd43-4786-b823-0466c4953f66,ticket issuing clerk,covered,retail-and-customer-service;sales,direct,,,
 6140be85-2d45-44b2-b0ba-412aadcead1e,geneticist,planned,biology,partial,genetics-and-molecular-biology,,
@@ -1964,7 +1964,7 @@ a02a1117-212f-4a49-b21a-d3b971e00e48,pizzaiolo,covered,culinary-arts,direct,,,
 a04eedcf-8424-475a-8dc5-f30a9da4b151,financial fraud examiner,covered,accounting,direct,,,
 a05d0a6d-7b60-445a-8dcb-282c7d5a6852,chief fire officer,covered,firefighting;leadership,direct,,,
 a0872ef2-ecf2-476d-8390-3e81ae45a411,wholesale merchant in electrical household appliances,covered,sales,direct,,,trading and merchandising
-a092cb70-f3e3-4224-98a3-b97c0114de77,environmental health inspector,planned,environmental-science,partial,public-health,,compliance inspection field
+a092cb70-f3e3-4224-98a3-b97c0114de77,environmental health inspector,covered,environmental-science;public-health;occupational-safety,partial,,,measurement and inspection in environmental-science; outbreak and population work in public-health
 a0ebd342-8f89-4947-893d-fee9468cf001,pyrotechnic designer,covered,pyrotechnics-and-special-effects;technical-theater,direct,,,
 a0f9903e-2ba5-4b9d-bb0a-a8646db15221,extrusion machine operator,covered,metal-production,direct,,,
 a10222e7-1940-4ca3-86c1-99b115535969,audio and video equipment specialised seller,covered,sales,direct,,,
@@ -2239,7 +2239,7 @@ b6a62e85-5ffe-41aa-8f2a-9959365dfe85,brick and tile caster,covered,glass-and-cer
 b6beb46d-9ed2-4a66-9117-7e3f21f234dd,early years special educational needs teacher,covered,special-education;teaching,direct,,,
 b6c851d1-bf09-40aa-aa50-47dde84e7d50,circus arts teacher,covered,stunt-and-circus-performance;gymnastics;dance,direct,,,
 b6f4573d-659f-49ca-a885-850a48d01913,technical sales representative in machinery and industrial equipment,covered,sales,direct,,,
-b73c752b-9858-4f53-82de-f3a340cbcae9,epidemiologist,planned,biology;data-science,partial,public-health,,
+b73c752b-9858-4f53-82de-f3a340cbcae9,epidemiologist,covered,public-health;statistics,direct,,,
 b73f4ce5-13fa-43a0-bbf6-01d7315849b8,social work supervisor,covered,counseling-and-social-work;psychology,direct,,,
 b7474960-a03e-46c3-88ce-81575cb8f657,perfume and cosmetics distribution manager,covered,supply-chain-and-logistics,direct,,,
 b7507136-e71e-47e8-b873-e77d5cdf2922,youth worker,covered,counseling-and-social-work;psychology,direct,,,
@@ -2444,7 +2444,7 @@ c76566f1-97a1-43e9-a7d8-155db0e56987,varnish maker,covered,process-plant-operati
 c766198e-5b9c-4c85-9fef-be27c783ab19,tax inspector,covered,public-administration,direct,,,
 c76dda38-938c-404e-8a6d-78c8705eebc0,checkout supervisor,covered,retail-and-customer-service;sales,direct,,,
 c784c2db-e636-429f-8492-3191790a58d7,fitness instructor,covered,fitness-and-strength,direct,,,
-c7ad889f-10fc-4346-b740-bd479ad82b47,community health worker,planned,,none,public-health,,
+c7ad889f-10fc-4346-b740-bd479ad82b47,community health worker,covered,public-health,direct,,,first job at rung 50
 c7b31477-88e3-400f-988f-3baa090de173,organ builder,covered,instrument-making-and-repair;heritage-crafts,partial,,,pipe organ tuning and repair on the keyboard path; building whole organs is not yet a named specialty
 c7c3f05b-319b-4aa7-891e-78106f875de2,soap tower operator,covered,process-plant-operations;chemistry,direct,,,
 c7ee21d5-9a13-4cf8-a3b9-292eefd37f7a,animal feed supervisor,covered,manufacturing-technology;leadership;animal-science,direct,,,
@@ -2593,7 +2593,7 @@ d47d495f-159b-40c9-b3d2-6b651c903e28,kosher slaughterer,covered,butchery,direct,
 d48d4949-73a2-40d7-8350-329cda6b5a9a,second officer,covered,seamanship-and-boating,direct,,,
 d4cbc865-ad88-4b07-9525-2af3dd31cf0d,kosher butcher,covered,butchery,direct,,,
 d4ccb6d4-ea97-47e5-a319-b72cffbf0631,mine rescue officer,covered,mining-and-extraction;emergency-medical-services,partial,,,"mine rescue, firefighting"
-d4d6842b-27f0-4222-85db-c542acf6d434,public health policy officer,planned,civics-and-government,partial,public-health,,
+d4d6842b-27f0-4222-85db-c542acf6d434,public health policy officer,covered,public-health;public-administration;civics-and-government,direct,,,policy analysis at rungs 70 to 100
 d4dd502d-9407-456c-a54a-b733fc9cf68b,cosmetics and perfume shop manager,covered,retail-and-customer-service;sales,direct,,,
 d4edb527-2e5d-440c-9f8c-cd5caa9cc4d6,astronaut,covered,aerospace-engineering;aviation-piloting;physics,direct,,,Piloting plus science; no spaceflight ladder
 d4fdb8cb-8928-4047-8166-5feedc3c1a98,dry press operator,covered,glass-and-ceramics-production,direct,,,
