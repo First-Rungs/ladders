@@ -1,9 +1,5 @@
 # Changelog — Health Administration
 
-## 1.0.2 — 20 Dec 2026
-
-- Dead link replaced: Scouting America's Medicine merit badge page, which is gone, is replaced by the page of the Health Care Professions merit badge, which took its place. No can-do changed.
-
 ## 1.0.1
 
 - Scope: a cross-link to the new Health Informatics ladder, which shares the RHIT and RHIA (at the same rungs, 60 and 70) and goes deeper into coding standards, interoperability, system design, analytics and AI. No can-do changed.

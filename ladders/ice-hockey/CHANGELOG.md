@@ -1,8 +1,5 @@
 # Changelog
 
-## 1.0.2 — 20 Dec 2026
-- Old edition replaced: the "Official rules" link opened USA Hockey's 2013-17 rulebook, and the link to the 2025-29 rules and casebook no longer opened. Both now open the 2025-29 rules and casebook linked from USA Hockey's own rules page. The gear and body checking lines were checked against it and stand. A dead link to the 2025-29 rule changes is replaced by that rules page. No can-do or safety entry changed.
-
 ## 1.0.1 — 18 Dec 2026
 - Dead link replaced: Learn to Skate USA's Basic Skills curriculum PDF, which is gone, is replaced by its 2026 list of elements from Snowplow Sam to Basic 6. No can-do changed.
 

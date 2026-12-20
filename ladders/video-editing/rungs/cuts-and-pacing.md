@@ -53,9 +53,9 @@ ways_to_learn:
   url: https://www.blackmagicdesign.com/products/davinciresolve/training
   sponsor: false
 - kind: program
-  title: Student Television Network convention contests (music video, movie
-    trailer and Crazy 8s contests, for middle and high school)
-  url: https://www.studenttelevision.com/conv-contests
+  title: Student Television Network contests (editing contests for high school;
+    music video, movie trailer and Crazy 8s team contests)
+  url: https://www.studenttelevision.com/contests-descriptions
   sponsor: false
 - kind: tool
   title: Shotcut (free, open source video editor)

@@ -3,7 +3,7 @@ name: Health Administration
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.1
 icon: health-administration
 summary: >
   Running the parts of health care that are not the care itself: from keeping
@@ -189,8 +189,8 @@ sources:
     publisher: First Rungs
     url: https://firstrungs.org/ladders/nursing/
     used_for: the non-clinical volunteering pattern at rung 40 and the boundary with clinical care
-  - title: "merit badge: Health Care Professions"
+  - title: "merit badge: Medicine"
     publisher: Scouting America
-    url: https://www.scouting.org/merit-badges/health-care-professions
-    used_for: a youth program that explores health careers, cited as a source only
+    url: https://www.scouting.org/merit-badges/medicine/
+    used_for: a youth program that touches health careers, cited as a source only (not opened while drafting)
 license: CC-BY-4.0

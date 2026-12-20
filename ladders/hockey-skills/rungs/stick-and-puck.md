@@ -52,8 +52,8 @@ ways_to_learn:
   url: https://www.admkids.com/news_article/show/1100368
   sponsor: false
 - kind: book
-  title: Official rules and casebook, 2025-29, with the equipment rules in Section Three (USA Hockey, PDF)
-  url: https://cdn3.sportngin.com/attachments/document/4f1a-3442850/2025-29_USAH_Playing_Rules___Casebook.pdf
+  title: Official rules, with the equipment rules in Section Three (USA Hockey, PDF)
+  url: https://portal.usahockey.com/forms/cx/usah-rulebook.pdf
   sponsor: false
 ---
 

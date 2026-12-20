@@ -3,7 +3,7 @@ name: Electrical Trade
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.1
 icon: electrical-trade
 summary: >
   Wiring buildings safely and to code, from staying safe around electricity
@@ -155,10 +155,10 @@ sources:
     publisher: Scouting America
     url: https://www.scouting.org/merit-badges/electronics/
     used_for: rungs 20 and 30 (schematics, soldering, Ohm's law, meters); cited, not copied
-  - title: Electrical Construction Wiring, 2021 (contest standards, PDF)
-    publisher: SkillsUSA (posted by the Nebraska Department of Education)
-    url: https://www.education.ne.gov/wp-content/uploads/2021/06/Electrical-Construction-Wiring-2021.pdf
-    used_for: rung 50 (residential or commercial wiring on panels at workstations, with boxes, devices and conduit bends roughed in and installed to the National Electrical Code); a 2021 edition, so the kind of work is used, not details
+  - title: Electrical Construction Wiring project specification
+    publisher: SkillsUSA (via a school's posted contest sheet)
+    url: https://www.mbit.org/cms/lib04/PA03000116/Centricity/Domain/115/ElectricalConstruction.pdf
+    used_for: rung 50 (residential training-wall rough-in and devices)
   - title: Electrical craft details
     publisher: NCCER
     url: https://www.nccer.org/workforce-development-programs/disciplines/craft-details/electrical

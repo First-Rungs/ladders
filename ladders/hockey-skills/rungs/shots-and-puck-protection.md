@@ -54,8 +54,8 @@ ways_to_learn:
   url: https://www.admkids.com/news_article/show/862038
   sponsor: false
 - kind: book
-  title: Official rules and casebook, 2025-29 (USA Hockey, PDF)
-  url: https://cdn3.sportngin.com/attachments/document/4f1a-3442850/2025-29_USAH_Playing_Rules___Casebook.pdf
+  title: Playing rules and casebook (USA Hockey, PDF)
+  url: https://cdn1.sportngin.com/attachments/document/787c-3383243/2025-29_USAH_Playing_Rules___Casebook.pdf
   sponsor: false
 - kind: program
   title: Learn to Skate USA lessons (the shared beginner program for hockey, figure skating and speed skating)

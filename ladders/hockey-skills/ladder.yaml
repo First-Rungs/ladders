@@ -3,7 +3,7 @@ name: Hockey Stickhandling and Shooting
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.0
 icon: ice-hockey
 summary: >
   The puck skills of ice hockey: holding and fitting a stick, stickhandling
@@ -80,12 +80,16 @@ sources:
   publisher: Hockey Canada
   url: https://cdn.hockeycanada.ca/hockey-canada/Hockey-Programs/Players/Downloads/2020/puck-control-overview-e.pdf
   used_for: the order of puck skills (stationary, then moving, then against one defender, then two against one), puck protection after first puck control, and small-area skills (rungs 1 to 4; labels and order only)
+- title: Official rules (rulebook PDF, including Section Three on equipment)
+  publisher: USA Hockey
+  url: https://portal.usahockey.com/forms/cx/usah-rulebook.pdf
+  used_for: helmet and full facemask on the ice at every rung (cited by the live Ice Hockey ladder; not reopened)
 - title: Neck laceration protectors required (news article)
   publisher: USA Hockey
   url: https://www.usahockey.com/news_article/show/1314371
   used_for: the neck laceration protector in the gear line (cited by the live Ice Hockey ladder; not reopened)
-- title: Official rules and casebook, 2025-29 (PDF, including Section Three on equipment)
+- title: Playing rules and casebook
   publisher: USA Hockey
-  url: https://cdn3.sportngin.com/attachments/document/4f1a-3442850/2025-29_USAH_Playing_Rules___Casebook.pdf
-  used_for: helmet, full facemask and neck laceration protector on the ice at every rung, and the high-sticking rules behind the heart can-dos
+  url: https://cdn1.sportngin.com/attachments/document/787c-3383243/2025-29_USAH_Playing_Rules___Casebook.pdf
+  used_for: high-sticking and stick-safety rules behind the heart can-dos (cited by the live Ice Hockey ladder; not reopened)
 license: CC-BY-4.0

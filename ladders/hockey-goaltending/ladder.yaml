@@ -3,7 +3,7 @@ name: Hockey Goaltending
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.0
 icon: hockey-goaltending
 summary: >
   The goaltender's skills in ice hockey: wearing and caring for goaltending
@@ -87,10 +87,10 @@ sources:
     publisher: Minnesota Hockey
     url: https://www.minnesotahockey.org/page/show/5399542-goalie-equipment
     used_for: the pieces of goaltending gear, a HECC-approved mask, a throat protector and neck guard, and a goalie cup (rungs 1 and 4; listed in the learner's own words, never copied)
-  - title: Official rules and casebook, 2025-29, with the equipment rules in Section Three (PDF)
+  - title: Official rules, with the equipment rules in Section Three
     publisher: USA Hockey
-    url: https://cdn3.sportngin.com/attachments/document/4f1a-3442850/2025-29_USAH_Playing_Rules___Casebook.pdf
-    used_for: where the learner finds the goaltender rules (freezing the puck, the crease, the goaltender's equipment) at rungs 3 and 4 (pointed to, never restated)
+    url: https://portal.usahockey.com/forms/cx/usah-rulebook.pdf
+    used_for: where the learner finds the goaltender rules (freezing the puck, the crease, the goaltender's equipment) at rungs 3 and 4 (cited by the live Ice Hockey ladder; pointed to, never restated)
   - title: HEADS UP to Youth Sports, online concussion training
     publisher: CDC
     url: https://www.cdc.gov/heads-up/training/youth-sports.html

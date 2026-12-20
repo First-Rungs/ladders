@@ -1,8 +1,5 @@
 # Changelog
 
-## 1.0.2 (20 Dec 2026)
-- Dead link replaced: a school's copy of the SkillsUSA Electrical Construction Wiring project sheet, which is gone, is replaced by the contest's 2021 standards, posted by the Nebraska Department of Education. No can-do changed.
-
 ## 1.0.1 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 
