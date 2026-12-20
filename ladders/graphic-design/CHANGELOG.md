@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.3 (20 Dec 2026)
+- Dead link replaced: Salt Lake Community College's SkillsUSA contest page, which is gone, is replaced by SkillsUSA Florida's contest descriptions. They do not mention industry software or a time limit, so the source line no longer does. No can-do changed.
+
 ## 1.0.2 (7 Dec 2026)
 - Scope: one-line pointer to the UX and UI Design ladder for interface design and design systems as a career of their own (from the ux-design 2.1.0 review). The `feeds` link now uses that ladder's id (`ux-design`; the old `user-experience-design` id did not exist). No change to any rung or can-do.
 

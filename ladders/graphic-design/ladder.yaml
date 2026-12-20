@@ -3,7 +3,7 @@ name: Graphic Design
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: graphic-design
 summary: >
   Designing with type, image, color and layout so people understand and act:
@@ -140,10 +140,10 @@ sources:
     publisher: Alliance for Young Artists & Writers
     url: https://www.artandwriting.org/the-awards/categories/
     used_for: placing a Graphic Design Gold Key at about rung 60 (applied work with a defined use; work on existing brands must be original)
-  - title: SkillsUSA competitions, visual arts and advertising
-    publisher: Salt Lake Community College (SkillsUSA host)
-    url: https://slcc.edu/skillsusa/contest-categories/visual-arts-and-advertising.aspx
-    used_for: placing SkillsUSA Advertising Design at rung 50 (recreating a given ad in industry software against the clock, plus a creative design problem)
+  - title: State contests by cluster, 2024-2025 (Advertising Design, PDF)
+    publisher: SkillsUSA Florida
+    url: https://www.skillsusafl.org/wp-content/uploads/2024/08/Contests-by-Cluster-2024-2025.pdf
+    used_for: placing SkillsUSA Advertising Design at rung 50 (recreating a given ad on the computer, a written test and a creative design problem); a state association's general description
   - title: Understanding SC 1.4.3 Contrast (Minimum)
     publisher: W3C Web Accessibility Initiative
     url: https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum

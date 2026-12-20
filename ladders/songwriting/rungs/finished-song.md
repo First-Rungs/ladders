@@ -60,8 +60,8 @@ ways_to_learn:
     url: https://www.countrymusichalloffame.org/learn/songwriting-programs
     sponsor: false
   - kind: program
-    title: Nashville Songwriters Association International (workshops and feedback for songwriters; the video library is members-only)
-    url: https://www.nashvillesongwriters.com/online-video-library
+    title: Nashville Songwriters Association International (song feedback, written evaluations and one-to-one mentoring, for paying members)
+    url: https://www.nashvillesongwriters.com/node/295
     sponsor: false
 ---
 

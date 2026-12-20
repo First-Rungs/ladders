@@ -34,8 +34,8 @@ ways_to_learn:
   url: https://spellingbee.com/
   sponsor: false
 - kind: article
-  title: Spelling Bee 101 (Scripps National Spelling Bee)
-  url: https://www.spellingbee.com/sites/default/files/inline-files/Spelling%20Bee%20101.pdf
+  title: Spelling Bee 101, 2024 edition, a guide for people who run bees (Scripps National Spelling Bee, PDF)
+  url: https://spellingbee.com/sites/default/files/inline-files/2024%20Spelling%20Bee%20101.pdf
   sponsor: false
 - kind: book
   title: Words of the Champions, older printable edition (Scripps National Spelling Bee)
