@@ -1,5 +1,9 @@
 # Changelog — Paper Crafts
 
+## 1.0.1 (19 Dec 2026)
+
+- Dead link replaced: the Missouri Folk Arts Program's article on paper filigree, which is gone, is replaced by Iowa PBS's episode and written steps on paper quilling, now listed as a video. The source line gives the history as that page tells it. No can-do changed.
+
 ## 1.0.0 (5 Dec 2026)
 
 - First version, four named rungs: Cut, Weave and Collage; Score, Pop Up and Stand; Papier-Mâché, Quilling and a First Book; and Paper Cutting Traditions, Relief and a Show. Drafted with AI by parallel drafting thread 05; status draft until a 4-H visual arts leader or a paper artist reviews it. Grounded in UNESCO's listing of Chinese paper-cut, the Horniman Museum on papel picado, Michigan State University Extension 4-H on Polish wycinanki, Smithsonian Libraries on pop-up and movable books, University of Alaska Fairbanks Extension on papier-mâché, the Missouri Folk Arts Program on paper filigree, Fairfax County Public Library on the pamphlet stitch, and the Sculpture and Heritage Crafts field ladders. Paper-cutting traditions are credited to the people who carry them. Counts toward Sculpture rung 15 and Heritage Crafts rung 5, each as that rung's paper part ("part of a rung", still open for the Coordinator): eleven of seventeen Sculpture can-dos of rungs 0 to 15 and five of seven Heritage Crafts can-dos of rungs 0 and 5 are met, and the rest are listed by ID; neither field's rung 25 Safety Gate is claimed. Craft knives and paper trimmers tie to the Drawing and Painting rung 25 craft-knife rule, spray sealers to its solvents and sprays rule, hot glue to the Cosplay rung 4 rule, posting and events to the Comics and Cartooning rung 25 gate and selling to Jewelry Making rung 50; no new Safety Gate. Own icon, `icons/paper-crafts.svg` (scissors beside a paper cut with a green cut-out).

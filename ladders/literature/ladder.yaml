@@ -3,7 +3,7 @@ name: Literature
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 summary: >
   Reading, interpreting and writing about literature (fiction, poetry, drama
   and literary nonfiction) across traditions and periods: from joining in a
@@ -121,10 +121,10 @@ credential_crosswalk:
     url: https://www.bu.edu/academics/grs/programs/english/ma/
     note: About this rung for knowledge depth, as on Reading; rung 100 also needs the demonstrated work on its page. Proposal until a maintainer confirms.
 sources:
-  - title: Comparative Literature MA, learning outcomes
+  - title: Comparative Literature PhD, learning outcomes
     publisher: Stanford University
-    url: https://bulletin.stanford.edu/programs/CPLIT-MA/learning-outcomes-I5h8h
-    used_for: shape of rung 100 only (original contributions, teaching literary analysis, applying it across fields); the page sits under the MA heading but its outcomes are worded for the doctoral program, so it is not used as the MA credential example
+    url: https://bulletin.stanford.edu/programs/graduate/comparative-literature/doctor-of-philosophy/learning-outcomes
+    used_for: shape of rung 100 only (original contributions, teaching literary analysis, applying it across fields); these are the outcomes of the doctoral program, so the page is not used as the MA credential example
   - title: Graduate Program in Comparative Literature, learning goals and assessment
     publisher: Rutgers University
     url: https://complit.rutgers.edu/academics/graduate/learning-goals-assessment
