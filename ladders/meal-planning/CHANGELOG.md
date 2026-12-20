@@ -2,7 +2,7 @@
 
 ## 1.0.1 — 20 Dec 2026
 
-- Dead link replaced: the Make a Plan page on the Department of Agriculture's MyPlate site is replaced by Clemson Cooperative Extension's fact sheet on planning meals for a family. The new page does not say to group the shopping list by store section, so its source line does not say so; the Utah State University Extension source, which links a list laid out that way, now does. No can-do changed.
+- Dead link replaced: the Make a Plan page on the Department of Agriculture's MyPlate site is replaced by Clemson Cooperative Extension's fact sheet on planning meals for a family. The new page does not say to group the shopping list by store section, so its source line does not say so; the Utah State University Extension source, which advises it, now does. No can-do changed.
 
 ## 1.0.0
 

@@ -3,7 +3,7 @@ name: Food and Nutrition
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.0
 icon: food-and-nutrition
 summary: Knowing what food does for the body and sharing that knowledge well, from naming the food groups and making a simple snack, to preparing simple dishes safely, reading labels and judging food claims and ads, to presenting a dish to judges or an audience and helping with community food access.
 why_it_matters: Food is the most common youth project in 4-H because everyone eats and most of what young people hear about food comes from advertising, influencers and guesswork. A young person who knows what foods do, prepares food safely, sees through a sales pitch and can explain a dish to others is ready for the Nutrition and Dietetics field and for a lifetime of steadier choices.
@@ -44,10 +44,10 @@ sources:
   publisher: University of Florida IFAS Extension (EDIS)
   url: https://ask.ifas.ufl.edu/publication/4H440
   used_for: what a food presentation covers (MyPlate, nutrients and what they do, preparation, safety steps, servings and cost per serving) at rung 4
-- title: A Guide to Healthy Food & Eating Well (for Parents)
-  publisher: Nemours KidsHealth
-  url: https://www.nemours.org/kidshealth/parents/articles/myplate.html
-  used_for: the five food groups at rungs 1 and 2 (the 2025-2030 guidelines now lead with a pyramid graphic but keep the same groups); the page says that MyPlate, the plate graphic, has been replaced
+- title: MyPlate
+  publisher: U.S. Department of Agriculture
+  url: https://www.myplate.gov/
+  used_for: the five food groups at rungs 1 and 2 (the 2025-2030 guidelines now lead with a pyramid graphic but keep the same groups)
 - title: Dietary Guidelines for Americans, 2025-2030
   publisher: U.S. Department of Agriculture and U.S. Department of Health and Human Services
   url: https://realfood.gov/
