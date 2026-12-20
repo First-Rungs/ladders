@@ -4,6 +4,8 @@ Reviewed 20 Dec 2026 by a separate agent that did not draft the change. Branch `
 
 **Verdict: PASS WITH FIXES. Every changed title, note and source line agrees with the page text it rests on. For eleven ladders the reviewer opened the new page live. For the other seven the text was checked in the copy the drafter saved, so that their new addresses open rests on the drafter's log alone.** If the batch is split, split it along that line.
 
+**Coordinator's note, added after the review.** The batch was split along that line. The eleven ladders whose new pages the reviewer opened are merged. The other seven (ice-hockey, hockey-skills, hockey-goaltending, electrical-trade, health-administration, letter-writing and video-editing) keep their old links and wait in pull request #996, branch `ladder/dead-links-7-held`. The counts below are for the full batch as reviewed.
+
 ## Verdict per ladder
 
 | Ladder | Verdict | New page read |
