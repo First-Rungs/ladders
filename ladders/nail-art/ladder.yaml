@@ -3,7 +3,7 @@ name: Nail Art
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: nail-art
 summary: >
   Caring for one's own nails and painting small designs on them: clean,
@@ -45,7 +45,7 @@ scope: >
   UV or LED curing lamps, electric nail files and drills, nail glue,
   cuticle nippers and pedicures on other people are not part of this ladder
   while the learner is a minor; they wait for a licensed nail technology
-  program and belong to Cosmetology and Barbering. Nail services for pay
+  program and belong to Esthetics and Nail Technology. Nail services for pay
   are not part of this ladder: US states license manicurists or nail
   technicians through their boards, and the learner and a parent check their
   own state board; nothing here is legal advice. Selling nail art designs or
@@ -54,7 +54,10 @@ scope: >
   never an endorsement. Drawing and painting on paper belong to Drawing and
   Painting; no rung of it is claimed here, because its low rungs ask for
   pictures, mixing paint and filling a page, which nail art does not teach.
-  Finishing counts toward Cosmetology and Barbering rung 20 (Runs a clean
+  Finishing counts toward Esthetics and Nail Technology rung 20 (Runs a
+  clean station and an honest consultation) as its nail part; the can-dos of
+  that ladder's rungs 0 to 20 that are still to do are listed on the last
+  rung. It also counts toward Cosmetology and Barbering rung 20 (Runs a clean
   station and a short consultation) as its nail part, using the "part of a
   rung" reading, which is still an open question for the Coordinator: the
   station, disinfecting and consultation can-dos of that rung are met and
@@ -71,6 +74,8 @@ rungs:
   - slug: design-sets-portfolio-and-nails-for-others
     name: Design Sets, a Portfolio and Nails for Others
 counts_toward:
+  - ladder: esthetics-and-nail-technology
+    rung: 20
   - ladder: cosmetology
     rung: 20
 maintainers: []
@@ -80,6 +85,7 @@ contributors_and_reviewers:
 related_ladders:
   builds_on: []
   feeds:
+    - esthetics-and-nail-technology
     - cosmetology
 entry_prerequisites: []
 external_standard: null

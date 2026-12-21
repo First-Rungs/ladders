@@ -48,9 +48,9 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 11-9151.00,Social and Community Service Managers,covered,nonprofit-and-community-service;leadership,direct,,,
 11-9161.00,Emergency Management Directors,covered,emergency-management,direct,,,
 11-9171.00,Funeral Home Managers,covered,funeral-service,direct,,,
-11-9179.00,"Personal Service Managers, All Other",planned,cosmetology,partial,esthetics-and-nail-technology,,Named 20 Dec 2026
+11-9179.00,"Personal Service Managers, All Other",covered,esthetics-and-nail-technology;cosmetology,partial,,,"spa and studio managers only, at rungs 90 and 100; other personal service managers are not covered"
 11-9179.01,Fitness and Wellness Coordinators,covered,coaching;fitness-and-strength,direct,,,
-11-9179.02,Spa Managers,planned,cosmetology,partial,esthetics-and-nail-technology,,Named 20 Dec 2026
+11-9179.02,Spa Managers,covered,esthetics-and-nail-technology;cosmetology,direct,,,leading a studio or spa at rungs 90 and 100
 11-9199.00,"Managers, All Other",covered,management;leadership;project-management,direct,,,
 11-9199.01,Regulatory Affairs Managers,planned,law,partial,regulatory-affairs-and-compliance,,Named 20 Dec 2026
 11-9199.02,Compliance Managers,planned,law,partial,regulatory-affairs-and-compliance,,Named 20 Dec 2026
@@ -603,9 +603,9 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 39-5011.00,Barbers,covered,cosmetology,direct,,,
 39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",covered,cosmetology,direct,,,
 39-5091.00,"Makeup Artists, Theatrical and Performance",planned,technical-theater,partial,makeup-and-costume,,
-39-5092.00,Manicurists and Pedicurists,planned,cosmetology,partial,esthetics-and-nail-technology,,Named 20 Dec 2026
+39-5092.00,Manicurists and Pedicurists,covered,esthetics-and-nail-technology;cosmetology;nail-art,direct,,,apprentice at rung 50; state nail license at 70
 39-5093.00,Shampooers,covered,cosmetology,direct,,,
-39-5094.00,Skincare Specialists,planned,cosmetology,partial,esthetics-and-nail-technology,,Named 20 Dec 2026
+39-5094.00,Skincare Specialists,covered,esthetics-and-nail-technology;cosmetology,direct,,,apprentice at rung 50; state esthetician license at 70
 39-6011.00,Baggage Porters and Bellhops,covered,hospitality-management,direct,,,
 39-6012.00,Concierges,covered,hospitality-management,direct,,,
 39-7011.00,Tour Guides and Escorts,covered,tourism-recreation-and-sport-management;outdoor-leadership-and-guiding;history,direct,,,guiding covers part; tourism field needed

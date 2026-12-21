@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (21 Dec 2026)
+- The scope now names Esthetics and Nail Technology (`esthetics-and-nail-technology`) as the ladder for skin care, hair removal and nail technology in depth; it said that ladder was not yet drafted. No can-do changed.
+
 ## 1.0.0 (5 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable master stylist or master barber can do, across every hair type, with the science, teaching and original work of an educator; the base state license sits at 70, as First Rungs places base licenses in licensed fields.
 - Fourteen rungs, 66 can-dos: 0 to 100 by tens, plus finer rungs at 5, 15 and 25 because most learners are in the lower rungs. Rung titles: 0 Cares for their own hair and keeps their own comb; 5 Styles a practice head and asks before touching hair; 10 Parts, braids and keeps tools clean; 15 Knows hair and products and styles a family member; 20 Runs a clean station and a short consultation; 25 Works safely with heat, blades, products and other people's hair; 30 Cuts, blow-dries and braids to a plan on a practice head; 40 Understands hair chemistry and styles people with care; 50 Works as a student or assistant on a salon or barbershop floor; 60 Completes the school hours and chemical services under a licensed instructor; 70 Licensed stylist or barber with a book of clients; 80 Specialist, competitor and trainer; 90 Leads a salon or barbershop and develops new work; 100 Master stylist or master barber.
