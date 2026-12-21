@@ -180,10 +180,10 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 17-2199.00,"Engineers, All Other",covered,mechanical-engineering;electrical-engineering;civil-engineering,direct,,,
 17-2199.03,"Energy Engineers, Except Wind and Solar",covered,energy-systems;electrical-engineering;mechanical-engineering,direct,,,
 17-2199.05,Mechatronics Engineers,covered,mechatronics;robotics;mechanical-engineering;electrical-engineering,direct,,,
-17-2199.06,Microsystems Engineers,planned,electrical-engineering;physics,partial,semiconductor-technology,,MEMS and microsystems
+17-2199.06,Microsystems Engineers,covered,semiconductor-technology;electrical-engineering;physics,direct,,,MEMS and microsystems from rung 70; device design and integration at 90 and 100
 17-2199.07,Photonics Engineers,new,physics;electrical-engineering,partial,,photonics-and-optics,Optics and photonics field
 17-2199.08,Robotics Engineers,covered,robotics,direct,,,
-17-2199.09,Nanosystems Engineers,covered,materials-engineering;physics;electrical-engineering,partial,,,nanoscale materials in materials-engineering; device fabrication in semiconductor-technology (catalogued)
+17-2199.09,Nanosystems Engineers,covered,materials-engineering;semiconductor-technology;physics,partial,,,nanoscale materials in materials-engineering; device fabrication in semiconductor-technology
 17-2199.10,Wind Energy Engineers,covered,energy-systems;mechanical-engineering;electrical-engineering,direct,,,
 17-2199.11,Solar Energy Systems Engineers,covered,energy-systems;electrical-engineering,direct,,,
 17-3011.00,Architectural and Civil Drafters,covered,cad-and-drafting;architecture,direct,,,
@@ -197,7 +197,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 17-3024.01,Robotics Technicians,covered,robotics;electronics,direct,,,
 17-3025.00,Environmental Engineering Technologists and Technicians,planned,environmental-science,partial,environmental-engineering,,
 17-3026.00,Industrial Engineering Technologists and Technicians,covered,industrial-engineering;mechanical-engineering,direct,,,
-17-3026.01,Nanotechnology Engineering Technologists and Technicians,planned,physics;chemistry;electronics,partial,semiconductor-technology,,
+17-3026.01,Nanotechnology Engineering Technologists and Technicians,covered,semiconductor-technology;materials-engineering;chemistry,direct,,,technician work in fabs and shared nanofabrication labs at rungs 50 to 80; nanoscale materials in materials-engineering
 17-3027.00,Mechanical Engineering Technologists and Technicians,covered,mechanical-engineering;cad-and-drafting,direct,,,
 17-3027.01,Automotive Engineering Technicians,covered,automotive-technology;mechanical-engineering,direct,,,
 17-3028.00,Calibration Technologists and Technicians,covered,quality-and-inspection;electronics;physics,direct,,,Measurement standards and instrument calibration
@@ -923,7 +923,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-9111.00,Packaging and Filling Machine Operators and Tenders,covered,paper-and-packaging,partial,,,
 51-9123.00,"Painting, Coating, and Decorating Workers",covered,painting-and-finishing,direct,,,
 51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",covered,painting-and-finishing,direct,,,
-51-9141.00,Semiconductor Processing Technicians,planned,electronics,partial,semiconductor-technology,,
+51-9141.00,Semiconductor Processing Technicians,covered,semiconductor-technology;electronics,direct,,,first job at rung 50; RAPIDS 3096 completion at 60
 51-9151.00,Photographic Process Workers and Processing Machine Operators,covered,printing-and-bookbinding;photography,direct,,,Photo lab processing
 51-9161.00,Computer Numerically Controlled Tool Operators,covered,machining;3d-fabrication,direct,,,
 51-9162.00,Computer Numerically Controlled Tool Programmers,covered,machining;3d-fabrication,direct,,,

@@ -119,6 +119,7 @@ onet_soc,title,onet_release,values_release,styles,interests,values,note
 17-2161.00,Nuclear Engineers,31.0,30.2,Attention to Detail;Dependability;Integrity;Cautiousness;Intellectual Curiosity,R:4.92;I:6.44;A:2.05;S:1.89;E:2.53;C:4.48,Achievement;Recognition;Support,
 17-2199.03,"Energy Engineers, Except Wind and Solar",31.0,30.2,Attention to Detail;Dependability;Innovation;Intellectual Curiosity;Achievement Orientation,R:5.2;I:4.69;A:2.03;S:2.24;E:3.09;C:4.4,Working Conditions;Achievement;Independence,
 17-2199.05,Mechatronics Engineers,31.0,30.2,Attention to Detail;Innovation;Dependability;Intellectual Curiosity;Cautiousness,R:5.68;I:5.55;A:2.43;S:1.58;E:1.72;C:4.84,Achievement;Recognition;Independence,
+17-2199.06,Microsystems Engineers,31.0,30.2,Attention to Detail;Innovation;Dependability;Intellectual Curiosity;Cautiousness,R:5.48;I:6.19;A:1.93;S:1.55;E:1.4;C:4.91,Achievement;Working Conditions;Independence,
 17-2199.08,Robotics Engineers,31.0,30.2,Attention to Detail;Innovation;Dependability;Intellectual Curiosity;Cautiousness,R:6.18;I:5.61;A:1.79;S:1.49;E:1.79;C:4.48,Working Conditions;Independence;Achievement,
 17-2199.10,Wind Energy Engineers,31.0,30.2,,,,no Work Styles data for this code in this release
 17-2199.11,Solar Energy Systems Engineers,31.0,30.2,,,,no Work Styles data for this code in this release
@@ -131,6 +132,7 @@ onet_soc,title,onet_release,values_release,styles,interests,values,note
 17-3024.00,Electro-Mechanical and Mechatronics Technologists and Technicians,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Intellectual Curiosity;Achievement Orientation,R:7;I:4.38;A:1.38;S:1;E:1;C:4.58,Relationships;Support;Working Conditions,
 17-3024.01,Robotics Technicians,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Intellectual Curiosity;Achievement Orientation,R:6.94;I:3.88;A:1;S:1.13;E:1.37;C:4.67,Support;Working Conditions;Achievement,
 17-3026.00,Industrial Engineering Technologists and Technicians,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Achievement Orientation;Integrity,R:5.34;I:5.13;A:1.22;S:1.44;E:2.31;C:5.2,Support;Achievement;Independence,
+17-3026.01,Nanotechnology Engineering Technologists and Technicians,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Intellectual Curiosity;Integrity,R:6.16;I:4.98;A:1.55;S:1.05;E:2.01;C:4.83,Achievement;Support;Working Conditions,
 17-3027.00,Mechanical Engineering Technologists and Technicians,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Innovation;Intellectual Curiosity,R:6.26;I:5.37;A:2.19;S:1.19;E:1.08;C:4.76,Support;Working Conditions;Relationships,
 17-3027.01,Automotive Engineering Technicians,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Intellectual Curiosity;Innovation,R:7;I:5.37;A:1.41;S:1;E:1.25;C:4.45,Achievement;Working Conditions;Support,
 17-3031.00,Surveying and Mapping Technicians,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Integrity;Achievement Orientation,R:5.94;I:4.03;A:1.91;S:1;E:1;C:5.63,Support;Independence;Relationships,

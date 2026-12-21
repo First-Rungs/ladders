@@ -187,7 +187,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 0e216d47-fc12-43e9-8953-ad8ba11f4b96,musical conductor,covered,conducting;music-performance;music-composition,direct,,,Conducting ensembles; no conducting ladder
 0e68f523-3206-4896-b725-44150dd22057,leather goods production supervisor,covered,leatherwork;leather-and-footwear,partial,,,leads a workshop at leatherwork rung 90; factory supervision in leather-and-footwear
 0e99c929-364f-4b0a-8a64-2aab42420f00,renewable energy engineer,covered,energy-systems;electrical-engineering;mechanical-engineering,direct,,,
-0ea36a48-a27d-4515-b61f-3cab395cf60f,microelectronics engineering technician,planned,electronics,partial,semiconductor-technology,,
+0ea36a48-a27d-4515-b61f-3cab395cf60f,microelectronics engineering technician,covered,semiconductor-technology;electronics,direct,,,technician work from rung 60
 0ea5fdff-074c-4094-98b9-04432361e4d9,tower crane operator,covered,heavy-equipment-operation,direct,,,
 0ec62c2e-30c9-434e-bf36-5277a0840450,refurbishing technician,covered,automotive-technology,direct,,,
 0ecedad1-1144-45ff-83db-a3c4db393036,investment manager,covered,finance-and-investing,direct,,,
@@ -258,7 +258,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 13da27aa-ca6a-476d-ab2c-efc9e5bd97b2,clothing specialised seller,covered,sales,direct,,,
 13e30c08-8834-4e4f-b6f9-89fffed4e310,special educational needs head teacher,covered,management;teaching;leadership,direct,,,
 14031d4a-6e99-442f-b4fe-18262b6432b2,commercial sales representative,covered,sales,direct,,,
-140613c4-8c3c-43c5-8525-2f63231c95b0,semiconductor processor,planned,electronics,partial,semiconductor-technology,,
+140613c4-8c3c-43c5-8525-2f63231c95b0,semiconductor processor,covered,semiconductor-technology,direct,,,first job at rung 50
 143e49fc-832f-477c-8cac-8eabe6fd7bc2,footwear factory warehouse operator,covered,supply-chain-and-logistics,direct,,,
 146f2c99-3f8b-4856-95ba-3ecfea681809,gambling manager,covered,gaming-and-recreation-operations,direct,,,
 1488589a-7b83-471d-b094-492f5616f4e0,product development manager,covered,management,direct,,,
@@ -421,7 +421,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 20e39113-05f5-4184-94e2-f5e8e8c8d2ea,sport administrator,covered,tourism-recreation-and-sport-management,direct,,,
 2104ee38-2fd1-4647-8f60-d2200f069805,vineyard supervisor,covered,fermentation-and-brewing;crop-farming;horticulture-and-gardening,direct,,,vine growing and winemaking
 211716b7-2857-40c8-a078-da983c78c70a,vehicle glazier,covered,glazing,direct,,,
-2168e49d-e58a-43ec-a15e-8e173939b255,microelectronics maintenance technician,planned,electronics,partial,semiconductor-technology,,
+2168e49d-e58a-43ec-a15e-8e173939b255,microelectronics maintenance technician,covered,semiconductor-technology;electronics,direct,,,tool maintenance at rung 60
 2171a849-4065-411c-8390-835b7782ed8b,bed and breakfast operator,covered,hospitality-management,direct,,,
 217e7ae2-605d-4225-afd2-6319c2408116,oil refinery control room operator,covered,process-plant-operations;chemistry,direct,,,
 218e30f0-bd6c-4120-99ba-9a90665a314f,veneer slicer operator,covered,wood-products-manufacturing;cabinetmaking-and-furniture,direct,,,machine woodworking
@@ -499,7 +499,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 26a86453-4236-49a3-ae3a-313c1cacb5ff,boat rigger,covered,shipbuilding-and-ship-repair;seamanship-and-boating,direct,,,
 26ca1895-2047-4c76-a678-831c85824f61,fact checker,covered,journalism,direct,,,
 26ce22fe-4018-4387-8e6b-c2555f5fc0ac,newspaper editor,planned,journalism;writing,partial,editing-and-publishing,,
-26e1add0-da3f-4ed6-aa91-791cb550146f,microsystem engineering technician,planned,electronics,partial,semiconductor-technology,,
+26e1add0-da3f-4ed6-aa91-791cb550146f,microsystem engineering technician,covered,semiconductor-technology;electronics,direct,,,
 270528cf-2bf9-463d-aeaa-d169b1f767c1,fisheries boatman,covered,fisheries-and-aquaculture;fishing-and-angling;seamanship-and-boating,direct,,,commercial fishing and vessel command
 276a4ff1-a67c-4677-9f20-dc85f1060e1b,middle office analyst,covered,finance-and-investing;accounting,direct,,,
 276ba420-ef09-4a0e-b215-2c2e2f80ad28,chief ICT security officer,covered,cybersecurity,direct,,,
@@ -1531,7 +1531,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 7af81505-6681-49b5-b65e-401884a71f1f,groundwater monitoring technician,covered,environmental-science;earth-science-and-geology,direct,,,
 7afeee90-5672-470d-b061-24ffaafb2fc9,refinery shift manager,covered,process-plant-operations;chemistry;leadership,direct,,,
 7b1b5da8-573a-49bb-a38e-68725a949f4f,chief technology officer,covered,management;software-development;it-and-networking,direct,,,
-7b4744a8-a4e3-4104-9b74-4ec54108af7b,microelectronics designer,planned,electronics,partial,semiconductor-technology,,
+7b4744a8-a4e3-4104-9b74-4ec54108af7b,microelectronics designer,covered,electronics;electrical-engineering;semiconductor-technology,partial,,,circuit design in electronics and electrical-engineering; layout and design rules here
 7b629a14-09d0-417e-8181-7683923b4e5e,sports programme coordinator,covered,coaching,direct,,,
 7b74626d-b487-48a1-9e80-47faf9928210,pharmacy technician,covered,pharmacy;chemistry,direct,,,
 7b89d3e0-c6fb-4c95-bf0d-3b4acf05f9d6,legislative drafter,covered,law;civics-and-government;writing,direct,,,
@@ -1577,7 +1577,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 7ef064b1-aab8-4818-a468-8f17acbfd995,hydropower technician,covered,energy-systems;process-plant-operations;electrical-engineering,partial,,,
 7f0b46be-8b7a-4675-987d-89a8a7193730,music and video shop manager,covered,retail-and-customer-service;sales,direct,,,
 7f0d69cf-8b02-4a84-865a-37585dea9b43,broadcasting programme director,covered,broadcasting-and-podcasting;filmmaking,direct,,,
-7f0fe7d3-54c6-41e9-88ba-9d4f0f1a46b4,microsystem engineer,planned,electronics,partial,semiconductor-technology,,
+7f0fe7d3-54c6-41e9-88ba-9d4f0f1a46b4,microsystem engineer,covered,semiconductor-technology;electrical-engineering,direct,,,MEMS and microsystems
 7f2761eb-4edc-48ad-9fbf-eed0a0db9a21,physicist,covered,physics,direct,,,
 7f346896-a4fb-47a1-9572-13398bc297a6,usher,covered,gaming-and-recreation-operations,direct,,,
 7f35043b-ebb5-40bf-9974-46a29915f6bf,book-sewing machine operator,covered,printing-and-bookbinding,direct,,,
@@ -1623,7 +1623,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 823db06f-25e1-4658-b063-d6ef956b41f5,logistics and distribution manager,covered,supply-chain-and-logistics,direct,,,
 8249697a-3dc8-417d-9acf-3a7e0864069a,terrazzo setter supervisor,covered,tile-and-stone-setting;project-management,direct,,,
 825ab049-2f0c-4acf-b402-9c6bb51acca2,sport facility manager,covered,tourism-recreation-and-sport-management,direct,,,
-82616669-cc82-4455-9332-a2df209e9f3e,microelectronics smart manufacturing engineer,planned,electronics,partial,semiconductor-technology,,
+82616669-cc82-4455-9332-a2df209e9f3e,microelectronics smart manufacturing engineer,covered,semiconductor-technology;manufacturing-technology,direct,,,process control and automation judgment at rungs 60 to 100
 8269720b-49c7-4185-ad7e-05d8d31ac041,toys and games specialised seller,covered,sales,direct,,,
 8289625a-c1c1-4a49-8ddd-37be4c3cd3fc,auxiliary nursing and midwifery vocational teacher,covered,nursing;teaching,direct,,,
 82b5c6dc-6a4d-4415-80d8-5cfedfc54de7,clinical trial assistant,covered,medical-assisting;medicine;biology,direct,,,
@@ -1742,7 +1742,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 8bf76ba6-e661-4574-9887-4f2cb943835a,political affairs officer,covered,civics-and-government,direct,,,
 8c0524b8-f878-4c68-8293-698d07c1807c,"wholesale merchant in agricultural raw materials, seeds and animal feeds",covered,sales,direct,,,trading and merchandising
 8c0cc417-6b09-4082-8062-2f0f7123a573,import export manager in office machinery and equipment,covered,supply-chain-and-logistics,direct,,,
-8c0f59c9-9a47-42e7-8287-aab19df4e6ab,microelectronics engineer,planned,electronics,partial,semiconductor-technology,,
+8c0f59c9-9a47-42e7-8287-aab19df4e6ab,microelectronics engineer,covered,semiconductor-technology;electronics;electrical-engineering,direct,,,
 8c3f536e-ba66-4321-ba40-363dc39f129b,architect,covered,architecture,direct,,,
 8c57af09-719c-42b3-be40-6ed4946236cc,database administrator,covered,software-development;data-science,direct,,,
 8c778238-98a4-4fec-a828-a4e978fb7a64,tent installer,covered,general-construction,direct,,,
@@ -2679,7 +2679,7 @@ dc97adbe-f807-4ad8-8f3c-c24b3416cdef,digital marketing manager,covered,marketing
 dc9b98da-c389-4caf-a21a-c6f8c530c0bf,shoe repairer,covered,leather-and-footwear,direct,,,
 dca305c8-d665-462c-bdc9-c3a19734ba18,surface engineer,covered,materials-engineering;metal-production,partial,,,coatings and surface treatments
 dce6a68c-8a05-4c26-85d4-6fbc43e7d822,projectionist,covered,filmmaking,direct,,,
-dcfeb6e4-f39d-49fb-96cd-23292fb3e037,optoelectronic engineering technician,planned,electronics;physics,partial,semiconductor-technology,,
+dcfeb6e4-f39d-49fb-96cd-23292fb3e037,optoelectronic engineering technician,covered,electronics;physics;semiconductor-technology,partial,,,device fabrication and test here; a photonics-and-optics ladder is planned
 dd25a2b0-add0-4ae2-bd85-bb644e0d0c39,call centre manager,covered,retail-and-customer-service;sales,direct,,,
 dd89e26f-bb5c-45cb-91c6-8b4d5d82a31f,demolition worker,covered,general-construction,direct,,,
 dd935705-d703-40ba-9ba7-2a8a2b7651b4,housing manager,covered,real-estate;sales,direct,,,
@@ -2773,7 +2773,7 @@ e6800524-eec2-4c33-af0e-6f36d1d679bc,instrumentation engineer,covered,electronic
 e69697d0-2639-4aad-b73a-05e0b98357b1,mine electrical engineer,covered,electrical-engineering,direct,,,
 e6a3ce2e-c0f2-47a7-937a-61ae9abfe1fa,metrology technician,covered,quality-and-inspection;mechanical-engineering;physics,direct,,,
 e6c298a4-62de-4b62-b48e-c5fdca8f6071,technical sales representative in office machinery and equipment,covered,sales,direct,,,
-e6dfc67e-331e-4468-a249-347a08decbdb,microelectronics materials engineer,planned,physics;chemistry,partial,semiconductor-technology,,
+e6dfc67e-331e-4468-a249-347a08decbdb,microelectronics materials engineer,covered,semiconductor-technology;materials-engineering,direct,,,
 e6eea1ed-e982-4583-bafe-a0ac796f6cf1,leather sorter,covered,leather-and-footwear,direct,,,
 e7117cdc-ee3d-45b0-9680-6b3a60c7c9b3,import export specialist in metals and metal ores,covered,supply-chain-and-logistics,direct,,,
 e7417f4f-7072-4b07-a71f-71f6fc7f5e5b,zoo registrar,covered,archives-and-records;animal-science,direct,,,
@@ -3012,7 +3012,7 @@ fd00e4bb-dcee-41d7-81d3-2cdebad8fe70,import export manager in chemical products,
 fd0801c9-809a-4cfd-98ed-6c5860c163f2,investment clerk,covered,finance-and-investing,direct,,,
 fd1c0f5a-f465-4067-af54-621e68c90f74,milliner,covered,tailoring-and-sewing,direct,,,
 fd1c4e94-25aa-4020-b0ef-0cf5aaf2e4d2,textile sourcing merchandiser,covered,supply-chain-and-logistics;sales,direct,,,procurement
-fd1c83b3-60d5-4a5f-86c5-94dc2842c246,integrated circuit design engineer,planned,electronics,partial,semiconductor-technology,,
+fd1c83b3-60d5-4a5f-86c5-94dc2842c246,integrated circuit design engineer,covered,electrical-engineering;electronics;semiconductor-technology,partial,,,"circuit design in electrical-engineering and electronics; layout, design rules and process here"
 fd2dd3e9-498f-490f-8589-8c1eea05aa3f,punch press operator,covered,machining,direct,,,
 fd4b90ed-6bb4-447e-b13a-afb8015700b3,solar energy sales consultant,covered,sales,direct,,,
 fd6a1c18-b0ff-419f-a36a-e05957452d55,solid waste operator,covered,waste-and-hazardous-materials;environmental-science,direct,,,
