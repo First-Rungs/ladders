@@ -3,7 +3,7 @@ name: Electronics
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Understanding, building, testing and designing electronic circuits, from
   loading batteries and snapping together a first kit circuit, through
@@ -86,7 +86,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [physics, mathematics]
-  feeds: [electrical-engineering, robotics, rc-aviation, drone-operations, it-and-networking, aerospace-engineering]
+  feeds: [electrical-engineering, semiconductor-technology, robotics, rc-aviation, drone-operations, it-and-networking, aerospace-engineering]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

@@ -3,7 +3,7 @@ name: Materials Engineering
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: materials-engineering
 summary: >
   Understanding, choosing and improving the materials things are made of:
@@ -89,7 +89,7 @@ scope: >
   making glass and ceramics in a plant to Glass and Ceramics Production, and
   studio pottery to Ceramics and Pottery; joining metal to Welding; inspection
   and nondestructive testing as a career to Quality and Inspection; making
-  chips in a fab to Semiconductor Technology (catalogued); medical devices to
+  chips in a fab to Semiconductor Technology; medical devices to
   Biomedical Engineering (catalogued); mineral processing and extractive
   metallurgy to Mining Engineering; machines in general to Mechanical
   Engineering.
@@ -136,7 +136,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [chemistry, physics, mathematics, composite-layup, metal-production, lab-safety-and-technique, microscopy]
-  feeds: [quality-and-inspection, plastics-and-rubber-processing, glass-and-ceramics-production, mechanical-engineering, aerospace-engineering, project-management]
+  feeds: [semiconductor-technology, quality-and-inspection, plastics-and-rubber-processing, glass-and-ceramics-production, mechanical-engineering, aerospace-engineering, project-management]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

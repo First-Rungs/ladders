@@ -1,5 +1,9 @@
 # Changelog — Materials Engineering
 
+## 1.0.1 (20 Dec 2026)
+
+- Scope and `feeds` now point to the Semiconductor Technology ladder (`semiconductor-technology`), which was only catalogued before. No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Materials Engineering field ladder, rungs 0 to 100 every 10, 52 can-dos. Metals and metallurgy, polymers, ceramics and glasses, composites, and electronic and nanoscale materials: structure, properties, processing and performance, characterisation, failure analysis and selection. 100 is a highly capable engineer with master's depth in materials science and engineering who engineers materials from atoms to parts. Status draft until a materials engineer, a metallurgist and a materials science educator review it.

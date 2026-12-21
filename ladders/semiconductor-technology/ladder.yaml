@@ -1,0 +1,294 @@
+id: semiconductor-technology
+name: Semiconductor Technology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: semiconductor-technology
+summary: >
+  Making computer chips and other microdevices: from finding the chips in a
+  home and printing a pattern with light, through cleanroom work, running and
+  maintaining process tools and engineering a process step, to master-level
+  work that carries a device from bare wafer to tested package and answers
+  for how well, how safely and how cleanly it is made.
+why_it_matters: >
+  Phones, cars, hospitals, power grids and AI all run on chips, and making
+  them is some of the most exact work people do. In a modern fab, wafers
+  already move by themselves and software adjusts recipes and flags faults,
+  so the people who climb are the ones who can judge what the software says,
+  find the cause it misses and design the next process.
+who_masters:
+  summary: >
+    People who master semiconductor technology tend to dig into why a wafer
+    came out as it did, try new ways to make a step work better, think
+    through the dangers and side effects before they act, check every
+    measurement and finish what they promised the next shift. The work is
+    hands-on and investigative with a strongly orderly side, and it rewards a
+    supportive employer, good working conditions and achievement. Each of
+    these habits is practised on the rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 30 the learner draws what each step adds or removes, at rung 60 traces a returning fault to its cause, and at rung 70 explains where a simulation and a measured wafer disagree."
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: "At rung 20 the learner changes the exposure time over several prints, at rung 70 designs an experiment that varies several settings together, and at rung 90 builds a new or improved device."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 40 the learner stops to read the safety data sheet when something is not as expected, at rung 50 leaves on an alarm before finishing the job, and at rung 100 names the result that would make them stop a plan."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 10 the learner checks a cleaned tray a second time, at rung 50 puts on cleanroom clothing in the right order every time, and at rung 80 reads wafer maps and test data together to find the cause of a loss."
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "At rung 30 the learner keeps to a written procedure from first step to last, at rung 60 hands over a shift with every open problem named, and at rung 80 takes a process change all the way from proposal to release."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-9141.00, 17-3026.01, 17-2199.06, 17-2072.00, 17-2112.03, 17-2131.00]
+workforce_entry:
+  rung: 50
+  roles: ["wafer fab operator trainee", "semiconductor technician apprentice", "cleanroom technician trainee"]
+  basis:
+    method: job-data
+    note: >-
+      O*NET places semiconductor processing technicians among the occupations
+      that need little to some preparation, and most of the workers it
+      surveyed say a new hire needs a high school diploma, with the rest
+      learned on the job. The federal apprenticeship framework for the
+      occupation trains apprentices in cleanroom rules, work instructions and
+      control charts, which rung 50 prepares, so a first paid job starts
+      here. Running and maintaining tools as a certified technician is
+      rung 60, and a first process engineering job, which a bachelor's degree
+      opens, is rung 70.
+    sources:
+      - title: "Semiconductor Processing Technicians (51-9141.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/51-9141.00
+      - title: "Bulletin 2025-43, New National Occupational Framework: Semiconductor Processing Technician (RAPIDS 3096)"
+        publisher: "U.S. Department of Labor, Office of Apprenticeship"
+        url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202025-43%20New%20NOF%20Semiconductor_Processing_Technician_0.docx
+scope: >
+  How chips and other microdevices are made: what semiconductors, diodes and
+  transistors do; cleanroom practice; wafer processing (lithography, film
+  deposition, etching, oxidation and doping, chemical mechanical polishing);
+  measurement, process control and yield; running and maintaining process
+  tools; joining many steps into one process flow; assembly, packaging, test
+  and reliability; micromachines (MEMS), photonic parts and nanofabrication;
+  and enough layout and design rules to connect a circuit design with the
+  process that makes it. It counts O*NET 51-9141.00 (Semiconductor Processing
+  Technicians), 17-3026.01 (Nanotechnology Engineering Technologists and
+  Technicians) and 17-2199.06 (Microsystems Engineers) directly.
+
+  Neighbours, linked and not repeated: circuit design in depth, signals and
+  power systems belong to Electrical Engineering; circuit boards, soldering
+  and electronic products to Electronics; computers as whole machines to
+  Computer Hardware Engineering (catalogued) and Computer Science; the
+  science and design of materials, crystals and coatings in general to
+  Materials Engineering; chemistry and physics as sciences to Chemistry and
+  Physics; the programming of factory robots and controllers to Mechatronics
+  and Automation; production lines in general to Manufacturing Technology;
+  measurement and inspection as a career to Quality Assurance, Inspection and
+  Testing; optics and lasers as a field to Photonics and Optics (planned).
+
+  Safety: this field uses some of the most dangerous chemicals and gases in
+  any industry, so they stay out of the lower rungs entirely. Rungs 0 to 30
+  use loose boards an adult has removed, ready-made sun paper, clear film and
+  small battery circuits. Rung 40 is one session of patterning with a teacher
+  in a school or makerspace lab. Rung 50 enters a training cleanroom to dress
+  and handle blank wafers only. Rung 60 begins paid work in a fab, which is
+  adult work on this ladder by First Rungs' choice. No minor handles
+  hydrofluoric acid or toxic or self-igniting gases at any rung, no learner
+  uses them before separate training and authorization as an adult, and
+  nothing from a cleanroom is ever used at home. The Safety Gates sit at 10
+  and 30 (battery packs), 40 (school lab), 50 (teaching and university
+  cleanrooms, applied again at 70, 90 and 100) and 60 (production fabs, and
+  lockout and tagout, applied again at 70, 80 and 100).
+
+  Placement: the field has no license. The first job sits at 50; a qualified
+  technician (a completed registered apprenticeship, an associate degree or
+  the German Mikrotechnologe examination) at 60; the accredited bachelor's
+  degree and first process engineering job at 70; the first years of owning a
+  process at 80; a master's student's work at 90; and 100 is a highly capable
+  engineer with master's depth in microelectronic or semiconductor
+  engineering (programs such as Rochester Institute of Technology's and the
+  University of Texas at Austin's). A technician can climb past 60 without a
+  degree by showing the same can-dos.
+
+  Automation: overhead transport, automatic recipe control, fault detection,
+  virtual measurement and AI recipe optimizers now do much of the loading,
+  watching and adjusting that operators once did. From rung 50 up the
+  can-dos ask the learner to check, judge, limit and improve that automation,
+  and to do the diagnosis, maintenance and design it cannot. Beyond 100 (a
+  note, not a rung): a doctorate in devices or processes, leading the process
+  integration of a new chip generation, directing a fab module or a shared
+  nanofabrication facility, and writing the industry's equipment and safety
+  standards.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [electronics, materials-engineering, chemistry, physics, basic-circuits, lab-safety-and-technique, microscopy]
+  feeds: [electrical-engineering, quality-and-inspection, manufacturing-technology]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Semiconductor Fabrication 101, joint certificate
+    issuer: Purdue University, with Intel and the University of Texas at Austin
+    rung: 40
+    url: https://engineering.purdue.edu/online/semiconductors/semiconductor-fabrication-101
+    note: About this rung (a free, self-paced online course with lectures on the main processes and practice in a virtual cleanroom). It supports the knowledge of rungs 40 and 50 and shows no hands-on skill. Proposal until the issuer or a maintainer confirms.
+  - credential: Cleanroom Operations and Safety in Semiconductor Manufacturing micro-credential
+    issuer: SEMI Foundation (assessment by NOCTI)
+    rung: 50
+    url: https://semifoundation.org/apprenticeship-credentialing/
+    note: About this rung (a multiple-choice assessment of cleanroom rules, contamination control and safety). Knowledge only; the gowning and wafer handling of this rung are checked in person. Proposal until the issuer or a maintainer confirms.
+  - credential: Semiconductor Technician Certification
+    issuer: SEMI, with Workforge
+    rung: 50
+    url: https://store-us.semi.org/products/semiconductor-technician-certification
+    note: About this rung (twenty-two online courses on chip making and an exam, valid for three years, offered to new hires as well as working staff). Knowledge only. Proposal until the issuer or a maintainer confirms.
+  - credential: Semiconductor Processing Technician registered apprenticeship (RAPIDS 3096), start
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 50
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202025-43%20New%20NOF%20Semiconductor_Processing_Technician_0.docx
+    note: About this rung; the national framework was approved in February 2025, and each sponsor sets its own entry rules. Proposal until a maintainer confirms.
+  - credential: Semiconductor Processing Technician registered apprenticeship (RAPIDS 3096), completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 60
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202025-43%20New%20NOF%20Semiconductor_Processing_Technician_0.docx
+    note: About this rung (2,700 to 4,000 hours on the job, by time, competency or both, with related instruction; covers tool operation, fault data, inspection, planned maintenance and cleanroom safety). Proposal until a maintainer confirms.
+  - credential: Equipment Maintenance Technician (EMT) Certification
+    issuer: SEMI Foundation (assessment by NOCTI)
+    rung: 60
+    url: https://semifoundation.org/apprenticeship-credentialing/
+    note: About this rung (a knowledge test and a practical test on electro-pneumatic systems; test sites for the practical part were still to be announced when read). Proposal until the issuer or a maintainer confirms.
+  - credential: Fab Maintenance, Tools and Metrology micro-credential
+    issuer: SEMI Foundation (assessment by NOCTI)
+    rung: 60
+    url: https://semifoundation.org/apprenticeship-credentialing/
+    note: About this rung, at its lower end (a multiple-choice assessment of equipment, maintenance and measurement basics). Proposal until the issuer or a maintainer confirms.
+  - credential: "Associate degree in Electrical Technology: Semiconductor Manufacturing Technology (A.A.S.)"
+    issuer: Hudson Valley Community College
+    rung: 60
+    url: https://www.hvcc.edu/programs/all/stem/electrical-technology-semiconductor-manufacturing-technology-aas.html
+    note: About this rung for knowledge; given as one example of the field's two-year degrees. Proposal until a maintainer confirms.
+  - credential: Nanofabrication Manufacturing Technology Capstone Semester
+    issuer: Penn State Center for Nanotechnology Education and Utilization
+    rung: 60
+    url: https://www.cneu.psu.edu/nmt-capstone/
+    note: About this rung (a semester of hands-on nanofabrication and characterisation open to students of partner two-year, four-year and certificate programs). Proposal until the issuer or a maintainer confirms.
+  - credential: Mikrotechnologe/Mikrotechnologin, final examination
+    issuer: German chambers of industry and commerce (IHK), under the federal training regulation
+    rung: 60
+    url: https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/profile/apprenticeship/1111101
+    note: About this rung and towards 70 (a three-year dual apprenticeship with a semiconductor or a microsystems focus, covering cleanroom conditions, planned maintenance, setting process parameters, improving the process and final tests). Proposal until a maintainer confirms.
+  - credential: Bachelor of Science in Microelectronic Engineering (ABET-accredited)
+    issuer: Rochester Institute of Technology
+    rung: 70
+    url: https://www.rit.edu/study/microelectronic-engineering-bs
+    note: About this rung (a five-year program with four blocks of paid work experience; the university describes it as the only accredited program of its name in the United States). Accredited degrees in electrical, chemical or materials engineering with semiconductor courses sit here too. Proposal until a maintainer confirms.
+  - credential: Master of Science in Microelectronic Engineering
+    issuer: Rochester Institute of Technology
+    rung: 100
+    url: https://www.rit.edu/study/microelectronic-engineering-ms
+    note: About this rung (graduate courses in devices, thin films, lithography and manufacturing, and a research project or thesis). Proposal until a maintainer confirms.
+  - credential: Master of Science in Semiconductor Science and Engineering
+    issuer: University of Texas at Austin
+    rung: 100
+    url: https://cockrell.utexas.edu/academics/graduate-education/programs/semiconductor-science-and-engineering/
+    note: About this rung (tracks in manufacturing, circuits, heterogeneous integration and devices, laboratory courses and a master's report with an industry adviser). Proposal until a maintainer confirms.
+  - credential: Master of Science in Engineering, Specialization in Semiconductor Process Engineering
+    issuer: San José State University
+    rung: 100
+    url: https://www.sjsu.edu/ees/public-programs/mse-semiconductor-engineering/program-learning-outcomes.php
+    note: About this rung for knowledge depth. Proposal until a maintainer confirms.
+sources:
+  - title: Microelectronic Engineering MS
+    publisher: Rochester Institute of Technology
+    url: https://www.rit.edu/study/microelectronic-engineering-ms
+    used_for: defining rungs 90 and 100 (program aims, courses, research project or thesis)
+  - title: Semiconductor Science and Engineering master's degree
+    publisher: University of Texas at Austin, Cockrell School of Engineering
+    url: https://cockrell.utexas.edu/academics/graduate-education/programs/semiconductor-science-and-engineering/
+    used_for: defining rungs 90 and 100 (the four tracks, packaging and integration, laboratory methods, the master's report)
+  - title: "Program Learning Outcomes, MSE Specialization in Semiconductor Process Engineering"
+    publisher: San José State University
+    url: https://www.sjsu.edu/ees/public-programs/mse-semiconductor-engineering/program-learning-outcomes.php
+    used_for: rung 100 (process control, reliability, device physics and communication across disciplines)
+  - title: Microelectronic Engineering BS
+    publisher: Rochester Institute of Technology
+    url: https://www.rit.edu/study/microelectronic-engineering-bs
+    used_for: rung 70 (devices made and tested by students, simulation, design of experiments, capstone, paid work experience, ABET accreditation)
+  - title: "Bulletin 2025-43, New National Occupational Framework: Semiconductor Processing Technician (RAPIDS 3096)"
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202025-43%20New%20NOF%20Semiconductor_Processing_Technician_0.docx
+    used_for: rungs 50 and 60 (job functions, related instruction, term) and the first job
+  - title: Semiconductor Processing Technicians (51-9141.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/51-9141.00
+    used_for: the tasks of rungs 50 and 60, the first job and who masters this field
+  - title: Microsystems Engineers (17-2199.06)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/17-2199.06
+    used_for: who masters this field (scores from the O*NET database; page link-checked, not read)
+  - title: Nanotechnology Engineering Technologists and Technicians (17-3026.01)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/17-3026.01
+    used_for: who masters this field (scores from the O*NET database; page link-checked, not read)
+  - title: SEMI Credentialing
+    publisher: SEMI Foundation
+    url: https://semifoundation.org/apprenticeship-credentialing/
+    used_for: the micro-credentials and the maintenance technician certification at 50 and 60
+  - title: SEMI Foundation Launches Industry-Validated Semiconductor Credentials to Strengthen U.S. Workforce Readiness
+    publisher: I-Connect007 (SEMI Foundation announcement, December 2026)
+    url: https://iconnect007.com/article/152667/semi-foundation-launches-industryvalidated-semiconductor-credentials-to-strengthen-us-workforce-readiness/152664/aep
+    used_for: the format of the SEMI Foundation credentials at 50 and 60 and NOCTI's part in them
+  - title: "Fact Sheet: TMAH (Tetramethylammonium Hydroxide)"
+    publisher: University of Pennsylvania, Environmental Health and Radiation Safety
+    url: https://www.ehrs.upenn.edu/health-safety/lab-safety/chemical-hygiene-plan/fact-sheets/fact-sheet-tmah-tetramethylammonium
+    used_for: the developer hazard named in the gates at 40 and 50
+  - title: Verordnung über die Berufsausbildung zum Mikrotechnologen/zur Mikrotechnologin
+    publisher: Federal Institute for Vocational Education and Training (BIBB), Germany
+    url: https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/regulation/1111101.pdf
+    used_for: rung 60 (length and content of the German apprenticeship)
+  - title: Nanofabrication Manufacturing Technology Capstone Semester
+    publisher: Penn State Center for Nanotechnology Education and Utilization
+    url: https://www.cneu.psu.edu/nmt-capstone/
+    used_for: rung 60 (hands-on nanofabrication for two-year college students)
+  - title: Undergraduate Certificate in Nanotechnology
+    publisher: Penn State University Bulletin
+    url: https://bulletins.psu.edu/undergraduate/colleges/engineering/nanotechnology-certificate/
+    used_for: rungs 60 and 70 (safety, patterning, material modification and characterisation as subjects)
+  - title: "E3059 Standard Guide for Workforce Education in Nanotechnology Infrastructure"
+    publisher: ASTM International
+    url: https://store.astm.org/e3059-22.html
+    used_for: rung 60 (a guide for college programs, not a personal credential; only its public summary was read)
+  - title: High Tech U
+    publisher: SEMI Foundation
+    url: https://semifoundation.org/high-tech-university/
+    used_for: rungs 10 to 30 (classroom kits on circuits, sensors and coding)
+  - title: Remotely accessible experiments for K-12 education (RAIN)
+    publisher: Penn State Center for Nanotechnology Education and Utilization
+    url: https://www.cneu.psu.edu/k-12-remote-labs/
+    used_for: rung 40 (remote instrument sessions for school classes at no cost; the page is from 2017)
+  - title: Tiny Tapeout
+    publisher: Tiny Tapeout
+    url: https://tinytapeout.com/
+    used_for: rung 40 (free chip design templates and shared chip runs open to beginners)
+  - title: Basic Circuits skill ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/basic-circuits/
+    used_for: the battery gate reused at 10 and 30
+  - title: Chemistry field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/chemistry/
+    used_for: the ratified rung 25 lab gate reused at 40
+  - title: Manufacturing Technology field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/manufacturing-technology/
+    used_for: the ratified rung 50 lockout and tagout gate reused at 60
+license: CC-BY-4.0
