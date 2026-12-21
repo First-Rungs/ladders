@@ -1,5 +1,9 @@
 # Changelog — Food Science
 
+## 1.0.2 — 21 Dec 2026
+
+- Lists Food Processing (`food-processing`) in `feeds`: running and improving a food plant is its own field. No can-do changed.
+
 ## 1.0.1 — 18 Dec 2026
 
 - Text fix: the source title "Fact Sheet #58, child labor rules for cooking and baking" is shown whole again (the file format had cut the text off at "#"). No can-do changed.

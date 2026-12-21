@@ -3,7 +3,7 @@ name: Food Science
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: food-science
 summary: >
   The science and technology of food: what food is made of and how it changes,
@@ -89,7 +89,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [chemistry, biology, culinary-arts]
-  feeds: [nutrition, food-preservation, baking-and-pastry]
+  feeds: [food-processing, nutrition, food-preservation, baking-and-pastry]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
