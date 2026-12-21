@@ -71,21 +71,23 @@ test('checkSite finds missing pages, files, functions and ids, and accepts what 
   assert.equal(brokenCount, 8);
 });
 
-test('checkSite checks every vercel.json redirect destination, with its #fragment, even when nothing links to it', () => {
+test('checkSite checks every vercel.json redirect and rewrite destination, with its #fragment, even when nothing links to it', () => {
   const dist = mkTmp('fr-redir-');
   put(dist, 'adopt/index.html', '<h2 id="back"></h2>');
   put(dist, 'feed/v1/index.json', '{}');
   put(dist, 'index.html', '<p>no links</p>');
   const { broken } = checkSite(dist, { vercel: { redirects: [
     { source: '/sponsors', destination: '/adopt/#back' },
-    { source: '/ladders.json', destination: '/feed/v1/index.json' },
     { source: '/old/:path*', destination: '/adopt/:path*' },
     { source: '/gh', destination: 'https://github.com/First-Rungs' },
     { source: '/bad-id', destination: '/adopt/#front' },
     { source: '/gone', destination: '/nowhere/' },
     { source: '/q', destination: '/adopt/?from=q#back' },
-    { source: '/no-dest' }] } });
-  assert.deepEqual(broken.map((b) => [b.from, b.link]).sort(), [['vercel.json', '/bad-id'], ['vercel.json', '/gone']]);
+    { source: '/no-dest' }], rewrites: [
+    { source: '/ladders.json', destination: '/feed/v1/index.json' },
+    { source: '/lost.json', destination: '/feed/v2/index.json' }] } });
+  assert.deepEqual(broken.map((b) => [b.from, b.link]).sort(), [['vercel.json', '/bad-id'], ['vercel.json', '/gone'], ['vercel.json', '/lost.json']]);
+  assert.match(broken.find((b) => b.link === '/lost.json').why, /^rewrites to/);
 });
 
 test('a link to a redirect whose destination has a #fragment resolves to that page', () => {

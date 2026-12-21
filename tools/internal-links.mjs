@@ -1,7 +1,7 @@
 // No broken internal links. Reads every built page in site/dist and checks that each link, image, script
 // and stylesheet pointing at firstrungs.org resolves: to a built file, a built page (Vercel cleanUrls and
 // trailingSlash, as in vercel.json), a redirect in vercel.json whose destination resolves, or a Vercel function
-// in api/. Every internal redirect destination in vercel.json must resolve too. Links to a
+// in api/. Every internal redirect or rewrite destination in vercel.json must resolve too. Links to a
 // #fragment on a built page, or in a built SVG such as /icons/sprite.svg, must name an id (or name)
 // there. Outside sites are left to tools/linkcheck.mjs, which runs nightly. Offline and quick: no browser, no network.
 // Usage: node site/build.mjs && node tools/internal-links.mjs [--max=<n> broken links to list]
@@ -12,10 +12,10 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
-// Vercel redirect sources ("/a", "/a/:path*", "/a/(.*)") as regular expressions. Each carries the
+// Vercel redirect and rewrite sources ("/a", "/a/:path*", "/a/(.*)") as regular expressions. Each carries the
 // redirect's destination and its parameter names, so destinationOf() can say where a link really lands.
 export function redirectMatchers(vercel) {
-  return (vercel.redirects || []).map((r) => {
+  return [...(vercel.redirects || []), ...(vercel.rewrites || [])].map((r) => {
     const src = r.source.replace(/\/$/, '');
     const names = [];
     const re = src
@@ -145,9 +145,9 @@ export function checkSite(dist, { vercel = {}, apiDir = null } = {}) {
       if (t.hash && t.hash !== 'top' && !isState(t.hash) && /\.(html|svg)$/.test(hit) && !anchorsOf(hit).has(t.hash)) broken.push({ from, link: raw, why: 'no such id on that page' });
     }
   }
-  // Every redirect in vercel.json lands on something that exists (and its #fragment on an id there), even
+  // Every redirect and rewrite in vercel.json lands on something that exists (and its #fragment on an id there), even
   // when no built page links to it yet: /sponsors and /ladders.json are typed, not clicked.
-  for (const r of vercel.redirects || []) {
+  for (const [r, verb] of [...(vercel.redirects || []).map((x) => [x, 'redirects']), ...(vercel.rewrites || []).map((x) => [x, 'rewrites'])]) {
     if (typeof r.destination !== 'string' || !r.destination.startsWith('/')) continue;
     const dest = r.destination.replace(/\/:[a-zA-Z]+\*/g, '');
     if (/[:$]/.test(dest)) continue; // a parameter in the middle of the path: checked when a page links to it
@@ -155,8 +155,8 @@ export function checkSite(dist, { vercel = {}, apiDir = null } = {}) {
     const [dpq, dh = ''] = dest.split('#');
     const dp = dpq.split('?')[0]; // a ?query does not change which file is served
     const hit = resolve(dp);
-    if (!hit) broken.push({ from: 'vercel.json', link: r.source, why: `redirects to ${r.destination}, no such page or file` });
-    else if (dh && hit.endsWith('.html') && !anchorsOf(hit).has(dh)) broken.push({ from: 'vercel.json', link: r.source, why: `redirects to ${r.destination}, no such id on that page` });
+    if (!hit) broken.push({ from: 'vercel.json', link: r.source, why: `${verb} to ${r.destination}, no such page or file` });
+    else if (dh && hit.endsWith('.html') && !anchorsOf(hit).has(dh)) broken.push({ from: 'vercel.json', link: r.source, why: `${verb} to ${r.destination}, no such id on that page` });
   }
   const list = [...groups.values()].sort((a, b) => b.count - a.count);
   return { pages: pages.length, checked, broken: list, brokenCount: list.reduce((n, g) => n + g.count, 0) };
