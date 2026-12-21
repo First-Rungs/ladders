@@ -30,6 +30,7 @@ onet_soc,title,onet_release,values_release,styles,interests,values,note
 11-9151.00,Social and Community Service Managers,31.0,30.2,Dependability;Leadership Orientation;Cooperation;Social Orientation;Empathy,R:1;I:2.17;A:2.43;S:5.43;E:6.97;C:4.21,Relationships;Independence;Working Conditions,
 11-9161.00,Emergency Management Directors,31.0,30.2,Stress Tolerance;Dependability;Integrity;Adaptability;Leadership Orientation,R:3.53;I:4.49;A:1.82;S:4.01;E:5.07;C:4.69,Independence;Relationships;Achievement,
 11-9171.00,Funeral Home Managers,31.0,30.2,Dependability;Empathy;Cooperation;Sincerity;Integrity,R:2.81;I:2.32;A:1.89;S:4.35;E:6.38;C:4.56,Relationships;Achievement;Independence,
+11-9179.02,Spa Managers,31.0,30.2,Dependability;Social Orientation;Leadership Orientation;Cooperation;Achievement Orientation,R:2.5;I:1.31;A:1.84;S:4.19;E:7;C:4.91,Independence;Relationships;Achievement,
 11-9199.02,Compliance Managers,31.0,30.2,,,,no Work Styles data for this code in this release
 13-1021.00,"Buyers and Purchasing Agents, Farm Products",31.0,30.2,Dependability;Attention to Detail;Integrity;Self-Confidence;Achievement Orientation,R:4.56;I:1.85;A:1.08;S:1.74;E:4.91;C:4.8,Independence;Working Conditions;Achievement,
 13-1031.00,"Claims Adjusters, Examiners, and Investigators",31.0,30.2,Attention to Detail;Dependability;Integrity;Cautiousness;Perseverance,R:1.23;I:3.53;A:1;S:2.61;E:4.77;C:6.23,Support;Independence;Working Conditions,
@@ -364,6 +365,8 @@ onet_soc,title,onet_release,values_release,styles,interests,values,note
 39-5011.00,Barbers,31.0,30.2,Social Orientation;Dependability;Cooperation;Attention to Detail;Optimism,R:5.39;I:1;A:2.71;S:3.58;E:3.55;C:3.89,Relationships;Achievement;Working Conditions,
 39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",31.0,30.2,Social Orientation;Dependability;Cooperation;Attention to Detail;Optimism,R:5.4;I:1.54;A:3.24;S:3.72;E:3.25;C:3.92,Relationships;Independence;Achievement,
 39-5091.00,"Makeup Artists, Theatrical and Performance",31.0,30.2,Attention to Detail;Innovation;Dependability;Social Orientation;Adaptability,R:4.33;I:1.37;A:6.72;S:3;E:3.08;C:3.01,Relationships;Working Conditions;Achievement,
+39-5092.00,Manicurists and Pedicurists,31.0,30.2,Attention to Detail;Social Orientation;Dependability;Cooperation;Empathy,R:5.63;I:1.3;A:2.29;S:3.06;E:2.35;C:3.67,Relationships;Support;Independence,
+39-5094.00,Skincare Specialists,31.0,30.2,Social Orientation;Attention to Detail;Dependability;Empathy;Cooperation,R:5.48;I:2.04;A:2.95;S:4.18;E:3.12;C:3.37,Relationships;Independence;Achievement,
 39-6011.00,Baggage Porters and Bellhops,31.0,30.2,Social Orientation;Dependability;Cooperation;Integrity;Optimism,R:4.92;I:1;A:1;S:3.51;E:2.55;C:4.82,Relationships;Support;Independence,
 39-6012.00,Concierges,31.0,30.2,Cooperation;Dependability;Optimism;Social Orientation;Empathy,R:2.7;I:1;A:2.29;S:5.34;E:4.67;C:4.18,Relationships;Independence;Achievement,
 39-7011.00,Tour Guides and Escorts,31.0,30.2,Social Orientation;Cooperation;Dependability;Optimism;Adaptability,R:3.33;I:2.4;A:3.46;S:5.35;E:3.64;C:2.85,Relationships;Support;Independence,
