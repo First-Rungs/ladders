@@ -488,7 +488,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 15.0499,"Electromechanical Technologies/Technicians, Other.",17-3024,mechatronics;electronics,direct,mechatronics,,
 15.0501,"Heating, Ventilation, Air Conditioning and Refrigeration Engineering Technology/Technician.",17-3029;49-9021,hvac-refrigeration;energy-systems,direct,hvac-refrigeration,,
 15.0503,Energy Management and Systems Technology/Technician.,,energy-systems;energy-auditing;hvac-refrigeration,direct,energy-systems,,
-15.0505,Solar Energy Technology/Technician.,,solar-installation;energy-systems,direct,energy-systems,,
+15.0505,Solar Energy Technology/Technician.,,solar-installation;energy-systems,direct,solar-installation,,
 15.0506,Water Quality and Wastewater Treatment Management and Recycling Technology/Technician.,17-3025;19-4042;51-8031,water-and-wastewater-treatment;environmental-science;environmental-engineering;plumbing,direct,water-and-wastewater-treatment,,
 15.0507,Environmental/Environmental Engineering Technology/Technician.,17-3025;19-4042,environmental-engineering;environmental-science,direct,environmental-science,,
 15.0508,Hazardous Materials Management and Waste Technology/Technician.,17-3025;19-4042;47-4041,environmental-science;occupational-safety;chemistry,partial,environmental-science,,Hazmat handling and waste management; HAZWOPER-type practice
@@ -542,7 +542,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 15.1601,Nanotechnology.,17-2199,materials-engineering;physics;chemistry,partial,materials-engineering,,Nanoscale materials and devices; materials ladder touches it
 15.1701,Energy Systems Technology/Technician.,17-3029;27-1021,energy-systems;electrical-trade;solar-installation,direct,energy-systems,,
 15.1702,Power Plant Technology/Technician.,17-3029;49-2095;51-8013,energy-systems;electrical-engineering;industrial-maintenance;process-plant-operations,partial,energy-systems,,Power plant operation and maintenance technician
-15.1703,Solar Energy Technology/Technician.,17-3029;47-2231,solar-installation;energy-systems,direct,energy-systems,,
+15.1703,Solar Energy Technology/Technician.,17-3029;47-2231,solar-installation;energy-systems,direct,solar-installation,,
 15.1704,Wind Energy Technology/Technician.,17-3029;49-9081,wind-turbine-technology;energy-systems,direct,energy-systems,,
 15.1705,Hydroelectric Energy Technology/Technician.,17-3029;51-8013,energy-systems;electrical-engineering;industrial-maintenance,partial,energy-systems,,Hydroelectric plant technology; energy ladder covers generally
 15.1706,Geothermal Energy Technology/Technician.,17-3029,energy-systems;hvac-refrigeration;earth-science-and-geology,partial,energy-systems,,Geothermal systems technology; energy ladder covers generally
@@ -1337,7 +1337,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 47.0618,Recreation Vehicle (RV) Service Technician.,49-1011;49-3092,automotive-technology;diesel-and-heavy-equipment-mechanics;carpentry,partial,automotive-technology,,"RV service blends vehicle, electrical and building systems"
 47.0699,"Vehicle Maintenance and Repair Technologies/Technicians, Other.",,automotive-technology;diesel-and-heavy-equipment-mechanics,partial,automotive-technology,,
 47.0701,Energy Systems Installation and Repair Technology/Technician.,49-1011;49-9041;49-9081;49-9099,energy-systems;industrial-maintenance;solar-installation,partial,energy-systems,,energy systems repair spans several ladders
-47.0703,Solar Energy System Installation and Repair Technology/Technician.,47-2231;49-1011;49-9099,solar-installation,direct,,,
+47.0703,Solar Energy System Installation and Repair Technology/Technician.,47-2231;49-1011;49-9099,solar-installation,direct,solar-installation,,
 47.0704,Wind Energy System Installation and Repair Technology/Technician.,49-1011;49-9081,wind-turbine-technology,direct,,,
 47.0705,Hydroelectric Energy System Installation and Repair Technology/Technician.,49-1011;49-9041;49-9099,energy-systems;industrial-maintenance,partial,energy-systems,,hydro/geothermal plant specialty
 47.0706,Geothermal Energy System Installation and Repair Technology/Technician.,49-1011;49-9041;49-9099,energy-systems;industrial-maintenance,partial,energy-systems,,hydro/geothermal plant specialty

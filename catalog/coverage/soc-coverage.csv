@@ -629,7 +629,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 41-3041.00,Travel Agents,covered,tourism-recreation-and-sport-management;sales,direct,,,
 41-3091.00,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",covered,sales,direct,,,
 41-4011.00,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",covered,sales,direct,,,
-41-4011.07,Solar Sales Representatives and Assessors,planned,sales;electrical-trade,partial,solar-installation,,
+41-4011.07,Solar Sales Representatives and Assessors,covered,solar-installation;sales,direct,,,"site assessment and honest proposals at rungs 30, 70 and 80; selling as a career stays with sales"
 41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",covered,sales,direct,,,
 41-9011.00,Demonstrators and Product Promoters,covered,sales,direct,,,
 41-9012.00,Models,covered,stunt-and-circus-performance,direct,,,
@@ -709,7 +709,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 45-4023.00,Log Graders and Scalers,covered,forestry,direct,,,
 45-4029.00,"Logging Workers, All Other",covered,logging-and-forestry-operations;forestry,direct,,,
 47-1011.00,First-Line Supervisors of Construction Trades and Extraction Workers,covered,construction-management;carpentry;project-management,direct,,,
-47-1011.03,Solar Energy Installation Managers,planned,electrical-trade;project-management,partial,solar-installation,,
+47-1011.03,Solar Energy Installation Managers,covered,solar-installation;project-management,direct,,,leading a crew at rung 80 and projects at 90
 47-2011.00,Boilermakers,covered,boilermaking;welding,direct,,,
 47-2021.00,Brickmasons and Blockmasons,covered,masonry,direct,,,
 47-2022.00,Stonemasons,covered,masonry,direct,,,
@@ -734,13 +734,13 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 47-2142.00,Paperhangers,covered,painting-and-finishing,direct,,,
 47-2151.00,Pipelayers,covered,general-construction;plumbing,direct,,,
 47-2152.00,"Plumbers, Pipefitters, and Steamfitters",covered,plumbing,direct,,,
-47-2152.04,Solar Thermal Installers and Technicians,planned,plumbing,partial,solar-installation,,
+47-2152.04,Solar Thermal Installers and Technicians,covered,solar-installation;plumbing,direct,,,the solar heating path from rung 70
 47-2161.00,Plasterers and Stucco Masons,covered,drywall-and-plaster,direct,,,
 47-2171.00,Reinforcing Iron and Rebar Workers,covered,ironworking,direct,,,
 47-2181.00,Roofers,covered,roofing,direct,,,
 47-2211.00,Sheet Metal Workers,covered,sheet-metal,direct,,,
 47-2221.00,Structural Iron and Steel Workers,covered,ironworking;welding,direct,,,
-47-2231.00,Solar Photovoltaic Installers,planned,electrical-trade,partial,solar-installation,,
+47-2231.00,Solar Photovoltaic Installers,covered,solar-installation;electrical-trade,direct,,,first job at rung 50
 47-3011.00,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",covered,masonry,direct,,,
 47-3012.00,Helpers--Carpenters,covered,carpentry,direct,,,
 47-3013.00,Helpers--Electricians,covered,electrical-trade,direct,,,

@@ -1,0 +1,265 @@
+id: solar-installation
+name: Solar Installation
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: solar-installation
+summary: >
+  Putting the sun to work on real buildings and land: surveying a site,
+  designing, mounting, wiring, testing and servicing solar electric systems,
+  with battery storage and solar water heating beside them. The climb runs
+  from a first small circuit to a master who designs, builds and answers for
+  whole solar and storage projects and trains the next crews.
+why_it_matters: >
+  Solar arrays and batteries now sit on homes, schools and farms, and each
+  one has to hold in the wind, keep out the rain and stay safe for the
+  people who live under it. Software draws layouts, drones measure roofs and
+  machines set modules on large sites, so the people who climb are the ones
+  who can judge that work, solve what the drawing missed and lead a crew
+  home unhurt.
+who_masters:
+  summary: >
+    People who master solar installation tend to stop and check before they
+    act, because the array is live in daylight and the edge of the roof is
+    close. They usually follow a job through to the last label and test
+    record, notice the one connector that is not right, and stay with a fault
+    until the readings prove it is gone. The work is hands-on and orderly,
+    and it rewards a supportive employer and a growing freedom to decide.
+    These habits are built on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 0 the learner leaves panels and wires alone, at rung 45 covers the modules and opens the disconnect before touching a lead, and at rung 80 holds up a job when the anchors or the weather are not right.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner logs a small system for a whole week at rung 40, arrives ready every day at rung 50 and hands over a complete test record at rung 80.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner draws a plan to scale, at rung 50 finds the wrong clamps in a delivery, and at rung 70 catches what the design software missed on the real roof.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 20 the learner goes back out to find why one reading dipped, at rung 80 traces a fault that others left behind, and at rung 100 puts right systems they did not build.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 30 the learner tells a family that their roof is a poor place for solar, at rung 60 reports their own cracked module the same day, and at rung 90 turns down work the company cannot do well.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [47-2231.00, 47-2111.00]
+workforce_entry:
+  rung: 50
+  roles: [solar installation helper, solar installer trainee]
+  basis:
+    method: job-data
+    note: >-
+      O*NET puts solar photovoltaic installers in its lowest combined job
+      zone (1-2), where people are usually hired with a high school diploma and
+      little experience and learn the work on the job within a year. A new hire
+      is expected to know the order of a job, handle materials safely and do
+      exact work under an installer, which is what rung 50 completes. Federal
+      youth-labor rules bar minors from work on or about a roof, apart from
+      registered apprentices and student-learners, so this first job is mostly
+      held by adults or registered apprentices. Installing arrays as a trained
+      member of the crew is rung 60.
+    sources:
+      - title: Solar Photovoltaic Installers (47-2231.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/details/47-2231.00
+      - title: Occupations in roofing operations and on or about a roof (Order 16), 29 CFR 570.67
+        publisher: U.S. Department of Labor, via Cornell Legal Information Institute
+        url: https://www.law.cornell.edu/cfr/text/29/570.67
+scope: >
+  The trade of putting solar energy systems on roofs and on the ground and
+  keeping them working: site survey, shade and yield, layout and design,
+  racking and flashed mounts, module setting, array wiring, inverters,
+  grounding, battery storage, permits and inspection, testing, start-up,
+  monitoring, service and fault finding, and leading crews and projects.
+  Photovoltaic systems are the main line. From rung 70 one hands can-do names
+  two specialties, battery storage and solar water heating, and the mentor
+  checks the path practised; solar heating is here as far as the sources
+  carry it (a NABCEP certification, a part of California's solar contractor
+  examination and an O*NET occupation of its own).
+  Boundaries. Electrical Trade owns building wiring in general and the
+  journeyman and master electrician licenses; many places let only a licensed
+  electrician, or an apprentice under one, wire a solar system, and there the
+  learner climbs both ladders, with this one's rungs 60 and 70 worked under
+  that license. Energy Systems owns generation, storage and the grid as
+  engineering, plant operation and energy management, and large plants run as
+  plants. Roofing owns the roof itself: re-roofing, membranes and leak repair;
+  this ladder owns only the mounts it puts through a roof and the
+  waterproofing of them. Plumbing owns drinking-water piping, and a plumber's
+  license may be needed for the water side of solar heating. Electrical
+  Engineering owns the design of the electronics, Drone Operations flying,
+  Sales selling as a career, and Project Management and Construction
+  Management whole building projects. The skill ladder Solar Power Projects
+  covers the solar measurements and builds of rungs 0 to 20.
+  Safety. Heights and live direct current shape the rungs. Rungs 0 to 30 use
+  small panels and hand tools on the ground; rung 40 is a low practice roof
+  and a bench battery system; rung 45 is the Safety Gate for live arrays and
+  harnesses in a training lab; rung 50 is a first job that touches nothing
+  electrical; roofs and array wiring begin at 60 and energized testing at 70,
+  for qualified adults only. Nothing below rung 50 connects to an outlet or a
+  building. Federal youth-labor rules (Hazardous Occupations Order 16) bar
+  minors from work on or about a roof, apart from registered apprentices and
+  student-learners under the rule's conditions; the stricter of federal and
+  state rules always applies.
+  Placement. In licensed fields 100 is master-level practice and the base
+  license sits at about 70 to 80. A state license that covers solar work, such
+  as Oregon's limited renewable energy technician license after a board-approved
+  apprenticeship, sits at 70; NABCEP's board certifications, which ask for
+  decisions made on finished systems, at 80; a solar contractor license, such
+  as California's C-46 after four years at journey level (training can count
+  for up to three), at 90. No title of master solar installer was found, so
+  100 follows the German master examination in the electrical trade, energy
+  and building technology: a customer's project designed, costed, installed,
+  tested and documented, and faults put right in other systems. The U.S.
+  Department of Labor stated in 2023 that no solar-only occupation was
+  approved for registered apprenticeship nationwide; apprentices on solar
+  crews register as electricians or in another construction trade, and a
+  state may approve its own solar program, as Oregon does.
+  Beyond 100 (a note, not a rung): a professional engineer's license, leading
+  a national contractor or a utility-scale program, writing codes and product
+  standards, and running a training centre.
+rungs: [0, 10, 20, 30, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [solar-power-projects, basic-circuits, general-construction, electrical-trade]
+  feeds: [energy-systems, construction-management]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: OSHA 10-hour Construction card (Outreach Training Program)
+    issuer: Occupational Safety and Health Administration
+    rung: 50
+    note: NABCEP asks for this training from every candidate for its PV installation, installer and design certifications (handbook read). OSHA's own site refused automated access, so it is not linked here. The card alone opens no Safety Gate. Proposal until a maintainer confirms.
+  - credential: NABCEP Photovoltaic Associate or Solar Heating Associate
+    issuer: North American Board of Certified Energy Practitioners
+    rung: 60
+    url: https://www.nabcep.org/certifications/associate-program/
+    note: An examination after a course with a registered provider or six months of full-time work; NABCEP says it fits supervised work. It can be passed as early as rung 50. The same rung as on Energy Systems. Proposal until the issuer or a maintainer confirms.
+  - credential: NABCEP Operations and Maintenance Associate Technician (OMAT)
+    issuer: North American Board of Certified Energy Practitioners
+    rung: 60
+    url: https://www.nabcep.org/certifications/omat/
+    note: The entry credential on the service side; a course with a registered provider or six months with a solar company. Proposal until the issuer or a maintainer confirms.
+  - credential: "Solar Photovoltaics, Level 1: Solar Photovoltaic Systems Installer"
+    issuer: NCCER
+    rung: 60
+    url: https://www.nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
+    note: Its 40-hour introduction (second edition, 2023) fits rungs 40 to 50. Read in the 2024 catalog only. Proposal until the issuer or a maintainer confirms.
+  - credential: Limited renewable energy technician license (LRT)
+    issuer: State of Oregon, Building Codes Division (one state's example)
+    rung: 70
+    url: https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-918-282-0205
+    note: A board-approved apprenticeship with at least 4,000 hours on the job, 1,000 of them or more in photovoltaics, and 288 hours of class. Other states ask for a full electrician's license, a different solar license or none; IREC's database lists them. Proposal until a maintainer confirms.
+  - credential: PV Installer Specialist (PVIS) board certification
+    issuer: North American Board of Certified Energy Practitioners
+    rung: 70
+    url: https://www.nabcep.org/certifications/nabcep-board-certifications/
+    note: OSHA 10-hour training, 24 hours of advanced training, and installations worth six project credits with decisions of the learner's own (2024 handbook). Adults only. Proposal until the issuer or a maintainer confirms.
+  - credential: Solar PV installation and maintenance apprenticeship unit (AU0007)
+    issuer: Skills England (England)
+    rung: 70
+    url: https://skillsengland.education.gov.uk/apprenticeship-units/AU0007-v1-0
+    note: A short unit (at least 35 hours) for people who are already qualified electricians. It shows how England treats solar, as an addition to the electrical trade. Proposal until a UK reviewer confirms.
+  - credential: PV Installation Professional (PVIP) board certification
+    issuer: North American Board of Certified Energy Practitioners
+    rung: 80
+    url: https://www.nabcep.org/certifications/nabcep-board-certifications/
+    note: OSHA 10-hour training, 58 hours of advanced training, six project credits (three systems of ordinary size) in a decision-making role, and an examination (2024 handbook). Adults only. Proposal until the issuer or a maintainer confirms.
+  - credential: Energy Storage Installation Professional (ESIP) board certification
+    issuer: North American Board of Certified Energy Practitioners
+    rung: 80
+    url: https://www.nabcep.org/certifications/energy-storage-installation-professional-esip/
+    note: The storage path. OSHA 30-hour training, 58 hours of storage training and six project credits in a decision-making role. Proposal until the issuer or a maintainer confirms.
+  - credential: PV Design Specialist, PV Commissioning and Maintenance Specialist, or Solar Heating Installer board certification
+    issuer: North American Board of Certified Energy Practitioners
+    rung: 80
+    url: https://nabcep.org/wp-content/uploads/2024/11/Handbook-9-20-24.pdf
+    note: The design, service and solar heating sides. The September 2024 handbook lists all three. NABCEP's current web page describes the first two and the solar heating inspector, but not the solar heating installer, so check with NABCEP that it is still open. Proposal until the issuer or a maintainer confirms.
+  - credential: National finalist, Renewable Energy competition
+    issuer: WorldSkills UK
+    rung: 80
+    url: https://www.worldskillsuk.org/competitions/renewable-energy/
+    note: Eight finalists install, wire, test and design photovoltaic systems and service a turbine (2026 handbook). For skill only, not for leading a crew. Proposal until the issuer or a maintainer confirms.
+  - credential: Solar contractor license (C-46 Solar Contractor)
+    issuer: California Contractors State License Board (one state's example)
+    rung: 90
+    url: https://www.cslb.ca.gov/contractors/applicants/contractors_license/exam_application/experience_for_exam.aspx
+    note: Four years at journey level, as a foreman or as a contractor, with up to three years' credit for training; the solar examination covers planning, collectors, photovoltaics and storage, heating, service and safety. Other states differ. Proposal until a maintainer confirms.
+  - credential: Elektrotechnikermeister, energy and building technology (master electrician)
+    issuer: German chambers of crafts, under the 2024 master examination regulation
+    rung: 100
+    url: https://www.gesetze-im-internet.de/elektrotechmstrv_2024/BJNR03E0D0024.html
+    note: The model for rung 100, not a solar title; it covers making, storing and delivering electricity in buildings. Proposal until a German reviewer confirms.
+sources:
+  - title: Board Certification Handbook (September 2024)
+    publisher: North American Board of Certified Energy Practitioners
+    url: https://nabcep.org/wp-content/uploads/2024/11/Handbook-9-20-24.pdf
+    used_for: rungs 70 and 80 (what each board certification asks for); no wording reused
+  - title: NABCEP Board Certifications; Associate Program; OMAT; ESIP
+    publisher: North American Board of Certified Energy Practitioners
+    url: https://www.nabcep.org/certifications/nabcep-board-certifications/
+    used_for: rungs 60 to 80 (scope of each credential, checked 21 Dec 2026)
+  - title: Meisterprüfungsverordnung for the electrical trade (2024)
+    publisher: German Federal Ministry of Justice
+    url: https://www.gesetze-im-internet.de/elektrotechmstrv_2024/BJNR03E0D0024.html
+    used_for: defining rung 100 (a master project planned, costed, installed, tested and documented; faults found in other systems), read in German
+  - title: Experience requirements for the examination; C-46 classification; Solar (C-46) study guide
+    publisher: California Contractors State License Board
+    url: https://www.cslb.ca.gov/resources/studyguides/c46studyguide.pdf
+    used_for: rungs 80 and 90 (what a solar contractor must know and have done)
+  - title: Limited Renewable Energy Technician, Oregon Administrative Rule 918-282-0205
+    publisher: State of Oregon, via Cornell Legal Information Institute
+    url: https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-918-282-0205
+    used_for: rungs 60 and 70 (a state solar apprenticeship and license)
+  - title: Bulletin 2023-124, Apprenticeable Occupations for Registered Apprenticeships in the Solar Industry
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202023-124%20Apprenticeable%20Occupations%20for%20RAs%20in%20the%20Solar%20Industry.docx
+    used_for: scope and rung 60 (no solar-only occupation approved nationwide)
+  - title: Bulletin 2026-03, Revised Appendix A to the National Guidelines for IREC and SEIA
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202026-03%20Rev%20App%20A%20to%20NGS%20for%20IREC%20and%20SEIA.docx
+    used_for: scope (the solar industry's national guidelines train the Electrician occupation, RAPIDS 0159)
+  - title: "Solar Photovoltaic Installers (47-2231.00); Solar Energy Installation Managers (47-1011.03); Solar Thermal Installers and Technicians (47-2152.04)"
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/details/47-2231.00
+    used_for: rungs 50 to 90 and workforce_entry (tasks, job titles and job zones); no wording reused
+  - title: Solar PV installation and maintenance (AU0007)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeship-units/AU0007-v1-0
+    used_for: calibration of rung 70
+  - title: Renewable Energy technical handbook, 2026 cycle
+    publisher: WorldSkills UK
+    url: https://www.worldskillsuk.org/wp-content/uploads/2026/01/Renewable-Energy-Tech-Handbook-2026.pdf
+    used_for: rungs 70 and 80 (what finalists install, wire, test and design)
+  - title: NCCER Catalog (2024), Solar Photovoltaics
+    publisher: NCCER
+    url: https://www.nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
+    used_for: rungs 40 to 60 (school and first-level training)
+  - title: Guide to safe solar panel installation
+    publisher: SafeWork NSW (Australia)
+    url: https://www.safework.nsw.gov.au/__data/assets/pdf_file/0008/965861/Guide-to-solar-safe-installation.pdf
+    used_for: Safety Gates at rungs 45 to 80 (falls, live modules, attics, lifting, weather, asbestos)
+  - title: Fall protection (29 CFR 1926.501) and protection from electric circuits (29 CFR 1926.416)
+    publisher: Occupational Safety and Health Administration, via Cornell Legal Information Institute
+    url: https://www.law.cornell.edu/cfr/text/29/1926.501
+    used_for: Safety Gates at rungs 50 to 100
+  - title: Roofing operations and work on or about a roof (Order 16), 29 CFR 570.67
+    publisher: U.S. Department of Labor, via Cornell Legal Information Institute
+    url: https://www.law.cornell.edu/cfr/text/29/570.67
+    used_for: youth-labor limits at rungs 45 to 60
+  - title: Power saws and abrasive cutting discs (Order 14), 29 CFR 570.65; excavation (Order 17), 29 CFR 570.68
+    publisher: U.S. Department of Labor, via Cornell Legal Information Institute
+    url: https://www.law.cornell.edu/cfr/text/29/570.65
+    used_for: youth-labor limits in the Safety Gate at rung 50
+  - title: NFPA 70, NFPA 70E and NFPA 855
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70
+    used_for: the code, electrical safety and storage strands at rungs 60 to 100; cited by name only, not read, never quoted
+license: CC-BY-4.0
