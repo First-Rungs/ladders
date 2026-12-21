@@ -121,3 +121,4 @@ Jordan's answer on 6 Dec 2026 was "not now". Not raised in digests until he brin
   - /trademark/ ("Using the First Rungs name") is drafted on branch site/trademark (PR #928) and held unmerged by Independent Review, 11 Dec 2026 (docs/reviews/trademark.md): a public policy on using the name waits on this search and legal review, both parked. Not live. Nothing to do until you bring this item back.
 - GitHub repo description.
 - An optional First Rungs bot GitHub account.
+- **The expert review app** (added 21 Dec 2026): a mobile website where experts review their field one can-do at a time. Recorded in [docs/REVIEW-APP.md](../docs/REVIEW-APP.md) with the order of work and the open questions. Not started and not shown on the site. Nothing to do until you bring it back.
