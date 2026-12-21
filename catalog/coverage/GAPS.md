@@ -10,7 +10,7 @@ with a score under 6 may be better handled by widening a nearby ladder's scope; 
 
 | Rank | Ladder | Action | Score | O*NET occupations | ESCO occupations | Trades |
 |---:|---|---|---:|---:|---:|---:|
-| 1 | Food Processing (`food-processing`) | Write the catalogued ladder | 76 | 4 | 59 | 5 |
+| 1 | Food Processing (`food-processing`) | Write the catalogued ladder | 75 | 4 | 58 | 5 |
 | 2 | Esthetics and Nail Technology (`esthetics-and-nail-technology`) | Write the catalogued ladder | 28 | 4 | 6 | 6 |
 | 3 | Solar Installation (`solar-installation`) | Write the catalogued ladder | 20 | 4 | 2 | 3 |
 | 4 | Collision Repair (`collision-repair`) | Write the catalogued ladder | 18 | 1 | 1 | 8 |
@@ -22,10 +22,10 @@ with a score under 6 may be better handled by widening a nearby ladder's scope; 
 | 10 | Regulatory Affairs and Compliance (`regulatory-affairs-and-compliance`) | Write the catalogued ladder | 17 | 5 | 1 | 1 |
 | 11 | Editing and Publishing (`editing-and-publishing`) | Write the catalogued ladder | 16 | 2 | 9 | 1 |
 | 12 | Nuclear Engineering (`nuclear-engineering`) | Write the catalogued ladder | 16 | 3 | 4 | 2 |
-| 13 | Makeup and Costume (`makeup-and-costume`) | Write the catalogued ladder | 15 | 2 | 8 | 1 |
-| 14 | Upholstery (`upholstery`) | Write the catalogued ladder | 15 | 1 | 6 | 5 |
-| 15 | Genetics and Molecular Biology (`genetics-and-molecular-biology`) | Write the catalogued ladder | 14 | 4 | 2 | 0 |
-| 16 | Veterinary Nursing and Technology (`veterinary-technology`) | Write the catalogued ladder | 14 | 2 | 7 | 1 |
+| 13 | Veterinary Nursing and Technology (`veterinary-technology`) | Write the catalogued ladder | 16 | 2 | 9 | 1 |
+| 14 | Makeup and Costume (`makeup-and-costume`) | Write the catalogued ladder | 15 | 2 | 8 | 1 |
+| 15 | Upholstery (`upholstery`) | Write the catalogued ladder | 15 | 1 | 6 | 5 |
+| 16 | Genetics and Molecular Biology (`genetics-and-molecular-biology`) | Write the catalogued ladder | 14 | 4 | 2 | 0 |
 | 17 | Wind Turbine Technology (`wind-turbine-technology`) | Write the catalogued ladder | 14 | 2 | 2 | 4 |
 | 18 | Composites Fabrication (`composites-fabrication`) | Write the catalogued ladder | 12 | 1 | 4 | 5 |
 | 19 | Biomedical Engineering (`biomedical-engineering`) | Write the catalogued ladder | 11 | 2 | 5 | 0 |

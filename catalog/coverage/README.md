@@ -14,7 +14,7 @@ propose a correction by pull request with a one-line reason.
 | `soc-coverage.csv` | O*NET-SOC 30.0 occupation (includes every SOC 2018 detailed occupation) | 1,016 |
 | `esco-coverage.csv` | ESCO occupation (European Commission) | 3,043 |
 | `isco-coverage.csv` | ISCO-08 unit group, rolled up from its ESCO occupations | 436 |
-| `apprenticeship-coverage.csv` | U.S. Registered Apprenticeship occupation (RAPIDS code) | 1,524 |
+| `apprenticeship-coverage.csv` | U.S. Registered Apprenticeship occupation (RAPIDS code) | 1,500 |
 | `crafts-coverage.csv` | NCCER craft, Canadian Red Seal trade, SkillsUSA skilled and technical contest | 205 |
 | `trade-schools-coverage.csv` | Trade taught across large trade schools, Job Corps and the building-trades unions | 151 |
 | `gaps.csv` | Ladder to write, ranked | 40 |
@@ -33,8 +33,8 @@ Columns in the coverage files:
 | List | Careers | Covered by a live field ladder | Covered once a catalogued ladder is written | Needs a new field ladder |
 |---|---:|---:|---:|---:|
 | O*NET-SOC 30.0 | 1,016 | 947 (93%) | 63 (6%) | 6 (1%) |
-| ESCO | 3,043 | 2,850 (94%) | 191 (6%) | 2 (0%) |
-| Registered Apprenticeship | 1,524 | 1,460 (96%) | 64 (4%) | 0 (0%) |
+| ESCO | 3,043 | 2,849 (94%) | 192 (6%) | 2 (0%) |
+| Registered Apprenticeship | 1,500 | 1,436 (96%) | 64 (4%) | 0 (0%) |
 | NCCER, Red Seal, SkillsUSA | 205 | 195 (95%) | 10 (5%) | 0 (0%) |
 | Trade schools and building trades | 151 | 141 (93%) | 10 (7%) | 0 (0%) |
 
@@ -59,7 +59,9 @@ Specialists, Crossing Guards and Flaggers, Stone Cutters and Carvers, and Cleane
   additions (42 rows) are in, rows whose code is not on the 2020 list say so in `note`, and 12 occupations added after
   2020 are in with codes read from their bulletins. All 185 occupation bulletins since 2020 are
   listed in `apprenticeship-bulletins.csv`; 87 have a code (20 Dec 2026). `code_source` there says whether the code was
-  read in the bulletin itself or matched by title to a Labor Department list of approved occupations (30 Oct 2026).
+  read in the bulletin itself or matched by title to a Labor
+  Department list of approved occupations (30 Oct 2026). Those lists often drop the CB or HY ending, so list codes are
+  marked as not confirmed and are not used in `catalog.csv` or `apprenticeship-coverage.csv`.
 - **NCCER** craft curricula (NCCER catalog), **Red Seal** trades (red-seal.ca, 55 trades), **SkillsUSA
   Championships** skilled and technical contests. Titles only.
 - **Trade schools**: Job Corps training areas, North America's Building Trades Unions affiliates, Home Builders

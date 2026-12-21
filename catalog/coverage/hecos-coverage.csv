@@ -1,13 +1,13 @@
 hecos,title,ladders,match,live_ladder,new_ladder,note
 100005,clinical engineering,biomedical-engineering,direct,,,
 100033,metallurgy,materials-engineering,direct,materials-engineering,,
-100036,optometry,medicine,partial,medicine,optometry-and-vision-care,Best fit is new optometry and vision care ladder; neighbouring ladder covers part
-100037,orthoptics,medicine,partial,medicine,optometry-and-vision-care,Best fit is new optometry and vision care ladder; neighbouring ladder covers part
+100036,optometry,optometry-and-vision-care;medicine,direct,optometry-and-vision-care,,
+100037,orthoptics,optometry-and-vision-care;medicine,direct,optometry-and-vision-care,,
 100038,pathobiology,medical-laboratory-science;biology,partial,medical-laboratory-science,,
 100093,logistics,supply-chain-and-logistics,direct,supply-chain-and-logistics,,
 100095,sports coaching,coaching,direct,coaching,,
-100096,sports development,coaching,partial,coaching,tourism-recreation-and-sport-management,Best fit is new tourism recreation and sport management ladder; neighbouring ladder covers part
-100098,sports studies,coaching;fitness-and-strength,partial,coaching,tourism-recreation-and-sport-management,Best fit is new tourism recreation and sport management ladder; neighbouring ladder covers part
+100096,sports development,tourism-recreation-and-sport-management;coaching,direct,tourism-recreation-and-sport-management,,
+100098,sports studies,tourism-recreation-and-sport-management;coaching;fitness-and-strength,direct,tourism-recreation-and-sport-management,,
 100109,clothing production,tailoring-and-sewing;manufacturing-technology,partial,tailoring-and-sewing,,Industrial garment production
 100110,footwear production,leatherwork;manufacturing-technology,partial,leatherwork,,Industrial footwear production
 100114,aeronautical engineering,aerospace-engineering,direct,aerospace-engineering,,
@@ -20,7 +20,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100127,biomedical engineering,biomedical-engineering,direct,,,
 100128,dental technology,dentistry;biomedical-engineering,partial,dentistry,,Lab-side dental prosthetics
 100129,diagnostic imaging,medical-imaging,direct,medical-imaging,,
-100130,prosthetics and orthotics,biomedical-engineering;physical-therapy-and-rehabilitation,partial,physical-therapy-and-rehabilitation,prosthetics-and-orthotics,Best fit is new prosthetics and orthotics ladder; neighbouring ladder covers part
+100130,prosthetics and orthotics,prosthetics-and-orthotics;biomedical-engineering;physical-therapy-and-rehabilitation,direct,prosthetics-and-orthotics,,
 100131,radiology,medical-imaging,direct,medical-imaging,,
 100132,therapeutic imaging,medical-imaging,partial,medical-imaging,,Radiotherapy; imaging ladder covers part
 100134,biotechnology,genetics-and-molecular-biology;chemical-engineering,partial,,,Biotech spans biology and process engineering
@@ -52,13 +52,13 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100170,mechatronics and robotics,mechatronics;robotics,direct,mechatronics,,
 100172,nuclear engineering,nuclear-engineering,direct,,,
 100175,energy engineering,energy-systems;electrical-engineering,partial,energy-systems,,
-100176,gas engineering,energy-systems;chemical-engineering,partial,energy-systems,petroleum-engineering,Best fit is new petroleum engineering ladder; neighbouring ladder covers part
+100176,gas engineering,petroleum-engineering;energy-systems;chemical-engineering,direct,petroleum-engineering,,
 100177,microwave engineering,electrical-engineering;electronics,direct,electrical-engineering,,
-100178,petroleum engineering,energy-systems;chemical-engineering,partial,energy-systems,petroleum-engineering,Best fit is new petroleum engineering ladder; neighbouring ladder covers part
+100178,petroleum engineering,petroleum-engineering;energy-systems;chemical-engineering,direct,petroleum-engineering,,
 100180,environmental engineering,environmental-engineering,direct,,,
-100182,engineering design,mechanical-engineering;industrial-engineering,partial,mechanical-engineering,engineering-science,Best fit is new engineering science ladder; neighbouring ladder covers part
+100182,engineering design,engineering-science;mechanical-engineering;industrial-engineering,direct,engineering-science,,
 100183,fire safety engineering,occupational-safety;civil-engineering,partial,occupational-safety,,
-100184,general or integrated engineering,mechanical-engineering;industrial-engineering,partial,mechanical-engineering,engineering-science,Best fit is new engineering science ladder; neighbouring ladder covers part
+100184,general or integrated engineering,engineering-science;mechanical-engineering;industrial-engineering,direct,engineering-science,,
 100185,safety engineering,occupational-safety;industrial-engineering,partial,occupational-safety,,
 100186,emergency and disaster technologies,emergency-management;occupational-safety,partial,emergency-management,,
 100188,systems engineering,industrial-engineering,partial,industrial-engineering,,BROADEN: industrial-engineering to OR and systems
@@ -82,46 +82,46 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100219,surveying,surveying,direct,surveying,,
 100222,audio technology,audio-production;electronics,partial,audio-production,,
 100225,materials science,materials-engineering,direct,materials-engineering,,
-100229,aviation studies,aviation-piloting,partial,aviation-piloting,air-transport-operations,Best fit is new air transport operations ladder; neighbouring ladder covers part
+100229,aviation studies,air-transport-operations;aviation-piloting,direct,air-transport-operations,,
 100230,navigation,seamanship-and-boating;aviation-piloting,partial,seamanship-and-boating,,
-100233,acupuncture,medicine,partial,medicine,complementary-and-integrative-health,Best fit is new complementary and integrative health ladder; neighbouring ladder covers part
-100234,alternative medicines and therapies,medicine,partial,medicine,complementary-and-integrative-health,Best fit is new complementary and integrative health ladder; neighbouring ladder covers part
-100235,aromatherapy,cosmetology,partial,cosmetology,complementary-and-integrative-health,Best fit is new complementary and integrative health ladder; neighbouring ladder covers part
-100236,Chinese medical techniques,medicine,partial,medicine,complementary-and-integrative-health,Best fit is new complementary and integrative health ladder; neighbouring ladder covers part
-100237,herbal medicine,pharmacy,partial,pharmacy,complementary-and-integrative-health,Best fit is new complementary and integrative health ladder; neighbouring ladder covers part
-100239,reflexology,physical-therapy-and-rehabilitation,partial,physical-therapy-and-rehabilitation,complementary-and-integrative-health,Best fit is new complementary and integrative health ladder; neighbouring ladder covers part
-100241,chiropractic,physical-therapy-and-rehabilitation;medicine,partial,physical-therapy-and-rehabilitation,chiropractic-and-osteopathy,Best fit is new chiropractic and osteopathy ladder; neighbouring ladder covers part
-100242,complementary medicines and therapies,medicine,partial,medicine,complementary-and-integrative-health,Best fit is new complementary and integrative health ladder; neighbouring ladder covers part
-100243,osteopathy,physical-therapy-and-rehabilitation;medicine,partial,physical-therapy-and-rehabilitation,chiropractic-and-osteopathy,Best fit is new chiropractic and osteopathy ladder; neighbouring ladder covers part
+100233,acupuncture,complementary-and-integrative-health;medicine,direct,complementary-and-integrative-health,,
+100234,alternative medicines and therapies,complementary-and-integrative-health;medicine,direct,complementary-and-integrative-health,,
+100235,aromatherapy,complementary-and-integrative-health;cosmetology,direct,complementary-and-integrative-health,,
+100236,Chinese medical techniques,complementary-and-integrative-health;medicine,direct,complementary-and-integrative-health,,
+100237,herbal medicine,complementary-and-integrative-health;pharmacy,direct,complementary-and-integrative-health,,
+100239,reflexology,complementary-and-integrative-health;physical-therapy-and-rehabilitation,direct,complementary-and-integrative-health,,
+100241,chiropractic,chiropractic-and-osteopathy;physical-therapy-and-rehabilitation;medicine,direct,chiropractic-and-osteopathy,,
+100242,complementary medicines and therapies,complementary-and-integrative-health;medicine,direct,complementary-and-integrative-health,,
+100243,osteopathy,chiropractic-and-osteopathy;physical-therapy-and-rehabilitation;medicine,direct,chiropractic-and-osteopathy,,
 100246,health sciences,medicine;public-health,partial,medicine,,
 100247,nutrition,nutrition,direct,nutrition,,
 100248,occupational health,occupational-safety;public-health,partial,occupational-safety,,
 100249,occupational therapy,physical-therapy-and-rehabilitation,direct,physical-therapy-and-rehabilitation,,
-100250,pharmacology,pharmacy;chemistry,partial,pharmacy,physiology-and-pharmacology,Best fit is new physiology and pharmacology ladder; neighbouring ladder covers part
+100250,pharmacology,physiology-and-pharmacology;pharmacy;chemistry,direct,physiology-and-pharmacology,,
 100251,pharmacy,pharmacy,direct,pharmacy,,
 100252,physiotherapy,physical-therapy-and-rehabilitation,direct,physical-therapy-and-rehabilitation,,
-100253,podiatry,medicine;physical-therapy-and-rehabilitation,partial,medicine,podiatry,Best fit is new podiatry ladder; neighbouring ladder covers part
+100253,podiatry,podiatry;medicine;physical-therapy-and-rehabilitation,direct,podiatry,,
 100254,psychotherapy,counseling-and-social-work,direct,counseling-and-social-work,,
 100255,speech and language therapy,speech-language-pathology,direct,speech-language-pathology,,
 100257,audiology,speech-language-pathology,partial,speech-language-pathology,,BROADEN: speech-language-pathology to communication sciences and disorders incl. audiology
-100258,clinical physiology,medicine,partial,medicine,allied-health-technology,Best fit is new allied health technology ladder; neighbouring ladder covers part
+100258,clinical physiology,allied-health-technology;medicine,direct,allied-health-technology,,
 100259,genetics,genetics-and-molecular-biology,direct,,,
 100260,healthcare science,medical-laboratory-science;medicine,partial,medical-laboratory-science,,
 100261,ophthalmology,medicine,direct,medicine,,
-100262,physiology,biology;medicine,partial,biology,physiology-and-pharmacology,Best fit is new physiology and pharmacology ladder; neighbouring ladder covers part
-100264,anatomy,biology;medicine,partial,biology,physiology-and-pharmacology,Best fit is new physiology and pharmacology ladder; neighbouring ladder covers part
+100262,physiology,physiology-and-pharmacology;biology;medicine,direct,physiology-and-pharmacology,,
+100264,anatomy,physiology-and-pharmacology;biology;medicine,direct,physiology-and-pharmacology,,
 100265,biomedical sciences,medical-laboratory-science;biology,partial,medical-laboratory-science,,UK biomedical science lab degree
 100266,clinical dentistry,dentistry,direct,dentistry,,
 100267,clinical medicine,medicine,direct,medicine,,
 100268,dentistry,dentistry,direct,dentistry,,
 100270,medical sciences,medicine;biology,partial,medicine,,
 100271,medicine,medicine,direct,medicine,,
-100272,neuroscience,biology;psychology,partial,biology,neuroscience,Best fit is new neuroscience ladder; neighbouring ladder covers part
-100273,operating department practice,nursing,partial,nursing,allied-health-technology,Best fit is new allied health technology ladder; neighbouring ladder covers part
+100272,neuroscience,neuroscience;biology;psychology,direct,neuroscience,,
+100273,operating department practice,allied-health-technology;nursing,direct,allied-health-technology,,
 100274,pathology,medical-laboratory-science;medicine,partial,medical-laboratory-science,,
 100275,pre-clinical dentistry,dentistry,partial,dentistry,,Pre-professional code
 100276,pre-clinical medicine,medicine,partial,medicine,,Pre-professional code
-100277,toxicology,chemistry;pharmacy,partial,chemistry,physiology-and-pharmacology,Best fit is new physiology and pharmacology ladder; neighbouring ladder covers part
+100277,toxicology,physiology-and-pharmacology;chemistry;pharmacy,direct,physiology-and-pharmacology,,
 100279,adult nursing,nursing,direct,nursing,,
 100280,children's nursing,nursing,direct,nursing,,
 100281,community nursing,nursing,direct,nursing,,
@@ -131,7 +131,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100285,general practice nursing,nursing,direct,nursing,,
 100286,learning disabilities nursing,nursing,direct,nursing,,
 100287,mental health nursing,nursing,direct,nursing,,
-100288,midwifery,nursing,partial,nursing,midwifery,Best fit is new midwifery ladder; neighbouring ladder covers part
+100288,midwifery,midwifery;nursing,direct,midwifery,,
 100289,neonatal nursing,nursing,direct,nursing,,
 100290,nursing,nursing,direct,nursing,,
 100291,older people nursing,nursing,direct,nursing,,
@@ -154,15 +154,15 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100356,zoology,biology;ecology-and-wildlife-biology,direct,biology,,
 100358,applied computing,computer-science;software-development,partial,computer-science,,
 100359,artificial intelligence,artificial-intelligence,direct,artificial-intelligence,,
-100360,business computing,it-and-networking;software-development,partial,it-and-networking,information-systems,Best fit is new information systems ladder; neighbouring ladder covers part
-100361,business information systems,it-and-networking;management,partial,it-and-networking,information-systems,Best fit is new information systems ladder; neighbouring ladder covers part
-100362,business information technology,it-and-networking;management,partial,it-and-networking,information-systems,Best fit is new information systems ladder; neighbouring ladder covers part
+100360,business computing,information-systems;it-and-networking;software-development,direct,information-systems,,
+100361,business information systems,information-systems;it-and-networking;management,direct,information-systems,,
+100362,business information technology,information-systems;it-and-networking;management,direct,information-systems,,
 100363,computer animation and visual effects,animation;game-development,partial,animation,,
 100365,computer networks,it-and-networking,direct,it-and-networking,,
 100366,computer science,computer-science,direct,computer-science,,
 100367,computing and information technology,computer-science;it-and-networking,partial,computer-science,,
 100368,creative computing,computer-science;game-development,partial,computer-science,,
-100371,information systems,it-and-networking;computer-science,partial,it-and-networking,information-systems,Best fit is new information systems ladder; neighbouring ladder covers part
+100371,information systems,information-systems;it-and-networking;computer-science,direct,information-systems,,
 100372,information technology,it-and-networking,direct,it-and-networking,,
 100373,internet technologies,web-development;it-and-networking,direct,web-development,,
 100374,software engineering,software-development,direct,software-development,,
@@ -220,7 +220,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100527,food science,food-science,direct,food-science,,
 100529,horticulture,horticulture-and-gardening,direct,horticulture-and-gardening,,
 100531,veterinary medicine,veterinary-medicine,direct,veterinary-medicine,,
-100532,veterinary nursing,veterinary-medicine,partial,veterinary-medicine,veterinary-technology,Best fit is new veterinary technology ladder; neighbouring ladder covers part
+100532,veterinary nursing,veterinary-technology;veterinary-medicine,direct,veterinary-medicine,,
 100539,broadcast engineering,electrical-engineering;electronics,direct,electrical-engineering,,
 100540,cellular pathology,medical-laboratory-science,direct,medical-laboratory-science,,
 100544,marine engineering,marine-engineering,direct,marine-engineering,,
@@ -237,7 +237,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100566,quarrying,mining-engineering,direct,mining-engineering,,
 100568,ship design,marine-engineering,direct,marine-engineering,,
 100572,tissue engineering and regenerative medicine,biomedical-engineering,direct,,,
-100573,water quality control,environmental-science,partial,environmental-science,water-and-wastewater-treatment,Best fit is new water and wastewater treatment ladder; neighbouring ladder covers part
+100573,water quality control,water-and-wastewater-treatment;environmental-science,direct,water-and-wastewater-treatment,,
 100577,fluid mechanics,physics;mechanical-engineering,direct,physics,,
 100579,structural mechanics,civil-engineering,direct,civil-engineering,,
 100580,acoustics and vibration,physics,direct,physics,,
@@ -254,12 +254,12 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100747,medical nursing,nursing,direct,nursing,,
 100748,cardiology,medicine,direct,medicine,,
 100749,paramedic science,emergency-medical-services,direct,emergency-medical-services,,
-100750,physician associate studies,medicine,partial,medicine,physician-assistant,Best fit is new physician assistant ladder; neighbouring ladder covers part
+100750,physician associate studies,physician-assistant;medicine,direct,physician-assistant,,
 100751,information modelling,data-science;software-development,partial,data-science,,
-100753,systems analysis and design,software-development;it-and-networking,partial,software-development,information-systems,Best fit is new information systems ladder; neighbouring ladder covers part
+100753,systems analysis and design,information-systems;software-development;it-and-networking,direct,information-systems,,
 100754,databases,data-science;software-development,partial,data-science,,
 100755,data management,data-science;it-and-networking,partial,data-science,,
-100756,systems auditing,it-and-networking;accounting,partial,it-and-networking,information-systems,Best fit is new information systems ladder; neighbouring ladder covers part
+100756,systems auditing,information-systems;it-and-networking;accounting,direct,information-systems,,
 100757,intelligent systems,artificial-intelligence,direct,artificial-intelligence,,
 100821,requirements engineering,software-development,direct,software-development,,
 100822,cell biology,genetics-and-molecular-biology,direct,,,
@@ -296,7 +296,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100912,blood sciences,medical-laboratory-science,direct,medical-laboratory-science,,
 100932,plant biochemistry,botany-and-plant-science;genetics-and-molecular-biology,direct,botany-and-plant-science,,
 100936,animal health,animal-science;veterinary-medicine,partial,animal-science,,
-100937,animal physiology,animal-science;biology,partial,animal-science,physiology-and-pharmacology,Best fit is new physiology and pharmacology ladder; neighbouring ladder covers part
+100937,animal physiology,physiology-and-pharmacology;animal-science;biology,direct,physiology-and-pharmacology,,
 100938,veterinary pathology,veterinary-medicine,direct,veterinary-medicine,,
 100939,veterinary pharmacology,veterinary-medicine,direct,veterinary-medicine,,
 100940,animal nutrition,animal-science,direct,animal-science,,
@@ -316,11 +316,11 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100959,research methods in psychology,psychology,direct,psychology,,
 100960,object-oriented programming,software-development,direct,software-development,,
 100961,natural language processing,artificial-intelligence;linguistics,direct,artificial-intelligence,,
-100963,knowledge and information systems,data-science;it-and-networking,partial,data-science,information-systems,Best fit is new information systems ladder; neighbouring ladder covers part
+100963,knowledge and information systems,information-systems;data-science;it-and-networking,direct,information-systems,,
 100966,neural computing,artificial-intelligence,direct,artificial-intelligence,,
 100968,computer vision,artificial-intelligence,direct,artificial-intelligence,,
 100974,livestock,livestock-and-ranching,direct,livestock-and-ranching,,
-100976,aquaculture,livestock-and-ranching,partial,livestock-and-ranching,fisheries-and-aquaculture,Best fit is new fisheries and aquaculture ladder; neighbouring ladder covers part
+100976,aquaculture,fisheries-and-aquaculture;livestock-and-ranching,direct,fisheries-and-aquaculture,,
 100977,rural estate management,conservation-and-natural-resources;real-estate,partial,conservation-and-natural-resources,,
 100978,farm management,crop-farming;livestock-and-ranching,direct,crop-farming,,
 100979,game keeping management,conservation-and-natural-resources,partial,conservation-and-natural-resources,,
@@ -329,13 +329,13 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100990,land management for recreation,conservation-and-natural-resources;outdoor-leadership-and-guiding,partial,conservation-and-natural-resources,,
 100992,machine learning,machine-learning;artificial-intelligence,direct,machine-learning,,
 100993,cognitive psychology,psychology,direct,psychology,,
-100994,health informatics,public-health;data-science,partial,public-health,health-informatics,Best fit is new health informatics ladder; neighbouring ladder covers part
+100994,health informatics,health-informatics;public-health;data-science,direct,health-informatics,,
 100998,sustainable agriculture and landscape development,crop-farming;conservation-and-natural-resources,partial,crop-farming,,
 101001,international agriculture,crop-farming;livestock-and-ranching,direct,crop-farming,,
 101003,psychology of religion,psychology;philosophy-and-religious-studies,partial,psychology,,
 101004,organic farming,crop-farming;horticulture-and-gardening,direct,crop-farming,,
-101006,agricultural technology,crop-farming;mechanical-engineering,partial,crop-farming,agricultural-and-biosystems-engineering,Best fit is new agricultural and biosystems engineering ladder; neighbouring ladder covers part
-101010,agricultural machinery,mechanical-engineering,partial,mechanical-engineering,agricultural-and-biosystems-engineering,Best fit is new agricultural and biosystems engineering ladder; neighbouring ladder covers part
+101006,agricultural technology,agricultural-and-biosystems-engineering;crop-farming;mechanical-engineering,direct,agricultural-and-biosystems-engineering,,
+101010,agricultural machinery,agricultural-and-biosystems-engineering;mechanical-engineering,direct,agricultural-and-biosystems-engineering,,
 101013,timber engineering,civil-engineering;materials-engineering,partial,civil-engineering,,
 101014,community forestry,forestry,direct,forestry,,
 101017,food and beverage studies,food-science,partial,food-science,,
@@ -343,7 +343,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101019,computer games graphics,game-development;animation,partial,game-development,,
 101020,computer games programming,game-development;software-development,direct,game-development,,
 101021,baking technology management,baking-and-pastry;food-science,partial,baking-and-pastry,,
-101022,brewing,food-science,partial,food-science,fermentation-and-brewing,Best fit is new fermentation and brewing ladder; neighbouring ladder covers part
+101022,brewing,fermentation-and-brewing;food-science,direct,fermentation-and-brewing,,
 101024,agricultural chemistry,chemistry;crop-farming,partial,chemistry,,
 101025,agricultural botany,botany-and-plant-science,direct,botany-and-plant-science,,
 101027,numerical analysis,mathematics,direct,mathematics,,
@@ -366,7 +366,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101053,polymer chemistry,chemistry,direct,chemistry,,
 101054,oil and gas chemistry,chemical-engineering;chemistry,partial,chemistry,,
 101060,applied physics,physics,direct,physics,,
-101061,engineering physics,physics,partial,physics,engineering-science,Best fit is new engineering science ladder; neighbouring ladder covers part
+101061,engineering physics,engineering-science;physics,direct,engineering-science,,
 101068,atmospheric physics,meteorology;physics,direct,meteorology,,
 101071,computational physics,physics,direct,physics,,
 101074,radiation physics,physics;nuclear-engineering,partial,physics,,
@@ -383,7 +383,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101222,crime scene investigation,forensic-science,direct,forensic-science,,
 101223,condensed matter physics,physics,direct,physics,,
 101234,nanotechnology,materials-engineering;semiconductor-technology,partial,materials-engineering,,
-101241,music therapy,counseling-and-social-work;music-performance,partial,counseling-and-social-work,creative-arts-therapy,Best fit is new creative arts therapy ladder; neighbouring ladder covers part
+101241,music therapy,creative-arts-therapy;counseling-and-social-work;music-performance,direct,creative-arts-therapy,,
 101243,bioengineering,biomedical-engineering,direct,,,
 101267,computer games,game-development,direct,game-development,,
 101268,computer games design,game-development,direct,game-development,,
@@ -396,11 +396,11 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101317,environmental and public health,public-health;environmental-science,direct,public-health,,
 101318,biodiversity conservation,ecology-and-wildlife-biology;conservation-and-natural-resources,direct,ecology-and-wildlife-biology,,
 101319,exercise for health,fitness-and-strength;physical-therapy-and-rehabilitation,partial,fitness-and-strength,,
-101320,art psychotherapy,counseling-and-social-work;drawing-and-painting,partial,counseling-and-social-work,creative-arts-therapy,Best fit is new creative arts therapy ladder; neighbouring ladder covers part
+101320,art psychotherapy,creative-arts-therapy;counseling-and-social-work;drawing-and-painting,direct,creative-arts-therapy,,
 101324,orthopaedics,medicine,direct,medicine,,
 101325,paediatrics,medicine,direct,medicine,,
 101327,oncology,medicine,direct,medicine,,
-101329,dementia studies,medicine;nursing,partial,medicine,gerontology,Best fit is new gerontology ladder; neighbouring ladder covers part
+101329,dementia studies,gerontology;medicine;nursing,direct,gerontology,,
 101330,ultrasound,medical-imaging,direct,medical-imaging,,
 101331,gastroenterology,medicine,direct,medicine,,
 101332,drug and alcohol studies,public-health;counseling-and-social-work,partial,public-health,,
@@ -411,11 +411,11 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101337,endocrinology,medicine,direct,medicine,,
 101338,diabetes,medicine,direct,medicine,,
 101339,dermatology,medicine,direct,medicine,,
-101340,hypnotherapy,counseling-and-social-work,partial,counseling-and-social-work,complementary-and-integrative-health,Best fit is new complementary and integrative health ladder; neighbouring ladder covers part
+101340,hypnotherapy,complementary-and-integrative-health;counseling-and-social-work,direct,complementary-and-integrative-health,,
 101341,psychology of communication,psychology,direct,psychology,,
 101342,psychology of memory and learning,psychology,direct,psychology,,
 101343,transpersonal psychology,psychology,direct,psychology,,
-101344,psychobiology,psychology;biology,partial,psychology,neuroscience,Best fit is new neuroscience ladder; neighbouring ladder covers part
+101344,psychobiology,neuroscience;psychology;biology,direct,neuroscience,,
 101345,evolutionary psychology,psychology,direct,psychology,,
 101347,veterinary dentistry,veterinary-medicine,direct,veterinary-medicine,,
 101348,exotic plants and crops,horticulture-and-gardening;botany-and-plant-science,partial,horticulture-and-gardening,,
@@ -425,17 +425,17 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101356,paper technology,materials-engineering;chemical-engineering,partial,materials-engineering,,
 101363,psychology of music,psychology;music-performance,partial,psychology,,
 101373,hair and beauty sciences,cosmetology,direct,cosmetology,,
-101375,spa and water-based therapies,physical-therapy-and-rehabilitation,partial,physical-therapy-and-rehabilitation,complementary-and-integrative-health,Best fit is new complementary and integrative health ladder; neighbouring ladder covers part
+101375,spa and water-based therapies,complementary-and-integrative-health;physical-therapy-and-rehabilitation,direct,complementary-and-integrative-health,,
 101376,applied botany,botany-and-plant-science,direct,botany-and-plant-science,,
 101377,transcriptomics,genetics-and-molecular-biology;bioinformatics,direct,bioinformatics,,
 101378,genetic engineering,genetics-and-molecular-biology,direct,,,
 101379,sport technology,fitness-and-strength;biomedical-engineering,partial,fitness-and-strength,,
 101380,metabolic biochemistry,genetics-and-molecular-biology;chemistry,direct,chemistry,,
-101381,cognitive neuroscience,psychology;biology,partial,psychology,neuroscience,Best fit is new neuroscience ladder; neighbouring ladder covers part
-101382,affective neuroscience,psychology;biology,partial,psychology,neuroscience,Best fit is new neuroscience ladder; neighbouring ladder covers part
+101381,cognitive neuroscience,neuroscience;psychology;biology,direct,neuroscience,,
+101382,affective neuroscience,neuroscience;psychology;biology,direct,neuroscience,,
 101383,psychometrics,psychology;statistics,partial,psychology,,
 101384,pre-clinical veterinary medicine,veterinary-medicine,partial,veterinary-medicine,,Pre-professional code
-101385,agricultural irrigation and drainage,crop-farming;civil-engineering,partial,crop-farming,agricultural-and-biosystems-engineering,Best fit is new agricultural and biosystems engineering ladder; neighbouring ladder covers part
+101385,agricultural irrigation and drainage,agricultural-and-biosystems-engineering;crop-farming;civil-engineering,direct,agricultural-and-biosystems-engineering,,
 101387,meat science,food-science;butchery,partial,food-science,,
 101388,cereal science,food-science,partial,food-science,,
 101389,organometallic chemistry,chemistry,direct,chemistry,,
@@ -448,13 +448,13 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101400,parallel computing,computer-science,direct,computer-science,,
 101457,community ecology,ecology-and-wildlife-biology,direct,ecology-and-wildlife-biology,,
 101458,population ecology,ecology-and-wildlife-biology,direct,ecology-and-wildlife-biology,,
-101459,ecotoxicology,environmental-science;chemistry,partial,environmental-science,physiology-and-pharmacology,Best fit is new physiology and pharmacology ladder; neighbouring ladder covers part
+101459,ecotoxicology,physiology-and-pharmacology;environmental-science;chemistry,direct,physiology-and-pharmacology,,
 101460,plant physiology,botany-and-plant-science,direct,botany-and-plant-science,,
 101461,veterinary biochemistry,genetics-and-molecular-biology;veterinary-medicine,partial,veterinary-medicine,,
 101462,quantitative psychology,psychology,direct,psychology,,
 101463,qualitative psychology,psychology,direct,psychology,,
-101464,psychopharmacology,psychology;pharmacy,partial,psychology,physiology-and-pharmacology,Best fit is new physiology and pharmacology ladder; neighbouring ladder covers part
-101511,ophthalmic dispensing,medicine,partial,medicine,optometry-and-vision-care,Best fit is new optometry and vision care ladder; neighbouring ladder covers part
+101464,psychopharmacology,physiology-and-pharmacology;psychology;pharmacy,direct,physiology-and-pharmacology,,
+101511,ophthalmic dispensing,optometry-and-vision-care;medicine,direct,optometry-and-vision-care,,
 100003,ceramics,ceramics;wheel-throwing,direct,ceramics,,
 100035,musical theatre,theater-acting;voice-singing;musical-theater,direct,theater-acting,,
 100046,creative writing,creative-writing,direct,creative-writing,,
@@ -492,10 +492,10 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100090,public administration,public-administration;civics-and-government,direct,public-administration,,
 100091,public services,public-administration;civics-and-government,direct,public-administration,,
 100092,retail management,retail-and-customer-service;management,direct,retail-and-customer-service,,
-100097,sports management,management;coaching,partial,management,tourism-recreation-and-sport-management,sport management
-100100,tourism management,hospitality-management;event-planning,partial,hospitality-management,tourism-recreation-and-sport-management,tourism management
-100101,travel and tourism,hospitality-management;event-planning,partial,hospitality-management,tourism-recreation-and-sport-management,tourism
-100102,travel management,hospitality-management;event-planning,partial,hospitality-management,tourism-recreation-and-sport-management,travel management
+100097,sports management,tourism-recreation-and-sport-management;management;coaching,direct,tourism-recreation-and-sport-management,,
+100100,tourism management,tourism-recreation-and-sport-management;hospitality-management;event-planning,direct,tourism-recreation-and-sport-management,,
+100101,travel and tourism,tourism-recreation-and-sport-management;hospitality-management;event-planning,direct,tourism-recreation-and-sport-management,,
+100102,travel management,tourism-recreation-and-sport-management;hospitality-management;event-planning,direct,tourism-recreation-and-sport-management,,
 100104,accountancy,accounting,direct,accounting,,
 100105,accounting,accounting,direct,accounting,,
 100106,actuarial science,actuarial-science,direct,,,
@@ -507,10 +507,10 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100149,construction,construction-management,direct,construction-management,,
 100150,construction and the built environment,construction-management,direct,construction-management,,
 100151,construction management,construction-management;project-management,direct,construction-management,,
-100196,housing,real-estate;civil-engineering,partial,real-estate,urban-and-regional-planning,housing policy/planning
-100197,planning,geography;civil-engineering,partial,geography,urban-and-regional-planning,spatial planning discipline
-100198,transport planning,civil-engineering;geography,partial,civil-engineering,urban-and-regional-planning,transport planning
-100199,urban and regional planning,geography;civil-engineering,partial,geography,urban-and-regional-planning,spatial planning discipline
+100196,housing,urban-and-regional-planning;real-estate;civil-engineering,direct,urban-and-regional-planning,,
+100197,planning,urban-and-regional-planning;geography;civil-engineering,direct,urban-and-regional-planning,,
+100198,transport planning,urban-and-regional-planning;civil-engineering;geography,direct,urban-and-regional-planning,,
+100199,urban and regional planning,urban-and-regional-planning;geography;civil-engineering,direct,urban-and-regional-planning,,
 100216,building surveying,real-estate;construction-management;surveying,partial,real-estate,,property/surveying
 100217,quantity surveying,real-estate;construction-management;surveying,partial,real-estate,,property/surveying
 100218,real estate,real-estate;construction-management;surveying,partial,real-estate,,property/surveying
@@ -599,13 +599,13 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100476,health and social care,counseling-and-social-work;nonprofit-and-community-service,direct,counseling-and-social-work,,
 100478,human geography,geography,direct,geography,,
 100482,business law,law,direct,law,,
-100483,criminal justice,law-enforcement;law,partial,law-enforcement,criminal-justice-and-corrections,criminal justice
-100484,criminology,sociology-and-anthropology;law-enforcement,partial,sociology-and-anthropology,criminal-justice-and-corrections,criminology
+100483,criminal justice,criminal-justice-and-corrections;law-enforcement;law,direct,criminal-justice-and-corrections,,
+100484,criminology,criminal-justice-and-corrections;sociology-and-anthropology;law-enforcement,direct,criminal-justice-and-corrections,,
 100485,law,law,direct,law,,
-100486,policing,law-enforcement,partial,law-enforcement,criminal-justice-and-corrections,policing
+100486,policing,criminal-justice-and-corrections;law-enforcement,direct,criminal-justice-and-corrections,,
 100488,international development,civics-and-government;economics;nonprofit-and-community-service,partial,civics-and-government,,
-100489,international politics,civics-and-government;history,partial,civics-and-government,international-relations,international politics
-100490,international relations,civics-and-government;economics,partial,civics-and-government,international-relations,international relations
+100489,international politics,international-relations;civics-and-government;history,direct,international-relations,,
+100490,international relations,international-relations;civics-and-government;economics,direct,international-relations,,
 100491,politics,civics-and-government;public-administration,partial,civics-and-government,,"BROADEN: civics-and-government to political science, theory and policy research"
 100501,social care,counseling-and-social-work;nonprofit-and-community-service,direct,counseling-and-social-work,,
 100502,social policy,public-administration;sociology-and-anthropology,partial,public-administration,,
@@ -627,8 +627,8 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100589,painting,drawing-and-painting,direct,drawing-and-painting,,
 100590,garden design,landscape-architecture;horticulture-and-gardening,direct,horticulture-and-gardening,,
 100592,sculpture,sculpture,direct,sculpture,,
-100593,rural planning,geography;conservation-and-natural-resources,partial,geography,urban-and-regional-planning,rural planning
-100594,urban studies,geography;sociology-and-anthropology,partial,geography,urban-and-regional-planning,urban studies
+100593,rural planning,urban-and-regional-planning;geography;conservation-and-natural-resources,direct,urban-and-regional-planning,,
+100594,urban studies,urban-and-regional-planning;geography;sociology-and-anthropology,direct,urban-and-regional-planning,,
 100595,printmaking,drawing-and-painting;illustration,direct,drawing-and-painting,,
 100597,applied economics,economics,direct,economics,,
 100599,fine art conservation,historic-preservation;museum-curation;heritage-crafts,direct,museum-curation,,
@@ -639,8 +639,8 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100609,democracy,civics-and-government;public-administration,partial,civics-and-government,,"BROADEN: civics-and-government to political science, theory and policy research"
 100610,UK government/parliamentary studies,civics-and-government;public-administration,partial,civics-and-government,,"BROADEN: civics-and-government to political science, theory and policy research"
 100612,European Union politics,civics-and-government;public-administration,partial,civics-and-government,,"BROADEN: civics-and-government to political science, theory and policy research"
-100616,strategic studies,military-service;civics-and-government,partial,military-service,international-relations,strategic studies
-100617,war and peace studies,civics-and-government;mediation,partial,civics-and-government,international-relations,war and peace studies
+100616,strategic studies,international-relations;military-service;civics-and-government,direct,international-relations,,
+100617,war and peace studies,international-relations;civics-and-government;mediation,direct,international-relations,,
 100618,comparative politics,civics-and-government;public-administration,partial,civics-and-government,,"BROADEN: civics-and-government to political science, theory and policy research"
 100619,applied sociology,sociology-and-anthropology,direct,sociology-and-anthropology,,
 100621,gender studies,sociology-and-anthropology;cultural-studies,partial,sociology-and-anthropology,,gender studies
@@ -660,7 +660,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100637,musicianship and performance studies,music-performance,direct,music-performance,,
 100639,instrumental or vocal performance,music-performance;voice-singing,direct,music-performance,,
 100642,music education and teaching,teaching;music-performance,partial,teaching,,
-100643,music and arts management,music-performance;management,partial,music-performance,arts-and-entertainment-management,music and arts management
+100643,music and arts management,arts-and-entertainment-management;music-performance;management,direct,arts-and-entertainment-management,,
 100644,music marketing,marketing;music-performance,partial,marketing,,
 100645,international social policy,public-administration;sociology-and-anthropology,partial,public-administration,,
 100647,public policy,civics-and-government;public-administration,partial,civics-and-government,,"BROADEN: civics-and-government to political science, theory and policy research"
@@ -668,20 +668,20 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100649,welfare policy,public-administration;counseling-and-social-work,partial,public-administration,,
 100650,conducting,music-performance;music-composition,partial,music-performance,,
 100651,education policy,public-administration;teaching,partial,public-administration,,
-100652,security policy,public-administration;civics-and-government,partial,public-administration,international-relations,security policy
+100652,security policy,international-relations;public-administration;civics-and-government,direct,international-relations,,
 100653,health and welfare,public-health;counseling-and-social-work,partial,public-health,,generalist health/social care
 100654,child care,early-childhood-and-childcare,direct,early-childhood-and-childcare,,
 100655,community work,counseling-and-social-work;nonprofit-and-community-service,direct,counseling-and-social-work,,
 100656,jazz performance,music-performance,direct,music-performance,,
 100657,popular music performance,music-performance;voice-singing,direct,music-performance,,
 100658,careers guidance,counseling-and-social-work;teaching,partial,counseling-and-social-work,,
-100659,community justice,counseling-and-social-work;law-enforcement,partial,counseling-and-social-work,criminal-justice-and-corrections,community justice
+100659,community justice,criminal-justice-and-corrections;counseling-and-social-work;law-enforcement,direct,criminal-justice-and-corrections,,
 100661,historical performance practice,music-performance;music-composition;music-reading,partial,music-performance,,music scholarship
-100662,probation/after-care,counseling-and-social-work,partial,counseling-and-social-work,criminal-justice-and-corrections,probation and after-care
+100662,probation/after-care,criminal-justice-and-corrections;counseling-and-social-work,direct,criminal-justice-and-corrections,,
 100663,physical and biological anthropology,sociology-and-anthropology;biology,partial,sociology-and-anthropology,,biological anthropology
 100664,history of music,music-performance;history,partial,music-performance,,
 100665,economic geography,geography,direct,geography,,
-100666,urban geography,geography;sociology-and-anthropology,partial,geography,urban-and-regional-planning,urban geography
+100666,urban geography,urban-and-regional-planning;geography;sociology-and-anthropology,direct,urban-and-regional-planning,,
 100667,musicology,music-performance;history,partial,music-performance,,
 100668,political geography,geography,direct,geography,,
 100669,transport geography,geography;supply-chain-and-logistics,partial,geography,,
@@ -772,12 +772,12 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100807,heritage management,historic-preservation;museum-curation;management,direct,museum-curation,,
 100808,European business studies,management;marketing,direct,management,,
 100810,strategic management,management;leadership,direct,management,,
-100811,creative management,management;leadership,partial,management,arts-and-entertainment-management,creative industries management
+100811,creative management,arts-and-entertainment-management;management;leadership,direct,arts-and-entertainment-management,,
 100812,project management,project-management,direct,project-management,,
 100813,change management,management;leadership,direct,management,,
 100814,organisational development,management;leadership,direct,management,,
 100815,institutional management,management;leadership,direct,management,,
-100817,management and organisation of education,teaching;management,partial,teaching,education-administration,
+100817,management and organisation of education,education-administration;teaching;management,direct,education-administration,,
 100819,land management,conservation-and-natural-resources;real-estate,partial,conservation-and-natural-resources,,land management
 100820,property management,real-estate;management,direct,real-estate,,
 100823,emergency and disaster management,emergency-management,direct,emergency-management,,
@@ -809,15 +809,15 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100867,electronic music,audio-production;music-composition,direct,audio-production,,
 100868,office administration,office-administration,direct,office-administration,,
 100870,jazz composition,music-composition,direct,music-composition,,
-100875,tourism,hospitality-management;event-planning,partial,hospitality-management,tourism-recreation-and-sport-management,tourism
+100875,tourism,tourism-recreation-and-sport-management;hospitality-management;event-planning,direct,tourism-recreation-and-sport-management,,
 100885,ballet,dance;ballet,direct,dance,,
 100886,contemporary dance,dance,direct,dance,,
 100887,moving image techniques,filmmaking;animation,partial,filmmaking,,
 100888,film directing,filmmaking,direct,filmmaking,,
 100890,film and sound recording,audio-production;filmmaking,direct,audio-production,,
 100891,hospitality,hospitality-management;culinary-arts,direct,hospitality-management,,
-100893,recreation and leisure studies,hospitality-management;event-planning,partial,hospitality-management,tourism-recreation-and-sport-management,recreation and leisure management
-100894,spa management,hospitality-management;cosmetology,partial,hospitality-management,tourism-recreation-and-sport-management,spa and leisure management
+100893,recreation and leisure studies,tourism-recreation-and-sport-management;hospitality-management;event-planning,direct,tourism-recreation-and-sport-management,,
+100894,spa management,tourism-recreation-and-sport-management;hospitality-management;cosmetology,direct,tourism-recreation-and-sport-management,,
 100895,crafts,heritage-crafts,direct,heritage-crafts,,
 100896,salon management,management;cosmetology,partial,management,,salon management
 100913,librarianship,library-science;archives-and-records,direct,library-science,,
@@ -849,7 +849,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101058,mapping science,gis-and-mapping,direct,,,
 101064,geomorphology,earth-science-and-geology;geography,direct,earth-science-and-geology,,
 101065,maritime geography,geography;oceanography,partial,geography,,
-101067,soil science,earth-science-and-geology;crop-farming,partial,earth-science-and-geology,soil-science,soil science; earth science touches soil only
+101067,soil science,soil-science;earth-science-and-geology;crop-farming,direct,soil-science,,
 101070,climate change,environmental-science;meteorology,direct,environmental-science,,
 101072,pollution control,environmental-science;environmental-engineering,direct,environmental-science,,
 101073,hydrography,gis-and-mapping;surveying,partial,surveying,,
@@ -859,9 +859,9 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101082,geological hazards,earth-science-and-geology,direct,earth-science-and-geology,,
 101083,geochemistry,earth-science-and-geology;chemistry,direct,earth-science-and-geology,,
 101084,exploration geophysics,earth-science-and-geology;physics,direct,earth-science-and-geology,,
-101085,specialist teaching,teaching,partial,teaching,special-education,specialist teaching
+101085,specialist teaching,special-education;teaching,direct,special-education,,
 101086,geological oceanography,oceanography;earth-science-and-geology,direct,earth-science-and-geology,,
-101087,special needs teaching,teaching,partial,teaching,special-education,special needs teaching
+101087,special needs teaching,special-education;teaching,direct,special-education,,
 101088,research and study skills in education,teaching;research-and-citation,partial,teaching,,
 101089,hydrogeology,earth-science-and-geology,direct,earth-science-and-geology,,
 101090,study skills,research-and-citation;time-management,partial,research-and-citation,,study skills
@@ -968,7 +968,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101277,work-based learning,leadership;time-management,partial,leadership,,personal/professional development
 101278,employability skills (personal learning),leadership;time-management,partial,leadership,,personal/professional development
 101279,advice and guidance (personal learning),counseling-and-social-work;teaching,partial,counseling-and-social-work,,
-101288,international studies,civics-and-government;cultural-studies,partial,civics-and-government,international-relations,international studies
+101288,international studies,international-relations;civics-and-government;cultural-studies,direct,international-relations,,
 101307,applied social science,sociology-and-anthropology,direct,sociology-and-anthropology,,
 101308,facilities management,management;construction-management,partial,management,,facilities management
 101311,Hungarian studies,cultural-studies;history,partial,history,world-languages,Hungarian studies
@@ -977,7 +977,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101316,interior design and architecture,interior-design;architecture,direct,interior-design,,
 101322,mentorship,teaching,partial,teaching,,
 101323,dispute resolution,mediation;law,direct,law,,
-101326,gerontology,counseling-and-social-work;nursing,partial,counseling-and-social-work,gerontology,gerontology
+101326,gerontology,gerontology;counseling-and-social-work;nursing,direct,gerontology,,
 101351,atmosphere-ocean interactions,meteorology;oceanography,direct,meteorology,,
 101352,biogeography,geography;ecology-and-wildlife-biology,direct,geography,,
 101357,nationalism,civics-and-government;history,partial,civics-and-government,,"BROADEN: civics-and-government to political science, theory and policy research"
@@ -998,7 +998,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101402,macroeconomics,economics,direct,economics,,
 101403,feminism,sociology-and-anthropology;civics-and-government,partial,sociology-and-anthropology,,"BROADEN: civics-and-government to political science, theory and policy research"
 101404,anarchism,civics-and-government;philosophy-and-religious-studies,partial,civics-and-government,,"BROADEN: civics-and-government to political science, theory and policy research"
-101405,victimology,sociology-and-anthropology;counseling-and-social-work,partial,sociology-and-anthropology,criminal-justice-and-corrections,victimology
+101405,victimology,criminal-justice-and-corrections;sociology-and-anthropology;counseling-and-social-work,direct,criminal-justice-and-corrections,,
 101406,transport policy,public-administration;supply-chain-and-logistics,partial,public-administration,,
 101407,agricultural geography,geography;crop-farming,direct,geography,,
 101408,human demography,sociology-and-anthropology;geography,partial,sociology-and-anthropology,,BROADEN: sociology-and-anthropology to demography and population studies

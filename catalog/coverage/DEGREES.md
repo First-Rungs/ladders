@@ -39,12 +39,12 @@ Counts refreshed 20 Dec 2026, after the live-ladder column was recomputed (the f
 
 | List | Programs | Direct | Partial | None | Reserved codes | A live ladder today |
 |---|---|---|---|---|---|---|
-| CIP 2020 | 2,325 | 1,135 | 1,156 | 4 | 30 | 2,263 |
-| HECoS | 1,092 | 692 | 400 | 0 | 0 | 1,035 |
-| ISCED-F 2013 | 91 | 62 | 29 | 0 | 0 | 89 |
+| CIP 2020 | 2,325 | 1,320 | 975 | 0 | 30 | 2,268 |
+| HECoS | 1,092 | 782 | 310 | 0 | 0 | 1,035 |
+| ISCED-F 2013 | 91 | 72 | 19 | 0 | 0 | 89 |
 
-- Of the 2,295 real CIP programs, 2,291 already map to at least one catalogued ladder. The four that do not are funeral service and mortuary science (12.03).
-- 28 CIP programs are covered only by planned ladders (365 on 6 Dec 2026).
+- All 2,295 real CIP programs map to at least one catalogued ladder.
+- 27 CIP programs are covered only by planned ladders (365 on 6 Dec 2026).
 - Partial rows are honest coverage, but 58 CIP programs, 61 HECoS subjects and 1 ISCED-F field point to a proposed new ladder that is not yet in the catalog and would cover them fully.
 
 ## What to do, in order
