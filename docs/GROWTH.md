@@ -71,7 +71,7 @@ One newsletter carries the weekly rhythm: new ladders, ladders newly Expert revi
 
 ### 6. Field of the week (home page, /field-of-the-week/)
 
-**Built.** Redesigned 7 Dec 2026 (Jordan):
+**Built, now hidden.** Redesigned 7 Dec 2026 (Jordan). Hidden from the site 21 Dec 2026 (Jordan): `FOW_SHOWN` in site/field-of-week.mjs is false, so there is no home section and no /field-of-the-week/ page. Set it to true to bring them back; the CSV and code are kept.
 
 - **Announcement bar.** Removed 21 Dec 2026 (Jordan): the site no longer shows a bar under the header asking for experts. The home section and /field-of-the-week/ below carry the asks.
 - **Home page.** A short "Field of the week" section: a scrollable row of every week so far, newest first, each with its week and the field's ladder card. A check badge marks a field whose ladder now has a Ladder Maintainer; the others carry "Seeking a maintainer". The status is read from the ladder's `maintainers`, never typed in.

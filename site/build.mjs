@@ -2,7 +2,7 @@
 // Usage: node site/build.mjs  → writes site/dist/
 // Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
 import { ladderNeeds, needsTable, needsFilters, NEEDS_JS, NEEDS_PAGE_SIZE } from './needs-contributors.mjs';
-import { readFow, fowSection, fowWeeks, fowHomeSection, fowRow, FOW_JS, FOW_PATH } from './field-of-week.mjs';
+import { readFow, fowSection, fowWeeks, fowHomeSection, fowRow, FOW_JS, FOW_PATH, FOW_SHOWN } from './field-of-week.mjs';
 import { hasMaintainer } from './needs-contributors.mjs';
 import { careerProfiles } from './careers.mjs';
 import { creditSection, CREDIT_LINE, MAINTAIN_CREDIT } from './credit.mjs';
@@ -282,6 +282,7 @@ const byId = Object.fromEntries(ladders.map((l) => [l.id, l]));
 const FOW = (() => {
   const f = path.join(root, 'catalog', 'field-of-week.csv');
   const today = process.env.FR_TODAY || new Date().toISOString().slice(0, 10);
+  if (!FOW_SHOWN) return { today, weeks: [], cur: null };
   const rows = fs.existsSync(f) ? readFow(fs.readFileSync(f, 'utf8')) : [];
   const weeks = fowWeeks(rows, today).filter((r) => byId[r.ladder_id]).map((entry) => ({ entry, ladder: byId[entry.ladder_id], found: hasMaintainer(byId[entry.ladder_id]) }));
   const cur = weeks[0] || null;

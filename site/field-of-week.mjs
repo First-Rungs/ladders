@@ -79,6 +79,9 @@ export function fowSection({ entry, ladder, skills = [], careers = [], need = nu
 // week so far (newest first), and /field-of-the-week/ with this week's full feature, the same row, and an anchor per week.
 // A week's status comes from the repo's maintainer data: its ladder's `maintainers` (site/needs-contributors.mjs).
 export const FOW_PATH = '/field-of-the-week/';
+// Paused (Jordan, 21 Dec 2026): while false, the site shows no Field of the week anywhere (no home section, no
+// /field-of-the-week/ page). The CSV and the code stay, so setting this back to true brings it back.
+export const FOW_SHOWN = false;
 
 // Every week that has started by `today`, newest first (the row's order).
 export function fowWeeks(rows, today) {
