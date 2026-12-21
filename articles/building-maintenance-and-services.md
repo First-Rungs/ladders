@@ -20,7 +20,7 @@ numbers_as_of: December 2026
 
 ![Number of U.S. jobs in 2025 for five building service jobs, from 2,432,600 janitors and cleaners to 165,900 facilities managers](data/building-maintenance-and-services/jobs.svg)
 
-*Number of jobs, 2025. Data: [jobs.csv](https://github.com/First-Rungs/ladders/blob/main/articles/data/building-maintenance-and-services/jobs.csv). Source: [BLS Employment Projections, Table 1.2](https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm).*
+*Jobs in 2025, in thousands, rounded. Data: [jobs.csv](https://github.com/First-Rungs/ladders/blob/main/articles/data/building-maintenance-and-services/jobs.csv). Source: [BLS Employment Projections, Table 1.2](https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm).*
 
 There were about 23 cleaning jobs (janitors, maids and housekeepers) for each facilities manager job in 2025, worked out from the same table.
 
