@@ -14,10 +14,10 @@ propose a correction by pull request with a one-line reason.
 | `soc-coverage.csv` | O*NET-SOC 30.0 occupation (includes every SOC 2018 detailed occupation) | 1,016 |
 | `esco-coverage.csv` | ESCO occupation (European Commission) | 3,043 |
 | `isco-coverage.csv` | ISCO-08 unit group, rolled up from its ESCO occupations | 436 |
-| `apprenticeship-coverage.csv` | U.S. Registered Apprenticeship occupation (RAPIDS code) | 1,481 |
+| `apprenticeship-coverage.csv` | U.S. Registered Apprenticeship occupation (RAPIDS code) | 1,500 |
 | `crafts-coverage.csv` | NCCER craft, Canadian Red Seal trade, SkillsUSA skilled and technical contest | 205 |
 | `trade-schools-coverage.csv` | Trade taught across large trade schools, Job Corps and the building-trades unions | 151 |
-| `gaps.csv` | Ladder to write, ranked | 166 |
+| `gaps.csv` | Ladder to write, ranked | 40 |
 
 Columns in the coverage files:
 
@@ -32,14 +32,15 @@ Columns in the coverage files:
 
 | List | Careers | Covered by a live field ladder | Covered once a catalogued ladder is written | Needs a new field ladder |
 |---|---:|---:|---:|---:|
-| O*NET-SOC 30.0 | 1,016 | 849 (84%) | 146 (14%) | 21 (2%) |
-| ESCO | 3,043 | 2,525 (83%) | 440 (14%) | 78 (3%) |
-| Registered Apprenticeship | 1,481 | 1,327 (90%) | 143 (10%) | 11 (1%) |
-| NCCER, Red Seal, SkillsUSA | 205 | 186 (91%) | 19 (9%) | 0 (0%) |
-| Trade schools and building trades | 151 | 131 (87%) | 19 (13%) | 1 (1%) |
+| O*NET-SOC 30.0 | 1,016 | 947 (93%) | 63 (6%) | 6 (1%) |
+| ESCO | 3,043 | 2,849 (94%) | 192 (6%) | 2 (0%) |
+| Registered Apprenticeship | 1,500 | 1,436 (96%) | 64 (4%) | 0 (0%) |
+| NCCER, Red Seal, SkillsUSA | 205 | 195 (95%) | 10 (5%) | 0 (0%) |
+| Trade schools and building trades | 151 | 141 (93%) | 10 (7%) | 0 (0%) |
 
-Writing the 52 catalogued field ladders that the gaps point to, plus 4 new field ladders, brings every career
-in every list to `covered`. The ranked order is in `GAPS.md`.
+Writing the 39 catalogued field ladders that the gaps point to, plus 1 new field ladder, brings every career
+in every list to `covered`, except five O*NET occupations that still need a ladder named: Coroners, Hearing Aid
+Specialists, Crossing Guards and Flaggers, Stone Cutters and Carvers, and Cleaners of Vehicles and Equipment. The ranked order is in `GAPS.md`.
 
 ## Sources
 
@@ -56,8 +57,11 @@ in every list to `covered`. The ranked order is in `GAPS.md`.
   2020, and post-2018 additions with titles S to Z, are not yet in the file. Refreshed 6 Dec 2026 against the
   official 2020 list (Bulletin 2020-64, apprenticeship.gov): its 37 missing variant codes and 5 S to Z
   additions (42 rows) are in, rows whose code is not on the 2020 list say so in `note`, and 12 occupations added after
-  2020 are in with codes read from their bulletins. The other occupation bulletins since 2020 are listed, with
-  titles and links but not yet codes, in `apprenticeship-bulletins.csv`.
+  2020 are in with codes read from their bulletins. All 185 occupation bulletins since 2020 are
+  listed in `apprenticeship-bulletins.csv`; 87 have a code (20 Dec 2026). `code_source` there says whether the code was
+  read in the bulletin itself or matched by title to a Labor
+  Department list of approved occupations (30 Oct 2026). Those lists often drop the CB or HY ending, so list codes are
+  marked as not confirmed and are not used in `catalog.csv` or `apprenticeship-coverage.csv`.
 - **NCCER** craft curricula (NCCER catalog), **Red Seal** trades (red-seal.ca, 55 trades), **SkillsUSA
   Championships** skilled and technical contests. Titles only.
 - **Trade schools**: Job Corps training areas, North America's Building Trades Unions affiliates, Home Builders

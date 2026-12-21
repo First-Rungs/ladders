@@ -35,15 +35,17 @@ CIP was the backbone because it is the most complete list of degree programs any
 
 ## Results
 
+Counts refreshed 20 Dec 2026, after the live-ladder column was recomputed (the first ladder in each row that is live) and the specialist ladders added since 6 Dec were put on their programs.
+
 | List | Programs | Direct | Partial | None | Reserved codes | A live ladder today |
 |---|---|---|---|---|---|---|
-| CIP 2020 | 2,325 | 1,027 | 1,264 | 4 | 30 | 1,926 |
-| HECoS | 1,092 | 692 | 400 | 0 | 0 | 817 |
-| ISCED-F 2013 | 91 | 62 | 29 | 0 | 0 | 74 |
+| CIP 2020 | 2,325 | 1,310 | 985 | 0 | 30 | 2,268 |
+| HECoS | 1,092 | 780 | 312 | 0 | 0 | 1,035 |
+| ISCED-F 2013 | 91 | 70 | 21 | 0 | 0 | 89 |
 
-- Of the 2,295 real CIP programs, 2,291 already map to at least one catalogued ladder. The four that do not are funeral service and mortuary science (12.03).
-- 365 CIP programs are covered only by planned ladders. The planned ladders that carry the most programs are pharmacy (39), law (29), religious ministry (18), counseling and social work (15), sociology and anthropology (14), medical laboratory science (13), public health (12), military service (11), physical therapy and rehabilitation (11), cosmetology (10), hospitality management (10), office administration (10) and law enforcement (10). Drafting these first closes the most degree coverage per ladder.
-- Partial rows are honest coverage, but 328 CIP programs, 151 HECoS subjects and 11 ISCED-F fields point to a proposed new ladder that would cover them fully.
+- All 2,295 real CIP programs map to at least one catalogued ladder.
+- 27 CIP programs are covered only by planned ladders (365 on 6 Dec 2026).
+- Partial rows are honest coverage, but 58 CIP programs, 61 HECoS subjects and 1 ISCED-F field point to a proposed new ladder that is not yet in the catalog and would cover them fully.
 
 ## What to do, in order
 
