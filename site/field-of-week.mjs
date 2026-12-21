@@ -75,11 +75,10 @@ export function fowSection({ entry, ladder, skills = [], careers = [], need = nu
 }
 
 // ---------- Field of the week, redesign (Jordan, 7 Dec 2026) ----------
-// A slim announcement bar under the header on every page, a short home-page section with a scrollable row of every
+// A short home-page section with a scrollable row of every
 // week so far (newest first), and /field-of-the-week/ with this week's full feature, the same row, and an anchor per week.
 // A week's status comes from the repo's maintainer data: its ladder's `maintainers` (site/needs-contributors.mjs).
 export const FOW_PATH = '/field-of-the-week/';
-export const FOW_DISMISS_KEY = 'fr-fow-dismissed';
 
 // Every week that has started by `today`, newest first (the row's order).
 export function fowWeeks(rows, today) {
@@ -88,19 +87,6 @@ export function fowWeeks(rows, today) {
 
 // "Week of December 6, 2026".
 export const weekLabel = (d) => `Week of ${new Date(t(d)).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}`;
-
-// The announcement line. found: the field has a named Ladder Maintainer.
-export const bannerLine = (name, found) => `Field of the week: ${name}. ${found ? 'Maintainer found. Thank you!' : 'We’re looking for a maintainer.'}`;
-
-// Runs in <head> before first paint, so a dismissed bar never shows and never shifts the page.
-export const fowHeadJs = (week) => `(function(){try{if(localStorage.getItem('${FOW_DISMISS_KEY}')===${JSON.stringify(week)})document.documentElement.classList.add('fow-off')}catch(e){}})();`;
-
-// The bar. Dismissal is remembered for this week only (the stored value is the week's start date).
-export function fowBanner({ entry, ladder, found, esc, ui }) {
-  return `<div class="fowbar" id="fowbar" role="region" aria-label="Field of the week announcement" data-fow-week="${esc(entry.week_start)}"><div class="wrap">
-<p><span class="fowbar-line">${esc(bannerLine(ladder.name, found))}</span> <a href="${FOW_PATH}">See how to help<span aria-hidden="true"> →</span></a></p>
-<button type="button" class="fowbar-x" data-fow-dismiss aria-label="Dismiss the Field of the week announcement">${ui('close', 16)}</button></div></div>`;
-}
 
 const CHECK_SVG = '<svg viewBox="0 0 48 48" fill="none" stroke="#14181F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 25l7 7 15-15"/></svg>';
 export const FOUND_TEXT = 'Maintainer found';
@@ -133,11 +119,9 @@ ${fowRow({ weeks, card, esc, ui })}
 <p><a href="${FOW_PATH}">All fields of the week<span aria-hidden="true"> →</span></a></p></section>`;
 }
 
-// The bar's dismiss button and the rows' arrow buttons. localStorage is wrapped in try/catch (private modes throw).
+// The rows' arrow buttons. (The announcement bar under the header was removed, Jordan, 21 Dec 2026.)
 export const FOW_JS = `
 (function(){
-  var bar=document.getElementById('fowbar');
-  if(bar){var x=bar.querySelector('[data-fow-dismiss]');if(x)x.addEventListener('click',function(){try{localStorage.setItem('${FOW_DISMISS_KEY}',bar.getAttribute('data-fow-week'))}catch(e){}document.documentElement.classList.add('fow-off');bar.hidden=true;var m=document.getElementById('main');if(m&&m.focus){m.setAttribute('tabindex','-1');m.focus()}})}
   [].forEach.call(document.querySelectorAll('[data-fow-row]'),function(w){
     var row=w.querySelector('.fow-row'),btns=w.querySelectorAll('.fow-arrow');
     function step(){var li=row.querySelector('li');return li?li.getBoundingClientRect().width:row.clientWidth}

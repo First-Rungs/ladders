@@ -2,7 +2,7 @@
 // Usage: node site/build.mjs  → writes site/dist/
 // Apache-2.0. No accounts, nothing that identifies a child. Cookieless Plausible analytics (site/analytics.json), never on /card/ or /design-system/.
 import { ladderNeeds, needsTable, needsFilters, NEEDS_JS, NEEDS_PAGE_SIZE } from './needs-contributors.mjs';
-import { readFow, fowSection, fowWeeks, fowBanner, fowHeadJs, fowHomeSection, fowRow, FOW_JS, FOW_PATH } from './field-of-week.mjs';
+import { readFow, fowSection, fowWeeks, fowHomeSection, fowRow, FOW_JS, FOW_PATH } from './field-of-week.mjs';
 import { hasMaintainer } from './needs-contributors.mjs';
 import { careerProfiles } from './careers.mjs';
 import { creditSection, CREDIT_LINE, MAINTAIN_CREDIT } from './credit.mjs';
@@ -167,7 +167,7 @@ function write(rel, html) {
   html = markNav(rel, html);
   const file = path.join(out, rel, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, shareIcons(rel, html).replace(SOCIAL_MARK, () => socialTags(rel)).replace(FOW_BAR_MARK, () => (isCardPath(rel) ? '' : FOW.bar)).replace(SITE_UI_MARK, () => (isCardPath(rel) || isPrintViewPath(rel) ? '' : SITE_UI)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) || isVideoJoinPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
+  fs.writeFileSync(file, shareIcons(rel, html).replace(SOCIAL_MARK, () => socialTags(rel)).replace(SITE_UI_MARK, () => (isCardPath(rel) || isPrintViewPath(rel) ? '' : SITE_UI)).replace(ANALYTICS_MARK, () => (isCardPath(rel) || isDesignSystemPath(rel) || isVideoJoinPath(rel) ? '' : PLAUSIBLE_SNIPPET)));
 }
 const FACET = { head: 'Head', hands: 'Hands', heart: 'Heart' };
 const FACET_LONG = { head: 'what they know', hands: 'what they can do', heart: 'how they carry it' };
@@ -285,9 +285,8 @@ const FOW = (() => {
   const rows = fs.existsSync(f) ? readFow(fs.readFileSync(f, 'utf8')) : [];
   const weeks = fowWeeks(rows, today).filter((r) => byId[r.ladder_id]).map((entry) => ({ entry, ladder: byId[entry.ladder_id], found: hasMaintainer(byId[entry.ladder_id]) }));
   const cur = weeks[0] || null;
-  return { today, weeks, cur, bar: cur ? fowBanner({ ...cur, esc, ui }) : '', head: cur ? `<script>${fowHeadJs(cur.entry.week_start)}</script>` : '' };
+  return { today, weeks, cur };
 })();
-const FOW_BAR_MARK = '<!--@FOWBAR-->';
 // Site UI script, one small script on every page (site/styles.css "Wide tables" and "Back to top"; /design-system/):
 // 1. Each .tablewrap and the compare table's .cmpwrap gets .tw-more while more of it lies to the right (the edge fades)
 //    and .tw-moved once scrolled (a rule beside the sticky first column); on phones a "Scroll →" pill shows until then.
@@ -302,7 +301,7 @@ function all(){[].forEach.call(d.querySelectorAll('.tablewrap,.cmpwrap'),functio
 all();w.addEventListener('resize',all);w.addEventListener('load',all);
 var b=d.querySelector('body>.totop');if(!b)return;
 var rm=w.matchMedia?w.matchMedia('(prefers-reduced-motion: reduce)'):{matches:false},q=0;
-function hit(r){var g=8,o=d.querySelectorAll('form button,form input[type=submit],form .btn,.actions .btn,.fowbar-x,.sharerow .btn,button.send');for(var i=0;i<o.length;i++){var e=o[i].getBoundingClientRect();if(e.width&&e.right>r.left-g&&e.left<r.right+g&&e.bottom>r.top-g&&e.top<r.bottom+g)return true}return false}
+function hit(r){var g=8,o=d.querySelectorAll('form button,form input[type=submit],form .btn,.actions .btn,.sharerow .btn,button.send');for(var i=0;i<o.length;i++){var e=o[i].getBoundingClientRect();if(e.width&&e.right>r.left-g&&e.left<r.right+g&&e.bottom>r.top-g&&e.top<r.bottom+g)return true}return false}
 function upd(){q=0;var on=w.pageYOffset>w.innerHeight*1.5;b.classList.toggle('is-on',on);b.classList.toggle('is-dodge',on&&hit(b.getBoundingClientRect()))}
 function ask(){if(!q)q=(w.requestAnimationFrame||setTimeout)(upd)}
 w.addEventListener('scroll',ask,{passive:true});w.addEventListener('resize',ask);upd();
@@ -485,7 +484,7 @@ function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
 <meta property="og:description" content="${esc(shareText(desc || SHARE_DESC))}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : HOME_TITLE)}"><meta name="twitter:description" content="${esc(shareText(desc || SHARE_DESC))}">${SOCIAL_MARK}
 <meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
-<script>${THEME_HEAD_JS}</script>${FOW.head}
+<script>${THEME_HEAD_JS}</script>
 ${FONT_PRELOAD}<link rel="icon" href="${FAVICON}">
 ${CSS_LINK}${css ? `<style>${css}</style>` : ''}</head><body>
 <a class="skip" href="#main">Skip to content</a>
@@ -493,7 +492,7 @@ ${CSS_LINK}${css ? `<style>${css}</style>` : ''}</head><body>
 <div class="hright"><nav class="top" aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav>
 ${THEME_TOGGLE}
 <details class="mnav"><summary aria-label="Menu"><span class="bars" aria-hidden="true"></span><span class="mlabel">Menu</span></summary>
-<nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>${FOW_BAR_MARK}
+<nav aria-label="Main"><a href="/ladders/">Ladders</a><a href="/careers/">Careers</a><a href="/how-it-works/">How it works</a><a href="/contribute/">Contribute</a><a href="/about/">About</a></nav></details></div></div></header>
 <main id="main"><div class="wrap">${wide ? '' : '<div class="col">'}${crumbs && crumbs !== HOME ? `<nav class="crumbs" aria-label="Breadcrumb">${crumbs.replace(`${HOME} / `, '')}</nav>` : ''}${body}${wide ? '' : '</div>'}</div></main>
 <footer><div class="wrap"><p class="lockup"><b>first rungs</b> <span>${TAGLINE}</span> <span>${DESCRIPTOR}</span></p><p>First Rungs · <a href="/license/">License: CC BY 4.0 / Apache 2.0</a> · <a href="/news/">News</a> · <a href="/glossary/">Glossary</a> · <a href="/institutions/">Institutions</a> · <a href="/safety/">Safety</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="/reviewers/">Reviewers</a> · <a href="/governance/">Governance</a> · <a href="/conduct/">Conduct</a> · <a href="/developers/">Developers</a> · <a href="${REPO}">Source</a></p><p class="fsocial"><a href="${FACEBOOK_GROUP}" rel="noopener" aria-label="First Rungs Facebook group" title="First Rungs Facebook group">${ui('facebook', 20)}</a></p></div></footer>
 <script>${THEME_JS}${FOW.cur ? FOW_JS : ''}</script>${SITE_UI_MARK}

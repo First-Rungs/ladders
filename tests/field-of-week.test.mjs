@@ -7,7 +7,7 @@ import path from 'node:path';
 import os from 'node:os';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { readFow, currentFow, pickFow, recentlyFeatured, weekStartOn, fowSection, fowWeeks, fowItem, fowBanner, fowHeadJs, bannerLine, weekLabel, FOW_JS, FOW_DISMISS_KEY, FOW_COLUMNS, DATE } from '../site/field-of-week.mjs';
+import { readFow, currentFow, pickFow, recentlyFeatured, weekStartOn, fowSection, fowWeeks, fowItem, weekLabel, FOW_COLUMNS, DATE } from '../site/field-of-week.mjs';
 import { hasMaintainer } from '../site/needs-contributors.mjs';
 import { loadLadders, demandScores, rankCandidates, loadInterviewCounts, DEMAND_MIN, INTERVIEW_WEIGHT } from '../tools/field-of-week.mjs';
 import { FORMS } from '../api/_forms.js';
@@ -129,32 +129,12 @@ test('week item: check badge with accessible text when a maintainer is found, a 
   assert.equal(hasMaintainer({ maintainers: [{ name: 'Ada Lovelace' }] }), true);
 });
 
-test('banner: one line, a link to /field-of-the-week/, a dismiss button; storage guarded and kept per week', () => {
-  const ladder = { id: 'a', name: 'Writing' };
-  const b = fowBanner({ entry: { week_start: '2026-12-06' }, ladder, found: false, esc, ui: () => '' });
-  assert.ok(b.includes(esc('Field of the week: Writing. We’re looking for a maintainer.')));
-  assert.ok(b.includes('href="/field-of-the-week/">See how to help'));
-  assert.match(b, /<button type="button" class="fowbar-x" data-fow-dismiss aria-label="[^"]+">/);
-  assert.ok(b.includes('data-fow-week="2026-12-06"'));
-  assert.equal(bannerLine('Writing', true), 'Field of the week: Writing. Maintainer found. Thank you!');
-  for (const js of [FOW_JS, fowHeadJs('2026-12-06')]) {
-    for (const m of js.matchAll(/localStorage\.(?:get|set)Item/g)) assert.ok(/try\{[^}]*$/.test(js.slice(0, m.index)), 'localStorage call inside try');
-    assert.ok(js.includes(FOW_DISMISS_KEY) && js.includes('catch(e)'));
-  }
-  assert.ok(fowHeadJs('2026-12-06').includes('"2026-12-06"'), 'dismissal is compared with this week only');
-});
-
-test('built site: the bar sits under the header on every page except the Climb Card', () => {
+test('built site: no announcement bar on any page (removed, Jordan, 21 Dec 2026)', () => {
   build();
-  const cur = fowWeeks(rows, today()).find((r) => byId[r.ladder_id]);
-  for (const rel of ['', 'ladders', 'contribute', `ladders/${rows[0].ladder_id}`]) {
+  for (const rel of ['', 'ladders', 'contribute', `ladders/${rows[0].ladder_id}`, 'field-of-the-week']) {
     const html = read(rel);
-    if (!cur) { assert.ok(!html.includes('class="fowbar"')); continue; }
-    assert.match(html, /<\/header><div class="fowbar" id="fowbar"/, `/${rel} has the bar right under the header`);
-    assert.ok(html.includes(esc(bannerLine(byId[cur.ladder_id].name, hasMaintainer(byId[cur.ladder_id])))));
-    assert.ok(html.includes('data-fow-dismiss'));
+    assert.ok(!html.includes('fowbar') && !html.includes('data-fow-dismiss') && !html.includes('fr-fow-dismissed'), `/${rel} has no announcement bar`);
   }
-  if (fs.existsSync(path.join(dist, 'card', 'index.html'))) assert.ok(!read('card').includes('class="fowbar"'));
 });
 
 test('built home page: a short section with the row of weeks (newest first, status from maintainers) and a link to all weeks', () => {

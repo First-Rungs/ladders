@@ -69,11 +69,11 @@ People answer people. Every ladder page is to name Jordan Clive, Founder and Lea
 
 One newsletter carries the weekly rhythm: new ladders, ladders newly Expert reviewed (with their reviewers and Connectors named), and the fields that need experts now, starting with the Field of the week. Every ask, badge and Connector credit links back to it, so a person who arrives once can follow along.
 
-### 6. Field of the week (announcement bar, home page, /field-of-the-week/)
+### 6. Field of the week (home page, /field-of-the-week/)
 
 **Built.** Redesigned 7 Dec 2026 (Jordan):
 
-- **Announcement bar.** A slim bar under the header on every page: "Field of the week: <field>. We're looking for a maintainer." with "See how to help" to /field-of-the-week/. Once the field's ladder has a named Ladder Maintainer, it reads "Maintainer found. Thank you!". A visitor can dismiss it; the dismissal is kept for that week only (localStorage), so the next week's field shows again.
+- **Announcement bar.** Removed 21 Dec 2026 (Jordan): the site no longer shows a bar under the header asking for experts. The home section and /field-of-the-week/ below carry the asks.
 - **Home page.** A short "Field of the week" section: a scrollable row of every week so far, newest first, each with its week and the field's ladder card. A check badge marks a field whose ladder now has a Ladder Maintainer; the others carry "Seeking a maintainer". The status is read from the ladder's `maintainers`, never typed in.
 - **/field-of-the-week/.** This week's full feature (below), then the same row, with an anchor per week (`#2026-12-06`).
 
