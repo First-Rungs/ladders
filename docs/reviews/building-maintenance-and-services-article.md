@@ -44,10 +44,10 @@ Every pay, job, forecast and openings figure was right. The faults were in the w
 All in `articles/building-maintenance-and-services.md`. No data file or chart changed.
 - **Openings:** "most" is now kept for janitors and "many" for the other two.
 - **Robot sales:** the text now says the figures come from a sample of suppliers that changes each year, that the federation advises strongly against comparing reports, and that the 2026 release gives no count of cleaning robots. "Again ranked third" was such a comparison, so "again" was removed.
-- **Cleaning study:** the abstract links heavier workloads to outsourcing and looser labor rules, not to robots; the article left that out. It now says so. "Researchers in Italy" was removed because the abstract does not name the country studied. The heading "Robots are still rare in much of this work" rested on this one study and now says so. The text states that only the abstract was read.
+- **Cleaning study:** the abstract links heavier workloads to outsourcing and looser labor rules; the article left that out. It now says so. "Researchers in Italy" was removed because the abstract does not name the country studied. The heading "Robots are still rare in much of this work" rested on this one study and now says so. The text states that only the abstract was read.
 - **BLS exposure bullet:** the sentence saying the levels "say little about cleaning robots" read like a BLS finding. It now separates what BLS says (most sources are about language models) from what the page leaves out (robots).
 - **Section opening:** the claim about robots now rests openly on the First Rungs bands.
-- **Janitors:** "holds demand steady" became "supports demand", as BLS has it, with a note that the page does not name robots.
+- **Janitors:** "holds demand steady" became "supports demand", and "wider use" of high-tech methods became "continued use", as BLS has them, with a note that the page does not name robots.
 - **Credentials:** the CFM ethics step, "about" 4,000 hours, and HFCs (with an EPA source) were added. The Section 608 sentence was close to EPA's wording and was rewritten.
 - **Job descriptions:** facilities managers and maids were close to the BLS wording and were rewritten.
 
