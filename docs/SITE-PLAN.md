@@ -1,6 +1,6 @@
 # Site plan: firstrungs.org
 
-> **Ruled 4 Dec 2026:** the site uses the custom static build in `site/build.mjs` (not Astro), deployed by Vercel from main. This page was first written as a plan for an Astro site on Cloudflare Pages; it now records what is built (status as of 19 Dec 2026). Changes still go through a pull request and Independent Review.
+> **Ruled 4 Dec 2026:** the site uses the custom static build in `site/build.mjs` (not Astro), deployed by Vercel from main. This page was first written as a plan for an Astro site on Cloudflare Pages; it now records what is built (status as of 21 Dec 2026). Changes still go through a pull request and Independent Review.
 
 ## Stack (as built)
 
@@ -14,7 +14,7 @@
 | Path | What it shows | Status |
 |---|---|---|
 | `/` | What First Rungs is, how to start, featured ladders | Live |
-| `/ladders` | All ladders by family, with search and one filter: all, field ladders, skill ladders or coming ones; catalogued ladders not yet written shown as "Coming". The first plan's authored/reference and status filters are not built (every ladder is Draft today) | Live |
+| `/ladders` | All ladders by family, with search and one filter: all, field ladders, skill ladders, reference ladders or coming ones; catalogued ladders not yet written shown as "Coming". The first plan's status filter waits until some ladder is past Draft | Live |
 | `/ladders/{id}` | One ladder: summary, why it matters, scope, rungs 0 to 100, its skill ladders (field) or the field rung it counts toward (skill), credentials, sources, maintainers, version and status, "Download JSON" | Live |
 | `/ladders/{id}/{rung}` | One rung page: every section of the rung, can-dos with IDs and mentor checks, safety, ways to learn (sponsors labelled), "suggest a change" pre-filled | Live |
 | `/ladders/{id}/mentor-guide` | The whole ladder as a mentor's checklist: every can-do with its one-line check, printable | Live |
@@ -24,7 +24,7 @@
 | `/mentors`, `/parents`, `/programs` | How each audience uses ladders, with where to start | Live |
 | `/governance`, `/maintainers`, `/reviewers` | Review rules and the people who keep the ladders | Live |
 | `/developers` | Build First Rungs into an app: feed, schemas, IDs, versioning, client | Live |
-| `/ladders.json` | Redirects to the feed index, `/feed/v1/index.json` (every ladder; per-ladder files under `/feed/v1/ladders/`). `vercel.json` sets `Access-Control-Allow-Origin: *` on `/ladders.json` too, but Vercel does not send it on the redirect (checked live, 19 Dec 2026), so a browser app on another site must fetch `/feed/v1/index.json` directly | Live (redirect) |
+| `/ladders.json` | The feed index, the same file as `/feed/v1/index.json` (every ladder; per-ladder files under `/feed/v1/ladders/`). A rewrite in `vercel.json`, not a redirect, so a browser app on another site can fetch it (Vercel sends no `Access-Control-Allow-Origin` on a redirect) | Live |
 | `/about` | Why First Rungs exists; founding maintainer credit; supporters | Live |
 | `/sponsors` | Redirects to "Back First Rungs" on `/adopt/` (`/adopt/#back`): backers and sponsors are credited and disclosed, never given a say in content. A page of its own waits until First Rungs has a legal home that can take sponsorship | Live (redirect) |
 | `/news` | Short updates from `docs/news/`, with an Atom feed | Live |
@@ -50,4 +50,4 @@ The contribution forms post to two Vercel functions in `api/`, `submit.js` and `
 - Links out to institutions are cited, never copied.
 - Sponsors are labelled wherever they appear.
 - **No third-party requests.** Fonts, icons, scripts and images are self-hosted. The only outside load is the cookieless Plausible script (`site/analytics.json`), and never on the Climb Card, the web app, the design system or the video sign-up page. `node tools/outbound.mjs` (a CI step after the site build) fails on anything else.
-- **No broken internal links.** `node tools/internal-links.mjs` (CI) checks every internal link on the built site and every internal redirect destination in `vercel.json`, #fragments included.
+- **No broken internal links.** `node tools/internal-links.mjs` (CI) checks every internal link on the built site and every internal redirect and rewrite destination in `vercel.json`, #fragments included.

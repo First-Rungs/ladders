@@ -13,6 +13,10 @@
         {
           "key": "Access-Control-Allow-Origin",
           "value": "*"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, must-revalidate"
         }
       ]
     },
@@ -191,6 +195,12 @@
       ]
     }
   ],
+  "rewrites": [
+    {
+      "source": "/ladders.json",
+      "destination": "/feed/v1/index.json"
+    }
+  ],
   "redirects": [
     {
       "source": "/nominate",
@@ -210,11 +220,6 @@
     {
       "source": "/sponsors/",
       "destination": "/adopt/#back",
-      "permanent": false
-    },
-    {
-      "source": "/ladders.json",
-      "destination": "/feed/v1/index.json",
       "permanent": false
     },
     {

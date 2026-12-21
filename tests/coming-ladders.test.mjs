@@ -1,5 +1,6 @@
 // npm test: /ladders lists catalogued-but-not-yet-written ladders as "Coming" in their category, unlinked,
-// each with a Request button whose ID the request function accepts, and a "Coming" filter.
+// each with a Request button whose ID the request function accepts, and a "Coming" filter. The "Reference" filter finds
+// every reference ladder.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -24,6 +25,11 @@ test('/ladders shows every catalog row without a ladder as Coming, with a Reques
     assert.ok(isKnown('ladder', id), `${id} is accepted by /api/request`);
     assert.ok(!html.includes(`href="/ladders/${id}/"`), `${id} has no page yet, so no link`);
   }
+  // The Reference filter: every reference ladder, field or skill, and no other, is marked for it.
+  const isRef = (id) => /^kind: reference\b/m.test(fs.readFileSync(path.join(ROOT, 'ladders', id, 'ladder.yaml'), 'utf8'));
+  const marked = new Set([...html.matchAll(/<a class="(?:chip|fcard)" href="\/ladders\/([^/"]+)\/"[^>]*\sdata-ref\b/g)].map((m) => m[1]));
+  assert.deepEqual([...marked].sort(), [...live].filter(isRef).sort(), 'data-ref on the reference ladders only');
+  assert.match(html, /<input type="radio" name="kind" value="reference">/);
   if (coming.length) {
     assert.match(html, /<input type="radio" name="kind" value="coming">/);
     assert.match(html, new RegExp(`${coming.length} ladders in the <a [^>]*>catalog</a> are coming`));
