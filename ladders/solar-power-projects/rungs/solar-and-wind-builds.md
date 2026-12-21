@@ -30,6 +30,8 @@ prerequisites:
   - ladder: electrical-engineering
     rung: 15
 next:
+  - ladder: solar-installation
+    rung: 20
   - ladder: electrical-engineering
     rung: 25
 safety:
@@ -86,4 +88,6 @@ Wires panels in series when the motor needs more current; cannot say where the l
 The eye-safety rule from rung 1 still holds whenever a panel is outdoors.
 
 ## Credentials
+None issued. Finishing this ladder counts toward Solar Installation rung 20 (Measures what sun and shade do). Met: `solar-installation-20-head-1` (rung 3 head-1 and head-2), `solar-installation-20-head-2` (rung 4 head-1), `solar-installation-20-hands-1` (rung 3 hands-1), `solar-installation-20-hands-2` (rung 4 hands-1, when the device built is one that stores energy) and `solar-installation-20-heart-1` (rung 3 heart-1); and on the way `solar-installation-00-head-1` and `solar-installation-00-hands-1` (rung 1 head-1), `solar-installation-10-head-1` (rung 2 head-1) and `solar-installation-10-hands-1` (rung 1 hands-1 and rung 2 hands-1). Met except for one part: `solar-installation-00-heart-1` (eyes and home wiring, but not ladders and roofs) and `solar-installation-10-heart-1` (eyes, but not packing away). Not met: `solar-installation-00-head-2` (a collector that heats water), `solar-installation-10-head-2` (a panel has no off switch) and `solar-installation-10-hands-2` (warming water in a dark bottle; the box oven here is close but not the same test). The Safety Gates of rung 30 and above there are not claimed.
+
 - Energy merit badge (Scouting America): partial overlap only; see the ladder's credential crosswalk. Finishing this rung does not earn the badge.

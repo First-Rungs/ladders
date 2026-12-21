@@ -1,0 +1,11 @@
+# Changelog — Solar Installation
+
+## 1.0.0 (21 Dec 2026)
+
+- First draft of the Solar Installation field ladder (queue C30, coverage gap rank 3), Trades & making, twelve rungs (0 to 100 by tens, plus 45 for the live-array and harness Safety Gate), 67 can-dos. Photovoltaic systems on roofs and ground mounts, with battery storage and solar water heating as two specialties from rung 70. Status draft until a solar contractor, a licensed electrician and a NABCEP-certified installer review it.
+- First job at 50 (solar installation helper, solar installer trainee). NABCEP associate credentials and NCCER's first level at 60; Oregon's limited renewable energy technician license, as one state's example, and NABCEP PV Installer Specialist at 70; NABCEP PV Installation Professional, Energy Storage Installation Professional, design, service and solar heating certifications and a WorldSkills UK national final at 80; California's C-46 solar contractor license, as one state's example, at 90; Germany's master examination in the electrical trade as the model for 100.
+- Boundaries stated with Electrical Trade, Energy Systems, Roofing and Plumbing. Solar Power Projects counts toward rung 20.
+- Automation check: questioning a model's assumptions (30), checking software and AI layouts against the roof and the code (70), testing drones, layout software and module-setting robots against hand checks (90) and judging new products and tools from their evidence (100).
+- Safety: eight Safety Gates, new or adapted, held for Jordan: lead-acid batteries and short circuits on the bench (40), modules in a training lab (45), first paid solar work (50), working on roofs on a solar crew (60), wiring arrays (60), testing and starting systems (70), batteries and solar water heating (70) and machines on a solar site (90). They are applied again at 70 to 100. Five entries at 30, 40 and 45 reuse approved wording, and the home-wiring entry at 40 reuses it with one phrase changed. Two parent notes at 20.
+- who_masters from O*NET 31.0 (Solar Photovoltaic Installers; Electricians). The other four listed careers have no Work Styles data in that release.
+- Credit: First Rungs, founding maintainer (drafted with AI).
