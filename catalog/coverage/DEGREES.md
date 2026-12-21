@@ -39,9 +39,9 @@ Counts refreshed 20 Dec 2026, after the live-ladder column was recomputed (the f
 
 | List | Programs | Direct | Partial | None | Reserved codes | A live ladder today |
 |---|---|---|---|---|---|---|
-| CIP 2020 | 2,325 | 1,320 | 975 | 0 | 30 | 2,268 |
-| HECoS | 1,092 | 782 | 310 | 0 | 0 | 1,035 |
-| ISCED-F 2013 | 91 | 72 | 19 | 0 | 0 | 89 |
+| CIP 2020 | 2,325 | 1,310 | 985 | 0 | 30 | 2,268 |
+| HECoS | 1,092 | 780 | 312 | 0 | 0 | 1,035 |
+| ISCED-F 2013 | 91 | 70 | 21 | 0 | 0 | 89 |
 
 - All 2,295 real CIP programs map to at least one catalogued ladder.
 - 27 CIP programs are covered only by planned ladders (365 on 6 Dec 2026).

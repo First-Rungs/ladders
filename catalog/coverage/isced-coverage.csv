@@ -59,7 +59,7 @@ isced_f,title,ladders,match,live_ladder,new_ladder,note
 0722,"Materials (glass, paper, plastic and wood)",glassworking;cabinetmaking-and-furniture;materials-engineering,direct,cabinetmaking-and-furniture,,
 0723,"Textiles (clothes, footwear and leather)",tailoring-and-sewing;leatherwork;fashion-design,direct,tailoring-and-sewing,,
 0724,Mining and extraction,mining-engineering,direct,mining-engineering,,
-0731,Architecture and town planning,urban-and-regional-planning;architecture;landscape-architecture,direct,urban-and-regional-planning,,
+0731,Architecture and town planning,architecture;urban-and-regional-planning;landscape-architecture,direct,architecture,,
 0732,Building and civil engineering,civil-engineering;construction-management;carpentry,direct,civil-engineering,,
 0788,"Inter-disciplinary programmes and qualifications involving engineering, manufacturing and construction",mechanical-engineering;civil-engineering;electrical-engineering,partial,mechanical-engineering,,Not a single field; no field ladder by design
 0811,Crop and livestock production,crop-farming;livestock-and-ranching,direct,crop-farming,,
@@ -70,7 +70,7 @@ isced_f,title,ladders,match,live_ladder,new_ladder,note
 0888,"Inter-disciplinary programmes and qualifications / agriculture, forestry, fisheries and veterina",crop-farming;livestock-and-ranching;forestry,partial,crop-farming,,Not a single field; no field ladder by design
 0911,Dental studies,dentistry,direct,dentistry,,
 0912,Medicine,medicine,direct,medicine,,
-0913,Nursing and midwifery,midwifery;nursing,direct,midwifery,,
+0913,Nursing and midwifery,nursing;midwifery,direct,nursing,,
 0914,Medical diagnostic and treatment technology,allied-health-technology;medical-imaging;medical-laboratory-science,direct,allied-health-technology,,
 0915,Therapy and rehabilitation,physical-therapy-and-rehabilitation;speech-language-pathology,direct,physical-therapy-and-rehabilitation,,
 0916,Pharmacy,pharmacy,direct,pharmacy,,
@@ -87,6 +87,6 @@ isced_f,title,ladders,match,live_ladder,new_ladder,note
 1021,Community sanitation,water-and-wastewater-treatment;public-health;environmental-engineering,direct,water-and-wastewater-treatment,,
 1022,Occupational health and safety,occupational-safety,direct,occupational-safety,,
 1031,Military and defence,military-service,direct,military-service,,
-1032,Protection of persons and property,criminal-justice-and-corrections;law-enforcement;firefighting;emergency-management,direct,criminal-justice-and-corrections,,
-1041,Transport services,air-transport-operations;supply-chain-and-logistics;aviation-piloting;seamanship-and-boating,direct,air-transport-operations,,
+1032,Protection of persons and property,law-enforcement;criminal-justice-and-corrections;firefighting;emergency-management,partial,law-enforcement,,
+1041,Transport services,air-transport-operations;supply-chain-and-logistics;aviation-piloting;seamanship-and-boating,partial,air-transport-operations,,
 1088,Inter-disciplinary programmes and qualifications involving services,hospitality-management;occupational-safety,partial,hospitality-management,,Not a single field; no field ladder by design

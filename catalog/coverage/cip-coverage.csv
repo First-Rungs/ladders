@@ -331,7 +331,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 13.0901,Social and Philosophical Foundations of Education.,25-1081,teaching;philosophy-and-religious-studies;sociology-and-anthropology,partial,teaching,,
 13.1001,"Special Education and Teaching, General.",25-2051;25-2055;25-2056;25-2057;25-2058;25-2059;25-9043,special-education;teaching;disability-awareness,direct,special-education,,
 13.1003,Education/Teaching of Individuals with Hearing Impairments Including Deafness.,25-2051;25-2055;25-2056;25-2057;25-2058;25-2059;27-3091,special-education;teaching;american-sign-language;disability-awareness,direct,special-education,,
-13.1004,Education/Teaching of the Gifted and Talented.,,special-education;teaching,direct,special-education,,
+13.1004,Education/Teaching of the Gifted and Talented.,,teaching;special-education,partial,teaching,,
 13.1005,Education/Teaching of Individuals with Emotional Disturbances.,25-1081;25-2051;25-2055;25-2056;25-2057;25-2058;25-2059,special-education;teaching;disability-awareness,direct,special-education,,
 13.1006,Education/Teaching of Individuals with Intellectual Disabilities.,25-1081;25-2051;25-2055;25-2056;25-2057;25-2058;25-2059,special-education;teaching;disability-awareness,direct,special-education,,
 13.1007,Education/Teaching of Individuals with Multiple Disabilities.,25-1081;25-2051;25-2055;25-2056;25-2057;25-2058;25-2059,special-education;teaching;disability-awareness,direct,special-education,,
@@ -856,10 +856,10 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 28.0506,"Special, Irregular and Counterterrorist Operations.",55-1017;55-3018,military-service;leadership;law-enforcement,partial,military-service,,BROADEN: military-service to military science and professional military education
 28.0599,"Military Science and Operational Studies, Other.",55-1019;55-3019,military-service;leadership,partial,military-service,,BROADEN: military-service to military science and professional military education
 28.0601,"Strategic Studies, General.",55-1019,international-relations;military-service;leadership,direct,international-relations,,BROADEN: military-service to strategic studies; security policy fits international-relations
-28.0602,Military and Strategic Leadership.,55-1016;55-1019,international-relations;military-service;leadership,direct,international-relations,,BROADEN: military-service to strategic studies; security policy fits international-relations
+28.0602,Military and Strategic Leadership.,55-1016;55-1019,military-service;international-relations;leadership,direct,military-service,,BROADEN: military-service to strategic studies; security policy fits international-relations
 28.0603,Military and International Operational Law.,,international-relations;law;military-service,direct,international-relations,,BROADEN: military-service to strategic studies; security policy fits international-relations
-28.0604,Joint Operations Planning and Strategy.,55-1019,international-relations;military-service;leadership,direct,international-relations,,BROADEN: military-service to strategic studies; security policy fits international-relations
-28.0605,Weapons of Mass Destruction.,55-1014;55-3014,international-relations;military-service;nuclear-engineering,direct,international-relations,,BROADEN: military-service to strategic studies; security policy fits international-relations
+28.0604,Joint Operations Planning and Strategy.,55-1019,military-service;international-relations;leadership,direct,military-service,,BROADEN: military-service to strategic studies; security policy fits international-relations
+28.0605,Weapons of Mass Destruction.,55-1014;55-3014,international-relations;military-service;nuclear-engineering,partial,international-relations,,BROADEN: military-service to strategic studies; security policy fits international-relations
 28.0699,"National Security Policy and Strategy, Other.",,international-relations;military-service;leadership,direct,international-relations,,BROADEN: military-service to strategic studies; security policy fits international-relations
 28.0701,National Resource Strategy and Policy.,,military-service;leadership,partial,military-service,,BROADEN: military-service to military science and professional military education
 28.0702,Industry Studies.,,military-service;management;public-administration,partial,military-service,,BROADEN: military-service to military science and professional military education
@@ -953,7 +953,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 30.5202,Digital Humanities.,11-9199;25-1062;25-1123;25-1199;25-4011;25-4012,literature;archives-and-records;data-science;editing-and-publishing,partial,literature,,digital methods layered on literary/archival work
 30.5203,Textual Studies.,11-9199;25-1062;25-1123;25-1199;25-4011;25-4012,literature;archives-and-records;data-science;editing-and-publishing,partial,literature,,digital methods layered on literary/archival work
 30.5299,"Digital Humanities and Textual Studies, Other.",,literature;archives-and-records;data-science;editing-and-publishing,partial,literature,,digital methods layered on literary/archival work
-30.5301,Thanatology.,11-9151;21-1019;21-1022;21-2021;21-2099;25-1066;25-1199;39-4031,funeral-service;counseling-and-social-work;philosophy-and-religious-studies;religious-ministry,direct,funeral-service,,
+30.5301,Thanatology.,11-9151;21-1019;21-1022;21-2021;21-2099;25-1066;25-1199;39-4031,counseling-and-social-work;funeral-service;philosophy-and-religious-studies;religious-ministry,partial,counseling-and-social-work,,
 30.7001,"Data Science, General.",11-3021;11-9121;15-1221;15-1243;15-1252;15-2041;15-2051;25-1199,data-science;statistics;machine-learning;computer-science,direct,data-science,,
 30.7099,"Data Science, Other.",11-9121;15-1221;15-1243;15-2041;15-2051;25-1199,data-science;statistics;machine-learning;computer-science,direct,data-science,,
 30.7101,"Data Analytics, General.",13-1111;15-1251;15-2041;15-2051;25-1199,data-science;statistics,direct,data-science,,
@@ -1374,10 +1374,10 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 49.0202,Construction/Heavy Equipment/Earthmoving Equipment Operation.,45-4022;47-2071;47-2072;47-2073;47-4051;47-4061;47-5022;47-5023;47-5032;47-5041;47-5049;47-5099;53-7021;53-7031;53-7041;53-7199,heavy-equipment-operation;ground-transportation-operations-field,direct,heavy-equipment-operation,,
 49.0205,Truck and Bus Driver/Commercial Vehicle Operator and Instructor.,25-1194;53-3032;53-3033;53-3051;53-3052;53-3053,ground-transportation-operations-field;safe-driving;supply-chain-and-logistics;occupational-safety;ground-transportation-operations,direct,ground-transportation-operations-field,,
 49.0206,Mobil Crane Operator/Operation.,47-2073;53-7021,heavy-equipment-operation,direct,heavy-equipment-operation,,
-49.0207,Flagging and Traffic Control.,47-4051,ground-transportation-operations;occupational-safety;heavy-equipment-operation,direct,ground-transportation-operations,,
-49.0208,Railroad and Railway Transportation.,53-1043;53-1049;53-4011;53-4013;53-4022;53-4031;53-4041;53-4099,ground-transportation-operations;supply-chain-and-logistics;railroading;occupational-safety,direct,ground-transportation-operations,,
-49.0209,Forklift Operation/Operator.,53-7051,ground-transportation-operations;heavy-equipment-operation;occupational-safety,direct,ground-transportation-operations,,
-49.0299,"Ground Transportation, Other.",,ground-transportation-operations;supply-chain-and-logistics;occupational-safety,direct,ground-transportation-operations,,
+49.0207,Flagging and Traffic Control.,47-4051,occupational-safety;heavy-equipment-operation;ground-transportation-operations,partial,occupational-safety,,
+49.0208,Railroad and Railway Transportation.,53-1043;53-1049;53-4011;53-4013;53-4022;53-4031;53-4041;53-4099,supply-chain-and-logistics;railroading;occupational-safety;ground-transportation-operations,partial,supply-chain-and-logistics,,
+49.0209,Forklift Operation/Operator.,53-7051,heavy-equipment-operation;occupational-safety;ground-transportation-operations,partial,heavy-equipment-operation,,
+49.0299,"Ground Transportation, Other.",,supply-chain-and-logistics;occupational-safety;ground-transportation-operations,partial,supply-chain-and-logistics,,
 49.0303,Commercial Fishing.,53-5021,fisheries-and-aquaculture;seamanship-and-boating,direct,fisheries-and-aquaculture,,
 49.0304,"Diver, Professional and Instructor.",49-9092,scuba-and-diving;scuba-certification,direct,,,
 49.0309,Marine Science/Merchant Marine Officer.,53-5021;53-5022;53-5031,maritime-operations;seamanship-and-boating;marine-engineering,direct,maritime-operations,,
@@ -1510,7 +1510,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 51.0805,Pharmacy Technician/Assistant.,25-1071;29-2052,pharmacy,direct,pharmacy,,Technician level
 51.0806,Physical Therapy Assistant.,31-2021,physical-therapy-and-rehabilitation,direct,physical-therapy-and-rehabilitation,,
 51.0808,Veterinary/Animal Health Technology/Technician and Veterinary Assistant.,,veterinary-technology;veterinary-medicine;animal-training-and-care,direct,veterinary-medicine,,
-51.0809,Anesthesiologist Assistant.,31-9092,physician-assistant;medicine,direct,physician-assistant,,
+51.0809,Anesthesiologist Assistant.,31-9092,medicine;physician-assistant,partial,medicine,,
 51.0810,Emergency Care Attendant (EMT Ambulance).,53-3011,emergency-medical-services,direct,emergency-medical-services,,
 51.0811,Pathology/Pathologist Assistant.,29-2055,medical-laboratory-science;medicine,partial,medical-laboratory-science,,Pathology assistant
 51.0812,Respiratory Therapy Technician/Assistant.,29-2099,allied-health-technology;nursing;medical-assisting,direct,allied-health-technology,,
@@ -1694,8 +1694,8 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 51.3502,Asian Bodywork Therapy.,25-1071;31-9011,complementary-and-integrative-health;physical-therapy-and-rehabilitation;fitness-and-strength,direct,complementary-and-integrative-health,,
 51.3503,Somatic Bodywork.,25-1071;31-9011,complementary-and-integrative-health;physical-therapy-and-rehabilitation;fitness-and-strength,direct,complementary-and-integrative-health,,
 51.3599,"Somatic Bodywork and Related Therapeutic Services, Other.",25-1071;31-9011,complementary-and-integrative-health;physical-therapy-and-rehabilitation;fitness-and-strength,direct,complementary-and-integrative-health,,
-51.3601,Movement Therapy and Movement Education.,29-1129,complementary-and-integrative-health;yoga;fitness-and-strength;physical-therapy-and-rehabilitation,direct,complementary-and-integrative-health,,
-51.3602,Yoga Teacher Training/Yoga Therapy.,39-9031,complementary-and-integrative-health;yoga;fitness-and-strength;physical-therapy-and-rehabilitation,direct,complementary-and-integrative-health,,
+51.3601,Movement Therapy and Movement Education.,29-1129,yoga;fitness-and-strength;physical-therapy-and-rehabilitation;complementary-and-integrative-health,partial,yoga,,
+51.3602,Yoga Teacher Training/Yoga Therapy.,39-9031,yoga;fitness-and-strength;physical-therapy-and-rehabilitation;complementary-and-integrative-health,partial,yoga,,
 51.3603,Hypnotherapy/Hypnotherapist.,25-1071,complementary-and-integrative-health;psychology;counseling-and-social-work,direct,complementary-and-integrative-health,,
 51.3699,"Movement and Mind-Body Therapies and Education, Other.",,complementary-and-integrative-health;medicine;nutrition,direct,complementary-and-integrative-health,,
 51.3701,Aromatherapy.,29-1299,complementary-and-integrative-health;botany-and-plant-science;nutrition,direct,complementary-and-integrative-health,,
