@@ -3,7 +3,7 @@ name: Solar Power Projects
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: >
   Turning sunlight into heat and electricity with small, safe projects: a box
   solar oven, a solar cell running a motor or LED, measuring a panel's
@@ -25,7 +25,8 @@ scope: >
   small battery; nothing connects to a wall outlet or the home's wiring.
   Lithium packs and soldering wait for the Electrical Engineering rung 35
   Safety Gate; home and rooftop solar systems, inverters and grid connection
-  belong to licensed electricians (Electrical Trade, behind its rung 45 gate).
+  belong to Solar Installation and to licensed electricians (Electrical Trade,
+  behind its rung 45 gate).
   Motors and generators in depth belong to the Electric Motors skill ladder;
   programmed control of a solar device to Microcontroller Projects and
   Electrical Engineering rung 25; solar cell physics to Physics.
@@ -35,6 +36,10 @@ scope: >
   Electrical Engineering rung 15 as a prerequisite rather than repeat the
   magnets, motors and household energy that the field asks for on the way.
   Electric Motors (field rungs 0 to 10) is one route to it.
+  Finishing also counts toward Solar Installation rung 20 (Measures what sun
+  and shade do), which this skill covers in full when the last device built
+  stores energy; the few can-dos of that ladder's rungs 0 to 20 still to do
+  are listed on the last rung.
 rungs:
   - slug: sunlight-and-safety
     name: Sunlight and Safety
@@ -45,6 +50,8 @@ rungs:
   - slug: solar-and-wind-builds
     name: Solar and Wind Builds
 counts_toward:
+  - ladder: solar-installation
+    rung: 20
   - ladder: electrical-engineering
     rung: 20
 maintainers: []
@@ -53,7 +60,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [basic-circuits, electric-motors]
-  feeds: [electrical-engineering, microcontrollers, environmental-science, sustainability-practices]
+  feeds: [solar-installation, electrical-engineering, microcontrollers, environmental-science, sustainability-practices]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

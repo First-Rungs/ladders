@@ -1354,7 +1354,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 6d50f735-dca9-4a02-96dc-e4310ed98ae2,domestic housekeeper,covered,personal-and-household-services,direct,,,
 6d72138d-2ebb-4a89-b2b2-8c22365b89bf,brazier,covered,welding,direct,,,
 6d765c21-267d-4d3d-a989-9b7596670477,textile colourist,covered,textile-and-apparel-manufacturing;fiber-arts,direct,,,
-6d823dbb-4008-4fb7-b98d-f9d934478647,solar power plant operator,planned,electrical-engineering,partial,solar-installation,,
+6d823dbb-4008-4fb7-b98d-f9d934478647,solar power plant operator,covered,energy-systems;solar-installation,partial,,,running a plant sits with energy-systems; maintaining its arrays is on the service side of this ladder
 6da80214-d360-49ec-b1e7-172ab0a0cb0c,knitting machine operator,covered,textile-and-apparel-manufacturing,direct,,,
 6db9eeae-aef5-4f56-913d-4650e4c720c6,correctional services manager,covered,law-enforcement;leadership,direct,,,
 6dbca2aa-f83b-4567-a4e7-b9a21fb948bf,metal rolling mill operator,covered,metal-production,direct,,,
@@ -1458,7 +1458,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 7569f423-2c37-49aa-947e-41acb66ec909,petroleum engineer,covered,energy-systems;earth-science-and-geology,partial,,,
 757da94f-d1f3-48ad-ac61-74e22bc18cca,graphologist,covered,forensic-science;psychology,direct,,,"Graphology: handwriting analysis, pseudo-psychological"
 7591db5b-ee01-4b6b-b626-ddaf892458d4,crisis situation social worker,covered,counseling-and-social-work;psychology,direct,,,
-75b63949-1b93-4bf2-a777-ccf978dc3e8a,solar energy technician,planned,electrical-trade,partial,solar-installation,,
+75b63949-1b93-4bf2-a777-ccf978dc3e8a,solar energy technician,covered,solar-installation;electrical-trade,direct,,,
 75c5bab4-2546-4ba3-996d-42a9a1bab55d,railway electronic technician,covered,industrial-maintenance;electronics,direct,,,
 75f4c7aa-019f-4545-9ce1-2d163fe78580,pipeline maintenance worker,covered,water-and-wastewater-treatment;plumbing,direct,,,municipal network focus
 75fb7771-0403-4116-9c01-9c5717bec600,furniture shop manager,covered,retail-and-customer-service;sales,direct,,,
@@ -3014,7 +3014,7 @@ fd1c0f5a-f465-4067-af54-621e68c90f74,milliner,covered,tailoring-and-sewing,direc
 fd1c4e94-25aa-4020-b0ef-0cf5aaf2e4d2,textile sourcing merchandiser,covered,supply-chain-and-logistics;sales,direct,,,procurement
 fd1c83b3-60d5-4a5f-86c5-94dc2842c246,integrated circuit design engineer,covered,electrical-engineering;electronics;semiconductor-technology,partial,,,"circuit design in electrical-engineering and electronics; layout, design rules and process here"
 fd2dd3e9-498f-490f-8589-8c1eea05aa3f,punch press operator,covered,machining,direct,,,
-fd4b90ed-6bb4-447e-b13a-afb8015700b3,solar energy sales consultant,covered,sales,direct,,,
+fd4b90ed-6bb4-447e-b13a-afb8015700b3,solar energy sales consultant,covered,sales;solar-installation,direct,,,
 fd6a1c18-b0ff-419f-a36a-e05957452d55,solid waste operator,covered,waste-and-hazardous-materials;environmental-science,direct,,,
 fd86ebe1-bad4-4486-9b76-01a48030e49a,rolling stock electrician,covered,electrical-trade,direct,,,
 fd882949-aad7-42ff-825e-00d49a5ec469,wholesale merchant in fruit and vegetables,covered,sales,direct,,,trading and merchandising

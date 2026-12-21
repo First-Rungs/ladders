@@ -1,5 +1,9 @@
 # Changelog — Energy Systems
 
+## 1.0.1 (21 Dec 2026)
+
+- The scope no longer calls Solar Installation "catalogued": that ladder is now drafted. No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Energy Systems field ladder, rungs 0 to 100 every 10, 50 can-dos. Three paths from rung 70: renewable generation and storage; grid and plant operations; energy efficiency and management. 100 is a master's-level energy systems engineer or energy manager who designs and leads integrated energy systems (master's in energy systems, CEM where experience allows, NERC credential on the grid path). The Professional Engineer licence sits beyond 100. Status draft until an energy engineer, a NERC-certified system operator and a Certified Energy Manager review it.
