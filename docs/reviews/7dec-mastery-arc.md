@@ -35,3 +35,8 @@ Branch `coordinator/7dec-mastery-arc`, commit d730f38. Reviewer did not draft th
 3. **GOVERNANCE "Until it is formed" (minor).** States the domain, GitHub organization, hosting and any trademark are held by Jordan personally. Consistent with known facts (personal Vercel team, Namecheap) and says nothing has been filed, so it does not overstate; it is a new written commitment, so worth Jordan's glance.
 4. **Sunday run while paused (Coordinator).** tools/field-of-week.mjs keeps adding weekly rows, and the 8-week skip treats hidden weeks as featured. When the pause lifts, the field shown is whatever row is current, not necessarily Public Speaking, and recently hidden fields are skipped. Consider pausing the Sunday run too, or re-picking when lifting.
 5. **Minor.** docs/EXPERIENCES.md mentions "merit badge pamphlets" and a "merit badge change check". Acceptable as a copyright guardrail and an internal job name (ops/PACKET.md does the same), but it is the only Scouting reference outside the uses VOICE.md allows; reword if the doc is ever surfaced on the site.
+
+
+## Note, 21 Dec 2026 (Coordinator)
+
+docs/EXPERIENCES.md and queue items E1 to E3 were removed before landing: the 21 Dec ruling put activities for every rung in First-Rungs/intake (stable `fr-` ids), which replaces that plan. E4 and E5 are now M1 and M2. Nothing else in this review changed.

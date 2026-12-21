@@ -53,7 +53,7 @@ Status: planned. **Blocked on three things:** the First Rungs YouTube channel ex
 
 ## FirstRungs.org intro video: the mastery arc (plan, 7 Dec 2026)
 
-Status: planned (queue E5). Ruled by Jordan Clive, 7 Dec 2026: the mastery arc (docs/MASTERY-ARC.md, /mastery-arc/) is the spine of the FirstRungs.org intro video. Once rendered, it becomes the home page video, and the visitor orientation below moves to /how-it-works/. Narration: the synthesized voice, like the three orientation videos, so it renders from a script file (`video/intro.json`) and stays in step with the site; Jordan may record it in his own voice instead. Credits on the end card: Côté, Bloom, Montessori.
+Status: planned (queue M2). Ruled by Jordan Clive, 7 Dec 2026: the mastery arc (docs/MASTERY-ARC.md, /mastery-arc/) is the spine of the FirstRungs.org intro video. Once rendered, it becomes the home page video, and the visitor orientation below moves to /how-it-works/. Narration: the synthesized voice, like the three orientation videos, so it renders from a script file (`video/intro.json`) and stays in step with the site; Jordan may record it in his own voice instead. Credits on the end card: Côté, Bloom, Montessori.
 
 Running time: about 110 seconds.
 
