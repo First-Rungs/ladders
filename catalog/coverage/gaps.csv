@@ -1,57 +1,41 @@
 rank,action,ladder_id,name,score,onet_soc,esco,apprenticeship,crafts,trade_schools,soc_codes,example_careers
-1,write-planned,counseling-and-social-work,Counseling and Social Work,128,20,62,6,0,0,19-3033;19-3034;19-3039;21-1011;21-1012;21-1013;21-1014;21-1015;21-1019;21-1021;21-1022;21-1023;21-1029;21-1093;25-1113;29-1129;39-9041,"Clinical and Counseling Psychologists; School Psychologists; Neuropsychologists; Clinical Neuropsychologists; Substance Abuse and Behavioral Disorder Counselors; Educational, Guidance, and Career Counselors and Advisors"
-2,write-planned,energy-systems,Energy Systems,89,13,29,13,0,4,11-3051;11-9041;11-9199;17-2141;17-2199;43-5041;51-8012;51-8099,Geothermal Production Managers; Biofuels Production Managers; Biomass Power Plant Managers; Hydroelectric Production Managers; Biofuels/Biodiesel Technology and Product Development Managers; Wind Energy Development Managers
-3,write-planned,military-service,Military Service and Leadership,87,19,21,9,0,0,55-1011;55-1012;55-1013;55-1014;55-1015;55-1016;55-1017;55-1019;55-2011;55-2012;55-2013;55-3011;55-3012;55-3013;55-3014;55-3015;55-3016;55-3018;55-3019,Air Crew Officers; Aircraft Launch and Recovery Officers; Armored Assault Vehicle Officers; Artillery and Missile Officers; Command and Control Center Officers; Infantry Officers
-4,new-field,food-processing,Food Processing,79,4,61,6,0,0,51-3091;51-3092;51-3093;51-3099,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders; Food Batchmakers; Food Cooking Machine Operators and Tenders; Food Processing Workers, All Other"
-5,write-planned,public-administration,Public Administration,66,3,54,3,0,0,19-2041;43-4031;43-4061,"Climate Change Policy Analysts; Court, Municipal, and License Clerks; Eligibility Interviewers, Government Programs"
-6,write-planned,mechatronics,Mechatronics and Automation,55,3,8,22,6,2,17-2199;17-3024;47-4021,Mechatronics Engineers; Electro-Mechanical and Mechatronics Technologists and Technicians; Elevator and Escalator Installers and Repairers
-7,write-planned,medical-laboratory-science,Medical Laboratory Science,34,6,9,5,0,1,29-2011;29-2012,Medical and Clinical Laboratory Technologists; Cytogenetic Technologists; Cytotechnologists; Histotechnologists; Medical and Clinical Laboratory Technicians; Histology Technicians
-8,write-planned,industrial-engineering,Industrial Engineering,33,5,16,2,0,0,17-2112;17-3026,Industrial Engineers; Human Factors Engineers and Ergonomists; Validation Engineers; Manufacturing Engineers; Industrial Engineering Technologists and Technicians
-9,write-planned,nonprofit-and-community-service,Nonprofit and Community Service,31,4,17,2,0,0,11-2033;11-9151;13-1131;21-1099,"Fundraising Managers; Social and Community Service Managers; Fundraisers; Community and Social Service Specialists, All Other"
-10,write-planned,mining-engineering,Mining Engineering,29,2,23,0,0,0,17-2151;17-2171,"Mining and Geological Engineers, Including Mining Safety Engineers; Petroleum Engineers"
-11,write-planned,power-line-work,Power Line Work,29,2,6,5,4,2,49-2095;49-9051,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay; Electrical Power-Line Installers and Repairers"
-12,write-planned,instrument-making-and-repair,Musical Instrument Making and Repair,26,1,13,10,0,0,49-9063,Musical Instrument Repairers and Tuners
-13,write-planned,marine-engineering,Marine Engineering and Naval Architecture,25,2,14,3,0,1,17-2121;53-5031,Marine Engineers and Naval Architects; Ship Engineers
-14,write-planned,materials-engineering,Materials Engineering,25,3,13,3,0,0,17-2131;17-2199;19-2032,Materials Engineers; Nanosystems Engineers; Materials Scientists
-15,write-planned,leatherwork,Leatherwork,24,1,16,5,0,0,51-6041,Shoe and Leather Workers and Repairers
-16,write-planned,sociology-and-anthropology,Sociology and Anthropology,24,6,6,0,0,0,19-3041;19-3099;19-4061;25-1061;25-1067;25-1069,"Sociologists; Social Scientists and Related Workers, All Other; Social Science Research Assistants; Anthropology and Archeology Teachers, Postsecondary; Sociology Teachers, Postsecondary; Social Sciences Teachers, Postsecondary, All Other"
-17,write-planned,surveying,Surveying,24,3,7,4,1,1,17-1022;17-3031,Surveyors; Geodetic Surveyors; Surveying and Mapping Technicians
-18,write-planned,public-health,Public Health,21,4,5,4,0,0,11-9121;19-1041;21-1091;21-1094,Clinical Research Coordinators; Epidemiologists; Health Education Specialists; Community Health Workers
-19,new-field,photonics-and-optics,Photonics and Optics,20,2,8,4,0,1,17-2199;17-3029,Photonics Engineers; Photonics Technicians
-20,write-planned,semiconductor-technology,Semiconductor Technology,20,3,11,0,0,0,17-2199;17-3026;51-9141,Microsystems Engineers; Nanotechnology Engineering Technologists and Technicians; Semiconductor Processing Technicians
-21,write-planned,solar-installation,Solar Installation,20,4,2,0,2,1,41-4011;47-1011;47-2152;47-2231,Solar Sales Representatives and Assessors; Solar Energy Installation Managers; Solar Thermal Installers and Technicians; Solar Photovoltaic Installers
-22,write-planned,collision-repair,Collision Repair,18,1,1,2,5,1,49-3021,Automotive Body and Related Repairers
-23,write-planned,glassworking,Glassworking,18,1,7,8,0,0,51-9195,"Glass Blowers, Molders, Benders, and Finishers"
-24,write-planned,blacksmithing-and-metalsmithing,Blacksmithing and Metalsmithing,17,0,5,10,0,1,,coppersmith; metal engraver; farrier; ornamental metal worker; blacksmith; HORSESHOER
-25,write-planned,environmental-engineering,Environmental Engineering,17,4,5,0,0,0,11-9121;11-9199;17-2081;17-3025,Water Resource Specialists; Brownfield Redevelopment Specialists and Site Managers; Environmental Engineers; Environmental Engineering Technologists and Technicians
-26,write-planned,gis-and-mapping,GIS and Mapping,17,4,3,2,0,0,15-1299;17-1021;19-2099;19-4099,Geographic Information Systems Technologists and Technicians; Cartographers and Photogrammetrists; Remote Sensing Scientists and Technologists; Remote Sensing Technicians
-27,write-planned,editing-and-publishing,Editing and Publishing,16,2,9,1,0,0,27-3041;43-9081,Editors; Proofreaders and Copy Markers
-28,write-planned,nuclear-engineering,Nuclear Engineering,16,3,4,1,0,1,17-2161;19-4051,Nuclear Engineers; Nuclear Technicians; Nuclear Monitoring Technicians
-29,write-planned,makeup-and-costume,Makeup and Costume,15,2,8,1,0,0,39-3092;39-5091,"Costume Attendants; Makeup Artists, Theatrical and Performance"
-30,write-planned,upholstery,Upholstery,15,1,6,4,0,1,51-6093,Upholsterers
-31,write-planned,genetics-and-molecular-biology,Genetics and Molecular Biology,14,4,2,0,0,0,19-1021;19-1029;29-9092,Biochemists and Biophysicists; Molecular and Cellular Biologists; Geneticists; Genetic Counselors
-32,new-field,veterinary-technology,Veterinary Nursing and Technology,14,2,7,1,0,0,29-2056;31-9096,Veterinary Technologists and Technicians; Veterinary Assistants and Laboratory Animal Caretakers
-33,write-planned,wind-turbine-technology,Wind Turbine Technology,14,2,2,2,1,1,11-9199;49-9081,Wind Energy Operations Managers; Wind Turbine Service Technicians
-34,write-planned,composites-fabrication,Composites Fabrication,12,1,4,5,0,0,51-2051,Fiberglass Laminators and Fabricators
-35,write-planned,biomedical-engineering,Biomedical Engineering,11,2,5,0,0,0,17-2031;49-9062,Bioengineers and Biomedical Engineers; Medical Equipment Repairers
-36,write-planned,chemical-engineering,Chemical Engineering,11,1,6,2,0,0,17-2041,Chemical Engineers
-37,write-planned,event-planning,Event Planning,10,1,6,1,0,0,13-1121,"Meeting, Convention, and Event Planners"
-38,write-planned,scuba-and-diving,Scuba and Diving,10,1,4,1,0,1,49-9092,Commercial Divers
-39,write-planned,philosophy-and-religious-studies,Philosophy and Religious Studies,9,1,6,0,0,0,25-1126,"Philosophy and Religion Teachers, Postsecondary"
-40,write-planned,locksmithing,Locksmithing,8,1,1,2,0,1,49-9094,Locksmiths and Safe Repairers
-41,write-planned,computer-hardware-engineering,Computer Hardware Engineering,6,1,3,0,0,0,17-2061,Computer Hardware Engineers
-42,write-planned,microbiology,Microbiology,6,1,2,1,0,0,19-1022,Microbiologists
-43,write-planned,technical-writing,Technical Writing,6,1,2,1,0,0,27-3042,Technical Writers
-44,write-planned,actuarial-science,Actuarial Science,5,1,2,0,0,0,15-2011,Actuaries
-45,new-field,court-reporting,Court Reporting and Captioning,5,1,2,0,0,0,27-3092,Court Reporters and Simultaneous Captioners
-46,write-planned,e-commerce,E-commerce,5,1,1,1,0,0,13-1199,Online Merchants
-47,write-planned,landscape-architecture,Landscape Architecture,5,1,2,0,0,0,17-1012,Landscape Architects
-48,write-planned,wildland-fire,Wildland Fire,5,1,0,2,0,0,33-2022,Forest Fire Inspectors and Prevention Specialists
-49,write-planned,cultural-studies,Cultural Studies,4,1,1,0,0,0,25-1062,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary"
-50,write-planned,digital-forensics,Digital Forensics,4,1,1,0,0,0,15-1299,Digital Forensics Analysts
-51,write-planned,linguistics,Linguistics,4,0,4,0,0,0,,language engineer; lexicographer; linguist; linguistics lecturer
-52,write-planned,mediation,Mediation and Conflict Resolution,4,1,1,0,0,0,23-1022,"Arbitrators, Mediators, and Conciliators"
-53,write-planned,oceanography,Oceanography and Hydrology,2,0,2,0,0,0,,oceanographer; hydrologist
-54,write-planned,art-history,Art History,1,0,1,0,0,0,,art studies lecturer
-55,write-planned,golf,Golf,1,0,1,0,0,0,,golf instructor
-56,write-planned,team-sports,"Team Sports (soccer, basketball, baseball, volleyball, hockey)",1,0,1,0,0,0,,professional athlete
+1,write-planned,food-processing,Food Processing,76,4,59,5,0,0,51-3091;51-3092;51-3093;51-3099,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders; Food Batchmakers; Food Cooking Machine Operators and Tenders; Food Processing Workers, All Other; hydrogenation machine operator; pasta operator"
+2,write-planned,esthetics-and-nail-technology,Esthetics and Nail Technology,28,4,6,2,2,2,11-9179;39-5092;39-5094,"Personal Service Managers, All Other; Spa Managers; Manicurists and Pedicurists; Skincare Specialists; spa manager; pedicurist"
+3,write-planned,solar-installation,Solar Installation,20,4,2,0,2,1,41-4011;47-1011;47-2152;47-2231,Solar Sales Representatives and Assessors; Solar Energy Installation Managers; Solar Thermal Installers and Technicians; Solar Photovoltaic Installers; solar power plant operator; solar energy technician
+4,write-planned,collision-repair,Collision Repair,18,1,1,2,5,1,49-3021,Automotive Body and Related Repairers; coachbuilder; AUTOMOBILE BODY REPAIRER; TRUCK BODY BUILDER; Auto Body and Collision Technician; Automotive Refinishing Technician
+5,write-planned,glassworking,Glassworking,18,1,7,8,0,0,51-9195,"Glass Blowers, Molders, Benders, and Finishers; glass engraver; glass polisher; glass-blower; glass painter; glass artist"
+6,write-planned,photonics-and-optics,Photonics and Optics,18,2,8,4,0,0,17-2199;17-3029,Photonics Engineers; Photonics Technicians; optical technician; optical instrument assembler; photonics engineering technician; optical instrument repairer
+7,write-planned,blacksmithing-and-metalsmithing,Blacksmithing and Metalsmithing,17,0,5,10,0,1,,coppersmith; metal engraver; farrier; ornamental metal worker; blacksmith; BLACKSMITH
+8,write-planned,environmental-engineering,Environmental Engineering,17,4,5,0,0,0,11-9121;11-9199;17-2081;17-3025,Water Resource Specialists; Brownfield Redevelopment Specialists and Site Managers; Environmental Engineers; Environmental Engineering Technologists and Technicians; environmental mining engineer; pipeline environmental project manager
+9,write-planned,gis-and-mapping,GIS and Mapping,17,4,3,2,0,0,15-1299;17-1021;19-2099;19-4099,Geographic Information Systems Technologists and Technicians; Cartographers and Photogrammetrists; Remote Sensing Scientists and Technologists; Remote Sensing Technicians; geographic information systems specialist; cartographer
+10,write-planned,regulatory-affairs-and-compliance,Regulatory Affairs and Compliance,17,5,1,1,0,0,11-9199;13-1041,Regulatory Affairs Managers; Compliance Managers; Compliance Officers; Government Property Inspectors and Investigators; Regulatory Affairs Specialists; regulatory affairs manager
+11,write-planned,editing-and-publishing,Editing and Publishing,16,2,9,1,0,0,27-3041;43-9081,Editors; Proofreaders and Copy Markers; newspaper editor; book editor; picture editor; copy editor
+12,write-planned,nuclear-engineering,Nuclear Engineering,16,3,4,1,0,1,17-2161;19-4051,Nuclear Engineers; Nuclear Technicians; Nuclear Monitoring Technicians; dismantling engineer; radiation protection technician; nuclear technician
+13,write-planned,makeup-and-costume,Makeup and Costume,15,2,8,1,0,0,39-3092;39-5091,"Costume Attendants; Makeup Artists, Theatrical and Performance; dresser; costume attendant; body artist; make-up artist"
+14,write-planned,upholstery,Upholstery,15,1,6,4,0,1,51-6093,Upholsterers; marine upholsterer; railway car upholsterer; mattress maker; upholsterer; motor vehicle upholsterer
+15,write-planned,genetics-and-molecular-biology,Genetics and Molecular Biology,14,4,2,0,0,0,19-1021;19-1029;29-9092,Biochemists and Biophysicists; Molecular and Cellular Biologists; Geneticists; Genetic Counselors; geneticist; immunologist
+16,write-planned,veterinary-technology,Veterinary Nursing and Technology,14,2,7,1,0,0,29-2056;31-9096,Veterinary Technologists and Technicians; Veterinary Assistants and Laboratory Animal Caretakers; animal massage therapist; animal therapist; equine dental technician; animal physiotherapist
+17,write-planned,wind-turbine-technology,Wind Turbine Technology,14,2,2,2,1,1,11-9199;49-9081,Wind Energy Operations Managers; Wind Turbine Service Technicians; offshore renewable energy technician; onshore wind farm technician; WIND TURBINE TECHNICIAN; Wind Energy
+18,write-planned,composites-fabrication,Composites Fabrication,12,1,4,5,0,0,51-2051,"Fiberglass Laminators and Fabricators; fiberglass laminator; fibreglass machine operator; filament winding operator; pultrusion machine operator; BOAT BUILDER (Composite) (Existing Title:  Boat Builder, Wood)"
+19,write-planned,biomedical-engineering,Biomedical Engineering,11,2,5,0,0,0,17-2031;49-9062,Bioengineers and Biomedical Engineers; Medical Equipment Repairers; biomedical engineer; medical device engineer; medical device engineering technician; prosthetist-orthotist
+20,write-planned,chemical-engineering,Chemical Engineering,11,1,6,2,0,0,17-2041,Chemical Engineers; chemical engineering technician; liquid fuel engineer; process engineering technician; pharmaceutical engineer; chemical engineer
+21,write-planned,event-planning,Event Planning,10,1,6,1,0,0,13-1121,"Meeting, Convention, and Event Planners; event manager; venue programmer; wedding planner; event assistant; location manager"
+22,write-planned,scuba-and-diving,Scuba and Diving,10,1,4,1,0,1,49-9092,Commercial Divers; harvest diver; construction commercial diver; rescue diver; underwater construction supervisor; COMMERCIAL DIVERS
+23,write-planned,philosophy-and-religious-studies,Philosophy and Religious Studies,9,1,6,0,0,0,25-1126,"Philosophy and Religion Teachers, Postsecondary; religious education teacher at secondary school; religion scientific researcher; philosophy lecturer; philosopher; religious studies lecturer"
+24,write-planned,locksmithing,Locksmithing,8,1,1,2,0,1,49-9094,Locksmiths and Safe Repairers; locksmith; LOCKSMITH; SAFE & VAULT SERVICE MECHANIC; Locksmithing and Security Hardware
+25,write-planned,computer-hardware-engineering,Computer Hardware Engineering,7,1,3,1,0,0,17-2061,Computer Hardware Engineers; computer hardware engineering technician; computer hardware engineer; computer hardware test technician; HARDWARE ENGINEER
+26,write-planned,microbiology,Microbiology,6,1,2,1,0,0,19-1022,Microbiologists; microbiologist; bacteriology technician; MICROBIOLOGY QUALITY CONTROL TECH
+27,write-planned,technical-writing,Technical Writing,6,1,2,1,0,0,27-3042,Technical Writers; medical writer; technical communicator; TECHNICAL WRITER (Existing Title: Technical Content Professional)
+28,write-planned,wildland-fire,Wildland Fire,6,1,0,3,0,0,33-2022,Forest Fire Inspectors and Prevention Specialists; FIRE FIGHTER SPECIALIST WILDLAND; WILDLAND FIRE FIGHTER SPECIALIST; FOREST FIRE PREVENTION TECHNICIAN
+29,write-planned,actuarial-science,Actuarial Science,5,1,2,0,0,0,15-2011,Actuaries; actuarial consultant; actuarial assistant
+30,new-field,court-reporting,Court Reporting and Captioning,5,1,2,0,0,0,27-3092,Court Reporters and Simultaneous Captioners; scopist; court reporter
+31,write-planned,digital-forensics,Digital Forensics,5,1,1,1,0,0,15-1299,Digital Forensics Analysts; digital forensics expert; CYBER DIGITAL FORENSICS ANALYST
+32,write-planned,e-commerce,E-commerce,5,1,1,1,0,0,13-1199,Online Merchants; eBusiness manager; E-COMMERCE SPECIALIST
+33,write-planned,landscape-architecture,Landscape Architecture,5,1,2,0,0,0,17-1012,Landscape Architects; landscape architect; landscape designer
+34,write-planned,cultural-studies,Cultural Studies,4,1,1,0,0,0,25-1062,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary; intercultural communication consultant"
+35,write-planned,linguistics,Linguistics,4,0,4,0,0,0,,language engineer; lexicographer; linguist; linguistics lecturer
+36,write-planned,mediation,Mediation and Conflict Resolution,4,1,1,0,0,0,23-1022,"Arbitrators, Mediators, and Conciliators; mediator"
+37,write-planned,golf,Golf,2,0,1,1,0,0,,golf instructor; PROFESSIONAL GOLF & OPERATIONS MANAGER
+38,write-planned,oceanography,Oceanography and Hydrology,2,0,2,0,0,0,,oceanographer; hydrologist
+39,write-planned,art-history,Art History,1,0,1,0,0,0,,art studies lecturer
+40,write-planned,team-sports,"Team Sports (soccer, basketball, baseball, volleyball, hockey)",1,0,1,0,0,0,,professional athlete
