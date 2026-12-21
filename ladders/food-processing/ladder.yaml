@@ -1,0 +1,342 @@
+id: food-processing
+name: Food Processing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: food-processing
+summary: >
+  Making food at production scale: from weighing a first dry mix and running
+  a small packing line, through operating, cleaning and leading a plant's
+  batching, cooking, milling, dairy, drying, canning and freezing processes,
+  to master-level work that runs and improves a food plant and answers for
+  every pack that leaves it.
+why_it_matters: >
+  Most of what people eat has passed through a plant, and one mistake there
+  can reach thousands of tables in a week. Machines now fill, weigh, inspect
+  and stack much of it, so the people who climb are the ones who understand
+  the process, catch what the machines miss, keep the food safe and make the
+  line better.
+who_masters:
+  summary: >
+    People who master food processing tend to finish what they promised the
+    next shift, check every weight and temperature, think about what could go
+    wrong before they start, write down what really happened and step forward
+    when a crew needs a plan. The work is practical and orderly, with more
+    leading of people the higher it goes, and it rewards a supportive
+    employer, good working relationships and a growing say in how the work is
+    done. Each of these habits is practised on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 30 the learner marks on a flow diagram where a batch could go wrong, at rung 50 says what they do first when an alarm sounds, and at rung 80 writes the safety plan for a whole line."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 10 the learner matches the weights of a first batch in a second one, at rung 60 proves with checks that a machine is clean, and at rung 80 tests a camera against hand checks."
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "At rung 40 the learner follows a tested recipe through to the last seal check, at rung 60 hands over a shift with every open problem named, and at rung 90 closes the gaps that an audit found."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 20 the learner writes down a batch that came out light or burnt, at rung 50 reports their own mistake that nobody saw, and at rung 100 refuses to ship what they cannot stand behind."
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: "At rung 30 the learner runs a packing line with friends, at rung 70 trains a new operator, and at rung 90 plans and leads a week of production."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-3092.00, 51-3093.00, 51-3091.00, 19-4013.00, 51-1011.00, 11-3051.00]
+workforce_entry:
+  rung: 50
+  roles: ["food production operator trainee", "batching operator trainee", "dairy processor apprentice"]
+  basis:
+    method: job-data
+    note: >-
+      O*NET places food batchmakers among the occupations that need little to
+      some preparation, and the answer its respondents gave most often is
+      that a new hire needs a high school diploma, with the job itself
+      learned at work. New York's dairy processor apprenticeship and
+      England's process operator apprenticeship both take people in at the
+      start and teach safety, hygiene, cleaning and line work on the job.
+      Rung 50 prepares exactly that, so a first paid job starts here. Running
+      a line as a signed-off operator is rung 60, and the end of a two-and-a-half
+      to three-year apprenticeship is rung 70.
+    sources:
+      - title: "Food Batchmakers (51-3092.00)"
+        publisher: "O*NET OnLine (U.S. Department of Labor)"
+        url: https://www.onetonline.org/link/summary/51-3092.00
+      - title: "Dairy Processor (time-based) apprenticeship training outline"
+        publisher: "New York State Department of Labor"
+        url: https://dol.ny.gov/dairy-processor-time-based
+      - title: "Food and drink process operator (ST0199, version 1.2)"
+        publisher: "Skills England"
+        url: https://skillsengland.education.gov.uk/apprenticeships/st0199-v1-2
+scope: >
+  How food is made at production scale: receiving and storing raw materials;
+  weighing, batching and blending; cooking, frying and roasting; milling
+  grain into flour and feed, and malting; pressing and refining oils, sugar
+  and starch; processing milk into drinks, butter, cheese, powder and ice
+  cream; drying, freezing and chilling; pasteurizing, canning and retorting;
+  chocolate and confectionery; coffee; filling, sealing, coding and packing
+  lines; cleaning and sanitation; food safety plans, traceability, recalls
+  and audits; yield, waste, water and energy; and running and improving a
+  plant's production. It counts O*NET 51-3091.00 (Food and Tobacco Roasting,
+  Baking, and Drying Machine Operators and Tenders, for food only), 51-3092.00
+  (Food Batchmakers), 51-3093.00 (Food Cooking Machine Operators and Tenders)
+  and 51-3099.00 (Food Processing Workers, All Other) directly. Tobacco is
+  outside it.
+
+  Neighbours, linked and not repeated: why food behaves as it does,
+  laboratory analysis and product development belong to Food Science;
+  fermentation as a craft and science, brewing, winemaking and spirits to
+  Fermentation and Brewing (this ladder covers the plant side of cheese,
+  yogurt and malt); bread, cakes and hand-made chocolate and sugar work to
+  Baking and Pastry; slaughter and cutting to Butchery; cooking for service
+  to Culinary Arts; home canning, drying and freezing to Food Preservation;
+  retail food handler certificates to Food Safety and Handling; power,
+  water and chemical plants to Process and Plant Operations; repairing
+  machinery to Industrial Maintenance and Millwright; inspection as a career
+  to Quality Assurance, Inspection and Testing; production lines in general,
+  robot cells and lean methods to Manufacturing Technology; designing
+  equipment and buildings to Agricultural and Biosystems Engineering; raising
+  fish to Fisheries and Aquaculture.
+
+  Canning: a low-acid food in a sealed container can carry botulism toxin
+  when it is under-processed. At home or in school, food is canned on this
+  ladder only by a tested recipe and process, never an invented or altered
+  one; in a plant, only to a process set by a qualified process authority and
+  filed as the law requires.
+
+  Safety: rungs 0 to 20 use no heat, blades or machines run by the learner.
+  Rung 30 is home or club cooking, rung 40 a boiling-water canner and a
+  school or community kitchen, rung 50 a supervised pilot plant or teaching
+  kitchen. Rung 60 begins paid plant work, and running production machinery
+  in a plant is adult work on this ladder by First Rungs' choice. In the
+  United States, federal youth-labor rules (29 CFR Part 570) keep younger
+  teens out of rooms where food is manufactured or processed and keep all
+  minors off most power-driven meat and bakery machines, forklifts, balers
+  and compactors; state rules can be stricter. The Safety Gates sit at 30 and
+  40 (stove, oven and boiling-water canner), 50 (pilot plant), 60 (the food
+  plant, and cleaning and sanitation, applied again at 70, 80, 90 and 100)
+  and 70 (servicing machines under lockout and tagout; anyone who strips a
+  machine to clean it at 60 already uses their own lock). No can-do asks a
+  learner to enter a silo, tank or other confined space.
+
+  Placement: there is no general license in this field, though some states
+  license pasteurizer operators and dairy makers and federal rules require
+  trained supervisors on canning lines. The first job sits at 50; a signed-off
+  operator at 60; a technical operator who has completed an apprenticeship of
+  two and a half to three years, or a graduate of the field's bachelor's
+  degree, at 70; the owner of a process at 80; a shift or department leader
+  at 90; and 100 is a highly capable master craftsperson, on the model of
+  Germany's Industriemeister in food, or a master's graduate in food process
+  engineering, who runs and improves a plant's production. An operator can
+  climb the whole ladder without a degree by showing the same can-dos.
+
+  Automation: recipe control, checkweighers, metal detectors, X-ray and
+  camera inspection, automatic cleaning cycles and palletizing robots now do
+  much of the mixing, watching, sorting and stacking that operators once did.
+  From rung 50 up the can-dos ask the learner to judge, test, limit and
+  improve that automation, and to do the cleaning, diagnosis, planning and
+  leading it cannot. Beyond 100 (a note, not a rung): directing a large plant
+  or several, acting as a thermal process authority, a doctorate in food
+  engineering, and writing the industry's hygiene and safety standards.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [kitchen-science, cooking-basics, food-handling, food-preservation, food-science]
+  feeds: [quality-and-inspection, manufacturing-technology, fermentation-and-brewing]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Milk Quality and Products Career Development Event
+    issuer: National FFA Organization and state FFA associations
+    rung: 40
+    url: https://www.ffa.org/participate/cde-lde/milk-quality-and-products/
+    note: About this rung for a team member who has prepared well (milk flavors, product and cheese identification, a milk quality test and problem solving). It supports the knowledge of rungs 40 and 50 and shows no plant work. Proposal until the issuer or a maintainer confirms.
+  - credential: Food Science and Technology Career Development Event (state level)
+    issuer: National FFA Organization and state FFA associations
+    rung: 50
+    url: https://www.ffa.org/?p=172643
+    note: About this rung, matching its place on Food Science and on Fermentation and Brewing. It shows food safety knowledge and teamwork, not work on equipment. Proposal until the issuer or a maintainer confirms.
+  - credential: Dairy Processor registered apprenticeship (New York), start
+    issuer: New York State Department of Labor
+    rung: 50
+    url: https://dol.ny.gov/dairy-processor-time-based
+    note: About this rung; a state training outline that each sponsor may add to, and each sponsor sets its own entry rules. Proposal until a maintainer confirms.
+  - credential: Food and drink process operator apprenticeship (level 2, ST0199), start
+    issuer: Skills England
+    rung: 50
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0199-v1-2
+    note: About this rung; employers set their own entry rules. Proposal until a maintainer confirms.
+  - credential: Mechatronics certification tests, first subjects
+    issuer: PMMI
+    rung: 50
+    url: https://www.pmmi.org/workforce-development/mechatronics-certification-tests
+    note: About this rung, matching its place on Mechatronics and on Industrial Maintenance and Millwright. Useful for a learner drawn to the machines more than the food. Proposal until the issuer or a maintainer confirms.
+  - credential: Food and drink process operator apprenticeship (level 2, ST0199), completion
+    issuer: Skills England
+    rung: 60
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0199-v1-2
+    note: About this rung (typically 12 months; operating to written procedures, changeovers, quality and hygiene checks and shift handover under direct supervision). It sits towards the lower end of the rung. Proposal until a maintainer confirms.
+  - credential: Certificate of completion, accredited basic HACCP course
+    issuer: Course providers accredited by the International HACCP Alliance
+    rung: 60
+    url: https://haccpalliance.org/faq/
+    note: About this rung, matching its place on Food Science. The Alliance accredits courses and approves their lead instructors, not the people who take them, and the certificate shows attendance and learning, not competence on a line. Proposal until a maintainer confirms.
+  - credential: Food and drink technical operator apprenticeship (level 3, ST0196), completion
+    issuer: Skills England
+    rung: 70
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0196-v1-3
+    note: About this rung (typically 30 months; start-up to changeover, critical control points, first-line maintenance, root causes, internal audits and training others). Proposal until a maintainer confirms.
+  - credential: Fachkraft für Lebensmitteltechnik, final examination
+    issuer: German chambers of industry and commerce (IHK), under the federal training regulation
+    rung: 70
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/apprenticeship/4326701
+    note: About this rung (a three-year dual apprenticeship in running and checking industrial food production). Germany trains millers (Verfahrenstechnologe Mühlen- und Getreidewirtschaft) and dairy technologists (Milchtechnologe) in separate apprenticeships of the same length, which sit here too. Proposal until a maintainer confirms.
+  - credential: Dairy Processor registered apprenticeship (New York), completion
+    issuer: New York State Department of Labor
+    rung: 70
+    url: https://dol.ny.gov/dairy-processor-time-based
+    note: About this rung (about 6,000 hours on the job across receiving, pasteurizing, separating, filling, cleaning, troubleshooting, records and food safety, with related instruction). Proposal until a maintainer confirms.
+  - credential: Pasteurizer Operator, Cheesemaker or Buttermaker license
+    issuer: Wisconsin Department of Agriculture, Trade and Consumer Protection
+    rung: 70
+    url: https://datcp.wi.gov/Pages/Licenses_Permits/FoodLicenses.aspx
+    note: About this rung (state licenses with a test arranged at the dairy plant), given as one state's example; other states have their own rules or none. The maker licenses ask for supervised work of up to 18 months (cheese) or 24 months (butter), less with approved courses or a degree, so they sit toward the lower end of the rung; the rule for pasteurizer operators was not read. Proposal until the issuer or a maintainer confirms.
+  - credential: Better Process Control School certificate
+    issuer: Universities that teach the course (example, Penn State Extension)
+    rung: 70
+    url: https://extension.psu.edu/better-process-control-school
+    note: About this rung (a course of several days for supervisors of acidified and low-acid canning, which federal rules require on these lines). It certifies training and does not make a person a process authority. Proposal until the issuer or a maintainer confirms.
+  - credential: Correspondence Course in Flour Milling, diploma (all eight units)
+    issuer: International Association of Operative Millers
+    rung: 70
+    url: https://www.iaom.org/education/correspondence-course/
+    note: About this rung for knowledge (eight units from wheat and cleaning to plant management and mill mechanics, at the learner's own pace, with a certificate for each unit). The first units suit rung 60. Knowledge only. Proposal until the issuer or a maintainer confirms.
+  - credential: Preventive Controls for Human Food training (Preventive Controls Qualified Individual)
+    issuer: Food Safety Preventive Controls Alliance (FSPCA)
+    rung: 70
+    url: https://www.fspca.net/pc-human-food-preventive-controls-qualified-individual
+    note: About this rung, matching its place on Food Science and on Fermentation and Brewing. Writing and defending a plan alone is rung 80 here. Proposal until a maintainer confirms.
+  - credential: Bachelor of Science in Milling Science and Management
+    issuer: Kansas State University
+    rung: 70
+    url: https://www.k-state.edu/academics/majors-programs/milling-science-management-degree/
+    note: About this rung (an operations or a chemistry emphasis, with practice in a pilot flour mill; the university describes it as the only bachelor's degree in milling in the United States). Food science degrees sit at 70 on Food Science. Proposal until a maintainer confirms.
+  - credential: Geprüfter Industriemeister/Geprüfte Industriemeisterin, Fachrichtung Lebensmittel
+    issuer: German chambers of industry and commerce (IHK), under the federal examination regulation
+    rung: 100
+    url: https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/regulation/industriemeisterlebensmittel2017.pdf
+    note: About this rung (written and oral examinations in food technology, plant engineering and materials, costs and planning, safety and food safety, leading and developing people and quality, with proof of trainer qualification). Usually taken after a completed apprenticeship and practice. Proposal until a maintainer confirms.
+  - credential: Master of Science in Food Process Engineering
+    issuer: University of Nottingham
+    rung: 100
+    url: https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/food-process-engineering-msc.html
+    note: About this rung for engineering depth (a one-year degree with a team process design and an individual research project). Leading people and a season of production, which this rung also asks, are shown at work. Proposal until a maintainer confirms.
+sources:
+  - title: Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss Geprüfter Industriemeister – Fachrichtung Lebensmittel (2017)
+    publisher: Federal Institute for Vocational Education and Training (BIBB), Germany
+    url: https://www.bibb.de/dienst/berufesuche/de/index_berufesuche.php/regulation/industriemeisterlebensmittel2017.pdf
+    used_for: defining rungs 90 and 100 (technical, organisational and leadership tasks, examination areas, trainer qualification)
+  - title: Food Process Engineering MSc
+    publisher: University of Nottingham
+    url: https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/food-process-engineering-msc.html
+    used_for: rung 100 (process design with material and heat balances, control, safety, environment and cost)
+  - title: Food and drink technical operator (ST0196, version 1.3)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0196-v1-3
+    used_for: rungs 60 to 80 (duties, length)
+  - title: Food and drink process operator (ST0199, versions 1.1 and 1.2)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0199-v1-2
+    used_for: rungs 50 and 60 (duties, length) and the first job
+  - title: Dairy Processor (time-based) apprenticeship training outline
+    publisher: New York State Department of Labor
+    url: https://dol.ny.gov/dairy-processor-time-based
+    used_for: rungs 50 to 70 (work processes, hours, related instruction) and the first job
+  - title: Fachkraft für Lebensmitteltechnik, occupation profile
+    publisher: Federal Institute for Vocational Education and Training (BIBB), Germany
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/apprenticeship/4326701
+    used_for: rung 70 (length and content of the apprenticeship)
+  - title: Verfahrenstechnologe Mühlen- und Getreidewirtschaft, occupation profile
+    publisher: Federal Institute for Vocational Education and Training (BIBB), Germany
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/apprenticeship/muehl017
+    used_for: rung 70 and the scope of milling
+  - title: Milchtechnologe/Milchtechnologin, occupation profile
+    publisher: Federal Institute for Vocational Education and Training (BIBB), Germany
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/apprenticeship/molk4536
+    used_for: rung 70 and the scope of dairy processing
+  - title: Better Process Control School
+    publisher: Penn State Extension
+    url: https://extension.psu.edu/better-process-control-school
+    used_for: rung 70 (the trained supervisor that federal rules require on acidified and low-acid canning lines)
+  - title: Acidified and Low-Acid Canned Foods Guidance Documents and Regulatory Information
+    publisher: U.S. Food and Drug Administration
+    url: https://www.fda.gov/food/guidance-documents-regulatory-information-topic-food-and-dietary-supplements/acidified-low-acid-canned-foods-guidance-documents-regulatory-information
+    used_for: the canning rule in the scope and the rung 70 gate (registered plants, filed processes)
+  - title: "29 CFR 1910.147, The control of hazardous energy (lockout/tagout)"
+    publisher: U.S. Occupational Safety and Health Administration (text at Cornell Legal Information Institute)
+    url: https://www.law.cornell.edu/cfr/text/29/1910.147
+    used_for: the own-lock line in the rung 60 cleaning gate
+  - title: "9 CFR Part 431, Thermally processed, commercially sterile products"
+    publisher: U.S. Department of Agriculture, Food Safety and Inspection Service (eCFR)
+    url: https://www.ecfr.gov/current/title-9/chapter-III/subchapter-E/part-431
+    used_for: the canned meat and poultry line in the rung 70 gate
+  - title: "Wisconsin Administrative Code, Chapter ATCP 69"
+    publisher: Wisconsin State Legislature
+    url: https://docs.legis.wisconsin.gov/code/admin_code/atcp/055/69/01
+    used_for: rung 70 (what the buttermaker and cheesemaker licenses ask for)
+  - title: IAOM Correspondence Course in Flour Milling
+    publisher: International Association of Operative Millers
+    url: https://www.iaom.org/education/correspondence-course/
+    used_for: rungs 60 and 70 (milling)
+  - title: Bachelor's Degree in Milling Science and Management
+    publisher: Kansas State University
+    url: https://www.k-state.edu/academics/majors-programs/milling-science-management-degree/
+    used_for: rung 70
+  - title: Food, Dairy, and Retail Food Licenses
+    publisher: Wisconsin Department of Agriculture, Trade and Consumer Protection
+    url: https://datcp.wi.gov/Pages/Licenses_Permits/FoodLicenses.aspx
+    used_for: rung 70 (dairy maker and pasteurizer operator licenses)
+  - title: Food Batchmakers (51-3092.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/51-3092.00
+    used_for: the tasks of rungs 50 and 60, the first job and who masters this field
+  - title: "Fact Sheet #43: Child Labor Provisions of the Fair Labor Standards Act for Nonagricultural Occupations"
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture
+    used_for: the youth-labor lines in the scope and the rung 60 gate
+  - title: Imperial Sugar Company Dust Explosion and Fire
+    publisher: U.S. Chemical Safety and Hazard Investigation Board
+    url: https://www.csb.gov/imperial-sugar-company-dust-explosion-and-fire/
+    used_for: the combustible dust line in the rung 60 gate
+  - title: Milk Quality and Products
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cde-lde/milk-quality-and-products/
+    used_for: rung 40
+  - title: Food Preservation skill ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/food-preservation/
+    used_for: the ratified canner and hot jar gates reused at 40
+  - title: Process and Plant Operations field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/process-plant-operations/
+    used_for: the ratified rung 40 lab gate reused at 50
+  - title: Manufacturing Technology field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/manufacturing-technology/
+    used_for: the ratified rung 50 lockout and tagout gate reused at 70
+  - title: Culinary Arts field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/culinary-arts/
+    used_for: the ratified rung 15 stove gate reused at 30
+  - title: Baking and Pastry field ladder
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/baking-and-pastry/
+    used_for: the ratified rung 15 oven gate reused at 30
+license: CC-BY-4.0

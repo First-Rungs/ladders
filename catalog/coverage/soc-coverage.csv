@@ -840,10 +840,10 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-3021.00,Butchers and Meat Cutters,covered,butchery;culinary-arts,direct,,,
 51-3022.00,"Meat, Poultry, and Fish Cutters and Trimmers",covered,butchery,direct,,,
 51-3023.00,Slaughterers and Meat Packers,covered,butchery,direct,,,
-51-3091.00,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",planned,baking-and-pastry;food-science,partial,food-processing,,Industrial-scale food machine operation
-51-3092.00,Food Batchmakers,planned,food-science;culinary-arts,partial,food-processing,,
-51-3093.00,Food Cooking Machine Operators and Tenders,planned,food-science,partial,food-processing,,
-51-3099.00,"Food Processing Workers, All Other",planned,food-science,partial,food-processing,,
+51-3091.00,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",covered,food-processing;baking-and-pastry;food-science,direct,,,"food roasting, drying and industrial baking only; tobacco work is not covered"
+51-3092.00,Food Batchmakers,covered,food-processing;food-science;fermentation-and-brewing,direct,,,first job at rung 50; New York dairy processor apprenticeship completion at 70
+51-3093.00,Food Cooking Machine Operators and Tenders,covered,food-processing;food-science;culinary-arts,direct,,,cooking at production scale from rung 60
+51-3099.00,"Food Processing Workers, All Other",covered,food-processing;food-science,direct,,,
 51-4021.00,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",covered,metal-production,direct,,,Machine tool setup and operation
 51-4022.00,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",covered,metal-production,direct,,,Machine tool setup and operation
 51-4023.00,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",covered,metal-production,direct,,,Machine tool setup and operation
@@ -906,7 +906,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-8099.00,"Plant and System Operators, All Other",covered,process-plant-operations;chemistry,direct,,,Plant operation needs process training
 51-8099.01,Biofuels Processing Technicians,covered,energy-systems;chemistry,partial,,,
 51-9011.00,Chemical Equipment Operators and Tenders,covered,process-plant-operations;chemistry,direct,,,Plant operation needs process training
-51-9012.00,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",covered,process-plant-operations;chemistry,direct,,,Plant operation needs process training
+51-9012.00,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",covered,process-plant-operations;chemistry;food-processing,direct,,,Plant operation needs process training
 51-9021.00,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",covered,manufacturing-technology,direct,,,
 51-9022.00,"Grinding and Polishing Workers, Hand",covered,manufacturing-technology,direct,,,
 51-9023.00,"Mixing and Blending Machine Setters, Operators, and Tenders",covered,manufacturing-technology,direct,,,
@@ -920,7 +920,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-9081.00,Dental Laboratory Technicians,covered,dental-and-optical-technology,direct,,,
 51-9082.00,Medical Appliance Technicians,covered,prosthetics-and-orthotics;dental-and-optical-technology,direct,,,
 51-9083.00,Ophthalmic Laboratory Technicians,covered,dental-and-optical-technology,direct,,,
-51-9111.00,Packaging and Filling Machine Operators and Tenders,covered,paper-and-packaging,partial,,,
+51-9111.00,Packaging and Filling Machine Operators and Tenders,covered,paper-and-packaging;food-processing,partial,,,
 51-9123.00,"Painting, Coating, and Decorating Workers",covered,painting-and-finishing,direct,,,
 51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",covered,painting-and-finishing,direct,,,
 51-9141.00,Semiconductor Processing Technicians,covered,semiconductor-technology;electronics,direct,,,first job at rung 50; RAPIDS 3096 completion at 60
@@ -929,7 +929,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-9162.00,Computer Numerically Controlled Tool Programmers,covered,machining;3d-fabrication,direct,,,
 51-9191.00,Adhesive Bonding Machine Operators and Tenders,covered,manufacturing-technology,direct,,,
 51-9192.00,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",covered,manufacturing-technology,direct,,,
-51-9193.00,Cooling and Freezing Equipment Operators and Tenders,covered,manufacturing-technology,direct,,,
+51-9193.00,Cooling and Freezing Equipment Operators and Tenders,covered,manufacturing-technology;food-processing,direct,,,
 51-9194.00,Etchers and Engravers,covered,manufacturing-technology,direct,,,
 51-9195.00,"Molders, Shapers, and Casters, Except Metal and Plastic",covered,manufacturing-technology;ceramics,partial,,,
 51-9195.03,"Stone Cutters and Carvers, Manufacturing",new,,none,,,Review 6 Dec 2026: sculpture does not clearly prepare for this career; Catalog & Taxonomy to name a field ladder (stone fabrication; Sculpture leads to an art practice)

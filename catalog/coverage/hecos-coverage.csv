@@ -216,7 +216,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100520,forestry and arboriculture,forestry,direct,forestry,,
 100522,animal behaviour,animal-training-and-care;animal-science,direct,animal-training-and-care,,
 100523,animal science,animal-science,direct,animal-science,,
-100526,food and beverage production,food-science,partial,food-science,,
+100526,food and beverage production,food-processing;food-science,direct,food-processing,,
 100527,food science,food-science,direct,food-science,,
 100529,horticulture,horticulture-and-gardening,direct,horticulture-and-gardening,,
 100531,veterinary medicine,veterinary-medicine,direct,veterinary-medicine,,
@@ -437,7 +437,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101384,pre-clinical veterinary medicine,veterinary-medicine,partial,veterinary-medicine,,Pre-professional code
 101385,agricultural irrigation and drainage,agricultural-and-biosystems-engineering;crop-farming;civil-engineering,direct,agricultural-and-biosystems-engineering,,
 101387,meat science,food-science;butchery,partial,food-science,,
-101388,cereal science,food-science,partial,food-science,,
+101388,cereal science,food-science;food-processing,partial,food-science,,
 101389,organometallic chemistry,chemistry,direct,chemistry,,
 101390,marine physics,oceanography;physics,partial,physics,,
 101391,electromagnetism,physics,direct,physics,,

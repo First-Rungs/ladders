@@ -3,7 +3,7 @@ name: Food Preservation
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: food-preservation
 summary: Keeping food safe to eat for weeks or months by freezing, drying, pickling and canning, always from tested recipes, from a first tray of frozen berries and a jar of refrigerator pickles, through a supervised gate for the boiling-water canner, to a second gate for pressure canning low-acid foods with a qualified adult.
 why_it_matters: Preserving turns a garden, a farm stand or a good sale into food for the months ahead and cuts waste. It also teaches a young person that some kitchen rules come from laboratory testing, not habit, and that following them exactly is what keeps a household safe from botulism and other food poisoning.
@@ -31,6 +31,7 @@ contributors_and_reviewers:
 related_ladders:
   builds_on: []
   feeds:
+  - food-processing
   - culinary-arts
   - nutrition
 entry_prerequisites: []

@@ -22,7 +22,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 01.0309,Viticulture and Enology.,,fermentation-and-brewing;crop-farming;horticulture-and-gardening;food-science,direct,fermentation-and-brewing,,
 01.0310,Apiculture.,11-9013;19-1011;25-9021;45-1011;45-2021;45-2093,apiculture;livestock-and-ranching;beekeeping;animal-science,direct,apiculture,,
 01.0399,"Agricultural Production Operations, Other.",11-9013;25-1041;45-1011,crop-farming;livestock-and-ranching,direct,crop-farming,,Other/catch-all code; mapped to family ladders
-01.0401,Agricultural and Food Products Processing.,19-4013;25-1041;45-1011;45-2011,food-science;culinary-arts;food-handling,direct,food-science,,
+01.0401,Agricultural and Food Products Processing.,19-4013;25-1041;45-1011;45-2011,food-processing;food-science;culinary-arts;food-handling,direct,food-processing,,
 01.0480,Reserved.,,,none,,,Reserved code; no program
 01.0504,Dog/Pet/Animal Grooming.,25-1194;39-2021,animal-training-and-care;pet-care;dog-care,partial,animal-training-and-care,,Grooming specialty within animal care
 01.0505,Animal Training.,25-1041;39-2011,animal-training-and-care;dog-care;pet-care;equestrian,direct,animal-training-and-care,,
@@ -54,7 +54,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 01.0907,Poultry Science.,11-9013;19-1011;19-4012;25-1041;25-9021;45-1011,animal-science;livestock-and-ranching,direct,animal-science,,
 01.0999,"Animal Sciences, Other.",11-9013;19-1011;25-1041;25-9021;45-1011,animal-science;livestock-and-ranching,direct,animal-science,,Other/catch-all code; mapped to family ladders
 01.1001,Food Science.,19-1012;19-4013;25-1041,food-science;microbiology;chemistry,direct,food-science,,
-01.1002,Food Technology and Processing.,19-1012;19-4013,food-processing;food-science;microbiology;chemistry,direct,food-science,,
+01.1002,Food Technology and Processing.,19-1012;19-4013,food-processing;food-science;microbiology;chemistry,direct,food-processing,,
 01.1003,Brewing Science.,19-1012;19-4013;51-3092;51-9012,fermentation-and-brewing;food-science;microbiology;culinary-arts,direct,fermentation-and-brewing,,
 01.1004,Viticulture and Enology.,11-9013;19-1012;19-1013;25-1041;45-1011;51-9012,fermentation-and-brewing;food-science;crop-farming;horticulture-and-gardening;botany-and-plant-science,direct,fermentation-and-brewing,,
 01.1005,Zymology/Fermentation Science.,19-1012;19-4013;51-3092;51-9012,fermentation-and-brewing;food-science;microbiology;culinary-arts,direct,fermentation-and-brewing,,
