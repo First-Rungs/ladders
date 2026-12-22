@@ -1,0 +1,242 @@
+id: glassworking
+name: Glassworking
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: glassworking
+summary: >
+  Making things from glass by hand in a studio or a scientific glass shop:
+  blowing and sculpting hot glass from the furnace, working glass at the
+  torch and on the glass lathe, forming it in the kiln, cutting, grinding,
+  engraving and polishing it cold, and painting and leading stained glass.
+  The climb runs from sorting sea glass on a window sill to a master who
+  designs, makes and answers for any piece on their path, and trains the
+  people who come next.
+why_it_matters: >
+  Glass carries light into buildings, holds the chemistry of research labs
+  and keeps centuries of art and history. Machines now press, blow and cut
+  most everyday glass, so the people who climb are the ones who make what
+  machines cannot: one-off apparatus for a scientist, a window for a
+  community, a work of art, or the repair of a piece no one else can fix.
+who_masters:
+  summary: >
+    People who master glassworking tend to watch the glass closely, because
+    a few seconds or a few degrees separate a good piece from a cracked one.
+    They usually look for new ways to use the material, and they come back
+    to a piece that failed and try again with one change. The work is
+    hands-on and often made in a team or alone at a bench; it rewards
+    growing freedom to decide how the work is done and the satisfaction of a
+    finished piece. These habits are built on the rungs, not given.
+  habits:
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 20 the learner predicts how a fused tile will change in the kiln, at rung 60 corrects a machine-cut part by hand, and at rung 90 develops a new technique or colour through tests and writes it up.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner cuts to a paper pattern, at rung 50 makes four pieces to one sample, and at rung 60 rejects pieces with stress, stones or cords before anyone else sees them.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: The learner finishes a mosaic over several sessions at rung 10, logs every firing at rung 40, and at rung 80 tracks a repeating crack to its cause by changing one thing at a time.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 20 the learner clears slivers every session, at rung 50 reports a chip or a broken tool at once, and at rung 80 delivers a commission from brief to installation on the agreed day.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 0 the learner leaves broken glass where it lies, at rung 35 answers the hot shop's calls at once, and at rung 90 writes a studio safety plan for heat, gases, lead and acids.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-9195.04, 27-1012.00, 51-9194.00, 51-9123.00, 47-2121.00, 27-1013.00]
+workforce_entry:
+  rung: 50
+  roles: [studio assistant in a glass studio, apprentice scientific glassblower, stained glass apprentice]
+  basis:
+    method: job-data
+    note: >-
+      O*NET puts glass blowers, molders, benders and finishers in job zone
+      1-2, where people are usually hired with a high school diploma or less
+      and learn on the job, and the English stained glass and German glass
+      apparatus apprenticeships both start from first-year work under a
+      skilled maker. A new hire is expected to know how work moves through
+      the studio, read a drawing, assist a skilled worker and make simple
+      pieces to a sample, which is what rung 50 completes. Production work
+      on a path is rung 60.
+    sources:
+      - title: Glass Blowers, Molders, Benders, and Finishers (51-9195.04)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/details/51-9195.04
+      - title: Stained glass craftsperson, Level 4 apprenticeship (ST0912)
+        publisher: Skills England
+        url: https://skillsengland.education.gov.uk/apprenticeships/st0912-v1-0
+      - title: GlasappAusbV, training regulation for Glasapparatebauer (2023)
+        publisher: German Federal Ministry of Justice
+        url: https://www.gesetze-im-internet.de/glasappausbv_2023/BJNR0810A0023.html
+scope: >
+  Glass made and shaped by hand in a studio or a scientific glass shop: hot
+  glass from the furnace (gathering, blowing, hot sculpting, cane and
+  murrine), flameworking and lampworking at the torch, scientific
+  glassblowing on the bench and the glass lathe (apparatus, ground joints,
+  stopcocks, graded and glass-to-metal seals, vacuum and pressure testing),
+  kilnforming (fusing, slumping and casting), cold working (cutting,
+  grinding, polishing, engraving and sandblasting), and stained and leaded
+  glass (design, cutting, painting and firing, copper foil, leading and
+  cementing, and repair). Glass chemistry, annealing and the history of glass
+  are learned along the way. From rung 60 one hands can-do names three
+  paths: hot glass, flameworking and scientific glass, and flat glass
+  (kilnforming, cold working and stained glass); the mentor checks the path
+  practised, and the paths meet again at rung 100 in a master's piece on the
+  learner's path.
+  Boundaries. Glazing owns cutting and installing glass in buildings and
+  vehicles; installing a stained glass window on site is done with a glazing
+  crew under that ladder's gates. Glass and Ceramics Production owns making
+  glass and glass products in a plant (float, container and fibre glass,
+  batching, forming machines and lehrs). Ceramics owns clay and pottery,
+  and its kiln and dust rules are reused here; Sculpture owns sculpture in
+  other materials; Jewelry Making owns metal jewelry and its torch rules are
+  reused here for the bench torch; Beading owns stringing glass beads that
+  someone else has made. Conserving historic glass in museums is named here
+  and climbed only as far as repair and restoration in a stained glass
+  studio. Optical lens grinding belongs to Dental and Optical Technology
+  and Photonics and Optics.
+  Safety. Rungs 0 to 10 handle only smooth, ready-cut glass at home. Rung
+  20 cuts thin glass at home with an adult, and an adult fires every kiln
+  while the learner is a minor. Rung 30 adds the stained glass bench with
+  lead-free solder; rung 35 is the first hot glass and torch work, in a
+  studio class with an instructor; rung 40 is the cold shop in a program;
+  rung 45 is gathering from the furnace, the bench torch and lead came in a
+  program; rung 50 is first paid work. Production work on furnaces and
+  lathes, quartz, hydrofluoric acid and colours that contain cadmium or
+  lead start at rung 60 and, by First Rungs' choice, for adult workers or
+  registered apprentices. Federal and state youth-labor rules apply to paid
+  work, and the stricter always applies.
+  Placement. The United States has no license for glassworkers. The top is
+  anchored on the German master examinations in glass apparatus making
+  (GlAppMstrV) and glass finishing, on the two-year MFA in glass for the
+  studio path, and on accreditation of stained glass studios. Rung 50 is a
+  first job, 60 a two-year scientific glass or glass art program, 70 a
+  bachelor's degree in glass, 80 journey level (a completed apprenticeship,
+  England's Level 4 stained glass craftsperson standard, the German
+  journeyman examination), 90 leads a shop, lab or studio, and 100 is a
+  master's piece or an MFA thesis body of work with a studio run as a
+  business.
+  Beyond 100 (a note, not a rung): decades of exhibitions and work in museum
+  collections, leading a university glass program or a national lab's glass
+  shop, master conservation of historic windows, and training the trade's
+  instructors.
+rungs: [0, 10, 20, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [ceramics, beading, lab-safety-and-technique, drawing-and-painting]
+  feeds: [glass-and-ceramics-production, glazing, sculpture, chemistry, materials-engineering]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Scientific Glass Technology, Associate in Applied Science
+    issuer: Salem Community College
+    rung: 60
+    url: https://www.salemcc.edu/node/98
+    note: Four semesters of class and lab work, including shop drawings drawn by hand and by computer, and making apparatus to specification. The flameworking and scientific glass path. Proposal until the issuer or a maintainer confirms.
+  - credential: Glass Art program
+    issuer: Salem Community College
+    rung: 60
+    url: https://www.salemcc.edu/programs/glass-art
+    note: The program page was not read in detail for this draft; placed beside the scientific glass degree. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor of Fine Arts in glass (for example RISD Glass or Alfred University glass)
+    issuer: A college or art school
+    rung: 70
+    url: https://www.risd.edu/academics/glass/undergraduate
+    note: Alfred University's glass area https://www.alfred.edu/academics/undergrad-areas-of-study/glass.cfm. About this rung for a graduate with a portfolio across hot, kiln and cold work. Proposal until a maintainer confirms.
+  - credential: Completed registered apprenticeship, Glass Blower (RAPIDS 0219) or Glass Blower, Lab Apparatus (RAPIDS 0768)
+    issuer: U.S. Department of Labor or a state apprenticeship agency
+    rung: 80
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: The term and work processes of these two apprenticeable occupations were not read for this draft, and few programs may be registered; placed at journey level like other completed apprenticeships. The American Scientific Glassblowers Society runs junior member training and mentor programs but no credential. Proposal until a maintainer confirms.
+  - credential: Stained glass craftsperson, Level 4 apprenticeship (ST0912)
+    issuer: Skills England (England)
+    rung: 80
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0912-v1-0
+    note: Typically 36 months; design, cutting, painting, leading, conservation and site fitting; job titles include lead glazier, glass painter and conservation glazier. Under revision, with a new version due for starts from May 2027. Proposal until a UK reviewer confirms.
+  - credential: Journeyman examination, Glasapparatebauer (glass apparatus maker)
+    issuer: German chambers of crafts, under the 2023 training regulation (GlasappAusbV)
+    rung: 80
+    url: https://www.gesetze-im-internet.de/glasappausbv_2023/BJNR0810A0023.html
+    note: Three years of training in borosilicate, quartz or soft glass; the examination centres on making glass apparatus. Read in German. Proposal until a German reviewer confirms.
+  - credential: Glasbläser- und Glasapparatebauermeister (master craftsperson in glassblowing and glass apparatus making)
+    issuer: German chambers of crafts, under the master examination regulation (GlAppMstrV)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/glappmstrv/BJNR001040990.html
+    note: The model for rung 100 on the scientific path. The master's piece is two complex apparatus from a list (such as a diffusion pump, a distillation column with bubble-cap trays and a vacuum jacket, a Soxhlet apparatus or a heat exchanger), sketched and costed before work starts, plus a work sample and written theory in technical maths, drawing, trade technology, materials and costing. Part II covers running the business. Proposal until a German reviewer confirms.
+  - credential: Glasveredlermeister (master craftsperson in glass finishing)
+    issuer: German chambers of crafts, under the master examination regulation (GlasVMstrV)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/glasvmstrv/__1.html
+    note: The flat glass path. The trade covers edge and surface finishing, grinding, engraving, sandblasting, etching, glass painting and firing, bending and fusing, mirrors and glazing; only section 1 (the occupational profile) was read. Proposal until a German reviewer confirms.
+  - credential: Master of Fine Arts in glass (for example RISD or RIT)
+    issuer: A university or art school
+    rung: 100
+    url: https://www.risd.edu/academics/glass/graduate/
+    note: The hot glass and studio path. RISD's MFA is two years, ending in a thesis, a written thesis and an independent exhibition; RIT's MFA https://www.rit.edu/artdesign/study/glass-mfa. Proposal until a maintainer confirms.
+  - credential: Accredited Professional Membership of a stained glass studio
+    issuer: Stained Glass Association of America
+    rung: 100
+    url: https://www.stainedglass.org/membership/accredited-professional-membership
+    note: The association's highest recognition, given to a studio after peer review of its craft, ethics and business. It recognises a studio, not a person; the person who leads such a studio works at about this rung. Proposal until the issuer or a maintainer confirms.
+sources:
+  - title: GlAppMstrV, master examination regulation for the Glasapparatebauer trade (1990, amended 2022)
+    publisher: German Federal Ministry of Justice
+    url: https://www.gesetze-im-internet.de/glappmstrv/BJNR001040990.html
+    used_for: defining rung 100 on the scientific path (sections 1 to 5 read in German); no wording reused
+  - title: GlasVMstrV, master examination regulation for the Glasveredler trade, section 1
+    publisher: German Federal Ministry of Justice
+    url: https://www.gesetze-im-internet.de/glasvmstrv/__1.html
+    used_for: scope of the flat glass path and rung 100 (section 1 read in German)
+  - title: GlasappAusbV, training regulation for Glasapparatebauer (2023)
+    publisher: German Federal Ministry of Justice
+    url: https://www.gesetze-im-internet.de/glasappausbv_2023/BJNR0810A0023.html
+    used_for: rung 80 and workforce_entry (three years; glass types; examination parts)
+  - title: Glass, MFA (two years; thesis and exhibition; hot glass, casting, moldmaking and coldworking)
+    publisher: Rhode Island School of Design
+    url: https://www.risd.edu/academics/glass/graduate/
+    used_for: defining rung 100 on the studio path
+  - title: Scientific Glass Technology, AAS
+    publisher: Salem Community College
+    url: https://www.salemcc.edu/node/98
+    used_for: rung 60 (four semesters, drawing and CAD, apparatus to specification)
+  - title: Stained glass craftsperson (ST0912), Level 4
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0912-v1-0
+    used_for: the flat glass path, rungs 50 to 80 (duties, 36 months, job titles)
+  - title: Glassmaker job profile
+    publisher: National Careers Service (England)
+    url: https://nationalcareers.service.gov.uk/job-profiles/glassmaker
+    used_for: routes into the work and the split between studio and scientific glass
+  - title: About the Society
+    publisher: American Scientific Glassblowers Society
+    url: https://asgs-glass.org/scientific-glassblowers-society/
+    used_for: rungs 60 to 90 (symposium, journal, junior member training and mentor programs; no individual credential)
+  - title: Accredited Professional Membership
+    publisher: Stained Glass Association of America
+    url: https://www.stainedglass.org/membership/accredited-professional-membership
+    used_for: rung 100 on the stained glass path
+  - title: Glass Blowers, Molders, Benders, and Finishers (51-9195.04)
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/details/51-9195.04
+    used_for: workforce_entry (job zone); no wording reused
+  - title: Youth programs (Teen Boot Camp; teens-only workshops)
+    publisher: Pittsburgh Glass Center
+    url: https://www.pittsburghglasscenter.org/youth-programs/
+    used_for: rungs 30 to 45 (what young people do in studio glass programs)
+  - title: Child labor rules for 14 and 15 year olds (29 CFR 570.33) and power saws and abrasive cutting discs (29 CFR 570.65)
+    publisher: U.S. Department of Labor, via Cornell Legal Information Institute
+    url: https://www.law.cornell.edu/cfr/text/29/570.33
+    used_for: youth-labor limits in the rung 50 Safety Gate
+  - title: Lead standard for general industry, 29 CFR 1910.1025
+    publisher: Occupational Safety and Health Administration, via Cornell Legal Information Institute
+    url: https://www.law.cornell.edu/cfr/text/29/1910.1025
+    used_for: the rung 45 lead gate; cited by name, not read this run
+license: CC-BY-4.0
