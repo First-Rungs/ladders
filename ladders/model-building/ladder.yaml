@@ -3,7 +3,7 @@ name: Scale Model Building
 kind: authored
 size: skill
 status: draft
-version: 1.0.2
+version: 1.0.3
 summary: >
   Building static scale models of aircraft, ships, vehicles, buildings and
   scenery, from a first snap-fit kit or card model to a researched,
@@ -26,6 +26,9 @@ scope: >
   model railroads as a whole hobby lead toward Railroading; 3D printing of
   parts is its own skill ladder. Scale Model Building counts toward
   Industrial and Product Design rung 10 (Makes a simple model).
+  Finishing also counts toward Collision Repair rung 20 (Fills, sands and
+  paints a model to a finish): four of its five can-dos are met, and the
+  last rung lists which; the layers of a real car's finish are learned there.
 rungs:
   - slug: first-kit
     name: First Kit
@@ -38,13 +41,15 @@ rungs:
 counts_toward:
   - ladder: industrial-design
     rung: 10
+  - ladder: collision-repair
+    rung: 20
 maintainers: []
 contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: []
-  feeds: [rc-aircraft-building, rc-aviation, industrial-design, railroading, 3d-modeling, drawing-and-painting]
+  feeds: [rc-aircraft-building, rc-aviation, industrial-design, railroading, 3d-modeling, drawing-and-painting, collision-repair]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
