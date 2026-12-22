@@ -1,0 +1,5 @@
+[
+  {"id": "eldercare", "data": "eldercare.csv", "title": "People giving unpaid eldercare, by age, 2023–24 (thousands)", "format": "num", "note": "Number of people, in thousands, who gave unpaid eldercare (as the American Time Use Survey defines it), averaged over 2023 and 2024. Source: BLS, Unpaid Eldercare in the United States, 2023–2024, Table 1 (released 25 Sep 2025)."},
+  {"id": "pay", "data": "pay.csv", "title": "Middle pay, May 2025", "format": "usd", "note": "Median yearly wage: half earn more, half earn less. Sources: BLS Occupational Outlook Handbook (May 2025 wages) and BLS Employment Projections Table 1.2 (all jobs)."},
+  {"id": "growth", "data": "growth.csv", "title": "Expected change in jobs, 2025 to 2035", "format": "pct", "note": "Projected percent change in the number of jobs. Source: BLS Employment Projections Table 1.2, 2025–35 (released 27 Aug 2026)."}
+]
