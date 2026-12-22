@@ -1,0 +1,11 @@
+# Changelog — Photonics and Optics
+
+## 1.0.0 (22 Dec 2026)
+
+- First draft of the Photonics and Optics field ladder (queue C33, coverage gap rank 6), Technology, twelve rungs (0 to 100 by tens, plus 45 for the photonics program lab: lasers up to Class 3R, fiber and solvents before a first job), 63 can-dos. Lenses, lasers, fibers and imaging systems: designing, making, aligning and testing them, with three paths named in one hands can-do from rung 60 (optical fabrication and testing; laser systems; fiber and optoelectronics). Status draft until a photonics technician, an optical engineer and a laser safety officer review it.
+- First job at 50 (optics fabrication trainee, optical assembler, apprentice optics manufacturing technician, fiber optic technician trainee); the Fiber Optic Association's CFOT at 50; Monroe Community College's Optical Systems Technology AAS and associate degrees built on OP-TEC's photonics technician standards at 60; a completed Optics Manufacturing Technician apprenticeship (RAPIDS 2045), the German Feinoptiker examination and a bachelor's degree in optics at 70; the Board of Laser Safety's CLSO at 90; master's degrees in optics (Rochester, Arizona, UCF) at 100.
+- Boundaries stated with Physics, Electronics, Electrical Engineering, Semiconductor Technology, Telecommunications, Dental, Optical and Prosthetic Technology, Optometry and Vision Care, Telescope Observing, Astronomy, Microscopy, Photography, Medical Imaging, Glassworking, Machining and Quality Assurance. No skill ladder counts toward a rung yet.
+- Automation check: setting up and releasing CNC, alignment and fiber test steps (60); judging design software (70) and AI-assisted design, automated alignment and machine-learning inspection (90).
+- Safety: three new Safety Gates, held for Jordan: the photonics program lab (45), first paid work (50) and Class 3B and Class 4 lasers, coating chambers and high-voltage supplies (60). Reused word for word with a closing sentence: the Physics rung 35 laser lines (40). Parent notes at 0, 10, 20 (one adapted from Telescope Observing) and 30.
+- who_masters from O*NET 31.0 (six careers: photonics engineers; photonics technicians; physicists; electronics engineers; mechanical engineering technicians; electrical and electronic engineering technicians).
+- Credit: First Rungs, founding maintainer (drafted with AI).

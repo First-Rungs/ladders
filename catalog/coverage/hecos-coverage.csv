@@ -370,7 +370,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101068,atmospheric physics,meteorology;physics,direct,meteorology,,
 101071,computational physics,physics,direct,physics,,
 101074,radiation physics,physics;nuclear-engineering,partial,physics,,
-101075,photonics and optical physics,physics;electrical-engineering,partial,physics,,Photonics folded into physics and EE
+101075,photonics and optical physics,photonics-and-optics;physics;electrical-engineering,direct,photonics-and-optics,,
 101076,laser physics,physics,direct,physics,,
 101077,nuclear and particle physics,physics,direct,physics,,
 101102,space science,astronomy;physics,direct,astronomy,,
