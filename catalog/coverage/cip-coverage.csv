@@ -28,7 +28,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 01.0505,Animal Training.,25-1041;39-2011,animal-training-and-care;dog-care;pet-care;equestrian,direct,animal-training-and-care,,
 01.0507,Equestrian/Equine Studies.,25-1041;39-2011,equestrian;animal-training-and-care;horseback-riding;livestock-and-ranching,direct,equestrian,,
 01.0508,Taxidermy/Taxidermist.,,taxidermy;heritage-crafts;animal-science;sculpture,direct,taxidermy,,
-01.0509,Farrier Science.,25-1194;39-2021,animal-training-and-care;blacksmithing-and-metalsmithing;equestrian,partial,animal-training-and-care,,Hoof care and shoeing specialty
+01.0509,Farrier Science.,25-1194;39-2021,blacksmithing-and-metalsmithing;animal-training-and-care;equestrian,direct,blacksmithing-and-metalsmithing,,Hoof care and shoeing: the farriery path from rung 60
 01.0599,"Agricultural and Domestic Animal Services, Other.",,animal-training-and-care;dog-care;pet-care;equestrian,direct,animal-training-and-care,,Other/catch-all code; mapped to family ladders
 01.0601,"Applied Horticulture/Horticulture Operations, General.",11-9013;25-1041;25-9021;37-1012;37-3011,horticulture-and-gardening;crop-farming;botany-and-plant-science,direct,horticulture-and-gardening,,
 01.0603,Ornamental Horticulture.,11-9013;25-1041;37-1012;37-3011,horticulture-and-gardening;crop-farming;botany-and-plant-science,direct,horticulture-and-gardening,,
@@ -1426,7 +1426,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 50.0711,Ceramic Arts and Ceramics.,25-1121;27-1012;27-1013,ceramics;wheel-throwing,direct,ceramics,,
 50.0712,"Fiber, Textile and Weaving Arts.",25-1121;27-1012,fiber-arts;heritage-crafts,direct,fiber-arts,,
 50.0713,Jewelry Arts.,25-1121;27-1012;51-9071,jewelry-making;blacksmithing-and-metalsmithing,direct,jewelry-making,,
-50.0714,Metal Arts.,25-1121;27-1012;51-9071,blacksmithing-and-metalsmithing;jewelry-making;sculpture,direct,jewelry-making,,
+50.0714,Metal Arts.,25-1121;27-1012;51-9071,blacksmithing-and-metalsmithing;jewelry-making;sculpture,direct,blacksmithing-and-metalsmithing,,
 50.0799,"Fine Arts and Art Studies, Other.",25-1121;27-1013;27-1019,drawing-and-painting;sculpture;ceramics,partial,drawing-and-painting,,
 50.0901,"Music, General.",25-2031;27-2042,music-performance;music-composition,direct,music-performance,,
 50.0902,"Music History, Literature, and Theory.",25-1121,music-composition;music-performance;history,partial,music-composition,,music history and theory academic study
