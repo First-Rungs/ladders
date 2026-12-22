@@ -81,13 +81,21 @@ test('live: nothing private reaches a public issue', async () => {
   env(LIVE);
   const way = await item(WAY, { verdict: 'change', note: 'The chair needs a bar.' });
   const names = await item({ ...CD, id: 'skiing-2-head-1' }, { verdict: 'change', note: 'Same problem as fr-skiing-030-2 has.' });
-  const anon = { ...person, credit: false };
+  const anon = { ...person, credit: false, portal: { ...person.portal, expertise: 'Pat Instructor, head coach' } };
   // One send per ladder, as the function does.
   for (const list of [[way], [names, await item(CD)]]) await P.fileLive(list, anon, { elapsedSeconds: 60 });
   const pub = JSON.stringify(publicCalls());
   assert.equal(publicCalls().length, 1);
   for (const secret of [way.card.name, way.card.what, ...way.card.steps, way.card.id, 'The chair needs a bar', 'fr-skiing-030-2', 'Pat Instructor', 'pat@example.org', 'Sells a ski course', 'secret-evidence']) assert.ok(!pub.includes(secret), `public issue holds: ${secret}`);
   assert.ok(JSON.stringify(intakeCalls()).includes('The chair needs a bar'));
+});
+test('live: a change is never cut: its safety warning and pitch go first, and one too long for the public form goes whole to the intake', async () => {
+  env(LIVE);
+  const long = `Always ${'an adult is beside them '.repeat(100)}END`;
+  await P.fileLive([await item(CD, { verdict: 'change', note: 'Clearer.', pitch: 'hard', edit: { part: 'safety.0', after: 'An adult rides beside them.' } }), await item({ ...CD, id: CD.id }, { verdict: 'change', note: 'Longer.', edit: { part: 'safety.0', after: long } })], person, { elapsedSeconds: 60 });
+  const pub = publicCalls()[0].body.body;
+  assert.match(pub, /touches a safety line[\s\S]*pitched too high[\s\S]*Clearer[\s\S]*An adult rides beside them/);
+  assert.ok(!pub.includes('END')); assert.ok(JSON.stringify(intakeCalls()).includes('END'));
 });
 test('live: "Not my area" files nothing', async () => {
   env(LIVE);
@@ -110,6 +118,11 @@ test('live: sign-in by email link, 18 or older, used once, and it never grants s
   assert.ok((await finishJoin(store, token, { adult: true })).error, 'used once');
   const p = await personOf(store, session);
   assert.equal(P.levelFor(p, { id: 'skiing-field' }), 'contributor');
+  await store.update((s) => { Object.values(s.people)[0].portal.verified_fields = ['welding']; });
+  const other = await startJoin(store, 'pat@example.org', { ...profile, name: 'Someone Else', credit: true, interests: '' });
+  assert.ok((await finishJoin(store, other.split('#join=')[1], { adult: true })).session);
+  const same = Object.values(store._peek().people)[0];
+  assert.deepEqual([same.name, same.credit, same.portal.verified_fields], ['Pat', false, ['welding']], 'a link someone else asked for rewrites nothing');
   assert.equal(await personOf(store, token), null, 'a sign-in link is not a session');
   assert.ok(!JSON.stringify(publicExport(store._peek())).includes('example.org'), 'nothing of it is exported');
   _setStore(store);

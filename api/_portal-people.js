@@ -56,11 +56,13 @@ export async function finishJoin(store, token, { adult } = {}, now = Date.now())
     const at = new Date(now).toISOString();
     person = Object.values(s.people).find((x) => x.email === w.email);
     if (person?.revoked) { person = null; return false; }
-    if (!person) { const id = newId('p'); person = s.people[id] = { id, email: w.email, name: w.profile.name, created_at: at }; }
+    // Someone already here is only signed in: a link anyone could have asked for never rewrites their record.
+    if (person?.portal) { delete s.portal_waiting[t.j]; return true; }
+    const known = Boolean(person);
+    if (!known) { const id = newId('p'); person = s.people[id] = { id, email: w.email, name: w.profile.name, created_at: at }; }
     const { name, credit, ...rest } = w.profile;
-    Object.assign(person, { name, credit, adult_confirmed_at: at, verified_at: at });
-    // A new profile never carries over or grants standing: verified fields stay exactly as a person set them.
-    person.portal = { ...rest, agreed_at: at, verified_fields: person.portal?.verified_fields || [] };
+    Object.assign(person, known ? {} : { name, credit }, { adult_confirmed_at: at, verified_at: at });
+    person.portal = { ...rest, agreed_at: at, verified_fields: [] }; // a new profile never grants standing
     delete s.portal_waiting[t.j];
   });
   return person ? { session: signToken({ p: 's', u: person.id, x: now + SESSION_DAYS * DAY }), profile: { name: person.name, fields: person.portal.fields } } : { error: 'This link has already been used. Ask for a new one.' };

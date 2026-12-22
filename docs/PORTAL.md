@@ -70,7 +70,7 @@ Every ladder is a Draft until named experts have reviewed it. Reviewing today me
 
 ### 7. Where it goes
 
-- Answers about published can-dos go through the existing review form's pipeline (`api/review.js`) to a public issue, with the reviewer named only if they agreed.
+- Answers about published can-dos go through the existing review form's pipeline (`api/review.js`) to a public issue, with the reviewer and their experience named only if they agreed.
 - Anything about unratified ways to climb, and all contact details, go only to the private intake.
 - Nothing private is ever made public. An answer that names a private draft is treated as private.
 

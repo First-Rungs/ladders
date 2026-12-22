@@ -8,7 +8,7 @@ export const PITCHES = ['easy', 'right', 'hard']; // api/review.js: pitched too 
 export const LEVELS = ['contributor', 'reviewer', 'maintainer'];
 export const MAX_FIELDS = 3;
 export const MAX_NOTE = 1000;
-export const MAX_EDIT = 1200;
+export const MAX_EDIT = 4000;
 
 // ---------- cards ----------
 const WAY_TYPES = { Project: 1, Practice: 1, Outing: 1, Service: 1, Job: 1, 'Sign-off': 1 };
@@ -48,7 +48,7 @@ export function wayCard(way, ladder, rungs) {
 
 // ---------- the version a reviewer saw ----------
 // Only what a reviewer judges is hashed: a change to any of it makes a new version, and a new version needs a new sign-off.
-const VERSIONED = { 'can-do': ['kind', 'id', 'rung', 'facet', 'text', 'mentor_check', 'safety'], way: ['kind', 'id', 'rung', 'can_do_ids', 'name', 'type', 'what', 'steps', 'safety_review', 'safety'] };
+const VERSIONED = { 'can-do': ['kind', 'id', 'rung', 'facet', 'text', 'mentor_check', 'safety'], way: ['kind', 'id', 'rung', 'can_do_ids', 'builds', 'name', 'type', 'what', 'steps', 'safety_review', 'safety'] };
 const stable = (v) => (Array.isArray(v) ? `[${v.map(stable).join(',')}]`
   : v && typeof v === 'object' ? `{${Object.keys(v).sort().map((k) => `${JSON.stringify(k)}:${stable(v[k])}`).join(',')}}`
     : JSON.stringify(v ?? null));

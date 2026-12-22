@@ -133,15 +133,20 @@ export async function suggestEdit(card, note, { client = null } = {}) {
 
 // ---------- live filing: public can-dos to the public pipeline, everything else to the private intake ----------
 const PRIVATE_ID = /\bfr-[a-z0-9-]+-\d+\b/i; // the id of a private draft
-// Public only when it is an answer about a published can-do and nothing in it names a private draft.
+const FORM_NOTE_MAX = 2000; // api/review.js cuts a longer note, so a longer change goes whole to the intake instead
+// Public only when it is an answer about a published can-do, nothing in it names a private draft, and it fits.
 export function isPublic({ card, record }) {
-  return card.kind === 'can-do' && !PRIVATE_ID.test(JSON.stringify([record.note, record.edit]));
+  return card.kind === 'can-do' && changeText({ record }).length <= FORM_NOTE_MAX && !PRIVATE_ID.test(JSON.stringify([record.note, record.edit]));
 }
 const OUTCOME_WORDS = { 'sign-off': 'signed off', advice: 'looks right (advice, not a sign-off)', change: 'asks for a change' };
 const LEVEL_WORDS = { contributor: 'Contributor', reviewer: 'Verified Reviewer', maintainer: 'Ladder Maintainer' };
 const oneLine = (s) => String(s || '').replace(/\s+/g, ' ').trim();
 const signOffLine = ({ card, record }) => `${card.id} · ${OUTCOME_WORDS[record.outcome]} · ${LEVEL_WORDS[record.level]} · version ${shortVersion(record.version)} · ${record.at.slice(0, 10)}`;
-const changeText = ({ record }) => [record.note, record.edit ? `${record.edit.label}, before: ${record.edit.before}\n${record.edit.label}, proposed: ${record.edit.after}${record.edit.touches_safety ? '\nThis touches a safety line. Removing or weakening a Safety Gate needs the steering group.' : ''}` : ''].filter(Boolean).join('\n');
+const PITCH_WORDS = { easy: 'pitched too low', right: 'about right', hard: 'pitched too high' };
+const changeText = ({ record }) => [
+  record.edit?.touches_safety ? 'This touches a safety line. Removing or weakening a Safety Gate needs the steering group.' : '',
+  record.pitch ? `For this rung: ${PITCH_WORDS[record.pitch]}.` : '', record.note, record.edit ? `${record.edit.label}, proposed: ${record.edit.after}` : '',
+].filter(Boolean).join('\n');
 
 // Runs api/review.js itself, so the portal's reviews get the same checks, limits, labels, private contact note and thanks.
 function throughReviewForm(body, req) {
@@ -154,22 +159,19 @@ export function reviewBody(ladder, items, person, elapsedSeconds) {
   const rungs = new Map();
   for (const x of items) {
     const key = x.card.rung;
-    if (!rungs.has(key)) rungs.set(key, { label: x.card.rung_label.split(':')[0], title: x.card.rung_title, canDos: [], pitches: [] });
+    if (!rungs.has(key)) rungs.set(key, { label: x.card.rung_label.split(':')[0], title: x.card.rung_title, canDos: [] });
     const r = rungs.get(key);
     r.canDos.push({ id: x.card.id, text: x.card.text, verdict: x.record.verdict === 'right' ? 'keep' : x.record.verdict, note: x.record.verdict === 'right' ? '' : changeText(x) });
-    if (x.record.pitch) r.pitches.push(x.record.pitch);
   }
-  // The form asks about pitch once a rung; the portal asks per card. A rung is reported only when its cards agree.
-  const list = [...rungs.values()].map(({ pitches, ...r }) => ({ ...r, pitch: pitches.length && pitches.every((p) => p === pitches[0]) ? pitches[0] : undefined }));
   const interests = oneLine(person.portal?.interests);
   return {
     ladder: ladder.id, ladderName: ladder.name, name: person.name, email: person.email, credit: person.credit === true,
-    expertise: person.portal?.expertise || 'Given in the review portal; held privately.', elapsedSeconds, rungs: list,
+    expertise: (person.credit === true && person.portal?.expertise) || 'Given in the review portal; held privately.', elapsedSeconds, rungs: [...rungs.values()],
     overall: `Sent from the review portal.\nDeclared interests: ${!interests ? 'none' : person.credit === true ? interests : 'declared, held privately'}\n\nSign-off records:\n${items.map(signOffLine).join('\n')}`,
   };
 }
 async function toIntake(ladder, items, person) {
-  const body = [`Private: answers about unratified ways to climb. Never copy into the public repository.`,
+  const body = [`Private: answers about unratified ways to climb, or too long for the public form. Never copy into the public repository as they stand.`,
     `Reviewer: ${oneLine(person.name)} (${person.id})\nEmail: ${person.email}\nDeclared interests: ${oneLine(person.portal?.interests) || 'none'}`,
     ...items.map((x) => `### ${x.card.id}: ${oneLine(x.card.name || x.card.text)}\n${signOffLine(x)}${needsVerified(x.card) ? '\nSafety: only a verified Reviewer or Ladder Maintainer can approve this.' : ''}${changeText(x) ? `\n\n${changeText(x)}` : ''}`)].join('\n\n').replace(/@/g, '@​').replace(/</g, '&lt;');
   const r = await fetch(`https://api.github.com/repos/${INTAKE_REPO}/issues`, {

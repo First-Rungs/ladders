@@ -212,7 +212,7 @@
    ],
    "name": "Sweep for the Group",
    "shape": "Service",
-   "whatItIs": "On a family ski day the learner skis last and makes sure no one is left behind.",
+   "whatItIs": "On a family ski day the learner skis at the back beside an adult and makes sure no one is left behind.",
    "targets": [
     {
      "tasks": [
@@ -236,7 +236,7 @@
    "safety": {
     "hazard": "moderate",
     "min_age": 10,
-    "adult": "nearby",
+    "adult": "present",
     "prerequisites": [
      {
       "what": "Rides lifts safely, confirmed by an adult",
@@ -929,7 +929,7 @@
        "name": "Clamp the metal so it cannot spin"
       },
       {
-       "name": "Put on safety glasses, then centre-punch and drill one hole"
+       "name": "Put on safety glasses, then centre-punch and drill one hole with a hand drill, or a cordless drill an adult has shown them"
       },
       {
        "name": "File every edge smooth"
@@ -954,7 +954,7 @@
      }
     ],
     "conditions": {
-     "ok": "A steady bench, good light and the work clamped",
+     "ok": "A steady bench, good light and the work clamped. No drill press: it waits for rung 25",
      "stop_if": [
       "The metal moves in the clamp",
       "A chip gets past the glasses"

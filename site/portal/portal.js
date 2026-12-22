@@ -56,6 +56,7 @@ async function myCards() {
 const api = async (body) => {
   const r = await fetch('/api/portal/', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...body, ...(DEMO ? { demo: { level: level() } } : { session: st.session }) }) });
   const j = await r.json(); // a page instead of JSON means the function is not there: treated as offline by callers
+  if (r.status === 401 && !DEMO) { st.session = null; save(); } // signed out, but unsent answers stay
   if (!j.ok) throw Object.assign(new Error(j.error || 'Not sent.'), { results: j.results });
   return j;
 };
@@ -71,8 +72,8 @@ function sendAll() {
     const waiting = st.records.filter((r) => !r.sent);
     for (const ladder of new Set(waiting.map((r) => r.ladder))) {
       const all = waiting.filter((r) => r.ladder === ladder);
-      for (let i = 0; i < all.length; i += 20) {
-        const batch = all.slice(i, i + 20);
+      for (let i = 0; i < all.length; i += 10) {
+        const batch = all.slice(i, i + 10);
         try {
           const j = await api({ action: 'answers', elapsedSeconds: Math.round((Date.now() - opened) / 1000), answers: batch.map(({ kind, ladder: l, id, version, verdict, note, pitch, edit }) => ({ kind, ladder: l, id, version, verdict, note, pitch, edit: edit && { part: edit.part, after: edit.after } })) });
           j.results.forEach((x, k) => settle(batch[k], x));
@@ -114,7 +115,7 @@ function about() {
 <form class="pform" data-form="about">
 ${text('name', 'Your name', 'Shown with your reviews only if you agree below.', 'maxlength="120" required autocomplete="name"')}
 ${DEMO ? '' : text('email', 'Your email', 'We send one sign-in link. Never published.', 'type="email" maxlength="200" required autocomplete="email"')}
-${text('expertise', 'Your experience in the field', 'Work, training, license or years teaching it. Plain words are fine.', 'maxlength="1000"')}
+${text('expertise', 'Your experience in the field', 'Work, training, license or years teaching it. Shown with your reviews only if you agree to be credited below.', 'maxlength="1000"')}
 ${text('evidence', 'A public link that shows your work', 'A license lookup, a certification, a staff page or a portfolio. Kept private. It is how a Contributor becomes a verified Reviewer.', 'type="url" maxlength="500" placeholder="https://"')}
 ${text('interests', 'Interests to declare', 'For example, you sell a course or product a ladder names. Leave blank if none.', 'maxlength="500"')}
 ${DEMO ? `<fieldset><legend>Try the preview as</legend>

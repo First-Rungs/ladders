@@ -63,6 +63,7 @@ test('version: the same card always gives the same version; any judged part chan
   assert.equal(await R.versionOf(Object.fromEntries(Object.entries(cd()).reverse())), v, 'key order');
   assert.equal(await R.versionOf(cd({ ladder_name: 'Renamed', depth: 99 })), v);
   for (const over of [{ text: 'Can' }, { mentor_check: '' }, { rung: '20' }, { safety: [{ tier: 'gate', why: 'y' }] }]) assert.notEqual(await R.versionOf(cd(over)), v, JSON.stringify(over));
+  assert.notEqual(await R.versionOf({ ...way(), builds: ['Can do it'] }), await R.versionOf(way()), 'a reworded can-do that a way builds');
   const w = await R.versionOf(way({}, { ...full, hazard: 'high' }));
   for (const o of [[{}, { ...full, hazard: 'moderate' }], [{}, { ...full, hazard: 'high', min_age: 9 }], [{ targets: [{ tasks: [{ name: 'Other' }] }] }, { ...full, hazard: 'high' }]]) assert.notEqual(await R.versionOf(way(...o)), w);
 });
