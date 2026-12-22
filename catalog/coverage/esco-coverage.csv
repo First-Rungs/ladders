@@ -269,7 +269,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 15502187-a1da-407a-843b-ce991d5f65fe,braiding machine operator,covered,textile-and-apparel-manufacturing,direct,,,
 15620506-fb5d-49cd-87a2-1c9047fb406a,construction painter,covered,painting-and-finishing,direct,,,
 1562c7a3-c7d9-419d-b9b6-db26610bcf84,data warehouse designer,covered,software-development;data-science,direct,,,
-158965f1-bd83-441c-bca8-1975b74dedc5,vehicle restoration technician,covered,automotive-technology,direct,,,
+158965f1-bd83-441c-bca8-1975b74dedc5,vehicle restoration technician,covered,automotive-technology;collision-repair,direct,,,
 15a7e87c-f7d5-4a60-bab7-9636b76143fe,smart home installer,covered,electrical-trade;electronics,direct,,,
 15ab8475-549d-48a7-9d4a-5bb310015312,linen room attendant,covered,building-maintenance-and-services,direct,,,
 15cc27b1-7358-48ed-9fb8-69ffe9f1fc98,animal artificial insemination technician,covered,veterinary-medicine;animal-science,direct,,,
@@ -1137,7 +1137,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 5a91a8bc-eb18-4c7e-847d-96cbcce5a47a,speechwriter,covered,writing;public-speaking,direct,,,
 5a940ae0-3fa4-40f9-8ca4-17bf792da243,animal groomer,covered,animal-training-and-care,direct,,,grooming
 5a9acd29-666c-4ca1-b10e-e086584a526b,mental health support worker,covered,counseling-and-social-work,direct,,,
-5ab842f6-1f75-4d84-bf41-b8a9799347df,coachbuilder,planned,automotive-technology,partial,collision-repair,,
+5ab842f6-1f75-4d84-bf41-b8a9799347df,coachbuilder,covered,collision-repair;automotive-technology,partial,,,body repair is here; building new bodies and trailers is named in the scope only
 5ac377d2-e1d0-4911-a299-b4ef2782a0ba,secretary,covered,office-administration,direct,,,
 5ac65daa-0896-4193-9f0e-8b00746b78a1,university research assistant,covered,biology;chemistry;psychology,direct,,,
 5aeaea2f-6585-4d3d-8f3e-1fdd9903aa32,fruit production team leader,covered,crop-farming;horticulture-and-gardening,direct,,,

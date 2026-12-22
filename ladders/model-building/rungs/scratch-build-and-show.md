@@ -30,6 +30,8 @@ prerequisites:
 next:
 - ladder: rc-aviation
   rung: 10
+- ladder: collision-repair
+  rung: 20
 safety:
 - can_do: model-building-4-hands-1
   why: "Scratch-building uses razor saws, rotary tools, resin and putties: power tools are used with eye protection and an adult present until signed off, sanding resin or filler is done wet or with a dust mask rated for fine particles, and two-part resins are mixed with gloves and ventilation as the label directs."
@@ -94,3 +96,5 @@ This is a Safety Gate: a qualified adult confirms the can-do before the learner 
 - Model Design and Building merit badge (Scouting America): its original-design project covers part of this rung.
 - Award in a junior or regular category at an IPMS USA contest (International Plastic Modelers' Society / USA), about this rung; entering is the rung, an award is not required.
 Credential mappings are proposals (about this rung) until the issuer or a maintainer confirms them. Readiness, not requirement.
+
+Finishing this ladder counts toward Collision Repair rung 20 (Fills, sands and paints a model to a finish). Met: `collision-repair-20-head-2` (rung 3 head-2), `collision-repair-20-hands-1` (rung 2 hands-1), `collision-repair-20-hands-2` (rung 2 hands-2, with the matching to references of rung 3 head-1 and hands-1) and `collision-repair-20-heart-1` (rung 2 heart-1). Not met: `collision-repair-20-head-1` (the layers of a real car's finish). The can-dos of Collision Repair rungs 0 and 10 are about real cars and are not claimed.

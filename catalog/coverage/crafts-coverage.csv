@@ -73,8 +73,8 @@ nccer:welding,Welding,covered,welding,direct,,,,,https://nccer.org/media/2024/08
 nccer:wind-energy,Wind Energy,planned,electrical-trade,partial,wind-turbine-technology,,,,https://nccer.org/media/2024/08/NCCER-FULL-Catalog.pdf
 redseal:agricultural-equipment-technician,Agricultural Equipment Technician,covered,diesel-and-heavy-equipment-mechanics;crop-farming,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
 redseal:appliance-service-technician,Appliance Service Technician,covered,appliance-and-equipment-repair;electrical-trade,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
-redseal:auto-body-and-collision-technician,Auto Body and Collision Technician,planned,automotive-technology,partial,collision-repair,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
-redseal:automotive-refinishing-technician,Automotive Refinishing Technician,planned,automotive-technology,partial,collision-repair,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
+redseal:auto-body-and-collision-technician,Auto Body and Collision Technician,covered,collision-repair,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
+redseal:automotive-refinishing-technician,Automotive Refinishing Technician,covered,collision-repair,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
 redseal:automotive-service-technician,Automotive Service Technician,covered,automotive-technology,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
 redseal:baker,Baker,covered,baking-and-pastry,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
 redseal:boilermaker,Boilermaker,covered,boilermaking;welding,direct,,,,,https://www.red-seal.ca/_conf/assets/custom/docms/rs2020_brochure_eng.pdf
@@ -133,7 +133,7 @@ skillsusa:architectural-drafting,Architectural Drafting,covered,cad-and-drafting
 skillsusa:audio-production,Audio Production,covered,audio-production,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
 skillsusa:automated-manufacturing-technology,Automated Manufacturing Technology,covered,machining;3d-fabrication,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
 skillsusa:automotive-maintenance-and-light-repair,Automotive Maintenance and Light Repair,covered,automotive-technology,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
-skillsusa:automotive-refinishing-technology,Automotive Refinishing Technology,planned,automotive-technology,partial,collision-repair,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
+skillsusa:automotive-refinishing-technology,Automotive Refinishing Technology,covered,collision-repair,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
 skillsusa:automotive-service-technology,Automotive Service Technology,covered,automotive-technology,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
 skillsusa:aviation-maintenance-technology,Aviation Maintenance Technology,covered,aviation-maintenance,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
 skillsusa:baking-and-pastry-arts,Baking and Pastry Arts,covered,baking-and-pastry,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
@@ -146,8 +146,8 @@ skillsusa:cnc-2-axis-turning-programmer,CNC 2-Axis Turning Programmer,covered,ma
 skillsusa:cnc-3-axis-milling-programmer,CNC 3-Axis Milling Programmer,covered,machining;3d-fabrication,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
 skillsusa:cnc-5-axis-milling-programmer,CNC 5 Axis Milling Programmer,covered,machining;3d-fabrication,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
 skillsusa:cnc-programmer,CNC Programmer,covered,machining;3d-fabrication,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
-skillsusa:collision-damage-appraisal,Collision Damage Appraisal,planned,automotive-technology,partial,collision-repair,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
-skillsusa:collision-repair-technology,Collision Repair Technology,planned,automotive-technology,partial,collision-repair,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
+skillsusa:collision-damage-appraisal,Collision Damage Appraisal,covered,collision-repair,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
+skillsusa:collision-repair-technology,Collision Repair Technology,covered,collision-repair,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
 skillsusa:commercial-roofing,Commercial Roofing,covered,roofing,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
 skillsusa:commercial-suas-drone,Commercial sUAS Drone,covered,drone-operations,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
 skillsusa:computer-programming,Computer Programming,covered,software-development;game-development,direct,,,,,https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
