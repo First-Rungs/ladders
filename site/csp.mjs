@@ -1,21 +1,23 @@
 // Content Security Policy for every built page (Site & Repo, 22 Dec 2026).
 // The browser itself then refuses any script, style sheet, font, image, frame or request that the page did not
 // ship from firstrungs.org, apart from the cookieless Plausible script on public pages. tools/outbound.mjs
-// checks the same rule on the built files; this makes it hold in the visitor's browser too, even if a
-// ladder's text or a future change slipped something through.
-// Each page lists only the inline scripts it carries, by SHA-256 hash, so an injected inline script does not run.
+// checks the same rule on the built files; this makes it hold in the visitor's browser too.
+// Each page lists only the inline scripts it carries, by SHA-256 hash, so a script injected into the page in the
+// browser does not run. The hashes are taken from the built page, so they vouch for whatever the build wrote:
+// ladder text stays safe because md() and esc() escape it, not because of this policy.
 // Sent as <meta http-equiv>, so the hashes are always those of the page just built. The parts a <meta> cannot
 // carry (frame-ancestors) are a header in vercel.json. Apache-2.0.
 import crypto from 'node:crypto';
 
 export const PLAUSIBLE_ORIGIN = 'https://plausible.io';
-const NON_EXEC = /\btype\s*=\s*["']?(application\/(ld\+)?json|text\/template|text\/plain)/i;
+// Attribute names are matched from a space, so data-type= or data-src= is not mistaken for type= or src=.
+const NON_EXEC = /(?:^|\s)type\s*=\s*["']?(application\/(ld\+)?json|text\/template|text\/plain)/i;
 
 // Every inline script that would run: its text, exactly as the browser hashes it.
 export function inlineScripts(html) {
   const out = [];
   for (const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)) {
-    if (/\bsrc\s*=/i.test(m[1]) || NON_EXEC.test(m[1])) continue;
+    if (/(?:^|\s)src\s*=/i.test(m[1]) || NON_EXEC.test(m[1])) continue;
     out.push(m[2]);
   }
   return out;

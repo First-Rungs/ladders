@@ -8,6 +8,8 @@ const page = (head, body = '') => `<!doctype html><html lang="en"><head><meta ch
 test('inline scripts are found; external and JSON data scripts are not', () => {
   const h = page('<script>a()</script><script src="/x.js"></script><script type="application/ld+json">{}</script>', '<script type="application/json" id="d">{"a":1}</script><script>\nb()\n</script>');
   assert.deepEqual(inlineScripts(h), ['a()', '\nb()\n']);
+  // data-* attributes that end in type or src do not make a running script look like data or an external file.
+  assert.deepEqual(inlineScripts(page('<script data-type="application/json">c()</script><script data-src="/x.js">d()</script>')), ['c()', 'd()']);
 });
 
 test('the policy allows each inline script by hash and nothing from another site', () => {
