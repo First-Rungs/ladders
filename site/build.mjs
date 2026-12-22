@@ -791,7 +791,11 @@ const orgVisual = (o) => o.banner ? `<img class="orgbanner" src="/orgs/${esc(o.b
   : o.logo ? `<span class="orgbanner haslogo"><span class="orglogo"><img src="/orgs/${esc(o.logo)}" alt="${esc(o.logo_alt || o.name)}" width="48" height="48" loading="lazy" decoding="async"></span></span>`
   : `<span class="orgbanner plain" aria-hidden="true">${o.bannerHtml || esc(initials(o.name))}</span>`;
 const orgCard = (o, { meta = '', extra = '', link = true } = {}) => `<li class="orgcard">${orgVisual(o)}<div class="orgbody">${meta ? `<span class="orgmeta">${meta}</span>` : ''}<b class="orgname">${esc(o.name)}</b>${o.tagline ? `<span class="orgtag">${esc(o.tagline)}</span>` : ''}${extra}${link && o.url ? `<a class="orgurl" href="${esc(o.url)}" rel="noopener">${esc(urlLabel(o))}${o.url_label ? '' : vh(`, website of ${esc(o.name)}`)}</a>` : ''}</div></li>`;
-const adopterCard = (a) => orgCard(a, { meta: esc(ADOPTER_ROLE_LABEL[a.role]) + (a.relation ? ` · ${esc(a.relation)}` : '') });
+// A short tie ("Founding supporter") joins the role line; a full sentence (a disclosure) gets its own line, as on /apps/.
+const adopterCard = (a) => {
+  const sentence = /\.$/.test(a.relation || '');
+  return orgCard(a, { meta: esc(ADOPTER_ROLE_LABEL[a.role]) + (a.relation && !sentence ? ` · ${esc(a.relation)}` : ''), extra: sentence ? `<p>${esc(a.relation)}</p>` : '' });
+};
 const adoptCard = `<li class="orgcard join"><span class="orgbanner plain" aria-hidden="true">+</span><div class="orgbody"><b class="orgname">Adopt First Rungs</b><span class="orgtag">Use the ladders in your school, program or app. Free and open, with no permission needed.</span><a class="orgurl" href="/adopt/">How to adopt</a></div></li>`;
 const ADOPTERS_HINT = 'A listing is credit only. Adopters and backers have no say in what the ladders contain, and First Rungs has not reviewed or endorsed their programs.';
 const adoptersBand = (list = adopters) => `<section class="hsec adopters-sec" aria-labelledby="adopters-h"><h2 id="adopters-h">Adopters and backers</h2>
@@ -1909,9 +1913,10 @@ write('about', page({ title: 'About', crumbs: HOME, body: `
 ${maintainers.length ? `<ul class="pgrid">${maintainers.map((m) => personCard({ ...(personOf(m.name) || {}), name: m.name })).join('')}</ul>` : `<p>The first Ladder Maintainers are being appointed now. Know an expert, or are you one? <a href="/contribute/nominate/">Nominate an expert</a>.</p>`}
 <h2 id="founder">A note from the founder</h2>
 <div class="founder">${FOUNDER_NOTE}${FOUNDER_SIG}</div>
+<p id="disclosure">First Rungs' founder, Jordan Clive, also founded Kapow, a for-profit family app that uses First Rungs. Kapow uses the ladders on the same public terms as any other app and has no say in their content.</p>
 
 <h2 id="supporters">Supporters</h2>
-<p>Patrol Family: founding supporter.</p>
+<p>Kapow: founding supporter.</p>
 <p>Supporters get credit, never a say in what the ladders contain.</p>
 <p><a href="/governance/">Governance</a> · <a href="/maintainers/">Maintainers</a> · <a href="/conduct/">Code of conduct</a> · <a href="${REPO}">Source</a></p>` }));
 

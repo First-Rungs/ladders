@@ -253,11 +253,13 @@ test('site/build.mjs names the founding supporter only inside the /about page', 
   assert.ok(start > 0 && end > start);
   const outside = src.slice(0, start) + src.slice(end);
   assert.equal(outside.includes(name), false);
-  assert.equal(src.split(name).length - 1, 1);
+  // Once under Supporters, twice in the founder's disclosure.
+  assert.equal(src.split(name).length - 1, 3);
 });
 
-test('the founding supporter is named only in the four ruled places', () => {
-  // Ruled by Jordan 5 and 6 Dec 2026: the README credit line, /about (Supporters), the homepage adopters and
+test('the founding supporter is named only in the ruled places', () => {
+  // Ruled by Jordan 5, 6 and 22 Dec 2026: the README credit line, /about (Supporters, and the founder's disclosure),
+  // the same disclosure in GOVERNANCE.md, the homepage adopters and
   // backers row (community/adopters.yaml, also on /adopt/) and /apps/ (community/apps.yaml). Nowhere else.
   // Internal records (ops/, docs/reviews/) and this test folder are not scanned.
   const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -283,11 +285,15 @@ test('the founding supporter is named only in the four ruled places', () => {
   const own = new Set(['adopters', 'apps'].flatMap((k) => (YAML.parse(fs.readFileSync(path.join(root, 'community', `${k}.yaml`), 'utf8'))?.[k] || [])
     .filter((e) => e.name === name && e.logo).map((e) => `site/public/orgs/${e.logo}`)));
   for (const f of Object.keys(found).filter((f) => own.has(f))) delete found[f];
+  const disclosure = `First Rungs' founder, Jordan Clive, also founded ${name}, a for-profit family app that uses First Rungs. ${name} uses the ladders on the same public terms as any other app and has no say in their content.`;
+  // GOVERNANCE.md changes only after 14 days of public comment, so it may not carry the disclosure yet; nothing else there may name it.
+  if (found['GOVERNANCE.md']) assert.deepEqual(found['GOVERNANCE.md'], [disclosure], 'GOVERNANCE.md: the disclosure only');
+  delete found['GOVERNANCE.md'];
   assert.deepEqual(Object.keys(found).sort(), ['README.md', 'community/adopters.yaml', 'community/apps.yaml', 'site/build.mjs']);
   assert.equal(found['README.md'].length, 1, 'README: the credit line only');
-  assert.deepEqual(found['site/build.mjs'], [`<p>${name}: founding supporter.</p>`], '/about: the Supporters line only');
+  assert.deepEqual(found['site/build.mjs'], [`<p id="disclosure">${disclosure}</p>`, `<p>${name}: founding supporter.</p>`], '/about: the disclosure and the Supporters line only');
   for (const f of ['community/adopters.yaml', 'community/apps.yaml']) {
-    for (const ln of found[f]) assert.match(ln, /^-?\s*(name|maker|url):/, `${f}: only in an entry's name, maker or url (${ln})`);
+    for (const ln of found[f]) assert.match(ln, /^-?\s*(name|maker|url|tagline|logo):/, `${f}: only in an entry's own name, maker, url, tagline or logo (${ln})`);
   }
 });
 
