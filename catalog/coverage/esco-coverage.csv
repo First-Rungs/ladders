@@ -576,7 +576,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 2d3d7188-47ab-49b9-9045-e452d9db06f1,commercial director,covered,marketing;sales,direct,,,
 2d5a50c6-0bf4-45c3-805c-44d1bf1e3d12,spa attendant,covered,esthetics-and-nail-technology;cosmetology,direct,,,
 2d6a1cc1-cd13-42c5-a2b1-f0183bd0d253,technical sales representative in agricultural machinery and equipment,covered,sales,direct,,,
-2d6d4cb2-5d46-4d1f-939b-7f55c02c64cb,coppersmith,planned,welding,partial,blacksmithing-and-metalsmithing,,
+2d6d4cb2-5d46-4d1f-939b-7f55c02c64cb,coppersmith,covered,blacksmithing-and-metalsmithing;welding,direct,,,raising and seaming copper on the silversmithing and art metal path
 2d92f7f5-d2b1-4223-92c4-23c33f8604fc,wine sommelier,covered,food-and-beverage-service,direct,,,
 2dc86f3d-a90e-4e7a-8a94-0bd728f22d7b,frame maker,covered,carpentry;cabinetmaking-and-furniture,direct,,,
 2dcb5dad-1902-4051-9023-d725485479a7,acupuncturist,covered,complementary-and-integrative-health;medicine,direct,,,
@@ -1725,7 +1725,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 8b128a08-606f-4bb1-806e-07e0ed98b40e,space science lecturer,covered,astronomy,direct,,,
 8b26eec6-7497-4218-8364-9b5983b04ae7,defence administration officer,covered,public-administration;civics-and-government;leadership,direct,,,
 8b273f5e-bdc5-4b73-80bd-3e324a20309b,paint mixer,covered,process-plant-operations;chemistry,direct,,,
-8b2d562c-8407-49cd-9843-636c352b8c82,metal engraver,planned,heritage-crafts,partial,blacksmithing-and-metalsmithing,,
+8b2d562c-8407-49cd-9843-636c352b8c82,metal engraver,covered,blacksmithing-and-metalsmithing;heritage-crafts,direct,,,hand engraving on the silversmithing and art metal path
 8b304664-ba25-45fe-a5bf-80c727943a86,vineyard manager,covered,fermentation-and-brewing;crop-farming;horticulture-and-gardening,direct,,,vine growing and winemaking
 8b490c1a-2f8c-4693-bcfa-ecfc88838a8e,motor vehicle engine inspector,covered,automotive-technology,direct,,,
 8b6388a4-4904-471b-9331-d3b1211f5525,ICT project manager,covered,project-management;leadership,direct,,,
@@ -2313,7 +2313,7 @@ bcde2372-fcf3-4270-8f62-c5583d1bb9ec,fibre optic installer,covered,telecommunica
 bcead4e9-3697-4831-b62e-ddb83d7d469d,fisheries master,covered,fisheries-and-aquaculture;fishing-and-angling;seamanship-and-boating,direct,,,commercial fishing and vessel command
 bced9b86-d4e7-42f8-bb47-acb2001b9bd0,manicurist,covered,esthetics-and-nail-technology;cosmetology;nail-art,direct,,,
 bcf8f332-c7e1-4a08-8651-28d668290eaf,metallurgist,covered,materials-engineering,direct,,,
-bcffa133-c499-4db4-8e4f-b2d95da3b0fc,farrier,planned,,none,blacksmithing-and-metalsmithing,,
+bcffa133-c499-4db4-8e4f-b2d95da3b0fc,farrier,covered,blacksmithing-and-metalsmithing,direct,,,the farriery path from rung 60
 bd1cd902-1fb1-40b1-abce-bb9ef60805b4,coastguard watch officer,covered,law-enforcement;seamanship-and-boating,direct,,,
 bd206ee9-61d6-45de-a369-0c71b8429efa,wig and hairpiece maker,planned,heritage-crafts,partial,makeup-and-costume,,
 bd22a34c-1dc2-48df-a254-66e5d03dec12,matrose,covered,seamanship-and-boating,direct,,,
@@ -2410,7 +2410,7 @@ c430500d-0b8b-4ef5-8f91-3e98cff32356,import export manager in tobacco products,c
 c44a118d-18c1-46ac-985f-3e802a064b73,control panel assembler,covered,manufacturing-technology;electronics,direct,,,
 c44c078d-85e4-40a3-9598-2c333d7a24ca,paper engineer,covered,paper-and-packaging;chemistry,direct,,,
 c44c37a2-88c3-4ac2-9cf9-959f42deb02b,offshore renewable energy engineer,covered,energy-systems;electrical-engineering;mechanical-engineering,direct,,,
-c44f9f8c-46a6-40da-9630-cc568a18cc51,ornamental metal worker,planned,welding,partial,blacksmithing-and-metalsmithing,,
+c44f9f8c-46a6-40da-9630-cc568a18cc51,ornamental metal worker,covered,blacksmithing-and-metalsmithing;welding,direct,,,the forge and architectural ironwork path from rung 60
 c453886f-a8f0-434c-be0e-e6a12c49954f,stone polisher,covered,tile-and-stone-setting,direct,,,
 c467efc2-6b87-429d-b0be-44512cf9535d,fireplace installer,covered,masonry;carpentry,direct,,,
 c4a81f47-6ed8-4a17-ab4a-21a2e67fa1d9,babysitter,covered,early-childhood-and-childcare,direct,,,
@@ -3006,7 +3006,7 @@ fc9a86ec-7ad5-4ccb-a08f-1e369197e14a,paperboard products assembler,covered,paper
 fcaab37b-ada2-4832-a2fd-9d64362e0280,international student exchange coordinator,covered,office-administration,direct,,,
 fcab4bb1-c05b-43e3-98d8-f60b13c152f2,coagulation operator,covered,plastics-and-rubber-processing,direct,,,
 fcbb66f5-843b-4152-9ce4-e7b19c2a88d9,mine mechanical engineer,covered,mechanical-engineering,direct,,,
-fccecd5d-ad90-41a8-bb89-96d7595abca3,blacksmith,planned,,none,blacksmithing-and-metalsmithing,,
+fccecd5d-ad90-41a8-bb89-96d7595abca3,blacksmith,covered,blacksmithing-and-metalsmithing,direct,,,
 fcf9024e-277c-43c7-8ec8-8903e5c9c576,water engineer,covered,civil-engineering,direct,,,
 fd00e4bb-dcee-41d7-81d3-2cdebad8fe70,import export manager in chemical products,covered,supply-chain-and-logistics,direct,,,
 fd0801c9-809a-4cfd-98ed-6c5860c163f2,investment clerk,covered,finance-and-investing,direct,,,
