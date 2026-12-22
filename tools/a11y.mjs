@@ -3,15 +3,16 @@
 // fails on any violation; rung-track pages are checked again at 320 × 640 (the narrowest phones). The sample is one page of every kind (the same idea as tools/page-width.mjs).
 // axe-core is injected from node_modules into each page; nothing is fetched from the network, and every
 // request that does not go to the local test server is aborted.
-// Usage: node site/build.mjs && node tools/a11y.mjs [--quick]
+// Usage: node site/build.mjs && node tools/a11y.mjs [--quick] [--portal]
 // Needs playwright, Chromium and axe-core (CI: npm i --no-save playwright@1.63.0 axe-core@4.10.3 &&
 // npx playwright install chromium). PLAYWRIGHT_MODULE=<path to playwright/index.mjs> uses a copy installed
-// elsewhere. --quick runs phone/light only. Apache-2.0.
+// elsewhere. --quick runs phone/light only; --portal checks only the review portal's screens. Apache-2.0.
 import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { portalApi, walkPortal } from './portal-walk.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = process.env.FR_SITE_OUT ? path.resolve(process.env.FR_SITE_OUT) : path.join(root, 'site', 'dist');
@@ -55,6 +56,7 @@ if (!pages.includes('/') || !field || pages.length < 20) { console.error(`a11y: 
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.xml': 'application/xml' };
 const server = http.createServer((req, res) => {
   const p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+  if (p === '/api/portal/') { portalApi(req, res); return; }
   let f = path.join(dist, p);
   if (!f.startsWith(dist)) { res.writeHead(403).end(); return; }
   if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
@@ -85,10 +87,9 @@ for (const run of RUNS) {
   const ctx = await browser.newContext({ ...opts, deviceScaleFactor: 1, reducedMotion: 'reduce' });
   const pg = await ctx.newPage();
   await pg.route((u) => !u.href.startsWith(base), (r) => r.abort());
-  for (const p of only || pages) {
-    await pg.goto(base + p, { waitUntil: 'load' });
+  const audit = async (p) => {
     await pg.waitForTimeout(100);
-    await pg.addScriptTag({ content: axeSource });
+    await pg.evaluate(axeSource); // not a script tag: the portal's Content Security Policy refuses inline scripts
     const vs = await pg.evaluate(async () => (await window.axe.run(document, {
       runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] },
       resultTypes: ['violations'],
@@ -99,7 +100,10 @@ for (const run of RUNS) {
       k.pages.add(`${name} ${p}`);
       found.set(v.id, k);
     }
-  }
+  };
+  for (const p of only || (process.argv.includes('--portal') ? [] : pages)) { await pg.goto(base + p, { waitUntil: 'load' }); await audit(p); }
+  // The review portal is one page with many screens: walk it and audit each one (tools/portal-walk.mjs).
+  if (!only && exists('/portal/')) { pg.setDefaultTimeout(15000); await walkPortal(pg, base, (screen) => audit(`/portal/ (${screen})`)); }
   await ctx.close();
 }
 await browser.close();

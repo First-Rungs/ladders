@@ -1,0 +1,151 @@
+// npm test: the review portal's server (api/portal.js, api/_portal.js, api/_portal-people.js; docs/PORTAL.md):
+// a preview never reaches GitHub, nothing private reaches a public issue, and nobody signs off above their level.
+import { test, beforeEach } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import handler from '../api/portal.js';
+import * as P from '../api/_portal.js';
+import { checkProfile, startJoin, finishJoin, personOf } from '../api/_portal-people.js';
+import { memoryStore, _setStore } from '../api/_people-store.js';
+import { publicExport } from '../api/_people.js';
+import { _resetVisitors } from '../api/_guard.js';
+import { versionOf, canDoCards } from '../site/portal/rules.js';
+
+const LIVE = { VERCEL_ENV: 'production', PORTAL_LIVE: '1', PEOPLE_ENABLED: '1', PEOPLE_SECRET: 'x'.repeat(32), GITHUB_TOKEN: 't' };
+const KEYS = [...Object.keys(LIVE), 'RESEND_API_KEY', 'THANKS_FROM', 'ANTHROPIC_API_KEY'];
+let calls = [];
+const env = (e = {}) => { for (const k of KEYS) delete process.env[k]; Object.assign(process.env, e); };
+beforeEach(() => {
+  env(); calls = []; _resetVisitors(); P.demoStore.clear();
+  globalThis.fetch = async (url, o = {}) => { if (o.method === 'POST') calls.push({ url: String(url), body: JSON.parse(o.body) }); return { ok: true, status: 200, json: async () => (o.method === 'GET' ? [] : { number: 7, html_url: 'https://github.com/First-Rungs/ladders/issues/7' }), text: async () => '' }; };
+});
+const post = (body, method = 'POST') => new Promise((resolve) => { const res = { code: 200, setHeader() {}, status(c) { this.code = c; return this; }, json(j) { resolve({ code: this.code, ...j }); } }; handler({ method, headers: {}, body }, res); });
+
+const CD = { kind: 'can-do', ladder: 'skiing', id: 'skiing-2-hands-2' }; // riding a lift: has a Safety Gate
+const WAY = { kind: 'way', ladder: 'skiing-field', id: 'sample-skiing-field-020-2' }; // high hazard
+const ans = async (ref, over = {}) => ({ ...ref, verdict: 'right', version: await versionOf(P.findCard(ref, 'demo')), ...over });
+const item = async (ref, over = {}, level = 'reviewer') => { const r = await P.checkAnswer(await ans(ref, over), { mode: 'demo', levelOf: () => level }); assert.ok(r.ok, r.reason); return r; };
+const person = { id: 'p_1', name: 'Pat Instructor', email: 'pat@example.org', credit: true, portal: { expertise: 'Level 3 instructor', evidence: 'https://example.org/secret-evidence', interests: 'Sells a ski course', verified_fields: ['skiing-field'] } };
+const publicCalls = () => calls.filter((c) => /First-Rungs\/ladders\//.test(c.url));
+const intakeCalls = () => calls.filter((c) => /First-Rungs\/intake\//.test(c.url));
+
+test('mode: only production with both switches on is live; a preview is always a demo', () => {
+  assert.equal(P.portalMode(), 'demo');
+  env({ ...LIVE, VERCEL_ENV: 'preview' }); assert.equal(P.portalMode(), 'demo');
+  env({ VERCEL_ENV: 'production' }); assert.equal(P.portalMode(), 'off');
+  env({ ...LIVE, PEOPLE_ENABLED: '0' }); assert.equal(P.portalMode(), 'off');
+  env({ ...LIVE, PORTAL_LIVE: '' }); assert.equal(P.portalMode(), 'off');
+  env(LIVE); assert.equal(P.portalMode(), 'live');
+});
+test('switched off, production answers nothing', async () => {
+  env({ VERCEL_ENV: 'production', GITHUB_TOKEN: 't' });
+  assert.equal((await post({ action: 'answers', answers: [await ans(CD)], demo: { level: 'reviewer' } })).code, 404);
+  assert.equal(calls.length, 0);
+});
+test('a preview keeps answers in the demo store and never calls GitHub or sends an email, even with every key set', async () => {
+  env({ ...LIVE, VERCEL_ENV: 'preview', RESEND_API_KEY: 'r', THANKS_FROM: 'a@b.co' });
+  const r = await post({ action: 'answers', demo: { level: 'reviewer' }, answers: [await ans(CD), await ans(CD, { verdict: 'change', note: 'Say who confirms it.' })] });
+  assert.deepEqual(r.results.map((x) => [x.ok, x.outcome]), [[true, 'sign-off'], [true, 'change']]);
+  assert.equal(P.demoStore.all().length, 2);
+  assert.equal((await post({ action: 'join', email: 'a@b.co', profile: {} })).code, 400);
+  await assert.rejects(P.fileLive([await item(CD)], person, {}), /switched off/);
+  assert.equal(calls.length, 0);
+});
+test('the server applies the safety rule itself: a Contributor cannot sign off a high hazard', async () => {
+  const r = await post({ action: 'answers', demo: { level: 'contributor' }, answers: [await ans(WAY, { outcome: 'sign-off', level: 'maintainer' })] });
+  assert.equal(r.results[0].outcome, 'advice'); assert.equal(r.results[0].why, 'needs-verified');
+});
+test('an answer about another version of the card is sent back, not recorded', async () => {
+  const r = await post({ action: 'answers', demo: { level: 'reviewer' }, answers: [await ans(CD, { version: 'f'.repeat(64) })] });
+  assert.equal(r.results[0].reason, 'changed'); assert.equal(P.demoStore.all().length, 0);
+});
+test('unknown cards, ladders and paths are refused', async () => {
+  for (const bad of [{ ...CD, id: 'nope' }, { ...CD, ladder: '../api' }, { ...WAY, id: 'fr-skiing-field-020-1' }]) assert.equal((await post({ action: 'answers', answers: [{ ...bad, verdict: 'right', version: '' }] })).results[0].reason, 'unknown-card');
+  assert.equal((await post({ action: 'answers', answers: [] })).code, 400);
+  assert.equal((await post({ action: 'toString' })).code, 400);
+  assert.equal((await post('{')).code, 400);
+  assert.equal((await post({}, 'GET')).code, 405);
+});
+
+test('live: a public can-do goes to a public issue; the email, evidence and interests rules hold', async () => {
+  env(LIVE);
+  const r = await P.fileLive([await item(CD), await item({ ...CD, id: 'skiing-2-head-1' }, { verdict: 'change', note: 'Add the orange oval.' })], person, { elapsedSeconds: 60 });
+  assert.equal(r.filed.length, 2); assert.equal(publicCalls().length, 1);
+  const pub = JSON.stringify(publicCalls()[0].body);
+  assert.match(pub, /skiing-2-hands-2 · signed off · Verified Reviewer · version [0-9a-f]{12}/);
+  assert.match(pub, /Add the orange oval/); assert.match(pub, /Sells a ski course/);
+  assert.ok(!pub.includes('pat@example.org') && !pub.includes('secret-evidence'));
+  assert.ok(JSON.stringify(intakeCalls()).includes('pat@example.org'), 'contact details go to the private intake');
+});
+test('live: nothing private reaches a public issue', async () => {
+  env(LIVE);
+  const way = await item(WAY, { verdict: 'change', note: 'The chair needs a bar.' });
+  const names = await item({ ...CD, id: 'skiing-2-head-1' }, { verdict: 'change', note: 'Same problem as fr-skiing-030-2 has.' });
+  const anon = { ...person, credit: false };
+  // One send per ladder, as the function does.
+  for (const list of [[way], [names, await item(CD)]]) await P.fileLive(list, anon, { elapsedSeconds: 60 });
+  const pub = JSON.stringify(publicCalls());
+  assert.equal(publicCalls().length, 1);
+  for (const secret of [way.card.name, way.card.what, ...way.card.steps, way.card.id, 'The chair needs a bar', 'fr-skiing-030-2', 'Pat Instructor', 'pat@example.org', 'Sells a ski course', 'secret-evidence']) assert.ok(!pub.includes(secret), `public issue holds: ${secret}`);
+  assert.ok(JSON.stringify(intakeCalls()).includes('The chair needs a bar'));
+});
+test('live: "Not my area" files nothing', async () => {
+  env(LIVE);
+  assert.equal((await P.fileLive([await item(CD, { verdict: 'not-mine' })], person, {})).filed.length, 1);
+  assert.equal(calls.length, 0);
+});
+
+test('live: sign-in by email link, 18 or older, used once, and it never grants standing', async () => {
+  env(LIVE);
+  const store = memoryStore(), form = { name: 'Pat', fields: ['skiing-field', 'nope'], agree: true, evidence: 'https://example.org/x', verified_fields: ['skiing-field'], maintainer_of: ['skiing-field'] };
+  const { profile } = checkProfile(form);
+  assert.deepEqual(profile.fields, ['skiing-field']);
+  const url = await startJoin(store, ' Pat@Example.org ', profile);
+  assert.match(url, /^https:\/\/firstrungs\.org\/portal\/#join=/); assert.ok(!url.includes('xample'));
+  const token = url.split('#join=')[1];
+  assert.ok((await finishJoin(store, token, {})).error, 'adult box');
+  assert.equal(Object.keys(store._peek().people).length, 0, 'nothing is confirmed until the press');
+  const { session, profile: opened } = await finishJoin(store, token, { adult: true });
+  assert.deepEqual(opened, { name: 'Pat', fields: ['skiing-field'] }, 'only what another phone needs to start');
+  assert.ok((await finishJoin(store, token, { adult: true })).error, 'used once');
+  const p = await personOf(store, session);
+  assert.equal(P.levelFor(p, { id: 'skiing-field' }), 'contributor');
+  assert.equal(await personOf(store, token), null, 'a sign-in link is not a session');
+  assert.ok(!JSON.stringify(publicExport(store._peek())).includes('example.org'), 'nothing of it is exported');
+  _setStore(store);
+  const r = await post({ action: 'answers', session, demo: { level: 'maintainer' }, elapsedSeconds: 60, answers: [await ans(CD)] });
+  assert.equal(r.results[0].outcome, 'advice', 'the page cannot claim a level');
+  assert.equal((await post({ action: 'answers', session: 'x.y', answers: [await ans(CD)] })).code, 401);
+  assert.equal((await post({ action: 'answers', session, answers: [await ans(WAY)] })).results[0].reason, 'unknown-card', 'samples do not exist in live mode');
+  _setStore(null);
+});
+test('a profile without a name, a field or the three rules is refused', () => {
+  const ok = { name: 'P', fields: ['cycling'], agree: true };
+  assert.ok(checkProfile(ok).profile);
+  for (const bad of [{ name: '' }, { fields: [] }, { agree: 'yes' }, { evidence: 'javascript:1' }]) assert.ok(checkProfile({ ...ok, ...bad }).error);
+});
+
+test('the AI: off without a key, sees no name or address, and its answer is checked against the card', async () => {
+  const card = P.findCard(CD, 'demo');
+  assert.deepEqual(await P.suggestEdit(card, 'x'), { edit: null, why: 'off' });
+  let sent;
+  const client = (out, stop_reason = 'end_turn') => ({ beta: { messages: { create: async (b) => { sent = b; return { stop_reason, content: [{ type: 'text', text: JSON.stringify(out) }] }; } } } });
+  const good = await P.suggestEdit(card, 'Say "alone".', { client: client({ possible: true, part: 'text', after: 'Can load, ride and unload a chairlift alone.' }) });
+  assert.equal(good.edit.before, card.text);
+  assert.deepEqual(Object.keys(JSON.parse(sent.messages[0].content)), ['card', 'sentence']);
+  assert.equal((await P.suggestEdit(card, 'x', { client: client({ possible: false, part: '', after: '' }) })).why, 'unclear');
+  assert.equal((await P.suggestEdit(card, 'x', { client: client({ possible: true, part: 'id', after: 'z' }) })).why, 'unclear');
+  assert.equal((await P.suggestEdit(card, 'x', { client: client({}, 'refusal') })).why, 'failed');
+});
+
+test('the server reads the same cards, at the same versions, as the published feed gives the page', async (t) => {
+  const dir = new URL('../site/dist/feed/v1/ladders/', import.meta.url);
+  if (!fs.existsSync(dir)) return t.skip('site not built');
+  let n = 0;
+  for (const id of ['skiing', 'skiing-field', 'baking-and-pastry', 'cycling', 'welding', 'hiking', 'piano', 'medicine']) {
+    const doc = JSON.parse(fs.readFileSync(new URL(`${id}.json`, dir), 'utf8')), L = P.loadLadder(id);
+    const mine = new Map(canDoCards(L.ladder, L.rungs).map((c) => [c.id, c]));
+    for (const c of canDoCards(doc.ladder, doc.rungs)) { assert.equal(await versionOf(mine.get(c.id)), await versionOf(c), c.id); n++; }
+  }
+  assert.ok(n > 100);
+});

@@ -5,7 +5,7 @@
 // Plain links (<a href>) are navigations the visitor chooses, so they are not counted.
 // The one allowed outside load is the cookieless Plausible script (site/analytics.json), exactly
 // https://plausible.io/js/pa-<id>.js in a <script src>, and never on the private pages: the Climb Card (/card/),
-// the web app (/app/), the design system and the video sign-up page.
+// the web app (/app/), the review portal (/portal/), the design system and the video sign-up page.
 // Offline and quick: no browser, no network. A CI step after the site build.
 // Usage: node site/build.mjs && node tools/outbound.mjs [--max=<n> findings to list]
 // FR_SITE_OUT=<dir> checks another build folder. Apache-2.0.
@@ -17,7 +17,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 export const SITE_HOSTS = new Set(['firstrungs.org', 'www.firstrungs.org']);
 // Pages that never load anything from another site, analytics included.
-export const PRIVATE_PREFIXES = ['/card/', '/app/', '/design-system/', '/videos/join/'];
+export const PRIVATE_PREFIXES = ['/card/', '/app/', '/portal/', '/design-system/', '/videos/join/'];
 export const PLAUSIBLE_SCRIPT = /^https:\/\/plausible\.io\/js\/pa-[A-Za-z0-9_-]+\.js$/;
 
 // The outside host a URL would load from, or null when it stays on First Rungs (relative, same site, data:, blob:).

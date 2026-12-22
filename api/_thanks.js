@@ -184,3 +184,34 @@ ${SITE}
     return false;
   }
 }
+
+// The review portal's sign-in link (api/portal.js, live mode only): fixed wording and the link this site signed. Never throws.
+const PORTAL = /^https:\/\/firstrungs\.org\/portal\/#join=[A-Za-z0-9_.-]+$/;
+export async function sendPortalLink({ email, url }) {
+  const apiKey = process.env.RESEND_API_KEY;
+  const from = process.env.THANKS_FROM;
+  if (!apiKey || !from || !email || !PORTAL.test(String(url || ''))) return false;
+  const text = `Hello,
+
+Use this link to open the First Rungs review portal. It works for seven days. You must be 18 or older.
+${url}
+
+If you did not ask for this link, you can ignore this message. Nothing happens unless the link is used.
+
+First Rungs
+${SITE}
+`;
+  try {
+    const r = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json', 'User-Agent': 'firstrungs.org' },
+      body: JSON.stringify({ from, to: [email], subject: 'Your First Rungs review portal link', text, tags: [{ name: 'kind', value: 'portal' }] }),
+      signal: AbortSignal.timeout(3000),
+    });
+    if (!r.ok) throw new Error(`Resend ${r.status}`);
+    return true;
+  } catch (e) {
+    console.error('portal email failed', e.message); // the address itself is never logged
+    return false;
+  }
+}

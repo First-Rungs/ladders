@@ -4,6 +4,11 @@
   "outputDirectory": "site/dist",
   "installCommand": "npm ci",
   "framework": null,
+  "functions": {
+    "api/portal.js": {
+      "includeFiles": "{ladders/**,site/portal/samples.json}"
+    }
+  },
   "cleanUrls": true,
   "trailingSlash": true,
   "headers": [
@@ -166,6 +171,40 @@
     },
     {
       "source": "/app",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    },
+    {
+      "source": "/portal/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
+    },
+    {
+      "source": "/portal",
       "headers": [
         {
           "key": "X-Robots-Tag",

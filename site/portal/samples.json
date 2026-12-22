@@ -1,0 +1,1149 @@
+{
+ "note": "Twenty made-up ways to climb, so the review portal can be tried on a preview without any private draft. Each is marked sample. They are not part of the standard and no family uses them. Their safety lines draw on the published rung each one cites, with placeholder detail and ages, and have had no safety review. Not copied from the private drafts.",
+ "ways": [
+  {
+   "id": "sample-skiing-field-000-1",
+   "sample": true,
+   "ladder": "skiing-field",
+   "rung": 0,
+   "can_do_ids": [
+    "skiing-field-00-head-1"
+   ],
+   "name": "Dress for Snow",
+   "shape": "Practice",
+   "whatItIs": "The learner lays out a full set of clothes for a cold day and explains each layer.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Lay out base layer, warm layer, waterproof jacket and pants, gloves and socks"
+      },
+      {
+       "name": "Wet a cotton sock and a wool sock, and feel which one stays warm"
+      },
+      {
+       "name": "Explain to a parent why cotton is a poor choice on snow"
+      }
+     ]
+    }
+   ],
+   "safety_review": false,
+   "status": "draft",
+   "safety": {
+    "hazard": "none"
+   }
+  },
+  {
+   "id": "sample-skiing-field-000-2",
+   "sample": true,
+   "ladder": "skiing-field",
+   "rung": 0,
+   "can_do_ids": [
+    "skiing-field-00-hands-2"
+   ],
+   "name": "First Slides on the Flat",
+   "shape": "Practice",
+   "whatItIs": "The learner stands and slides on skis on flat snow, beside an adult.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Buckle a helmet and have the adult check the fit"
+      },
+      {
+       "name": "Stand on both skis on flat snow with the adult beside them"
+      },
+      {
+       "name": "Slide each ski forward and back ten times"
+      },
+      {
+       "name": "Tell the adult when they are cold or tired"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "moderate",
+    "min_age": 4,
+    "adult": "present",
+    "prerequisites": [],
+    "gear": [
+     {
+      "item": "Snow sports helmet",
+      "fit": "Level, low on the forehead and buckled snug"
+     }
+    ],
+    "conditions": {
+     "ok": "Flat snow or a beginner area, in daylight",
+     "stop_if": [
+      "The learner is cold, tired or scared",
+      "The snow is icy or the area is crowded"
+     ]
+    },
+    "emergency": {
+     "call": "The ski area's safety staff, then the local emergency number",
+     "carry": "A charged phone and the ski area's safety number",
+     "nearest_help": "Find the first aid room on the trail map before the first lift"
+    },
+    "legal": "Rules vary by place. Check with the venue.",
+    "sources": [
+     {
+      "name": "First Rungs, Alpine Skiing rung 0, Safety Gate",
+      "url": "https://firstrungs.org/ladders/skiing-field/0/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-skiing-field-020-1",
+   "sample": true,
+   "ladder": "skiing-field",
+   "rung": 20,
+   "can_do_ids": [
+    "skiing-field-20-head-1"
+   ],
+   "name": "Read the Trail Map",
+   "shape": "Project",
+   "whatItIs": "The learner marks a route on a trail map using only green runs.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Get a trail map of a ski area"
+      },
+      {
+       "name": "Color every green run and circle each lift"
+      },
+      {
+       "name": "Draw a route from the top lift to the base on green runs only"
+      },
+      {
+       "name": "Explain what each sign shape and a closure rope mean"
+      }
+     ]
+    }
+   ],
+   "safety_review": false,
+   "status": "draft",
+   "safety": {
+    "hazard": "none"
+   }
+  },
+  {
+   "id": "sample-skiing-field-020-2",
+   "sample": true,
+   "ladder": "skiing-field",
+   "rung": 20,
+   "can_do_ids": [
+    "skiing-field-20-hands-2"
+   ],
+   "name": "Lift Check with an Instructor",
+   "shape": "Sign-off",
+   "whatItIs": "An instructor or parent watches the learner load, ride and unload a chairlift, and confirms it was safe.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Watch other riders load and unload, and say what they do"
+      },
+      {
+       "name": "Ride with the instructor or parent beside them, sitting back with the bar down"
+      },
+      {
+       "name": "Unload and ski clear of the ramp"
+      },
+      {
+       "name": "Repeat until the adult confirms it on three rides"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "high",
+    "min_age": 7,
+    "adult": "present",
+    "prerequisites": [
+     {
+      "what": "Can stop in a wedge on the beginner slope",
+      "standard": "Alpine Skiing rung 10",
+      "url": "https://firstrungs.org/ladders/skiing-field/10/"
+     }
+    ],
+    "gear": [
+     {
+      "item": "Snow sports helmet",
+      "fit": "Level, low on the forehead and buckled snug"
+     }
+    ],
+    "conditions": {
+     "ok": "A lift running at normal speed, with an operator at each end",
+     "stop_if": [
+      "The learner cannot sit back or stay still on the chair",
+      "The operator stops the lift or closes it for wind"
+     ]
+    },
+    "emergency": {
+     "call": "The ski area's safety staff, then the local emergency number",
+     "carry": "A charged phone and the ski area's safety number",
+     "nearest_help": "Find the first aid room on the trail map before the first lift"
+    },
+    "legal": "Lift rules are set by the ski area and, in some places, by law. Ask the lift operator.",
+    "sources": [
+     {
+      "name": "First Rungs, Alpine Skiing rung 20, Safety Gate",
+      "url": "https://firstrungs.org/ladders/skiing-field/20/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-skiing-field-030-1",
+   "sample": true,
+   "ladder": "skiing-field",
+   "rung": 30,
+   "can_do_ids": [
+    "skiing-field-30-heart-1"
+   ],
+   "name": "Sweep for the Group",
+   "shape": "Service",
+   "whatItIs": "On a family ski day the learner skis last and makes sure no one is left behind.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Agree the meeting points with the group before the first run"
+      },
+      {
+       "name": "Stop only at the side, where others can see them from above"
+      },
+      {
+       "name": "Wait for the slowest skier at every junction"
+      },
+      {
+       "name": "Count the group at each lift"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "moderate",
+    "min_age": 10,
+    "adult": "nearby",
+    "prerequisites": [
+     {
+      "what": "Rides lifts safely, confirmed by an adult",
+      "standard": "Alpine Skiing rung 20",
+      "url": "https://firstrungs.org/ladders/skiing-field/20/"
+     }
+    ],
+    "gear": [
+     {
+      "item": "Snow sports helmet",
+      "fit": "Level, low on the forehead and buckled snug"
+     }
+    ],
+    "conditions": {
+     "ok": "Open green and blue runs in good visibility",
+     "stop_if": [
+      "Someone is missing at a meeting point",
+      "Fog, wind or a closed run"
+     ]
+    },
+    "emergency": {
+     "call": "The ski area's safety staff, then the local emergency number",
+     "carry": "A charged phone and the ski area's safety number",
+     "nearest_help": "Find the first aid room on the trail map before the first lift"
+    },
+    "legal": "Rules vary by place. Check with the venue.",
+    "sources": [
+     {
+      "name": "First Rungs, Alpine Skiing rung 30, can-dos",
+      "url": "https://firstrungs.org/ladders/skiing-field/30/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-baking-and-pastry-000-1",
+   "sample": true,
+   "ladder": "baking-and-pastry",
+   "rung": 0,
+   "can_do_ids": [
+    "baking-and-pastry-00-head-1"
+   ],
+   "name": "Map the Hot and Sharp Things",
+   "shape": "Project",
+   "whatItIs": "The learner draws the kitchen and marks what only an adult handles.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Draw the kitchen from above"
+      },
+      {
+       "name": "Mark the oven door, the mixer beaters and the bread knife"
+      },
+      {
+       "name": "Show the map to an adult and say who handles each one"
+      }
+     ]
+    }
+   ],
+   "safety_review": false,
+   "status": "draft",
+   "safety": {
+    "hazard": "none"
+   }
+  },
+  {
+   "id": "sample-baking-and-pastry-010-1",
+   "sample": true,
+   "ladder": "baking-and-pastry",
+   "rung": 10,
+   "can_do_ids": [
+    "baking-and-pastry-10-hands-3"
+   ],
+   "name": "No-Bake Parfait Stand",
+   "shape": "Project",
+   "whatItIs": "The learner makes four parfaits from a recipe, without heat.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Read the recipe through and set out every ingredient"
+      },
+      {
+       "name": "Wash hands and make the four parfaits"
+      },
+      {
+       "name": "Clean the bench and bowls without a reminder"
+      }
+     ]
+    }
+   ],
+   "safety_review": false,
+   "status": "draft",
+   "safety": {
+    "hazard": "low",
+    "min_age": 8,
+    "adult": "nearby",
+    "conditions": {
+     "stop_if": [
+      "Anyone eating has an allergy to an ingredient",
+      "Food has been left out of the fridge too long"
+     ]
+    },
+    "emergency": {
+     "call": "The local emergency number for a serious injury; the adult in charge for anything else",
+     "carry": "A charged phone with the adult",
+     "nearest_help": "Know the address of the place before starting"
+    },
+    "sources": [
+     {
+      "name": "First Rungs, Baking and Pastry rung 10, can-dos",
+      "url": "https://firstrungs.org/ladders/baking-and-pastry/10/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-baking-and-pastry-015-1",
+   "sample": true,
+   "ladder": "baking-and-pastry",
+   "rung": 15,
+   "can_do_ids": [
+    "baking-and-pastry-15-hands-1"
+   ],
+   "name": "Oven Sign-Off",
+   "shape": "Sign-off",
+   "whatItIs": "A mentor watches the learner preheat, load and unload an oven on several bakes.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Set the racks while the oven is cold"
+      },
+      {
+       "name": "Preheat, then load a tray with dry mitts"
+      },
+      {
+       "name": "Take the tray out and set it on a heatproof surface"
+      },
+      {
+       "name": "Repeat on several bakes until the mentor confirms it"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "moderate",
+    "min_age": 9,
+    "adult": "present",
+    "prerequisites": [],
+    "gear": [
+     {
+      "item": "Oven mitts",
+      "fit": "Dry, with no holes, and covering the wrist"
+     }
+    ],
+    "conditions": {
+     "ok": "A clear kitchen with a heatproof place ready for the tray",
+     "stop_if": [
+      "A mitt is wet",
+      "The learner feels unsure",
+      "Someone else is moving through the kitchen"
+     ]
+    },
+    "emergency": {
+     "call": "An adult at once for any burn: cool it under cool running water. The local emergency number for a serious burn",
+     "carry": "A charged phone with the adult",
+     "nearest_help": "Know the address of the place before starting"
+    },
+    "legal": "None known for baking at home. Paid kitchen work has youth-labor rules.",
+    "sources": [
+     {
+      "name": "First Rungs, Baking and Pastry rung 15, Safety Gate",
+      "url": "https://firstrungs.org/ladders/baking-and-pastry/15/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-baking-and-pastry-015-2",
+   "sample": true,
+   "ladder": "baking-and-pastry",
+   "rung": 15,
+   "can_do_ids": [
+    "baking-and-pastry-15-hands-3"
+   ],
+   "name": "Slice for the Table",
+   "shape": "Practice",
+   "whatItIs": "For two weeks the learner slices the bread and fruit for one meal a day, beside an adult.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Put a damp cloth under the board so it does not slide"
+      },
+      {
+       "name": "Slice with fingertips curled back from the edge"
+      },
+      {
+       "name": "Cut several different foods while the adult watches"
+      },
+      {
+       "name": "Wash and put away the knife last, by hand"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "moderate",
+    "min_age": 9,
+    "adult": "present",
+    "prerequisites": [],
+    "gear": [
+     {
+      "item": "Cutting board",
+      "fit": "Flat and steady, with a damp cloth under it"
+     }
+    ],
+    "conditions": {
+     "ok": "Good light and an uncrowded counter",
+     "stop_if": [
+      "The board slides",
+      "The learner is tired or distracted"
+     ]
+    },
+    "emergency": {
+     "call": "The local emergency number for a serious injury; the adult in charge for anything else",
+     "carry": "A charged phone with the adult",
+     "nearest_help": "Know the address of the place before starting"
+    },
+    "legal": "Rules vary by place. Check with the venue.",
+    "sources": [
+     {
+      "name": "First Rungs, Baking and Pastry rung 15, Safety Gate",
+      "url": "https://firstrungs.org/ladders/baking-and-pastry/15/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-baking-and-pastry-020-1",
+   "sample": true,
+   "ladder": "baking-and-pastry",
+   "rung": 20,
+   "can_do_ids": [
+    "baking-and-pastry-20-heart-1",
+    "baking-and-pastry-20-hands-1"
+   ],
+   "name": "Bake for a Neighbor",
+   "shape": "Service",
+   "whatItIs": "The learner bakes one simple thing, gives it to a neighbor the family knows, and asks what to change.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Ask the neighbor about allergies, with a parent"
+      },
+      {
+       "name": "Bake cookies or a quick bread from a recipe"
+      },
+      {
+       "name": "Deliver it with a parent"
+      },
+      {
+       "name": "Write down one thing to change next time"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "moderate",
+    "min_age": 10,
+    "adult": "nearby",
+    "prerequisites": [
+     {
+      "what": "Uses an oven safely, confirmed by a mentor",
+      "standard": "Baking and Pastry rung 15",
+      "url": "https://firstrungs.org/ladders/baking-and-pastry/15/"
+     }
+    ],
+    "gear": [
+     {
+      "item": "Oven mitts",
+      "fit": "Dry, with no holes, and covering the wrist"
+     }
+    ],
+    "conditions": {
+     "ok": "A bake finished and cooled the same day",
+     "stop_if": [
+      "The neighbor has an allergy the recipe does not suit",
+      "The learner feels unsure with the oven"
+     ]
+    },
+    "emergency": {
+     "call": "The local emergency number for a serious injury; the adult in charge for anything else",
+     "carry": "A charged phone with the adult",
+     "nearest_help": "Know the address of the place before starting"
+    },
+    "legal": "Giving food away is usually unrestricted. Selling it is not: check local home-baking rules.",
+    "sources": [
+     {
+      "name": "First Rungs, Baking and Pastry rung 15, Safety Gate",
+      "url": "https://firstrungs.org/ladders/baking-and-pastry/15/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-cycling-000-1",
+   "sample": true,
+   "ladder": "cycling",
+   "rung": 0,
+   "can_do_ids": [
+    "cycling-00-head-1"
+   ],
+   "name": "Show the Brakes",
+   "shape": "Sign-off",
+   "whatItIs": "Before riding, the learner shows an adult how the bike stops.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Hold the bike still and squeeze or pedal the brake"
+      },
+      {
+       "name": "Show the adult that the wheel stops turning"
+      },
+      {
+       "name": "Say what they will do when an adult calls \"stop\""
+      }
+     ]
+    }
+   ],
+   "safety_review": false,
+   "status": "draft",
+   "safety": {
+    "hazard": "low",
+    "min_age": 4,
+    "adult": "present",
+    "conditions": {
+     "stop_if": [
+      "A brake does not stop the wheel",
+      "The bike is the wrong size"
+     ]
+    },
+    "emergency": {
+     "call": "The local emergency number for a serious injury; the adult in charge for anything else",
+     "carry": "A charged phone with the adult",
+     "nearest_help": "Know the address of the place before starting"
+    },
+    "sources": [
+     {
+      "name": "First Rungs, Cycling rung 0, safety note",
+      "url": "https://firstrungs.org/ladders/cycling/0/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-cycling-010-1",
+   "sample": true,
+   "ladder": "cycling",
+   "rung": 10,
+   "can_do_ids": [
+    "cycling-10-head-1"
+   ],
+   "name": "The Three-Point Check",
+   "shape": "Practice",
+   "whatItIs": "For two weeks the learner checks tires, brakes and chain before every ride.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Press each tire and say if it is firm"
+      },
+      {
+       "name": "Squeeze each brake and try to roll the bike"
+      },
+      {
+       "name": "Look at the chain and turn the pedals backward"
+      },
+      {
+       "name": "Tell an adult about anything wrong before riding"
+      }
+     ]
+    }
+   ],
+   "safety_review": false,
+   "status": "draft",
+   "safety": {
+    "hazard": "low",
+    "min_age": 6,
+    "adult": "nearby",
+    "conditions": {
+     "stop_if": [
+      "Any check fails: the bike is not ridden until an adult looks at it"
+     ]
+    },
+    "emergency": {
+     "call": "The local emergency number for a serious injury; the adult in charge for anything else",
+     "carry": "A charged phone with the adult",
+     "nearest_help": "Know the address of the place before starting"
+    },
+    "sources": [
+     {
+      "name": "First Rungs, Cycling rung 10, can-dos",
+      "url": "https://firstrungs.org/ladders/cycling/10/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-cycling-020-1",
+   "sample": true,
+   "ladder": "cycling",
+   "rung": 20,
+   "can_do_ids": [
+    "cycling-20-hands-1"
+   ],
+   "name": "Cone Stops",
+   "shape": "Practice",
+   "whatItIs": "On an empty lot the learner practices quick, controlled stops at a cone.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Set one cone on a flat, empty lot with an adult"
+      },
+      {
+       "name": "Ride at a slow speed and stop beside the cone without skidding"
+      },
+      {
+       "name": "Add a little speed only when three stops in a row are steady"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "moderate",
+    "min_age": 8,
+    "adult": "present",
+    "prerequisites": [],
+    "gear": [
+     {
+      "item": "Bicycle helmet",
+      "fit": "Level, low on the forehead and buckled snug"
+     }
+    ],
+    "conditions": {
+     "ok": "A quiet, flat path or empty lot, dry, in daylight and never near traffic",
+     "stop_if": [
+      "A vehicle enters the lot",
+      "The ground is wet",
+      "The rear wheel keeps lifting or skidding"
+     ]
+    },
+    "emergency": {
+     "call": "The local emergency number for a serious injury; the adult in charge for anything else",
+     "carry": "A charged phone with the adult",
+     "nearest_help": "Know the address of the place before starting"
+    },
+    "legal": "Rules vary by place. Check with the venue.",
+    "sources": [
+     {
+      "name": "First Rungs, Cycling rung 20, Safety Gate",
+      "url": "https://firstrungs.org/ladders/cycling/20/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-cycling-030-1",
+   "sample": true,
+   "ladder": "cycling",
+   "rung": 30,
+   "can_do_ids": [
+    "cycling-30-hands-3",
+    "cycling-30-heart-1"
+   ],
+   "name": "Half-Day Ride with a Buddy",
+   "shape": "Outing",
+   "whatItIs": "The learner plans and rides a half-day route with an adult and a buddy.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Choose the route together on a map, on paths and quiet roads"
+      },
+      {
+       "name": "Pack water, a snack, a pump and a spare tube"
+      },
+      {
+       "name": "Ride with the adult the whole way, and wait for the buddy"
+      },
+      {
+       "name": "Stop halfway to check both bikes"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "high",
+    "min_age": 11,
+    "adult": "present",
+    "prerequisites": [
+     {
+      "what": "Stops and signals with control",
+      "standard": "Cycling rung 20",
+      "url": "https://firstrungs.org/ladders/cycling/20/"
+     }
+    ],
+    "gear": [
+     {
+      "item": "Bicycle helmet",
+      "fit": "Level, low on the forehead and buckled snug"
+     }
+    ],
+    "conditions": {
+     "ok": "Dry weather and daylight, on paths or quiet roads chosen together",
+     "stop_if": [
+      "Traffic is heavier than planned",
+      "Someone is overheated, cold or too tired",
+      "A brake or tire problem that cannot be fixed"
+     ]
+    },
+    "emergency": {
+     "call": "The local emergency number for a serious injury; the adult in charge for anything else",
+     "carry": "A charged phone with the adult",
+     "nearest_help": "Know the address of the place before starting"
+    },
+    "legal": "Helmet and road-riding laws vary by state and town. Check both before the ride.",
+    "sources": [
+     {
+      "name": "First Rungs, Cycling rung 30, Safety Gate",
+      "url": "https://firstrungs.org/ladders/cycling/30/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-cycling-030-2",
+   "sample": true,
+   "ladder": "cycling",
+   "rung": 30,
+   "can_do_ids": [
+    "cycling-30-hands-2"
+   ],
+   "name": "Brake Day for the Street",
+   "shape": "Job",
+   "whatItIs": "The learner cleans chains and adjusts brakes for neighbors the family knows, and an adult checks each bike.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Agree the price, or that it is free, before starting"
+      },
+      {
+       "name": "Clean and oil the chain"
+      },
+      {
+       "name": "Adjust the brake until it stops the wheel without rubbing"
+      },
+      {
+       "name": "Have an adult or mechanic check the brake before anyone rides"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "moderate",
+    "min_age": 12,
+    "adult": "nearby",
+    "prerequisites": [],
+    "gear": [
+     {
+      "item": "Work gloves",
+      "fit": "Snug, and off near a turning wheel"
+     }
+    ],
+    "conditions": {
+     "ok": "A clear outdoor space with the bike held steady",
+     "stop_if": [
+      "A cable is frayed",
+      "The brake still slips after adjusting: send the bike to a shop"
+     ]
+    },
+    "emergency": {
+     "call": "The local emergency number for a serious injury; the adult in charge for anything else",
+     "carry": "A charged phone with the adult",
+     "nearest_help": "Know the address of the place before starting"
+    },
+    "legal": "Rules vary by place. Check with the venue.",
+    "sources": [
+     {
+      "name": "First Rungs, Cycling rung 30, safety note",
+      "url": "https://firstrungs.org/ladders/cycling/30/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-welding-000-1",
+   "sample": true,
+   "ladder": "welding",
+   "rung": 0,
+   "can_do_ids": [
+    "welding-00-head-1"
+   ],
+   "name": "Weld Spotting Walk",
+   "shape": "Outing",
+   "whatItIs": "The learner walks a familiar place and finds five welded things.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Walk with an adult around a playground or a parking area"
+      },
+      {
+       "name": "Find five welded things and photograph the metal, not people"
+      },
+      {
+       "name": "Point out the weld bead on two of them"
+      }
+     ]
+    }
+   ],
+   "safety_review": false,
+   "status": "draft",
+   "safety": {
+    "hazard": "low",
+    "min_age": 5,
+    "adult": "present",
+    "conditions": {
+     "stop_if": [
+      "Any welding is under way nearby: leave the area"
+     ]
+    },
+    "emergency": {
+     "call": "The local emergency number for a serious injury; the adult in charge for anything else",
+     "carry": "A charged phone with the adult",
+     "nearest_help": "Know the address of the place before starting"
+    },
+    "sources": [
+     {
+      "name": "First Rungs, Welding rung 0, Safety Gate",
+      "url": "https://firstrungs.org/ladders/welding/0/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-welding-010-1",
+   "sample": true,
+   "ladder": "welding",
+   "rung": 10,
+   "can_do_ids": [
+    "welding-10-hands-2"
+   ],
+   "name": "Drill and File a Bracket",
+   "shape": "Project",
+   "whatItIs": "The learner drills and files a small bracket from thin metal, with an adult present.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Clamp the metal so it cannot spin"
+      },
+      {
+       "name": "Put on safety glasses, then centre-punch and drill one hole"
+      },
+      {
+       "name": "File every edge smooth"
+      },
+      {
+       "name": "Sweep up the chips with a brush"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "moderate",
+    "min_age": 11,
+    "adult": "present",
+    "prerequisites": [],
+    "gear": [
+     {
+      "item": "Safety glasses",
+      "fit": "Close to the face with no gap at the sides"
+     }
+    ],
+    "conditions": {
+     "ok": "A steady bench, good light and the work clamped",
+     "stop_if": [
+      "The metal moves in the clamp",
+      "A chip gets past the glasses"
+     ]
+    },
+    "emergency": {
+     "call": "The instructor first, then the local emergency number",
+     "carry": "The shop's first aid kit and phone stay in reach",
+     "nearest_help": "Find the exits, eyewash and extinguisher before starting"
+    },
+    "legal": "Rules vary by place. Check with the venue.",
+    "sources": [
+     {
+      "name": "First Rungs, Welding rung 10, Safety Gate",
+      "url": "https://firstrungs.org/ladders/welding/10/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-welding-020-1",
+   "sample": true,
+   "ladder": "welding",
+   "rung": 20,
+   "can_do_ids": [
+    "welding-20-hands-1"
+   ],
+   "name": "Draw It So Someone Else Can Build It",
+   "shape": "Project",
+   "whatItIs": "The learner draws a small stand to scale, with welding symbols, and another person builds it from cardboard.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Draw the stand to scale with every dimension"
+      },
+      {
+       "name": "Add the welding symbol at each joint"
+      },
+      {
+       "name": "Give the drawing to someone to build in cardboard, without helping"
+      },
+      {
+       "name": "Fix the drawing wherever they had to ask"
+      }
+     ]
+    }
+   ],
+   "safety_review": false,
+   "status": "draft",
+   "safety": {
+    "hazard": "none"
+   }
+  },
+  {
+   "id": "sample-welding-030-1",
+   "sample": true,
+   "ladder": "welding",
+   "rung": 30,
+   "can_do_ids": [
+    "welding-30-hands-1"
+   ],
+   "name": "Cold Machine Inspection",
+   "shape": "Sign-off",
+   "whatItIs": "With the machine off and unplugged, the learner inspects a welding station while the instructor checks.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Confirm with the instructor that the machine is off and unplugged"
+      },
+      {
+       "name": "Check the cables, clamp, gun and hose, and name any damage"
+      },
+      {
+       "name": "Connect the work clamp close to the weld"
+      },
+      {
+       "name": "Leave power and gas to the instructor"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "moderate",
+    "min_age": 14,
+    "adult": "trained",
+    "prerequisites": [],
+    "gear": [
+     {
+      "item": "Safety glasses",
+      "fit": "Close to the face with no gap at the sides"
+     }
+    ],
+    "conditions": {
+     "ok": "A school or training shop with the machine off and unplugged",
+     "stop_if": [
+      "The machine is found switched on",
+      "A cable or hose is damaged"
+     ]
+    },
+    "emergency": {
+     "call": "The instructor first, then the local emergency number",
+     "carry": "The shop's first aid kit and phone stay in reach",
+     "nearest_help": "Find the exits, eyewash and extinguisher before starting"
+    },
+    "legal": "Shop classes follow the school's rules. Youth-labor rules apply to paid work.",
+    "sources": [
+     {
+      "name": "First Rungs, Welding rung 30, Safety Gate",
+      "url": "https://firstrungs.org/ladders/welding/30/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-welding-035-1",
+   "sample": true,
+   "ladder": "welding",
+   "rung": 35,
+   "can_do_ids": [
+    "welding-35-hands-1"
+   ],
+   "name": "First Beads Beside an Instructor",
+   "shape": "Practice",
+   "whatItIs": "In a school or training shop, the learner runs straight beads on flat plate beside a qualified welding instructor.",
+   "targets": [
+    {
+     "tasks": [
+      {
+       "name": "Say the checks aloud before striking an arc"
+      },
+      {
+       "name": "Let the instructor set the machine"
+      },
+      {
+       "name": "Run five beads of even width on clean mild steel"
+      },
+      {
+       "name": "Shut down and keep the fire watch for as long as the shop says"
+      }
+     ]
+    }
+   ],
+   "safety_review": true,
+   "status": "draft",
+   "safety": {
+    "hazard": "high",
+    "min_age": 16,
+    "adult": "trained",
+    "prerequisites": [
+     {
+      "what": "Inspects and sets up a cold station",
+      "standard": "Welding rung 30",
+      "url": "https://firstrungs.org/ladders/welding/30/"
+     }
+    ],
+    "gear": [
+     {
+      "item": "Welding helmet, jacket and gloves",
+      "fit": "As the instructor issues and checks them"
+     }
+    ],
+    "conditions": {
+     "ok": "A school or training shop with ventilation on, screens closed and an extinguisher at hand",
+     "stop_if": [
+      "Anyone calls stop",
+      "A check fails",
+      "The metal is galvanized, painted or coated"
+     ]
+    },
+    "emergency": {
+     "call": "The instructor first, then the local emergency number",
+     "carry": "The shop's first aid kit and phone stay in reach",
+     "nearest_help": "Find the exits, eyewash and extinguisher before starting"
+    },
+    "legal": "Paid work has federal and state youth-labor limits. School shop classes follow the school's rules.",
+    "sources": [
+     {
+      "name": "First Rungs, Welding rung 35, Safety Gate",
+      "url": "https://firstrungs.org/ladders/welding/35/",
+      "read": "2026-12-22"
+     }
+    ]
+   }
+  }
+ ]
+}

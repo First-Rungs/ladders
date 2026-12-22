@@ -10,10 +10,10 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const SITE_CSS = path.join(root, 'site', 'styles.css');
 export const BUILD = path.join(root, 'site', 'build.mjs');
 // Other site style sheets held to the same rule (the Climb Card widget's sheet, the /design-system/ page's sheet).
-export const EXTRA_CSS = [path.join(root, 'site', 'climb-card.css'), path.join(root, 'site', 'design-system.css'), path.join(root, 'site', 'app.css')];
+export const EXTRA_CSS = [path.join(root, 'site', 'climb-card.css'), path.join(root, 'site', 'design-system.css'), path.join(root, 'site', 'app.css'), path.join(root, 'site', 'portal', 'portal.css')];
 
 // Other files that write markup with inline styles: the /design-system/ and questionnaire page builders, the app.
-export const MARKUP = ['site/design-system.mjs', 'site/questionnaire.mjs', 'site/compare.mjs', 'site/public/js/compare.js', 'site/app/app.js'].map((f) => path.join(root, f));
+export const MARKUP = ['site/design-system.mjs', 'site/questionnaire.mjs', 'site/compare.mjs', 'site/public/js/compare.js', 'site/app/app.js', 'site/portal/portal.js'].map((f) => path.join(root, f));
 
 const RAW = [
   [/#[0-9a-fA-F]{3,8}\b/g, 'raw hex color'],

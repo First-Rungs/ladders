@@ -2194,6 +2194,22 @@ fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: `<
   fs.writeFileSync(path.join(feedDir, 'index.json'), JSON.stringify({ feed_version: 1, generated_at: new Date().toISOString(), docs: `${REPO}/blob/main/docs/FEED.md`, license: 'Ladders CC BY 4.0 (credit First Rungs and link firstrungs.org)', ladders: index }, null, 2));
 }
 
+// ---------- shared by the two installable pages, /app/ and /portal/ ----------
+// Home-screen icons: the open-ladder mark on white, drawn from the same SVG as the site's mark. Returns the white used.
+async function homeScreenIcons(dir) {
+  const { Resvg } = await import('@resvg/resvg-js');
+  const { loadTokens } = await import('../tools/tokens.mjs');
+  const WHITE = loadTokens().primitive.get('color.white');
+  const markSvg = (size, pad) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><rect width="${size}" height="${size}" fill="${WHITE}"/><g transform="translate(${(size - (size - 2 * pad) * 0.8) / 2} ${pad}) scale(${(size - 2 * pad) / 40})">${MARK_SVG.replace(/<svg[^>]*>/, '').replace('</svg>', '')}</g></svg>`;
+  for (const [n, size, pad] of [['icon-192.png', 192, 36], ['icon-512.png', 512, 96], ['apple-touch-icon.png', 180, 30]]) fs.writeFileSync(path.join(dir, n), new Resvg(markSvg(size, pad)).render().asPng());
+  return WHITE;
+}
+// Content Security Policy: only the site's own files and the inline theme scripts (by hash); no other origin.
+function ownFilesOnly() {
+  const cspHash = (src) => `'sha256-${crypto.createHash('sha256').update(src).digest('base64')}'`;
+  return `default-src 'self'; script-src 'self' ${cspHash(THEME_HEAD_JS)} ${cspHash(THEME_JS)}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'`;
+}
+
 // ---------- /app/: the First Rungs app (docs/FAMILY-APP.md) ----------
 // Parent and mentor sides in one offline-capable web app. Everything it knows stays on the device; it loads
 // only its own files and the public feed. No analytics (it does not use page()), noindex, no referrer.
@@ -2201,8 +2217,6 @@ fs.writeFileSync(path.join(out, '404.html'), page({ title: 'Not found', body: `<
 // preview deployments (VERCEL_ENV other than production).
 const APP_PUBLISH = JSON.parse(fs.readFileSync(path.join(here, 'app.json'), 'utf8')).publish === true;
 if (APP_PUBLISH || process.env.VERCEL_ENV !== 'production') {
-  const { Resvg } = await import('@resvg/resvg-js');
-  const { loadTokens } = await import('../tools/tokens.mjs');
   const appDir = path.join(out, 'app');
   fs.mkdirSync(appDir, { recursive: true });
   const APP_ICONS = ['can-dos', 'evidence', 'mentor-check', 'menu', 'ladder-field', 'chevron-right', 'not-yet', 'safety-gate', 'safety', 'facet-head', 'facet-hands', 'facet-heart'];
@@ -2216,18 +2230,13 @@ if (APP_PUBLISH || process.env.VERCEL_ENV !== 'production') {
   js = fill(js, '/*@FAMILIES*/[]', JSON.stringify(families.map((f) => ({ name: f.name, slug: f.slug, icon: familyImg(f, 40), ids: f.ladders.map((l) => l.id) }))));
   fs.writeFileSync(path.join(appDir, 'app.js'), js);
   for (const f of ['protocol.js', 'store.js']) fs.copyFileSync(path.join(here, 'app', f), path.join(appDir, f));
-  // Home-screen icons: the open-ladder mark on white, drawn from the same SVG as the site's mark.
-  const WHITE = loadTokens().primitive.get('color.white');
-  const markSvg = (size, pad) => `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}"><rect width="${size}" height="${size}" fill="${WHITE}"/><g transform="translate(${(size - (size - 2 * pad) * 0.8) / 2} ${pad}) scale(${(size - 2 * pad) / 40})">${MARK_SVG.replace(/<svg[^>]*>/, '').replace('</svg>', '')}</g></svg>`;
-  for (const [n, size, pad] of [['icon-192.png', 192, 36], ['icon-512.png', 512, 96], ['apple-touch-icon.png', 180, 30]]) fs.writeFileSync(path.join(appDir, n), new Resvg(markSvg(size, pad)).render().asPng());
+  const WHITE = await homeScreenIcons(appDir);
   fs.writeFileSync(path.join(appDir, 'manifest.webmanifest'), JSON.stringify({
     name: 'First Rungs', short_name: 'First Rungs', description: "Follow your child's climb in the field they choose, past the first rungs. You check rungs up to 30; a mentor you trust checks the rest.",
     id: '/app/', start_url: '/app/', scope: '/app/', display: 'standalone', background_color: WHITE, theme_color: WHITE,
     icons: [{ src: '/app/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/app/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }],
   }, null, 2));
-  // Content Security Policy: only the app's own files and the inline theme scripts (by hash); no other origin.
-  const cspHash = (src) => `'sha256-${crypto.createHash('sha256').update(src).digest('base64')}'`;
-  const CSP = `default-src 'self'; script-src 'self' ${cspHash(THEME_HEAD_JS)} ${cspHash(THEME_JS)}; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'`;
+  const CSP = ownFilesOnly();
   const head = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="${CSP}">
 <title>First Rungs app</title><meta name="description" content="Follow your child's climb in the field they choose, past the first rungs. You check rungs up to 30; a mentor you trust checks the rest.">
@@ -2259,6 +2268,45 @@ self.addEventListener('fetch', (e) => {
   if (u.pathname.startsWith('/app/') || u.pathname.startsWith('/fonts/') || u.pathname.startsWith('/icons/')) e.respondWith(caches.match(e.request).then((r) => r || fetch(e.request).then((n) => { if (n.ok && u.pathname.startsWith('/icons/')) { const c = n.clone(); caches.open(V).then((k) => k.put(e.request, c)); } return n; })));
 });
 `);
+}
+
+// ---------- /portal/: the review portal (docs/PORTAL.md) ----------
+// Experts review their own field, one card at a time. Unlisted, noindex, no analytics, no third-party requests.
+// site/portal.json gates production: until the maintainer's go-ahead it is built only locally and into previews,
+// where it is a demo: sample ways to climb, a demo sign-in, and answers that never reach GitHub (api/portal.js).
+const PORTAL_PUBLISH = JSON.parse(fs.readFileSync(path.join(here, 'portal.json'), 'utf8')).publish === true;
+if (PORTAL_PUBLISH || process.env.VERCEL_ENV !== 'production') {
+  const demo = process.env.VERCEL_ENV !== 'production';
+  const dir = path.join(out, 'portal');
+  fs.mkdirSync(dir, { recursive: true });
+  const fill = (src, marker, value) => { if (!src.includes(marker)) throw new Error(`portal.js: missing ${marker}`); return src.replace(marker, () => value); };
+  let js = fs.readFileSync(path.join(here, 'portal', 'portal.js'), 'utf8');
+  js = fill(js, '/*@DEMO*/true', String(demo));
+  js = fill(js, '/*@ICONS*/{}', JSON.stringify(Object.fromEntries(['can-dos', 'evidence', 'ladder-field', 'mentor-check'].map((n) => [n, ui(n, 20)]))));
+  fs.writeFileSync(path.join(dir, 'portal.js'), js);
+  fs.copyFileSync(path.join(here, 'portal', 'rules.js'), path.join(dir, 'rules.js'));
+  if (demo) fs.copyFileSync(path.join(here, 'portal', 'samples.json'), path.join(dir, 'samples.json'));
+  // Each authored field with the ladders a reviewer of it sees: the field ladder and the skill ladders that count toward it.
+  const reviewable = ladders.filter((l) => l.kind !== 'reference');
+  fs.writeFileSync(path.join(dir, 'fields.json'), JSON.stringify(reviewable.filter((l) => l.size === 'field').map((f) => ({
+    id: f.id, name: f.name, family: f.family, ladders: [f.id, ...reviewable.filter((l) => l.size === 'skill' && (l.counts_toward || []).some((c) => c.ladder === f.id)).map((l) => l.id)],
+  }))));
+  const WHITE = await homeScreenIcons(dir);
+  const title = 'First Rungs review portal', desc = 'Experts review their own field, one card at a time.';
+  fs.writeFileSync(path.join(dir, 'manifest.webmanifest'), JSON.stringify({
+    name: title, short_name: 'Review portal', description: desc, id: '/portal/', start_url: '/portal/', scope: '/portal/', display: 'standalone', background_color: WHITE, theme_color: WHITE,
+    icons: [{ src: '/portal/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/portal/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any maskable' }],
+  }, null, 2));
+  const css = applyPlaceholders(fs.readFileSync(path.join(here, 'portal', 'portal.css'), 'utf8')).replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*/g, '\n');
+  write('portal', `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="${ownFilesOnly()}">
+<title>${title}</title><meta name="description" content="${desc}"><meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer"><meta name="color-scheme" content="light dark"><meta property="og:type" content="website"><meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title}"><meta name="twitter:description" content="${desc}">${SOCIAL_MARK}
+<link rel="manifest" href="/portal/manifest.webmanifest" crossorigin="use-credentials"><link rel="apple-touch-icon" href="/portal/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Review portal">
+<script>${THEME_HEAD_JS}</script><link rel="icon" href="${FAVICON}">${CSS_LINK}<style>${css}</style></head><body class="portal"><a class="skip" href="#portal">Skip to content</a>
+<header class="site phead"><div class="wrap"><a class="brand" href="/portal/#/">${MARK}first rungs</a>${THEME_TOGGLE}</div></header>
+<main><div class="wrap"><div class="col" id="portal"><h1>Review portal</h1><p class="lede">Loading your cards.</p><noscript><p>The review portal needs JavaScript.</p></noscript></div></div></main>
+<nav class="tabs" id="tabs" aria-label="Portal" hidden></nav><div class="flash" id="flash" role="status" hidden></div>
+<script>${THEME_JS}</script><script type="module" src="/portal/portal.js"></script></body></html>`);
 }
 
 // ---------- /design-system/: unlisted reference, built from the repo's own sources (site/design-system.mjs) ----------
