@@ -16,7 +16,7 @@ One row for each item of the scope in [PORTAL.md](PORTAL.md). "Before" is what t
 | 10 | Invitations | "Who referred you?" `api/review.js:124`, Connectors `docs/MAINTAINERS.md:23` | Links per field that remember who invited | `/portal/?field=…&by=…` with a signed inviter; stored as `referred_by` | **No** |
 | 11 | Credit and thanks | Thanks email `api/_thanks.js:111`, contributors `tools/contributors.mjs:51`, badge planned `docs/GROWTH.md:42` | The badge | Portal answers use the same credit path; build the badge image | **Part.** Same path. No badge |
 | 12 | Safety and privacy | Limits `api/_guard.js:14`, site-wide limit `api/_guard.js:63`, adults only `docs/PEOPLE.md:59` | Interests beside sign-offs; no private text in public issues | Add interests to the record; route by card, not by wording | **Part.** `api/_portal.js:138`. Interests are lines in the issue, not yet shown on a page. A name typed into a sentence about a public can-do cannot be detected by code; the three rules ask people not to |
-| 13 | Form | Home-screen icons and manifest of the family app `site/build.mjs:2234`, accessibility check `tools/a11y.mjs` | The portal's own page | Share the icon code; walk every screen in the check | **Yes.** `site/portal/`, `tools/portal-walk.mjs`. Not opened on a real phone |
+| 13 | Form | Home-screen icons and manifest of the family app `site/build.mjs:2235`, accessibility check `tools/a11y.mjs` | The portal's own page | Share the icon code; walk every screen in the check | **Yes.** `site/portal/`, `tools/portal-walk.mjs`. Not opened on a real phone |
 
 ## What is left, in build order
 

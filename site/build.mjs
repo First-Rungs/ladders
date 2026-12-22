@@ -19,6 +19,7 @@ import { institutionTable } from '../tools/institutions.mjs';
 import { writeLadderIds, writeCareerIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
 import { loadNews, newsDate, newsAtom } from './news.mjs';
+import { addCsp } from './csp.mjs';
 import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, domainMaintainers, nameKey, reviewsFor, FOUNDERS, LEAD_MAINTAINER } from '../tools/contributors.mjs';
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
 import { rankConnectors, reviewerRecords } from '../tools/connectors.mjs';
@@ -2368,6 +2369,13 @@ ${md(p.body)}
   urls.sort();
   fs.writeFileSync(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${esc(u)}</loc></url>`).join('\n')}\n</urlset>\n`);
   if (!fs.existsSync(path.join(out, 'robots.txt'))) fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
+}
+
+// ---------- Content Security Policy on every page (site/csp.mjs): last, once every page is in its final form ----------
+// Each page lists the hashes of its own inline scripts; tools/csp.mjs (CI) checks every page and loads a sample in Chromium.
+{
+  const walk = (dir) => { for (const e of fs.readdirSync(dir, { withFileTypes: true })) { const f = path.join(dir, e.name); if (e.isDirectory()) walk(f); else if (e.name.endsWith('.html')) { const h = fs.readFileSync(f, 'utf8'); const c = addCsp(h); if (c !== h) fs.writeFileSync(f, c); } } };
+  walk(out);
 }
 
 const count = ladders.reduce((n, l) => n + l.rungsData.length, 0);

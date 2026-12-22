@@ -40,6 +40,9 @@ jobs:
           npm i --no-save --no-audit --no-fund playwright@1.63.0 axe-core@4.10.3
           npx playwright install --with-deps chromium
           node tools/page-width.mjs
+      # Content Security Policy on every page (site/csp.mjs): each inline script allowed by hash, nothing from another site but Plausible; a sample opened in Chromium must report no violation (tools/csp.mjs).
+      - name: Content Security Policy
+        run: node tools/csp.mjs
       # WCAG 2.2 A/AA on one page of every kind, phone, desktop and dark, plus rung-track pages at 320 px (tools/a11y.mjs, axe-core, offline).
       - name: Accessibility (axe-core)
         run: node tools/a11y.mjs

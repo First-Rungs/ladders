@@ -84,7 +84,8 @@ const RUNS = [
 const found = new Map(); // rule id → { help, impact, pages: Set, sample }
 for (const run of RUNS) {
   const { name, only, ...opts } = run;
-  const ctx = await browser.newContext({ ...opts, deviceScaleFactor: 1, reducedMotion: 'reduce' });
+  // bypassCSP: axe-core is injected as an inline script, which each page's Content Security Policy would block (tools/csp.mjs checks the policy).
+  const ctx = await browser.newContext({ ...opts, deviceScaleFactor: 1, reducedMotion: 'reduce', bypassCSP: true });
   const pg = await ctx.newPage();
   await pg.route((u) => !u.href.startsWith(base), (r) => r.abort());
   const audit = async (p) => {

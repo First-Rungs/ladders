@@ -79,9 +79,9 @@ What is left, in build order:
 
 | Check | Result |
 |---|---|
-| `npm test` | 441 of 441 pass, 31 of them new. In the last full run one test failed because the machine ran out of memory; it passed when run again alone |
+| `npm test` | 446 of 446 pass, 31 of them new, after bringing in the latest `main` |
 | `npm run check` | Passes |
 | Accessibility (WCAG 2.2 AA) | Passes on all 10 portal screens on a phone, a computer and in dark mode, and on the site's sample pages |
-| Page weight, page width, internal links, outbound links, design tokens | Pass |
+| Page weight, page width, internal links, outbound links, design tokens, content security policy | Pass |
 | Independent review | Pass with fixes: seven findings, all fixed, with tests for the ones in the code's rules. The fixes were not reviewed a second time |
 | Real phone, real email, real AI call, real GitHub filing | Not done |
