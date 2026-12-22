@@ -1,0 +1,284 @@
+id: collision-repair
+name: Collision Repair
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: collision-repair
+summary: >
+  Bringing crash-damaged cars and light trucks back to the way their makers
+  built them: reading the damage, repairing and replacing body panels and
+  structure, refinishing so the repair cannot be found, and checking every
+  system the crash and the repair touched. The climb runs from noticing a
+  dent by its reflection to a master who plans, repairs, refinishes and
+  answers for any repair and trains the people who come next.
+why_it_matters: >
+  A car's body is its first protection in a crash, and a repair done
+  without the maker's procedure can leave a family less safe than they
+  think. Software now writes estimates from photos, machines measure
+  frames and read colours, and robots paint new cars, so the people who
+  climb are the ones who can check that work against the car, plan the
+  repair, do it right with their hands and stand behind it.
+who_masters:
+  summary: >
+    People who master collision repair tend to check before they cut, pull
+    or spray, because high-strength steel, airbags, high-voltage batteries
+    and two-part paints punish a guess. They usually notice the small
+    things a customer never will, such as a gap that is off or a blend
+    that shows in sunlight, and they finish the job to the maker's
+    procedure even when no one would see the shortcut. The work is
+    hands-on and orderly, and it rewards a supportive shop, a growing
+    freedom to decide and good working relationships. These habits are
+    built on the rungs, not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 0 the learner waits for an adult's yes before going near a car or a tool, at rung 45 stops and leaves the booth when the air supply fails, and at rung 70 reads the maker's rule before cutting or heating any part.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner marks every chip on a damage sheet, at rung 40 sets panel gaps even with a gauge, and at rung 90 finds the operations a photo estimate missed.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner fixes a seam before the next coat at rung 20, bags and tags every part of a teardown at rung 50, and restores every seal and coating a repair removed at rung 70.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 10 the learner owns up to a scratch straight away, at rung 50 reports a broken clip at once, and at rung 90 refuses to drop a repair step that safety needs, whoever asks.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 30 the learner works a dent down a little at a time, at rung 80 tracks a wind noise or leak to its cause, and at rung 100 finds the faults other shops could not.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [49-3021.00, 51-9124.00, 13-1032.00, 49-3022.00, 49-1011.00, 49-3023.00]
+workforce_entry:
+  rung: 50
+  roles: [collision repair helper, prep technician, apprentice body technician]
+  basis:
+    method: job-data
+    note: >-
+      O*NET puts automotive body and related repairers in job zone 1-2, where
+      people are usually hired with a high school diploma or less and learn on
+      the job, and New York's registered apprenticeship outline for the trade
+      starts with shop routine, trim removal and basic metal work. A new hire
+      is expected to know how a car moves through the shop, take parts off and
+      put them back without loss and prepare work for a technician or painter,
+      which is what rung 50 completes. Repairing customer cars on a body or
+      refinish path is rung 60.
+    sources:
+      - title: Automotive Body and Related Repairers (49-3021.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/details/49-3021.00
+      - title: Auto Body Repairer and Painter (time-based), apprenticeship training outline
+        publisher: New York State Department of Labor
+        url: https://dol.ny.gov/auto-body-repairer-painter-time-based
+scope: >
+  The collision repair trade for cars and light trucks: damage analysis,
+  estimating, the maker's repair procedures, panel removal and fitting,
+  metal straightening, plastic repair, body fillers, welding and other
+  joining methods on car bodies, structural measuring and straightening,
+  sectioning, corrosion protection, surface preparation, colour matching,
+  spray painting and blending, paint defect correction, scans and
+  calibrations after a repair, high-voltage safety on damaged hybrid and
+  electric cars, and leading a shop. From rung 60 one hands can-do names
+  two paths, body repair and refinishing, as Red Seal and England keep
+  them as separate trades; the mentor checks the path practised. The
+  paths meet again at rung 100, where the master plans and answers for
+  the whole repair, body and paint.
+  Boundaries. Automotive Technology owns mechanical and electrical service
+  and diagnosis; collision work touches suspension, cooling and driver
+  assistance only as far as a crash repair needs, and the scans and
+  calibrations a repair calls for are done here or by that trade. Painting
+  and Finishing owns painting buildings and industrial coatings; car
+  refinishing is here. Welding owns welding as a trade; this ladder welds
+  only the thin coated steel and aluminium of car bodies, by the maker's
+  method. Glazing owns auto glass as a specialty. Insurance and Risk owns
+  insurance claims work; damage analysis and estimating for the repair are
+  here. Building new truck bodies, trailers and caravans, which the German
+  trade includes, is named here and not climbed. Car Washing and Detailing
+  covers caring for paint by hand at the start, and Scale Model Building
+  counts toward rung 20.
+  Safety. Rungs 0 to 30 are at home or in a makerspace with an adult: toy
+  and parked cars, models, a scrap panel on sawhorses, hand tools and
+  one-part aerosol paints outdoors. Rung 35 is the gate for a school
+  collision shop (sanders, grinders, filler, heat tools); rung 45 is the
+  gate for spraying in a booth with isocyanate paints and for welding car
+  body steel, both in a training shop; rung 50 is first paid work; welding
+  on customer cars is rung 60 and frame machines rung 70, for adults or
+  registered apprentices; nothing below rung 80 touches a high-voltage
+  system. No two-part paint, primer or hardener that lists isocyanates is
+  used below rung 45. Federal youth-labor rules apply to paid shop work
+  (Hazardous Occupations Order 14 keeps minors off power saws, including
+  reciprocating saws, and abrasive cutting discs, apart from registered
+  apprentices and student-learners), and the stricter of federal and state
+  rules always applies.
+  Placement. There is no license for collision technicians in most of the
+  United States, so the top is anchored on certification, apprenticeship
+  and the German master examination, matched to Automotive Technology:
+  rung 50 is a first job or an accredited program's graduate, 80 is
+  journey level (ASE Master Collision Repair Technician, I-CAR Platinum, a
+  completed apprenticeship, Red Seal, England's Level 3 standards, the
+  German journeyman examination), 90 estimates and leads the shop floor,
+  and 100 follows the German master examination in the Karosserie- und
+  Fahrzeugbauer trade: a customer's damage analysed, costed, planned,
+  repaired, measured and documented, faults found in the car's systems,
+  and a business run.
+  Beyond 100 (a note, not a rung): owning several shops, a car maker's
+  collision network or training center, insurer and appraisal
+  leadership, writing repair procedures and standards, and teaching the
+  trade's instructors.
+rungs: [0, 10, 20, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [model-building, car-detailing, automotive-maintenance, welding-basics]
+  feeds: [automotive-technology, welding, painting-and-finishing, insurance-and-risk]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: ASE Entry-Level certification, Collision Repair and Refinish tests
+    issuer: ASE Education Foundation
+    rung: 50
+    url: https://www.aseeducationfoundation.org/schools/entry-level/
+    note: Student tests in Collision Repair and Refinish Fundamentals, Non-Structural, Structural, Painting and Refinishing, and Mechanical and Electrical. A single test shows readiness for that area at rungs 40 to 45; several show this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Graduate of an accredited collision repair and refinish program
+    issuer: ASE Education Foundation (accreditation)
+    rung: 50
+    url: https://www.aseeducationfoundation.org/program-accreditation
+    note: About this rung. The program standards and their hours were not read for this draft. Proposal until the issuer or a maintainer confirms.
+  - credential: SkillsUSA Collision Repair Technology, Automotive Refinishing Technology or Collision Damage Appraisal (state or national competitor)
+    issuer: SkillsUSA
+    rung: 50
+    url: https://www.skillsusa.org/competitions/skillsusa-championships/contest-descriptions/
+    note: About this rung for a high school competitor; a national medalist shows some rung 60 work. The contest page did not show its contest text to this environment, so the stations are not described here. Proposal until the issuer or a maintainer confirms.
+  - credential: I-CAR ProLevel 1 in a technician role (non-structural, structural or refinish)
+    issuer: I-CAR
+    rung: 60
+    url: https://info.i-car.com/platinum
+    note: I-CAR builds Platinum from three ProLevels of role-based training, kept up by six course credits a year. ProLevel 1 sits here, 2 at 70, all three (Platinum) at 80. The training content of each level was not read. Proposal until the issuer or a maintainer confirms.
+  - credential: Painter training certified by the employer under EPA's auto body rule (6H)
+    issuer: The employer, under the U.S. Environmental Protection Agency rule (40 CFR 63 subpart HHHHHH)
+    rung: 60
+    url: https://www.epa.gov/collision-repair-campaign/about-epas-auto-body-rule
+    note: The refinish path. EPA's example form lists the required topics (spray gun set-up, spray technique, booth and filter care, the rule itself), allows 180 days after hire and asks for refresher training every five years. A legal duty for painters, not a credential a learner earns alone. Proposal until a maintainer confirms.
+  - credential: ASE B2 Painting and Refinishing, B3 Non-Structural Analysis and Damage Repair, B4 Structural Analysis and Damage Repair or B5 Mechanical and Electrical Components
+    issuer: National Institute for Automotive Service Excellence (ASE)
+    rung: 70
+    url: https://ase.com/tests/b2-b5/
+    note: One or more in the learner's path. ASE asks for one to three years of repair experience, depending on the test, with formal training able to count for part; certifications last five years. Proposal until the issuer or a maintainer confirms.
+  - credential: I-CAR ProLevel 2 in a technician role
+    issuer: I-CAR
+    rung: 70
+    url: https://info.i-car.com/platinum
+    note: Proposal until the issuer or a maintainer confirms.
+  - credential: ASE Certified Master Collision Repair Technician (B2 to B5)
+    issuer: National Institute for Automotive Service Excellence (ASE)
+    rung: 80
+    url: https://ase.com/tests/b2-b5/
+    note: ASE's page says certification in B2 to B5 gives this status and B6 is not needed for it. ASE uses "Master" for this journey-level status; the ladder's own master level is rung 100, as on Automotive Technology, where ASE Master Automobile Technician also sits at 80. Proposal until the issuer or a maintainer confirms.
+  - credential: I-CAR Platinum (ProLevel 1, 2 and 3) in a technician role
+    issuer: I-CAR
+    rung: 80
+    url: https://info.i-car.com/platinum
+    note: Roles include non-structural, structural, refinish, ADAS and electrical or diagnostics technician. I-CAR's Gold Class recognises a business whose staff are trained, not a person. Proposal until the issuer or a maintainer confirms.
+  - credential: Completed registered apprenticeship, Automobile Body Repairer (RAPIDS 0024)
+    issuer: U.S. Department of Labor or a state apprenticeship agency
+    rung: 80
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: New York's time-based outline for Auto Body Repairer and Painter totals about 8,000 hours on the job with 144 hours of class a year, the same length as the electrician and automotive apprenticeships placed at 80. Programs vary by state and sponsor. Proposal until a maintainer confirms.
+  - credential: Red Seal endorsement, Auto Body and Collision Technician or Automotive Refinishing Technician
+    issuer: Red Seal Program (Canada)
+    rung: 80
+    url: https://red-seal.ca/eng/trades/auto-body-col-tech/description.shtml
+    note: Two separate Red Seal trades (named Motor Vehicle Body Repairer and Automotive Painter before October 2018), one for each path; the refinishing trade's page is https://red-seal.ca/eng/trades/auto-refinish-tech/description.shtml. Proposal until a Canadian reviewer confirms.
+  - credential: Vehicle damage panel technician (ST0403) or vehicle damage paint technician (ST0448), Level 3 apprenticeship
+    issuer: Skills England (England)
+    rung: 80
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0403-v1-3
+    note: Both typically three years. Paint technician standard https://skillsengland.education.gov.uk/apprenticeships/st0448-v1-2. England also has an accident repair technician standard (ST0352), not read. Proposal until a UK reviewer confirms.
+  - credential: Journeyman examination, Karosserie- und Fahrzeugbaumechaniker (Karosserieinstandhaltungstechnik)
+    issuer: German chambers of crafts, under the 2023 training regulation
+    rung: 80
+    url: https://www.gesetze-im-internet.de/kfbaumechausbv/BJNR0780A0023.html
+    note: Training lasts three and a half years (section 2, read in German). The German vehicle painter's training (Fahrzeuglackierer) was not read. Proposal until a German reviewer confirms.
+  - credential: National selection or national final in Autobody Repair or Car Painting
+    issuer: A WorldSkills member organization
+    rung: 80
+    url: https://worldskills.org/skills/id/225
+    note: For skill only, not for leading a shop. Car Painting https://worldskills.org/skills/id/247. Proposal until the issuer or a maintainer confirms.
+  - credential: ASE B6 Damage Analysis and Estimating
+    issuer: National Institute for Automotive Service Excellence (ASE)
+    rung: 90
+    url: https://www.ase.com/tests
+    note: ASE offers B6 to estimators in shops, at insurers and as independent adjusters, and asks for two years as a collision damage estimator. Proposal until the issuer or a maintainer confirms.
+  - credential: I-CAR Platinum in the Estimator or Production Management role
+    issuer: I-CAR
+    rung: 90
+    url: https://info.i-car.com/platinum
+    note: Proposal until the issuer or a maintainer confirms.
+  - credential: Competitor at the WorldSkills Competition in Autobody Repair or Car Painting
+    issuer: WorldSkills International
+    rung: 90
+    url: https://worldskills.org/skills/id/247
+    note: For skill at the highest level on one path, not for running a shop or business, so it sits below 100. Proposal until the issuer or a maintainer confirms.
+  - credential: Karosserie- und Fahrzeugbauermeister (master craftsperson in vehicle body building and repair)
+    issuer: German chambers of crafts, under the 2020 master examination regulation (KaFbMstrV)
+    rung: 100
+    url: https://www.gesetze-im-internet.de/kafbmstrv_2020/BJNR283600019.html
+    note: The model for rung 100. In the body repair branch the master project is a customer order done in four working days (damage analysed, a computer estimate made, repair routes compared and the route chosen and justified, a work plan, the body and chassis measured and repaired, a replacement part made, results checked and documented), with a technical interview and a six-hour task finding faults in the car's systems, which can include high-voltage and assistance systems, and paint work. Part II covers customers, delivery and running the business. Proposal until a German reviewer confirms.
+sources:
+  - title: KaFbMstrV, master examination regulation for the Karosserie- und Fahrzeugbauer trade (2020)
+    publisher: German Federal Ministry of Justice
+    url: https://www.gesetze-im-internet.de/kafbmstrv_2020/BJNR283600019.html
+    used_for: defining rung 100 (sections 2, 4, 5, 6 and 9 read in German); no wording reused
+  - title: KfbauMechAusbV, training regulation for Karosserie- und Fahrzeugbaumechaniker (2023)
+    publisher: German Federal Ministry of Justice
+    url: https://www.gesetze-im-internet.de/kfbaumechausbv/BJNR0780A0023.html
+    used_for: rung 80 (training length and the body repair branch)
+  - title: Collision Repair and Refinish certification tests B2 to B5; work experience requirements
+    publisher: National Institute for Automotive Service Excellence (ASE)
+    url: https://ase.com/tests/b2-b5/
+    used_for: rungs 70 to 90 (the four tests, Master status from B2 to B5, B6 for estimators, experience and recertification)
+  - title: ASE Entry-Level certification
+    publisher: ASE Education Foundation
+    url: https://www.aseeducationfoundation.org/schools/entry-level/
+    used_for: rungs 40 to 50 (the student collision tests)
+  - title: I-CAR Platinum
+    publisher: I-CAR
+    url: https://info.i-car.com/platinum
+    used_for: rungs 60 to 90 (ProLevels 1 to 3, roles, annual training)
+  - title: Automotive Body and Related Repairers (49-3021.00)
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/details/49-3021.00
+    used_for: rungs 50 to 90 and workforce_entry (tasks, job titles and job zone); no wording reused
+  - title: Auto Body Repairer and Painter (time-based), apprenticeship training outline
+    publisher: New York State Department of Labor
+    url: https://dol.ny.gov/auto-body-repairer-painter-time-based
+    used_for: rungs 50 to 80 (work processes from trim removal to frame equipment; about 8,000 hours)
+  - title: Description of the Auto Body and Collision Technician trade; Description of the Automotive Refinishing Technician trade
+    publisher: Red Seal Program (Canada)
+    url: https://red-seal.ca/eng/trades/auto-body-col-tech/description.shtml
+    used_for: scope, the two paths and rung 80
+  - title: Vehicle damage panel technician (ST0403) and vehicle damage paint technician (ST0448)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0403-v1-3
+    used_for: the two paths and rung 80 (typical length, job titles, colour matching and booth work)
+  - title: Autobody Repair and Car Painting skills
+    publisher: WorldSkills International
+    url: https://worldskills.org/skills/id/225
+    used_for: rungs 80 and 90
+  - title: About EPA's auto body rule; example certification of painter training (40 CFR 63 subpart HHHHHH)
+    publisher: U.S. Environmental Protection Agency
+    url: https://www.epa.gov/collision-repair-campaign/about-epas-auto-body-rule
+    used_for: Safety Gate at rung 45 and the refinish path at rung 60 (painter training, its topics, timing and refresher)
+  - title: Respiratory protection, 29 CFR 1910.134
+    publisher: Occupational Safety and Health Administration, via Cornell Legal Information Institute
+    url: https://www.law.cornell.edu/cfr/text/29/1910.134
+    used_for: Safety Gate at rung 45 (respiratory program, medical check, fit test); cited by name, not read this run
+  - title: Power saws and abrasive cutting discs (Order 14), 29 CFR 570.65
+    publisher: U.S. Department of Labor, via Cornell Legal Information Institute
+    url: https://www.law.cornell.edu/cfr/text/29/570.65
+    used_for: youth-labor limits in the Safety Gates at rungs 50 and 60 (reciprocating saws and abrasive cutting discs; apprentice and student-learner exemption)
+license: CC-BY-4.0
