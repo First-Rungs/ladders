@@ -731,17 +731,7 @@ a.cmp-sub{color:var(--link)}
 .fow .eyebrow{margin:0 0 var(--space-2)}.fow>h2{margin-bottom:var(--space-3)}
 .fow-who{color:var(--text)}.fow-asks{max-width:var(--layout-measure);margin:0 0 var(--space-4)}
 .fow-asks li>span{min-width:0;overflow-wrap:anywhere}.fow-asks li>span a{display:inline}.fow-asks li>span>a:first-child{display:block}
-/* Field of the week, redesign (7 Dec 2026): site/field-of-week.mjs. The bar sits under the header on every page; .fow-off
-   (set in <head> from localStorage) hides it before first paint, so dismissing never shifts the page. */
-.fowbar{background:var(--accent-soft);border-bottom:var(--border-hairline) solid var(--accent-border);color:var(--text);font-size:var(--font-size-sm)}
-.fow-off .fowbar{display:none}
-.fowbar .wrap{display:flex;align-items:center;gap:var(--space-3);padding-top:var(--space-1-5);padding-bottom:var(--space-1-5)}
-.fowbar p{margin:0;flex:1 1 auto;min-width:0;line-height:var(--font-line-height-snug)}
-.fowbar-line{font-weight:var(--font-weight-bold)}
-.fowbar a{white-space:nowrap}
-.fowbar-x{position:relative;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;padding:var(--space-1);margin:calc(var(--space-1) * -1) calc(var(--space-1) * -1) calc(var(--space-1) * -1) 0;background:transparent;border:0;border-radius:var(--radius-pill);color:var(--text);cursor:pointer}
-.fowbar-x::before{content:"";position:absolute;left:50%;top:50%;width:var(--size-touch);height:var(--size-touch);transform:translate(-50%,-50%)}
-.fowbar-x:hover{background:var(--accent-border)}
+/* Field of the week, redesign (7 Dec 2026): site/field-of-week.mjs. */
 /* The row of weeks: scroll-snap; arrows on desktop pointers only, since a mouse does not discover sideways scrolling. */
 .fow-rowwrap{position:relative;margin:0 0 var(--space-4)}
 .fow-row{overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--space-1);padding:0 0 var(--space-3);border-radius:var(--radius-md)}

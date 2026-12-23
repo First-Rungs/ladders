@@ -39,7 +39,7 @@ const pages = [...new Set([
   '/', '/ladders/', '/careers/', '/how-it-works/', '/about/', '/glossary/', '/governance/', '/maintainers/', '/reviewers/',
   '/contribute/', '/contribute/guide/', '/contribute/suggest/', '/contribute/nominate/', '/contribute/ladders-needing-contributors/',
   '/parents/', '/mentors/', '/programs/', '/license/', '/privacy/', '/conduct/', '/developers/', '/news/', '/apps/', '/adopt/',
-  '/institutions/', '/mentor-programs/', '/questionnaire/', '/field-of-the-week/', '/compare/', '/safety/',
+  '/institutions/', '/mentor-programs/', '/questionnaire/', '/compare/', '/safety/',
   field, rungOf(field, (n) => /^\d+$/.test(n)), minorRungOf(field), field && `${field}mentor-guide/`, field && `${field}review/`,
   skill, rungOf(skill), reference, rungOf(reference), ...opps, ...careers, ...news,
 ].filter(Boolean).filter((p) => exists(p)))];

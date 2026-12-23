@@ -36,7 +36,7 @@ const field = firstOf(/class="ladderviz/);
 
 const pages = [...new Set([
   '/', '/ladders/', '/careers/', '/how-it-works/', '/contribute/', '/contribute/ladders-needing-contributors/', '/contribute/guide/',
-  '/institutions/', '/maintainers/', '/glossary/', '/about/', '/reviewers/', '/questionnaire/', '/field-of-the-week/', '/design-system/',
+  '/institutions/', '/maintainers/', '/glossary/', '/about/', '/reviewers/', '/questionnaire/', '/design-system/',
   '/compare/', '/compare/?l=aviation-piloting,french,gymnastics,voice-singing',
   ...widest.slice(0, 6).map(([, p]) => p), '/ladders/aviation-piloting/',
   sub(widest[0]?.[1], /^[a-z]/), '/ladders/aviation-piloting/70/', '/ladders/french/50/',
