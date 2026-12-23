@@ -1,0 +1,92 @@
+// Structured data check (Site & Repo, 23 Dec 2026). Reads every built page in site/dist and fails when a
+// JSON-LD block does not parse, when a firstrungs.org address in it (url, item, @id, contentUrl) points at a page
+// or file the build did not write, when a ladder or rung page lacks its LearningResource and breadcrumb trail,
+// when the home page lacks its WebSite, or when a ladder's status in its data says more than its ladder.yaml
+// (Draft must stay Draft). Offline, no browser. A CI step after the site build.
+// Usage: node site/build.mjs && node tools/structured-data.mjs   FR_SITE_OUT=<dir> checks another build. Apache-2.0.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import YAML from 'yaml';
+import { ldBlocks, SITE_URL, STATUS } from '../site/structured-data.mjs';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+// Every string value under a key that names an address.
+export function addresses(obj, out = []) {
+  if (Array.isArray(obj)) { for (const x of obj) addresses(x, out); return out; }
+  if (obj && typeof obj === 'object') {
+    for (const [k, v] of Object.entries(obj)) {
+      if (typeof v === 'string' && ['url', 'item', '@id', 'contentUrl'].includes(k)) out.push(v);
+      else addresses(v, out);
+    }
+  }
+  return out;
+}
+
+// A firstrungs.org address → the built file that serves it, or null when it is not on the site.
+export function fileFor(dist, addr) {
+  if (!addr.startsWith(`${SITE_URL}/`)) return null;
+  const p = decodeURIComponent(addr.slice(SITE_URL.length).replace(/[#?].*$/, ''));
+  return p.endsWith('/') ? path.join(dist, p, 'index.html') : path.join(dist, p);
+}
+
+export function pageProblems(rel, html, { dist, status } = {}) {
+  const p = [];
+  let blocks;
+  try { blocks = ldBlocks(html); } catch (e) { return [`JSON-LD does not parse: ${e.message}`]; }
+  const types = blocks.flatMap((b) => (b['@graph'] || [b]).map((x) => x['@type']));
+  for (const b of blocks) if (b['@context'] !== 'https://schema.org') p.push('JSON-LD without @context https://schema.org');
+  if (dist) {
+    for (const a of addresses(blocks)) {
+      const f = fileFor(dist, a);
+      if (f && !fs.existsSync(f)) p.push(`points at a page that was not built: ${a}`);
+    }
+  }
+  const m = rel.match(/^ladders\/([^/]+)(?:\/([^/]+))?$/);
+  if (rel === '') {
+    if (!types.includes('WebSite')) p.push('home page without WebSite');
+  } else if (m && !['review', 'mentor-guide', 'opportunities'].includes(m[2] || '')) {
+    if (!types.includes('LearningResource')) p.push('ladder or rung page without LearningResource');
+    if (!types.includes('BreadcrumbList')) p.push('ladder or rung page without BreadcrumbList');
+    const lr = blocks.find((b) => b['@type'] === 'LearningResource');
+    if (lr && status && lr.creativeWorkStatus !== (STATUS[status] || 'Draft')) p.push(`status "${lr.creativeWorkStatus}" but ladder.yaml says ${status}`);
+  } else if (m && !types.includes('BreadcrumbList')) {
+    p.push('ladder sub-page without BreadcrumbList');
+  }
+  return p;
+}
+
+function* pages(dir, base = '') {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const rel = base ? `${base}/${e.name}` : e.name;
+    if (e.isDirectory()) yield* pages(path.join(dir, e.name), rel);
+    else if (e.name === 'index.html') yield base;
+  }
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const dist = path.resolve(process.env.FR_SITE_OUT || path.join(root, 'site', 'dist'));
+  if (!fs.existsSync(path.join(dist, 'index.html'))) { console.error(`structured-data: no built site in ${dist}; run node site/build.mjs first`); process.exit(2); }
+  const statusOf = new Map();
+  for (const id of fs.readdirSync(path.join(root, 'ladders'))) {
+    const y = path.join(root, 'ladders', id, 'ladder.yaml');
+    if (fs.existsSync(y)) statusOf.set(id, YAML.parse(fs.readFileSync(y, 'utf8')).status);
+  }
+  let n = 0, withLd = 0;
+  const bad = [];
+  for (const rel of pages(dist)) {
+    const html = fs.readFileSync(path.join(dist, rel, 'index.html'), 'utf8');
+    n++;
+    if (html.includes('application/ld+json')) withLd++;
+    const id = (rel.match(/^ladders\/([^/]+)/) || [])[1];
+    // Only real ladder folders: /ladders/ also holds pages that are not ladders.
+    if (rel.startsWith('ladders/') && !statusOf.has(id)) continue;
+    for (const pr of pageProblems(rel, html, { dist, status: statusOf.get(id) })) bad.push(`/${rel ? `${rel}/` : ''}: ${pr}`);
+  }
+  if (bad.length) {
+    console.error(`structured-data: ${bad.length} problem(s)\n${bad.slice(0, 40).join('\n')}`);
+    process.exit(1);
+  }
+  console.log(`structured-data: ${n} pages read, ${withLd} carry JSON-LD, all parse and point at built pages`);
+}

@@ -20,6 +20,7 @@ import { writeLadderIds, writeCareerIds } from '../tools/ladder-ids.mjs';
 import { siteSvg, ladderSvg, renderPng, OG_W, OG_H } from './og.mjs';
 import { loadNews, newsDate, newsAtom } from './news.mjs';
 import { addCsp } from './csp.mjs';
+import { ldScript, breadcrumbs, siteLd, ladderLd, rungLd } from './structured-data.mjs';
 import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, domainMaintainers, nameKey, reviewsFor, FOUNDERS, LEAD_MAINTAINER } from '../tools/contributors.mjs';
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
 import { rankConnectors, reviewerRecords } from '../tools/connectors.mjs';
@@ -477,7 +478,7 @@ const THEME_TOGGLE = `<button class="theme-toggle" type="button" aria-label="Dar
 const HOME = '<a href="/">Home</a>';
 // Share previews show about two lines: cut long descriptions at a word, near 200 characters.
 const shareText = (s) => { const t = String(s).replace(/\s+/g, ' ').trim(); return t.length <= 200 ? t : `${t.slice(0, 197).replace(/\s+\S*$/, '').replace(/[,;:.]+$/, '')}…`; };
-function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
+function page({ title, desc, body, crumbs, wide, head = '', css = '', ld = [] }) {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title ? `${title} · First Rungs` : HOME_TITLE.replace(/\.$/, ''))}</title>
 <meta name="description" content="${esc(desc || SITE_LINE)}">
@@ -485,7 +486,7 @@ function page({ title, desc, body, crumbs, wide, head = '', css = '' }) {
 <meta property="og:title" content="${esc(title ? `${title} · First Rungs` : HOME_TITLE)}">
 <meta property="og:description" content="${esc(shareText(desc || SHARE_DESC))}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title ? `${title} · First Rungs` : HOME_TITLE)}"><meta name="twitter:description" content="${esc(shareText(desc || SHARE_DESC))}">${SOCIAL_MARK}
-<meta name="color-scheme" content="light dark">${head}${ANALYTICS_MARK}
+<meta name="color-scheme" content="light dark">${head}${ld.map(ldScript).join('')}${ANALYTICS_MARK}
 <script>${THEME_HEAD_JS}</script>${FOW.head}
 ${FONT_PRELOAD}<link rel="icon" href="${FAVICON}">
 ${CSS_LINK}${css ? `<style>${css}</style>` : ''}</head><body>
@@ -814,7 +815,7 @@ const fowFeature = (() => {
   return fowSection({ entry, ladder, skills: groupedUnder(ladder).filter((s) => s.status !== 'expert-reviewed'), careers, need: NEEDS.find((r) => r.ladder.id === ladder.id) || null, esc, ui, id: 'this-week', cls: 'fow fow-feature' });
 })();
 
-write('', page({ wide: true, desc: SHARE_DESC, body: `
+write('', page({ wide: true, desc: SHARE_DESC, ld: [siteLd({ description: SITE_LINE })], body: `
 <section class="hero2"><div>
 <h1>${HERO_H1}</h1>
 <p class="lede">${esc(HERO_LEDE)}</p>
@@ -953,6 +954,8 @@ const RUNG_JS = `
 })();`;
 
 // Version line and citation (institution-ready): the date is the newest CHANGELOG entry's.
+// Breadcrumb trail for search engines, matching the visible one (Ladders / ladder / this page).
+const ladderCrumbs = (l, here) => breadcrumbs([['Ladders', '/ladders/'], [l.name, here ? `/ladders/${l.id}/` : ''], ...(here ? [[here, '']] : [])]);
 const lastUpdated = (l) => (String(l.changelog || '').match(/^##\s.*?(\d{1,2} [A-Z][a-z]+ \d{4})/m) || [])[1] || '';
 const ladderKindLabel = (l) => `${l.kind === 'reference' ? 'reference ' : ''}${l.size === 'skill' ? 'skill' : 'field'} ladder`;
 const citation = (l) => `First Rungs. ${l.name} (${ladderKindLabel(l)}), version ${l.version}. ${(lastUpdated(l).match(/\d{4}$/) || ['2026'])[0]}. https://firstrungs.org/ladders/${l.id}/. CC BY 4.0.`;
@@ -1059,7 +1062,7 @@ for (const l of ladders) {
   const people = l.contributors_and_reviewers || [];
   const experts = expertReviewerNames([l]).length;
   const updated = lastUpdated(l);
-  write(`ladders/${l.id}`, page({ title: l.name, desc: l.summary, crumbs: `${HOME} / <a href="/ladders/">Ladders</a>`, body: `
+  write(`ladders/${l.id}`, page({ title: l.name, desc: l.summary, ld: [ladderLd(l, { rungs: rs.map((r) => ({ key: r.key, title: r.title })), updated, family: l.family || '' }), ladderCrumbs(l)], crumbs: `${HOME} / <a href="/ladders/">Ladders</a>`, body: `
 ${draftBanner(l)}<div class="lhead ${l.size === 'skill' ? 'skill' : 'field'}"><span class="tile big">${iconImg(l, l.size === 'skill' ? 40 : 56)}</span><div>${tags(l)}<h1>${esc(l.name)}</h1></div></div>
 <p class="xcount">${ui('nominate', 20)}<span><b>${n(experts)}</b> expert ${experts === 1 ? 'reviewer' : 'reviewers'}${l.status === 'draft' ? '' : ` · <a href="/ladders/${l.id}/review/">Review this ladder</a>`}</span></p>
 ${expertCta(l)}${l.size === 'skill' ? `<p class="skillof">${ui('next', 20)}<span>${ct ? `Counts toward ${ct}` : `${rs.length} named rungs`}</span></p>` : ''}<p class="lede">${esc(l.summary)}</p>
@@ -1102,7 +1105,7 @@ ${ladderPeople(l)}
     });
     const html = md(text, 0).replace(/<p>@@FIG(\d+)@@<\/p>/g, (m, n) => figs[n]);
     const title = l.article.data.title || `What ${l.name} opens up`;
-    write(`ladders/${l.id}/opportunities`, page({ title, desc: `Jobs, pay, growth and how AI is changing the first rungs: what the ${l.name} ladder opens up.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
+    write(`ladders/${l.id}/opportunities`, page({ ld: [ladderCrumbs(l, title)], title, desc: `Jobs, pay, growth and how AI is changing the first rungs: what the ${l.name} ladder opens up.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 ${l.article.data.status === 'draft' ? `<div class="banner">${ui('status-draft', 20)}<p><strong>Draft.</strong> Numbers as of ${esc(l.article.data.numbers_as_of || '')}. Not yet reviewed by named experts. Work in this field? <a href="/contribute/nominate/?ladder=${l.id}">Offer to review it</a>.</p></div>` : ''}<h1>${esc(title)}</h1><p class="lede">Jobs, pay, growth and how AI is changing the first rungs: what the ${esc(l.name)} ladder opens up.</p><div class="article">${html}</div>
 ${l.size === 'field' ? `<p class="actions"><a class="btn secondary" href="/compare/?l=${l.id}">Compare ${esc(l.name)} with other fields</a></p>\n` : ''}<p class="hint"><a href="/ladders/${l.id}/">Back to the ${esc(l.name)} ladder</a> · <a href="${REPO}/tree/main/articles/data/${l.id}">Chart data (CSV)</a></p>` }));
   }
@@ -1157,7 +1160,7 @@ ${tableWrap(`<table class="stdtable"><tr><th scope="col">Standard or exam</th><t
     const credentials = creds.length ? accordion('credentials', 'credentials', 'Credentials', credsList(creds), plural(creds.length, 'proposal', 'proposals')) : '';
     const ways = (r.ways_to_learn || []).length ? accordion('ways', 'ways-to-learn', 'Ways to learn', waysList(r.ways_to_learn), plural(r.ways_to_learn.length, 'link', 'links')) : '';
 
-    write(`ladders/${l.id}/${r.key}`, page({ title: `${l.name}: ${r.title}`, desc: summaryOf(r), crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
+    write(`ladders/${l.id}/${r.key}`, page({ title: `${l.name}: ${r.title}`, desc: summaryOf(r), ld: [rungLd(l, r, { summary: summaryOf(r), canDos: isRef ? [] : (r.can_dos || []).map((c) => c.text).filter(Boolean) }), ladderCrumbs(l, r.title)], crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 ${rungHead(l, r)}${isFirstJob(l, r.rung) ? `<p class="firstjob">${ui('first-job', 20)}<span><b>First job.</b> ${esc(firstJobText(l))} <a href="/glossary/#first-job">About first jobs</a></span></p>` : ''}${l.size === 'skill' && countsTowardText(l) ? `<p class="skillof">${ui('next', 20)}<span>${esc(l.name)} counts toward ${countsTowardText(l, { links: true })}</span></p>` : ''}<p class="lede">${esc(lede)}</p>
 ${nav}
 ${refTable}${canDos}${tell}${extra}${safety}${credentials}${ways}
@@ -1191,7 +1194,7 @@ for (const l of ladders.filter(hasGuide)) {
   const rs = l.rungsData.filter((r) => (r.can_dos || []).length);
   const total = rs.reduce((s, r) => s + r.can_dos.length, 0);
   const gated = rs.filter(isGated).length;
-  write(`ladders/${l.id}/mentor-guide`, page({ title: `${l.name} mentor guide`, desc: `Every can-do on the ${l.name} ladder with the one-line check a mentor uses to say yes or not yet. Printable.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
+  write(`ladders/${l.id}/mentor-guide`, page({ ld: [ladderCrumbs(l, 'Mentor guide')], title: `${l.name} mentor guide`, desc: `Every can-do on the ${l.name} ladder with the one-line check a mentor uses to say yes or not yet. Printable.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 ${draftBanner(l)}<p class="eyebrow">Mentor guide</p><h1>${esc(l.name)}</h1>
 <p class="lede">Every can-do on this ladder, with the one-line check a mentor uses to watch or ask, then say yes or not yet. Print it, or keep it open while you check.</p>
 <p class="hint">Version ${esc(l.version)} · ${plural(rs.length, 'rung', 'rungs')} · ${plural(total, 'can-do', 'can-dos')}${gated ? ` · ${plural(gated, 'rung has', 'rungs have')} a Safety Gate` : ''}</p>
@@ -1260,7 +1263,7 @@ ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-t
 <div class="rv-opts">${[['easy', 'Too easy for its place'], ['right', 'About right'], ['hard', 'Too hard for its place']].map(([v, t]) => `<label><input type="radio" name="pitch-${esc(r.key)}" value="${v}">${t}</label>`).join('')}</div>
 <textarea name="missing-${esc(r.key)}" placeholder="Anything missing at this rung? (optional)" rows="2"></textarea></fieldset>`;
   }).join('');
-  write(`ladders/${l.id}/review`, page({ title: `Review ${l.name}`, desc: `Review the ${l.name} ladder, rung by rung.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
+  write(`ladders/${l.id}/review`, page({ ld: [ladderCrumbs(l, 'Review')], title: `Review ${l.name}`, desc: `Review the ${l.name} ladder, rung by rung.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 <h1>Review ${esc(l.name)}</h1>
 <p class="lede">Know ${esc(l.name.toLowerCase())} well? Young people use this ladder to get past the first rungs of ${esc(l.name.toLowerCase())} before their first job. Go through it rung by rung. ${l.kind === 'reference' ? 'Tell us whether each rung is placed right against the standards it maps, and what\'s missing.' : 'For each can-do, choose keep, change or remove, and tell us what\'s missing. Nothing is chosen for you.'} Rungs are placed by what the learner can do, never by age: see <a href="/glossary/#rungs-not-ages">rungs, not ages</a>. It takes ${reviewTime(l)}, and you don't need any account.</p>
 <form id="rv" data-ladder="${esc(l.id)}" data-name="${esc(l.name)}">
