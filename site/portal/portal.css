@@ -1,0 +1,41 @@
+/* The review portal (site/portal/, docs/PORTAL.md). Loaded inside its own page after the shared stylesheet, whose
+   buttons, chips and text styles it reuses. Tokens only; tools/check-tokens.mjs scans this file too. Apache-2.0. */
+body.portal main{padding:var(--space-4) 0 calc(var(--size-touch) + var(--space-12))}
+.portal .phead .wrap{display:flex;align-items:center;justify-content:space-between;min-height:var(--header-height)}
+.portal h1{font-size:var(--font-size-3xl);line-height:var(--font-line-height-snug)}.portal h1:focus{outline:none}
+.portal h2{font-size:var(--font-size-lg);margin:var(--space-4) 0 var(--space-1)}
+.portal .vh{position:absolute;width:1em;height:1em;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.portal blockquote{margin:var(--space-2) 0 var(--space-4);padding:var(--space-2) var(--space-3);border-left:var(--border-rail) solid var(--accent-border)}
+.portal .wide{display:block;width:100%;text-align:center}
+.revcard{background:var(--card-bg);border:var(--border-hairline) solid var(--card-border);border-radius:var(--card-radius);padding:var(--space-4);overflow-wrap:anywhere}
+.revcard h1{font-size:var(--font-size-2xl);margin:var(--space-2) 0 var(--space-3)}
+.revcard p{margin:0 0 var(--space-2)}.revcard ol,ul.plain{margin:0 0 var(--space-2);padding-left:var(--space-6)}
+.pmeta{color:var(--text-muted);font-size:var(--font-size-sm)}.chips2{display:flex;flex-wrap:wrap;gap:var(--space-1-5)}
+.psafe{margin:var(--space-4) 0 0;padding:var(--space-3);border:var(--border-hairline) solid var(--safety-gate-border);border-radius:var(--safety-gate-radius);background:var(--safety-gate-bg);color:var(--safety-gate-text)}
+.psafe a{color:inherit}
+.portal dl{margin:var(--space-2) 0 0}.portal dt{font-weight:var(--font-weight-bold);font-size:var(--font-size-sm)}.portal dd{margin:0 0 var(--space-2)}
+.pprog{margin:0 0 var(--space-3);font-size:var(--font-size-sm);color:var(--text-muted)}
+.pprog progress{display:block;width:100%;height:var(--space-1-5);accent-color:var(--link)}
+/* The three answers stay in reach of a thumb, above the tab bar. */
+.pacts{position:sticky;bottom:calc(var(--size-touch) + var(--space-5) + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1fr;gap:var(--space-2);margin:var(--space-3) 0 0;padding:var(--space-2) 0;background:var(--bg)}
+.pacts .btn{margin:0;white-space:normal}.pacts .btn.primary{grid-column:1/-1}
+.pacts2{margin:var(--space-4) 0 0}
+.pnote{padding:var(--space-3);border-radius:var(--card-radius);background:var(--draft-bg);color:var(--draft-text);border:var(--border-hairline) solid var(--draft-border)}
+.pform label:not(.tick){display:block;font-weight:var(--font-weight-bold);margin:var(--space-4) 0 0}.pform .hint{margin:0 0 var(--space-1-5)}
+.pform fieldset{border:0;padding:0;margin:var(--space-4) 0 0}.pform legend{font-weight:var(--font-weight-bold);padding:0}
+.pform input:not([type=radio],[type=checkbox]),.pform textarea{width:100%;font:inherit;font-size:var(--input-font-size);background:var(--input-bg);color:var(--input-text);border:var(--border-hairline) solid var(--input-border);border-radius:var(--input-radius);min-height:var(--size-touch);padding:var(--space-2) var(--space-2-5)}
+.portal .tick{display:flex;gap:var(--space-2-5);align-items:flex-start;padding:var(--space-2) 0;min-height:var(--size-touch);cursor:pointer}.portal .tick[hidden]{display:none}
+.portal .tick input{width:var(--size-icon-md);height:var(--size-icon-md);flex-shrink:0;margin:0;accent-color:var(--accent)}
+.portal .tick small{display:block;color:var(--text-muted)}
+.portal .seg{display:inline-flex;margin-right:var(--space-5)}
+.rulesbox{margin:var(--space-4) 0;padding:var(--space-3) var(--space-4);border:var(--border-hairline) solid var(--border-strong);border-radius:var(--card-radius)}
+.stickygo{position:sticky;bottom:calc(var(--size-touch) + var(--space-5) + env(safe-area-inset-bottom));background:var(--bg);padding:var(--space-2) 0;margin:0}
+.pdiff{padding:var(--space-3);border:var(--border-hairline) solid var(--border-strong);border-radius:var(--card-radius)}.pdiff h2{margin-top:0}.pdiff p{margin:0 0 var(--space-1)}.pdiff .was{color:var(--text-muted)}
+.own summary{min-height:var(--size-touch);cursor:pointer;color:var(--link)}
+.perr{color:var(--error-text);font-weight:var(--font-weight-bold)}
+.plist{list-style:none;margin:0;padding:0;display:grid;gap:var(--space-3)}
+.portal .tabs{position:fixed;left:0;right:0;bottom:0;z-index:var(--z-menu);display:flex;justify-content:center;background:var(--header-bg);border-top:var(--border-hairline) solid var(--header-border);padding-bottom:env(safe-area-inset-bottom)}
+.portal .tabs[hidden]{display:none}
+.portal .tabs a{flex:1;max-width:var(--size-grid-card);display:flex;flex-direction:column;align-items:center;gap:var(--space-0-5);padding:var(--space-2) var(--space-1);min-height:var(--size-touch);font-size:var(--font-size-2xs);font-weight:var(--font-weight-bold);color:var(--text-muted);text-decoration:none}
+.portal .tabs a[aria-current=page]{color:var(--link)}
+.portal .flash{position:fixed;left:var(--space-4);right:var(--space-4);bottom:calc(var(--size-touch) + var(--space-8));z-index:var(--z-menu);padding:var(--space-3) var(--space-4);border-radius:var(--card-radius);background:var(--text);color:var(--bg)}
