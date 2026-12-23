@@ -1062,7 +1062,7 @@ for (const l of ladders) {
   const people = l.contributors_and_reviewers || [];
   const experts = expertReviewerNames([l]).length;
   const updated = lastUpdated(l);
-  write(`ladders/${l.id}`, page({ title: l.name, desc: l.summary, ld: [ladderLd(l, { rungs: rs.map((r) => ({ key: r.key, title: r.title })), updated, family: l.family || '' }), ladderCrumbs(l)], crumbs: `${HOME} / <a href="/ladders/">Ladders</a>`, body: `
+  write(`ladders/${l.id}`, page({ title: l.name, desc: l.summary, ld: [ladderLd(l, { rungs: rs.map((r) => ({ key: r.key, title: r.title })), updated }), ladderCrumbs(l)], crumbs: `${HOME} / <a href="/ladders/">Ladders</a>`, body: `
 ${draftBanner(l)}<div class="lhead ${l.size === 'skill' ? 'skill' : 'field'}"><span class="tile big">${iconImg(l, l.size === 'skill' ? 40 : 56)}</span><div>${tags(l)}<h1>${esc(l.name)}</h1></div></div>
 <p class="xcount">${ui('nominate', 20)}<span><b>${n(experts)}</b> expert ${experts === 1 ? 'reviewer' : 'reviewers'}${l.status === 'draft' ? '' : ` · <a href="/ladders/${l.id}/review/">Review this ladder</a>`}</span></p>
 ${expertCta(l)}${l.size === 'skill' ? `<p class="skillof">${ui('next', 20)}<span>${ct ? `Counts toward ${ct}` : `${rs.length} named rungs`}</span></p>` : ''}<p class="lede">${esc(l.summary)}</p>

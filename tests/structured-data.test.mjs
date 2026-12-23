@@ -22,7 +22,8 @@ test('ldScript cannot be closed by ladder text and parses back to the same strin
 });
 
 test('a draft ladder says Draft, is free, CC BY 4.0, and lists its rungs and JSON file', () => {
-  const d = ladderLd(L, { rungs: [{ key: 'first-day', title: 'First Day' }], updated: '5 Dec 2026', family: 'Sports' });
+  const d = ladderLd(L, { rungs: [{ key: 'first-day', title: 'First Day' }], updated: '5 Dec 2026' });
+  assert.ok(!('about' in d)); // the family is not shown on the ladder page
   assert.equal(d.creativeWorkStatus, 'Draft');
   assert.equal(d.isAccessibleForFree, true);
   assert.equal(d.license, CONTENT_LICENSE);

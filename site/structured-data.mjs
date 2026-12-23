@@ -62,7 +62,7 @@ const common = (l) => ({
 });
 
 // rungs: [{ key, title }] in ladder order; updated: the page's "Last updated" text.
-export function ladderLd(l, { rungs = [], updated = '', family = '' } = {}) {
+export function ladderLd(l, { rungs = [], updated = '' } = {}) {
   const url = abs(`/ladders/${l.id}/`);
   const mod = isoDate(updated);
   return {
@@ -72,7 +72,6 @@ export function ladderLd(l, { rungs = [], updated = '', family = '' } = {}) {
     description: String(l.summary || '').trim(),
     url,
     learningResourceType: kindLabel(l),
-    ...(family ? { about: { '@type': 'Thing', name: family } } : {}),
     version: String(l.version || ''),
     ...(mod ? { dateModified: mod } : {}),
     ...common(l),
