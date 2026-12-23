@@ -79,4 +79,4 @@ We point to leading institutions and cite them. We never copy their text or take
 
 Everyone taking part follows our [Code of Conduct](CODE_OF_CONDUCT.md).
 
-Founded and maintained by Jordan Clive. Founding supporter: Patrol Family (credit only, no say in the content).
+Founded and maintained by Jordan Clive. Founding supporter: Kapow (credit only, no say in the content).

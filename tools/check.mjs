@@ -280,8 +280,9 @@ export const VOICE_ALLOW = [
   /\bCivil Air Patrol\b/g, /\bcivil-air-patrol-service\b/g,
 ];
 // kind: 'prose' (Markdown, YAML: quoted text passes) or 'code' (JS, JSON: string literals are copy, so quotes don't exempt).
-// The founding supporter is named only in the README credit line, on /about (Supporters), and as an entry in
-// community/adopters.yaml (homepage adopters and backers row, /adopt/) and community/apps.yaml (/apps/); ruled 5 and 6 Dec 2026.
+// The founding supporter is named only in the README credit line, on /about (Supporters, and the founder's
+// disclosure), in the same disclosure in GOVERNANCE.md, and as an entry in
+// community/adopters.yaml (homepage adopters and backers row, /adopt/) and community/apps.yaml (/apps/); ruled 5, 6 and 22 Dec 2026.
 // tests/check.test.mjs also checks that site/build.mjs names it only inside the /about page.
 export const VOICE_FILE_ALLOW = {
   'README.md': [/^Founded and maintained by Jordan Clive\. Founding supporter: [^(.]+/g],

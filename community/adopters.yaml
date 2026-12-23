@@ -19,7 +19,8 @@
 #   logo_alt   (optional) the logo's alternative text; defaults to the name
 #   role       (required) adopter, backer, or "adopter and backer"
 #   relation   (optional) any tie to First Rungs a reader should know,
-#              for example "Founding supporter" (disclosed on the card)
+#              for example "Founding supporter" (disclosed on the card). A full
+#              sentence, ending with a period, shows on its own line in the card
 #   consent    (required) true only once it has agreed to this entry; anything
 #              else keeps it off the site
 #
@@ -32,14 +33,15 @@
 # The founding supporter: listed by Jordan's rulings of 6 Dec 2026 (as an adopter,
 # its own branding on the card banner). Also credited on /about (Supporters)
 # and in the README credit line. tests/check.test.mjs keeps its name to the
-# name and url fields here, and to its own logo file in site/public/orgs/.
-# Its logo and tagline are its own, supplied by Jordan on 7 Dec 2026; the
-# tagline is quoted as-is.
+# name, url, tagline and logo fields here, and to its own logo file in site/public/orgs/.
+# Its name, logo and tagline are its own, supplied by Jordan on 22 Dec 2026; the
+# tagline is quoted as-is. The relation line is the short disclosure Jordan
+# approved on 6 Dec 2026 (GOVERNANCE.md, "Conflicts of interest").
 adopters:
-  - name: Patrol Family
-    tagline: "Raise high-agency kids."
-    url: https://patrolfamily.com
-    logo: patrol-family-mark.svg
+  - name: Kapow
+    tagline: "Beat your family's villains, one KAPOW at a time."
+    url: https://kapow.family
+    logo: kapow-mark.svg
     role: adopter
-    relation: Founding supporter
+    relation: "Founded by First Rungs' founder, Jordan Clive. Uses First Rungs on the same terms as any app."
     consent: true
