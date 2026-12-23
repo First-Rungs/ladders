@@ -498,7 +498,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 269c47e7-9017-4aa6-bce8-49e89a696a64,industrial machinery mechanic,covered,industrial-maintenance;mechanical-engineering,direct,,,
 26a86453-4236-49a3-ae3a-313c1cacb5ff,boat rigger,covered,shipbuilding-and-ship-repair;seamanship-and-boating,direct,,,
 26ca1895-2047-4c76-a678-831c85824f61,fact checker,covered,journalism,direct,,,
-26ce22fe-4018-4387-8e6b-c2555f5fc0ac,newspaper editor,planned,journalism;writing,partial,editing-and-publishing,,
+26ce22fe-4018-4387-8e6b-c2555f5fc0ac,newspaper editor,covered,journalism;editing-and-publishing,direct,,,news editing belongs to journalism; editing and standards from rungs 70 to 100 here
 26e1add0-da3f-4ed6-aa91-791cb550146f,microsystem engineering technician,covered,semiconductor-technology;electronics,direct,,,
 270528cf-2bf9-463d-aeaa-d169b1f767c1,fisheries boatman,covered,fisheries-and-aquaculture;fishing-and-angling;seamanship-and-boating,direct,,,commercial fishing and vessel command
 276a4ff1-a67c-4677-9f20-dc85f1060e1b,middle office analyst,covered,finance-and-investing;accounting,direct,,,
@@ -943,7 +943,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 4be03a63-0423-4e50-acbf-aec405bb0741,aeronautical information service officer,covered,air-transport-operations;aviation-piloting,direct,,,
 4be368e3-badb-4b9f-9d0a-4d0f7565540a,fire prevention and protection engineer,covered,firefighting;occupational-safety,direct,,,
 4be4ea31-1211-4f0c-82bb-f6fe10791f4d,airport chief executive,covered,air-transport-operations,direct,,,
-4bef1707-a251-427e-9d8b-96595ec38d45,book editor,planned,writing,partial,editing-and-publishing,,
+4bef1707-a251-427e-9d8b-96595ec38d45,book editor,covered,editing-and-publishing;writing,direct,,,rungs 80 and 90
 4c313f2a-704e-4d3c-a7c2-98e1b93c9e94,import export manager in office furniture,covered,supply-chain-and-logistics,direct,,,
 4c40c1e8-0584-4a77-8ca3-ec82538f9488,benefits advice worker,covered,counseling-and-social-work;psychology,direct,,,
 4c6b3657-316e-43b5-872a-ea763411190d,electricity sales representative,covered,sales,direct,,,
@@ -1419,7 +1419,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 7284ccbf-e2fd-4e2f-8bbf-bc54eab610d5,personal trust officer,covered,personal-finance;finance-and-investing,direct,,,
 728b9e5b-3da4-4dbd-ac36-614ebdb6c8c0,froth flotation deinking operator,covered,paper-and-packaging,direct,,,
 72913ee1-1696-4d74-b26f-681d17887c58,emergency response coordinator,covered,emergency-management,direct,,,
-72add02e-ae39-4dfb-8047-ced4c1a347f5,picture editor,planned,photography;journalism,partial,editing-and-publishing,,
+72add02e-ae39-4dfb-8047-ced4c1a347f5,picture editor,covered,photography;journalism;editing-and-publishing,partial,,,choosing and clearing images; permissions at rung 70 here
 72bcb223-da77-4ed5-a03a-796fd5ece728,visual arts teacher,covered,drawing-and-painting;teaching,direct,,,
 72d03aad-2003-404e-ae71-a37206e3566b,leather goods artisanal worker,covered,leatherwork,direct,,,
 72d1e9ca-294c-4349-90ed-f99541d447d0,specialised goods distribution manager,covered,supply-chain-and-logistics,direct,,,
@@ -1737,7 +1737,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 8bbac392-3d62-4c46-a56e-3f244fdda216,orthopaedic supply shop manager,covered,retail-and-customer-service;sales,direct,,,
 8bc48c43-d976-458a-9e3c-ee784572351d,industrial tool design engineer,covered,mechanical-engineering,direct,,,
 8bc845cb-0702-47e4-aabc-4036032b0a8d,shipping agent,covered,supply-chain-and-logistics,direct,,,
-8bd74371-1818-47d5-a253-d703c51c5f26,copy editor,planned,writing,partial,editing-and-publishing,,
+8bd74371-1818-47d5-a253-d703c51c5f26,copy editor,covered,editing-and-publishing;writing,direct,,,copy editing from rung 60; book-length at 70
 8befd482-70e2-4d1e-8a09-091e15fe85c3,Freinet school teacher,covered,early-childhood-and-childcare;teaching,direct,,,
 8bf76ba6-e661-4574-9887-4f2cb943835a,political affairs officer,covered,civics-and-government,direct,,,
 8c0524b8-f878-4c68-8293-698d07c1807c,"wholesale merchant in agricultural raw materials, seeds and animal feeds",covered,sales,direct,,,trading and merchandising
@@ -2084,7 +2084,7 @@ aa50ae49-1e40-4ba9-959f-22a11ff172b4,recording studio technician,covered,audio-p
 aa8fdeff-ab03-4b99-bdba-2f7a1a5c8946,import export specialist in clothing and footwear,covered,supply-chain-and-logistics,direct,,,
 aa9c6416-6a17-4e2f-a7c4-6d47c205d480,medical goods specialised seller,covered,sales,direct,,,
 aaa485d0-6787-45c0-8596-b266c0b687fd,locksmith,planned,,none,locksmithing,,
-aab8009a-5759-4f52-8865-6cc657b1f099,publications coordinator,planned,,none,editing-and-publishing,,
+aab8009a-5759-4f52-8865-6cc657b1f099,publications coordinator,covered,editing-and-publishing,direct,,,schedules and production at rungs 60 and 80
 aac0c510-f238-4dbe-beeb-1d7b73f4552c,cemetery attendant,covered,funeral-service,direct,,,
 aac62c63-b6bf-4387-8ba3-75a487f25824,steam turbine operator,covered,process-plant-operations,direct,,,
 aacc3918-b5d3-484b-9480-5d29aa550d74,supply chain manager,covered,supply-chain-and-logistics,direct,,,
@@ -2497,7 +2497,7 @@ cb8be514-9388-4ef0-a58d-cff496747610,wire harness assembler,covered,manufacturin
 cb932c74-c13b-47e9-9a85-318bd8eb2f96,train cleaner,covered,building-maintenance-and-services,direct,,,
 cb93fd23-1f51-4495-867a-936c1967066b,art director,covered,graphic-design;filmmaking,direct,,,Art direction; visual leadership of productions
 cbad55a4-c7cf-4ab6-9540-eac72b26729b,domestic cleaner,covered,personal-and-household-services,direct,,,
-cbdb80db-c760-4b68-b074-88c397650ef5,editor-in-chief,planned,journalism,partial,editing-and-publishing,,
+cbdb80db-c760-4b68-b074-88c397650ef5,editor-in-chief,covered,editing-and-publishing;journalism,direct,,,leading a list or publication and its standards at rung 100
 cbdbe324-81fe-48da-a8f7-0106dd94a05b,gas processing plant supervisor,covered,process-plant-operations,direct,,,
 cbde1a3a-406d-4d17-b30b-03981925035d,energy analyst,covered,energy-systems;electrical-engineering;economics,direct,,,
 cbde2432-cb7f-451f-a686-b22cad3957a6,drama teacher,covered,theater-acting;teaching,direct,,,
@@ -2735,7 +2735,7 @@ e20eee17-4876-4f21-a0cb-5d7f40c63cd8,asset manager,covered,finance-and-investing
 e246eca2-2cec-45b4-ae76-aa1f37d07bc5,tourism policy director,covered,public-administration;civics-and-government;leadership,partial,,,
 e297ec12-4712-40a4-ad98-ba004cacb205,chief data officer,covered,management;data-science,direct,,,
 e2a495fb-68a3-46f9-8753-6ce566a7a085,pharmaceutical engineer,planned,chemistry,partial,chemical-engineering,,
-e2ad6d3e-1736-466b-a2bf-9823f683c8ab,book publisher,planned,,none,editing-and-publishing,,
+e2ad6d3e-1736-466b-a2bf-9823f683c8ab,book publisher,covered,editing-and-publishing,direct,,,acquiring at rung 90 and leading a list at 100
 e2c38c87-2bcf-492a-a78e-3be9480481cc,motor vehicle assembly supervisor,covered,manufacturing-technology;leadership;automotive-technology,direct,,,
 e2e3ecfa-a77b-49df-857e-09dee26e4198,bicycle assembler,covered,manufacturing-technology,direct,,,
 e31c83ac-cb74-4936-88f1-90ed0997b29b,amusement and recreation attendant,covered,gaming-and-recreation-operations,direct,,,
@@ -2959,13 +2959,13 @@ f889dcbd-d058-4177-927f-5fe59d044fa6,electronic musical instrument maker,covered
 f88fb9dd-5a46-4086-a284-b1992174e55c,eyewear and optical equipment shop manager,covered,retail-and-customer-service;sales,direct,,,
 f89b12a1-689f-4a4f-8695-abb620810f1e,special educational needs teacher primary school,covered,special-education;teaching,direct,,,
 f8ab2e08-d14e-4938-a2cd-c04821556db7,consumer electronics repair technician,covered,electronics,direct,,,
-f8d14b95-6a36-4290-b226-2342e236406e,magazine editor,planned,journalism;writing,partial,editing-and-publishing,,
+f8d14b95-6a36-4290-b226-2342e236406e,magazine editor,covered,editing-and-publishing;journalism;writing,direct,,,student magazines at rung 50; leading a publication at 100
 f8d1bcf9-9ca1-408f-a713-7bdf28c400fd,lift technician,covered,industrial-maintenance;electrical-trade,direct,,,
 f8d7d59d-242d-4903-9e0d-d2d23a0ef4c3,"coffee, tea, cocoa and spices distribution manager",covered,supply-chain-and-logistics,direct,,,
 f8da6546-0c8a-4bd0-a952-6f3c253c9aba,personal shopper,covered,sales,direct,,,
 f8e435dd-7aa9-4d7a-97c3-b3b5789b6b25,bodyguard,covered,security-management,direct,,,
 f8e76759-811e-4b39-9adf-3e77429cff8f,shoemaker,covered,leather-and-footwear,direct,,,
-f8f34041-3640-41a9-852e-c5a7574de780,proofreader,planned,writing,partial,editing-and-publishing,,
+f8f34041-3640-41a9-852e-c5a7574de780,proofreader,covered,editing-and-publishing;writing,direct,,,first job at rung 60
 f9116001-8cf5-453c-af51-3adaef7841ef,pre-lasting operator,covered,leather-and-footwear,direct,,,
 f9395e4d-d66f-49ce-a8f5-721991139e79,recreational therapist,covered,physical-therapy-and-rehabilitation;fitness-and-strength,direct,,,
 f9433fdb-dde1-46cf-9e91-b49d243946a7,bioengineer,planned,biology;mechanical-engineering,partial,biomedical-engineering,,
