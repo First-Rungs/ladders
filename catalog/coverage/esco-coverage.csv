@@ -1921,7 +1921,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 9ae8251e-cb8e-4324-9d77-d967d43e6b46,fat-purification worker,covered,food-processing;food-science,direct,,,oils and fats
 9aeefea6-11c3-4479-b703-902ee84787d7,dairy processing operator,covered,food-processing;food-science,direct,,,
 9af5fd79-d76e-4343-bc13-ff2d172aec62,fashion model,covered,tourism-recreation-and-sport-management,direct,,,
-9af8907f-56a7-4170-83b1-3c6ba0997cfa,geographic information systems specialist,planned,data-science,partial,gis-and-mapping,,
+9af8907f-56a7-4170-83b1-3c6ba0997cfa,geographic information systems specialist,covered,gis-and-mapping;data-science,direct,,,
 9b35eab1-2adc-4057-a620-181862656a19,tourist information officer,covered,tourism-recreation-and-sport-management,direct,,,
 9b3c6dd8-4d3b-4a12-8bb8-55bb2e92c3a6,set buyer,covered,supply-chain-and-logistics;technical-theater,direct,,,
 9b51a2d2-999a-43a6-a814-63dd30a585fa,education inspector,covered,education-administration;teaching,direct,,,
@@ -2125,7 +2125,7 @@ ad404c6b-291f-439e-9ad4-c93ddabd3c13,"mining, construction and civil engineering
 ad6589cb-ef1e-482d-863d-d80b2eb6b070,hot foil operator,covered,printing-and-bookbinding,direct,,,
 ad7bbc92-d5cb-4b64-a1a3-efc593afd437,lumber grader,covered,wood-products-manufacturing,direct,,,
 ad7c76e8-af96-42af-99a5-d579f707758c,aircraft assembler,covered,manufacturing-technology;mechanical-engineering,direct,,,
-ad8ab454-b506-46a5-afd3-66bbffd54115,cartographer,planned,cad-and-drafting,partial,gis-and-mapping,,
+ad8ab454-b506-46a5-afd3-66bbffd54115,cartographer,covered,gis-and-mapping;cad-and-drafting,direct,,,cartographic design at rungs 30 to 80
 ada3fc30-c205-4279-90b8-ed5c7c467626,leather goods product development manager,covered,leather-and-footwear,direct,,,
 ade351da-7bda-424e-8682-bbdcab2a25be,payroll clerk,covered,accounting,direct,,,
 adf9257e-78cb-467d-b259-59ed65bd7aed,fire safety tester,covered,building-inspection;occupational-safety,direct,,,
@@ -2169,7 +2169,7 @@ b11e1742-5e28-4270-b081-b0193d85ee7d,database developer,covered,software-develop
 b12b14fd-5b74-40c6-afd9-dd35b34e27ed,industrial assembly supervisor,covered,manufacturing-technology;leadership,direct,,,
 b148e7a3-e5b0-4edc-b770-85ab81f36ac9,import export manager in household goods,covered,supply-chain-and-logistics,direct,,,
 b156960c-8508-4067-908d-f167847c55b1,quarry manager,covered,mining-engineering;mining-and-extraction;earth-science-and-geology,partial,,,
-b176e5d7-1f94-495c-907f-80a7f61aed59,remote sensing technician,planned,earth-science-and-geology;drone-operations,partial,gis-and-mapping,,
+b176e5d7-1f94-495c-907f-80a7f61aed59,remote sensing technician,covered,gis-and-mapping;drone-operations;earth-science-and-geology,direct,,,imagery processing at rungs 60 and 70
 b1ab3572-fa2f-4624-8eac-3c3d986d237b,advertising copywriter,covered,writing;creative-writing,direct,,,
 b1c0714d-77f1-4732-8fd8-9f0739fb9974,special effects artist,covered,animation;filmmaking,direct,,,
 b1c80369-067e-4041-84c8-dbe65640a5d8,ICT consultant,covered,it-and-networking;computer-science,direct,,,
