@@ -32,6 +32,7 @@ onet_soc,title,onet_release,values_release,styles,interests,values,note
 11-9161.00,Emergency Management Directors,31.0,30.2,Stress Tolerance;Dependability;Integrity;Adaptability;Leadership Orientation,R:3.53;I:4.49;A:1.82;S:4.01;E:5.07;C:4.69,Independence;Relationships;Achievement,
 11-9171.00,Funeral Home Managers,31.0,30.2,Dependability;Empathy;Cooperation;Sincerity;Integrity,R:2.81;I:2.32;A:1.89;S:4.35;E:6.38;C:4.56,Relationships;Achievement;Independence,
 11-9179.02,Spa Managers,31.0,30.2,Dependability;Social Orientation;Leadership Orientation;Cooperation;Achievement Orientation,R:2.5;I:1.31;A:1.84;S:4.19;E:7;C:4.91,Independence;Relationships;Achievement,
+11-9199.01,Regulatory Affairs Managers,31.0,30.2,Attention to Detail;Integrity;Dependability;Cautiousness;Leadership Orientation,R:1.93;I:2.99;A:1.34;S:2.65;E:6.55;C:5.67,Achievement;Independence;Working Conditions,
 11-9199.02,Compliance Managers,31.0,30.2,,,,no Work Styles data for this code in this release
 11-9199.11,Brownfield Redevelopment Specialists and Site Managers,31.0,30.2,,,,no Work Styles data for this code in this release
 13-1021.00,"Buyers and Purchasing Agents, Farm Products",31.0,30.2,Dependability;Attention to Detail;Integrity;Self-Confidence;Achievement Orientation,R:4.56;I:1.85;A:1.08;S:1.74;E:4.91;C:4.8,Independence;Working Conditions;Achievement,
@@ -39,6 +40,8 @@ onet_soc,title,onet_release,values_release,styles,interests,values,note
 13-1032.00,"Insurance Appraisers, Auto Damage",31.0,30.2,Attention to Detail;Integrity;Dependability;Cautiousness;Self-Confidence,R:5.17;I:3.04;A:1.16;S:1.64;E:3.54;C:5.44,Support;Independence;Working Conditions,
 13-1041.00,Compliance Officers,31.0,30.2,Integrity;Dependability;Attention to Detail;Cautiousness;Self-Control,R:2.51;I:3.07;A:1;S:2.97;E:4.08;C:6.33,Relationships;Support;Independence,
 13-1041.01,Environmental Compliance Inspectors,31.0,30.2,,,,no Work Styles data for this code in this release
+13-1041.04,Government Property Inspectors and Investigators,31.0,30.2,Integrity;Attention to Detail;Dependability;Cautiousness;Perseverance,R:3.09;I:3.32;A:1;S:2.41;E:4.2;C:6.26,Support;Independence;Relationships,
+13-1041.07,Regulatory Affairs Specialists,31.0,30.2,Attention to Detail;Dependability;Cautiousness;Integrity;Intellectual Curiosity,R:1.4;I:3.32;A:1;S:2.5;E:4.46;C:6.32,Working Conditions;Independence;Achievement,
 13-1071.00,Human Resources Specialists,31.0,30.2,Dependability;Integrity;Cooperation;Attention to Detail;Social Orientation,R:1.03;I:2.52;A:1.35;S:3.78;E:5.67;C:5.52,Relationships;Support;Achievement,
 13-1075.00,Labor Relations Specialists,31.0,30.2,Integrity;Self-Control;Dependability;Social Orientation;Stress Tolerance,R:1.31;I:3.1;A:1.71;S:3.72;E:5.65;C:4.61,Achievement;Relationships;Support,
 13-1081.00,Logisticians,31.0,30.2,Dependability;Attention to Detail;Cooperation;Integrity;Achievement Orientation,R:2.35;I:3.81;A:1.1;S:2.33;E:5.02;C:5.44,Independence;Achievement;Recognition,
