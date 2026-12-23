@@ -637,7 +637,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 31f49d76-b2e4-4313-aeba-90650258dda9,import export specialist in wood and construction materials,covered,supply-chain-and-logistics,direct,,,
 3206f826-7d53-4180-9797-e94ad9eaf841,aquaculture cage technician,covered,fisheries-and-aquaculture;animal-science;marine-biology,direct,,,aquaculture husbandry specialty
 322635c9-3d93-4280-a359-0b693df21e93,"import export specialist in agricultural raw materials, seeds and animal feeds",covered,supply-chain-and-logistics,direct,,,
-32548f7e-8c25-4c49-9f22-78dee3543704,environmental mining engineer,planned,environmental-science,partial,environmental-engineering,,
+32548f7e-8c25-4c49-9f22-78dee3543704,environmental mining engineer,covered,environmental-engineering;mining-engineering;environmental-science,partial,,,"site assessment, water treatment and remediation; mine planning and closure stay with mining-engineering"
 3256e283-0892-4330-b9f2-6dc4aa4bd86b,sugar refinery operator,covered,food-processing;food-science,direct,,,
 326027fc-5408-47cd-9b32-fbe770dbbe80,construction quality manager,covered,construction-management;civil-engineering;project-management,direct,,,
 3288a2fe-4934-47c8-ad0b-11b16c9cd461,utilities inspector,covered,energy-systems;civil-engineering;electrical-engineering,partial,,,
@@ -666,7 +666,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 34c57104-ff9b-4003-809e-56eece3cb4d5,jewellery designer,covered,jewelry-making;industrial-design,direct,,,
 34e1c889-0fd1-4d1f-aba9-3b6263ae667a,set builder,covered,carpentry;technical-theater,direct,,,
 34ec79d0-85fb-445a-a5f2-df51b70c6375,slaughterer,covered,butchery,direct,,,
-351a0eb0-a1d0-49bd-a2f8-6dc447ddf316,pipeline environmental project manager,planned,environmental-science;project-management,partial,environmental-engineering,,
+351a0eb0-a1d0-49bd-a2f8-6dc447ddf316,pipeline environmental project manager,covered,environmental-engineering;project-management,partial,,,"environmental assessment and permits for linear projects at 80 and 90; project management stays with project-management"
 35291723-dc32-4a7f-a9f0-39c0e5fd96dd,man-made fiber spinner,covered,textile-and-apparel-manufacturing,direct,,,
 3530b443-d2bf-4741-b771-12c77e7c6232,movie distributor,covered,management;filmmaking,direct,,,
 353a22a7-1c55-410c-a7a7-c531692b5e50,window installer,covered,carpentry,direct,,,
@@ -1860,7 +1860,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 9711dcfc-d9a8-4fba-9c5e-8428d8bcb53e,language school teacher,covered,english-as-an-additional-language;teaching,direct,,,
 9729c0f3-c9bc-482e-ac59-a82ec3b67ba3,data centre operator,covered,it-and-networking,direct,,,
 972ef593-89c3-468b-aad5-81bc575feb58,import export manager in textile industry machinery,covered,supply-chain-and-logistics,direct,,,
-9740933e-e04a-41f6-af1f-a6d58c7eb0ec,wastewater engineer,planned,civil-engineering;environmental-science,partial,environmental-engineering,,
+9740933e-e04a-41f6-af1f-a6d58c7eb0ec,wastewater engineer,covered,environmental-engineering;civil-engineering,direct,,,wastewater treatment design from rung 70
 974494ee-5f32-4eec-9950-9d431e902dc1,meat and meat products specialised seller,covered,sales,direct,,,
 97467934-a220-41ca-96df-36fc85258c47,bookshop manager,covered,retail-and-customer-service;sales,direct,,,
 974d4eab-fbee-4c52-b16e-73bdd8c25b53,lawyer,covered,law;debate-and-rhetoric,direct,,,
@@ -2096,7 +2096,7 @@ ab104661-db96-4752-8c84-97d98f6e8969,knitting machine supervisor,covered,textile
 ab360abd-32e2-4e03-967d-a10758efffa7,mechatronics engineer,covered,mechatronics;robotics;mechanical-engineering,direct,,,
 ab3c4d3e-3189-47ad-82af-57cdae3cb589,optical engineer,covered,photonics-and-optics;physics,direct,,,
 ab4086a0-0e2f-436e-80f8-a3291e594bd1,lithographer,covered,printing-and-bookbinding;graphic-design,direct,,,
-ab4dd4f9-ee6c-41cc-8b72-42ad0b13d1e2,waste treatment engineer,planned,environmental-science;civil-engineering,partial,environmental-engineering,,
+ab4dd4f9-ee6c-41cc-8b72-42ad0b13d1e2,waste treatment engineer,covered,environmental-engineering,direct,,,solid and hazardous waste from rung 60
 ab5a5073-453c-4a93-aff7-345a19f8b954,mortgage loan underwriter,covered,finance-and-investing,direct,,,
 ab762f91-d737-485f-a85c-67cab92dee01,medical sales representative,covered,sales,direct,,,
 ab7bccb2-6f81-4a3d-a0c0-fca5d47d2775,industrial designer,covered,industrial-design,direct,,,
@@ -2106,7 +2106,7 @@ abae06d8-525f-4a2d-8bbd-67b559aad8f2,temperature screener,covered,medical-assist
 abc849b6-9e75-41ce-b1aa-4d488280a8a3,farm milk controller,covered,food-processing;livestock-and-ranching;food-science,partial,,,milk quality and intake here; farm advice in livestock-and-ranching
 ac036ea7-883a-4265-96d5-c02bbe6667e1,aquaculture site supervisor,covered,fisheries-and-aquaculture;animal-science;fishing-and-angling,direct,,,Aquaculture
 ac160654-0d3e-49aa-b798-1861ce9d78b6,woodturner,covered,cabinetmaking-and-furniture,direct,,,
-ac1fc6a9-70d2-475c-8fa0-82ef83830968,environmental engineer,planned,environmental-science;civil-engineering,partial,environmental-engineering,,
+ac1fc6a9-70d2-475c-8fa0-82ef83830968,environmental engineer,covered,environmental-engineering,direct,,,
 ac37627c-a999-4779-997e-9795cc4f9a3d,power distribution engineer,covered,electrical-engineering,direct,,,
 ac401ec0-7ce0-423f-b8b5-167da9e046a7,fibre machine tender,covered,glass-and-ceramics-production,direct,,,
 ac60ed89-da6d-4f1a-93ee-1031789c7796,court reporter,new,,none,,court-reporting,
