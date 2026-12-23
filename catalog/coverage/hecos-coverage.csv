@@ -552,7 +552,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100338,philosophy of science,philosophy-and-religious-studies,direct,,,
 100339,religious studies,philosophy-and-religious-studies,direct,,,
 100340,theology,philosophy-and-religious-studies;religious-ministry,direct,religious-ministry,,
-100369,geographical information systems,gis-and-mapping;geography,direct,geography,,
+100369,geographical information systems,gis-and-mapping;geography,direct,gis-and-mapping,,
 100370,information management,library-science;archives-and-records;data-science,partial,library-science,,information management
 100375,web and multimedia design,graphic-design;web-development,direct,graphic-design,,
 100379,climate science,meteorology;environmental-science,direct,meteorology,,
@@ -845,8 +845,8 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101037,comparative literary studies,literature;linguistics,direct,literature,,
 101040,risk management,insurance-and-risk;finance-and-investing,direct,insurance-and-risk,,
 101049,health risk,occupational-safety;public-health,partial,occupational-safety,,health risk
-101056,remote sensing,gis-and-mapping;geography,direct,geography,,
-101058,mapping science,gis-and-mapping,direct,,,
+101056,remote sensing,gis-and-mapping;geography,direct,gis-and-mapping,,
+101058,mapping science,gis-and-mapping,direct,gis-and-mapping,,
 101064,geomorphology,earth-science-and-geology;geography,direct,earth-science-and-geology,,
 101065,maritime geography,geography;oceanography,partial,geography,,
 101067,soil science,soil-science;earth-science-and-geology;crop-farming,direct,soil-science,,
