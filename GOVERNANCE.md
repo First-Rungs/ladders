@@ -32,6 +32,18 @@ Emeritus Ladder Maintainers keep their credit and are thanked by name. They no l
 - The steering group decides by majority. Its decisions on disputes are final.
 - Sponsors never hold a seat because of their sponsorship and never control content.
 
+## Conflicts of interest
+
+First Rungs' founder, Jordan Clive, also founded Kapow, a for-profit family app that uses First Rungs. Kapow uses the ladders on the same public terms as any other app and has no say in their content.
+
+## Adopters and conflicts of interest
+
+1. **Same terms for every app.** Every app uses First Rungs through the same public feed and licence. No app gets early access, private fields, or changes made for it alone.
+2. **Format changes in public.** Changes to the feed format are proposed in public and announced at least 30 days before they take effect.
+3. **No say in content.** Adopters and sponsors have no say in ladder content. Listing an app is not an endorsement.
+4. **Declare and step back.** Anyone with a financial interest in an adopter says so on their profile and steps out of decisions that mainly affect that adopter. This includes the founder.
+5. **Until the steering group is independent.** Until at least two steering-group members have no tie to any adopter, the founder publishes the reason for every feed-format decision.
+
 ## Changing this document
 
 Changes to governance need approval from a majority of the steering group, after at least 14 days open for comment.
