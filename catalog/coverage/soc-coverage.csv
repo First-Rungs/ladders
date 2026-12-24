@@ -175,7 +175,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 17-2141.01,Fuel Cell Engineers,covered,energy-systems;mechanical-engineering;chemistry,direct,,,
 17-2141.02,Automotive Engineers,covered,mechanical-engineering;automotive-technology,direct,,,
 17-2151.00,"Mining and Geological Engineers, Including Mining Safety Engineers",covered,mining-engineering;earth-science-and-geology;civil-engineering,direct,,,Geological engineering shared with earth-science-and-geology
-17-2161.00,Nuclear Engineers,planned,physics;mechanical-engineering,partial,nuclear-engineering,,
+17-2161.00,Nuclear Engineers,covered,nuclear-engineering;physics;mechanical-engineering,direct,,,"accredited degree and FE at rung 70; staff engineer at 80; master's depth at 100"
 17-2171.00,Petroleum Engineers,covered,petroleum-engineering;earth-science-and-geology;chemistry;mechanical-engineering,direct,,,Drilling and reservoir engineering; planned under mining-engineering until the petroleum-engineering ladder
 17-2199.00,"Engineers, All Other",covered,mechanical-engineering;electrical-engineering;civil-engineering,direct,,,
 17-2199.03,"Energy Engineers, Except Wind and Solar",covered,energy-systems;electrical-engineering;mechanical-engineering,direct,,,
@@ -261,8 +261,8 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 19-4042.00,"Environmental Science and Protection Technicians, Including Health",covered,environmental-science,direct,,,
 19-4043.00,"Geological Technicians, Except Hydrologic Technicians",covered,earth-science-and-geology,direct,,,
 19-4044.00,Hydrologic Technicians,covered,earth-science-and-geology;environmental-science,direct,,,
-19-4051.00,Nuclear Technicians,planned,physics,partial,nuclear-engineering,,
-19-4051.02,Nuclear Monitoring Technicians,planned,physics;occupational-safety,partial,nuclear-engineering,,
+19-4051.00,Nuclear Technicians,covered,nuclear-engineering;physics,direct,,,first job at rung 60 with a nuclear technology associate degree
+19-4051.02,Nuclear Monitoring Technicians,covered,nuclear-engineering;occupational-safety;physics,direct,,,radiation protection technician trainee at rung 60; NRRPT at 90
 19-4061.00,Social Science Research Assistants,covered,sociology-and-anthropology;psychology;data-science,direct,,,first job at rung 80
 19-4071.00,Forest and Conservation Technicians,covered,forestry;conservation-and-natural-resources,direct,,,
 19-4092.00,Forensic Science Technicians,covered,forensic-science;chemistry;biology,direct,,,
@@ -893,7 +893,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",covered,cabinetmaking-and-furniture;manufacturing-technology,partial,,,Woodworking machine operation
 51-7042.00,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",covered,cabinetmaking-and-furniture;manufacturing-technology,partial,,,Woodworking machine operation
 51-7099.00,"Woodworkers, All Other",covered,cabinetmaking-and-furniture;manufacturing-technology,partial,,,Woodworking machine operation
-51-8011.00,Nuclear Power Reactor Operators,covered,process-plant-operations;physics,direct,,,Reactor operation licence path
+51-8011.00,Nuclear Power Reactor Operators,covered,nuclear-engineering;process-plant-operations;physics,direct,,,"operations path: research reactor RO at rung 70, power reactor RO at 80, SRO at 100"
 51-8012.00,Power Distributors and Dispatchers,covered,energy-systems;electrical-engineering,direct,,,
 51-8013.00,Power Plant Operators,covered,process-plant-operations;electrical-engineering,direct,,,
 51-8013.03,Biomass Plant Technicians,covered,process-plant-operations;electrical-engineering,direct,,,

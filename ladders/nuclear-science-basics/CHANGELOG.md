@@ -1,5 +1,9 @@
 # Changelog — Nuclear Science Basics
 
+## 1.1.0 — 23 Dec 2026
+
+- Counts toward Nuclear Engineering rung 20, now drafted: that rung's can-dos restate this ladder's four rungs (atoms, isotopes and radiation; dose; half-life and the cloud chamber; fission, chain reactions and the power plant; the no-sources rule and checking claims). The scope no longer calls Nuclear Engineering a future ladder. No can-do changed.
+
 ## 1.0.1 — 19 Dec 2026
 
 - Links fixed: the three Navigating Nuclear pages, whose old address no longer opens securely, now point to the same lessons on the American Nuclear Society's own site. No can-do changed.

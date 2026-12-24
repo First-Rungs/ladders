@@ -1,0 +1,274 @@
+id: nuclear-engineering
+name: Nuclear Engineering
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: nuclear-engineering
+summary: >
+  Making nuclear energy and radiation useful and safe, from a first atom model
+  and a domino chain reaction, through radiation measurements in a school lab
+  and a university reactor camp, to analyzing, designing, licensing and
+  operating reactors, shields and fuel systems at the depth of a master's
+  degree or a senior reactor operator's license.
+why_it_matters: >
+  Nuclear plants make about a tenth of the world's electricity with almost no
+  carbon emissions, power submarines and carriers, and make the isotopes used
+  in medicine, and new small and advanced reactors and fusion are being built.
+  Codes, simulators and AI now run much of the calculation, so the people who
+  climb are the ones who understand the physics well enough to check the
+  answer, follow and improve the procedures, and keep the public safe.
+who_masters:
+  summary: >
+    People who master nuclear engineering tend to dig into why a reactor or a
+    measurement behaves as it does, think before they act, and keep honest,
+    careful records, because the work depends on getting small things right
+    every time. Engineers, technicians and operators alike stay steady when an
+    alarm sounds or a result looks wrong, and they stop and ask rather than
+    guess. These habits are practised on the rungs, from a first domino chain
+    reaction on; they are not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: "At rung 40 the learner checks a neutron simulation against a hand calculation, and at rung 80 tests a reactor code's or an AI tool's answer against benchmarks and plant data before trusting it."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 35 the learner keeps every source rule without being reminded, and at rung 60 self-checks each step of a written procedure and stops when a step does not make sense."
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: "At rung 40 the learner keeps a lab notebook that records mistakes and changes of plan, and at rung 80 raises a safety concern in writing through the corrective action program."
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: "At rung 80 the learner keeps to procedures when the schedule pushes, and at rung 90 directs a crew or leads an analysis through emergency scenarios in a simulator."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 35 the learner subtracts background and repeats short counts, and at rung 60 uses place-keeping, peer checks and word-for-word repeat-backs."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [17-2161.00, 19-4051.00, 51-8011.00, 19-4051.02, 19-2012.00, 11-9041.00]
+workforce_entry:
+  rung: 60
+  roles: ["nuclear technician trainee", "radiation protection technician trainee", "non-licensed plant operator trainee"]
+  basis:
+    method: job-data
+    note: "Rung 60 is where a learner with the fundamentals of a nuclear technology program, the Navy's nuclear training or a research reactor's trainee program is hired to do the field's own work under supervision as a nuclear technician, radiation protection technician or non-licensed operator. Engineering graduates are hired as junior nuclear engineers at rung 70, after the accredited degree and the Fundamentals of Engineering exam."
+    sources:
+      - title: "Nuclear Technicians (19-4051.00)"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/19-4051.00
+      - title: "NEI Uniform Curriculum Program (National Academy for Nuclear Training certificate through a nuclear power technology associate degree)"
+        publisher: "Bismarck State College"
+        url: https://bismarckstate.edu/academics/programs/careertechnicalprograms/nupt/nucp
+      - title: "Nuclear Engineers (17-2161.00)"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/17-2161.00
+scope: >
+  The engineering and operation of nuclear fission and fusion systems and the
+  control of ionizing radiation: reactor physics and kinetics,
+  thermal-hydraulics and heat removal, nuclear plant systems and safety
+  systems, radiation detection, shielding and radiation protection, nuclear
+  fuel and materials, the fuel cycle and waste, criticality safety, risk
+  assessment, licensing and the safety case, safety culture, nonproliferation
+  and security, and advanced reactors and fusion. The bottom rungs use atom
+  models, dominoes, coins and dice, cloud chambers run by an adult and free
+  simulations; the middle rungs use Geiger counters with sealed school sources
+  under a teacher, small computer simulations, science fair projects and
+  university nuclear engineering camps; the top rungs follow ABET-accredited
+  nuclear engineering degrees, the NCEES Fundamentals of Engineering exam,
+  Nuclear Regulatory Commission operator licensing, the National Academy for
+  Nuclear Training's fundamentals through nuclear technology associate
+  degrees, the Navy's nuclear training, and master's programs in nuclear
+  engineering.
+  Paths: from rung 60 a learner climbs either the engineering path (degree,
+  staff engineer, safety analysis, master's) or the operations and technician
+  path (nuclear technology degree or Navy training, technician or
+  non-licensed operator, reactor operator license, senior reactor operator
+  license). Head and heart can-dos are shared; where the paths differ, a hands
+  can-do names both, and the learner meets the part that fits their path.
+  Neighbouring ladders: Physics owns atomic and nuclear physics as a science
+  and research in particle physics (its rung 35 gate covers sealed school
+  sources); Medical Imaging owns nuclear medicine and radiography as clinical
+  work; Energy Systems owns energy systems as a whole, of which nuclear power
+  is one part; Process and Plant Operations owns running non-nuclear process
+  and power plants; Occupational Safety owns workplace safety in general;
+  Mechanical, Electrical and Materials Engineering own their disciplines,
+  which nuclear plants also use; Mathematics and Chemistry own their
+  sciences.
+  Skill ladders: all four rungs of Nuclear Science Basics count toward rung
+  20, whose can-dos restate that ladder's atoms, radiation, detection,
+  half-life and fission rungs. Rung 35 is a finer rung: the first time the
+  learner works near a radioactive source, which needs its own Safety Gate.
+  No rung uses a radioactive source at home. At no rung while a minor does
+  the learner handle unsealed radioactive material, activated samples or
+  waste, enter a radiologically controlled area of a power plant, or use a
+  source outside a school or university program; paid radiological work is
+  adult work (rung 60 gate, which restates federal youth-labor rules).
+  Placement: nuclear engineering is licensed for work that affects the public,
+  and reactor operation needs its own federal license. The accredited
+  bachelor's degree, the FE exam and a research reactor operator license sit
+  at 70; a power reactor operator license and a research reactor senior
+  operator license at 80; 100 is a highly capable master's graduate in
+  nuclear engineering or, on the operations path, a power reactor senior
+  reactor operator.
+  Beyond 100 (a note, not a rung): the Professional Engineer license with the
+  NCEES PE Nuclear exam (still offered, once a year, computer-based, taken
+  after about four years of qualifying experience), Certified Health
+  Physicist, shift manager or plant manager, doctoral research that sets a
+  specialty's direction, and engineer of record for a reactor's licensing
+  application.
+rungs: [0, 10, 20, 30, 35, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [nuclear-science-basics, physics, mathematics, chemistry, mechanical-engineering, engineering-design-process]
+  feeds: []
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Nuclear Science merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/nuclear-science/
+    note: About this rung, where Nuclear Science Basics places it at the top of the skill ladder that counts toward rung 20. Cited only, never copied. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Get to Know Nuclear patch (Girl Scouts, developed with the American Nuclear Society)
+    issuer: American Nuclear Society
+    rung: 20
+    url: https://www.ans.org/nuclear/scouts/
+    note: About this rung, as for the merit badge. Proposal until a maintainer confirms.
+  - credential: Engineering merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/engineering/
+    note: About this rung, as on Civil, Mechanical and Environmental Engineering. Cited only, never copied. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Associate degree in nuclear technology with the National Academy for Nuclear Training certificate
+    issuer: Colleges in the Nuclear Uniform Curriculum Program, managed by the Nuclear Energy Institute
+    rung: 60
+    url: https://bismarckstate.edu/academics/programs/careertechnicalprograms/nupt/nucp
+    note: About this rung (the fundamentals plants expect of new technicians and operators; the certificate can let a new hire skip fundamentals training). Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in nuclear engineering (ABET-accredited)
+    issuer: Accredited universities (accreditation by ABET; lead society the American Nuclear Society)
+    rung: 70
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    note: About this rung (the nuclear engineering program criteria, summarized by topic, cover mathematics through differential equations, atomic and nuclear physics, how radiation interacts with matter, nuclear processes, reactor physics and heat removal, radiation measurement in the lab, and design of nuclear systems). Proposal until a maintainer confirms.
+  - credential: Fundamentals of Engineering (FE) exam, Other Disciplines
+    issuer: NCEES
+    rung: 70
+    url: https://ncees.org/exams/fe-exam/
+    note: About this rung. NCEES has no FE exam named for nuclear engineering; nuclear graduates usually take Other Disciplines (some take Mechanical). Passing leads to engineer in training status, the first step toward the PE license beyond 100. Proposal until a maintainer confirms.
+  - credential: Reactor Operator license, research or test reactor
+    issuer: US Nuclear Regulatory Commission
+    rung: 70
+    url: https://www.nrc.gov/licensing-applications/about-operator-licensing
+    note: About this rung on the operations path. Some university reactors train undergraduates for the federal exam (written and facility exams), as Reed College's does. Proposal until a maintainer confirms.
+  - credential: Navy nuclear qualification after Nuclear Field A School, Nuclear Power School and prototype training
+    issuer: US Navy, Naval Nuclear Propulsion Program
+    rung: 70
+    url: https://www.navy.com/nuke-smart
+    note: About this rung on the operations path (about eighteen months of training in three six-month stages before the fleet). Proposal until a maintainer confirms.
+  - credential: Reactor Operator license, power reactor
+    issuer: US Nuclear Regulatory Commission
+    rung: 80
+    url: https://www.nrc.gov/licensing-applications/about-operator-licensing
+    note: About this rung, after a utility's accredited licensed operator training program. Proposal until a maintainer confirms.
+  - credential: Senior Reactor Operator license, research or test reactor
+    issuer: US Nuclear Regulatory Commission
+    rung: 80
+    url: https://www.nrc.gov/facilities-safety/non-power-facilities
+    note: About this rung on the operations path. Proposal until a maintainer confirms.
+  - credential: Registered Radiation Protection Technologist
+    issuer: National Registry of Radiation Protection Technologists
+    rung: 90
+    url: https://www.nrrpt.org/
+    note: About this rung on the technician path; the registry asks for years of applied radiation protection work before its exam. Proposal until a maintainer confirms.
+  - credential: Master's degree in nuclear engineering (for example, Master of Science in Nuclear Science and Engineering)
+    issuer: Accredited universities (example, Massachusetts Institute of Technology)
+    rung: 100
+    url: https://catalog.mit.edu/schools/engineering/nuclear-science-engineering/
+    note: About rungs 90 to 100 for knowledge depth (MIT's catalog gives about eighteen months with a thesis, with specializations in fission technology, plasma physics, materials, security and nuclear science and technology); rung 100 also asks for safety case work that holds up under review. Proposal until a maintainer confirms.
+  - credential: Senior Reactor Operator license, power reactor
+    issuer: US Nuclear Regulatory Commission
+    rung: 100
+    url: https://www.nrc.gov/licensing-applications/about-operator-licensing
+    note: About this rung on the operations path (directing licensed activities on shift). Proposal until a maintainer confirms.
+sources:
+  - title: PE Nuclear exam, and PE Nuclear exam specifications (effective October 2021, current for the 2027 exam)
+    publisher: NCEES
+    url: https://ncees.org/exams/pe-exam/nuclear/
+    used_for: "defining rungs 80 to 100 and the Beyond 100 note (still offered once a year, computer-based, after about four years of experience; four areas: radiological analysis and consequences, the fuel cycle, nuclear systems and components, reactor physics and criticality safety; specification at https://ncees.org/wp-content/uploads/2026/11/PE-Nuclear-2027.pdf)"
+  - title: Master of Science in Nuclear Science and Engineering (MIT Course Catalog, Department of Nuclear Science and Engineering)
+    publisher: Massachusetts Institute of Technology
+    url: https://catalog.mit.edu/schools/engineering/nuclear-science-engineering/
+    used_for: rungs 90 and 100 (aims of the master's, specializations, about eighteen months); the bachelor's description supports rung 70
+  - title: Criteria for Accrediting Engineering Programs, 2025-2026 (nuclear engineering program criteria)
+    publisher: ABET
+    url: https://www.abet.org/accreditation/accreditation-criteria/criteria-for-accrediting-engineering-programs-2025-2026/
+    used_for: rung 70 (summarized by topic, not reworded; the page refused automated requests in this run, as it did for Environmental Engineering)
+  - title: FE exam (exam disciplines, Other Disciplines)
+    publisher: NCEES
+    url: https://ncees.org/exams/fe-exam/
+    used_for: rung 70 (no FE exam is named for nuclear engineering)
+  - title: About operator licensing
+    publisher: US Nuclear Regulatory Commission
+    url: https://www.nrc.gov/licensing-applications/about-operator-licensing
+    used_for: rungs 70 to 100 (the NRC licenses everyone who operates or directs the operation of a power or research reactor's controls, by written exam and operating test, with requalification)
+  - title: Non-power facilities (research and test reactors)
+    publisher: US Nuclear Regulatory Commission
+    url: https://www.nrc.gov/facilities-safety/non-power-facilities
+    used_for: rungs 50, 70 and 80 (university research reactors)
+  - title: Incoming students, Reed Research Reactor
+    publisher: Reed College
+    url: https://reactor.reed.edu/incoming-students.html
+    used_for: rungs 60 and 70 (undergraduates of any major train and sit the federal Reactor Operator exam)
+  - title: NEI Uniform Curriculum Program
+    publisher: Bismarck State College
+    url: https://bismarckstate.edu/academics/programs/careertechnicalprograms/nupt/nucp
+    used_for: rung 60 and workforce_entry (nuclear technology associate degrees in the Nuclear Uniform Curriculum Program, managed by the Nuclear Energy Institute, lead to the National Academy for Nuclear Training certificate)
+  - title: Navy nuclear careers (Nuke Smart)
+    publisher: US Navy
+    url: https://www.navy.com/nuke-smart
+    used_for: rungs 60 and 70 (enlisted A School, Nuclear Power School and prototype training; the Nuclear Propulsion Officer Candidate program for college students)
+  - title: Nuclear Engineers (17-2161.00), Nuclear Technicians (19-4051.00) and Nuclear Power Reactor Operators (51-8011.00)
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/17-2161.00
+    used_for: "rungs 60 to 100 and workforce_entry (the technician and operator pages are https://www.onetonline.org/link/summary/19-4051.00 and https://www.onetonline.org/link/summary/51-8011.00)"
+  - title: Pre-college programs (Young Investigators summer program, PULSTAR reactor visits)
+    publisher: NC State University, Department of Nuclear Engineering
+    url: https://ne.ncsu.edu/pre-college-programs/
+    used_for: rung 50 (high school programs with labs, field trips and a research reactor visit)
+  - title: Nuclear Engineering Camp
+    publisher: Missouri University of Science and Technology
+    url: https://summer.mst.edu/browse/nuclearengineeringcamp/
+    used_for: rung 50 (a week of radiation detection, shielding and reactor operations activities with a tour of the university's research reactor)
+  - title: Atoms at Work summer camp
+    publisher: Purdue University, School of Nuclear Engineering
+    url: https://engineering.purdue.edu/NE/Summer-Camp/index_html
+    used_for: rung 50
+  - title: Nuclear Science merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/nuclear-science/
+    used_for: placing rung 20, as Nuclear Science Basics and Physics place it (cited, never copied)
+  - title: Nuclear science resources for Scouts, Navigating Nuclear classroom resources and careers pages
+    publisher: American Nuclear Society
+    url: https://www.ans.org/nuclear/scouts/
+    used_for: rungs 0 to 50 (youth activities by grade band) and rung 40 (careers)
+  - title: The Student Corner
+    publisher: US Nuclear Regulatory Commission
+    url: https://www.nrc.gov/education-regulatory-research/the-student-corner
+    used_for: rungs 0 to 20
+  - title: Introduction to Nuclear Engineering and Ionizing Radiation (22.01), Neutron Science and Reactor Physics (22.05), Engineering of Nuclear Systems (22.06), Engineering of Nuclear Reactors (22.312)
+    publisher: MIT OpenCourseWare
+    url: https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/
+    used_for: free course material for rungs 40 to 100
+  - title: National Registry of Radiation Protection Technologists
+    publisher: National Registry of Radiation Protection Technologists
+    url: https://www.nrrpt.org/
+    used_for: rung 90 on the technician path
+  - title: Child labor, what jobs are off limits
+    publisher: US Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: the rung 60 Safety Gate (federal rules, Hazardous Occupations Order 6, keep workers under 18 out of work with exposure to radioactive substances and ionizing radiation above the order's limits; the page refuses automated requests and is cited as Medical Imaging and Environmental Engineering cite it)
+license: CC-BY-4.0

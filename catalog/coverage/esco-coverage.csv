@@ -23,7 +23,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 0152b59d-5005-470c-9273-ef321477d8dc,nonwoven filament machine operator,covered,textile-and-apparel-manufacturing,direct,,,
 01649ae9-22ee-4dba-83a8-3a2c51fbbe95,head of higher education institutions,covered,management;teaching;leadership,direct,,,
 0181835d-dd00-49e2-9fc4-e1382a65957f,insulation supervisor,covered,construction-management;project-management,direct,,,
-01989dd8-36c0-43cc-a82d-2bfc409de9c4,dismantling engineer,planned,physics,partial,nuclear-engineering,,
+01989dd8-36c0-43cc-a82d-2bfc409de9c4,dismantling engineer,covered,nuclear-engineering;physics,partial,,,decommissioning sits inside the fuel cycle and waste content; no rung is about dismantling alone
 01a83071-6533-4675-b2da-f0c6d02669f5,insurance claims handler,covered,insurance-and-risk;finance-and-investing,direct,,,
 01bcac9f-7881-4664-bd63-dea700e3b117,clothing development manager,covered,fashion-design;tailoring-and-sewing,direct,,,
 01d74409-5303-4b5c-8925-0cc21c4da8ee,medical writer,planned,writing;biology,partial,technical-writing,,
@@ -303,7 +303,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 18232485-5f8b-4c53-80f2-3d9f8f9d0e20,wearing apparel patternmaker,covered,tailoring-and-sewing,direct,,,
 183d60f2-277f-47c8-a8c6-f5c8eedba2b0,ammunition assembler,covered,manufacturing-technology,direct,,,
 18459eb0-5506-4692-9889-d1f9a2b989eb,engraving machine operator,covered,machining;3d-fabrication,direct,,,
-184e59d7-5646-4fe4-9059-46867ff09574,radiation protection technician,planned,physics;occupational-safety,partial,nuclear-engineering,,
+184e59d7-5646-4fe4-9059-46867ff09574,radiation protection technician,covered,nuclear-engineering;occupational-safety,direct,,,trainee at rung 60; NRRPT at 90
 18552245-3c36-4a52-b4c6-295cabb5c93b,gambling games developer,covered,game-development;mathematics,direct,,,
 186ef31e-f26f-4320-a307-c5f95d6cb284,consultant social worker,covered,counseling-and-social-work;psychology,direct,,,
 187f063b-1002-4d46-9b79-c46b2caedbb3,machinery assembly coordinator,covered,manufacturing-technology;mechanical-engineering,direct,,,
@@ -1486,7 +1486,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 773753ad-c4f7-4052-b3b4-440435199d6b,cosmetics and perfume specialised seller,covered,sales,direct,,,
 773cf1de-50a4-42e7-bab1-e68dcbae3f54,forest worker,covered,forestry,direct,,,
 773e5ea3-235b-4e72-afc5-290dd841eed8,interior planner,covered,interior-design,direct,,,
-774ad663-2124-4ac2-a287-5fb2e478906e,nuclear technician,planned,physics,partial,nuclear-engineering,,
+774ad663-2124-4ac2-a287-5fb2e478906e,nuclear technician,covered,nuclear-engineering,direct,,,first job at rung 60
 7754d570-9519-48c2-b1c9-8e165f8bca0f,cybersecurity risk manager,covered,cybersecurity,direct,,,
 776837b1-6f6b-4014-8330-d56918303e93,snowboard instructor,covered,snowboarding-field,direct,,,
 778c1d37-69f2-4184-ac98-03b7dbfba332,photonics engineer,covered,photonics-and-optics;physics;electrical-engineering,direct,,,
@@ -2874,7 +2874,7 @@ f0ca39a8-1e30-487c-95f9-ef2d5e734adc,ICT operations manager,covered,management;l
 f0e1cc13-48e0-4995-8699-ee43467bce0d,mathematics teacher at secondary school,covered,mathematics;teaching,direct,,,
 f0e479d9-7afd-40b1-b60f-b68c400c15fb,building inspector,covered,building-inspection;civil-engineering;architecture,direct,,,
 f0f6d531-eb96-4bad-84ff-8e2999ea68e6,mobile phone repair technician,covered,electronics,direct,,,
-f14194e2-8e7f-4fc9-9c8c-78d9ae2e7284,nuclear engineer,planned,physics,partial,nuclear-engineering,,
+f14194e2-8e7f-4fc9-9c8c-78d9ae2e7284,nuclear engineer,covered,nuclear-engineering,direct,,,rungs 70 to 100
 f1783e61-38b7-468e-b495-9c3c92f5ab0d,halal slaughterer,covered,butchery,direct,,,
 f1b89616-5dfe-40d4-8b02-58a6982b1a01,substation engineer,covered,electrical-engineering,direct,,,
 f1c8c186-bef9-4d72-9257-90fc4f992ab7,gas station operator,covered,retail-and-customer-service;sales,direct,,,
