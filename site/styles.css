@@ -778,7 +778,7 @@ a.cmp-sub{color:var(--link)}
 .news p:last-child{margin:0}
 /* Rung search on /ladders/ (site/rung-search.mjs): rung titles that match, under the search box. */
 .rung-hits{margin:0 0 var(--space-5)}
-.rung-hits h2{font-size:var(--font-size-md);margin:0 0 var(--space-1)}
+.rung-hits h2{margin:0 0 var(--space-1)}
 .rung-hits .hint{margin:0 0 var(--space-2)}
 .rung-hits .results{margin-bottom:var(--space-2)}
 .rung-hits .results span{display:flex;flex-direction:column;min-width:0}
