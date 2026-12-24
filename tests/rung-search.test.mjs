@@ -28,6 +28,7 @@ test('matcher: title words, ladder name as extra words, kind filter, short queri
   assert.deepEqual(rungMatches(IDX, 'sample', 'skill'), []);
   assert.deepEqual(rungMatches(IDX, 'rope', 'coming'), [], 'coming ladders have no rungs');
   assert.deepEqual(rungMatches(IDX, 'ti', 'all'), [], 'under three letters waits');
+  assert.deepEqual(rungMatches(IDX, 'ties-five', 'all').map((h) => h.key), ['tie-five'], 'a hyphenated query is split like titles');
   assert.deepEqual(rungMatches(IDX, '', 'all'), []);
   assert.deepEqual(rungMatches(null, 'knots', 'all'), []);
 });

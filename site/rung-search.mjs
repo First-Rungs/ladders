@@ -1,6 +1,6 @@
 // Rung search on /ladders/: the search box also finds rungs inside the ladders by their titles
 // ("knots", "budget", "first solo"), not only ladders by name. The build writes a small index of every
-// rung title, /search/rungs.json (about 70 KB compressed), which the page fetches from its own site only
+// rung title, /search/rungs.json (about 320 KB; 80 KB with brotli, 100 KB with gzip), which the page fetches from its own site only
 // when someone types, so a visit that never searches downloads nothing extra. Nothing is sent anywhere:
 // matching happens in the browser, and the words typed are never stored or counted.
 
@@ -24,7 +24,8 @@ export function buildRungIndex(ladders) {
 // /ladders/ filter: all, field, skill, reference or coming (coming ladders have no rungs, so nothing).
 export function rungMatches(index, q, kind) {
   var norm = function (s) { return ' ' + String(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ') + ' '; };
-  var words = String(q || '').toLowerCase().split(/\s+/).map(function (w) { return w.replace(/[^a-z0-9]+/g, ''); }).filter(Boolean);
+  // Split on anything but letters and digits, as titles are normalised, so "first-solo" and "water-bath" match.
+  var words = String(q || '').toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
   if (!words.length || words.join('').length < 3 || kind === 'coming' || !index || !index.ladders) return [];
   var out = [];
   for (var i = 0; i < index.ladders.length; i++) {
@@ -55,10 +56,11 @@ export const RUNG_SEARCH_JS = `
   var sec=document.getElementById('rung-hits'), input=document.getElementById('q-all-ladders');
   if(!sec||!input||!window.fetch) return;
   var list=sec.querySelector('ul'), more=sec.querySelector('button'), status=document.getElementById('rung-status');
-  var kinds=[].slice.call(document.querySelectorAll('input[name=kind]')), index=null, loading=false, all=false, timer=0;
+  var kinds=[].slice.call(document.querySelectorAll('input[name=kind]')), index=null, loading=false, failed=false, all=false, timer=0;
   var match=${rungMatches.toString()};
   function kind(){var c=kinds.filter(function(r){return r.checked})[0];return c?c.value:'all'}
-  function load(){if(index||loading)return;loading=true;fetch('/search/rungs.json').then(function(r){return r.ok?r.json():null}).then(function(j){index=j;loading=false;show()}).catch(function(){loading=false})}
+  // One try per page view: a 404 or bad file must not refetch on every show() (it looped before).
+  function load(){if(index||loading||failed)return;loading=true;fetch('/search/rungs.json').then(function(r){if(!r.ok)throw r;return r.json()}).then(function(j){if(!j||!j.ladders)throw j;index=j;loading=false;show()}).catch(function(){loading=false;failed=true})}
   function show(){
     var q=input.value;
     if(!index){if(q.replace(/[^a-z0-9]/gi,'').length>=3)load();sec.hidden=true;return}
