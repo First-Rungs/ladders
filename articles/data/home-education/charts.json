@@ -1,0 +1,5 @@
+[
+  {"id": "homeschooled", "data": "homeschooled.csv", "title": "Share of U.S. students ages 5 to 17 who were homeschooled", "format": "share1", "note": "Students in kindergarten to grade 12 taught at home instead of at school. Survey methods changed over time (telephone before 2012, mail from 2012, a statistical adjustment in 2012, a 24-hour enrollment cutoff from 2019), so small changes between years should be read with caution. Sources: NCES Digest Table 206.10 (1999 to 2016); NCES Condition of Education (2019); NCES Parent and Family Involvement in Education Survey, 2023."},
+  {"id": "pay", "data": "pay.csv", "title": "Middle pay, May 2025", "format": "usd", "note": "Median yearly wage: half earn more, half earn less. Source: BLS Occupational Outlook Handbook (May 2025 wages)."},
+  {"id": "openings", "data": "openings.csv", "title": "Job openings expected each year, 2025 to 2035", "format": "num", "note": "Average yearly openings, mostly to replace workers who move to other jobs or stop working. Source: BLS Occupational Outlook Handbook (2025–35 projections)."}
+]
