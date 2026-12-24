@@ -25,6 +25,7 @@ import { contributorNames, expertReviewerNames, maintainerNames, loadPeople, dom
 import { loadContributions, contributionsFor, topTenPercent } from '../tools/contributions.mjs';
 import { rankConnectors, reviewerRecords } from '../tools/connectors.mjs';
 import { refreshRequestCounts, loadRequestCounts, requestsFor, formatRequests, REQUEST_JS } from '../tools/request-counts.mjs';
+import { buildRungIndex, RUNG_HITS_HTML, RUNG_SEARCH_JS } from './rung-search.mjs';
 import { refreshAdoptCounts, loadAdoptCounts, adoptTotal, adoptersLine } from '../tools/adopt-counts.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -862,11 +863,15 @@ write('ladders', page({ wide: true, title: 'Ladders', crumbs: HOME, body: `<h1>L
 ${searchBox({ mode: 'all', scope: 'all-ladders', empty: 'all-empty', status: 'all-status', label: 'Search the ladders', action: '/ladders/', kinds: true, alt: 'skill-az' })}
 <nav class="famjump" aria-label="Categories" data-hide-flat>${shownFamilies.map((f) => `<a href="#${f.slug}">${familyImg(f, 24)}${esc(f.name)}</a>`).join('')}</nav>
 <p class="hint" id="all-empty" hidden>No ladder matches that yet. <a href="/contribute/new-ladder/">Propose a new one</a>.</p>
+${RUNG_HITS_HTML}
 <div id="all-ladders">${shownFamilies.map((f) => `<section class="family" id="${f.slug}" data-group aria-labelledby="h-${f.slug}"><h2 id="h-${f.slug}">${familyImg(f, 36)}${esc(f.name)} <span class="count">${[f.fields.length ? plural(f.fields.length, 'field', 'field') : '', f.skillCount ? plural(f.skillCount, 'skill', 'skill') : '', f.coming && f.coming.length ? `${f.coming.length} coming` : ''].filter(Boolean).join(' · ')}</span></h2>
 ${familyBody(f)}</section>`).join('')}</div>
 <section id="skill-az" class="skill-az" hidden aria-labelledby="h-skill-az"><h2 id="h-skill-az">Skill ladders, A to Z</h2><ul class="chips loose">${ladders.filter((l) => l.size === 'skill').sort(byName).map((l) => `<li data-item>${skillChip(l)}</li>`).join('')}</ul></section>
 ${comingLadders.length ? `<p class="hint">${comingLadders.length} ladders in the <a href="${REPO}/blob/main/catalog/catalog.csv">catalog</a> are coming and not written yet. Requests are anonymous and counted only as totals; they help decide which are written first. To write one, <a href="/contribute/new-ladder/">propose it</a>.</p>` : ''}
-<script>${SEARCH_JS}</script>${comingLadders.length ? `<script>${REQUEST_JS}</script>` : ''}` }));
+<script>${SEARCH_JS}</script><script>${RUNG_SEARCH_JS}</script>${comingLadders.length ? `<script>${REQUEST_JS}</script>` : ''}` }));
+// /search/rungs.json: every rung title, fetched by /ladders/ only when someone searches (site/rung-search.mjs).
+fs.mkdirSync(path.join(out, 'search'), { recursive: true });
+fs.writeFileSync(path.join(out, 'search', 'rungs.json'), JSON.stringify(buildRungIndex(ladders)));
 
 // ---------- rung-page pieces ----------
 // Safety tiers: an entry without a tier, or with tier "gate", is a Safety Gate; tier "note" is a parent note.
