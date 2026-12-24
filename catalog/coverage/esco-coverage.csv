@@ -824,7 +824,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 41d4be58-3111-48b5-814a-83117983dd16,derrickhand,covered,mining-and-extraction,direct,,,
 41d609a1-62df-4cec-ac71-6434e545a729,corrosion technician,covered,materials-engineering;quality-and-inspection,partial,,,corrosion at rung 80; field inspection in quality-and-inspection
 42381741-f3a7-4b26-b35c-da6fad9f1cfd,product development engineering technician,covered,mechanical-engineering;industrial-design,direct,,,
-423f4021-322b-4257-9a4e-d6ee5d166fbc,marine upholsterer,planned,,none,upholstery,,
+423f4021-322b-4257-9a4e-d6ee5d166fbc,marine upholsterer,covered,upholstery,direct,,,vehicle and marine trim path from rung 60
 425ed170-bf90-42c9-b5bd-148282ed96ff,destination manager,covered,tourism-recreation-and-sport-management;outdoor-leadership-and-guiding,direct,,,
 425f4904-3a7a-4ad0-ac5b-42b38392f768,underground heavy equipment operator,covered,heavy-equipment-operation,direct,,,
 426c8cca-31f7-4a88-af60-6f5365ab3a62,grader operator,covered,heavy-equipment-operation,direct,,,
@@ -1313,7 +1313,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 691ec040-f5ad-47ef-8698-03212d66dbbf,structural ironworker,covered,ironworking;welding,direct,,,
 699057b7-7aeb-4b5c-bb90-01d935ff32c1,forestry equipment operator,covered,logging-and-forestry-operations;forestry,direct,,,
 69bcbb0a-8d80-4ecd-b0a4-9adea2a40de2,graphic designer,covered,graphic-design,direct,,,
-69c24e54-567c-4415-b59b-cda97fdbc50c,railway car upholsterer,planned,,none,upholstery,,
+69c24e54-567c-4415-b59b-cda97fdbc50c,railway car upholsterer,covered,upholstery,direct,,,vehicle and marine trim path from rung 60 (railway seating named in scope)
 69e4e877-9d7a-4df0-973b-34defd318e26,aircraft groomer,covered,building-maintenance-and-services,direct,,,
 69e6db0b-30b4-4e0e-b95b-173f8bc3da73,airport environment officer,covered,environmental-science,direct,,,
 6a0b0c4f-b57a-4978-a637-2c0adff65996,oil mill operator,covered,food-processing;food-science,direct,,,oils and fats
@@ -1804,7 +1804,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 92bb3d8c-8a9f-4cd7-80ec-247bbf173004,computer hardware engineer,planned,electronics;electrical-engineering,partial,computer-hardware-engineering,,
 92be1fac-97c4-4d4d-ada7-f6aa07d6f316,waiting list coordinator,covered,allied-health-technology,direct,,,
 92cba6b4-8fca-49bb-b68c-45c5096fedc9,window cleaner,covered,building-maintenance-and-services,direct,,,
-92dc335d-a116-416f-ad2b-257e5382e574,mattress maker,planned,tailoring-and-sewing,partial,upholstery,,
+92dc335d-a116-416f-ad2b-257e5382e574,mattress maker,covered,upholstery;textile-and-apparel-manufacturing;tailoring-and-sewing,partial,,,mattresses in the furniture path; factory mattress lines with Textile and Apparel Manufacturing
 92df4ee3-bce3-45f6-a693-597df1b96f43,crisis helpline operator,covered,counseling-and-social-work,direct,,,
 92efb42f-6b0a-44d8-94ea-0141555e6c3b,environmental geologist,covered,earth-science-and-geology;environmental-science,direct,,,
 933a0762-1201-4855-909c-94403f6867a9,wholesale merchant in china and other glassware,covered,sales,direct,,,trading and merchandising
@@ -1836,7 +1836,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 955ae83a-4d91-4db8-a5d6-bd489e5058df,mining equipment mechanic,covered,diesel-and-heavy-equipment-mechanics;mechanical-engineering,direct,,,
 9581c837-fee7-4068-9618-1116fd93d723,engineering assistant,covered,civil-engineering;mechanical-engineering,direct,,,
 95a6ecd2-a140-4861-aad7-dcb8cfc1c9a3,slitter operator,covered,wood-products-manufacturing;cabinetmaking-and-furniture,direct,,,
-95a89206-4dc8-4753-a5d9-bc14a0e5f7ca,upholsterer,planned,,none,upholstery,,
+95a89206-4dc8-4753-a5d9-bc14a0e5f7ca,upholsterer,covered,upholstery,direct,,,journey-level upholsterer at rung 70
 95cd3d64-20d0-4681-857d-d6c63d07349f,brewmaster,covered,fermentation-and-brewing;food-science,direct,,,
 95cda6a9-a70a-4a93-9442-11d573cb4a02,midwife,covered,midwifery;nursing,direct,,,
 95d0a616-a4a9-4f56-a8fb-4de43cdb4c82,family social worker,covered,counseling-and-social-work;psychology,direct,,,
@@ -2475,7 +2475,7 @@ c95121e9-e9f7-40a9-adcb-6fda1e82bbd2,hazardous waste technician,covered,waste-an
 c956be07-53a3-4b01-b8f8-f0c5a428eaa8,technical sales representative,covered,sales,direct,,,
 c9839843-6cac-4564-8aa7-de4a5b9b62e1,mutual fund broker,covered,finance-and-investing,direct,,,
 c9862fdd-53b7-4da9-b742-4302d704836c,lean manager,covered,industrial-engineering;project-management,direct,,,
-c9874f14-5474-43f6-b4a2-77a94f9abfb3,motor vehicle upholsterer,planned,,none,upholstery,,
+c9874f14-5474-43f6-b4a2-77a94f9abfb3,motor vehicle upholsterer,covered,upholstery,direct,,,vehicle and marine trim path from rung 60
 c995fe34-0909-4ce3-b7b7-97945efede56,performance video designer,covered,technical-theater;filmmaking,direct,,,
 c9a5f7c5-0f8b-4252-9729-5f19c105ef81,road maintenance technician,covered,civil-engineering,direct,,,
 c9b2b0a7-0adc-4ca7-bf7c-dc95e18aeac7,procurement support officer,covered,office-administration,direct,,,
@@ -2510,7 +2510,7 @@ cc9fcab5-a5c6-4cc9-9606-cbcc2852537f,curator of horticulture,covered,horticultur
 ccbb7213-79f7-489e-9dad-f90091e550d0,import export manager in clothing and footwear,covered,supply-chain-and-logistics,direct,,,
 ccf0becd-247d-4497-9ee7-25a46c1ffb7a,press and stationery specialised seller,covered,sales,direct,,,
 cd19e8d1-6abd-4c99-a9bb-85e7c30aca31,marine chief engineer,covered,maritime-operations;marine-engineering,partial,,,chief engineer license beyond 100 on maritime-operations
-cd3f5356-a16f-4aca-9d4b-ceba2b2afec5,furniture upholsterer,planned,,none,upholstery,,
+cd3f5356-a16f-4aca-9d4b-ceba2b2afec5,furniture upholsterer,covered,upholstery,direct,,,furniture path from rung 60
 cd4f41a5-87a6-4b3c-8ee3-14e6f457c365,audit supervisor,covered,accounting,direct,,,
 cd7b838c-51f6-41ec-9067-bb974c0f991b,communication manager,covered,marketing,direct,,,
 cd92596c-bd96-4126-8b67-7bf6ed2ca8fb,marine mechatronics technician,covered,marine-engineering;robotics,partial,,,underwater vehicles and marine systems

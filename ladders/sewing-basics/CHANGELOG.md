@@ -1,5 +1,8 @@
 # Changelog — Sewing Basics
 
+## 1.0.2 — 24 Dec 2026
+- Counts toward Upholstery rung 20, now drafted: that rung's cushion-cover can-do restates Machine Basics and reuses its machine and iron gate word for word. `upholstery` added to `counts_toward` and `feeds`, and the scope says so. No can-do changed.
+
 ## 1.0.1 — 4 Dec 2026
 - Voice: formal wording (no change in meaning).
 
