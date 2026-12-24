@@ -445,7 +445,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 14.2001,Metallurgical Engineering.,11-9041;17-2131;25-1032,materials-engineering,direct,materials-engineering,,
 14.2101,Mining and Mineral Engineering.,11-9041;17-2151;25-1032,mining-engineering,direct,mining-engineering,,
 14.2201,Naval Architecture and Marine Engineering.,11-9041;17-2121;25-1032,marine-engineering,direct,marine-engineering,,
-14.2301,Nuclear Engineering.,11-9041;17-2161;25-1032,nuclear-engineering,direct,,,
+14.2301,Nuclear Engineering.,11-9041;17-2161;25-1032,nuclear-engineering,direct,nuclear-engineering,,
 14.2401,Ocean Engineering.,11-9041;17-2199;25-1032,marine-engineering;civil-engineering,direct,marine-engineering,,
 14.2501,Petroleum Engineering.,11-9041;17-2171;25-1032,petroleum-engineering;mining-engineering;chemical-engineering;earth-science-and-geology,direct,petroleum-engineering,,
 14.2701,Systems Engineering.,11-9041;15-1243;17-2112;17-2199;25-1032,industrial-engineering;mechanical-engineering;electrical-engineering,partial,industrial-engineering,,BROADEN: industrial-engineering to OR and systems
@@ -534,7 +534,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 15.1306,Mechanical Drafting and Mechanical Drafting CAD/CADD.,17-3013,cad-and-drafting;mechanical-engineering,direct,cad-and-drafting,,
 15.1307,3-D Modeling and Design Technology/Technician.,17-3011;17-3012;17-3013;17-3019,cad-and-drafting;3d-modeling;3d-fabrication,direct,cad-and-drafting,,
 15.1399,"Drafting/Design Engineering Technologies/Technicians, Other.",17-3019,cad-and-drafting,direct,cad-and-drafting,,
-15.1401,Nuclear Engineering Technology/Technician.,17-3029;19-4051,nuclear-engineering;nuclear-science-basics,direct,nuclear-science-basics,,
+15.1401,Nuclear Engineering Technology/Technician.,17-3029;19-4051,nuclear-engineering;nuclear-science-basics,direct,nuclear-engineering,,
 15.1501,Engineering/Industrial Management.,11-3013;11-3051;11-9041;17-2112;17-3026,industrial-engineering;management;project-management,partial,industrial-engineering,,Engineering management blends technical and management ladders
 15.1502,Engineering Design.,11-9041;17-2199;25-1032,mechanical-engineering;industrial-design;engineering-design-process,partial,mechanical-engineering,,Design-process program; no stand-alone engineering design ladder
 15.1503,Packaging Science.,11-9041;17-2112;17-3026;17-3029;25-1032;25-1199;27-1021,paper-and-packaging;industrial-design;industrial-engineering;manufacturing-technology,direct,paper-and-packaging,,
@@ -1134,7 +1134,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 41.0000,"Science Technologies/Technicians, General.",19-4043;19-4044;19-4099,earth-science-and-geology;environmental-science;lab-safety-and-technique,partial,earth-science-and-geology,,Non-degree technician programs; general science lab/field technician work
 41.0101,Biology/Biotechnology Technology/Technician.,19-4021,biology;lab-safety-and-technique,direct,biology,,Technician-level program
 41.0204,Industrial Radiologic Technology/Technician.,19-4051,nuclear-engineering;medical-imaging,partial,medical-imaging,,Technician-level nuclear/radiologic program
-41.0205,Nuclear/Nuclear Power Technology/Technician.,19-4051;51-8011,nuclear-engineering;medical-imaging,partial,medical-imaging,,Technician-level nuclear/radiologic program
+41.0205,Nuclear/Nuclear Power Technology/Technician.,19-4051;51-8011,nuclear-engineering;medical-imaging,direct,nuclear-engineering,,Nuclear power technology at rung 60; reactor operator licensing at 70 to 100
 41.0299,"Nuclear and Industrial Radiologic Technologies/Technicians, Other.",19-4051,nuclear-engineering;medical-imaging,partial,medical-imaging,,Technician-level nuclear/radiologic program
 41.0301,Chemical Technology/Technician.,19-4031;51-8091;51-9011,chemistry;lab-safety-and-technique,direct,chemistry,,Technician-level program
 41.0303,Chemical Process Technology.,19-4031;19-4043;19-4099;51-8091;51-9011,process-plant-operations;chemistry;chemical-engineering;industrial-maintenance,direct,process-plant-operations,,
