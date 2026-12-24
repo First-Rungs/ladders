@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 (24 Dec 2026)
+- The scope now names Makeup and Costume (`makeup-and-costume`) as the ladder for stage costume; it said that ladder was not yet drafted. No can-do changed.
+
 ## 1.0.0 (5 Dec 2026)
 - First draft, written on the master scale: 100 means what a highly capable designer with an MFA or MA in fashion design (for example Parsons, FIT or Central Saint Martins) can do at the start of a career leading a collection.
 - Fourteen rungs, 65 can-dos: 0 to 100 by tens, plus finer rungs at 5, 15 and 25 because most learners are in the lower rungs. Rung titles: 0 Notices what clothes do and how they look; 5 Collects ideas and puts looks together; 10 Sketches garment ideas and knows fabrics; 15 Restyles a garment by hand; 20 Sews a simple design on a machine; 25 Cuts, dyes, presses and fits safely; 30 Designs and makes a coordinated look; 40 Researches and designs for a customer; 50 Develops a capsule collection with patterns and draping; 60 Builds a portfolio and a concept collection; 70 Designs collections at degree-program depth; 80 Completes a thesis collection; 90 Works as an emerging designer; 100 Leads a collection with an original design voice.

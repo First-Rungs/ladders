@@ -3,7 +3,7 @@ name: Cosplay
 kind: authored
 size: skill
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: cosplay
 summary: >
   Making and wearing a costume of a character: choosing and researching the
@@ -38,7 +38,7 @@ scope: >
   heat gun's foam settings, electronics and lighting in costumes, and selling
   costumes or prints. Sewing depth belongs to Sewing Basics and Tailoring and
   Sewing; fittings on other people to the Fashion Design rung 25 Safety Gate;
-  stage costume to a costume ladder not yet drafted; makeup, hair and skin
+  stage costume, wigs and makeup to the Makeup and Costume field ladder; makeup, hair and skin
   care beyond a light character look to Cosmetology and Barbering (drafted
   later in this batch); acting depth to Theater Acting. Nothing here is legal
   advice: the ladder states First Rungs' own rules on fan costumes and points
@@ -52,6 +52,10 @@ scope: >
   require. The top rung also meets fashion-design-40-head-2 (inspiration,
   homage and copying; care with traditional and sacred dress), which a
   mentor may count later.
+  All five rungs together also count toward Makeup and Costume rung 20
+  (Builds and wears a complete character costume), whose can-dos restate
+  this ladder's reference board and plan, altering and machine sewing, wig,
+  makeup, and consent and skin tone can-dos.
   Safety. Machine sewing and pressing follow the Sewing Basics machine and
   iron gate. Rung 4 is a Safety Gate for foam work: craft knives follow
   Drawing and Painting rung 25; solvent contact cement and spray primers
@@ -76,13 +80,15 @@ rungs:
 counts_toward:
   - ladder: fashion-design
     rung: 20
+  - ladder: makeup-and-costume
+    rung: 20
 maintainers: []
 contributors_and_reviewers:
   - name: First Rungs
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: []
-  feeds: [fashion-design]
+  feeds: [fashion-design, makeup-and-costume]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []
