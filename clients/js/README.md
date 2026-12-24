@@ -33,7 +33,7 @@ const app = { id: 'org.example.family-app', name: 'Example Family App', keys: aw
 const store = fr.memoryStore();
 const { added, changed, withdrawn } = await fr.syncLadders(store, { ids: ['public-speaking'] });
 
-// 2. Show the ladder with its status. Draft must be shown.
+// 2. Show the ladder with its status, or link to its page.
 const ladder = await fr.storedLadder(store, 'public-speaking');
 console.log(ladder.ladder.name, fr.STATUS_LABEL[ladder.ladder.status], fr.CREDIT);
 
