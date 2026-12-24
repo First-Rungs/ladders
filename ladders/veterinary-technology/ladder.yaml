@@ -1,0 +1,360 @@
+id: veterinary-technology
+name: Veterinary Nursing and Technology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: veterinary-technology
+summary: >
+  Nursing animals through illness, surgery and recovery as the veterinarian's
+  skilled partner, from feeding a family pet on time, through volunteering and
+  paid work as a veterinary assistant or animal caretaker, to the credentialed
+  veterinary technician or registered veterinary nurse and, at the top,
+  specialist nursing in one discipline at the depth of a Veterinary Technician
+  Specialist or a master's degree in advanced veterinary nursing.
+why_it_matters: >
+  Most of the hands-on care an animal gets in a clinic, hospital, shelter or
+  research facility comes from veterinary nurses, technicians, assistants and
+  caretakers: they keep patients safe under anesthesia, catch the first signs
+  that a patient is getting worse and help owners care for their animals at
+  home. Analyzers, monitors and AI tools now do much of the routine measuring,
+  so the people who climb are the ones who can judge what the numbers mean for
+  the animal in front of them and act on it with the veterinarian.
+who_masters:
+  summary: >
+    People who master veterinary nursing tend to follow through on every
+    scheduled treatment, notice small changes in a patient, and work closely
+    with veterinarians, colleagues and owners. The work is hands-on and
+    practical, with a strong pull toward caring for animals and the people who
+    love them, and it rewards steady, careful habits and calm under pressure.
+    These habits are built on the rungs, from feeding a family pet on time to
+    leading specialist nursing care; they are not given.
+  habits:
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "At rung 10 the learner feeds a family pet and refreshes its water on the days an adult marks, and at rung 80 carries out every treatment sheet for several hospitalized patients through a shift."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 30 the learner counts and records a sleeping pet's breathing on several days, and at rung 70 checks an analyzer result or an automated flag against the patient before anyone acts on it."
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: "At rung 40 the learner hands an animal to staff at once when asked, and at rung 80 trains assistants and students and signs off their work only when it meets the practice's standard."
+    - habit: Noticing what others need
+      work_style: 1.D.2.c
+      how_it_grows: "At rung 10 the learner reads the signs that a pet wants to be left alone and gives it space, and at rung 80 supports a family through a pet's serious illness or end of life beside the veterinarian."
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: "At rung 0 the learner touches a pet only after an adult says it is safe, and at rung 60 has every drug volume or fluid rate checked before anything is given."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [29-2056.00, 31-9096.00, 29-1131.00, 39-2021.00, 19-4021.00, 29-2061.00]
+workforce_entry:
+  rung: 50
+  roles: ["veterinary assistant", "kennel assistant", "laboratory animal caretaker"]
+  basis:
+    method: job-data
+    note: "Rung 50 is the first paid, supervised work in the field: a trained veterinary assistant, kennel assistant or laboratory animal caretaker, roles O*NET places in its lowest preparation zones and that usually ask for a high school diploma and the employer's or a NAVTA-approved assistant program's training. Credentialed veterinary technician or nurse work starts at rung 70, after an accredited program and the national exam."
+    sources:
+      - title: "Veterinary Assistants and Laboratory Animal Caretakers (31-9096.00)"
+        publisher: "O*NET OnLine"
+        url: https://www.onetonline.org/link/summary/31-9096.00
+      - title: "Veterinary assistants (the Approved Veterinary Assistant designation)"
+        publisher: "NAVTA"
+        url: https://navta.net/veterinary-assistants/
+scope: >
+  The nursing and technical care of animals by veterinary assistants, animal
+  caretakers, credentialed veterinary technicians and technologists, and
+  registered veterinary nurses, working with and under a veterinarian:
+  everyday care and welfare, infection control, safe and low-stress handling,
+  patient observation and records, nursing care of hospitalized patients,
+  anesthesia and pain management, surgical nursing, dental nursing,
+  laboratory work, diagnostic imaging, pharmacy and medicine handling,
+  emergency and critical care, client education, laboratory animal care, and
+  the law and ethics of the support roles. The bottom rungs follow pet care at
+  home, the Pets and Veterinary Medicine merit badges, 4-H Veterinary Science
+  and shelter volunteering; the middle rungs follow HOSA's Veterinary Science
+  event, the FFA Veterinary Science contest and NAVTA-approved veterinary
+  assistant programs; the top rungs follow CVTEA-accredited veterinary
+  technology programs and the VTNE, RCVS-registered veterinary nursing and its
+  post-registration certificate, the NAVTA-recognized specialty academies, the
+  AALAS technician certifications and master's programs in advanced veterinary
+  nursing. This ladder says what a learner can do and points to the programs
+  that teach it; it never teaches a clinical procedure, restraint method,
+  drug, dose or euthanasia.
+  The veterinarian's work stays with Veterinary Medicine: diagnosis,
+  prognosis, prescribing and surgery belong to the veterinarian, and no
+  can-do here claims them. Technicians and nurses carry out the
+  veterinarian's orders within the state practice act, which sets the level
+  of supervision each task needs (the AAVSB's model regulations, for example,
+  ask for the veterinarian's direct supervision of anesthesia induction and
+  say the final diagnosis is the veterinarian's). Credentialed technicians
+  and four-year technologists have the same legal scope in most states; the
+  bachelor's degree adds depth. Colorado's new veterinary professional
+  associate, which state law lets diagnose and operate under supervision, is
+  a separate and contested role and is not placed on this ladder.
+  Neighbouring ladders: Veterinary Medicine (the doctor; its own rungs 50 and
+  70 also name the assistant and the credentialed technician, as stages on the
+  road to veterinary school); Animal Training and Care (training, grooming,
+  boarding and pet businesses); Animal Science and Livestock and Ranching
+  (husbandry and production animals); Biology (research biology); Nursing and
+  Medical Assisting (human patients).
+  Skill ladders: all five rungs of Pet Care count toward rung 20, whose
+  can-dos restate that ladder's week in charge, health watching, safe lifting
+  and welfare rungs. Animal Shelter Volunteering feeds rung 40 but does not
+  count toward it, because it has no shadowing or veterinary roles can-do.
+  Placement: the credentialed veterinary technician or registered veterinary
+  nurse sits at 70, the base license of the field, as on Veterinary Medicine.
+  The trained assistant and the first paid job sit at 50, an accredited
+  program student at 60, the bachelor's technologist and the experienced
+  technician who leads complex care at 80, advanced practice and the RCVS
+  Certificate in Advanced Veterinary Nursing at 90, and 100 is specialist
+  nursing in one discipline at the depth of a Veterinary Technician
+  Specialist or a master's degree in advanced veterinary nursing. The VTS
+  credential itself asks for years of specialty work (for emergency and
+  critical care, six thousand hours in the five years before applying), so a
+  highly capable learner may hold it at about 100 and many earn it just past.
+  Beyond 100 (a note, not a rung): more than one VTS, leading a specialty
+  academy or its examinations, directing a veterinary technology program,
+  hospital or practice management credentials, and doctoral research in
+  veterinary nursing.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [pet-care, animal-shelter-volunteering, animal-training-and-care, biology]
+  feeds: [veterinary-medicine]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Pets merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/pets/
+    note: Care of a pet over months and knowing its needs, as Veterinary Medicine places it. About this rung. Cited only, never copied. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Veterinary Science, Level 1
+    issuer: 4-H (Cooperative Extension)
+    rung: 20
+    url: https://4h.extension.wisc.edu/4h-resources/veterinary-science-project-curriculum/
+    note: First of the three national 4-H Veterinary Science levels, as Veterinary Medicine places it. About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Veterinary Medicine merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scouting.org/merit-badges/veterinary-medicine/
+    note: Career awareness across veterinary roles and a visit to a practice, as Veterinary Medicine places it. About this rung. Cited only, never copied. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Veterinary Science, Level 2
+    issuer: 4-H (Cooperative Extension)
+    rung: 30
+    url: https://4h.extension.wisc.edu/4h-resources/veterinary-science-project-curriculum/
+    note: Body systems in more depth. About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: 4-H Veterinary Science, Level 3
+    issuer: 4-H (Cooperative Extension)
+    rung: 40
+    url: https://4h.extension.wisc.edu/4h-resources/veterinary-science-project-curriculum/
+    note: The top 4-H Veterinary Science level. About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Approved Veterinary Assistant (AVA)
+    issuer: NAVTA (National Association of Veterinary Technicians in America)
+    rung: 50
+    url: https://navta.net/veterinary-assistants/
+    note: Earned through a NAVTA-approved veterinary assistant program; some are run by high schools and technical centers. One route through the rung 50 Safety Gate. About this rung, as on Veterinary Medicine.
+  - credential: Veterinary Assistant, clinical track of the Veterinary Science Certificate Program
+    issuer: Texas A&M AgriLife Extension
+    rung: 50
+    url: https://aevm.tamu.edu/4-h-veterinary-science/high-school-curriculum-plan/
+    note: High school coursework and a supervised clinical apprenticeship. One route through the rung 50 Safety Gate. About this rung.
+  - credential: FFA Veterinary Science Career Development Event
+    issuer: National FFA Organization
+    rung: 50
+    url: https://www.ffa.org/participate/cdes/veterinary-science/
+    note: A team contest in veterinary knowledge and practical skills. About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: HOSA Veterinary Science competitive event
+    issuer: HOSA-Future Health Professionals
+    rung: 50
+    url: https://hosa.org/wp-content/uploads/2026/04/25-26-VS-April-7.docx.pdf
+    note: A written test, then a skills round (instrument and breed identification, preparing an operative site, a fecal flotation, lifting and restraining a dog, wrapping a surgical pack, preparing a cat for a temperature), judged by HOSA. About this rung. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Assistant Laboratory Animal Technician (ALAT)
+    issuer: American Association for Laboratory Animal Science (AALAS)
+    rung: 60
+    url: https://onetonline.org/link/certinfo/2366-A
+    note: The first AALAS technician certification, by exam, with limited experience. About this rung on the laboratory animal path. Proposal until a maintainer confirms.
+  - credential: Credentialed veterinary technician (CVT, LVT, RVT or LVMT, by state) after the VTNE
+    issuer: State veterinary boards (VTNE by AAVSB)
+    rung: 70
+    url: https://www.aavsb.org/students-exams/veterinary-technician-national-exam/review-your-vtne-pathway/
+    note: The base license of the field. Usually graduation from a CVTEA-accredited program (two-year associate or four-year bachelor's) and a passing VTNE (150 questions across ten areas, from animal care and nursing to anesthesia, pharmacy and surgical nursing); some states accept other pathways. About this rung, as on Veterinary Medicine.
+  - credential: Graduation from a CVTEA-accredited veterinary technology program
+    issuer: Colleges (accredited by the AVMA Committee on Veterinary Technician Education and Activities)
+    rung: 70
+    url: https://www.avma.org/education/center-for-veterinary-accreditation/cvtea-accreditation/cvtea-accredited-programs
+    note: The usual route to VTNE eligibility; programs assess an essential skills list set by the CVTEA. About this rung.
+  - credential: Registered Veterinary Nurse (RVN), United Kingdom
+    issuer: Royal College of Veterinary Surgeons (RCVS)
+    rung: 70
+    url: https://rcvs.org.uk/setting-standards/accrediting-primary-qualifications/accrediting-veterinary-nursing-qualifications/rcvs-day-one-competences-skills-and-professional-behaviours-for/part-a-rcvs-day-one-competences-for-veterinary-nurses
+    note: Registration after an RCVS-accredited qualification that assesses the RCVS Day One Competences for veterinary nurses. About this rung. Proposal until a maintainer confirms.
+  - credential: Registered Veterinary Technician or Technologist (RVT), Canada
+    issuer: Provincial veterinary technician associations (programs accredited by the Canadian Veterinary Medical Association)
+    rung: 70
+    url: https://www.canadianveterinarians.net/public-resources/careers-in-veterinary-medicine/registered-veterinary-technician-technologists/
+    note: About this rung. Proposal until a maintainer confirms.
+  - credential: Tiermedizinische Fachangestellte (veterinary medical assistant), Germany
+    issuer: Chambers of veterinarians (Tierärztekammern), under the federal training ordinance
+    rung: 70
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/apprenticeship/n745553
+    note: Germany's three-year dual training for practice staff, the country's standard qualification for this work; it is not a license, and its clinical scope is narrower than a US credentialed technician's. About this rung. Proposal until a maintainer confirms.
+  - credential: Laboratory Animal Technician (LAT)
+    issuer: American Association for Laboratory Animal Science (AALAS)
+    rung: 70
+    url: https://www.onetonline.org/link/certinfo/2369-A
+    note: The middle AALAS technician certification. About this rung on the laboratory animal path. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in veterinary technology or veterinary nursing (veterinary technologist)
+    issuer: Universities with CVTEA-accredited four-year programs (example, Purdue University)
+    rung: 80
+    url: https://vet.purdue.edu/vettech/
+    note: Same legal scope as a credentialed technician in most states, with more depth and leadership preparation. About this rung. Proposal until a maintainer confirms.
+  - credential: Laboratory Animal Technologist (LATG)
+    issuer: American Association for Laboratory Animal Science (AALAS)
+    rung: 80
+    url: https://www.onetonline.org/link/certinfo/2368-B
+    note: The top AALAS technician certification, after more than two years of work. About this rung on the laboratory animal path. Proposal until a maintainer confirms.
+  - credential: Fear Free Certified Professional
+    issuer: Fear Free
+    rung: 80
+    url: https://www.fearfreepets.com/
+    note: Low-stress handling and care training for veterinary teams. About this rung, where the learner plans care for fearful patients. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Certificate in Advanced Veterinary Nursing (CertAVN)
+    issuer: Royal College of Veterinary Surgeons (RCVS), through accredited universities
+    rung: 90
+    url: https://www.rcvs.org.uk/lifelong-learning/postgraduate-qualifications/certificate-in-advanced-veterinary-nursing/
+    note: A post-registration qualification for registered veterinary nurses, usually at graduate or postgraduate level, focused on one area of practice. About this rung. Proposal until a maintainer confirms.
+  - credential: Veterinary Technician Specialist (VTS), in one discipline
+    issuer: Specialty academies recognized by NAVTA (for example the Academy of Veterinary Emergency and Critical Care Technicians and Nurses)
+    rung: 100
+    url: https://www.navta.net/veterinary-technician-specialties/list-of-approved-academies/
+    note: About this rung for the depth of practice. Each academy asks for a current credential, years of work in the discipline, continuing education, a case log, case reports, an advanced skills list, letters and an exam (for emergency and critical care, six thousand hours in the five years before applying, at least fifty logged cases and four case reports), so many earn it just past 100. Proposal until a maintainer confirms.
+  - credential: Master of Veterinary Clinical Care (MVCC)
+    issuer: Lincoln Memorial University, College of Veterinary Medicine
+    rung: 100
+    url: https://lmunet.edu/academics/programs/graduate-professional/master-of-veterinary-clinical-care
+    note: About this rung for knowledge depth. A thirty-credit online master's for credentialed technicians with a bachelor's degree, preparing them for advanced veterinary nursing; the university says it adds no license and graduates keep to state law. Proposal until a maintainer confirms.
+sources:
+  - title: List of approved academies (veterinary technician specialties)
+    publisher: NAVTA
+    url: https://www.navta.net/veterinary-technician-specialties/list-of-approved-academies/
+    used_for: "defining rungs 90 and 100 (eleven fully recognized academies, among them emergency and critical care, dentistry, internal medicine, anesthesia and analgesia, zoological medicine, clinical practice, clinical pathology, nutrition, surgery, behavior and equine nursing, and five provisional ones, among them laboratory animal, ophthalmology, dermatology, diagnostic imaging and physical rehabilitation)"
+  - title: Veterinary technician specialties
+    publisher: NAVTA
+    url: https://navta.net/veterinary-technician-specialties/
+    used_for: rungs 90 and 100
+  - title: Credential requirements, VTS (ECC)
+    publisher: Academy of Veterinary Emergency and Critical Care Technicians and Nurses
+    url: https://avecct.memberclicks.net/credential-requirements
+    used_for: "placing the VTS at about 100 (a current credential, six thousand hours in emergency and critical care within five years, twenty-five hours of continuing education, a year's log of at least fifty cases, four case reports, an advanced skills form, two letters and an exam); the case log and reports at rung 90"
+  - title: Master of Veterinary Clinical Care
+    publisher: Lincoln Memorial University
+    url: https://lmunet.edu/academics/programs/graduate-professional/master-of-veterinary-clinical-care
+    used_for: rung 100 (a thirty-credit master's for credentialed technicians with a bachelor's degree, for an advanced veterinary nursing career, adding no license)
+  - title: Certificate in Advanced Veterinary Nursing (CertAVN)
+    publisher: Royal College of Veterinary Surgeons
+    url: https://www.rcvs.org.uk/lifelong-learning/postgraduate-qualifications/certificate-in-advanced-veterinary-nursing/
+    used_for: rung 90 (post-registration, usually graduate or postgraduate level, can count toward a master's)
+  - title: RCVS Day One Competences for veterinary nurses
+    publisher: Royal College of Veterinary Surgeons
+    url: https://rcvs.org.uk/setting-standards/accrediting-primary-qualifications/accrediting-veterinary-nursing-qualifications/rcvs-day-one-competences-skills-and-professional-behaviours-for/part-a-rcvs-day-one-competences-for-veterinary-nurses
+    used_for: rungs 60 and 70 (the professional and clinical areas a newly registered veterinary nurse is assessed in); summarized by topic, never copied
+  - title: VTNE content outline (approved March 2023)
+    publisher: American Association of Veterinary State Boards (AAVSB)
+    url: https://www.aavsb.org/wp-content/uploads/2025/04/AAVSB-2023-Veterinary-Technician-National-Examination-Content-Outline-2.pdf
+    used_for: rung 70 (ten areas and 150 questions); named by area only
+  - title: Review your VTNE pathway
+    publisher: AAVSB
+    url: https://www.aavsb.org/students-exams/veterinary-technician-national-exam/review-your-vtne-pathway/
+    used_for: the credential at rung 70
+  - title: "Model regulations: scope of practice for veterinary technicians (2026)"
+    publisher: AAVSB
+    url: https://www.aavsb.org/wp-content/uploads/2026/10/2_Scope-of-Practice_Model-Documents-2026-1.pdf
+    used_for: "the scope note, rungs 40 to 100 and the Safety Gates (the veterinarian sets the supervision level for each task; anesthesia induction and maintenance under direct supervision; the final diagnosis is the veterinarian's; no added scope for a VTS; technologists and technicians share one scope); states adopt their own rules"
+  - title: CVTEA accreditation standards, and accredited programs
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/education/center-for-veterinary-accreditation/committee-veterinary-technician-education-activities/cvtea-accreditation-policies-and-procedures-standards
+    used_for: rungs 60 and 70 (accredited associate and bachelor's programs and their essential skills); the accredited program list is at https://www.avma.org/education/center-for-veterinary-accreditation/cvtea-accreditation/cvtea-accredited-programs
+  - title: Veterinary technician and assistant careers
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/resources-tools/career-development/veterinary-technician-and-assistant-careers
+    used_for: rungs 40 to 70 (the roles)
+  - title: Veterinary technicians and veterinary assistants
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/resources/pet-owners/yourvet/veterinary-technicians-and-veterinary-assistants
+    used_for: rungs 30 and 40 (the roles in plain words)
+  - title: Veterinary professional associate curriculum light on hands-on training (AVMA News, 20 Dec 2024)
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/news/veterinary-professional-associate-curriculum-light-hands-training
+    used_for: the scope note (Colorado's veterinary professional associate is a separate, contested role, not placed)
+  - title: Veterinary Technologists and Technicians (29-2056.00) and Veterinary Assistants and Laboratory Animal Caretakers (31-9096.00)
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/summary/29-2056.00
+    used_for: "rungs 50 to 80 and workforce_entry (the assistant page, https://www.onetonline.org/link/summary/31-9096.00, gives job zone 1 to 2)"
+  - title: AALAS technician certifications (ALAT, LAT, LATG), as listed by O*NET OnLine
+    publisher: O*NET OnLine (certifying body AALAS)
+    url: https://www.onetonline.org/link/certinfo/2368-B
+    used_for: "the laboratory animal path at rungs 60 to 80 (ALAT https://onetonline.org/link/certinfo/2366-A, LAT https://www.onetonline.org/link/certinfo/2369-A; AALAS's own certification pages did not open for automated requests)"
+  - title: Veterinary assistants
+    publisher: NAVTA
+    url: https://navta.net/veterinary-assistants/
+    used_for: the Approved Veterinary Assistant at rung 50
+  - title: Veterinary Science, HOSA competitive event guidelines (2025-2026)
+    publisher: HOSA-Future Health Professionals
+    url: https://hosa.org/wp-content/uploads/2026/04/25-26-VS-April-7.docx.pdf
+    used_for: rung 50
+  - title: Veterinary Science Career Development Event
+    publisher: National FFA Organization
+    url: https://www.ffa.org/participate/cdes/veterinary-science/
+    used_for: rung 50
+  - title: Veterinary Science Certificate Program, high school curriculum
+    publisher: Texas A&M AgriLife Extension
+    url: https://aevm.tamu.edu/4-h-veterinary-science/high-school-curriculum-plan/
+    used_for: rungs 40 and 50
+  - title: Veterinary Science project curriculum
+    publisher: University of Wisconsin-Madison Division of Extension, 4-H
+    url: https://4h.extension.wisc.edu/4h-resources/veterinary-science-project-curriculum/
+    used_for: rungs 20 to 40
+  - title: Veterinary Medicine and Pets merit badges
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/veterinary-medicine/
+    used_for: rungs 20 and 30; cited, never copied
+  - title: Registered veterinary technician/technologists
+    publisher: Canadian Veterinary Medical Association
+    url: https://www.canadianveterinarians.net/public-resources/careers-in-veterinary-medicine/registered-veterinary-technician-technologists/
+    used_for: the Canadian credential at rung 70
+  - title: Tiermedizinische/r Fachangestellte/r (training profile)
+    publisher: Federal Institute for Vocational Education and Training (BIBB)
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/apprenticeship/n745553
+    used_for: the German qualification at rung 70
+  - title: Veterinary nursing and technology programs (example of a bachelor's program)
+    publisher: Purdue University
+    url: https://vet.purdue.edu/vettech/
+    used_for: rung 80
+  - title: Waste anesthetic gases
+    publisher: Occupational Safety and Health Administration
+    url: https://www.osha.gov/waste-anesthetic-gases
+    used_for: the rung 70 Safety Gate
+  - title: Fear Free
+    publisher: Fear Free
+    url: https://www.fearfreepets.com/
+    used_for: low-stress handling at rung 80
+  - title: Principles of Veterinary Medical Ethics
+    publisher: American Veterinary Medical Association
+    url: https://www.avma.org/resources-tools/avma-policies/principles-veterinary-medical-ethics-avma
+    used_for: professional ethics at rung 70; cited, never copied
+  - title: The 2020 Five Domains Model, including human-animal interactions in assessments of animal welfare
+    publisher: Animals (Mellor and others, open access)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7602120/
+    used_for: welfare at rungs 20 and 90
+  - title: What jobs are off-limits for youth (child labor rules)
+    publisher: U.S. Department of Labor, Wage and Hour Division
+    url: https://www.dol.gov/agencies/whd/child-labor/what-jobs-are-off-limits
+    used_for: youth labor rules for paid work while a minor (rung 50 gate, reused from Veterinary Medicine; the page refuses automated requests and is cited as Veterinary Medicine cites it)
+license: CC-BY-4.0

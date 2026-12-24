@@ -489,7 +489,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 29-2052.00,Pharmacy Technicians,covered,pharmacy,direct,,,
 29-2053.00,Psychiatric Technicians,covered,nursing;psychology,direct,,,Direct patient support role
 29-2055.00,Surgical Technologists,covered,allied-health-technology;medicine,direct,,,Clinical technical role; needs allied-health technology field
-29-2056.00,Veterinary Technologists and Technicians,planned,veterinary-medicine,partial,veterinary-technology,,Animal care support role
+29-2056.00,Veterinary Technologists and Technicians,covered,veterinary-technology;veterinary-medicine,direct,,,"accredited program student at rung 60; credentialed technician or nurse at 70; bachelor's technologist at 80; VTS-depth specialty practice at 100"
 29-2057.00,Ophthalmic Medical Technicians,covered,optometry-and-vision-care;medicine,direct,,,
 29-2061.00,Licensed Practical and Licensed Vocational Nurses,covered,nursing,direct,,,
 29-2072.00,Medical Records Specialists,covered,health-informatics;health-administration,direct,,,
@@ -521,7 +521,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 31-9093.00,Medical Equipment Preparers,covered,allied-health-technology,direct,,,Sterile processing and equipment prep
 31-9094.00,Medical Transcriptionists,covered,health-administration;health-informatics,direct,,,
 31-9095.00,Pharmacy Aides,covered,pharmacy,direct,,,
-31-9096.00,Veterinary Assistants and Laboratory Animal Caretakers,planned,veterinary-medicine;animal-training-and-care,partial,veterinary-technology,,Animal care support role
+31-9096.00,Veterinary Assistants and Laboratory Animal Caretakers,covered,veterinary-technology;veterinary-medicine;animal-training-and-care,direct,,,"first job at rung 50 as a veterinary assistant, kennel assistant or laboratory animal caretaker; AALAS ALAT at 60, LAT at 70, LATG at 80"
 31-9097.00,Phlebotomists,covered,medical-assisting,direct,,,
 31-9099.00,"Healthcare Support Workers, All Other",covered,allied-health-technology;medicine,direct,,,Residual healthcare role
 31-9099.01,Speech-Language Pathology Assistants,covered,speech-language-pathology,direct,,,
