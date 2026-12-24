@@ -1502,7 +1502,7 @@ write(FORMS.app.page, page({ title: 'Submit an app', desc: 'For app makers: how 
 <li><strong>It protects children's privacy.</strong> It meets the <a href="/developers/mentor-checks/#musts">child safety and privacy duties</a>, keeps no more about a child than the protocols need, and has a plain privacy policy. Its maker is responsible for its duties under children's privacy law, such as COPPA in the United States.</li>
 <li><strong>Parents stay in charge.</strong> No mentor matching and no messaging between mentors and children. Parents and caregivers choose who mentors their child.</li>
 <li><strong>Records can leave.</strong> A family can export its records in the open format and delete them.</li>
-<li><strong>It is honest about status.</strong> It shows each ladder's status (Draft, Under review or Expert reviewed), and never says First Rungs has endorsed it.</li></ul>
+<li><strong>It is honest about status.</strong> It shows each ladder's status (Draft, Under review or Expert reviewed) or links to the ladder's First Rungs page, which does. It never says a ladder is expert reviewed when it isn't, and never says First Rungs has endorsed the app.</li></ul>
 <p><b>Statuses:</b> <em>Under review</em> while leadership checks a submission; <em>Listed</em> once it meets the criteria. An app that stops meeting them is removed.</p>
 <h2 id="submit">${ui('contribute', 24)}${esc(FORMS.app.title)}</h2><p>${esc(FORMS.app.lede)} Your submission becomes a public issue in the <a href="${REPO}">First Rungs repository</a>; your email stays private.</p>
 ${formHtml('app', FORMS.app)}` }));
@@ -1691,7 +1691,7 @@ ${ADOPTERS_LINE ? `<p class="adopt-count">${esc(ADOPTERS_LINE)}. <a href="#count
 <li><strong>Learner records</strong>: one file per child, kept by the family, holding parent checks and Mentor Check records, which moves between apps (Draft v0.1). <a href="${REPO}/blob/main/docs/LEARNER-RECORD.md">Spec</a>.</li></ul>
 <h2 id="quickstart">${ui('next', 24)}Quick start</h2>
 <ol><li><strong>Sync the feed by <code>content_hash</code>.</strong> Fetch <code>index.json</code> at least once a day and fetch a ladder again only when its hash changes. A ladder that leaves the index is withdrawn: hide it, and keep any credit on record.</li>
-<li><strong>Show a ladder with its status.</strong> Every ladder is Draft, Under review or Expert reviewed, and an app that shows a ladder must show its status. A Draft has been checked but not yet reviewed by named experts.</li>
+<li><strong>Show a ladder's status, or link to its page.</strong> Every ladder is Draft, Under review or Expert reviewed. An app that shows a ladder must show its status or link to the ladder's First Rungs page (<code>page_url</code>), which does. A Draft has been checked but not yet reviewed by named experts.</li>
 <li><strong>Keep one learner record per child, on the family's device.</strong> It holds a random ID and a nickname the parent chooses, nothing else about the child. A parent checks can-dos up to the parent ceiling, rung 30, and affirms any Safety Gate first.</li>
 <li><strong>Request Mentor Checks for higher rungs.</strong> Above rung 30, only a Mentor Check counts. Your app signs a request, a mentor the family knows answers it, and the signed record joins the learner record. <a href="/developers/mentor-checks/">How to add Mentor Checks</a>.</li></ol>
 <h3 id="client">The client library</h3>
