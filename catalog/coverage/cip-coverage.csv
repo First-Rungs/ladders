@@ -273,7 +273,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 12.0401,"Cosmetology/Cosmetologist, General.",39-5012;39-5091;39-5092;39-5093;39-5094,cosmetology,direct,cosmetology,,
 12.0402,Barbering/Barber.,39-5011,cosmetology,direct,cosmetology,,
 12.0404,Electrolysis/Electrology and Electrolysis Technician.,39-5012,cosmetology,partial,cosmetology,,Electrolysis hair removal is a licensed specialty beyond cosmetology core.
-12.0406,Make-Up Artist/Specialist.,39-5012;39-5091,makeup-and-costume;cosmetology,direct,cosmetology,,
+12.0406,Make-Up Artist/Specialist.,39-5012;39-5091,makeup-and-costume;cosmetology,direct,makeup-and-costume,,
 12.0407,Hair Styling/Stylist and Hair Design.,39-5011;39-5012,cosmetology;hair-braiding,direct,cosmetology,,
 12.0408,Facial Treatment Specialist/Facialist.,39-5094,esthetics-and-nail-technology;cosmetology,direct,esthetics-and-nail-technology,,
 12.0409,Aesthetician/Esthetician and Skin Care Specialist.,39-5094,esthetics-and-nail-technology;cosmetology,direct,esthetics-and-nail-technology,,
@@ -1406,7 +1406,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 50.0506,Acting.,25-1121;27-2011,theater-acting;acting-basics,direct,theater-acting,,
 50.0507,Directing and Theatrical Production.,25-1121;27-2011;27-2012;27-2099,theater-acting;technical-theater;filmmaking,partial,theater-acting,,directing and production management specialty
 50.0509,Musical Theatre.,25-1121;27-2011;27-2012;27-2031;27-2032;27-2041;27-2042,musical-theater;voice-singing;theater-acting;dance,direct,musical-theater,,
-50.0510,Costume Design.,25-1121;27-1022,makeup-and-costume;fashion-design;tailoring-and-sewing,direct,fashion-design,,
+50.0510,Costume Design.,25-1121;27-1022,makeup-and-costume;fashion-design;tailoring-and-sewing,direct,makeup-and-costume,,
 50.0511,Comedy Writing and Performance.,25-1121;27-2011;27-3043,theater-acting;improv;creative-writing,direct,theater-acting,,
 50.0512,Theatre and Dance.,25-1121;27-2011;27-2012;27-2031;27-2032;27-2099,theater-acting;dance,direct,theater-acting,,
 50.0599,"Dramatic/Theatre Arts and Stagecraft, Other.",25-1121;27-2011;27-2012;27-2099;39-3092,theater-acting;technical-theater;makeup-and-costume,partial,theater-acting,,

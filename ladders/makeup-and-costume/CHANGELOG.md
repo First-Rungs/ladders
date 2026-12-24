@@ -1,0 +1,9 @@
+# Changelog — Makeup and Costume
+
+## 1.0.0 — 24 Dec 2026
+
+- First version, a field ladder of eleven rungs (0 to 100 by tens) and 53 can-dos, drafted with AI by the Ladder Factory (queue C41, coverage gap rank 14). Status draft until Independent Review and review by people in the field, ideally a wardrobe supervisor, a costume designer, a theater or film makeup and hair department head and a prosthetics technician.
+- Two areas share the rungs, costume (research, construction, dressing, wardrobe care, design) and hair, makeup and prosthetics (corrective and character makeup, wigs, effects, prosthetics); from rung 60 the learner works in a chosen area. School crews at 30 and 40, the first paid job as a dresser, wardrobe assistant, costume shop assistant or makeup assistant at 50, England's Level 3 apprenticeships at 60, the qualified technician (Germany's Maskenbildner training, a bachelor's degree, Local 706 membership) at 70, the department head and key artist at 80, designing a production at 90, and designing and leading a large production's costume or hair and makeup at the depth of an MFA thesis production at 100.
+- Cosplay (1.0.3) counts toward rung 20.
+- Safety: five new or adapted Safety Gates held for Jordan (makeup and hair on another person at 40, dressing performers and quick changes at 40, paid makeup and hair on performers at 50, life casting, prosthetics workshops and costume dyeing and breakdown at 60, prosthetics, adhesives, wigs and hot tools on performers at 70), applied at 60, 80, 90 and 100; seven gated entries and three parent notes reuse ratified wording word for word (Sewing Basics, Cosplay, Fashion Design, Tailoring and Sewing and Technical Theater), each with a closing sentence that only names its source or narrows it. Four new parent notes (face paint at 0 and 10, the learner's own stage makeup kit at 30, continuity photos at 70).
+- Uses the existing icon `icons/makeup-and-costume.svg`.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (24 Dec 2026)
+
+- The scope now names Makeup and Costume (`makeup-and-costume`), now drafted, beside Tailoring and Sewing as the ladders for costumes, wigs and makeup. No can-do changed.
+
 ## 1.0.1 (6 Dec 2026)
 
 - Wording only: rungs 0 to 50 are now the Foundations zone (renamed from Explore, ruled 6 Dec 2026). No can-do changed.

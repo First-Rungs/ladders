@@ -531,7 +531,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 2a226be5-6157-49e9-bd4b-e3b46d55c082,rail construction supervisor,covered,construction-management;civil-engineering;project-management,direct,,,
 2a22ff9e-de3b-408d-b312-5034896cc4f4,carpenter,covered,carpentry,direct,,,
 2a2da883-8af5-4b98-832e-00e6681b22c3,chilling operator,covered,food-processing;food-science,direct,,,
-2a6784d7-c457-413d-ba99-e320de11fc98,dresser,planned,tailoring-and-sewing,partial,makeup-and-costume,,
+2a6784d7-c457-413d-ba99-e320de11fc98,dresser,covered,makeup-and-costume;tailoring-and-sewing,direct,,,paid dresser at rung 50; dressing and quick changes from rung 40 (Safety Gate)
 2a7d4b37-e831-4e20-827c-0682fe7e370e,pipeline pump operator,covered,process-plant-operations,direct,,,
 2a8d6b4c-661d-4620-8f68-2c99e78f512e,casting mould maker,covered,metal-production,direct,,,
 2a914d26-42aa-46b5-acf3-097d51ba4617,construction engineer,covered,civil-engineering,direct,,,
@@ -616,7 +616,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 3046f16d-1f7d-408f-b9a5-155410fbd2ea,pneumatic engineering technician,covered,mechatronics;mechanical-engineering,partial,,,
 30641348-f9f2-4fe5-ab8c-fe6ff9931a54,medical device engineering technician,planned,electronics,partial,biomedical-engineering,,
 306e9867-cf55-446f-88c6-8adad5369f8c,earth science lecturer,covered,earth-science-and-geology,direct,,,
-30739eb6-218b-4e8a-9209-e2f36b9446cd,costume attendant,planned,tailoring-and-sewing,partial,makeup-and-costume,,
+30739eb6-218b-4e8a-9209-e2f36b9446cd,costume attendant,covered,makeup-and-costume;tailoring-and-sewing,direct,,,wardrobe assistant at rung 50; costume technician at 60 to 70
 30870ea4-5e8e-4b92-a9d5-65e3b97a9b30,raw materials warehouse specialist,covered,supply-chain-and-logistics,direct,,,
 30aef4c6-49ca-4464-bf82-78ed88b3eb9b,civil drafter,covered,cad-and-drafting;civil-engineering,direct,,,
 30b25ee4-da97-4167-8592-460217f6bdcc,animation director,covered,animation;filmmaking,direct,,,
@@ -813,7 +813,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 40517ed4-2769-4283-a15b-4b0d939bd2d3,production supervisor,covered,manufacturing-technology;leadership,direct,,,
 40b77b1b-6f9c-4d25-8b08-8b3cb0aaf7e7,explosives engineer,covered,mining-engineering;chemistry,partial,,,blast design; explosives handling stays with certified blasters
 40d76b2c-b917-4bf1-95b3-191f11472e67,footwear 3D developer,covered,leather-and-footwear;cad-and-drafting,partial,,,
-40da2fc6-8cb4-4cd3-8fe3-899715905070,body artist,planned,drawing-and-painting,partial,makeup-and-costume,,
+40da2fc6-8cb4-4cd3-8fe3-899715905070,body artist,covered,makeup-and-costume;drawing-and-painting,partial,,,temporary body makeup and effects for performance only (rungs 40 to 70); tattooing and piercing are not taught
 41519a6e-d4f1-4991-b821-24c54647949d,battery maintenance technician,covered,energy-systems;electrical-engineering;electronics,partial,,,
 41535a7d-f2ed-4937-9b7e-3b14c8c755b3,bleacher operator,covered,paper-and-packaging,direct,,,
 4163b31e-440b-4991-b5c3-48d0515250ef,network marketer,covered,sales,direct,,,
@@ -901,7 +901,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 4910419f-b4af-4f59-b544-9dbebc8a74f0,electrician,covered,electrical-trade,direct,,,
 491cf76d-eb0d-4f15-90f0-3f5c9b11472a,gambling quality assurance engineer,covered,software-development,direct,,,
 49607371-2712-4b0a-8d7c-1b4bc22d9581,wood and construction materials distribution manager,covered,supply-chain-and-logistics,direct,,,
-49713da4-4e97-4f82-bd1c-16ce7f9179b7,make-up artist,planned,,none,makeup-and-costume,,
+49713da4-4e97-4f82-bd1c-16ce7f9179b7,make-up artist,covered,makeup-and-costume,direct,,,makeup assistant at rung 50; qualified makeup technician at 70; key artist at 80
 4975c4cc-a89f-4ea8-82aa-501258dfb2f9,property insurance underwriter,covered,insurance-and-risk;finance-and-investing,direct,,,
 497a65bf-04e5-48ed-939e-2a68419f8144,oenologist,covered,fermentation-and-brewing;food-science,direct,,,
 499f80e3-860c-48ef-8286-be929a93e254,sommelier,covered,food-and-beverage-service,direct,,,
@@ -1172,7 +1172,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 5d758e75-a116-485a-b800-5db08ffd3ba1,drug and alcohol addiction counsellor,covered,counseling-and-social-work;psychology,direct,,,
 5d9e63a2-8013-434e-9f92-3b3d54a0c320,baking operator,covered,baking-and-pastry,direct,,,
 5dbb9cf0-b226-402c-a295-2f42ef05ff8b,domestic electrician,covered,electrical-trade,direct,,,
-5dd01019-3999-4d90-bc8a-7a04b0b208b0,make-up and hair designer,planned,,none,makeup-and-costume,,
+5dd01019-3999-4d90-bc8a-7a04b0b208b0,make-up and hair designer,covered,makeup-and-costume,direct,,,designs hair and makeup for productions at rungs 90 and 100
 5df63943-f1bc-4438-90f1-92768a7a23c8,industrial electrician,covered,electrical-trade,direct,,,
 5e175ee2-6b07-4f1d-8f5e-962c36ab7bb6,court bailiff,covered,law-enforcement,direct,,,
 5e29c263-a3ca-4220-b67e-ee65205db294,toymaker,covered,heritage-crafts,direct,,,
@@ -2315,7 +2315,7 @@ bced9b86-d4e7-42f8-bb47-acb2001b9bd0,manicurist,covered,esthetics-and-nail-techn
 bcf8f332-c7e1-4a08-8651-28d668290eaf,metallurgist,covered,materials-engineering,direct,,,
 bcffa133-c499-4db4-8e4f-b2d95da3b0fc,farrier,covered,blacksmithing-and-metalsmithing,direct,,,the farriery path from rung 60
 bd1cd902-1fb1-40b1-abce-bb9ef60805b4,coastguard watch officer,covered,law-enforcement;seamanship-and-boating,direct,,,
-bd206ee9-61d6-45de-a369-0c71b8429efa,wig and hairpiece maker,planned,heritage-crafts,partial,makeup-and-costume,,
+bd206ee9-61d6-45de-a369-0c71b8429efa,wig and hairpiece maker,covered,makeup-and-costume;heritage-crafts,direct,,,"wig preps at rung 50; wig knotting and hairpieces at 60 to 70 (Maskenbildner and the hair, wigs, make-up and prosthetics apprenticeship)"
 bd22a34c-1dc2-48df-a254-66e5d03dec12,matrose,covered,seamanship-and-boating,direct,,,
 bd272aee-adc9-4a06-a15c-a73b4b4a46a7,ICT application developer,covered,software-development,direct,,,
 bd2c868c-371b-4958-83b4-012c52bc7faf,stand-up comedian,covered,stunt-and-circus-performance;theater-acting;creative-writing,direct,,,Comedy craft; acting/speaking cover performance
@@ -2361,7 +2361,7 @@ c02ee787-c30b-4f0d-9d7f-6eb36fc44a5d,research manager,covered,management,direct,
 c0386702-0699-4550-920b-1f7027c9a3d9,fish preparation operator,covered,butchery,direct,,,
 c0463fbe-7914-48ac-84ec-abaee1a7f292,securities broker,covered,finance-and-investing,direct,,,
 c0489e22-6a1b-4e52-974a-eb71bbb42134,public relations officer,covered,marketing;writing;public-speaking,direct,,,
-c05090e2-d599-46c8-a47b-3d52a893ca55,mask maker,planned,technical-theater;heritage-crafts,partial,makeup-and-costume,,
+c05090e2-d599-46c8-a47b-3d52a893ca55,mask maker,covered,makeup-and-costume;technical-theater;heritage-crafts,partial,,,"sculpting, molding and casting prosthetics and masks at rungs 60 and 70; carved and craft masks stay with the craft ladders"
 c0749528-ee2a-41bd-a1f6-c13825b5e569,roadside vehicle technician,covered,automotive-technology,direct,,,
 c0768628-46ad-4077-aee0-66ab6d7711df,flower and garden specialised seller,covered,sales,direct,,,
 c07ab008-79c1-4516-8dcc-8289f797dc34,mining electrician,covered,electrical-trade,direct,,,
@@ -2554,7 +2554,7 @@ d18deca3-3063-4970-9ddc-e3c70404a28c,dental hygienist,covered,dentistry,direct,,
 d1974e0c-8f92-473b-a32d-f0616c08b1ff,precision mechanic,covered,machining;mechanical-engineering,direct,,,
 d19932b3-169a-4cdf-a9cd-bdf8857b0184,technical sales representative in the textile machinery industry,covered,sales,direct,,,
 d1a554d0-7ad6-4d42-897e-ed31d022fb0b,clothing fashion designer,covered,fashion-design;tailoring-and-sewing,direct,,,
-d1b1dfdf-7d60-430a-b569-7dd71b2ebeaa,costume designer,planned,tailoring-and-sewing,partial,makeup-and-costume,,
+d1b1dfdf-7d60-430a-b569-7dd71b2ebeaa,costume designer,covered,makeup-and-costume;tailoring-and-sewing,direct,,,designs a production at rung 90; MFA-depth design at 100
 d1b8c046-3867-423a-84fd-41f7be3a6d29,assistant clinical psychologist,covered,psychology;counseling-and-social-work,partial,,,
 d1fc31d2-38e1-4000-85b7-3f82d2fbed9e,club host/club hostess,covered,food-and-beverage-service,direct,,,
 d2078576-9c43-40f7-bf52-356f53d650fd,hide grader,covered,leather-and-footwear,direct,,,
