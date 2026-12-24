@@ -91,8 +91,8 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 01.8203,Veterinary Reception/Receptionist.,43-1011;43-4171,office-administration;retail-and-customer-service;veterinary-medicine,partial,office-administration,,Veterinary reception
 01.8204,Veterinary Administrative/Executive Assistant and Veterinary Secretary.,43-1011;43-6013,office-administration;veterinary-medicine;keyboarding,partial,office-administration,,Veterinary administrative support
 01.8299,"Veterinary Administrative Services, Other.",,office-administration;veterinary-medicine;management,partial,office-administration,,Veterinary front-office administration
-01.8301,Veterinary/Animal Health Technology/Technician and Veterinary Assistant.,25-1071;29-2056;31-9096,veterinary-technology;veterinary-medicine;animal-training-and-care;medical-assisting;nursing,direct,veterinary-medicine,,
-01.8399,"Veterinary/Animal Health Technologies/Technicians, Other.",29-2056;31-9096,veterinary-technology;veterinary-medicine;animal-training-and-care;medical-assisting;nursing,direct,veterinary-medicine,,
+01.8301,Veterinary/Animal Health Technology/Technician and Veterinary Assistant.,25-1071;29-2056;31-9096,veterinary-technology;veterinary-medicine;animal-training-and-care;medical-assisting;nursing,direct,veterinary-technology,,
+01.8399,"Veterinary/Animal Health Technologies/Technicians, Other.",29-2056;31-9096,veterinary-technology;veterinary-medicine;animal-training-and-care;medical-assisting;nursing,direct,veterinary-technology,,
 01.9999,"Agricultural/Animal/Plant/Veterinary Science and Related Fields, Other.",,animal-science;crop-farming;botany-and-plant-science;veterinary-medicine,direct,animal-science,,Other/catch-all code; mapped to family ladders
 03.0101,"Natural Resources/Conservation, General.",19-1031;19-1032;19-4071;25-1043,conservation-and-natural-resources;environmental-science;forestry,direct,conservation-and-natural-resources,,
 03.0103,Environmental Studies.,13-1041;19-2041;25-1053,environmental-science;conservation-and-natural-resources;sustainability-practices,direct,environmental-science,,
@@ -1509,7 +1509,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 51.0803,Occupational Therapist Assistant.,25-1071;31-2011,physical-therapy-and-rehabilitation,partial,physical-therapy-and-rehabilitation,,OT assistant; covered by combined PT/OT ladder
 51.0805,Pharmacy Technician/Assistant.,25-1071;29-2052,pharmacy,direct,pharmacy,,Technician level
 51.0806,Physical Therapy Assistant.,31-2021,physical-therapy-and-rehabilitation,direct,physical-therapy-and-rehabilitation,,
-51.0808,Veterinary/Animal Health Technology/Technician and Veterinary Assistant.,,veterinary-technology;veterinary-medicine;animal-training-and-care,direct,veterinary-medicine,,
+51.0808,Veterinary/Animal Health Technology/Technician and Veterinary Assistant.,,veterinary-technology;veterinary-medicine;animal-training-and-care,direct,veterinary-technology,,
 51.0809,Anesthesiologist Assistant.,31-9092,medicine;physician-assistant,partial,medicine,,
 51.0810,Emergency Care Attendant (EMT Ambulance).,53-3011,emergency-medical-services,direct,emergency-medical-services,,
 51.0811,Pathology/Pathologist Assistant.,29-2055,medical-laboratory-science;medicine,partial,medical-laboratory-science,,Pathology assistant

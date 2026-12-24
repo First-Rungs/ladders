@@ -139,13 +139,13 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 0ab5c12c-c1c1-4772-8345-aa287d0e391d,ICT test analyst,covered,software-development,direct,,,
 0ab64770-9fd7-4baf-8abf-b1ac0e1538ba,hydraulic forging press worker,covered,metal-production,direct,,,
 0ab77768-9031-4ccc-9ab8-1f73cbb36bc7,tissue paper perforating and rewinding operator,covered,paper-and-packaging,direct,,,
-0abed785-00f8-4692-9f5f-f2b56efdb829,animal massage therapist,planned,animal-training-and-care,partial,veterinary-technology,,
+0abed785-00f8-4692-9f5f-f2b56efdb829,animal massage therapist,covered,veterinary-technology;animal-training-and-care,partial,,,"the nearest path is physical rehabilitation as a technician specialty at rungs 90 to 100; manual therapy on animals is not a rung, and state practice acts limit who may give it"
 0ac8fe65-32e6-4c25-8345-2b87bc7b2698,aircraft engine specialist,covered,aviation-maintenance;aerospace-engineering,direct,,,
 0af6fc82-8e5e-46c6-a4ca-a672ecf7704c,boxing instructor,covered,martial-arts,direct,,,
 0b14d5d7-1bbe-4403-b9e6-7b0f37fc44fc,animal care attendant,covered,animal-training-and-care,direct,,,
 0b15375e-dfdd-4047-9efb-096e0aaee7d2,shop assistant,covered,sales,direct,,,
 0b1d8dcb-d941-4d79-99bf-fc10c1806c43,fleet commander,covered,military-service;leadership,direct,,,
-0b2d3242-22a3-4de5-bd29-efd39cdf2c31,animal therapist,planned,animal-training-and-care,partial,veterinary-technology,,
+0b2d3242-22a3-4de5-bd29-efd39cdf2c31,animal therapist,covered,veterinary-technology;animal-training-and-care,partial,,,"the nearest path is physical rehabilitation as a technician specialty at rungs 90 to 100; manual therapy on animals is not a rung, and state practice acts limit who may give it"
 0b5dfc02-b825-4445-811d-d39ed442657e,paramedic in emergency responses,covered,emergency-medical-services,direct,,,
 0b5e4142-90ad-48a6-8407-ed47b2664954,door installer,covered,carpentry,direct,,,
 0b6e1a0d-63fe-42d4-8dff-2ff187a9fea9,fluid power technician,covered,industrial-maintenance;mechanical-engineering,direct,,,
@@ -473,7 +473,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 24d378d8-1e16-4667-bdb4-1f4a0f2c6379,diesel engine mechanic,covered,diesel-and-heavy-equipment-mechanics;automotive-technology,direct,,,
 24d39e12-e104-49d3-8224-8b7a5f9b99d1,library manager,covered,library-science,direct,,,
 24e9f120-eae8-411a-8daf-c48e8ae2f5f6,leather goods manual operator,covered,leatherwork,direct,,,
-24f1eb3a-e99c-4c38-9bda-ba2ba6bf9fa4,veterinary nurse,planned,veterinary-medicine,partial,veterinary-technology,,
+24f1eb3a-e99c-4c38-9bda-ba2ba6bf9fa4,veterinary nurse,covered,veterinary-technology;veterinary-medicine,direct,,,"registered veterinary nurse at rung 70; RCVS CertAVN at 90"
 250d6493-68ab-4d69-ba67-c10293a20f49,photonics engineering technician,covered,photonics-and-optics;physics,direct,,,
 2515bd46-ccd4-4561-97d1-b9544608a76e,electrical drafter,covered,cad-and-drafting;electrical-engineering,direct,,,
 25206eaa-04da-4fd6-bac7-173d7eb142dc,casting machine operator,covered,metal-production,direct,,,
@@ -642,7 +642,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 326027fc-5408-47cd-9b32-fbe770dbbe80,construction quality manager,covered,construction-management;civil-engineering;project-management,direct,,,
 3288a2fe-4934-47c8-ad0b-11b16c9cd461,utilities inspector,covered,energy-systems;civil-engineering;electrical-engineering,partial,,,
 32ac76f6-20a0-469e-8cac-e68634087dd3,picture archiving and communication systems administrator,covered,medical-imaging;it-and-networking,direct,,,
-32ef07df-1b0a-439a-916e-8289eb9f4895,equine dental technician,planned,equestrian;veterinary-medicine,partial,veterinary-technology,,
+32ef07df-1b0a-439a-916e-8289eb9f4895,equine dental technician,covered,veterinary-technology;equestrian;veterinary-medicine,partial,,,"dental nursing at rung 70 and the dental technician specialty at 90 to 100; equine tooth floating only where the state allows and the veterinarian directs"
 32fafe2c-0099-4852-889e-46614ce9a9ae,credit manager,covered,finance-and-investing;accounting,direct,,,
 32fcdc6f-1c8a-44e9-99b8-5519e4db4414,printing textile technician,covered,printing-and-bookbinding;fiber-arts,direct,,,
 3327a087-cd36-4b02-ac1b-6455f59f9312,prison officer,covered,law-enforcement,direct,,,
@@ -1149,7 +1149,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 5b9a678a-7c35-4c50-a804-754b82652ee6,tour organiser,covered,tourism-recreation-and-sport-management,direct,,,
 5baffa9d-1607-4665-be94-662bad26b9ff,distillery supervisor,covered,fermentation-and-brewing,direct,,,
 5bca96fd-4203-400b-be58-9e9b50bc98da,member of parliament,covered,public-administration;civics-and-government;debate-and-rhetoric;leadership,partial,,,
-5beafebe-9211-4b3a-adf1-6161097a3975,animal physiotherapist,planned,veterinary-medicine,partial,veterinary-technology,,
+5beafebe-9211-4b3a-adf1-6161097a3975,animal physiotherapist,covered,veterinary-technology;veterinary-medicine,partial,,,"physical rehabilitation as a technician specialty at rungs 90 to 100 (NAVTA-recognized rehabilitation academy); independent animal physiotherapy is not a rung"
 5bf823c5-d3fd-46f6-9577-9331de10759f,rubber cutting machine tender,covered,plastics-and-rubber-processing,direct,,,
 5c082067-ea18-4ccb-8c43-e70b18ad8120,computer numerical control machine operator,covered,machining;3d-fabrication,direct,,,
 5c14982e-375d-47c5-9ea1-e9bcf3884643,mine supervisor,covered,mining-and-extraction;mining-engineering;occupational-safety;leadership,partial,,,
@@ -1902,7 +1902,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 998a0bf4-b1be-42ab-aee5-0096c9be3319,quality engineering technician,covered,mechanical-engineering;industrial-engineering,partial,,,
 99b096eb-a628-4e69-a79b-0563f2ed1b93,script supervisor,covered,filmmaking,direct,,,
 99d97310-29ea-443e-96a1-892c8d86ce54,"import export specialist in furniture, carpets and lighting equipment",covered,supply-chain-and-logistics,direct,,,
-99ebf2c2-1811-4c77-b2e6-7008cba29ea0,veterinary technician,planned,veterinary-medicine,partial,veterinary-technology,,
+99ebf2c2-1811-4c77-b2e6-7008cba29ea0,veterinary technician,covered,veterinary-technology;veterinary-medicine,direct,,,credentialed technician at rung 70
 9a20c93e-a345-4a46-a406-9ffbf11daeef,waste management officer,covered,waste-and-hazardous-materials;environmental-science,direct,,,
 9a2147aa-a72f-4f83-8653-c3f50d4e1e73,sign language interpreter,covered,translation-and-interpreting;american-sign-language,direct,,,
 9a26d76b-b9e3-46ae-ab4b-057a1262138b,special educational needs coordinator,covered,education-administration;teaching,direct,,,
@@ -2332,7 +2332,7 @@ bdfb48e0-79dc-4b63-8470-db2e03b37326,shop supervisor,covered,retail-and-customer
 bdfd018a-aae1-407e-a88c-471e50b0695d,wood production supervisor,covered,manufacturing-technology;leadership;carpentry,direct,,,
 be0e6189-46a5-4b90-8622-2d1988efba1a,industrial machinery assembler,covered,manufacturing-technology;mechanical-engineering,direct,,,
 be235deb-6181-43ca-8127-7010a689643a,specialist chiropractor,covered,complementary-and-integrative-health,direct,,,
-be2896db-9ab7-4719-a558-96b18c93027d,animal chiropractor,planned,veterinary-medicine,partial,veterinary-technology,,
+be2896db-9ab7-4719-a558-96b18c93027d,animal chiropractor,covered,veterinary-technology;veterinary-medicine,partial,,,"the nearest path is physical rehabilitation as a technician specialty at rungs 90 to 100; manual therapy on animals is not a rung, and state practice acts limit who may give it"
 be375e11-9a70-47cb-8091-711c94ed0c13,tanning consultant,covered,esthetics-and-nail-technology;cosmetology,partial,,,client consultation and product knowledge only; ultraviolet tanning is not taught
 be3c021d-bd93-45a0-ad32-e8fa8e0d17ef,modern languages lecturer,covered,spanish;french;japanese,direct,,,
 be54b8da-bc71-40f0-b150-45c5e0769375,venue director,planned,,none,event-planning,,
@@ -2785,7 +2785,7 @@ e7970c7a-7769-4002-87d3-0a8ea94fdd6f,landscape gardener,covered,horticulture-and
 e7ef8a86-6acd-458d-bf48-634b8fd28950,foam rubber mixer,covered,plastics-and-rubber-processing;chemistry,direct,,,
 e7f6e98a-cef5-41be-b65c-70cf1feed11d,flower and garden shop manager,covered,retail-and-customer-service;sales,direct,,,
 e80cee57-3672-4aaf-8ca7-53b90771c364,V-belt coverer,covered,plastics-and-rubber-processing,direct,,,
-e81269d8-f301-4c82-9235-ba33ec9b0434,animal osteopath,planned,veterinary-medicine,partial,veterinary-technology,,
+e81269d8-f301-4c82-9235-ba33ec9b0434,animal osteopath,covered,veterinary-technology;veterinary-medicine,partial,,,"the nearest path is physical rehabilitation as a technician specialty at rungs 90 to 100; manual therapy on animals is not a rung, and state practice acts limit who may give it"
 e83bf81f-c1d0-48e1-8533-7d65be8007c5,"sugar, chocolate and sugar confectionery distribution manager",covered,supply-chain-and-logistics,direct,,,
 e8461d2e-3d75-477c-93a2-ea8d342bb55b,environmental technician,covered,environmental-science,direct,,,
 e859428d-6dbd-406b-bb2e-d5a0ae21df29,event electrician,covered,electrical-trade,direct,,,
@@ -2914,7 +2914,7 @@ f4de7e28-ca67-46cd-b760-30e02b3aa83b,medical laboratory manager,covered,medical-
 f4e0016b-29fa-48ac-b98d-364c658f8aed,liquor blender,covered,fermentation-and-brewing;food-processing,partial,,,"spirits are outside this ladder; blending, filtering and filling here"
 f4e3dd1c-f86b-4a69-8887-547255eadc79,tourist information centre manager,covered,tourism-recreation-and-sport-management;outdoor-leadership-and-guiding,direct,,,
 f4eaff3d-f8d0-4a6a-aa90-76827c0fbada,household appliances repair technician,covered,appliance-and-equipment-repair;electronics,direct,,,appliance repair; electrical and mechanical
-f4f671d5-208f-4423-a250-c049de8d9adc,animal hydrotherapist,planned,veterinary-medicine,partial,veterinary-technology,,
+f4f671d5-208f-4423-a250-c049de8d9adc,animal hydrotherapist,covered,veterinary-technology;veterinary-medicine,partial,,,"rehabilitation nursing, hydrotherapy included, as a technician specialty at rungs 90 to 100"
 f5166c6b-3467-4fc4-9343-d12e870d9def,contact centre manager,covered,retail-and-customer-service;sales,direct,,,
 f5332f2d-3119-4194-8b5c-d0a5d97f55ef,advertising sales agent,covered,sales,direct,,,
 f53dbdb1-2f64-42f8-a6a4-0552c40e4f57,flour purifier operator,covered,food-processing;food-science,direct,,,

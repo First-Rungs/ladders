@@ -3,11 +3,11 @@ name: Pet Care
 kind: authored
 size: skill
 status: draft
-version: 1.0.1
+version: 1.0.2
 icon: pet-care
 summary: Looking after a small companion animal at home, from being gentle and safe around pets and helping with daily jobs, through choosing a pet and setting up its home, to running its care for weeks, keeping a month's record and making its life better.
 why_it_matters: A pet depends on its people every day. Caring for one teaches a young person routine, observation, hygiene and kindness to a creature that cannot speak for itself, and it is the first step toward animal care, training and veterinary work.
-scope: 'Everyday home care of small companion animals (cats, rabbits, guinea pigs and other small mammals, pet birds, fish, and reptiles and amphibians) and of a family dog at the basic level: needs, feeding, water, housing, cleaning, handling, hygiene and the germs pets share with people, choosing a pet, health watching, enrichment and records. Training a dog, walking dogs and caring for animals that are not the family''s own belong to Dog Care and Training and to the Animal Training and Care field ladder (rung 25 and above, with its rung 35 Safety Gate). Diagnosis, medicine and any medical procedure belong to Veterinary Medicine and the animal''s veterinarian: the learner never gives a pet medicine. Farm animals and backyard poultry belong to Livestock and Ranching and Raising Poultry; horses to Equestrian; wild animals to the ecology and wildlife ladders. Rescuing or keeping wild animals is out of scope.'
+scope: 'Everyday home care of small companion animals (cats, rabbits, guinea pigs and other small mammals, pet birds, fish, and reptiles and amphibians) and of a family dog at the basic level: needs, feeding, water, housing, cleaning, handling, hygiene and the germs pets share with people, choosing a pet, health watching, enrichment and records. Training a dog, walking dogs and caring for animals that are not the family''s own belong to Dog Care and Training and to the Animal Training and Care field ladder (rung 25 and above, with its rung 35 Safety Gate). Diagnosis, medicine and any medical procedure belong to Veterinary Medicine and the animal''s veterinarian: the learner never gives a pet medicine. All five rungs together count toward rung 20 of Animal Training and Care, Veterinary Medicine and Veterinary Nursing and Technology; the last one''s rung 20 can-dos restate this ladder''s week in charge, health watching, safe lifting and welfare rungs, and nursing care in a clinic begins on Veterinary Nursing and Technology at rung 50. Farm animals and backyard poultry belong to Livestock and Ranching and Raising Poultry; horses to Equestrian; wild animals to the ecology and wildlife ladders. Rescuing or keeping wild animals is out of scope.'
 rungs:
 - slug: gentle-and-safe
   name: Gentle and Safe Around Pets
@@ -24,6 +24,8 @@ counts_toward:
   rung: 20
 - ladder: veterinary-medicine
   rung: 20
+- ladder: veterinary-technology
+  rung: 20
 maintainers: []
 contributors_and_reviewers:
 - name: First Rungs
@@ -33,6 +35,7 @@ related_ladders:
   feeds:
   - animal-training-and-care
   - veterinary-medicine
+  - veterinary-technology
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:
