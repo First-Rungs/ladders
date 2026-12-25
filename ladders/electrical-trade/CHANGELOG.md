@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (25 Dec 2026)
+- Scope: names Wind Turbine Technology among the field ladders this one touches only as a building electrician needs it. No can-do changed.
+
 ## 1.0.1 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 

@@ -1,5 +1,9 @@
 # Changelog — Energy Systems
 
+## 1.0.2 (25 Dec 2026)
+
+- The scope no longer calls Wind Turbine Technology "catalogued": that ladder is now drafted. No can-do changed.
+
 ## 1.0.1 (21 Dec 2026)
 
 - The scope no longer calls Solar Installation "catalogued": that ladder is now drafted. No can-do changed.
