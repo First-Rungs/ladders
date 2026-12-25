@@ -483,7 +483,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 258e46f9-0075-4a2e-adae-1ff0477e0f30,data scientist,covered,data-science,direct,,,
 259d9967-2189-4b98-be32-9d3169b02e1b,motorcycle instructor,covered,ground-transportation-operations;teaching,direct,,,
 25eca7d1-e8ea-4f9d-b922-c532d971e17c,anaerobic digestion plant operator,covered,process-plant-operations;environmental-science,direct,,,
-25f45b01-550c-4d17-b69e-7c5ba57c4218,fiberglass laminator,planned,,none,composites-fabrication,,
+25f45b01-550c-4d17-b69e-7c5ba57c4218,fiberglass laminator,covered,composites-fabrication,direct,,,
 26087cc4-6226-41b0-9f97-9564ebe90dce,cloak room attendant,covered,hospitality-management,direct,,,
 260b01cc-7dd6-4584-8863-cae5426819c6,ship planner,covered,maritime-operations,direct,,,
 26105840-8abb-4f91-a888-1211cb798b0b,park guide,covered,outdoor-leadership-and-guiding;ecology-and-wildlife-biology;conservation-and-natural-resources,direct,,,needs teaching and interpretation
@@ -1482,7 +1482,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 771955d9-e988-47f3-b60f-207adb2cd571,recreational facilities manager,covered,management;leadership,direct,,,
 771a47c9-9cf4-4368-9752-2a1ea5a783d7,private detective,covered,law-enforcement,direct,,,
 7720f392-6ea0-4455-a805-7b7eef38a709,passenger fare controller,covered,ground-transportation-operations,direct,,,
-772e57c5-fb25-4b0c-8cc8-f8944a9edfbc,fibreglass machine operator,planned,,none,composites-fabrication,,
+772e57c5-fb25-4b0c-8cc8-f8944a9edfbc,fibreglass machine operator,covered,composites-fabrication,partial,,,machine processes known at 40 and set up and checked as a technician; day-to-day machine tending not mapped
 773753ad-c4f7-4052-b3b4-440435199d6b,cosmetics and perfume specialised seller,covered,sales,direct,,,
 773cf1de-50a4-42e7-bab1-e68dcbae3f54,forest worker,covered,forestry,direct,,,
 773e5ea3-235b-4e72-afc5-290dd841eed8,interior planner,covered,interior-design,direct,,,
@@ -1696,7 +1696,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 88760821-9df4-47a6-a1c2-ac08b9759396,miniature set designer,covered,technical-theater;3d-fabrication,direct,,,
 88990bdf-4f6b-4411-82c9-9eecad1db8fb,music instructor,covered,music-performance,direct,,,
 88a34087-311e-497e-ad81-a6843b9b461e,vessel engine assembler,covered,manufacturing-technology;mechanical-engineering,direct,,,
-88b21b2f-350c-4f41-9680-a53f8ea708ed,filament winding operator,planned,,none,composites-fabrication,,
+88b21b2f-350c-4f41-9680-a53f8ea708ed,filament winding operator,covered,composites-fabrication,partial,,,filament winding known at 40 and set up and checked as a technician; day-to-day machine tending not mapped
 88c55070-444a-45db-abe3-7b95c40bc9ec,leisure attendant,covered,gaming-and-recreation-operations;fitness-and-strength;aquatics,direct,,,
 88c56310-14bc-4956-8450-ce0e178ae847,clay products dry kiln operator,covered,glass-and-ceramics-production,direct,,,
 8908d5aa-ac58-465e-9b75-7e02ed4af3a9,water traffic coordinator,covered,maritime-operations,direct,,,
@@ -2375,7 +2375,7 @@ c143d51a-5267-41a8-a73b-9022cf74c495,import export specialist in office machiner
 c18fddf5-cfc4-4f9c-94d6-86608faaa1dd,social services manager,covered,nonprofit-and-community-service;leadership;counseling-and-social-work,direct,,,
 c1a86d6d-7785-43e1-994b-958eba58fff7,pharmacy assistant,covered,pharmacy,direct,,,
 c1ee52e0-f30a-4f8d-a7f5-b07f5f06f88f,dairy products and edible oils distribution manager,covered,supply-chain-and-logistics,direct,,,
-c22724a3-079c-4897-bd92-d99e068b6ffc,pultrusion machine operator,planned,,none,composites-fabrication,,
+c22724a3-079c-4897-bd92-d99e068b6ffc,pultrusion machine operator,covered,composites-fabrication,partial,,,pultrusion known at 40 and set up and checked as a technician; day-to-day machine tending not mapped
 c227dcff-dd84-487e-a171-da3d919129bb,student financial support coordinator,covered,office-administration;accounting,direct,,,
 c25b3700-6095-42b7-99fc-b87dc326c044,agricultural scientist,covered,crop-farming;animal-science,direct,,,
 c262bb96-03bb-4c97-a45b-0cf36db5b048,assistant lecturer,covered,education-administration;teaching,direct,,,

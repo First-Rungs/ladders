@@ -26,6 +26,8 @@ prerequisites:
 next:
 - ladder: rc-aviation
   rung: 40
+- ladder: composites-fabrication
+  rung: 30
 safety:
 - can_do: composite-layup-5-hands-1
   why: 'Grinding and sanding out damage makes the most dust of any task here, often from parts whose resin is unknown. Dust capture or wet methods, a particulate respirator, eye protection and gloves, with a qualified adult until signed off. Repairs to certified, full-size aircraft are not part of this ladder; they need an FAA mechanic certificate and approved data.'
@@ -83,3 +85,5 @@ Safety Gate. Dust control and a particulate respirator for all grinding and sand
 ## Credentials
 
 None is earned at this rung. Beyond it, the American Composites Manufacturers Association's Certified Composites Technician (CCT) and the composite structures training at FAA Part 147 aviation maintenance technician schools lead into the composites industry and aircraft maintenance.
+
+Finishing this ladder counts toward Composites Fabrication rung 30 (Bags and molds a first part). Met: `composites-fabrication-30-head-1` (rung 3 head-1 and rung 4 head-1), `composites-fabrication-30-hands-1` (rung 3 hands-1), `composites-fabrication-30-hands-2` (rung 4 hands-1 and hands-2) and `composites-fabrication-30-heart-1` (rung 3 heart-1 and rung 4 heart-1). Not met: `composites-fabrication-30-head-2` (drawing a ply schedule). All five can-dos of Composites Fabrication rung 20 are met by rungs 1 and 2 of this ladder.

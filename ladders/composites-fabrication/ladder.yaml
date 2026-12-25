@@ -1,0 +1,267 @@
+id: composites-fabrication
+name: Composites Fabrication
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: composite-layup
+summary: >
+  Making and repairing strong, light parts from fibers and resin: laying up,
+  molding, infusing, curing, trimming, inspecting and repairing composite
+  parts for boats, aircraft, wind blades, vehicles and sports gear, and
+  leading the shops that make them. The climb runs from noticing that a
+  canoe is glass threads in plastic to a master who brings new composite
+  products and repair schemes from first pattern to proven production and
+  trains the next leads.
+why_it_matters: >
+  Composites make aircraft lighter, wind blades longer and boats tougher,
+  and every part still depends on people who can lay it up, cure it and
+  judge it honestly. Robots, automated fiber placement and camera inspection
+  now take on much of the repetitive work, so the people worth most are the
+  ones who can plan a part, find what went wrong and prove a repair is
+  sound.
+who_masters:
+  summary: >
+    People who master composites work tend to be exact, careful and
+    dependable, the kind who check the ply book twice and finish the part
+    the same way at the end of a shift as at the start. They usually think
+    before they mix, report a flaw before it is buried under the next ply,
+    and stay with a defect until they know its cause. The work is hands-on
+    and orderly, and it rewards a supportive employer and good working
+    relationships on the shop floor. These habits are built on the rungs,
+    not given.
+  habits:
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 20 the learner reads the Safety Data Sheets before opening the resin, at rung 50 checks the traveler and the material dates before a part is started, and at rung 70 waits for zero pressure before an autoclave door is opened.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 20 the learner looks for dry spots under a raking light, at rung 40 lays every ply within the drawing's tolerance, and at rung 60 sorts real defects from noise in an inspection report.
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner cleans up without being asked at rung 0, comes to every shift ready and wears the gear all shift at rung 50, and makes a whole run of parts without rework at rung 60.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 10 the learner records the beam that did worse, at rung 50 tells the lead about a mistake before the part moves on, and at rung 70 signs only for work they did and checked.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 30 the learner chases a leak until the bag holds vacuum, at rung 80 traces a defect that keeps coming back to its cause, and at rung 100 proves a new procedure on test panels before others use it.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [51-2051.00, 51-2011.00, 49-3011.00, 51-4072.00, 51-9061.00, 51-1011.00]
+workforce_entry:
+  rung: 50
+  roles: [fiberglass laminator trainee, composites technician trainee, apprentice composite technician]
+  basis:
+    method: job-data
+    note: >-
+      O*NET puts fiberglass laminators and fabricators in job zone 1-2, where
+      people are usually hired with a high school diploma or less and learn
+      on the job over a few months, and England's composites technician
+      apprenticeship and Germany's fiber composites apprenticeship both start
+      from first-year work under a skilled technician. A new hire is expected
+      to understand how parts move through the shop, read a traveler and a
+      ply book and do supervised layup and mold preparation, which is what
+      rung 50 completes; rungs 20 to 40 give the safe resin handling and the
+      process knowledge that a training shop or college certificate
+      teaches. Resin, solvent and machine hazards make most of this adult
+      work.
+    sources:
+      - title: Fiberglass Laminators and Fabricators (51-2051.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/details/51-2051.00
+      - title: Composites technician, level 3 apprenticeship standard (ST0094)
+        publisher: Skills England
+        url: https://skillsengland.education.gov.uk/apprenticeships/st0094-v1-1
+      - title: Kunststoff- und Kautschuktechnologe/-in, Fachrichtung Faserverbundtechnologie
+        publisher: IHK für Oberfranken Bayreuth
+        url: https://www.ihk.de/bayreuth/hauptnavigation/service/ausbildung/ausbildungsberufe-von-a-bis-z/verfahrensmechaniker-in-fuer-kunststoff-und-kautschuktechnik-6190230
+scope: >
+  The trade of making and repairing fiber-reinforced composite parts: fibers,
+  cores and resins (polyester, vinyl ester, epoxy and others), safe handling,
+  hand layup, vacuum bagging, molds and tooling, spray-up and gelcoat, vacuum
+  infusion, prepreg with oven and autoclave cure, resin transfer molding,
+  trimming, drilling and bonding, inspection, structural repair, and leading
+  layup and repair teams and composites shops. It counts O*NET 51-2051.00
+  (fiberglass laminators and fabricators), the apprenticeable occupation
+  Composite Fitter Mechanic (also titled Composite Technician, RAPIDS 1118)
+  and the composite boat builder titles directly, and touches the composite
+  side of aircraft structure assembly and aircraft maintenance. Filament
+  winding, pultrusion and automated fiber placement are known at rung 40 and
+  judged from rung 80; operating those machines day to day is production
+  work that this ladder covers only as a technician who sets up, checks and
+  troubleshoots them. From rung 60 one hands can-do names the main
+  processes, and from rung 70 the repair can-do names four paths (marine,
+  aerospace, wind blade and industrial); the mentor checks the one
+  practised.
+  Boundaries. Composite Layup is the skill ladder for hand layup with epoxy
+  on models and small parts; finishing it meets most of rung 30. Materials
+  Engineering owns designing materials and analysing structures, which
+  rung 100 questions but does not do; Plastics and Rubber Processing owns
+  injection molding, extrusion and other thermoplastic and rubber lines;
+  Aviation Maintenance owns airworthiness, the mechanic certificate and the
+  aircraft as a whole; Shipbuilding and Ship Repair owns shipyards and hull
+  construction in steel, aluminium and wood; Wind Turbine Technology owns
+  servicing turbines and repairing blades in place on ropes; Painting and
+  Finishing and Collision Repair own paint and body repair; Quality and
+  Inspection owns nondestructive testing as a career.
+  Safety. Resins, catalysts and solvents, fiber and resin dust, styrene,
+  heat, pressure, sharp edges and machines shape the rungs. Rungs 0 and 10
+  use paper, glue and flour paste. Rungs 20 and 30 use epoxy only, with an
+  adult present, under the approved Composite Layup gates. Rung 40 is the
+  gate for a school, college or makerspace composites lab, where polyester
+  and vinyl ester first appear under exhaust and an instructor, and where a
+  minor does no spray-up and uses no power saw or autoclave. Rung 50 is first
+  paid shop work under a lead, inside the employer's respiratory protection
+  program; spray-up, power trimming and production machines come at 60, and
+  autoclaves, heavy tools and repairs to structures in service at 70, for
+  adults or registered apprentices. The stricter of federal and state
+  youth-labor rules always applies.
+  Placement. Composites work is not licensed. A completed registered
+  apprenticeship, England's composites technician standard (ST0094, typically
+  three years) and Germany's three-year Kunststoff- und Kautschuktechnologe
+  apprenticeship in fiber composites technology are the journey-level
+  credentials and sit at 70, with the ABYC Marine Composites Certification on
+  the marine path. ACMA's Certified Composites Technician, an online
+  knowledge examination in one process specialty, and college certificates
+  sit at 60; a composite maintenance qualification under an employer's
+  written program, as FAA Advisory Circular 65-33 describes, at 80 on the
+  aviation path; ACMA's instructor credential at 90. Rung 100 follows the
+  German Geprüfter Industriemeister in plastics and rubber with its fiber
+  composites option, a master who plans, costs, leads and improves
+  production and trains apprentices; a master's degree in composites
+  engineering such as the University of Bristol's sets the depth of the
+  materials and structures knowledge. Robots, automated layup, trimming
+  cells and camera or ultrasonic inspection now do much routine work, so
+  from rung 60 the can-dos ask the learner to judge that work and test new
+  methods before the shop relies on them.
+  Beyond 100 (a note, not a rung): plant manager or director of
+  manufacturing for a composites maker, chief of a repair station's
+  composites shop, an engineering degree and work as a composites or
+  materials engineer, running a training program, and writing the
+  standards the industry works to.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [composite-layup, chemistry, model-building]
+  feeds: [materials-engineering, aviation-maintenance, shipbuilding-and-ship-repair, wind-turbine-technology]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Composite Materials merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/composite-materials
+    note: The badge asks for materials knowledge, Safety Data Sheet review and supervised projects, which fits rung 20, as Composite Layup maps it to its Glassing a Core rung. Cited, never copied; the page refuses automated link checks. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Composites Technician (CCT), in a process specialty such as Open Molding or Vacuum Infusion
+    issuer: American Composites Manufacturers Association (ACMA)
+    rung: 60
+    url: https://acmanet.org/education/certified-composites-technician-program
+    note: An online, unproctored examination of 100 multiple-choice questions with study guides for basic composites, open molding and vacuum infusion (program page read). It shows the knowledge for one process; the hands-on standard of rung 60 is confirmed by the employer. Proposal until the issuer or a maintainer confirms.
+  - credential: College credit certificate in composites (Composite Fabrication and Testing at Eastern Florida State College as one example)
+    issuer: Community and technical colleges
+    rung: 60
+    url: https://www.easternflorida.edu/academics/composite-fabrication-and-testing
+    note: Seven courses over about a year and a half of full-time study, preparing people for entry-level composites work or supplementing it (program page read). Students often start it before their first job, so its early courses fit rung 40. Proposal until a maintainer confirms.
+  - credential: Completed registered apprenticeship, Composite Fitter Mechanic, also titled Composite Technician (RAPIDS 1118)
+    issuer: U.S. Department of Labor, Office of Apprenticeship, or a state apprenticeship agency
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: The occupation is on the Office of Apprenticeship's list (Bulletin 2020-64, as catalog/coverage records it); its work process schedule was not read this run. A national composite technician apprenticeship approved by the Department of Labor was built by the Robert C. Byrd Institute with IACMI (CompositesWorld report read). Proposal until a maintainer confirms.
+  - credential: Composites technician apprenticeship (ST0094), level 3
+    issuer: Skills England (England)
+    rung: 70
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0094-v1-1
+    note: Typically three years, covering materials, tooling, molding, layup, curing, machining, inspection, testing and repair (standard page read, version 1.0; 1.1 revised the assessment). Proposal until a UK reviewer confirms.
+  - credential: Kunststoff- und Kautschuktechnologe/-in, Fachrichtung Faserverbundtechnologie (journeyman examination)
+    issuer: German chambers of industry and commerce (IHK)
+    rung: 70
+    url: https://www.ihk.de/bayreuth/hauptnavigation/service/ausbildung/ausbildungsberufe-von-a-bis-z/verfahrensmechaniker-in-fuer-kunststoff-und-kautschuktechnik-6190230
+    note: The three-year apprenticeship, renamed from Verfahrensmechaniker/-in für Kunststoff- und Kautschuktechnik, makes, machines, joins and repairs fiber composite parts and plans and checks production (one chamber's page read; the regulation itself did not load here). Proposal until a German reviewer confirms.
+  - credential: ABYC Marine Composites Certification
+    issuer: American Boat and Yacht Council
+    rung: 70
+    url: https://abycinc.org/education/abyc-certification/
+    note: A self-study examination (200 questions, three and a half hours) on composite boat construction, materials, layup and vacuum bagging, quality and shop safety, for technicians, boatbuilders and fabricators (course page read through a stored copy; that page answered 404 to a direct request, so the general certification page is linked). Shipbuilding and Ship Repair maps ABYC certificates at 80 as a supporting sign for its yard route. Proposal until the issuer or a maintainer confirms.
+  - credential: Composite maintenance technician qualification under an organization's written training program (FAA Advisory Circular 65-33), aviation path
+    issuer: Aviation repair stations and operators, following FAA guidance
+    rung: 80
+    url: https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC%2065-33.pdf
+    note: The advisory circular (2011, read) recommends classroom training, tests, demonstrations and practical tests, records and recurrent training for people who repair aircraft composite structures. Signing for work on certificated aircraft still needs an FAA mechanic certificate or a repair station (Aviation Maintenance). Proposal until a maintainer confirms.
+  - credential: Certified Composites Technician Instructor (CCT-I)
+    issuer: American Composites Manufacturers Association (ACMA)
+    rung: 90
+    url: https://acmanet.org/education/certified-composites-technician-program
+    note: Named in ACMA's education menu beside the CCT program; its requirements were not read. Fits the training side of rungs 90 and 100. Proposal until the issuer or a maintainer confirms.
+  - credential: Geprüfter Industriemeister, Fachrichtung Kunststoff und Kautschuk (Faserverbundtechnik option)
+    issuer: German chambers of industry and commerce (IHK)
+    rung: 100
+    url: https://www.ihk.de/ostwestfalen/berufsbildung/weiterbildung/pruefungsangebot-von-a-z/gepruefter-industriemeister-kunststoff-und-kautschuk-6733708
+    note: The model for rung 100. Basic qualifications in law, business, planning, cooperation and science; then technology (with fiber composites as one elective), organization, and leadership and staff development; the trainer aptitude examination; entry after a completed apprenticeship and work experience (pages of IHK Ostwestfalen and IHK München read). Proposal until a German reviewer confirms.
+sources:
+  - title: Fiberglass Laminators and Fabricators (51-2051.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/details/51-2051.00
+    used_for: rungs 40 to 60 and workforce_entry (tasks, job titles, job zone 1-2); no wording reused
+  - title: Composites technician (ST0094)
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0094-v1-1
+    used_for: rungs 40 to 70 (knowledge and skills of a journey-level composites technician, duration); no wording reused
+  - title: Kunststoff- und Kautschuktechnologe/-in, Fachrichtung Faserverbundtechnologie
+    publisher: IHK für Oberfranken Bayreuth
+    url: https://www.ihk.de/bayreuth/hauptnavigation/service/ausbildung/ausbildungsberufe-von-a-bis-z/verfahrensmechaniker-in-fuer-kunststoff-und-kautschuktechnik-6190230
+    used_for: rung 70 (the German journey-level apprenticeship in fiber composites)
+  - title: Geprüfter Industriemeister, Fachrichtung Kunststoff und Kautschuk
+    publisher: IHK Ostwestfalen zu Bielefeld; IHK für München und Oberbayern
+    url: https://www.ihk-muenchen.de/ausbildung-fortbildung/fortbildung/pruefungen/industriemeister-kunststoff-kautschuk/
+    used_for: defining rung 100 (examination parts, the fiber composites option, the master's tasks)
+  - title: MSc Composites Engineering
+    publisher: University of Bristol
+    url: https://www.bristol.ac.uk/study/postgraduate/taught/msc-composites-engineering/
+    used_for: the knowledge side of rungs 90 and 100 (materials science, mechanics, design, analysis and manufacture of composite structures)
+  - title: Certified Composites Technician program
+    publisher: American Composites Manufacturers Association
+    url: https://acmanet.org/education/certified-composites-technician-program
+    used_for: rungs 60 and 90 (process specialties, examination format, instructor credential)
+  - title: Marine Composites Certification
+    publisher: American Boat and Yacht Council
+    url: https://abycinc.org/education/abyc-certification/
+    used_for: rung 70, marine path (read through a stored copy of the course page)
+  - title: Advisory Circular 65-33, Development of Training/Qualification Programs for Composite Maintenance Technicians
+    publisher: Federal Aviation Administration
+    url: https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC%2065-33.pdf
+    used_for: rungs 70 and 80, aviation path (training, qualification and recurrent training for composite repair)
+  - title: Aviation Maintenance Technician Handbook, Airframe (FAA-H-8083-31B), chapter 7
+    publisher: Federal Aviation Administration (listed in the Open Textbook Library)
+    url: https://open.umn.edu/opentextbooks/textbooks/aviation-maintenance-technician-handbook-airframe-faa-h-8083-31b
+    used_for: rung 70 (defects, inspection and scarf repair); not reread this run
+  - title: Robert C. Byrd Institute launches Composite Technician Apprenticeship program
+    publisher: CompositesWorld
+    url: https://www.compositesworld.com/news/robert-c-byrd-institute-launches-composite-technician-apprenticeship-program
+    used_for: rung 70 (a Department of Labor-approved composite technician apprenticeship built with IACMI)
+  - title: Composite Fabrication and Testing certificate
+    publisher: Eastern Florida State College
+    url: https://www.easternflorida.edu/academics/composite-fabrication-and-testing
+    used_for: rungs 40 to 60 (what a college composites program teaches and how long it takes)
+  - title: Composite Layup skill ladder and its approved Safety Gates
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/composite-layup/
+    used_for: rungs 20 and 30 (the skill ladder counts toward rung 30; its gates are reused word for word)
+  - title: Materials Matter and Battle of the Beams classroom activities
+    publisher: TeachEngineering
+    url: https://www.teachengineering.org/activities/view/uoh-2794-materials-matter-composites-properties-activity
+    used_for: rungs 0 and 10 (first composites and beam tests at home or school); checked for loading
+  - title: "Respiratory protection (29 CFR 1910.134); hazard communication (1910.1200); control of hazardous energy (1910.147); youth-labor Hazardous Occupations Order 14 (29 CFR 570.65)"
+    publisher: Occupational Safety and Health Administration and U.S. Department of Labor, via Cornell Legal Information Institute
+    url: https://www.law.cornell.edu/cfr/text/29/1910.134
+    used_for: Safety Gates at rungs 50 to 100; checked for loading, cited by name, not quoted
+  - title: General Epoxy Safety Guidelines
+    publisher: WEST SYSTEM (Gougeon Brothers)
+    url: https://www.westsystem.com/safety/preventing-overexposure/
+    used_for: rungs 20 and 30 (epoxy sensitization, ventilation and dust), as in Composite Layup
+license: CC-BY-4.0

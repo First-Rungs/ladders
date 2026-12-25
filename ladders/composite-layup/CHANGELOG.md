@@ -1,5 +1,9 @@
 # Changelog — Composite Layup
 
+## 1.0.2 — 25 Dec 2026
+
+- Counts toward Composites Fabrication (`composites-fabrication`) rung 30, and lists that ladder in `feeds` and as a next step from the last rung. The last rung lists which of its can-dos are met (four of five; all of rung 20). The scope now sends production prepreg, autoclave and infusion work and repairs to structures in service to Composites Fabrication. No can-do or Safety Gate changed.
+
 ## 1.0.1 — 18 Dec 2026
 
 - Text fix: the book title "Composite Materials Fabrication Handbook #1 (John Wanberg)" is shown whole again in the sources and on rungs 1 to 4 (the file format had cut the text off at "#"). No can-do changed.

@@ -1,5 +1,9 @@
 # Changelog — Materials Engineering
 
+## 1.0.2 (25 Dec 2026)
+
+- Scope now sends making and repairing composite parts as a trade to the new Composites Fabrication field ladder. No can-do changed.
+
 ## 1.0.1 (20 Dec 2026)
 
 - Scope and `feeds` now point to the Semiconductor Technology ladder (`semiconductor-technology`), which was only catalogued before. No can-do changed.
