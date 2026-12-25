@@ -1,5 +1,9 @@
 # Changelog — Materials Engineering
 
+## 1.0.3 (25 Dec 2026)
+
+- Scope now sends designing and testing medical devices, biomaterials included, to the new Biomedical Engineering field ladder (`biomedical-engineering`), which was only catalogued before, and `feeds` lists it. No can-do changed.
+
 ## 1.0.2 (25 Dec 2026)
 
 - Scope now sends making and repairing composite parts as a trade to the new Composites Fabrication field ladder. No can-do changed.

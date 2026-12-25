@@ -1,5 +1,5 @@
 hecos,title,ladders,match,live_ladder,new_ladder,note
-100005,clinical engineering,biomedical-engineering,direct,,,
+100005,clinical engineering,biomedical-engineering,direct,biomedical-engineering,,
 100033,metallurgy,materials-engineering,direct,materials-engineering,,
 100036,optometry,optometry-and-vision-care;medicine,direct,optometry-and-vision-care,,
 100037,orthoptics,optometry-and-vision-care;medicine,direct,optometry-and-vision-care,,
@@ -17,7 +17,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100118,satellite engineering,aerospace-engineering,direct,aerospace-engineering,,
 100120,architectural engineering,civil-engineering;architecture,partial,civil-engineering,,
 100126,biomechanics,biomedical-engineering;physical-therapy-and-rehabilitation,partial,physical-therapy-and-rehabilitation,,
-100127,biomedical engineering,biomedical-engineering,direct,,,
+100127,biomedical engineering,biomedical-engineering,direct,biomedical-engineering,,
 100128,dental technology,dentistry;biomedical-engineering,partial,dentistry,,Lab-side dental prosthetics
 100129,diagnostic imaging,medical-imaging,direct,medical-imaging,,
 100130,prosthetics and orthotics,prosthetics-and-orthotics;biomedical-engineering;physical-therapy-and-rehabilitation,direct,prosthetics-and-orthotics,,
@@ -236,7 +236,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100565,public health engineering,environmental-engineering;civil-engineering,partial,civil-engineering,,
 100566,quarrying,mining-engineering,direct,mining-engineering,,
 100568,ship design,marine-engineering,direct,marine-engineering,,
-100572,tissue engineering and regenerative medicine,biomedical-engineering,direct,,,
+100572,tissue engineering and regenerative medicine,biomedical-engineering,direct,biomedical-engineering,,
 100573,water quality control,water-and-wastewater-treatment;environmental-science,direct,water-and-wastewater-treatment,,
 100577,fluid mechanics,physics;mechanical-engineering,direct,physics,,
 100579,structural mechanics,civil-engineering,direct,civil-engineering,,
@@ -384,7 +384,7 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 101223,condensed matter physics,physics,direct,physics,,
 101234,nanotechnology,materials-engineering;semiconductor-technology,partial,materials-engineering,,
 101241,music therapy,creative-arts-therapy;counseling-and-social-work;music-performance,direct,creative-arts-therapy,,
-101243,bioengineering,biomedical-engineering,direct,,,
+101243,bioengineering,biomedical-engineering,direct,biomedical-engineering,,
 101267,computer games,game-development,direct,game-development,,
 101268,computer games design,game-development,direct,game-development,,
 101289,rehabilitation studies,physical-therapy-and-rehabilitation,direct,physical-therapy-and-rehabilitation,,

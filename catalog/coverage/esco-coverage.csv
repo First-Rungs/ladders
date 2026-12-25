@@ -28,7 +28,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 01bcac9f-7881-4664-bd63-dea700e3b117,clothing development manager,covered,fashion-design;tailoring-and-sewing,direct,,,
 01d74409-5303-4b5c-8925-0cc21c4da8ee,medical writer,planned,writing;biology,partial,technical-writing,,
 01da600c-ddb3-4a37-95e9-5301b459ae90,nitroglycerin separator operator,covered,process-plant-operations;chemistry,direct,,,
-01ffb917-98dc-48c1-91ad-93c4104e791d,biomedical engineer,planned,biology;electronics,partial,biomedical-engineering,,
+01ffb917-98dc-48c1-91ad-93c4104e791d,biomedical engineer,covered,biomedical-engineering,direct,,,
 021663ca-a367-472e-a1f0-6d8ab5b2d860,legal guardian,covered,counseling-and-social-work,partial,,,
 02375132-3290-4221-bf55-d93ec61a3bf3,weaver,covered,fiber-arts,direct,,,
 02447817-ea01-4d8b-b09c-8bc128e447e6,tile fitter,covered,tile-and-stone-setting,direct,,,
@@ -159,7 +159,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 0c3672ed-450b-4fcd-a3d0-579a10004486,horse riding instructor,covered,equestrian,direct,,,
 0c408028-c48f-4df8-ba5d-c3d3be15f5a2,car and van delivery driver,covered,ground-transportation-operations,direct,,,
 0c448a27-10ec-43ba-b880-d9938bade424,digital forensics expert,planned,cybersecurity,partial,digital-forensics,,
-0c7c9606-fde3-4658-8136-8fe0c9b8bd09,medical device engineer,planned,electronics;biology,partial,biomedical-engineering,,
+0c7c9606-fde3-4658-8136-8fe0c9b8bd09,medical device engineer,covered,biomedical-engineering,direct,,,
 0c849f7b-fa3b-4faf-8501-0e50cd200ba1,telecommunication equipment shop manager,covered,retail-and-customer-service;sales,direct,,,
 0cbfa809-2d71-44e5-b736-c4da3c8fe09d,import export manager in agricultural machinery and equipment,covered,supply-chain-and-logistics,direct,,,
 0cca32c2-9308-4927-adb2-14771ab787f0,quantity surveyor,covered,construction-management;civil-engineering,direct,,,
@@ -614,7 +614,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 303931a2-860a-4f76-83ac-3c190d67287e,oilseed presser,covered,food-processing;food-science,direct,,,oils and fats
 303a1e34-cb16-4054-b323-81e5eec17397,building cleaner,covered,building-maintenance-and-services,direct,,,
 3046f16d-1f7d-408f-b9a5-155410fbd2ea,pneumatic engineering technician,covered,mechatronics;mechanical-engineering,partial,,,
-30641348-f9f2-4fe5-ab8c-fe6ff9931a54,medical device engineering technician,planned,electronics,partial,biomedical-engineering,,
+30641348-f9f2-4fe5-ab8c-fe6ff9931a54,medical device engineering technician,covered,biomedical-engineering;electronics,direct,,,technician path from rung 60
 306e9867-cf55-446f-88c6-8adad5369f8c,earth science lecturer,covered,earth-science-and-geology,direct,,,
 30739eb6-218b-4e8a-9209-e2f36b9446cd,costume attendant,covered,makeup-and-costume;tailoring-and-sewing,direct,,,wardrobe assistant at rung 50; costume technician at 60 to 70
 30870ea4-5e8e-4b92-a9d5-65e3b97a9b30,raw materials warehouse specialist,covered,supply-chain-and-logistics,direct,,,
@@ -1797,7 +1797,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 920c22e1-10a1-4afa-86b3-c43da8488391,social work lecturer,covered,counseling-and-social-work;teaching,partial,,,
 92371348-ef8f-41ce-9666-c903b57cc8b4,rail intermodal equipment operator,covered,rail-operations,direct,,,
 928dd410-c74b-4dab-94b8-fcbdcf541bd1,clothing cutter,covered,tailoring-and-sewing,direct,,,
-929b5c9d-2fbf-44f2-980d-2ac6c0dc212f,prosthetist-orthotist,planned,medicine;mechanical-engineering,partial,biomedical-engineering,,
+929b5c9d-2fbf-44f2-980d-2ac6c0dc212f,prosthetist-orthotist,covered,prosthetics-and-orthotics;biomedical-engineering,direct,,,
 929ef41d-afd0-4d5a-b85b-69eab68fa368,legal assistant,covered,law,direct,,,
 92b7776f-5d90-413d-b05f-51e429e28346,camping ground operative,covered,gaming-and-recreation-operations,direct,,,
 92b7a42c-b437-4412-ac21-1a750883cf21,geothermal technician,covered,energy-systems;electrical-trade,partial,,,
@@ -2968,7 +2968,7 @@ f8e76759-811e-4b39-9adf-3e77429cff8f,shoemaker,covered,leather-and-footwear,dire
 f8f34041-3640-41a9-852e-c5a7574de780,proofreader,covered,editing-and-publishing;writing,direct,,,first job at rung 60
 f9116001-8cf5-453c-af51-3adaef7841ef,pre-lasting operator,covered,leather-and-footwear,direct,,,
 f9395e4d-d66f-49ce-a8f5-721991139e79,recreational therapist,covered,physical-therapy-and-rehabilitation;fitness-and-strength,direct,,,
-f9433fdb-dde1-46cf-9e91-b49d243946a7,bioengineer,planned,biology;mechanical-engineering,partial,biomedical-engineering,,
+f9433fdb-dde1-46cf-9e91-b49d243946a7,bioengineer,covered,biomedical-engineering;agricultural-and-biosystems-engineering,partial,,,medical and health bioengineering on this ladder; agricultural and environmental bioengineering on Agricultural and Biosystems Engineering
 f96e3735-405c-4ca9-8a86-d37f64ea7164,wind musical instrument maker,covered,instrument-making-and-repair;heritage-crafts,direct,,,
 f97dedb0-da68-4fc3-8bcc-3f4025ccacd3,"import export specialist in hides, skins and leather products",covered,supply-chain-and-logistics,direct,,,
 f9cbdeb4-1559-4d45-b2d7-edf8aebe400b,aquaculture quality supervisor,covered,fisheries-and-aquaculture;animal-science;fishing-and-angling,direct,,,Aquaculture
