@@ -1,5 +1,9 @@
 # Changelog — Medical Laboratory Science
 
+## 1.0.1 — 24 Dec 2026
+
+- Scope: research genetics now points to the new Genetics and Molecular Biology field ladder beside Biology and Chemistry; clinical molecular and cytogenetic testing stays here. No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Medical Laboratory Science field ladder, rungs 0 to 100 every 10 with a finer rung at 65, 53 can-dos. Testing blood, body fluids and tissue for diagnosis and care (specimen collection and processing, clinical chemistry, hematology and coagulation, immunology, the blood bank, microbiology, urinalysis, molecular diagnostics, quality control, validation and automation), up to leading a laboratory's quality and science and teaching the next scientists. 100 is a highly capable laboratory scientist with master's-depth study in clinical laboratory or biomedical science (or the IBMS Higher Specialist Diploma) who leads a laboratory's quality and science. Status draft until a certified medical laboratory scientist, a laboratory educator from an accredited program and a laboratory manager or pathologist review it.

@@ -3,7 +3,7 @@ name: Lab Safety and Technique
 kind: authored
 size: skill
 status: draft
-version: 1.0.0
+version: 1.0.1
 summary: Working safely and accurately in a school science lab, from safe habits and careful measuring to reading hazard labels and safety data sheets, basic bench technique under a teacher's eye, and a qualified teacher's sign-off to work at a chemistry or biology bench.
 why_it_matters: Every lab science starts at the bench, and a young person who works safely and measures carefully is trusted with real experiments sooner. The same habits (read the label, plan for what could go wrong, record honestly, speak up at once) carry into every lab, clinic, kitchen and workshop.
 scope: 'Safety and core technique for school and club science labs: safe habits with household materials, measuring volume and mass, naming and choosing glassware, labeling, keeping a lab notebook, GHS hazard pictograms, labels and safety data sheets, hazard versus risk and the RAMP steps, biosafety levels, safety equipment, pipettes, heating on a hot plate, making a simple solution, waste, sharps and bench clean-up, ending at a qualified teacher''s sign-off. It teaches no chemistry or biology content beyond what safe bench work needs: reactions, bonding and stoichiometry belong to the Chemistry field ladder; cells, sterile culture work and dissection belong to the Biology field ladder; the practice of asking questions and running fair tests belongs to Scientific Investigation; workplace safety programs belong to Occupational Safety. No rung page gives a procedure for a hazardous reaction. Rungs 1 to 3 use household or food-grade materials an adult chooses, or no materials at all; rung 4 happens in a school or club lab with a qualified teacher closely watching; rung 5 is the Safety Gate. No lab chemicals or cultures are used at home at any rung while a minor.'
@@ -23,6 +23,8 @@ counts_toward:
   rung: 25
 - ladder: biology
   rung: 35
+- ladder: genetics-and-molecular-biology
+  rung: 30
 maintainers: []
 contributors_and_reviewers:
 - name: First Rungs
@@ -32,6 +34,7 @@ related_ladders:
   feeds:
   - chemistry
   - biology
+  - genetics-and-molecular-biology
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk: []

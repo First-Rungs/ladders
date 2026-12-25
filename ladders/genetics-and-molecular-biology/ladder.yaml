@@ -1,0 +1,266 @@
+id: genetics-and-molecular-biology
+name: Genetics and Molecular Biology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: genetics-and-molecular-biology
+summary: >
+  Genetics and molecular biology as a research science: from seeing DNA pulled
+  out of a strawberry and predicting traits with a Punnett square, through gels,
+  PCR and bacterial transformation in a class lab and an investigation of one's
+  own, to bench work in a molecular lab, an independent project at the breadth
+  of a bachelor's degree, and at the top original research in genetics or
+  molecular biology designed, carried out and defended at the depth of a strong
+  research master's graduate.
+why_it_matters: >
+  Medicines, diagnoses, crops and our understanding of where living things come
+  from now rest on reading and changing DNA. Sequencers, liquid-handling robots
+  and AI tools now do much of the routine work of a molecular lab, so the people
+  who climb this field are the ones who ask good questions, design rigorous
+  experiments, judge what the machines report, and keep the work safe, honest
+  and fair to the people whose genes it studies.
+workforce_entry:
+  rung: 70
+  roles: ["research technician", "molecular biology laboratory assistant", "biotechnology technician"]
+  basis:
+    method: credential
+    note: >-
+      Molecular labs and biotechnology companies first hire people who can follow
+      written protocols exactly, track samples and strains and report problems
+      honestly, which rung 70 completes; the entry credentials that sit here are a
+      community college biotechnology certificate or associate degree and
+      Biotility's BACE credential. O*NET places Biological Technicians in Job Zone 4,
+      so many research technicians are hired with a bachelor's degree, which is
+      rung 80; Biology places its research technician at 70 for the same reason.
+    sources:
+      - title: Biotechnology Aptitude and Competency Exam (BACE)
+        publisher: Biotility, University of Florida
+        url: https://biotility.research.ufl.edu/biotech-industry-credentials/bace/
+      - title: Biological Technicians (19-4021.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/19-4021.00
+      - title: InnovATEBIO National Biotechnology Education Center
+        publisher: InnovATEBIO (U.S. National Science Foundation Advanced Technological Education)
+        url: https://innovatebio.org/
+who_masters:
+  summary: >
+    People who master genetics and molecular biology tend to keep asking why a
+    result came out as it did, check every tube, label and base before trusting
+    it, and record what really happened even when it disappoints them. They
+    think before they act around microbes, chemicals and other people's genetic
+    information, and they keep looking for a better way to test a question. The
+    work is investigative, with an orderly and hands-on side, and it rewards
+    achievement, recognition for original work and the freedom to pursue a
+    question of one's own. Each of these habits is practiced on the rungs, not
+    given.
+  habits:
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 10 the learner records a trait for every pea in a table, at rung 60 spots a poor stretch in a sequencing trace before anyone relies on it, and at rung 70 records every reagent lot and every change at the bench.
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: At rung 20 the learner asks why real counts only come near a Punnett square's prediction, at rung 70 reads a primary paper alone and names its weakest control, and at rung 90 writes a hypothesis that fills a gap in published work.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 20 the learner reports the plant counts they really got, at rung 50 presents what went wrong at a fair, and at rung 70 tells the lab head at once about a failed run or a mix-up.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 30 the learner switches a gel box off before opening it, at rung 50 explains why no one's DNA is tested without consent, and at rung 90 raises research that could be misused with the biosafety or ethics committee before going on.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 50 the learner plans an investigation of their own, at rung 80 chooses between genetic approaches by what each can show, and at rung 90 judges AI tools against experimental evidence.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [19-1029.03, 19-1029.02, 19-1021.00, 19-4021.00, 19-1042.00, 29-9092.00]
+scope: >
+  Genetics and molecular biology as a research science: inheritance from
+  families to populations, DNA, RNA and protein, gene regulation and
+  epigenetics, the molecular tools (PCR, sequencing, cloning, genome editing),
+  genetic approaches to what a gene does, research design and statistics,
+  biosafety, and the ethics of genetic information (consent, privacy, fairness
+  and the misuse of research). It shares its lower rungs with Biology: rungs 0
+  to 20 run beside Biology's 10 to 30, and rung 30's bench work needs the same
+  sign-off as Biology's rung 35 Safety Gate (the Lab Safety and Technique
+  skill ladder counts toward rung 30). From rung 40 the can-dos are this
+  field's own. Neighbours: general biology across scales stays in Biology;
+  computational analysis in depth (pipelines, algorithms, large data sets) in
+  Bioinformatics; chemistry and biochemistry outside living systems in
+  Chemistry; clinical molecular and cytogenetic testing of patient specimens in
+  Medical Laboratory Science; microbes as organisms in Microbiology; brain and
+  nervous system in Neuroscience; DNA casework in Forensic Science; and
+  genetic counselling, which joins genetics to counselling skills, in Counseling
+  and Social Work and the licensed health fields. Rungs 0 to 20 use pictures,
+  plants and kitchen materials; rung 30 a school lab bench after a teacher's
+  sign-off; rung 40 classroom kits with harmless lab strains under a Safety
+  Gate; research labs from rung 70 under the institution's approvals. No
+  culturing, transformation or gene editing at home at any rung while a minor.
+  No rung page gives a protocol for hazardous work: the how belongs to the
+  learner's teacher, course or lab and its approved procedures, and no rung
+  asks for work with agents above biosafety level 2. Calibration: AP Biology
+  at 60 and a bachelor's degree at 80 as on Biology and Chemistry; the first
+  job at 70 as on Biology and Neuroscience; 100 is a highly capable researcher
+  at the depth of a strong research master's graduate (or a doctoral student
+  past candidacy) who designs, carries out and defends original research.
+  Beyond 100 (a note, not a rung): the doctorate and an independent research
+  program as a principal investigator, setting a field's direction, and, after
+  a doctorate and fellowship, clinical laboratory genetics certified by the
+  American Board of Medical Genetics and Genomics.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [biology, chemistry, lab-safety-and-technique]
+  feeds: [bioinformatics, medical-laboratory-science, medicine]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Science Olympiad, Heredity (Division B), placing at a regional tournament
+    issuer: Science Olympiad
+    rung: 40
+    url: https://www.soinc.org/heredity-b
+    note: About this rung for knowledge (middle school team event on classic and molecular genetics); placed with Biology's Division B life science events at 40. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Science Olympiad, Designer Genes (Division C), placing at a regional or state tournament
+    issuer: Science Olympiad
+    rung: 50
+    url: https://www.soinc.org/designer-genes-c
+    note: About this rung for knowledge (high school team event on classic, evolutionary and molecular genetics); placed with Biology's Division C events at 50. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Regeneron ISEF-affiliated fair award, in Cellular and Molecular Biology or Biochemistry
+    issuer: Society for Science
+    rung: 50
+    url: https://www.societyforscience.org/isef/categories-and-subcategories/
+    note: About this rung for a student-designed, review-approved investigation; matches Biology at 50. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: USA Biology Olympiad Open Exam, Certificate of Merit or Honorable Mention
+    issuer: Center for Excellence in Education
+    rung: 50
+    url: https://www.usabo-trc.org/node/24
+    note: About this rung for knowledge only, as on Biology. Proposal until the issuer or a maintainer confirms.
+  - credential: AP Biology, score of 4 or 5
+    issuer: College Board
+    rung: 60
+    url: https://apcentral.collegeboard.org/courses/ap-biology
+    note: About this rung, as on Biology (introductory college-level biology). The genetics can-dos at 60 go a little past the course and need their own evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: USA Biology Olympiad Semifinal Exam (qualified from the Open Exam)
+    issuer: Center for Excellence in Education
+    rung: 60
+    url: https://www.usabo-trc.org/node/24
+    note: About this rung for knowledge, as on Biology. The Semifinal is limited to US citizens and permanent residents, so a strong Open Exam result is equal evidence for others. Proposal until the issuer or a maintainer confirms.
+  - credential: iGEM team member on a team that completes the competition
+    issuer: iGEM Foundation
+    rung: 60
+    url: https://igem.org/
+    note: About this rung, as on Bioinformatics (high school and university teams design and build a genetically engineered system under iGEM's safety rules). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Biotechnology Aptitude and Competency Exam (BACE) credential
+    issuer: Biotility, University of Florida
+    rung: 70
+    url: https://biotility.research.ufl.edu/biotech-industry-credentials/bace/
+    note: About this rung; Biotility presents it as an industry-recognized check of readiness for entry roles in research, manufacturing and quality control. Knowledge and practices only; the bench can-dos need a supervisor's evidence. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Community college biotechnology certificate or associate degree
+    issuer: Community colleges (find programs through InnovATEBIO, the National Biotechnology Education Center)
+    rung: 70
+    url: https://innovatebio.org/
+    note: About this rung for a program with a substantial lab component; programs differ in length and content, so the rung's can-dos decide. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Regeneron ISEF finalist, in Cellular and Molecular Biology or Biochemistry
+    issuer: Society for Science
+    rung: 70
+    url: https://www.societyforscience.org/isef/categories-and-subcategories/
+    note: About this rung, as on Biology (finalists judged by doctoral-level scientists; many projects done in research labs). Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: USA Biology Olympiad National Finalist
+    issuer: Center for Excellence in Education
+    rung: 70
+    url: https://www.usabo-trc.org/node/24
+    note: About this rung for knowledge depth, as on Biology; the bench can-dos need their own evidence. Proposal until the issuer or a maintainer confirms.
+  - credential: Bachelor's degree in genetics, molecular biology or biochemistry, with an independent research project or thesis
+    issuer: Accredited universities
+    rung: 80
+    url: https://www.asbmb.org/education/accreditation
+    note: About this rung when it includes an independent research project or thesis, as Biology, Chemistry and Bioinformatics place their bachelor's degrees at 80. The link is ASBMB's outcomes-based accreditation of biochemistry and molecular biology degrees (at least 400 hours of lab instruction); any accredited bachelor's with a research project fits. Proposal until a maintainer confirms.
+  - credential: ASBMB-accredited degree and ASBMB certification exam
+    issuer: American Society for Biochemistry and Molecular Biology
+    rung: 80
+    url: https://www.asbmb.org/education/exam
+    note: About this rung; the exam is offered to students in accredited programs in their junior or senior year and tests ASBMB's core concepts at foundational and advanced levels. Proposal until the issuer or a maintainer confirms.
+  - credential: Technologist in Molecular Biology, MB(ASCP)
+    issuer: American Society for Clinical Pathology Board of Certification
+    rung: 80
+    url: https://www.ascp.org/boc/explore-credentials/view-all-credentials/MB
+    note: About this rung for the molecular knowledge and bench skill; it is the clinical molecular route, asking for a bachelor's degree with clinical training or experience, and sits at 80 as Medical Laboratory Science places ASCP's categorical certifications. Patient testing itself belongs to Medical Laboratory Science. ascp.org refuses automated link checks. Proposal until the issuer or a maintainer confirms.
+  - credential: Master of Science in genetics or molecular biology with a research thesis (example, Kansas State University Genetics M.S.)
+    issuer: Accredited universities (example, Kansas State University)
+    rung: 100
+    url: https://www.k-state.edu/genetics/student_resources
+    note: About this rung for a research (thesis) master's, or doctoral candidacy at the same depth; course-only master's degrees sit lower. Kansas State's published M.S. outcomes (formulating genetic hypotheses, designing experiments, a defended thesis, publishing, explaining genetics to the public) are one example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: Genetics M.S. student learning outcomes
+    publisher: Kansas State University
+    url: https://www.k-state.edu/genetics/student_resources
+    used_for: one worked example, not the standard, of research master's outcomes used to check rungs 90 and 100 (hypotheses, experimental design, critical reading of the literature, a defended thesis, publication, public communication); no wording reused
+  - title: M.Sc. educational statement
+    publisher: Department of Molecular Genetics, University of Toronto
+    url: https://www.moleculargenetics.utoronto.ca/msc-educational-mission-statement
+    used_for: a second check of rung 100 (core curriculum in genetics, genomics, proteomics and computational biology; seminars; thesis)
+  - title: Geneticists (19-1029.03) and Molecular and Cellular Biologists (19-1029.02)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/19-1029.03
+    used_for: scoping the field and placing the top (Job Zone 5, research at the molecular, organism and population level)
+  - title: Biological Technicians (19-4021.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/19-4021.00
+    used_for: rung 70 first job (laboratory technician and research assistant duties; Job Zone 4)
+  - title: Biotechnology Aptitude and Competency Exam (BACE)
+    publisher: Biotility, University of Florida
+    url: https://biotility.research.ufl.edu/biotech-industry-credentials/bace/
+    used_for: placing the entry credential at rung 70
+  - title: ASBMB accreditation and ASBMB exam
+    publisher: American Society for Biochemistry and Molecular Biology
+    url: https://www.asbmb.org/education/accreditation
+    used_for: rung 80 (outcomes-based accreditation of biochemistry and molecular biology degrees, lab hours, independent research, the junior or senior year exam)
+  - title: Science Olympiad Designer Genes (Division C) and Heredity (Division B)
+    publisher: Science Olympiad
+    url: https://www.soinc.org/designer-genes-c
+    used_for: placing team competition credentials at 40 and 50
+  - title: Regeneron ISEF categories and subcategories
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/categories-and-subcategories/
+    used_for: naming the Cellular and Molecular Biology and Biochemistry categories for fair credentials at 50 and 70
+  - title: Potentially Hazardous Biological Agents rules
+    publisher: Society for Science
+    url: https://www.societyforscience.org/isef/international-rules/potentially-hazardous-biological-agents/
+    used_for: the rung 40 Safety Gate (no culturing at home, even of level 1 organisms; recombinant DNA work, kits included, in at least a level 1 lab under supervision with advance approval; prohibited constructs)
+  - title: Biosafety and biosecurity policy, including the NIH Guidelines and institutional biosafety committees
+    publisher: NIH Office of Science Policy
+    url: https://osp.od.nih.gov/policies/biosafety-and-biosecurity-policy/
+    used_for: the rung 80 Safety Gate and the rung 90 heart can-do on research that could be misused
+  - title: Amgen Biotech Experience
+    publisher: Amgen Biotech Experience (funded by the Amgen Foundation)
+    url: https://www.amgenbiotechexperience.com/
+    used_for: "rung 40 (high school biotechnology labs with kits for transformation, PCR and gels)"
+  - title: iGEM
+    publisher: iGEM Foundation
+    url: https://igem.org/
+    used_for: placing team participation at 60, as on Bioinformatics
+  - title: USABO, About the Exams
+    publisher: Center for Excellence in Education
+    url: https://www.usabo-trc.org/node/24
+    used_for: placing Olympiad credentials at 50 to 70, as on Biology
+  - title: Learn.Genetics
+    publisher: Genetic Science Learning Center, University of Utah
+    url: https://learn.genetics.utah.edu/
+    used_for: rungs 0 to 20 (heredity basics, kitchen DNA extraction)
+  - title: Wisconsin Fast Plants
+    publisher: University of Wisconsin–Madison
+    url: https://fastplants.org/
+    used_for: rung 20 (growing two generations and counting traits)
+  - title: Genetic discrimination and Eugenics and scientific racism
+    publisher: National Human Genome Research Institute
+    url: https://www.genome.gov/about-genomics/policy-issues/Genetic-Discrimination
+    used_for: heart can-dos at 30, 50, 60 and 100 (genetic privacy, consent, the history of misuse); no wording reused
+  - title: American Board of Medical Genetics and Genomics
+    publisher: ABMGG
+    url: https://www.abmgg.org/
+    used_for: placing clinical laboratory genetics certification beyond 100
+license: CC-BY-4.0
