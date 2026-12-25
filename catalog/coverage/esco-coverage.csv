@@ -1213,7 +1213,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 61053604-8091-4a8e-9c63-5151051722e3,healthcare consultant,covered,health-administration;public-health;medicine,partial,,,advice on running health services in health-administration; population health and program evaluation in public-health
 610bee9f-d7f0-4b18-918e-f2a4a91f8912,stone driller,covered,mining-and-extraction,direct,,,stone working
 612430b3-dd43-4786-b823-0466c4953f66,ticket issuing clerk,covered,retail-and-customer-service;sales,direct,,,
-6140be85-2d45-44b2-b0ba-412aadcead1e,geneticist,planned,biology,partial,genetics-and-molecular-biology,,
+6140be85-2d45-44b2-b0ba-412aadcead1e,geneticist,covered,genetics-and-molecular-biology;biology,direct,,,research geneticist at rung 100; clinical geneticists beyond 100
 615920c5-4f63-4eb3-8b60-afaaed3ab1ff,maintenance and repair engineer,covered,industrial-maintenance;mechanical-engineering,direct,,,
 61704d4b-f54b-43e5-a7de-bfd7a76f2f0d,homeopath,covered,complementary-and-integrative-health,direct,,,
 6175b828-026d-4fb4-8be7-418394e1add0,digital printer,covered,printing-and-bookbinding,direct,,,
@@ -2222,7 +2222,7 @@ b558a934-9308-48fc-b03b-bea8e23ab085,membranophone musical instruments maker,cov
 b560456a-bc4d-41a9-94c8-bf8636147246,first aid instructor,covered,emergency-medical-services;teaching,direct,,,teaching first aid
 b567a979-c556-49fa-8b36-8af6cfe97624,stevedore,covered,maritime-operations,direct,,,
 b5b8c259-7557-4f5f-9f56-155b038946c1,surface mine plant operator,covered,heavy-equipment-operation,direct,,,
-b5d1912e-89c7-4a66-ab96-0dc5f4f6c426,immunologist,planned,biology,partial,genetics-and-molecular-biology,,
+b5d1912e-89c7-4a66-ab96-0dc5f4f6c426,immunologist,covered,genetics-and-molecular-biology;biology,partial,,,molecular research methods here; immunology as a specialty is not mapped rung by rung
 b5d2db88-9e2b-4efa-8f2f-0e62a494791e,environmental policy officer,covered,public-administration;environmental-science;civics-and-government,partial,,,
 b5d76ddd-f59a-491a-9543-f6c0e2d8a950,tour operator representative,covered,tourism-recreation-and-sport-management,direct,,,
 b5e21e2b-ab0c-4c8d-8277-d98be4ad79c4,avionics inspector,covered,aviation-maintenance;electronics,direct,,,

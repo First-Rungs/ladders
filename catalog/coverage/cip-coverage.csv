@@ -736,13 +736,13 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 26.0102,"Biomedical Sciences, General.",19-1042;19-4021;25-1042,biology;medicine,direct,biology,,
 26.0202,Biochemistry.,11-9121;19-1021;19-1042;19-4013;19-4021;25-1042,genetics-and-molecular-biology;chemistry;biology,direct,chemistry,,
 26.0203,Biophysics.,11-9121;19-1021;19-1042;25-1042,biology;physics;chemistry,partial,biology,,Physical-science methods applied to biology; ladders touch only part
-26.0204,Molecular Biology.,11-9121;19-1029;19-1042;19-4021;25-1042,genetics-and-molecular-biology;biology;chemistry,direct,biology,,
+26.0204,Molecular Biology.,11-9121;19-1029;19-1042;19-4021;25-1042,genetics-and-molecular-biology;biology;chemistry,direct,genetics-and-molecular-biology,,
 26.0205,Molecular Biochemistry.,11-9121;19-1021;19-1042;25-1042,genetics-and-molecular-biology;chemistry;biology,direct,chemistry,,
 26.0206,Molecular Biophysics.,11-9121;19-1021;25-1042,biology;physics;chemistry,partial,biology,,Physical-science methods applied to biology; ladders touch only part
 26.0207,Structural Biology.,11-9121;19-1021;19-1022;19-1029;25-1042,genetics-and-molecular-biology;biology;chemistry,direct,biology,,
 26.0208,Photobiology.,11-9121;19-1029;25-1042,biology;physics;chemistry,partial,biology,,Physical-science methods applied to biology; ladders touch only part
 26.0209,Radiation Biology/Radiobiology.,11-9121;19-1029;25-1042,biology;physics;chemistry,partial,biology,,Physical-science methods applied to biology; ladders touch only part
-26.0210,Biochemistry and Molecular Biology.,11-9121;19-1021;19-1029;25-1042,genetics-and-molecular-biology;chemistry;biology,direct,chemistry,,
+26.0210,Biochemistry and Molecular Biology.,11-9121;19-1021;19-1029;25-1042,genetics-and-molecular-biology;chemistry;biology,direct,genetics-and-molecular-biology,,
 26.0299,"Biochemistry, Biophysics and Molecular Biology, Other.",11-9121;19-1029;25-1042,genetics-and-molecular-biology;chemistry;biology,direct,chemistry,,
 26.0301,Botany/Plant Biology.,11-9121;19-1013;19-1029;25-1042,botany-and-plant-science;biology,direct,botany-and-plant-science,,
 26.0305,Plant Pathology/Phytopathology.,11-9121;19-1013;19-1029;25-1042,botany-and-plant-science;biology;genetics-and-molecular-biology,direct,botany-and-plant-science,,
@@ -770,14 +770,14 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 26.0708,Animal Behavior and Ethology.,19-1023;19-4021,ecology-and-wildlife-biology;biology;animal-training-and-care,direct,ecology-and-wildlife-biology,,
 26.0709,Wildlife Biology.,19-1023;19-4021,ecology-and-wildlife-biology;biology;animal-training-and-care,direct,ecology-and-wildlife-biology,,
 26.0799,"Zoology/Animal Biology, Other.",11-9121;19-1023;25-1042,biology;ecology-and-wildlife-biology;marine-biology,direct,biology,,
-26.0801,"Genetics, General.",19-1029;19-4021;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
-26.0802,Molecular Genetics.,11-9121;19-1029;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
-26.0803,Microbial and Eukaryotic Genetics.,19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
-26.0804,Animal Genetics.,11-9121;19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
-26.0805,Plant Genetics.,11-9121;19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
-26.0806,Human/Medical Genetics.,19-1042;25-1042;29-9092,genetics-and-molecular-biology;medicine,direct,medicine,,
-26.0807,Genome Sciences/Genomics.,11-9121;19-1029;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
-26.0899,"Genetics, Other.",11-9121;19-1029;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
+26.0801,"Genetics, General.",19-1029;19-4021;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
+26.0802,Molecular Genetics.,11-9121;19-1029;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
+26.0803,Microbial and Eukaryotic Genetics.,19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
+26.0804,Animal Genetics.,11-9121;19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
+26.0805,Plant Genetics.,11-9121;19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
+26.0806,Human/Medical Genetics.,19-1042;25-1042;29-9092,genetics-and-molecular-biology;medicine,direct,genetics-and-molecular-biology,,
+26.0807,Genome Sciences/Genomics.,11-9121;19-1029;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
+26.0899,"Genetics, Other.",11-9121;19-1029;25-1042;29-9092,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
 26.0901,"Physiology, General.",19-1042;25-1042,physiology-and-pharmacology;biology;medicine,direct,physiology-and-pharmacology,,
 26.0902,Molecular Physiology.,19-1042;25-1042,physiology-and-pharmacology;biology;medicine,direct,physiology-and-pharmacology,,
 26.0903,Cell Physiology.,19-1042;25-1042,physiology-and-pharmacology;biology;medicine,direct,physiology-and-pharmacology,,
@@ -804,7 +804,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 26.1103,Bioinformatics.,15-1221;15-1299;15-2051;19-4021,bioinformatics;biology;data-science;genetics-and-molecular-biology,direct,bioinformatics,,
 26.1104,Computational Biology.,11-9121;15-1299;15-2051;15-2099;19-1029;19-4021;25-1042,bioinformatics;biology;data-science;genetics-and-molecular-biology,direct,bioinformatics,,
 26.1199,"Biomathematics, Bioinformatics, and Computational Biology, Other.",11-9121;15-2021;15-2051;15-2099;19-1029;25-1042,bioinformatics;biology;data-science;genetics-and-molecular-biology,direct,bioinformatics,,
-26.1201,Biotechnology.,11-9121;19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,biology,,
+26.1201,Biotechnology.,11-9121;19-1029;25-1042,genetics-and-molecular-biology;biology;bioinformatics,direct,genetics-and-molecular-biology,,
 26.1301,Ecology.,11-9121;19-1023;19-1029;19-1031;19-1099;25-1042;25-1043,ecology-and-wildlife-biology;conservation-and-natural-resources;biology,direct,ecology-and-wildlife-biology,,
 26.1302,Marine Biology and Biological Oceanography.,11-9121;19-1023;19-1029;19-4021;25-1042,marine-biology;ecology-and-wildlife-biology,direct,marine-biology,,
 26.1303,Evolutionary Biology.,11-9121;19-1023;19-1029;25-1042,biology;ecology-and-wildlife-biology;paleontology,direct,biology,,
@@ -1533,7 +1533,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 51.0911,Radiologic Technology/Science - Radiographer.,25-1071;29-2034,medical-imaging,direct,medical-imaging,,
 51.0912,Physician Associate/Assistant.,25-1071;29-1071,physician-assistant;medicine,direct,physician-assistant,,
 51.0913,Athletic Training/Trainer.,25-1071;29-9091,physical-therapy-and-rehabilitation;fitness-and-strength;emergency-medical-services,partial,physical-therapy-and-rehabilitation,,Athletic training: injury prevention and rehab
-51.0914,Gene/Genetic Therapy.,25-1071;29-2099,genetics-and-molecular-biology,partial,,,"Gene therapy; genetics neighbour, not allied-health technology"
+51.0914,Gene/Genetic Therapy.,25-1071;29-2099,genetics-and-molecular-biology,partial,genetics-and-molecular-biology,,"Gene therapy; genetics neighbour, not allied-health technology"
 51.0915,Cardiopulmonary Technology/Technologist.,25-1071;29-2031;29-2099,allied-health-technology;medicine;nursing,direct,allied-health-technology,,
 51.0916,Radiation Protection/Health Physics Technician.,19-4051;19-5012;25-1071;29-2099,physics;occupational-safety;nuclear-engineering,partial,physics,,Radiation safety specialty
 51.0917,Polysomnography.,25-1071;29-2099,allied-health-technology;medicine;nursing;medical-assisting,direct,allied-health-technology,,
