@@ -1,5 +1,9 @@
 # Changelog — Wind Turbine Technology
 
+## 1.0.1 (25 Dec 2026)
+
+- Scope: Composites Fabrication is now a drafted field ladder, so "(catalogued)" is dropped beside it. No can-do changed.
+
 ## 1.0.0 (25 Dec 2026)
 
 - First draft of the Wind Turbine Technology field ladder (queue C44, coverage gap rank 17), Trades & making, twelve rungs (0 to 100 by tens, plus 45 for the training-tower climbing and rescue Safety Gate), 62 can-dos. Onshore and offshore service, troubleshooting, installation and commissioning, and blade repair, with four paths named from rung 70. Status draft until a lead wind technician, a site manager and a GWO training provider review it.

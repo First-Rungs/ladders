@@ -3,7 +3,7 @@ name: Wind Turbine Technology
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: wind-turbine-technology
 summary: >
   Keeping wind turbines turning: climbing, servicing, troubleshooting,
@@ -93,7 +93,7 @@ scope: >
   Work owns the lines that carry the power away from the site's substation;
   Industrial Maintenance and Mechatronics own machinery and automation in
   plants, which share this trade's drive-train, hydraulic and control
-  skills; Composites Fabrication (catalogued) owns making composite parts,
+  skills; Composites Fabrication owns making composite parts,
   and this ladder owns only repairing blades in place; Drone Operations owns
   flying; Climbing owns sport climbing. The skill ladders Solar Power
   Projects (its last rung builds a small wind turbine) and Electric Motors
