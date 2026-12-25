@@ -47,7 +47,9 @@ export function rungMatches(index, q, kind) {
   return out;
 }
 
-export const RUNG_HITS_HTML = `<section id="rung-hits" class="rung-hits" hidden aria-labelledby="h-rung-hits"><h2 id="h-rung-hits">Rungs that match</h2><p class="hint" id="rung-status" role="status" aria-live="polite"></p><ul class="results"></ul><p><button type="button" class="btn secondary sm" hidden>Show all</button></p></section>`;
+// The live region sits outside the section: a region inside a hidden section is not announced when the
+// section first appears (site-rung-search review note), so the visible count is mirrored into #rung-live.
+export const RUNG_HITS_HTML = `<p class="vh" id="rung-live" role="status" aria-live="polite"></p><section id="rung-hits" class="rung-hits" hidden aria-labelledby="h-rung-hits"><h2 id="h-rung-hits">Rungs that match</h2><p class="hint" id="rung-status"></p><ul class="results"></ul><p><button type="button" class="btn secondary sm" hidden>Show all</button></p></section>`;
 
 const FIRST = 5;
 const MAX = 200;
@@ -55,7 +57,7 @@ export const RUNG_SEARCH_JS = `
 (function(){
   var sec=document.getElementById('rung-hits'), input=document.getElementById('q-all-ladders');
   if(!sec||!input||!window.fetch) return;
-  var list=sec.querySelector('ul'), more=sec.querySelector('button'), status=document.getElementById('rung-status');
+  var list=sec.querySelector('ul'), more=sec.querySelector('button'), status=document.getElementById('rung-status'), live=document.getElementById('rung-live');
   var kinds=[].slice.call(document.querySelectorAll('input[name=kind]')), index=null, loading=false, failed=false, all=false, timer=0;
   var match=${rungMatches.toString()};
   function kind(){var c=kinds.filter(function(r){return r.checked})[0];return c?c.value:'all'}
@@ -70,6 +72,7 @@ export const RUNG_SEARCH_JS = `
       a.href='/ladders/'+h.id+'/'+encodeURIComponent(h.key)+'/';b.textContent=h.title;m.textContent=h.ladder+' \\u00b7 Rung '+h.pos+(h.size==='skill'?' of a skill ladder':'');s.appendChild(b);s.appendChild(m);a.appendChild(s);li.appendChild(a);list.appendChild(li)}
     sec.hidden=!n;
     status.textContent=n?(n===1?'1 rung title matches':n+' rung titles match')+(n>cap?', showing '+cap:''):'';
+    if(live&&live.textContent!==status.textContent)live.textContent=status.textContent;
     more.hidden=n<=cap||cap>=${MAX};more.textContent=n>${MAX}?'Show the first ${MAX}':'Show all '+n;
   }
   function soon(){all=false;clearTimeout(timer);timer=setTimeout(show,150)}

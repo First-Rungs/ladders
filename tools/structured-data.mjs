@@ -2,7 +2,8 @@
 // JSON-LD block does not parse, when a firstrungs.org address in it (url, item, @id, contentUrl) points at a page
 // or file the build did not write, when a ladder or rung page lacks its LearningResource and breadcrumb trail,
 // when the home page lacks its WebSite, or when a ladder's status in its data says more than its ladder.yaml
-// (Draft must stay Draft). Offline, no browser. A CI step after the site build.
+// (Draft must stay Draft; every status in the data, on every page of the ladder, is read), or when an address uses
+// a firstrungs.org host other than SITE_URL (http://, www.). Offline, no browser. A CI step after the site build.
 // Usage: node site/build.mjs && node tools/structured-data.mjs   FR_SITE_OUT=<dir> checks another build. Apache-2.0.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -24,6 +25,28 @@ export function addresses(obj, out = []) {
   return out;
 }
 
+// Every creativeWorkStatus anywhere in the data (top level, @graph, hasPart, isPartOf …).
+export function statuses(obj, out = []) {
+  if (Array.isArray(obj)) { for (const x of obj) statuses(x, out); return out; }
+  if (obj && typeof obj === 'object') {
+    for (const [k, v] of Object.entries(obj)) {
+      if (k === 'creativeWorkStatus') out.push(v);
+      else statuses(v, out);
+    }
+  }
+  return out;
+}
+
+// An address on a firstrungs.org host that is not exactly SITE_URL (http://, www., a port): a slip the
+// built-file check would otherwise skip (structured-data review, follow-up 2).
+export function offSiteSlip(addr) {
+  let u;
+  try { u = new URL(addr, SITE_URL); } catch { return false; }
+  const site = new URL(SITE_URL);
+  if (!/(^|\.)firstrungs\.org$/i.test(u.hostname)) return false;
+  return u.origin !== site.origin;
+}
+
 // A firstrungs.org address → the built file that serves it, or null when it is not on the site.
 export function fileFor(dist, addr) {
   if (!addr.startsWith(`${SITE_URL}/`)) return null;
@@ -37,6 +60,7 @@ export function pageProblems(rel, html, { dist, status } = {}) {
   try { blocks = ldBlocks(html); } catch (e) { return [`JSON-LD does not parse: ${e.message}`]; }
   const types = blocks.flatMap((b) => (b['@graph'] || [b]).map((x) => x['@type']));
   for (const b of blocks) if (b['@context'] !== 'https://schema.org') p.push('JSON-LD without @context https://schema.org');
+  for (const a of addresses(blocks)) if (offSiteSlip(a)) p.push(`address is not on ${SITE_URL}: ${a}`);
   if (dist) {
     for (const a of addresses(blocks)) {
       const f = fileFor(dist, a);
@@ -49,10 +73,14 @@ export function pageProblems(rel, html, { dist, status } = {}) {
   } else if (m && !['review', 'mentor-guide', 'opportunities'].includes(m[2] || '')) {
     if (!types.includes('LearningResource')) p.push('ladder or rung page without LearningResource');
     if (!types.includes('BreadcrumbList')) p.push('ladder or rung page without BreadcrumbList');
-    const lr = blocks.find((b) => b['@type'] === 'LearningResource');
-    if (lr && status && lr.creativeWorkStatus !== (STATUS[status] || 'Draft')) p.push(`status "${lr.creativeWorkStatus}" but ladder.yaml says ${status}`);
   } else if (m && !types.includes('BreadcrumbList')) {
     p.push('ladder sub-page without BreadcrumbList');
+  }
+  // Any status anywhere on any page of a ladder (sub-pages and hasPart included) must match ladder.yaml
+  // (structured-data review, follow-up 1). Draft stays Draft.
+  if (m && status) {
+    const want = STATUS[status] || 'Draft';
+    for (const st of new Set(statuses(blocks))) if (st !== want) p.push(`status "${st}" but ladder.yaml says ${status}`);
   }
   return p;
 }

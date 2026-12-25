@@ -2,7 +2,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { isoDate, ldScript, ldBlocks, breadcrumbs, ladderLd, rungLd, siteLd, CONTENT_LICENSE } from '../site/structured-data.mjs';
-import { addresses, fileFor, pageProblems } from '../tools/structured-data.mjs';
+import { addresses, fileFor, offSiteSlip, pageProblems, statuses } from '../tools/structured-data.mjs';
 
 const L = { id: 'skiing', name: 'Skiing', size: 'skill', kind: 'authored', status: 'draft', version: '0.1.1', summary: 'Skiing resort terrain.\n' };
 
@@ -64,4 +64,18 @@ test('the check finds addresses, maps them to built files and flags missing or w
   assert.match(pageProblems('', '', {}).join(), /WebSite/);
   assert.deepEqual(pageProblems('', ldScript(siteLd({ description: 'x' })), {}), []);
   assert.match(pageProblems('', '<script type="application/ld+json">{bad</script>', {}).join(), /does not parse/);
+});
+
+test('review follow-ups: status anywhere in the data, and firstrungs.org slips off SITE_URL', () => {
+  const nested = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [], hasPart: [{ '@type': 'LearningResource', creativeWorkStatus: 'Expert reviewed' }] };
+  assert.deepEqual(statuses(nested), ['Expert reviewed']);
+  assert.match(pageProblems('ladders/skiing/mentor-guide', ldScript(nested), { status: 'draft' }).join(), /status "Expert reviewed"/, 'sub-page and hasPart are read');
+  assert.deepEqual(pageProblems('ladders/skiing/mentor-guide', ldScript({ ...nested, hasPart: [] }), { status: 'draft' }), []);
+  assert.equal(offSiteSlip('http://firstrungs.org/ladders/'), true);
+  assert.equal(offSiteSlip('https://www.firstrungs.org/'), true);
+  assert.equal(offSiteSlip('https://firstrungs.org/ladders/'), false);
+  assert.equal(offSiteSlip('https://example.org/'), false);
+  assert.equal(offSiteSlip('not a url %%'), false);
+  const slip = { '@context': 'https://schema.org', '@type': 'WebSite', url: 'http://firstrungs.org/' };
+  assert.match(pageProblems('', ldScript(slip), {}).join(), /not on https:\/\/firstrungs\.org/);
 });
