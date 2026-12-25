@@ -1,5 +1,9 @@
 # Changelog — Power Line Work
 
+## 1.0.1 (25 Dec 2026)
+
+- The scope no longer calls Wind Turbine Technology and Solar Installation "catalogued": both ladders are now drafted. No can-do changed.
+
 ## 1.0.0
 
 - First draft of the Power Line Work field ladder, rungs 0 to 100 every 10, 48 can-dos. Overhead and underground distribution and transmission lines: power-line safety, the grid from plant to plug, knots and rigging, crew safety under OSHA's electric power rules, training-yard climbing, ground work, the lineworker apprenticeship, energized work, underground cable, switching, troubleshooting, storm restoration and leading crews. 100 is master level: a highly capable lineworker with the depth of a general foreman or line superintendent, who plans and leads a district's line work and trains foremen. Status draft until a journey-level lineworker, a line foreman or superintendent and a lineworker apprenticeship instructor review it.

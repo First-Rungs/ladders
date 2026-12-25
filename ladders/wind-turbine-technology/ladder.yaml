@@ -1,0 +1,280 @@
+id: wind-turbine-technology
+name: Wind Turbine Technology
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: wind-turbine-technology
+summary: >
+  Keeping wind turbines turning: climbing, servicing, troubleshooting,
+  installing, commissioning and repairing turbines on land and at sea, and
+  leading the crews and sites that do it. The climb runs from noticing the
+  wind to a master who leads whole sites through commissioning and major
+  repair, solves faults on turbines they have never seen and trains the next
+  lead technicians.
+why_it_matters: >
+  Wind turbines now make a large share of the electricity in many countries,
+  and every one of them needs people who can climb it, keep it safe and put
+  it right when it stops. Monitoring software, drones and robots now find
+  many faults first, so the people who climb are the ones who can judge what
+  the machines report, fix what they cannot and lead a crew home unhurt.
+who_masters:
+  summary: >
+    People who master wind turbine work tend to be the ones a crew can count
+    on to be ready, careful and exact at the top of a tower, far from help.
+    They usually check the isolation twice, follow the torque sheet to the
+    last bolt, and stay with a fault until the turbine runs through the next
+    windy night. The work is hands-on and orderly, and it rewards a
+    supportive employer and a growing freedom to decide. These habits are
+    built on the rungs, not given.
+  habits:
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: The learner keeps a week-long wind log at rung 10, arrives fit and prepared for every climb at rung 50, and hands over a complete record at the end of each team day at rung 80.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 40 the learner torques a flange in the right order and finds the one bolt that is short, at rung 50 notices a wrong tool before the climb, and at rung 80 tells real blade defects from shadows in a drone report.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 0 the learner keeps kites away from lines, at rung 45 checks the harness and the rescue plan before climbing, and at rung 60 locks out and sets the rotor lock before entering the hub.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 10 the learner keeps changing one thing until the windmill lifts its load, at rung 70 solves a fault that two crews left behind, and at rung 100 solves faults on turbines they were not trained on.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 20 the learner reports the designs that did worse, at rung 60 reports their own dropped objects the same day, and at rung 80 tells the site lead when a trainee is not yet ready to climb alone.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [49-9081.00, 49-2095.00, 49-9041.00, 17-3024.00, 47-2111.00]
+workforce_entry:
+  rung: 50
+  roles: [wind technician trainee, entry-level wind turbine technician, apprentice wind turbine technician]
+  basis:
+    method: credential
+    note: >-
+      Wind employers hire new technicians once they hold GWO Basic Safety
+      Training and Basic Technical Training, the training the American Clean
+      Power and GWO guidelines set for an entry-level technician, often
+      after a one- or two-year college program or at the start of a
+      registered apprenticeship; rungs 40 to 50 cover that preparation, and
+      rung 50 is the first supervised work in a turbine. O*NET puts the
+      occupation in job zone 3. Climbing, service lifts and hoists make this
+      adult work on this ladder.
+    sources:
+      - title: Wind Turbine Service Technicians (49-9081.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/details/49-9081.00
+      - title: Entry Level Wind Technician Framework; ACP guidelines for entry-level wind technician training (news, 4 Oct 2023)
+        publisher: Global Wind Organisation
+        url: https://www.globalwindsafety.org/standards/entry-level
+      - title: Work Process Schedule, Wind Turbine Technician (RAPIDS 2000CB)
+        publisher: U.S. Department of Labor, Office of Apprenticeship
+        url: https://www.apprenticeship.gov/sites/default/files/cb-wind-turbine-technician-2000-v1_0.docx
+scope: >
+  The trade of servicing, troubleshooting, installing, commissioning and
+  repairing wind turbines, onshore and offshore: turbine systems (rotor and
+  pitch, drive train, gearbox or direct drive, generator, converter,
+  transformer, yaw, hydraulics, brakes, tower and foundation), working at
+  height and rescue, control of hazardous energy, scheduled service, bolt
+  tightening, fault finding with SCADA and test instruments, blade
+  inspection and repair, main component exchange, commissioning, and leading
+  crews and site maintenance. It counts O*NET 49-9081.00 (wind turbine
+  service technicians) and the apprenticeable occupation Wind Turbine
+  Technician (RAPIDS 2000CB and 2000HY) directly, and the maintenance side
+  of 11-9199.09 (wind energy operations managers) in part. From rung 70 one
+  hands can-do names four paths, service and troubleshooting, installation
+  and commissioning, blade repair, and offshore service, and the mentor
+  checks the path practised.
+  Boundaries. Energy Systems owns generation, storage and the grid as
+  engineering, wind farm development and plant operation as a whole;
+  Electrical Engineering owns turbine and power-system design; Electrical
+  Trade owns building wiring and the electrician licenses, and Power Line
+  Work owns the lines that carry the power away from the site's substation;
+  Industrial Maintenance and Mechatronics own machinery and automation in
+  plants, which share this trade's drive-train, hydraulic and control
+  skills; Composites Fabrication (catalogued) owns making composite parts,
+  and this ladder owns only repairing blades in place; Drone Operations owns
+  flying; Climbing owns sport climbing. The skill ladders Solar Power
+  Projects (its last rung builds a small wind turbine) and Electric Motors
+  build the ideas of rungs 10 to 30.
+  Safety. Heights, electricity, turning machinery, stored hydraulic energy,
+  confined spaces, heavy lifts, weather and the sea shape the rungs. Rungs 0
+  to 40 never go near a real turbine: they use models, kits, a box fan set up
+  by an adult, and low-voltage and torque trainers in a school or college
+  lab, under approved gates. Rung 45 is the gate for climbing and rescue on a
+  training tower in a training centre. Real turbines begin at rung 50, for
+  adults only, beside a lead technician who does the isolation; rung 60 adds
+  the learner's own lockout, hub and confined-space entry and offshore work
+  under a new gate; energized and high-voltage work, rope access for blades
+  and main component exchange begin at rung 70 for qualified adults only.
+  Federal youth-labor rules close power-driven hoists and lifts to minors
+  (Hazardous Occupations Order 7); the stricter of federal and state rules
+  always applies.
+  Placement. Wind turbine work is not licensed by states. A completed
+  registered apprenticeship (two to three years of competencies and 288 to
+  432 hours of instruction in the national framework), or England's level 3
+  maintenance and operations engineering technician apprenticeship with its
+  wind turbine technician option, is the journey-level credential and sits
+  at 70, with GWO Advanced Rescue Training and, on the blade path, Blade
+  Repair and rope access. Lead technician, high-voltage authorization and
+  Germany's service fitter qualification for wind turbine technology sit at
+  80; site lead at 90. No master title for wind technicians was found, so
+  100 follows the German Industriemeister in electrical engineering or
+  mechatronics, a master who plans, leads, costs and improves technical work
+  and trains others, applied to wind sites; a master's degree in wind energy
+  such as the Technical University of Denmark's sets the depth of the
+  engineering knowledge at 100. Monitoring software, SCADA analytics, drones
+  and crawling robots now find many faults and blade defects, so from rung
+  60 the can-dos ask the learner to judge that work, check it by hand and
+  test new tools before crews rely on them.
+  Beyond 100 (a note, not a rung): regional or national service director
+  for a turbine maker or an owner, wind operations manager of a large fleet,
+  an engineering degree and work as a wind energy engineer, running a
+  training centre, and writing the standards the industry trains to.
+rungs: [0, 10, 20, 30, 40, 45, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [solar-power-projects, electric-motors, basic-circuits]
+  feeds: [energy-systems, industrial-maintenance]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: GWO Basic Safety Training (first aid, manual handling, fire awareness, working at height; sea survival for offshore)
+    issuer: Global Wind Organisation, through certified training providers
+    rung: 50
+    url: https://www.globalwindsafety.org/standards/basic-safety-training-standard
+    note: Taken in a certified training centre across rungs 45 and 50 (standard version 20, March 2026, page read). Energy Systems maps it at its rung 70 for engineers who visit wind sites. Proposal until the issuer or a maintainer confirms.
+  - credential: GWO Basic Technical Training (mechanical, electrical, hydraulic, bolt tightening, installation)
+    issuer: Global Wind Organisation, through certified training providers
+    rung: 50
+    url: https://www.globalwindsafety.org/standards/basic-technical-training-standard
+    note: GWO says the modules prepare people for supervised basic tasks and do not make them trained to work alone (version 11, page read). Proposal until the issuer or a maintainer confirms.
+  - credential: Entry-level wind technician training to ANSI/ACP 5000-2
+    issuer: American Clean Power Association, with the Global Wind Organisation
+    rung: 50
+    url: https://www.globalwindsafety.org/standards/entry-level
+    note: The ACP guidelines (2023) are the United States version of GWO's entry-level framework and meet the ANSI/ACP 5000-2 minimum standard, as GWO's announcement says. ACP's own pages refused this environment, so the guideline itself was not read. Proposal until the issuer or a maintainer confirms.
+  - credential: Wind Turbine Maintenance Technician, Level 1
+    issuer: NCCER
+    rung: 60
+    url: https://www.nccer.org/craft-catalog/wind-turbine-maintenance-technician/
+    note: A two-volume curriculum (first edition, 2011) for a three-year program built on the former AWEA core skill set and the apprenticeship standards; its introduction to wind energy fits rungs 30 to 40. Proposal until the issuer or a maintainer confirms.
+  - credential: Associate of applied science or college certificate in wind energy technology
+    issuer: Community and technical colleges (Iowa Lakes Community College as one example)
+    rung: 60
+    url: https://iowalakes.edu/?p=1399
+    note: Two-year programs cover the drive train, hydraulics, electrical and control systems and climbing safety, and many include GWO training. O*NET's job zone 3 names this kind of preparation. Proposal until a maintainer confirms.
+  - credential: GWO Control of Hazardous Energies
+    issuer: Global Wind Organisation, through certified training providers
+    rung: 60
+    url: https://www.globalwindsafety.org/standards/control-of-hazardous-energies-training-standard
+    note: Electrical safety and pressure fluids safety (version 5, March 2026, as the GWO update notice lists). Proposal until the issuer or a maintainer confirms.
+  - credential: GWO Service Lift and Slinger Signaller
+    issuer: Global Wind Organisation, through certified training providers
+    rung: 60
+    url: https://www.globalwindsafety.org/standards/slinger-signaler-standard
+    note: Named on GWO's list of wind standards; their content was not read. Proposal until the issuer or a maintainer confirms.
+  - credential: Completed registered apprenticeship, Wind Turbine Technician (RAPIDS 2000CB or 2000HY)
+    issuer: U.S. Department of Labor, Office of Apprenticeship, or a state apprenticeship agency
+    rung: 70
+    url: https://www.apprenticeship.gov/sites/default/files/cb-wind-turbine-technician-2000-v1_0.docx
+    note: The competency-based framework (Bulletin 2020-23) lists safety, equipment care, commissioning, major component repair, preventive and predictive maintenance, troubleshooting and records, over an estimated two to three years with 288 to 432 hours of related instruction (read). The journey-level credential. Proposal until a maintainer confirms.
+  - credential: Maintenance and operations engineering technician (ST0154), wind turbine technician option, level 3
+    issuer: Skills England (England)
+    rung: 70
+    url: https://skillsengland.education.gov.uk/apprenticeships/st0154
+    note: The option's occupation page (read) asks the technician to diagnose faults in wind turbine plant. A new standard, ST1455 Wind turbine technician, is in development; its page did not load here. Proposal until a UK reviewer confirms.
+  - credential: GWO Advanced Rescue Training
+    issuer: Global Wind Organisation, through certified training providers
+    rung: 70
+    url: https://www.globalwindsafety.org/standards/advanced-rescue-training-standard
+    note: Initial and refresher courses, with single-rescuer skills built in (version 6, March 2026, from the update notice); the standard itself was not read. Proposal until the issuer or a maintainer confirms.
+  - credential: GWO Blade Repair (blade path)
+    issuer: Global Wind Organisation, through certified training providers
+    rung: 70
+    url: https://www.globalwindsafety.org/standards/blade-repair-training-standard
+    note: Version 6 (March 2026) added a lesson on chemical substance law (update notice). Proposal until the issuer or a maintainer confirms.
+  - credential: "Rope access technician, first level (blade path): SPRAT Level I or IRATA Level 1"
+    issuer: Society of Professional Rope Access Technicians; IRATA International
+    rung: 70
+    url: https://www.sprat.org/
+    note: Blade technicians usually work on ropes; this placement is from general trade knowledge, and neither scheme's requirements were read. IRATA is at https://irata.org/. Proposal until a maintainer confirms.
+  - credential: GWO High Voltage
+    issuer: Global Wind Organisation, through certified training providers
+    rung: 80
+    url: https://www.globalwindsafety.org/standards/high-voltage-standard
+    note: Named on GWO's list of wind standards; its content was not read. Authorization to switch comes from the employer, not from the course. Proposal until the issuer or a maintainer confirms.
+  - credential: Servicemonteur für Windenergieanlagentechnik (service fitter for wind turbine technology)
+    issuer: German chambers of industry and commerce (regulations of IHK Flensburg, Lübeck and Schwerin)
+    rung: 80
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/advanced_training/zu675zr6
+    note: A chamber-regulated further qualification; only its entry in the BIBB occupation search was read, and its prerequisites and examination were not. Proposal until a German reviewer confirms.
+  - credential: GWO Instructor Qualification Training
+    issuer: Global Wind Organisation, through certified training providers
+    rung: 90
+    url: https://www.globalwindsafety.org/standards/instructor-qualification-standard
+    note: For people who teach GWO courses, with a teach-back session in its advanced part (update notice). Fits the training side of rungs 90 and 100. Proposal until the issuer or a maintainer confirms.
+  - credential: Geprüfter Industriemeister (electrical engineering or mechatronics)
+    issuer: German chambers of industry and commerce (IHK)
+    rung: 100
+    url: https://www.ihk.de/bodensee-oberschwaben/weiterbildung/fortbildungspruefungen/industriemeister-mechatronik-6719850
+    note: The model for rung 100, not a wind title; the same master examination anchors Mechatronics and Industrial Maintenance. One chamber's page is linked; it was checked for loading only. Proposal until a German reviewer confirms.
+sources:
+  - title: Work Process Schedule, Wind Turbine Technician (RAPIDS 2000CB), and Bulletin 2020-23
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: https://www.apprenticeship.gov/sites/default/files/cb-wind-turbine-technician-2000-v1_0.docx
+    used_for: rungs 50 to 80 (competencies, program length and instruction hours); no wording reused
+  - title: Wind training standards (Basic Safety Training v20, Basic Technical Training v11, Advanced Rescue, Blade Repair, Control of Hazardous Energies, High Voltage and others) and the March 2026 update notice
+    publisher: Global Wind Organisation
+    url: https://www.globalwindsafety.org/trainingstandards/wind
+    used_for: rungs 45 to 90 and the Safety Gates (what each course covers and does not cover)
+  - title: Entry Level Wind Technician Framework v3; ACP publishes guidelines for entry-level wind technician training (4 Oct 2023)
+    publisher: Global Wind Organisation
+    url: https://globalwindsafety.org/news/acp-publishes-guidelines-for-entry-level-wind-technician-training-following-collaboration-with-gwo
+    used_for: rung 50 and workforce_entry
+  - title: "Wind Turbine Service Technicians (49-9081.00); Wind Energy Operations Managers (11-9199.09)"
+    publisher: O*NET OnLine
+    url: https://www.onetonline.org/link/details/49-9081.00
+    used_for: rungs 50 to 100 and workforce_entry (tasks, job titles, job zone); no wording reused
+  - title: Maintenance and operations engineering technician (ST0154), wind turbine technician occupation page
+    publisher: Skills England
+    url: https://skillsengland.education.gov.uk/occupations/OCC0154G-v1-4
+    used_for: calibration of rung 70
+  - title: Servicemonteur für Windenergieanlagentechnik, occupation search entry
+    publisher: Federal Institute for Vocational Education and Training (BIBB), Germany
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/advanced_training/zu675zr6
+    used_for: rung 80 (that a chamber-regulated wind qualification exists)
+  - title: Curriculum for the MSc in Wind Energy
+    publisher: Technical University of Denmark
+    url: https://dtu.dk/english/education/graduate/msc-programmes/wind-energy/curriculum
+    used_for: the knowledge side of rungs 90 and 100 (aerodynamics, loads and control, measurement, offshore wind, electrical drive trains)
+  - title: Wind Turbine Maintenance Technician curriculum
+    publisher: NCCER
+    url: https://www.nccer.org/craft-catalog/wind-turbine-maintenance-technician/
+    used_for: rungs 30 to 60 (introduction to wind energy and the first level)
+  - title: Wind Energy and Turbine Technology, AAS
+    publisher: Iowa Lakes Community College
+    url: https://iowalakes.edu/?p=1399
+    used_for: rungs 40 to 60 (what a college wind program teaches)
+  - title: KidWind and the KidWind Challenge
+    publisher: KidWind, a program of Gale Force Education
+    url: https://kidwind.org/challenges
+    used_for: rungs 10 to 40 (model turbines and design challenges)
+  - title: "Control of hazardous energy (29 CFR 1910.147); permit-required confined spaces (1910.146); electric power generation (1910.269); fall protection systems (1926.502)"
+    publisher: Occupational Safety and Health Administration, via Cornell Legal Information Institute
+    url: https://www.law.cornell.edu/cfr/text/29/1910.147
+    used_for: Safety Gates at rungs 45 to 100; checked for loading, cited by name, not quoted
+  - title: Power-driven hoisting apparatus (Order 7), 29 CFR 570.58
+    publisher: U.S. Department of Labor, via Cornell Legal Information Institute
+    url: https://www.law.cornell.edu/cfr/text/29/570.58
+    used_for: youth-labor limit in the rung 50 gate; checked for loading, not read in full
+  - title: NFPA 70E, Standard for Electrical Safety in the Workplace
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e
+    used_for: the energized-work clause of the rung 70 gate; cited by name only, not read
+license: CC-BY-4.0
