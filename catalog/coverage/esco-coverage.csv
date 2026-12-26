@@ -410,7 +410,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 202e1870-77d7-4efa-bf2c-7a032af30b7e,vessel assembly supervisor,covered,manufacturing-technology;leadership,direct,,,
 203ea2ee-bbee-4aaf-83d7-2f2225f916e3,archaeologist,covered,archaeology,direct,,,
 2049d7ef-9ebe-41ae-b8b5-e97b77ee58a2,relocation officer,covered,human-resources,direct,,,
-204c8b13-f5de-4e39-bd23-86ff8cf89b4d,harvest diver,planned,,none,scuba-and-diving,,
+204c8b13-f5de-4e39-bd23-86ff8cf89b4d,harvest diver,covered,scuba-and-diving,partial,,,diving from rung 30 and occupational scuba at 60; harvesting and its rules belong to fishing and aquaculture
 20786e6d-36f0-4d1e-b033-05101fa71f3c,assessor of prior learning,covered,education-administration;teaching,direct,,,
 2079755f-d809-49e6-8037-4de6180e54c0,data engineer,covered,data-science;software-development,direct,,,
 207d5c25-46fe-401c-b32f-551684e9a8ea,on foot aquatic resources collector,covered,fisheries-and-aquaculture;fishing-and-angling,direct,,,
@@ -1131,7 +1131,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 5a2d0031-5dfd-46e8-8eb4-cf1d03876940,wholesale merchant in dairy products and edible oils,covered,sales,direct,,,trading and merchandising
 5a551d36-0e14-40ab-84a2-7aa9b37dc528,furniture restorer,covered,cabinetmaking-and-furniture,direct,,,
 5a58da2b-2fa0-40d4-a9f5-fead48e7de88,naval architect,covered,marine-engineering,direct,,,
-5a596834-bc8f-4273-8d09-006957b60347,construction commercial diver,planned,,none,scuba-and-diving,,
+5a596834-bc8f-4273-8d09-006957b60347,construction commercial diver,covered,scuba-and-diving,direct,,,commercial diver at 70; air diver at 80
 5a80044b-9b2f-40eb-a210-0c1c3c958e0e,lifeguard instructor,covered,aquatics,direct,,,
 5a8835bf-65c7-48e3-ab2f-7ad98b3fdb59,intellectual property consultant,covered,law,direct,,,
 5a91a8bc-eb18-4c7e-847d-96cbcce5a47a,speechwriter,covered,writing;public-speaking,direct,,,
@@ -2306,7 +2306,7 @@ bca063d2-a904-45db-b3f4-0fd7e681753e,surgical instrument maker,covered,precision
 bca2528a-5a87-4576-a3b5-1edbbce40a9f,driving instructor,covered,ground-transportation-operations;teaching,direct,,,teaching skill only
 bcb7efae-2374-4ea7-a8e7-a77e4c6ecfc8,mineral crushing operator,covered,mining-and-extraction,direct,,,
 bcba793e-44fe-45eb-b0fb-56772529cbab,editorial assistant,covered,office-administration,direct,,,
-bcc199fe-f7df-42a5-bd45-e33ae6160f26,rescue diver,planned,,none,scuba-and-diving,,
+bcc199fe-f7df-42a5-bd45-e33ae6160f26,rescue diver,covered,scuba-and-diving,partial,,,diver rescue at 50 and working dives from 70; public-safety diving teams are noted but not mapped
 bcc21c63-7eee-4520-8fa7-43eefd389668,industrial engineering technician,covered,industrial-engineering;mechanical-engineering,direct,,,
 bcc2c1db-f969-4355-bebf-4878ff6c2a94,service manager,covered,management;leadership;entrepreneurship,direct,,,
 bcde2372-fcf3-4270-8f62-c5583d1bb9ec,fibre optic installer,covered,telecommunications;it-and-networking,direct,,,
@@ -2761,7 +2761,7 @@ e52b5707-7097-4dbc-ac61-054e917da241,dental practitioner,covered,dentistry,direc
 e53e1bd8-7316-4fab-9338-c6a66f50e5b7,flight operations officer,covered,air-transport-operations;aviation-piloting,direct,,,
 e54683ca-1fc9-468d-b880-6544ff6b7d0b,refuse collector,covered,waste-and-hazardous-materials,direct,,,
 e55e1a62-eab4-4829-a71e-e0d294cacf6b,lyricist,covered,creative-writing;music-composition,direct,,,
-e575efca-c3e4-43fe-8c46-327d310f795e,underwater construction supervisor,planned,occupational-safety;seamanship-and-boating,partial,scuba-and-diving,,
+e575efca-c3e4-43fe-8c46-327d310f795e,underwater construction supervisor,covered,scuba-and-diving;occupational-safety;seamanship-and-boating,direct,,,diving supervisor at 100
 e58eadca-e512-4167-96f1-fff980f117e3,vessel engine tester,covered,marine-engineering;maritime-operations,partial,,,"machinery tests and sea trials, rungs 80 to 90"
 e5a63940-57d3-4065-8713-74b4e2c93063,product and services manager,covered,marketing,direct,,,
 e5e3ea36-4ed9-4c57-987c-9974385551a8,vineyard worker,covered,horticulture-and-gardening,direct,,,
