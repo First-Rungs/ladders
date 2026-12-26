@@ -59,7 +59,7 @@ The same MLA report gives more detail on the 2016 to 2021 drop (all from the sam
 - **Beginners and advanced students.** In 2021 there were 40,920 undergraduate enrollments in introductory Italian courses and 3,922 in advanced ones, about ten for every one (table 7). The MLA names Latin (seven to one), American Sign Language (ten to one) and Italian (ten to one) as the languages with the lowest share of advanced enrollments in 2021, and notes that Italian's ratio was eleven to one in 2013.
 - **Colleges teaching Italian.** 541 colleges and universities reported Italian enrollments in 2021, 68 fewer than the 609 of 2016 and down from 665 in 2013 (table 10). The MLA notes that this is a net count of institutions reporting the language, not a count of closed departments, and the report does not count jobs.
 
-In high schools, 2,241 students took the College Board's AP Italian Language and Culture exam in May 2025, and 75.2% of them scored 3 or higher on its five-point scale ([College Board, AP score distributions by subject, 2025](https://apcentral.collegeboard.org/media/pdf/ap-score-distributions-by-subject-2025.pdf)).
+In high schools, 2,241 students took the College Board's AP Italian Language and Culture exam in May 2025, and 75.2% of them scored 3 or higher on its five-point scale. These are the College Board's total-group figures, which count every student who took the exam ([College Board, AP score distributions by subject, 2025](https://apcentral.collegeboard.org/media/pdf/ap-score-distributions-by-subject-2025.pdf)).
 
 ## How people get there
 
