@@ -3,7 +3,7 @@ name: Project Management
 kind: authored
 size: field
 status: draft
-version: 1.0.0
+version: 1.0.1
 icon: project-management
 summary: Getting a piece of work with a clear goal done on time, within budget and with the people involved, from following a list of steps and planning one's own week to running group projects and events, leading professional projects and programmes, and advancing the practice at master level.
 why_it_matters: Almost every job, club, team and household runs projects, and most go wrong in the same ways, through unclear goals, missed steps, poor estimates, ignored risks and people left out. AI tools can now draft schedules and status reports in seconds, so the field rewards people who can agree a goal with others, judge what is realistic, spot trouble early and keep a team together until the work is done.
@@ -41,7 +41,7 @@ workforce_entry:
   basis:
     method: rung-text
     note: "Rung 40 describes work as a project coordinator, keeping schedules and status reports, which is the usual first job in project management. Managing small projects end to end is rung 50."
-scope: 'Planning and running projects of any kind: goals and scope, breaking work into tasks, estimating, scheduling and dependencies, budgets, risks, roles and communication, plan-based and agile approaches, tracking and changing a plan, closing and learning from a project, and leading project teams, programmes and portfolios. Personal time habits are the Time Management skill; events in depth are the Planning an Event skill; service projects are Planning a Service Project; leading people in general belongs to Leadership; building a business to Entrepreneurship; construction projects in depth to Construction Management. Skill ladders that count toward rungs here: Time Management and Planning an Event.'
+scope: 'Planning and running projects of any kind: goals and scope, breaking work into tasks, estimating, scheduling and dependencies, budgets, risks, roles and communication, plan-based and agile approaches, tracking and changing a plan, closing and learning from a project, and leading project teams, programmes and portfolios. Personal time habits are the Time Management skill; events in depth are the Event Planning field ladder and its Planning an Event skill; service projects are Planning a Service Project; leading people in general belongs to Leadership; building a business to Entrepreneurship; construction projects in depth to Construction Management. Skill ladders that count toward rungs here: Time Management and Planning an Event.'
 rungs:
 - 0
 - 5
