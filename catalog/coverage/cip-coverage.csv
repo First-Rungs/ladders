@@ -419,9 +419,9 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 14.0401,Architectural Engineering.,11-9041;17-2199;25-1031;25-1032,civil-engineering;architecture;electrical-engineering;energy-systems,partial,civil-engineering,,"Building systems engineering across structural, MEP and architecture"
 14.0501,Bioengineering and Biomedical Engineering.,11-9041;17-2031;25-1032,biomedical-engineering,direct,biomedical-engineering,,
 14.0601,Ceramic Sciences and Engineering.,11-9041;17-2041;17-2131;25-1032,materials-engineering;ceramics,direct,materials-engineering,,Ceramic materials science and engineering
-14.0701,Chemical Engineering.,11-9041;17-2041;25-1032,chemical-engineering,direct,,,
-14.0702,Chemical and Biomolecular Engineering.,11-9041;17-2031;17-2041;17-2199;25-1032,chemical-engineering;biomedical-engineering,direct,,,
-14.0799,"Chemical Engineering, Other.",11-9041;17-2041;25-1032,chemical-engineering,direct,,,
+14.0701,Chemical Engineering.,11-9041;17-2041;25-1032,chemical-engineering,direct,chemical-engineering,,
+14.0702,Chemical and Biomolecular Engineering.,11-9041;17-2031;17-2041;17-2199;25-1032,chemical-engineering;biomedical-engineering,direct,chemical-engineering,,
+14.0799,"Chemical Engineering, Other.",11-9041;17-2041;25-1032,chemical-engineering,direct,chemical-engineering,,
 14.0801,"Civil Engineering, General.",11-9041;17-2051;25-1032,civil-engineering,direct,civil-engineering,,
 14.0802,Geotechnical and Geoenvironmental Engineering.,11-9041;17-2051;17-2081;17-2151;17-2171;17-2199;25-1032,civil-engineering;environmental-engineering;mining-engineering,direct,civil-engineering,,
 14.0803,Structural Engineering.,11-9041;17-2051;25-1032,civil-engineering,direct,civil-engineering,,
@@ -461,8 +461,8 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 14.4001,Paper Science and Engineering.,11-9041;17-2041;17-2199;25-1032,paper-and-packaging;chemical-engineering;materials-engineering,direct,paper-and-packaging,,
 14.4101,Electromechanical Engineering.,11-9041;17-2071;17-2141;17-2199;25-1032,mechanical-engineering;electrical-engineering;mechatronics,direct,mechanical-engineering,,
 14.4201,"Mechatronics, Robotics, and Automation Engineering.",11-9041;17-2199;25-1032,mechatronics;robotics;electrical-engineering;mechanical-engineering,direct,mechatronics,,
-14.4301,Biochemical Engineering.,11-9041;17-2041;17-2199;25-1032,chemical-engineering;biomedical-engineering;biology,direct,biology,,
-14.4401,Engineering Chemistry.,11-9041;17-2041;17-2199;25-1032,chemical-engineering;chemistry,direct,chemistry,,
+14.4301,Biochemical Engineering.,11-9041;17-2041;17-2199;25-1032,chemical-engineering;biomedical-engineering;biology,direct,chemical-engineering,,
+14.4401,Engineering Chemistry.,11-9041;17-2041;17-2199;25-1032,chemical-engineering;chemistry,direct,chemical-engineering,,engineering chemistry; chemistry as a science on chemistry
 14.4501,Biological/Biosystems Engineering.,11-9041;17-2031;17-2199;25-1032,agricultural-and-biosystems-engineering;biomedical-engineering;environmental-engineering;chemical-engineering;crop-farming,direct,agricultural-and-biosystems-engineering,,
 14.4701,Electrical and Computer Engineering.,11-9041;17-2061;17-2071;17-2199;25-1032,electrical-engineering;computer-hardware-engineering,direct,electrical-engineering,,
 14.4801,"Energy Systems Engineering, General.",11-9041;17-2199;25-1032,energy-systems;electrical-engineering;mechanical-engineering,direct,energy-systems,,
@@ -498,7 +498,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 15.0612,Industrial Technology/Technician.,17-3026,manufacturing-technology;industrial-engineering,direct,manufacturing-technology,,
 15.0613,Manufacturing Engineering Technology/Technician.,17-3026,manufacturing-technology;machining;industrial-engineering,direct,manufacturing-technology,,
 15.0614,Welding Engineering Technology/Technician.,17-3029;51-4121,welding;materials-engineering;welding-basics,direct,welding,,
-15.0615,Chemical Engineering Technology/Technician.,17-3029,chemical-engineering;chemistry,partial,chemistry,,Process technician for chemical plants
+15.0615,Chemical Engineering Technology/Technician.,17-3029,chemical-engineering;chemistry,direct,chemical-engineering,,chemical engineering technician path; associate degree about rung 60
 15.0616,Semiconductor Manufacturing Technology/Technician.,17-3023;51-9141,semiconductor-technology;electronics,direct,semiconductor-technology,,
 15.0617,Composite Materials Technology/Technician.,17-3029,composites-fabrication;composite-layup;materials-engineering,direct,composites-fabrication,,
 15.0699,"Industrial Production Technologies/Technicians, Other.",17-3026,manufacturing-technology;industrial-engineering,direct,manufacturing-technology,,
