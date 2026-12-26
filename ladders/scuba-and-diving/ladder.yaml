@@ -1,0 +1,654 @@
+id: scuba-and-diving
+name: Scuba and Diving
+kind: reference
+size: field
+status: draft
+version: 0.1.0
+icon: scuba-and-diving
+summary: >
+  Diving underwater with breathing gear, from a first breath through a
+  regulator in a pool to the instructor trainer who prepares new scuba
+  instructors and the supervisor who runs commercial diving work. The levels
+  are set by the diver-training agencies, the international ISO standards for
+  recreational diving services, and the bodies that qualify commercial and
+  scientific divers; First Rungs only places them on one 0 to 100 scale, side
+  by side, and every level name is its publisher's own.
+why_it_matters: >
+  Diving joins physics, physiology, the ocean and careful hand skill, and it
+  asks young people for a discipline few fields ask so early: plan the dive,
+  check the gear and the buddy, stay calm when something goes wrong, and end
+  the dive when it is no longer safe. Robots and remotely operated vehicles
+  now do much underwater inspection, so the divers who matter most are the
+  ones who can plan and lead safe operations, judge what the machines show
+  and do the skilled hands-on work the machines cannot.
+who_masters:
+  summary: >
+    People who master diving tend to stay calm and composed when a dive goes
+    wrong, adjust the plan when water, weather or equipment change, and check
+    every piece of gear and every step of the plan, every time. The work is
+    hands-on and done in teams, with a buddy, a tender or a crew, and it
+    rewards independence, close working relationships and the satisfaction of
+    a job done well. These habits are built dive by dive with an instructor
+    and a buddy, not brought to the first lesson.
+  habits:
+    - habit: Keeping composure
+      work_style: 1.D.4.b
+      how_it_grows: "From rung 20 the learner practises clearing a flooded mask and sharing air with the instructor close by, and at rung 50 manages a diver in trouble in rescue training without rushing."
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: "From rung 40 the learner changes or cancels a dive with a buddy when current, visibility or a piece of gear is not right, and from rung 60 does it for a group as a dive leader."
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "From rung 30 the learner logs every dive and keeps gear serviced, and from rung 60 is the person a dive operation counts on to brief, count heads and finish every dive the same careful way."
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: "At rung 20 the learner does the pre-dive check with a buddy, and from rung 60 plans gas, depth and time for others, as technical and commercial divers do on every dive."
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: "From rung 30 the learner dives as one half of a buddy team, and from rung 70 works as a tender and a diver in turn on a commercial or scientific crew, then trains to supervise one from rung 90."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [49-9092.00, 33-9092.00, 25-3021.00, 51-4121.00, 19-1023.00, 39-7012.00]
+workforce_entry:
+  rung: 60
+  roles: ["divemaster", "dive guide"]
+  basis:
+    method: credential
+    note: "Rung 60 holds the dive leader level (ISO 24801-3), the first professional rating in the recreational agencies, which lets a diver guide certified divers and assist an instructor, and is often paid work at a dive centre or on a dive boat. Commercial diving starts one rung higher, as a tender and diver after an accredited commercial diving school, at rung 70."
+    sources:
+      - title: Divemaster (leadership course)
+        publisher: NAUI Worldwide
+        url: https://www.naui.org/learn/leadership/divemaster/
+      - title: SSI Divemaster
+        publisher: Scuba Schools International (SSI)
+        url: https://www.divessi.com/en/professional/scuba-diving/divemaster
+      - title: From Enthusiast to Dive Professional
+        publisher: Scuba Schools International (SSI)
+        url: https://www.divessi.com/en/blog/from-dive-enthusiast-to-dive-professional-9286.html
+scope: >
+  Diving underwater on breathing gear: recreational scuba diving as the
+  diver-training agencies teach it and the ISO standards for recreational
+  diving services describe it (ISO 11121 introductory programs, ISO 24801
+  parts 1 to 3 for supervised diver, autonomous diver and dive leader, and
+  ISO 24802 parts 1 and 2 for the two instructor levels), mapped beside PADI,
+  SSI, NAUI, CMAS and BSAC; technical diving (deeper, staged decompression,
+  mixed gases) through TDI's diver courses; commercial diving through the
+  ADCI certification cards, the HSE approved qualifications in Great
+  Britain, the IMCA diving supervisor certificates, the Diver Certification
+  Board of Canada's certificates to CSA Z275.4, and the US Commercial Divers
+  apprenticeship (RAPIDS 4029HY); and scientific diving through the AAUS
+  Standards for Scientific Diving. Rungs 10 to 30 include youth programs and
+  the Scouting America Scuba Diving merit badge, cited as anchors and never
+  used as First Rungs' rung titles. Every diving agency sets minimum ages and
+  depth limits for young divers and a diving medical statement before
+  training; the rung pages say "the agency's minimum ages" and give no
+  numbers. Springboard and platform diving belong to Springboard Diving;
+  surface snorkeling to Snorkeling; breath-hold freediving and spearfishing
+  are not mapped here. Swimming and water safety come first, on Swimming and
+  Swimming and Aquatics. Planned skill ladder: Scuba Diving
+  (`scuba-certification`), which will count toward rungs 20 and 30. Military
+  and public-safety diving, saturation and closed bell diving beyond the
+  first bell qualification, rebreather and cave instructor ratings, and
+  diving medicine are noted but not mapped. First Rungs teaches no diving.
+  Every dive on this ladder is with, or under the standards of, a qualified
+  instructor or supervisor. Beyond 100 (a note, not a rung): bell and
+  saturation diving supervisor, diving safety officer for a scientific
+  program, technical instructor trainer, and agency training director.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [swimming, aquatics, snorkeling]
+  feeds: [marine-biology]
+entry_prerequisites:
+  - ladder: swimming
+    rung: water-competent
+external_standard:
+  - name: ISO standards for recreational diving services (ISO 11121, ISO 24801-1 to -3, ISO 24802-1 and -2)
+    publisher: International Organization for Standardization (ISO), technical committee 228
+    url: https://www.iso.org/standard/60461.html
+    note: >
+      The international minimum requirements for recreational scuba training,
+      which the major agencies certify their courses against (through bodies
+      such as EUF Certification, run by Austrian Standards). Mapped by level
+      name only; no requirement text is used. The level each agency's course
+      meets is taken from the agency's own published mapping: PADI's EUF
+      certificate and NAUI's Standards and Policies Manual. Every placement
+      is First Rungs', a proposal until a maintainer or a diving expert
+      confirms. The iso.org pages refuse automated link checks; they open in
+      a browser.
+    level_mapping:
+      - external_level: ISO 11121, introductory training programme (a supervised try dive)
+        rung: 10
+        url: https://pro-cms.padi.com/sites/default/files/pro-site/Trainng_Info_ISOWRSTC_PADI_EUF_Certificate_expires_2029.pdf
+      - external_level: ISO 24801-1, Level 1 Supervised diver
+        rung: 20
+        url: https://www.iso.org/standard/60460.html
+        note: dives to a limited depth with a dive professional
+      - external_level: ISO 24801-2, Level 2 Autonomous diver
+        rung: 30
+        url: https://www.iso.org/standard/60461.html
+        note: dives with a buddy of the same level, without a professional, within limits
+      - external_level: ISO 24801-3, Level 3 Dive leader
+        rung: 60
+        url: https://assets.naui.org/media/standards/2026-s-and-p-v20.pdf
+        note: leads certified divers; the first professional level
+      - external_level: ISO 24802-1, Level 1 Instructor
+        rung: 60
+        url: https://assets.naui.org/media/standards/2026-s-and-p-v20.pdf
+        note: an assistant instructor level, teaching under a full instructor
+      - external_level: ISO 24802-2, Level 2 Instructor
+        rung: 70
+        url: https://assets.naui.org/media/standards/2026-s-and-p-v20.pdf
+        note: the full scuba instructor; placed where First Rungs puts a field's base working license
+  - name: PADI diver and professional ratings
+    publisher: PADI (Professional Association of Diving Instructors)
+    url: https://www.padi.com/us/en/blog/padi-professional-levels
+    note: >
+      The largest recreational agency. PADI's EUF certificate maps its
+      Discover Scuba Diving to ISO 11121, Scuba Diver to ISO 24801-1, Open
+      Water Diver to ISO 24801-2, Divemaster to ISO 24801-3, Assistant
+      Instructor to ISO 24802-1 and Open Water Scuba Instructor to ISO
+      24802-2. The instructor ranks above that (Master Scuba Diver Trainer,
+      IDC Staff Instructor, Master Instructor, Course Director) are PADI's own
+      and are placed by their published requirements. Youth programs
+      (Bubblemaker, Seal Team) keep young children in shallow water with an
+      instructor. Every placement is First Rungs'. padi.com refuses automated
+      link checks; its pages open in a browser.
+    level_mapping:
+      - external_level: Bubblemaker and Seal Team (youth programs)
+        rung: 10
+        url: https://www.padi.com/courses/seal-team
+      - external_level: Discover Scuba Diving
+        rung: 10
+        url: https://www.padi.com/courses/discover-scuba
+      - external_level: Scuba Diver
+        rung: 20
+        url: https://www.padi.com/courses/scuba-diver
+      - external_level: Open Water Diver (Junior Open Water Diver for younger divers)
+        rung: 30
+        url: https://www.padi.com/courses/open-water-diver
+      - external_level: Advanced Open Water Diver
+        rung: 40
+        url: https://www.padi.com/courses/advanced-open-water
+      - external_level: Rescue Diver
+        rung: 50
+        url: https://www.padi.com/courses/rescue-diver
+      - external_level: Master Scuba Diver
+        rung: 50
+        url: https://www.padi.com/courses/master-scuba-diver
+        note: a non-professional rating for an experienced Rescue Diver with several specialties and many logged dives
+      - external_level: Divemaster
+        rung: 60
+        url: https://www.padi.com/courses/divemaster
+      - external_level: Assistant Instructor
+        rung: 60
+        url: https://www.padi.com/us/en/blog/padi-professional-levels
+      - external_level: Open Water Scuba Instructor
+        rung: 70
+        url: https://www.padi.com/us/en/blog/padi-professional-levels
+      - external_level: Master Scuba Diver Trainer (MSDT)
+        rung: 80
+        url: https://www.padi.com/us/en/blog/padi-professional-levels
+        note: an instructor who has certified many divers and holds several specialty instructor ratings
+      - external_level: IDC Staff Instructor
+        rung: 90
+        url: https://www.padi.com/us/en/blog/padi-professional-levels
+        note: helps a Course Director train new instructors
+      - external_level: Master Instructor
+        rung: 90
+        url: https://www.padi.com/us/en/blog/padi-professional-levels
+      - external_level: Course Director
+        rung: 100
+        url: https://www.padi.com/courses/course-director
+        note: runs Instructor Development Courses; places are limited and competitive
+  - name: SSI scuba diver and professional ratings
+    publisher: Scuba Schools International (SSI)
+    url: https://www.divessi.com/en/get-certified/scuba-diving
+    note: >
+      A major international agency whose path runs from Try Scuba through
+      Open Water Diver, specialties, Dive Guide and Divemaster to Open Water
+      Instructor and Instructor Trainer, who runs instructor training
+      courses. Placed beside the matching ISO and PADI levels. Every
+      placement is First Rungs'.
+    level_mapping:
+      - external_level: Try Scuba
+        rung: 10
+        url: https://www.divessi.com/en/get-certified/scuba-diving/try-scuba
+      - external_level: Scuba Diver
+        rung: 20
+        url: https://www.divessi.com/en/get-certified/scuba-diving/scuba-diver
+      - external_level: Open Water Diver
+        rung: 30
+        url: https://www.divessi.com/en/get-certified/scuba-diving/open-water-diver
+      - external_level: Advanced Open Water Diver
+        rung: 40
+        url: https://www.divessi.com/en/advanced-training/scuba-diving/advanced-open-water-diver
+      - external_level: Diver Stress and Rescue
+        rung: 50
+        url: https://www.divessi.com/en/advanced-training/scuba-diving/stress-and-rescue
+      - external_level: Master Diver
+        rung: 50
+        url: https://www.divessi.com/en/advanced-training/scuba-diving
+        note: a recognition rating for specialties and logged dives
+      - external_level: Dive Guide
+        rung: 60
+        url: https://www.divessi.com/en/advanced-training/scuba-diving/dive-guide
+      - external_level: Divemaster
+        rung: 60
+        url: https://www.divessi.com/en/professional/scuba-diving/divemaster
+      - external_level: Open Water Instructor
+        rung: 70
+        url: https://www.divessi.com/en/professional/scuba-diving/open-water-instructor
+      - external_level: Instructor Trainer
+        rung: 100
+        url: https://www.divessi.com/en/blog/from-dive-enthusiast-to-dive-professional-9286.html
+        note: runs SSI Instructor Training Courses and evaluations
+  - name: NAUI diver and leadership courses
+    publisher: NAUI Worldwide (National Association of Underwater Instructors)
+    url: https://www.naui.org/learn/
+    note: >
+      NAUI's Standards and Policies Manual names the ISO level each course
+      meets: Introduction to Scuba (ISO 11121), Scuba Diver (supervised diver,
+      ISO 24801-1), Open Water Scuba Diver (autonomous diver, ISO 24801-2),
+      Divemaster (dive leader, ISO 24801-3), Assistant Instructor (ISO
+      24802-1) and Instructor (ISO 24802-2). NAUI's own Scuba Diver is the
+      supervised level, unlike some older NAUI usage. Instructor Trainer and
+      Course Director are NAUI's instructor-training designations; a Course
+      Director must be in residence at every Instructor Training Course.
+      Every placement is First Rungs'.
+    level_mapping:
+      - external_level: Introduction to Scuba
+        rung: 10
+        url: https://assets.naui.org/media/standards/2026-s-and-p-v20.pdf
+      - external_level: Scuba Diver (supervised diver)
+        rung: 20
+        url: https://assets.naui.org/media/standards/2026-s-and-p-v20.pdf
+      - external_level: Open Water Scuba Diver
+        rung: 30
+        url: https://www.naui.org/learn/
+      - external_level: Advanced Open Water Scuba Diver
+        rung: 40
+        url: https://assets.naui.org/media/standards/2026-s-and-p-v20.pdf
+      - external_level: Rescue Scuba Diver
+        rung: 50
+        url: https://assets.naui.org/media/standards/2026-s-and-p-v20.pdf
+      - external_level: Master Scuba Diver
+        rung: 50
+        url: https://assets.naui.org/media/standards/2026-s-and-p-v20.pdf
+      - external_level: Assistant Instructor
+        rung: 60
+        url: https://assets.naui.org/media/standards/2026-s-and-p-v20.pdf
+      - external_level: Divemaster
+        rung: 60
+        url: https://www.naui.org/learn/leadership/divemaster/
+      - external_level: Instructor
+        rung: 70
+        url: https://www.naui.org/learn/leadership/instructor/
+      - external_level: Instructor Trainer
+        rung: 90
+        url: https://assets.naui.org/media/standards/2026-s-and-p-v20.pdf
+      - external_level: Course Director
+        rung: 100
+        url: https://assets.naui.org/media/standards/2026-s-and-p-v20.pdf
+  - name: CMAS scuba diving (air) star system
+    publisher: CMAS (World Underwater Federation)
+    url: https://www.cmas.org/diving-programs/scuba-diving-air.html
+    note: >
+      The world federation's star system, used by many national federations:
+      One, Two and Three Star Diver, with Three Star Diver as the first
+      leadership level, and One, Two and Three Star Instructor, with the
+      Three Star Instructor training instructors. Placed by what each level
+      qualifies the holder to do. cmas.org refuses automated link checks; it
+      opens in a browser. Every placement is First Rungs'.
+    level_mapping:
+      - external_level: Intro to Scuba Experience
+        rung: 10
+      - external_level: One Star Diver
+        rung: 30
+      - external_level: Two Star Diver
+        rung: 40
+      - external_level: Three Star Diver (dive leader)
+        rung: 60
+      - external_level: One Star Instructor
+        rung: 70
+      - external_level: Two Star Instructor
+        rung: 80
+      - external_level: Three Star Instructor
+        rung: 100
+        note: trains and qualifies new instructors
+  - name: BSAC diver and instructor grades
+    publisher: British Sub-Aqua Club (BSAC)
+    url: https://www.bsac.com/training/diver-grade-courses/
+    note: >
+      The United Kingdom's national governing body for diving, which trains
+      through clubs and centres. Diver grades run from Discovery Diver and
+      Ocean Diver to First Class Diver, BSAC's highest diver grade; the
+      instructor grades named here run from Open Water Instructor to National
+      Instructor, who trains instructors. Placed by what each grade allows and
+      requires. Every placement is First Rungs'.
+    level_mapping:
+      - external_level: Discovery Diver
+        rung: 20
+        url: https://www.bsac.com/training/learn-to-scuba-dive/discovery-diver/
+      - external_level: Ocean Diver
+        rung: 30
+        url: https://www.bsac.com/training/learn-to-scuba-dive/ocean-diver-course/
+      - external_level: Advanced Ocean Diver
+        rung: 40
+        url: https://www.bsac.com/training/diver-grade-courses/advanced-ocean-diver/
+      - external_level: Sports Diver
+        rung: 50
+        url: https://www.bsac.com/training/diver-grade-courses/sports-diver/
+      - external_level: Dive Leader
+        rung: 60
+        url: https://www.bsac.com/training/diver-grade-courses/dive-leader/
+      - external_level: Open Water Instructor
+        rung: 70
+        url: https://www.bsac.com/training/instructor-courses/scuba-instruction/open-water-instructor-owi/
+      - external_level: Advanced Diver
+        rung: 80
+        url: https://www.bsac.com/training/diver-grade-courses/advanced-diver/
+      - external_level: Advanced Instructor
+        rung: 80
+        url: https://www.bsac.com/training/instructor-courses/scuba-instruction/advanced-instructor/
+      - external_level: First Class Diver
+        rung: 90
+        url: https://www.bsac.com/training/diver-grade-courses/first-class-diver/
+        note: BSAC's highest diver grade; a diving and dive-management grade, not an instructor grade
+      - external_level: National Instructor
+        rung: 100
+        url: https://www.bsac.com/training/instructor-courses/scuba-instruction/national-instructor/
+  - name: TDI technical diver courses
+    publisher: Technical Diving International (TDI)
+    url: https://www.tdisdi.com/tdi/get-certified/decompression-procedures-diver/
+    note: >
+      Technical diving goes deeper than recreational limits, plans
+      required decompression stops and uses more than one gas. TDI's
+      published diver standards set each course's depth limit and its
+      prerequisites, which include large numbers of logged dives (for
+      example, proof of at least a hundred logged dives before Extended
+      Range and Trimix). Mapped by course name; no standard text is used.
+      Instructor ratings are not mapped. Every placement is First Rungs'.
+    level_mapping:
+      - external_level: Advanced Nitrox Diver (to 40 m)
+        rung: 50
+        url: https://www.tdisdi.com/tdi/get-certified/advanced-nitrox-diver/
+      - external_level: Decompression Procedures Diver (to 45 m, staged decompression)
+        rung: 60
+        url: https://www.tdisdi.com/tdi/get-certified/decompression-procedures-diver/
+      - external_level: Extended Range Diver (to 55 m)
+        rung: 70
+        url: https://www.tdisdi.com/tdi/get-certified/extended-range-diver/
+      - external_level: Trimix Diver (to 60 m)
+        rung: 80
+        url: https://www.tdisdi.com/tdi/get-certified/trimix-diver/
+      - external_level: Advanced Trimix Diver (to 100 m)
+        rung: 90
+        url: https://www.tdisdi.com/tdi/get-certified/advanced-trimix-diver/
+  - name: ADCI commercial diver certification cards
+    publisher: Association of Diving Contractors International (ADCI)
+    url: https://www.adc-int.org/content.asp?contentid=136
+    note: >
+      The certification cards the diving contractors' association issues to
+      commercial diving personnel trained under its Consensus Standards, as
+      listed in O*NET's national certifications for Commercial Divers. The
+      entry-level card follows graduation from an accredited commercial
+      diving school; higher cards follow logged field experience. Bell and
+      saturation cards, and the mixed gas and bell supervisor cards, sit
+      beyond 100. Every placement is First Rungs'.
+    level_mapping:
+      - external_level: Entry Level Tender/Diver
+        rung: 70
+        url: https://www.onetonline.org/link/certinfo/11852-A
+        note: the first commercial card, after an accredited commercial diving school; placed with the field's base working qualifications
+      - external_level: Air Diver
+        rung: 80
+        url: https://www.onetonline.org/link/localcert/49-9092.00
+      - external_level: Mixed Gas Diver
+        rung: 90
+        url: https://www.onetonline.org/link/localcert/49-9092.00
+      - external_level: Air Diving Supervisor
+        rung: 100
+        url: https://www.onetonline.org/link/certinfo/5625-C
+  - name: HSE approved diving qualifications (Diving at Work Regulations 1997)
+    publisher: Health and Safety Executive (HSE), Great Britain
+    url: https://www.hse.gov.uk/diving/carr.htm
+    note: >
+      In Great Britain every diver at work must hold an HSE approved
+      qualification for the class of diving and a current certificate of
+      medical fitness from an approved medical examiner of divers. HSE sets
+      four assessment standards. Closed Bell needs surface-supplied experience
+      first. Every placement is First Rungs'.
+    level_mapping:
+      - external_level: SCUBA (commercial)
+        rung: 60
+        url: https://www.hse.gov.uk/diving/carr.htm
+        note: a commercial qualification for inland and inshore work on scuba
+      - external_level: Surface Supplied
+        rung: 70
+        url: https://www.hse.gov.uk/diving/carr.htm
+      - external_level: Surface Supplied Top Up
+        rung: 80
+        url: https://www.hse.gov.uk/diving/carr.htm
+        note: added to Surface Supplied for offshore surface-supplied diving
+      - external_level: Closed Bell
+        rung: 90
+        url: https://www.hse.gov.uk/diving/carr.htm
+        note: mixed-gas bell diving deeper than 50 m, with living in a chamber complex
+  - name: IMCA diving supervisor certificates
+    publisher: International Marine Contractors Association (IMCA)
+    url: https://www.imca-int.com/skills/certification/diving/diving-supervisor/
+    note: >
+      IMCA certifies offshore diving supervisors, not divers: an approved
+      preparatory course, a period on the job as a trainee supervisor, the
+      company's recommendation and a written IMCA examination. The Bell
+      Diving Supervisor certificate, which needs the air examination first,
+      sits beyond 100. Every placement is First Rungs'.
+    level_mapping:
+      - external_level: Trainee Air Diving Supervisor
+        rung: 90
+        url: https://www.imca-int.com/skills/certification/diving/diving-supervisor/
+      - external_level: Air Diving Supervisor
+        rung: 100
+        url: https://www.imca-int.com/skills/certification/diving/diving-supervisor/
+  - name: Diver Certification Board of Canada certificates (CSA Z275.4)
+    publisher: Diver Certification Board of Canada (DCBC), to CSA Group's Competency standard for diving, hyperbaric chamber and remotely operated vehicle operations (CSA Z275.4)
+    url: https://www.divercertification.com/certification/certificates/
+    note: >
+      Canada's occupational diving certificates, issued against CSA Z275.4
+      (current edition Z275.4:22, sold by CSA Group). Each certificate names
+      the type of diving and its depth limit. Closed Bell Diver and the bell
+      and life support supervisor certificates sit beyond 100. Every
+      placement is First Rungs'.
+    level_mapping:
+      - external_level: Occupational SCUBA Diver
+        rung: 60
+        url: https://www.divercertification.com/certification/certificates/
+      - external_level: Surface Supplied Tender
+        rung: 60
+        url: https://www.divercertification.com/certification/certificates/
+      - external_level: Restricted Surface Supplied Diver (to 30 m)
+        rung: 70
+        url: https://www.divercertification.com/certification/certificates/
+      - external_level: Unrestricted Surface Supplied Diver (to 50 m, offshore and marine construction)
+        rung: 80
+        url: https://www.divercertification.com/certification/certificates/
+      - external_level: Surface Supplied Mixed Gas Diver (to 70 m)
+        rung: 90
+        url: https://www.divercertification.com/certification/certificates/
+      - external_level: Inshore Air Diving Supervisor
+        rung: 100
+        url: https://www.divercertification.com/certification/certificates/
+  - name: Commercial Divers registered apprenticeship (RAPIDS 4029HY)
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202026-64%20New%20App%20Occ%20Commercial%20Diver_0.docx
+    note: >
+      Recognized as apprenticeable by Office of Apprenticeship Bulletin
+      2026-64 (11 June 2026), a hybrid occupation linked to O*NET-SOC
+      49-9092.00, with a suggested work process schedule and related
+      instruction outline for program sponsors. Completion is placed where
+      First Rungs puts a trade's journey-level assessment. Every placement is
+      First Rungs'.
+    level_mapping:
+      - external_level: Registered apprenticeship completed (journey-level commercial diver)
+        rung: 80
+  - name: AAUS Standards for Scientific Diving
+    publisher: American Academy of Underwater Sciences (AAUS)
+    url: https://www.aaus.org/AAUS/Members/Certification_Program/AAUS/Certification_Program.aspx?hkey=8e034623-4129-4985-9d2a-8483f1fb6247
+    note: >
+      Diving for research and teaching under a university's or laboratory's
+      diving control board. An AAUS certification is earned only through an
+      AAUS organizational member and is valid only when diving under one.
+      The standards ask for entry-level scuba certification first, a diving
+      medical, a watermanship test, a long course of training, checkout dives
+      and supervised open-water dives, with depth authorizations earned step
+      by step. Marine Biology places the same certificate at its rung 70.
+      Every placement is First Rungs'.
+    level_mapping:
+      - external_level: Diver-in-Training
+        rung: 50
+        url: https://marinelab.fsu.edu/media/1821/aaus-standards-2016.pdf
+      - external_level: Scientific Diver
+        rung: 70
+        url: https://mlml.sjsu.edu/diving/certification/
+  - name: Youth programs (low anchors)
+    publisher: Scouting America; PADI
+    url: https://www.scouting.org/merit-badges/scuba-diving/
+    note: >
+      Programs that bring young people to scuba. Cited as anchors; their names
+      are their publishers' own and never First Rungs' rung titles. The
+      Scouting America Scuba Diving merit badge asks for the Swimming merit
+      badge first and an open water diver certification from an agency the
+      Scouting America scuba policy recognizes, so it sits with open water
+      certification. PADI's youth programs are listed with PADI above. Every
+      placement is First Rungs'.
+    level_mapping:
+      - external_level: Scouting America Scuba Diving merit badge
+        rung: 30
+        url: https://www.scouting.org/merit-badges/scuba-diving/
+credential_crosswalk:
+  - credential: Diver medical statement, with a physician's clearance where it asks for one
+    issuer: The training agency (questionnaire) and the learner's physician
+    rung: 10
+    url: https://dan.org/health-medicine/
+    note: Every agency asks for a medical statement before any breathing from scuba, and some answers need a physician's sign-off. A requirement, not a skill level.
+  - credential: Swimming merit badge
+    issuer: Scouting America
+    rung: 20
+    url: https://www.scouting.org/merit-badges/swimming/
+    note: Required before the Scuba Diving merit badge's diving requirements. Listed for reference; swimming belongs to Swimming and Swimming and Aquatics. Proposal until a maintainer confirms.
+  - credential: Enriched air (nitrox) diver
+    issuer: Recreational agencies (for example PADI, SSI, NAUI)
+    rung: 40
+    url: https://assets.naui.org/media/standards/2026-s-and-p-v20.pdf
+    note: A common specialty after open water certification; NAUI's manual lists it against ISO 11107. Proposal until a maintainer confirms.
+  - credential: Oxygen first aid for scuba diving injuries, with CPR and first aid
+    issuer: Divers Alert Network (DAN) and recreational agencies
+    rung: 50
+    url: https://dan.org/education-events/instructor-led-courses/
+    note: Taken with rescue training; scientific and professional ratings ask for current CPR, first aid and emergency oxygen. Proposal until a maintainer confirms.
+  - credential: Commercial diving school diploma (accredited program)
+    issuer: Accredited commercial diving schools
+    rung: 70
+    url: https://www.adc-int.org/content.asp?contentid=136
+    note: The route to the ADCI entry-level card. A program, not a skill level. Proposal until a maintainer confirms.
+  - credential: Certificate of medical fitness to dive at work
+    issuer: An HSE approved medical examiner of divers (Great Britain), or the commercial diving medical the employer's rules require elsewhere
+    rung: 70
+    url: https://www.hse.gov.uk/diving/carr.htm
+    note: Renewed every year in Great Britain. A requirement, not a skill level.
+sources:
+  - title: PADI and ISO/WRSTC EUF certificate (valid to 2029)
+    publisher: PADI, certified by Austrian Standards plus GmbH (EUF Certification)
+    url: https://pro-cms.padi.com/sites/default/files/pro-site/Trainng_Info_ISOWRSTC_PADI_EUF_Certificate_expires_2029.pdf
+    used_for: which PADI course meets which ISO level (11121, 24801-1 to -3, 24802-1 and -2)
+  - title: Standards and Policies Manual, version 2.0 (January 2026)
+    publisher: NAUI Worldwide
+    url: https://assets.naui.org/media/standards/2026-s-and-p-v20.pdf
+    used_for: NAUI's course list and the ISO level each course meets; Instructor Trainer and Course Director roles
+  - title: EUF Certification
+    publisher: Austrian Standards
+    url: https://euf-certification.org
+    used_for: the body that certifies agencies' courses against the ISO recreational diving standards
+  - title: ISO 24801-2, Recreational diving services, autonomous diver
+    publisher: International Organization for Standardization
+    url: https://www.iso.org/standard/60461.html
+    used_for: the ISO recreational diving levels (names only; the page refuses automated checks)
+  - title: PADI Professional Levels and Instructor Rankings Explained
+    publisher: PADI
+    url: https://www.padi.com/us/en/blog/padi-professional-levels
+    used_for: the PADI professional ranks from Divemaster to Course Director and their published requirements (rungs 60 to 100)
+  - title: From Enthusiast to Dive Professional
+    publisher: Scuba Schools International (SSI)
+    url: https://www.divessi.com/en/blog/from-dive-enthusiast-to-dive-professional-9286.html
+    used_for: the SSI path from Try Scuba to Instructor Trainer
+  - title: Divemaster (leadership course)
+    publisher: NAUI Worldwide
+    url: https://www.naui.org/learn/leadership/divemaster/
+    used_for: what a divemaster does (organizing and conducting open water dives for certified divers); first job
+  - title: Scuba diving (air) programs
+    publisher: CMAS (World Underwater Federation)
+    url: https://www.cmas.org/diving-programs/scuba-diving-air.html
+    used_for: the CMAS diver and instructor star levels and what each qualifies the holder to do
+  - title: Diver grade courses
+    publisher: British Sub-Aqua Club
+    url: https://www.bsac.com/training/diver-grade-courses/
+    used_for: the BSAC diver grades in order, from Discovery Diver to First Class Diver
+  - title: All scuba instructor training courses
+    publisher: British Sub-Aqua Club
+    url: https://www.bsac.com/training/instructor-courses/scuba-instruction/
+    used_for: the BSAC instructor grades (Open Water, Advanced and National Instructor)
+  - title: TDI Diver Standards, Extended Range Diver (part 2, version 0126)
+    publisher: Technical Diving International
+    url: https://www.tdisdi.com/wp-content/uploads/files/sandp/currentYear/TDI/part%202/pdf/individual/TDI%20Diver%20Standards_09_Extended_Range_Diver.pdf
+    used_for: depth limits and logged-dive prerequisites of the TDI technical courses (Advanced Nitrox, Decompression Procedures, Extended Range, Trimix and Advanced Trimix standards opened)
+  - title: National Certifications, 49-9092.00 Commercial Divers
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/localcert/49-9092.00
+    used_for: the ADCI card names (Entry Level Tender Diver, Air Diver, Mixed Gas Diver, Air Diving Supervisor, bell and saturation cards)
+  - title: "Certification: Entry Level Tender Diver"
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/certinfo/11852-A
+    used_for: the ADCI entry-level card's basis in the ADCI Consensus Standards and its renewal; rung 70
+  - title: Careers in diving
+    publisher: Health and Safety Executive
+    url: https://www.hse.gov.uk/diving/carr.htm
+    used_for: the four HSE assessment standards (SCUBA, Surface Supplied, Surface Supplied Top Up, Closed Bell) and the yearly medical by an approved medical examiner of divers
+  - title: IMCA Diving Supervisor certification
+    publisher: International Marine Contractors Association
+    url: https://www.imca-int.com/skills/certification/diving/diving-supervisor/
+    used_for: how air and bell diving supervisors are certified (course, trainee period, company recommendation, examination); rungs 90 and 100
+  - title: Certificates
+    publisher: Diver Certification Board of Canada
+    url: https://www.divercertification.com/certification/certificates/
+    used_for: the DCBC certificates issued against CSA Z275.4 and their depth limits
+  - title: CSA Z275.4:22, Competency standard for diving, hyperbaric chamber, and remotely operated vehicle operations
+    publisher: CSA Group
+    url: https://www.csagroup.org/store/product/2429803/
+    used_for: the current edition of the Canadian competency standard (named only; not opened beyond the catalogue page)
+  - title: Office of Apprenticeship Bulletin 2026-64, New Apprenticeable Occupation, Commercial Divers
+    publisher: U.S. Department of Labor
+    url: https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202026-64%20New%20App%20Occ%20Commercial%20Diver_0.docx
+    used_for: RAPIDS code 4029HY, hybrid training type and the O*NET-SOC link; rung 80
+  - title: AAUS Certification Program
+    publisher: American Academy of Underwater Sciences
+    url: https://www.aaus.org/AAUS/Members/Certification_Program/AAUS/Certification_Program.aspx?hkey=8e034623-4129-4985-9d2a-8483f1fb6247
+    used_for: AAUS certification earned only through organizational members and valid only under them
+  - title: Standards for Scientific Diving (2016 edition, as posted by Florida State University Coastal and Marine Laboratory)
+    publisher: American Academy of Underwater Sciences
+    url: https://marinelab.fsu.edu/media/1821/aaus-standards-2016.pdf
+    used_for: diver-in-training and scientific diver steps (reused from Marine Biology's dossier, which opened it)
+  - title: Becoming an AAUS diver
+    publisher: Moss Landing Marine Laboratories (San Jose State University)
+    url: https://mlml.sjsu.edu/diving/certification/
+    used_for: how a university program applies the AAUS standards (reused from Marine Biology)
+  - title: Scuba Diving merit badge
+    publisher: Scouting America
+    url: https://www.scouting.org/merit-badges/scuba-diving/
+    used_for: the badge's prerequisites (the Swimming merit badge and an open water diver certification) as the anchor at rung 30; no requirement text reused
+license: CC-BY-4.0
