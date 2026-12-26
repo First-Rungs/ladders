@@ -154,7 +154,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 17-2011.00,Aerospace Engineers,covered,aerospace-engineering,direct,,,
 17-2021.00,Agricultural Engineers,covered,agricultural-and-biosystems-engineering;mechanical-engineering;crop-farming,direct,,,"Farm machinery, irrigation, ag systems engineering"
 17-2031.00,Bioengineers and Biomedical Engineers,covered,biomedical-engineering,direct,,,"engineering path from rung 60; first engineering post at 70 (accredited degree, FE); design under design controls at 80"
-17-2041.00,Chemical Engineers,planned,chemistry;mechanical-engineering,partial,chemical-engineering,,
+17-2041.00,Chemical Engineers,covered,chemical-engineering,direct,,,"first engineering post at 70 (accredited degree, FE Chemical); process engineer in a running plant at 80"
 17-2051.00,Civil Engineers,covered,civil-engineering,direct,,,
 17-2051.01,Transportation Engineers,covered,civil-engineering,direct,,,
 17-2051.02,Water/Wastewater Engineers,covered,civil-engineering;environmental-engineering;environmental-science,direct,,,
@@ -257,7 +257,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 19-4012.01,Precision Agriculture Technicians,covered,crop-farming;drone-operations;data-science,direct,,,
 19-4013.00,Food Science Technicians,covered,food-science,direct,,,
 19-4021.00,Biological Technicians,covered,biology;chemistry,direct,,,
-19-4031.00,Chemical Technicians,covered,chemistry,direct,,,
+19-4031.00,Chemical Technicians,covered,chemistry;chemical-engineering,direct,,,chemical engineering technician path on chemical-engineering from rung 60 (RAPIDS 0969 completion at 70)
 19-4042.00,"Environmental Science and Protection Technicians, Including Health",covered,environmental-science,direct,,,
 19-4043.00,"Geological Technicians, Except Hydrologic Technicians",covered,earth-science-and-geology,direct,,,
 19-4044.00,Hydrologic Technicians,covered,earth-science-and-geology;environmental-science,direct,,,

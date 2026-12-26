@@ -1,5 +1,9 @@
 # Changelog — Materials Engineering
 
+## 1.0.4 (25 Dec 2026)
+
+- Scope now names the new Chemical Engineering field ladder (`chemical-engineering`) as live; it was marked "(catalogued)" before. No can-do changed.
+
 ## 1.0.3 (25 Dec 2026)
 
 - Scope now sends designing and testing medical devices, biomaterials included, to the new Biomedical Engineering field ladder (`biomedical-engineering`), which was only catalogued before, and `feeds` lists it. No can-do changed.

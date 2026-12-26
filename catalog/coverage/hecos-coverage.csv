@@ -24,14 +24,14 @@ hecos,title,ladders,match,live_ladder,new_ladder,note
 100131,radiology,medical-imaging,direct,medical-imaging,,
 100132,therapeutic imaging,medical-imaging,partial,medical-imaging,,Radiotherapy; imaging ladder covers part
 100134,biotechnology,genetics-and-molecular-biology;chemical-engineering,partial,,,Biotech spans biology and process engineering
-100135,bioprocessing,chemical-engineering,direct,,,
+100135,bioprocessing,chemical-engineering,direct,chemical-engineering,,
 100136,environmental biotechnology,environmental-science;genetics-and-molecular-biology,partial,environmental-science,,Biotech spans biology and process engineering
-100137,industrial biotechnology,chemical-engineering;genetics-and-molecular-biology,partial,,,Biotech spans biology and process engineering
+100137,industrial biotechnology,chemical-engineering;genetics-and-molecular-biology,partial,chemical-engineering,,Biotech spans biology and process engineering
 100138,medical biotechnology,genetics-and-molecular-biology;biomedical-engineering,partial,,,Biotech spans biology and process engineering
 100139,plant biotechnology,botany-and-plant-science;genetics-and-molecular-biology,partial,botany-and-plant-science,,Biotech spans biology and process engineering
-100141,biochemical engineering,chemical-engineering,direct,,,
-100143,chemical engineering,chemical-engineering,direct,,,
-100144,pharmaceutical engineering,chemical-engineering,direct,,,
+100141,biochemical engineering,chemical-engineering,direct,chemical-engineering,,
+100143,chemical engineering,chemical-engineering,direct,chemical-engineering,,
+100144,pharmaceutical engineering,chemical-engineering,direct,chemical-engineering,,
 100145,polymer science and technology,materials-engineering,direct,materials-engineering,,
 100148,civil engineering,civil-engineering,direct,civil-engineering,,
 100152,offshore engineering,civil-engineering;marine-engineering,partial,civil-engineering,,
