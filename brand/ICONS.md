@@ -31,7 +31,7 @@ Each of the seventeen field families (Athletics split from Outdoors & movement, 
 
 1. Draw in batches of about 25, highest-priority catalog ladders first (`catalog/catalog.csv`, priority 1, then 2, then 3), plus every ladder about to publish.
 2. Render a contact sheet at 64 px and 24 px and look at it before committing.
-   Run `node tools/icon-lint.mjs [names…]` too (all icons when no names are given; about 4 s): it checks the canvas, the two inks, the stroke widths, fills, text and title, and measures the padding from pixels.
+   Run `node tools/icon-lint.mjs [names…]` too (all icons when no names are given; about 4 s): it checks the canvas, the two inks, round caps, the stroke widths, opacity, fills, text and title, and measures the padding from pixels.
 3. An Independent Review subagent checks every batch against this page: style, legibility at 24 px, no two icons confusable, nothing off-limits.
 4. Pairs share: when you draw a skill ladder's icon, set `icon:` on its field ladder (and the reverse).
 

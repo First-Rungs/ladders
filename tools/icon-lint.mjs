@@ -1,13 +1,14 @@
-// Checks ladder and family icons against brand/ICONS.md: canvas, the two inks, one stroke width
-// (2.25, or 3.5 for a dot drawn as a zero-length stroke), no fills, gradients, images or text,
-// a <title>, and at least 2.5 units of empty canvas around the drawing (measured from pixels, so
-// round caps, joins and transforms count).
+// Checks ladder and family icons against brand/ICONS.md: canvas, the two inks, round caps and joins,
+// one stroke width (2.25, or 3.5 for a dot drawn as a zero-length stroke), opacity .35 to .55,
+// no fills, gradients, images, text or style attributes, a <title>, and at least 2.5 units of
+// empty canvas around the drawing (measured from pixels, so round caps, joins and transforms count).
 // Usage: node tools/icon-lint.mjs [icon names...]   (no names = every icon in icons/)
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIR = path.join(ROOT, 'icons');
 const SCRIPT_MARKS = new Set(['mandarin']); // a real script mark may be filled (ICONS.md)
 const names = process.argv.slice(2).length
@@ -20,13 +21,17 @@ const add = (n, p) => problems.set(n, [...(problems.get(n) || []), p]);
 for (const n of names) {
   const s = fs.readFileSync(path.join(DIR, `${n}.svg`), 'utf8');
   if (!s.includes('viewBox="0 0 48 48"')) add(n, 'viewBox is not 0 0 48 48');
-  const inks = new Set((s.match(/#[0-9a-fA-F]{3,6}\b/g) || []).map((c) => c.toUpperCase()));
-  for (const c of inks) if (c !== '#14181F' && c !== '#0B7A53') add(n, `color ${c}`);
+  const inks = new Set((s.match(/#[0-9a-fA-F]{3,8}\b/g) || []).map((c) => c.toUpperCase()));
+  for (const m of s.matchAll(/\s(?:stroke|fill|color|stop-color)="([^"]+)"/g)) inks.add(m[1].startsWith('#') ? m[1].toUpperCase() : m[1]);
+  for (const c of inks) if (c !== '#14181F' && c !== '#0B7A53' && c !== 'none') add(n, `color ${c}`);
+  if (!/<svg\b[^>]*stroke-linecap="round"[^>]*stroke-linejoin="round"/.test(s)) add(n, 'caps and joins are not round');
+  if (/\sstyle="/.test(s)) add(n, 'style attribute (use plain attributes)');
+  for (const m of s.matchAll(/\sopacity="([^"]+)"/g)) if (!(+m[1] >= 0.35 && +m[1] <= 0.55)) add(n, `opacity ${m[1]} (use .35 to .55)`);
   for (const m of s.matchAll(/<(\w+)([^>]*?)stroke-width="([\d.]+)"([^>]*)>/g)) {
     const w = m[3];
-    if (m[1] === 'svg' && w === '2.25') continue;
+    if (w === '2.25') continue;
     const d = (`${m[2]} ${m[4]}`.match(/\sd="([^"]*)"/) || [])[1] || '';
-    const isDots = d && d.split(/M/).filter(Boolean).every((seg) => /^[\d.\s,-]+[hv]\s*[.0]*\.?0*1?$/.test(seg.trim()));
+    const isDots = d && d.split(/M/).filter(Boolean).every((seg) => /^[\d.\s,-]+[hv]\s*-?(?:0|0?\.0*1)$/.test(seg.trim()));
     if (w === '3.5' && isDots) continue;
     add(n, `stroke-width ${w}${isDots ? ' on dots (use 3.5)' : ''}`);
   }
