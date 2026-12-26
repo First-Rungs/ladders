@@ -13,7 +13,7 @@
 
 | Path | What it shows | Status |
 |---|---|---|
-| `/` | What First Rungs is, how to start, featured ladders | Live |
+| `/` | What First Rungs is, how to start, featured ladders, the categories and a ladder search. The search's rows come from `/search/ladders.json` (every ladder's name, words and icon; about 80 KB gzipped), fetched from the site itself only when someone focuses or types in the box, so the page itself stays small (about 15 KB gzipped, limit 40 KB); without JavaScript the box submits to `/ladders/?q=` (`site/ladder-search.mjs`) | Live |
 | `/ladders` | All ladders by family, with search and one filter: all, field ladders, skill ladders, reference ladders or coming ones; catalogued ladders not yet written shown as "Coming". The same search also lists rungs whose titles match, from `/search/rungs.json` (every rung title, about 80 KB with brotli), fetched from the site itself only once someone types; nothing typed is kept or counted (`site/rung-search.mjs`). The first plan's status filter waits until some ladder is past Draft | Live |
 | `/ladders/{id}` | One ladder: summary, why it matters, scope, rungs 0 to 100, its skill ladders (field) or the field rung it counts toward (skill), credentials, sources, maintainers, version and status, "Download JSON" | Live |
 | `/ladders/{id}/{rung}` | One rung page: every section of the rung, can-dos with IDs and mentor checks, safety, ways to learn (sponsors labelled), "suggest a change" pre-filled | Live |

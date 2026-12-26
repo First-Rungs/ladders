@@ -26,6 +26,7 @@ import { loadContributions, contributionsFor, topTenPercent } from '../tools/con
 import { rankConnectors, reviewerRecords } from '../tools/connectors.mjs';
 import { refreshRequestCounts, loadRequestCounts, requestsFor, formatRequests, REQUEST_JS } from '../tools/request-counts.mjs';
 import { buildRungIndex, RUNG_HITS_HTML, RUNG_SEARCH_JS } from './rung-search.mjs';
+import { buildLadderIndex, fillResults, uniqueWords } from './ladder-search.mjs';
 import { refreshAdoptCounts, loadAdoptCounts, adoptTotal, adoptersLine } from '../tools/adopt-counts.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -211,6 +212,7 @@ const svgIcon = (rel, size, cls = 'ico') => {
 // icons follow the theme as the inline ones do. As Vercel sends it (brotli, measured 20 Dec 2026), a first visit to the home
 // page alone weighs about the same as before; /ladders/ and every later view are lighter. Every other page keeps its icons
 // inline: the file (about 43 KB compressed) is bigger than what it would save there.
+// The home page's search rows (/search/ladders.json, site/ladder-search.mjs) point into the same file.
 const SPRITE_PAGES = new Set(['', 'ladders']); // the home page and /ladders/
 const SPRITE_KEEP = 40; // the first icons on those pages (menu, first screen) stay inline, so they draw at once
 const SPRITE_MARK = '/icons/sprite.svg?v=@SPRITE@'; // the hash is filled in by writeSprite, once both pages are written
@@ -529,7 +531,8 @@ const standardsTable = (l) => {
 ${tableWrap(`<table><tr><th scope="col">Rung</th>${stds.map((s) => `<th scope="col"><a href="${esc(s.url)}">${esc(s.name)}</a></th>`).join('')}</tr>${rows}</table>`, `The standards, side by side: ${stds.length} standards`, 'std-side')}
 ${stds.filter((s) => s.note).map((s) => `<p class="hint"><strong>${esc(s.name)}.</strong> ${inline(s.note)}</p>`).join('')}`;
 };
-const searchText = (l) => esc(`${l.name} ${plainLine(l)} ${l.summary} ${l.family}`.toLowerCase().replace(/\s+/g, ' '));
+const searchWords = (l) => `${l.name} ${plainLine(l)} ${l.summary} ${l.family}`.toLowerCase().replace(/\s+/g, ' ');
+const searchText = (l) => esc(searchWords(l));
 // Field ladders: larger cards with a 0–100 rung bar. Skill ladders: light chips, labelled with the field rung they count toward.
 const pct = (n) => `${Math.max(0, Math.min(100, Number(n)))}%`;
 const fieldRungs = (f) => (f.rungsData.length ? f.rungsData.map((r) => r.rung) : (f.rungs || [])).filter((n) => typeof n === 'number');
@@ -584,12 +587,17 @@ const SEARCH_JS = `
     var alt=box.getAttribute('data-alt')&&document.getElementById(box.getAttribute('data-alt')), altItems=alt?[].slice.call(alt.querySelectorAll('[data-text]')):[];
     var empty=document.getElementById(box.getAttribute('data-empty'));
     var status=document.getElementById(box.getAttribute('data-status'));
+    // Home page: the result rows come from /search/ladders.json, fetched once, on focus or typing (site/ladder-search.mjs).
+    var src=mode==='peek'&&window.fetch&&main.getAttribute('data-src'), loading=false, failed=false, fill=${fillResults.toString()};
+    function load(){if(!src||loading||failed)return;loading=true;fetch(src).then(function(r){if(!r.ok)throw r;return r.json()}).then(function(j){if(!j||!j.ladders)throw j;fill(document,main,j,main.getAttribute('data-sprite')||'');items=mainItems=[].slice.call(main.querySelectorAll('[data-text]'));src=null;loading=false;run()}).catch(function(){loading=false;failed=true;run()})}
+    if(src) input.addEventListener('focus',load);
     var params=new URLSearchParams(location.search), q0=params.get('q'); if(q0&&!input.value) input.value=q0;
     var kinds=[].slice.call(box.querySelectorAll('input[name=kind]')), k0=params.get('kind');
     kinds.forEach(function(r){if(r.value===k0)r.checked=true});if(kinds.length)kinds[0].closest('fieldset').hidden=false;
     function kind(){var c=kinds.filter(function(r){return r.checked})[0];return c?c.value:'all'}
     function remember(){if(!kinds.length)return;try{var u=new URL(location.href),q=input.value.trim(),k=kind();if(q)u.searchParams.set('q',q);else u.searchParams.delete('q');if(k!=='all')u.searchParams.set('kind',k);else u.searchParams.delete('kind');history.replaceState(null,'',u.pathname+u.search+u.hash)}catch(e){}}
     function run(){
+      if(src){var typed=!!input.value.trim();if(typed)load();scope.hidden=true;if(empty)empty.hidden=true;if(status)status.textContent=typed&&failed?'Press Search to see the ladders that match.':'';return}
       var words=input.value.trim().toLowerCase().split(/\\s+/).filter(Boolean), n=0, k=kind(), filtering=words.length||k!=='all';
       if(alt){var flat=k==='skill';scope=flat?alt:main;items=flat?altItems:mainItems;alt.hidden=!flat;main.hidden=flat;[].forEach.call(document.querySelectorAll('[data-hide-flat]'),function(e){e.hidden=flat})}
       function box(el){return el.closest('[data-item]')||el}
@@ -833,7 +841,7 @@ ${videoBlock('visitor', 'Welcome to First Rungs: a short orientation', 'full')}<
 
 <section class="hsec" id="browse" aria-labelledby="browse-h"><h2 id="browse-h">Browse by category</h2>
 ${searchBox({ mode: 'peek', scope: 'home-results', empty: 'home-empty', status: 'home-status', label: 'Search the ladders', action: '/ladders/' })}
-<ul class="results" id="home-results" hidden>${ladders.slice().sort((a, b) => a.name.localeCompare(b.name)).map(resultItem).join('')}</ul>
+<ul class="results" id="home-results" hidden data-src="/search/ladders.json" data-sprite="${SPRITE_MARK}"></ul>${['field', 'skill'].map((size) => `<template id="home-results-${size}">${kindChip({ size }, { link: false, short: true })}</template>`).join('')}
 <p class="hint" id="home-empty" hidden>No ladder matches that yet. <a href="/ladders/">See every ladder</a> or <a href="/contribute/new-ladder/">propose a new one</a>.</p>
 ${familyTiles('/ladders/', shownFamilies)}
 <p><a href="/ladders/">See all ${ladders.length} ladders</a></p></section>
@@ -872,6 +880,10 @@ ${comingLadders.length ? `<p class="hint">${comingLadders.length} ladders in the
 // /search/rungs.json: every rung title, fetched by /ladders/ only when someone searches (site/rung-search.mjs).
 fs.mkdirSync(path.join(out, 'search'), { recursive: true });
 fs.writeFileSync(path.join(out, 'search', 'rungs.json'), JSON.stringify(buildRungIndex(ladders)));
+// /search/ladders.json: the home page's search rows, fetched only when someone searches there (site/ladder-search.mjs).
+// Icons point into /icons/sprite.svg, so each one used here is added to the file.
+const spriteIdOf = (rel) => { const drawing = svgIcon(rel, 0).match(/^<svg class="ico" width="0" height="0" aria-hidden="true" focusable="false"([\s\S]*)<\/svg>$/)[1]; spriteUsed.add(drawing); return spriteIds.get(drawing); };
+fs.writeFileSync(path.join(out, 'search', 'ladders.json'), JSON.stringify(buildLadderIndex(ladders, { text: (l) => uniqueWords(searchWords(l)), icon: (l) => spriteIdOf(`${iconFor(l)}.svg`) })));
 
 // ---------- rung-page pieces ----------
 // Safety tiers: an entry without a tier, or with tier "gate", is a Safety Gate; tier "note" is a parent note.
