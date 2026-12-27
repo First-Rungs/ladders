@@ -1,0 +1,255 @@
+id: locksmithing
+name: Locksmithing
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+summary: >
+  Opening, fitting, keying and securing locks, keys and safes for the people
+  they belong to: from taking apart an old lock and picking a practice lock
+  the learner owns, through rekeying, key cutting and bench work in a lock
+  shop, to journey-level service work on doors, vehicles and access control,
+  and at the top leading a locksmith and safe practice that secures whole
+  sites, does the hardest lock and safe work and trains apprentices.
+why_it_matters: >
+  Every home, school, hospital and business depends on locks that let the
+  right people in and keep everyone else out, and on doors that still open
+  in a fire. Key-cutting kiosks, code machines, master keying software and
+  smart locks now do much of the routine work, so the locksmiths who climb
+  are the ones who can judge a door and its risks, check what the machines
+  produce, open what is locked without harm, and refuse to open anything for
+  someone who has no right to it.
+workforce_entry:
+  rung: 50
+  roles: [locksmith trainee, apprentice locksmith, key cutter]
+  basis:
+    method: job-data
+    note: >-
+      O*NET places locksmiths and safe repairers in Job Zone 2: a high school
+      diploma or equivalent and long-term on-the-job training, so a new hire
+      is expected to bring key cutting, bench servicing and the shop's
+      customer checks, which is the set rung 50 completes. Some states
+      register locksmith employees with a criminal-history check (California,
+      for example), and federal youth-labor rules keep younger teens away
+      from power-driven machinery such as key machines. Service calls and
+      lockouts beside a locksmith are rung 60.
+    sources:
+      - title: Locksmiths and Safe Repairers (49-9094.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/49-9094.00
+      - title: Locksmith Company and Locksmith Employee Fact Sheet
+        publisher: California Bureau of Security and Investigative Services
+        url: https://www.bsis.ca.gov/forms_pubs/locksmith_fact.shtml
+who_masters:
+  summary: >
+    People who master locksmithing tend to finish every job so the door
+    works and stays secure, check each pin, cut and code against the chart,
+    think before they open, drill or move anything, hold to honesty when no
+    one is watching and someone offers money to bend the rules, and keep at a
+    stubborn lock until it gives up its secret without harm. The work is
+    hands-on and orderly, with customers and a business side, and it rewards
+    independence, a supportive employer and good working conditions. Each of
+    these habits is practised on the rungs, not given.
+  habits:
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: At rung 10 the learner puts an old lock back together with every spring in place, at rung 50 returns each serviced lock working and checked, and at rung 90 leads a building's changeover so no door is left unsecured overnight.
+    - habit: Attention to detail
+      work_style: 1.D.3.b
+      how_it_grows: At rung 30 the learner reads a key's cuts against a pinning chart, at rung 50 checks every duplicate against the original before handing it over, and at rung 80 finds the cross-keyed doors in a software chart.
+    - habit: Thinking before acting
+      work_style: 1.D.3.a
+      how_it_grows: At rung 20 the learner picks only practice locks that guard nothing, at rung 60 chooses the least damaging way to open a door, and at rung 80 plans the drill point and the relocker before touching a safe.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 0 the learner hands a found key to an adult, at rung 60 checks identity every time even when a customer offers more money, and at rung 100 turns down profitable work that breaks the shop's rules.
+    - habit: Sticking with hard problems
+      work_style: 1.D.1.h
+      how_it_grows: At rung 20 the learner re-pins and picks a practice lock again until they can say why it opened, at rung 70 impressions a key for a lock that has none, and at rung 100 works out how a defeated lock was opened.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [49-9094.00, 49-2098.00, 49-9071.00, 49-2011.00, 49-1011.00, 11-3013.00]
+scope: >
+  The trade of locks, keys and safes: mechanical locks and cylinders
+  (pin-tumbler, wafer, disc-detainer, lever and combination), keys, key
+  blanks and key machines, rekeying and originating keys, master key systems
+  and key control, residential and commercial door hardware (locksets,
+  deadbolts, mortise locks, exit devices and closers) as far as locks and
+  free exit need them, opening locks without their key, safes and vaults,
+  vehicle locks and transponder keys, electrified locks and stand-alone
+  access control at the door, and the law and ethics of lawful access, which
+  run through every rung: proof of ownership or authorization before any
+  opening or key, picking only locks the learner owns or may pick and never a
+  lock in use, confidentiality of codes and key records, and local laws on
+  lock picks and locksmith licensing. Neighbouring ladders: intrusion alarms,
+  video surveillance, networked access control systems and fire alarms
+  belong to Telecommunications and Low-Voltage Systems; building wiring to
+  Electrical Trade; hanging doors and frames to Carpentry; vehicle repair to
+  Automotive Technology; security programs, surveys and security officer
+  work to Security Management; testing computer systems to Cybersecurity.
+  This ladder touches each only as far as a locksmith needs it. Rungs 0 to
+  30 use locks the learner or their parent owns that guard nothing, practice
+  locks and practice doors; rung 40 is a school, course or pre-apprenticeship
+  shop; rung 50 is counter and bench work in a lock shop; from rung 60 the
+  learner opens locks and works at customers' premises, always beside a
+  locksmith in charge and after the owner is verified. At rung 70 one hands
+  can-do names an automotive and an access control path, and the mentor
+  checks the path practised. Federal youth-labor rules keep younger teens
+  away from power-driven machinery at work, the stricter of federal and
+  state rules always applies, and some states and cities license or register
+  locksmiths. Key-cutting kiosks, code machines, master keying software,
+  smart locks and phone credentials now automate parts of the work; the upper
+  can-dos ask the learner to judge, direct and check that work. Calibration:
+  100 is master level, a master locksmith and safe technician who runs a
+  practice and trains apprentices; the top certifications of the ALOA
+  Security Professionals Association (Certified Master Locksmith and
+  Certified Master Safe Technician) sit at 100. A completed Locksmith
+  registered apprenticeship (RAPIDS 0289), the ALOA Certified Professional
+  Locksmith, the Master Locksmiths Association's Level 4 qualification in the
+  United Kingdom, or a state locksmith license sits at 70. Germany has no
+  separate locksmith master craft; the Metallbauermeister is named at 100 as
+  a comparable master craft for running a business and training apprentices,
+  not for lock content. Beyond 100 (a note, not a rung): forensic locksmithing
+  and expert testimony (the IAIL Certified Forensic Locksmith), the Door and
+  Hardware Institute's Architectural Hardware Consultant, designing
+  high-security products, and teaching the trade.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: []
+  feeds: [security-management, telecommunications]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Locksmith Employee registration (where a state requires one; California shown)
+    issuer: California Bureau of Security and Investigative Services
+    rung: 50
+    url: https://www.bsis.ca.gov/forms_pubs/locksmith_fact.shtml
+    note: About this rung; a registration with a criminal-history check, not a skills credential. Some other states register or license employees. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Certified Registered Locksmith (CRL)
+    issuer: ALOA Security Professionals Association
+    rung: 60
+    url: https://www.aloa.org/certifications
+    note: About this rung; the Proficiency Registration Program's mandatory exam (codes, cylinder servicing, key blanks, key duplication, impressioning, lock bypass, lockset servicing, basic master keying, cabinet and mailbox locks) plus two electives. Proposal until the issuer or a maintainer confirms.
+  - credential: Locksmith (RAPIDS 0289) registered apprenticeship, completion
+    issuer: U.S. Department of Labor (Registered Apprenticeship)
+    rung: 70
+    url: https://www.apprenticeship.gov/apprenticeship-job-finder
+    note: About this rung; placed like a base trade credential (ruled 4 Dec 2026). O*NET's RAPIDS crosswalk links code 0289 to Locksmiths and Safe Repairers. Proposal until a maintainer confirms.
+  - credential: Certified Professional Locksmith (CPL)
+    issuer: ALOA Security Professionals Association
+    rung: 70
+    url: https://www.aloa.org/certifications
+    note: About this rung; the CRL plus twelve more electives. Proposal until the issuer or a maintainer confirms.
+  - credential: Level 4 Certificate in General Locksmithing Skills (MLA Qualification; Qualified Master Locksmith status)
+    issuer: Master Locksmiths Association, certified by ABBE
+    rung: 70
+    url: https://www.locksmiths.co.uk/trade/training/mla-qualification/
+    note: About this rung despite its name; a written paper and three practical modules (fitting a euro-cylinder mortice deadlock, opening a British Standard lever mortice lock, cutting a key by hand), with about two years' experience recommended first. The United Kingdom's highest locksmithing qualification; its practical tasks match journey level here. Proposal until the issuer or a maintainer confirms.
+  - credential: State or local locksmith license (where required)
+    issuer: State licensing boards (compiled by Locksmith Ledger)
+    rung: 70
+    url: https://www.locksmithledger.com/home/article/55128047/locksmith-licensing-2024-update
+    note: About this rung; licensing rules differ widely by state and city, and some states (Alabama, Louisiana, Illinois) use ALOA exams in licensing. Proposal until a maintainer confirms.
+  - credential: Certified Automotive Locksmith (CAL)
+    issuer: ALOA Security Professionals Association
+    rung: 70
+    url: https://www.aloa.org/certifications
+    note: About this rung on the automotive path. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Professional Safeman (CPS)
+    issuer: ALOA Security Professionals Association (SAVTA)
+    rung: 80
+    url: https://www.aloa.org/certifications
+    note: About this rung; the entry certification for safe and vault technicians. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Electronic Locksmith (CEL)
+    issuer: ALOA Security Professionals Association
+    rung: 80
+    url: https://www.aloa.org/certifications
+    note: About this rung on the access control path. Proposal until the issuer or a maintainer confirms.
+  - credential: ALOA Fire Door Inspector (AFDI)
+    issuer: ALOA Security Professionals Association
+    rung: 90
+    url: https://www.aloa.org/certifications
+    note: About this rung; inspecting fire doors against NFPA 80 and local fire code, renewed every three years. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Master Automotive Locksmith (CMAL)
+    issuer: ALOA Security Professionals Association
+    rung: 90
+    url: https://www.aloa.org/certifications
+    note: About this rung on the automotive path; the top automotive certification, after the CAL. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Master Locksmith (CML)
+    issuer: ALOA Security Professionals Association
+    rung: 100
+    url: https://www.onetonline.org/link/certinfo/1482-B
+    note: About this rung; the top general locksmithing level, the CPL plus nine more electives. Proposal until the issuer or a maintainer confirms.
+  - credential: Certified Master Safe Technician (CMST)
+    issuer: ALOA Security Professionals Association (SAVTA)
+    rung: 100
+    url: https://www.onetonline.org/link/certinfo/8554-B
+    note: About this rung; the top safe and vault level after the CPS, renewed every three years. Proposal until the issuer or a maintainer confirms.
+  - credential: Metallbauermeister/Metallbauermeisterin (master metalworker, a comparable master craft)
+    issuer: German chambers of crafts (Handwerkskammern)
+    rung: 100
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/advanced_training/76543234
+    note: About this rung for running a craft business, costing, liability, quality and training apprentices; the examination does not cover locks or safes, so it does not stand for lock content. Proposal until a maintainer confirms.
+sources:
+  - title: ALOA Proficiency Registration Program certifications
+    publisher: ALOA Security Professionals Association
+    url: https://www.aloa.org/certifications
+    used_for: defining rung 100 (CML, CMST) and placing rungs 60 to 90 (CRL, CPL, CAL, CPS, CEL, AFDI, CMAL)
+  - title: Certified Master Locksmith (CML); Certified Master Safe Technician (CMST)
+    publisher: O*NET OnLine (U.S. Department of Labor, via CareerOneStop)
+    url: https://www.onetonline.org/link/certinfo/8554-B
+    used_for: rung 100 (certification type and renewal)
+  - title: Locksmiths and Safe Repairers (49-9094.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/49-9094.00
+    used_for: the tasks of rungs 40 to 90 and the first job at 50
+  - title: RAPIDS crosswalk, Locksmith (0289)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/crosswalk/RAPIDS?s=locksmith
+    used_for: rung 70 (the registered apprenticeship code)
+  - title: MLA Qualification (Level 4 Certificate in General Locksmithing Skills)
+    publisher: Master Locksmiths Association
+    url: https://www.locksmiths.co.uk/trade/training/mla-qualification/
+    used_for: rung 70 (the modules and the experience recommended)
+  - title: Metallbauermeister/Metallbauermeisterin (occupation information); Metallbauermeisterverordnung (MetallbMstrV)
+    publisher: Federal Institute for Vocational Education and Training (BIBB)
+    url: https://www.bibb.de/dienst/berufesuche/en/index_berufesuche.php/profile/advanced_training/76543234
+    used_for: rung 100 (business, costing, liability, quality and training apprentices in a German master craft)
+  - title: Locksmith Company and Locksmith Employee Fact Sheet
+    publisher: California Bureau of Security and Investigative Services
+    url: https://www.bsis.ca.gov/forms_pubs/locksmith_fact.shtml
+    used_for: rungs 50 and 70 (registration of employees and licensing of companies) and the rung 50 Safety Gate
+  - title: Locksmith Licensing, 2024 Update
+    publisher: Locksmith Ledger
+    url: https://www.locksmithledger.com/home/article/55128047/locksmith-licensing-2024-update
+    used_for: rung 70 (state licensing differs; ALOA exams in some states)
+  - title: What is a NASTF Vehicle Security Professional?
+    publisher: National Automotive Service Task Force
+    url: https://support.nastf.org/support/solutions/articles/43000755446-what-is-a-nastf-vehicle-security-professional-
+    used_for: rung 70 automotive path and its Safety Gate (registered access to key codes and immobilizer information)
+  - title: Architectural Hardware Consultant (AHC)
+    publisher: Door and Hardware Institute
+    url: https://www.dhi.org/Education-Credentialing/Architectural-Hardware-Consultant-AHC
+    used_for: rung 90 and beyond 100 (door hardware schedules, specifications and codes)
+  - title: Lock picking laws in the United States; Learning resources
+    publisher: The Open Organisation Of Lockpickers (TOOOL)
+    url: https://toool.us/lockpicking-laws/
+    used_for: rung 20 and its Safety Gate (lock pick laws differ by state and town; the locksport on-ramp)
+  - title: Locksmithing and Security Technology
+    publisher: North Bennet Street School
+    url: https://nbss.edu/full-time-programs/locksmithing-security-technology/
+    used_for: rung 40 (a full-time locksmithing training program)
+  - title: NFPA 101, Life Safety Code; NFPA 80, Fire Doors and Other Opening Protectives
+    publisher: National Fire Protection Association
+    url: https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101
+    used_for: rungs 60 to 90 and the access control Safety Gate (free exit and fire doors, cited by name only)
+  - title: Work barred to younger teens, 29 CFR 570.33
+    publisher: U.S. Department of Labor, via the Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-C/section-570.33
+    used_for: the rung 40 and 50 Safety Gates (power-driven machinery)
+license: CC-BY-4.0
