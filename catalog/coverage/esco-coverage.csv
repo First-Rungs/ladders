@@ -714,7 +714,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 384ed128-e86e-4dd8-96ff-b6e6657cb027,marine surveyor,covered,marine-engineering;maritime-operations;shipbuilding-and-ship-repair,partial,,,classification and condition surveys sit at 90 and beyond 100
 3880e9e8-bc2b-48d9-8afc-a0f258c1c4b0,police detective,covered,law-enforcement,direct,,,
 388155cc-7ab8-46c7-8051-aefc7b276c84,sports official,covered,coaching;fitness-and-strength,direct,,,
-38a7f453-a7f0-45d2-a74d-5b92506e4a21,computer hardware engineering technician,planned,electronics;computer-science,partial,computer-hardware-engineering,,
+38a7f453-a7f0-45d2-a74d-5b92506e4a21,computer hardware engineering technician,covered,computer-hardware-engineering;electronics,direct,,,technician path from rung 60
 38d9c76b-1a7b-4d65-879b-733ae7e9364e,investment adviser,covered,finance-and-investing,direct,,,
 38eb308f-0075-451e-9c1a-c557fd173022,amusement park cleaner,covered,building-maintenance-and-services,direct,,,
 3900b684-6b4b-4133-b134-e1d129d60383,rental service representative,covered,sales,direct,,,
@@ -1801,7 +1801,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 929ef41d-afd0-4d5a-b85b-69eab68fa368,legal assistant,covered,law,direct,,,
 92b7776f-5d90-413d-b05f-51e429e28346,camping ground operative,covered,gaming-and-recreation-operations,direct,,,
 92b7a42c-b437-4412-ac21-1a750883cf21,geothermal technician,covered,energy-systems;electrical-trade,partial,,,
-92bb3d8c-8a9f-4cd7-80ec-247bbf173004,computer hardware engineer,planned,electronics;electrical-engineering,partial,computer-hardware-engineering,,
+92bb3d8c-8a9f-4cd7-80ec-247bbf173004,computer hardware engineer,covered,computer-hardware-engineering;electronics;electrical-engineering,direct,,,first engineering post at rung 70
 92be1fac-97c4-4d4d-ada7-f6aa07d6f316,waiting list coordinator,covered,allied-health-technology,direct,,,
 92cba6b4-8fca-49bb-b68c-45c5096fedc9,window cleaner,covered,building-maintenance-and-services,direct,,,
 92dc335d-a116-416f-ad2b-257e5382e574,mattress maker,covered,upholstery;textile-and-apparel-manufacturing;tailoring-and-sewing,partial,,,mattresses in the furniture path; factory mattress lines with Textile and Apparel Manufacturing
@@ -2341,7 +2341,7 @@ be845b10-21d0-49a7-b5b9-095828c32515,geothermal engineer,covered,energy-systems;
 bea705fe-06ac-4147-b8e0-6e8ac1208d8f,warehouse worker,covered,supply-chain-and-logistics,direct,,,
 bea99fea-0383-4c63-b944-70d4799de2c5,project manager,covered,project-management;leadership,direct,,,
 beacd3d6-e414-42ea-baf9-3ddc34fc143a,yeast distiller,covered,fermentation-and-brewing;food-science,direct,,,
-becbe3ca-e000-40c0-9f67-5c4035b930ea,computer hardware test technician,planned,electronics,partial,computer-hardware-engineering,,
+becbe3ca-e000-40c0-9f67-5c4035b930ea,computer hardware test technician,covered,computer-hardware-engineering;electronics,direct,,,technician path; first job at rung 60
 beedd3c0-d3e2-4efe-8f39-381df669ee35,groom,covered,equestrian,direct,,,
 bf2ca3bb-5fa5-41d9-a039-949cad61616d,technical sales representative in chemical products,covered,sales,direct,,,
 bf367464-950a-416c-98b1-52b9d571550e,leather goods packing operator,covered,paper-and-packaging,direct,,,

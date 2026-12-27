@@ -1,5 +1,8 @@
 # Changelog — Electronics
 
+## 1.0.2 — 27 Dec 2026
+- Scope: designing processors, computer systems and chips now points to the new Computer Hardware Engineering field ladder (`computer-hardware-engineering`), and that ladder is listed in `feeds`. No can-do changed.
+
 ## 1.0.1 — 20 Dec 2026
 - Lists Semiconductor Technology (`semiconductor-technology`) in `feeds`: making the chips that go on a board is its own field. No can-do changed.
 

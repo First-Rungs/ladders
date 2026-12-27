@@ -1,5 +1,8 @@
 # Changelog — Electrical Engineering
 
+## 1.0.3 — 27 Dec 2026
+- Scope: designing computer hardware (digital logic, processors, embedded systems and chips) now points to the new Computer Hardware Engineering field ladder (`computer-hardware-engineering`). No can-do changed.
+
 ## 1.0.2 — 19 Dec 2026
 - Dead link replaced: the US Department of Energy's Energy Saver website, which is gone, is replaced by its Energy Saver Guide (PDF). No can-do changed.
 
