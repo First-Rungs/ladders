@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.2 (27 Dec 2026)
+- Scope: philosophy as an academic field, logic and ethics among it, and Ethics Bowl now point to the new Philosophy and Religious Studies field ladder, which is added to related ladders. No can-do changed.
+
 ## 1.0.1 (4 Dec 2026)
 - Voice: formal wording (no change in meaning).
 

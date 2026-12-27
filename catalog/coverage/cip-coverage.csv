@@ -921,7 +921,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 30.2299,"Classical and Ancient Studies, Other.",19-3091;19-3093;25-1061;25-1062;25-1125,history;archaeology;latin-and-classical-greek;cultural-studies,direct,history,,
 30.2301,Intercultural/Multicultural and Diversity Studies.,19-3099;25-1062,cultural-studies;sociology-and-anthropology,direct,sociology-and-anthropology,,
 30.2501,"Cognitive Science, General.",11-9121;25-1199,psychology;artificial-intelligence;linguistics;philosophy-and-religious-studies,partial,psychology,,"cognitive science spans psychology, AI, linguistics"
-30.2502,Contemplative Studies/Inquiry.,21-1099;21-2021;21-2099;25-1199;25-3021,philosophy-and-religious-studies;mindfulness;psychology,partial,mindfulness,,
+30.2502,Contemplative Studies/Inquiry.,21-1099;21-2021;21-2099;25-1199;25-3021,philosophy-and-religious-studies;mindfulness;psychology,partial,philosophy-and-religious-studies,,
 30.2599,"Cognitive Science, Other.",11-9121;25-1199,psychology;artificial-intelligence;linguistics;philosophy-and-religious-studies,partial,psychology,,"cognitive science spans psychology, AI, linguistics"
 30.2601,Cultural Studies/Critical Theory and Analysis.,19-3099;25-1062;25-1199,cultural-studies;sociology-and-anthropology,direct,sociology-and-anthropology,,
 30.2701,Human Biology.,11-9121;19-1029;19-3091;19-3099;25-1042;25-1069,biology;sociology-and-anthropology;medicine,partial,biology,,
@@ -1044,23 +1044,23 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 37.0106,Investing/Wealth Management/Retirement Planning.,,personal-finance;finance-and-investing;saving-and-investing,direct,personal-finance,,non-degree program
 37.0107,Self-Defense.,,self-defense-basics;martial-arts;personal-safety,direct,self-defense-basics,,non-degree program
 37.0199,"Personal Awareness and Self-Improvement, Other.",,mindfulness;time-management;personal-finance,partial,mindfulness,,non-degree program
-38.0001,"Philosophy and Religious Studies, General.",25-1126,philosophy-and-religious-studies,direct,,,
-38.0101,Philosophy.,25-1126,philosophy-and-religious-studies,direct,,,
-38.0102,Logic.,11-9121;15-2021;25-1022,philosophy-and-religious-studies;mathematics;logic-puzzles,partial,mathematics,,formal logic touches math
-38.0103,Ethics.,25-1126,philosophy-and-religious-studies,direct,,,
-38.0104,Applied and Professional Ethics.,25-1126,philosophy-and-religious-studies,direct,,,
-38.0199,"Philosophy, Other.",25-1126,philosophy-and-religious-studies,direct,,,
-38.0201,Religion/Religious Studies.,25-1126,philosophy-and-religious-studies;cultural-studies,direct,,,
-38.0202,Buddhist Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0203,Christian Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0204,Hindu Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0205,Islamic Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0206,Jewish/Judaic Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0207,Talmudic Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0208,Catholic Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0209,Mormon Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,history,,single-tradition religious studies
-38.0299,"Religion/Religious Studies, Other.",,philosophy-and-religious-studies;cultural-studies,direct,,,
-38.9999,"Philosophy and Religious Studies, Other.",25-1126,philosophy-and-religious-studies,direct,,,
+38.0001,"Philosophy and Religious Studies, General.",25-1126,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
+38.0101,Philosophy.,25-1126,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
+38.0102,Logic.,11-9121;15-2021;25-1022,philosophy-and-religious-studies;mathematics;logic-puzzles,partial,philosophy-and-religious-studies,,formal logic touches math
+38.0103,Ethics.,25-1126,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
+38.0104,Applied and Professional Ethics.,25-1126,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
+38.0199,"Philosophy, Other.",25-1126,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
+38.0201,Religion/Religious Studies.,25-1126,philosophy-and-religious-studies;cultural-studies,direct,philosophy-and-religious-studies,,
+38.0202,Buddhist Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0203,Christian Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0204,Hindu Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0205,Islamic Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0206,Jewish/Judaic Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0207,Talmudic Studies.,25-1126,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0208,Catholic Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0209,Mormon Studies.,25-1062,philosophy-and-religious-studies;cultural-studies;history,direct,philosophy-and-religious-studies,,single-tradition religious studies
+38.0299,"Religion/Religious Studies, Other.",,philosophy-and-religious-studies;cultural-studies,direct,philosophy-and-religious-studies,,
+38.9999,"Philosophy and Religious Studies, Other.",25-1126,philosophy-and-religious-studies,direct,philosophy-and-religious-studies,,
 39.0201,Bible/Biblical Studies.,21-2021;25-1126,religious-ministry;philosophy-and-religious-studies,direct,religious-ministry,,
 39.0301,Missions/Missionary Studies.,21-2021;25-1126,religious-ministry;cultural-studies,partial,religious-ministry,,missions/church planting; ministry core covered
 39.0302,Church Planting.,21-2099,religious-ministry;cultural-studies,partial,religious-ministry,,missions/church planting; ministry core covered
@@ -1673,7 +1673,7 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 51.3103,Dietetic Technician.,29-2051,nutrition,direct,nutrition,,
 51.3104,Dietitian Assistant.,29-2051,nutrition,direct,nutrition,,
 51.3199,"Dietetics and Clinical Nutrition Services, Other.",29-1031,nutrition,direct,nutrition,,
-51.3201,Bioethics/Medical Ethics.,21-2021;25-1126;29-9099,philosophy-and-religious-studies;medicine,partial,medicine,,Bioethics
+51.3201,Bioethics/Medical Ethics.,21-2021;25-1126;29-9099,philosophy-and-religious-studies;medicine,partial,philosophy-and-religious-studies,,Bioethics
 51.3202,Health Professions Education.,11-9033;25-1071;25-1081,teaching;medicine;nursing,partial,teaching,,Education of health professionals
 51.3203,Nursing Education.,11-9033;25-1072,teaching;nursing,partial,teaching,,Education of health professionals
 51.3204,Medical/Health Humanities.,19-3041;19-3091;19-3092;19-3093;19-3099;25-1069;25-1199,cultural-studies;medicine,partial,medicine,,Medical humanities

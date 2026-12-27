@@ -1,5 +1,9 @@
 # Changelog — Sociology and Anthropology
 
+## 1.0.1 (27 Dec 2026)
+
+- Scope: says where the line with the new Philosophy and Religious Studies field ladder runs (fieldwork with religious communities stays here; theories of religion, texts, traditions and philosophy go there) and adds it to related ladders. No can-do changed.
+
 ## 1.0.0 (17 Dec 2026)
 
 - First draft of the Sociology and Anthropology field ladder (queue C24, coverage gap rank 16), Sciences & math, rungs 0 to 100 every 10, 55 can-dos. Both disciplines together through rung 60; from 70 the learner may lean to one. 100 is original research in either discipline at the depth of a master's thesis or applied project, defended and returned to the people studied. Status draft until a working sociologist, a cultural anthropologist and a high school sociology teacher review it.

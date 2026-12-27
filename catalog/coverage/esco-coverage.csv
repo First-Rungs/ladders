@@ -680,7 +680,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 35cf772d-bbc9-4eb4-9ca6-5f982649d436,wood technology engineer,covered,materials-engineering;wood-products-manufacturing,partial,,,wood as an engineering material
 35d41f4f-334b-452e-9e31-99f376302493,optoelectronic engineer,covered,photonics-and-optics;electronics;physics,direct,,,
 35d4ab0d-5a2a-4ed8-b8ba-7169314168f5,wholesale merchant in computer peripheral equipment and software,covered,sales,direct,,,trading and merchandising
-35e42c87-faf7-465f-abe4-f26717996dd1,religious education teacher at secondary school,planned,teaching,partial,philosophy-and-religious-studies,,
+35e42c87-faf7-465f-abe4-f26717996dd1,religious education teacher at secondary school,covered,philosophy-and-religious-studies;teaching;religious-education-teaching,partial,,,the academic study of religions here; teaching method and the license with Teaching; teaching a tradition's own classes with Religious Education Teaching
 35e67944-231e-4bc9-8c69-560f203167ff,intelligence communications interceptor,covered,military-service;intelligence-and-national-security,partial,,,
 35eb0aa6-b40d-449d-9390-719be8912277,visual merchandiser,covered,retail-and-customer-service;graphic-design,direct,,,
 35efc04c-429a-407e-a00a-f07fd03c2743,radio technician,covered,telecommunications;electronics,direct,,,
@@ -1350,7 +1350,7 @@ key,title,status,live_ladders,fit,planned_ladder,new_ladder,note
 6d03eaef-1ce5-4a1e-bb41-0908e1af1b65,occupational analyst,covered,human-resources;psychology,direct,,,
 6d16c41d-81a7-44a9-836d-7aed46ccb955,glass painter,covered,glassworking,direct,,,
 6d1e2801-3ab0-4d74-ac27-918339e8db64,construction safety inspector,covered,occupational-safety,direct,,,
-6d421d34-baa1-44f9-9ea0-231d76e325fd,religion scientific researcher,planned,history,partial,philosophy-and-religious-studies,,
+6d421d34-baa1-44f9-9ea0-231d76e325fd,religion scientific researcher,covered,philosophy-and-religious-studies,direct,,,research assistant at rung 80 (first job); original research at master's depth at 100; doctoral research beyond 100
 6d50f735-dca9-4a02-96dc-e4310ed98ae2,domestic housekeeper,covered,personal-and-household-services,direct,,,
 6d72138d-2ebb-4a89-b2b2-8c22365b89bf,brazier,covered,welding,direct,,,
 6d765c21-267d-4d3d-a989-9b7596670477,textile colourist,covered,textile-and-apparel-manufacturing;fiber-arts,direct,,,
@@ -2129,7 +2129,7 @@ ad8ab454-b506-46a5-afd3-66bbffd54115,cartographer,covered,gis-and-mapping;cad-an
 ada3fc30-c205-4279-90b8-ed5c7c467626,leather goods product development manager,covered,leather-and-footwear,direct,,,
 ade351da-7bda-424e-8682-bbdcab2a25be,payroll clerk,covered,accounting,direct,,,
 adf9257e-78cb-467d-b259-59ed65bd7aed,fire safety tester,covered,building-inspection;occupational-safety,direct,,,
-ae2c1bf4-669e-4fec-a7d7-698753699083,philosophy lecturer,planned,teaching,partial,philosophy-and-religious-studies,,
+ae2c1bf4-669e-4fec-a7d7-698753699083,philosophy lecturer,covered,philosophy-and-religious-studies;teaching,direct,,,"master's at rung 100; college teaching usually asks for a doctorate, beyond 100; teaching method with Teaching"
 ae3f1edd-d191-4a8d-8dfc-099dcdc6f1e8,record press operator,covered,plastics-and-rubber-processing,direct,,,
 ae66ca51-e762-48b4-bd46-071dc87cb30d,storyboard artist,covered,illustration;animation;filmmaking,direct,,,
 ae73f0dc-05a7-4e23-a234-9bb7e6d86975,door to door seller,covered,sales,direct,,,
@@ -2349,7 +2349,7 @@ bf7d8b16-4e2c-48ef-b44e-dc25b2d0ab61,barista,covered,food-and-beverage-service,d
 bf802371-4758-4268-a780-58e3d269831b,radiation protection officer,covered,occupational-safety;physics,direct,,,
 bf89925d-00a1-4f94-ab3b-2148c887af33,retail entrepreneur,covered,entrepreneurship;sales,direct,,,
 bfc1b4e9-624c-4fba-89f2-d218bba9e257,performance flying director,covered,technical-theater,direct,,,
-bfc92738-128b-44f5-92d4-51b10df17961,philosopher,planned,history,partial,philosophy-and-religious-studies,,
+bfc92738-128b-44f5-92d4-51b10df17961,philosopher,covered,philosophy-and-religious-studies,direct,,,original philosophical research at master's depth at rung 100; doctorate and publication beyond 100
 bfdc096e-e450-424d-9340-46968047ed68,nitroglycerin neutraliser,covered,process-plant-operations;chemistry,direct,,,
 bfe142b9-a049-4d41-89c4-fd2f34ac56b6,accounting assistant,covered,accounting,direct,,,
 bff716c9-42c7-471e-8af0-582f799fb29a,aquaculture environmental analyst,covered,fisheries-and-aquaculture;environmental-science,direct,,,
@@ -2463,7 +2463,7 @@ c8e6cdcc-824e-4887-8ee2-197e7d794258,geochemist,covered,earth-science-and-geolog
 c8ee41fc-7a5f-4255-adbd-dcc47cf2a28e,hunter,covered,hunting-and-game-management;fishing-and-angling,direct,,,
 c8ee6499-7613-4c02-9edf-2a0edcf47705,aviation safety officer,covered,aviation-maintenance;occupational-safety;aviation-piloting,direct,,,
 c8fa93eb-7c2c-42c3-b135-c2e825a6615e,test engineer,covered,mechanical-engineering;industrial-engineering,partial,,,generic test role; engineering field varies
-c90a6ebe-adcc-4395-9f5b-ff3e96e93cef,religious studies lecturer,planned,teaching,partial,philosophy-and-religious-studies,,
+c90a6ebe-adcc-4395-9f5b-ff3e96e93cef,religious studies lecturer,covered,philosophy-and-religious-studies;teaching,direct,,,"master's at rung 100; college teaching usually asks for a doctorate, beyond 100; teaching method with Teaching"
 c90e5009-37f2-4dcd-aea2-362fc817bc98,ICT environmental manager,covered,sustainability-and-esg;environmental-science;it-and-networking,direct,,,
 c9191f7f-28b5-4df8-991d-804c53009b83,crop production worker,covered,crop-farming,direct,,,
 c92a4851-9418-4fb5-8201-c7e03cc2b6e2,level crossing signalperson,covered,rail-operations,direct,,,
@@ -2790,7 +2790,7 @@ e83bf81f-c1d0-48e1-8533-7d65be8007c5,"sugar, chocolate and sugar confectionery d
 e8461d2e-3d75-477c-93a2-ea8d342bb55b,environmental technician,covered,environmental-science,direct,,,
 e859428d-6dbd-406b-bb2e-d5a0ae21df29,event electrician,covered,electrical-trade,direct,,,
 e89e330c-daa3-48f0-b34e-04e3344ea8dc,voice-over artist,covered,theater-acting;voice-singing,direct,,,
-e8b93ce7-e39b-4261-a25a-9b84764eb724,philosophy teacher secondary school,planned,teaching,partial,philosophy-and-religious-studies,,
+e8b93ce7-e39b-4261-a25a-9b84764eb724,philosophy teacher secondary school,covered,philosophy-and-religious-studies;teaching,partial,,,"philosophy here (A-level and IB at 60, bachelor's at 80); teaching method and the license with Teaching"
 e8bbc7fd-cfa2-406f-a664-57e5024cfbc5,ICT vendor relationship manager,covered,management;software-development;it-and-networking,direct,,,
 e8fca903-6590-48a8-8902-094bb41ee90c,autonomous driving specialist,covered,robotics;artificial-intelligence,direct,,,
 e91bc34c-0c4f-4ac9-8e2f-8f337d75f9ca,loss adjuster,covered,insurance-and-risk;finance-and-investing,direct,,,
