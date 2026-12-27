@@ -1,0 +1,232 @@
+id: philosophy-and-religious-studies
+name: Philosophy and Religious Studies
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: philosophy-and-religious-studies
+summary: >
+  Reasoning about the deepest questions and studying the world's religions and
+  worldviews fairly: from asking "why?" and giving a reason, through building
+  and testing arguments, weighing ethical views and comparing traditions in
+  their own terms, to reading primary texts closely, writing a thesis, and at
+  the top original scholarship in philosophy or religious studies defended to
+  the standard of a strong master's graduate.
+why_it_matters: >
+  Every law, medical decision, new technology and public quarrel rests on
+  claims about what is right, what is real and what people believe. AI tools
+  now write fluent essays and summaries on any of these in seconds, so the
+  people who matter are the ones who can test an argument, defend a view under
+  live questioning, and describe a tradition other than their own accurately
+  and fairly.
+workforce_entry:
+  rung: 80
+  roles: ["research assistant"]
+  basis:
+    method: job-data
+    note: >-
+      Research assistant posts on university projects, in ethics centers and on
+      religion research teams usually ask for a bachelor's degree in a related
+      subject, which matches rung 80 with its senior thesis and supervised
+      research support; O*NET places research assistants in Job Zone 4. Teaching
+      philosophy or religion at a college asks for graduate study, which is rung
+      100 and beyond.
+    sources:
+      - title: Social Science Research Assistants (19-4061.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/19-4061.00
+      - title: Philosophy and Religion Teachers, Postsecondary (25-1126.00)
+        publisher: O*NET OnLine (U.S. Department of Labor)
+        url: https://www.onetonline.org/link/summary/25-1126.00
+who_masters:
+  summary: >
+    People who master philosophy and religious studies tend to keep asking why,
+    stay with questions that have no settled answer, and look for a new way to
+    frame an old problem. They quote and credit exactly, and they seek out
+    people who see the world differently and represent them fairly. The work
+    is investigative and social: it rewards independence and achievement and
+    fills the day with reading, arguing, writing and discussion. Each of these
+    habits is practiced on the rungs, not given.
+  habits:
+    - habit: Digging deeper
+      work_style: 1.D.1.c
+      how_it_grows: The learner answers "why do you think so?" at rung 0, asks their own question about a story at rung 10, reconstructs a primary text's argument at rung 60, and finds a real gap in the scholarship at rung 90.
+    - habit: Working without a full answer
+      work_style: 1.D.1.d
+      how_it_grows: At rung 20 the learner changes their mind when a reason calls for it, at rung 50 weighs two rival answers to free will without forcing a winner, and at rung 100 names where their own argument is weakest.
+    - habit: Trying new ways
+      work_style: 1.D.1.a
+      how_it_grows: At rung 20 the learner revises a general claim to survive a counterexample, at rung 70 builds an argument of their own on an unseen quotation, and at rung 100 offers a new reading of sources.
+    - habit: Honesty in the work
+      work_style: 1.D.3.d
+      how_it_grows: At rung 40 the learner lets an interviewee check the write-up, at rung 70 states which tools, AI included, were used in a paper, and at rung 100 corrects errors in public.
+    - habit: Reaching out to people
+      work_style: 1.D.2.f
+      how_it_grows: The learner visits a community as a respectful guest at rung 30, states an opposing view so its holder accepts it at rung 40, and prepares a joint presentation with a classmate of the opposite view at rung 70.
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [25-1126.00, 19-4061.00, 25-1062.00, 23-1011.00, 27-3041.00, 25-2031.00]
+scope: >
+  Philosophy and the academic study of religions as one field: reasoning and
+  argument, logic, ethics and applied ethics, metaphysics, epistemology and
+  philosophy of mind, the history of philosophy across world traditions
+  (African, Chinese, European, Indian, Islamic, Jewish and others), and the
+  study of religions and non-religious worldviews by historical, textual,
+  comparative, sociological and phenomenological methods. The ladder is
+  academic and non-devotional: it never favors or disparages a tradition,
+  never teaches doctrine or practice, and never asks the learner to adopt or
+  give up a belief. Traditions appear only as examples, several side by side.
+  Neighbours: Faith Leadership and Ministry holds serving and leading a faith
+  community, and Religious Education Teaching holds teaching a tradition's own
+  classes; Interfaith Cooperation holds working together across traditions.
+  Debate and Rhetoric holds competitive debate formats and judging; Ethics Bowl
+  appears here because it is case discussion judged on reasoning, not debate.
+  Sociology and Anthropology holds social research methods in general and the
+  anthropology of religion as fieldwork; this ladder holds theories of
+  religion, texts and traditions, and a field study of a religious community
+  here follows that ladder's fieldwork gate. History holds historical method;
+  Latin and Classical Greek and the language ladders hold languages, which
+  this ladder asks for only where research needs them (rung 90). Formal logic
+  as mathematics belongs to Mathematics, and regulatory and corporate ethics
+  programs to Regulatory Affairs and Compliance.
+  Beyond 100 (a note, not a rung): a doctorate and published research, college
+  teaching, clinical ethics consultation with its own certification, and
+  leading a scholarly society or journal.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [reading, logic-puzzles, debate-basics]
+  feeds: [debate-and-rhetoric, writing, law, teaching]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: GCSE Religious Studies, grade 7 to 9
+    issuer: AQA or OCR (England)
+    rung: 40
+    url: https://www.aqa.org.uk/subjects/religious-studies/gcse/religious-studies-a-8062
+    note: About this rung; the course studies two religions and themes in ethics. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: National High School Ethics Bowl, team member at a regional bowl
+    issuer: National High School Ethics Bowl (Parr Center for Ethics, University of North Carolina at Chapel Hill)
+    rung: 40
+    url: https://nhseb.org/how
+    note: The same rung Regulatory Affairs and Compliance gives a regional bowl. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: IB Diploma Programme Theory of Knowledge, grade A
+    issuer: International Baccalaureate
+    rung: 50
+    url: https://www.ibo.org/programmes/diploma-programme/curriculum/theory-of-knowledge/
+    note: About this rung for the essay and the knowledge questions. Scripted link checks get a 403 from ibo.org. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: IB Diploma Programme World Religions (standard level), score of 6 or 7; Religion and Society from first assessment in May 2029
+    issuer: International Baccalaureate
+    rung: 50
+    url: https://www.ibo.org/programmes/diploma-programme/curriculum/individuals-and-societies/world-religions/
+    note: About this rung. The IB is replacing World Religions with Religion and Society, an academic, non-devotional course first taught in August 2027 and first assessed in May 2029; re-map it when its guide is published. Scripted link checks get a 403. Proposal until a maintainer confirms.
+  - credential: A-level Philosophy, grade A or A*
+    issuer: AQA (England)
+    rung: 60
+    url: https://www.aqa.org.uk/subjects/philosophy/a-level/philosophy-7172
+    note: About this rung. There is no AP course in philosophy or religion. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: A-level Religious Studies, grade A or A*
+    issuer: AQA or OCR (England)
+    rung: 60
+    url: https://www.ocr.org.uk/qualifications/as-and-a-level/religious-studies-h173-h573-from-2016/
+    note: About this rung, for the papers in philosophy of religion, ethics and the study of a religion. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: IB Diploma Programme Philosophy, higher level, score of 6 or 7
+    issuer: International Baccalaureate
+    rung: 60
+    url: https://www.ibo.org/programmes/diploma-programme/curriculum/individuals-and-societies/philosophy/
+    note: About this rung. Scripted link checks get a 403. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: National High School Ethics Bowl, team member at the National Championship
+    issuer: National High School Ethics Bowl (Parr Center for Ethics, University of North Carolina at Chapel Hill)
+    rung: 60
+    url: https://nhseb.org/how
+    note: About this rung; teams qualify through regional bowls. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: John Locke Institute Essay Competition, Philosophy or Theology category, commended or shortlisted
+    issuer: John Locke Institute
+    rung: 60
+    url: https://www.johnlockeinstitute.com/essay-competition
+    note: About this rung for one judged essay. The institute also sells summer programs; entering the competition needs none of them. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: International Philosophy Olympiad, member of a country's team
+    issuer: International Philosophy Olympiad (under the International Federation of Philosophical Societies, FISP)
+    rung: 70
+    url: https://www.philosophy-olympiad.org/
+    note: About this rung; a four-hour essay on one of four unseen quotations, written in a language other than the student's own. Each country chooses its team in its own way. Proposal until a maintainer confirms. Readiness, not requirement.
+  - credential: Intercollegiate Ethics Bowl, team member at a regional bowl
+    issuer: Association for Practical and Professional Ethics (APPE)
+    rung: 70
+    url: https://www.appe-ethics.org/about-ethics-bowl-appe-ieb/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Bachelor's degree in philosophy or religious studies, with a senior thesis or honours dissertation
+    issuer: Accredited colleges and universities
+    rung: 80
+    url: https://www.qaa.ac.uk/the-quality-code/subject-benchmark-statements/subject-benchmark-statement-philosophy
+    note: About this rung; the QAA Subject Benchmark Statements for Philosophy (2025) and for Theology and Religious Studies (2023) describe the bachelor's standard in the UK. A degree without a thesis meets only part of the rung. Proposal until a maintainer confirms.
+  - credential: Intercollegiate Ethics Bowl, team member at the National Competition
+    issuer: Association for Practical and Professional Ethics (APPE)
+    rung: 80
+    url: https://www.appe-ethics.org/appe-ieb-national-competition/
+    note: About this rung. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: Master's degree in philosophy (for example, MA in Philosophy)
+    issuer: Accredited universities (examples, San José State University and the University of Wisconsin–Madison)
+    rung: 100
+    url: https://www.sjsu.edu/philosophy/programs/MA/objectives.php
+    note: About this rung for knowledge depth; rung 100 also needs the demonstrated work on its page. Proposal until a maintainer confirms.
+  - credential: Master's degree in religious studies (for example, MA in Religious Studies)
+    issuer: Accredited universities (example, University of Texas at Austin)
+    rung: 100
+    url: https://catalog.utexas.edu/graduate/programs/religious-studies-ma/
+    note: About this rung for knowledge depth; rung 100 also needs the demonstrated work on its page. Proposal until a maintainer confirms.
+sources:
+  - title: Subject Benchmark Statement, Philosophy (2025)
+    publisher: Quality Assurance Agency for Higher Education (QAA)
+    url: https://www.qaa.ac.uk/the-quality-code/subject-benchmark-statements/subject-benchmark-statement-philosophy
+    used_for: rung 80 (what a philosophy honours graduate can do, including traditions beyond the older Western canon); paraphrased in the dossier, never copied
+  - title: Subject Benchmark Statement, Theology and Religious Studies (2023)
+    publisher: Quality Assurance Agency for Higher Education (QAA)
+    url: https://www.qaa.ac.uk/quality-code/subject-benchmark-statements/theology-and-religious-studies
+    used_for: rungs 70 and 80 (critical study of religion in a global context, engaging views that challenge one's own)
+  - title: AAR Religious Literacy Guidelines (2019)
+    publisher: American Academy of Religion
+    url: https://aarweb.org/resource/aar-religious-literacy-guidelines/
+    used_for: rungs 20 to 50 and the scope (accurate information, diversity within traditions, description apart from a tradition's own claims, study without endorsement)
+  - title: MA in Philosophy, objectives
+    publisher: San José State University
+    url: https://www.sjsu.edu/philosophy/programs/MA/objectives.php
+    used_for: defining rung 100 (article-length research, global traditions, teaching undergraduates, communicating to specialists and the public)
+  - title: Philosophy MA, learning outcomes
+    publisher: University of Wisconsin–Madison
+    url: https://guide.wisc.edu/graduate/philosophy/philosophy-ma/philosophy-ma_learningoutcomestext.pdf
+    used_for: defining rungs 90 and 100 (evaluating arguments, faithful close reading, clear and economical expression, charity to others and candor about one's own limits)
+  - title: Religious Studies (MA)
+    publisher: University of Texas at Austin
+    url: https://catalog.utexas.edu/graduate/programs/religious-studies-ma/
+    used_for: defining rung 100 (theory and method course, thesis or report, concentration and a related field)
+  - title: How Ethics Bowl works
+    publisher: National High School Ethics Bowl (Parr Center for Ethics, UNC Chapel Hill)
+    url: https://nhseb.org/how
+    used_for: rungs 40 and 60 (case discussion judged on reasoning; regional bowls lead to a national championship)
+  - title: International Philosophy Olympiad, statutes and rules
+    publisher: International Philosophy Olympiad
+    url: https://www.philosophy-olympiad.org/
+    used_for: rung 70 (four-hour essay on one of four quotations, written in a foreign language, for pre-university students)
+  - title: DP Religion and Society update
+    publisher: International Baccalaureate
+    url: https://ibo.org/university-admission/latest-curriculum-updates/dp-religion-and-society-update/
+    used_for: rung 50 credential note (World Religions replaced by an academic, non-devotional Religion and Society course, first assessed May 2029); scripted link checks get a 403, the page was read in research
+  - title: A-level Philosophy and A-level Religious Studies specifications
+    publisher: AQA and OCR
+    url: https://www.aqa.org.uk/subjects/philosophy/a-level/philosophy-7172
+    used_for: rung 60 (primary texts, logic, philosophy of religion and ethics at the end of school)
+  - title: Philosophy for Children (encyclopedia entry)
+    publisher: Stanford Encyclopedia of Philosophy
+    url: https://plato.stanford.edu/Entries/children/
+    used_for: rungs 0 to 20 (the community of inquiry, children's own questions and reasons)
+  - title: Philosophy and Religion Teachers, Postsecondary (25-1126.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/25-1126.00
+    used_for: who_masters (with the five other careers in catalog/field-interests.csv) and beyond 100 (college teaching)
+license: CC-BY-4.0
