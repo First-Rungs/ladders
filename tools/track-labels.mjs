@@ -111,6 +111,9 @@ if (isMain) {
       await pg.goto(base + hosts[where], { waitUntil: 'load' });
       await pg.evaluate(() => document.fonts.ready);
       const zones = await pg.evaluate(measure);
+      // Never pass by measuring nothing: the three zone names and at least two rung numbers (the current one and an
+      // end) are always visible, so fewer means the markup or a selector here changed.
+      if (zones.zones.length !== 3) failures.push(`${name} px, ${hosts[where]}: ${zones.zones.length} zone names visible (expected 3); check the selectors in measure()`);
       for (const p of crowded(zones.zones, v.viewport.width)) failures.push(`${name} px, zone names on ${hosts[where]}: ${p}`);
       for (const t of todo.filter((x) => (x.nav ? 'nav' : 'page') === where)) {
         // Swap this layout's <ol> into the host page's track, then measure (no script runs: it is markup only).
@@ -122,6 +125,7 @@ if (isMain) {
           return (0, eval)(`(${fn})`)();
         }, [t.ol, measure.toString()]);
         const w = v.viewport.width;
+        if (m.numbers.length < 2) failures.push(`${name} px, ${t.url}: only ${m.numbers.length} rung numbers visible; check the selectors in measure()`);
         const ps = [...crowded(m.numbers, w), ...crowded(m.jobs, w)];
         const s = [...m.numbers].sort((a, b) => a.left - b.left);
         for (let i = 1; i < s.length; i++) closest = Math.min(closest, s[i].left - s[i - 1].right);
@@ -134,7 +138,7 @@ if (isMain) {
   server.close();
   console.log(`${pagesSeen} track pages, ${layouts.size} distinct layouts${quick ? ` (${todo.length} checked, --quick)` : ''}, at 320, 375 and 1100 px; closest rung numbers ${closest.toFixed(1)} px apart (at least ${MIN_GAP})`);
   if (failures.length) {
-    console.error(`\n${failures.length} crowded labels:`);
+    console.error(`\n${failures.length} label problems:`);
     for (const f of failures.slice(0, 40)) console.error(`  - ${f}`);
     if (failures.length > 40) console.error(`  … and ${failures.length - 40} more`);
     process.exit(1);
