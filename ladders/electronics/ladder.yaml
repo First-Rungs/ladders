@@ -3,7 +3,7 @@ name: Electronics
 kind: authored
 size: field
 status: draft
-version: 1.0.1
+version: 1.0.2
 summary: >
   Understanding, building, testing and designing electronic circuits, from
   loading batteries and snapping together a first kit circuit, through
@@ -56,7 +56,8 @@ scope: >
   installed in a building belong to Electrical Trade; power systems and the
   wider theory of electrical engineering belong to Electrical Engineering;
   robots belong to Robotics, model aircraft to RC Aviation, computers and
-  networks to IT Support and Networking. Skill ladders Basic Circuits (about
+  networks to IT Support and Networking, and designing processors, computer
+  systems and chips to Computer Hardware Engineering. Skill ladders Basic Circuits (about
   rungs 10 to 15), Soldering (about rung 20), Morse Code and Signals, Amateur
   Radio, RC Aircraft Building and Robot Building (about rungs 20 to 30) count
   toward the lower rungs once drafted.
@@ -86,7 +87,7 @@ contributors_and_reviewers:
     role: founding maintainer (drafted with AI)
 related_ladders:
   builds_on: [physics, mathematics]
-  feeds: [electrical-engineering, semiconductor-technology, robotics, rc-aviation, drone-operations, it-and-networking, aerospace-engineering]
+  feeds: [electrical-engineering, semiconductor-technology, robotics, rc-aviation, drone-operations, it-and-networking, aerospace-engineering, computer-hardware-engineering]
 entry_prerequisites: []
 external_standard: null
 credential_crosswalk:

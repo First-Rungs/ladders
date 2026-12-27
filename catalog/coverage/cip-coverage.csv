@@ -428,10 +428,10 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 14.0804,Transportation and Highway Engineering.,11-9041;17-2051;25-1032,civil-engineering,direct,civil-engineering,,
 14.0805,Water Resources Engineering.,11-9041;17-2051;17-2081;17-2199;25-1032,civil-engineering;environmental-engineering;oceanography,direct,civil-engineering,,
 14.0899,"Civil Engineering, Other.",11-9041;17-2051;25-1032,civil-engineering,direct,civil-engineering,,
-14.0901,"Computer Engineering, General.",11-9041;15-1241;15-1243;15-1252;15-1253;17-2061;25-1032,computer-hardware-engineering;software-development;electrical-engineering,direct,software-development,,
-14.0902,Computer Hardware Engineering.,11-9041;17-2061;25-1032,computer-hardware-engineering,direct,,,
+14.0901,"Computer Engineering, General.",11-9041;15-1241;15-1243;15-1252;15-1253;17-2061;25-1032,computer-hardware-engineering;software-development;electrical-engineering,direct,computer-hardware-engineering,,computer engineering; software on software-development
+14.0902,Computer Hardware Engineering.,11-9041;17-2061;25-1032,computer-hardware-engineering,direct,computer-hardware-engineering,,
 14.0903,Computer Software Engineering.,11-9041;15-1243;15-1252;15-1253;25-1032,software-development;computer-science,direct,software-development,,
-14.0999,"Computer Engineering, Other.",11-9041;15-1241;25-1032,computer-hardware-engineering;software-development,direct,software-development,,
+14.0999,"Computer Engineering, Other.",11-9041;15-1241;25-1032,computer-hardware-engineering;software-development,direct,computer-hardware-engineering,,
 14.1001,Electrical and Electronics Engineering.,11-9041;17-2011;17-2061;17-2071;17-2072;25-1032,electrical-engineering;electronics,direct,electrical-engineering,,
 14.1003,Laser and Optical Engineering.,11-9041;17-2199;25-1032,photonics-and-optics;physics;electrical-engineering,direct,physics,,
 14.1004,Telecommunications Engineering.,11-9041;17-2072;17-2199;25-1032,electrical-engineering;electronics;it-and-networking,partial,electrical-engineering,,Telecom/signal systems are a subfield of EE
@@ -521,11 +521,11 @@ cip,title,soc_2018,ladders,match,live_ladder,new_ladder,note
 15.1102,Surveying Technology/Surveying.,17-1021;17-1022;17-3019;17-3031,surveying;gis-and-mapping,direct,surveying,,
 15.1103,Hydraulics and Fluid Power Technology/Technician.,17-3027;17-3029,mechanical-engineering;mechatronics;industrial-maintenance,partial,mechanical-engineering,,Fluid power is a specialty within mechanical/industrial maintenance
 15.1199,"Engineering-Related Technologies/Technicians, Other.",,mechanical-engineering;electronics;manufacturing-technology,partial,mechanical-engineering,,Residual engineering-related technologies
-15.1201,Computer Engineering Technology/Technician.,15-1253;17-3023;17-3029,computer-hardware-engineering;electronics;it-and-networking,direct,electronics,,
+15.1201,Computer Engineering Technology/Technician.,15-1253;17-3023;17-3029,computer-hardware-engineering;electronics;it-and-networking,direct,computer-hardware-engineering,,technician path; associate degree about rung 60
 15.1202,Computer/Computer Systems Technology/Technician.,15-1253;17-3023;17-3029,it-and-networking;electronics;computer-hardware-engineering,direct,it-and-networking,,
 15.1203,Computer Hardware Technology/Technician.,17-3029,it-and-networking;computer-building;computer-hardware-engineering,direct,it-and-networking,,
 15.1204,Computer Software Technology/Technician.,15-1251;15-1252;15-1253;17-3029,software-development;computer-science,direct,software-development,,
-15.1299,"Computer Engineering Technologies/Technicians, Other.",17-3029,computer-hardware-engineering;electronics;it-and-networking,direct,electronics,,
+15.1299,"Computer Engineering Technologies/Technicians, Other.",17-3029,computer-hardware-engineering;electronics;it-and-networking,direct,computer-hardware-engineering,,
 15.1301,"Drafting and Design Technology/Technician, General.",17-3011;17-3012;17-3013;17-3019,cad-and-drafting;technical-sketching,direct,cad-and-drafting,,
 15.1302,CAD/CADD Drafting and/or Design Technology/Technician.,17-3011;17-3012;17-3013;17-3019,cad-and-drafting;3d-modeling,direct,cad-and-drafting,,
 15.1303,Architectural Drafting and Architectural CAD/CADD.,17-3011,cad-and-drafting;architecture;floor-plan-drawing,direct,cad-and-drafting,,

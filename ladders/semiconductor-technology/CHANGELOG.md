@@ -1,5 +1,9 @@
 # Changelog — Semiconductor Technology
 
+## 1.0.1 (27 Dec 2026)
+
+- Scope: computers as whole machines now point to the new Computer Hardware Engineering field ladder, no longer marked "(catalogued)". No can-do changed.
+
 ## 1.0.0 (20 Dec 2026)
 
 - First draft of the Semiconductor Technology field ladder (queue C27, coverage gap rank 20), Technology, rungs 0 to 100 every 10, 61 can-dos. Device basics, cleanroom practice, wafer processing, measurement and yield, tool operation and maintenance, process integration, packaging and test, MEMS and nanofabrication, and enough layout to connect design with process. 100 is a highly capable engineer with master's depth in microelectronic or semiconductor engineering who takes a device from wafer to tested package. Status draft until a process or integration engineer, a fab maintenance technician and a semiconductor or nanotechnology educator review it.
