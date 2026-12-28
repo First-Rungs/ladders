@@ -151,7 +151,9 @@ if (isMain) {
       }
     }
     // The demo tracks on /design-system/, each measured on its own in its own container.
-    if (fs.existsSync(path.join(dist, 'design-system', 'index.html'))) {
+    // A build without the page fails, as a build without track pages does, so the step cannot skip it silently.
+    if (!fs.existsSync(path.join(dist, 'design-system', 'index.html'))) failures.push(`${name} px: no /design-system/ page in ${dist}; build the site first (node site/build.mjs)`);
+    else {
       await pg.goto(`${base}/design-system/`, { waitUntil: 'load' });
       await pg.evaluate(() => document.fonts.ready);
       const demos = await pg.evaluate(measureEach);
