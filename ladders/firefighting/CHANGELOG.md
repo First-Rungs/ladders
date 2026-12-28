@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.1.1 (28 Dec 2026)
+- Scope: wildland fire as a career now points to the new Wildland Fire field ladder (`wildland-fire`) instead of "a later ladder". No can-do changed.
+
 ## 1.1.0 (7 Dec 2026)
 - Names the volunteer path (unpaid callings U11). Five new can-dos, no ID changed: 50-hands-4 (probationary member of a volunteer or combination department, with a Safety Gate that applies the rung 50 hands-3 terms), 70-heart-2 (keeping response and drill commitments beside a job or school), 80-hands-3 (recruiting and mentoring members, with the National Volunteer Fire Council's resources), 90-head-2 (how volunteer and combination departments are governed and funded) and 100-hands-3 (designing a department's member training and training its instructors, per the adult-calling ruling 8b).
 - Scope names the volunteer path; source added: Make Me A Firefighter (National Volunteer Fire Council).

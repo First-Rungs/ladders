@@ -3,7 +3,7 @@ name: Conservation and Natural Resources
 kind: authored
 size: field
 status: draft
-version: 1.0.2
+version: 1.0.3
 icon: conservation-and-natural-resources
 summary: >
   Caring for and managing soil, water, rangeland, fish and wildlife so they
@@ -60,7 +60,8 @@ scope: >
   sensing used for management, monitoring and the human side of resource
   decisions, including the work of conservation officers (game wardens) up to
   their academy and commission. Neighbouring ladders: Forestry (forest and
-  timber management, chainsaws and wildland fire as a career); Ecology and
+  timber management and chainsaws); Wildland Fire (wildland fire as a
+  career, prescribed burning and community wildfire mitigation); Ecology and
   Wildlife Biology (wildlife research, capture and handling of animals);
   Environmental Science (pollution, earth systems and environmental policy as
   a whole); Biology; Horticulture and Gardening and the Gardening skill ladder
@@ -141,7 +142,7 @@ credential_crosswalk:
     issuer: National Wildfire Coordinating Group
     rung: 70
     url: https://www.nwcg.gov/positions/firefighter-type-2-crewmember/qualification-requirements
-    note: About this rung's prescribed fire crew can-do only; an arduous-fitness position with required training and a yearly refresher. Adult work. Forestry owns wildland fire as a career. Proposal until a maintainer confirms.
+    note: About this rung's prescribed fire crew can-do only; an arduous-fitness position with required training and a yearly refresher. Adult work. Wildland Fire owns wildland fire as a career. Proposal until a maintainer confirms.
   - credential: Electrofishing Safety course
     issuer: US Fish and Wildlife Service, National Conservation Training Center
     rung: 70

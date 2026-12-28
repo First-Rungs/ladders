@@ -1,0 +1,286 @@
+id: wildland-fire
+name: Wildland Fire
+kind: authored
+size: field
+status: draft
+version: 1.0.0
+icon: wildland-fire
+summary: >
+  Understanding and managing fire in forests, grasslands and brush, from
+  knowing how wildfires start and reading fire weather and fuels, through
+  making homes and communities ready for wildfire, to fighting wildfires on a
+  crew, leading crews, engines and initial attack, and planning and leading
+  prescribed burns with the fire science of a master's degree behind it.
+why_it_matters: >
+  Wildfires are growing larger and reaching more homes, and many landscapes
+  need fire to stay healthy. Satellites, sensors and models now spot fires and
+  predict their spread, so the people who climb this ladder are the ones who
+  judge what those tools say, lead crews safely on the ground, prepare
+  communities and put good fire back on the land.
+who_masters:
+  summary: >
+    People who master wildland fire tend to step up and lead when a crew needs
+    it, change the plan calmly when the wind or the fire changes, and stay
+    steady when the work is hard, hot and urgent. They work closely with their
+    crew, follow through on every safety rule and say honestly what happened.
+    The work is mostly practical and outdoors with an orderly side of plans,
+    records and qualifications, and it rewards independence, close working
+    relationships and the sense of a hard job done well. Each of these habits
+    is practised on the rungs, not given.
+  habits:
+    - habit: Taking the lead
+      work_style: 1.D.1.i
+      how_it_grows: "At rung 40 the learner helps plan a community wildfire workday, at rung 70 briefs a squad and places its lookout, and at rung 90 commands initial attack on a wildfire."
+    - habit: Adjusting to change
+      work_style: 1.D.1.f
+      how_it_grows: "At rung 20 the learner changes outdoor plans when a red flag warning is issued, at rung 60 reports a wind shift on the line, and at rung 80 slows a burn's ignition when the weather moves toward the edge of the prescription."
+    - habit: Steady under pressure
+      work_style: 1.D.4.a
+      how_it_grows: "At rung 50 the learner passes the arduous Work Capacity Test and applies the fireline safety rules to a scenario, and at rung 90 sizes up a new fire above homes and orders the right help."
+    - habit: Working well with others
+      work_style: 1.D.2.d
+      how_it_grows: "At rung 30 the learner makes and practises the family's evacuation plan, at rung 60 works a season as one member of a crew, and at rung 100 builds trust about fire with communities, tribes and partner agencies."
+    - habit: Following through
+      work_style: 1.D.3.c
+      how_it_grows: "At rung 20 the learner keeps putting water on a campfire until the ashes are cold, at rung 40 stays with a community project for a whole season, and at rung 50 commits to the crew's rules on fitness, rest and accountability."
+  basis:
+    method: onet-careers
+    onet_release: "31.0"
+    careers: [33-2011.00, 33-2022.00, 33-1021.00, 45-4011.00, 19-1031.00, 19-1032.00]
+workforce_entry:
+  rung: 50
+  roles: ["seasonal wildland firefighter", "hand crew member", "engine crew member"]
+  basis:
+    method: credential
+    note: "Rung 50 holds the entry training and the arduous fitness test that the Firefighter Type 2 crewmember position asks for, with no experience required, so a learner at this rung is ready to be hired by a land management agency, state forestry department or contractor for a first fire season. Working that season on the line is rung 60; federal and state agencies set their own minimum hiring age, and federal hazardous occupations orders keep minors out of forest fire fighting."
+    sources:
+      - title: "Firefighter Type 2 (Crewmember), qualification requirements"
+        publisher: National Wildfire Coordinating Group
+        url: https://www.nwcg.gov/positions/firefighter-type-2-crewmember/qualification-requirements
+      - title: "NWCG Work Capacity Test Administrator's Guide, PMS 307"
+        publisher: National Wildfire Coordinating Group
+        url: https://www.nwcg.gov/publications/pms307
+scope: >
+  Wildland and prescribed fire: fire behaviour and the fire environment
+  (fuels, weather and topography), fire weather, fuels and their treatment,
+  wildfire prevention and community mitigation (home ignition zones,
+  defensible space, neighbourhood programs such as Firewise USA, Wildfire
+  Community Preparedness Day and Ready, Set, Go!), evacuation readiness,
+  fireline work on hand crews and engines, the Incident Command System on
+  wildland incidents, sawyer work on a fire crew, prescribed burning from crew
+  member to burn boss, fire ecology and fire effects, fire policy and smoke
+  management, fire behaviour modelling and the responsible use of detection,
+  modelling and drone tools. The bottom rungs use home, family and camp
+  (Smokey Bear's lessons, Ready.gov, the National Weather Service's fire
+  weather pages, Project Learning Tree); the middle rungs use community
+  mitigation work, FEMA's free incident command courses and Scouting
+  America's Wildland Fire Management merit badge (launched July 2026); the
+  top rungs follow the National Wildfire Coordinating Group's position
+  qualifications (PMS 310-1: Firefighter Type 2 and Type 1, Basic Faller,
+  Crew Boss, Engine Boss, Firing Boss, Incident Commander Type 4 and
+  Prescribed Fire Burn Boss Type 2), NFPA 1140 (which took in NFPA 1051's
+  wildland firefighter professional qualifications), the Department of
+  Labor's Wildland Fire Fighter Specialist and Forest Fire Prevention
+  Technician apprenticeships and university fire ecology and management
+  degrees. Canadian (CIFFC) and Australian (AFAC and the national Public
+  Safety training package) qualifications cover the same ground and sit at
+  similar rungs; they are not mapped this run.
+  Automation check: satellites and cameras now detect fires, models predict
+  spread and drones map fires and light prescribed burns. No can-do asks only
+  for those; the learner compares their own readings with the weather
+  service (20, 40), judges where model output should not be trusted (80) and
+  sets the rules for detection, models and drones in a fire program (100).
+  Neighbouring ladders: Firefighting owns structural firefighting, the
+  municipal fire service, EMT and fire officer roles; Forestry owns forest
+  management, silviculture and timber, with wildland fire and fuels as one
+  part of managing a forest; Conservation and Natural Resources owns soil,
+  water, range and wildlife management; Logging and Forest Operations owns
+  felling and harvest as a trade; Emergency Management owns disaster planning
+  across hazards; Emergency Medical Services and Wilderness First Aid own
+  patient care; Meteorology and Weather Observing own weather science; Ecology
+  and Wildlife Biology owns ecological research. The Fire Safety, Fire
+  Building, Home Fire Escape Planning and Emergency Preparedness skill ladders
+  cover home, campfire and family readiness in more depth; none counts toward
+  a rung yet.
+  Safety: rungs 0 to 40 never light or fight a fire. The campfire can-do at
+  20 uses the approved Fire Building rung 2 gate word for word; clearing
+  around a home at 30 uses the Fire Safety rung 5 gate word for word; the
+  community fuels crew at 40 uses the approved Logging and Forest Operations
+  rung 30 gate word for word. Fireline work at 60 and squad work at 70 use
+  the approved Forestry rung 60 fire gate word for word, and sawyer work at 70
+  the approved Forestry rung 60 chainsaw gate word for word. Three new gates
+  are held for Jordan: entry training and the Work Capacity Test (50), home
+  wildfire risk assessments (70) and leading on wildfires and prescribed
+  fires (80 to 100). Federal hazardous occupations orders bar the employment
+  of minors in forest fire fighting (29 CFR 570.54), so every fireline rung
+  from 50 up is adult work.
+  Placement: Firefighter Type 2 entry training and the arduous Work Capacity
+  Test sit at 50, the first job; a season as a qualified crew member at 60;
+  Firefighter Type 1 (squad boss), Basic Faller and prevention technician
+  apprenticeship admission at 70; Crew Boss, Engine Boss or Firing Boss and a
+  bachelor's degree at 80; Incident Commander Type 4 at 90; and 100 is a
+  highly capable Prescribed Fire Burn Boss Type 2 with a master's degree in
+  fire ecology and management (the University of Idaho's Master of Natural
+  Resources in fire ecology and management is one example).
+  Beyond 100 (a note, not a rung): Incident Commander Type 3 and the command
+  and general staff positions of incident management teams, Burn Boss Type
+  1, Division Supervisor, leading an agency's fire program, doctoral fire
+  research and setting fire policy.
+rungs: [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+counts_toward: []
+maintainers: []
+contributors_and_reviewers:
+  - name: First Rungs
+    role: founding maintainer (drafted with AI)
+related_ladders:
+  builds_on: [fire-safety, fire-building, weather-observing, forestry]
+  feeds: [firefighting, emergency-management, conservation-and-natural-resources, forestry]
+entry_prerequisites: []
+external_standard: null
+credential_crosswalk:
+  - credential: Wildland Fire Management merit badge
+    issuer: Scouting America
+    rung: 30
+    url: https://www.scoutingnewsroom.org/scouting-america-launches-wildland-fire-management-merit-badge-at-2026-national-jamboree/
+    note: About this rung; launched at the 2026 National Jamboree with the US Department of the Interior, the USDA Forest Service and the Society of American Foresters, covering fire causes and behaviour, ecology, prevention and mitigation, preparedness, careers, incident management and personal safety. The link is Scouting America's own newsroom release; its requirements are cited, never copied. Proposal until the issuer or a maintainer confirms. Readiness, not requirement.
+  - credential: IS-100.C, Introduction to the Incident Command System
+    issuer: FEMA Emergency Management Institute
+    rung: 40
+    url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-100.c&lang=en
+    note: About this rung; also part of the Firefighter Type 2 training at 50. Firefighting places it at 30 and Emergency Management at 25. Proposal until a maintainer confirms.
+  - credential: IS-700.B, An Introduction to the National Incident Management System
+    issuer: FEMA Emergency Management Institute
+    rung: 40
+    url: https://training.fema.gov/programs/independent-study/courseoverview.aspx?code=IS-700.b&lang=en
+    note: About this rung, as on Firefighting. Proposal until a maintainer confirms.
+  - credential: Firefighter Type 2 (Crewmember), FFT2
+    issuer: National Wildfire Coordinating Group
+    rung: 50
+    url: https://www.nwcg.gov/positions/firefighter-type-2-crewmember/qualification-requirements
+    note: About this rung; the position asks for ICS-100, IS-700, L-180, S-130 and S-190 (with the yearly RT-130 refresher), no prior experience and the arduous fitness level. Adult work under federal youth-labor rules. Forestry places it at 60 and Firefighting at 60 as an add-on for departments with wildland response; here it is the field's own entry qualification. Proposal until a maintainer confirms.
+  - credential: Work Capacity Test, arduous level
+    issuer: Federal and state wildland fire agencies (NWCG PMS 307)
+    rung: 50
+    url: https://www.nwcg.gov/publications/pms307
+    note: About this rung; required for arduous positions. Proposal until a maintainer confirms.
+  - credential: Wildland Fire Fighter Specialist registered apprenticeship (RAPIDS 0544HY, variant of 0544), admission
+    issuer: U.S. Department of Labor, Office of Apprenticeship, through registered sponsors
+    rung: 50
+    url: https://www.apprenticeship.gov/apprenticeship-occupations
+    note: About this rung for admission and 70 on completion. The title is on the Department of Labor's list of apprenticeable occupations (read through a mirror of the list); no national framework bulletin was found this run. Proposal until a maintainer confirms.
+  - credential: Wildland firefighter professional qualifications, first level (NFPA 1140, which took in NFPA 1051)
+    issuer: State fire training agencies
+    rung: 60
+    url: https://www.nfpa.org/codes-and-standards/nfpa-1140-standard-development/1140
+    note: About this rung; NFPA 1140 combines the former NFPA 1051, 1141, 1143 and 1144. State certification follows the level names each state uses; the second level sits at about 70 and wildland fire officer levels at about 80. Proposal until a maintainer confirms.
+  - credential: Firefighter Type 1 (Squad Boss), FFT1
+    issuer: National Wildfire Coordinating Group
+    rung: 70
+    url: https://www.nwcg.gov/positions/firefighter-type-1-squad-boss/qualification-requirements
+    note: About this rung; asks for S-131, satisfactory performance as FFT2 and a completed position task book. Proposal until a maintainer confirms.
+  - credential: Basic Faller (FAL3)
+    issuer: National Wildfire Coordinating Group
+    rung: 70
+    url: https://www.nwcg.gov/positions/basic-faller/qualification-requirements
+    note: About this rung for sawyers on a fire crew. Proposal until a maintainer confirms.
+  - credential: Forest Fire Prevention Technician registered apprenticeship (RAPIDS 3065CB, Bulletin 2024-19), admission
+    issuer: U.S. Department of Labor, Office of Apprenticeship, through registered sponsors
+    rung: 70
+    url: "https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202024-19%20New%20NOF%20Appren%20Occ%20Forest%20Fire%20Prevention%20Technician_0.docx"
+    note: About this rung for admission, because many employers ask for firefighting experience first; completion at about 80. A competency-based national framework of about a year (O*NET-SOC 33-2022.00) covering detection and suppression, mitigation programs, community education, inspections and fire codes, and information systems. Proposal until a maintainer confirms.
+  - credential: Crew Boss or Engine Boss (Single Resource), CRWB or ENGB
+    issuer: National Wildfire Coordinating Group
+    rung: 80
+    url: https://www.nwcg.gov/positions/crew-boss-single-resource/qualification-requirements
+    note: About this rung; each asks for ICS-200, S-230 and S-290, satisfactory performance as FFT1 and a completed position task book. Engine Boss requirements are at https://www.nwcg.gov/positions/engine-boss-single-resource/qualification-requirements. Proposal until a maintainer confirms.
+  - credential: Firing Boss (Single Resource), FIRB
+    issuer: National Wildfire Coordinating Group
+    rung: 80
+    url: https://www.nwcg.gov/positions/firing-boss-single-resource/qualification-requirements
+    note: About this rung on the prescribed fire path. Proposal until a maintainer confirms.
+  - credential: Bachelor's degree in fire ecology and management (example, University of Idaho B.S. in Fire Ecology and Management)
+    issuer: Accredited universities (example, University of Idaho)
+    rung: 80
+    url: https://catalog.uidaho.edu/colleges-related-units/natural-resources/forest-rangeland-fire-sciences/fire-ecology-management-bsfireecolmgmt/
+    note: About this rung; courses include fire ecology, fire behaviour, prescribed burning, fuels inventory and remote sensing of fire. Forestry, natural resources or fire science degrees with fire coursework (such as the University of Montana's Fire Sciences and Management minor) sit here too. One example, not the standard. Proposal until a maintainer confirms.
+  - credential: Incident Commander Type 4, ICT4
+    issuer: National Wildfire Coordinating Group
+    rung: 90
+    url: https://www.nwcg.gov/positions/incident-commander-type-4/qualification-requirements
+    note: About this rung; asks for S-200, satisfactory performance in a single resource boss position and a completed position task book. Proposal until a maintainer confirms.
+  - credential: Prescribed Fire Burn Boss Type 2, RXB2
+    issuer: National Wildfire Coordinating Group
+    rung: 100
+    url: https://www.nwcg.gov/positions/prescribed-fire-burn-boss-type-2/qualification-requirements
+    note: About this rung; asks for RX-410 (smoke management) and S-390, satisfactory performance as Firing Boss and as ICT4, and a completed position task book. Proposal until a maintainer confirms.
+  - credential: Master's degree in fire ecology and management (example, University of Idaho Master of Natural Resources in fire ecology and management)
+    issuer: Accredited universities (example, University of Idaho)
+    rung: 100
+    url: https://www.uidaho.edu/academics/degree-finder/natural-resources-fire-ecology-mgnt-mnr
+    note: About this rung; a thirty-credit, course-based degree designed for working fire and natural resource professionals. One example, not the standard. Proposal until a maintainer confirms.
+sources:
+  - title: "Position qualification requirements: FFT2, FFT1, Basic Faller, Crew Boss, Engine Boss, Firing Boss, ICT4, ICT3 and RXB2"
+    publisher: National Wildfire Coordinating Group
+    url: https://www.nwcg.gov/publications/pms310-1
+    used_for: the qualification ladder from rung 50 to beyond 100 (required training, experience and fitness level for each position); summarized, never copied
+  - title: NWCG Work Capacity Test Administrator's Guide, PMS 307
+    publisher: National Wildfire Coordinating Group
+    url: https://www.nwcg.gov/publications/pms307
+    used_for: rung 50 and workforce_entry (the arduous fitness test)
+  - title: Incident Response Pocket Guide, PMS 461, and Fire Behavior Field Reference Guide, PMS 437
+    publisher: National Wildfire Coordinating Group
+    url: https://www.nwcg.gov/publications/pms461
+    used_for: rungs 50 to 80 (fireline safety rules, fire behaviour on the line); cited by name, never copied
+  - title: "NFPA 1140, Standard for Fire Protection in Rural, Suburban, and Wildland/Urban Interface Areas"
+    publisher: National Fire Protection Association (NFPA)
+    url: https://www.nfpa.org/codes-and-standards/nfpa-1140-standard-development/1140
+    used_for: rung 60 (NFPA 1140 combines NFPA 1051, 1141, 1143 and 1144; wildland firefighter professional qualifications); its text was not read or used
+  - title: "New NOF apprenticeable occupation: Forest Fire Prevention Technician (Bulletin 2024-19)"
+    publisher: U.S. Department of Labor, Office of Apprenticeship
+    url: "https://www.apprenticeship.gov/sites/default/files/bulletins/Bulletin%202024-19%20New%20NOF%20Appren%20Occ%20Forest%20Fire%20Prevention%20Technician_0.docx"
+    used_for: rungs 70 and 80 (RAPIDS 3065CB, O*NET-SOC 33-2022.00, competency-based about a year, duties and the usual firefighting experience before entry); summarized, never copied
+  - title: Forest Fire Inspectors and Prevention Specialists (33-2022.00)
+    publisher: O*NET OnLine (U.S. Department of Labor)
+    url: https://www.onetonline.org/link/summary/33-2022.00
+    used_for: rung 70 prevention can-dos and who_masters
+  - title: Child labor rules for occupations in agriculture and forestry (29 CFR 570.54)
+    publisher: Electronic Code of Federal Regulations
+    url: https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.54
+    used_for: the Safety Gates from rung 50 up (forest fire fighting is barred for employed minors)
+  - title: B.S. in Fire Ecology and Management and Master of Natural Resources in fire ecology and management
+    publisher: University of Idaho
+    url: https://www.uidaho.edu/academics/degree-finder/natural-resources-fire-ecology-mgnt-mnr
+    used_for: one worked example, not the standard, of bachelor's (80) and master's (100) outcomes; no wording reused
+  - title: Fire Sciences and Management minor
+    publisher: University of Montana, W.A. Franke College of Forestry and Conservation
+    url: https://www.umt.edu/environment/undergrad/minors/firesciences/default.php
+    used_for: "rung 80 (a minor whose required fire courses cover fire ecology, fire weather and fire management, with fieldwork)"
+  - title: Scouting America launches Wildland Fire Management merit badge at 2026 National Jamboree
+    publisher: Scouting America
+    url: https://www.scoutingnewsroom.org/scouting-america-launches-wildland-fire-management-merit-badge-at-2026-national-jamboree/
+    used_for: the youth anchor at rung 30 (topics and partners); the badge's requirements are cited, never copied
+  - title: Firewise USA, and Wildfire Community Preparedness Day
+    publisher: National Fire Protection Association (NFPA)
+    url: https://www.nfpa.org/education-and-research/wildfire/firewise-usa
+    used_for: rungs 30 and 40 (home ignition zones, neighbourhood mitigation work)
+  - title: Ready, Set, Go! program
+    publisher: International Association of Fire Chiefs
+    url: https://wildfire-iafchub.hub.arcgis.com/
+    used_for: rung 30 (family evacuation readiness)
+  - title: Wildfires
+    publisher: Ready.gov (FEMA)
+    url: https://www.ready.gov/wildfires
+    used_for: rungs 10 and 30 (go-bags, evacuation routes and plans)
+  - title: Smokey Bear wildfire prevention lessons and campfire safety
+    publisher: USDA Forest Service, National Association of State Foresters and the Ad Council
+    url: https://smokeybear.com/fire-safety-for-kids
+    used_for: rungs 0 to 20 (who lights fires, how people start wildfires, putting a campfire dead out)
+  - title: Fire weather
+    publisher: National Weather Service
+    url: https://www.weather.gov/fire/
+    used_for: rungs 20 and 40 (red flag warnings, fire weather watches, readings compared with forecasts)
+  - title: Fire Building, Fire Safety, Logging and Forest Operations and Forestry ladders (Safety Gates)
+    publisher: First Rungs
+    url: https://firstrungs.org/ladders/forestry/
+    used_for: the Safety Gates reused word for word (Fire Building rung 2, Fire Safety rung 5, Logging and Forest Operations rung 30, Forestry rung 60 fire and chainsaw gates) and calibration of FFT2 against Forestry 60, Conservation and Natural Resources 70 and Firefighting 60
+license: CC-BY-4.0
