@@ -1,10 +1,13 @@
 // Receipts for signed Mentor Checks (docs/MENTOR-CHECKS.md section 19, Draft v0.2). First Rungs keeps three things about
 // a check: which mentor account signed it, on what day, and a fingerprint. The check itself stays in the family's app.
-// These are the rules for the ledger, as functions over plain data, so that a server can use the same file. Nothing here
-// talks to a network, and no server uses it yet: the only ledger is the made-up one in a preview. Apache-2.0.
+// The claim is checked here for the preview and the server alike. The ledger below is the preview's made-up one, over plain
+// data; the real one is a private database (db/accounts-functions.sql) that follows the same rules and does not exist yet. Apache-2.0.
 import * as P from './protocol.js';
 
 export const TYPE = 'mentor-check-receipt-claim', PER_DAY = 100;
+// When a mentor closes their account: true keeps the day and the fingerprint without a name, false deletes the receipts.
+// Recommended, not ruled yet. The preview and the server (api/_accounts.js) both follow this one line.
+export const KEEP_RECEIPTS = true;
 export const emptyLedger = () => ({ accounts: {}, receipts: {} });
 
 // The fingerprint covers the record's card form (section 6), so it is the same with and without notes, and a Climb Card can
@@ -16,7 +19,14 @@ export const shortCode = (fingerprint) => fingerprint.slice(7, 19).match(/.{4}/g
 export async function makeClaim(record, mentor) {
   return { ...(await P.sign({ type: TYPE, fingerprint: await fingerprintOf(record) }, mentor.privateKey)), public_key: mentor.jwk };
 }
-const claimShape = (c) => !!c && Object.keys(c).sort().join() === 'fingerprint,proof,public_key,type' && c.type === TYPE && /^sha256:[0-9a-f]{64}$/.test(c.fingerprint) && P.validJwk(c.public_key);
+export const isFingerprint = (f) => typeof f === 'string' && /^sha256:[0-9a-f]{64}$/.test(f);
+const claimShape = (c) => !!c && typeof c === 'object' && Object.keys(c).sort().join() === 'fingerprint,proof,public_key,type' && c.type === TYPE && isFingerprint(c.fingerprint) && P.validJwk(c.public_key) && Object.keys(c.public_key).sort().join() === 'crv,kty,x';
+// Returns what is wrong with a claim, or null. Its signature proves that whoever sent it holds the key.
+export async function checkClaim(claim) {
+  if (!claimShape(claim)) return 'shape';
+  const { public_key, ...signed } = claim;
+  return (await P.verifySig(signed, public_key)) ? null : 'signature';
+}
 
 export function openAccount(ledger, { id, name, email, adult }, today) {
   if (!adult) return { ok: false, why: 'adult' };
@@ -30,10 +40,8 @@ export function addKey(ledger, id, jwk) { const a = ledger.accounts[id]; if (a &
 export async function addReceipt(ledger, id, claim, today) {
   const no = (why) => ({ ok: false, why }), a = ledger.accounts[id];
   if (!a) return no('no-account');
-  if (!claimShape(claim)) return no('shape');
+  const bad = await checkClaim(claim); if (bad) return no(bad);
   if (!a.keys.includes(claim.public_key.x)) return no('key');
-  const { public_key, ...signed } = claim;
-  if (!(await P.verifySig(signed, public_key))) return no('signature');
   const was = ledger.receipts[claim.fingerprint];
   if (was) return was.mentor === id ? { ok: true, receipt: was } : no('taken');
   if (receiptsOf(ledger, id).filter((r) => r.on === today).length >= PER_DAY) return no('too-many');
@@ -48,5 +56,5 @@ export function lookUp(ledger, fingerprint) {
 }
 // The receipt stays, marked, so that the history is still true.
 export function withdraw(ledger, id, fingerprint, today) { const r = ledger.receipts[fingerprint]; if (!r || r.mentor !== id) return false; r.withdrawn_on ||= today; return true; }
-// Closing an account removes the person. Their receipts keep the day and the fingerprint, and point to nobody.
-export function closeAccount(ledger, id) { for (const r of Object.values(ledger.receipts)) if (r.mentor === id) r.mentor = null; delete ledger.accounts[id]; }
+// Closing an account removes the person, and their receipts lose the name or go with them.
+export function closeAccount(ledger, id, keep = KEEP_RECEIPTS) { for (const [f, r] of Object.entries(ledger.receipts)) if (r.mentor === id) { if (keep) r.mentor = null; else delete ledger.receipts[f]; } delete ledger.accounts[id]; }

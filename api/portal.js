@@ -4,14 +4,19 @@
 //   missing  { ladder, add, note, session | demo }                → checks a suggestion for something not on the ladder yet
 //   prepare  { ladder, proposals }  (demo only)                   → the pull request the accepted changes would make; opens nothing
 //   people, verify                  (live, Lead Maintainer only)  → who is waiting to be verified, and marking one person verified in one field
-//   join     { email, profile }   (live only) → emails a sign-in link
-//   open     { token, adult }     (live only) → a session
+//   join     { email, profile, signing }           (live only) → emails a sign-in link and a code
+//   open     { token | signin + code, adult }      (live only) → a session
+//   profile  { profile, session }                  (live only) → saves a person's own details
+//   account  { session }                           (live only) → the account and its receipts
+//   receipt  { claim, session }                    (live only) → keeps a receipt for a signed check
+//   withdraw { fingerprint, session }              (live only) → marks a check as withdrawn
+//   close    { session }                           (live only) → closes the account
 // On anything but production this is a demo: nothing is emailed and nothing reaches GitHub. In production it
 // answers only when it is switched on (portalMode in api/_portal.js). Apache-2.0.
 import { portalMode, findCard, checkAnswer, checkMissing, levelFor, suggestEdit, demoStore, fileLive } from './_portal.js';
 import { prepareChange } from './_portal-change.js';
-import { checkProfile, startJoin, finishJoin, personOf, isLead, waitingToVerify, setVerified } from './_portal-people.js';
-import { defaultStore } from './_people-store.js';
+import { checkProfile, startSignIn, finishSignIn, personOf, saveProfile, isLead, waitingToVerify, setVerified, addReceipt, accountOf, withdraw, closeAccount } from './_accounts.js';
+import { defaultDb } from './_accounts-db.js';
 import { sendPortalLink } from './_thanks.js';
 import { visitorWait, tooMany, waitText } from './_guard.js';
 import { LEVELS, MAX_NOTE } from '../site/portal/rules.js';
@@ -29,6 +34,11 @@ const LIMITS = {
   verify: [{ windowMs: MIN10, max: 60 }, { windowMs: DAY, max: 500 }],
   join: [{ windowMs: MIN10, max: 5 }, { windowMs: DAY, max: 10 }],
   open: [{ windowMs: MIN10, max: 10 }, { windowMs: DAY, max: 50 }],
+  profile: [{ windowMs: MIN10, max: 20 }, { windowMs: DAY, max: 100 }],
+  account: [{ windowMs: MIN10, max: 60 }, { windowMs: DAY, max: 500 }],
+  receipt: [{ windowMs: MIN10, max: 60 }, { windowMs: DAY, max: 300 }],
+  withdraw: [{ windowMs: MIN10, max: 60 }, { windowMs: DAY, max: 300 }],
+  close: [{ windowMs: MIN10, max: 5 }, { windowMs: DAY, max: 10 }],
 };
 const ANSWER_MS = 1500; // "check your email" takes the same time whether or not a link was sent
 
@@ -48,30 +58,42 @@ export default async function handler(req, res) {
   try {
     if (d.action === 'join' || d.action === 'open') {
       if (mode !== 'live') return no(400, 'This preview uses the demo sign-in.');
-      if (d.action === 'open') { const r = await finishJoin(defaultStore(), d.token, { adult: d.adult === true }); return r.session ? res.status(200).json({ ok: true, session: r.session, profile: r.profile }) : no(400, r.error); }
-      const { profile, error } = checkProfile(d.profile);
+      if (d.action === 'open') { const r = await finishSignIn(defaultDb(), { token: d.token, signin: d.signin, code: d.code }, { adult: d.adult === true }); return r.session ? res.status(200).json({ ok: true, session: r.session, profile: r.profile }) : no(400, r.error); }
+      const { profile, error } = checkProfile(d.profile, { signing: d.signing === true });
       if (error) return no(400, error);
       const started = Date.now();
-      const url = await startJoin(defaultStore(), String(d.email || '').slice(0, 200), profile);
-      if (url) await sendPortalLink({ email: d.email, url });
+      const { id, mail } = await startSignIn(defaultDb(), String(d.email || '').slice(0, 200), profile);
+      if (mail) await sendPortalLink(mail);
       await new Promise((ok) => setTimeout(ok, Math.max(0, ANSWER_MS - (Date.now() - started))));
-      return res.status(200).json({ ok: true });
+      return res.status(200).json({ ok: true, signin: id });
     }
 
     // Who is asking. The demo takes the level from the page because nothing it does counts; live takes it only from the record.
     let person = null, levelOf;
     if (mode === 'live') {
-      person = await personOf(defaultStore(), d.session);
+      person = await personOf(defaultDb(), d.session);
       if (!person) return no(401, 'Please sign in again.');
       levelOf = (ladder) => levelFor(person, ladder);
     } else levelOf = () => (LEVELS.includes(d.demo?.level) ? d.demo.level : 'contributor');
+
+    // A person's own account and receipts. The preview keeps its made-up ones in the browser.
+    if (['profile', 'account', 'receipt', 'withdraw', 'close'].includes(d.action)) {
+      if (mode !== 'live') return no(400, 'This preview keeps its made-up account in the browser.');
+      const db = defaultDb();
+      if (d.action === 'account') return res.status(200).json({ ok: true, ...(await accountOf(db, person)) });
+      if (d.action === 'withdraw') return (await withdraw(db, person, d.fingerprint)) ? res.status(200).json({ ok: true }) : no(400, 'That check is not in your account.');
+      if (d.action === 'close') return (await closeAccount(db, person)) ? res.status(200).json({ ok: true }) : no(400, 'That account is already closed.');
+      if (d.action === 'receipt') { const r = await addReceipt(db, person, d.claim); return r.error ? res.status(400).json({ ok: false, why: r.error, error: 'No receipt was kept for this check.' }) : res.status(200).json({ ok: true, on: r.on }); }
+      const { profile, error } = checkProfile(d.profile); if (error) return no(400, error);
+      return res.status(200).json({ ok: true, profile: await saveProfile(db, person, profile) });
+    }
 
     // Marking a person as verified: the Lead Maintainer only, in live mode only. The demo keeps its made-up people on the page.
     if (d.action === 'people' || d.action === 'verify') {
       if (mode !== 'live') return no(400, 'This preview uses made-up people.');
       if (!isLead(person)) return no(403, 'Only the Lead Maintainer can do this.');
-      if (d.action === 'people') return res.status(200).json({ ok: true, people: waitingToVerify(await defaultStore().read()) });
-      const { error } = await setVerified(defaultStore(), { id: String(d.id), field: String(d.field), verified: d.verified === true, looked: d.looked === true, by: person.id });
+      if (d.action === 'people') return res.status(200).json({ ok: true, people: await waitingToVerify(defaultDb()) });
+      const { error } = await setVerified(defaultDb(), { id: String(d.id), field: String(d.field), verified: d.verified === true, looked: d.looked === true, by: person.id });
       return error ? no(400, error) : res.status(200).json({ ok: true });
     }
     if (d.action === 'prepare') {

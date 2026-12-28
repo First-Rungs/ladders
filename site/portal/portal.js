@@ -59,7 +59,7 @@ async function render() {
       if (st.role === 'lead') return a === 'verify' ? await D.verifyView(b, c) : a === 'overview' ? await D.overview() : await D.leadHome();
       return await D.maintainerHome();
     }
-    if (a === 'account') return A.accountView();
+    if (a === 'account') return await A.accountView();
     if (a === 'check') return !b ? await C.checkHome() : !c ? await C.checkStart(b) : c === 'review' ? await C.checkReview(b) : c === 'sign-in' ? A.signInView(b) : c === 'done' ? await C.checkDone(b) : d === 'clear' ? await C.checkAsk(b, c) : await C.checkCard(b, c);
     if (a === 'suggestions') { await I.mine(); return chrome(hash); }
     // CHECK asks for an account only when the mentor is ready to sign (account.js). IMPROVE asks at the start.
@@ -88,4 +88,5 @@ app.addEventListener('input', (ev) => I.inputs[ev.target.dataset.act]?.(ev.targe
 app.addEventListener('change', (ev) => { for (const c of changes) if (ev.target.name && c[ev.target.name]) guard((async () => c[ev.target.name](ev.target))()); });
 app.addEventListener('submit', (ev) => { ev.preventDefault(); const f = ev.target, d = new FormData(f, ev.submitter); guard((async () => forms[f.dataset.form]?.(f, (k) => String(d.get(k) || '').trim(), d, ev.submitter))()); });
 addEventListener('hashchange', render);
+addEventListener('online', () => A.sendClaims()); A.sendClaims();
 render();

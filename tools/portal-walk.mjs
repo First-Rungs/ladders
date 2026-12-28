@@ -59,7 +59,7 @@ export async function walkPortal(pg, base, onScreen) {
   }
   await onScreen('check-review');
   await press('Continue to sign'); await heading(/Sign in with your email/); await onScreen('check-sign-in');
-  await press('Email me a link'); await heading(/Check your email/); await pg.getByLabel(/I am 18 or older/).check(); await onScreen('check-email');
+  await press('Email me a code'); await heading(/Check your email/); await pg.getByLabel(/I am 18 or older/).check(); await onScreen('check-email');
   await press(/Act as if/); await heading(/Ready to sign/); await pg.getByText('with your mentor account').waitFor();
   await press(/^Sign/); await heading(/Signed/); await onScreen('check-signed');
 

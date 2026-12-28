@@ -26,7 +26,7 @@ After each answer in a check, the mentor is asked "Was this can-do clear and at 
 Ruled on 28 Dec 2026. The rules are in [MENTOR-CHECKS.md section 19](MENTOR-CHECKS.md#19-draft-v02-mentor-accounts-and-receipts) and `site/app/receipts.js`.
 
 - One account for each adult who works on First Rungs: contributor, mentor, Ladder Maintainer, Lead Maintainer. A role is something an account gains, never a second account. Parents have none.
-- Sign-in is a link sent by email. There is no password.
+- Sign-in is an email with a six-digit code and a link. There is no password. The code is typed into the page that asked for it, so a mentor keeps the answers in front of them. It works for 15 minutes and stops after five wrong tries. The link works for seven days. Using either one ends both.
 - An account holds nothing about a learner, and nothing about a check beyond its receipts. Only the mentor sees their own list of receipts.
 - A mentor can withdraw a check. The receipt stays, marked, and the family's app sees that.
 - A mentor can close the account. Receipts then keep the day and the fingerprint, without a name.
@@ -170,6 +170,7 @@ Every rule that can be checked is a test, not a sentence.
 |---|---|
 | `site/portal.json` `publish` | Builds the page into production |
 | `PORTAL_LIVE=1`, with `PEOPLE_ENABLED=1` and `PEOPLE_SECRET` | Lets the production function sign people in and file answers |
+| `SUPABASE_URL` and `SUPABASE_SECRET_KEY`, set only in Vercel | Connects the server to the private database for accounts and receipts (`db/`). Without both, nobody can sign in and `/api/receipt/` answers "not found" |
 | `ANTHROPIC_API_KEY` | Turns on the AI's before and after |
 
 A deployment that is not production is always a demo, whatever the switches say.

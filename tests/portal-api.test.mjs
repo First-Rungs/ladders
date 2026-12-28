@@ -1,17 +1,17 @@
-// npm test: the review portal's server (api/portal.js, api/_portal.js, api/_portal-people.js; docs/PORTAL.md):
+// npm test: the review portal's server (api/portal.js, api/_portal.js, docs/PORTAL.md; accounts are in accounts.test.mjs):
 // a preview never reaches GitHub, nothing private reaches a public issue, and nobody signs off above their level.
 import { test, beforeEach } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import handler from '../api/portal.js';
 import * as P from '../api/_portal.js';
-import { checkProfile, startJoin, finishJoin, personOf, isLead, waitingToVerify, setVerified } from '../api/_portal-people.js';
-import { memoryStore, _setStore } from '../api/_people-store.js';
-import { publicExport, signToken } from '../api/_people.js';
+import { checkProfile, startSignIn, finishSignIn } from '../api/_accounts.js';
+import { _setDb } from '../api/_accounts-db.js';
+import { memoryDb } from './accounts-memory.mjs';
 import { _resetVisitors } from '../api/_guard.js';
 import { versionOf, canDoCards, credentialCards } from '../site/portal/rules.js';
 
-const LIVE = { VERCEL_ENV: 'production', PORTAL_LIVE: '1', PEOPLE_ENABLED: '1', PEOPLE_SECRET: 'x'.repeat(32), GITHUB_TOKEN: 't' };
+const LIVE = { VERCEL_ENV: 'production', PORTAL_LIVE: '1', PEOPLE_ENABLED: '1', PEOPLE_SECRET: 'x'.repeat(32), GITHUB_TOKEN: 't', SUPABASE_URL: 'https://example.supabase.co', SUPABASE_SECRET_KEY: 'sb_secret_test' };
 const KEYS = [...Object.keys(LIVE), 'RESEND_API_KEY', 'THANKS_FROM', 'ANTHROPIC_API_KEY'];
 let calls = [];
 const env = (e = {}) => { for (const k of KEYS) delete process.env[k]; Object.assign(process.env, e); };
@@ -30,12 +30,13 @@ const person = { id: 'p_1', name: 'Pat Instructor', email: 'pat@example.org', cr
 const publicCalls = () => calls.filter((c) => /First-Rungs\/ladders\//.test(c.url));
 const intakeCalls = () => calls.filter((c) => /First-Rungs\/intake\//.test(c.url));
 
-test('mode: only production with both switches on is live; a preview is always a demo', () => {
+test('mode: only production with every switch on and a database is live; a preview is always a demo', () => {
   assert.equal(P.portalMode(), 'demo');
   env({ ...LIVE, VERCEL_ENV: 'preview' }); assert.equal(P.portalMode(), 'demo');
   env({ VERCEL_ENV: 'production' }); assert.equal(P.portalMode(), 'off');
   env({ ...LIVE, PEOPLE_ENABLED: '0' }); assert.equal(P.portalMode(), 'off');
   env({ ...LIVE, PORTAL_LIVE: '' }); assert.equal(P.portalMode(), 'off');
+  env({ ...LIVE, SUPABASE_URL: '' }); assert.equal(P.portalMode(), 'off');
   env(LIVE); assert.equal(P.portalMode(), 'live');
 });
 test('switched off, production answers nothing', async () => {
@@ -104,34 +105,13 @@ test('live: "Not my area" files nothing', async () => {
   assert.equal(calls.length, 0);
 });
 
-test('live: sign-in by email link, 18 or older, used once, and it never grants standing', async () => {
-  env(LIVE);
-  const store = memoryStore(), form = { name: 'Pat', fields: ['skiing-field', 'nope'], agree: true, evidence: 'https://example.org/x', verified_fields: ['skiing-field'], maintainer_of: ['skiing-field'] };
-  const { profile } = checkProfile(form);
-  assert.deepEqual(profile.fields, ['skiing-field']);
-  const url = await startJoin(store, ' Pat@Example.org ', profile);
-  assert.match(url, /^https:\/\/firstrungs\.org\/portal\/#join=/); assert.ok(!url.includes('xample'));
-  const token = url.split('#join=')[1];
-  assert.ok((await finishJoin(store, token, {})).error, 'adult box');
-  assert.equal(Object.keys(store._peek().people).length, 0, 'nothing is confirmed until the press');
-  const { session, profile: opened } = await finishJoin(store, token, { adult: true });
-  assert.deepEqual(opened, { name: 'Pat', fields: ['skiing-field'] }, 'only what another phone needs to start');
-  assert.ok((await finishJoin(store, token, { adult: true })).error, 'used once');
-  const p = await personOf(store, session);
-  assert.equal(P.levelFor(p, { id: 'skiing-field' }), 'contributor');
-  await store.update((s) => { Object.values(s.people)[0].portal.verified_fields = ['welding']; });
-  const other = await startJoin(store, 'pat@example.org', { ...profile, name: 'Someone Else', credit: true, interests: '' });
-  assert.ok((await finishJoin(store, other.split('#join=')[1], { adult: true })).session);
-  const same = Object.values(store._peek().people)[0];
-  assert.deepEqual([same.name, same.credit, same.portal.verified_fields], ['Pat', false, ['welding']], 'a link someone else asked for rewrites nothing');
-  assert.equal(await personOf(store, token), null, 'a sign-in link is not a session');
-  assert.ok(!JSON.stringify(publicExport(store._peek())).includes('example.org'), 'nothing of it is exported');
-  _setStore(store);
-  const r = await post({ action: 'answers', session, demo: { level: 'maintainer' }, elapsedSeconds: 60, answers: [await ans(CD)] });
-  assert.equal(r.results[0].outcome, 'advice', 'the page cannot claim a level');
+test('live: the page cannot claim a level, and a preview\'s samples do not exist', async () => {
+  env(LIVE); const db = memoryDb(); _setDb(db);
+  const { mail } = await startSignIn(db, 'pat@example.org', checkProfile({ name: 'Pat', fields: ['skiing-field'], agree: true }).profile), { session } = await finishSignIn(db, { token: mail.url.split('#join=')[1] }, { adult: true });
+  assert.equal((await post({ action: 'answers', session, demo: { level: 'maintainer' }, elapsedSeconds: 60, answers: [await ans(CD)] })).results[0].outcome, 'advice');
   assert.equal((await post({ action: 'answers', session: 'x.y', answers: [await ans(CD)] })).code, 401);
-  assert.equal((await post({ action: 'answers', session, answers: [await ans(HIGH)] })).results[0].reason, 'unknown-card', 'samples do not exist in live mode');
-  _setStore(null);
+  assert.equal((await post({ action: 'answers', session, answers: [await ans(HIGH)] })).results[0].reason, 'unknown-card');
+  _setDb(null);
 });
 test('a profile without a name, a field or the three rules is refused', () => {
   const ok = { name: 'P', fields: ['cycling'], agree: true };
@@ -189,22 +169,4 @@ test('preparing a pull request is for previews only, and calls nothing', async (
   const r = await post({ action: 'prepare', ladder: 'skiing', proposals: [p] });
   assert.equal(r.ok, true); assert.ok(r.files.every((f) => !('after' in f))); assert.equal(calls.length, 0);
   assert.equal((await post({ action: 'prepare', ladder: '../api', proposals: [p] })).code, 400);
-});
-test('verifying a person: only the Lead, only after looking, never oneself, and never an address on the page', async () => {
-  env(LIVE);
-  const store = memoryStore(); await store.update((s) => { const p = (id, o) => { s.people[id] = { id, name: id, email: `${id}@example.org`, portal: { fields: ['welding'], verified_fields: [], evidence: 'https://example.org/r', agreed_at: '2026-01-01' }, ...o }; }; p('lead', { lead: true }); p('rosa'); p('gone', { revoked: true }); });
-  const say = (o) => setVerified(store, { id: 'rosa', field: 'welding', verified: true, looked: true, by: 'lead', ...o });
-  assert.ok((await say({ looked: false })).error); assert.ok((await say({ id: 'lead' })).error); assert.ok((await say({ id: 'gone' })).error); assert.ok((await say({ id: '__proto__' })).error); assert.ok((await say({ field: 'cycling' })).error); assert.ok((await say({ field: 'nope' })).error);
-  assert.deepEqual(waitingToVerify(store._peek()).map((x) => x.id).sort(), ['lead', 'rosa']); assert.ok(!JSON.stringify(waitingToVerify(store._peek())).includes('@'));
-  assert.deepEqual(await say(), { ok: true });
-  assert.equal(P.levelFor(store._peek().people.rosa, { id: 'welding' }), 'reviewer'); assert.equal(store._peek().people.rosa.portal.checks[0].by, 'lead');
-  await say({ verified: false }); assert.equal(P.levelFor(store._peek().people.rosa, { id: 'welding' }), 'contributor');
-  assert.equal(isLead({ lead: 'yes' }), false); assert.equal(isLead({ lead: true, revoked: true }), false);
-  _setStore(store);
-  const session = (id) => signToken({ p: 's', u: id, x: Date.now() + 1e6 });
-  assert.equal((await post({ action: 'people', session: session('rosa') })).code, 403); assert.equal((await post({ action: 'verify', session: session('rosa'), id: 'rosa', field: 'welding', verified: true, looked: true })).code, 403);
-  assert.equal((await post({ action: 'people' })).code, 401); assert.equal((await post({ action: 'people', session: session('lead') })).people.length, 1);
-  assert.equal((await post({ action: 'verify', session: session('lead'), id: 'rosa', field: 'welding', verified: true, looked: true })).ok, true);
-  env({}); assert.equal((await post({ action: 'people' })).code, 400, 'a preview has no real people');
-  _setStore(null);
 });

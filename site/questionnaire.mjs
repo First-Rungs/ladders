@@ -4,6 +4,7 @@
 // site/public/js/questionnaire.js and the PDF reports site/public/js/report-pdf.js.
 // Method and sources: docs/QUESTIONNAIRE.md. Apache-2.0.
 import { words, RECEIPT } from './accounts.mjs';
+import { KEEP_RECEIPTS } from './app/receipts.js';
 import { privacyForms } from './credit.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -178,7 +179,7 @@ ${words(`<h2 id="accounts">Accounts for mentors, contributors and maintainers</h
 <li><strong>What it holds.</strong> Your name and email, and what you choose to add: your fields, your experience, a public link that shows your work, interests to declare, and whether to credit you by name. It also holds the public keys your phones sign with, your suggestions and decisions, and the fields a person has verified you in.</li>
 <li><strong>Receipts.</strong> When you sign a check, First Rungs keeps ${RECEIPT}. It never receives the learner's nickname, your answers, your notes, the ladder or the name of the family's app.</li>
 <li><strong>Who sees it.</strong> Your email and your list of receipts are never published. A family's app that holds a check can ask whether it is genuine. It hears the day and the name on your account.</li>
-<li><strong>If you leave.</strong> You can close your account at any time. Your name, email, keys and details are deleted. Receipts keep the day and the fingerprint without your name, so that a family can still confirm a check. Suggestions already published on GitHub stay there.</li></ul>
+<li><strong>If you leave.</strong> You can close your account at any time. Your name, email, keys and details are deleted. ${KEEP_RECEIPTS ? 'Receipts keep the day and the fingerprint without your name, so that a family can still confirm a check.' : 'Your receipts are deleted too.'} Suggestions already published on GitHub stay there.</li></ul>
 `, '')}<h2 id="questionnaire">The parent questionnaire</h2>
 <ul><li><strong>No names, no birth dates.</strong> The questionnaire asks for an age band and answers about what a child chooses to do. It never asks for a name, school, place or anything else that identifies a child, and has no box to type one.</li>
 <li><strong>Your child numbers stay on your device.</strong> "Child 1" and "Child 2" and their answers are saved in your browser's storage so you can come back. They are never sent to First Rungs. "Forget this child" on the questionnaire page removes them.</li>

@@ -78,7 +78,7 @@ Planned next: a bot check on the form pages (Vercel BotID, included with the Ver
 - Closing an account deletes the person, their keys and their verifications. Receipts and suggestions stay without a name. Backups hold the old copy until they expire.
 - `tests/accounts-db.test.mjs` fails if the receipts table gains a column.
 
-**Until it exists**, the switched-off code still reads and writes one JSON file, `people/store.json`, in the private repository `First-Rungs/intake` (`api/_people-store.js`). No real person's record should be put there now. The database takes its place by providing the same `read()` and `update(fn)`, or by replacing them.
+**Until it exists**, the switched-off code still reads and writes one JSON file, `people/store.json`, in the private repository `First-Rungs/intake` (`api/_people-store.js`). No real person's record should be put there now. The mentor app's accounts and receipts no longer use that file: they are written for the database (`db/accounts-functions.sql`, `api/_accounts.js`) and stay off without it. The review form and `set-maintainer` still use it and must move before either is switched on, so that nobody has two records.
 
 ## Cost
 

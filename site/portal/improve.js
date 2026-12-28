@@ -2,6 +2,7 @@
 // and suggests changes. Every answer is saved in this browser first, then sent. On a preview (DEMO) answers go to a demo
 // store in the deployment and never to GitHub. The rules are in ./rules.js, shared with the server. Apache-2.0.
 import * as R from './rules.js';
+import { codeView, signedIn } from './account.js';
 import { DEMO, st, save, app, h, icon, plural, view, go, swap, mark, rewind, fail, flash, api, reload, fields, samples, wayCounts, ladderDoc, ladderCards, rungOptions, select, radios, safetyBlock, cardBody, KIND, levelOf, nameOf, maintainersFor, forget, day } from './core.js';
 
 export const ME = DEMO ? 'dana' : 'me';
@@ -61,7 +62,7 @@ export function about() {
   view(`<p class="eyebrow">Improve</p><h1>About you</h1>${DEMO ? '<p class="pnote"><b>Preview.</b> Filled in with made-up details. They stay in this browser.</p>' : ''}
 <form class="pform" data-form="about">
 ${text('name', 'Your name', 'Shown with your suggestions only if you agree below.', 'maxlength="120" required autocomplete="name"')}
-${DEMO ? '' : text('email', 'Your email', 'We send one sign-in link. Never published.', 'type="email" maxlength="200" required autocomplete="email"')}
+${DEMO ? '' : text('email', 'Your email', 'We send a code and a sign-in link. Never published.', 'type="email" maxlength="200" required autocomplete="email"')}
 ${text('expertise', 'Your experience in the field', 'Work, training, license or years teaching it.', 'maxlength="1000"')}
 ${text('evidence', 'A public link that shows your work', 'A license lookup, a certification, a staff page or a portfolio. Kept private. A person looks at it before you are marked as verified.', 'type="url" maxlength="500" placeholder="https://"')}
 ${text('interests', 'Interests to declare', 'For example, you sell a course or product a ladder names. Leave blank if none.', 'maxlength="500"')}
@@ -232,12 +233,15 @@ export const forms = {
     const picked = d.getAll('field').slice(0, R.MAX_FIELDS);
     if (!picked.length) return flash('Choose at least one field.');
     st.profile.fields = picked; current = null; missing = null; save();
-    if (DEMO || st.session) return go('#/improve');
+    if (DEMO) return go('#/improve');
     button.disabled = true;
     const { email, ...profile } = st.profile;
-    try { await api({ action: 'join', email, profile }); return view('<h1>Check your email</h1><p>A sign-in link is on its way. It works for seven days.</p>'); } catch (e) { button.disabled = false; return flash(e.message); }
+    try {
+      if (st.session) { st.profile = { ...st.profile, ...(await api({ action: 'profile', profile })).profile }; save(); return go('#/improve'); }
+      return codeView((await api({ action: 'join', email, profile })).signin);
+    } catch (e) { button.disabled = false; return flash(e.message); }
   },
-  async join(f, v, d) { try { const j = await api({ action: 'open', token: f.dataset.token, adult: d.has('adult') }); st.session = j.session; st.profile = { ...st.profile, ...j.profile, agree: true }; save(); return go('#/improve'); } catch (e) { return fail(e.message); } },
+  async join(f, v, d) { try { await signedIn(await api({ action: 'open', token: f.dataset.token, adult: d.has('adult') })); const w = st.check.work.find((x) => x.started && !x.record); return go(w ? `#/check/${encodeURIComponent(w.req.request_id)}/review` : '#/improve'); } catch (e) { return fail(e.message); } },
   async change(f, v, d, button) {
     draft = { ...draft, fix: v('fix'), to_rung: v('to_rung'), note: v('note'), edit: null, why: '' };
     if (!draft.fix) return fail('Choose what should change.');

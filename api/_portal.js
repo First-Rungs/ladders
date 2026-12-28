@@ -5,8 +5,9 @@
 // Three modes, decided only by the deployment, never by the request:
 //   demo  any deployment that is not production (previews, local runs): no sign-in, no email, no GitHub.
 //         Answers go to a store in this function's memory, which the deployment forgets when it restarts.
-//   live  production with PORTAL_LIVE=1 and email-verified people switched on (api/_people.js).
+//   live  production with PORTAL_LIVE=1, email-verified people switched on (api/_people.js) and the private database set up (api/_accounts-db.js).
 //   off   everything else.
+import { databaseReady } from './_accounts-db.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -22,7 +23,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 export function portalMode(env = process.env) {
   if (env.VERCEL_ENV !== 'production') return 'demo';
-  return env.PORTAL_LIVE === '1' && peopleEnabled() ? 'live' : 'off';
+  return env.PORTAL_LIVE === '1' && peopleEnabled() && databaseReady(env) ? 'live' : 'off';
 }
 
 // ---------- the cards, read from this deployment's own files, never from what the sender typed ----------

@@ -185,18 +185,20 @@ ${SITE}
   }
 }
 
-// The review portal's sign-in link (api/portal.js, live mode only): fixed wording and the link this site signed. Never throws.
+// The mentor app's sign-in link and code (api/portal.js, live mode only): fixed wording and the link this site signed. Never throws.
 const PORTAL = /^https:\/\/firstrungs\.org\/portal\/#join=[A-Za-z0-9_.-]+$/;
-export async function sendPortalLink({ email, url }) {
+export async function sendPortalLink({ email, url, code }) {
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.THANKS_FROM;
-  if (!apiKey || !from || !email || !PORTAL.test(String(url || ''))) return false;
+  if (!apiKey || !from || !email || !PORTAL.test(String(url || '')) || !/^\d{6}$/.test(String(code || ''))) return false;
   const text = `Hello,
 
-Use this link to open the First Rungs review portal. It works for seven days. You must be 18 or older.
+Your code for the First Rungs mentor app is ${code}. Type it on the page that asked for it. It works for 15 minutes.
+
+Or use this link, which works for seven days. You must be 18 or older.
 ${url}
 
-If you did not ask for this link, you can ignore this message. Nothing happens unless the link is used.
+If you did not ask for this, you can ignore this message. Never give the code to anyone: First Rungs will not ask you for it.
 
 First Rungs
 ${SITE}
@@ -205,7 +207,7 @@ ${SITE}
     const r = await fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: { Authorization: `Bearer ${apiKey}`, 'Content-Type': 'application/json', 'User-Agent': 'firstrungs.org' },
-      body: JSON.stringify({ from, to: [email], subject: 'Your First Rungs review portal link', text, tags: [{ name: 'kind', value: 'portal' }] }),
+      body: JSON.stringify({ from, to: [email], subject: 'Your First Rungs code', text, tags: [{ name: 'kind', value: 'portal' }] }),
       signal: AbortSignal.timeout(3000),
     });
     if (!r.ok) throw new Error(`Resend ${r.status}`);

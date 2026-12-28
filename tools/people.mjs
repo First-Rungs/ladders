@@ -33,7 +33,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { publicExport, recordPending, emptyState, emailKey } from '../api/_people.js';
 import { githubStore, memoryStore } from '../api/_people-store.js';
-import { setVerified } from '../api/_portal-people.js';
+import { setVerified } from '../api/_accounts.js';
+import { supabaseDb } from '../api/_accounts-db.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const OUT = path.join('community', 'form-contributions.json');
@@ -163,7 +164,7 @@ async function main() {
     return console.log(found ? `${args[0]} updated. Run export to update the public file.` : 'No such person.');
   }
   if (cmd === 'set-verified' && /^p_[a-z0-9]+$/.test(args[0] || '') && ladderIds().has(args[1])) {
-    const { error } = await setVerified(githubStore(), { id: args[0], field: args[1], verified: !args.includes('--remove'), looked: true, by: 'tool' });
+    const { error } = await setVerified(supabaseDb(), { id: args[0], field: args[1], verified: !args.includes('--remove'), looked: true, by: null });
     return console.log(error || `${args[0]} updated.`);
   }
   console.log('Usage: node tools/people.mjs export | migrate [--write | --send [--limit n]] | revoke <issue> | revoke-person <id> | set-maintainer <id> <ladder> [--remove] | set-verified <id> <field> [--remove]');

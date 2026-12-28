@@ -25,7 +25,7 @@ export const KIND = { 'can-do': 'Can-do', way: 'Way to climb', credential: 'Cred
 // Families have no role in First Rungs: they use an app that has built it in. On a preview, this value means that the
 // sample family app (family.js) is open instead of the mentor app.
 export const OUTSIDE = 'family';
-const blank = () => ({ role: '', session: null, profile: null, records: [], proposals: [], verified: {}, looked: {}, signals: [], check: { name: '', work: [] }, family: null, ledger: null });
+const blank = () => ({ role: '', session: null, profile: null, records: [], proposals: [], verified: {}, looked: {}, signals: [], check: { name: '', work: [] }, family: null, ledger: null, claims: [] });
 export let st = blank();
 try { st = { ...blank(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { /* nothing saved, or saving is blocked */ }
 if (st.role === 'parent') st.role = OUTSIDE; // saved by an earlier preview
@@ -116,7 +116,7 @@ export async function api(body, level = 'contributor') {
   const r = await fetch('/api/portal/', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...body, ...(DEMO ? { demo: { level } } : { session: st.session }) }) });
   const j = await r.json(); // a page instead of JSON means the function is not there: treated as offline by callers
   if (r.status === 401 && !DEMO) { st.session = null; save(); } // signed out, but unsent answers stay
-  if (!j.ok) throw Object.assign(new Error(j.error || 'Not sent.'), { results: j.results });
+  if (!j.ok) throw Object.assign(new Error(j.error || 'Not sent.'), { results: j.results, why: j.why, status: r.status });
   return j;
 }
 

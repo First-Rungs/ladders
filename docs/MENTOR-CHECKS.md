@@ -426,7 +426,7 @@ Schemas, examples and this spec: Apache 2.0. Comments and changes welcome by pul
 
 ## 19. Draft v0.2: mentor accounts and receipts
 
-> **Draft, not final.** The maintainer ruled the direction on 28 Dec 2026 (section 15, decisions 7 to 9). The details below are open for comment. Nothing here changes how v0.1 requests, records or Climb Cards are read or verified. Nothing is switched on: a preview of the mentor app shows it with made-up people, and no First Rungs server keeps a receipt yet.
+> **Draft, not final.** The maintainer ruled the direction on 28 Dec 2026 (section 15, decisions 7 to 9). The details below are open for comment. Nothing here changes how v0.1 requests, records or Climb Cards are read or verified. Nothing is switched on: a preview of the mentor app shows it with made-up people, and no First Rungs server keeps a receipt yet. The server code is written and stays off until its database exists.
 
 ### 19.1 Why
 
@@ -456,7 +456,7 @@ First Rungs keeps exactly these:
 | `withdrawn_on` | Only when the mentor withdrew the check |
 
 - The fingerprint covers the card form, so it is the same with or without notes, and a record on a Climb Card has the same fingerprint as the record it came from. It therefore does not cover notes. The record's own signature does.
-- To add a receipt, the mentor app sends a **claim**: `type`, `fingerprint`, `public_key` and a `proof` made with the key that signed the record. First Rungs MUST refuse a claim that carries any other member, whose signature does not verify, or whose key is not on the signed-in account.
+- To add a receipt, the mentor app sends a **claim**: `type`, `fingerprint`, `public_key` and a `proof` made with the key that signed the record. First Rungs MUST refuse a claim that carries any other member, whose signature does not verify, or whose key belongs to another account. A key that no account holds, such as one on a new phone, joins the signed-in account with its first claim.
 - First Rungs MUST NOT ask for, accept or keep the nickname, the results, the notes, the can-dos, the ladder, the family's app, the time of day or the mentor's location with a receipt.
 - A mentor MAY sign without a signal. The claim is sent when the phone is next online, and the receipt then carries that day.
 
@@ -472,7 +472,7 @@ A fingerprint may still count as personal data about a child under some laws, be
 
 ### 19.5 Asking whether a check is genuine
 
-A parent app that holds a record MAY send its fingerprint, and hears one of three answers: `signed` with the day and the name on the account, `withdrawn` with both days, or `none`.
+A parent app that holds a record MAY send its fingerprint, and hears one of three answers: `signed` with the day and the name on the account (`null` once the account is closed), `withdrawn` with both days, or `none`. With First Rungs the question is `POST /api/receipt/` with the body `{"fingerprint": "sha256:…"}` and no other member. It is switched off.
 
 - A parent app MUST still verify the record itself (section 6). A receipt adds to that and never replaces it.
 - `none` is not a sign of forgery: v0.1 records, other mentor apps and phones that are offline have no receipt. A parent app SHOULD show it plainly and let the parent decide.
@@ -483,7 +483,7 @@ A parent app that holds a record MAY send its fingerprint, and hears one of thre
 
 - **A mentor withdraws a check** signed by mistake. The receipt stays, marked with the day it was withdrawn, so that the history remains true. A parent app SHOULD stop counting a withdrawn check and MUST tell the parent.
 - **A parent deletes a record** in their own app (section 9). The receipt then matches nothing that First Rungs or anyone else can read. A family MAY ask First Rungs to delete the receipt as well, by its fingerprint.
-- **A mentor closes their account.** Name, email, keys and details are deleted. Receipts keep the day and the fingerprint with no account, so that a family can still confirm that a mentor signed.
+- **A mentor closes their account.** Name, email, keys and details are deleted. Receipts keep the day and the fingerprint with no account, so that a family can still confirm that a mentor signed. *This is a recommendation and has not been ruled on. The other choice is to delete the receipts too, which one line decides (`KEEP_RECEIPTS` in `site/app/receipts.js`).*
 - **A parent revokes a mentor** exactly as in section 9. First Rungs is not told.
 
 ### 19.7 Known limits
