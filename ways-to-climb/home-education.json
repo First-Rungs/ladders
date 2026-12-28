@@ -1,0 +1,1302 @@
+{
+ "ladder": "home-education",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-home-education-010-5",
+   "name": "Why Am I Learning This",
+   "summary": "The learner explains the week's learning and finds one real use for it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Say and use",
+     "do": [
+      "Tell someone the topic in one sentence",
+      "Try it in a game, or in the kitchen or yard with a grown-up beside you"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Record what made sense",
+      "Choose next week's question"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 10,
+     "can_dos": [
+      "home-education-10-head-1",
+      "home-education-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-020-4",
+   "name": "Stay Kind When They're Stuck",
+   "summary": "The helper practices patience while someone younger learns.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan and teach",
+     "do": [
+      "Get a short lesson plan from a parent",
+      "Wait ten seconds before helping",
+      "Praise the try"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Say when you felt impatient",
+      "Change one thing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 20,
+     "can_dos": [
+      "home-education-20-heart-1",
+      "home-education-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-020-5",
+   "name": "Same Skill, Three Ways",
+   "summary": "The helper finds three ways to explain one small skill.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study and make",
+     "do": [
+      "Ask a parent what comes before and after it",
+      "Use objects, a picture and a game"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "See which works for the learner",
+      "Tell the parent what you saw"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 20,
+     "can_dos": [
+      "home-education-20-head-1",
+      "home-education-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-000-1",
+   "name": "The Family Question Jar",
+   "summary": "For a few weeks the learner drops every question they wonder about into a jar. Once a week they pull one out, say where the answer might be, and find it with a grown-up, and the answered slips fill a wall chart.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the jar",
+     "do": [
+      "Decorate a jar and put it where everyone can reach it",
+      "Say or draw a question about something you noticed, like why the moon changes shape, and put it in"
+     ]
+    },
+    {
+     "name": "Answer one each week",
+     "do": [
+      "Pull out one question on jar day",
+      "Say where you might find the answer: a book, the library or a person who knows",
+      "Find the answer there with a grown-up"
+     ]
+    },
+    {
+     "name": "Show the answer chart",
+     "do": [
+      "Stick each answered question on a wall chart with a drawing of the answer",
+      "Tell the family your favorite answer and where you found it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 0,
+     "can_dos": [
+      "home-education-00-head-1",
+      "home-education-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-000-2",
+   "name": "Library Answer Hunt",
+   "summary": "The learner takes three of their own questions to the library, asks the librarian for help, and hunts down a book that answers each one. They come home with the books and a page of answers drawn or written.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick three questions",
+     "do": [
+      "Choose three things you wonder about, like how bees make honey",
+      "Practice asking one question out loud with a grown-up"
+     ]
+    },
+    {
+     "name": "Hunt at the library",
+     "do": [
+      "Ask the librarian where to find books about your first question",
+      "Find a book for each question with your grown-up",
+      "Look through each book together until you find the answer",
+      "Hold your grown-up's hand in the parking lot and crossing streets, and stay where they can see you"
+     ]
+    },
+    {
+     "name": "Share the answers",
+     "do": [
+      "Draw or write each answer on one page",
+      "Show the page to the family and say which book helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 0,
+     "can_dos": [
+      "home-education-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-000-3",
+   "name": "Kitchen Table Mini Museum",
+   "summary": "The learner collects a few small treasures outdoors, like leaves, stones, shells or feathers, asks one question about each, finds the answer with a grown-up, and sets up a mini museum with a label for every item. The family takes the tour.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect and wonder",
+     "do": [
+      "Collect five small things outdoors with a grown-up, leaving living plants and animals where they are",
+      "Ask one question about each, like why is this stone striped",
+      "Say where you could look for each answer",
+      "Leave mushrooms, berries, glass and sharp things alone, never taste what you find, and wash your hands when you get home"
+     ]
+    },
+    {
+     "name": "Find the answers",
+     "do": [
+      "Look up each answer with a grown-up in a book or by asking someone who knows",
+      "Draw or dictate a label card for each item with its answer"
+     ]
+    },
+    {
+     "name": "Open the museum",
+     "do": [
+      "Lay the items and labels out on a table",
+      "Give the family a tour and tell them each question and answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 0,
+     "can_dos": [
+      "home-education-00-head-1",
+      "home-education-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-000-4",
+   "name": "Stick-With-It Puzzle Afternoon",
+   "summary": "The family spends an afternoon on puzzles, riddles and building challenges, and the learner uses a sand timer or kitchen timer to keep trying before asking for a hint. At the end they show the hardest one they cracked and tell what they tried.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set out the puzzles",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Choose puzzles a little hard for the learner: a jigsaw, a riddle, a block tower to copy",
+      "Agree the rule: try until the timer runs out, then you may ask for one hint",
+      "For a child under 3, use only puzzle pieces and blocks too big to fit in their mouth, and keep older children's small pieces away"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Try before asking",
+     "do": [
+      "Start the timer and keep trying different ways until it runs out",
+      "If stuck, ask for one small hint, not the answer",
+      "Put each puzzle you solve to one side"
+     ]
+    },
+    {
+     "name": "Show the hardest one",
+     "do": [
+      "Look at the solved puzzles with the family and pick the hardest one",
+      "Show it and tell what you tried before it worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 0,
+     "can_dos": [
+      "home-education-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-000-5",
+   "name": "Ask Someone Who Knows",
+   "summary": "The learner learns that people are a place to find answers too. They pick a question, choose a family member or neighbor who would know, ask them politely with a grown-up beside them, and draw a thank-you picture of what they learned.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose who knows",
+     "do": [
+      "Pick a question, like how does bread rise or how do you fix a flat tire",
+      "Think with a grown-up about who you know that would know, like a grandparent who bakes or a neighbor who cycles"
+     ]
+    },
+    {
+     "name": "Ask politely",
+     "do": [
+      "Practice saying excuse me, may I ask you a question",
+      "Ask the person your question with your grown-up beside you",
+      "Listen to the whole answer and ask one more question"
+     ]
+    },
+    {
+     "name": "Say thank you",
+     "do": [
+      "Draw a picture of what you learned",
+      "Give it to the person and tell them the answer in your own words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 0,
+     "can_dos": [
+      "home-education-00-hands-1",
+      "home-education-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-010-1",
+   "name": "My Own Day Plan",
+   "summary": "For a week a parent writes a simple day plan each morning and the learner runs it themselves, ticking each part off. By the end the learner can work through a full plan alone and tell a parent what the day's learning was for.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the plan together",
+     "do": [
+      "Read the first day's plan with a parent and ask about any part that is unclear",
+      "Find a place to keep your plan where you can see it"
+     ]
+    },
+    {
+     "name": "Run it each day",
+     "do": [
+      "Work through each part in order and tick it off when done",
+      "If you get stuck, move to the next part and mark the stuck one for later",
+      "Bring the ticked plan to your parent at the end of the day"
+     ]
+    },
+    {
+     "name": "Explain the day",
+     "do": [
+      "On the last day, run the whole plan without any reminders",
+      "Tell your parent what you learned that day and why it matters, in your own words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 10,
+     "can_dos": [
+      "home-education-10-hands-1",
+      "home-education-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-010-2",
+   "name": "Keep a Learning Log",
+   "summary": "For a whole season the learner keeps a notebook of what they read, made and found out, a few lines and a drawing each day. Once a week they read back the week to a parent and say what they are learning and why.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the notebook",
+     "do": [
+      "Choose a notebook and decorate the cover",
+      "Make a page layout: date, what I read, what I made, what I found out"
+     ]
+    },
+    {
+     "name": "Log every day",
+     "do": [
+      "Write a few lines and a small drawing each learning day",
+      "Add anything you learned outside lessons, like how a bird builds a nest"
+     ]
+    },
+    {
+     "name": "Read back each week",
+     "do": [
+      "Read the week's pages to a parent",
+      "Say what you are learning this week and why, in your own words"
+     ]
+    },
+    {
+     "name": "Show the season",
+     "do": [
+      "Choose your three favorite pages from the season",
+      "Show them to a relative and explain what each one taught you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 10,
+     "can_dos": [
+      "home-education-10-hands-2",
+      "home-education-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-010-3",
+   "name": "Start the Day Myself",
+   "summary": "For two weeks the learner starts the day's learning without being reminded, using a start routine they set up themselves. A start chart on the wall records every day, and at the end the learner and a parent look at what helped.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the start",
+     "do": [
+      "Agree with a parent a start time for each learning day",
+      "Agree a target, like ten days out of fourteen with no reminder"
+     ]
+    },
+    {
+     "name": "Build a start routine",
+     "do": [
+      "Lay out tomorrow's books and materials each evening",
+      "Set your own alarm or use a clock to know start time",
+      "Make a start chart with a box for each day"
+     ]
+    },
+    {
+     "name": "Keep it and look back",
+     "do": [
+      "Mark the chart each day you start with no reminder, honestly",
+      "At the end, count the boxes with your parent and pick one change to try next",
+      "Tell your parent what helped you start on the hard days"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 10,
+     "can_dos": [
+      "home-education-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-020-1",
+   "name": "Make a Counting Game",
+   "summary": "The learner makes a simple board or card game that practices the number skill a younger sibling is working on, then runs short practice sessions with it using a plan a parent wrote. They report to the parent how each session went.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the skill",
+     "do": [
+      "Ask a parent which number skill your younger sibling is learning, like adding to ten",
+      "Ask what comes after it, and explain both back to the parent"
+     ]
+    },
+    {
+     "name": "Make the game",
+     "do": [
+      "Design a simple game that practices that skill, like a dice race or matching cards",
+      "Make it with paper, card and markers",
+      "Test it with a parent and fix any rule that confuses"
+     ]
+    },
+    {
+     "name": "Run and report",
+     "do": [
+      "Run three short sessions with your sibling using the parent's plan",
+      "After each one, tell the parent what went well and where your sibling got stuck"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 20,
+     "can_dos": [
+      "home-education-20-hands-1",
+      "home-education-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-020-2",
+   "name": "Lead a Nature Walk Lesson",
+   "summary": "Using a short plan a parent wrote, the learner leads a younger sibling on a nature walk lesson in the yard or a nearby green space, like counting petals or spotting letters on signs. A parent walks along and the learner keeps it calm and encouraging when the little one is tired or stuck.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready to lead",
+     "do": [
+      "Read the parent's plan and pick the three activities",
+      "Write three encouraging things to say, like you nearly have it, try once more",
+      "Plan what to do if your sibling gets upset, like a snack break or an easier task"
+     ]
+    },
+    {
+     "name": "Lead the walk",
+     "do": [
+      "Lead the three activities with a parent walking along",
+      "When your sibling is stuck, give a small hint instead of the answer",
+      "Keep your voice calm even if they give up",
+      "Keep to the path, away from roads, with no picking or tasting plants or berries, and check each other for ticks back home"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Tell the parent how it went and one moment you stayed patient",
+      "Say what you would change next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 20,
+     "can_dos": [
+      "home-education-20-heart-1",
+      "home-education-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-020-3",
+   "name": "What Comes Next Ladder",
+   "summary": "The learner learns the steps a younger sibling goes through in learning to read, from letter sounds to blending to whole words. They draw a step ladder poster showing where the sibling is now and what comes next, and explain it to a parent.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the steps",
+     "do": [
+      "Ask a parent or read a library book for parents about how children learn to read",
+      "List the steps in order, like letter sounds, blending two sounds, short words, then sentences"
+     ]
+    },
+    {
+     "name": "Watch your sibling",
+     "do": [
+      "Sit in on two of your sibling's reading times",
+      "Note which step they are on and what is still hard"
+     ]
+    },
+    {
+     "name": "Draw and explain the ladder",
+     "do": [
+      "Draw a ladder poster with one step per rung and mark where your sibling is",
+      "Explain to a parent the step your sibling is on and what comes next, with an example word"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 20,
+     "can_dos": [
+      "home-education-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-010-6",
+   "name": "Blank Page Friday",
+   "summary": "End each week by writing all you can remember on a blank page, then use your notebook to find what slipped away.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Remember",
+     "do": [
+      "Close every book",
+      "Set a timer for five minutes",
+      "Write or draw what you learned in two subjects"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Open your learning notebook",
+      "Add missing facts in a second color",
+      "Turn one mistake into a question"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Answer that question on Monday without looking",
+      "Tell a parent what you are learning next and why",
+      "Compare your first and third pages"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 10,
+     "can_dos": [
+      "home-education-10-head-1",
+      "home-education-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-010-7",
+   "name": "Guess the Minutes Day",
+   "summary": "Follow a written learning plan and find out which subjects take more or less time than you think.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Copy four assignments from your parent's plan",
+      "Write exact pages or problems",
+      "Guess the minutes for each"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Start the first one at the agreed time without a reminder",
+      "Write start and stop times",
+      "Check off each part only when it is finished and put away"
+     ]
+    },
+    {
+     "name": "Fix the plan",
+     "do": [
+      "Circle the worst guess",
+      "Ask whether the work was hard, too long or interrupted",
+      "Make tomorrow's plan with a better guess and one short break"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 10,
+     "can_dos": [
+      "home-education-10-hands-1",
+      "home-education-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-020-6",
+   "name": "Sound Boxes With a Sibling",
+   "summary": "Lead five short word-building sessions for a younger sibling using sound boxes and a plan your parent wrote.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the skill",
+     "do": [
+      "Have your parent explain how ship has four letters but three sounds",
+      "Draw one box for each sound",
+      "Learn which words come next in the plan"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Say a word slowly and let your sibling push one large counter for each sound",
+      "Put letters in the boxes",
+      "Wait five seconds before you help"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write which words were easy and which sound got lost",
+      "Stop while it is still going well",
+      "Choose tomorrow's three words with your parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 20,
+     "can_dos": [
+      "home-education-20-head-1",
+      "home-education-20-hands-1",
+      "home-education-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-030-5",
+   "name": "Two Lists, Three Weeks",
+   "summary": "Test cramming against spaced self-testing with your family and use the result in a real lesson plan.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Make two equal lists of ten new words",
+      "Study one list in a single 20-minute block",
+      "Study the other for five minutes on four different days"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Use recall, not rereading",
+      "Quiz both lists one week after each list's last study day",
+      "Keep the delay equal and score them the same way"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Graph the results and say why one family cannot prove it for everyone",
+      "Mark spaced quizzes and mixed review on a three-week lesson plan",
+      "Explain the reason for each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 30,
+     "can_dos": [
+      "home-education-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-030-6",
+   "name": "Six Lessons in a Box",
+   "summary": "Build and teach a six-lesson unit that another parent could open and use without calling you.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan from the end",
+     "do": [
+      "Write one thing the younger learner will do alone in lesson six",
+      "Make the final check first",
+      "Choose a book and one hands-on activity that serve it"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Give each lesson an opening recall question, new idea, practice and quick check",
+      "Include materials and expected mistakes",
+      "Have a parent look at any tool or material hazard"
+     ]
+    },
+    {
+     "name": "Teach and revise",
+     "do": [
+      "Teach all six at home",
+      "Use each check to alter the next plan",
+      "Give the box to an adult and rewrite the first place where they get lost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 30,
+     "can_dos": [
+      "home-education-30-hands-1",
+      "home-education-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-030-7",
+   "name": "Lesson Study at the Kitchen Table",
+   "summary": "Teach the same short lesson twice to different family members, with an observer who watches the learner instead of you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the question",
+     "do": [
+      "Choose one hard step, such as regrouping or finding a verb",
+      "Predict two mistakes",
+      "Ask the observer to write what the learner says and does"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Keep it to fifteen minutes",
+      "End with one problem solved alone",
+      "Hear the observer's evidence before you explain yourself"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Alter an example, question or order",
+      "Teach the new version to a second person",
+      "Show which change you will keep and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 30,
+     "can_dos": [
+      "home-education-30-heart-1",
+      "home-education-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-090-6",
+   "name": "Who Is Missing From This Study",
+   "summary": "Review five home education outcome studies and show what their samples allow you to say.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Include work with favorable, mixed and unfavorable findings",
+      "Get the full papers",
+      "Trace who funded, recruited and answered"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "List comparison group, family background, missing people and outcome",
+      "Separate correlation from cause",
+      "Mark studies that used only volunteers or test takers"
+     ]
+    },
+    {
+     "name": "State it",
+     "do": [
+      "Write three claims that hold, two that are unsettled and two that go too far",
+      "Have a researcher and a home educator test your fairness"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 90,
+     "can_dos": [
+      "home-education-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-090-7",
+   "name": "Evidence-First Portfolio Letter",
+   "summary": "Review a family's portfolio at their request and write feedback that separates evidence, judgment and advice.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Set purpose, required standard, privacy and due date",
+      "Find whether your state recognizes evaluators and what they must be",
+      "Decline if you do not qualify"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Read all work before forming a score",
+      "Match samples to goals and growth over time",
+      "Ask the learner how one piece was made"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Name strong evidence, missing evidence and next steps in that order",
+      "Quote the source of any requirement",
+      "Have the family correct facts before you sign"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 90,
+     "can_dos": [
+      "home-education-90-hands-1",
+      "home-education-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-090-8",
+   "name": "Twelve-Year Subject Spine",
+   "summary": "Design a scope and sequence for one subject from early learning through high school that another family can start midway.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the thread",
+     "do": [
+      "Choose five ideas that deepen over time, such as evidence in history or proportional reasoning in math",
+      "Study several standards and respected curricula",
+      "Mark true prerequisites"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Show first teaching, practice, review and mastery for each idea",
+      "Add sample tasks and likely ages, not rigid birthdays",
+      "Include entry checks"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give three learners' profiles to an outside teacher and ask where each would start",
+      "Repair jumps and repeats",
+      "Add a guide for moving faster, slower or changing resources"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 90,
+     "can_dos": [
+      "home-education-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-090-9",
+   "name": "Kind Sentence, Hard Truth",
+   "summary": "Practice giving families clear feedback on what is not working without attacking their choice to educate at home.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Work cases",
+     "do": [
+      "Use six invented records, such as no writing for a year, copied work, no math progress and a tired teen",
+      "Name only what the evidence shows"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Open with purpose",
+      "Say the concern in the first two minutes",
+      "Ask what the family sees and give one next step with a date"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have experienced home educators play worried, angry and relieved parents",
+      "Ask each to state the concern back",
+      "Repeat if kindness hid the message or a judgment replaced it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 90,
+     "can_dos": [
+      "home-education-90-heart-1",
+      "home-education-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-090-10",
+   "name": "Two Reviewers, One Stack",
+   "summary": "Review ten sample portfolios beside an experienced evaluator until your judgments are consistent and explained.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use records shared with permission and names removed",
+      "Choose a common standard",
+      "Score all ten alone and write the deciding evidence"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Start with the largest disagreement",
+      "Ask whether it came from missing proof, a different standard or bias about curriculum",
+      "Let one independent reviewer settle a tie"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Score five more",
+      "Report agreement and any pattern by style or neat handwriting",
+      "Have the evaluator say which kinds of reviews you may handle alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 90,
+     "can_dos": [
+      "home-education-90-hands-1",
+      "home-education-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-090-11",
+   "name": "Three Homes Test a Course",
+   "summary": "Pilot one part of your multi-year course with three different families and revise it from learners' work.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Invite families with different schedules, learners and approaches",
+      "Explain time, data and right to stop",
+      "Give a starting check to each learner"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Supply one eight-week unit",
+      "Visit by arranged call with the parent present",
+      "Record skipped work, extra explaining and errors"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Compare first and last tasks",
+      "Interview the family who found it hardest",
+      "Publish changes, limits and what a parent must already know before using the next version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 90,
+     "can_dos": [
+      "home-education-90-hands-2",
+      "home-education-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-100-6",
+   "name": "From Learning Theory to Tuesday",
+   "summary": "Design a four-session training that turns learning science into better choices for tomorrow's home lesson.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the principles",
+     "do": [
+      "Review strong evidence on worked examples, retrieval, spacing and prior knowledge",
+      "Include where age, subject or skill changes the effect",
+      "Reject learning-style matching"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Start each session with a real lesson that failed",
+      "Have parents diagnose and rebuild it",
+      "Collect a changed plan before they leave"
+     ]
+    },
+    {
+     "name": "Check transfer",
+     "do": [
+      "Review learner work four weeks later",
+      "Compare it with the first sample",
+      "Revise any part that parents could explain but did not use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 100,
+     "can_dos": [
+      "home-education-100-head-1",
+      "home-education-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-100-7",
+   "name": "AI Rules at the Homework Table",
+   "summary": "Write and test AI rules that protect children's information and show when a parent must judge the work.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map use",
+     "do": [
+      "Sort planning, tutoring, feedback, writing and grading into allowed, supervised or banned",
+      "List personal facts that never go in",
+      "Check age and account terms"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give a tool invented learner work in three subjects",
+      "Mark false facts, hidden bias and help that removes the thinking",
+      "Have a teacher compare its feedback"
+     ]
+    },
+    {
+     "name": "Launch",
+     "do": [
+      "Write one page for children and one for adults",
+      "Train leaders with your worst examples",
+      "Name who handles errors and review the rules after one term"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 100,
+     "can_dos": [
+      "home-education-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-100-8",
+   "name": "Coach the Parent, Watch the Work",
+   "summary": "Coach four parents until each can plan, teach and assess a lesson without your prompts.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Watch a parent-recorded home lesson with consent",
+      "Ask what the learner showed, not whether it went well",
+      "Agree on one skill to change"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Plan together, then have the parent teach their own child",
+      "Pause the recording to discuss a choice",
+      "Lower your help each round"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Score a new plan, lesson and assessment with a standard shared in advance",
+      "Have a second trainer check two",
+      "Sign off only parents who can explain their next step from the work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 100,
+     "can_dos": [
+      "home-education-100-hands-1",
+      "home-education-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-100-9",
+   "name": "Every Learner in the Denominator",
+   "summary": "Build a record of where learners went after your teaching or guidance, including those who left or struggled.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Set who counts, starting date and what your help included",
+      "Ask permission for each contact",
+      "Decide how to store and delete private data"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Record college, apprenticeship, work, service and other paths",
+      "Ask at one and three years",
+      "Mark no reply as unknown, not success"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show all counts with no names",
+      "Include learners' own account of what helped and failed",
+      "Have an outside educator check that you do not claim credit you cannot prove"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 100,
+     "can_dos": [
+      "home-education-100-hands-2",
+      "home-education-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-100-10",
+   "name": "Community Without Its Founder",
+   "summary": "Mentor two leaders through a multi-year handover until the community runs a full term without your decisions.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Map dependence",
+     "do": [
+      "List everything only you know, hold or approve",
+      "Give each task a new owner",
+      "Keep youth protection and money checks shared"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": [
+      "Let the new leaders run planning, conflict and budget meetings",
+      "Ask questions afterward instead of rescuing",
+      "Trade observer notes twice a term"
+     ]
+    },
+    {
+     "name": "Leave for a term",
+     "do": [
+      "Agree on the few legal or safety reasons to call you",
+      "Stay out of ordinary choices",
+      "Return for a review led by them and transfer the last account or key"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 100,
+     "can_dos": [
+      "home-education-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-home-education-100-11",
+   "name": "Leader Exchange Across Three Co-ops",
+   "summary": "Lead a visiting exchange in which three home education groups solve one shared teaching or assessment problem.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ask each group for anonymous plans and learner work",
+      "Choose one problem, such as weak feedback",
+      "Set host rules and adult supervision"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Watch adults plan and review at each site",
+      "Name evidence before advice",
+      "Compare what works because of size, families or skill"
+     ]
+    },
+    {
+     "name": "Leave a method",
+     "do": [
+      "Have the leaders build one shared tool and test it",
+      "Meet six weeks later with results",
+      "Hand the next exchange to a leader from another group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "home-education",
+     "rung": 100,
+     "can_dos": [
+      "home-education-100-hands-1",
+      "home-education-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

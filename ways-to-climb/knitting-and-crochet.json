@@ -1,0 +1,852 @@
+{
+ "ladder": "knitting-and-crochet",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-knitting-and-crochet-first-stitches-1",
+   "name": "Yarn Label Detective",
+   "summary": "The learner goes label hunting in a shop that sells yarn or in a relative's yarn basket, reading at least five labels for fiber, weight number, needle or hook size and washing. It ends with a notebook of labels and the learner choosing the best yarn for a first square and saying why.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the label",
+     "do": [
+      "Borrow a ball of yarn that still has its label from someone who knits, or look at one in a shop with a parent",
+      "Find four things on the label: the fiber, the yarn weight number, the suggested needle or hook size and the washing instructions",
+      "Ask a knitter, or look in a library book on knitting, what the weight number means"
+     ]
+    },
+    {
+     "name": "Go label hunting",
+     "do": [
+      "With a parent, visit a shop that sells yarn, or ask to see a relative's or neighbor's yarn basket",
+      "Read at least five different labels and write the four facts for each in a notebook",
+      "Find the thickest and the thinnest yarn and compare their weight numbers and needle sizes"
+     ]
+    },
+    {
+     "name": "Choose for a first square",
+     "do": [
+      "Pick the yarn on your list that would be easiest for a first square: smooth, light in color and medium in weight",
+      "Say which needle or hook size its label suggests and how it should be washed",
+      "Show your notebook to a knitter or a parent and read one label to them from start to finish"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "first-stitches",
+     "can_dos": [
+      "knitting-and-crochet-1-head-1"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 15,
+     "can_dos": [
+      "fiber-arts-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-first-stitches-2",
+   "name": "My First Garter Square",
+   "summary": "The learner makes a slip knot, casts on fifteen stitches and knits every row over several sittings until the piece is square, then binds it off. It ends with a finished square that does not come undone, however wobbly.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Cast on",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Ask someone who knits to show you a slip knot and a simple cast-on, or follow the pictures in a library book",
+      "Make a slip knot and cast on fifteen stitches with two needles",
+      "Count them, pull it all out and cast on again until the stitches look even"
+     ]
+    },
+    {
+     "name": "Knit the square",
+     "do": [
+      "Knit every row, counting at the end of each row to check you still have fifteen stitches",
+      "Work in short sittings on at least three different days",
+      "When you are stuck, put it down and ask for help instead of pulling it apart",
+      "Keep going until the piece is as tall as it is wide"
+     ]
+    },
+    {
+     "name": "Bind off and show",
+     "do": [
+      "Bind off the last row, cut the yarn and pull the tail through the last loop",
+      "Tug gently on the corners to check nothing comes undone",
+      "Show the square to the person who helped you and point out your best row and your wobbliest row"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "first-stitches",
+     "can_dos": [
+      "knitting-and-crochet-1-hands-1",
+      "knitting-and-crochet-1-hands-3",
+      "knitting-and-crochet-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 15,
+     "can_dos": [
+      "fiber-arts-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-first-stitches-3",
+   "name": "Chain to Single Crochet",
+   "summary": "The learner climbs three crochet steps: an even foundation chain, rows of single crochet with a turn at each end, and a fastened-off finish. It ends with a small crocheted mat with straight edges and the learner working a row in front of someone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Even chains",
+     "do": [
+      "Learn how to hold the hook and the yarn from someone who crochets or from a library book",
+      "Make a slip knot and chain twenty loops",
+      "Look for loops that are too tight or too loose, pull the chain out and try again until they match"
+     ]
+    },
+    {
+     "name": "Rows of single crochet",
+     "do": [
+      "Chain sixteen, then work single crochet back along the chain",
+      "Chain one and turn at the end of each row",
+      "Count your stitches every row so the edges stay straight",
+      "Work at least ten rows"
+     ]
+    },
+    {
+     "name": "Fasten off and check",
+     "do": [
+      "Cut the yarn, pull the tail through the last loop and tighten it",
+      "Tug the mat gently to check it holds",
+      "Work one row in front of someone who crochets, or a parent, and show them how you hold the hook"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "first-stitches",
+     "can_dos": [
+      "knitting-and-crochet-1-hands-2",
+      "knitting-and-crochet-1-hands-3"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 15,
+     "can_dos": [
+      "fiber-arts-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-first-stitches-4",
+   "name": "Sort a Knitter's Yarn Basket",
+   "summary": "The learner offers to sort the yarn of a relative or neighbor who knits or crochets, reading every label and grouping the yarn by weight number and fiber. It ends with a tidy basket and a written list that helps the owner find the right yarn fast.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Offer and plan",
+     "do": [
+      "With a parent, ask a relative or a neighbor the family knows who knits or crochets if you may sort their yarn, at your home or at theirs with your parent there",
+      "Ask how they would like it grouped and which yarn must be left as it is",
+      "Bring paper tags, a pencil and some bags or boxes"
+     ]
+    },
+    {
+     "name": "Read and sort",
+     "do": [
+      "Read each label and find the fiber, the weight number, the needle or hook size and the washing instructions",
+      "Group the yarn by weight number, then by fiber inside each group",
+      "Put balls with no label in their own group, marked unknown"
+     ]
+    },
+    {
+     "name": "Hand it back",
+     "do": [
+      "Write a list of what is in each group, with its weight number and suggested needle or hook size",
+      "Show the owner where everything is and read two labels aloud to them",
+      "Ask if you got any wrong and move those"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "first-stitches",
+     "can_dos": [
+      "knitting-and-crochet-1-head-1"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 15,
+     "can_dos": [
+      "fiber-arts-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-first-stitches-5",
+   "name": "Slow Scarf Stitch Pact",
+   "summary": "The learner and a stitch buddy, a family member who knits, crochets or wants to learn, sit down together twice a week to work on a toy-sized scarf in garter stitch or single crochet. It ends with a finished scarf and a card showing the rows done at every sitting.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the pact",
+     "do": [
+      "Choose a stitch buddy from your family, or a neighbor the family knows who comes to sit with you while a parent is at home, and two regular times a week to stitch together",
+      "The learner starts a toy-sized scarf: ten stitches cast on for knitting, or a chain of eleven for single crochet",
+      "Make a card for the date and the rows done at each sitting"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep the sittings",
+     "do": [
+      "Work your rows at each sitting, even when it feels slow and the rows look uneven",
+      "Count your stitches at the end of the sitting to check you still have ten",
+      "Ask your buddy for help when you are stuck, and write on the card what the problem was",
+      "Fill in the card every time"
+     ]
+    },
+    {
+     "name": "Finish it",
+     "do": [
+      "When the scarf is long enough for the toy, bind off or fasten off so it cannot come undone",
+      "Show your buddy the card and the scarf, and compare your first rows with your last",
+      "Say what helped you keep going on a slow day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "first-stitches",
+     "can_dos": [
+      "knitting-and-crochet-1-heart-1",
+      "knitting-and-crochet-1-hands-3"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 15,
+     "can_dos": [
+      "fiber-arts-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-building-fabric-1",
+   "name": "Three Fabrics in One Swatch",
+   "summary": "The learner learns to purl and knits one swatch with three bands: garter stitch, stockinette and ribbing. It ends with a labeled swatch and the learner pointing out a knit stitch and a purl stitch and how each band was made.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn to purl",
+     "do": [
+      "Ask someone who knits to show you the purl stitch, or follow a library book",
+      "Cast on twenty stitches and purl two full rows slowly",
+      "Look at both sides and find the bumps of the purl stitches and the little V shapes of the knit stitches"
+     ]
+    },
+    {
+     "name": "Knit the three bands",
+     "do": [
+      "Knit eight rows of garter stitch, knitting every row",
+      "Work eight rows of stockinette, knitting one row and purling the next",
+      "Work eight rows of ribbing, knit one purl one or knit two purl two, moving the yarn between the needles each time you switch",
+      "Bind off"
+     ]
+    },
+    {
+     "name": "Label and explain",
+     "do": [
+      "Tie a paper tag to each band with its name",
+      "Point to one knit stitch and one purl stitch in the ribbing",
+      "Show the swatch to a knitter or a parent and explain how each band was made and how it feels different"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "building-fabric",
+     "can_dos": [
+      "knitting-and-crochet-2-hands-1",
+      "knitting-and-crochet-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-building-fabric-2",
+   "name": "Crochet Stitch Height Ladder",
+   "summary": "The learner works one piece that climbs from single crochet to half double to double crochet, starting every row with the right turning chain, and finishes with a row of slip stitch. It ends with a stepped sampler whose edges are checked against a ruler.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the three new stitches",
+     "do": [
+      "From someone who crochets or a library book, learn slip stitch, half double crochet and double crochet",
+      "Find out how many turning chains each stitch needs at the start of a row",
+      "Practice each stitch along a short chain until the loops look even"
+     ]
+    },
+    {
+     "name": "Climb the ladder",
+     "do": [
+      "Chain sixteen and work three rows of single crochet",
+      "Work three rows of half double crochet, then three rows of double crochet, starting each row with the right turning chain",
+      "Count the stitches at the end of every row so the edges stay straight",
+      "Finish with a row of slip stitch and fasten off"
+     ]
+    },
+    {
+     "name": "Measure and show",
+     "do": [
+      "Lay the piece flat and check both edges against a ruler",
+      "Write the turning chain for each stitch on a card",
+      "Work one row of double crochet in front of someone who crochets, or a parent, and show them your edges"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "building-fabric",
+     "can_dos": [
+      "knitting-and-crochet-2-hands-2"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 15,
+     "can_dos": [
+      "fiber-arts-15-hands-1"
+     ]
+    },
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "first-stitches",
+     "can_dos": [
+      "knitting-and-crochet-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-building-fabric-3",
+   "name": "Mistake Fixing Clinic",
+   "summary": "In one weekend the learner knits a practice swatch, has three mistakes hidden in it, then finds and fixes each one a different way. It ends with a repaired swatch and a fix-it card in the learner's own words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the patient",
+     "do": [
+      "Knit a stockinette swatch of twenty stitches and about twelve rows from spare yarn",
+      "Count the stitches and rows and write the numbers down",
+      "Ask a helper who knits to hide three mistakes a few rows down, a dropped stitch, a wrong stitch and an extra stitch, or make them yourself on purpose"
+     ]
+    },
+    {
+     "name": "Find and fix",
+     "do": [
+      "Count stitches and rows to find where each mistake is",
+      "Pick up the dropped stitch with a crochet hook, one rung at a time",
+      "Undo back to the wrong stitch one stitch at a time and work it correctly",
+      "Rip back to the row with the extra stitch, put the stitches back on the needle and knit on"
+     ]
+    },
+    {
+     "name": "Write the fix-it card",
+     "do": [
+      "Write or draw the three fixes on a card to keep in your yarn bag",
+      "Show the repaired swatch to your helper or a parent and point to where each mistake was",
+      "Say what you will watch for next time so each mistake is caught sooner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "building-fabric",
+     "can_dos": [
+      "knitting-and-crochet-2-hands-3",
+      "knitting-and-crochet-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 15,
+     "can_dos": [
+      "fiber-arts-15-heart-1"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 20,
+     "can_dos": [
+      "fiber-arts-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-building-fabric-5",
+   "name": "A Scarf Worth Giving",
+   "summary": "The learner knits a scarf for someone, with ribbed ends and a garter or stockinette body, counting stitches as they go and fixing every mistake they find instead of hiding it. It ends with the scarf given away and a card listing the mistakes found and fixed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the gift",
+     "do": [
+      "Choose someone to make a scarf for and find out their favorite color",
+      "Read the yarn label and use the needle size it suggests",
+      "Cast on and write down your stitch count"
+     ]
+    },
+    {
+     "name": "Knit it honestly",
+     "do": [
+      "Start with ten rows of ribbing, work the body in garter or stockinette stitch, and end with ten rows of ribbing",
+      "Count your stitches every few rows",
+      "When you find a mistake, go back and fix it instead of hiding it or starting over, and note it on a card",
+      "Keep at it over several weeks until the scarf is long enough"
+     ]
+    },
+    {
+     "name": "Finish and give",
+     "do": [
+      "Bind off and tuck in the yarn ends",
+      "Show a knitter or a parent your card of mistakes found and fixed, and say what you will watch for next time",
+      "Give the scarf and tell the person one thing you learned while making it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "building-fabric",
+     "can_dos": [
+      "knitting-and-crochet-2-hands-1",
+      "knitting-and-crochet-2-hands-3",
+      "knitting-and-crochet-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 20,
+     "can_dos": [
+      "fiber-arts-20-hands-1",
+      "fiber-arts-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-patterns-and-gauge-1",
+   "name": "Swatch Before You Start",
+   "summary": "The learner knits or crochets a gauge swatch for a real pattern, measures stitches and rows across a set width with a ruler, and changes needle or hook size until it matches. It ends with two or three labeled swatches pinned to a card with the size that finally matched.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the gauge line",
+     "do": [
+      "Choose a beginner or easy pattern and find its gauge line: how many stitches and rows fit in a set width, on which needle or hook",
+      "Make a swatch a little wider than that width in the pattern's stitch",
+      "Wash or wet it the way the yarn label says and let it dry flat before measuring"
+     ]
+    },
+    {
+     "name": "Make and measure",
+     "do": [
+      "Lay the swatch flat, set a ruler across the middle away from the edges and count stitches across the set width",
+      "Count rows the same way going up",
+      "Write both numbers next to the pattern's numbers"
+     ]
+    },
+    {
+     "name": "Change size and match",
+     "do": [
+      "If you have more stitches than the pattern, try a bigger needle or hook; if fewer, a smaller one",
+      "Make and measure a new swatch until your numbers match, or stop and ask a more experienced maker why they will not",
+      "Show the swatch card to a knitter, crocheter or parent and explain how you knew which way to change size"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "patterns-and-gauge",
+     "can_dos": [
+      "knitting-and-crochet-3-hands-1",
+      "knitting-and-crochet-3-heart-1"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 20,
+     "can_dos": [
+      "fiber-arts-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-patterns-and-gauge-2",
+   "name": "A Headband Made to Order",
+   "summary": "A family member orders a headband or ear warmer, and the learner makes it from a beginner written pattern, reading every abbreviation, and weaves in every end so nothing unravels. It ends with the headband delivered and worn.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Take the order",
+     "do": [
+      "Ask a family member which color and stitch they would like and measure around their head with a tape",
+      "Pick a beginner or easy headband pattern, in knitting or crochet, that comes close to that size",
+      "Agree with them up front what it costs in yarn and who pays for it"
+     ]
+    },
+    {
+     "name": "Decode the pattern",
+     "do": [
+      "Write every abbreviation in the pattern, such as k, p, k2tog, ch, sc, dc or rep, with its meaning in plain words",
+      "Read the first three rows or rounds aloud in plain words to a parent before you start"
+     ]
+    },
+    {
+     "name": "Make it",
+     "do": [
+      "Work the headband row by row, ticking off each row on a copy of the pattern",
+      "Count stitches at the end of every row the pattern gives a count for",
+      "When a count does not match, stop, find the row where it went wrong and fix it before going on"
+     ]
+    },
+    {
+     "name": "Finish and deliver",
+     "do": [
+      "Seam or join the ends the way the pattern says",
+      "Weave in every end on the back so it does not show or pull out",
+      "Hand it over, and show the person who ordered it the neat back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "patterns-and-gauge",
+     "can_dos": [
+      "knitting-and-crochet-3-head-1",
+      "knitting-and-crochet-3-hands-3"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 20,
+     "can_dos": [
+      "fiber-arts-20-head-1",
+      "fiber-arts-20-hands-1",
+      "fiber-arts-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-patterns-and-gauge-4",
+   "name": "Shaping Triangle Sign-off",
+   "summary": "The learner makes a corner-to-corner dishcloth or a small triangle that grows by increases and shrinks by decreases, keeping the stitch count the pattern gives at every step. It ends with a mentor watching the learner work an increase row and a decrease row and checking the count.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the shaping stitches",
+     "do": [
+      "Learn two increases and two decreases from a knitter, crocheter or library book, such as knit front and back, make one, knit two together and slip slip knit, or two single crochet in one stitch and sc2tog",
+      "Work each one five times on a spare swatch until it looks neat"
+     ]
+    },
+    {
+     "name": "Grow and shrink it",
+     "do": [
+      "Follow a corner-to-corner pattern, increasing on every row until the side is long enough, then decreasing back down",
+      "Write the stitch count at the end of every row next to the count the pattern gives",
+      "When the numbers do not match, stop and find the row where it went wrong before going on"
+     ]
+    },
+    {
+     "name": "Show the count",
+     "do": [
+      "Work one increase row and one decrease row in front of a mentor or experienced maker",
+      "Count the stitches aloud at the end of each row",
+      "Explain what you do when a count does not match and when you would ask for help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "patterns-and-gauge",
+     "can_dos": [
+      "knitting-and-crochet-3-hands-2",
+      "knitting-and-crochet-3-heart-1"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 20,
+     "can_dos": [
+      "fiber-arts-20-hands-1",
+      "fiber-arts-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-patterns-and-gauge-5",
+   "name": "Take a Pattern to a Knitting Group",
+   "summary": "With a parent, the learner takes a pattern they are stuck on to a public knitting or crochet group, such as one that meets at a library, and asks an experienced maker to help find out why their count does not match. It ends with the fix written on the pattern and one new thing learned.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the snag",
+     "do": [
+      "Work your pattern until a count does not match and stop there",
+      "Write down the row, the count you have and the count the pattern gives",
+      "Check the row twice yourself and mark where you think it went wrong"
+     ]
+    },
+    {
+     "name": "Visit the group",
+     "do": [
+      "With a parent, find a public knitting or crochet group that meets in a library, a community room or a yarn shop, and go together",
+      "Ask an experienced maker if they would look at your snag",
+      "Listen to whether the problem is in your work or in the pattern itself, and ask how they could tell"
+     ]
+    },
+    {
+     "name": "Write down the fix",
+     "do": [
+      "Write the fix on your pattern in your own words",
+      "Fix the work at home and carry on to the next count",
+      "Tell a parent what the maker showed you and whether the pattern had a mistake"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "patterns-and-gauge",
+     "can_dos": [
+      "knitting-and-crochet-3-heart-1",
+      "knitting-and-crochet-3-head-1"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 20,
+     "can_dos": [
+      "fiber-arts-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-building-fabric-6",
+   "name": "Straight Edge Turning Chains",
+   "summary": "Crochet one strip in half double and double crochet whose stitch count and width never change from first row to last.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the rule",
+     "do": [
+      "Read whether your pattern counts the turning chain as a stitch",
+      "Write chain two for half double and chain three for double, and what that means for the first stitch"
+     ]
+    },
+    {
+     "name": "Work it",
+     "do": [
+      "Chain a base for 16 stitches",
+      "Work six rows of half double, six of double and one of slip stitch"
+     ]
+    },
+    {
+     "name": "Mark the ends",
+     "do": [
+      "Put a marker in the first and last stitch of each row",
+      "Count to 16 before every turn"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Measure the width at three places",
+      "Show a mentor the row where an extra or skipped edge stitch crept in and how you ripped back to it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "building-fabric",
+     "can_dos": [
+      "knitting-and-crochet-2-hands-2",
+      "knitting-and-crochet-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-building-fabric-7",
+   "name": "Closet Fabric Detective",
+   "summary": "Name the stitch structure of eight things around home by looking at both faces and stretching them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Borrow a T-shirt, sweater, sock cuff, dishcloth, hat and blanket with permission",
+      "Bring a magnifier"
+     ]
+    },
+    {
+     "name": "Read each one",
+     "do": [
+      "Look for Vs, bumps and ridges",
+      "Label it stockinette, garter, one-by-one or two-by-two rib, or a crochet stitch"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Stretch across and up",
+      "See which edges curl and which spring back, and write why a cuff is ribbed"
+     ]
+    },
+    {
+     "name": "Match one",
+     "do": [
+      "Knit or crochet a palm-size copy of the best find",
+      "Lay it beside the original for a maker to judge"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "building-fabric",
+     "can_dos": [
+      "knitting-and-crochet-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-patterns-and-gauge-6",
+   "name": "Wrong-Side Row Decoder",
+   "summary": "Turn a small charted pattern into written rows, knit it and prove the two say the same thing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read the key",
+     "do": [
+      "Find a chart of 12 to 20 stitches",
+      "Note what a dot and an empty box mean on a right-side row and on a wrong-side row"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Write each right-side row in standard abbreviations, reading from right to left",
+      "Write each wrong-side row from left to right, swapping knit and purl as the key says"
+     ]
+    },
+    {
+     "name": "Knit from words",
+     "do": [
+      "Work the swatch from your writing alone",
+      "Cover the chart"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Lay the swatch beside the chart, right side up",
+      "Circle and fix any row that came out mirrored or inside out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "patterns-and-gauge",
+     "can_dos": [
+      "knitting-and-crochet-3-head-2",
+      "knitting-and-crochet-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knitting-and-crochet-patterns-and-gauge-7",
+   "name": "Stop at the Wrong Count",
+   "summary": "Make a shaped scarf or bandana cowl with a count check at the end of every shaping row and no hidden fudges.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Mark the pattern",
+     "do": [
+      "Highlight each increase or decrease row and the stitch total it should leave",
+      "Work out any total the pattern leaves out"
+     ]
+    },
+    {
+     "name": "Count as you go",
+     "do": [
+      "Write the real count beside the planned one",
+      "Stop the moment they differ and find the row before adding a stitch"
+     ]
+    },
+    {
+     "name": "Ask well",
+     "do": [
+      "If the arithmetic itself seems off, look for the publisher's corrections",
+      "Show an experienced maker your numbers"
+     ]
+    },
+    {
+     "name": "Finish it",
+     "do": [
+      "Weave each end in two directions for a few inches",
+      "Tug, stretch and look at the back with a mentor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knitting-and-crochet",
+     "rung": "patterns-and-gauge",
+     "can_dos": [
+      "knitting-and-crochet-3-hands-3",
+      "knitting-and-crochet-3-heart-1",
+      "knitting-and-crochet-3-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

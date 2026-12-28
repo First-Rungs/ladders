@@ -1,0 +1,1439 @@
+{
+ "ladder": "building-maintenance-and-services",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-building-maintenance-and-services-000-5",
+   "name": "Reset the Room Song",
+   "summary": "The learner puts one room back in order before a favorite song ends.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose and reset",
+     "do": [
+      "Pick the room and song",
+      "See where things live",
+      "Put things back every evening"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Do it once without being asked",
+      "Tell what was hardest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 0,
+     "can_dos": [
+      "building-maintenance-and-services-00-hands-1",
+      "building-maintenance-and-services-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-000-1",
+   "name": "Spot What Is Wrong",
+   "summary": "A parent secretly sets up a room with five things out of place or dirty, such as a shoe on the table and crumbs on a chair. The learner plays detective, finds each one and says what would make it right, then sets up a round for the parent.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the room",
+     "do": [
+      "While your child waits outside, put four things in the wrong place and leave one small dry mess, such as crumbs",
+      "Keep it safe: nothing sharp, hot or breakable"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Find and say the fix",
+     "do": [
+      "Walk around the room and point to each thing that is out of place or dirty",
+      "For each one, say what would make it right, such as 'the shoe goes by the door'",
+      "Keep looking until you have found all five"
+     ]
+    },
+    {
+     "name": "Swap roles",
+     "do": [
+      "Put all five things right",
+      "Set up three wrong things for your grown-up to find",
+      "Check their answers and tell them if they said the right fix"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 0,
+     "can_dos": [
+      "building-maintenance-and-services-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-000-2",
+   "name": "Everything Has a Home",
+   "summary": "The learner makes picture labels for the bins, shelves and hooks in one room so that every toy, book and shoe has a home anyone can find. Then they prove the labels work by putting a whole messy pile back where it belongs.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the homes",
+     "do": [
+      "Pick one room or corner and look at what lives there",
+      "Decide with a grown-up which bin, shelf or hook is the home for each kind of thing"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make and stick the labels",
+     "do": [
+      "Draw a picture label for each home: blocks, books, cars, shoes",
+      "Stick each label on its bin, shelf or hook with a grown-up's help",
+      "Walk around and say what goes in each home"
+     ]
+    },
+    {
+     "name": "Put a pile back",
+     "do": [
+      "Take a mixed pile of things and put each one in its labeled home",
+      "Do it again the next day after playing",
+      "Show someone your labels and how to use them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 0,
+     "can_dos": [
+      "building-maintenance-and-services-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-000-3",
+   "name": "My Mess My Cloth",
+   "summary": "For a few weeks the learner has their own small cloth on a low hook and a simple family pact: when I make a mess, I clean it up. They wipe their own spills and put their things back without being asked, and at the end they can show a grown-up how they do it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up and practice",
+     "do": [
+      "Hang a small cloth on a hook the learner can reach",
+      "Spill a little water on the table on purpose and let the learner wipe it up and hang the cloth back",
+      "Agree that broken glass, hot spills and anything from a bottle are for a grown-up"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Clean up without being asked",
+     "do": [
+      "When you spill water or food, fetch your cloth and wipe it up",
+      "When you finish playing or eating, put your things back where they belong",
+      "If a spill is glass, hot or from a bottle, stay back and call a grown-up"
+     ]
+    },
+    {
+     "name": "Show how you do it",
+     "do": [
+      "After a few weeks, show a grown-up how you wipe a spill and hang the cloth back",
+      "Tell the family about one mess you cleaned up that nobody asked you to"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 0,
+     "can_dos": [
+      "building-maintenance-and-services-00-heart-1",
+      "building-maintenance-and-services-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-000-4",
+   "name": "Tidy Helper Away From Home",
+   "summary": "The learner helps put a shared space back in order after using it, such as the toy corner at a library, a grandparent's living room or a playgroup room. They look for what is out of place, put it back and wipe one table with a damp cloth.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Look and put back",
+     "do": [
+      "Before leaving, stand still and look for what is out of place",
+      "Tell your grown-up what you see and where it should go",
+      "Put the toys, books or cushions back where they belong"
+     ]
+    },
+    {
+     "name": "Wipe the table",
+     "do": [
+      "Ask the person in charge if you may wipe the table you used",
+      "Wipe up crumbs and drips with a cloth a grown-up has dampened with plain water",
+      "Give the cloth back and say thank you for having us"
+     ]
+    },
+    {
+     "name": "Do it at three places",
+     "do": [
+      "Be the tidy helper at three visits or three different places",
+      "On the last one, start without being reminded"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 0,
+     "can_dos": [
+      "building-maintenance-and-services-00-hands-1",
+      "building-maintenance-and-services-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-005-1",
+   "name": "Top to Bottom Room Clean",
+   "summary": "The learner learns the cleaner's order, high before low and clean before dirty, and uses it to dust, wipe and sweep one whole room. They earn the sign-off by cleaning a second room alone while explaining the order to a parent.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the order",
+     "do": [
+      "Watch a parent dust a shelf and see where the dust lands",
+      "Make an order card with pictures: tidy, dust high things, wipe surfaces, sweep the floor last",
+      "Ask which cloths, duster and broom you may use"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Clean a room with a coach",
+     "do": [
+      "Pick everything up off the floor and surfaces first",
+      "Dust from the highest thing you can reach from the floor down to the lowest",
+      "Wipe the surfaces with a damp cloth, then sweep from the far corner towards the door"
+     ]
+    },
+    {
+     "name": "Clean a room solo and explain",
+     "do": [
+      "Clean a second room in the same order with your parent only watching",
+      "Explain why you went from top to bottom",
+      "Explain why you finished at the door and cleaned the dirtiest part last"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 5,
+     "can_dos": [
+      "building-maintenance-and-services-05-head-1",
+      "building-maintenance-and-services-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-005-2",
+   "name": "Two Color Cloth Kits",
+   "summary": "The learner builds two cleaning kits for the home, one color of cloth for the kitchen and another for the bathroom, each in its own labeled tub with a picture guide. They test the kits by wiping down one room of each kind with the right cloths.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the two kits",
+     "do": [
+      "Ask a parent why a cloth that wiped the toilet should never wipe the kitchen table",
+      "Sort clean cloths or cut-up old towels into two colors and put each color in its own tub",
+      "Ask a parent what else may go in each tub, and leave out any product they have not said yes to"
+     ]
+    },
+    {
+     "name": "Make the picture guides",
+     "do": [
+      "Label one tub kitchen and one bathroom with words and a picture",
+      "Draw a guide for each lid showing the order: dust, wipe, sweep",
+      "Decide where dirty cloths go afterwards so the colors do not get mixed up"
+     ]
+    },
+    {
+     "name": "Test the kits",
+     "do": [
+      "Wipe the kitchen table and counters with the kitchen cloths and water",
+      "Wipe the bathroom shelf and the outside of the basin with the bathroom cloths and water",
+      "Show a family member the kits and explain which cloth goes where and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 5,
+     "can_dos": [
+      "building-maintenance-and-services-05-hands-1",
+      "building-maintenance-and-services-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-005-3",
+   "name": "Flour Dust Order Test",
+   "summary": "In one afternoon the learner runs a messy experiment to find out which cleaning order works: a pinch of flour on a shelf stands in for dust, and they clean the same corner twice, once floor first and once shelf first. They show the family the result and explain the rule it proves.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Clean floor first",
+     "do": [
+      "With a parent's yes, sprinkle a pinch of flour along a low shelf above a hard floor",
+      "Sweep the floor below it first, then dust the shelf",
+      "Look at the floor and write down what you see"
+     ]
+    },
+    {
+     "name": "Clean top first",
+     "do": [
+      "Sprinkle the same amount of flour on the shelf again",
+      "This time dust the shelf first, then sweep the floor",
+      "Look at the floor and write down what you see"
+     ]
+    },
+    {
+     "name": "Show which order wins",
+     "do": [
+      "Do the test once more with a family member watching and guessing first",
+      "Explain why cleaning goes from top to bottom",
+      "Say where else the same idea applies, such as doing the cleanest room before the dirtiest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 5,
+     "can_dos": [
+      "building-maintenance-and-services-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-005-4",
+   "name": "Weekend Room Cleaner for Hire",
+   "summary": "The learner takes on a real cleaning job at home for four weekends: dusting, wiping and sweeping one shared room to an agreed standard for pay agreed up front at what the job is worth to the family. A family member inspects each time, and the pay is due only when the room passes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "Keep a grown-up nearby",
+      "Choose the room and write down what done looks like: surfaces dusted and wiped, floor swept, nothing left out",
+      "Agree up front what the job is worth to the family and what it pays for each weekend the room passes",
+      "List the cloths and tools you may use, and agree that you ask before using anything not on the list"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Clean each weekend",
+     "do": [
+      "Clean the room in order: tidy, dust high to low, wipe, sweep last",
+      "Ask before using any product or tool that is new to you",
+      "Check the room against the written list before you call for inspection"
+     ]
+    },
+    {
+     "name": "Pass inspection and collect",
+     "do": [
+      "Walk the inspector around the room and fix anything they find on the spot",
+      "Collect your pay when the room passes",
+      "After the fourth weekend, say what you now do faster or better than in week one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 5,
+     "can_dos": [
+      "building-maintenance-and-services-05-hands-1",
+      "building-maintenance-and-services-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-000-6",
+   "name": "Pat, Press, Lift the Spill",
+   "summary": "Learn to clean up a small water spill with a cloth by pressing and lifting instead of smearing, until you start before anyone asks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set out",
+     "do": [
+      "Keep one bright cloth on a low hook your child can reach",
+      "Pour a spoonful of water on a tray for the first try"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Press and lift",
+     "do": [
+      "Lay the cloth flat on the puddle",
+      "Press with both hands",
+      "Lift it and look for wet left behind"
+     ]
+    },
+    {
+     "name": "Finish it",
+     "do": [
+      "Feel the spot with your hand to see if it is dry",
+      "Hang the cloth back on its hook",
+      "Tell a grown-up \"all dry\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 0,
+     "can_dos": [
+      "building-maintenance-and-services-00-hands-1",
+      "building-maintenance-and-services-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-005-6",
+   "name": "Ask First Cleaning Shelf",
+   "summary": "Sort the cleaning things at home into use now, ask first and grown-ups only, and use the right ones on one small room.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Bring them out",
+     "do": [
+      "Set out a dry duster, a broom, two colors of cloth and a bucket",
+      "Hold up each closed product yourself and keep it in your hands"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort by color",
+     "do": [
+      "Put a green dot on tools you know, a yellow dot on ask-first tools and have the grown-up put red dots on every spray and bottle",
+      "Say why the red ones stay with a grown-up"
+     ]
+    },
+    {
+     "name": "Use the green ones",
+     "do": [
+      "Dust the highest shelf you can reach, then wipe the table, then sweep",
+      "Ask out loud before you pick up anything yellow",
+      "Show the room from top to bottom"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 5,
+     "can_dos": [
+      "building-maintenance-and-services-05-heart-1",
+      "building-maintenance-and-services-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-020-5",
+   "name": "Three-Ring House Log",
+   "summary": "Set up a dated home log that shows any new owner what was checked, what was changed and what comes next.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List the parts",
+     "do": [
+      "Write a page each for filters, alarms, sinks, toilets, outside doors and gutters seen from the ground",
+      "Copy model numbers and filter sizes with an adult"
+     ]
+    },
+    {
+     "name": "Set the rhythm",
+     "do": [
+      "Look in each manual for how often to check",
+      "Mark monthly, twice a year and yearly",
+      "Put the first three months on a calendar"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Do the first month's round with an adult",
+      "Write date, what you saw and your initials",
+      "Have someone find the last filter change in ten seconds"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 20,
+     "can_dos": [
+      "building-maintenance-and-services-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-020-6",
+   "name": "Fix It Early Math",
+   "summary": "Compare three small upkeep jobs with the repairs they prevent and prove the point to the person who pays the bills.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick three pairs",
+     "do": [
+      "Choose a drain strainer and a clogged pipe, a caulk line and a rotten floor, a filter and a failed blower",
+      "Label each preventive or reactive"
+     ]
+    },
+    {
+     "name": "Find real costs",
+     "do": [
+      "Ask a parent for one old repair bill",
+      "Look up part prices together",
+      "Count the hours without water or heat as well as money"
+     ]
+    },
+    {
+     "name": "Present it",
+     "do": [
+      "Draw each pair as two bars",
+      "Tell which one saves most and which is hardest to notice",
+      "Add the best one to the family checklist"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 20,
+     "can_dos": [
+      "building-maintenance-and-services-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-020-7",
+   "name": "Dry Tissue Leak Round",
+   "summary": "Check under every sink and around every toilet weekly for a month with a dry tissue, and report leaks while they are still drops.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the route",
+     "do": [
+      "List each sink, toilet, washing machine hose and water heater you can see from the floor",
+      "Draw them on a house plan",
+      "Agree with an adult which doors you may open"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Run the tap for a minute",
+      "Wipe each joint with a fresh tissue and look for a wet spot",
+      "Press the floor beside the toilet with your foot for softness"
+     ]
+    },
+    {
+     "name": "Report it",
+     "do": [
+      "Write dry, damp or dripping with the date",
+      "Show an adult anything but dry that same day",
+      "Check the repaired spot again two weeks in a row"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 20,
+     "can_dos": [
+      "building-maintenance-and-services-20-hands-1",
+      "building-maintenance-and-services-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-020-8",
+   "name": "Tell It Like a Work Order",
+   "summary": "Write five hazard reports so clear that an adult can find and fix each problem without asking you one question.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the parts",
+     "do": [
+      "Write where, what, since when, how bad and what you did to keep people away",
+      "Read one real work order if a school custodian will show you"
+     ]
+    },
+    {
+     "name": "Find five",
+     "do": [
+      "Walk your home for a frayed cord, a leak, a loose stair rail, a blocked exit and a dead bulb",
+      "Look and do not touch cords or fixtures",
+      "Photograph each"
+     ]
+    },
+    {
+     "name": "Test them",
+     "do": [
+      "Hand the reports to an adult one at a time",
+      "Count questions they must ask",
+      "Rewrite until the last three need none and follow one until it is fixed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 20,
+     "can_dos": [
+      "building-maintenance-and-services-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-070-6",
+   "name": "Fifty-Two Week PM Wheel",
+   "summary": "Build a year of preventive work for one building that fits the hours you really have and survives a sick week.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List assets",
+     "do": [
+      "Pull every piece of equipment from the record and walk to find what is missing",
+      "Rank each by what happens if it fails",
+      "Take frequencies from makers and codes"
+     ]
+    },
+    {
+     "name": "Load it",
+     "do": [
+      "Estimate hours per task from past orders",
+      "Spread heavy jobs away from peak seasons",
+      "Compare the weekly total with crew hours after vacation and emergencies"
+     ]
+    },
+    {
+     "name": "Trial it",
+     "do": [
+      "Run six weeks",
+      "Measure share finished on time",
+      "Cut or combine tasks that never find anything and strengthen one that keeps failing late"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 70,
+     "can_dos": [
+      "building-maintenance-and-services-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-070-7",
+   "name": "Cleaning by the Square Foot",
+   "summary": "Workload one floor of a building room by room and justify the staffing with a cleaning level everyone can see.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "List room type, area, floor and fixtures",
+      "Choose an appearance level from a published five-level scale for each",
+      "Pick frequencies by use"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Apply published cleaning times and then check three with a stopwatch",
+      "Add setup, travel and breaks",
+      "Turn minutes into people"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Show the manager what the present staff can hold and what drops if one post goes",
+      "Run the plan for two weeks",
+      "Compare inspection scores with the level promised"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 70,
+     "can_dos": [
+      "building-maintenance-and-services-70-head-1",
+      "building-maintenance-and-services-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-070-8",
+   "name": "White Glove, Written Score",
+   "summary": "Inspect the crew's work weekly for a season against a written standard and lift the lowest area without blaming a person.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write the standard",
+     "do": [
+      "Describe acceptable and not acceptable for ten items with photos",
+      "Have two inspectors score the same room and settle differences"
+     ]
+    },
+    {
+     "name": "Inspect with them",
+     "do": [
+      "Go with the person who cleaned",
+      "Let them score first",
+      "Praise something exact",
+      "Correct one thing on the spot"
+     ]
+    },
+    {
+     "name": "Act on the pattern",
+     "do": [
+      "Chart scores by area",
+      "Fix the cause, such as worn pads or a crowded schedule",
+      "Show the crew the season's line and who raised it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 70,
+     "can_dos": [
+      "building-maintenance-and-services-70-hands-1",
+      "building-maintenance-and-services-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-070-9",
+   "name": "Scope before the Contractor Starts",
+   "summary": "Hire and close one licensed repair with a scope tight enough that no surprise charge survives it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the scope",
+     "do": [
+      "State the fault, limits, hours, code permits, cleanup and proof of completion",
+      "Walk it with three bidders together and send all the same answers"
+     ]
+    },
+    {
+     "name": "Check them",
+     "do": [
+      "Verify license, insurance and lockout or hot work plan before the start",
+      "Agree who shuts systems down",
+      "Name your own contact"
+     ]
+    },
+    {
+     "name": "Accept it",
+     "do": [
+      "Witness the test",
+      "Compare the finished work with each line of the scope",
+      "Hold the final payment until manuals, warranty and permit sign-off are in the file"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 70,
+     "can_dos": [
+      "building-maintenance-and-services-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-070-10",
+   "name": "Supply Budget to the Last Case",
+   "summary": "Run three months of parts and supplies to a budget and explain every dollar over or under.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the base",
+     "do": [
+      "Count the shelves",
+      "Find monthly use from past orders",
+      "Set a reorder point from use and delivery time"
+     ]
+    },
+    {
+     "name": "Control it",
+     "do": [
+      "Log what goes out by area",
+      "Swap two costly items after a fair trial with the crew",
+      "Clear dead stock"
+     ]
+    },
+    {
+     "name": "Close the books",
+     "do": [
+      "Match invoices, receipts and count to the cent",
+      "Explain the three biggest differences",
+      "Give the manager next quarter's number with its reasons"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 70,
+     "can_dos": [
+      "building-maintenance-and-services-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-070-11",
+   "name": "Shift Fairness Check",
+   "summary": "Look at your own schedule and discipline records as an outsider would and repair the unfairness you find.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pull the facts",
+     "do": [
+      "Count weekends, heavy areas, overtime and corrections by person for six months",
+      "Hide the names",
+      "Mark any lopsided column"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Meet each crew member privately with three set questions",
+      "Write what they say in their words",
+      "Take harassment or safety issues to human resources the same day"
+     ]
+    },
+    {
+     "name": "Change it",
+     "do": [
+      "Publish a rotation and the rule behind it",
+      "Deal with one avoided problem face to face",
+      "Review the counts with your manager after two months"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 70,
+     "can_dos": [
+      "building-maintenance-and-services-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-080-6",
+   "name": "Facility Condition Index for One Building",
+   "summary": "Score a building's condition and turn it into a repair, replace or defer list you can defend to finance.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Survey",
+     "do": [
+      "Walk roof, shell, plumbing, heating, electrical and interiors with the trades",
+      "Record age, condition and expected years left",
+      "Photograph each deficiency"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Add the cost of deficiencies and divide by current replacement value",
+      "Check three estimates with contractors",
+      "Separate life safety from comfort"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Rank by consequence and likelihood",
+      "Write repair, replace or defer with the risk of waiting",
+      "Present a five-year capital plan and accept hard questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 80,
+     "can_dos": [
+      "building-maintenance-and-services-80-hands-1",
+      "building-maintenance-and-services-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-080-7",
+   "name": "Benchmark, Tune, Benchmark Again",
+   "summary": "Lower one building's energy use intensity through no-cost and low-cost changes and prove the drop after weather is taken out.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the base",
+     "do": [
+      "Collect two years of fuel, power and water bills",
+      "Divide by floor area",
+      "Compare with a national benchmark for the building type"
+     ]
+    },
+    {
+     "name": "Find the waste",
+     "do": [
+      "Walk at midnight with interval data in hand",
+      "List equipment running for nobody, simultaneous heating and cooling and leaking fixtures",
+      "Have qualified staff correct schedules and valves"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Normalize for degree days and occupancy",
+      "Compare a full year",
+      "Report savings and any comfort complaints, with one project that failed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 80,
+     "can_dos": [
+      "building-maintenance-and-services-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-080-8",
+   "name": "Eight-Hour Outage Tabletop",
+   "summary": "Lead a tabletop exercise of a long building outage and leave with a tested plan for people first and equipment second.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write it",
+     "do": [
+      "Choose a winter power failure or a water main break",
+      "Release facts every fifteen minutes",
+      "Invite security, tenants, a person who uses a wheelchair and the trades"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Ask who decides to close, who checks elevators and refuge areas and how people are told",
+      "Time each decision",
+      "Let silence show the gaps"
+     ]
+    },
+    {
+     "name": "Fix it",
+     "do": [
+      "Write each gap with an owner and a date",
+      "Test the phone tree and generator load list",
+      "Send occupants a plain one-page plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 80,
+     "can_dos": [
+      "building-maintenance-and-services-80-heart-1",
+      "building-maintenance-and-services-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-080-9",
+   "name": "The Whole Function on One Page",
+   "summary": "Draw your facility department as one system across operations, services, safety, finance, projects and sustainability, and find what nobody owns.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map it",
+     "do": [
+      "Write the services, standard, cost and owner under each area",
+      "Add the contracts and laws that apply",
+      "Mark what occupants would notice in an hour, a week and a year"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Follow one request, such as moving a team, through all six areas",
+      "Count handoffs and days",
+      "Find the step with no owner"
+     ]
+    },
+    {
+     "name": "Repair it",
+     "do": [
+      "Give the gap to someone with time and authority",
+      "Set one measure per area",
+      "Review the page with leadership and with the people who do the work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 80,
+     "can_dos": [
+      "building-maintenance-and-services-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-080-10",
+   "name": "Occupant Hour in the Lobby",
+   "summary": "Hold a regular open hour for the people who use the building and show each month what their complaints changed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Choose a time that night and weekend users can reach",
+      "Bring the current project list and closure dates",
+      "Have someone log every issue"
+     ]
+    },
+    {
+     "name": "Answer straight",
+     "do": [
+      "Say yes, no or by when",
+      "Give the safety reason when the answer is no",
+      "Follow up in writing within two working days"
+     ]
+    },
+    {
+     "name": "Show the change",
+     "do": [
+      "Post what was heard, done and refused",
+      "Track repeat issues",
+      "Send one hard safety decision to occupants before the rumor arrives and ask whether it was clear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 80,
+     "can_dos": [
+      "building-maintenance-and-services-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-090-7",
+   "name": "Six Buildings, One Service Level",
+   "summary": "Set a common service standard across several sites and publish results that a site manager cannot dress up.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write it",
+     "do": [
+      "Choose eight measures, such as response time, first-visit fix, overdue preventive work and occupant score",
+      "Define the clock's start and stop for each"
+     ]
+    },
+    {
+     "name": "Level the field",
+     "do": [
+      "Audit how each site records",
+      "Correct the ones that close orders early",
+      "Adjust for age and use of the building"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Hold a monthly review with the sites",
+      "Send help to the lowest instead of a warning",
+      "Show a year of trends to leadership with one target you lowered and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 90,
+     "can_dos": [
+      "building-maintenance-and-services-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-090-8",
+   "name": "Roof before Lobby",
+   "summary": "Win or lose one capital request on the merits by putting the cost of waiting in front of the people who hold the money.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the case",
+     "do": [
+      "State the condition, remaining life, failure history and who is hurt by a failure",
+      "Compare repair, replace and defer over twenty years with net present value"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Ask a finance colleague to attack each assumption",
+      "Show the result at a high and a low cost",
+      "Name the visible project you would delay to pay for it"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Speak for ten minutes with one page",
+      "Answer without exaggerating risk",
+      "Record the decision and what you will monitor if the answer is no"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 90,
+     "can_dos": [
+      "building-maintenance-and-services-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-090-10",
+   "name": "Robot Scrubber Fair Trial",
+   "summary": "Test a cleaning robot against your own crew's method for three weeks and write where it wins, where it fails and who does the rest.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the test",
+     "do": [
+      "Choose two matched floors",
+      "Agree on the measures with the crew, such as area cleaned, slip readings, missed edges, rescues and labor minutes"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Swap the method between floors halfway",
+      "Count every time a person had to free, fill or clean the machine",
+      "Ask occupants what they noticed"
+     ]
+    },
+    {
+     "name": "Decide openly",
+     "do": [
+      "Report cost per clean square foot including rescues",
+      "Say what happens to people's hours",
+      "Buy, wait or refuse and give the crew the reasons first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 90,
+     "can_dos": [
+      "building-maintenance-and-services-90-head-1",
+      "building-maintenance-and-services-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-090-11",
+   "name": "Deputy Decides for a Month",
+   "summary": "Give a supervisor real authority over a budget, a schedule and a contractor for a month and coach without taking it back.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set limits",
+     "do": [
+      "Write what they may decide alone, what they must tell you and what needs your signature",
+      "Tell the sites who is in charge"
+     ]
+    },
+    {
+     "name": "Stay out",
+     "do": [
+      "Meet once a week for thirty minutes",
+      "Ask what they decided and what they feared",
+      "Send anyone who comes around them back to them"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Compare results with your own usual month",
+      "Name a decision better than yours would have been",
+      "Widen the authority or agree on what to build next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 90,
+     "can_dos": [
+      "building-maintenance-and-services-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-100-6",
+   "name": "Thirty-Year Campus Letter",
+   "summary": "Write a long-range facilities plan that ties every building to the organization's purpose for thirty years and names what to let go.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the purpose",
+     "do": [
+      "Interview leaders, users and the people who clean at night",
+      "Map which spaces serve the purpose and which only survive",
+      "Gather demographic and climate projections"
+     ]
+    },
+    {
+     "name": "Model it",
+     "do": [
+      "Carry renewal costs of roofs, plant and pipes across thirty years",
+      "Test growth, shrinkage and a hotter climate",
+      "Show the backlog if funding stays flat"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Recommend keep, convert, share or demolish for each building",
+      "Publish the tradeoffs",
+      "Set five-year decision points and have trustees question it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 100,
+     "can_dos": [
+      "building-maintenance-and-services-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-100-7",
+   "name": "Standard Others Steal",
+   "summary": "Create one operating standard at a complex site, prove it with two years of results and help another organization adopt it.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the need",
+     "do": [
+      "Pick a stubborn risk, such as isolation room pressure, water management for Legionella or steam trap failures",
+      "Assemble the clinical, engineering and cleaning staff who live with it"
+     ]
+    },
+    {
+     "name": "Write and run it",
+     "do": [
+      "Set limits, frequency, response time and proof",
+      "Train every shift",
+      "Publish misses as openly as passes"
+     ]
+    },
+    {
+     "name": "Pass it on",
+     "do": [
+      "Have an outside peer audit two years of data",
+      "Help one other site adapt it to its own buildings",
+      "Compare both sites' results and revise the standard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 100,
+     "can_dos": [
+      "building-maintenance-and-services-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-100-8",
+   "name": "Person, Machine or Contract",
+   "summary": "Decide who or what should do each major service for the next five years, with quality checks that no choice can escape.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Break it down",
+     "do": [
+      "Split each service into tasks",
+      "Judge risk, judgment needed, volume and variation",
+      "Find the full cost of all three routes, supervision and turnover included"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask the workers which tasks wear out bodies and which need a human eye",
+      "Check references on sites where a contract or robot was later removed"
+     ]
+    },
+    {
+     "name": "Set the checks",
+     "do": [
+      "Write the measures, sampling and exit terms for each choice",
+      "Protect the people affected with a real plan",
+      "Reopen the decision on a fixed date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 100,
+     "can_dos": [
+      "building-maintenance-and-services-100-hands-2",
+      "building-maintenance-and-services-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-100-10",
+   "name": "Night Crew at the Head Table",
+   "summary": "Put the case for the people who clean and maintain buildings to those who decide, with facts they cannot wave off.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather it",
+     "do": [
+      "Work a full shift beside the crew",
+      "Collect injury, turnover, workload and pay data",
+      "Ask permission before telling anyone's story"
+     ]
+    },
+    {
+     "name": "Make the case",
+     "do": [
+      "Link their work to infection, attendance or energy results",
+      "Propose two changes with costs",
+      "Have crew members choose the wording and speak for themselves"
+     ]
+    },
+    {
+     "name": "Hold them to it",
+     "do": [
+      "Get a decision and a date",
+      "Report back on the shift affected",
+      "Publish what changed after a year in a trade journal or at a professional meeting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 100,
+     "can_dos": [
+      "building-maintenance-and-services-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-building-maintenance-and-services-100-11",
+   "name": "Peer Review of a Hospital Plant",
+   "summary": "Lead a visiting review of another complex site and leave findings its own staff would sign.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Agree on the scope and confidentiality",
+      "Read a year of outages, inspections, staffing and utility data",
+      "Choose reviewers from engineering, cleaning and safety"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Walk day and night shifts with the staff",
+      "Compare three records with the actual equipment",
+      "Ask what they would fix with one more person"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give strengths first with proof",
+      "Make no more than five findings, each with a standard and a measure",
+      "Return after six months to see what held"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "building-maintenance-and-services",
+     "rung": 100,
+     "can_dos": [
+      "building-maintenance-and-services-100-hands-1",
+      "building-maintenance-and-services-100-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

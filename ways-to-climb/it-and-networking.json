@@ -1,0 +1,2454 @@
+{
+ "ladder": "it-and-networking",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-it-and-networking-010-5",
+   "name": "Frozen App First Aid",
+   "summary": "The learner solves simple device trouble in a smart order.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and solve",
+     "do": [
+      "Practice closing an app and restarting",
+      "Let a grown-up check any cable or plug",
+      "Handle three pretend problems without guessing"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell what you tried",
+      "Say when to get an adult"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 10,
+     "can_dos": [
+      "it-and-networking-10-hands-2",
+      "it-and-networking-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-000-2",
+   "name": "Bedtime for the Devices",
+   "summary": "For two weeks the learner is in charge of putting the family tablet to bed: closing the apps, shutting it down properly and plugging it in at the charging spot. In the morning they turn it on and check it is charged.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the steps",
+     "do": [
+      "Watch a grown-up open an app, close it and shut the device down",
+      "Do each step yourself while they watch"
+     ]
+    },
+    {
+     "name": "Make the charging spot",
+     "do": [
+      "Choose a safe place away from water and food with a grown-up",
+      "Make a little sign that says Device Bed"
+     ]
+    },
+    {
+     "name": "Put it to bed",
+     "do": [
+      "Every evening for two weeks, close the apps, shut it down and connect the cable to the tablet, with a grown-up doing the wall plug",
+      "Every morning, turn it on and check the battery is full",
+      "On the last night, do it all by yourself while a grown-up watches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 0,
+     "can_dos": [
+      "it-and-networking-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-000-5",
+   "name": "Library Computer Visit",
+   "summary": "The learner goes to a library with a grown-up and uses a public computer or children's tablet there: starting it or waking it, opening one learning game or story, closing it again and leaving it ready for the next person. If something goes wrong, they tell the grown-up or the person at the desk.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Practice opening and closing one app on the home device",
+      "Talk about what to do if the library computer is not working"
+     ]
+    },
+    {
+     "name": "Use the library computer",
+     "do": [
+      "With your grown-up beside you, wake the computer and open one children's game or story",
+      "Close it properly when you are done",
+      "Tell your grown-up or the person at the desk if anything does not work"
+     ]
+    },
+    {
+     "name": "Leave it ready",
+     "do": [
+      "Put the headphones and mouse back where you found them",
+      "Show your grown-up the computer is ready for the next child"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 0,
+     "can_dos": [
+      "it-and-networking-00-hands-1",
+      "it-and-networking-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-005-1",
+   "name": "Paper Folders, Screen Folders",
+   "summary": "The learner sorts a pile of their paper drawings and school work into real folders with names, then builds the same folders on the computer and saves, names and moves their digital work into them. At the end they can explain a file, a folder and an app and find any piece of work when asked.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort the paper",
+     "do": [
+      "Sort a pile of your drawings and papers into three or four paper folders",
+      "Write a clear name on each folder"
+     ]
+    },
+    {
+     "name": "Build the screen folders",
+     "do": [
+      "Make folders on the computer with the same names",
+      "Save a new drawing or story with a clear name and move old files into the right folders"
+     ]
+    },
+    {
+     "name": "Find on request",
+     "do": [
+      "Explain to a grown-up the difference between a file, a folder and an app",
+      "Have them name three pieces of work and find each one, on paper and on screen"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 5,
+     "can_dos": [
+      "it-and-networking-05-head-1",
+      "it-and-networking-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-005-2",
+   "name": "Tidy the Shared Tablet",
+   "summary": "For a few weeks the learner takes on keeping the family or class device tidy for the next person: closing apps, putting their files in their own folder, wiping the screen and leaving it charged. At the end they ask the others whether it got easier to use.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask what bugs people",
+     "do": [
+      "Ask each person who shares the device what annoys them when they pick it up",
+      "Write a tidy checklist from their answers"
+     ]
+    },
+    {
+     "name": "Tidy after every use",
+     "do": [
+      "Close your apps and put your files in your own folder",
+      "Wipe the screen with a dry soft cloth and put it on charge",
+      "Tick the checklist each time for three weeks"
+     ]
+    },
+    {
+     "name": "Ask how it went",
+     "do": [
+      "Ask the others if the device is easier to use now",
+      "Show a grown-up the device left ready for the next person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 5,
+     "can_dos": [
+      "it-and-networking-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-005-3",
+   "name": "Card Shop Print Weekend",
+   "summary": "In one weekend the learner makes birthday or thank-you cards on the computer, connects to the home printer and Wi-Fi with a grown-up's help, and prints them. They also pair a pair of headphones to listen to music while they work.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get connected",
+     "do": [
+      "With a grown-up typing the password, connect the device to the home Wi-Fi",
+      "Pair a pair of headphones and check the sound plays through them"
+     ]
+    },
+    {
+     "name": "Make the cards",
+     "do": [
+      "Design three cards on the computer",
+      "Save them with clear names"
+     ]
+    },
+    {
+     "name": "Print them",
+     "do": [
+      "With a grown-up's help, choose the home printer and print one card",
+      "Check it came out right, then print the rest",
+      "Show a grown-up how you picked the printer and the Wi-Fi network"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 5,
+     "can_dos": [
+      "it-and-networking-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-005-4",
+   "name": "Friday Backup Habit",
+   "summary": "Every Friday for a season, the learner copies that week's school work, stories and drawings from the device to a second place, such as a memory stick a parent provides. At the end of the season they prove the habit worked by opening their work from the backup.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn why",
+     "do": [
+      "Talk with a grown-up about what would happen if the device broke tomorrow",
+      "Choose where your second copy will live with a parent"
+     ]
+    },
+    {
+     "name": "Copy every Friday",
+     "do": [
+      "Every Friday, copy the week's new files into a dated folder on the backup",
+      "Tick a paper backup log on the fridge each time"
+     ]
+    },
+    {
+     "name": "Prove it works",
+     "do": [
+      "At the end of the season, find three pieces of work on the backup",
+      "Open them in front of a grown-up to show the copies work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 5,
+     "can_dos": [
+      "it-and-networking-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-010-2",
+   "name": "Before You Ask Card",
+   "summary": "The learner makes a pocket card of first fixes to try before asking for help: restart, close the frozen app, and check the cables, power and Wi-Fi. They test it on real problems over a few weeks and post a copy next to every device in the house.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the fixes",
+     "do": [
+      "Practice force-closing an app and restarting each device in the house",
+      "Find where the cables, power and Wi-Fi box are and what their lights mean"
+     ]
+    },
+    {
+     "name": "Make the card",
+     "do": [
+      "Write the first fixes in order with a small drawing for each",
+      "Make a copy for each device"
+     ]
+    },
+    {
+     "name": "Test it for real",
+     "do": [
+      "Each time a device freezes or loses Wi-Fi, work through the card before asking for help",
+      "Write which step fixed it",
+      "Show a grown-up your notes and change the order of the card if a later step kept working best"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 10,
+     "can_dos": [
+      "it-and-networking-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-000-6",
+   "name": "Shoebox Tablet With Buttons",
+   "summary": "You make a pretend tablet from cardboard with every part in its place and teach a toy how to use it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look closely",
+     "do": [
+      "With the real tablet off, touch the screen, power button, volume buttons, speaker and charging port",
+      "Say what each one does"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Draw the screen on cardboard",
+      "Glue on paper buttons where the real ones sit",
+      "Mark the charging hole and the camera"
+     ]
+    },
+    {
+     "name": "Teach a toy",
+     "do": [
+      "Press the pretend button and say \"wake up\"",
+      "Show your grown-up the part that makes sound and the part that fills it with power"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 0,
+     "can_dos": [
+      "it-and-networking-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-000-7",
+   "name": "Thumbs Down, Tell Someone",
+   "summary": "You learn a three-step signal for when a device goes wrong and show it to your grown-up in four pretend problems.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn it",
+     "do": [
+      "Take your hands off",
+      "Hold a thumb down",
+      "Say \"it is not working\" and what you saw last"
+     ]
+    },
+    {
+     "name": "Act out trouble",
+     "do": [
+      "Show a frozen picture, no sound, a dark screen and a cracked case",
+      "Praise telling, even when the learner caused it"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Use the signal each time without tapping harder or shaking",
+      "Say who you would tell at school or at a friend's house"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 0,
+     "can_dos": [
+      "it-and-networking-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-000-8",
+   "name": "Wake Up and Shut Down Helper",
+   "summary": "You take over turning on and shutting down one family device each day until you can do it with no help.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the order",
+     "do": [
+      "Find the power button and wait for the first screen",
+      "Open one app and close it again",
+      "Choose shut down instead of holding the button"
+     ]
+    },
+    {
+     "name": "Do it daily",
+     "do": [
+      "Put a finger in the air while it starts so you do not press twice",
+      "Say \"closing, then off\" at the end"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Do the whole thing while your grown-up keeps quiet",
+      "Tell them how sleep is different from off"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 0,
+     "can_dos": [
+      "it-and-networking-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-000-9",
+   "name": "Which Cord Fits",
+   "summary": "You help sort the family's charging cords and match each one to its device by the shape of its end.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Unplug every cord from the wall",
+      "Throw out any that are frayed, bent or hot-smelling"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Look at the ends and sort by shape",
+      "Try the end in the device gently and turn it over if it does not slide in",
+      "Never force it"
+     ]
+    },
+    {
+     "name": "Make tags",
+     "do": [
+      "Draw each device on a paper tag",
+      "Have your grown-up tape it on"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Pick the right cord for the tablet",
+      "Let your grown-up plug in the wall end and point to the picture that says it is charging"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 0,
+     "can_dos": [
+      "it-and-networking-00-head-1",
+      "it-and-networking-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-005-5",
+   "name": "Wi-Fi, Printer, Headphones Hookup",
+   "summary": "You connect one device to the home Wi-Fi, a printer and headphones with an adult beside you and prove each connection works.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Join the Wi-Fi",
+     "do": [
+      "Open settings and find your home network's name",
+      "Let your adult type the password",
+      "Look for the sign that says connected"
+     ]
+    },
+    {
+     "name": "Pair the headphones",
+     "do": [
+      "Put them in pairing mode",
+      "Choose their name from the list",
+      "Play a sound at low volume and say which device it comes from"
+     ]
+    },
+    {
+     "name": "Print",
+     "do": [
+      "Pick the right printer in the print box",
+      "Print one page and find where it came out"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Turn the Wi-Fi off and on and reconnect without being told where to tap",
+      "Say why you never join a network whose name you do not know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 5,
+     "can_dos": [
+      "it-and-networking-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-010-6",
+   "name": "Long Passphrase and Lock Day",
+   "summary": "You lock your own device properly with a long passphrase and a short auto-lock, and clear out the apps nobody approved.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make a passphrase",
+     "do": [
+      "Join four or more words that have nothing to do with you",
+      "Test that you can type it three times",
+      "Share it only with your parent"
+     ]
+    },
+    {
+     "name": "Set the locks",
+     "do": [
+      "Turn on auto-lock at a minute or two",
+      "Hide message previews on the lock screen",
+      "Check with your parent whether a second sign-in step is on"
+     ]
+    },
+    {
+     "name": "Review the apps",
+     "do": [
+      "Go through each one with your parent and ask who said yes",
+      "Look at camera, microphone and location permissions",
+      "Remove what fails"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Leave the device on the table and time the lock",
+      "Act out what you say when a friend asks for your password or an app pops up asking to install"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 10,
+     "can_dos": [
+      "it-and-networking-10-heart-1",
+      "it-and-networking-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-020-6",
+   "name": "No Sound Decision Tree",
+   "summary": "You draw a yes-or-no troubleshooting tree for one common fault that takes a stranger from symptom to fix in six questions or fewer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the fault",
+     "do": [
+      "Pick no sound, no picture or no charge",
+      "Write what the person sees, not what you guess"
+     ]
+    },
+    {
+     "name": "Order the questions",
+     "do": [
+      "Start with free and fast checks such as volume, mute, cable and output choice",
+      "Move to restart, then updates, then settings"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Give every branch an end that says fixed, try next or ask an adult",
+      "Add \"did that change anything?\" after each step"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Have someone follow it while you stay silent",
+      "Rewrite the box where they stopped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 20,
+     "can_dos": [
+      "it-and-networking-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-020-7",
+   "name": "Fix Log for a Month",
+   "summary": "You write down every device problem in your home for a month, with the one change that cured it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the page",
+     "do": [
+      "Use columns for date, device, symptom, last thing changed, tries and what worked",
+      "Add a box for the exact error words"
+     ]
+    },
+    {
+     "name": "Work one change at a time",
+     "do": [
+      "Undo a try that did nothing",
+      "Test again after each",
+      "Restart before you reset"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Group the problems by cause",
+      "Find the one that came back and ask why the fix did not last"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Solve a repeat problem from the log",
+      "Show a parent the entry and how much faster it went"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 20,
+     "can_dos": [
+      "it-and-networking-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-020-8",
+   "name": "Error Message on Trial",
+   "summary": "You take one error message, collect three suggested fixes and decide which deserves to be tried first.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Copy it exactly",
+     "do": [
+      "Write the code, app name, version and what you were doing",
+      "Leave out names and account numbers when you search"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Get a parent's go-ahead for the search",
+      "Take one answer from the maker's support page, one from a forum and one from an AI assistant"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Check date, matching version and whether others confirmed it",
+      "Reject any that asks for a password, a strange download or turning off protection",
+      "Mark what cannot be undone"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Rank the three with reasons",
+      "Try only the safest reversible one with permission and write what happened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 20,
+     "can_dos": [
+      "it-and-networking-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-020-9",
+   "name": "Patient Helper Hour",
+   "summary": "You help one relative with a device for an hour and keep your hands off it, so they can do it alone next week.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Get their permission and ask what they want to do, not what is broken",
+      "Let them hold the device"
+     ]
+    },
+    {
+     "name": "Guide",
+     "do": [
+      "Give one step at a time using the words on the screen",
+      "Wait ten seconds before you repeat",
+      "Look away while they type a password"
+     ]
+    },
+    {
+     "name": "Leave a note",
+     "do": [
+      "Write the steps in their own words in large print",
+      "Add what to do if it looks different"
+     ]
+    },
+    {
+     "name": "Check back",
+     "do": [
+      "A week later ask them to show you",
+      "Fix the line in the note where they got stuck"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 20,
+     "can_dos": [
+      "it-and-networking-20-heart-1",
+      "it-and-networking-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-020-10",
+   "name": "Printer Fault Challenge",
+   "summary": "You clear four printer faults that an adult has set up and explain how you knew where to look.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set four",
+     "do": [
+      "Choose from paper out, wrong printer selected, paused queue, printer off the Wi-Fi and a loose cable",
+      "Leave ink and hot parts alone"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Work it",
+     "do": [
+      "Read the printer's own screen",
+      "Print its test page to split a printer fault from a computer fault",
+      "Check the queue and the selected printer"
+     ]
+    },
+    {
+     "name": "Join it again",
+     "do": [
+      "Compare the printer's network name with the device's",
+      "Restart the printer, then the device, only if needed"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say the first check that ruled something out in each",
+      "Write the fix list and tape it inside the paper tray door"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 20,
+     "can_dos": [
+      "it-and-networking-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-020-11",
+   "name": "Library Help Desk Watch",
+   "summary": "You visit a library or school help desk with a parent and learn how a good helper questions someone who is stuck.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask ahead",
+     "do": [
+      "Find a quiet hour",
+      "Get the staff member's agreement for the visit"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Watch and listen",
+     "do": [
+      "Stand where no screens or private details can be seen",
+      "Write the first question asked each time",
+      "Count how often a restart or a cable is checked early"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out the three commonest problems",
+      "Ask what people leave out when they describe them"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Write five opening questions for your own family",
+      "Try them on the next problem and tell a parent which one found the cause"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 20,
+     "can_dos": [
+      "it-and-networking-20-head-1",
+      "it-and-networking-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-040-6",
+   "name": "Who Gets Which Folder",
+   "summary": "You design groups, permissions and shared folders for a 25-person school or office and show that no one has more than they need.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List the roles",
+     "do": [
+      "Name staff, finance, volunteers, students and an administrator",
+      "Write what each must read, change and never see"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Give rights to groups, never to single people",
+      "Plan shares, inheritance and who approves a request",
+      "Separate everyday and administrator accounts"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Work out the effective access for six people, including one in two groups",
+      "Follow a transfer and a departure"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Have a mentor ask for \"just full control for now\"",
+      "Give the smallest right that does the job and the date it ends"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 40,
+     "can_dos": [
+      "it-and-networking-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-040-7",
+   "name": "Command Line Twenty Days",
+   "summary": "You use the command line on your own computer for a real job every day for twenty days and build a tested command sheet.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start with looking",
+     "do": [
+      "List files, disk use, processes and system version",
+      "Read the built-in help before each new command"
+     ]
+    },
+    {
+     "name": "Move to files",
+     "do": [
+      "Copy, search inside, rename and archive in a practice folder",
+      "Preview what a wildcard matches before anything is changed"
+     ]
+    },
+    {
+     "name": "Add the network",
+     "do": [
+      "Check address, name lookup, ping and route on your own network",
+      "Send output to a file"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have a mentor set five tasks with no mouse",
+      "Explain each option you typed and one command you treat with care"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 40,
+     "can_dos": [
+      "it-and-networking-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-040-8",
+   "name": "Club Help Queue",
+   "summary": "You run a ticket list for a club, class or team for a season and close requests with steps the next person can use.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Agree on what you may touch with the adult in charge",
+      "Record who, device, symptom, impact, priority and next step"
+     ]
+    },
+    {
+     "name": "Work it",
+     "do": [
+      "Reply the same day even without a fix",
+      "Order by impact, not by who asks loudest",
+      "Write what you tried"
+     ]
+    },
+    {
+     "name": "Close properly",
+     "do": [
+      "Have the user confirm it works",
+      "Note cause and steps with no passwords or private details"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Count repeats and time to close",
+      "Remove the cause of the commonest one and show the adult the drop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 40,
+     "can_dos": [
+      "it-and-networking-40-hands-2",
+      "it-and-networking-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-040-9",
+   "name": "Five Guides Tested Cold",
+   "summary": "You write five how-to guides for tasks people keep asking about and test each on someone who has never done it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose from evidence",
+     "do": [
+      "Ask a school or group which five questions come up most",
+      "Write the goal and starting place at the top"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use one action per step and the exact words on the button",
+      "Say what they should see after each",
+      "Blur names in pictures"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Watch without helping",
+      "Mark every pause and wrong turn",
+      "Fix and test with a second person"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Date it, name an owner and get the group's approval",
+      "Remove the old copy so there is only one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 40,
+     "can_dos": [
+      "it-and-networking-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-040-10",
+   "name": "Angry Caller Rehearsal",
+   "summary": "You handle four upset pretend callers while a mentor scores your listening, your limits and your privacy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write an opening that names the impact, such as \"you have a class in ten minutes\"",
+      "Prepare two honest ways to say you do not know yet"
+     ]
+    },
+    {
+     "name": "Take the calls",
+     "do": [
+      "Answer a lost file and a locked account",
+      "Answer a boss who wants someone else's email and a person who has waited three days"
+     ]
+    },
+    {
+     "name": "Hold the line",
+     "do": [
+      "Verify who they are before any reset",
+      "Refuse access without permission and offer the right route"
+     ]
+    },
+    {
+     "name": "Be scored",
+     "do": [
+      "Hear the mentor's notes on tone and speed",
+      "Replay the lowest one and say what you will never repeat about what you saw"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 40,
+     "can_dos": [
+      "it-and-networking-40-heart-1",
+      "it-and-networking-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-040-11",
+   "name": "Shadow the School Tech",
+   "summary": "You spend a day beside a school or office technician and draw how a new person's account, device and access come together.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Get the technician's and school's agreement and a parent's if you are a minor",
+      "Promise in writing to keep what you see private"
+     ]
+    },
+    {
+     "name": "Follow one request",
+     "do": [
+      "Trace it from ticket to group, license, shared drive and device",
+      "Note each approval and wait"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out what happens when someone leaves",
+      "Learn which access is hardest to remove"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Make a one-page flow",
+      "Have the technician correct it and point to the step that fails most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 40,
+     "can_dos": [
+      "it-and-networking-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-050-6",
+   "name": "Whole Office on One Page",
+   "summary": "You draw the complete IT of a made-up 15-person office on one page and trace what fails when any one part goes down.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw it",
+     "do": [
+      "Place laptops, phones, printer, switch, Wi-Fi, firewall, internet line, cloud email, file storage and backup",
+      "Mark who owns and pays for each"
+     ]
+    },
+    {
+     "name": "Label it",
+     "do": [
+      "Add operating system, update method, account source and port or protocol where it matters",
+      "Note what still works offline"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Take out DNS, the sign-in service, the switch and one laptop",
+      "Write who notices first and what they will say"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Have a working technician name a symptom",
+      "Give three parts it could be and the test that splits them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 50,
+     "can_dos": [
+      "it-and-networking-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-050-7",
+   "name": "Ten Planted Faults Bench",
+   "summary": "You diagnose ten faults set by a mentor on practice computers and phones, following a written procedure and leaving a record of each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use practice machines or virtual ones with nothing valuable on them",
+      "Get faults across Windows, macOS and a mobile device"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Confirm the symptom, ask what changed, form a theory and test it",
+      "Cover a bad driver, wrong gateway, full disk, failing profile, expired certificate and a blocked sync"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write theory, test, result and fix",
+      "Note any change with how to undo it"
+     ]
+    },
+    {
+     "name": "Be passed",
+     "do": [
+      "Fix eight of ten within the time agreed",
+      "Explain the two you missed and the check that would have found them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 50,
+     "can_dos": [
+      "it-and-networking-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-050-8",
+   "name": "Five Laptop Standard Setup",
+   "summary": "You prepare five devices to one written standard for a school, club or office and hand over records that match each device.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree on the standard",
+     "do": [
+      "Get the owner's written list of apps, accounts, updates, encryption, screen lock and naming",
+      "Test it on one device first"
+     ]
+    },
+    {
+     "name": "Deploy",
+     "do": [
+      "Use a script, image or management tool so the five match",
+      "Store recovery keys where the owner decides"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare every device with the standard",
+      "Join Wi-Fi, print, sign in as a user and confirm that a standard user cannot install software"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Record serial number, name, user and date",
+      "Have the owner pick one at random and audit it against the sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 50,
+     "can_dos": [
+      "it-and-networking-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-050-9",
+   "name": "Chatbot Answer Logbook",
+   "summary": "You judge forty answers from an automated help tool against tested results and write a rule for when a person takes over.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask it real practice questions with no private data",
+      "Save the question, answer and the version it assumed"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Try answers only on a practice machine",
+      "Mark right, right but risky, out of date or invented",
+      "Check any command in the official documentation"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Find the kinds it gets wrong",
+      "Mark data loss, account access, security alerts and an upset person as needing a human"
+     ]
+    },
+    {
+     "name": "Write the rule",
+     "do": [
+      "Set the signs that trigger a handoff and what the person should be told",
+      "Have a mentor try to beat it with five cases"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 50,
+     "can_dos": [
+      "it-and-networking-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-050-10",
+   "name": "Escalate or Fix Drill",
+   "summary": "You practice deciding within two minutes whether a ticket is yours, and write the escalation so well that nobody has to ask you anything.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the limits",
+     "do": [
+      "Use a real or sample policy on data, changes and access",
+      "List what a first-line technician must never decide alone"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Take three sample tickets a day",
+      "Mark fix, fix with approval or escalate and give the policy line"
+     ]
+    },
+    {
+     "name": "Write it",
+     "do": [
+      "State user, impact, start time, evidence, tried and what you need",
+      "Attach the log and leave out guesses"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have a technician act as second line for five",
+      "Count the questions they had to send back and get to zero"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 50,
+     "can_dos": [
+      "it-and-networking-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-050-11",
+   "name": "Donated Computer Refurbishing Day",
+   "summary": "You and an adult group prepare donated computers for new owners, wiped, tested and documented.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take them in",
+     "do": [
+      "Record serial number and donor's consent to erase",
+      "Set aside swollen batteries and damaged power leads for the adult in charge"
+     ]
+    },
+    {
+     "name": "Erase",
+     "do": [
+      "Use the drive's own secure erase or encryption reset",
+      "Record the method and check that nothing can be read",
+      "Pull drives that fail for destruction"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Install a supported system and updates",
+      "Test memory, disk health, battery, keyboard, camera and Wi-Fi"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Write a one-page start guide",
+      "Have a second person check two of every ten before they leave"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 50,
+     "can_dos": [
+      "it-and-networking-50-hands-2",
+      "it-and-networking-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-070-6",
+   "name": "On Site or Cloud Decision",
+   "summary": "You decide where four of an organization's services should run and defend the choice with cost, risk and exit plans.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Describe them",
+     "do": [
+      "Take directory, files, a line-of-business app and backups",
+      "Record users, uptime need, data rules and who can run each"
+     ]
+    },
+    {
+     "name": "Cost it",
+     "do": [
+      "Compare five years including hardware, licenses, power, data transfer and staff time",
+      "Show what changes if use doubles"
+     ]
+    },
+    {
+     "name": "Weigh failure",
+     "do": [
+      "Follow an internet outage and a provider outage through both choices",
+      "Do the same for a lost administrator account"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Present to a manager and an engineer",
+      "State what would make you move each service back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 70,
+     "can_dos": [
+      "it-and-networking-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-070-7",
+   "name": "Three Site Lab With Failover",
+   "summary": "You build three sites in a lab with dynamic routing, VLANs and encrypted links and measure what happens when a link dies.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Plan addresses that summarize cleanly",
+      "Choose a routing protocol and say why",
+      "Draw the encrypted tunnels"
+     ]
+    },
+    {
+     "name": "Build and harden",
+     "do": [
+      "Use central sign-in, SSH, logging, time sync and saved configurations",
+      "Authenticate routing neighbors and shut unused ports"
+     ]
+    },
+    {
+     "name": "Fail it",
+     "do": [
+      "Cut a link, a router and a tunnel during a transfer",
+      "Record seconds of loss and the path taken"
+     ]
+    },
+    {
+     "name": "Document",
+     "do": [
+      "Write remote-access rules with multi-factor sign-in",
+      "Have a peer find one weakness and fix it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 70,
+     "can_dos": [
+      "it-and-networking-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-070-8",
+   "name": "Script Through Code Review",
+   "summary": "You turn one repeated admin task a month into a script that survives testing, review and version control.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick by time spent and errors made",
+      "Write input, output and what must never happen"
+     ]
+    },
+    {
+     "name": "Write or draft",
+     "do": [
+      "If an AI tool drafts it, explain every line before it runs",
+      "Keep passwords out of the code",
+      "Add a dry-run option and logging"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run it in a lab with missing, odd and huge input",
+      "Run it twice and confirm nothing is doubled"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Open it for a peer's review and act on the notes",
+      "Release to a small group first",
+      "Show hours saved and one bug caught"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 70,
+     "can_dos": [
+      "it-and-networking-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-070-9",
+   "name": "Restore It for Real",
+   "summary": "You restore a server and a single file from backup to a separate place, against a clock, with your manager as witness.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the targets",
+     "do": [
+      "Get the agreed recovery time and the data loss the business can accept",
+      "Choose a system that has never been restored"
+     ]
+    },
+    {
+     "name": "Restore",
+     "do": [
+      "Use an isolated network",
+      "Follow only the written steps",
+      "Time each stage and note missing keys or licenses"
+     ]
+    },
+    {
+     "name": "Prove it works",
+     "do": [
+      "Have the application's owner sign in and check recent records",
+      "Compare counts or hashes"
+     ]
+    },
+    {
+     "name": "Close the gap",
+     "do": [
+      "Report actual against target",
+      "Fix the steps, add an alert for failed jobs and book the next test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 70,
+     "can_dos": [
+      "it-and-networking-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-070-10",
+   "name": "Monitoring That Means Something",
+   "summary": "You rebuild one system's monitoring so that every alert that wakes a person needs a person.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start with users",
+     "do": [
+      "Write what they would notice first",
+      "Measure availability, latency, errors and saturation before you add anything else"
+     ]
+    },
+    {
+     "name": "Clean out",
+     "do": [
+      "List a month of alerts and mark acted on, ignored or duplicate",
+      "Delete or change the ones nobody acts on"
+     ]
+    },
+    {
+     "name": "Set it",
+     "do": [
+      "Alert on symptoms, chart causes and link each alert to a runbook",
+      "Test by breaking something in the lab"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Compare alerts per week and time to notice before and after",
+      "Have the on-call person say which one to cut next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 70,
+     "can_dos": [
+      "it-and-networking-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-070-11",
+   "name": "My Outage, Written Honestly",
+   "summary": "You write up an outage you caused, share it with your team and close the actions that stop it from happening again.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Fix first",
+     "do": [
+      "Restore service and keep the logs",
+      "Tell users what happened without hiding your part"
+     ]
+    },
+    {
+     "name": "Write the timeline",
+     "do": [
+      "Use logged times for change, impact, detection and recovery",
+      "State what you believed at each step"
+     ]
+    },
+    {
+     "name": "Look past yourself",
+     "do": [
+      "Ask why the system let one person do it",
+      "Ask why nobody saw it and why recovery took as long as it did"
+     ]
+    },
+    {
+     "name": "Share and close",
+     "do": [
+      "Read it to the team",
+      "Give each action an owner and date",
+      "Report when all are done"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 70,
+     "can_dos": [
+      "it-and-networking-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-080-6",
+   "name": "Architecture Review Board Defense",
+   "summary": "You design the network or identity architecture for a large organization and defend it before engineers, security and finance.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Get the needs in numbers",
+     "do": [
+      "Write users, sites, growth, uptime, recovery targets and data rules",
+      "Get owners to sign them"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Show failure domains, addressing, segmentation, sign-in and management access",
+      "Compare it with two simpler designs and say why they lost"
+     ]
+    },
+    {
+     "name": "Test on paper",
+     "do": [
+      "Take away each single component",
+      "Price it for five years",
+      "List what you do not know"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Send it a week ahead",
+      "Record each objection as accepted, tested or refused with a reason",
+      "Issue the revised design"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 80,
+     "can_dos": [
+      "it-and-networking-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-080-7",
+   "name": "Migration in Four Waves",
+   "summary": "You lead a move to new network hardware or cloud identity in waves, with a go or no-go decision before each.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map it",
+     "do": [
+      "Inventory users, apps, service accounts and old protocols",
+      "Find the owner of every item nobody claims"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Run a pilot of willing people from every department",
+      "Time the rollback",
+      "Write help desk answers from their questions"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Set entry and exit tests per wave",
+      "Hold a short review before you go on",
+      "Leave the hardest group for neither first nor last"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Turn off the old system on a date",
+      "Report disruption minutes, tickets per user and cost against plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 80,
+     "can_dos": [
+      "it-and-networking-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-080-8",
+   "name": "Gate for Machine Made Changes",
+   "summary": "You build an approval pipeline that no automated or AI-written network change can skip.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the rules",
+     "do": [
+      "Sort changes by blast radius",
+      "Decide which may run alone, which need one reviewer and which need two"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Compare the change with the intended state",
+      "Check syntax, policy and a model of the network",
+      "Deploy to a small slice first and watch health"
+     ]
+    },
+    {
+     "name": "Try to beat it",
+     "do": [
+      "Feed it a plausible wrong route, an opened port and a change based on old data",
+      "Confirm that each is stopped"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Track rejected changes, escapes and time to approve",
+      "Set the reading that pauses the tool"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 80,
+     "can_dos": [
+      "it-and-networking-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-080-9",
+   "name": "Fair On-Call Rotation",
+   "summary": "You run an on-call rota for a season, measure what it costs people and change it from the evidence.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the terms",
+     "do": [
+      "Agree on length, handover, backup, time off after bad nights and how trades work",
+      "Ask privately about care duties"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Record pages per shift, sleep interrupted and false alarms",
+      "Note who really answered"
+     ]
+    },
+    {
+     "name": "Fix causes",
+     "do": [
+      "Spend set hours each week on the worst repeat page",
+      "Give credit to whoever removed it"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Show the team the spread between the busiest and quietest person",
+      "Change the rota together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 80,
+     "can_dos": [
+      "it-and-networking-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-080-10",
+   "name": "Privileged Access Under Review",
+   "summary": "You put your team's own wide access before a privacy or audit reviewer and correct what cannot be justified.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List it",
+     "do": [
+      "Record who can read mail, files, logs and backups, by standing or temporary right",
+      "Include yourself"
+     ]
+    },
+    {
+     "name": "Test need",
+     "do": [
+      "Compare rights with last quarter's use",
+      "Remove standing access where time-limited approval will do"
+     ]
+    },
+    {
+     "name": "Write the conduct rule",
+     "do": [
+      "Say when staff may look at a user's data, who approves it and what the user is told",
+      "Log each use where admins cannot edit it"
+     ]
+    },
+    {
+     "name": "Be reviewed",
+     "do": [
+      "Let the reviewer pick five uses and trace them",
+      "Fix findings and publish the summary to the organization"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 80,
+     "can_dos": [
+      "it-and-networking-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-080-11",
+   "name": "Data Center Walk and Map",
+   "summary": "You tour a data center your organization uses or may use and match what you see to the uptime it claims.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the contract and any independent audit report",
+      "List power paths, cooling, fire protection, carriers and access rules to check"
+     ]
+    },
+    {
+     "name": "Tour",
+     "do": [
+      "Stay with the escort",
+      "Follow one rack from utility to battery to generator",
+      "Ask when each was last tested under load"
+     ]
+    },
+    {
+     "name": "Look for shared failure",
+     "do": [
+      "Find where two \"separate\" paths meet",
+      "Ask about the last incident and its cause"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Redraw your design with what you learned",
+      "Give the organization a use, use with conditions or avoid recommendation"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 80,
+     "can_dos": [
+      "it-and-networking-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-090-6",
+   "name": "Trace File Second Opinion",
+   "summary": "You take a fault that others have closed as \"network slow\" and prove from traces and logs where the time goes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Frame it",
+     "do": [
+      "Get one user, one action and one timestamp",
+      "Write each team's theory and what would show it false"
+     ]
+    },
+    {
+     "name": "Capture with authority",
+     "do": [
+      "Record at both ends at once with clocks in step",
+      "Take only the hosts and ports you were authorized to record"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Separate round-trip time, server think time, retransmission, window limits and MTU trouble",
+      "Match packets to application logs"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Reproduce it, fix it and capture again",
+      "Have the doubting team agree with the evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 90,
+     "can_dos": [
+      "it-and-networking-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-090-7",
+   "name": "Network as Tested Code",
+   "summary": "You put a real part of an on-site and cloud network under code, with tests that block a bad change before it ships.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start with truth",
+     "do": [
+      "Import what exists",
+      "Settle each difference between design and device",
+      "Keep state and secrets protected"
+     ]
+    },
+    {
+     "name": "Structure",
+     "do": [
+      "Write small modules with inputs and owners",
+      "Review every change through version control"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Check policy in the build, deploy into a throwaway environment and probe it",
+      "Write a test for each past outage"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Rebuild one site from nothing and time it",
+      "Have another engineer make a change using only the readme"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 90,
+     "can_dos": [
+      "it-and-networking-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-090-9",
+   "name": "Hard Fault Clinic",
+   "summary": "You run a weekly clinic where engineers bring stuck faults and leave having solved them with your questions and not your answers.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the form",
+     "do": [
+      "Ask for symptom, evidence, theories and the last test",
+      "Allow no fixes in the first ten minutes"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Ask what they expected to see and what would prove them wrong",
+      "Hand over the keyboard and keep it handed over"
+     ]
+    },
+    {
+     "name": "Keep the cases",
+     "do": [
+      "Store each with the wrong turns",
+      "Replay an old one for new staff with the logs only"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": [
+      "Track who solves without you",
+      "Let two engineers run it for a month while you stay away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 90,
+     "can_dos": [
+      "it-and-networking-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-090-10",
+   "name": "Configuration Drift Hunt",
+   "summary": "You compare live systems with their declared state every week and drive unexplained differences toward zero.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Schedule a read-only comparison",
+      "Sort drift into emergency fix, manual habit, tool fault or unknown"
+     ]
+    },
+    {
+     "name": "Resolve",
+     "do": [
+      "Either write the change into code or remove it from the device",
+      "Set a limit in days for each class"
+     ]
+    },
+    {
+     "name": "Find the cause",
+     "do": [
+      "Ask why someone went around the process",
+      "Make the right way faster than the wrong one"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Chart drift by team and age",
+      "Prove at quarter's end that an emergency change was written back within its limit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 90,
+     "can_dos": [
+      "it-and-networking-90-hands-1",
+      "it-and-networking-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-090-11",
+   "name": "Old Outages, New Eyes",
+   "summary": "You gather engineers from another organization or user group for an evening working through published outage reports as unsolved cases.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose three",
+     "do": [
+      "Take public reports with different causes, such as a route leak, an expired certificate and a retry storm",
+      "Cut them at the point of first symptoms"
+     ]
+    },
+    {
+     "name": "Run them",
+     "do": [
+      "Give out graphs and logs in stages",
+      "Have groups say their next test before they see more"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Open the real cause",
+      "Mark where each group fixed on a wrong idea"
+     ]
+    },
+    {
+     "name": "Bring it home",
+     "do": [
+      "Find which of the three could happen in your systems",
+      "Test for it and report the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 90,
+     "can_dos": [
+      "it-and-networking-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-100-6",
+   "name": "Eight Hour Lab Exam",
+   "summary": "You sit a full-day, hands-on enterprise lab set by another expert, covering design, deployment, operation and optimization.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare by weakness",
+     "do": [
+      "Read the current public blueprint of an expert-level lab exam",
+      "Rate each topic by speed and accuracy and drill the slow ones"
+     ]
+    },
+    {
+     "name": "Set conditions",
+     "do": [
+      "Have the expert write a topology with planted faults and changing requirements",
+      "Allow only official documentation"
+     ]
+    },
+    {
+     "name": "Sit it",
+     "do": [
+      "Plan 15 minutes before you type",
+      "Save and verify each section",
+      "Leave a stuck item at the time limit"
+     ]
+    },
+    {
+     "name": "Be graded",
+     "do": [
+      "Let a script and the expert score the working result",
+      "Teach the three topics you lost marks on to someone else"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 100,
+     "can_dos": [
+      "it-and-networking-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-100-7",
+   "name": "Ten Year Network Blueprint",
+   "summary": "You write and defend the long-range architecture of a large organization, including what it should stop doing.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen widely",
+     "do": [
+      "Interview operations, security, finance and the smallest site",
+      "Write the principles that settle conflicts between them"
+     ]
+    },
+    {
+     "name": "Design by stages",
+     "do": [
+      "Show today, three years and ten",
+      "Put reversible choices early and costly ones late",
+      "Include the skills and headcount each stage needs"
+     ]
+    },
+    {
+     "name": "Stress it",
+     "do": [
+      "Run a regional outage and a compromised administrator through it",
+      "Do the same with a vendor's exit and a one-third budget cut"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Invite the strongest critic to write against it",
+      "Publish both with your decision and the review date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 100,
+     "can_dos": [
+      "it-and-networking-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-100-8",
+   "name": "Checks for a Thousand Changes",
+   "summary": "You design the system of checks that decides which automated and AI-generated changes to trust across a large network.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Study failures",
+     "do": [
+      "Classify past bad changes by cause, reach and time to notice",
+      "Find which would have looked right to a tired reviewer"
+     ]
+    },
+    {
+     "name": "Layer it",
+     "do": [
+      "Combine formal checks of intent, staged rollout, health signals and automatic rollback",
+      "Keep one check independent of the tool that made the change"
+     ]
+    },
+    {
+     "name": "Measure trust",
+     "do": [
+      "Seed faults blind",
+      "Track misses by type",
+      "Widen or narrow what runs unattended from the results"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Write who may override and how it is recorded",
+      "Have an outside engineer attack it and publish the repair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 100,
+     "can_dos": [
+      "it-and-networking-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-100-9",
+   "name": "Three Engineers, Three Networks",
+   "summary": "You bring on three engineers until each leads a network and a team of their own, and step out of their way.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose for difference",
+     "do": [
+      "Pick people with different strengths and at least one others overlook",
+      "Agree on what each wants to lead"
+     ]
+    },
+    {
+     "name": "Hand over real weight",
+     "do": [
+      "Give each a design, an outage command and a budget talk",
+      "Tell others that the decision is theirs"
+     ]
+    },
+    {
+     "name": "Tell the truth",
+     "do": [
+      "Give a written review twice a year with two examples",
+      "Arrange a sponsor other than you"
+     ]
+    },
+    {
+     "name": "Let go",
+     "do": [
+      "Have each mentor someone in turn",
+      "Ask their teams, not you, whether they are ready"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 100,
+     "can_dos": [
+      "it-and-networking-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-100-10",
+   "name": "The Shortcut I Refused",
+   "summary": "You take a live proposal that would cut a corner on reliability or privacy through to a decision with your leaders.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Put it fairly",
+     "do": [
+      "Write the pressure, the saving and why sensible people want it",
+      "Give the harm in users, hours and likelihood"
+     ]
+    },
+    {
+     "name": "Offer a road",
+     "do": [
+      "Bring two alternatives with cost and date",
+      "Say what you will sign and what you will not"
+     ]
+    },
+    {
+     "name": "Hold the talk",
+     "do": [
+      "Speak first with the person who loses most",
+      "Name the owner of the risk if they go ahead and have it recorded"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Check the result after six months",
+      "Tell the leaders if you were wrong and keep the record open to your team"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 100,
+     "can_dos": [
+      "it-and-networking-100-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-it-and-networking-100-11",
+   "name": "Run a Working Group Draft",
+   "summary": "You take part in an open standards or operators' group over a year and carry one problem from your network into its shared documents.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Join by reading",
+     "do": [
+      "Follow the mailing list and past drafts",
+      "Learn the group's process and who disagrees with whom"
+     ]
+    },
+    {
+     "name": "Bring evidence",
+     "do": [
+      "Describe the problem with anonymous measurements and a lab anyone can repeat",
+      "Get your organization's permission first"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Draft a text, test case or operational guide with a coauthor from another organization",
+      "Answer every comment on the list"
+     ]
+    },
+    {
+     "name": "Give back",
+     "do": [
+      "Review two drafts by others",
+      "Report to your engineers what changed and what the group taught you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "it-and-networking",
+     "rung": 100,
+     "can_dos": [
+      "it-and-networking-100-head-1",
+      "it-and-networking-100-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

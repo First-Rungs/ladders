@@ -1,0 +1,230 @@
+{
+ "ladder": "semiconductor-technology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-semiconductor-technology-000-1",
+   "name": "Chip Hunt at Home",
+   "summary": "The learner hunts the home for six things with a computer chip inside, like a microwave, a remote or a thermostat, without opening anything. At the end there is a poster of the six things and one job the chip does in each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt for chips",
+     "do": [
+      "Walk the house and list things you think have a chip inside",
+      "Check each guess with a grown-up, without opening anything"
+     ]
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Draw six things that have a chip",
+      "Write or say one thing the chip does in each, like counting down the time",
+      "Show the poster to the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "semiconductor-technology",
+     "rung": 0,
+     "can_dos": [
+      "semiconductor-technology-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-semiconductor-technology-000-2",
+   "name": "Dust Detective Week",
+   "summary": "Each day for a week the learner presses clear tape on a different spot, like a table, a windowsill and a sleeve, looks at it with a magnifier and draws the dust. At the end there is a dust notebook showing the dustiest spot in the house.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Tape and look",
+     "do": [
+      "Press a piece of clear tape on one spot each day and stick it in a notebook",
+      "Look at it with a magnifier and draw what you see"
+     ]
+    },
+    {
+     "name": "Compare the spots",
+     "do": [
+      "Put the pages side by side after a week",
+      "Show a grown-up the dustiest spot and guess why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "semiconductor-technology",
+     "rung": 0,
+     "can_dos": [
+      "semiconductor-technology-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-semiconductor-technology-000-3",
+   "name": "Build a Paper Wafer",
+   "summary": "The learner makes a model wafer from a stack of paper circles, each a different color for a different layer, and learns that chips are made in factories layer by layer on thin round slices of silicon. At the end the learner explains the model to the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn it",
+     "do": [
+      "Look at pictures of wafers in a library book about how things are made",
+      "Say what a wafer is in your own words"
+     ]
+    },
+    {
+     "name": "Build the wafer",
+     "do": [
+      "Trace a round plate on colored paper and cut out five circles with safety scissors and a grown-up nearby",
+      "Stack them, one color per layer",
+      "Draw a grid of tiny chip squares on the top layer"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Tell the family that chips are made in factories, layer by layer, on wafers",
+      "Lift the layers one by one and say what each color stands for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "semiconductor-technology",
+     "rung": 0,
+     "can_dos": [
+      "semiconductor-technology-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-semiconductor-technology-000-5",
+   "name": "Where Chips Are Born",
+   "summary": "The family visits a science museum, a college open day or a library display that shows how chips are made, and the learner finds a real or pictured wafer. At the end the learner tells the family how a wafer becomes chips.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the display",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Look for a museum, college open day or library display about electronics or how things are made",
+      "Check it is open to families and plan the visit"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "See the wafer",
+     "do": [
+      "Find a wafer or a picture of one",
+      "Ask a guide how many chips come from one wafer"
+     ]
+    },
+    {
+     "name": "Tell the family",
+     "do": [
+      "On the way home, explain that chips are made layer by layer on a wafer",
+      "Draw the wafer you saw and the chips on it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "semiconductor-technology",
+     "rung": 0,
+     "can_dos": [
+      "semiconductor-technology-00-head-2",
+      "semiconductor-technology-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-semiconductor-technology-000-6",
+   "name": "Sand to Chip Picture Line",
+   "summary": "Draw five picture cards that show a wafer being made from sand and a chip being built on it, then hang them in order.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Draw a pile of sand, a tall shiny crystal, a round slice, a slice with stacked layers and one tiny square chip",
+      "Color each layer on the fourth card a different color"
+     ]
+    },
+    {
+     "name": "Mix and fix",
+     "do": [
+      "Let your grown-up shuffle the cards",
+      "Put them back in order from sand to chip"
+     ]
+    },
+    {
+     "name": "Tell it",
+     "do": [
+      "Say the word wafer when you touch the round slice",
+      "Tell where the layers get added and why it happens in a factory",
+      "Let your family ask one question"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "semiconductor-technology",
+     "rung": 0,
+     "can_dos": [
+      "semiconductor-technology-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-semiconductor-technology-000-7",
+   "name": "Red Dot Ask-First Walk",
+   "summary": "Walk the house with a grown-up, spot things that have a chip inside, and mark the ones where you must ask before touching.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Cut out six red paper dots and six green ones",
+      "Walk beside your child the whole way and keep your own hand near every outlet"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Spot",
+     "do": [
+      "Find six things with a chip inside, such as a microwave or a remote",
+      "Say one job the chip does in each, like counting down the seconds"
+     ]
+    },
+    {
+     "name": "Mark and promise",
+     "do": [
+      "Lay a red dot in front of anything with a plug, a charger or a battery",
+      "Lay a green dot by things you may use on your own",
+      "Show with your hands how you stop and call a grown-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "semiconductor-technology",
+     "rung": 0,
+     "can_dos": [
+      "semiconductor-technology-00-head-1",
+      "semiconductor-technology-00-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

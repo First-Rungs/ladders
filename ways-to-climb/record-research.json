@@ -1,0 +1,573 @@
+{
+ "ladder": "record-research",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-record-research-a-research-report-5",
+   "name": "In Their Own Time",
+   "summary": "The researcher explains a past person's choices before judging them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and learn",
+     "do": [
+      "Pick one surprising record",
+      "Find what was normal, legal and possible then"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Describe how they may have seen it",
+      "Mark guesses and your own view"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "record-research",
+     "rung": "a-research-report",
+     "can_dos": [
+      "record-research-4-heart-2",
+      "record-research-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-record-research-first-records-1",
+   "name": "Record Kinds Card Deck",
+   "summary": "The learner makes a deck of cards, one for each main kind of record a life leaves behind, with what that record usually shows on the back. The deck is tested in a sorting game with the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out what records a life leaves",
+     "do": [
+      "Read a library book or beginner guide about family history records",
+      "List at least eight kinds, such as birth, marriage, death, census, school, military and immigration records",
+      "Write one line for each kind saying what it usually shows"
+     ]
+    },
+    {
+     "name": "Look at real examples at home",
+     "do": [
+      "Ask a parent which family papers you are allowed to look at, and leave the rest alone",
+      "Look at two or three real records, such as a certificate or a school report, with the parent beside you",
+      "Say why papers about living people stay private"
+     ]
+    },
+    {
+     "name": "Make the deck and play it",
+     "do": [
+      "Make one card for each kind of record, with its name on the front and what it shows on the back",
+      "Write question cards such as 'Where would you look for the day someone was born?'",
+      "Play the game with the family and explain each answer from memory"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "record-research",
+     "rung": "first-records",
+     "can_dos": [
+      "record-research-1-head-1",
+      "record-research-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "family-history",
+     "rung": 40,
+     "can_dos": [
+      "family-history-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-record-research-first-records-3",
+   "name": "One Household Every Fact",
+   "summary": "In one weekend the learner takes a single census page and pulls out every fact it gives about each person in one household. The result is a fact sheet and a drawing of the household that the learner can explain line by line.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read the page headings",
+     "do": [
+      "Keep a grown-up nearby",
+      "Print or open one old census page that shows a relative or a household from your town",
+      "Read each column heading and write in your own words what it asks",
+      "Find the place and the year the page was written"
+     ]
+    },
+    {
+     "name": "List every fact",
+     "do": [
+      "Make a row for each person in one household",
+      "Fill in every fact the page gives for each person, such as age, birthplace, job and how they are related to the head of the house",
+      "Put a question mark beside any word you cannot read instead of guessing"
+     ]
+    },
+    {
+     "name": "Draw and present the household",
+     "do": [
+      "Draw the household with each person labeled from your fact sheet",
+      "Present it to the family and point to the place on the page where each fact comes from",
+      "Name one thing you wish the page told you that it does not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "record-research",
+     "rung": "first-records",
+     "can_dos": [
+      "record-research-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-record-research-reading-old-records-1",
+   "name": "Crack the Old Handwriting",
+   "summary": "The learner takes one old handwritten record, builds an alphabet key from its letters, and copies it out word for word. The finished pieces are a full transcription with the unreadable parts marked, and a separate abstract of every name, date, place and relationship.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the alphabet key",
+     "do": [
+      "Choose one handwritten record at least a few generations old, such as a register page, a will or a family letter",
+      "Find words you are sure of and copy how this writer shapes each letter into an alphabet chart",
+      "Use the chart to work out three words you could not read at first"
+     ]
+    },
+    {
+     "name": "Transcribe it word for word",
+     "do": [
+      "Copy the record line by line, keeping the writer's spelling, capitals and short forms just as they are",
+      "Mark each word you cannot read with square brackets and a question mark",
+      "Put your own guesses and comments in a separate notes column, never inside the copy"
+     ]
+    },
+    {
+     "name": "Abstract and show",
+     "do": [
+      "List every name, date, place and relationship from your transcription",
+      "Give a mentor the record and your transcription side by side and let them test any three lines",
+      "Explain why you left a spelling mistake in the record alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "record-research",
+     "rung": "reading-old-records",
+     "can_dos": [
+      "record-research-2-hands-1",
+      "record-research-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-record-research-reading-old-records-2",
+   "name": "The Missing Name Hunt",
+   "summary": "In one weekend the learner goes after a person who does not turn up under the exact spelling of their name. The learner ends with a search log showing every spelling, nickname, wildcard and year range tried, and which one found the person.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List the ways the name could be written",
+     "do": [
+      "Pick a relative or local person who has died and who an exact-name search did not find",
+      "Say the name out loud and write at least six spellings a clerk might have used",
+      "Add nicknames, short forms and initials the person may have gone by"
+     ]
+    },
+    {
+     "name": "Run and log each search",
+     "do": [
+      "Learn how the collection's wildcard marks work and write two wildcard searches",
+      "Search each spelling, then widen the birth year by five years each way",
+      "Write every search in a log with what you typed and what came back, even when it found nothing"
+     ]
+    },
+    {
+     "name": "Show what worked",
+     "do": [
+      "Open the image for the best match and check it against what you already know about the person",
+      "Walk a mentor through the log and show the search that worked, or explain what you would try next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "record-research",
+     "rung": "reading-old-records",
+     "can_dos": [
+      "record-research-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-record-research-reading-old-records-3",
+   "name": "Who Told the Clerk",
+   "summary": "The learner takes three records about the same person and works out who made each one, why, when, and how the person giving the facts knew them. The result is a chart that grades every fact as first-hand, second-hand or unknown.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Question each record",
+     "do": [
+      "Gather three records about one person who has died, such as a birth record, a census entry and a death record",
+      "For each one, write who created it, why it was made and how long after the event it was written",
+      "Find the name of the person who gave the facts, or write that the record does not say"
+     ]
+    },
+    {
+     "name": "Grade every fact",
+     "do": [
+      "For each fact, decide whether the informant saw it happen, was told about it, or could not have known",
+      "Mark each fact first-hand, second-hand or unknown in a chart",
+      "Find one fact where two records disagree"
+     ]
+    },
+    {
+     "name": "Defend your grades",
+     "do": [
+      "Explain to a mentor which record you trust most for the birth date and why",
+      "Explain why a death record can be strong on the death and weak on the birth"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "record-research",
+     "rung": "reading-old-records",
+     "can_dos": [
+      "record-research-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-record-research-reading-old-records-4",
+   "name": "What Was Happening Then",
+   "summary": "The learner takes one old record and goes out to a library or local museum to find out what was going on in that place at that time. The learner builds a timeline strip that sits beside the record and explains something the record says or leaves out.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick a record and its puzzle",
+     "do": [
+      "Keep a grown-up nearby",
+      "Choose one old record and write down its place and year",
+      "Write one puzzle about it, such as a missing person, a sudden move or a gap in the entries"
+     ]
+    },
+    {
+     "name": "Go and find out",
+     "do": [
+      "Visit a library or local museum and ask for a history of that place around that year",
+      "Look for wars, outbreaks of illness, new laws, border changes or hard times within ten years of the record",
+      "Take notes with the title and page of every book or display you use"
+     ]
+    },
+    {
+     "name": "Build the strip and explain",
+     "do": [
+      "Draw a timeline strip of the events and mark where your record falls on it",
+      "Tell the family how one event could explain your puzzle",
+      "Say honestly which part is proved and which part is still only your idea"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "record-research",
+     "rung": "reading-old-records",
+     "can_dos": [
+      "record-research-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-record-research-first-records-5",
+   "name": "Sort the Family Papers Box",
+   "summary": "The learner helps an older relative sort a box or drawer of family papers into kinds of records, listing what each kind shows. The relative ends up with a labeled, sorted box, and anything about living people stays private unless its owner says otherwise.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask the owner's rules",
+     "do": [
+      "Ask the relative which papers you may look at and which stay closed",
+      "Agree that papers about anyone still living are only read with that person's say-so",
+      "Set up a clean, dry table with no food or drink near the papers"
+     ]
+    },
+    {
+     "name": "Sort the papers by kind",
+     "do": [
+      "Make labeled folders for kinds of record, such as birth, marriage, death, school, military and travel papers",
+      "Put each paper in the right folder, with a parent beside you",
+      "Set aside anything torn or flaking for the adult to handle"
+     ]
+    },
+    {
+     "name": "Read one record and hand back the box",
+     "do": [
+      "Pick one record about someone who has died and list every fact it gives about each person on it",
+      "Show the relative the sorted box and say what each kind of record usually shows",
+      "Give the box back with your fact list on top"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "record-research",
+     "rung": "first-records",
+     "can_dos": [
+      "record-research-1-head-1",
+      "record-research-1-hands-2",
+      "record-research-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-record-research-a-research-report-6",
+   "name": "Three Birth Years for One Woman",
+   "summary": "Settle a conflict among records that give one person different birth years, and write the reasoning in a single page.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Collect at least four records that give an age or date, such as censuses, a marriage, a death certificate and a gravestone",
+      "Work out the year range each allows"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "For each, write who gave the information and whether that person could know",
+      "Mark it original or derivative, primary or secondary information"
+     ]
+    },
+    {
+     "name": "Test independence",
+     "do": [
+      "Ask whether two records drew on the same informant",
+      "Count those as one voice"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "State the best year and why the others are wrong",
+      "Ask a mentor to argue for a rejected year and answer from the evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "record-research",
+     "rung": "a-research-report",
+     "can_dos": [
+      "record-research-4-head-1",
+      "record-research-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-record-research-a-research-report-7",
+   "name": "Proving Kinship Without a Birth Record",
+   "summary": "Build a written proof argument for one parent and child link that no single record states outright.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the question",
+     "do": [
+      "Name the learner, the place and the span of years",
+      "Show in a log that the direct records were searched and are missing or silent"
+     ]
+    },
+    {
+     "name": "Assemble",
+     "do": [
+      "Collect indirect evidence from at least three kinds of record, such as land, tax, probate, church or census",
+      "Build a table of every same-named person nearby"
+     ]
+    },
+    {
+     "name": "Eliminate",
+     "do": [
+      "Rule out each other candidate parent with a dated fact",
+      "Write down any that you cannot rule out"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Write two to four pages with numbered citations",
+      "Have a researcher try to break the case",
+      "Downgrade the word \"proved\" if they can"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "record-research",
+     "rung": "a-research-report",
+     "can_dos": [
+      "record-research-4-head-1",
+      "record-research-4-hands-1",
+      "record-research-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-record-research-a-research-report-8",
+   "name": "Footnotes That Find the Page",
+   "summary": "Write ten full source citations so exact that a mentor can reach each record from the footnote alone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick ten records of five types, such as a census image, a deed book, a gravestone, a newspaper and a family letter",
+      "Keep an image or photo of each"
+     ]
+    },
+    {
+     "name": "Compose",
+     "do": [
+      "Follow the matching model in Evidence Explained",
+      "Give creator, title, date, page or image number and where the original is held",
+      "Say when you used a copy and not the original"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Give a mentor three footnotes without help",
+      "Watch where they get lost"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Fix the element that failed in all ten",
+      "Write a short first-reference note and a shortened later note for each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "record-research",
+     "rung": "a-research-report",
+     "can_dos": [
+      "record-research-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-record-research-a-research-report-9",
+   "name": "My Research Under a Red Pen",
+   "summary": "Swap research reports with another researcher, test every claim in theirs, and revise your own where the evidence goes against you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "With a parent if you are under eighteen, find a partner through a genealogical society or library group",
+      "Leave out living people's details"
+     ]
+    },
+    {
+     "name": "Check theirs",
+     "do": [
+      "Look up each cited record",
+      "List what the source says beside what the report claims",
+      "Name one untested record that could change the answer"
+     ]
+    },
+    {
+     "name": "Take yours back",
+     "do": [
+      "Read their notes twice before replying",
+      "Sort each into agree, disagree with evidence, or needs a search"
+     ]
+    },
+    {
+     "name": "Undo",
+     "do": [
+      "Strike any link that failed from your tree",
+      "Add a dated note saying what changed and who caught it",
+      "Show the before and after to a mentor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "record-research",
+     "rung": "a-research-report",
+     "can_dos": [
+      "record-research-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-record-research-a-research-report-10",
+   "name": "Report for a Cousin's Question",
+   "summary": "Take one real question from a relative and deliver a dated research report with findings, citations and next steps.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Take the job",
+     "do": [
+      "Get the question in one sentence",
+      "Ask what records and stories they hold",
+      "Agree which hours and limits apply"
+     ]
+    },
+    {
+     "name": "Research",
+     "do": [
+      "Search at least three independent sources",
+      "Keep the log",
+      "Copy unfamiliar occupations, causes of death or legal terms and look up what they meant then"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Open with the question and the answer",
+      "Lay out the evidence in order",
+      "Describe people in the setting of their own time, without excusing harm"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Read it to the relative",
+      "Ask them to repeat the conclusion and how sure you are",
+      "Give a mentor the report to spot-check two citations"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "record-research",
+     "rung": "a-research-report",
+     "can_dos": [
+      "record-research-4-hands-1",
+      "record-research-4-hands-2",
+      "record-research-4-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

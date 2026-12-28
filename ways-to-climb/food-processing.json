@@ -1,0 +1,202 @@
+{
+ "ladder": "food-processing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-food-processing-000-1",
+   "name": "Put the Groceries Away",
+   "summary": "After the family shop, the learner becomes the one who sorts every food into cupboard, fridge or freezer and puts it away. At the end the shopping is stored right and the learner can say why each food went where it did.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn where food lives",
+     "do": [
+      "Walk the kitchen with a grown-up and open the cupboard, the fridge and the freezer",
+      "Find three foods in each place and say what they have in common",
+      "Make three picture cards: cupboard, fridge, freezer"
+     ]
+    },
+    {
+     "name": "Sort a shop together",
+     "do": [
+      "Lay the shopping on the table and put cold foods out first so they go away fast",
+      "Sort at least ten foods onto the three picture cards",
+      "Check each pile with a grown-up and fix any that are in the wrong place"
+     ]
+    },
+    {
+     "name": "Put the next shop away yourself",
+     "do": [
+      "Put away the cold and frozen foods first, then the cupboard foods",
+      "Show a grown-up the shelves and say why three of the foods went where they did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-processing",
+     "rung": 0,
+     "can_dos": [
+      "food-processing-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-processing-000-2",
+   "name": "Clean Hands Before Food",
+   "summary": "The learner learns the full hand wash that food workers use, palms, backs, thumbs and between the fingers, and keeps it every time before touching food for three weeks. At the end they can show it to a grown-up without reminders.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the five steps",
+     "do": [
+      "Learn wet, lather, scrub, rinse and dry with a grown-up at the sink",
+      "Scrub for as long as it takes to hum a short song twice",
+      "Rub a little washable paint on your hands, wash, and look for the spots you missed"
+     ]
+    },
+    {
+     "name": "Keep it for three weeks",
+     "do": [
+      "Wash before every snack and meal and before helping in the kitchen",
+      "Put a small picture of the five steps by the sink at your height",
+      "Once a week, check the backs of your hands and your thumbs with the paint test again"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Wash your hands in front of a grown-up and name each step as you do it",
+      "Teach the five steps to someone else in the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-processing",
+     "rung": 0,
+     "can_dos": [
+      "food-processing-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-processing-000-3",
+   "name": "Two Foods From a Factory",
+   "summary": "The learner picks two packaged foods from the home cupboard, finds out with a grown-up one thing that was done to each before it was packed, and makes a small picture book about them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick and guess",
+     "do": [
+      "Choose two packaged foods you like, such as a box of cereal and a bag of frozen peas",
+      "Guess what the food looked like before the factory got it",
+      "Look at the pack for clues such as 'frozen', 'dried' or 'baked'"
+     ]
+    },
+    {
+     "name": "Find out",
+     "do": [
+      "With a grown-up, read a library book or watch a short factory film about how one of the foods is made",
+      "Find one thing done to each food, such as washed, cooked, frozen or rolled flat"
+     ]
+    },
+    {
+     "name": "Make the picture book",
+     "do": [
+      "Draw each food before and after the factory",
+      "Under each pair, write or say one thing the factory did",
+      "Read the book to someone in the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-processing",
+     "rung": 0,
+     "can_dos": [
+      "food-processing-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-processing-000-4",
+   "name": "How Is It Made",
+   "summary": "The learner asks someone who knows how a favorite food is made, a family cook, a baker or a farmer neighbor, listens to the whole answer, and then tells it back to a grown-up who checks they have it right.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask and listen",
+     "do": [
+      "Pick a favorite food, such as bread, cheese, yogurt or noodles",
+      "With a parent, ask someone you know who makes it, or read a library book about it",
+      "Listen to the whole answer and ask one more question at the end"
+     ]
+    },
+    {
+     "name": "Tell it back",
+     "do": [
+      "Practice telling the steps in order, using your fingers to count them",
+      "Tell the whole story to a grown-up who was not there",
+      "If you missed a step, go back and ask again, then tell it once more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-processing",
+     "rung": 0,
+     "can_dos": [
+      "food-processing-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-processing-000-5",
+   "name": "Peas in Three Homes",
+   "summary": "Find peas in the freezer, in a can and in the fresh aisle, then put each one in its right home and tell how they differ.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Shop",
+     "do": [
+      "Take your child to find frozen peas, canned peas and fresh pods",
+      "Read each keep-cold or cupboard sign aloud",
+      "Let them carry the packages"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Feel which one is icy, which is heavy and which is alive and green",
+      "Put each in the freezer, cupboard or fridge",
+      "Tell which two went through a factory"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say one thing the factory did, such as freezing or cooking in the can",
+      "Draw the three homes",
+      "Show someone where the peas live"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-processing",
+     "rung": 0,
+     "can_dos": [
+      "food-processing-00-hands-1",
+      "food-processing-00-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

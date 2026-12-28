@@ -1,0 +1,457 @@
+{
+ "ladder": "robotics-competitions",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-robotics-competitions-scoring-runs-4",
+   "name": "Failed Run, Next Run",
+   "summary": "The team practices recovering well when a run goes wrong in public.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Agree and practice",
+     "do": [
+      "Choose what to say and who resets",
+      "Have someone cause a safe surprise"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Fix one cause",
+      "Cheer for another team's run"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics-competitions",
+     "rung": "scoring-runs",
+     "can_dos": [
+      "robotics-competitions-2-heart-1",
+      "robotics-competitions-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-competitions-team-challenge-5",
+   "name": "Explain the Challenge in a Minute",
+   "summary": "The team makes sure everyone understands what must be built and shown.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read and say",
+     "do": [
+      "Mark must, may and must not",
+      "Each person explains one part"
+     ]
+    },
+    {
+     "name": "Quiz",
+     "do": [
+      "Ask tricky what-if questions",
+      "Look up anything unclear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics-competitions",
+     "rung": "team-challenge",
+     "can_dos": [
+      "robotics-competitions-1-head-1",
+      "robotics-competitions-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-competitions-team-challenge-1",
+   "name": "One Weekend Robot Challenge",
+   "summary": "A team of two to four (siblings, friends, or a parent as a teammate) gets a challenge card and one weekend to build and program a simple kit model that does the job. At the end there is a working model and a team that shared the controls fairly.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the challenge",
+     "do": [
+      "Write a challenge card with one job for the model, such as carrying a toy animal across a gap between two stacks of books",
+      "Set out the beginner robot kit, a clear table and a finish time for the weekend"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Plan it as a team",
+     "do": [
+      "Read the challenge card out loud and say in your own words what the model must do",
+      "Ask every teammate for one idea before you choose, and draw the idea the team picks",
+      "Agree a turn order for building and for the controls, and set a timer for swapping"
+     ]
+    },
+    {
+     "name": "Build and program together",
+     "do": [
+      "Build the model from the kit, passing parts and swapping builders when the timer goes",
+      "Program it to move or do the job, changing one thing at a time when it goes wrong",
+      "Test it three times and write down what happened each time"
+     ]
+    },
+    {
+     "name": "Run it for the family",
+     "do": [
+      "Run the model on the challenge in front of the family, with a different teammate at the controls for each try",
+      "Tell the family one decision the team made together and how you kept the turns fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics-competitions",
+     "rung": "team-challenge",
+     "can_dos": [
+      "robotics-competitions-1-hands-1",
+      "robotics-competitions-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-competitions-team-challenge-2",
+   "name": "Scout a Robot Event",
+   "summary": "The learner goes to watch a nearby youth robotics event, showcase or team practice and finds out what this season's challenge is. They come home able to explain the challenge and what a team has to build and show.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready to scout",
+     "do": [
+      "With a parent, find a youth robotics event, showcase or open team practice near you that visitors may watch",
+      "Write three questions you want answered, such as what the challenge is this season and what teams must bring",
+      "Pack a notebook and a pencil"
+     ]
+    },
+    {
+     "name": "Watch like a scout",
+     "do": [
+      "Watch at least three teams show or run their models",
+      "Sketch one model you liked and label what it does",
+      "With your parent beside you, ask one team what the challenge is and what they had to build and show"
+     ]
+    },
+    {
+     "name": "Explain it at home",
+     "do": [
+      "Tell someone who was not there what this season's challenge is, in your own words",
+      "Say the two or three things a team must build and show, using your sketch",
+      "Say one thing you would want your own team to try"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics-competitions",
+     "rung": "team-challenge",
+     "can_dos": [
+      "robotics-competitions-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-competitions-team-challenge-3",
+   "name": "Present Your Team Model",
+   "summary": "The team learns to present: a poster, a part for every teammate, and two practice rounds before the real one. It ends with the learner taking a turn to speak in front of a reviewer or a small group and answering a question.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the team poster",
+     "do": [
+      "Write the challenge at the top of a poster in one sentence of your own",
+      "Draw the team's model and label what each moving part does",
+      "Add one thing that went wrong and what the team learned from it"
+     ]
+    },
+    {
+     "name": "Practice your part",
+     "do": [
+      "Agree with your teammates who says which part, so everyone speaks",
+      "Practice your part out loud twice, once to a mirror and once to a teammate",
+      "Practice passing to the next speaker by saying their name"
+     ]
+    },
+    {
+     "name": "Present to a reviewer",
+     "do": [
+      "Present the model and the poster to a reviewer, a coach or a small group of family and neighbors",
+      "Take your turn to speak and wait quietly while teammates take theirs",
+      "Answer one question from the listeners about how the model works or what you learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics-competitions",
+     "rung": "team-challenge",
+     "can_dos": [
+      "robotics-competitions-1-hands-2",
+      "robotics-competitions-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-competitions-team-challenge-4",
+   "name": "Fair Turns Team Pact",
+   "summary": "For one season with a robotics team, or a family team at home, the learner helps write and keep three team promises: turns at the controls, shared parts, and every voice heard before a decision. A count sheet kept at each meeting shows how the team did.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write the team pact",
+     "do": [
+      "With your teammates, write three promises about turns at the controls, sharing parts and hearing everyone before deciding",
+      "Choose a fair way to swap turns, such as a timer or one test run each",
+      "Everyone signs the pact and it goes up where the team builds"
+     ]
+    },
+    {
+     "name": "Keep it while you build",
+     "do": [
+      "At each build meeting, help build or program the team's kit model for the challenge",
+      "Tick the count sheet each time the controls change hands and each time the team asks everyone before a decision",
+      "When a teammate has been left out, invite them in by name"
+     ]
+    },
+    {
+     "name": "Look back at the season",
+     "do": [
+      "Bring the count sheets to the team's last meeting and say which promise the team kept best",
+      "Tell a coach or parent about one time you gave up the controls or a part when you wanted to keep it",
+      "Agree with the team one change to the pact for next season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics-competitions",
+     "rung": "team-challenge",
+     "can_dos": [
+      "robotics-competitions-1-heart-1",
+      "robotics-competitions-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-competitions-scoring-runs-1",
+   "name": "Points Per Second Plan",
+   "summary": "In one weekend the learner reads a season's game rules from cover to cover, times how long each field task would take, and works out which tasks earn the most points for the time. The result is a one-page run plan they can defend to their team.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read the game rules",
+     "do": [
+      "Get this season's game rules from your team, or the free published rules of a past season if you have no team yet",
+      "Read them all and mark every task that scores points and every rule that takes points away",
+      "Write down the match length and any rule you did not understand, then ask a coach or teammate about it"
+     ]
+    },
+    {
+     "name": "Time every task",
+     "do": [
+      "Make a table with one row per task and columns for points, seconds and points per second",
+      "Time each task with the robot on a practice field, or walk a toy along a taped copy of the field with a stopwatch if you have no robot",
+      "Add the driving time between tasks, because that time counts too"
+     ]
+    },
+    {
+     "name": "Pitch the run plan",
+     "do": [
+      "Rank the tasks by points per second and choose the ones that fit inside one match",
+      "Draw the run order on a sketch of the field",
+      "Explain the plan to your team or family, including one high-scoring task you left out and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics-competitions",
+     "rung": "scoring-runs",
+     "can_dos": [
+      "robotics-competitions-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-competitions-notebook-and-judging-2",
+   "name": "Mock Judging Interview",
+   "summary": "A coach, mentor or a few parents act as judges and ask the learner real judging questions about the robot and the team's work. It ends when the learner answers clearly and without notes, and the coach agrees the learner is ready for the real judging room.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ask your coach for the kinds of questions judges ask in your program",
+      "Write ten questions and the main point of each answer, then put the notes away",
+      "Practice answering out loud to a teammate"
+     ]
+    },
+    {
+     "name": "The mock interview",
+     "do": [
+      "Sit a mock interview with a coach, mentor or parents acting as judges, at a team meeting",
+      "Answer each question without notes, and say 'I don't know, but here is how we'd find out' when you don't know",
+      "Ask the mock judges which answer was clearest and which needs work"
+     ]
+    },
+    {
+     "name": "The go-ahead",
+     "do": [
+      "Redo the weakest answer for your coach",
+      "Ask the coach if you are ready to speak in the real judging room"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics-competitions",
+     "rung": "notebook-and-judging",
+     "can_dos": [
+      "robotics-competitions-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-competitions-notebook-and-judging-3",
+   "name": "Help Another Team at an Event",
+   "summary": "At an event, with the team's mentors there, the learner looks for ways to show the program's values: lending a spare part, helping a team find the right table, welcoming a rookie team. The learner ends the day able to tell their coach about two real moments of help or respect.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan with the coach",
+     "do": [
+      "Ask your coach what the program's values look like at an event",
+      "Agree what you may offer other teams, such as spare parts or directions, and that you check with a mentor first",
+      "Agree to stay with your team or a mentor all day"
+     ]
+    },
+    {
+     "name": "At the event",
+     "do": [
+      "Welcome a team you have not met and ask how their day is going",
+      "When a team needs a part or help, check with your mentor, then help",
+      "Cheer for at least one other team's run"
+     ]
+    },
+    {
+     "name": "Tell the coach",
+     "do": [
+      "Tell your coach two moments where you showed respect, inclusion or helped another team",
+      "Say one thing another team did that you want your team to copy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics-competitions",
+     "rung": "notebook-and-judging",
+     "can_dos": [
+      "robotics-competitions-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-competitions-team-challenge-6",
+   "name": "Five in a Row Task",
+   "summary": "Program your team's kit model to do one challenge task five times in a row from the same starting spot.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Mark the start",
+     "do": [
+      "Tape a corner on the table and the place the model must reach",
+      "Write what counts as done"
+     ]
+    },
+    {
+     "name": "Build the program together",
+     "do": [
+      "Make one block of code at a time",
+      "Run it after each change",
+      "Trade the person at the controls every three runs"
+     ]
+    },
+    {
+     "name": "Fix one thing",
+     "do": [
+      "Change either the build or the code but not both",
+      "Write what you changed and what happened"
+     ]
+    },
+    {
+     "name": "Get five",
+     "do": [
+      "Start the count again after any miss",
+      "Show the adult coach all five, keeping hair and fingers out of gears and small parts away from little ones"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics-competitions",
+     "rung": "team-challenge",
+     "can_dos": [
+      "robotics-competitions-1-hands-1",
+      "robotics-competitions-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robotics-competitions-scoring-runs-5",
+   "name": "Rule Book Referee Hour",
+   "summary": "Become the teammate who can settle a scoring question from the rule book in under a minute.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read it like a referee",
+     "do": [
+      "Mark when a task counts, what must still be true at the end and what loses points",
+      "Add colored tabs for field, robot and scoring"
+     ]
+    },
+    {
+     "name": "Find the updates",
+     "do": [
+      "Check the season's official rule updates with a coach",
+      "Write each change beside the old rule"
+     ]
+    },
+    {
+     "name": "Make hard cases",
+     "do": [
+      "Stage ten on the practice field, such as an object half in the zone or a robot touching at the buzzer",
+      "Score each alone and write the rule number"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have the coach compare your ten with the rule book",
+      "Correct any miss and tell the team which task gives most points for its time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robotics-competitions",
+     "rung": "scoring-runs",
+     "can_dos": [
+      "robotics-competitions-2-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

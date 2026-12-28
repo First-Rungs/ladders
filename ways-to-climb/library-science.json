@@ -1,0 +1,1785 @@
+{
+ "ladder": "library-science",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-library-science-000-5",
+   "name": "Pick One Just Right",
+   "summary": "The learner chooses one book and explains the choice.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look and choose",
+     "do": [
+      "Go to a low shelf with an adult",
+      "Try the cover and two pages"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Say why you picked it",
+      "Name when it goes back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 0,
+     "can_dos": [
+      "library-science-00-hands-2",
+      "library-science-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-020-5",
+   "name": "Shelf Reader for a Day",
+   "summary": "The helper checks one shelf for books that are out of place.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and check",
+     "do": [
+      "Get permission and a short lesson from staff",
+      "Read numbers left to right"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Put strays on the cart",
+      "Show the staff what you found"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 20,
+     "can_dos": [
+      "library-science-20-hands-2",
+      "library-science-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-000-1",
+   "name": "First Library Visit",
+   "summary": "The learner visits the local library with a grown-up, uses a quiet voice and walking feet, and chooses one book from a low shelf when invited. At the end one book the learner chose has come home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice library manners",
+     "do": [
+      "Practice a quiet voice at home by whispering a favorite rhyme",
+      "Practice walking feet from one room to the next",
+      "Talk about what you will see: shelves, books and people reading"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Visit and choose",
+     "do": [
+      "Walk in beside your grown-up using your quiet voice and walking feet",
+      "Look along a low shelf or a display in the children's area",
+      "When your grown-up says it is time, pick one book and carry it with two hands"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Bring it home",
+     "do": [
+      "Hand your book over at the desk and watch it being checked out",
+      "Carry it home yourself",
+      "Show someone at home the book you chose and say where it came from"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 0,
+     "can_dos": [
+      "library-science-00-hands-2",
+      "library-science-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-000-2",
+   "name": "Gentle Book Hands",
+   "summary": "The learner learns to get their hands ready for a book and to turn pages gently from the corner. At the end the learner can read a whole picture book with a grown-up, turning every page themselves without a bend or a tear.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Clean, dry hands",
+     "do": [
+      "Wash and dry your hands before story time",
+      "Show a grown-up both sides of your hands",
+      "Put snacks and drinks away from the book"
+     ]
+    },
+    {
+     "name": "Learn the gentle turn",
+     "do": [
+      "Watch a grown-up lift a page by its top corner and lay it over",
+      "Try it yourself on an old magazine or a sturdy board book",
+      "Hold the book flat on your lap or the table with two hands"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Turn a whole book",
+     "do": [
+      "Be the page turner for a whole picture book at story time",
+      "Turn one page at a time when the grown-up nods",
+      "Close the book gently and put it back on its shelf"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 0,
+     "can_dos": [
+      "library-science-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "printing-and-bookbinding",
+     "rung": 0,
+     "can_dos": [
+      "printing-and-bookbinding-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-000-3",
+   "name": "Teddy Bear Lending Library",
+   "summary": "The learner sets up a pretend library on a low shelf at home where soft toys borrow books and bring them back. At the end the shelf is set up with a sign, and the learner can say that a library lends things for free and each one comes back for the next reader.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the shelf",
+     "do": [
+      "Choose a low shelf or a box and stand ten books in it",
+      "Make a sign that says library, with a grown-up helping with the letters",
+      "Line up three soft toys as the first readers"
+     ]
+    },
+    {
+     "name": "Lend to the toys",
+     "do": [
+      "Invite each toy to choose one book",
+      "Tell each toy the book is free to borrow and must come back",
+      "Read or tell the story to the toy with gentle hands"
+     ]
+    },
+    {
+     "name": "Bring them back and tell why",
+     "do": [
+      "Help each toy bring its book back to the shelf",
+      "Let a different toy borrow the same book next",
+      "Tell a grown-up why library books have to come back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 0,
+     "can_dos": [
+      "library-science-00-head-1",
+      "library-science-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-000-4",
+   "name": "Return Slot Helper",
+   "summary": "For a few library trips the learner takes charge of carrying the family's books back and posting them through the return slot or handing them over at the desk. At the end the learner is trusted as the family book returner and can say why the books go back.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather the books",
+     "do": [
+      "Help a grown-up find every library book in the house",
+      "Count them into the library bag together",
+      "Talk about who might read each book next"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Return them quietly",
+     "do": [
+      "Carry the bag, or one book if the bag is heavy, into the library with walking feet",
+      "Post each book through the return slot or hand it to the person at the desk",
+      "Use your quiet voice the whole time you are inside"
+     ]
+    },
+    {
+     "name": "Take on the job",
+     "do": [
+      "Do the returning on three library trips",
+      "Tell your grown-up why the books come back: so the next reader can have them",
+      "Agree with your grown-up that returning the books is your job from now on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 0,
+     "can_dos": [
+      "library-science-00-head-1",
+      "library-science-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-020-1",
+   "name": "Call Number Treasure Hunt",
+   "summary": "In one afternoon at the library the learner works through a hunt list written by a parent or sibling: two titles, two authors and two subjects. At the end the learner has searched the catalog for each, checked whether it is on the shelf and found it from its call number, leaving anything pulled out on the reshelving cart.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the hunt list and search the catalog",
+     "do": [
+      "Ask a parent or sibling to write a list of two titles, two authors and two subjects",
+      "Search the library catalog for each one, choosing title, author or subject search to match",
+      "Write down the call number and whether the catalog says it is on the shelf"
+     ]
+    },
+    {
+     "name": "Find each one on the shelf",
+     "do": [
+      "Use the signs on the ends of the shelves to find the right row",
+      "Follow the call numbers along the shelf to the exact book",
+      "For anything missing or checked out, find out how to ask for it to be held"
+     ]
+    },
+    {
+     "name": "Leave the shelves right",
+     "do": [
+      "Put every book you pulled and do not want on the reshelving cart",
+      "Explain to your parent why you did not slide them back in yourself",
+      "Show your finished hunt list with call numbers and a tick for each book you held in your hands"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 20,
+     "can_dos": [
+      "library-science-20-hands-1",
+      "library-science-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-020-2",
+   "name": "Shelve the Home Library",
+   "summary": "The learner turns a home bookshelf into a small library: nonfiction gets Dewey numbers looked up in the library catalog, fiction goes by the author's last name, and every spine gets a removable label. At the end at least thirty books stand in correct call-number order.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Split fiction from nonfiction",
+     "do": [
+      "Choose at least thirty books and ask their owners if you may label them",
+      "Split them into fiction and nonfiction",
+      "For the fiction, write the first three letters of the author's last name on a removable label"
+     ]
+    },
+    {
+     "name": "Look up and label",
+     "do": [
+      "Look up each nonfiction book in the library catalog and note its Dewey number",
+      "For a book the catalog does not have, find a book on the same subject and use that number",
+      "Write each number on a removable spine label"
+     ]
+    },
+    {
+     "name": "Put it all in order and test it",
+     "do": [
+      "Shelve the nonfiction by number, reading each digit after the decimal point one at a time",
+      "Shelve the fiction by author, then by title for the same author",
+      "Ask a parent to pull five books and mix them up, then put them back in the right places while they watch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 20,
+     "can_dos": [
+      "library-science-20-hands-2",
+      "library-science-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-020-3",
+   "name": "Dewey Hundreds Map",
+   "summary": "The learner walks the nonfiction shelves of the local library from the lowest numbers to the highest and draws a map showing what subject each hundred holds, with one real book as an example. At the end there is a map the learner can use to explain how the numbers group subjects and why fiction is shelved by author instead.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Walk the numbers",
+     "do": [
+      "Find where the nonfiction numbers start and where they end",
+      "Sketch the shelves as you walk and note which hundred is in each row",
+      "Find where the fiction is and how it is arranged"
+     ]
+    },
+    {
+     "name": "Record an example from each hundred",
+     "do": [
+      "In each of the ten hundreds, read a few spines and write the main subject",
+      "Note one title and its full call number from each",
+      "Leave any book you pull out on the reshelving cart"
+     ]
+    },
+    {
+     "name": "Draw the map and give the tour",
+     "do": [
+      "Draw a neat floor map with every hundred, its subject and your example",
+      "Take a parent or a friend on a tour and send them to the right row for three subjects they name",
+      "Explain why numbers suit nonfiction and author order suits fiction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 20,
+     "can_dos": [
+      "library-science-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-020-4",
+   "name": "Two Searches One Topic",
+   "summary": "The learner picks one topic and searches for it twice, once in the library catalog and once in a web search engine with a parent beside them, then compares what came back. At the end there is a two-column chart, and the learner can say what each tool searches and when to use which.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick the topic and predict",
+     "do": [
+      "Choose a topic you really want to know about",
+      "Write down what you expect each search to give you",
+      "Ask a librarian what the catalog covers and what it leaves out"
+     ]
+    },
+    {
+     "name": "Run both searches",
+     "do": [
+      "Search the library catalog and list the first five results with their type and call number",
+      "With a parent beside you, run the same search in a web search engine and list the first five results and who published each",
+      "Note which results you could hold in your hands today"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Compare and explain",
+     "do": [
+      "Make a two-column chart: what it searches, who chose what is in it, and what you get back",
+      "Borrow the best catalog result and find it by its call number",
+      "Explain to your family the difference between the two tools and one job each is best for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 20,
+     "can_dos": [
+      "library-science-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-000-6",
+   "name": "Lion Voice, Mouse Voice",
+   "summary": "Play library at home until your voice and feet can change from playground to library when a grown-up opens a book.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the place",
+     "do": [
+      "Lay a scarf on the floor as the library doorway",
+      "Put three board books on a low cushion",
+      "Show a lion voice outside and a mouse voice inside"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Roar outside the scarf",
+      "Step over it with slow walking feet",
+      "Whisper hello and choose a book"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Sit close and turn the thick pages one at a time",
+      "Whisper what you see",
+      "Put the book back on the cushion and step out to roar again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 0,
+     "can_dos": [
+      "library-science-00-heart-1",
+      "library-science-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-020-6",
+   "name": "The Missing Book Case",
+   "summary": "Investigate a book the catalog says is on the shelf but nobody can find, and hand staff a useful clue report.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "With a grown-up, look up a book by title and copy its call number, location and status exactly",
+      "Ask staff whether you may help look for one that is missing"
+     ]
+    },
+    {
+     "name": "Investigate",
+     "do": [
+      "Check its proper place",
+      "Read five books to the left and right",
+      "Look for swapped numbers, a book pushed behind the row and the shelf above and below"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Put any stray book on the reshelving cart",
+      "Tell staff every place you checked",
+      "Explain why \"available\" in the catalog does not always mean \"on the shelf\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 20,
+     "can_dos": [
+      "library-science-20-hands-1",
+      "library-science-20-hands-2",
+      "library-science-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-050-6",
+   "name": "What Do You Really Need",
+   "summary": "Pass eight rehearsed reference interviews in which the first question is never the whole question.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write eight cases, such as \"Where are your law books?\" from someone who needs a rental form",
+      "Hide the real need from the person playing librarian"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "Welcome",
+      "Ask \"What would you like to know about it?\"",
+      "Paraphrase before searching",
+      "Use one closed question to confirm"
+     ]
+    },
+    {
+     "name": "Handle strain",
+     "do": [
+      "Include one upset patron and one policy exception",
+      "Lower your voice, name what you can do and bring in the pretend supervisor"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Give an answer with its source",
+      "Ask whether it fully answers the question",
+      "Have a mentor score need, courtesy, source and follow-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 50,
+     "can_dos": [
+      "library-science-50-hands-1",
+      "library-science-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-050-7",
+   "name": "Trace the Chatbot's Claim",
+   "summary": "Check fifteen chatbot or search answers by leaving the page, finding the original source and marking what can be passed on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask five everyday, five local-history and five research questions",
+      "Save answer, date and any source it names"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Read what independent sources say about the author or publisher",
+      "Find the earliest report, record or study",
+      "Check that a cited work exists and says what is claimed"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Mark confirmed, incomplete, outdated or unsupported",
+      "Replace weak answers with a source fit for the question",
+      "Pass medical and legal decisions to qualified people"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Make a one-page guide with your three most convincing false answers",
+      "Add the check that caught each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 50,
+     "can_dos": [
+      "library-science-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-050-8",
+   "name": "Item in Hand Audit",
+   "summary": "Match thirty home, school or library-supplied books to their records and catch the small differences that send readers to the wrong item.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Ask for permission and a table",
+      "Use printed copies of public records",
+      "Have staff handle any changes in the live catalog"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check title page before cover",
+      "Match edition, publisher, date, ISBN, volume, pages and format",
+      "Look for a barcode or label linked to the wrong copy"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Flag each mismatch with evidence and a suggested action",
+      "Separate a harmless cover change from a different edition",
+      "Have staff or a mentor check five clean and five flagged records"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 50,
+     "can_dos": [
+      "library-science-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-050-9",
+   "name": "Quick Fact or Librarian",
+   "summary": "Keep a two-week question log and learn which questions take a fact and which need a librarian's research plan.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Log",
+     "do": [
+      "Write thirty questions from family life, reading and school with no private details",
+      "Predict quick fact, item search, research or refer"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Spend up to five minutes on each quick question in a named source",
+      "Mark the ones that grew because terms, dates or purpose were unclear"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Rewrite your rules for referral",
+      "Include law, medicine and complex research",
+      "Have a librarian challenge ten choices and note the reason for each change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 50,
+     "can_dos": [
+      "library-science-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-070-6",
+   "name": "MUSTIE on One Shelf",
+   "summary": "Weed one collection section by policy and defend every keep, repair, replace and withdraw decision.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Pull circulation, age and last-use data",
+      "Confirm the policy, local-history exceptions and who gives final approval"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Inspect each item for misleading, ugly, superseded, trivial, irrelevant or available elsewhere",
+      "Use data as evidence, not as an automatic verdict"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write reason and action",
+      "Look for the only item on a topic or by a local author",
+      "Identify needed replacements"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have the selector check ten withdrawals and ten keeps",
+      "Adjust your judgment",
+      "Update records before items leave"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 70,
+     "can_dos": [
+      "library-science-70-hands-1",
+      "library-science-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-070-7",
+   "name": "The Five Thousand Budget",
+   "summary": "Build a purchase list for one collection area from a fixed budget of 5,000 and make every title answer to policy and community need.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Read the collection policy",
+      "Calculate turnover as circulation divided by holdings",
+      "Add holds, interlibrary loan and community data",
+      "Name three gaps"
+     ]
+    },
+    {
+     "name": "Select",
+     "do": [
+      "Use at least three review sources",
+      "Balance formats, viewpoints, reading levels and creators",
+      "Compare print cost with e-book license limits"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Attach a selection reason to each title",
+      "Cut ten percent",
+      "Show a colleague what was lost",
+      "Correct a choice based only on your taste"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 70,
+     "can_dos": [
+      "library-science-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-070-8",
+   "name": "Authority Depends Workshop Plan",
+   "summary": "Turn each of the six ACRL Framework ideas into a classroom activity and test whether it teaches the idea or only a tool.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Study the Framework and its knowledge practices",
+      "Explain each frame in one sentence without library jargon"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "For authority, compare a nurse, patient and journal article on one question",
+      "For inquiry, let a broad topic produce better questions",
+      "Design one activity for each remaining frame"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have two colleagues do the activities and say what they learned",
+      "Cut any that only teaches where to click",
+      "Write evidence of learning beside each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 70,
+     "can_dos": [
+      "library-science-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-070-9",
+   "name": "Forty Minutes on Sources",
+   "summary": "Teach an adult or college class one skill for judging sources and use a short check to learn who can do it alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Meet the instructor",
+      "Choose one observable goal, such as tracing a claim to its first source",
+      "Ask about access needs and the current assignment"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Model once with a source that fools you",
+      "Give pairs a real task",
+      "Circulate and ask how they know",
+      "Leave ten minutes for independent work"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Use a new source on the exit ticket",
+      "Score with two criteria",
+      "Calculate how many met the goal"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Share anonymous results with the instructor",
+      "Reteach the commonest miss in a short handout",
+      "Record what you will cut next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 70,
+     "can_dos": [
+      "library-science-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-070-10",
+   "name": "Library Walk Beside a User",
+   "summary": "Walk through the library with patrons whose languages or abilities differ from yours and act on what they say gets in the way.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Invite",
+     "do": [
+      "Work with a trusted community group",
+      "Offer an interpreter or support person",
+      "Explain that the library, not the visitor, is being tested"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Ask each person to find an item, a restroom, help and a place to sit",
+      "Stay quiet",
+      "Note signs, distance, glare, noise and staff response"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Let them choose the first three changes",
+      "Make one that needs no approval",
+      "Send the others to a named owner with a date"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Show the visitors what changed and what did not",
+      "Ask whether they would use it again and record the answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 70,
+     "can_dos": [
+      "library-science-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-070-11",
+   "name": "Shelf Use Detective Season",
+   "summary": "Track one subject area for a season and discover what checkout numbers miss before you buy or remove anything.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Record holdings, checkouts, in-library use, holds and items not found",
+      "Define each measure",
+      "Remove patron identities"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Calculate turnover and cost per use by topic and format",
+      "Look at shelf position, display and condition",
+      "Interview staff about unanswered requests"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Move or display one small group",
+      "Compare it with a similar group",
+      "Decide whether low use came from need, visibility or quality"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Write what to add, keep and weed",
+      "State the limits of the data",
+      "Have a selector question the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 70,
+     "can_dos": [
+      "library-science-70-head-1",
+      "library-science-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-080-6",
+   "name": "First Record for the Undescribed",
+   "summary": "Create original records or metadata for ten items that no library has described and make them findable by someone outside your building.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Select local zines, photographs, maps or recordings with clear permission",
+      "Search shared catalogs to confirm that no record exists"
+     ]
+    },
+    {
+     "name": "Describe",
+     "do": [
+      "Follow the library's standard, such as RDA in MARC or Dublin Core",
+      "Transcribe before interpreting",
+      "Record rights, provenance and uncertainty"
+     ]
+    },
+    {
+     "name": "Control",
+     "do": [
+      "Use authority files for names, places and subjects",
+      "Add local terms where the community uses them",
+      "Document any new identifier"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a cataloger validate the records",
+      "Ask two users to find three items by plain words",
+      "Revise the access points they missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 80,
+     "can_dos": [
+      "library-science-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-080-7",
+   "name": "Better Words for a Heading",
+   "summary": "Prepare an evidence-backed proposal to replace or add a subject heading that misnames a group or topic.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Collect the current heading, scope note, broader terms and sample records",
+      "Learn when and why the term entered the vocabulary"
+     ]
+    },
+    {
+     "name": "Research",
+     "do": [
+      "Gather usage from reference works and publications by the people described",
+      "Record disagreement",
+      "Consult a community organization with thanks and credit"
+     ]
+    },
+    {
+     "name": "Propose",
+     "do": [
+      "Draft heading, variants, scope and cited sources in the cooperative program's form",
+      "Estimate records affected",
+      "Offer a local display change while waiting"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have catalogers test the wording on ten works",
+      "Answer objections",
+      "Submit through your library's channel and record the outcome"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 80,
+     "can_dos": [
+      "library-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-080-8",
+   "name": "One Collection, Three Orders",
+   "summary": "Classify the same thirty books by three systems and show how each order makes some neighbors easy to find and hides others.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take thirty works on religion, history and Indigenous peoples",
+      "Study Dewey, Library of Congress and the Brian Deer classification from their published guides"
+     ]
+    },
+    {
+     "name": "Order",
+     "do": [
+      "Assign or look up each number",
+      "Lay title cards in three rows",
+      "Mark who is centered, split up or placed in the past"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Have six readers find two related works in each row",
+      "Time and record their paths",
+      "Invite knowledgeable readers to question your grouping"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Propose one local relocation, label or display",
+      "Explain cost, reader benefit and what no order can solve"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 80,
+     "can_dos": [
+      "library-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-080-9",
+   "name": "Does That Study Fit Us",
+   "summary": "Lead yourself through eight library research articles and decide, in writing, whether each should change practice where you work.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Question",
+     "do": [
+      "Start with a local decision",
+      "Search a library science database for both supporting and contrary studies",
+      "Keep the search terms"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Note design, sample, measure, response rate and rival explanations",
+      "Separate a result from the author's advice",
+      "Recalculate one percentage or effect"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare setting, users, resources and date with your library",
+      "Write apply, test first or do not apply",
+      "Have a colleague argue the opposite on two papers"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Turn one finding into a small test",
+      "Set its measure and stop date before you begin"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 80,
+     "can_dos": [
+      "library-science-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-080-10",
+   "name": "Census Meets the Front Porch",
+   "summary": "Combine public data with listening sessions to learn what a community needs from its library and give staff recommendations they can act on.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Agree on the area and decision with staff",
+      "Pull census tables with margins of error",
+      "Map language, age, internet, disability and travel facts"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Work through trusted groups",
+      "Include people who do not use the library",
+      "Get consent, meet with a colleague and store notes without names"
+     ]
+    },
+    {
+     "name": "Interpret",
+     "do": [
+      "Compare statistics, survey and stories",
+      "Report conflicts",
+      "Let participants correct a two-page summary"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Rank needs by evidence and reach",
+      "Name one service to start, change and stop",
+      "Return to participants with the decision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 80,
+     "can_dos": [
+      "library-science-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-080-11",
+   "name": "Subpoena at the Desk",
+   "summary": "Lead a policy exercise on intellectual freedom and patron privacy that ends with clear words for staff and respect for dissent.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Gather library policy, state confidentiality law and the profession's current ethics guidance",
+      "Ask counsel who handles police or court requests"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Use three invented cases, such as a request for borrowing history, a challenged display and a parent asking about a teen",
+      "Give the strongest opposing reason in each"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Have staff rehearse listening, naming the policy and calling the designated person without handing over records",
+      "Include when an immediate emergency changes the response"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Write one policy gap with proposed words",
+      "Ask the person who disagreed most whether you stated their view fairly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 80,
+     "can_dos": [
+      "library-science-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-090-6",
+   "name": "Competency Evidence File",
+   "summary": "Assemble evidence that your specialist work meets every current competency in your library field, including the ones you would rather avoid.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Get the professional competencies for school, youth, academic, public or technical services",
+      "Rewrite each as something a colleague could see"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Attach a lesson, evaluation, policy, collection decision or user result",
+      "Explain your role and the date",
+      "Remove patron details"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a specialist and a user-facing colleague mark strong, thin or missing",
+      "Make a one-season plan for the weakest two and return with new evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 90,
+     "can_dos": [
+      "library-science-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-090-7",
+   "name": "Read the License Line by Line",
+   "summary": "Redline one database, e-book or search-tool license until cost, access, privacy and exit are clear enough to decide.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Mark who may use it, including walk-in visitors and simultaneous users",
+      "Mark interlibrary loan, perpetual rights, price increases and termination"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Trace what patron data is collected, kept, shared or used to train a tool",
+      "Request accessibility evidence and usage reports"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Calculate cost per expected use over three years",
+      "List walk-away terms and fair alternatives",
+      "Have counsel and technical staff review the redline"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Write buy, negotiate or decline with the reason",
+      "Put renewal and data-deletion dates on the calendar"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 90,
+     "can_dos": [
+      "library-science-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-090-8",
+   "name": "Outcome Before Attendance",
+   "summary": "Evaluate one service by what users can do or change because of it, then revise the service even if attendance looked good.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Draw the link from need to activity to outcome",
+      "Choose one short-term and one later measure",
+      "Set the result that would lead to a change"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Test the questions with five users",
+      "Use a baseline or comparison where possible",
+      "Include people who stopped coming",
+      "Protect names"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Compare results by access need, language and location without exposing small groups",
+      "Read comments that contradict the numbers"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Alter, combine or end one part",
+      "Repeat the same measure next cycle",
+      "Publish both rounds to staff and users"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 90,
+     "can_dos": [
+      "library-science-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-090-9",
+   "name": "Procedure New Staff Can Trust",
+   "summary": "Launch a specialist service with a written procedure that a trained colleague can carry out correctly while you are away.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Map normal steps, exceptions, privacy, emergency contacts and referral points",
+      "Keep the purpose at the top",
+      "Test every form and link"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Demonstrate one case, coach one and observe one",
+      "Include an awkward patron and system failure",
+      "Sign off skill, not attendance"
+     ]
+    },
+    {
+     "name": "Supervise",
+     "do": [
+      "Leave for a full shift",
+      "Review five cases and the staff member's notes",
+      "Revise the procedure together and set the next review date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 90,
+     "can_dos": [
+      "library-science-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-090-10",
+   "name": "Ask Me What to Change",
+   "summary": "Run a season-long feedback cycle on your own library service and show colleagues and users exactly what changed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Choose three questions about clarity, fairness and usefulness",
+      "Use private forms for staff and short interviews for users",
+      "Include someone you find difficult"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Separate a pattern from a single event",
+      "Choose one behavior and one service fault",
+      "Tell people what you will work on"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Try the change for six weeks",
+      "Ask the same questions",
+      "Publish before, change and result without naming anyone",
+      "Choose the next change even if the first worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 90,
+     "can_dos": [
+      "library-science-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-090-11",
+   "name": "Database Access Test Day",
+   "summary": "Test a library database with patrons who use access tools and take their findings to the vendor before renewal.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Invite adult testers through a disability group and pay them",
+      "Choose search, read, save and help tasks",
+      "Set out the current WCAG level required"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Let testers use their own screen reader, magnifier or keyboard setup",
+      "Watch without grabbing the controls",
+      "Record task success, barrier and severity"
+     ]
+    },
+    {
+     "name": "Negotiate",
+     "do": [
+      "Demonstrate the worst barrier to the vendor",
+      "Request a dated repair and an interim path",
+      "Tie it to the renewal decision"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Tell testers what the vendor promised",
+      "Retest on the date",
+      "Keep or change the recommendation based on the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 90,
+     "can_dos": [
+      "library-science-90-head-2",
+      "library-science-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-100-7",
+   "name": "Ten Minutes for the Funders",
+   "summary": "Present a library budget case to the people who fund it, with evidence they can check and a clear result for each choice.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Place it",
+     "do": [
+      "Map the schools, clinics, media, archives and agencies that also give information",
+      "Show what only the library provides and where it should refer"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Combine need, use, outcomes, cost and one story told with permission",
+      "Show current, reduced and proposed budgets",
+      "State uncertainty and what you would stop"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Speak for ten minutes",
+      "Answer five hard questions without inventing a number",
+      "Send follow-up evidence",
+      "Record which argument changed the decision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 100,
+     "can_dos": [
+      "library-science-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-100-8",
+   "name": "Blind Trial of AI Cataloging",
+   "summary": "Compare an AI cataloging or search tool with skilled staff on a hidden sample and set exactly where people must check it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sample",
+     "do": [
+      "Draw 200 items across languages, formats, dates and communities",
+      "Have two catalogers create the reference set and settle differences"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Hide the source of each answer",
+      "Score names, subjects, call numbers and invented facts",
+      "Calculate precision and recall by group, not only overall"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Check data use, accessibility, cost and staff correction time",
+      "Look for errors that would hide people or misname them"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Approve, limit or reject the tool",
+      "Publish the human check, error limit, appeal path and date for a new test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 100,
+     "can_dos": [
+      "library-science-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-100-9",
+   "name": "Three-Year Service Plan Lead",
+   "summary": "Turn a community assessment into a funded three-year library plan and lead the first year through its public review.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Rank needs with staff and residents",
+      "Write goals with outcomes, not activities",
+      "Say openly which requests will wait"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Assign owner, budget, staffing, skills, access and measure",
+      "Test the plan against a ten percent cut",
+      "Show dependencies by quarter"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Hold a monthly decision review",
+      "Remove obstacles",
+      "Change direction with a written reason",
+      "Protect time for staff learning"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Publish first-year results, spending and misses",
+      "Invite those who did not benefit to question the team",
+      "Revise year two"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 100,
+     "can_dos": [
+      "library-science-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-100-10",
+   "name": "Practice Question in Public",
+   "summary": "Complete an original study of a library practice question and present it to colleagues who can test or use the result.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Find a decision with no good answer",
+      "Review the literature",
+      "Write the method, ethics needs, sample and analysis before collecting data"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Pilot the instrument",
+      "Gather the evidence",
+      "Keep a clean trail from raw data to claim",
+      "Include results that weaken your expectation"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Submit to a journal or professional conference",
+      "Publish the tool or anonymized data where allowed",
+      "Answer critique and note one library that will repeat it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 100,
+     "can_dos": [
+      "library-science-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-100-11",
+   "name": "Partners Before a Program",
+   "summary": "Build a library partnership with a group the library has not served and share control of what comes next.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Enter through leaders they already trust",
+      "Ask about past harm and good experiences",
+      "Do not arrive with a flyer"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Write shared goals, money, roles, data rules and how either side can leave",
+      "Pay for expertise",
+      "Let the partner choose place and language"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Start small",
+      "Review monthly with community members",
+      "Train staff on what they learned"
+     ]
+    },
+    {
+     "name": "Transfer",
+     "do": [
+      "Ask who should lead the second year",
+      "Report who now uses the library, who does not and what power, not just work, was shared"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 100,
+     "can_dos": [
+      "library-science-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-library-science-100-12",
+   "name": "Ethics Case Written Openly",
+   "summary": "Lead a season of reviews on costly library decisions and publish one decision with the principle, price and disagreement in plain view.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Use cases on privacy, access, censorship and conflicts of interest",
+      "Remove private facts",
+      "Read the profession's current code beside law and policy"
+     ]
+    },
+    {
+     "name": "Deliberate",
+     "do": [
+      "Name who bears the cost",
+      "State the best case against your choice",
+      "Ask counsel where law limits it",
+      "Record dissent"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write what you will do, why and what would change it",
+      "Prepare staff for pressure",
+      "Stand before the affected group and answer questions"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Return in three months",
+      "Report the consequences, including harm",
+      "Revise the policy or keep it with a better reason"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "library-science",
+     "rung": 100,
+     "can_dos": [
+      "library-science-100-heart-2",
+      "library-science-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

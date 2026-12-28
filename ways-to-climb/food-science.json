@@ -1,0 +1,775 @@
+{
+ "ladder": "food-science",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-food-science-080-6",
+   "name": "Five Factor Screening Design",
+   "summary": "You turn a vague formulation question into a gap statement, a screening design and a response surface follow-up with justified sample size.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Map twenty papers by food, factor, range and method",
+      "Write the gap as one sentence nobody has answered"
+     ]
+    },
+    {
+     "name": "Screen",
+     "do": [
+      "Choose a fractional factorial and say which effects are aliased",
+      "Randomize and add center points"
+     ]
+    },
+    {
+     "name": "Optimize",
+     "do": [
+      "Plan a central composite or Box-Behnken design around the winners",
+      "Simulate data to see whether you could detect the effect"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Give it to a statistician",
+      "Change the design before you book any lab time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 80,
+     "can_dos": [
+      "food-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-080-8",
+   "name": "Panel Versus Prediction Match",
+   "summary": "You pit a software or AI flavor or texture prediction against trained panel and consumer data and record when to believe it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Lock it",
+     "do": [
+      "Save the model's predictions and confidence before any sensory work",
+      "Note what foods trained it"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Use approved existing or new data on at least eight samples",
+      "Plot error by attribute and look for one it always gets wrong"
+     ]
+    },
+    {
+     "name": "Probe",
+     "do": [
+      "Check panel agreement too, since a poor panel cannot convict a model",
+      "Rerun one sample blind"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Write the range in which the tool may screen ideas",
+      "Alter your method and test it on new samples"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 80,
+     "can_dos": [
+      "food-science-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-080-9",
+   "name": "Journal Club Methods Autopsy",
+   "summary": "You lead a weekly discussion that rebuilds one food science paper's method and finds the claim its data cannot carry.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Redraw the experiment and count true replicates",
+      "Separate samples from repeat readings"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Check controls, missing data, units, multiple tests and industry funding",
+      "Recompute one figure"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Give each person a role such as author, critic or processor",
+      "Finish with what would change your mind"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write a half-page verdict each week",
+      "Compare your third with your first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 80,
+     "can_dos": [
+      "food-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-080-10",
+   "name": "Poster With a Hostile Question List",
+   "summary": "You present a research poster at a meeting and return with three criticisms that changed your analysis or next experiment.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Make one finding readable from ten feet",
+      "Put uncertainty and the failed run on the board"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Collect twenty hard questions from lab mates",
+      "Answer each in under a minute or say you do not know"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Ask visitors what they doubt",
+      "Write their words before you reply"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Rank comments with your adviser",
+      "Rerun or reword and note who prompted it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 80,
+     "can_dos": [
+      "food-science-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-080-11",
+   "name": "Teach One Rheology Lab",
+   "summary": "You teach newer students to read a flow curve using ketchup, syrup and starch paste data and test whether they can choose a model.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write an aim, a prediction and one common mistake, such as slip or drying at the edge",
+      "Use recorded data or cold food-grade samples on trained equipment"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Plot shear stress against shear rate",
+      "Fit Newtonian, power law and Herschel-Bulkley and look at residuals"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give each pair an unknown curve",
+      "Ask for viscosity at the right shear rate for pouring or swallowing"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Read their answers for one shared error",
+      "Rewrite that part and give the notes to the next instructor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 80,
+     "can_dos": [
+      "food-science-80-heart-1",
+      "food-science-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-090-6",
+   "name": "Four Control Plan Defense",
+   "summary": "You defend a full preventive controls plan for a complex product before two food safety peers acting as regulators.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Assemble",
+     "do": [
+      "Cover process, allergen, sanitation and supply-chain controls",
+      "Tie each to a hazard and its evidence"
+     ]
+    },
+    {
+     "name": "Separate",
+     "do": [
+      "Show validation, that it can work, apart from verification, that it did",
+      "Include environmental monitoring zones and trends"
+     ]
+    },
+    {
+     "name": "Attack",
+     "do": [
+      "Have the peers bring a positive swab, a supplier change and a missing chart",
+      "Decide on hold, scope and disposition"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Answer in writing within ten days",
+      "Keep the peers' final list of accepted and open points"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 90,
+     "can_dos": [
+      "food-science-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-090-7",
+   "name": "Brief to First Shipment",
+   "summary": "You lead one product from written brief to launch-ready with gate decisions that every department signs.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Fix consumer need, target cost, shelf life, claims and kill criteria",
+      "Name who owns each gate"
+     ]
+    },
+    {
+     "name": "Specify",
+     "do": [
+      "Write ingredient, process, package and finished product limits",
+      "Approve a second supplier for the riskiest item"
+     ]
+    },
+    {
+     "name": "Scale",
+     "do": [
+      "Direct a trial at the co-manufacturer through its trained staff",
+      "Compare capability, yield and rework with limits"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Clear regulatory, label, allergen and quality holds",
+      "Review the first three lots and what the launch plan missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 90,
+     "can_dos": [
+      "food-science-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-090-8",
+   "name": "Model Must Earn the Formula",
+   "summary": "You set and run an acceptance test that an AI formulation or shelf-life tool must pass before a team may use it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "State the decision, error that would hurt someone and data it may never receive",
+      "Set pass limits before testing"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Use past projects it has not seen, including three failures",
+      "Compare with an experienced developer and a simple baseline"
+     ]
+    },
+    {
+     "name": "Guard",
+     "do": [
+      "Require human review of allergens, regulatory limits and microbial safety",
+      "Log version and inputs"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Approve for named uses only",
+      "Recheck after a season and show which advice was overruled"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 90,
+     "can_dos": [
+      "food-science-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-090-9",
+   "name": "Late Allergen Surprise Drill",
+   "summary": "You lead a cross-functional recall drill in which an undeclared allergen is found hours before a big order ships.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write facts in timed envelopes, such as a lab result, a rework log and a sales call",
+      "Choose a real but expired lot code"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Trace ingredient to customer and back",
+      "Decide hold, scope, regulator contact and public wording under the clock"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Check percent of product accounted for and hours taken",
+      "Note who tried to wait for certainty"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change one control and one phone list",
+      "Repeat with a different lot until it closes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 90,
+     "can_dos": [
+      "food-science-90-heart-1",
+      "food-science-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-090-10",
+   "name": "Supplier Letter That Proves Nothing",
+   "summary": "You review a supplier's validation file for a kill step or ingredient and accept, limit or refuse it with reasons.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find target organism, log reduction, worst case, surrogate, product and equipment",
+      "Check that they match your use"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Look for wrong water activity, unmeasured cold spots and data from another line",
+      "Recalculate one log reduction"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Send five precise questions",
+      "Do not accept a certificate as an answer"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Record the verdict, needed controls and expiry",
+      "Have a second food safety lead agree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 90,
+     "can_dos": [
+      "food-science-90-head-1",
+      "food-science-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-090-11",
+   "name": "Intern to Junior Scientist Year",
+   "summary": "You coach an intern or junior scientist through one project so that they can defend its data, safety and label without you.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Set a real question, limits and weekly evidence review",
+      "Tell them what they may stop without asking"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Have them keep the notebook to audit standard",
+      "Ask what would prove you both wrong"
+     ]
+    },
+    {
+     "name": "Pressure test",
+     "do": [
+      "Let them face a deadline, an awkward result and a marketing request",
+      "Back them when they refuse a false claim"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Have them present to the team",
+      "Compare first and last notebook pages and write what you learned about teaching"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 90,
+     "can_dos": [
+      "food-science-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-100-6",
+   "name": "Map the Unknown in One Food",
+   "summary": "You write a critical review of one food question that joins chemistry, microbiology, engineering, sensory and law and ends in a testable gap.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a narrow topic, such as plant protein off-flavor or low-moisture pathogen control",
+      "Register search terms and limits"
+     ]
+    },
+    {
+     "name": "Join",
+     "do": [
+      "Build a matrix of findings from all five fields",
+      "Mark where one field contradicts another"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Grade methods and scale",
+      "Name the assumption that everyone copies"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Defend the gap before specialists from two fields",
+      "Publish with their unresolved objections"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 100,
+     "can_dos": [
+      "food-science-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-100-7",
+   "name": "Referee Report Worth Reading",
+   "summary": "You review a manuscript, a technical report and a supplier study and send each author a fair, specific verdict.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Declare",
+     "do": [
+      "State conflicts, limits of your expertise and any AI use the journal allows",
+      "Keep the work confidential"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Check question, design, replication, statistics and safety claim",
+      "Separate fatal flaws from repairs"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Quote the line, give the reason and say what would fix it",
+      "Begin with what the work does well"
+     ]
+    },
+    {
+     "name": "Calibrate",
+     "do": [
+      "Compare with a second reviewer or editor's decision",
+      "Note one thing you missed and add it to your checklist"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 100,
+     "can_dos": [
+      "food-science-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-100-8",
+   "name": "Defend the Thesis, Send the Paper",
+   "summary": "You carry an original food science study from proposal through thesis defense to a submitted journal article with open data.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Propose",
+     "do": [
+      "Get committee and ethics or biosafety approval",
+      "Fix hypotheses, power and analysis"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Audit raw data monthly",
+      "Record deviations and repeat the key result on a new batch and day"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain mechanism, limits and one rival explanation",
+      "Hold a mock defense with your harshest reader"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Meet the journal's reporting rules",
+      "Answer every reviewer comment and archive data and code"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 100,
+     "can_dos": [
+      "food-science-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-100-9",
+   "name": "Stop Go Research Portfolio",
+   "summary": "You lead a research or food safety portfolio for a year and stop, continue or grow each project on evidence.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Score",
+     "do": [
+      "Rate projects for health value, technical chance, cost and learning",
+      "Limit work to what the staff can finish"
+     ]
+    },
+    {
+     "name": "Gate",
+     "do": [
+      "Ask for data that could end each project",
+      "Give credit for a clean stop"
+     ]
+    },
+    {
+     "name": "Judge tools",
+     "do": [
+      "Audit one model, one method and one data set the program leans on",
+      "Retire any that fail"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Trace a finding into a product or practice",
+      "Report failures and public benefit to the organization"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 100,
+     "can_dos": [
+      "food-science-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-100-10",
+   "name": "Plant Floor Science Class",
+   "summary": "You teach a production crew the science behind one critical limit in their own language and prove the learning on the line's records.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ask operators what goes wrong and what they already do about it",
+      "Watch the task with the supervisor"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Use the real chart, a cold model and one story of harm",
+      "Leave out every term that does not help a decision"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have each person judge ten records as release, hold or ask",
+      "Go over misses privately"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare deviations and time to report for a month before and after",
+      "Let an operator teach the next shift"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 100,
+     "can_dos": [
+      "food-science-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-science-100-11",
+   "name": "Public Food Scare Statement",
+   "summary": "You write and defend a public statement on a contested food safety question that a worried parent and an expert would both call fair.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Find hazard, dose, exposure, vulnerable groups and who funded the evidence",
+      "Separate risk from hazard"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give what is known, not known and what to do today in under 300 words",
+      "Use absolute numbers beside percentages"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask a toxicologist or microbiologist and three nonscientists what it says",
+      "Rewrite any line they read differently"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Answer mock questions from a company, a campaigner and a reporter",
+      "Refuse to go past the data for any of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-science",
+     "rung": 100,
+     "can_dos": [
+      "food-science-100-heart-1",
+      "food-science-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

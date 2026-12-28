@@ -1,0 +1,1538 @@
+{
+ "ladder": "process-plant-operations",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-process-plant-operations-010-5",
+   "name": "Water's Way Card Race",
+   "summary": "The learner puts the steps from river to tap in order and explains each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make and race",
+     "do": [
+      "Draw one card per step from the water provider's page",
+      "Mix and order them",
+      "Time it"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Remove one step",
+      "Say what could go wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 10,
+     "can_dos": [
+      "process-plant-operations-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-000-2",
+   "name": "Tap and Light Check",
+   "summary": "For a few weeks the learner is in charge of checking the home for wasted water and light: turning the tap off while brushing teeth, switching off the light when leaving a room, and making a quick evening round. A check sheet records each day's round.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the jobs",
+     "do": [
+      "Practice turning a tap fully off and checking it is not dripping",
+      "Practice switching off the light as you leave a room, with dry hands, and ask a grown-up to do any switch you cannot reach from the floor",
+      "Make a check sheet with a row for taps and a row for lights"
+     ]
+    },
+    {
+     "name": "Check every day",
+     "do": [
+      "Turn the tap off while you brush your teeth and soap your hands",
+      "Switch off the light whenever you are the last one out of a room",
+      "Walk an evening round with a grown-up looking for taps dripping and lights on in empty rooms"
+     ]
+    },
+    {
+     "name": "Show the chart",
+     "do": [
+      "Look over the check sheet with a grown-up and find the room where things get left on most",
+      "Show the family one tap and one light you turned off today without being asked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 0,
+     "can_dos": [
+      "process-plant-operations-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-000-4",
+   "name": "Shoebox Town Model",
+   "summary": "The learner builds a tabletop town from boxes: a house, a water plant and a power plant, joined by blue wool pipes and yellow wool wires, with little paper workers at each plant. They use it to tell the story of how water and electricity reach home.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hear the story",
+     "do": [
+      "Read a library picture book together about where water or electricity comes from",
+      "The learner says back one thing the people at each plant do"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Build the town",
+     "do": [
+      "Decorate one box as your home, one as the water plant and one as the power plant",
+      "Draw paper workers and cut them out, with a grown-up doing the cutting for the youngest children, and stand them at each plant",
+      "Tape blue wool from the water plant to the house and yellow wool from the power plant to the house"
+     ]
+    },
+    {
+     "name": "Tell the story",
+     "do": [
+      "Trace the blue wool with your finger and say how water gets to the tap",
+      "Trace the yellow wool and say how electricity gets to the light",
+      "Tell a family member who runs the plants"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 0,
+     "can_dos": [
+      "process-plant-operations-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-000-5",
+   "name": "Switch Off Reminder Signs",
+   "summary": "The learner makes small picture signs for the taps and light switches at home, and a second set for a grandparent or neighbor who would like them. Each sign shows a tap or a light being turned off, and the learner shows how at home by doing it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the signs",
+     "do": [
+      "Walk your home with a grown-up and choose two taps and three switches that get left on",
+      "Draw a picture sign for each: a tap with a hand turning it off, a light with a finger on the switch",
+      "Tell your grown-up why saving matters: people at the plants worked to send the water and power"
+     ]
+    },
+    {
+     "name": "Put them up",
+     "do": [
+      "Help a grown-up stick each sign beside its tap or switch, never on the switch plate itself",
+      "Turn off each tap and light yourself to show how"
+     ]
+    },
+    {
+     "name": "Give a set away",
+     "do": [
+      "Ask a grandparent or neighbor, with your grown-up, if they would like some signs",
+      "Draw a set for them and hand it over at their door with your grown-up, pointing to each picture to show what it means"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 0,
+     "can_dos": [
+      "process-plant-operations-00-heart-1",
+      "process-plant-operations-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-010-3",
+   "name": "Two Journeys Wall Map",
+   "summary": "The learner researches and builds a wall-sized picture map with two trails running into a drawing of their home: water from a river or well through treatment, storage and pipes to the tap, and electricity from a power plant through high-voltage lines, substations and street cables to an outlet. Every step has a card saying what happens there.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Read library books about how drinking water is cleaned and how electricity is made and carried",
+      "Write the steps of each journey in order on scrap cards",
+      "Find out what kind of source and what kind of power plant serve your own area"
+     ]
+    },
+    {
+     "name": "Build the map",
+     "do": [
+      "Draw your home in the middle of a large sheet, with a tap and an outlet",
+      "Draw each step of both journeys and join them with blue and yellow lines",
+      "Write a card for each step saying what happens there and who works there"
+     ]
+    },
+    {
+     "name": "Give the tour",
+     "do": [
+      "Hang the map where the family can see it",
+      "Walk a family member along both trails, step by step, without reading from the cards",
+      "Answer their questions or write them down to look up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 10,
+     "can_dos": [
+      "process-plant-operations-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-000-6",
+   "name": "Watch the Meter Wheel Move",
+   "summary": "Find both home meters with a parent and see one number move when the household runs water or turns something on.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look first",
+     "do": [
+      "Find out where the meters are",
+      "Lift any heavy meter lid yourself and check for spiders and wasps",
+      "Keep hands behind you at the electric meter"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Carry the flashlight",
+      "Point to the water meter and then the electric meter",
+      "Say which one counts water"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Stand still while someone inside runs the bath tap",
+      "Look for the little spinning star or the changing digits",
+      "Shout \"moving\" and then \"stopped\""
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say that people at a plant cleaned the water before it passed here",
+      "Show another family member where both meters are without help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 0,
+     "can_dos": [
+      "process-plant-operations-00-hands-1",
+      "process-plant-operations-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-000-7",
+   "name": "Night Operator Pretend Play",
+   "summary": "Turn a cardboard box into a control desk and play the person who keeps water and lights on while everyone sleeps.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Draw three big dials and two buttons on a box with your child",
+      "Set a battery lamp and a small cup of water on opposite sides of it",
+      "Explain that real people work all night at the plant"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Put on a night hat",
+      "Look at each dial and say \"all good\"",
+      "Answer a pretend call from someone whose tap is dry"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Turn off the real lamp when nobody needs it",
+      "Pour the leftover water on a plant",
+      "Tell a grown-up who sends the water and the electricity"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 0,
+     "can_dos": [
+      "process-plant-operations-00-head-1",
+      "process-plant-operations-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-010-6",
+   "name": "Same Hour Meter Rounds",
+   "summary": "Read one home meter at the same hour each week for a month, the way an operator makes rounds, and turn the readings into a use chart.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Learn which digits the utility bills on and whether the meter counts gallons, cubic feet or kilowatt-hours",
+      "Make a log with columns for time, reading and initials",
+      "Pick one fixed hour"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Write every digit before doing any subtraction",
+      "Have a parent lift any heavy meter lid, stand beside you with hands off the electric meter, and repeat the first reading",
+      "Note visitors, laundry days or a heat wave beside the number"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Subtract last week from this week",
+      "Divide by seven for daily use",
+      "Draw the four bars on one scale"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare your month with the bill for a like period",
+      "Explain any gap by the dates it covers",
+      "Mark a missed reading as missed and never guess it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 10,
+     "can_dos": [
+      "process-plant-operations-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-010-7",
+   "name": "The Overnight Leak Test",
+   "summary": "Use two water meter readings with every tap shut to find out whether the house loses water while it sleeps.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Ask everyone to use no water for a set stretch of the night",
+      "Check that no ice maker, softener or sprinkler will run",
+      "Go out with a parent, who lifts any heavy meter lid",
+      "Write the last reading and the exact time"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Read the same digits before anyone flushes in the morning",
+      "Watch the low-flow star for two full minutes",
+      "Subtract"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "If it moved, put food coloring in each toilet tank and wait ten minutes without flushing",
+      "Look for color in the bowl",
+      "Have a parent shut one fixture valve at a time"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Work out gallons lost in a day",
+      "Show the evidence without blaming whoever used that bathroom",
+      "Repeat the test after the repair and set both results side by side"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 10,
+     "can_dos": [
+      "process-plant-operations-10-hands-1",
+      "process-plant-operations-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-010-8",
+   "name": "Two Reports, One House",
+   "summary": "Trace your own supply through the water system's yearly quality report and the electric utility's published fuel mix.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get",
+     "do": [
+      "Have a parent help download both documents or ask the utility for them",
+      "Find the source of the water and the treatment steps",
+      "Find the share of power from each fuel"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Map well or river to intake, treatment, storage, mains and tap",
+      "Map plant to step-up transformer, transmission line, substation, street transformer and outlet",
+      "Mark which facts came from the reports"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Find one tested substance and compare the level found with the legal limit",
+      "Mark anything the reports leave out",
+      "Write one question for the utility"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Tell both stories to an adult in order with the page covered",
+      "Answer what would stop first in a blackout and what a water tower still does"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 10,
+     "can_dos": [
+      "process-plant-operations-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-010-9",
+   "name": "Hydrants, Lids and Substations",
+   "summary": "Walk a few blocks near home and read the visible parts of the water and power systems like a trail.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose streets with sidewalks",
+      "Agree to stay outside every fence and off every cover",
+      "Bring a sketch map"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Spot",
+     "do": [
+      "Mark hydrants, valve covers, storm drains and pole transformers",
+      "Tell a round sewer cover from a small water valve box by its letters",
+      "Look for the insulators holding wires off a pole"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Draw arrows for the way water and power probably travel",
+      "Notice where wires drop to a house",
+      "Write a question mark where the pipe disappears"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Lead someone along the trail",
+      "Name the job of five parts",
+      "Say which arrow is evidence and which is a guess"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 10,
+     "can_dos": [
+      "process-plant-operations-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-020-6",
+   "name": "Toilet Tank Control Loop",
+   "summary": "Take the lid off a control system that already runs in your bathroom and measure how closely it holds its level.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Open",
+     "do": [
+      "Lift the heavy tank lid and lay it flat on a towel",
+      "Check that no cleaning tablet is in the tank",
+      "Show where the shutoff valve is"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Name",
+     "do": [
+      "Find the float, fill valve, flapper and overflow tube",
+      "Label the set point, the sensor and the valve on a sketch",
+      "Say what pushes the level away from its set point"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Put a pencil mark at the resting level",
+      "Flush ten times and measure the final level to the nearest millimeter",
+      "Time each refill"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Explain why the inflow slows near the top",
+      "Say how a thermostat's on and off control is different",
+      "Keep every odd result in the table"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 20,
+     "can_dos": [
+      "process-plant-operations-20-head-1",
+      "process-plant-operations-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-020-7",
+   "name": "Jar Test for Muddy Water",
+   "summary": "Run a small version of the jar test that water operators use to choose how much alum clears a murky batch.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Dose",
+     "do": [
+      "Buy food-grade alum",
+      "Stir one level teaspoon into two cups of water as the test solution",
+      "Keep it from small children and throw out all test water at the end"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Mix",
+     "do": [
+      "Stir garden soil into a jug and let the grit settle",
+      "Fill five equal jars",
+      "Add none, one, two, four and eight spoonfuls of the solution"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Stir all fast for one minute and slowly for ten",
+      "Look for growing clumps called floc",
+      "Wait thirty minutes without bumping the table"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Look down through each jar at a printed letter and rank them",
+      "Say whether the biggest dose won",
+      "Label the clearest one \"not for drinking\" and explain that clear does not mean clean"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 20,
+     "can_dos": [
+      "process-plant-operations-20-head-1",
+      "process-plant-operations-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-020-8",
+   "name": "Backwash a Clogged Filter",
+   "summary": "Run a sand filter until it slows, wash it by reverse flow, and show from timed measurements whether it recovered.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Layer washed gravel, coarse sand and fine sand over cloth in a cut bottle",
+      "Let an adult cut the plastic",
+      "Rinse it until clean water comes out clear"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Pour the same cup of muddy water each time",
+      "Time how long it takes to pass",
+      "Record clarity against a black X under the glass"
+     ]
+    },
+    {
+     "name": "Wash",
+     "do": [
+      "When the time doubles, feed clean water gently up from the bottom through a tube",
+      "Watch the sand lift and dirt spill off the top",
+      "Let it settle again"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Plot time for every cup before and after",
+      "Say what a plant operator would see as rising head loss",
+      "Pour everything outside and never taste it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 20,
+     "can_dos": [
+      "process-plant-operations-20-hands-1",
+      "process-plant-operations-20-head-1",
+      "process-plant-operations-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-020-9",
+   "name": "Two Ways Through a Heat Exchanger",
+   "summary": "Pass warm water past cold in the same and opposite directions and measure which arrangement moves more heat.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Run a thin tube through a wider clear one and seal the ends with fittings or tape over a sink",
+      "Give each stream its own bucket and outlet",
+      "Use warm tap water, never boiling"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Send both streams the same way at a steady flow",
+      "Read four temperatures once they stop changing",
+      "Reverse only the cold stream and repeat"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Find the temperature drop of the warm water and the rise of the cold",
+      "Repeat each arrangement three times",
+      "List where heat escaped to the room"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Sketch temperature along the tube for both cases",
+      "Explain why opposite flow keeps a difference to the very end",
+      "Report it honestly if your leaky model shows no winner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 20,
+     "can_dos": [
+      "process-plant-operations-20-head-1",
+      "process-plant-operations-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-070-7",
+   "name": "Radio Talk With Read-Back",
+   "summary": "Train your console voice so that every field instruction is short, repeated back and confirmed, even in a noisy upset.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Record training calls with permission",
+      "Mark missing tags, units and names",
+      "Count orders that were never repeated back"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Say who, equipment tag, action and target",
+      "Wait for the full read-back",
+      "Answer \"correct\" or fix the wrong part"
+     ]
+    },
+    {
+     "name": "Load",
+     "do": [
+      "Add an alarm horn and two calls at once in the simulator",
+      "Use letters by the phonetic alphabet for tags that sound alike",
+      "Tell one caller plainly to stand by"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Complete twenty exchanges with no unconfirmed instruction",
+      "Have a field operator score calm and clarity",
+      "Repeat your weakest five a week later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 70,
+     "can_dos": [
+      "process-plant-operations-70-heart-1",
+      "process-plant-operations-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-070-8",
+   "name": "Loss of Cooling, No Script",
+   "summary": "Handle a surprise cooling failure on the plant simulator and bring the unit to a controlled state within its procedure.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Learn the loss-of-cooling procedure, its first three actions and trip points",
+      "List the trends you would open first",
+      "Agree that the instructor may add a second fault"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Call out the first sign and the likely cause",
+      "Make the immediate actions",
+      "Tell the field and shift lead what you need"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Check heat input, pressure and level against their limits",
+      "Choose controlled shutdown if recovery misses its time limit",
+      "Hand over a clear status"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Line up the event log with your spoken calls",
+      "Name your slowest decision",
+      "Repeat with the fault hidden behind a failed transmitter"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 70,
+     "can_dos": [
+      "process-plant-operations-70-hands-1",
+      "process-plant-operations-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-070-10",
+   "name": "Trip Logic From Sensor to Valve",
+   "summary": "Explain one safety instrumented function so completely that an engineer can test you with any failed part.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Get the cause-and-effect chart and safety requirements specification",
+      "Trace sensor, logic solver and final element",
+      "Write the danger it prevents"
+     ]
+    },
+    {
+     "name": "Reason",
+     "do": [
+      "Explain one-out-of-two and two-out-of-three voting",
+      "State the required safety integrity level",
+      "Find what the proof test does and does not test"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Show why it is kept separate from the basic control system",
+      "Trace a bypass and the substitute protection it demands",
+      "Mark the reset step after a trip"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Answer for a transmitter stuck high, one stuck low and a valve that will not close",
+      "Read the last proof-test result",
+      "Have the instrument engineer correct your chart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 70,
+     "can_dos": [
+      "process-plant-operations-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-070-11",
+   "name": "The Edge of the Window",
+   "summary": "Build a one-page operating window for the unit's five most important variables, with the reason behind every limit.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Find normal target, alarm, trip and design limit for each",
+      "Note the document and revision",
+      "Flag numbers that disagree"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write what physically happens beyond each side, such as runaway, freezing, cavitation or off-spec product",
+      "Estimate how fast it can get there",
+      "Write the operator's action"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Test it against two past upsets",
+      "Ask process engineering to settle conflicts",
+      "Send changes through document control"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give an operator a trend with no labels and have them place it on the page",
+      "Explain why running at the alarm is not using spare capacity",
+      "Get the engineer's signature"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 70,
+     "can_dos": [
+      "process-plant-operations-70-head-1",
+      "process-plant-operations-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-080-8",
+   "name": "Handover With Nothing Hidden",
+   "summary": "Lead twenty face-to-face handovers in a fixed order and measure what the next shift had to find out for itself.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Choose an order for people, permits, abnormal lineups, bypasses, equipment and plan",
+      "Put open risks first",
+      "Protect fifteen quiet minutes"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Point at the board and trends as you talk",
+      "Have the incoming lead repeat the risks",
+      "Walk to anything that words cannot make clear"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Ask four hours later what was missing",
+      "Count surprises",
+      "Change one prompt each week"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Chart surprises over the twenty shifts",
+      "Sit in on another lead's handover and give one correction",
+      "Leave the improved sheet in document control"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 80,
+     "can_dos": [
+      "process-plant-operations-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-080-9",
+   "name": "Stop the Job at 3 a.m.",
+   "summary": "Practice the exact words and actions for stopping unsound work when production, contractors and tired friends all want to go on.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Write four cases from shift life, such as an expired gas test, a missing blind, a changed lift and a short crew",
+      "Name the hidden pressure in each",
+      "List who can restart work"
+     ]
+    },
+    {
+     "name": "Say",
+     "do": [
+      "Stop the work in one sentence",
+      "State what you saw, not what kind of person did it",
+      "Move people clear and make the area stable"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Have someone play a manager citing the schedule",
+      "Repeat the condition for restart",
+      "Log the stop and thank the person who raised it"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Answer a new case without notes",
+      "Have the operations manager confirm in writing that a stop will be backed",
+      "Share that promise with the crew"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 80,
+     "can_dos": [
+      "process-plant-operations-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-080-10",
+   "name": "Ammonia Release Tabletop",
+   "summary": "Design and lead a crew tabletop for a toxic release that exposes one real gap in roles, radios or shelter.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Use the site's emergency plan and a real plot plan",
+      "Set wind, time and staffing",
+      "Write six timed messages, including a missing contractor"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Let each person speak only for their own role",
+      "Make the lead account for everyone",
+      "Hold decisions to clock time"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Ask what information arrived late",
+      "Compare calls with the written plan",
+      "Choose three corrections with owners"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give the emergency coordinator the time line",
+      "Close one correction and rerun that part",
+      "Show that headcount came faster or more accurately"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 80,
+     "can_dos": [
+      "process-plant-operations-80-hands-1",
+      "process-plant-operations-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-090-6",
+   "name": "One Node, Every Guideword",
+   "summary": "Lead a trained team through one HAZOP node and leave recommendations that a designer can act on.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a node with clear start and end points",
+      "Check the P&ID against the field through its owner",
+      "Bring operations, maintenance, process and instrument knowledge into the room"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Write the design intent",
+      "Apply no, more, less, reverse, part of, as well as and other than",
+      "Carry each cause to its consequence before counting safeguards"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Rank with the site's risk matrix",
+      "Reject a safeguard that depends on the failed part",
+      "Word each recommendation with problem and purpose"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have an independent facilitator review a sample of rows",
+      "Assign an owner and due date to each action",
+      "Reopen one after closure and check the evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 90,
+     "can_dos": [
+      "process-plant-operations-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-090-7",
+   "name": "Small Change, Big Question",
+   "summary": "Judge ten proposed plant changes and show which are true replacements in kind and which need management of change.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Include a gasket material, pump impeller, alarm limit, staffing level, temporary hose and chemical supplier",
+      "Write the technical basis for each",
+      "Ignore the word \"minor\""
+     ]
+    },
+    {
+     "name": "Probe",
+     "do": [
+      "Ask what changes in pressure, material, procedure, relief load or training",
+      "Name the reviewers",
+      "Set an end date for anything temporary"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Study a published accident in which a change was not reviewed",
+      "Find the missed question",
+      "Add it to your site's form"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Defend all ten before the process safety lead",
+      "Show the startup review and training needed for the riskiest",
+      "Correct any that were waved through"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 90,
+     "can_dos": [
+      "process-plant-operations-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-090-8",
+   "name": "Protection Layers Counted Honestly",
+   "summary": "Run a layer of protection analysis on one serious scenario and find whether its safeguards are truly independent.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Take one cause and consequence from the hazard study",
+      "Use the company's initiating frequency and tolerable risk",
+      "Write every assumption"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "Test each layer for specific, independent, dependable and auditable action",
+      "Do not count one transmitter twice",
+      "Compare the stated failure rate with proof-test records"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Calculate the remaining gap",
+      "Compare a safer design with another alarm",
+      "State how sensitive the answer is to the weakest number"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a second analyst repeat it blind",
+      "Settle any factor of ten difference",
+      "Bring the decision and evidence to the operations leader"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 90,
+     "can_dos": [
+      "process-plant-operations-90-head-1",
+      "process-plant-operations-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-090-9",
+   "name": "What People Must Still Watch",
+   "summary": "Audit one automated sequence and decide what the operator must see, understand and be able to take over.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List each decision the software makes and the data it trusts",
+      "Find silent mode changes",
+      "Mark where the operator learns that it has failed"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Replay bad sensor values and an alarm flood on an offline simulator",
+      "Time how long a qualified operator takes to notice",
+      "Ask what manual skill has faded"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Set which actions stay automatic, advised or manual",
+      "Design a clear fallback state",
+      "Plan regular manual practice"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Rerun the same faults with a different crew",
+      "Compare detection time and wrong actions",
+      "Send the approved design through management of change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 90,
+     "can_dos": [
+      "process-plant-operations-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-090-11",
+   "name": "Incident Review in the Open",
+   "summary": "Lead a no-blame review of one incident that finds the conditions behind it and carries the fixes to completion.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Protect",
+     "do": [
+      "Open by stating the learning purpose and how any discipline matter is kept separate",
+      "Thank people for speaking",
+      "Protect private medical details"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make the time line from logs, trends and interviews",
+      "Mark facts, conflicts and guesses differently",
+      "Ask why each choice made sense then"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Trace barriers, design, workload and management decisions",
+      "Reject \"operator error\" as a final cause",
+      "Choose fixes stronger than retraining alone"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Let those involved correct the draft",
+      "Publish what will change and who owns it",
+      "Inspect each finished fix ninety days later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 90,
+     "can_dos": [
+      "process-plant-operations-90-heart-1",
+      "process-plant-operations-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-100-6",
+   "name": "Five-Year Operating Strategy",
+   "summary": "Write and defend a plant's five-year operating strategy that joins process limits, asset condition, people, product and risk.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Build mass and energy balances for normal and peak operation",
+      "Rank bottlenecks and bad actors",
+      "Map staff knowledge likely to be lost"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Compare three strategies, including doing less",
+      "Test each against fuel, demand and major equipment failure",
+      "Show process safety as a boundary, not a line in the trade"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Set yearly gates and the measures that would reverse the choice",
+      "Assign capital and maintenance",
+      "Publish the assumptions"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Defend it before operations, finance, engineering and worker representatives",
+      "Answer the strongest objection in writing",
+      "Review the first gate against actual results"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 100,
+     "can_dos": [
+      "process-plant-operations-100-head-1",
+      "process-plant-operations-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-100-8",
+   "name": "Fence Line Listening Session",
+   "summary": "Lead an honest public session about plant hazards, smells, noise and emergency plans, and return with answers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Gather emissions records, complaints, drills and past events",
+      "Explain them in plain language",
+      "Ask local emergency planners to check the shelter advice"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Let residents set half the agenda",
+      "Write each concern in their own words",
+      "Say plainly what is unknown or cannot be shared"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Rank concerns by harm, not volume",
+      "Assign dates and owners",
+      "Correct one source of nuisance that was dismissed before"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Publish a response to every question",
+      "Hold a second session in ninety days",
+      "Ask residents to judge which answers were still weak"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 100,
+     "can_dos": [
+      "process-plant-operations-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-100-9",
+   "name": "Supervisors Who Can Say No",
+   "summary": "Develop four operators into supervisors through real decisions, observed practice and feedback over a full year.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Assess judgment on limits, people and records",
+      "Include quiet experts who did not apply",
+      "Agree a personal plan with each"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Have them lead handovers, permit reviews and drills under a current supervisor",
+      "Add a stop-work case",
+      "Debrief how they decided"
+     ]
+    },
+    {
+     "name": "Stretch",
+     "do": [
+      "Rotate each through maintenance planning and process safety",
+      "Pair them with someone who will disagree",
+      "Remove one of your own duties to make time"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have an independent panel watch each lead",
+      "Ask their crews what changed",
+      "Let only those fully ready take the post and give the rest a dated plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 100,
+     "can_dos": [
+      "process-plant-operations-100-hands-2",
+      "process-plant-operations-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-100-10",
+   "name": "Reliability Loss Mapped to Physics",
+   "summary": "Find the physical cause of a plant's costliest repeat loss and prove a lasting fix across a set of plants.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Rank",
+     "do": [
+      "Turn stops and slow running into lost production",
+      "Group repeat failures by mechanism",
+      "Choose one with good evidence"
+     ]
+    },
+    {
+     "name": "Investigate",
+     "do": [
+      "Compare metallurgy, process conditions, operation and maintenance",
+      "Test rival causes",
+      "Have a specialist challenge your fault tree"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Choose between redesign, new operating limit and condition monitoring",
+      "Trial at one plant through change control",
+      "Watch for a new failure moved elsewhere"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show at least three former failure intervals without the same event, or say the proof is not yet complete",
+      "Publish the method",
+      "Check that a second plant adopted it correctly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 100,
+     "can_dos": [
+      "process-plant-operations-100-head-1",
+      "process-plant-operations-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-process-plant-operations-100-11",
+   "name": "The Barrier Health Review",
+   "summary": "Lead an executive review that ties each major hazard to the actual condition of its barriers and makes money follow the weakest one.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Draw a bow-tie for the three worst events",
+      "Name prevention and recovery barriers",
+      "Give each an owner and performance standard"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Sample proof tests, inspections, training and field conditions",
+      "Compare what managers believe with what operators report",
+      "Mark any barrier claimed on paper only"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Set interim limits or shut down where protection is not adequate",
+      "Move funds to the largest gap",
+      "Record who accepted what risk and until when"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Bring an outside process safety expert to test the conclusions",
+      "Report uncertainty openly",
+      "Revisit every red barrier until evidence, not promise, changes it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "process-plant-operations",
+     "rung": 100,
+     "can_dos": [
+      "process-plant-operations-100-head-1",
+      "process-plant-operations-100-hands-1",
+      "process-plant-operations-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

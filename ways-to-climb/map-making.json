@@ -1,0 +1,242 @@
+{
+ "ladder": "map-making",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-map-making-sketch-maps-3",
+   "name": "Treasure Map Test",
+   "summary": "In one weekend a child draws a sketch map of the home or yard, hides a token and gives the map to a family member to find it with no hints. At the end the map has been fixed after watching where the first hunter got stuck, and a second hunter has found the token faster.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw and hide",
+     "do": [
+      "Draw a sketch map of one floor of your home or of the yard, seen from above, with a legend",
+      "Hide a token and mark the spot on the map with a named label, not an arrow from you",
+      "Promise yourself you will not point, nod or say warmer or colder"
+     ]
+    },
+    {
+     "name": "Watch the first hunter",
+     "do": [
+      "Hand the map to a family member and time how long they take",
+      "Follow quietly and write down every place they stop, turn the map or go the wrong way",
+      "Afterwards ask them which part of the map confused them"
+     ]
+    },
+    {
+     "name": "Fix and test again",
+     "do": [
+      "Change the map to fix each stuck point, such as a missing door or a symbol that is not in the legend",
+      "Hide the token in a new spot and give the fixed map to a different person",
+      "Show a parent the old and new maps and point to each fix and why you made it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "map-making",
+     "rung": "sketch-maps",
+     "can_dos": [
+      "map-making-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-map-making-sketch-maps-4",
+   "name": "My Own Symbol Set",
+   "summary": "A learner studies the legends of real maps, then designs a set of ten simple symbols of their own for things like trees, benches, doors and paths. At the end the symbols have passed a guessing test and are used, the same way every time, on a sketch map of a place the learner knows.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study real legends",
+     "do": [
+      "Look at the legends of three different maps, such as a park map, a bus map and an atlas page",
+      "Copy five symbols you like and say what makes each quick to read",
+      "Notice which symbols are tiny pictures and which are plain shapes, lines or colors"
+     ]
+    },
+    {
+     "name": "Design and test",
+     "do": [
+      "Draw ten symbols of your own, each small enough to fit in a fingernail-sized box",
+      "Show them to someone without the labels and ask them to guess each one",
+      "Redraw any symbol they guessed wrong or mixed up with another"
+     ]
+    },
+    {
+     "name": "Put them to work",
+     "do": [
+      "Draw a sketch map from above of a place you know, using only your symbols",
+      "Check that every tree looks like every other tree, and the same for each kind of thing",
+      "Add the legend, then explain to a parent or mentor what a legend and symbols tell a reader"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "map-making",
+     "rung": "sketch-maps",
+     "can_dos": [
+      "map-making-1-hands-2",
+      "map-making-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-map-making-sketch-maps-5",
+   "name": "Map for a Newcomer",
+   "summary": "A learner makes a sketch map of a shared place, such as a classroom, a club room or a community hall, for people who are new there. At the end the map has been tried out by someone who did not know the room, fixed, and handed to the person in charge to put up or give out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask and plan",
+     "do": [
+      "Ask the adult in charge of the room if a map for new people would help, and what newcomers ask about most",
+      "List the spots a new person needs, such as coats, toilets, exits and where things are kept",
+      "Sketch the room from above with its doors and big furniture"
+     ]
+    },
+    {
+     "name": "Draw the welcome map",
+     "do": [
+      "Draw a clean copy with a title, a north arrow and a legend for every symbol",
+      "Label the spots from your list in clear letters",
+      "Leave off anything the adult in charge wants kept private"
+     ]
+    },
+    {
+     "name": "Test, fix and hand over",
+     "do": [
+      "Ask someone who does not know the room to find two named spots using only the map",
+      "Watch where they get stuck and fix the map",
+      "Give the finished map to the adult in charge and tell them what you changed after the test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "map-making",
+     "rung": "sketch-maps",
+     "can_dos": [
+      "map-making-1-hands-1",
+      "map-making-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-map-making-projections-and-thematic-maps-2",
+   "name": "Pick the Projection",
+   "summary": "A learner gets four mapping jobs from a mentor, such as sailing directions or comparing country sizes, and picks the projection for each, then explains what they would leave off each map to keep it readable. At the end the mentor agrees the learner can choose a projection on their own.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read about direction-keeping and equal-area projections in a library book",
+      "Note one strength and one weakness of each"
+     ]
+    },
+    {
+     "name": "Four jobs",
+     "do": [
+      "Ask a mentor for four map jobs",
+      "For each, choose a projection and say why",
+      "List what you would leave off each map so it stays readable"
+     ]
+    },
+    {
+     "name": "Sign-off",
+     "do": [
+      "Talk the mentor through your choices",
+      "Fix any the mentor questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "map-making",
+     "rung": "projections-and-thematic-maps",
+     "can_dos": [
+      "map-making-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-map-making-projections-and-thematic-maps-4",
+   "name": "Rain Map Season",
+   "summary": "Every week for a season the learner copies rainfall totals for several places from a public weather service table and colors them on a hand-drawn outline map. At the end there is a set of weekly thematic maps, each with source and date, and three values on each checked against the table.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Pick eight places on an outline map of your region",
+      "Choose four rain classes and a color for each, light to dark"
+     ]
+    },
+    {
+     "name": "Each week",
+     "do": [
+      "Copy the week's totals from a public weather service",
+      "Color each place by its class",
+      "Write the source and date and check three values"
+     ]
+    },
+    {
+     "name": "Show the season",
+     "do": [
+      "Lay the maps out in order",
+      "Tell a parent what changed across the season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "map-making",
+     "rung": "projections-and-thematic-maps",
+     "can_dos": [
+      "map-making-3-hands-1",
+      "map-making-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-map-making-projections-and-thematic-maps-5",
+   "name": "Same Data Two Stories",
+   "summary": "A learner takes one small data set, such as population by state, and maps it twice with different classes or colors so the two maps tell different stories, then chooses the honest one. At the end both maps hang side by side with a note on which is fair and why.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Two maps",
+     "do": [
+      "Take a small public data set and its date",
+      "Map it once with even classes and once with classes chosen to exaggerate"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Show both to family and ask what story each tells",
+      "Write which is honest and why",
+      "Add the source and date to both"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "map-making",
+     "rung": "projections-and-thematic-maps",
+     "can_dos": [
+      "map-making-3-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "ladder": "letter-writing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-letter-writing-notes-and-cards-1",
+   "name": "Handmade Thank-You Card Studio",
+   "summary": "The learner designs and makes three thank-you cards for three real people, each with a greeting, a message, a closing and a signature. All three cards are delivered or posted.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick who and why",
+     "do": [
+      "Choose three real people who gave you something or did something for you",
+      "For each one, write down the exact thing they did and why it mattered to you",
+      "Look at a card your family has received and point to the greeting, the message, the closing and the signature"
+     ]
+    },
+    {
+     "name": "Make and write the cards",
+     "do": [
+      "Fold and decorate three cards with a picture that fits each person",
+      "Write each message in pencil first: thank them for the exact thing and say why it mattered",
+      "Check that every sentence starts with a capital letter and ends with a period or question mark",
+      "Go over your words in pen and sign your name"
+     ]
+    },
+    {
+     "name": "Deliver and show",
+     "do": [
+      "Before sealing, show one card to a grown-up and name its four parts",
+      "Hand over or post all three cards yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "letter-writing",
+     "rung": "notes-and-cards",
+     "can_dos": [
+      "letter-writing-1-head-1",
+      "letter-writing-1-hands-1",
+      "letter-writing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-letter-writing-friendly-letters-2",
+   "name": "Teach It by Mail",
+   "summary": "The learner writes a letter that teaches a faraway relative or friend to play a game or fold a paper model, with numbered steps and drawings, and posts it with the pieces needed. The reader should be able to do it from the letter alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose it and break it into steps",
+     "do": [
+      "Pick something you know well that fits in an envelope, such as a card game, a paper-and-pencil game or a paper model",
+      "Do it slowly yourself and write down every step as you go",
+      "Number the steps and list what the reader needs before step one"
+     ]
+    },
+    {
+     "name": "Test and fix the steps",
+     "do": [
+      "Hand your steps to someone at home and stay silent while they follow only what is written",
+      "Mark every place where they got stuck or did something you did not mean",
+      "Rewrite those steps and add a small drawing where words were not enough"
+     ]
+    },
+    {
+     "name": "Write the letter and post the kit",
+     "do": [
+      "Write the full letter: a greeting, why you want to teach them this, the steps in order and a closing",
+      "Pack any pieces they need into the envelope",
+      "Show a grown-up the finished letter, then address the envelope and post it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "letter-writing",
+     "rung": "friendly-letters",
+     "can_dos": [
+      "letter-writing-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-letter-writing-friendly-letters-3",
+   "name": "Follow My Letter Swap",
+   "summary": "In one weekend everyone in the family writes a short letter teaching one thing, swaps letters, and tries to follow them exactly. Readers write back with questions, and each writer sends a reply that answers them and adds the detail that was missing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write and swap",
+     "do": [
+      "Each person writes a short letter teaching one thing, such as a magic trick, a drawing or a snack that needs no cooking",
+      "Put the steps in order and sign the letter",
+      "Swap letters by pulling names from a bowl"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Follow and ask",
+     "do": [
+      "Follow the letter you received exactly as written, with no talking to the writer",
+      "Write a short reply saying how it went and asking at least two questions about parts that were unclear",
+      "Deliver your reply to the writer"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Answer and add the missing detail",
+     "do": [
+      "Read the questions in the reply you got and underline each one",
+      "Write a second letter that answers every question and adds the detail your reader needed",
+      "Watch your reader try again with both letters and show a grown-up which added detail made the difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "letter-writing",
+     "rung": "friendly-letters",
+     "can_dos": [
+      "letter-writing-2-hands-2",
+      "letter-writing-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "writing",
+     "rung": 20,
+     "can_dos": [
+      "writing-20-hands-2",
+      "writing-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-letter-writing-friendly-letters-4",
+   "name": "Mail for Someone Who Waits",
+   "summary": "The learner chooses an older relative or a neighbor the family knows who would love real mail, and writes to them through a season about real things that happened. When replies come, the learner answers every question in them.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose your reader and send the first letter",
+     "do": [
+      "With a grown-up, choose an older relative or a neighbor your family knows who lives alone or far away",
+      "Write about one real thing that happened to you, with a beginning, a middle and an end",
+      "End with two questions for them, then address the envelope and post it",
+      "Let a grown-up read each letter before you post it, and read the replies together"
+     ]
+    },
+    {
+     "name": "Answer their reply",
+     "do": [
+      "Read their reply and underline every question they asked you",
+      "Answer each question in your next letter, adding any detail they said they wanted",
+      "Tell them about one new real event and post the letter"
+     ]
+    },
+    {
+     "name": "Keep it going and show the stack",
+     "do": [
+      "Send at least four letters across the season, even if a reply is slow to come",
+      "Keep their letters together in a folder or box",
+      "Show a grown-up one of their letters beside your answer and point to where you answered each question"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "letter-writing",
+     "rung": "friendly-letters",
+     "can_dos": [
+      "letter-writing-2-hands-1",
+      "letter-writing-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-letter-writing-letters-that-matter-6",
+   "name": "Same News, Three Ways",
+   "summary": "Write one event as a friendly letter, a formal letter and an email and mark what changed and why.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take news with a purpose, such as a broken playground swing",
+      "Name a friend, an official and a teacher as readers"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use a heading, greeting, body, closing and signature for the letters",
+      "Give the formal one an inside address and a colon after the greeting",
+      "Give the email a subject line that states the request"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Highlight tone, length and what each reader already knows",
+      "Move one joke to the letter where it belongs"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Hide the names and have a parent match each to its reader",
+      "Explain which one you would send and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "letter-writing",
+     "rung": "letters-that-matter",
+     "can_dos": [
+      "letter-writing-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-letter-writing-letters-that-matter-7",
+   "name": "Condolence Letter, No Clichés",
+   "summary": "Write a handwritten sympathy letter that names the person who died, gives one memory and asks nothing of the reader.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Think",
+     "do": [
+      "Write three real memories",
+      "Choose one that shows who they were",
+      "Ask a parent about the family's customs and beliefs"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Say you are sorry",
+      "Use the name",
+      "Tell the memory",
+      "Offer one exact help on a day you name, and leave out \"at least\" and \"everything happens for a reason\""
+     ]
+    },
+    {
+     "name": "Copy",
+     "do": [
+      "Write it by hand on plain paper",
+      "Read it aloud for anything about yourself that should go"
+     ]
+    },
+    {
+     "name": "Send",
+     "do": [
+      "Have a parent check the timing and the address",
+      "Mail it",
+      "Make a note to write again in a month or two, when others have stopped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "letter-writing",
+     "rung": "letters-that-matter",
+     "can_dos": [
+      "letter-writing-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-letter-writing-letters-that-matter-8",
+   "name": "Letter to the Editor in 150 Words",
+   "summary": "Write a letter on a local question that an editor could print without changing a word.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "With a parent, read the publication's rules for length, name and address",
+      "Read five printed letters",
+      "Note how fast each reaches its point"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Name the article or issue in the first line",
+      "Give one claim, two reasons and one checked fact",
+      "Answer the best argument against you fairly"
+     ]
+    },
+    {
+     "name": "Trim",
+     "do": [
+      "Cut to 150 words or the limit",
+      "Remove insults, guesses about motives and exclamation marks"
+     ]
+    },
+    {
+     "name": "Send",
+     "do": [
+      "Let the parent approve what personal details go with it",
+      "If there is no reply after the time they state, write one polite follow-up and log both dates"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "letter-writing",
+     "rung": "letters-that-matter",
+     "can_dos": [
+      "letter-writing-4-hands-1",
+      "letter-writing-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-letter-writing-letters-that-matter-9",
+   "name": "Real Apology, Four Parts",
+   "summary": "Write an apology letter that says what you did, what it cost the other person, what you will do now and what will be different.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Face it",
+     "do": [
+      "Write the event with no \"but\" or \"if you felt\"",
+      "Ask a parent whether you have the harm right"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use one plain sentence for each of the four parts",
+      "Offer a repair you can really do, such as replacing the book"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Cross out any excuse or any line that asks to be forgiven",
+      "Read it as if you had received it"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Hand it over or mail it",
+      "Do the repair by the date you gave",
+      "Tell a mentor whether you kept it, even if no answer came"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "letter-writing",
+     "rung": "letters-that-matter",
+     "can_dos": [
+      "letter-writing-4-hands-2",
+      "letter-writing-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1904 @@
+{
+ "ladder": "information-systems",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-information-systems-000-5",
+   "name": "What If We Had No List",
+   "summary": "The learner tries a small shopping or packing job without a list, then with one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Try and list",
+     "do": [
+      "Remember ten things without writing",
+      "Draw or write them",
+      "Do it again"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say what was forgotten",
+      "Fix a list at home that's missing something"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 0,
+     "can_dos": [
+      "information-systems-00-head-1",
+      "information-systems-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-010-5",
+   "name": "Ask the Sheet",
+   "summary": "The learner sorts and filters a list to answer real questions.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build and ask",
+     "do": [
+      "Make a column for each detail",
+      "Get five questions from the family"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Sort or filter for each",
+      "Fix one messy column"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 10,
+     "can_dos": [
+      "information-systems-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-000-2",
+   "name": "Our Picture Chore Chart",
+   "summary": "The family makes a chore chart with a picture for each job and a row for each person, and the learner puts a tick in the right box each day for two weeks. At the end there is a full chart that anyone in the house can read.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the chart",
+     "do": [
+      "Choose three easy jobs with a grown-up, such as feeding a pet or setting the table",
+      "Draw a little picture for each job down one side of a big sheet",
+      "Write a name or draw a face for each person along the top"
+     ]
+    },
+    {
+     "name": "Mark it every day",
+     "do": [
+      "Put a tick in the right box each time someone does a job",
+      "Fill it in each day for two weeks, and if a day gets missed, just carry on the next day"
+     ]
+    },
+    {
+     "name": "Read it back",
+     "do": [
+      "Show a grown-up the chart and point to who did which job on one day",
+      "Say one thing the chart helped the family remember"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 0,
+     "can_dos": [
+      "information-systems-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-005-2",
+   "name": "Map the Morning Routine",
+   "summary": "The learner draws every step of getting ready for school in order with arrows, hangs the map by the door and follows it for a week. At the end there is a tested routine map that a younger sibling or a visitor could follow too.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Notice the steps",
+     "do": [
+      "On one morning, say out loud each thing you do from waking up to leaving",
+      "Write each step on its own slip of paper"
+     ]
+    },
+    {
+     "name": "Draw the map",
+     "do": [
+      "Lay the slips in order and copy them onto a big sheet with arrows between",
+      "Add a small drawing next to each step"
+     ]
+    },
+    {
+     "name": "Test the map",
+     "do": [
+      "Follow the map every morning for a week and mark any step that was missing or out of order",
+      "Redraw the map with the fixes",
+      "Walk a grown-up through the finished map, step by step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 5,
+     "can_dos": [
+      "information-systems-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "time-management",
+     "rung": "daily-routine",
+     "can_dos": [
+      "time-management-1-head-1",
+      "time-management-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-010-1",
+   "name": "Follow the Lunch Order",
+   "summary": "The learner traces how a school lunch order, a club sign-up or a library loan really works: who puts the information in, where it is kept and who uses it. At the end there is a one-page diagram the learner can talk someone through.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick the system",
+     "do": [
+      "Choose a system you use, such as lunch orders, a library loan or team sign-ups",
+      "Write down what you already know about who fills it in"
+     ]
+    },
+    {
+     "name": "Ask the people in it",
+     "do": [
+      "With a parent's or teacher's okay, ask the person who handles it where the information goes after it is filled in",
+      "Ask who uses that information and what they do with it",
+      "Take notes in your own words"
+     ]
+    },
+    {
+     "name": "Draw and explain",
+     "do": [
+      "Draw a diagram with three parts: who puts it in, where it is kept, who uses it",
+      "Talk a grown-up through the diagram and answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 10,
+     "can_dos": [
+      "information-systems-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-010-2",
+   "name": "Catalog the Family Games",
+   "summary": "The learner makes a spreadsheet of every board game, puzzle or book in the house, with a column for each detail, then sorts and filters it to answer real questions like which games work for four players in under an hour. At the end the family has a catalog that settles game-night arguments.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan on paper",
+     "do": [
+      "Pull out every game and decide which details matter, such as players, time and age",
+      "Sketch the columns on paper before touching a screen"
+     ]
+    },
+    {
+     "name": "Build the sheet",
+     "do": [
+      "Make a spreadsheet with one column for each detail and one row for each game",
+      "Fill in every row and check it against the boxes"
+     ]
+    },
+    {
+     "name": "Answer questions",
+     "do": [
+      "Ask each family member for one question about the games",
+      "Use sort and filter to answer each question",
+      "Show the family how you found each answer at game night"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 10,
+     "can_dos": [
+      "information-systems-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-000-6",
+   "name": "Picture Grocery List Crosser",
+   "summary": "Add pictures to the family shopping list, carry it in the store and cross off each thing as it lands in the cart.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Start the list",
+     "do": [
+      "Write the words beside empty boxes",
+      "Name what is missing from the kitchen",
+      "Bring a thick crayon to the store"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Add",
+     "do": [
+      "Draw or paste a picture of a banana, a milk jug or bread in each box",
+      "Ask your grown-up to read the list by looking at your pictures"
+     ]
+    },
+    {
+     "name": "Shop",
+     "do": [
+      "Find the real thing that matches",
+      "Cross it off when it goes in the cart",
+      "Point to any box still empty before you pay"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 0,
+     "can_dos": [
+      "information-systems-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-000-7",
+   "name": "Mixed-Up Sign Finder",
+   "summary": "Walk around the house to find signs, labels and lists your grown-up has mixed up and tell them what is wrong.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mix things up",
+     "do": [
+      "Swap the salt and sugar picture labels on empty jars",
+      "Put a wrong day on the calendar",
+      "Leave milk off the breakfast picture list"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Walk slowly and look at each sign",
+      "Point to the one that does not match",
+      "Say what someone might do wrong because of it"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Tell your grown-up right away",
+      "Help put the right label back",
+      "Check it one more time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 0,
+     "can_dos": [
+      "information-systems-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-000-8",
+   "name": "What Does the Library Card Do",
+   "summary": "Visit the library and find three things that help people remember, such as a card, a date slip and a shelf label.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Hold a library card and guess its job",
+      "Ask the librarian, with your grown-up beside you, how it knows which books are out"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Find a label on a book's back",
+      "Find where the return date shows",
+      "See what happens when the book is scanned"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say what would go wrong with no card and no date",
+      "Put the return day on the family calendar with a book sticker"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 0,
+     "can_dos": [
+      "information-systems-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-005-6",
+   "name": "One Shelf Sorted Three Ways",
+   "summary": "Sort the same twelve books three different ways and let someone guess each rule.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Line them up by color",
+      "Mix them and sort by size",
+      "Mix again and sort by what they are about"
+     ]
+    },
+    {
+     "name": "Guess",
+     "do": [
+      "Ask a family member to find your rule without a hint",
+      "Tell them if one book breaks it"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Hunt for one book under each rule",
+      "Say which way made it fastest to find and why",
+      "Label the shelf with a picture of that rule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 5,
+     "can_dos": [
+      "information-systems-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-005-7",
+   "name": "Borrow a Book Arrow Map",
+   "summary": "Go to the library, borrow a book and draw every step in order with arrows someone else can follow.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go",
+     "do": [
+      "Watch for each step from the door to the desk",
+      "Ask a grown-up or librarian what happens after you leave with the book"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Put one step in each box",
+      "Join the boxes with arrows",
+      "Add a side arrow for when the book is already out"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give the drawing to someone who has never done it",
+      "Let them act it out",
+      "Add the step they had to ask about"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 5,
+     "can_dos": [
+      "information-systems-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-005-8",
+   "name": "Bean Sprout Day Record",
+   "summary": "Keep a dated record of a bean seed for a week with one careful entry every day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put a big bean in a damp paper towel inside a clear jar",
+      "Make seven boxes with the date in each"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Look at the same time each day",
+      "Draw what you see",
+      "Mark whether you watered it with a drop or an X"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Tell which day the root came out",
+      "Find a day you forgot and leave it blank instead of guessing",
+      "Show a grown-up what the record proves"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 5,
+     "can_dos": [
+      "information-systems-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-005-9",
+   "name": "Whose Photo Is It Cards",
+   "summary": "Sort cards of names, addresses, photos and passwords and show you know to ask before you share any of them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make cards",
+     "do": [
+      "Draw eight made-up cases, such as a friend's birthday photo, a neighbor's address and your own drawing",
+      "Use no real details"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Put each under share, ask first or never tell",
+      "Say who you would ask",
+      "Put passwords under never tell anyone but your grown-up"
+     ]
+    },
+    {
+     "name": "Act it out",
+     "do": [
+      "Pretend a friend asks for someone else's address",
+      "Say I have to ask them first",
+      "Tell your grown-up what happened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 5,
+     "can_dos": [
+      "information-systems-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-005-10",
+   "name": "Family Laundry Sorting Desk",
+   "summary": "Run the clean laundry sorting station for a week with a clear rule and a daily record.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the rule",
+     "do": [
+      "Choose one pile per person",
+      "Pick a picture for each",
+      "Decide where towels and lost socks go and tell everyone"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Put each piece in its pile",
+      "Ask about the ones you are not sure of",
+      "Find matches in the lost sock box"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Draw one mark for each basket and each lost sock, with the date",
+      "Tell the family at the end which day was busiest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 5,
+     "can_dos": [
+      "information-systems-05-head-1",
+      "information-systems-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-010-6",
+   "name": "Behind the Library Loan Desk",
+   "summary": "Follow one library loan from scan to shelf and draw who puts information in, where it is kept and who uses it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask ahead",
+     "do": [
+      "Ask a librarian for ten quiet minutes",
+      "Explain that you want to see steps and not other people's records",
+      "Come along"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "See what the scan reads from the book and from your own card",
+      "Ask what changes in the system",
+      "Ask what staff see when it is late"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make boxes for the borrower, desk, stored record, reminder and shelf",
+      "Label each arrow with the detail that moves",
+      "Show the librarian and fix a missing arrow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 10,
+     "can_dos": [
+      "information-systems-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-010-7",
+   "name": "Pantry Date Sheet",
+   "summary": "Build a spreadsheet of the food in one cupboard and use it to tell the cook what to use first.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Enter",
+     "do": [
+      "Make columns for food, kind, count, shelf and best-by date",
+      "Type every date the same way",
+      "Check three rows against the shelf"
+     ]
+    },
+    {
+     "name": "Ask it",
+     "do": [
+      "Sort by date to find the five oldest",
+      "Filter for one kind",
+      "Answer the cook's question without opening the cupboard"
+     ]
+    },
+    {
+     "name": "Keep it going",
+     "do": [
+      "Update it as food leaves for a week",
+      "Choose who enters changes",
+      "Report what got used because of the list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 10,
+     "can_dos": [
+      "information-systems-10-hands-1",
+      "information-systems-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-010-8",
+   "name": "Three-Word Lock and Log Out",
+   "summary": "Practice a strong private password habit and log out of every shared device for two weeks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Make up a pretend long passphrase from unrelated words",
+      "Compare it with a short one that uses a name",
+      "Never write down or show a real one"
+     ]
+    },
+    {
+     "name": "Set up",
+     "do": [
+      "With a parent, change one weak real password in private",
+      "Agree where the family keeps passwords",
+      "Learn who may ever ask for one"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Say log out before you stand up",
+      "Put a check on a card each time",
+      "Have a parent spot-check the shared device and tell you what they find"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 10,
+     "can_dos": [
+      "information-systems-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-060-6",
+   "name": "Use Case to Prototype Relay",
+   "summary": "Take one system with a team from requirements to a tested prototype, with every part traceable to a user need.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write eight use cases with main and failure paths",
+      "Draw the entity-relationship model",
+      "Agree what is out of scope"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Divide screens and data by feature",
+      "Meet twice a week",
+      "Keep a trace table from requirement to screen to test"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have another team run the test plan",
+      "Fix the serious failures",
+      "Demonstrate three use cases to a real user and record what they reject"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 60,
+     "can_dos": [
+      "information-systems-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-060-7",
+   "name": "Four-Table Join Proving Ground",
+   "summary": "Answer eight hard questions with joins across at least four tables and prove each number a second way.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Use inner and left joins, grouping and a subquery",
+      "State the grain of the result, meaning what one row stands for"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Count rows before and after each join",
+      "Hunt a total doubled by a one-to-many link",
+      "Check one answer by hand"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain to a mentor why a left join turned into an inner join when a filter was added",
+      "Write one new query live"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 60,
+     "can_dos": [
+      "information-systems-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-060-8",
+   "name": "Lost Laptop Tabletop Drill",
+   "summary": "Lead a team through a pretend data incident and a risky system change, and leave them with better written steps.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the scenario",
+     "do": [
+      "Include a lost laptop, a shared password and a backup nobody has restored",
+      "Add a surprise every ten minutes"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Assign who leads, who logs and who tells users",
+      "Sort the incident by impact",
+      "Follow the change request with approval and a way back"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Name three controls for access, backup and monitoring",
+      "Give each an owner and date",
+      "Run the weakest step again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 60,
+     "can_dos": [
+      "information-systems-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-060-9",
+   "name": "Two Offices, One Definition",
+   "summary": "Settle a real disagreement between two user groups over a field, rule or report and record why the choice was made.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Hear both",
+     "do": [
+      "Meet each group alone",
+      "Ask for three cases where the other rule hurts them",
+      "Write their view so they say that is right"
+     ]
+    },
+    {
+     "name": "Work it out",
+     "do": [
+      "Compare cases together",
+      "Separate needs from habits",
+      "Offer two options and test them on last month's work"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write the decision, reason, who agreed and what would reopen it",
+      "Update the data dictionary",
+      "Check back in three weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 60,
+     "can_dos": [
+      "information-systems-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-060-10",
+   "name": "Service Desk Ticket Season",
+   "summary": "Work a school, club or company help desk shift each week and learn to tell incidents, requests and problems apart.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Handle",
+     "do": [
+      "Record impact and urgency",
+      "Restore service first",
+      "Pass on what you are not allowed to touch"
+     ]
+    },
+    {
+     "name": "Link",
+     "do": [
+      "Find three tickets with one cause",
+      "Open a problem record",
+      "Propose a change with a test and a way back"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare response times with the target",
+      "Ask two users how it felt",
+      "Teach the next person one fix from the knowledge base"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 60,
+     "can_dos": [
+      "information-systems-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-060-11",
+   "name": "Restore From Backup Rehearsal",
+   "summary": "Set up a small database, destroy a copy of it on purpose and prove how much you can get back and how fast.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Set how much data loss and how many hours down are acceptable",
+      "Schedule full and in-between backups",
+      "Keep one copy apart"
+     ]
+    },
+    {
+     "name": "Destroy",
+     "do": [
+      "Record counts and totals",
+      "Delete a table from the test copy",
+      "Restore to a new place while timing it"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare row counts, totals and one sample per table with SQL",
+      "List who needs access to do this at night",
+      "Rewrite the runbook where you paused"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 60,
+     "can_dos": [
+      "information-systems-60-head-1",
+      "information-systems-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-070-6",
+   "name": "Five-Year Cost and Benefit Case",
+   "summary": "Build a business case for one information system that shows full life cost, honest benefits and how they will be checked.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Cost it",
+     "do": [
+      "Include licenses, setup, data cleaning, staff time, training, support, upgrades and shutdown",
+      "Compare with keeping the current system"
+     ]
+    },
+    {
+     "name": "Value it",
+     "do": [
+      "Tie each benefit to a baseline, an owner and a date",
+      "Separate cash savings from saved minutes",
+      "Calculate net present value and a pessimistic case"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Have a finance person attack the assumptions",
+      "Correct the case",
+      "Write the review to be held a year after launch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 70,
+     "can_dos": [
+      "information-systems-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-070-7",
+   "name": "Fit-Gap Workshop Lead",
+   "summary": "Lead users through a proposed enterprise module and sort every need into fits, configure, change the process or custom build.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write end-to-end scenarios such as order to cash",
+      "Load sample data",
+      "Send users the script beforehand"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Run each scenario on screen",
+      "Record gaps in the users' words",
+      "Challenge any request to copy the old system"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Size each gap",
+      "Recommend against custom code where a process change will do",
+      "Get the process owner's signature on the list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 70,
+     "can_dos": [
+      "information-systems-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-070-8",
+   "name": "Mock Migration With Matching Totals",
+   "summary": "Run a trial data migration and pass only when counts, balances and samples agree with the old system.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Write source, target, rule and owner for each field",
+      "Profile the data for blanks, duplicates and dead codes"
+     ]
+    },
+    {
+     "name": "Load",
+     "do": [
+      "Clean at the source where possible",
+      "Load a test environment with masked data",
+      "Time every step for the cutover weekend"
+     ]
+    },
+    {
+     "name": "Reconcile",
+     "do": [
+      "Match record counts and control totals to the cent",
+      "Have users check 50 records",
+      "Explain each reject and set the go or no-go limits"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 70,
+     "can_dos": [
+      "information-systems-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-070-9",
+   "name": "Weekly Status Without Spin",
+   "summary": "Plan and track one systems project for a season with a weekly one-page report that never surprises its sponsor.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Break scope into deliverables",
+      "Draw dependencies",
+      "Find the critical path",
+      "Write risks with triggers and owners"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Compare actual finish dates with the baseline",
+      "State red as red",
+      "Give one decision needed from the sponsor"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Track how far each estimate missed",
+      "Adjust the next month's forecast",
+      "Close the project with the original and final plan side by side"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 70,
+     "can_dos": [
+      "information-systems-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-070-10",
+   "name": "Data Request Ethics Clinic",
+   "summary": "Lead new analysts through hard data requests using the laws and professional code that apply to their work.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Have the privacy office confirm which laws cover the organization, such as student, health or consumer rules",
+      "Write six invented cases"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Ask who benefits, who is exposed and what the person was told",
+      "Have each analyst practice raising a concern to a supervisor"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare the choices with the code and law",
+      "Correct any shortcut",
+      "Leave a one-page route for questions and urgent stops"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 70,
+     "can_dos": [
+      "information-systems-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-070-11",
+   "name": "Training and Cutover Command Sheet",
+   "summary": "Prepare the training, support and hour-by-hour plan for replacing an old system and rehearse it with the people who will do it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Match training to role and date",
+      "Name floor helpers",
+      "List who does what each hour with the last safe moment to turn back"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Run it with real people",
+      "Make one task fail",
+      "Measure how long the return to the old system takes"
+     ]
+    },
+    {
+     "name": "Support",
+     "do": [
+      "Open a first-week help room",
+      "Publish the top five issues daily",
+      "Agree with the owner on numbers that end extra support"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 70,
+     "can_dos": [
+      "information-systems-70-hands-1",
+      "information-systems-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-080-6",
+   "name": "Customer Record Across Four Systems",
+   "summary": "Design how four systems share customer or student data so every field has one owner and one meaning.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "List each field, where it starts, who changes it and where copies live",
+      "Find three definitions that conflict"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Name the system of record",
+      "Choose real-time interface, event or nightly file for each flow",
+      "Define errors, retries and matching rules"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Walk a name change, a merge and a failed message through the design",
+      "Have data owners sign the definitions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 80,
+     "can_dos": [
+      "information-systems-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-080-7",
+   "name": "Vendor Scoring Without Favorites",
+   "summary": "Run a system selection from request for proposals to a recommendation that a losing bidder would call fair.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the rules",
+     "do": [
+      "Publish needs, weights and conflicts of interest before proposals open",
+      "Give every vendor the same answers"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Score alone and then together",
+      "Make finalists run your scripts with your data shapes",
+      "Call references you found as well as theirs"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Compare life cost, exit terms, security and fit",
+      "Show how sensitive the result is",
+      "Present it and keep the full scoring record"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 80,
+     "can_dos": [
+      "information-systems-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-080-8",
+   "name": "Requirement Defect Review Bench",
+   "summary": "Review requirements, a process model and an automation from AI or junior analysts, and set the checks future drafts must pass.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Seed",
+     "do": [
+      "Choose one real draft of each kind",
+      "Have a colleague plant vague words, a missing exception, a dead end, an unsafe permission and two rules that clash"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Test each requirement for one meaning and a way to prove it",
+      "Trace the model end to end",
+      "Run the automation on edge cases"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Count finds and misses",
+      "Coach the author on causes",
+      "Publish an entrance checklist and try it on a new draft"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 80,
+     "can_dos": [
+      "information-systems-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-080-9",
+   "name": "Bad News With Three Options",
+   "summary": "Bring leaders one uncomfortable project fact as soon as you know it, every time, for a season.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Spot it early",
+     "do": [
+      "Review forecast, defects and user readiness weekly",
+      "Write the point at which you will speak up before you reach it"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Lead with the effect and date",
+      "Give three options with cost and risk",
+      "Name your recommendation and leave blame out"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Record days between knowing and telling",
+      "Ask leaders what they needed sooner",
+      "Shorten the gap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 80,
+     "can_dos": [
+      "information-systems-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-080-10",
+   "name": "Interface Failure Game Day",
+   "summary": "Train analysts, operators and data owners by breaking test interfaces and making them find and mend the damage.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a test environment",
+      "Plan a late file, a duplicate message, a changed field and a silent stop"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Let teams find the fault from logs and totals",
+      "Ask who owns the wrong field",
+      "Hold back hints for ten minutes"
+     ]
+    },
+    {
+     "name": "Fix the design",
+     "do": [
+      "Add alerts, reconciliation and replay where the teams were blind",
+      "Repeat one failure",
+      "Give each new control an owner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 80,
+     "can_dos": [
+      "information-systems-80-head-1",
+      "information-systems-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-080-11",
+   "name": "Analyst Practice Standard",
+   "summary": "Write the working standard for analysis across an organization and prove it on three very different projects.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Study good and poor work from several teams",
+      "Name the smallest set of artifacts that prevented real trouble"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Define requirements, process, data and test handoffs with one good example each",
+      "Allow a light path for small changes"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Use it on a purchase, an integration and a report",
+      "Measure rework and review time",
+      "Drop any rule that added paper without catching a fault"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 80,
+     "can_dos": [
+      "information-systems-80-hands-2",
+      "information-systems-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-090-6",
+   "name": "Current to Target Architecture Map",
+   "summary": "Describe one area's systems, data and processes as they are and as they should be, with steps that each deliver something useful.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map today",
+     "do": [
+      "Link business capabilities to applications, data, owners, cost and age",
+      "Mark duplicates and unsupported systems"
+     ]
+    },
+    {
+     "name": "Set the target",
+     "do": [
+      "Write principles with leaders",
+      "Choose what to keep, replace, merge or retire",
+      "Test the picture against two possible futures"
+     ]
+    },
+    {
+     "name": "Lay the road",
+     "do": [
+      "Group work into steps with dependencies and a benefit each",
+      "Show the state after every step",
+      "Get the area's leaders to approve the first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 90,
+     "can_dos": [
+      "information-systems-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-090-7",
+   "name": "The Stop List Portfolio Session",
+   "summary": "Lead an area's leaders to rank all proposed systems projects and stop the ones that no longer earn their place.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Put every project on one page for value, risk, cost, staff load and legal duty",
+      "Check the claims with evidence"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Have leaders score alone first",
+      "Discuss the widest gaps",
+      "Draw the line where people and money run out"
+     ]
+    },
+    {
+     "name": "Stop",
+     "do": [
+      "Make the case for ending at least one running project",
+      "Plan what to save from it",
+      "Publish the list and the reasons"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 90,
+     "can_dos": [
+      "information-systems-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-090-8",
+   "name": "Audit-Ready Controls Walkthrough",
+   "summary": "Set the controls for a team's system and show an auditor evidence that they really work.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Map risks to controls for access, change, backup, vendor and data quality",
+      "Name one owner and one kind of evidence for each"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Sample changes and user accounts",
+      "Check that nobody can both make and approve a change",
+      "Recreate one past approval from records"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Walk the auditor from risk to evidence",
+      "Accept findings",
+      "Fix the cause and retest within the agreed date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 90,
+     "can_dos": [
+      "information-systems-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-090-9",
+   "name": "Who Loses Out Impact Hearing",
+   "summary": "Hold listening sessions on a planned system change with the staff and public who may be worse off and change the plan because of them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find them",
+     "do": [
+      "List jobs, languages, disabilities, locations and service users affected",
+      "Ask who is missing from the usual meeting"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Show a clear before and after",
+      "Ask what would cost them time, pay, privacy or access",
+      "Report back their words for correction"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Change timing, training, support or design",
+      "State openly what cannot change",
+      "Check six weeks after launch whether the harm was reduced"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 90,
+     "can_dos": [
+      "information-systems-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-090-10",
+   "name": "Analyst Team Weekly Case Review",
+   "summary": "Lead a small team of analysts through a project with a weekly review where work is questioned and credit is clear.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Give each analyst one outcome to own",
+      "Pair strengths",
+      "Agree on standards for evidence, security and user contact"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have a different analyst present each week",
+      "Ask for the assumption most likely to be wrong",
+      "Decide and write the next test"
+     ]
+    },
+    {
+     "name": "Grow",
+     "do": [
+      "Move one responsibility down each month",
+      "Watch a stakeholder meeting without taking over",
+      "Have the project's owner judge the final work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 90,
+     "can_dos": [
+      "information-systems-90-hands-2",
+      "information-systems-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-090-11",
+   "name": "Legacy System Retirement",
+   "summary": "Retire one old system completely, with its records, users, links and controls accounted for.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Discover",
+     "do": [
+      "Search logs for hidden users, reports and interfaces",
+      "Find legal keeping periods",
+      "Ask why each remaining user stays"
+     ]
+    },
+    {
+     "name": "Move and prove",
+     "do": [
+      "Transfer needed functions",
+      "Archive readable records and test retrieval",
+      "Turn it off for a trial period with a way back"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "End accounts, contracts and licenses",
+      "Get certified disposal of data",
+      "Show savings and remaining risks to the area's leaders"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 90,
+     "can_dos": [
+      "information-systems-90-head-1",
+      "information-systems-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-100-6",
+   "name": "Problem Behind the System Request",
+   "summary": "Take a request for new technology and reframe it as a researched question about people, processes, data and technology together.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Challenge",
+     "do": [
+      "Ask what would be different if it worked",
+      "Gather evidence of the present state",
+      "Write rival explanations for the trouble"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Search research and practice for theories and cases that fit",
+      "Choose methods such as case study, process data and survey",
+      "Plan how they could disagree"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Test the leading explanation",
+      "Present findings to decision makers and a scholar",
+      "Recommend a course that could include no new system"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 100,
+     "can_dos": [
+      "information-systems-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-100-7",
+   "name": "Service Transformation to Measured Results",
+   "summary": "Lead the redesign of a significant service from strategy to daily use and report it against measures set before the start.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the baseline",
+     "do": [
+      "Agree on outcomes for users, staff, cost and quality",
+      "Measure them",
+      "Name decisions that leaders must own"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Redesign work with the people who do it",
+      "Release in stages",
+      "Remove old steps and incentives as each stage lands"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare results at six and twelve months, including those who fared worse",
+      "Have an outsider check the numbers",
+      "Hand lasting ownership to the service"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 100,
+     "can_dos": [
+      "information-systems-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-100-8",
+   "name": "AI System Pilot and Rulebook",
+   "summary": "Evaluate one emerging AI system in real conditions and write the rules for its use, checking and shutdown.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Define the task, current error rate, people affected and harm from each kind of mistake",
+      "Choose what result would end the pilot"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Compare it with present practice on local cases",
+      "Examine groups separately",
+      "Watch how staff behave when it is confidently wrong"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Defend adopt, limit or refuse before leaders",
+      "Set human review, appeals, monitoring and vendor duties",
+      "Test the shutdown step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 100,
+     "can_dos": [
+      "information-systems-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-100-9",
+   "name": "Data Stewardship Under Pressure Review",
+   "summary": "Chair a quarterly review where data uses are justified to people whose lives they touch, and hold firm when cost or deadlines push back.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Review",
+     "do": [
+      "Choose new and old uses",
+      "Compare what people were told with what is done",
+      "Ask for proof that deletion and access rules work"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Stop, narrow or allow each use",
+      "Write the reason in plain words",
+      "Tell leaders the cost of a refusal without softening it"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Publish complaints, errors and fixes",
+      "Invite an affected user to question you",
+      "Open the next review with promises not yet kept"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 100,
+     "can_dos": [
+      "information-systems-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-100-10",
+   "name": "Lead Analyst Succession Year",
+   "summary": "Develop three analysts over a year until each leads important work and coaches someone else.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Assess",
+     "do": [
+      "Watch each frame a problem, handle conflict and face leaders",
+      "Choose one stretch goal with them",
+      "Find a sponsor for it"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Observe real meetings",
+      "Ask what they saw before giving your view",
+      "Let a safe-sized mistake teach its lesson"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Move the decision rights to them in public",
+      "Have clients and peers judge results",
+      "See each of them train an analyst while you stay out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 100,
+     "can_dos": [
+      "information-systems-100-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-information-systems-100-11",
+   "name": "Contribution to Systems Practice Paper",
+   "summary": "Write an original case study or design study from your own work that changes how other professionals approach a systems problem.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Find a result that existing guidance does not explain",
+      "Get permission",
+      "Set apart what you knew then from what you know now"
+     ]
+    },
+    {
+     "name": "Build the argument",
+     "do": [
+      "Use several sources of evidence",
+      "Let a participant and a skeptic challenge it",
+      "State where the lesson will not transfer"
+     ]
+    },
+    {
+     "name": "Contribute",
+     "do": [
+      "Bring a junior analyst in as a credited author",
+      "Submit it for peer review",
+      "Answer criticism and turn the finding into a method others can try"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "information-systems",
+     "rung": 100,
+     "can_dos": [
+      "information-systems-100-head-1",
+      "information-systems-100-hands-1",
+      "information-systems-100-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "ladder": "gardening",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-gardening-productive-garden-6",
+   "name": "Who Crosses With Whom",
+   "summary": "Make a seed-saver's chart for your own garden showing which crops will come true and which need help or a new packet.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write each variety you grow",
+      "Find on the packet whether it is open-pollinated, heirloom or F1 hybrid"
+     ]
+    },
+    {
+     "name": "Research",
+     "do": [
+      "Use a seed-saving guide",
+      "Write how each is pollinated, by itself, wind or insects, and the distance it should be kept from relatives"
+     ]
+    },
+    {
+     "name": "Spot trouble",
+     "do": [
+      "Draw your beds",
+      "Link squash of the same species, two corns or a hot and a sweet pepper",
+      "Mark saved, isolate or buy"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Explain to another gardener why a hybrid's seed may not look like its parent",
+      "Have them ask about one crop and answer from the chart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gardening",
+     "rung": "productive-garden",
+     "can_dos": [
+      "gardening-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gardening-productive-garden-7",
+   "name": "Seed Library Donation, Fully Labeled",
+   "summary": "Save seed from one crop that comes true and give twenty packets good enough for a school, library or community garden to lend.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose plants",
+     "do": [
+      "Tag the three healthiest early and do not eat from them",
+      "Let bean pods rattle dry or tomatoes go fully ripe"
+     ]
+    },
+    {
+     "name": "Clean",
+     "do": [
+      "Shell beans and winnow by pouring between bowls in a breeze",
+      "Or ferment tomato pulp two or three days outdoors, rinse and spread it on a plate"
+     ]
+    },
+    {
+     "name": "Dry and test",
+     "do": [
+      "Dry out of sun until a bean will not dent",
+      "Sprout ten",
+      "Throw away moldy or misshapen seed"
+     ]
+    },
+    {
+     "name": "Pack",
+     "do": [
+      "Write crop, variety, year, town, sprout percent and sowing notes",
+      "Ask the seed library's rules",
+      "Give them with one page on how you kept it true"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gardening",
+     "rung": "productive-garden",
+     "can_dos": [
+      "gardening-4-hands-2",
+      "gardening-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

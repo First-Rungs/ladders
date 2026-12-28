@@ -1,0 +1,272 @@
+{
+ "ladder": "bridge-building",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-bridge-building-first-bridges-4",
+   "name": "Build a Toy Town River",
+   "summary": "In one afternoon the family builds a small town on a big tray from cardboard and sand, with roads, houses, a river and the bridges and culverts that let roads cross the water. At the end the learner pours a jug of rain over it and shows where the water goes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan and build the town",
+     "do": [
+      "Spread sand or soil in a big tray or old box lid outside and shape a river valley through it",
+      "Make houses and a water tower from cardboard and lay roads from strips of card",
+      "Make a bridge where a road crosses the river and a culvert from a cardboard tube where a road crosses a small stream"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make it rain",
+     "do": [
+      "Pour water slowly from a watering can over the roofs and roads",
+      "Watch where it runs, where it pools, and whether it goes through the culvert or over the road",
+      "Fix anything that flooded and try again"
+     ]
+    },
+    {
+     "name": "Give the town tour",
+     "do": [
+      "Point to each bridge, the culvert, a road, a building and the water tower and say what job each does for the people of the town",
+      "Say what each bridge crosses",
+      "Draw a quick picture of where the rain went from the roofs to the river"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bridge-building",
+     "rung": "first-bridges",
+     "can_dos": [
+      "bridge-building-1-head-1",
+      "bridge-building-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bridge-building-fair-bridge-tests-1",
+   "name": "Fold It Stronger",
+   "summary": "The learner predicts whether a flat sheet or a folded sheet of paper will carry more coins across the same gap, then builds both and loads them until they fail. At the end there is a results table and a short explanation of why the test was fair.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Predict and plan",
+     "do": [
+      "Write down your prediction: will flat or folded paper hold more coins",
+      "List what must stay the same: the paper, the gap, the books, the coins and where they go",
+      "Draw up a results table with a row for each try"
+     ]
+    },
+    {
+     "name": "Build and load",
+     "do": [
+      "Make one flat bridge and one folded like a fan from the same size of paper",
+      "Load each in the middle one coin at a time until it fails and write the count in the table",
+      "Repeat each test three times with new paper"
+     ]
+    },
+    {
+     "name": "Explain the test",
+     "do": [
+      "Work out the middle result for each bridge from your three tries",
+      "Show your table to an adult and explain why only one thing changed",
+      "Say whether your prediction was right, and if not, say so plainly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bridge-building",
+     "rung": "fair-bridge-tests",
+     "can_dos": [
+      "bridge-building-2-head-1",
+      "bridge-building-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "civil-engineering",
+     "rung": 5,
+     "can_dos": [
+      "civil-engineering-05-head-1",
+      "civil-engineering-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bridge-building-fair-bridge-tests-3",
+   "name": "Run a Bridge Test Table",
+   "summary": "The learner runs a paper bridge test table for younger children at a family gathering, a neighborhood get-together or a library club, helping each one build two bridges that differ in one way and record the coins they hold. At the end there is a big shared results chart.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Practice and prepare",
+     "do": [
+      "Run the flat versus folded test yourself three times so you know how it goes",
+      "Ask an adult where you could run a table, agree a time, and check that a host adult will be in the room",
+      "Pack paper, two books, a ruler, coins and a big sheet for the results chart"
+     ]
+    },
+    {
+     "name": "Run the table",
+     "do": [
+      "Keep the coins in a jar on your side of the table, away from toddlers",
+      "Ask each younger child to guess which bridge will hold more before they build",
+      "Help them change only one thing between their two bridges and load each until it fails",
+      "Write every result on the chart, even when it surprises you or the guess was wrong"
+     ]
+    },
+    {
+     "name": "Share what the chart shows",
+     "do": [
+      "Count how many guesses were right and how many were wrong",
+      "Explain to the group what a fair test is and what the chart shows"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bridge-building",
+     "rung": "fair-bridge-tests",
+     "can_dos": [
+      "bridge-building-2-head-1",
+      "bridge-building-2-hands-1",
+      "bridge-building-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bridge-building-fair-bridge-tests-4",
+   "name": "Weekly Fair Test Night",
+   "summary": "Once a week for four weeks the learner picks one bridge question, such as gap length, paper thickness or where the load sits, and runs a fair test at the kitchen table. At the end there is a test notebook with four predictions, four results and an honest note on each wrong guess.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the notebook",
+     "do": [
+      "Write four questions, each changing only one thing, such as a short gap against a long gap",
+      "Set a night each week for test night and put it where the family can see"
+     ]
+    },
+    {
+     "name": "Weeks one and two",
+     "do": [
+      "Write your prediction before you build anything",
+      "Run the test, keep everything else the same and record the coins in a table",
+      "When your guess was wrong, write it down as it happened and try once more calmly"
+     ]
+    },
+    {
+     "name": "Weeks three and four",
+     "do": [
+      "Run the last two tests the same careful way",
+      "Circle the result that surprised you most"
+     ]
+    },
+    {
+     "name": "Present the notebook",
+     "do": [
+      "Show your four tests to an adult and explain what made each one fair",
+      "Tell them about a wrong prediction and what you learned from it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bridge-building",
+     "rung": "fair-bridge-tests",
+     "can_dos": [
+      "bridge-building-2-head-1",
+      "bridge-building-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bridge-building-fair-bridge-tests-5",
+   "name": "Flood the Riverbank Tray",
+   "summary": "In one afternoon outside, the family builds three riverbanks in a tray from sand, garden soil and clay, rests the same card bridge on each, and sends the same flood of water down the river. At the end the learner shows which bank held its bridge and explains why.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the banks",
+     "do": [
+      "Shape three short river channels in trays or box lids, one of sand, one of soil and one of clay",
+      "Make each channel the same width and depth",
+      "Rest the same card bridge across each, with its ends on the banks"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Send the flood",
+     "do": [
+      "Predict which bank will hold its bridge longest",
+      "Pour the same amount of water down each channel at the same speed and time how long each bridge stays up",
+      "Write the results in a table"
+     ]
+    },
+    {
+     "name": "Explain the result",
+     "do": [
+      "Show your family the bank that held and the one that washed out",
+      "Explain why the test was fair and why real bridge ends need firm ground water will not wash away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bridge-building",
+     "rung": "fair-bridge-tests",
+     "can_dos": [
+      "bridge-building-2-hands-2",
+      "bridge-building-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bridge-building-first-bridges-5",
+   "name": "Bridge Corner for Little Cousins",
+   "summary": "The learner sets up a bridge-building corner at home for younger children, with paper, cards, blocks and two piles of books as riverbanks, and helps each little builder make a bridge and load it until it gives way. At the end every little child has knocked down a bridge on purpose and the helper can say which one held most and where each one broke.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Try it yourself first",
+     "do": [
+      "Build a paper bridge, a card bridge and a block bridge across a gap between two piles of books",
+      "Load each with toy cars or blocks until it gives way, and remember where it bent or fell"
+     ]
+    },
+    {
+     "name": "Set up the bridge corner",
+     "do": [
+      "Lay blue paper between two piles of books for a river and put out paper, cards and blocks",
+      "Leave out coins, marbles, bottle caps and anything small enough to fit in a little child's mouth",
+      "Ask a grown-up to stay in the room while the little children play"
+     ]
+    },
+    {
+     "name": "Run the corner",
+     "do": [
+      "Help each little child build a bridge across the river and load it until it falls",
+      "Ask them what real bridges near home cross, like a stream, a road or a railway",
+      "Tell a grown-up which bridge held the most and where each one broke"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bridge-building",
+     "rung": "first-bridges",
+     "can_dos": [
+      "bridge-building-1-hands-1",
+      "bridge-building-1-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "ladder": "weather-observing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-weather-observing-sky-sun-and-wind-1",
+   "name": "Make a Wind Streamer",
+   "summary": "The learner makes a ribbon streamer on a stick, sets it up in an open spot with north, south, east and west marked on the ground, and uses it to say where the wind is coming from. At the end there is a working streamer and a five-day wind chart.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Tie or tape a long strip of light ribbon or cloth to the top of a stick",
+      "Push the stick into the ground or tie it to a fence in an open spot away from walls",
+      "With a grown-up and a compass, mark north, south, east and west on the ground with chalk or stones"
+     ]
+    },
+    {
+     "name": "Learn to read it",
+     "do": [
+      "Watch which way the streamer points and work out that the wind is coming from the opposite side",
+      "Decide on your own signs for calm, breezy and strong, such as hanging limp, fluttering, or flying straight out",
+      "Check your reading by feeling the wind on your face"
+     ]
+    },
+    {
+     "name": "Five-day wind chart",
+     "do": [
+      "Read the streamer once a day for five days and write where the wind is coming from and how strong it is",
+      "On the last day, take a grown-up out and read the wind for them",
+      "Tell them which direction the wind came from most often"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "weather-observing",
+     "rung": "sky-sun-and-wind",
+     "can_dos": [
+      "weather-observing-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-weather-observing-sky-sun-and-wind-5",
+   "name": "Water Cycle Window Bag",
+   "summary": "The learner seals a little cool tap water in a clear zip bag, tapes it to a sunny window and watches for a few days as sunlight warms it, droplets form at the top and run back down. At the end the learner has a labeled drawing of the bag beside a drawing of the real water cycle and explains both.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the bag",
+     "do": [
+      "Draw a sun, a cloud and waves on a clear zip bag with a marker",
+      "Pour in a little cool tap water, seal the bag and tape it to a window that gets sunshine",
+      "Put one hand on the sunny glass and one on a shaded wall and say which is warmer and why"
+     ]
+    },
+    {
+     "name": "Watch for three days",
+     "do": [
+      "Look at the bag each morning and afternoon and draw what you see",
+      "Find the droplets near the top and watch for any that run back down",
+      "Put a second bag in a dark cupboard and compare the two"
+     ]
+    },
+    {
+     "name": "Explain the water cycle",
+     "do": [
+      "Draw the real water cycle outdoors: water evaporating, clouds forming, rain or snow falling back",
+      "Match each part of your drawing to what happened in the bag",
+      "Explain both drawings to a grown-up, starting with what sunlight does to the ground and the air"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "weather-observing",
+     "rung": "sky-sun-and-wind",
+     "can_dos": [
+      "weather-observing-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-weather-observing-instruments-and-a-weather-record-1",
+   "name": "Two Week Weather Record",
+   "summary": "The learner keeps a daily weather record for at least two weeks: temperature, rainfall, wind direction, how much of the sky is cloudy and the main cloud type, all read at the same time each morning. At the end there is a complete record with any missed days left blank and marked, and a graph of the temperatures.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the station",
+     "do": [
+      "Place a rain gauge in an open spot away from buildings and trees, and a thermometer in the shade",
+      "Rule a record sheet with columns for date, temperature, rainfall, wind direction, cloud cover and main cloud type",
+      "Add a column headed missed, and write the honesty rule at the top: a missed day stays blank and is never filled in later from memory or from an app"
+     ]
+    },
+    {
+     "name": "Record every morning",
+     "do": [
+      "Read the thermometer and the rain gauge at the same time each morning, write zero when no rain fell, and empty the gauge",
+      "Note where the wind is coming from, and how much of the sky is cloudy in eighths or as clear, partly cloudy or overcast",
+      "Write the main cloud type you can see",
+      "If you miss a day, tick the missed column and leave the rest of that row blank"
+     ]
+    },
+    {
+     "name": "Graph and present",
+     "do": [
+      "Draw a line graph of the daily temperatures, leaving a gap for any missed day",
+      "Show the record and the graph to a grown-up and point out the warmest day, the wettest day and any gaps",
+      "Explain why a gap is better than a guess"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "weather-observing",
+     "rung": "instruments-and-a-weather-record",
+     "can_dos": [
+      "weather-observing-2-hands-2",
+      "weather-observing-2-heart-1",
+      "weather-observing-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "meteorology",
+     "rung": 15,
+     "can_dos": [
+      "meteorology-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-weather-observing-instruments-and-a-weather-record-3",
+   "name": "Kitchen Table Weather Fair",
+   "summary": "In one day the learner builds a three-stand weather fair on the kitchen table, with one stand each for air pressure, humidity and wind speed. Each stand has a simple hands-on demonstration, a drawing of the instrument that measures it and the units it reads in, and the family tours the fair at the end.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Use a library book about weather to find out what air pressure, humidity and wind speed are",
+      "Find the instrument for each one: barometer, hygrometer and anemometer",
+      "Write down the units each instrument reads in"
+     ]
+    },
+    {
+     "name": "Build three stands",
+     "do": [
+      "Air pressure stand: show air pushing by pressing a cup upside down into a bowl of water and seeing that the inside stays dry",
+      "Humidity stand: hang one damp cloth in a closed bathroom after someone has showered and one in a dry room, and compare how fast they dry",
+      "Wind speed stand: make a paper pinwheel or streamer and show it moving faster as you blow harder",
+      "At each stand, add a drawing of the real instrument and a card with its name and units"
+     ]
+    },
+    {
+     "name": "Open the fair",
+     "do": [
+      "Give your family a tour and run each demonstration",
+      "At each stand, explain what is being measured, with which instrument and in what units",
+      "Ask them three questions at the end and explain any answer they miss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "weather-observing",
+     "rung": "instruments-and-a-weather-record",
+     "can_dos": [
+      "weather-observing-2-head-1"
+     ]
+    },
+    {
+     "ladder": "meteorology",
+     "rung": 15,
+     "can_dos": [
+      "meteorology-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-weather-observing-clouds-fronts-and-forecasts-3",
+   "name": "Five Clouds in the Record",
+   "summary": "Over a couple of weeks the learner checks the sky twice a day with a cloud chart, adds the cloud type and how much of the sky is covered to the daily record, and keeps going until five different cloud types are logged. At the end the record shows five cloud types with dates and sky cover.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Add columns to your daily record for cloud type and sky cover in eighths",
+      "Keep a cloud chart by the door you use to go out"
+     ]
+    },
+    {
+     "name": "Look and log",
+     "do": [
+      "Look at the sky morning and evening with your back to the Sun",
+      "Match the clouds to the chart and write the type and the sky cover",
+      "Go back indoors straight away if you hear thunder"
+     ]
+    },
+    {
+     "name": "Show the five",
+     "do": [
+      "Show a grown-up five different cloud types in your record, with the dates",
+      "Point to one in the sky right now, or say why there are none"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "weather-observing",
+     "rung": "clouds-fronts-and-forecasts",
+     "can_dos": [
+      "weather-observing-3-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,531 @@
+{
+ "ladder": "coding-basics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-coding-basics-exact-steps-1",
+   "name": "Program the Sandwich Robot",
+   "summary": "The learner writes step-by-step directions for making a jam sandwich, and a grown-up plays a robot who does exactly what each step says and nothing more. They rewrite until the robot makes a real sandwich, and end with a recipe card that works.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the first program",
+     "do": [
+      "Write numbered steps for making a jam sandwich, one action per step",
+      "Give the card to a grown-up who promises to act like a robot and follow only the exact words",
+      "Watch what happens and note each step that went wrong"
+     ]
+    },
+    {
+     "name": "Fix it until it works",
+     "do": [
+      "Add missing steps, like opening the jar or picking up the butter knife",
+      "Swap two steps on purpose and see how the result changes",
+      "Run it again until the robot makes a sandwich you would eat"
+     ]
+    },
+    {
+     "name": "Run the final card for the family",
+     "do": [
+      "Copy the working steps onto a clean card",
+      "Have a different family member be the robot and follow it to a finished sandwich",
+      "Explain why a computer needs every step written down and in the right order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coding-basics",
+     "rung": "exact-steps",
+     "can_dos": [
+      "coding-basics-1-head-1",
+      "coding-basics-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "computer-science",
+     "rung": 5,
+     "can_dos": [
+      "computer-science-05-head-1",
+      "computer-science-05-hands-1",
+      "computer-science-05-hands-2"
+     ]
+    },
+    {
+     "ladder": "robotics",
+     "rung": 0,
+     "can_dos": [
+      "robotics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coding-basics-exact-steps-2",
+   "name": "Chalk Maze Code Cards",
+   "summary": "Outside on a patio, a paved yard or a driveway a grown-up has blocked off from cars, the learner draws a chalk grid maze and writes a program of arrow cards that walks a person from start to treasure. Family members swap in a broken card for the learner to find, and the day ends with a maze anyone can solve by following the cards.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the maze",
+     "do": [
+      "With a grown-up, pick a paved spot away from cars, or have them block the driveway with bins or cones before you start",
+      "Draw a grid of big squares in chalk with a start, a treasure and some walls",
+      "Make arrow cards for forward, turn left and turn right"
+     ]
+    },
+    {
+     "name": "Write and test the program",
+     "do": [
+      "Lay out the arrow cards in order to get from start to treasure",
+      "Have someone walk the maze doing only what each card says",
+      "Fix any card that sends them into a wall"
+     ]
+    },
+    {
+     "name": "Find the broken card",
+     "do": [
+      "Let a family member secretly swap one card while you look away",
+      "Walk the program step by step and point to the card that goes wrong",
+      "Fix it and show the walker reaching the treasure"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coding-basics",
+     "rung": "exact-steps",
+     "can_dos": [
+      "coding-basics-1-hands-1",
+      "coding-basics-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coding-basics-exact-steps-3",
+   "name": "Family Bug Hunt Night",
+   "summary": "In one evening, each family member writes short directions for drawing a simple picture and hides one wrong step in them. Teams race to find and fix the bugs by changing one step at a time, and the night ends with a wall of fixed directions and the pictures they make.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write a buggy set of directions",
+     "do": [
+      "Write six steps that draw a simple picture, like a house or a face",
+      "Change one step so it is wrong, and write the right one on a hidden slip"
+     ]
+    },
+    {
+     "name": "Hunt the bugs",
+     "do": [
+      "Swap directions with someone and draw exactly what theirs say",
+      "When the picture comes out wrong, change only one step and draw it again",
+      "Keep a count of how many tries it took"
+     ]
+    },
+    {
+     "name": "Show the fixes",
+     "do": [
+      "Put each fixed set of directions on the wall beside the picture it makes",
+      "Tell the family which step was wrong and how you found it without starting over"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coding-basics",
+     "rung": "exact-steps",
+     "can_dos": [
+      "coding-basics-1-hands-2",
+      "coding-basics-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coding-basics-exact-steps-4",
+   "name": "Climb the Block Puzzles",
+   "summary": "Using a free beginner block-coding puzzle course, the learner works up through levels that move a character with sequences of blocks, planning hard levels on paper first. They finish a set of levels and show a grown-up how they fixed one that failed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the puzzles",
+     "do": [
+      "Pick a free beginner block-coding puzzle course that needs no chat or sharing",
+      "Agree with the learner on short screen sessions, a few times a week"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Work through the levels",
+     "do": [
+      "Solve the first set of levels using sequences of blocks",
+      "Before a hard level, draw the path on paper and write the steps you think it needs",
+      "When a level fails, change one block, run it again and note what changed"
+     ]
+    },
+    {
+     "name": "Show how you fixed one",
+     "do": [
+      "Pick a level that failed at first",
+      "Show a grown-up the wrong version, then the one block you changed and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coding-basics",
+     "rung": "exact-steps",
+     "can_dos": [
+      "coding-basics-1-hands-2",
+      "coding-basics-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "block-coding",
+     "rung": "picture-blocks",
+     "can_dos": [
+      "block-coding-1-hands-1",
+      "block-coding-1-hands-2",
+      "block-coding-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coding-basics-exact-steps-5",
+   "name": "Be the Card-Sorting Machine",
+   "summary": "The learner writes a short set of rules for putting a row of numbered cards in order using only 'compare two cards' and 'swap them', tests it at home, then runs it as a game for younger children at a library hour, class or club with a grown-up. The rule card and the game are what is left at the end.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the sorting rules",
+     "do": [
+      "Lay out eight numbered cards in a shuffled row",
+      "Write rules that use only 'compare the two cards next to each other' and 'swap them if the bigger one is first'",
+      "Add a rule for when to start again at the left and when to stop"
+     ]
+    },
+    {
+     "name": "Test and fix the rules",
+     "do": [
+      "Have a family member follow your rules exactly on three different shuffles",
+      "Fix any rule that leaves the cards out of order or never stops"
+     ]
+    },
+    {
+     "name": "Run the game for younger children",
+     "do": [
+      "With a grown-up, arrange a short slot at a library hour, class or club",
+      "Let the younger children be the cards and follow your rule card to line themselves up",
+      "Explain to them that a computer sorts by following steps exactly like these"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coding-basics",
+     "rung": "exact-steps",
+     "can_dos": [
+      "coding-basics-1-head-1",
+      "coding-basics-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coding-basics-blocks-that-respond-3",
+   "name": "Debug Detective Casebook",
+   "summary": "A grown-up or older sibling hides bugs in copies of the learner's own block programs, and the learner solves each case by running the program a piece at a time and watching what each part and each variable does. They end with a casebook page for every bug and a live demo of one solved case.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the cases",
+     "do": [
+      "Copy three of the learner's working block programs and hide one bug in each, like a wrong number or a block in the wrong place",
+      "Write down each hidden bug and keep it secret"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Solve each case",
+     "do": [
+      "Run one script at a time, or click single blocks, to see what each part really does",
+      "Show the variables on screen and watch when their values change",
+      "Fix the bug and run the whole program to check it"
+     ]
+    },
+    {
+     "name": "Write the casebook and demo",
+     "do": [
+      "On paper, write a page for each case: what went wrong, how you found it and the fix",
+      "Solve one case live in front of a grown-up, saying out loud what each piece does"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coding-basics",
+     "rung": "blocks-that-respond",
+     "can_dos": [
+      "coding-basics-2-hands-2",
+      "coding-basics-2-head-1"
+     ]
+    },
+    {
+     "ladder": "software-development",
+     "rung": 10,
+     "can_dos": [
+      "software-development-10-hands-2",
+      "software-development-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coding-basics-plan-test-share-1",
+   "name": "Build Your Own Custom Blocks",
+   "summary": "The learner plans a drawing program on paper, splits it into named parts, and writes their own block with inputs, such as a house block that takes a size and a color. They reuse it to draw a whole street of different houses on screen.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan before you build",
+     "do": [
+      "Draw the street you want on paper, with houses of different sizes",
+      "Write a flowchart or numbered plan and circle the parts that repeat",
+      "Give each repeating part a name, like 'draw house' or 'draw window'"
+     ]
+    },
+    {
+     "name": "Make your own block",
+     "do": [
+      "In a free block-coding tool, make a new block called 'draw house' that takes a size and a color as inputs",
+      "Test it on its own with three different sizes"
+     ]
+    },
+    {
+     "name": "Reuse it to draw the street",
+     "do": [
+      "Use your block at least four times with different inputs to draw the whole street",
+      "Show a grown-up your plan next to the program and point to where each named part lives",
+      "Explain why changing the block once changes every house"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coding-basics",
+     "rung": "plan-test-share",
+     "can_dos": [
+      "coding-basics-3-hands-1",
+      "coding-basics-3-head-1"
+     ]
+    },
+    {
+     "ladder": "app-making",
+     "rung": "apps-for-someone",
+     "can_dos": [
+      "app-making-3-head-1",
+      "app-making-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "software-development",
+     "rung": 20,
+     "can_dos": [
+      "software-development-20-head-1",
+      "software-development-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coding-basics-plan-test-share-2",
+   "name": "Try to Break It Season",
+   "summary": "For a few weeks, every time the learner finishes a program they keep a test table: ordinary inputs, edge cases and wrong inputs, what happened and the fix. At the end they have a test notebook and programs that survive anything the family types in.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the three kinds of tests",
+     "do": [
+      "With a grown-up, list three ordinary inputs, two edge cases (like zero or the biggest number) and two wrong inputs (like a word where a number goes) for a program you have",
+      "Write them in a table with a column for what should happen"
+     ]
+    },
+    {
+     "name": "Test every program for weeks",
+     "do": [
+      "Each time you finish a program, fill in a new test table before you call it done",
+      "Fix everything that fails and test again",
+      "Write one line on what you fixed"
+     ]
+    },
+    {
+     "name": "Show the notebook",
+     "do": [
+      "Let a family member try to break your best program with their own inputs",
+      "Show your test notebook and explain the edge case that surprised you most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coding-basics",
+     "rung": "plan-test-share",
+     "can_dos": [
+      "coding-basics-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "app-making",
+     "rung": "apps-for-someone",
+     "can_dos": [
+      "app-making-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "software-development",
+     "rung": 20,
+     "can_dos": [
+      "software-development-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coding-basics-plan-test-share-3",
+   "name": "Build It for Someone Real",
+   "summary": "The learner asks a relative or younger sibling what small program would help them, such as a times-table quiz or a chore spinner, plans it on paper, builds it and watches them use it. They change it because of what that person found, and hand over a version that works for them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Take the order",
+     "do": [
+      "Ask a relative or sibling what small program would help them and write down exactly what they want",
+      "Agree up front what you will make and by when"
+     ]
+    },
+    {
+     "name": "Plan and build",
+     "do": [
+      "Draw a flowchart and name the parts before you start",
+      "Build a first version in a block or beginner coding tool"
+     ]
+    },
+    {
+     "name": "Watch them use it",
+     "do": [
+      "Sit beside the person while they use it and do not help or explain",
+      "Write down every place they got stuck or confused"
+     ]
+    },
+    {
+     "name": "Change it and hand it over",
+     "do": [
+      "Fix at least two things they found",
+      "Hand over the new version and show them what you changed because of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coding-basics",
+     "rung": "plan-test-share",
+     "can_dos": [
+      "coding-basics-3-heart-1",
+      "coding-basics-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coding-basics-plan-test-share-5",
+   "name": "Test Day for Younger Coders",
+   "summary": "At a library, school or club coding session run by an adult leader, the learner helps younger coders test their games with ordinary, edge and wrong inputs and tells them kindly what they found. They leave behind a simple test card the group can keep using.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the test card",
+     "do": [
+      "Write a short card with three kinds of tests: normal play, the edges (like the very first and last move) and wrong moves",
+      "Try the card on one of your own programs"
+     ]
+    },
+    {
+     "name": "Help at the session",
+     "do": [
+      "With a parent, ask the adult leader of a library, school or club coding session if you can help on a test day",
+      "Sit with younger coders in the group, with the leader in the room, and test their games using your card",
+      "Tell each coder one thing that worked and one thing to fix, kindly"
+     ]
+    },
+    {
+     "name": "Hand it on",
+     "do": [
+      "Give your test card to the leader for the group to keep",
+      "Tell a parent what you learned from watching other people test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coding-basics",
+     "rung": "plan-test-share",
+     "can_dos": [
+      "coding-basics-3-hands-2",
+      "coding-basics-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coding-basics-first-text-program-6",
+   "name": "Cross-Examine the Borrowed Function",
+   "summary": "Take one function suggested by an AI tool or website and explain, test and credit it before a single line enters your program.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get one",
+     "do": [
+      "Ask for a small Python function that finds the longest word in a list",
+      "Read any site's sign-up and age rules with a parent first"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Make a table with a column for each variable",
+      "Walk through a three-word list by hand",
+      "Write what every line does in your own words"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Predict, then run, an empty list, a tie and a number in the list",
+      "Fix what fails, and say what made the loop or test go wrong"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "Find the license or terms for the code",
+      "Do what they ask in a comment",
+      "Have a mentor cover the code and ask you to rebuild it from your table"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coding-basics",
+     "rung": "first-text-program",
+     "can_dos": [
+      "coding-basics-4-head-2",
+      "coding-basics-4-head-1",
+      "coding-basics-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

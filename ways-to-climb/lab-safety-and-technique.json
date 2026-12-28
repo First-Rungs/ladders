@@ -1,0 +1,623 @@
+{
+ "ladder": "lab-safety-and-technique",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-lab-safety-and-technique-measuring-and-recording-5",
+   "name": "Write What You See",
+   "summary": "The learner records surprising readings without changing them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure and record",
+     "do": [
+      "Read the same mass or volume five times",
+      "Use pen and units",
+      "Cross out mistakes with one line"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Have someone else read it",
+      "Explain any difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lab-safety-and-technique",
+     "rung": "measuring-and-recording",
+     "can_dos": [
+      "lab-safety-and-technique-2-heart-1",
+      "lab-safety-and-technique-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lab-safety-and-technique-safe-habits-5",
+   "name": "Clear Table, Safe Table",
+   "summary": "The learner sets up and closes an activity without anything extra on the table.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set and work",
+     "do": [
+      "Put out only what the adult chose",
+      "Keep food, sleeves and books away"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Put everything back",
+      "Wipe down and wash hands"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lab-safety-and-technique",
+     "rung": "safe-habits",
+     "can_dos": [
+      "lab-safety-and-technique-1-hands-2",
+      "lab-safety-and-technique-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lab-safety-and-technique-safe-habits-3",
+   "name": "Stop and Tell Drill",
+   "summary": "Over one weekend the family springs five practice accidents with plain water and plastic cups, and the learner practices the only right answer: stop, step back, tell the adult at once. They finish by making a Stop, Step Back, Tell card for the work table.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the three steps",
+     "do": [
+      "Say the three steps out loud: stop, step back, tell the adult",
+      "Explain why you do not clean up a spill or broken glass alone",
+      "Practice once with a cup of plain water tipped over on purpose"
+     ]
+    },
+    {
+     "name": "Pass five surprise drills",
+     "do": [
+      "Let a family member surprise you with a water spill or a dropped plastic cup standing in for broken glass",
+      "Do all three steps each time and say exactly what happened and where",
+      "Own up to one pretend spill you caused yourself, without waiting to be asked"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the table card",
+     "do": [
+      "Make a card with the three steps in words and pictures",
+      "Tell the family about a time it felt tempting to hide a mistake, and why telling is safer",
+      "Stand the card on the table for every science activity from now on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lab-safety-and-technique",
+     "rung": "safe-habits",
+     "can_dos": [
+      "lab-safety-and-technique-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lab-safety-and-technique-safe-habits-4",
+   "name": "Science Rules Picture Cards",
+   "summary": "A learner turns the science room rules into a set of picture cards, each showing the rule on the front and what it protects against on the back, then teaches them to a younger sibling or cousin and gives the set to a teacher or club leader to use.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect the rules and the reasons",
+     "do": [
+      "Ask your teacher, a club leader or a parent which rules they set for science activities",
+      "List at least six, such as goggles on when asked, nothing tasted, hair tied back and hands washed after",
+      "Write what each rule protects against"
+     ]
+    },
+    {
+     "name": "Make the card set",
+     "do": [
+      "Draw one rule on the front of each card",
+      "Write what it protects against on the back in one short sentence",
+      "Test the cards on a family member and fix any that confuse them"
+     ]
+    },
+    {
+     "name": "Teach and hand over",
+     "do": [
+      "Teach the rules to a younger sibling or cousin, with a parent in the room, using the cards",
+      "Ask them to tell you the reason for three rules",
+      "Give the set to a teacher or club leader and explain each card to them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lab-safety-and-technique",
+     "rung": "safe-habits",
+     "can_dos": [
+      "lab-safety-and-technique-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lab-safety-and-technique-measuring-and-recording-1",
+   "name": "Meniscus and Tare Challenge",
+   "summary": "A learner learns the two core measuring moves, reading a water level at the bottom of the curve at eye level and zeroing a balance with the empty container on it, then proves them with repeat readings that agree. The proof is a results table and a live demonstration.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read volume at eye level",
+     "do": [
+      "Pour water into a plastic graduated cylinder and set it on a flat table",
+      "Crouch so your eye is level with the water and read the bottom of the curve",
+      "Read it again from above and from below and note how the number changes",
+      "Write each reading with its unit"
+     ]
+    },
+    {
+     "name": "Measure mass with a tare",
+     "do": [
+      "Put the empty container on a kitchen or lab balance and zero it",
+      "Add water or dry rice and read the mass with its unit",
+      "Weigh the same amount without zeroing first and explain the difference"
+     ]
+    },
+    {
+     "name": "Repeat and demonstrate",
+     "do": [
+      "Measure the same target volume and mass five times each and put the readings in a table",
+      "Find the smallest mark on each tool and say how close a reading can be",
+      "Show both moves to a parent or teacher and explain why repeat readings are taken"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lab-safety-and-technique",
+     "rung": "measuring-and-recording",
+     "can_dos": [
+      "lab-safety-and-technique-2-hands-1",
+      "lab-safety-and-technique-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lab-safety-and-technique-measuring-and-recording-2",
+   "name": "Glassware Field Guide",
+   "summary": "A learner makes an illustrated field guide to six pieces of lab glassware, sorted into holders and mixers on one side and measurers on the other. They test the guide by naming real pieces at a school lab, science club or museum display.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the six pieces",
+     "do": [
+      "Find a beaker, flask, graduated cylinder, test tube, volumetric flask and pipette in a library book about lab work",
+      "Draw each one on its own page and label its shape and its marks",
+      "Write one sentence on what each is used for"
+     ]
+    },
+    {
+     "name": "Sort holders from measurers",
+     "do": [
+      "Sort the six pages into made for holding and mixing or made for measuring",
+      "Write why a beaker's marks are only a rough guide",
+      "Add a contents page and a cover"
+     ]
+    },
+    {
+     "name": "Use the guide on real glassware",
+     "do": [
+      "Ask a science teacher or club leader to show you real pieces, or find them in a museum display, looking without touching unless you are invited to",
+      "Name each piece you see and say whether it holds or measures",
+      "Quiz your mentor with the guide and fix any page that was wrong"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lab-safety-and-technique",
+     "rung": "measuring-and-recording",
+     "can_dos": [
+      "lab-safety-and-technique-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lab-safety-and-technique-measuring-and-recording-3",
+   "name": "Three Week Lab Notebook",
+   "summary": "For three weeks a child keeps a real bound lab notebook in pen, measuring how much water evaporates from labeled jars in different spots around the home. Every page has the date, the purpose, readings with units and honest strike-throughs.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the notebook and jars",
+     "do": [
+      "Get a bound notebook and a pen, number the pages and write the purpose on page one",
+      "Label three empty jars with what will go in them and where they will sit, before filling them",
+      "Fill each with the same measured amount of water and write the starting amounts with units"
+     ]
+    },
+    {
+     "name": "Measure and record for three weeks",
+     "do": [
+      "Measure each jar every second day and write the date, the reading and the unit",
+      "Before each reading, write what you expect, then write what you actually see",
+      "When a reading looks odd, measure again and record both, without changing either",
+      "Strike through any mistake with one line so it can still be read"
+     ]
+    },
+    {
+     "name": "Hand the notebook to a reader",
+     "do": [
+      "Give the notebook to a parent or teacher and ask them to find any reading missing a unit or a date",
+      "Show them one reading that surprised you and how you handled it",
+      "Explain why mistakes are struck through and not erased"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lab-safety-and-technique",
+     "rung": "measuring-and-recording",
+     "can_dos": [
+      "lab-safety-and-technique-2-hands-2",
+      "lab-safety-and-technique-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lab-safety-and-technique-measuring-and-recording-4",
+   "name": "Smallest Mark Hunt",
+   "summary": "A learner goes hunting for measuring tools at home, in a hardware or kitchen shop and outdoors, and records the unit and the smallest mark on each. They measure one thing with a coarse tool and a fine one and explain to a mentor why the answers differ.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt the measuring tools",
+     "do": [
+      "Find at least six measuring tools at home, such as a ruler, a measuring jug, a kitchen scale and a thermometer",
+      "Find four more on a visit to a hardware or kitchen shop, or on signs and gauges outdoors",
+      "For each one, write what it measures, its unit and its smallest mark"
+     ]
+    },
+    {
+     "name": "Measure one thing two ways",
+     "do": [
+      "Measure the same amount of plain water with a measuring jug and then with a finer tool, such as a clean, unused oral syringe with no needle or a plastic graduated cylinder",
+      "Take each reading three times and write them all with units",
+      "Circle which tool gave readings closer together"
+     ]
+    },
+    {
+     "name": "Explain precision to a mentor",
+     "do": [
+      "Show your list and explain why a number with no unit means nothing",
+      "Explain how the smallest mark limits how exact a reading can be",
+      "Explain why you took each reading more than once"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lab-safety-and-technique",
+     "rung": "measuring-and-recording",
+     "can_dos": [
+      "lab-safety-and-technique-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lab-safety-and-technique-hazards-and-labels-1",
+   "name": "Nine Pictogram Card Deck",
+   "summary": "A learner makes a deck of nine cards, one for each GHS hazard pictogram, with what it warns about on the back, then adds the signal word, a hazard statement and a precaution copied from a printed sample label. The family plays a matching quiz with the deck.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the nine cards",
+     "do": [
+      "Using an official workplace-safety quick card, draw each of the nine pictograms on its own card",
+      "On the back, write what hazards it warns about in your own words",
+      "Mark which pictogram is optional in the US system"
+     ]
+    },
+    {
+     "name": "Read a sample label",
+     "do": [
+      "Print a sample chemical label from an official safety guide, never from a real container",
+      "Circle the signal word, one hazard statement and one precaution",
+      "Match the label's pictograms to your cards"
+     ]
+    },
+    {
+     "name": "Run the quiz",
+     "do": [
+      "Shuffle the deck and have family members say what each pictogram warns about",
+      "Explain any they miss",
+      "Say which two pictograms you would most want to notice in a lab and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lab-safety-and-technique",
+     "rung": "hazards-and-labels",
+     "can_dos": [
+      "lab-safety-and-technique-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lab-safety-and-technique-hazards-and-labels-2",
+   "name": "A Data Sheet a Week",
+   "summary": "For four weeks a child reads one safety data sheet a week, for products the household already keeps, from the maker's published sheet on screen with a parent. Each week they explain the hazard, first-aid, spill and protection sections in their own words.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "With a parent, list four products the household keeps, such as a cleaner or a glue, read from the shelf without opening them",
+      "Learn which numbered sections of a safety data sheet hold the hazards, first aid, spills and protection",
+      "Start a notebook page for each product"
+     ]
+    },
+    {
+     "name": "One sheet each week",
+     "do": [
+      "With a parent, find the maker's published safety data sheet for that week's product",
+      "Read the hazard, first-aid, spill and protection sections",
+      "Write what the sheet says to do in your own words, and mark any word you do not understand"
+     ]
+    },
+    {
+     "name": "Explain and ask",
+     "do": [
+      "Each week, explain the sheet to a parent in two minutes",
+      "Say plainly which part you did not understand instead of guessing, and look it up together",
+      "At the end, say which product needs the most care and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lab-safety-and-technique",
+     "rung": "hazards-and-labels",
+     "can_dos": [
+      "lab-safety-and-technique-3-head-2",
+      "lab-safety-and-technique-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lab-safety-and-technique-hazards-and-labels-6",
+   "name": "Label Sort Kit for a Class",
+   "summary": "A learner makes a classroom kit of printed sample labels and group cards that a teacher can use to teach younger students storage groups and pictograms, and runs it once with the teacher.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan with the teacher",
+     "do": [
+      "Ask a science teacher or club leader whether a printed label-sorting kit would help their class",
+      "Ask which storage and waste groups they use",
+      "Agree that every label is printed from official sample labels, never taken from real containers"
+     ]
+    },
+    {
+     "name": "Make the kit",
+     "do": [
+      "Print or draw twelve sample labels with pictograms, signal words and hazard statements",
+      "Make one card for each group the teacher named",
+      "Write an answer sheet the teacher checks"
+     ]
+    },
+    {
+     "name": "Run it and hand over",
+     "do": [
+      "Try the kit with a family member first and fix anything confusing",
+      "Help the teacher run it once with younger students, with the teacher leading",
+      "Give the kit and the answer sheet to the teacher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lab-safety-and-technique",
+     "rung": "hazards-and-labels",
+     "can_dos": [
+      "lab-safety-and-technique-3-hands-1",
+      "lab-safety-and-technique-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lab-safety-and-technique-safe-habits-6",
+   "name": "Paint Germ Handwash Test",
+   "summary": "Use washable paint or lotion as pretend germs to find the spots your handwashing misses, then wash until they are gone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put a teaspoon of washable paint or thick lotion with a little cocoa on each hand",
+      "Stand your child at the sink with soap and a towel",
+      "Check for skin allergies first"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Find the misses",
+     "do": [
+      "Rub it over fronts and backs",
+      "Wash quickly for five seconds and look",
+      "Point to thumbs, nails and between fingers"
+     ]
+    },
+    {
+     "name": "Wash well",
+     "do": [
+      "Scrub for twenty seconds while someone sings",
+      "Rinse and dry",
+      "Look again for any color"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Teach a family member the thumb and fingertip scrub",
+      "Tell why science workers wash even when their hands look clean"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lab-safety-and-technique",
+     "rung": "safe-habits",
+     "can_dos": [
+      "lab-safety-and-technique-1-hands-1",
+      "lab-safety-and-technique-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lab-safety-and-technique-safe-habits-7",
+   "name": "Signal Word Label Lineup",
+   "summary": "Rank household product labels by their signal words from an adult's photographs and explain why no two cleaners are ever mixed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Take the pictures",
+     "do": [
+      "Photograph six product labels with the bottles closed",
+      "Put the bottles back out of reach before starting"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Circle Caution, Warning or Danger on each photo",
+      "Line them up from least to most serious",
+      "Find the first-aid line and the \"keep out of reach\" line"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw two bottles with a big X between them",
+      "Write that bleach with ammonia or acid cleaners makes poisonous gas",
+      "Tell a relative to leave the room, get fresh air and call poison control or emergency help if a mix ever happens"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lab-safety-and-technique",
+     "rung": "safe-habits",
+     "can_dos": [
+      "lab-safety-and-technique-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lab-safety-and-technique-safe-habits-8",
+   "name": "Goggle Gap Inspector",
+   "summary": "Fit a pair of splash goggles so no pencil-thin gap remains, and keep them on through a whole water activity.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Fit",
+     "do": [
+      "Adjust the strap level around the back of your head",
+      "Tuck hair out from under the seal",
+      "Look in a mirror while a grown-up checks brow, cheeks and nose for gaps"
+     ]
+    },
+    {
+     "name": "Wear them",
+     "do": [
+      "Pour colored water between plastic cups for ten minutes",
+      "Count each time you want to lift them",
+      "Step back and ask an adult if they fog instead of wiping inside at the table"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Finish cleaning up before they come off",
+      "Wash hands",
+      "Tell why goggles protect from splashes that glasses let in at the side"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lab-safety-and-technique",
+     "rung": "safe-habits",
+     "can_dos": [
+      "lab-safety-and-technique-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-lab-safety-and-technique-measuring-and-recording-6",
+   "name": "Balance Drift and Repeat Readings",
+   "summary": "Weigh one dry object ten times across two days and report its mass with an honest spread instead of one perfect number.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose an object that will not dry out, such as a glass marble",
+      "Put a digital balance on a firm level surface away from air vents",
+      "Note its smallest step in grams"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Zero with the empty cup",
+      "Weigh, remove and zero again for each of ten readings",
+      "Write every number in pen with its unit and the time, even the odd ones"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Find the mean and the difference between highest and lowest",
+      "Compare that spread with the smallest step",
+      "Add a sentence on the most likely cause and strike any slip with one line"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "lab-safety-and-technique",
+     "rung": "measuring-and-recording",
+     "can_dos": [
+      "lab-safety-and-technique-2-head-2",
+      "lab-safety-and-technique-2-heart-1",
+      "lab-safety-and-technique-2-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

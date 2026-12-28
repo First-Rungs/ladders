@@ -1,0 +1,626 @@
+{
+ "ladder": "small-engine-repair",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-small-engine-repair-000-3",
+   "name": "Tool Shadow Board",
+   "summary": "The learner helps make a home for the family's basic hand tools by tracing round each one on card, so every tool has an outline to go back to. Then the learner uses the board as tool helper on a small job that has nothing to do with engines.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the board",
+     "do": [
+      "Learn the names of a screwdriver, a wrench, a socket, pliers and a rag with your grown-up",
+      "Lay each one on a big sheet of card and trace round it",
+      "Color the outlines and put each tool on its own shape"
+     ]
+    },
+    {
+     "name": "Be the tool helper",
+     "do": [
+      "Help your grown-up with a small job away from any engine, such as tightening a wobbly chair",
+      "Hand over each tool they ask for by name, handle first",
+      "Put every tool back on its outline when the job is done and show your grown-up the full board"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "small-engine-repair",
+     "rung": 0,
+     "can_dos": [
+      "small-engine-repair-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-small-engine-repair-000-6",
+   "name": "Pass It Handle First",
+   "summary": "Be the tool helper for a grown-up working on a stopped, cold machine, handing over the right tool handle first and freezing on the word stop.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Switch the machine off, let it cool and pull the spark plug wire",
+      "Mark a tape line two big steps away",
+      "Put a screwdriver, wrench, socket and pliers on a towel"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Say each tool's name",
+      "Carry it low with the handle toward the grown-up",
+      "Wait for \"got it\" before you let go"
+     ]
+    },
+    {
+     "name": "Play stop",
+     "do": [
+      "Stand behind the tape line",
+      "Freeze and step back when the grown-up says \"stop\"",
+      "Wait for \"it is safe now\""
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Hand over eight tools with no mix-ups",
+      "Put each back in its place on the towel",
+      "Count them so none is left on the machine"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "small-engine-repair",
+     "rung": 0,
+     "can_dos": [
+      "small-engine-repair-00-hands-1",
+      "small-engine-repair-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-small-engine-repair-090-6",
+   "name": "Rush Calendar and the Quiet Queue",
+   "summary": "Plan a service department's full year from its own records, so that the spring rush does not depend on overtime and luck.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Forecast",
+     "do": [
+      "Chart work orders by week and type for three years",
+      "Mark first warm week, first leaf fall and first snow",
+      "Separate tune-ups from breakdowns"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Work out technician hours for each week with leave and training",
+      "Move work through early service offers and pick-up routes",
+      "Set the longest wait you will accept"
+     ]
+    },
+    {
+     "name": "Stock",
+     "do": [
+      "Rank parts by use and lead time",
+      "Set reorder points for blades, belts, plugs and filters",
+      "Clear what has not sold in two years"
+     ]
+    },
+    {
+     "name": "Fill the quiet",
+     "do": [
+      "List rebuilds and training for the slow season",
+      "Set a weekly target",
+      "Have the lead technician and parts manager challenge the plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "small-engine-repair",
+     "rung": 90,
+     "can_dos": [
+      "small-engine-repair-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-small-engine-repair-090-7",
+   "name": "Billed, Worked, Repeated",
+   "summary": "Find the one change that would help a shop most by reading its hours, comebacks and warranty claims together.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pull",
+     "do": [
+      "Get a year of hours billed, hours worked, hours paid, comebacks and claims denied",
+      "Define each in writing",
+      "Remove customers' names"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Make a Pareto chart of lost hours by cause",
+      "Compare technicians only after adjusting for job type",
+      "Look for denied claims that share one missing record"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask the people doing the work why it happens",
+      "Try one fix for a month, such as test readings required before parts are ordered"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show the owner the gain in hours and money",
+      "Name the figure you trust least",
+      "Choose what to fix second"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "small-engine-repair",
+     "rung": 90,
+     "can_dos": [
+      "small-engine-repair-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-small-engine-repair-090-8",
+   "name": "Walk It With the Fire Inspector",
+   "summary": "Go through the shop with a fire inspector or safety consultant and close every gap in fuel, exhaust, lift and battery safety.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Gather lift inspection records, safety data sheets, extinguisher tags, training dates and used-oil receipts",
+      "Make a floor plan with fuel, chargers and exits"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Ask about flammable storage cabinets, container labels, exhaust airflow, oily rags and lithium battery charging and isolation",
+      "Let a technician show how they really do it"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Rank by harm and not by cost",
+      "Set owner and date",
+      "Shut down any lift or charger that fails until it is repaired by a qualified person"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Invite them back",
+      "Run an evacuation drill",
+      "Add youth-worker limits to the training record for every person under 18"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "small-engine-repair",
+     "rung": 90,
+     "can_dos": [
+      "small-engine-repair-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-small-engine-repair-090-9",
+   "name": "A Fair Letter About a Seized Engine",
+   "summary": "Settle three disputed repairs or warranty claims in writing so that customer, maker and shop can each see how you decided.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Investigate",
+     "do": [
+      "Rebuild the timeline from work orders",
+      "Keep the failed part",
+      "Tell oil starvation, stale fuel, overspeed and assembly error apart by the evidence"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Read the maker's warranty terms and your own guarantee",
+      "Write each side's strongest point",
+      "Get advice where consumer law is unclear"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give the finding, evidence, offer and next step in one page",
+      "Own the shop's part plainly",
+      "Avoid words that accuse"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Call before the letter lands",
+      "Record the outcome",
+      "Have an outside manager read all three and say which side they felt was shortchanged"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "small-engine-repair",
+     "rung": 90,
+     "can_dos": [
+      "small-engine-repair-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-small-engine-repair-090-10",
+   "name": "Ten-Minute Near-Miss Circle",
+   "summary": "Hold a weekly near-miss circle where technicians report errors freely and one shop fix comes out of every meeting.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Tell a mistake of your own first",
+      "Promise what will and will not lead to discipline",
+      "Keep injuries and willful violations on a separate track"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Ask what happened, what made it easy and what would make it hard",
+      "Choose one fix with an owner",
+      "Stop at ten minutes"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Finish small fixes in a week",
+      "Post them without names",
+      "Report back on the ones you could not do"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Chart reports, fixes and injuries over two seasons",
+      "Treat silence as a warning",
+      "Have staff answer an unsigned question on whether speaking up is worth it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "small-engine-repair",
+     "rung": 90,
+     "can_dos": [
+      "small-engine-repair-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-small-engine-repair-090-11",
+   "name": "Shop Class Hiring Night",
+   "summary": "Host an evening for trade students, parents and teachers that shows the real job and what the law allows young workers to do.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Check federal and state youth-labor rules with the school",
+      "List tasks open to each age",
+      "Write pay steps, tools, training and schedule honestly"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Set stations with cold machines for diagnosis, parts lookup, a final inspection and a cutaway engine",
+      "Put a technician at each",
+      "Keep running engines, lifts and blades out of it"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Let a newer technician describe the worst week and the best",
+      "Answer parents on safety and hours",
+      "Invite questions on business and design careers too"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Offer observer days with the teacher present",
+      "Track who applies and who is still learning a year later",
+      "Change the night from their advice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "small-engine-repair",
+     "rung": 90,
+     "can_dos": [
+      "small-engine-repair-90-head-1",
+      "small-engine-repair-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-small-engine-repair-100-6",
+   "name": "Robot Mower on Trial",
+   "summary": "Run a season-long trial of robotic mowers against the present crew and machines and decide by records, not by the demonstration.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Match plots by size, slope and use",
+      "Set measures before starting, such as cut quality, labor hours, energy, downtime, turf health and stops near people or animals"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Have trained staff follow the maker's setup and exclusion zones",
+      "Log every rescue, lost signal and repair",
+      "Count the technician's time as well as the operator's"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Work out cost per acre over the machine's life with battery replacement",
+      "Vary labor and failure rate",
+      "Check who owns the site data"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write adopt, adopt in part or wait, with the figure that settled it",
+      "Present it to operators and managers",
+      "Set a date to look again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "small-engine-repair",
+     "rung": 100,
+     "can_dos": [
+      "small-engine-repair-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-small-engine-repair-100-7",
+   "name": "Used Oil to Emissions Binder",
+   "summary": "Build a finance and environmental compliance plan for a shop or fleet and have qualified advisers test it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List used oil, fuel, solvents, coolant, batteries, refrigerant if any and storm drains",
+      "Record quantity, container, label, hauler and governing rule",
+      "Check whether stored oil volume triggers a federal spill plan"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Open the file for each stream",
+      "Match hauler receipts to amounts",
+      "Look for drums marked \"waste oil\" where the rule says \"Used Oil\""
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Put equipment, disposal, training and insurance into a five-year budget with cash flow by season",
+      "Add a reserve for a spill or a new emissions rule"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Bring in an accountant and an environmental adviser",
+      "Answer their hardest question with a document",
+      "Assign each gap a date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "small-engine-repair",
+     "rung": 100,
+     "can_dos": [
+      "small-engine-repair-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-small-engine-repair-100-9",
+   "name": "Replace, Rebuild or Run It",
+   "summary": "Manage the equipment of a course, campus, city or shop for a year on a replacement plan that holds both budget and safety record.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Give every machine an hour meter reading, repair cost, downtime and condition grade",
+      "Find cost per operating hour",
+      "Mark safety defects for immediate removal from use"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Chart owning and operating cost by age to find the best point to replace",
+      "Compare rebuild, lease and shared machines",
+      "Keep spares only for work that cannot wait"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Hold preventive service on schedule above ninety percent",
+      "Meet operators monthly",
+      "Act on daily inspection sheets within a set time"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Close the year against budget, availability and injuries",
+      "Explain each miss",
+      "Show leadership what a one-year delay in buying would cost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "small-engine-repair",
+     "rung": 100,
+     "can_dos": [
+      "small-engine-repair-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-small-engine-repair-100-10",
+   "name": "Give Away the Lead Bench",
+   "summary": "Teach the trade through a school program, apprenticeship or youth club and bring at least two technicians to the point of leading others.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Write a year's lessons from make-safe to diagnosis with the program's teacher",
+      "Use cold teardown engines first",
+      "Set a sign-off for each hazard under program rules"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have learners explain the evidence before they turn a screw",
+      "Bring in technicians from fleet, marine and dealer work",
+      "Show wages and career steps honestly"
+     ]
+    },
+    {
+     "name": "Raise leaders",
+     "do": [
+      "Give two technicians a class, a budget line and a hard customer",
+      "Watch, then discuss in private",
+      "Let their methods differ from yours"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Count certifications, jobs and people still in the trade after a year",
+      "Have your two leaders run a term without you",
+      "Ask what they had to unlearn"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "small-engine-repair",
+     "rung": 100,
+     "can_dos": [
+      "small-engine-repair-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-small-engine-repair-100-11",
+   "name": "Trade Days With a Rival Fleet",
+   "summary": "Exchange two working days with another fleet or independent shop and publish what both learned about cost, new technology and injuries.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Choose a peer with different machines or climate",
+      "Sign what stays confidential and keep prices out of it if you compete",
+      "Settle on five measures defined the same way"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Follow a work order, a breakdown call and a daily inspection",
+      "Ask to see a failed purchase and a battery-electric machine's records",
+      "Note what operators say"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "Show your worst number as well as your best",
+      "Let them question your people without you",
+      "Write down what surprised them"
+     ]
+    },
+    {
+     "name": "Contribute",
+     "do": [
+      "Test one practice each for a season",
+      "Share a joint two-page report through a trade association",
+      "Say what did not transfer and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "small-engine-repair",
+     "rung": 100,
+     "can_dos": [
+      "small-engine-repair-100-hands-2",
+      "small-engine-repair-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

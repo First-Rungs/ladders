@@ -1,0 +1,234 @@
+{
+ "ladder": "machine-learning",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-machine-learning-test-it-honestly-6",
+   "name": "Tree Depth Overfit Curve",
+   "summary": "Plot how training and validation scores part ways as a decision tree grows deeper, and choose the depth without touching the test set.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Split three ways",
+     "do": [
+      "Hold out the test rows in a separate file",
+      "Use five-fold cross-validation on the rest"
+     ]
+    },
+    {
+     "name": "Sweep",
+     "do": [
+      "Fit depths from 1 to 20",
+      "Draw the training and validation means on one graph with the fold spread shown"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Mark where the lines separate and pick the simplest depth within one standard error of the best",
+      "Write the choice down with the date"
+     ]
+    },
+    {
+     "name": "Open the test once",
+     "do": [
+      "Score it a single time",
+      "Explain any gap to a mentor and make no further change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machine-learning",
+     "rung": "test-it-honestly",
+     "can_dos": [
+      "machine-learning-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machine-learning-test-it-honestly-7",
+   "name": "Two Leaks on Purpose",
+   "summary": "Build a notebook with two hidden leaks, show how much each inflates the score, and repair both in front of a mentor.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plant the first",
+     "do": [
+      "Add a column that is only known after the answer",
+      "Record the jump in the validation score"
+     ]
+    },
+    {
+     "name": "Plant the second",
+     "do": [
+      "Choose features on the whole random-noise table before splitting",
+      "Watch a useless model look good"
+     ]
+    },
+    {
+     "name": "Repair it",
+     "do": [
+      "Drop the late column and put scaling, filling and selection inside a pipeline fitted on each training fold",
+      "Rerun and compare"
+     ]
+    },
+    {
+     "name": "Check your real work",
+     "do": [
+      "Go through one of your own notebooks and ask of each column, would I know this at prediction time",
+      "Have the mentor try to find a leak you missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machine-learning",
+     "rung": "test-it-honestly",
+     "can_dos": [
+      "machine-learning-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machine-learning-test-it-honestly-9",
+   "name": "Beat the Dumb Guess",
+   "summary": "Keep a habit for a season of building the simplest baseline before any model, and publish the wins and losses alike in your own log.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose the floor",
+     "do": [
+      "For classes use the most common one",
+      "For numbers use the average, and for a time series use the last value"
+     ]
+    },
+    {
+     "name": "Predict the margin",
+     "do": [
+      "Before training, write how far you expect to beat it",
+      "Then train and record both scores on the same rows"
+     ]
+    },
+    {
+     "name": "Log every try",
+     "do": [
+      "Keep a line for each model, including those that lost",
+      "Give the reason you think it lost and the next thing to check"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After ten projects count how often the model was worth its extra work",
+      "Tell a mentor the story of the worst one plainly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machine-learning",
+     "rung": "test-it-honestly",
+     "can_dos": [
+      "machine-learning-3-hands-1",
+      "machine-learning-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machine-learning-test-it-honestly-10",
+   "name": "Assistant Code Under Inspection",
+   "summary": "Audit a piece of AI-written model code for a classmate or club project and deliver a list of faults before anyone trusts its score.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the job",
+     "do": [
+      "Agree what the code should do and which data it uses",
+      "Check with a parent before any account or paid tool is involved"
+     ]
+    },
+    {
+     "name": "Run it in pieces",
+     "do": [
+      "Execute one step at a time and print shapes, head rows and row counts",
+      "Write one sentence per step in your own words"
+     ]
+    },
+    {
+     "name": "Look for the usual faults",
+     "do": [
+      "Check for a scaler fitted before the split and duplicates in both sets",
+      "Look for tuning on test data and the label hiding among the features"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Rank the faults by how much each moves the score and show a corrected run",
+      "Have the owner explain the biggest one back to you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machine-learning",
+     "rung": "test-it-honestly",
+     "can_dos": [
+      "machine-learning-3-hands-2",
+      "machine-learning-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-machine-learning-test-it-honestly-11",
+   "name": "Failed Model Seminar",
+   "summary": "Take part in a meetup, club or class session with a parent or teacher and present a model of yours that did not work.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare five slides",
+     "do": [
+      "Show the question, baseline, model, result and what you ruled out",
+      "Put the losing number in large type"
+     ]
+    },
+    {
+     "name": "Say it straight",
+     "do": [
+      "Use one sentence with no excuse, such as it lost to the average by two points",
+      "Say that you did not go back to tune on the test data"
+     ]
+    },
+    {
+     "name": "Ask for help",
+     "do": [
+      "Give the room one graph of training and validation scores",
+      "Ask what they would check next"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Try the best suggestion on validation data only",
+      "Send the group the result whichever way it goes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "machine-learning",
+     "rung": "test-it-honestly",
+     "can_dos": [
+      "machine-learning-3-heart-1",
+      "machine-learning-3-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

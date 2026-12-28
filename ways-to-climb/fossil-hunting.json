@@ -1,0 +1,184 @@
+{
+ "ladder": "fossil-hunting",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-fossil-hunting-naming-fossils-3",
+   "name": "Rock Unit Detective",
+   "summary": "The learner looks up a collecting site on a state geological survey map, finds the rock unit and its age, and uses that to narrow down what their finds from there could be. At the end they have a site sheet that links the rock unit to each identification.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read the map",
+     "do": [
+      "With a parent, open your state geological survey's map and find a site you have visited",
+      "Write down the rock unit's name, the kind of rock and its period"
+     ]
+    },
+    {
+     "name": "Narrow the names",
+     "do": [
+      "List which fossil groups the field guide says are found in rock of that age",
+      "Cross out any guess for your finds that does not fit the rock unit"
+     ]
+    },
+    {
+     "name": "Make the site sheet",
+     "do": [
+      "Make one sheet with the site, rock unit, period and each find's identification",
+      "Explain to an adult how the rock unit changed one of your guesses"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fossil-hunting",
+     "rung": "naming-fossils",
+     "can_dos": [
+      "fossil-hunting-3-hands-2",
+      "fossil-hunting-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fossil-hunting-naming-fossils-4",
+   "name": "Check the App's Guess",
+   "summary": "For three weeks the learner checks one fossil at a time against an identification app or website, treating every name it gives as a guess. A guess log shows which names held up against the fossil's features and where the learner wrote not sure.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the log",
+     "do": [
+      "Make columns: fossil number, the app's guess, the features I see, does it match, my answer",
+      "A parent sets up the app or website with no account or location sharing"
+     ]
+    },
+    {
+     "name": "Check the guesses",
+     "do": [
+      "Three times a week, check one fossil: take the app's guess, then compare it with the field guide",
+      "Write the features that agree or disagree",
+      "Write not sure whenever the features and the guess do not agree"
+     ]
+    },
+    {
+     "name": "Review the log",
+     "do": [
+      "Count how often the app was right, wrong, or could not be checked",
+      "Show the log to an adult and explain one guess you turned down and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fossil-hunting",
+     "rung": "naming-fossils",
+     "can_dos": [
+      "fossil-hunting-3-heart-1",
+      "fossil-hunting-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fossil-hunting-naming-fossils-6",
+   "name": "Fold the Shell Test",
+   "summary": "Sort twenty shells or fossil pictures into clams and brachiopods by symmetry until you can do it without a second look.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Draw a clam with its mirror line between the two shells",
+      "Draw a brachiopod with its mirror line down the middle of each shell"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Use specimens, casts or clear photos",
+      "Lay a string where the mirror line runs",
+      "Write the feature that settled it"
+     ]
+    },
+    {
+     "name": "Go further",
+     "do": [
+      "Add snails, crinoid stems and corals",
+      "Look for one-way coil, stacked discs with a center hole and star-shaped cups"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have someone give you ten in random order",
+      "Name each with its feature",
+      "Write \"not sure\" for the broken ones",
+      "Aim for nine sound answers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fossil-hunting",
+     "rung": "naming-fossils",
+     "can_dos": [
+      "fossil-hunting-3-head-2",
+      "fossil-hunting-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fossil-hunting-naming-fossils-7",
+   "name": "Write a Key With Two Doors",
+   "summary": "Write your own two-choice key to eight local fossil groups and see whether a beginner reaches the right name with it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Use the state survey's or a regional guide's common fossils",
+      "Gather one good photo or specimen of each"
+     ]
+    },
+    {
+     "name": "Split",
+     "do": [
+      "Begin with a question anyone can see, such as \"coiled or not coiled?\"",
+      "Give each step exactly two opposite choices",
+      "Avoid color and \"large\""
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Number each step",
+      "Send every choice to a name or another number",
+      "Add a sketch where a term such as rib or chamber is needed"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Watch a beginner run all eight in silence",
+      "Mark where they went wrong",
+      "Fix the question and not the beginner",
+      "Compare with a published key"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fossil-hunting",
+     "rung": "naming-fossils",
+     "can_dos": [
+      "fossil-hunting-3-hands-1",
+      "fossil-hunting-3-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1080 @@
+{
+ "ladder": "creative-arts-therapy",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-creative-arts-therapy-000-5",
+   "name": "Dance the Weather Inside",
+   "summary": "The learner shows feelings by moving like different kinds of weather.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and move",
+     "do": [
+      "Match a feeling with rain, sun, wind or snow",
+      "Dance each one",
+      "Let someone guess"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "End with a slow, calm move",
+      "Say how you feel now"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 0,
+     "can_dos": [
+      "creative-arts-therapy-00-head-1",
+      "creative-arts-therapy-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-005-5",
+   "name": "Kind Eyes Gallery",
+   "summary": "The learner shows people's art and tells each maker something they truly noticed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather and notice",
+     "do": [
+      "Ask permission to hang a few pieces",
+      "Say one specific thing about each, with no best or worst"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask how a piece makes people feel",
+      "Enjoy different answers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 5,
+     "can_dos": [
+      "creative-arts-therapy-05-heart-1",
+      "creative-arts-therapy-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-000-1",
+   "name": "Sound Walk Dance",
+   "summary": "The learner goes on a short walk outdoors with a grown-up to collect sounds and movements, like wind, birds, stomping and swaying. Back home they turn three of them into a short dance or clapped rhythm and show it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect on the walk",
+     "do": [
+      "Walk somewhere outdoors nearby with a grown-up and stop to listen three times",
+      "Copy one sound with your voice or by clapping",
+      "Copy one thing that moves, such as a tree, a bird or water, with your body"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make it and show it",
+     "do": [
+      "Pick three sounds or moves from the walk and put them in an order",
+      "Practice your dance or rhythm two times",
+      "Show it to a grown-up and tell them what each part came from"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 0,
+     "can_dos": [
+      "creative-arts-therapy-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-000-3",
+   "name": "My Calm Down Thing",
+   "summary": "On calm days the learner tries drawing, singing and slow moving with a grown-up to find which one helps them feel calmer. They make a picture card of their calm down thing and practice telling a grown-up when they feel upset. Nothing here is required: the learner can skip any of them, and a parent is beside them for all of it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Try three calm things",
+     "do": [
+      "On a calm day, try slow drawing, quiet singing or humming, and slow moving or rocking with a grown-up",
+      "After each one, point to how your body feels",
+      "Pick the one that helps you most"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Tell and use it",
+     "do": [
+      "Practice words for telling a grown-up you are upset",
+      "Draw your calm down thing on a card and put it where you can reach it",
+      "Next time you are upset, tell a grown-up, try your calm thing with them, and say afterward what it was"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 0,
+     "can_dos": [
+      "creative-arts-therapy-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-005-1",
+   "name": "One Song Many Feelings",
+   "summary": "In one evening the learner runs a family listening party: five very different pieces of music, with each person marking how each one makes them feel. The learner ends with a chart that shows the same piece gave different people different feelings.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the party",
+     "do": [
+      "Choose five pieces of music that sound very different, with a grown-up's help to play them",
+      "Make a chart with a row for each piece and a column for each person",
+      "Draw feeling faces or pick colors people can use to mark the chart"
+     ]
+    },
+    {
+     "name": "Listen and compare",
+     "do": [
+      "Play each piece and have everyone mark how it makes them feel, you included",
+      "Find a piece where two people felt differently and ask each of them why",
+      "Tell the family how each piece made you feel and that it is fine for others to feel differently"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 5,
+     "can_dos": [
+      "creative-arts-therapy-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-005-2",
+   "name": "My Settle Down Toolkit",
+   "summary": "Over a few weeks the learner tests one creative way at a time to settle when frustrated, such as drawing, humming, tapping a steady beat or stretching slowly. A simple log records whether each try helped, and the learner picks a go-to. The log is the learner's own and optional; a grown-up stays in earshot, and big upsets always go to a grown-up first.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the toolkit",
+     "do": [
+      "Practice four settlers on a calm day: drawing, humming, tapping a steady beat and stretching slowly",
+      "Put paper and a pencil somewhere easy to grab",
+      "Make a log with columns for the day, what I tried and did it help"
+     ]
+    },
+    {
+     "name": "Test it for real",
+     "do": [
+      "When you feel frustrated, pick one settler and do it for a few minutes",
+      "Afterward, tell a grown-up honestly whether it helped and fill in the log",
+      "Do this at least six times over the weeks, trying more than one settler"
+     ]
+    },
+    {
+     "name": "Name my go-to",
+     "do": [
+      "Read your log with a grown-up and count which settler helped most",
+      "Show your go-to settler and say when it does not work and you ask a grown-up instead"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 5,
+     "can_dos": [
+      "creative-arts-therapy-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-005-3",
+   "name": "Big Paper Mural Together",
+   "summary": "The learner and at least one sibling, cousin or friend make one big mural on a long sheet of paper with a single shared set of materials. They take turns, share, and finish by each saying one thing they noticed in the other's part.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the mural",
+     "do": [
+      "Tape a long sheet of paper to a table or the floor and agree a theme together",
+      "Put out one shared set of crayons, markers or paints so everyone has to share",
+      "Take turns with the favorite colors and ask before using something another person is holding"
+     ]
+    },
+    {
+     "name": "Notice and share",
+     "do": [
+      "Tell each other maker one specific thing you noticed in their part, without calling it good or bad",
+      "Hang the mural and tell a grown-up one time you waited for a turn",
+      "Clean up the shared materials together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 5,
+     "can_dos": [
+      "creative-arts-therapy-05-hands-2",
+      "creative-arts-therapy-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-005-4",
+   "name": "I Notice Art Walk",
+   "summary": "The learner visits a place with art on show, such as a school art wall, a library display or outdoor murals, and practices saying what they notice instead of ranking. Back home they give three noticing comments on family members' drawings, songs or dances.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk and notice",
+     "do": [
+      "Practice starting a sentence with the words I notice, instead of calling something good or bad",
+      "Visit a place nearby with art on show and stop at five pieces",
+      "At each one, say what you notice and how it makes you feel, then ask your grown-up how it makes them feel"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Bring it home",
+     "do": [
+      "Ask three family members to show you something they made, sang or danced",
+      "Give each one a kind, specific noticing comment",
+      "Tell a grown-up why you did not say whose was best"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 5,
+     "can_dos": [
+      "creative-arts-therapy-05-heart-1",
+      "creative-arts-therapy-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-010-1",
+   "name": "Four Arts Sampler Season",
+   "summary": "Across a season the learner gives two or three weeks each to four creative forms: drawing or clay, singing or an instrument, dance or movement, and acting or puppetry. A simple journal records how each one felt.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan the season",
+     "do": [
+      "Keep a grown-up nearby",
+      "Choose one activity for each of the four forms using things you already have",
+      "Put the four blocks on a calendar with two or three sessions each",
+      "Start a journal with a page for each session"
+     ]
+    },
+    {
+     "name": "Art and music blocks",
+     "do": [
+      "Do your drawing or clay sessions and write a few words on how each felt",
+      "Do your singing or instrument sessions and write a few words on how each felt"
+     ]
+    },
+    {
+     "name": "Movement and acting blocks",
+     "do": [
+      "Do your dance or movement sessions and write a few words on how each felt",
+      "Do your acting or puppetry sessions and write a few words on how each felt"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Read through the journal and mark the form that felt best and the one that felt hardest",
+      "Tell a family member about the four forms, sharing only the journal pages you choose to"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 10,
+     "can_dos": [
+      "creative-arts-therapy-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-010-3",
+   "name": "My Private Sketchbook",
+   "summary": "The learner makes or covers a journal or sketchbook that is theirs to keep private when they choose. They write a short family agreement that everyone asks before looking at anyone else's creative work, and they live by it too. Using the book is optional, and a parent knows it exists.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the book",
+     "do": [
+      "Fold and staple or stitch paper into a book, or cover a blank notebook",
+      "Mark the cover to show whether it is private, ask first, or open",
+      "Choose where the book lives"
+     ]
+    },
+    {
+     "name": "Write the agreement",
+     "do": [
+      "Write two or three plain rules, such as ask before looking and a no is okay",
+      "Go through the rules at a family meal and have everyone agree to them",
+      "Talk about the one exception: a grown-up may ask to look if they are worried about your safety"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep it both ways",
+     "do": [
+      "Use the book for two weeks and choose one page to share and one to keep private",
+      "Ask before looking at someone else's work, and take a no without pushing",
+      "Tell a grown-up why someone might not want to share what they make"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 10,
+     "can_dos": [
+      "creative-arts-therapy-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-010-4",
+   "name": "Try a New Art Day",
+   "summary": "The learner picks a creative form they have never tried and goes with a grown-up to a beginner session in the community, such as an open clay table, a drumming circle, a dance taster or a puppet workshop. They come home with a journal entry on how it felt compared with the forms they know.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find it and go",
+     "do": [
+      "List the creative forms you have tried and circle one you have not",
+      "With a grown-up, find a free or low-cost beginner session at a library, community center or school",
+      "Go, join in fully, and stay to the end even if it feels awkward at first"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Journal and tell",
+     "do": [
+      "Write or draw a journal entry the same day about how the new form felt",
+      "Compare it with a form you already know: what felt the same and what felt different",
+      "Tell a family member about the session, sharing as much of your journal as you choose"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 10,
+     "can_dos": [
+      "creative-arts-therapy-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-010-5",
+   "name": "Fun or Therapy Card Game",
+   "summary": "In a weekend the learner invents a sorting card game: each card describes someone making art, music or movement, and players decide whether it is for fun, for their own calm, or therapy planned by a trained professional. The family plays it and the learner settles the arguments.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the game",
+     "do": [
+      "Write in one sentence what makes something therapy: a trained, credentialed professional plans it for a person's health goals",
+      "Write at least twelve cards, such as humming to calm down, a choir rehearsal, or a music therapist using drumming to help someone walk more steadily",
+      "Make three sorting mats: for fun, for my own calm, and therapy"
+     ]
+    },
+    {
+     "name": "Play and judge",
+     "do": [
+      "Test the game with one person and fix any card that is unclear",
+      "Play it with the family and explain the right pile whenever players disagree",
+      "Finish by saying why drawing to feel calmer is good for you but is not the same as therapy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 10,
+     "can_dos": [
+      "creative-arts-therapy-10-head-2",
+      "creative-arts-therapy-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-005-6",
+   "name": "Slow Down the Beat",
+   "summary": "Find out whether tapping that starts as fast as you feel and gets slower helps you settle, and draw what you found.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Match",
+     "do": [
+      "When you feel jumpy, tap your knees as fast as the feeling",
+      "Keep a steady beat, not a crash"
+     ]
+    },
+    {
+     "name": "Slow",
+     "do": [
+      "Make each round of taps a little slower and softer",
+      "End with a hand on your tummy and feel it rise and fall"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Draw your face before and after",
+      "On another day try slow stretching or humming the same way"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say which one worked best for you and when it did not help",
+      "Ask someone else which they would pick and see if it is different"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 5,
+     "can_dos": [
+      "creative-arts-therapy-05-hands-1",
+      "creative-arts-therapy-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-010-6",
+   "name": "A Day With Five Therapists",
+   "summary": "Match five creative and recreational therapists to made-up people's goals and explain why a fun art class is something else.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "With an adult, look up one plain sentence on each from its professional association",
+      "Write the art form or activity each one uses"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Write five goal cards, such as walking with an even step after an injury or finding a way to show a feeling without words",
+      "Keep every person invented"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Put a therapist with each card and say how the art form could help",
+      "Notice that some cards could fit two"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell an adult what makes it therapy, a trained professional, a health goal and a plan",
+      "Sort four new examples as therapy, class or fun"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 10,
+     "can_dos": [
+      "creative-arts-therapy-10-head-1",
+      "creative-arts-therapy-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-015-6",
+   "name": "Same Game, New Rules for All",
+   "summary": "Take a drawing or music game you know and change it in three ways so a person who cannot see, hear or stand could play as an equal.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Break it apart",
+     "do": [
+      "List what the game asks of a player, such as seeing cards, hearing a cue, moving fast or holding a pencil",
+      "Circle the part that makes it fun"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Swap one demand at a time, such as raised lines of dried glue, a flashing light for a sound, or a seat for everyone",
+      "Keep the fun part the same"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Play each version yourself, following only the new rules",
+      "Do not act out being disabled or guess how it feels"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask whether the changed player can win, choose and lead",
+      "Explain why you should ask a real person what they want first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 15,
+     "can_dos": [
+      "creative-arts-therapy-15-head-2",
+      "creative-arts-therapy-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-015-7",
+   "name": "Five Things That Hold Me Up",
+   "summary": "Track sleep, movement, friends, play and making things for two weeks and see which ones go missing before a hard day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Draw a row for each of the five",
+      "Choose a color for lots, some and none"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Fill it in every evening",
+      "Add one word for the day's mood",
+      "Keep the page private if you want to"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Find what came before your two best and two hardest days",
+      "Say why two weeks cannot prove it"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell a parent when these are enough and when a person needs a doctor or counselor",
+      "Name whom you would tell"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 15,
+     "can_dos": [
+      "creative-arts-therapy-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-015-8",
+   "name": "Lap Drum and Big Brush Kit",
+   "summary": "Build three adapted art or music tools from things at home and test each against the job it has to do.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick three needs, such as a weak grip, hands that shake or one-handed play",
+      "Look up how adapted tools solve them"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Wrap a brush handle in foam pipe cover",
+      "Tape paper down on a tilted board",
+      "Set a drum on a non-slip mat for the lap"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Use each for ten minutes with your other hand",
+      "Fix whatever slips, tires the hand or is hard to clean"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make a card saying what the tool changes, who chooses to use it and what still does not work",
+      "Show an art teacher or coach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 15,
+     "can_dos": [
+      "creative-arts-therapy-15-hands-1",
+      "creative-arts-therapy-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-015-9",
+   "name": "Ask, Then Pull Up a Chair",
+   "summary": "Practice noticing who is left out and asking what they would like, then do it once for real and tell an adult what you learned.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Think where people get left out in your day, such as at lunch or in teams",
+      "Notice if the person looks lonely or happily alone"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Act out three openers, such as \"Do you want to play, or would you rather watch?\"",
+      "Act out hearing no and being kind about it"
+     ]
+    },
+    {
+     "name": "Do",
+     "do": [
+      "Ask one classmate or sibling",
+      "Do what they choose, even if it is not your idea"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say what they wanted and how that differed from your guess",
+      "Keep anything private they told you, unless they are being hurt"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 15,
+     "can_dos": [
+      "creative-arts-therapy-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-015-10",
+   "name": "Words People Choose for Themselves",
+   "summary": "Make a short guide to disability words from what disabled people have said about themselves, and share it with your class or family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "With an adult, find pieces by three disabled writers or groups",
+      "Note who prefers \"disabled person\", \"person with a disability\" or \"Deaf\""
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "List words to use, words to ask about and words that hurt",
+      "Write why \"special\" or \"suffers from\" may bother people"
+     ]
+    },
+    {
+     "name": "Describe",
+     "do": [
+      "Write one line each on physical, sensory, learning and developmental disability",
+      "Add that many cannot be seen"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Teach it with the rule \"ask, and use the word they use\"",
+      "Fix anything a reader tells you is wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 15,
+     "can_dos": [
+      "creative-arts-therapy-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-015-11",
+   "name": "Picture Cue Song Map",
+   "summary": "Turn a song your family or class sings into picture cues so that someone who does not read or hear well can join on time.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a song with a chorus and actions",
+      "Mark where people clap, stop, get loud or pass something"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make one big, plain picture for each action with dark lines on a light card",
+      "Use the same picture every time the action returns"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Point to each cue one beat early",
+      "Sing at half speed first",
+      "Let people use only their hands, only their voice or only an instrument"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Turn off the sound and run it again",
+      "Redraw any card people were late on and hand the set to the group's leader"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 15,
+     "can_dos": [
+      "creative-arts-therapy-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-040-6",
+   "name": "Read the Study, Not the Headline",
+   "summary": "Summarize one published creative arts therapy study and mark every place an AI summary of it went wrong.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Search a library database for a trial or a Cochrane review on one therapy",
+      "Choose one you can read in full"
+     ]
+    },
+    {
+     "name": "Pull out",
+     "do": [
+      "Write who took part, how many, what was done, by whom, compared with what and what changed",
+      "Add how large the change was"
+     ]
+    },
+    {
+     "name": "Limit",
+     "do": [
+      "Say what it does not show, such as no comparison group, no follow-up or a small sample",
+      "Rewrite the headline so it claims only that much"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Get an AI summary of the same paper",
+      "Mark claims as right, overstated or missing with the page number",
+      "Show a science teacher"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 40,
+     "can_dos": [
+      "creative-arts-therapy-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-040-7",
+   "name": "Beat, Step, Brain",
+   "summary": "Measure how a steady beat changes walking or tapping in your family and compare it with what research says about rhythm and movement.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Look up how rhythmic cues are used with walking after stroke or in Parkinson's disease",
+      "Note what is well supported and what is not"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Count each healthy volunteer's steps in a minute with no sound, with a metronome at their own pace and at five percent faster",
+      "Time three walks in a clear hall"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Show how evenly people stepped or tapped",
+      "Note tiredness, practice and wanting to please you as other causes"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell a listener what your numbers can say about healthy people and why they say nothing about treating anyone",
+      "Name the study you would need for that"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 40,
+     "can_dos": [
+      "creative-arts-therapy-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-040-8",
+   "name": "Five Professions on One Sheet",
+   "summary": "Make your school counselor a current one-page guide to degrees, credentials and standards in five creative and recreational therapies.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Use the national associations' and certification boards' own pages",
+      "Record degree, supervised hours, exam, credential and where people work"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Get each fact from the body that sets it",
+      "Date it",
+      "Mark which states add a license"
+     ]
+    },
+    {
+     "name": "Lay out",
+     "do": [
+      "Put the five in columns with bachelor's entry for music and recreational therapy and master's entry for the other three made plain",
+      "Put the source and date under each"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a student find four answers in two minutes",
+      "Fix what slowed them and give the counselor the source list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 40,
+     "can_dos": [
+      "creative-arts-therapy-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-040-9",
+   "name": "Enthusiasm Is Not Evidence",
+   "summary": "Prepare friendly corrections for people who call any fun activity therapy, and hold them in a five-minute debate.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Write six real-sounding lines, such as \"baking is my therapy\" and \"I can be your art therapist\"",
+      "Decide which are harmless talk and which could hurt someone"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Write a reply for the risky ones that is kind and gives a fact on training, consent or evidence",
+      "Let the harmless ones pass with a smile"
+     ]
+    },
+    {
+     "name": "Debate",
+     "do": [
+      "Have a friend argue \"If it helps, who cares?\"",
+      "Use one example of harm from an untrained helper"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Ask a listener if you sounded fair or snobbish",
+      "Keep the version that changed their mind"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 40,
+     "can_dos": [
+      "creative-arts-therapy-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-040-10",
+   "name": "Program Notes for a Solid Piece",
+   "summary": "Bring one demanding piece, role, dance or portfolio to performance level and write what the work did to your attention and mood.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With a teacher, pick work at a solid level, such as an inner part in a string quartet, a two-minute monologue, a set dance or six finished drawings in one series",
+      "Agree what \"ready\" will look and sound like"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Log what you practiced, one fault and its fix each session",
+      "Get feedback from the teacher every two weeks"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Perform or hang it for an audience",
+      "Record it"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Write one page on how it affected you, set apart from what research says about people in general",
+      "Have the teacher grade the work itself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 40,
+     "can_dos": [
+      "creative-arts-therapy-40-hands-2",
+      "creative-arts-therapy-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-creative-arts-therapy-040-11",
+   "name": "Lunch Hour Myths Panel",
+   "summary": "Host a school or library session that tests five popular claims about art, music and the brain, with sources in hand.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take claims people repeat, such as \"Mozart makes babies smarter\" or \"right-brained people are artists\"",
+      "Find the study or the error behind each"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Write supported, unclear or false for each with one source",
+      "Add what creative arts therapists really do"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Have the audience vote before and after",
+      "Answer \"I do not know\" when it is so"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Post the sources with the host",
+      "Report which claim was hardest to give up and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "creative-arts-therapy",
+     "rung": 40,
+     "can_dos": [
+      "creative-arts-therapy-40-head-1",
+      "creative-arts-therapy-40-head-2",
+      "creative-arts-therapy-40-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

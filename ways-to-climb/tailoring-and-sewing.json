@@ -1,0 +1,1210 @@
+{
+ "ladder": "tailoring-and-sewing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-tailoring-and-sewing-000-1",
+   "name": "Yarn Stitch Picture",
+   "summary": "With a blunt plastic needle and bright yarn, the learner stitches along a drawn line on a square of burlap or felt to make a simple picture, like a wave, a sun or their first initial. The finished piece goes up on the wall.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Draw a simple shape with a thick marker on a square of burlap or felt",
+      "With a grown-up, thread a blunt plastic needle with yarn and tie a knot at the end"
+     ]
+    },
+    {
+     "name": "Stitch the line",
+     "do": [
+      "Push the needle up through the fabric, then down a little further along the line",
+      "Keep going in and out until the whole line is stitched",
+      "Ask a grown-up to help tie off the end"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Show the family your stitched picture and point out your row of stitches",
+      "Help hang it up somewhere everyone can see"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 0,
+     "can_dos": [
+      "tailoring-and-sewing-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "embroidery",
+     "rung": "first-stitches",
+     "can_dos": [
+      "embroidery-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "fiber-arts",
+     "rung": 0,
+     "can_dos": [
+      "fiber-arts-00-hands-2",
+      "fiber-arts-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-000-2",
+   "name": "Clothes Detective at the Thrift Shop",
+   "summary": "At a second-hand clothing shop, the learner hunts for seams, hems, buttons and pockets on shirts and trousers and says what each one does. They also feel fabrics and sort them into stretchy and not stretchy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the clues",
+     "do": [
+      "Look at one of your own shirts with a grown-up and find a seam, a hem, a button and a pocket",
+      "Say what each one does: joins, neatens the edge, closes, holds things"
+     ]
+    },
+    {
+     "name": "Hunt on the racks",
+     "do": [
+      "At a second-hand shop, find the seams, hem, buttons and pockets on three different clothes",
+      "Gently pull a few fabrics and say which stretch and which do not",
+      "Put back every item you touch, neatly, where it came from"
+     ]
+    },
+    {
+     "name": "Report the finds",
+     "do": [
+      "At home, point to the seams, hem, buttons and pockets on a pair of trousers for the family",
+      "Sort a small pile of fabric scraps into stretchy and not stretchy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 0,
+     "can_dos": [
+      "tailoring-and-sewing-00-head-1",
+      "tailoring-and-sewing-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-000-4",
+   "name": "Clothing Drive Sorters",
+   "summary": "The family gathers outgrown clothes to give away. The learner smooths and folds each one, sorts them, and checks every item for a missing button or open seam, handing those to a grown-up to fix before they go.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather the clothes",
+     "do": [
+      "Pull out clean clothes that no one in the family wears any more",
+      "Set up boxes for tops, bottoms and to-be-fixed"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Check each one",
+     "do": [
+      "Look over each item for a loose or missing button or a seam coming open",
+      "Put any you find in the to-be-fixed box and tell a grown-up straight away"
+     ]
+    },
+    {
+     "name": "Fold and hand on",
+     "do": [
+      "Smooth and fold every good item neatly into its box",
+      "Show a grown-up the finished boxes and the to-be-fixed pile before they go"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 0,
+     "can_dos": [
+      "tailoring-and-sewing-00-heart-1",
+      "tailoring-and-sewing-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-010-1",
+   "name": "Build My Own Sewing Kit",
+   "summary": "The learner puts together a sewing kit in a tin or box: needles, thread, pins, a pincushion, small scissors, a tape measure, a thimble and a seam ripper. They learn what each tool is for and which needle and thread suit different fabrics.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather the tools",
+     "do": [
+      "Have a grown-up with you whenever the pins, needles, scissors or seam ripper are out, and keep the kit where little ones can't reach it.",
+      "Find a tin or box and collect the basic tools from around the house or a fabric shop",
+      "Make the pincushion yourself from a scrap of fabric and stuffing",
+      "Give every tool its own place in the box"
+     ]
+    },
+    {
+     "name": "Match needle and thread",
+     "do": [
+      "Look at a fine needle and a thick needle and say which suits a thin shirt and which suits jeans",
+      "Pick a thread color and weight to match three different pieces of clothing"
+     ]
+    },
+    {
+     "name": "Show the kit",
+     "do": [
+      "Name each tool for a grown-up and say what it is for",
+      "Pick a needle and thread for a mending job they choose, and explain why",
+      "Put every pin and needle back in the kit before you leave the table"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 10,
+     "can_dos": [
+      "tailoring-and-sewing-10-head-1",
+      "tailoring-and-sewing-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "sewing-basics",
+     "rung": "needle-and-button",
+     "can_dos": [
+      "sewing-basics-1-head-1"
+     ]
+    },
+    {
+     "ladder": "sewing-basics",
+     "rung": "hand-sewing",
+     "can_dos": [
+      "sewing-basics-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-010-2",
+   "name": "The Button Week Test",
+   "summary": "The learner learns to sew on a flat button and a shank button, then puts both on real clothes they or a family member wear. Each button has to line up with its buttonhole and survive a full week of wear.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Practice on scrap",
+     "do": [
+      "Sew with a grown-up beside you, and put the needle back in the pincushion each time you stop.",
+      "Sew a flat two-hole or four-hole button onto a scrap of fabric",
+      "Sew a shank button with a loop on the back onto the same scrap",
+      "Tug each one to check it holds"
+     ]
+    },
+    {
+     "name": "Sew the real ones",
+     "do": [
+      "Find a garment missing a flat button and one missing a shank button, or ask to replace a loose one",
+      "Mark the spot so each button lines up with its buttonhole, then sew it on"
+     ]
+    },
+    {
+     "name": "Pass the week test",
+     "do": [
+      "Have the garments worn for a full week",
+      "Show a grown-up both buttons still lined up and firm at the end of the week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 10,
+     "can_dos": [
+      "tailoring-and-sewing-10-hands-2"
+     ]
+    },
+    {
+     "ladder": "sewing-basics",
+     "rung": "needle-and-button",
+     "can_dos": [
+      "sewing-basics-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "sewing-basics",
+     "rung": "hand-sewing",
+     "can_dos": [
+      "sewing-basics-2-head-2",
+      "sewing-basics-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-010-4",
+   "name": "Family Mending Pile",
+   "summary": "The learner offers to clear the family's mending pile, and a neighbor's or relative's if they ask: split seams and fallen hems. Each item goes back to its owner fixed so the stitches barely show from outside.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect the mending",
+     "do": [
+      "Ask the family for clothes with split seams or fallen hems",
+      "Pin a note to each item saying whose it is and what needs fixing"
+     ]
+    },
+    {
+     "name": "Fix the seams",
+     "do": [
+      "Sew with a grown-up beside you",
+      "Turn each garment inside out and close the split seam with small backstitches",
+      "Check from the outside that the seam looks whole"
+     ]
+    },
+    {
+     "name": "Put up the hems and hand back",
+     "do": [
+      "Pin each fallen hem back in place and sew it with small stitches that barely show outside",
+      "Show a grown-up the outside of each repair before you hand it back to its owner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 10,
+     "can_dos": [
+      "tailoring-and-sewing-10-hands-3"
+     ]
+    },
+    {
+     "ladder": "sewing-basics",
+     "rung": "hand-sewing",
+     "can_dos": [
+      "sewing-basics-2-hands-2",
+      "sewing-basics-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "sewing-basics",
+     "rung": "mend-and-alter",
+     "can_dos": [
+      "sewing-basics-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-010-5",
+   "name": "Stuffed Toy Hospital",
+   "summary": "The children open a toy hospital for a weekend, taking in stuffed animals with split seams from siblings, cousins or friends. Each patient gets its seam closed by hand so the stitches barely show and goes home with a discharge note.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Open the hospital",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Set up a table with your sewing kit and make admission cards",
+      "Collect toys with split seams and write down each one's problem"
+     ]
+    },
+    {
+     "name": "Operate",
+     "do": [
+      "Push any loose stuffing back in and pin the split closed",
+      "Sew it shut with small stitches pulled snug so they barely show",
+      "Finish with a secure knot hidden inside the toy"
+     ]
+    },
+    {
+     "name": "Send them home",
+     "do": [
+      "Show each owner the repair and tug gently to prove it holds",
+      "Give each toy a discharge note saying what was fixed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 10,
+     "can_dos": [
+      "tailoring-and-sewing-10-hands-3",
+      "tailoring-and-sewing-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-070-6",
+   "name": "Pad Stitch a Lapel Curve",
+   "summary": "Pad stitch two half-size lapels by hand, one flat and one rolled over the fingers, and show why only one turns by itself.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Cut wool and hair canvas on matching grain",
+      "Thread-mark the roll line and baste the canvas along it"
+     ]
+    },
+    {
+     "name": "Stitch",
+     "do": [
+      "Work rows of short diagonal pad stitches in silk or cotton thread, catching just a thread of the wool",
+      "Hold one sample flat and roll the other over your finger as you go"
+     ]
+    },
+    {
+     "name": "Shorten",
+     "do": [
+      "Place stitches closer together toward the lapel point",
+      "Add a tape drawn slightly tight along the roll line of the rolled sample"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Stand both up and let go",
+      "Explain to a tailor which part came from the stitches, which from the tape and what a press would add"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 70,
+     "can_dos": [
+      "tailoring-and-sewing-70-head-1",
+      "tailoring-and-sewing-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-070-7",
+   "name": "Fused or Canvassed Autopsy",
+   "summary": "Buy two worn-out jackets from a thrift rack and take them apart layer by layer to compare a fused front with a canvassed one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "Pinch the front below the lowest buttonhole and feel for a floating middle layer",
+      "Look for bubbles and write your guess for each jacket"
+     ]
+    },
+    {
+     "name": "Open",
+     "do": [
+      "Unpick the lining at the hem with a seam ripper",
+      "Photograph the canvas, chest piece, stay tape, sleeve head and shoulder pad as each comes into view"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Draw both fronts and label which parts are glued, machine-padded or hand-padded",
+      "Measure how far the canvas reaches"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Write when fusing is a fair shortcut and when it is not, with evidence from the jackets",
+      "Show the mounted parts to a mentor who works in tailoring"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 70,
+     "can_dos": [
+      "tailoring-and-sewing-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-070-8",
+   "name": "Hand-Worked Buttonhole Ladder",
+   "summary": "Work a hand-sewn keyhole buttonhole every few days for a season until three in a row match in length, purl and tension.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Lay out",
+     "do": [
+      "Mark the length and keyhole on wool with interfacing behind",
+      "Cut the slit cleanly with small embroidery scissors and overcast it at once"
+     ]
+    },
+    {
+     "name": "Work it",
+     "do": [
+      "Lay gimp along the edge and cover it with buttonhole twist so each purl knot sits on the cut edge",
+      "Fan the stitches evenly around the eye and finish with a bar"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Date each one and measure stitches per half inch",
+      "Write the single fault you will fix next time, such as uneven depth"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Line up the whole season's row",
+      "Have a tailor pick the best three and say whether they would let them go on a customer's cuff"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 70,
+     "can_dos": [
+      "tailoring-and-sewing-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-070-9",
+   "name": "Sleeve Pitch Test",
+   "summary": "Baste a sleeve into a jacket muslin at three different pitches and choose the one that hangs clean on its wearer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Run ease threads around the cap and mark the pattern's notches",
+      "Baste the sleeve in with small hand stitches so it can be taken out"
+     ]
+    },
+    {
+     "name": "Turn it",
+     "do": [
+      "Rotate the cap half an inch forward, then half an inch back",
+      "Watch where the wearer's arms fall when they stand relaxed"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Look for drag lines running from the front or back of the cap and a hem that kicks",
+      "Photograph each version from the side"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Mark the best pitch with new notches",
+      "Remove and rebaste if a single dimple shows on the cap, even when others say it looks fine"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 70,
+     "can_dos": [
+      "tailoring-and-sewing-70-hands-1",
+      "tailoring-and-sewing-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-070-10",
+   "name": "Sleeve With Working Buttons",
+   "summary": "Shorten a thrift-store jacket sleeve from the shoulder, because its cuff buttonholes are real, and baste it back so it hangs as it did before.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Decide",
+     "do": [
+      "See whether the buttonholes are cut through or only stitched",
+      "Work out why shortening at the hem would leave the last button too near the edge"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Pin the wanted length on the wearer with a shirt cuff showing",
+      "Thread-trace the old armhole, notches and grain on both sleeve and body before you open anything"
+     ]
+    },
+    {
+     "name": "Take down",
+     "do": [
+      "Unpick the lining, sleeve head and sleeve with a seam ripper",
+      "Lower the cap line by the marked amount and check that the narrower sleeve still fits the armhole with ease"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Baste one sleeve in by hand and compare its pitch and length with the untouched one",
+      "Show a tailor and rebaste it if it twists, even when nobody else would notice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 70,
+     "can_dos": [
+      "tailoring-and-sewing-70-hands-2",
+      "tailoring-and-sewing-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-080-6",
+   "name": "Specification Sheet to Making Order",
+   "summary": "Turn one design sketch into the specification and work order a small workroom could cut and sew from without calling you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Specify",
+     "do": [
+      "Write the seam classes, stitches per inch, interfacing, thread and finished measurements with a tolerance for each",
+      "Draw flat front and back views"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "List cutting and sewing operations in order with the machine and minutes for each",
+      "Group work that uses the same thread or foot"
+     ]
+    },
+    {
+     "name": "Set checks",
+     "do": [
+      "Place inspection points where a fault is cheapest to fix, such as before the collar is closed",
+      "Say what is measured and what is rejected"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a garment maker follow the papers on a toile without help",
+      "Correct every instruction they had to guess at"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 80,
+     "can_dos": [
+      "tailoring-and-sewing-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-080-7",
+   "name": "Bridal Alteration Case Conference",
+   "summary": "Plan five difficult formalwear alterations on paper and argue each plan with a tailor who has done the work.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose cases",
+     "do": [
+      "Include a lace hem lifted from the waist, a beaded side seam, a corset-back conversion, a bustle and a dinner jacket with satin facings",
+      "Sketch the layers each one hides"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write the opening order, how beads or appliques are saved, the layers dealt with separately and the hours",
+      "Note the point where the job cannot be reversed"
+     ]
+    },
+    {
+     "name": "Price the risk",
+     "do": [
+      "Decide what must be tested on a hidden seam",
+      "Set the fitting dates backward from the event with days to spare"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present each plan to the tailor",
+      "Mark where they would refuse the job or do it another way and revise your sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 80,
+     "can_dos": [
+      "tailoring-and-sewing-80-hands-1",
+      "tailoring-and-sewing-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-080-8",
+   "name": "Simulated Fit Against the Body",
+   "summary": "Check a software-made pattern against a real fitting and write a correction report the pattern maker can act on.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Simulate",
+     "do": [
+      "Enter one client's measurements and fabric properties",
+      "Save the strain or pressure view and list where the screen predicts tightness"
+     ]
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Hand-baste the same pattern in the intended cloth and try it on the wearer",
+      "Mark drag lines, balance and length without looking at the screen"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Lay the pinned changes against the digital pattern",
+      "Measure each gap at bust, waist, seat and shoulder and find the ones the simulation missed"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Change the pattern and fit once more",
+      "Report whether the measurement, the cloth settings or the avatar's posture caused each error"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 80,
+     "can_dos": [
+      "tailoring-and-sewing-80-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-080-9",
+   "name": "Teach the Blind Hem",
+   "summary": "Teach a beginner to sew a blind hem until they can do one alone that passes a shop inspection.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Break it down",
+     "do": [
+      "Hem a sample slowly and write the five moves your hands make",
+      "Choose the one a beginner gets wrong most, usually catching too much cloth"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show it once at full speed and twice slowly",
+      "Let them sew while you keep your hands off the work and give one correction at a time"
+     ]
+    },
+    {
+     "name": "Fade out",
+     "do": [
+      "Have them hem a skirt panel with you in the room but silent",
+      "Note where they hesitate"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask for a full hem on another day with no help",
+      "Inspect together for dimples, loose thread and even depth and sign their sample when it passes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 80,
+     "can_dos": [
+      "tailoring-and-sewing-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-080-11",
+   "name": "Bench Order for Two",
+   "summary": "Reset a shared workroom bench so another garment maker can find, use and return every tool without asking.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch a day",
+     "do": [
+      "Note each time someone walks, searches or waits for shears, chalk, wax or the right thread",
+      "Mark where tools really get put down"
+     ]
+    },
+    {
+     "name": "Lay out",
+     "do": [
+      "Give each tool one labeled place by how often it is used",
+      "Separate paper scissors from cloth shears and set a covered jar for broken needles"
+     ]
+    },
+    {
+     "name": "Maintain",
+     "do": [
+      "Write who oils machines, empties lint and sends shears for sharpening, with dates",
+      "Start a needle and machine fault log"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask a colleague to set up for a trouser hem in silence",
+      "Move whatever they hunted for and check the bench again two weeks later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 80,
+     "can_dos": [
+      "tailoring-and-sewing-80-heart-1",
+      "tailoring-and-sewing-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-090-6",
+   "name": "Figure Notes Beside the Tape",
+   "summary": "Record measurements and figure notes for eight willing adults and turn each difference from a standard block into a pattern change.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Observe first",
+     "do": [
+      "Look at the person standing easily from front, side and back before the tape comes out",
+      "Note stoop or erect back, dropped shoulder, prominent blades and seat in the trade's plain, private terms"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Take a full jacket and trouser set in the same order each time",
+      "Repeat the half back, front balance and back balance until both readings agree"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Mark on a block draft what each figure note changes, such as length passed from front to back",
+      "Draw it rather than describing it"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have an experienced cutter look at the same person with consent",
+      "Compare notes and correct what you missed or overstated"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 90,
+     "can_dos": [
+      "tailoring-and-sewing-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-090-7",
+   "name": "Economical Lay for a Suit Length",
+   "summary": "Plan the lay for a three-piece suit at quarter scale and show how little cloth it can truly take without cheating the grain.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Scale",
+     "do": [
+      "Make card pieces for coat, trousers and vest with inlays drawn in",
+      "Rule paper to the cloth's real width and mark the nap"
+     ]
+    },
+    {
+     "name": "Lay",
+     "do": [
+      "Place the largest pieces first and keep every grainline true",
+      "Fit flaps, welts, collar and facings in the spaces between"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Redo it for a windowpane check and for a cloth with a flaw across the middle",
+      "Record the length each version needs"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Show a cutter where you kept inlay for future letting out",
+      "Give up a saving if they show it steals that allowance"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 90,
+     "can_dos": [
+      "tailoring-and-sewing-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-090-8",
+   "name": "The Cutter's Bundle Handoff",
+   "summary": "Prepare the ticket and trimmings list for a bespoke bundle so the coat maker across the bench has everything and no surprises.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Check off fronts, backs, sleeves, facings, collar, pocketing, canvas, linings, thread and buttons against the order",
+      "Note what the maker must cut from the leftover cloth"
+     ]
+    },
+    {
+     "name": "Instruct",
+     "do": [
+      "Write figure notes, button stance, vent, pocket style and which seams carry inlay",
+      "Say what the baste is meant to test"
+     ]
+    },
+    {
+     "name": "Handoff",
+     "do": [
+      "Walk the coat maker through the ticket and let them read it back",
+      "Write their objections before you answer"
+     ]
+    },
+    {
+     "name": "Close the loop",
+     "do": [
+      "Ask after the baste what was missing or unclear",
+      "Add those lines to your standard ticket"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 90,
+     "can_dos": [
+      "tailoring-and-sewing-90-hands-1",
+      "tailoring-and-sewing-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-090-10",
+   "name": "Cloth Advice Against Your Interest",
+   "summary": "Role-play five cloth consultations in which the honest advice is the cheaper one, and let a working tailor judge what you said.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Collect swatches with their weight, weave and fiber content",
+      "Include a very fine worsted, a high-twist open weave, a flannel, a linen and a mid-weight serge"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Match each to how the customer lives, such as daily travel, hot offices or one wedding",
+      "Say when an extra-fine cloth will shine at the seat or lose its crease"
+     ]
+    },
+    {
+     "name": "Resist",
+     "do": [
+      "When the customer leans toward the costly cloth for the wrong reason, explain the trade-off once and clearly",
+      "Suggest repairing what they own where that serves them better"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask the tailor which sentence was a sales line",
+      "Replace it with a fact about the cloth"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 90,
+     "can_dos": [
+      "tailoring-and-sewing-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-090-11",
+   "name": "Reading a Coat From the Inside",
+   "summary": "Study a historic or master-made tailored garment in a museum study room or tailor's archive and write a technical report on how it was cut and made.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Request a study appointment and follow the handling rules",
+      "Bring a pencil, a soft tape and a list of what you want to see"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Draw seam positions, canvas, padding rows and hand finishes",
+      "Measure stitch density in three places without straining the garment"
+     ]
+    },
+    {
+     "name": "Interpret",
+     "do": [
+      "Infer the drafting method, the wearer's figure and any later alterations from the evidence",
+      "Separate what you saw from what you guess"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Remake one detail as a hand sample",
+      "Send the report to the curator or tailor and correct it from their comments"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 90,
+     "can_dos": [
+      "tailoring-and-sewing-90-hands-2",
+      "tailoring-and-sewing-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-100-6",
+   "name": "Commission From a Blank Page",
+   "summary": "Design a full commission with a client and produce the signed proposal that governs it from first measure to final fitting.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ask where, how often and for how many years the garment will be worn",
+      "Look at what they own and note what they reach for"
+     ]
+    },
+    {
+     "name": "Propose",
+     "do": [
+      "Draw the style with front, back and lining",
+      "Present two cloths with honest limits, a total cost and the number of fittings each needs"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Put dates, deposit terms, change charges and what happens if weight or plans change in writing",
+      "Read it through together"
+     ]
+    },
+    {
+     "name": "Follow it",
+     "do": [
+      "Record at every fitting what was promised and what was done",
+      "Close the file with the client's verdict after they have worn it for some weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 100,
+     "can_dos": [
+      "tailoring-and-sewing-100-head-1",
+      "tailoring-and-sewing-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-100-7",
+   "name": "Scan Versus Tape Trial",
+   "summary": "Test a body scan or made-to-measure system on ten consenting adults and set your house rule for when a cutter overrides it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Take each measurement twice by hand and twice by the system in the same clothes",
+      "Hide the first results from whoever records the second"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Find the average difference and the spread for each measurement",
+      "Look separately at stooped, very full and uneven figures"
+     ]
+    },
+    {
+     "name": "Look past numbers",
+     "do": [
+      "List what the machine never recorded, such as posture, habit and how close the client likes a sleeve",
+      "Compare the pattern it proposes with your own draft"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write which measurements you will keep, correct or always redo",
+      "Try it on the next three commissions and revise it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 100,
+     "can_dos": [
+      "tailoring-and-sewing-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-100-8",
+   "name": "Workroom Load Board",
+   "summary": "Build a season's production board that shows every commission, fitting and outworker, and use it to deliver on the dates promised.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Log real hours for cutting, basting, making, buttonholes and pressing on current orders",
+      "Compare them with what you priced"
+     ]
+    },
+    {
+     "name": "Load",
+     "do": [
+      "Put each order on the board by its fitting dates",
+      "Mark bench hours available and refuse or move work beyond them"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Set latest dates for cloth, trimmings and outside makers",
+      "Call a client as soon as a date is in doubt, not on the day"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "At season's end report on-time deliveries, remakes and margin for each garment type",
+      "Change one price and one lead time from the evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 100,
+     "can_dos": [
+      "tailoring-and-sewing-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tailoring-and-sewing-100-10",
+   "name": "Remake at Your Own Cost",
+   "summary": "Audit six past commissions with their wearers, correct the one that falls furthest short and publish the lesson inside your workroom.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Recall",
+     "do": [
+      "Invite the wearers to bring garments back after real use",
+      "Check seam strain, lining wear, lapel roll and hem balance"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Score each against the promise on its order, not against fashion",
+      "Ask what they quietly stopped wearing and why"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Choose the worst failure and write a remake plan without excuses",
+      "Agree on a date and charge nothing for your own error"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show the fault, its cause in the cutting or making and the new check to everyone at the bench",
+      "Confirm the check appears on the next order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tailoring-and-sewing",
+     "rung": 100,
+     "can_dos": [
+      "tailoring-and-sewing-100-heart-1",
+      "tailoring-and-sewing-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

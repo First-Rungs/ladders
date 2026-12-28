@@ -1,0 +1,566 @@
+{
+ "ladder": "cybersecurity",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-cybersecurity-000-5",
+   "name": "Password Is Not for Sharing",
+   "summary": "The learner explains what a password does and who may know it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pretend and act",
+     "do": [
+      "Make a door with a secret word",
+      "Have people ask for it in friendly or tricky ways",
+      "Say no"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Name who may know the real one",
+      "Show how you'd get a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cybersecurity",
+     "rung": 0,
+     "can_dos": [
+      "cybersecurity-00-head-1",
+      "cybersecurity-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cybersecurity-010-5",
+   "name": "I Clicked It Practice",
+   "summary": "The family practices telling right away, with no blame, after a mistake online.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Agree and practice",
+     "do": [
+      "Decide who to tell and what they'll do first",
+      "Act out clicking a trick link",
+      "Tell within a minute"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Find the clues you missed",
+      "Thank the person who told"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cybersecurity",
+     "rung": 10,
+     "can_dos": [
+      "cybersecurity-10-heart-1",
+      "cybersecurity-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cybersecurity-000-1",
+   "name": "Password for the Blanket Fort",
+   "summary": "The learner builds a blanket fort that only opens to the right password, then decides with a parent who is allowed to know it and practices keeping it secret. At the end the learner can explain what a password is for and who may know theirs.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the fort and its door",
+     "do": [
+      "Build a blanket fort with a door flap",
+      "Make a sign that says password please"
+     ]
+    },
+    {
+     "name": "Pick and protect the password",
+     "do": [
+      "Pick a secret word and whisper it only to a parent",
+      "Talk with your parent about who may know it: you and your parents, and nobody else",
+      "Practice saying no thanks, it is a secret, when someone asks for it"
+     ]
+    },
+    {
+     "name": "Test it and explain",
+     "do": [
+      "Let in only people who say the password, and keep out a brother, sister or friend who guesses",
+      "Tell your parent how your device or game passwords are like the fort password and who may know them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cybersecurity",
+     "rung": 0,
+     "can_dos": [
+      "cybersecurity-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cybersecurity-000-2",
+   "name": "Log Out Every Time",
+   "summary": "For a few weeks the learner unlocks the family tablet or computer with its passcode and logs out of every game or app when they finish, marking a chart each time. It ends with the learner showing a parent the whole routine from start to finish.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the routine",
+     "do": [
+      "Learn the family device passcode from a parent and keep it to yourself",
+      "Have your parent show you where log out is in each game or app you use",
+      "Make a chart with a box for every time you use the device"
+     ]
+    },
+    {
+     "name": "Keep the chart",
+     "do": [
+      "Each time, unlock the device yourself and log out of each game or app when you finish",
+      "Tick the box when you logged out and lock the screen",
+      "Each week, count the ticks with your parent and talk about any time you forgot"
+     ]
+    },
+    {
+     "name": "Show the routine",
+     "do": [
+      "Show your parent the whole routine: unlock, play, log out, lock",
+      "Explain why logging out stops someone else using your account"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cybersecurity",
+     "rung": 0,
+     "can_dos": [
+      "cybersecurity-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cybersecurity-000-4",
+   "name": "Teach the Little Ones",
+   "summary": "The learner makes a picture sign for the family device about keeping passwords secret and showing a grown-up before answering pop-ups, then teaches it to a younger cousin, sibling or friend. The sign stays by the device, and the learner has taught it to someone face to face.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the sign",
+     "do": [
+      "Draw a sign with two rules: my password is for me and my grown-ups, and stop and show before I answer",
+      "Add pictures so a child who cannot read yet can follow it"
+     ]
+    },
+    {
+     "name": "Teach a younger child",
+     "do": [
+      "Practice explaining the sign to a parent first",
+      "With a grown-up there, teach the sign to a younger child using a pretend pop-up drawing",
+      "Ask the younger child to show you what they would do"
+     ]
+    },
+    {
+     "name": "Hang the sign",
+     "do": [
+      "Tape the sign next to the family device",
+      "Tell your family why each rule matters"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cybersecurity",
+     "rung": 0,
+     "can_dos": [
+      "cybersecurity-00-heart-1",
+      "cybersecurity-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cybersecurity-010-2",
+   "name": "Trick Message Wall",
+   "summary": "For a season, the family collects the suspicious messages that really arrive, prints them with personal details covered, and the learner marks the warning signs on each one before pinning it to the family's trick message wall. It ends with the learner quizzing the family on new examples.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the warning signs",
+     "do": [
+      "Read a library book or article on trick messages that steal passwords",
+      "Make a checklist of signs: a rush, an odd sender, a link that does not match, a prize you did not enter"
+     ]
+    },
+    {
+     "name": "Collect and mark",
+     "do": [
+      "Ask grown-ups to print any suspicious message they get, with names and numbers covered",
+      "Circle every warning sign on each one with a red pen, without clicking anything",
+      "Pin each marked message to the trick message wall"
+     ]
+    },
+    {
+     "name": "Quiz the family",
+     "do": [
+      "Mix three real messages with three trick ones",
+      "Have each family member sort them and explain the clues they missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cybersecurity",
+     "rung": 10,
+     "can_dos": [
+      "cybersecurity-10-head-2"
+     ]
+    },
+    {
+     "ladder": "cyber-hygiene",
+     "rung": "spot-the-trick",
+     "can_dos": [
+      "cyber-hygiene-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cybersecurity-010-3",
+   "name": "Our Family Uh-Oh Plan",
+   "summary": "The learner and a parent write the family's uh-oh plan for when something online goes wrong, including a promise that telling right away never gets anyone in trouble, then the learner practices it on pretend situations. They finish by walking a parent through the plan in a role-play.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List what can go wrong",
+     "do": [
+      "Write down things that can go wrong online, like clicking a trick link, a mean message, or a stranger asking for photos",
+      "Next to each, write why it is better to tell a grown-up fast"
+     ]
+    },
+    {
+     "name": "Write the uh-oh plan",
+     "do": [
+      "Write the steps: stop, do not delete anything, tell a trusted grown-up right away",
+      "Ask your parent to add their promise that telling never gets you in trouble, even if you clicked it yourself",
+      "Post the plan by the family device"
+     ]
+    },
+    {
+     "name": "Show it in a role-play",
+     "do": [
+      "Have your parent act out three uh-oh moments, including one where you clicked the link",
+      "Follow the plan out loud for each one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cybersecurity",
+     "rung": 10,
+     "can_dos": [
+      "cybersecurity-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cybersecurity-100-6",
+   "name": "Five Risks for the Board",
+   "summary": "Give a governing board a ten-minute security judgment that leads to a decision, not a nod.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Judge",
+     "do": [
+      "Gather audits, incidents, tests, staffing and supplier evidence",
+      "Write what would stop the organization or hurt the people it serves",
+      "Choose five risks and defend the sixth you left out"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Express each as a scenario with likelihood range, loss range and present control",
+      "Strip out tool names",
+      "Show how sure you are"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Put one funding or risk-acceptance choice to the board with two honest options",
+      "State what each leaves exposed"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Have a skeptical director question you in rehearsal",
+      "After the meeting record decisions, owners and dates",
+      "Report next quarter against the same five"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cybersecurity",
+     "rung": 100,
+     "can_dos": [
+      "cybersecurity-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cybersecurity-100-7",
+   "name": "Second Opinion on Every Scanner",
+   "summary": "Set the standard by which a security team decides whether findings from people, scanners and AI tools are real and serious.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Take a mixed sample of past findings with known outcomes",
+      "Hide the source",
+      "Have three seniors judge truth and severity alone"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Measure how often they agree",
+      "List each source's false findings and its misses",
+      "Examine confident AI reports that cite code or pages that do not exist"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Set the proof needed at each severity and who can overrule",
+      "Set the spot-check rate and when a tool loses its automatic rights"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Train the team on ten hard cases",
+      "Repeat the blind test",
+      "Publish the change in agreement and one kind of finding the standard still handles badly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cybersecurity",
+     "rung": 100,
+     "can_dos": [
+      "cybersecurity-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cybersecurity-100-8",
+   "name": "First Hour, First Statement",
+   "summary": "Command a full-scale crisis exercise across engineers, executives, lawyers and press staff, and carry its lessons to completion.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Write a scenario with stolen personal data, a failing service and a reporter's deadline",
+      "Plant conflicting facts",
+      "Have legal staff supply the real notification clocks"
+     ]
+    },
+    {
+     "name": "Command",
+     "do": [
+      "Set a rhythm of facts, decisions and next update",
+      "Keep technical and public channels in step",
+      "Record who decided and on what evidence"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Draft a statement that says what is known, unknown and what affected people should do now",
+      "Refuse \"no evidence of misuse\" unless someone has looked"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Assign no more than eight actions",
+      "Track each to proof",
+      "Rerun the weakest fifteen minutes after a quarter with a different commander"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cybersecurity",
+     "rung": 100,
+     "can_dos": [
+      "cybersecurity-100-hands-2",
+      "cybersecurity-100-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cybersecurity-100-9",
+   "name": "Two Commanders in the Making",
+   "summary": "Prepare two mentees until each leads a response or assessment of their own and starts mentoring someone else.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Watch each handle a paper case",
+      "Agree on one technical, one judgment and one people skill to grow",
+      "Write what \"ready\" looks like"
+     ]
+    },
+    {
+     "name": "Stretch",
+     "do": [
+      "Let them brief leaders, write a scope and run an exercise",
+      "Stay silent past the point of comfort",
+      "Debrief with their view first"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "With proper approval give each a lead role and a named backup who is not you",
+      "Protect them from blame for honest calls"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have an outside senior judge their plan and report",
+      "Ask each mentee to show the person they are now teaching",
+      "Write what you will do differently with the next pair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cybersecurity",
+     "rung": 100,
+     "can_dos": [
+      "cybersecurity-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cybersecurity-100-10",
+   "name": "A Year on Watch",
+   "summary": "Lead the security of one significant system for a full year and publish an honest account of what became stronger.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Record a baseline of architecture, critical assets, detection coverage, restore time, open flaws and staff load",
+      "Agree goals with the owner"
+     ]
+    },
+    {
+     "name": "Steer",
+     "do": [
+      "Keep one ranked backlog across design, detection, response and fixes",
+      "Retire a control for each that adds burden without value",
+      "Test a full restore"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Commission authorized independent testing under a written scope",
+      "Compare its findings with your own list",
+      "Explain each surprise"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Show baseline and year-end numbers, incidents, failed bets and leftover risks",
+      "Have the owner and an outside peer challenge the claims",
+      "Hand the next year's plan to a deputy to present"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cybersecurity",
+     "rung": 100,
+     "can_dos": [
+      "cybersecurity-100-hands-1",
+      "cybersecurity-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cybersecurity-100-11",
+   "name": "The Launch That Waited",
+   "summary": "Write and defend a decision to delay, limit or cancel a launch because of what it would expose about the people it serves.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Investigate",
+     "do": [
+      "Use a real decision you are allowed to discuss or a published case",
+      "List who could be harmed, how badly and whether they could undo it"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Compare delay, smaller release, less data and extra control",
+      "Include the client's costs and the harm of not having the service",
+      "Check law and written scope"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make a one-page decision record with evidence, dissent, conditions for release and who can overrule it",
+      "Use words that would read fairly in public"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Face a product lead, a privacy advocate and a lawyer",
+      "Change what they prove wrong",
+      "Turn the case into a release gate that other teams can use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cybersecurity",
+     "rung": 100,
+     "can_dos": [
+      "cybersecurity-100-heart-2",
+      "cybersecurity-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,441 @@
+{
+ "ladder": "game-modding",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-game-modding-level-editor-1",
+   "name": "Build Your First Level",
+   "summary": "The learner sketches a level on paper, then builds it in the built-in level editor of a game the family already owns. It is finished when someone else plays it from the start to the end.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sketch it on paper",
+     "do": [
+      "With a parent, pick a game you already own that has its own level or map editor",
+      "Draw your level on paper with a start, an end and three challenges in between",
+      "Number the challenges from easiest to hardest"
+     ]
+    },
+    {
+     "name": "Learn the editor's tools",
+     "do": [
+      "Open the editor and find out how to place, move and delete a piece",
+      "Find out how to set the start point and the finish",
+      "Find out how to save your level and how to test-play it"
+     ]
+    },
+    {
+     "name": "Build start to finish",
+     "do": [
+      "Build the level from your sketch, saving as you go",
+      "Play it yourself from start to end and make sure it can be finished"
+     ]
+    },
+    {
+     "name": "Someone else plays it through",
+     "do": [
+      "Ask a family member to play the level from start to finish",
+      "Show them your paper sketch afterwards and point out what changed while you built it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-modding",
+     "rung": "level-editor",
+     "can_dos": [
+      "game-modding-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-modding-level-editor-2",
+   "name": "The Settings Experiment",
+   "summary": "The learner changes one setting at a time, first in a tabletop game and then in a video game's options or custom rules, guessing each time how the game will feel before trying it. The result is a guess-and-result chart the learner can explain.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Try it at the table first",
+     "do": [
+      "Pick a simple board or card game and change one number, such as how many lives or turns each player gets",
+      "Before playing, write whether the game will feel easier, harder, faster or slower",
+      "Play it and write what really happened"
+     ]
+    },
+    {
+     "name": "Guess, change, play",
+     "do": [
+      "In a video game you already own, find the settings or custom rules you are allowed to change, such as speed, lives or time",
+      "Change one setting only, write your guess, then play for ten minutes",
+      "Put the setting back and do the same with two more settings"
+     ]
+    },
+    {
+     "name": "Explain the chart",
+     "do": [
+      "Make a chart with a row for each change: the setting, your guess, what happened",
+      "Show a grown-up the chart and explain which change made the biggest difference to how the game felt",
+      "Let them name a new setting and predict its effect out loud before you try it together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-modding",
+     "rung": "level-editor",
+     "can_dos": [
+      "game-modding-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-modding-level-editor-3",
+   "name": "Silent Playtest Night",
+   "summary": "The family plays a level the learner has built while the learner sits behind them with a clipboard, hands off the controls and saying nothing. The learner then fixes the biggest problem seen and the family plays the improved level again the same evening.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Choose a level you have built in a game's own editor and check it can be finished",
+      "Make a clipboard sheet with three columns: got stuck, got bored, skipped something",
+      "Promise out loud that you will not help, point or take the controls"
+     ]
+    },
+    {
+     "name": "Watch in silence",
+     "do": [
+      "Sit behind each player and keep your hands in your lap while they play",
+      "Make a mark and a short note each time a player struggles, sighs or finds a shortcut",
+      "Ask each player afterwards what the hardest part was"
+     ]
+    },
+    {
+     "name": "Fix it and replay",
+     "do": [
+      "Circle the one problem that happened to the most players",
+      "Open the editor and change the level to fix it",
+      "Have the family play again and tell them what you changed and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-modding",
+     "rung": "level-editor",
+     "can_dos": [
+      "game-modding-1-heart-1",
+      "game-modding-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-modding-level-editor-4",
+   "name": "Break It Before Others Play",
+   "summary": "The learner tries to break their own level in five different ways, writes down every stuck spot and shortcut, and fixes each one. A grown-up then signs the level off as ready for others to play.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree what ready means",
+     "do": [
+      "Agree that a level is ready for others when it has no stuck spots and no way to skip the challenge",
+      "Agree who will try the level and sign it off"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Break it five ways",
+     "do": [
+      "Play your level rushing as fast as you can, then as slowly as you can",
+      "Play it trying to get around each challenge without doing it",
+      "Play it going to every corner and edge to see if you can get trapped",
+      "Write each problem in a bug list with where it is and what happened"
+     ]
+    },
+    {
+     "name": "Fix every bug",
+     "do": [
+      "Fix the bugs one at a time in the editor",
+      "Test again after each fix and tick it off the list"
+     ]
+    },
+    {
+     "name": "Prove the fixes",
+     "do": [
+      "Show a grown-up one stuck spot or shortcut from your list and how you fixed it",
+      "Let them try to skip a challenge, and ask them to sign the level off if they cannot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-modding",
+     "rung": "level-editor",
+     "can_dos": [
+      "game-modding-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-modding-level-editor-5",
+   "name": "A Level for Someone",
+   "summary": "The learner builds a level as a gift for one particular person, such as a younger brother or sister, a grandparent or a friend, made to suit how that person plays. The learner watches them play it without helping and tunes it until they can finish it and enjoy it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find out how they play",
+     "do": [
+      "Choose who the level is for and watch them play the game for ten minutes",
+      "Write what they find easy, what they find hard and what makes them smile"
+     ]
+    },
+    {
+     "name": "Build it for them",
+     "do": [
+      "Plan a level on paper that uses what they enjoy and leaves out what frustrates them",
+      "Build it in the game's own editor and add one surprise just for them",
+      "Play it yourself start to finish"
+     ]
+    },
+    {
+     "name": "Watch, tune and hand over",
+     "do": [
+      "Watch them play without touching the controls or giving hints, and note where they struggle",
+      "Change the level so they can finish it but still have to try",
+      "Give them the finished level and watch them play it start to finish"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-modding",
+     "rung": "level-editor",
+     "can_dos": [
+      "game-modding-1-hands-1",
+      "game-modding-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-modding-first-mod-1",
+   "name": "Peek Inside a Game's Files",
+   "summary": "With a parent, the learner makes a full copy of a moddable game's folder and explores the copy to find where the pictures, sounds and settings live. The result is a labeled map of the folder that the learner can explain.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick and copy",
+     "do": [
+      "With a parent, pick a game you own whose maker says it can be modded",
+      "Copy the whole game folder to a new folder named original, and only ever look inside a second copy",
+      "Agree the rule: mods stay in single-player or on servers whose rules allow them, and never give an edge over other players online"
+     ]
+    },
+    {
+     "name": "Map what is inside",
+     "do": [
+      "Find the folders that hold pictures, sounds and settings or data files",
+      "Open one settings file in a plain text editor and find one number, such as speed or health, without saving",
+      "Draw a map of the folders with a label on each"
+     ]
+    },
+    {
+     "name": "Explain the map",
+     "do": [
+      "Show a parent the map and explain how a mod could replace or add one of these files",
+      "Explain why the original folder is never touched"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-modding",
+     "rung": "first-mod",
+     "can_dos": [
+      "game-modding-3-head-1",
+      "game-modding-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-modding-first-mod-4",
+   "name": "Read the Rules First",
+   "summary": "For every mod idea over a few weeks, the learner first reads what the game's end-user agreement or modding policy says and writes a one-line answer: allowed, not allowed, or ask. The log becomes the family's record of which mods are fair to make.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the game's rules",
+     "do": [
+      "With a parent, find the game's end-user agreement or modding policy",
+      "Copy out the lines about mods, sharing and online play"
+     ]
+    },
+    {
+     "name": "Write them in plain words",
+     "do": [
+      "Rewrite each line in words a younger child would understand",
+      "Add the family rule: no mod is used to gain an edge over other players online"
+     ]
+    },
+    {
+     "name": "Check each idea",
+     "do": [
+      "Before starting any mod, write it in the log with the rule that covers it and your answer",
+      "Ask a parent about any idea marked ask"
+     ]
+    },
+    {
+     "name": "Look back at the log",
+     "do": [
+      "After a few weeks, show a parent the log and one idea you dropped because of the rules",
+      "Explain to the parent which rule you found hardest to follow and why it is fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-modding",
+     "rung": "first-mod",
+     "can_dos": [
+      "game-modding-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-modding-first-mod-5",
+   "name": "A Sound Pack for Someone",
+   "summary": "The learner makes a small sound or picture mod for a family member's single-player game, such as their own voice for a menu click or a favorite color for an item. The family member uses it and the learner can switch it off if they don't like it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask what they would like",
+     "do": [
+      "Ask a family member which game and which sound or picture they would enjoy changing",
+      "Check the game's rules allow the change"
+     ]
+    },
+    {
+     "name": "Make the files",
+     "do": [
+      "Record or draw the new files and save them in the format the game's modding guide asks for",
+      "Keep every original file untouched"
+     ]
+    },
+    {
+     "name": "Install and hand it over",
+     "do": [
+      "Back up their saves, then load the mod with a parent watching",
+      "Show them how it sounds or looks, and switch it off if they ask"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-modding",
+     "rung": "first-mod",
+     "can_dos": [
+      "game-modding-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-modding-first-mod-6",
+   "name": "Seamless Brick in Sixteen Pixels",
+   "summary": "You draw a tiny brick texture that repeats with no visible seam and load it into your game as a resource pack.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study the original",
+     "do": [
+      "Copy one block texture out of the game's files and leave the real one alone",
+      "Note its size in pixels, its folder and its exact file name"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make your brick at the same size with four or five colors",
+      "Shift the picture half its width and height so the edges meet in the middle, then repair the seam"
+     ]
+    },
+    {
+     "name": "Load",
+     "do": [
+      "Put the image in the same folder path inside your pack",
+      "Turn the pack on and build a wall five blocks wide"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Look for lines or a repeated blot from ten steps away",
+      "Show a mentor the original and your wall side by side"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-modding",
+     "rung": "first-mod",
+     "can_dos": [
+      "game-modding-3-hands-1",
+      "game-modding-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-modding-first-mod-7",
+   "name": "One Number at a Time",
+   "summary": "You change a single value in a game data file, test what it does and record the before and after like a balance designer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Copy first",
+     "do": [
+      "Make a data mod folder and copy in one item's file",
+      "Open it in a plain text editor and find the value for damage, speed or stack size"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Write the old value, the new one and what you expect to happen",
+      "Change only that number"
+     ]
+    },
+    {
+     "name": "Test fairly",
+     "do": [
+      "Try the item ten times with the mod off and ten with it on",
+      "Record hits, seconds or uses"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "If the game rejects the file, look for a missing comma, quote or bracket",
+      "Show the results and switch the mod off to prove the original is untouched"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-modding",
+     "rung": "first-mod",
+     "can_dos": [
+      "game-modding-3-hands-1",
+      "game-modding-3-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

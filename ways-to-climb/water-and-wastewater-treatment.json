@@ -1,0 +1,86 @@
+{
+ "ladder": "water-and-wastewater-treatment",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-water-and-wastewater-treatment-000-5",
+   "name": "Little Cloud in a Bowl",
+   "summary": "The learner watches water rise, gather and drip in a covered bowl.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set and watch",
+     "do": [
+      "Put a little water and a small cup in a bowl",
+      "Let a grown-up put on the cover, stay with you and throw it away after",
+      "Leave it in the sun and look three times"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Point to where water rose, gathered and fell",
+      "Say where rain goes next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "water-and-wastewater-treatment",
+     "rung": 0,
+     "can_dos": [
+      "water-and-wastewater-treatment-00-head-2",
+      "water-and-wastewater-treatment-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-water-and-wastewater-treatment-000-6",
+   "name": "Muddy Bottle Standing Still",
+   "summary": "Shake a clear bottle of muddy water, leave it alone for a day and draw how the dirt sinks while the water on top clears.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Help your child scoop garden soil into a clear plastic bottle, fill it with water and screw the lid on tight",
+      "Tell them this water is for looking, never drinking"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Shake and stop",
+     "do": [
+      "Shake it twenty times and set it on a windowsill where nobody will bump it",
+      "Draw what you see right away"
+     ]
+    },
+    {
+     "name": "Look again",
+     "do": [
+      "Draw the bottle after lunch, at bedtime and the next morning",
+      "Point to the heavy bits at the bottom and the cloudiest part"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Show your three pictures in order and say what moved and what stayed",
+      "Explain that river water is also given quiet time to settle before it comes to a tap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "water-and-wastewater-treatment",
+     "rung": 0,
+     "can_dos": [
+      "water-and-wastewater-treatment-00-hands-1",
+      "water-and-wastewater-treatment-00-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

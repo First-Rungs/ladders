@@ -1,0 +1,1606 @@
+{
+ "ladder": "statistics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-statistics-040-4",
+   "name": "Same Score, Different Scale",
+   "summary": "The analyst compares results from two very different tests fairly.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Use two public or made-up data sets",
+      "Write both averages and spreads"
+     ]
+    },
+    {
+     "name": "Standardize and explain",
+     "do": [
+      "Work out how far each score sits from its average",
+      "Say who did better and when this method could mislead"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 40,
+     "can_dos": [
+      "statistics-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-040-5",
+   "name": "Nothing Happened Report",
+   "summary": "The analyst reports an experiment that found no difference.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Run and write",
+     "do": [
+      "Use random groups on a safe, simple question",
+      "State the result plainly",
+      "Name the main limit"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Explain why no difference isn't proof of none",
+      "Suggest one better test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 40,
+     "can_dos": [
+      "statistics-40-heart-1",
+      "statistics-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-000-2",
+   "name": "Laundry Day Sock Count",
+   "summary": "Every laundry day for a few weeks, the learner sorts the clean socks by one feature, like color or whose they are, and counts each pile. Then they say which pile has more by counting, not guessing.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sort each laundry day",
+     "do": [
+      "Pick one way to sort the clean socks, like by color or by whose they are",
+      "Sort every sock into a pile",
+      "Count each pile out loud"
+     ]
+    },
+    {
+     "name": "Which has more",
+     "do": [
+      "Pick two piles and guess which has more",
+      "Count both to check your guess",
+      "Write the counts for each laundry day on a chart so you can look back at them"
+     ]
+    },
+    {
+     "name": "Show a grown-up",
+     "do": [
+      "Sort a basket of socks by a new feature while a grown-up watches",
+      "Count two piles and say which has more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 0,
+     "can_dos": [
+      "statistics-00-head-1",
+      "statistics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-000-3",
+   "name": "Nature Treasure Count",
+   "summary": "On a walk outside, the learner gathers a bag of fallen treasures like leaves, stones, sticks and seed pods. At home they sort them by kind and count each group, then find out which group is biggest.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect on a walk",
+     "do": [
+      "Go for a walk with a grown-up and pick up fallen leaves, stones, sticks and seed pods",
+      "Only collect things already on the ground, and show a grown-up before you pick anything up; nothing goes in your mouth"
+     ]
+    },
+    {
+     "name": "Sort and count",
+     "do": [
+      "Sort your treasures into groups by kind",
+      "Count each group",
+      "Find a place for any odd one or ask a grown-up where it goes",
+      "Wash your hands when the sorting is done, and check for ticks if you walked through grass"
+     ]
+    },
+    {
+     "name": "Find the biggest",
+     "do": [
+      "Line up two groups side by side and count to find which has more",
+      "Tell the family which group was biggest and how you know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 0,
+     "can_dos": [
+      "statistics-00-hands-1",
+      "statistics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-010-4",
+   "name": "Sky Picture Graph",
+   "summary": "Every morning for a few weeks, the learner looks out the window and marks the sky as sunny, cloudy, rainy or snowy. At the end they turn the marks into a picture graph and read off which weather was most and least common.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the chart",
+     "do": [
+      "Draw a chart with a row for sunny, cloudy, rainy and snowy, and space for anything else",
+      "Put it by the window with a pencil on a string"
+     ]
+    },
+    {
+     "name": "Mark it each morning",
+     "do": [
+      "Look out the window each morning and make one count mark for the sky you see",
+      "Mark what you really see, even on a gray day you did not want"
+     ]
+    },
+    {
+     "name": "Graph and read it",
+     "do": [
+      "Turn your marks into a picture graph, one drawing for each morning",
+      "Tell the family which sky came most and least often, and how many more days one had than another"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 10,
+     "can_dos": [
+      "statistics-10-hands-1",
+      "statistics-10-hands-2",
+      "statistics-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "meteorology",
+     "rung": 0,
+     "can_dos": [
+      "meteorology-00-head-1",
+      "meteorology-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-000-6",
+   "name": "Bean Bag Two Teams",
+   "summary": "You toss soft bean bags at two hoops and count both groups to find which has more.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Toss",
+     "do": [
+      "Stand on a line and toss ten bean bags",
+      "Leave each one where it lands by the red hoop or the blue hoop"
+     ]
+    },
+    {
+     "name": "Line up",
+     "do": [
+      "Put the two groups in rows side by side",
+      "Match one from each row until one row runs out"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Touch each bag once and say its number",
+      "Count again from the other end"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say which has more",
+      "Move bags until both rows have the same"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 0,
+     "can_dos": [
+      "statistics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-000-7",
+   "name": "Shoes by the Door Sort",
+   "summary": "You sort the family's shoes by one thing you can see and count how many are in each group.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Help bring clean shoes to one spot",
+      "Look at colors, straps, laces and sizes"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick one way to sort, such as laces or no laces",
+      "Put each shoe with others like it"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Hold up a shoe that does not fit",
+      "Decide with your grown-up if it needs a new group"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Point to each shoe as you count with your grown-up",
+      "Tell which group has the most and put the shoes away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 0,
+     "can_dos": [
+      "statistics-00-hands-1",
+      "statistics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-000-8",
+   "name": "Snack Block Towers",
+   "summary": "At the end of each day you add one big block to the tower for the fruit you chose and read the towers after two weeks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Draw a picture of three fruits on paper",
+      "Put it where a tower can grow behind each one"
+     ]
+    },
+    {
+     "name": "Add",
+     "do": [
+      "Put one block on your fruit's tower each day",
+      "Ask where the block goes if you ate two kinds or a new fruit"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Look for the tallest and shortest",
+      "Count blocks to check your eyes"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say which fruit you chose most",
+      "Ask someone at home to find how many days are in all the towers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 0,
+     "can_dos": [
+      "statistics-00-hands-1",
+      "statistics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-030-6",
+   "name": "Ten Flips to a Thousand",
+   "summary": "You simulate a coin or die in growing sets and draw the wobble of the estimate settling down.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Guess",
+     "do": [
+      "Choose an event, such as rolling a five or six",
+      "Write what share you expect"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Do ten trials by hand five times",
+      "Use a free simulator for 100 and 1,000 trials"
+     ]
+    },
+    {
+     "name": "Graph",
+     "do": [
+      "Plot the running share after each block of trials",
+      "Shade how far it moved"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show why ten tries can look unfair and 1,000 rarely do",
+      "Say why the coin does not owe you a head after five tails"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 30,
+     "can_dos": [
+      "statistics-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-030-7",
+   "name": "Rate the Lunch, Miss the Truth",
+   "summary": "You sample one made-up school four ways and show how a volunteer sample bends the answer even when it is large.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Make 200 paper students with grade, lunch opinion and how likely they are to answer",
+      "Work out the true share"
+     ]
+    },
+    {
+     "name": "Sample",
+     "do": [
+      "Take the first 20 at the door, 20 volunteers, a random 20 and 60 volunteers",
+      "Repeat each ten times"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put all results on dot plots with the truth marked",
+      "Tell bias from spread"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Rewrite a poll headline that used volunteers",
+      "Show a teacher why a bigger bad sample did not cure it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 30,
+     "can_dos": [
+      "statistics-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-030-8",
+   "name": "Which Hand Slides Closer",
+   "summary": "You slide a coin toward a line with each hand for six days and compare the misses with side-by-side box plots.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Mark a start and a target line on a table",
+      "Flip a coin each day to choose which hand goes first"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Slide five times with each hand every day",
+      "Measure each miss to the nearest half centimeter, even the terrible ones"
+     ]
+    },
+    {
+     "name": "Plot",
+     "do": [
+      "Find the five-number summary for each hand's thirty slides",
+      "Draw both boxes on one scale and compare medians with the width of the boxes"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Write yes, no or cannot say that one hand is closer",
+      "Check whether practice over the six days could explain it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 30,
+     "can_dos": [
+      "statistics-30-hands-1",
+      "statistics-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-030-9",
+   "name": "Two-Way Table of Pets and Yards",
+   "summary": "You build a two-way table from a published survey and use row percentages to see if two things go together.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Find an open data set with two yes or no questions",
+      "Read who was asked and when"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Fill in the four cells and totals",
+      "Check the grand total both ways"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Turn counts to percentages within each row",
+      "Draw two segmented bars and describe direction and strength"
+     ]
+    },
+    {
+     "name": "Limit",
+     "do": [
+      "Name another reason for the pattern",
+      "Have an adult ask what the table would look like with no association"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 30,
+     "can_dos": [
+      "statistics-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-030-10",
+   "name": "Sorry, Our Guess Was Wrong",
+   "summary": "You test a claim you want to be true and present the evidence against it to someone who also believed it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Write a belief such as music helps our team score or our street is the coldest",
+      "Say beforehand what would count as no"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Find or collect two fair groups",
+      "Make one graph on one scale"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Tell how big the difference is and how much the groups overlap",
+      "Avoid almost, proves and still"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Let the believer question the data",
+      "Fix a real flaw, but do not drop points because they hurt your side"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 30,
+     "can_dos": [
+      "statistics-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-030-11",
+   "name": "Scatterplot Walk Through a Museum",
+   "summary": "You collect birth years and ages, sizes or dates from museum labels and use a scatterplot to describe one association.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With a parent choose two numbers that many labels share",
+      "Predict up, down or no pattern"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Copy at least twenty pairs from different rooms",
+      "Write how you chose them"
+     ]
+    },
+    {
+     "name": "Plot",
+     "do": [
+      "Put one number on each axis and mark every pair",
+      "Circle one far from the rest and reread its label"
+     ]
+    },
+    {
+     "name": "Describe",
+     "do": [
+      "Say direction, form and strength in plain words",
+      "Tell what kinds of objects your museum sample leaves out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 30,
+     "can_dos": [
+      "statistics-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-040-6",
+   "name": "Paper Wing Coin Toss",
+   "summary": "You randomly assign paper airplanes to two wing designs and use label shuffling to judge the difference in flight distance.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Fold twenty sheets of the same paper",
+      "Use a coin or random numbers to choose which ten get bent wing tips"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Throw in random order from one line in a hall",
+      "Have a partner measure without knowing the design if you can"
+     ]
+    },
+    {
+     "name": "Shuffle",
+     "do": [
+      "Find the difference in means",
+      "Shuffle the labels 1,000 times in a free tool and count differences at least as large"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Say what randomizing ruled out",
+      "Name the main limit, such as one thrower or one paper"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 40,
+     "can_dos": [
+      "statistics-40-hands-1",
+      "statistics-40-hands-2",
+      "statistics-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-040-7",
+   "name": "Coffee and the Hidden Third Thing",
+   "summary": "You turn a news claim about cause into a one-page guide that separates the study from its headline for your family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Pick a health or school story that links to its study",
+      "Read who was studied and whether anyone assigned the groups"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Name two likely confounding variables",
+      "Draw arrows from each to both the cause and the result"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Rewrite the headline with is linked to when that is all it shows",
+      "Describe a randomized study and why it may not be ethical"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Give the page to two readers",
+      "Check that they can say what the study did and did not show"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 40,
+     "can_dos": [
+      "statistics-40-head-1",
+      "statistics-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-050-6",
+   "name": "Conditions Before Calculator",
+   "summary": "You judge ten ready-made software answers and approve only those whose design, conditions and conclusion fit the data.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Take problems on proportions, means and counts and an AI tool's full answers",
+      "Hide any answer key"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Mark random sample or assignment, independence and size or shape conditions",
+      "Find paired data treated as two groups"
+     ]
+    },
+    {
+     "name": "Redo",
+     "do": [
+      "Choose the right interval or test and state parameter and hypotheses",
+      "Write the conclusion in the setting's words"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Show a teacher approve, repair or reject for each",
+      "Explain one answer whose arithmetic was right and method wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 50,
+     "can_dos": [
+      "statistics-50-hands-1",
+      "statistics-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-050-7",
+   "name": "Residuals Tell on the Line",
+   "summary": "You fit a line to real data, test it with a residual plot and decide where its slope can honestly be used.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Use a data set such as braking distance and speed or tree height and width",
+      "Plot it before fitting anything"
+     ]
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Write slope and intercept with units",
+      "Say if the intercept has any real meaning"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Plot residuals against the predictor",
+      "Mark a curve, a fan or a point with great influence"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Keep, transform or drop the line",
+      "Tell a teacher the range where you would predict and one place you would not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 50,
+     "can_dos": [
+      "statistics-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-060-6",
+   "name": "Goals, Typos and Queues",
+   "summary": "You match five real random processes to probability models and show with data where each model breaks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Name",
+     "do": [
+      "Choose goals per match, typos per page, defects in a box, heights and waiting times",
+      "Write the assumptions for binomial, Poisson, normal and one other"
+     ]
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Estimate mean and variance",
+      "Draw observed and expected counts together"
+     ]
+    },
+    {
+     "name": "Break",
+     "do": [
+      "Look for clusters, changing rates or too many zeros",
+      "Say what extra variance beyond the Poisson mean suggests"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Give one probability a person could use",
+      "Have an instructor alter a process and choose again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 60,
+     "can_dos": [
+      "statistics-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-060-7",
+   "name": "Interaction You Can Say Aloud",
+   "summary": "You build a regression in which one slope changes by group and explain every coefficient without the word coefficient.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose an open data set with a number, a category and an outcome",
+      "Center the number so the intercept means something"
+     ]
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Add the group and then the interaction",
+      "Predict four people or items by hand from the equation"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Plot residuals, spread, normal quantiles and leverage",
+      "Refit without the most influential point"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw the two lines",
+      "Have a nonstatistician tell back what the gap and the change in gap mean"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 60,
+     "can_dos": [
+      "statistics-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-060-8",
+   "name": "Rebuild the Report From Raw Data",
+   "summary": "You give another person a raw file and one reproducible document and pass only if they get every number and figure.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Organize",
+     "do": [
+      "Keep raw data read-only",
+      "Script import, cleaning, analysis and output in order"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Pull numbers into text from code, not by typing",
+      "Record package versions and random seed"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Clear the workspace and run it on another computer",
+      "Fix hidden paths and clicks"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Have a peer change one input and rerun",
+      "Show that the text and figures change together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 60,
+     "can_dos": [
+      "statistics-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-060-9",
+   "name": "Sealed Plan, Open Data",
+   "summary": "You lock an analysis plan before opening the outcome column and report where you left it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Mask",
+     "do": [
+      "Have someone hide the outcome in an open data set",
+      "Explore only predictors and missing values"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "State question, model, exclusions, main contrast and what you will call small",
+      "Date and seal it"
+     ]
+    },
+    {
+     "name": "Open",
+     "do": [
+      "Run the plan as written first",
+      "Put later ideas under exploratory with a count of how many you tried"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "List each departure and its reason",
+      "Have an instructor compare the plan with the finished page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 60,
+     "can_dos": [
+      "statistics-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-060-10",
+   "name": "Free Regression Help Table",
+   "summary": "You hold a weekly help table for students' regressions and ask about the question and data before touching the output.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Agree on rules with a statistics instructor",
+      "Say you explain and check but do not write graded work"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Get the outcome, unit, group and purpose",
+      "Draw the plot before reading a p-value"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Help them say one slope in words with units",
+      "Mark planned and exploratory findings in different colors"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Log the ten common errors without names",
+      "Have the instructor check your advice and make a one-page guide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 60,
+     "can_dos": [
+      "statistics-60-hands-1",
+      "statistics-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-060-11",
+   "name": "Daily Distribution Notebook",
+   "summary": "You spend three weeks finding random processes around you and learn to choose a distribution from the story, not its picture.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Notice",
+     "do": [
+      "Write one process a day, such as calls in an hour or defects in twelve",
+      "State what is counted and what is fixed"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Find expected value and variance",
+      "Compute one probability and simulate it"
+     ]
+    },
+    {
+     "name": "Doubt",
+     "do": [
+      "Name the assumption most likely false",
+      "Say what the data would look like then"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a classmate deal ten stories without titles",
+      "Name each model and defend two that could be argued both ways"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 60,
+     "can_dos": [
+      "statistics-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-070-6",
+   "name": "Likelihood With a Pencil",
+   "summary": "You derive one maximum likelihood estimator each weekday for two weeks and check its bias and standard error by simulation.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Derive",
+     "do": [
+      "Rotate through exponential, Poisson, binomial, normal and uniform samples",
+      "Write the likelihood, solve the score equation and check the second derivative"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Find the Fisher information and approximate standard error",
+      "Say why the uniform upper limit breaks that method"
+     ]
+    },
+    {
+     "name": "Simulate",
+     "do": [
+      "Make 10,000 samples at three sizes",
+      "Compare bias, spread and interval coverage with theory"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show a professor where the large-sample answer fails",
+      "Give one reason a biased estimator can still be better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 70,
+     "can_dos": [
+      "statistics-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-070-7",
+   "name": "Odds Are Not Chances",
+   "summary": "You fit a logistic and a Poisson model to suitable open data and write results that no reader will mistake for plain risk.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Match",
+     "do": [
+      "Choose a yes or no outcome and a count with exposure time",
+      "State link, variance and independence"
+     ]
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Convert estimates to odds and rate ratios with intervals",
+      "Add predicted probabilities for two real cases"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Test calibration for the first and extra variance for the second",
+      "Try quasi-Poisson or negative binomial if needed"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Explain the odds ratio beside the probabilities",
+      "Have a reader state the result and fix any words that misled them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 70,
+     "can_dos": [
+      "statistics-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-070-8",
+   "name": "Latin Square for Four Fonts",
+   "summary": "You run a Latin square reading test with four consenting adults, four fonts and four turns and show what the blocking saved.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Write four passages of equal length and difficulty",
+      "Randomize a square so each reader meets each font once and each font holds each turn once"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Time silent reading and ask two recall questions",
+      "Use letters for readers and let anyone stop"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Build the analysis of variance table for font, reader and turn",
+      "Check residuals and the no-interaction assumption"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Work out relative efficiency against a completely random design",
+      "Tell a statistics instructor when blocking would waste degrees of freedom"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 70,
+     "can_dos": [
+      "statistics-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-070-9",
+   "name": "Bootstrap Until It Breaks",
+   "summary": "You build bootstrap intervals for a median, a ratio and a maximum and show why one of them cannot be trusted.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Code resampling with replacement at the original size",
+      "Use at least 5,000 resamples"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Make percentile and bias-corrected intervals",
+      "Check coverage from a population you control"
+     ]
+    },
+    {
+     "name": "Break",
+     "do": [
+      "Try the maximum of a uniform sample, clustered data and a sample of eight",
+      "Resample whole clusters to repair one"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Give rules for use, repair and avoid",
+      "Have a professor supply a new statistic and defend your choice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 70,
+     "can_dos": [
+      "statistics-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-070-10",
+   "name": "Before the Method Meeting",
+   "summary": "You hold a first meeting with a researcher and leave with the decision, data story and design clear before naming any method.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read their short background",
+      "Write open questions on purpose, units, measurement and missing data"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Ask what they would do if the answer were large, small or unclear",
+      "Draw how one row of data came to exist"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Send a one-page summary for correction",
+      "Offer two methods and what each cannot answer"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have a senior statistician question your choice",
+      "Record the detail that would have changed your analysis"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 70,
+     "can_dos": [
+      "statistics-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-070-11",
+   "name": "Diagnose Six Broken Studies",
+   "summary": "You find the design or modeling fault in six studies and prove your repair to an instructor by a simulation or derivation.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Take teaching cases with pseudoreplication, confounded blocks, extra variance, separation and biased selection",
+      "Hide the answers"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Name the unit of assignment and analysis",
+      "State which estimate or standard error goes wrong and in what direction"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Rewrite the design or model",
+      "Say when no analysis can rescue the data"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Simulate one false alarm rate before and after",
+      "Let the instructor change a condition and answer again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 70,
+     "can_dos": [
+      "statistics-70-hands-2",
+      "statistics-70-head-1",
+      "statistics-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-100-6",
+   "name": "Difference-in-Differences on the Stand",
+   "summary": "You estimate the effect of a real policy with two causal methods and show how fragile the answer is when assumptions bend.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "State treatment, comparison, estimand and timing",
+      "Draw the causal graph and mark what must not be adjusted for"
+     ]
+    },
+    {
+     "name": "Estimate",
+     "do": [
+      "Test pre-policy trends and staggered timing",
+      "Compare with matching or weighting on the same question"
+     ]
+    },
+    {
+     "name": "Attack",
+     "do": [
+      "Use placebo dates and outcomes",
+      "Work out how strong an unmeasured cause would have to be"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Put the credible range before one number",
+      "Have a causal methods expert argue the opposite conclusion"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 100,
+     "can_dos": [
+      "statistics-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-100-7",
+   "name": "Power for the Smallest Effect Worth Having",
+   "summary": "You design a client's study and defend its size, measurements and analysis plan to a review board or funder.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Decide",
+     "do": [
+      "Agree on the smallest effect that would change action",
+      "Separate it from the effect the client hopes for"
+     ]
+    },
+    {
+     "name": "Simulate",
+     "do": [
+      "Include clusters, dropout, unequal groups and measurement error",
+      "Show power, precision and the risk of exaggeration"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Lock main outcome, stopping rule, missing data and data checks",
+      "Write what a null result will mean"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Answer the board on burden and fairness",
+      "Change the study or say plainly why it should not run"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 100,
+     "can_dos": [
+      "statistics-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-100-8",
+   "name": "Every Number Has an Owner",
+   "summary": "You lead a complex analysis in which each reported number can be traced through reviewed code to approved data.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Set roles, access, versions and tests",
+      "Say where AI tools may draft and where they may not decide"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Have two analysts program the main result apart",
+      "Settle differences before anyone sees the preferred answer"
+     ]
+    },
+    {
+     "name": "Freeze",
+     "do": [
+      "Tag code and data for the report",
+      "Trace every number in text, tables and slides"
+     ]
+    },
+    {
+     "name": "Stand behind it",
+     "do": [
+      "Hold a mock audit",
+      "Correct errors in public and let any analyst stop release"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 100,
+     "can_dos": [
+      "statistics-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-100-9",
+   "name": "Choices Under a Wide Interval",
+   "summary": "You brief decision-makers on an uncertain result and help them choose an action that fits the whole range, not only the middle.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Learn the options, deadline and cost of being wrong each way",
+      "Translate estimates to outcomes for people"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Give low, middle and high cases with chances where justified",
+      "Say what no model covered"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Ask which choice works across the range and what more data could change",
+      "Do not make the value judgment for them"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Write down what they understood and decided",
+      "Compare it with events later and publish how the range did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 100,
+     "can_dos": [
+      "statistics-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-100-10",
+   "name": "The Funder Wants a Star",
+   "summary": "You defend a disappointing result against a senior client and leave with an honest report that is still useful.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write the locked question, estimate, interval and planned checks",
+      "List what the client is likely to ask you to change"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Have a senior statistician play the client",
+      "Refuse subgroup fishing and causal words without losing courtesy"
+     ]
+    },
+    {
+     "name": "Offer",
+     "do": [
+      "Show what the study rules out, what remains open and the next good design",
+      "Put exploratory work under its name"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Send the written record",
+      "Have two outside statisticians judge if any sentence claims too much"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 100,
+     "can_dos": [
+      "statistics-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-100-11",
+   "name": "Causal Inference for the Working Desk",
+   "summary": "You teach practicing analysts to choose, defend and doubt causal and hierarchical methods with cases from their own field.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Collect real questions and common misuse",
+      "Remove private details"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write cases where randomizing, matching and difference-in-differences each succeed and fail",
+      "Include one with no credible answer"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have analysts state assumptions in the field's words before opening software",
+      "Let them attack your own past work"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Give a fresh case two months later",
+      "Publish the materials and what people still got wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics",
+     "rung": 100,
+     "can_dos": [
+      "statistics-100-head-1",
+      "statistics-100-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

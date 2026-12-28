@@ -1,0 +1,797 @@
+{
+ "ladder": "ukulele",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-ukulele-chords-and-changes-4",
+   "name": "Buzz Detective",
+   "summary": "The player finds out why one string buzzes or goes silent.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pluck and find",
+     "do": [
+      "Play each string of a chord by itself",
+      "Check finger place, angle and pressure"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change one thing at a time",
+      "Write the fix that worked for each chord"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "chords-and-changes",
+     "can_dos": [
+      "ukulele-2-hands-1",
+      "ukulele-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-chords-and-changes-5",
+   "name": "Three-Chord Living Room Song",
+   "summary": "The player learns one whole song by heart and shares it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose and practice",
+     "do": [
+      "Listen to a song all the way through",
+      "Count its chord changes",
+      "Play slowly until the changes are easy"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Play it from memory for someone",
+      "Keep the beat past mistakes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "chords-and-changes",
+     "can_dos": [
+      "ukulele-2-hands-3",
+      "ukulele-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-melody-and-reading-5",
+   "name": "Eight Bars From Scratch",
+   "summary": "The player learns a short tune from the page before hearing it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read and play",
+     "do": [
+      "Name the notes and clap the rhythm",
+      "Pluck two bars at a time, slowly"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Now listen to a recording",
+      "Mark any note that differs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "melody-and-reading",
+     "can_dos": [
+      "ukulele-4-head-1",
+      "ukulele-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-moveable-shapes-and-groups-5",
+   "name": "Two Ukes, Two Jobs",
+   "summary": "Two players split a song into different parts and keep them together.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose and practice",
+     "do": [
+      "Pick melody and chords, or two chord shapes",
+      "Learn each part alone",
+      "Join slowly"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Perform it for someone",
+      "Swap jobs for the second time through"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "moveable-shapes-and-groups",
+     "can_dos": [
+      "ukulele-5-hands-2",
+      "ukulele-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-strumming-and-singing-5",
+   "name": "Hum, Then Sing, Then Strum",
+   "summary": "The player adds singing to strumming in small steps.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Strum and hum",
+     "do": [
+      "Keep one pattern going while counting aloud",
+      "Add the tune with no words"
+     ]
+    },
+    {
+     "name": "Sing",
+     "do": [
+      "Add one verse",
+      "Practice only the spot where the strum stops"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "strumming-and-singing",
+     "can_dos": [
+      "ukulele-3-hands-2",
+      "ukulele-3-head-1"
+     ]
+    },
+    {
+     "ladder": "guitar-chords",
+     "rung": "strumming-and-songs",
+     "can_dos": [
+      "guitar-chords-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-holding-and-tuning-2",
+   "name": "Try Two Sizes",
+   "summary": "The family goes somewhere the learner can hold more than one size of ukulele, such as a music shop, a library that lends instruments or the home of a friend who plays. The learner compares a soprano and a concert, learns the hold, and comes home able to show it and tell the sizes apart.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the trip",
+     "do": [
+      "Work out together where nearby you could try a soprano and a concert ukulele, and ask a grown-up to check it is fine to handle them",
+      "Write down two things to find out: which size is bigger, and which feels right in your arms"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Compare and hold",
+     "do": [
+      "Ask politely to hold each size, and lay them side by side to see which is longer",
+      "Ask the person there to show you how to hold a ukulele against your body with your strumming forearm resting lightly on it",
+      "Put your thumb behind the neck and strum all four open strings down and up with your index finger on each one",
+      "Point to the sound hole, the bridge and the tuning pegs on each and say whether they are in the same places"
+     ]
+    },
+    {
+     "name": "Show it at home",
+     "do": [
+      "On your own or a borrowed ukulele, show your family the hold with nobody helping to steady it",
+      "Strum the four open strings down and up eight times with a clear, even sound",
+      "Tell them how to tell a soprano from a concert ukulele"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "holding-and-tuning",
+     "can_dos": [
+      "ukulele-1-head-1",
+      "ukulele-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-holding-and-tuning-4",
+   "name": "Five Minute Strum Pact",
+   "summary": "The family agrees on a short ukulele time on most days for a season. The learner keeps a chart, rests when their fingertips are sore, gives the ukulele a proper home, and ends the season by showing the chart and how steady their hold and strum have become.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Pick a time for about five minutes of ukulele on most days",
+      "Choose a home for the ukulele in its case or on a stand, away from a heater or hot sun",
+      "Agree the sore-finger rule: when fingertips hurt, stop for the day and do not press through it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep the chart",
+     "do": [
+      "Make a chart with a box for every day of the season",
+      "Tick each day you played and put the ukulele back in its home",
+      "Start each session by holding the ukulele steady and strumming the open strings down and up"
+     ]
+    },
+    {
+     "name": "Weekly check-in",
+     "do": [
+      "Look at the chart together once a week and say what made the missed days hard",
+      "Move the time if it is not working, and mark sore-finger rest days as kept, not missed"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show the season",
+     "do": [
+      "Show the chart to a teacher or grown-up and say how many days you kept the pact",
+      "Hold the ukulele steady and strum the open strings with a clear, even sound while they watch",
+      "Put the ukulele away in front of them and say why it lives where it does"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "holding-and-tuning",
+     "can_dos": [
+      "ukulele-1-heart-1",
+      "ukulele-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-holding-and-tuning-5",
+   "name": "Two Chord Jam Night",
+   "summary": "In one push over a weekend the learner learns C and A minor from chord diagrams and gets the change between them steady. On the last evening the family keeps the count by clapping or tapping while the learner strums four on each chord without losing the beat.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read and ring",
+     "do": [
+      "Find chord diagrams for C and A minor in a beginner ukulele book and work out how strings, frets and fingers are numbered",
+      "Finger C, pluck each string one at a time, and move your fingertip until every string rings",
+      "Do the same for A minor"
+     ]
+    },
+    {
+     "name": "Change on the count",
+     "do": [
+      "Strum C four times while counting one, two, three, four out loud",
+      "Change to A minor and strum four more, as slowly as you need to keep the count even",
+      "Play short turns through the day, and rest when your fingertips feel sore"
+     ]
+    },
+    {
+     "name": "Jam night",
+     "do": [
+      "Give each family member a job: clapping the count, tapping a pot or shaking a jar of rice",
+      "Strum four on C and four on A minor, round and round, eight times without losing the beat",
+      "Show one family member the two chord diagrams and explain what the dots and numbers mean"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "holding-and-tuning",
+     "can_dos": [
+      "ukulele-1-hands-3",
+      "ukulele-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-chords-and-changes-2",
+   "name": "Four Chords Steady",
+   "summary": "The learner practices a four-chord pattern until it is steady against a slow metronome. They listen to ukulele songs along the way, and once the pattern is clean they sit down with a mentor to pick the next song.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the challenge",
+     "do": [
+      "Agree with a teacher or grown-up on the test: C, A minor, F, G, four down strums each, to a slow metronome, four times round with no gap",
+      "Find a metronome to use, such as a wind-up one, a clip-on tuner with a beat or a free metronome app",
+      "Play the pattern once and write down which change is the hardest"
+     ]
+    },
+    {
+     "name": "Build the pattern",
+     "do": [
+      "Practice the hardest change by itself, back and forth, moving your fingers during the fourth strum",
+      "Play the whole pattern with the metronome at its slowest, and speed up only one small step at a time",
+      "Keep a count of clean rounds each day, and rest when your fingertips are sore"
+     ]
+    },
+    {
+     "name": "Listen for the next song",
+     "do": [
+      "Listen all the way through three songs played on the ukulele, live or on recordings from the library or your teacher",
+      "For each one, say one thing you noticed, such as where the chords change or when the strum gets louder",
+      "Write down the one you would most like to play"
+     ]
+    },
+    {
+     "name": "Pass and choose",
+     "do": [
+      "Play the test for your teacher or grown-up: four times round, changing on the beat with no gap",
+      "Tell them what you noticed in the songs you listened to",
+      "Choose your next song together, checking that its chords are ones you know or can learn next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "chords-and-changes",
+     "can_dos": [
+      "ukulele-2-hands-2",
+      "ukulele-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "ukulele",
+     "rung": "holding-and-tuning",
+     "can_dos": [
+      "ukulele-1-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-strumming-and-singing-1",
+   "name": "Island Strum Every Day",
+   "summary": "For a few weeks the learner plays the island strum and one other pattern most days through a progression with E minor and D, counting the eighth notes out loud. It ends with both patterns played for a mentor through the whole progression without the strum stopping at a change.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the count",
+     "do": [
+      "Count one and two and three and four and out loud while tapping a steady beat",
+      "Write the island strum under the count: down, down up, up down up, and mark where the hand misses the strings",
+      "Explain to a grown-up why the hand keeps moving down and up even when it misses"
+     ]
+    },
+    {
+     "name": "Practice most days",
+     "do": [
+      "On most days, strum the island strum on one chord to a slow metronome",
+      "Add a second pattern, such as a steady down up or a shuffle",
+      "Rest when your fingertips are sore, and count those days as kept"
+     ]
+    },
+    {
+     "name": "Through the changes",
+     "do": [
+      "Play C, A minor, E minor and D, or another progression with E minor and D, with one pattern at a time",
+      "Practice the hardest change on its own until the strum keeps going through it"
+     ]
+    },
+    {
+     "name": "Show a mentor",
+     "do": [
+      "Play both patterns through the whole progression for a mentor without the strum stopping",
+      "Count the island strum out loud for them while you play it once more slowly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "strumming-and-singing",
+     "can_dos": [
+      "ukulele-3-head-1",
+      "ukulele-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-strumming-and-singing-2",
+   "name": "Fix a Wrong Chord Sheet",
+   "summary": "With a grown-up, the learner finds a chord sheet for a song they like, made by a website or an app, and checks it against the recording by ear. They mark every chord change, correct anything wrong, and end with a clean, checked song sheet they play from.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find a sheet",
+     "do": [
+      "Pick a song you love that uses chords you know or can learn next",
+      "With a grown-up, find one chord sheet for it online or in an app, and print or copy it out"
+     ]
+    },
+    {
+     "name": "Check by ear",
+     "do": [
+      "Play along with the recording and mark where each chord change falls over the words",
+      "Circle any chord or change that sounds wrong",
+      "Try nearby chords until one matches the recording"
+     ]
+    },
+    {
+     "name": "Correct and play",
+     "do": [
+      "Write a clean song sheet by hand with the chord names over the words in the right places",
+      "Play the song from your sheet along with the recording",
+      "Show a mentor one mistake you found and how you knew it was wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "strumming-and-singing",
+     "can_dos": [
+      "ukulele-3-heart-1",
+      "ukulele-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-strumming-and-singing-6",
+   "name": "Riff First, Then the Song",
+   "summary": "Learn a four-bar single-note intro from tab and drop into the strummed verse without losing a beat.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Check that the A string is the top line",
+      "Say string and fret for each note",
+      "Write counts under the numbers, since tab often leaves rhythm out"
+     ]
+    },
+    {
+     "name": "Pick",
+     "do": [
+      "Play it with thumb or index finger at half speed",
+      "Use one finger per fret",
+      "Let each note ring until the next"
+     ]
+    },
+    {
+     "name": "Join",
+     "do": [
+      "Loop the last riff bar and the first chord",
+      "Practice only that change until ten in a row are clean"
+     ]
+    },
+    {
+     "name": "Play along",
+     "do": [
+      "Follow the recording or a backing track from count-in to the end of verse one",
+      "Have a mentor clap the beat and catch any gap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "strumming-and-singing",
+     "can_dos": [
+      "ukulele-3-head-2",
+      "ukulele-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-melody-and-reading-6",
+   "name": "Answer Me in C",
+   "summary": "Trade short made-up phrases with a partner on the C, E and A strings until every answer lands in the song's key.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather notes",
+     "do": [
+      "Play C, D, E, G and A up to high C",
+      "Find each on the staff and on its string",
+      "Avoid the rest for now"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Let the partner play or sing two bars",
+      "Clap their rhythm back before you touch a string"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Borrow their rhythm and change the notes",
+      "End on C when you want it finished and on G or D when you want more"
+     ]
+    },
+    {
+     "name": "Keep one",
+     "do": [
+      "Write your best four-bar question and answer on the staff with rests and one dotted note",
+      "Have a teacher play it back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "melody-and-reading",
+     "can_dos": [
+      "ukulele-4-hands-3",
+      "ukulele-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-moveable-shapes-and-groups-6",
+   "name": "B Flat Without the Buzz",
+   "summary": "Turn the first-fret B flat barre from a muffled thud into four ringing strings and use it inside a song.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Place",
+     "do": [
+      "Lay the index finger across fret one close to the metal",
+      "Roll it slightly onto its bony side",
+      "Add middle on C string fret two and ring on G string fret three"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Pluck each string alone",
+      "Name the one that buzzes",
+      "Move the finger a little before you squeeze harder",
+      "Rest when the hand aches"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Go F to B flat and back once every four beats, then every two",
+      "Log clean changes in one minute, three days a week"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Play a song in F with B flat in it",
+      "Have a listener count muffled chords",
+      "Finish with two or fewer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "moveable-shapes-and-groups",
+     "can_dos": [
+      "ukulele-5-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-moveable-shapes-and-groups-7",
+   "name": "Slide the A Shape Up",
+   "summary": "Make a paper slide rule for the ukulele neck that names any barred A or C shape at any of the first seven frets.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Mark the twelve half steps from A round to A",
+      "Note that B to C and E to F are one half step"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make one strip for frets and one for chord names",
+      "Slide it so A sits at open, B flat at fret one and B at fret two",
+      "Make a second for the C shape"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Play five of the results",
+      "Compare each with an open version or a tuner's root note",
+      "Fix the strip if one fails"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have a mentor ask for D from the C shape and D from the A shape",
+      "Find frets two and five",
+      "Explain why a shape with open strings cannot slide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "moveable-shapes-and-groups",
+     "can_dos": [
+      "ukulele-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-moveable-shapes-and-groups-8",
+   "name": "New C String, Tied and True",
+   "summary": "Replace one string on your own ukulele and hold it in tune for a week while it stretches.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Identify",
+     "do": [
+      "Look at the bridge and name it tie-bar, slotted or pin",
+      "Find that bridge's knot in the maker's guide",
+      "Note which way each peg winds"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Loosen the old string fully before removing it",
+      "Tie the new one",
+      "Wind so the string goes down the post in two or three neat turns",
+      "Keep your face clear and trim the end with an adult nearby"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Tune to pitch",
+      "Pull the string gently along its length and retune",
+      "Repeat until it drops less than a half step"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Log how flat it is each morning",
+      "List signs of a worn string",
+      "Explain what a hot car or dry winter air does to glue and wood"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "moveable-shapes-and-groups",
+     "can_dos": [
+      "ukulele-5-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-moveable-shapes-and-groups-9",
+   "name": "Club Leader's Three Song Set",
+   "summary": "Lead a ukulele group through a three-song set for a home, class or club audience, with a job for the newest player.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose three songs that share most chords",
+      "Write who takes melody, chords and bass-note plucking",
+      "Mark repeats and the ending"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Count in at the real tempo",
+      "Stop only between songs",
+      "Give a new player a two-chord version and sit beside them"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "With the adult host there, tune everyone to one reference",
+      "Keep the beat with your foot",
+      "Carry on through any slip"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask each player one thing they heard from another part",
+      "Tell the host's teacher or leader which transition held the group together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "moveable-shapes-and-groups",
+     "can_dos": [
+      "ukulele-5-hands-2",
+      "ukulele-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ukulele-moveable-shapes-and-groups-10",
+   "name": "Chord Melody Duet Card",
+   "summary": "Arrange a public-domain tune for two ukuleles with one picking the tune and one playing moveable chords higher up the neck.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick",
+     "do": [
+      "Choose a short tune such as \"Aura Lee\"",
+      "Write its melody and basic chords in C"
+     ]
+    },
+    {
+     "name": "Arrange",
+     "do": [
+      "Keep the first player on open-position melody",
+      "Find each chord for the second as a barred A or C shape",
+      "Write the fret number above each bar"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Rehearse at a slow click",
+      "Trade parts after each run",
+      "Adjust any chord that covers the melody"
+     ]
+    },
+    {
+     "name": "Hand it on",
+     "do": [
+      "Give the card to two other players with no explanation",
+      "Watch where they stop",
+      "Correct the repeat signs or frets that misled them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ukulele",
+     "rung": "moveable-shapes-and-groups",
+     "can_dos": [
+      "ukulele-5-hands-2",
+      "ukulele-5-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

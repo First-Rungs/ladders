@@ -1,0 +1,591 @@
+{
+ "ladder": "flight-simulation",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-flight-simulation-climbs-turns-and-checklists-1",
+   "name": "Make a Kneeboard Checklist",
+   "summary": "The learner copies out the checklist for their simulated airplane by hand, from before engine start to shutdown, and turns it into a sturdy kneeboard card. They then fly one complete flight reading every item aloud from the card.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write it out",
+     "do": [
+      "Keep a grown-up nearby",
+      "Find the checklist for your simulated airplane in the simulator's own handbook or menus",
+      "Copy it out by hand in order, with a heading for each stage from before engine start to shutdown",
+      "Look up any item you do not understand and write what it means in the margin"
+     ]
+    },
+    {
+     "name": "Build the kneeboard",
+     "do": [
+      "Make a neat final copy on stiff card in writing big enough to read at a glance",
+      "Cover it with clear tape or a plastic sleeve and fix it to a clipboard or a strap for your leg",
+      "Do a dry run at the desk with the simulator off, touching each control as you read its item"
+     ]
+    },
+    {
+     "name": "Fly a full flight from it",
+     "do": [
+      "Fly one flight from engine start to shutdown, reading every item aloud before you do it",
+      "Have a family member follow along on a second copy and mark any item you skipped",
+      "Say plainly which items you missed, if any, and go back and do them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flight-simulation",
+     "rung": "climbs-turns-and-checklists",
+     "can_dos": [
+      "flight-simulation-2-hands-3",
+      "flight-simulation-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flight-simulation-climbs-turns-and-checklists-4",
+   "name": "Every Flight Checklist Pact",
+   "summary": "For a season the learner promises to use the written checklist on every simulator flight, even the quick ones, and to write down honestly any item they missed. The logbook that results has a line for every flight and a missed-items column that tells the truth.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Keep a grown-up nearby",
+      "Write the pact at the front of a logbook: checklist on every flight, and every missed item written down",
+      "Rule columns for the day, the flight, checklist used start to shutdown, and items missed",
+      "Tell a family member about the pact and ask them to look at the logbook now and then"
+     ]
+    },
+    {
+     "name": "Fly and log",
+     "do": [
+      "Read the checklist aloud on every flight from before engine start to shutdown",
+      "Fill in the logbook straight after each flight",
+      "When you catch a missed item, say it out loud, do it and write it in the missed column"
+     ]
+    },
+    {
+     "name": "Review the season",
+     "do": [
+      "Count your flights and find which checklist item you missed most often",
+      "Show the logbook to a family member and tell them about one miss and what it caused",
+      "Explain why pilots still read the checklist when they know it by heart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flight-simulation",
+     "rung": "climbs-turns-and-checklists",
+     "can_dos": [
+      "flight-simulation-2-heart-1",
+      "flight-simulation-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flight-simulation-pattern-takeoffs-and-landings-1",
+   "name": "Pattern and Wind Poster",
+   "summary": "Away from the screen, the learner draws an airport traffic pattern with all five legs, its usual height and direction, and a cut-out windsock that turns. They use it to show the family how a pilot picks the runway from the wind.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the legs",
+     "do": [
+      "Read about the traffic pattern in a library book about learning to fly",
+      "Write down the five legs in order: departure, crosswind, downwind, base and final",
+      "Write down the usual pattern height and which way the turns usually go"
+     ]
+    },
+    {
+     "name": "Draw the poster",
+     "do": [
+      "Draw a runway with numbers at each end and the whole pattern around it",
+      "Label each leg and the height, with arrows showing the direction of flight",
+      "Make a windsock from card fixed with a paper fastener so it can point any way"
+     ]
+    },
+    {
+     "name": "Pick the runway",
+     "do": [
+      "Have a family member point the windsock any way they like",
+      "Say which end of the runway you would land on and why a pilot lands into the wind",
+      "Trace the whole pattern for that runway with your finger, naming each leg"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flight-simulation",
+     "rung": "pattern-takeoffs-and-landings",
+     "can_dos": [
+      "flight-simulation-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flight-simulation-climbs-turns-and-checklists-6",
+   "name": "Pitch and Power Recipe Card",
+   "summary": "Find and record the attitude and power settings that make one simulated airplane climb, cruise and descend predictably.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Choose one airplane, weight, altitude and calm weather",
+      "Read its climb and cruise speeds from its handbook"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Change only power, then only pitch",
+      "Wait thirty seconds before writing speed and vertical speed"
+     ]
+    },
+    {
+     "name": "Table",
+     "do": [
+      "Record settings for level flight, a steady climb and a 500-foot-per-minute descent",
+      "Note the weight and altitude they belong to"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Fly all three from the card with autopilot off",
+      "Correct one setting and explain why both controls mattered"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flight-simulation",
+     "rung": "climbs-turns-and-checklists",
+     "can_dos": [
+      "flight-simulation-2-head-1",
+      "flight-simulation-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flight-simulation-climbs-turns-and-checklists-9",
+   "name": "Challenge and Answer Cockpit",
+   "summary": "Fly with a checklist reader who can stop the simulator if an item is answered without being checked.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use the simulated airplane's list from before start through shutdown",
+      "Practice the exact name of each control"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Let one person call the item while the pilot looks, touches and answers with its setting",
+      "Wait for a true answer before the next item"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have the reader secretly change one switch",
+      "Catch it and say \"missed item\" without hiding it"
+     ]
+    },
+    {
+     "name": "Trade",
+     "do": [
+      "Swap jobs for a second flight",
+      "Compare missed and caught items with a mentor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flight-simulation",
+     "rung": "climbs-turns-and-checklists",
+     "can_dos": [
+      "flight-simulation-2-hands-3",
+      "flight-simulation-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flight-simulation-pattern-takeoffs-and-landings-7",
+   "name": "Go-Around by Surprise Card",
+   "summary": "Let a partner call for go-arounds without warning and fly each one to a second approach.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Write power, attitude, flaps, climb speed and radio in the order your simulated airplane requires",
+      "Say it aloud from memory while seated"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Have a partner hide causes such as a blocked runway, high speed and crosswind drift",
+      "Use one on random approaches"
+     ]
+    },
+    {
+     "name": "Fly",
+     "do": [
+      "Go around at the call without arguing",
+      "Climb before cleaning up all the flaps"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Complete five with no lost heading or stall warning",
+      "Have the partner check every step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flight-simulation",
+     "rung": "pattern-takeoffs-and-landings",
+     "can_dos": [
+      "flight-simulation-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flight-simulation-pattern-takeoffs-and-landings-8",
+   "name": "Speak Every Pattern Leg",
+   "summary": "Learn to self-announce around a non-towered pattern without filling the radio with extra words.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Use airport name, airplane, position, runway and airport name again",
+      "Spell the tail letters with the phonetic alphabet"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Lay a paper runway on the floor",
+      "Say departure, crosswind, downwind, base and final as you turn"
+     ]
+    },
+    {
+     "name": "Fly",
+     "do": [
+      "Speak every call aloud in the simulator without joining an online network",
+      "Look for traffic before each turn"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Record three patterns",
+      "Have a listener draw your position from the calls alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flight-simulation",
+     "rung": "pattern-takeoffs-and-landings",
+     "can_dos": [
+      "flight-simulation-3-hands-3",
+      "flight-simulation-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flight-simulation-pattern-takeoffs-and-landings-9",
+   "name": "Three Links Before the Bump",
+   "summary": "Study one bad simulated landing backward until you find the first small choice that led to it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Save",
+     "do": [
+      "Replay from the runway, cockpit and side views",
+      "Note speed, height, power and centerline every five seconds"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Work back from the bump to three linked causes",
+      "Replace \"bad landing\" with facts"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Choose the earliest cause you could change",
+      "Practice only that part three times"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Fly a full approach",
+      "Tell a mentor what changed and what still went wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flight-simulation",
+     "rung": "pattern-takeoffs-and-landings",
+     "can_dos": [
+      "flight-simulation-3-heart-1",
+      "flight-simulation-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flight-simulation-simulated-cross-country-6",
+   "name": "Fuel for the Place You Don't Land",
+   "summary": "Make a fuel plan that includes taxi, climb, headwind, the alternate and the legal reserve before the simulator starts.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Read fuel flow and climb fuel from the simulated airplane's handbook",
+      "Look up current VFR reserve rules"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Add taxi, climb, cruise and descent",
+      "Add the leg to the alternate and time to land there"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Strengthen the headwind by 10 knots",
+      "Choose where you would turn back or buy fuel"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Show gallons and minutes on every line",
+      "Have a pilot or mentor redo one leg"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flight-simulation",
+     "rung": "simulated-cross-country",
+     "can_dos": [
+      "flight-simulation-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flight-simulation-simulated-cross-country-7",
+   "name": "Two Flight Plans, One Error Hunt",
+   "summary": "Set a hand-worked navigation log beside an app's plan and explain every important difference.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Match",
+     "do": [
+      "Use the same airplane, winds, checkpoints, cruise height and departure time in both",
+      "Print the app's plan before you look at its totals"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check true course, wind correction, variation, groundspeed, time and fuel",
+      "Circle gaps over two minutes or one gallon"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Find the changed input or arithmetic mistake",
+      "Keep differences caused by different climb assumptions"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Choose the numbers you will use",
+      "Defend them to a mentor without saying the app must be right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flight-simulation",
+     "rung": "simulated-cross-country",
+     "can_dos": [
+      "flight-simulation-5-head-2",
+      "flight-simulation-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flight-simulation-simulated-cross-country-8",
+   "name": "Compass, Chart and Clock",
+   "summary": "Fly a planned cross-country with the moving map and GPS hidden and log every checkpoint as you find it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Print the chart and log",
+      "Have a mentor hide position displays without touching the weather"
+     ]
+    },
+    {
+     "name": "Fly",
+     "do": [
+      "Write actual time and height at each checkpoint",
+      "Use two landmarks before saying where you are"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Compare planned and actual groundspeed",
+      "Change heading and arrival estimate for the wind"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Land at the planned airport",
+      "Keep every checkpoint within three minutes or explain the error to the mentor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flight-simulation",
+     "rung": "simulated-cross-country",
+     "can_dos": [
+      "flight-simulation-5-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flight-simulation-simulated-cross-country-9",
+   "name": "Divert at Checkpoint Three",
+   "summary": "Handle an unexpected closed destination by choosing, briefing and flying to a suitable alternate.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Add weather or a closed runway after the third checkpoint",
+      "Do not warn the pilot"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Keep the airplane trimmed and mark present position",
+      "Compare distance, runway, weather and fuel for two choices"
+     ]
+    },
+    {
+     "name": "Turn",
+     "do": [
+      "Estimate heading, distance and time by hand",
+      "Tell the mentor the new plan in one minute"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare estimates with the flight",
+      "Name the clue that should trigger an earlier decision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flight-simulation",
+     "rung": "simulated-cross-country",
+     "can_dos": [
+      "flight-simulation-5-hands-2",
+      "flight-simulation-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-flight-simulation-simulated-cross-country-10",
+   "name": "Fourteen Go or No-Go Mornings",
+   "summary": "Use written personal limits to judge the same simulated trip on fourteen days and keep the canceled flights in the record.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Set limits for wind, crosswind, ceiling, visibility, daylight and tiredness",
+      "Have a mentor check them"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Read the current METAR and TAF each morning",
+      "Write go, change or cancel before opening the simulator"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Read a later METAR",
+      "Decide whether the forecast changed as expected"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Show at least one cancellation and one changed plan",
+      "Explain why simulator time does not count as time aloft"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "flight-simulation",
+     "rung": "simulated-cross-country",
+     "can_dos": [
+      "flight-simulation-5-heart-1",
+      "flight-simulation-5-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

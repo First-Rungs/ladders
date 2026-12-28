@@ -1,0 +1,1964 @@
+{
+ "ladder": "food-and-beverage-service",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-food-and-beverage-service-010-3",
+   "name": "Everyone First",
+   "summary": "The learner serves others before starting their own plate for a week.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Offer and wait",
+     "do": [
+      "Pass each dish",
+      "Ask if anyone needs water",
+      "Start when the last person has food"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Say what changed at the table",
+      "Ask who'd like the next turn"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 10,
+     "can_dos": [
+      "food-and-beverage-service-10-heart-1",
+      "food-and-beverage-service-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-010-4",
+   "name": "Six Matching Places",
+   "summary": "The learner sets every place the same way without a picture.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and set",
+     "do": [
+      "A grown-up handles knives and glasses",
+      "Draw one place setting",
+      "Do every seat with clean hands"
+     ]
+    },
+    {
+     "name": "Clear",
+     "do": [
+      "Carry a few things at a time",
+      "Reset for the next meal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 10,
+     "can_dos": [
+      "food-and-beverage-service-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-000-1",
+   "name": "Hand Wash Steps Poster",
+   "summary": "The learner learns the steps of a good hand wash and draws a picture poster of them. At the end the poster hangs by the sink and the learner can name every step.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the steps at the sink",
+     "do": [
+      "Watch a grown-up wash their hands slowly and say each step out loud",
+      "Wash your own hands: wet, soap, scrub, rinse, dry",
+      "Scrub the fronts, the backs, between the fingers and the thumbs while you count slowly to twenty"
+     ]
+    },
+    {
+     "name": "Make and show the poster",
+     "do": [
+      "Draw one picture for each step, in order",
+      "Tape the poster up next to the sink you use before meals",
+      "Before a meal, name every step to someone in the family while you wash"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 0,
+     "can_dos": [
+      "food-and-beverage-service-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-000-2",
+   "name": "Plate and Cup Carry Course",
+   "summary": "The family sets up a carry course at home and the learner practices carrying a plate and a cup around it without spilling. At the end the learner carries their own real plate and glass to the table for dinner.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the course",
+     "do": [
+      "Pick a path from the kitchen counter to the table with one turn in it",
+      "Choose a plate and cup that will not break if they drop",
+      "Put a towel down so spills are no big deal"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Practice the carry",
+     "do": [
+      "Carry the empty plate with two hands, flat, eyes looking ahead",
+      "Carry the plate with a few crackers on it and keep them all on",
+      "Carry the cup half full of water with two hands and walk slowly"
+     ]
+    },
+    {
+     "name": "Carry your own dinner",
+     "do": [
+      "Carry your own plate of food to your seat at a real meal, after a grown-up checks it is not too hot",
+      "Carry your own glass to the table without spilling",
+      "After the meal, carry your plate and glass back to the kitchen, one at a time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 0,
+     "can_dos": [
+      "food-and-beverage-service-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 0,
+     "can_dos": [
+      "glass-and-ceramics-production-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-000-3",
+   "name": "My Own Place Pact",
+   "summary": "For a few weeks the learner washes their hands before dinner and carries their own plate and glass to and from the table every night, until it happens without anyone asking.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the pact and the chart",
+     "do": [
+      "Agree the three dinner jobs: wash hands, carry my plate and glass in, carry them back",
+      "Draw a small picture of the three jobs and stick it by the sink as a reminder",
+      "Pick the spot in the kitchen where your plate and glass go when you are done"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep it going",
+     "do": [
+      "Wash your hands before dinner without being asked",
+      "Carry your plate and glass to the table and back each night",
+      "Check yourself after each dinner: did you do all three jobs?"
+     ]
+    },
+    {
+     "name": "Show what you can do",
+     "do": [
+      "Tell the family which job was hardest to remember and how you remember it now",
+      "At one dinner, do all three jobs while a grown-up watches and says nothing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 0,
+     "can_dos": [
+      "food-and-beverage-service-00-hands-1",
+      "food-and-beverage-service-00-head-1"
+     ]
+    },
+    {
+     "ladder": "glass-and-ceramics-production",
+     "rung": 0,
+     "can_dos": [
+      "glass-and-ceramics-production-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-000-4",
+   "name": "Thank the Cook Week",
+   "summary": "For one week the learner notices who cooks and serves their food, at home and out, and thanks each person. At the end the learner gives a thank-you drawing to one of them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Notice and thank",
+     "do": [
+      "At each meal, ask or guess who cooked the food and who put it on the table",
+      "Look at that person and say thank you for the meal",
+      "Thank someone outside the family who serves you food, such as a lunch server or a person at a food counter"
+     ]
+    },
+    {
+     "name": "Give a thank-you drawing",
+     "do": [
+      "Pick one person who cooks or serves for you often",
+      "Draw the food you like best that they make",
+      "Hand them the drawing and say what you are thanking them for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 0,
+     "can_dos": [
+      "food-and-beverage-service-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-000-5",
+   "name": "Picnic Helper Day",
+   "summary": "The family takes a picnic to a nearby green space and the learner is the helper. The learner washes their hands away from a sink, carries their own plate and cup, and thanks the person who packed the food.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Help pack a hand wash kit: a bottle of water, soap and a small towel",
+      "Choose your own plate and cup for the picnic and put them in the bag"
+     ]
+    },
+    {
+     "name": "Be the picnic helper",
+     "do": [
+      "Wash your hands at the picnic spot and name the steps as you do them",
+      "Carry your own plate and cup from the food to where you sit, over bumpy ground, without spilling",
+      "Thank the person who packed or made the picnic",
+      "Carry your plate and cup back to the bag when you finish"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 0,
+     "can_dos": [
+      "food-and-beverage-service-00-head-1",
+      "food-and-beverage-service-00-hands-1",
+      "food-and-beverage-service-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-010-5",
+   "name": "Allergy Chart for Our Table",
+   "summary": "You make a picture chart of the nine major allergens and mark the ones that matter to the people who eat with you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the nine",
+     "do": [
+      "Make a picture for milk, egg, fish, shellfish, tree nuts, peanuts, wheat, soy and sesame",
+      "Say each name as you point"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Ask each person at your table which foods they must not eat",
+      "Have a grown-up mark the right picture"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Put the chart where cooks can see it at home",
+      "Before one dinner, point to anything on the menu that is on the chart and tell a grown-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 10,
+     "can_dos": [
+      "food-and-beverage-service-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-010-6",
+   "name": "Water Pouring Without Drips",
+   "summary": "You practice pouring water and passing dishes at real family meals until you get through three meals with no spill.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick the tools",
+     "do": [
+      "Choose a small pitcher with cold water, filled halfway",
+      "Set a folded towel next to it"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Pour",
+     "do": [
+      "Bring the pitcher to the cup and keep the cup on the table",
+      "Stop two finger-widths from the top",
+      "Turn the lip up before you move away"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Hold a dish with both hands until the next person says \"I have it\"",
+      "Turn the spoon handle toward them",
+      "Serve yourself last"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Mark each meal with no spill",
+      "Show your family three in a row"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 10,
+     "can_dos": [
+      "food-and-beverage-service-10-hands-2",
+      "food-and-beverage-service-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-040-6",
+   "name": "Allergy Ticket Relay Audit",
+   "summary": "You trace an allergy order through a real or model operation and mark every place where the message could be lost.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map it",
+     "do": [
+      "Follow guest, server, ordering screen, ticket, cook, expediter, runner and table",
+      "Write what each person must see or say"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Test a modifier typed in the wrong seat, a changed garnish, shared fryer oil and a plate swapped at the pass",
+      "Mark who could have caught each one"
+     ]
+    },
+    {
+     "name": "Add a barrier",
+     "do": [
+      "Choose repeat-back, a marked plate, separate delivery and final name check",
+      "Say who may answer an ingredient question"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Run five orders with paper plates",
+      "Have a food safety manager plant one error and see whether your system catches it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 40,
+     "can_dos": [
+      "food-and-beverage-service-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-040-7",
+   "name": "Seat Number Order Pad",
+   "summary": "You take orders for mock tables of four and six until every dish reaches the right seat with no one asking who had what.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the map",
+     "do": [
+      "Set a pivot seat and number clockwise from it",
+      "Write courses, temperatures and changes in standard short forms"
+     ]
+    },
+    {
+     "name": "Take orders",
+     "do": [
+      "Have family or classmates change their minds, split a dish and add an allergy",
+      "Repeat the order back by seat"
+     ]
+    },
+    {
+     "name": "Time it",
+     "do": [
+      "Mark drink, first course, fire and main",
+      "Hold the next course if one guest is still eating"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Deliver paper plates by seat",
+      "Complete five tables with no wrong item, then try six guests"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 40,
+     "can_dos": [
+      "food-and-beverage-service-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-040-8",
+   "name": "Cash Out to the Cent",
+   "summary": "You close out a practice bank of cash, card, tips and voids that agrees with the sales report to the cent.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Start clean",
+     "do": [
+      "Count the opening bank by denomination",
+      "Work twenty checks with cash, split cards, a return and a late tip entry"
+     ]
+    },
+    {
+     "name": "Count back",
+     "do": [
+      "Build change from the amount due up to what was handed over",
+      "Keep the guest's bill in view until done"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Separate opening bank, cash due, card slips and tips",
+      "Reconcile each to the report and explain every void"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have a cashier or parent hide one error",
+      "Find it from the records without forcing the total"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 40,
+     "can_dos": [
+      "food-and-beverage-service-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-040-9",
+   "name": "Course Timing Service Night",
+   "summary": "You host a three-course family dinner as the server and keep every guest on the same course.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Agree on menu and serving order with the cook",
+      "Write minutes for clearing, plating and a slow eater",
+      "Let an adult handle hot dishes"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Greet, take choices by seat and mark the table with correct flatware",
+      "Check back within two bites or two minutes"
+     ]
+    },
+    {
+     "name": "Pace",
+     "do": [
+      "Clear only when the table is ready",
+      "Fire the next course by watching the slowest guest",
+      "Fix one mistake with \"I'm sorry, I'll take care of it\""
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare planned and true times",
+      "Ask where someone waited or felt hurried"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 40,
+     "can_dos": [
+      "food-and-beverage-service-40-hands-1",
+      "food-and-beverage-service-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-040-10",
+   "name": "Rush Hour Triage Cards",
+   "summary": "You put thirty server interruptions in the best order and practice saying what the guest will hear while they wait.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the rush",
+     "do": [
+      "Include new guests, food at the window, an allergy question, a spill, a check request and an empty glass",
+      "Give all a time stamp"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Put danger and hot food first",
+      "Combine two trips where paths meet",
+      "Greet a new table even when you cannot stay"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Give a true short time and return when promised",
+      "Ask for help before the sixth job lands"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have an experienced server deal ten cards in five minutes",
+      "Defend two choices and drop none"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 40,
+     "can_dos": [
+      "food-and-beverage-service-40-heart-1",
+      "food-and-beverage-service-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-040-11",
+   "name": "Fix the Wrong Order Clinic",
+   "summary": "You role-play eight service mistakes and learn to own, repair and check back without blaming the kitchen.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build cases",
+     "do": [
+      "Include wrong temperature, missed side, spilled drink, late dish and an allergen in error",
+      "Write what your house may offer"
+     ]
+    },
+    {
+     "name": "Own it",
+     "do": [
+      "Listen, name the problem and apologize once without excuses",
+      "Remove a possible allergen plate and get the manager at once, and call emergency services at the first sign of a reaction"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Give the next step and true wait",
+      "Tell the kitchen facts without heat",
+      "Check when the new dish arrives"
+     ]
+    },
+    {
+     "name": "Be judged",
+     "do": [
+      "Let a server play two unseen guests",
+      "Remove any blame, argument or promise you could not keep"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 40,
+     "can_dos": [
+      "food-and-beverage-service-40-heart-1",
+      "food-and-beverage-service-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-060-6",
+   "name": "Pairing Notes Without Alcohol",
+   "summary": "You build a pairing guide of tea, coffee, juice and zero-proof drinks for eight dishes and defend it by acid, sweetness, bitterness and body.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Taste one part at a time",
+     "do": [
+      "Try lemon, salt, fat, sugar and tannin side by side",
+      "Note which softens or sharpens the next sip"
+     ]
+    },
+    {
+     "name": "Pair",
+     "do": [
+      "Match eight dishes with two drinks each",
+      "Include contrast, echo and one failed pair",
+      "Check allergens and caffeine"
+     ]
+    },
+    {
+     "name": "Speak like a guest",
+     "do": [
+      "Turn oolong roast, malt or citrus into one clear sentence",
+      "Offer two price levels without steering"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Serve small samples to four tasters without your notes",
+      "Revise any pair that at least two reject"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 60,
+     "can_dos": [
+      "food-and-beverage-service-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-060-7",
+   "name": "Wine Beer Spirits Style Map",
+   "summary": "You map the styles on a real menu by how they are made and served, and pass a knowledge check without needing to taste alcohol.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build three maps",
+     "do": [
+      "Place wines from sparkling to fortified",
+      "Sort beers into pale and dark ales and lagers",
+      "Group spirits by grain, grape, agave and cane"
+     ]
+    },
+    {
+     "name": "Add causes",
+     "do": [
+      "Write how grape skins, hops, malt, yeast, distillation and oak change color, bitterness, body or strength",
+      "Tie each cause to one item on the menu"
+     ]
+    },
+    {
+     "name": "Pair",
+     "do": [
+      "Suggest one drink and one alcohol-free choice for ten dishes",
+      "Say why high tannin or bitterness might fight chile heat"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a trained beverage manager question fifteen items",
+      "Correct any serving temperature, glass or origin you confused"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 60,
+     "can_dos": [
+      "food-and-beverage-service-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-060-8",
+   "name": "Banquet Order Briefing Sheet",
+   "summary": "You turn a banquet event order into a briefing that lets a team of eight know timing, sections, allergies and who calls each course.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read hard",
+     "do": [
+      "Check guest count, room, menu, courses, speeches, access and allergy seats",
+      "Call the planner about every blank"
+     ]
+    },
+    {
+     "name": "Lay it out",
+     "do": [
+      "Draw stations and carry paths",
+      "Work backward from the main course to polish, plating and clearing",
+      "Name one backup"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Speak for under eight minutes standing at the room map",
+      "Have staff repeat allergies and signals"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Compare planned and true course times",
+      "Give the kitchen and planner one correction each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 60,
+     "can_dos": [
+      "food-and-beverage-service-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-060-9",
+   "name": "Expediter Ticket Table",
+   "summary": "You run paper tickets at a mock pass until twelve tables leave complete, together and with no allergy flag missed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the board",
+     "do": [
+      "Use cards for grill, sauté, cold and dessert",
+      "Give each a real cook time and hold space"
+     ]
+    },
+    {
+     "name": "Call",
+     "do": [
+      "Read new, fire and pickup clearly",
+      "Get a reply from each station",
+      "Pull tickets into the order that brings one table together"
+     ]
+    },
+    {
+     "name": "Check plates",
+     "do": [
+      "Match seat, temperature, garnish, side and allergy before release",
+      "Stop any plate that does not match"
+     ]
+    },
+    {
+     "name": "Raise the load",
+     "do": [
+      "Add a dropped steak and a late table",
+      "Have a chef judge accuracy, tone and window time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 60,
+     "can_dos": [
+      "food-and-beverage-service-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-060-10",
+   "name": "Coach the Missed Greeting",
+   "summary": "You lead a private coaching talk about one observed service lapse and check a week later whether it changed the guest's experience.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write what was seen, when and its effect",
+      "Remove guesses such as \"careless\"",
+      "Pick a private time after the rush"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Ask what was happening from the teammate's view",
+      "Name the standard",
+      "Agree on one behavior and one support you will provide"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Act out the next greeting",
+      "Trade places and let them show it"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Observe twice",
+      "Tell them what improved and have your manager review your notes for fairness"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 60,
+     "can_dos": [
+      "food-and-beverage-service-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-060-11",
+   "name": "Lead Server Shift Exchange",
+   "summary": "You spend one shift observing a lead server in a different style of dining and bring back one practice tested in your own room.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Get both managers' permission",
+      "Choose a contrast such as banquet, counter, à la carte or tasting menu"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Track briefings, course calls, section changes and how the lead speaks after an error",
+      "Stay out of guest records and payment data"
+     ]
+    },
+    {
+     "name": "Adapt",
+     "do": [
+      "Choose one practice that solves a problem you have measured",
+      "Change it for your room and guests"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run it for five services",
+      "Tell both teams what improved, what did not and whether you will keep it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 60,
+     "can_dos": [
+      "food-and-beverage-service-60-hands-1",
+      "food-and-beverage-service-60-hands-2",
+      "food-and-beverage-service-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-070-6",
+   "name": "Active Control Logbook Audit",
+   "summary": "You inspect two weeks of food-safety logs and turn weak checks into controls that catch a problem while it can still be fixed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the duties",
+     "do": [
+      "Use your adopted Food Code section on the person in charge",
+      "List illness, receiving, holding, cooling, sanitizing and allergen duties"
+     ]
+    },
+    {
+     "name": "Find patterns",
+     "do": [
+      "Look for identical temperatures, late entries, missing actions and one person doing every check",
+      "Compare with invoices and equipment records"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Name limit, method, time, owner and corrective action",
+      "Remove a line no one can use"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Observe checks at two busy times",
+      "Have a certified food protection manager challenge the revised log"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 70,
+     "can_dos": [
+      "food-and-beverage-service-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-070-7",
+   "name": "Employee Illness Decision Tree",
+   "summary": "You make a one-page decision tree for a sick food worker that names when to restrict, exclude, report and return.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Use the rule in force",
+     "do": [
+      "Find the state or local Food Code",
+      "List reportable symptoms, diagnoses and exposures, with special limits for places serving people at higher risk"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Start with what the employee says",
+      "Branch through vomiting, diarrhea, jaundice, sore throat with fever and an infected wound"
+     ]
+    },
+    {
+     "name": "Protect the person",
+     "do": [
+      "Put reporting, privacy, pay contact and coverage on the page",
+      "Take out questions a manager may not ask"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Run ten cases with the health department or food safety trainer",
+      "Correct every wrong return time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 70,
+     "can_dos": [
+      "food-and-beverage-service-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-070-8",
+   "name": "Waitlist and Pace Control Night",
+   "summary": "You run three services from a paced seating plan and reduce the gap between quoted and true wait.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Forecast",
+     "do": [
+      "Use bookings, walk-ins, turn times and kitchen limit by fifteen-minute block",
+      "Leave tables for access needs and late arrivals"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Review waits every ten minutes",
+      "Stagger seating, combine tables and move staff before one station floods"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Handle a kitchen stop, absent server and angry party with the reason logged",
+      "Keep food safety checks on time"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare median quote error and ticket time by service",
+      "Change one rule and rerun the calmest and busiest nights"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 70,
+     "can_dos": [
+      "food-and-beverage-service-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-070-9",
+   "name": "Kiosk Errors by the Hour",
+   "summary": "You find where a kiosk or ordering system fails guests and lead one change that cuts errors without hiding allergy requests.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pull",
+     "do": [
+      "Get voids, abandoned orders, item times, refunds and allergy modifiers for four weeks",
+      "Fix duplicate and test entries"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Compare hour, language, item and access route",
+      "Watch five consenting guests use it and note the step where they pause"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Edit one screen, menu name or staff handoff",
+      "Set a rule that any severe allergy goes to a trained person"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare the same weekdays before and after",
+      "Report orders saved and any new burden on staff"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 70,
+     "can_dos": [
+      "food-and-beverage-service-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-070-10",
+   "name": "Fair Schedule Four Week Trial",
+   "summary": "You publish a rule-based schedule for a month and show the team whether prime shifts, late closes and changes were shared fairly.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Get availability, skills, minor limits, rest laws and demand",
+      "Ask privately about known hard dates without demanding medical details"
+     ]
+    },
+    {
+     "name": "Write rules",
+     "do": [
+      "Set notice, swap, call-in and rotation rules",
+      "Count weekend closes and high-tip sections as well as hours"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Post on time",
+      "Give each manager change a written reason",
+      "Check that swaps leave required skills covered"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Show distribution by role without exposing private facts",
+      "Ask staff for one rule to change and answer it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 70,
+     "can_dos": [
+      "food-and-beverage-service-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-080-6",
+   "name": "Service Blueprint Front to Farewell",
+   "summary": "You draw a restaurant service blueprint and redesign the two waits guests notice most.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Observe",
+     "do": [
+      "Follow six parties from door to goodbye",
+      "Record guest action, visible staff action, hidden work and time",
+      "Include one solo guest and one family"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Place the line of visibility",
+      "Mark fail points at welcome, first drink, fire, check and coat return",
+      "Add who can recover each"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Change the order of work before adding labor",
+      "Say why the new pace fits a counter lunch, neighborhood dinner or tasting menu"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run three services",
+      "Compare waiting time and guest comments with the old blueprint"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 80,
+     "can_dos": [
+      "food-and-beverage-service-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-080-7",
+   "name": "Fifteen Step Service Manual",
+   "summary": "You write a service sequence for one restaurant that a new server can perform and a manager can score by sight.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Watch",
+     "do": [
+      "Record how four strong servers do the same room",
+      "Sort shared essentials from personal style"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give fifteen steps a trigger, action, words where needed and finish time",
+      "Cover allergies, pacing, payment and a guest who wants to be left alone"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Train two people from the page alone",
+      "Mark every question you had to answer aloud"
+     ]
+    },
+    {
+     "name": "Settle",
+     "do": [
+      "Have kitchen, host and server leads agree on handoffs",
+      "Reach the same score as another manager on two observed tables"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 80,
+     "can_dos": [
+      "food-and-beverage-service-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-080-8",
+   "name": "Beverage List Margin and Fit",
+   "summary": "You build a thirty-item beverage list with prices, producers, tasting language and a role for every place on it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read guest mix, food, storage, sales and license",
+      "Leave room for alcohol-free, low-alcohol and more than one budget"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Set a grid by style, weight and occasion",
+      "Taste as trained adults or use qualified tasters",
+      "Remove two that do the same job"
+     ]
+    },
+    {
+     "name": "Price",
+     "do": [
+      "Calculate bottle and glass cost, waste, tax treatment and contribution",
+      "Check that the lowest choice is still one you would stand behind"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Track eight weeks of sales and guest questions",
+      "Rename, replace or retire three with reasons"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 80,
+     "can_dos": [
+      "food-and-beverage-service-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-080-9",
+   "name": "Ordering Screen Guest Trial",
+   "summary": "You test whether ordering screens help or hinder guests and defend the handoff rules to the restaurant's team.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Name tasks that can move to a screen and moments that need a person",
+      "Include allergy, complaint, language, disability and cash"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Recruit twelve consenting adults with varied comfort and access needs",
+      "Count errors, time, help calls and how each felt"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Choose keep, change or remove for each task",
+      "Write a two-minute route to a human that needs no app or explanation"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Let servers challenge the job effects",
+      "Change the plan or answer with evidence and recheck in a month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 80,
+     "can_dos": [
+      "food-and-beverage-service-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-080-10",
+   "name": "Dining Room Dress Rehearsal",
+   "summary": "You run two invited practice services for a new restaurant or menu and turn the faults into a trained opening plan.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the test",
+     "do": [
+      "Cap covers",
+      "Assign guests a walk-in, late party, allergy, split check, spilled drink and access need",
+      "Tell only managers which faults are planted"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Hold the kitchen's real pace",
+      "Post observers at door, pass and table",
+      "Pause only for real danger"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Rank faults by harm and frequency",
+      "Give each a fix, owner and retraining step the same day"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Run a second service with new guests",
+      "Open only when no critical allergy, payment or food-safety step fails"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 80,
+     "can_dos": [
+      "food-and-beverage-service-80-hands-1",
+      "food-and-beverage-service-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-080-11",
+   "name": "Farewell Moment Field Study",
+   "summary": "You study the last ten minutes of service in four different dining styles and redesign one goodbye that fits your own guests.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Visit places such as a counter, family restaurant, hotel dining room and formal room",
+      "Observe as a guest and record no private talk"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Time from last bite to check, payment and door",
+      "Note staff eye contact, coats, leftovers, access and whether a table felt pushed"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Write three possible farewells for your room",
+      "Include one for a solo guest and one for a birthday group"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Test one over ten services",
+      "Ask guests whether leaving was easy and train the version with the clearest result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 80,
+     "can_dos": [
+      "food-and-beverage-service-80-head-1",
+      "food-and-beverage-service-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-090-6",
+   "name": "Dining Room Quality Audit Pair",
+   "summary": "You build a twenty-point service audit and test whether two trained reviewers score the same dinner alike.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Cover welcome, order accuracy, pace, allergy care, knowledge, recovery and farewell",
+      "Write what earns zero, one and two for each"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Score six varied tables with a second reviewer without talking",
+      "Separate a true critical failure from a style difference"
+     ]
+    },
+    {
+     "name": "Calibrate",
+     "do": [
+      "Compare item agreement",
+      "Rewrite points where you differ and test new tables until at least nine in ten match"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Track trends by process and shift",
+      "Show captains the evidence without making it a secret grade"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 90,
+     "can_dos": [
+      "food-and-beverage-service-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-090-7",
+   "name": "Captain Led Gala Service",
+   "summary": "You direct a large service through captains and hold every section to one standard without taking over their tables.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Set captains, sections, kitchen calls, wine or drink sequence, access and emergency roles",
+      "Do a walk with them before guests arrive"
+     ]
+    },
+    {
+     "name": "Direct",
+     "do": [
+      "Stand where captains can reach you",
+      "Check first plates at each section",
+      "Settle conflicts between pace and quality once"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": [
+      "Let captains correct staff and recover guests",
+      "Record only decisions that belonged to you"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare course gaps across sections",
+      "Have each captain own one correction before the next event"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 90,
+     "can_dos": [
+      "food-and-beverage-service-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-090-8",
+   "name": "Server to Captain Assessment",
+   "summary": "You run a six-month path that prepares servers to lead a section and judges them on work rather than popularity.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Define captain",
+     "do": [
+      "Set evidence for menu knowledge, table care, calling courses, coaching, conflict and closing",
+      "Publish how people enter the program"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Pair a weekly floor task with a short lesson and an observer",
+      "Give equal access to strong shifts"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Use a live service, a planted recovery and a coached teammate",
+      "Have two judges score before discussing"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Promote only against the evidence",
+      "Check guest, team and staff-retention results six months later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 90,
+     "can_dos": [
+      "food-and-beverage-service-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-090-9",
+   "name": "First Season Manager Clinic",
+   "summary": "You mentor a new dining manager weekly through a hard first season and move decisions back to them by the end.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Pick three goals from guest care, people, labor and food safety",
+      "Set what the manager can decide without you"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Bring one real case, schedule or budget each week",
+      "Ask for options before offering yours",
+      "Keep staff details confidential"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Watch a preshift and one hard conversation",
+      "Give a specific strength and change on the same day"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Reduce meetings after a full cycle of solved problems",
+      "Have the manager lead the final review with your supervisor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 90,
+     "can_dos": [
+      "food-and-beverage-service-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-090-10",
+   "name": "Two Room Service Consistency Project",
+   "summary": "You compare two dining rooms in one restaurant group and bring one weak shared standard up without making both rooms the same.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Compare",
+     "do": [
+      "Audit the same twelve moments at similar volumes",
+      "Add staffing, room layout, menu and guest mix to the scores"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a shared failure such as first-contact time or allergy handoff",
+      "Set its target and leave local style free"
+     ]
+    },
+    {
+     "name": "Lead through managers",
+     "do": [
+      "Have each site design and test its own change",
+      "Remove a barrier only you can remove"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare both rooms after eight weeks",
+      "Report sustained gains, slips and the next owner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 90,
+     "can_dos": [
+      "food-and-beverage-service-90-head-1",
+      "food-and-beverage-service-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-090-11",
+   "name": "Open Staff Table Night",
+   "summary": "You host a service in which captains wait on support staff and use what they hear to improve training for the least noticed roles.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan together",
+     "do": [
+      "Invite cooks, bussers, hosts and dish staff on paid time",
+      "Have captains learn names, needs and a menu they can explain"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Give every guest the normal welcome, course pace and farewell",
+      "Put yourself in a support role under a captain's direction"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Collect what makes support jobs harder and what leaders miss",
+      "Let people answer without names"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Publish two changes and an owner",
+      "Check with support staff after a month whether each one helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 90,
+     "can_dos": [
+      "food-and-beverage-service-90-heart-1",
+      "food-and-beverage-service-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-100-6",
+   "name": "Hospitality Research to New Setting",
+   "summary": "You use service-management research to design hospitality for a setting it did not study, such as a clinic café or overnight shelter meal.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "Review work on service quality, emotional labor, waiting time and service recovery",
+      "Compare SERVQUAL's gaps with evidence from food service"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "State which findings fit the setting and which depend on choice, status or spending",
+      "Interview guests and frontline staff"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Write one measurable service promise, staffing model and recovery step",
+      "Name possible harm to dignity"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present the evidence and limits to a scholar and operator",
+      "Revise the claim each finds weakest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 100,
+     "can_dos": [
+      "food-and-beverage-service-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-100-7",
+   "name": "Table Service Teacher Course",
+   "summary": "You write and pilot a service curriculum, then train two instructors to teach it to the same standard.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Map mastery",
+     "do": [
+      "Start with performances such as reading a table, clearing without interruption and refusing alcohol",
+      "Work backward to knowledge and practice"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write sixteen lessons with demonstration, role-play, feedback and transfer to a live floor",
+      "Include guest and worker dignity"
+     ]
+    },
+    {
+     "name": "Train teachers",
+     "do": [
+      "Have both teach the hardest lesson",
+      "Score pacing, correction and safety with a shared rubric"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Compare learner performance across instructors",
+      "Rewrite the lesson that depends on the author's personality"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 100,
+     "can_dos": [
+      "food-and-beverage-service-100-hands-1",
+      "food-and-beverage-service-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-100-8",
+   "name": "Advanced Beverage Program Defense",
+   "summary": "You lead a full beverage program and defend its list, buying, training and results before senior beverage professionals.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Assemble",
+     "do": [
+      "Bring list, supplier terms, cost controls, loss records, menu links and training plan",
+      "Verify license and responsible-service rules"
+     ]
+    },
+    {
+     "name": "Prove depth",
+     "do": [
+      "Explain vintage variation, faults, producer choice and service across wine and spirits, plus beer, coffee, tea and alcohol-free drinks",
+      "Taste blind only as an adult and spit samples"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Lead an unseen staff lesson and a guest recommendation",
+      "Correct a confident false claim without humiliation"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Answer questions on margin, range and exclusion",
+      "Rework the weakest part and hand one team member a program they can run"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 100,
+     "can_dos": [
+      "food-and-beverage-service-100-hands-2",
+      "food-and-beverage-service-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-100-9",
+   "name": "Automation and Human Welcome Standard",
+   "summary": "You write a standard for when automation may handle hospitality and test it against real guest and staff outcomes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "List moments",
+     "do": [
+      "Sort booking, greeting, allergy, order, complaint, payment and scheduling by consequence and judgment",
+      "Mark the ones that always need a person"
+     ]
+    },
+    {
+     "name": "Set limits",
+     "do": [
+      "Name data, access, human handoff, correction and staff voice",
+      "Refuse a use that hides an allergy or removes a guest's choice"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Test with people who are blind, use another language, carry cash or feel rushed",
+      "Measure staff load as well as speed"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Give managers a clear approval test",
+      "Revisit it after an incident or six months"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 100,
+     "can_dos": [
+      "food-and-beverage-service-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-100-10",
+   "name": "Kitchen and Dining Room Reconciliation",
+   "summary": "You repair a damaged handoff between cooks and dining staff and leave both teams with a standard they wrote together.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen apart",
+     "do": [
+      "Interview each side and watch four services",
+      "Separate layout, ticket, staffing and respect problems"
+     ]
+    },
+    {
+     "name": "Trade work",
+     "do": [
+      "Have leaders shadow the other station",
+      "Let each side say one thing it hides during a rush"
+     ]
+    },
+    {
+     "name": "Write together",
+     "do": [
+      "Agree on fire calls, changes, allergy repeats, refusals and how anyone may stop a plate",
+      "Test with a planted error on a practice ticket, never on a real guest's order"
+     ]
+    },
+    {
+     "name": "Prove trust",
+     "do": [
+      "Measure remakes, sharp exchanges and turnover for a season",
+      "Let a member of each team lead the review"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 100,
+     "can_dos": [
+      "food-and-beverage-service-100-heart-1",
+      "food-and-beverage-service-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-beverage-service-100-11",
+   "name": "Free Hospitality Skills Workshop",
+   "summary": "You run a service course for adults seeking work with a community group and measure who gains skill and a fair start.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build with partners",
+     "do": [
+      "Ask the job program, people seeking work and employers what blocks entry",
+      "Remove unpaid trial shifts and hidden costs"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Cover table skill, food safety, customer language, schedules and worker rights",
+      "Use disabled and multilingual instructors where possible"
+     ]
+    },
+    {
+     "name": "Prove skill",
+     "do": [
+      "Give each person a live practice service with a dated rubric",
+      "Offer another try after feedback"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "With consent, check job and pay outcomes after three months",
+      "Share what failed and hand the course materials to the partner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-beverage-service",
+     "rung": 100,
+     "can_dos": [
+      "food-and-beverage-service-100-hands-1",
+      "food-and-beverage-service-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

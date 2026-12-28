@@ -1,0 +1,698 @@
+{
+ "ladder": "landscaping",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-landscaping-005-5",
+   "name": "One Job to the End",
+   "summary": "The learner finishes one whole yard job, including the cleanup.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and work",
+     "do": [
+      "Have an adult stay beside you and pick a job with no blades, machines, ladders or chemicals",
+      "Agree what done looks like",
+      "Take short breaks",
+      "Say if something hurts"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Put every tool back",
+      "Walk the job with the adult"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscaping",
+     "rung": 5,
+     "can_dos": [
+      "landscaping-05-heart-1",
+      "landscaping-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscaping-005-2",
+   "name": "Four Seasons Yard Wheel",
+   "summary": "The learner finds out which yard jobs belong to each season where they live and builds a paper wheel that turns to show them. At the end the wheel hangs by the back door and the learner can say what this season's jobs are.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask and look",
+     "do": [
+      "Ask a neighbor or relative who gardens what they do in each season",
+      "Walk round a yard or a nearby green space with an adult and list the jobs you can see need doing now",
+      "Sort your list into the seasons where you live"
+     ]
+    },
+    {
+     "name": "Build the wheel",
+     "do": [
+      "Cut a card circle and divide it into your seasons",
+      "Draw at least two yard jobs in each part",
+      "Pin a pointer in the middle with a paper fastener"
+     ]
+    },
+    {
+     "name": "Explain this season",
+     "do": [
+      "Turn the pointer to the season it is now",
+      "Tell your family the jobs for this season and why they fit the weather",
+      "Hang the wheel where the yard tools are kept"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscaping",
+     "rung": 5,
+     "can_dos": [
+      "landscaping-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscaping-010-1",
+   "name": "Plant Tag Detective",
+   "summary": "The learner visits a plant nursery or a garden shop, reads the tags on five plants for light, spacing and height, and picks the one that fits a real spot at home. At the end there is a tag chart and a reasoned choice the learner can defend.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study the spot at home",
+     "do": [
+      "Pick one spot where a plant could go and measure how wide it is",
+      "Check it in the morning, at noon and late in the day and write down sun or shade",
+      "Feel the soil and note whether it is wet, dry or in between"
+     ]
+    },
+    {
+     "name": "Read tags at the nursery",
+     "do": [
+      "Find the light, spacing and height on five different plant tags",
+      "Copy each one into a chart",
+      "Ask a staff member what one symbol on a tag means"
+     ]
+    },
+    {
+     "name": "Choose and explain",
+     "do": [
+      "Circle the plant whose tag fits your spot best",
+      "Work out how many would fit using the spacing on the tag",
+      "Explain to a parent what that plant needs from sun, water and soil"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscaping",
+     "rung": 10,
+     "can_dos": [
+      "landscaping-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscaping-005-6",
+   "name": "Dandelion Root and All",
+   "summary": "Dig ten dandelions out of a bed with their long taproots whole and leave every garden plant standing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn two",
+     "do": [
+      "Have a grown-up show you one weed and one plant that belongs",
+      "Mark the keepers with craft sticks",
+      "Water the bed an hour ahead if it is dry"
+     ]
+    },
+    {
+     "name": "Dig",
+     "do": [
+      "With a grown-up beside you, push a weeding fork straight down beside the leaves",
+      "Rock it back",
+      "Pull low and slow so the root does not snap"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Lay the roots in a row from short to long",
+      "Look for a clean tip instead of a broken end",
+      "Dig again where a piece stayed behind"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Press the holes closed",
+      "Count the keeper plants",
+      "Brush off the fork and hang it up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscaping",
+     "rung": 5,
+     "can_dos": [
+      "landscaping-05-hands-2",
+      "landscaping-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscaping-005-7",
+   "name": "Broom From Door to Curb",
+   "summary": "Take over sweeping the path and driveway for three weeks and carry every tool the way a gardener does.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sweep",
+     "do": [
+      "Ask a grown-up if any car will move",
+      "Start at the door and work away from it",
+      "Push grit into small piles, not into a storm drain"
+     ]
+    },
+    {
+     "name": "Lift",
+     "do": [
+      "Hold the dustpan flat",
+      "Scoop each pile into the yard bin",
+      "Pull weeds from the cracks as you pass"
+     ]
+    },
+    {
+     "name": "Carry",
+     "do": [
+      "Walk with the edge of a trowel or hoe pointed down and away from people",
+      "Pass a tool handle first",
+      "Hang the broom so its bristles do not bend"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Ask a grown-up to walk the path in socks with you",
+      "Sweep again wherever a foot feels grit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscaping",
+     "rung": 5,
+     "can_dos": [
+      "landscaping-05-hands-3",
+      "landscaping-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscaping-010-7",
+   "name": "Mulch Ruler Test",
+   "summary": "Mulch one bed at home so ten ruler checks all read between two and three inches and no stem is buried.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Pull the weeds",
+      "Water dry soil",
+      "Rake old mulch loose and measure how deep it already is"
+     ]
+    },
+    {
+     "name": "Spread",
+     "do": [
+      "Drop small heaps with a bucket",
+      "Pull them level with gloved hands or a rake",
+      "Leave a bare ring the width of your hand around each stem and trunk"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Push a ruler down in ten places",
+      "Write each number",
+      "Fix any spot under two inches or over three"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Show the bed's owner the bare rings",
+      "Explain that a mulch volcano rots bark",
+      "Sweep the path"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscaping",
+     "rung": 10,
+     "can_dos": [
+      "landscaping-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscaping-010-8",
+   "name": "Flat of Annuals Set Level",
+   "summary": "Plant a flat of flowers in a staggered pattern with every root ball even with the soil around it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Lay out",
+     "do": [
+      "Set the pots on top of the soil first",
+      "Use a stick cut to the spacing on the tag",
+      "Shift every second row so the plants sit in triangles"
+     ]
+    },
+    {
+     "name": "Plant",
+     "do": [
+      "Push each plant up from the bottom of its cell, never by the stem",
+      "Tickle tight roots loose",
+      "Dig a hole just as deep as the root ball"
+     ]
+    },
+    {
+     "name": "Water in",
+     "do": [
+      "Press the soil with flat fingers",
+      "Pour slowly at the base until puddles soak away",
+      "Lift any plant that sank and set it again"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Come back the next morning",
+      "Feel the soil a finger deep",
+      "Draw which plants stand up and which need water"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscaping",
+     "rung": 10,
+     "can_dos": [
+      "landscaping-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscaping-010-9",
+   "name": "Shade Break Timekeeper",
+   "summary": "Run the hat, water and shade breaks for every yard job for three weeks without being reminded.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Fill a bottle for each worker",
+      "Put chairs in real shade",
+      "Put on a hat and sunscreen a quarter hour before going out"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Set a timer for twenty minutes",
+      "Call everyone to drink and sit",
+      "Move heavy work to early morning when the day is hot"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Ask each person if they feel dizzy, sick or have a headache",
+      "Tell an adult at once and stop work if anyone says yes"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Count the breaks you called on your own",
+      "Tell your family which day was hardest and what you changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscaping",
+     "rung": 10,
+     "can_dos": [
+      "landscaping-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscaping-100-6",
+   "name": "Cost of a Crew Hour Rebuilt",
+   "summary": "Rebuild the true cost of one crew hour from the books and use it to keep, reprice or drop a service.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Pull a year of wages, payroll burden, fuel, repairs, depreciation, insurance and overhead",
+      "Reconcile the totals to the ledger"
+     ]
+    },
+    {
+     "name": "Divide",
+     "do": [
+      "Separate billable hours from drive, load, rain and rework",
+      "Compute cost per billable hour",
+      "Split it by maintenance, installs and other services"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Work out gross margin for each service and the ten largest accounts",
+      "Choose one to reprice, one to grow and one to end",
+      "Write the reason"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have the bookkeeper trace five figures",
+      "Track the decision for a season",
+      "Report whether the margin moved as you expected"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscaping",
+     "rung": 100,
+     "can_dos": [
+      "landscaping-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscaping-100-8",
+   "name": "Whole Program Standards Walk",
+   "summary": "Put an entire grounds program up for an outside review of its sites, people, equipment, licenses and safety records.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Set a written care level for each area, from show garden to rough ground",
+      "Match staff hours to it",
+      "Admit where the hours do not reach"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Assemble license, insurance, applicator, training, inspection and injury records",
+      "Pick sites by random draw rather than choosing your best"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Invite an experienced grounds manager from another organization",
+      "Let them score ten sites and talk with crew members without you"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Accept or rebut each finding in writing",
+      "Fund the top three",
+      "Show them the results a season later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscaping",
+     "rung": 100,
+     "can_dos": [
+      "landscaping-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscaping-100-9",
+   "name": "Weather-Corrected Water Record",
+   "summary": "Cut a site's irrigation water and prove the saving is real after allowing for a wet or dry year.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Collect two or more years of meter readings",
+      "Add rainfall and reference evapotranspiration from the nearest weather station",
+      "Compute water used against plant need"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Rank leaks, poor coverage, schedule and thirsty turf by gallons",
+      "Fix the biggest first",
+      "Record the day of every change"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Divide each month's use by that month's net need",
+      "Chart before and after on the same scale",
+      "Rate plant quality so savings are not just dead grass"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "State the saving with its limits",
+      "Let a water agency or outside irrigation auditor test the numbers",
+      "Share the method with other managers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscaping",
+     "rung": 100,
+     "can_dos": [
+      "landscaping-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscaping-100-10",
+   "name": "Training Path Crews Stay For",
+   "summary": "Build a path from new hire to certified lead and show with your own records that people stay and move up.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Hold stay interviews with people from every crew in the language they prefer",
+      "Ask what would make them leave",
+      "List pay, respect, hours and danger honestly"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write skills and pay for each step",
+      "Schedule paid study for technician, irrigation, arborist or applicator credentials",
+      "Name a coach for each person"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Let anyone stop unsafe work",
+      "Follow up on every concern yourself",
+      "Show the crew what changed"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare turnover, certifications, promotions and injuries before and after",
+      "Have a crew member present the results with you",
+      "Fix the step where people stall"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscaping",
+     "rung": 100,
+     "can_dos": [
+      "landscaping-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscaping-100-11",
+   "name": "Grounds Managers' Yard Swap",
+   "summary": "Trade a full working day with the manager of a very different grounds operation and turn what you see into one tested change at home.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Pick a contrast, such as a cemetery, a stadium, a botanic garden or a transit agency",
+      "Agree what records and yards you will open to each other"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Ride with a crew from roll call to wash-down",
+      "Time loading, fueling and travel",
+      "Ask the mechanic and the newest worker what slows them"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Host them the same way",
+      "Write what each of you does better",
+      "Leave out anything told in confidence"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Choose one practice",
+      "Trial it with one crew for a month",
+      "Send your host the numbers, good or bad"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscaping",
+     "rung": 100,
+     "can_dos": [
+      "landscaping-100-hands-1",
+      "landscaping-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscaping-010-10",
+   "name": "Tick Check Body Map",
+   "summary": "You draw the map your family will use for a tick check and rehearse what to do if one is found.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Draw a front and back body outline",
+      "Mark the places ticks hide, such as the scalp, behind the ears, underarms, belly button, waistband and behind the knees"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write what to do before going out, such as long socks and staying mid-path, and after, such as a shower and hot-dryer time for clothes",
+      "Have a parent check it against public health advice"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Press a poppy seed onto tape on an orange",
+      "Watch a parent show how fine-tipped tweezers grip close to the skin and pull straight up"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Teach the map to one relative",
+      "Name the two signs that mean calling a doctor in the weeks after a bite, a spreading rash and a fever"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscaping",
+     "rung": 10,
+     "can_dos": [
+      "landscaping-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-landscaping-100-12",
+   "name": "Fix, Grow or Drop a Service",
+   "summary": "You decide the future of every service line in a landscape operation with a margin study that others can argue with.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Split",
+     "do": [
+      "Divide a full year among maintenance, installs, irrigation, tree work and winter services",
+      "Assign labor, equipment, materials and overhead by a rule you can state"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Work out gross and net margin and the return on each crew hour",
+      "Test how the order changes when overhead is shared by hours and then by revenue"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Note which weak service keeps strong clients and which strong one leans on a single person",
+      "Set a trigger for fixing, growing or dropping each"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write the decision and what would prove it wrong within a year",
+      "Have the accountant and a crew lead each attack it, and publish the revised page to the team"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "landscaping",
+     "rung": 100,
+     "can_dos": [
+      "landscaping-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

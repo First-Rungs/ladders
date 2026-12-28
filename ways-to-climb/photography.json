@@ -1,0 +1,1298 @@
+{
+ "ladder": "photography",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-photography-020-5",
+   "name": "Batch of Thirty, Best of Three",
+   "summary": "The photographer takes many pictures and explains the strongest few.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Shoot and choose",
+     "do": [
+      "Take thirty of one subject",
+      "Pick three",
+      "Say why each works"
+     ]
+    },
+    {
+     "name": "Again",
+     "do": [
+      "Ask a mentor for one idea",
+      "Use it in ten more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 20,
+     "can_dos": [
+      "photography-20-heart-1",
+      "photography-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-040-4",
+   "name": "Find It in a Minute",
+   "summary": "The photographer organizes files so any photo can be found quickly.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Name and copy",
+     "do": [
+      "Choose folders, dates and tags",
+      "Back up raw files and edits in two places"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone ask for five",
+      "Fix the slowest search"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 40,
+     "can_dos": [
+      "photography-40-hands-3",
+      "photography-40-head-2"
+     ]
+    },
+    {
+     "ladder": "archives-and-records",
+     "rung": 25,
+     "can_dos": [
+      "archives-and-records-25-hands-1",
+      "archives-and-records-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-060-4",
+   "name": "Print It Right",
+   "summary": "The photographer makes one exhibition print that matches the edit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Calibrate the screen",
+      "Choose the paper profile"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Print small strips",
+      "Judge in good light"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Adjust and print",
+      "Write settings for next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 60,
+     "can_dos": [
+      "photography-60-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-060-5",
+   "name": "Correction or Creation",
+   "summary": "The photographer labels how much each image has been changed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort and write",
+     "do": [
+      "Place ten images from light correction to made by AI",
+      "Create honest label words for each"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask viewers if the labels tell them enough",
+      "Revise"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 60,
+     "can_dos": [
+      "photography-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-000-2",
+   "name": "What Did They Want Us to See",
+   "summary": "The family spends an afternoon playing a photo-reading game with old family prints and photos from library books: for each one, the learner says what the photo shows and what the person who took it wanted people to look at. The learner then picks a favorite and tells why.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather the photos",
+     "do": [
+      "Pull out ten old family photos and borrow a library book of photographs",
+      "Lay them face down in a pile"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play the game",
+     "do": [
+      "Turn over a photo and say what it shows",
+      "Point to the thing you think the person taking it wanted you to look at first",
+      "Ask a family member who was there if your guess was right"
+     ]
+    },
+    {
+     "name": "Pick a favorite",
+     "do": [
+      "Choose your favorite photo",
+      "Tell the family what it shows and what the photographer wanted you to notice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 0,
+     "can_dos": [
+      "photography-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-000-3",
+   "name": "Ask First Family Portraits",
+   "summary": "The learner takes a portrait of each person in the household, asking every person first and skipping anyone who says no. The best portraits are printed and hung as a family wall, with a 'they said yes' tick on each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Practice asking",
+     "do": [
+      "Practice saying 'May I take your picture?' and what to do if they say no",
+      "Play it once where a parent says no, and put the camera down"
+     ]
+    },
+    {
+     "name": "Take the portraits",
+     "do": [
+      "Ask each person in your home before taking their photo",
+      "Hold the camera steady with both hands and take two or three of each yes",
+      "If someone says no, thank them and don't take it"
+     ]
+    },
+    {
+     "name": "Make the wall",
+     "do": [
+      "Pick one portrait of each person who said yes and have them printed",
+      "Hang them up and tell the family how you asked everyone first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 0,
+     "can_dos": [
+      "photography-00-heart-1",
+      "photography-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-000-4",
+   "name": "Watch One Plant Grow",
+   "summary": "The learner picks one plant, like a seedling in a pot or a bush in the yard, and photographs it from the same spot every week for a season, stepping close so the plant fills the picture. At the end the photos are lined up to show how it changed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Pick and mark",
+     "do": [
+      "Choose one plant you can visit every week",
+      "Mark the spot you'll stand on with a stone or tape"
+     ]
+    },
+    {
+     "name": "Shoot every week",
+     "do": [
+      "Each week stand on your spot and check the screen before you press",
+      "Step closer if the plant looks small in the picture",
+      "Save each week's photo in one folder with the date in its name"
+     ]
+    },
+    {
+     "name": "Show the change",
+     "do": [
+      "Put the photos in order on a screen or as prints",
+      "Tell the family what each photo shows and how the plant changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 0,
+     "can_dos": [
+      "photography-00-hands-2",
+      "photography-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-000-5",
+   "name": "Photos for Someone Far Away",
+   "summary": "The learner takes photos of everyday family life for a grandparent or older relative who lives far away or can't get out much, asking before photographing anyone. The best ones are printed and sent with a line under each saying what it shows.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Shoot for them",
+     "do": [
+      "Ask the relative, or a parent, what they'd like to see from your life",
+      "Take photos of those things, and ask each person before you photograph them",
+      "Skip anyone who says no"
+     ]
+    },
+    {
+     "name": "Caption and send",
+     "do": [
+      "Pick your best five photos and have them printed",
+      "Write under each one what it shows and what you wanted them to look at",
+      "Post them, or hand them over on a visit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 0,
+     "can_dos": [
+      "photography-00-head-1",
+      "photography-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-010-1",
+   "name": "High Low Close Challenge",
+   "summary": "In one afternoon, the learner and family each photograph the same five subjects from high, low and close up, then vote on which view shows each subject best. The learner presents their picks and says why each view works.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Shoot three ways",
+     "do": [
+      "Pick five subjects, like a toy dinosaur, a bike, a flower, a shoe and a cup",
+      "Photograph each one with the camera held high above your head, crouching down low, and very close, with both feet on the ground",
+      "Label your photos so you know which view is which"
+     ]
+    },
+    {
+     "name": "Vote as a family",
+     "do": [
+      "Show all three views of each subject side by side",
+      "Everyone votes for the view that shows it best"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Explain your picks",
+     "do": [
+      "Pick your own best view for each subject",
+      "Say why that view shows it best, like 'low makes the toy dinosaur look huge'"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 10,
+     "can_dos": [
+      "photography-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-010-3",
+   "name": "Straight and Sharp Views",
+   "summary": "On a nearby trail, field or open street, the learner learns to brace the camera on a wall or their knees, keep the horizon level and tap to set focus on the subject. It ends with five wide views that are level and sharp, chosen from many tries.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Brace and focus",
+     "do": [
+      "Keep a grown-up nearby",
+      "Practice bracing the camera on a low wall, a fence post or your knees, keeping both feet on the ground",
+      "Tap the screen or half-press the button to set focus on your subject",
+      "Zoom in on the photo to check the subject is sharp"
+     ]
+    },
+    {
+     "name": "Keep it level",
+     "do": [
+      "Turn on the grid lines and line the horizon up with one",
+      "Take the same view tilted and level, and compare them"
+     ]
+    },
+    {
+     "name": "Show five views",
+     "do": [
+      "Over a few outings with a grown-up beside you, take at least twenty wide views, standing still on a path or pavement well back from roads, water and steep drops",
+      "Pick five that are level and sharp, and show a family member how you braced and focused for each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 10,
+     "can_dos": [
+      "photography-10-hands-2"
+     ]
+    },
+    {
+     "ladder": "photo-editing",
+     "rung": "first-edits",
+     "can_dos": [
+      "photo-editing-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-010-4",
+   "name": "Who Took This Album",
+   "summary": "The learner makes a family photo album where every photo has the name of the person who took it, gathering photos from several family members. Along the way they learn why passing off someone else's photo as your own isn't fair.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect the photos",
+     "do": [
+      "Ask each family member for two photos they took themselves",
+      "Add two of your own"
+     ]
+    },
+    {
+     "name": "Credit every photo",
+     "do": [
+      "Under each photo, write 'Photo by' and the name of who took it",
+      "Talk with a parent about why using someone's photo without their name isn't fair"
+     ]
+    },
+    {
+     "name": "Show the album",
+     "do": [
+      "Put the album together in print or on a family screen",
+      "Show it to the family and point out who took each photo",
+      "Next time you share any photo, say who took it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 10,
+     "can_dos": [
+      "photography-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-020-1",
+   "name": "Lines and Thirds Hunt",
+   "summary": "The learner learns the rule of thirds and leading lines, then goes out to a nearby street, path or park to find and shoot five examples of each. It ends with the photos printed and marked up, with the learner pointing out the lines and thirds to the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the ideas",
+     "do": [
+      "Keep a grown-up nearby",
+      "Draw a tic-tac-toe grid over a photo from a library book and see where the main subject sits",
+      "Find a photo where a road, fence or river leads your eye into the picture"
+     ]
+    },
+    {
+     "name": "Hunt and shoot",
+     "do": [
+      "Turn on your camera's grid lines",
+      "Take five photos with the subject on a third line or crossing",
+      "Take five photos where a line leads to the subject",
+      "Shoot roads and paths from the pavement or the path's edge, never standing in the road"
+     ]
+    },
+    {
+     "name": "Mark up and explain",
+     "do": [
+      "Print or show your ten photos and draw the grid or the leading line on each",
+      "Explain the rule of thirds and leading lines to a family member using your photos"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 20,
+     "can_dos": [
+      "photography-20-head-1"
+     ]
+    },
+    {
+     "ladder": "photo-composition",
+     "rung": "thirds-lines-and-layers",
+     "can_dos": [
+      "photo-composition-2-head-1",
+      "photo-composition-2-hands-1",
+      "photo-composition-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-000-6",
+   "name": "One Red Thing Hunt",
+   "summary": "Hunt the house for something red and take one steady photo in which it fills most of the screen.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the camera ready",
+     "do": [
+      "Set a phone or sturdy camera to photo and put a strap on",
+      "Stay within reach"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Use two hands and tuck elbows by your tummy",
+      "Keep fingers off the lens"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Check the screen and take one small step closer",
+      "Stop, then press once"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Point to the red thing in the photo",
+      "Choose whether it looks big enough"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 0,
+     "can_dos": [
+      "photography-00-hands-1",
+      "photography-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-000-7",
+   "name": "What Is Hiding in the Corner",
+   "summary": "Play a look-before-you-press game for ten photos and learn to keep surprise things out of the edges.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look around",
+     "do": [
+      "Say what is in the middle and point to all four corners",
+      "Notice feet, bags or a finger"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Step closer or to the side while a grown-up watches the floor",
+      "Look again before pressing"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Take one photo before moving and one after",
+      "Say what each wants people to notice"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick three with clear edges",
+      "Ask a grown-up to guess the main thing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 0,
+     "can_dos": [
+      "photography-00-head-1",
+      "photography-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-030-8",
+   "name": "Ten Frames, One Working Day",
+   "summary": "Make a ten-photo story about one person's work that has a beginning, detail, relationship and ending.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Ask a family member or known adult who does desk, garden or kitchen prep work and get their permission",
+      "Plan a view from a clear place away from tools and heat"
+     ]
+    },
+    {
+     "name": "List shots",
+     "do": [
+      "Include a wide view, hands, face, tool, interaction, before, during and after",
+      "Photograph more angles than you think you need"
+     ]
+    },
+    {
+     "name": "Edit",
+     "do": [
+      "Cut 60 frames to ten and order them so no caption repeats the photo",
+      "Check that every person and copied artwork may be shown"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Show it in five minutes with facts and credits",
+      "Ask viewers to name the turning point"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 30,
+     "can_dos": [
+      "photography-30-hands-2",
+      "photography-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-030-9",
+   "name": "Where to Stand Scout Sheet",
+   "summary": "Create a location check sheet and use it to choose a sensible camera position at three familiar places before anyone brings a camera.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "List weather, sun, roads, water, height, tripping and people who may not want a photo",
+      "Note who can stop the shoot"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Look at three places in daylight with an adult beside you and no camera, staying on the path and well back from roads, water and drops",
+      "Mark exits, firm ground and distance from each hazard"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Draw one place to stand and one backup",
+      "Cancel a view that needs a wall, road edge or slippery bank"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Give the sheet to another family photographer",
+      "Revise after they use it for a yard or park visit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 30,
+     "can_dos": [
+      "photography-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-040-7",
+   "name": "Color Match a Twenty Photo Set",
+   "summary": "Edit 20 photos made in changing light so skin, neutrals and mood belong together, with two verified backups.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose anchors",
+     "do": [
+      "Pick one hero frame and three hard matches",
+      "Set white balance and exposure before any special color"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Sync only what shares the same light",
+      "Correct each remaining frame by eye and by RGB values on a neutral area"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Keep raw files and edits, sort them by date and subject and make two backups on separate devices",
+      "Open ten files from each"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Make one contact sheet",
+      "Have another photographer find any frame that jumps from the set"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 40,
+     "can_dos": [
+      "photography-40-hands-2",
+      "photography-40-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-040-8",
+   "name": "First Good, Then One Change",
+   "summary": "Host three photo critique sessions in which every maker leaves with one strength and one repair they can test.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the way",
+     "do": [
+      "Show a photo without explanation for 20 seconds",
+      "Have viewers name what works before one specific change"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "Invite known people with a parent or mentor nearby",
+      "Stop comments about faces, bodies or taste that do not help the photo"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Have each maker reshoot, crop or edit with the one change",
+      "Put versions side by side at the next session"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Record which comment led to a better picture",
+      "Share a guide for the next critique"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 40,
+     "can_dos": [
+      "photography-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-060-6",
+   "name": "Influence in Three Exact Frames",
+   "summary": "Trace how one photo by each of three photographers shaped your current series, then make the influence your own.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Study one named image each by three photographers with different aims",
+      "Describe light, distance, timing and sequence before reading the text"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Make a study that borrows one choice from each",
+      "Write what it solves and what it brings that does not fit you"
+     ]
+    },
+    {
+     "name": "Transform",
+     "do": [
+      "Make three new frames for your series without copying subject or composition",
+      "Name the choice that remains"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Hang source credits beside your images",
+      "Explain the path to someone who has not seen the photographers before"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 60,
+     "can_dos": [
+      "photography-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-060-7",
+   "name": "Twelve Weeks on One Idea",
+   "summary": "Shoot one idea every week for 12 weeks, face three critiques and sequence the final set so each picture changes the next.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Limit it",
+     "do": [
+      "Write one question and two rules, such as one block of time or one lens",
+      "Choose a subject at home, at school or in another safe place a parent approves"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Make a small edit each week and note what is becoming predictable",
+      "Revise the approach after weeks 4, 8 and 11"
+     ]
+    },
+    {
+     "name": "Sequence",
+     "do": [
+      "Put small prints on the floor and try three orders",
+      "Test color, scale, silence and the first and last frame"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Choose 10 to 15 photos with one consistent look",
+      "Have a mentor remove one and explain what the order loses or gains"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 60,
+     "can_dos": [
+      "photography-60-hands-1",
+      "photography-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-060-8",
+   "name": "Wall Text and Stranger Critique",
+   "summary": "Show a finished series at an open community wall with a short statement and use what strangers say without defending every frame.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Choose a library, school or community show with a parent or adult host",
+      "Clear people, credits and safe hanging"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Explain subject, idea and method in 120 words",
+      "Label heavy manipulation or generated parts in plain sight"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask three viewers what they noticed and where they became lost",
+      "Write answers before explaining your intention"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Change the order, caption or one print for the next showing",
+      "Keep one disputed choice and defend it in writing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 60,
+     "can_dos": [
+      "photography-60-heart-1",
+      "photography-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-080-6",
+   "name": "Early Process to Synthetic Image",
+   "summary": "Build a visual essay that places one of your photos in a line from early photographic processes to digital and AI images.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose eight images",
+     "do": [
+      "Include a daguerreotype, a calotype and later works with secure dates",
+      "Give each maker, process and source"
+     ]
+    },
+    {
+     "name": "Compare claims",
+     "do": [
+      "Ask what each process made possible, who could use it and why people trusted it",
+      "Include a critic for one point"
+     ]
+    },
+    {
+     "name": "Place your own",
+     "do": [
+      "Explain what you accept, refuse or change from two earlier ideas",
+      "Use visual evidence before theory"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Give a 12 minute talk to a teacher or curator",
+      "Correct one line where influence was assumed rather than shown"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 80,
+     "can_dos": [
+      "photography-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-080-7",
+   "name": "Four Genres, One Subject",
+   "summary": "Photograph one person's craft as portrait, documentary, product and staged work and make the method honest in each.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Ask a known adult maker for consent and work in a clear, tool-off area with an adult present",
+      "Write what the images may be used for"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Give each genre its own lens distance, light, props and level of direction",
+      "Write what a viewer should be able to believe"
+     ]
+    },
+    {
+     "name": "Shoot",
+     "do": [
+      "Make one finished image in each and label the staged version",
+      "Photograph the product with controlled edges and true color"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Have a photographer in each field judge one trait",
+      "Replace the image that only looks like a different crop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 80,
+     "can_dos": [
+      "photography-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-080-8",
+   "name": "Consent in a Hard Hour",
+   "summary": "Build and rehearse an informed-consent plan for photographing someone in illness, grief or housing trouble.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study harm",
+     "do": [
+      "Compare two published stories and their public responses",
+      "Note clues that expose identity, repeat a stereotype or make pity the whole story"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Explain purpose, audience, duration, risks, the right to stop and what cannot be taken back after publication",
+      "Provide an interpreter where needed"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Ask a social worker or experienced documentary editor to play a tired person who changes their mind",
+      "Stop without bargaining"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Create a check before capture, before edit and before publication",
+      "Have the adviser find a question you avoided"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 80,
+     "can_dos": [
+      "photography-80-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-080-9",
+   "name": "Portfolio Review With Real Questions",
+   "summary": "Edit 15 to 20 printed photos into a professional portfolio and defend the order before two working photographers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Lay out 40 strong images and cut any that only repeat a skill",
+      "State the work you want this portfolio to lead to"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Print a consistent set with accurate captions and a 150 word statement",
+      "Check edges, dust and page order"
+     ]
+    },
+    {
+     "name": "Face review",
+     "do": [
+      "Attend with a parent if under 18 and present in three minutes",
+      "Answer why the weakest image stays and what is missing"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Compare the two reviewers' notes and replace two images",
+      "Write which advice you rejected with a reason"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 80,
+     "can_dos": [
+      "photography-80-heart-1",
+      "photography-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-100-6",
+   "name": "Signature Style Blind Test",
+   "summary": "Test whether viewers can recognize your visual style across different clients and whether each job still serves its own goal.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Choose five photos from each of six commissions and mix them with strong work by peers, all with permission",
+      "Remove names"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Have ten experienced viewers group the images and name the evidence",
+      "Separately ask former clients what each job needed to do"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Compare light, distance, timing, color and people across correct and wrong groups",
+      "Find one habit repeated without purpose"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Write a one-page style guide with two choices that may bend and one that may not",
+      "Use it on the next brief"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 100,
+     "can_dos": [
+      "photography-100-head-1",
+      "photography-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-100-7",
+   "name": "Twenty Jobs, Five Hard Numbers",
+   "summary": "Review 20 past commissions and use five measures to decide which work can sustain the practice.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "List full hours, direct cost, usage fee, payment days and repeat or referral for each",
+      "Include unpaid selling and revision time"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Calculate margin and hourly return by type of work",
+      "Mark one low-paid job worth keeping for a stated reason"
+     ]
+    },
+    {
+     "name": "Reprice",
+     "do": [
+      "Test two better structures against real quotes",
+      "Set minimum terms and a date to review them"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Remove, change or grow one line of work",
+      "Compare the next season with your prediction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 100,
+     "can_dos": [
+      "photography-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-100-8",
+   "name": "Studio Standards That People Use",
+   "summary": "Write a studio standard for consent, editing, AI, licensing and credit and test it on ten difficult jobs.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Compare current law, release forms, client terms and news standards",
+      "Ask a rights lawyer and people often photographed what is missing"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put minimum rules, sign-off person, storage, removal request and disclosure on two pages",
+      "Attach forms with version dates"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Include a minor's changed consent, a composite in news, assistant credit and a client uploading faces to a tool",
+      "Record which clause fails"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Train everyone, audit five live files and correct them",
+      "Name the owner and next review date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 100,
+     "can_dos": [
+      "photography-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-100-9",
+   "name": "Assistant's First Independent Commission",
+   "summary": "Mentor a newer photographer from guided critiques to an independent window-light portrait commission that meets its brief.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the gap",
+     "do": [
+      "Review ten contact sheets and one shoot plan",
+      "Agree on two picture skills and one business skill to improve"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Set monthly tests and critique contact sheets before retouched favorites",
+      "Let them estimate, direct and explain their decisions"
+     ]
+    },
+    {
+     "name": "Let them lead",
+     "do": [
+      "Attend one simple portrait job lit by a window, with no strobes or tall stands",
+      "Speak only for safety, consent or a fact that would harm the client"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Compare the brief, files, client response and invoice",
+      "Have the photographer name what they still need, and credit their work as theirs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 100,
+     "can_dos": [
+      "photography-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-photography-100-10",
+   "name": "When the Series Would Harm",
+   "summary": "Take one tempting assignment that could harm its subjects or mislead the public and redesign it with people who know the risk.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look for harm",
+     "do": [
+      "Map identity, stereotypes, money, danger to sources and how the image may travel after publication",
+      "Ask who cannot freely refuse"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Consult two people with direct knowledge and an editor or advocate",
+      "Pay fairly for advice where appropriate"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Change maker, access, frame, caption, use or whether photographs are needed at all",
+      "Write what evidence would make you withdraw"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Present the case to the client and record the answer",
+      "Show which part of the new plan protects a real person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "photography",
+     "rung": 100,
+     "can_dos": [
+      "photography-100-heart-2",
+      "photography-100-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

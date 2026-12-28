@@ -1,0 +1,500 @@
+{
+ "ladder": "medicine",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-medicine-000-5",
+   "name": "What Happens at a Check-Up",
+   "summary": "The learner learns what a doctor does and gets one question ready.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and act",
+     "do": [
+      "Look at a book about check-ups with a parent",
+      "Take turns being doctor and visitor"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Choose your question",
+      "Practice saying where something hurts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medicine",
+     "rung": 0,
+     "can_dos": [
+      "medicine-00-head-2",
+      "medicine-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medicine-000-1",
+   "name": "Teddy Bear Check-Up Clinic",
+   "summary": "The learner sets up a pretend doctor's clinic at home and gives toys and family members check-ups, listening, looking and asking where it hurts. At the end there is a clinic with a sign, patient cards and a child who can say what a check-up is for.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn what a check-up is",
+     "do": [
+      "Look at a library picture book about visiting the doctor with a grown-up",
+      "Say three things a doctor does at a check-up, such as measuring how tall you are"
+     ]
+    },
+    {
+     "name": "Build the clinic",
+     "do": [
+      "Make a clinic sign, a waiting chair and a patient card for each toy",
+      "Gather pretend tools from around the house, such as a tape measure and a toy flashlight"
+     ]
+    },
+    {
+     "name": "See the patients",
+     "do": [
+      "Give each toy a check-up and point to and name its head, arms, legs, tummy and back",
+      "Give a grown-up a check-up and ask them to show you where it hurts",
+      "Tell your patient why we have check-ups even when we feel well"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medicine",
+     "rung": 0,
+     "can_dos": [
+      "medicine-00-head-2",
+      "medicine-00-head-1"
+     ]
+    },
+    {
+     "ladder": "physician-assistant",
+     "rung": 0,
+     "can_dos": [
+      "physician-assistant-00-head-1",
+      "physician-assistant-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medicine-000-2",
+   "name": "Clean Hands Every Time",
+   "summary": "For a few weeks the learner washes their hands with soap and water at the family's set times, before eating and after the toilet, and marks a chart each time. A paint test at the start and the end shows how well the scrubbing works.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Do the paint test",
+     "do": [
+      "Rub a little washable paint on your hands like soap and wash it off fast",
+      "Look at the spots you missed, like between fingers and around thumbs"
+     ]
+    },
+    {
+     "name": "Keep the chart",
+     "do": [
+      "Help make a chart by the sink showing before eating and after the toilet",
+      "Wash with soap and water for as long as it takes to sing a short song, every time",
+      "Put a mark on the chart after each wash"
+     ]
+    },
+    {
+     "name": "Show the final test",
+     "do": [
+      "Do the paint test again for a grown-up and show your clean hands",
+      "Show your full chart and tell when your family expects you to wash"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medicine",
+     "rung": 0,
+     "can_dos": [
+      "medicine-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medicine-000-3",
+   "name": "Trace Me Body Map",
+   "summary": "Over one weekend the family traces the learner's whole body on a big sheet of paper, labels the outside parts, and plays a game of showing where a pretend hurt is. The map goes on the wall as the place to point when something feels wrong.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trace and label",
+     "do": [
+      "Lie on a big sheet of paper while a grown-up traces around you",
+      "Draw and name the head, eyes, ears, nose, mouth, neck, arms, hands, tummy, legs and feet"
+     ]
+    },
+    {
+     "name": "Play where-does-it-hurt",
+     "do": [
+      "Take turns pretending to have a sore part and putting a paper dot on the map to show where",
+      "Practice saying 'I feel sick' or 'this hurts' to a grown-up"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hang the map",
+     "do": [
+      "Hang the map where the family can see it",
+      "Show a grown-up three body parts on the map and on yourself, and say who you would tell if one hurt"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medicine",
+     "rung": 0,
+     "can_dos": [
+      "medicine-00-head-1",
+      "medicine-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medicine-000-4",
+   "name": "Ready for My Check-Up",
+   "summary": "Before a real check-up, the learner gets ready by learning what will happen and thinking of one question to ask. They go to the appointment with a parent beside them, let the doctor look, and tell the family about it afterward.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "With a grown-up, talk through what the doctor will look at and why",
+      "Think of one question to ask the doctor and draw or write it on a card"
+     ]
+    },
+    {
+     "name": "Go to the check-up",
+     "do": [
+      "Let the doctor look at you while your parent stays beside you",
+      "Ask your question or hand the doctor your card"
+     ]
+    },
+    {
+     "name": "Tell the family",
+     "do": [
+      "Tell the family what the doctor did and what answer you got",
+      "Say why children go to check-ups even when they feel well"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medicine",
+     "rung": 0,
+     "can_dos": [
+      "medicine-00-head-2",
+      "medicine-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medicine-010-1",
+   "name": "Germ Stopper Poster Campaign",
+   "summary": "The learner tests how far a sneeze can spread with a water spray bottle, then makes posters that teach covering a cough and washing hands, and puts them up at home and at a place they are allowed, such as a classroom or club room. They finish by teaching the two habits to younger children.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "See how germs travel",
+     "do": [
+      "Keep a grown-up nearby",
+      "Spray a fine mist of water over paper to model a sneeze and measure how far it spreads",
+      "Try it again with a tissue held in front and compare",
+      "Explain in your own words how germs pass from one person to another"
+     ]
+    },
+    {
+     "name": "Make and post",
+     "do": [
+      "Make two posters, one on covering a cough and one on washing hands",
+      "Ask permission and put them up at home and in a classroom or club room"
+     ]
+    },
+    {
+     "name": "Teach the little ones",
+     "do": [
+      "Show a younger child how to cough into an elbow and wash properly",
+      "Explain to them why each habit stops germs, using your sneeze test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medicine",
+     "rung": 10,
+     "can_dos": [
+      "medicine-10-head-2"
+     ]
+    },
+    {
+     "ladder": "public-health",
+     "rung": 0,
+     "can_dos": [
+      "public-health-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medicine-010-2",
+   "name": "My Body Talk Card",
+   "summary": "The learner makes a pocket card with the three things a doctor or nurse needs to hear, what hurts, since when, and what makes it better or worse, plus the family's medicine rule. They practice with family role-plays and use it the next time they feel unwell.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the card",
+     "do": [
+      "Write the three questions on a small card: what hurts, since when, and what makes it better or worse",
+      "On the back, write: I only take medicine from my parent or a trusted adult"
+     ]
+    },
+    {
+     "name": "Practice in role-plays",
+     "do": [
+      "A grown-up plays the nurse while the learner describes a pretend sore tummy or sore knee using the card",
+      "Swap so the learner plays the nurse and asks the three questions",
+      "The learner explains why you never take medicine on your own or from a friend"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Use it for real",
+     "do": [
+      "Next time you feel unwell, tell a parent or the doctor how you feel in your own words, using the three questions",
+      "Afterward, tell your parent what you said and what you would add next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medicine",
+     "rung": 10,
+     "can_dos": [
+      "medicine-10-hands-1",
+      "medicine-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "physician-assistant",
+     "rung": 5,
+     "can_dos": [
+      "physician-assistant-05-hands-1",
+      "physician-assistant-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medicine-010-3",
+   "name": "Organ of the Week",
+   "summary": "For six weeks the learner learns one organ a week, the heart, lungs, brain, stomach, bones and muscles, draws it and writes one sentence on what it does. At the end there is a set of six organ cards and a child who can say what each one does.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the six weeks",
+     "do": [
+      "Write the six organs on a list and pick which week each one gets",
+      "Find a library book about the body with pictures of each organ"
+     ]
+    },
+    {
+     "name": "Learn one organ a week",
+     "do": [
+      "Each week, read about that week's organ and draw where it sits in the body",
+      "Write one sentence on the card saying what the organ does",
+      "Tell the family at dinner what you learned that week"
+     ]
+    },
+    {
+     "name": "Show the set",
+     "do": [
+      "Lay out all six cards for a grown-up",
+      "Point to where each organ is on yourself and say what it does in one sentence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medicine",
+     "rung": 10,
+     "can_dos": [
+      "medicine-10-head-1"
+     ]
+    },
+    {
+     "ladder": "physician-assistant",
+     "rung": 10,
+     "can_dos": [
+      "physician-assistant-10-head-1"
+     ]
+    },
+    {
+     "ladder": "physiology-and-pharmacology",
+     "rung": 10,
+     "can_dos": [
+      "physiology-and-pharmacology-10-head-1"
+     ]
+    },
+    {
+     "ladder": "medical-imaging",
+     "rung": 0,
+     "can_dos": [
+      "medical-imaging-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medicine-030-6",
+   "name": "Oxygen's Ride to the Calf",
+   "summary": "Draw the round trip of a single red blood cell and use your own pulse and breathing to show two systems working together.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the loop",
+     "do": [
+      "Trace a cell from the right side of the heart to the lungs, back to the left side and out to a leg muscle",
+      "Name four chambers, four valves and the main vessels"
+     ]
+    },
+    {
+     "name": "Add the cargo",
+     "do": [
+      "Color where oxygen gets on and off",
+      "Show carbon dioxide going the other way",
+      "Note what hemoglobin does"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Count your resting pulse and breaths for a minute",
+      "Walk briskly for three minutes",
+      "Count again and graph how long each takes to settle"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell a science teacher or parent why both numbers rose together",
+      "Predict what would change with a narrowed valve or a mild case of asthma"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medicine",
+     "rung": 30,
+     "can_dos": [
+      "medicine-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medicine-030-7",
+   "name": "Compressions to the Card",
+   "summary": "Earn a current first aid, CPR and AED certificate from a recognized course and keep the skill alive after the class.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose the course",
+     "do": [
+      "Compare two recognized courses with a parent",
+      "Check that each has a hands-on skills test and ask about any age rule"
+     ]
+    },
+    {
+     "name": "Learn on the manikin",
+     "do": [
+      "Push hard and fast in the center of the chest at 100 to 120 a minute",
+      "Let it rise fully each time",
+      "Follow the AED's voice"
+     ]
+    },
+    {
+     "name": "Pass and record",
+     "do": [
+      "Finish the skills check",
+      "Write the card's end date on the family calendar",
+      "Put the AED places you pass every week on a map"
+     ]
+    },
+    {
+     "name": "Refresh",
+     "do": [
+      "Practice on a firm cushion each month to a song of the right speed",
+      "Explain to your parent what you do first when someone does not respond"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medicine",
+     "rung": 30,
+     "can_dos": [
+      "medicine-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medicine-030-8",
+   "name": "Tell, Ask or Keep Quiet",
+   "summary": "Write a set of health privacy cases for your class or youth group and lead a talk on what is yours to tell.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the idea",
+     "do": [
+      "Read with an adult what health privacy law asks of clinics",
+      "Learn why a friend owes the same respect though that law does not cover friends"
+     ]
+    },
+    {
+     "name": "Write ten cases",
+     "do": [
+      "Include a teammate's inhaler, a cousin's hospital photo and a neighbor's ambulance",
+      "Use invented people only"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Mark each as keep quiet, ask first or tell a trusted adult now",
+      "Write why danger to someone's life changes the answer"
+     ]
+    },
+    {
+     "name": "Lead it",
+     "do": [
+      "Run the cases with a teacher or leader in the room",
+      "Ask people to rewrite one bad group-chat message",
+      "Note the case that split the room"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medicine",
+     "rung": 30,
+     "can_dos": [
+      "medicine-30-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

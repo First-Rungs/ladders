@@ -1,0 +1,48 @@
+{
+ "ladder": "search-and-rescue-basics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-search-and-rescue-basics-stays-found-2",
+   "name": "Trip Plan Every Time",
+   "summary": "For one season the learner fills in a trip plan card before every outing, hands it to a trusted adult who is staying behind, and checks in on return. At the end there is a stack of used cards and a child who can explain why a plan and staying put get a lost person found faster.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Make the trip plan card",
+     "do": [
+      "Design a card with three blanks: where we are going, who is going, when we will be back",
+      "Make ten copies and keep them with a pencil by the door",
+      "Choose with your parent which trusted adult gets the card when the whole family goes out"
+     ]
+    },
+    {
+     "name": "Keep the pact",
+     "do": [
+      "Fill in a card before each outing this season and hand it to the trusted adult yourself",
+      "Check in with that adult as soon as you are back and collect the card",
+      "Keep each used card in a stack by the door so you can see the season's outings"
+     ]
+    },
+    {
+     "name": "Explain why it works",
+     "do": [
+      "Use two toy figures and a drawn map to show searchers starting from the place on the card",
+      "Show what happens when the lost figure keeps walking, and what happens when it stays put",
+      "Tell a family member why a lost person should answer when searchers call their name"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "search-and-rescue-basics",
+     "rung": "stays-found",
+     "can_dos": [
+      "search-and-rescue-basics-1-heart-1",
+      "search-and-rescue-basics-1-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

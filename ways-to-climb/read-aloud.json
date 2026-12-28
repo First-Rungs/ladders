@@ -1,0 +1,517 @@
+{
+ "ladder": "read-aloud",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-read-aloud-reading-for-an-audience-4",
+   "name": "Hard Word Homework",
+   "summary": "The reader studies a passage so well that no word causes a stumble.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark and check",
+     "do": [
+      "Circle names, unknown words and turning points",
+      "Look up meaning and sound"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Perform it exactly as written",
+      "Name the title and author"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "read-aloud",
+     "rung": "reading-for-an-audience",
+     "can_dos": [
+      "read-aloud-4-head-1",
+      "read-aloud-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-read-aloud-reading-for-an-audience-5",
+   "name": "Say the Poem, Not the Act",
+   "summary": "The reader finds a natural way to let a poem's meaning come through.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Try and ask",
+     "do": [
+      "Read it flat, too big and just right",
+      "Let a listener tell you what they felt"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Read it for a small group",
+      "Pause where the meaning turns"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "read-aloud",
+     "rung": "reading-for-an-audience",
+     "can_dos": [
+      "read-aloud-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-read-aloud-reading-together-1",
+   "name": "My Turn to Read",
+   "summary": "For a few weeks the learner swaps roles at story time and reads a short book aloud to a different family member a few evenings a week, finishing each one even when a word is hard. At the end there is a reading chart with ten finished books and the names of the people who listened.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the pact",
+     "do": [
+      "Agree with your family which evenings will be your turn to read",
+      "Gather a basket of short books you can read mostly by yourself",
+      "Make a chart with ten rows for the book, the listener and the date"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Read the first five",
+     "do": [
+      "Ask a family member if you can read to them, without waiting to be asked",
+      "Read the whole book aloud, slowly enough for them to follow",
+      "When a word is hard, sound it out or ask for help, then carry on to the end"
+     ]
+    },
+    {
+     "name": "Reach ten books",
+     "do": [
+      "Read five more books, each to a listener you have not read that book to before",
+      "Fill in the chart after every book",
+      "For the tenth, read a book you have not practiced to a grown-up and finish it, working out any hard word yourself or by asking"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "read-aloud",
+     "rung": "reading-together",
+     "can_dos": [
+      "read-aloud-1-heart-1",
+      "read-aloud-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-read-aloud-reading-together-2",
+   "name": "Story for a Little One",
+   "summary": "The learner gets a picture book ready and reads it to one younger listener in the family, such as a little brother or sister or a cousin, with a grown-up of the family in the room, holding the book so the little one can see every picture. At the end the younger child has had a whole story read to them and the learner has done it three times with three books.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the book ready",
+     "do": [
+      "Choose a short picture book you can read without getting stuck",
+      "Read it aloud to yourself twice so you know every word",
+      "Practice holding it open to one side so the pictures face a soft toy sitting in front of you",
+      "Practice turning each page only after the last word on it"
+     ]
+    },
+    {
+     "name": "Read to the little one",
+     "do": [
+      "Ask a younger brother, sister or cousin if they would like a story, with a grown-up of the family in the room",
+      "Sit where they can see the pictures and read at a pace they can follow",
+      "Wait a moment before each page turn so they can look at the picture"
+     ]
+    },
+    {
+     "name": "Do it twice more",
+     "do": [
+      "Read two more books to the same little one on other days",
+      "After each, ask them to point to a picture they liked",
+      "Have a grown-up watch the third reading and tell you whether the little one could see every page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "read-aloud",
+     "rung": "reading-together",
+     "can_dos": [
+      "read-aloud-1-hands-2",
+      "read-aloud-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-read-aloud-reading-together-3",
+   "name": "Library Pick and Read",
+   "summary": "The family visits a library and the learner hunts for three short books at just the right level, reads one aloud to a grown-up in a quiet corner, and tells what happened in it. At the end three books come home and the learner has retold one and shown the page they liked best.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find just-right books",
+     "do": [
+      "Go to a library with a grown-up and find the shelves of picture books and easy chapter books",
+      "Open a book to any page and read it quietly, putting up a finger for each word you cannot read",
+      "Keep books with one or two fingers up, put back books with five, and choose three to borrow"
+     ]
+    },
+    {
+     "name": "Read one aloud",
+     "do": [
+      "Find a corner where quiet reading aloud is allowed, or step outside to a bench",
+      "Read one whole book, or one page of an easy chapter book, aloud to your grown-up",
+      "Read every word, going back to fix any you got wrong"
+     ]
+    },
+    {
+     "name": "Tell what happened",
+     "do": [
+      "Close the book and say what happened at the start, in the middle and at the end",
+      "Open the book again and point to the part you liked best and say why",
+      "At home, read the other two books aloud during the week and tell someone what happened in each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "read-aloud",
+     "rung": "reading-together",
+     "can_dos": [
+      "read-aloud-1-head-1",
+      "read-aloud-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-read-aloud-reading-together-4",
+   "name": "Best Part Picture Shelf",
+   "summary": "Each time the learner finishes reading a short book aloud to someone, they draw a card showing what happened and the part they liked best, and add it to a paper bookshelf on the wall. At the end the shelf holds five cards and the learner can walk a visitor along it, retelling each book.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the shelf",
+     "do": [
+      "Draw a bookshelf with five empty spaces on a big sheet of paper and hang it up",
+      "Cut five cards to fit the spaces",
+      "Choose the first short book you will read aloud"
+     ]
+    },
+    {
+     "name": "Read and make the cards",
+     "do": [
+      "Read each book aloud to one listener, holding it so they can see the pictures",
+      "Straight after, tell your listener what happened in the book",
+      "Draw your best part on a card, write the book's title on it and add it to the shelf"
+     ]
+    },
+    {
+     "name": "Give the shelf tour",
+     "do": [
+      "When all five spaces are full, invite a family member or visitor to see the shelf",
+      "For each card, say in two or three sentences what happened in that book",
+      "Take one of the five books and find the page your card shows"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "read-aloud",
+     "rung": "reading-together",
+     "can_dos": [
+      "read-aloud-1-head-1",
+      "read-aloud-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-read-aloud-with-expression-1",
+   "name": "First Take, Final Take",
+   "summary": "The learner chooses a page from a chapter book, records a first reading, marks up a paper copy to show where the punctuation tells the voice to stop, pause, rise or get louder, practices, and records a final take. At the end there are two private recordings and a marked-up page, and a listener can say what got better.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "First take and mark-up",
+     "do": [
+      "Choose one page of a chapter book that has talking in it and copy it out or have a grown-up copy it",
+      "Record yourself reading it once with no practice, using any voice recorder at home, and keep the recording in the family",
+      "On the copy, circle every full stop, comma, question mark, exclamation mark and quotation mark",
+      "Beside each kind of mark, write what your voice should do there"
+     ]
+    },
+    {
+     "name": "Practice in phrases",
+     "do": [
+      "Draw a pencil scoop under each group of words that belongs together",
+      "Read the page aloud once a day for four days, one scoop at a time and not one word at a time",
+      "After each practice, write one thing to do better tomorrow"
+     ]
+    },
+    {
+     "name": "Final take and compare",
+     "do": [
+      "Record your final reading",
+      "Play both takes to a family member and ask what changed",
+      "Using your marked-up page, explain to them how each of the five punctuation marks changes the way a sentence sounds"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "read-aloud",
+     "rung": "with-expression",
+     "can_dos": [
+      "read-aloud-2-hands-3",
+      "read-aloud-2-head-1",
+      "read-aloud-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-read-aloud-with-expression-2",
+   "name": "A Voice for Everyone",
+   "summary": "In one afternoon the learner takes a scene from a story with at least three characters, invents a voice for each, plans where to speed up, slow down, whisper and get loud, and performs it for the family that evening. At the end the family can tell who is speaking with their eyes closed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Invent the voices",
+     "do": [
+      "Choose a scene of one or two pages where at least three characters speak",
+      "Make a voice card for each character: high or low, fast or slow, gruff or gentle",
+      "Decide on a plain storyteller voice for the parts where nobody is speaking"
+     ]
+    },
+    {
+     "name": "Plan pace and volume",
+     "do": [
+      "Find the most exciting moment and the quietest moment in the scene",
+      "Mark a copy with arrows for faster and slower, and big and small letters for louder and softer",
+      "Run through the scene three times, switching voices without mixing them up"
+     ]
+    },
+    {
+     "name": "Perform it",
+     "do": [
+      "Read the scene to your family while they keep their eyes closed",
+      "After each character speaks for the first time, have them guess who it was",
+      "Ask which moment sounded most like what was happening in the story, and read that part once more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "read-aloud",
+     "rung": "with-expression",
+     "can_dos": [
+      "read-aloud-2-hands-2"
+     ]
+    },
+    {
+     "ladder": "storytelling",
+     "rung": "tell-it-alive",
+     "can_dos": [
+      "storytelling-2-head-1",
+      "storytelling-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-read-aloud-with-expression-3",
+   "name": "A Chapter for Someone Far",
+   "summary": "The learner becomes the regular reader for a relative who would enjoy company, such as a grandparent, reading them a few pages of a chapter book in person or on a call a grown-up sets up and stays in the room for, several times over a few weeks. At the end the listener has heard a whole stretch of the story and the learner has learned to fix a slip and keep going.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "With a grown-up, choose a relative who would like to be read to, and ask them",
+      "Choose a chapter book together and agree four reading times",
+      "If you will read on a call, have a grown-up set it up each time and stay in the room"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Practice the fix",
+     "do": [
+      "Read the next few pages aloud at home the day before each session",
+      "Practice what to do when you misread: stop, go back to the start of the phrase, read it right, carry on",
+      "Practice doing it calmly, with no groan and no starting the whole page again"
+     ]
+    },
+    {
+     "name": "Read the instalments",
+     "do": [
+      "Read a few pages to your listener at each of the four sessions, in phrases and pausing at the punctuation",
+      "When you slip, fix it the way you practiced and keep the story moving",
+      "After the last session, ask your listener whether they could follow the story the whole way, and tell a grown-up about one slip you fixed well"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "read-aloud",
+     "rung": "with-expression",
+     "can_dos": [
+      "read-aloud-2-hands-1",
+      "read-aloud-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-read-aloud-with-expression-4",
+   "name": "Steal a Storyteller's Tricks",
+   "summary": "The family goes to hear a skilled reader, at a library story time or a live reading nearby, or borrows an audiobook from a library if there is none, and the learner listens like a detective for what the reader's voice does. Back home the learner tries three of the tricks on a page of their own book and shows the family the before and after.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen like a detective",
+     "do": [
+      "With a grown-up, go to hear someone read a story aloud well, or listen to a library audiobook together",
+      "Listen for what the reader does at the end of a sentence, at a question and when a character speaks",
+      "Afterwards, write or draw five tricks you heard, such as a long pause, a whisper or a speeded-up chase"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Try the tricks",
+     "do": [
+      "Choose a page from your own chapter book and read it aloud once to a family member, the plain way",
+      "Choose three tricks from your list and mark where each one fits on the page",
+      "Practice the page with the three tricks until they feel natural"
+     ]
+    },
+    {
+     "name": "Show before and after",
+     "do": [
+      "Read the page again to the same family member, with the tricks",
+      "Ask them which trick they noticed and what it made them feel",
+      "Explain how the question marks, exclamation marks and quotation marks on the page told you what to do with your voice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "read-aloud",
+     "rung": "with-expression",
+     "can_dos": [
+      "read-aloud-2-head-1",
+      "read-aloud-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-read-aloud-reading-for-an-audience-6",
+   "name": "Back Row Test With Real Listeners",
+   "summary": "Prepare a two-minute passage for a school, ceremony or library and use listeners at the back to fix speed, words and volume.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark",
+     "do": [
+      "Choose a passage and name its author",
+      "Underline turns, names and long phrases",
+      "Put breath marks at meaning, not at every line end"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Stand where you will read",
+      "Have one listener at the back raise a hand when a word is lost",
+      "Do not shout",
+      "Use a microphone only if the adult sets it up"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Slow the first sentence",
+      "Look up after key phrases",
+      "Keep the author's words exact even when you trip"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Give author and title, then read to the real group with the host present",
+      "Have the back listener repeat the main idea and two endings"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "read-aloud",
+     "rung": "reading-for-an-audience",
+     "can_dos": [
+      "read-aloud-4-hands-1",
+      "read-aloud-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-read-aloud-reading-for-an-audience-7",
+   "name": "Night Recording, Morning Listener",
+   "summary": "Record one article for a listener who will not see the page and compare your reading with a synthetic voice on meaning and mistakes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Look up names and numbers",
+      "Decide what each paragraph must do",
+      "Get permission before sharing a copyrighted text"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Leave a breath before page turns",
+      "Correct a wrong word by repeating its whole sentence",
+      "Keep the mouth a steady distance from the microphone"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Listen to the synthetic version of the same page",
+      "Count wrong names, odd stresses and hard-to-follow lists in each"
+     ]
+    },
+    {
+     "name": "Edit",
+     "do": [
+      "Cut mouth noise and repeated lines without changing words",
+      "Have a listener answer three questions",
+      "Put author, title, reader and date at the start"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "read-aloud",
+     "rung": "reading-for-an-audience",
+     "can_dos": [
+      "read-aloud-4-hands-3",
+      "read-aloud-4-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1425 @@
+{
+ "ladder": "coaching",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-coaching-000-4",
+   "name": "Try It the Coach's Way",
+   "summary": "The learner follows one coaching tip in practice until it feels natural.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen and try",
+     "do": [
+      "Say the tip back in your own words",
+      "Do it ten times",
+      "Ask what to fix"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Do it at the next practice",
+      "Tell the coach what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 0,
+     "can_dos": [
+      "coaching-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-000-5",
+   "name": "One Tip That Stuck",
+   "summary": "The learner asks others about the best advice a coach ever gave them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Remember and ask",
+     "do": [
+      "Name your own coach and one tip",
+      "Talk with three people",
+      "Draw or write each tip"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Try one yourself",
+      "Share one with a teammate who's struggling"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 0,
+     "can_dos": [
+      "coaching-00-head-1",
+      "coaching-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-000-1",
+   "name": "Thank You Coach Card",
+   "summary": "The learner thinks of a coach, teacher or older player who helped them learn a sport or game, and makes that person a card that names one thing they told the learner to do. The learner hands over the card in person.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Remember",
+     "do": [
+      "Tell a grown-up about a sport or game you have learned and who helped you learn it",
+      "Say one thing that person told you to do, such as watch the ball or bend your knees",
+      "Show the grown-up how you do that thing now"
+     ]
+    },
+    {
+     "name": "Make and give the card",
+     "do": [
+      "Draw yourself doing the thing your helper taught you",
+      "Write, or tell a grown-up to write, the helper's words inside the card",
+      "Hand the card to your helper and say thank you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 0,
+     "can_dos": [
+      "coaching-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-000-2",
+   "name": "Good Try Pact",
+   "summary": "For a few weeks the family agrees that after any mistake in a game, at practice, in the yard or at the table, the next words are kind ones. The learner chooses three encouraging things to say and uses them with teammates and family, and nobody teases or blames.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose the words",
+     "do": [
+      "Talk about how it feels to be teased after a mistake and how it feels to be cheered up",
+      "Choose three things to say after a mistake, such as good try or you will get the next one",
+      "Agree that grown-ups keep the pact too"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Use them",
+     "do": [
+      "Play a family game each week and say one of your kind things whenever someone makes a mistake",
+      "At practice or in a game with other children, encourage a teammate after a mistake",
+      "Tell a grown-up afterwards who you encouraged and what you said"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Tell the family about a time you wanted to blame someone and encouraged them instead",
+      "Say which kind words worked best"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 0,
+     "can_dos": [
+      "coaching-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-005-1",
+   "name": "Three Step Skill Card",
+   "summary": "The learner picks one sport skill they know well, such as a throw, a kick, a catch or a stroke, breaks it into two or three simple steps and draws them on a card. The learner then uses the card to show the skill slowly to a younger child and watches them try.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the steps",
+     "do": [
+      "Choose one skill you can do well almost every time",
+      "Do it slowly five times and notice what your body does first, next and last",
+      "Say the two or three steps out loud, in order, to a parent"
+     ]
+    },
+    {
+     "name": "Draw the card",
+     "do": [
+      "Draw one picture for each step with a few words under it",
+      "Ask a parent to try the skill using only your card, and fix any step that confused them"
+     ]
+    },
+    {
+     "name": "Show a younger child",
+     "do": [
+      "With a parent beside you, on dry land and never with a flip, lift or tackle, show the skill slowly to a younger brother, sister, cousin or friend, one step at a time",
+      "Step back and watch them try it without grabbing the ball back",
+      "Tell a parent which step they found hardest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 5,
+     "can_dos": [
+      "coaching-05-head-1",
+      "coaching-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-005-2",
+   "name": "Build a Practice Station",
+   "summary": "In one afternoon the learner invents and builds a practice station for one skill out of whatever is at hand: a chalk target on a wall, a line on the ground, a bucket or a row of bottles. A younger child tests it, and the learner changes it until it works for them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the space",
+     "do": [
+      "Pick the skill the station is for",
+      "With a parent, choose an open space away from roads, windows and people walking by",
+      "Walk the space and clear away anything to trip on"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Gather what is at hand, such as chalk, a bucket, a rope laid flat for a line or empty plastic bottles, never glass",
+      "Set up a target or a line and a place to stand",
+      "Try it yourself ten times and move things until it feels right"
+     ]
+    },
+    {
+     "name": "Test and change",
+     "do": [
+      "Invite a younger child to try the station",
+      "Make it easier or harder for them by moving the line or the target",
+      "Show a parent the finished station and explain why it is set up that way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 5,
+     "can_dos": [
+      "coaching-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-010-1",
+   "name": "Equipment Crew Regular",
+   "summary": "The learner asks their coach if they can be the one who sets out the cones, balls or other equipment for a drill and puts everything away afterwards. After six practices done reliably, the coach can hand the learner the equipment bag and a drill description and trust the setup.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask for the job",
+     "do": [
+      "Ask your coach, with a parent nearby, if you can help set out and put away equipment",
+      "Find out when to arrive and where the equipment is kept"
+     ]
+    },
+    {
+     "name": "Six practices",
+     "do": [
+      "Listen to the coach describe the drill, then set out the equipment the way they said",
+      "Ask the coach to check the layout before the drill starts",
+      "Collect, count and put away every piece at the end",
+      "Do this at six practices"
+     ]
+    },
+    {
+     "name": "Set it out from words alone",
+     "do": [
+      "Set out one drill from the coach's words alone, with no pointing",
+      "Ask the coach what you could do better and tell a parent what they said"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 10,
+     "can_dos": [
+      "coaching-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-010-2",
+   "name": "Why This Drill Notebook",
+   "summary": "The learner keeps a notebook of the drills at their own practice: what each one is called, the skill it builds and why the coach chose it, written down after the coach has explained. With eight drills recorded, the learner explains three of them to a parent from memory.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the notebook",
+     "do": [
+      "Make a page layout with the drill's name, a small sketch, the skill it builds and why the coach chose it",
+      "Tell your coach about the notebook and ask if you may ask about one drill at each practice"
+     ]
+    },
+    {
+     "name": "Record eight drills",
+     "do": [
+      "Listen for the coach's explanation of each drill, and ask at a good moment if you did not catch it",
+      "Write up one or two drills after each practice while you remember them",
+      "Note when two drills build the same skill in different ways"
+     ]
+    },
+    {
+     "name": "Explain three",
+     "do": [
+      "With the notebook closed, explain three drills to a parent: what each builds and why the coach chose it",
+      "Show the notebook to your coach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 10,
+     "can_dos": [
+      "coaching-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-010-3",
+   "name": "Drill Diagram Board",
+   "summary": "The learner draws three drills from their own practice as coach-style diagrams, with cones, players and arrows, each labeled with the skill it builds. The learner then sets one out at home or in a park from the diagram alone and shows the board to their coach.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the diagrams",
+     "do": [
+      "Choose three drills your coach has explained",
+      "Draw each from above with symbols for cones, balls and players, and arrows for movement",
+      "Write under each the skill it builds and why the coach uses it"
+     ]
+    },
+    {
+     "name": "Set one out",
+     "do": [
+      "In a yard or a nearby park, set out one drill using only your diagram",
+      "Walk a family member through it and see whether the diagram was clear",
+      "Put everything away and fix the diagram where it confused them"
+     ]
+    },
+    {
+     "name": "Show the coach",
+     "do": [
+      "Mount the three diagrams on a board",
+      "Show the board to your coach and ask whether you got the reasons right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 10,
+     "can_dos": [
+      "coaching-10-head-1",
+      "coaching-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-010-4",
+   "name": "Nobody Left Out Pact",
+   "summary": "For a season the learner makes a quiet pact with a parent: whenever the team pairs up or splits into groups, the learner looks for a teammate left without a partner and brings them in, without being asked. A private weekly check-in tracks how it went.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Talk about a time you were the one left without a partner and how it felt",
+      "Choose words for inviting someone in, such as asking if they want to go with you",
+      "Agree to keep it quiet, with no pointing anyone out"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Do it at practice",
+     "do": [
+      "At every pair-up, look round before you choose your usual friend",
+      "Invite in whoever is left without a partner or group",
+      "If two are left out, bring them together or make a three"
+     ]
+    },
+    {
+     "name": "Weekly check-in",
+     "do": [
+      "Each week, tell a parent whether anyone was left out and what you did",
+      "At the end of the season, say what changed on the team and what was hard about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 10,
+     "can_dos": [
+      "coaching-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-010-5",
+   "name": "Watch the Demonstrators",
+   "summary": "The learner goes to watch an older team's practice or a coaching clinic and studies how players demonstrate a skill for the group and then step back. The learner then sharpens one skill of their own, tells their coach they are ready to demonstrate it, and does so when asked.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Watch and note",
+     "do": [
+      "With a parent, watch an older team's open practice or a local coaching clinic",
+      "Each time a player demonstrates, note how fast they went, where they stood and what they did afterwards",
+      "Write three things good demonstrators do"
+     ]
+    },
+    {
+     "name": "Sharpen one skill",
+     "do": [
+      "Choose a skill from your own practice and work on it until it is clean almost every time",
+      "Practice showing it slowly to a family member, then stepping aside so they can try"
+     ]
+    },
+    {
+     "name": "Demonstrate for your group",
+     "do": [
+      "Tell your coach which skill you are ready to demonstrate if they ever need someone",
+      "When the coach asks, demonstrate for your group, then step back so the others can try",
+      "Tell a parent how it went and what the coach said"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 10,
+     "can_dos": [
+      "coaching-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-005-4",
+   "name": "Three Weeks of Backyard Lessons",
+   "summary": "Once a week for three weeks the learner gives a younger brother, sister or cousin a short lesson in one sport skill at home, with a parent nearby. Each week the learner shows the steps slowly, lets the younger child try, and keeps a one-line note of what went right.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the lessons",
+     "do": [
+      "Choose one skill you know well and a younger family member who wants to learn it",
+      "Say its two or three steps in order to a parent",
+      "Agree with a parent on a day each week and a safe open spot at home, with the parent nearby"
+     ]
+    },
+    {
+     "name": "Teach three lessons",
+     "do": [
+      "Each week, show the skill slowly, one step at a time, then let them try several times",
+      "When they get it wrong, stay calm and show just that step again",
+      "Stop after about fifteen minutes, or sooner if they are tired or upset"
+     ]
+    },
+    {
+     "name": "Keep the notes",
+     "do": [
+      "After each lesson, write or say one thing the younger child did right",
+      "In week three, show a parent how the younger child does the skill now and tell them what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 5,
+     "can_dos": [
+      "coaching-05-hands-1",
+      "coaching-05-heart-1",
+      "coaching-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-005-5",
+   "name": "Little Coach Check",
+   "summary": "The learner runs a short practice for a younger family member while a parent watches with a simple checklist: a safe space chosen, the steps said in order, the skill shown slowly, patience through mistakes and one thing praised. When every box is ticked, the learner is trusted to run the younger child's backyard warm-up from then on, with a parent nearby.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the checklist",
+     "do": [
+      "Go through the five checks with a parent: safe space, steps in order, show it slowly, stay patient, praise one thing",
+      "Choose the skill and say its steps to the parent"
+     ]
+    },
+    {
+     "name": "Set up",
+     "do": [
+      "Pick an open space away from roads, windows and people walking by, and clear anything to trip on",
+      "Make a simple target or line from what is at hand"
+     ]
+    },
+    {
+     "name": "Run it while a parent watches",
+     "do": [
+      "Run a ten-minute practice for the younger child while the parent watches with the checklist",
+      "Tell the younger child one thing they did right",
+      "Ask the parent which checks you met and practice any you missed, then try again another day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 5,
+     "can_dos": [
+      "coaching-05-hands-2",
+      "coaching-05-hands-1",
+      "coaching-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-000-6",
+   "name": "Freeze, Listen, Go Again",
+   "summary": "Play a ball-rolling drill with a grown-up coach who gives one instruction at a time, and do each one better on the next turn.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the gate",
+     "do": [
+      "Put two shoes a big step apart on soft ground and use a large soft ball",
+      "Stand where your child can see you and give only one short tip per turn"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Roll the ball through the gate five times",
+      "Freeze when you hear \"coach\" and look at the person talking"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Say the tip back, such as \"point my toe at the gate\"",
+      "Try it for five more rolls and see what the ball does"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Be the coach and give your grown-up one tip",
+      "Tell them which of their tips helped you most and who else has taught you something like that"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 0,
+     "can_dos": [
+      "coaching-00-hands-1",
+      "coaching-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-000-7",
+   "name": "Dropped Ball Puppet Show",
+   "summary": "Put on a puppet show in which a teammate drops the ball, and show the difference between words that sting and words that help.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the team",
+     "do": [
+      "Use socks or stuffed toys as three teammates",
+      "Choose one who misses an easy catch"
+     ]
+    },
+    {
+     "name": "Act it two ways",
+     "do": [
+      "Play the scene once with teasing and show what the puppet's body does",
+      "Play it again with a teammate who says \"I'm with you, next one\""
+     ]
+    },
+    {
+     "name": "Try your own words",
+     "do": [
+      "Think of three things you would want to hear after a miss",
+      "Say each in a voice a tired teammate would like"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Let a grown-up drop a ball in a real game of catch",
+      "Use one of your lines without being reminded"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 0,
+     "can_dos": [
+      "coaching-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-040-6",
+   "name": "Fair Minutes Bench Plan",
+   "summary": "Build a substitution chart that gives a squad fair playing time and still works when one player is late or leaves the game.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set rules",
+     "do": [
+      "Ask the head coach for squad size, periods, positions and the playing-time policy",
+      "Use player codes, not private notes"
+     ]
+    },
+    {
+     "name": "Schedule",
+     "do": [
+      "Divide the game into equal blocks and assign everyone",
+      "Check total minutes, starts and positions"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Remove one player at halftime and give another a health restriction from the head coach",
+      "Rebuild without cutting the same person's time twice"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Show the head coach the minutes and one trade-off you made",
+      "Agree who announces changes and who can overrule them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 40,
+     "can_dos": [
+      "coaching-40-hands-1",
+      "coaching-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-040-7",
+   "name": "Rule Book Moments",
+   "summary": "Create twelve game situations and answer each from the current rule book and your program's conduct policy.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find them",
+     "do": [
+      "Include a restart, an equipment problem, an injured player, a late substitute and a disputed score",
+      "Choose the exact rules for your players' age"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Cite the rule number, signal and restart before giving your opinion",
+      "Note any place where the league changes the national rule"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have an official or head coach read the scenes in random order",
+      "Answer without coaching from the side"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Turn the three missed calls into a one-page bench guide",
+      "Date it so an old edition is not used next season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 40,
+     "can_dos": [
+      "coaching-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-040-8",
+   "name": "Parents' First Fifteen",
+   "summary": "Prepare the opening fifteen minutes of a season meeting and rehearse it with adults who ask awkward questions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draft",
+     "do": [
+      "Cover season goals, schedule, playing time, health and conduct rules and the path for a concern",
+      "Have the head coach approve every promise"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Make one handout with the head coach as the contact",
+      "Leave out player health details and personal phone numbers"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Invite two parents to ask about bench time, weather and a coach's behavior",
+      "Answer briefly and hand policy decisions to the head coach"
+     ]
+    },
+    {
+     "name": "Refine",
+     "do": [
+      "Ask what they still do not know",
+      "Fix those lines and show the head coach a version that ends on time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 40,
+     "can_dos": [
+      "coaching-40-hands-3",
+      "coaching-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-040-9",
+   "name": "Calm Under a Bad Call",
+   "summary": "Train a repeatable sideline response to close calls, angry comments and a last-minute loss, using acted scenes with no real game at stake.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find your signs",
+     "do": [
+      "Write what your voice, face and body do when a call goes against you",
+      "Choose a breath, a neutral stance and one useful thing to tell players"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Have two adults play an official and a shouting parent",
+      "Respond without gestures, sarcasm or arguing the judgment"
+     ]
+    },
+    {
+     "name": "Finish the game",
+     "do": [
+      "Practice thanking opponents after winning and after losing",
+      "Give players one fact about effort and one next step"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Record only yourself and compare your words with the conduct policy",
+      "Repeat until a head coach would keep you beside the bench"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 40,
+     "can_dos": [
+      "coaching-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-040-10",
+   "name": "Remove and Tell Drill",
+   "summary": "Rehearse a concussion removal with adult actors and a clock until the player leaves play and the right people know what was seen.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read your state's current rule and the program protocol with the head coach",
+      "List signs, immediate removal, parent notice and medical clearance"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have an adult act dazed at a table",
+      "Say \"You're out for now\", stay with them and call the head coach over without testing them"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Tell the acting parent what happened, when and what signs you saw",
+      "Do not name a diagnosis or a return date"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Repeat with a star player who begs to return and a parent who agrees",
+      "Have the head coach confirm you held the line and knew when to call emergency services"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 40,
+     "can_dos": [
+      "coaching-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-040-11",
+   "name": "Bench Book From the Stands",
+   "summary": "Watch a public game as a spectator with a parent and keep the bench log you would keep if you were assisting.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose an adult or older-level game open to the public",
+      "Print a grid for starts, substitutions, fouls, timeouts and momentum changes"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Sit with your parent and record facts, using shirt numbers instead of names",
+      "Mark how a coach treats an official after a disputed call"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Calculate playing time for five players and check it against what you guessed",
+      "Note one substitution that changed the game"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Give your head coach the log and say what you would do on your own bench",
+      "Explain where winning and fair time pulled apart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 40,
+     "can_dos": [
+      "coaching-40-hands-1",
+      "coaching-40-head-1",
+      "coaching-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-080-6",
+   "name": "Can This Study Coach Us",
+   "summary": "Appraise a coaching science study and write a one-page decision on whether its result should alter your program.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Choose a peer-reviewed study on a real question, such as representative practice or sprint dose",
+      "Read the full paper, not only the abstract"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Record athletes, comparison, outcome, effect size, uncertainty and dropout",
+      "Note whether it tested learning after a delay or only practice performance"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Compare the sample and setting with your squad",
+      "Name the cost, likely benefit and what the study cannot tell you"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Present adopt, trial or leave alone to staff",
+      "Have a researcher or performance scientist challenge your reasoning"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 80,
+     "can_dos": [
+      "coaching-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-080-7",
+   "name": "Athlete Data Bill of Rights",
+   "summary": "Write a clear data policy with athletes and staff that limits collection to information a coach can use well.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "List every video, wearable, wellness form and automatic score",
+      "Record purpose, viewer, storage, retention and consent rules"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Remove one measure that nobody uses or that athletes cannot reasonably refuse",
+      "Separate medical information from selection notes"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "State where a computer score may start a question but never settle selection, health or contract decisions",
+      "Include correction and appeal"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have athletes explain the policy back",
+      "Get legal and privacy review before leadership approves it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 80,
+     "can_dos": [
+      "coaching-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-080-8",
+   "name": "Yearly Plan Around Two Peaks",
+   "summary": "Lead staff in building a yearly plan with two key events, realistic recovery and a budget that supports the choices.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set priorities",
+     "do": [
+      "Rank events and name which ones are training opportunities",
+      "Work backward to preparation, competition and transition periods"
+     ]
+    },
+    {
+     "name": "Integrate",
+     "do": [
+      "Place technical, tactical, physical and psychological goals together",
+      "Mark exams, travel, time zones and medical availability"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Remove a week, a key coach and part of the budget",
+      "Show what you would drop first and what load you would not compress"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare athlete response with the plan at fixed dates",
+      "Report one change made because evidence disagreed with your preference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 80,
+     "can_dos": [
+      "coaching-80-hands-1",
+      "coaching-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-080-9",
+   "name": "Advanced License Case Defense",
+   "summary": "Assemble a coaching case for an advanced license or equal review and defend it in front of an experienced assessor.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use the governing body's current competencies to choose evidence",
+      "Match every claim to a session, plan or athlete development example"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Show a game or performance problem, your coaching design, staff roles and what changed",
+      "Include one attempt that failed"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Answer why this problem mattered, why the task represented the sport and what another coach might have done",
+      "Point to athlete evidence for each answer"
+     ]
+    },
+    {
+     "name": "Close gaps",
+     "do": [
+      "Write the assessor's two strongest criticisms",
+      "Collect new evidence for each before submitting the final file"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 80,
+     "can_dos": [
+      "coaching-80-hands-2",
+      "coaching-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-080-10",
+   "name": "The Win We Turn Down",
+   "summary": "Rehearse three decisions in which an athlete's long-term health costs the team its best chance to win now.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write cases",
+     "do": [
+      "Include an unresolved concussion, an underfueling concern and a tired athlete before a selection event",
+      "Give each to the proper health lead"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Separate the medical decision, the selection decision and the athlete's own view",
+      "Name any conflict in your job or bonus"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Speak to actors playing the athlete, parent and program leader",
+      "Give the reason without revealing private health information"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have an athlete welfare lead find any pressure hidden in your words",
+      "Revise the response and the policy behind it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 80,
+     "can_dos": [
+      "coaching-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-080-11",
+   "name": "Staff Room Observation Exchange",
+   "summary": "Trade observations with another program's coaching staff and use what you see in meetings and film reviews to improve one part of your own.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Get both leaders' permission and choose staff meetings or approved film sessions, not live high-risk practice",
+      "Agree what stays private"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Count who speaks, how disagreement is settled and how decisions reach athletes",
+      "Write evidence before praise or criticism"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Discuss your notes with the host",
+      "Let them name one habit they see in your staff"
+     ]
+    },
+    {
+     "name": "Adapt",
+     "do": [
+      "Test one meeting change for a month",
+      "Report clearer decisions, speaking balance or follow-up, and drop it if nothing improved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 80,
+     "can_dos": [
+      "coaching-80-hands-1",
+      "coaching-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-100-6",
+   "name": "Course Blueprint With Evidence",
+   "summary": "Design a coach developer course in which every learning activity and assessment can be traced to research and the job.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Analyze",
+     "do": [
+      "Interview coaches, developers and athletes about the work",
+      "Turn the most important tasks into observable course outcomes"
+     ]
+    },
+    {
+     "name": "Align",
+     "do": [
+      "Match each outcome to practice, feedback and assessment",
+      "Cite adult learning and coaching studies, with their limits"
+     ]
+    },
+    {
+     "name": "Pilot",
+     "do": [
+      "Teach one unit to experienced developers",
+      "Watch where they give advice instead of helping coaches solve a problem"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present results to an academic and a national-level practitioner",
+      "Remove at least one activity that was popular but taught little"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 100,
+     "can_dos": [
+      "coaching-100-head-1",
+      "coaching-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-100-7",
+   "name": "Assessor of Assessors",
+   "summary": "Run a moderation study that shows whether coach developer trainers apply the same standard to difficult cases.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Select recorded cases with permission across sport, level and coaching style",
+      "Write a reference judgment with evidence"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have trainers score independently and repeat one case later",
+      "Calculate exact agreement and list the standards that split them"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Interview the furthest-apart raters",
+      "Decide whether the wording, sampling or judgment caused the gap"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Retrain and test with fresh cases",
+      "Do not certify an assessor who still cannot defend their evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 100,
+     "can_dos": [
+      "coaching-100-hands-1",
+      "coaching-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-100-8",
+   "name": "Where the Human Must Judge",
+   "summary": "Test an automated coaching-analysis tool and write the rules for its use in coach education and certification.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Limit",
+     "do": [
+      "State what it can tag, whose footage trained it if known and what it may never decide",
+      "Obtain permission and remove unneeded identity data"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Compare it with trained coach developers across body types, accents, camera angles and adapted sport",
+      "Study errors by group"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Require a human to own feedback, pass decisions and welfare concerns",
+      "Set data deletion, correction and appeal dates"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Brief course staff on evidence and failure examples",
+      "Suspend a use that does not meet the agreed standard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 100,
+     "can_dos": [
+      "coaching-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-100-9",
+   "name": "Two Generations of Mentors",
+   "summary": "Mentor coach developers over several years and gather evidence that the people they mentor also develop other coaches well.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Agree with each developer on one athlete-centered problem worth years of work",
+      "Write what independence would look like"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Watch them mentor and review the next coach's evidence",
+      "Ask how the learning traveled, not whether people liked the course"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": [
+      "Hand over selection, teaching and difficult feedback in stages",
+      "Return only when welfare or standards are at risk"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Compare examples from three generations",
+      "Publish what faded, what changed and what lasted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 100,
+     "can_dos": [
+      "coaching-100-heart-1",
+      "coaching-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-100-10",
+   "name": "National Record in One Case",
+   "summary": "Prepare a reviewed case for top-tier recognition that shows long-term coach development rather than a list of wins and titles.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Select",
+     "do": [
+      "Ask former coaches and developers for evidence of changed practice over years",
+      "Include people who disagreed with you"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Check dates, roles and claims with program records",
+      "Protect athletes' and coaches' private details"
+     ]
+    },
+    {
+     "name": "Interpret",
+     "do": [
+      "Show your contribution and other people's",
+      "Explain one failure that improved the system"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Have two independent leaders review the case against the governing body's standard",
+      "Answer each gap with evidence or remove the claim"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 100,
+     "can_dos": [
+      "coaching-100-hands-2",
+      "coaching-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-coaching-100-11",
+   "name": "Welfare Stress Test",
+   "summary": "Lead course designers through six cases where winning, commercial goals or course completion could weaken athlete welfare.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Base cases on published findings with identifying details removed",
+      "Include overtraining, injury pressure, abuse reporting and unfair selection"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Ask where the course gives a warning, a skill and real authority to act",
+      "Mark places where all three are missing"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Change assessment, supervision or reporting so a trainee cannot pass by reciting policy",
+      "Have a safeguarding expert review it"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Use new cases with the next developer group",
+      "Keep records that show whether decisions became clearer and earlier"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "coaching",
+     "rung": 100,
+     "can_dos": [
+      "coaching-100-heart-1",
+      "coaching-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

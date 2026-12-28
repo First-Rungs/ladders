@@ -1,0 +1,1208 @@
+{
+ "ladder": "ice-hockey",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-ice-hockey-020-6",
+   "name": "Penalty Box Rule Cards",
+   "summary": "Make a card for each common minor penalty with a drawing, the signal and the reason the rule exists.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Open your league's current rule book",
+      "Find offside, icing, tripping, hooking, slashing, high-sticking, holding and interference"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Draw the action on the front",
+      "Write the signal, the penalty and the danger it prevents on the back",
+      "Add one close call that is legal"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone act out a signal with no words",
+      "Name it in five seconds",
+      "Explain offside with coins to a person who has never watched hockey"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 20,
+     "can_dos": [
+      "ice-hockey-20-head-1",
+      "ice-hockey-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-020-9",
+   "name": "Concussion Card for the Bench",
+   "summary": "Give your team a clear card on head injuries and practice the words that take a player off the ice.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read your governing body's concussion page with a parent",
+      "List headache, dizziness, confusion, blurred vision and not feeling right"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Write the signs in large letters",
+      "Add \"leave the ice, tell an adult, don't go back today\"",
+      "Ask the team manager to check the wording"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "With the coach's agreement, act out telling on yourself and telling about a friend",
+      "Tape the card by the bench",
+      "Tell a parent who clears a player to return"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 20,
+     "can_dos": [
+      "ice-hockey-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-030-6",
+   "name": "Whiteboard Systems Exam",
+   "summary": "Draw your team's breakout, forecheck and defensive-zone coverage from memory and answer the coach's what-ifs.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Copy the team's own version",
+      "Use arrows for skating, dashes for passes and a different color for opponents",
+      "Learn all five skaters' jobs"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Give yourself two minutes per system on a blank rink",
+      "Explain the first read, the second choice and the bail-out"
+     ]
+    },
+    {
+     "name": "Be tested",
+     "do": [
+      "Have the coach move one opponent",
+      "Redraw it",
+      "Correct your sheet and pass when three changes in a row are right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 30,
+     "can_dos": [
+      "ice-hockey-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-030-10",
+   "name": "Blades, Boots and Bedtimes",
+   "summary": "Keep a season log that links gear care, sleep, food and warm-up to how your legs feel.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Gear",
+     "do": [
+      "Open the bag and hang everything after every skate",
+      "Dry the steel",
+      "Run a coin across the blade to see whether the edges are level and get them sharpened when they slip"
+     ]
+    },
+    {
+     "name": "Body",
+     "do": [
+      "Write down sleep, the meal before the game and your warm-up",
+      "Do ten minutes of movement before ice and an easy cool-down after"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Rate your legs from 1 to 5 each game",
+      "Find one habit that goes with the best days",
+      "Show a parent a full season with no missed dry-out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 30,
+     "can_dos": [
+      "ice-hockey-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-030-11",
+   "name": "Thank the Stripes",
+   "summary": "Spend a season making life better for the officials, scorekeepers and volunteers who make your games possible.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Ask a team volunteer what jobs go unfilled",
+      "Sit in the scorer's box with an adult for one game and learn the game sheet"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Do one job at each home game, such as pucks, doors or benches",
+      "Greet the officials by name if they give it",
+      "Be ten minutes early"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Be the first over to a teammate after a mistake",
+      "Stop one complaint about a call each game",
+      "Ask your coach to judge your season on punctuality and respect"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 30,
+     "can_dos": [
+      "ice-hockey-30-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-080-6",
+   "name": "Three Clips and One Number",
+   "summary": "Produce an opponent scouting report short enough for teammates to use on their first shift.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Dig",
+     "do": [
+      "Watch at least three recent games",
+      "Tag entries, forecheck, faceoff plays and goaltender habits",
+      "Compare what you see with the analytics report"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Keep three clips and one number",
+      "State the sample size, score effects and who was injured",
+      "Drop any trend that rests on one game"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Deliver it in five minutes",
+      "Review after the game which point mattered",
+      "Write what the numbers missed for the analytics staff"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 80,
+     "can_dos": [
+      "ice-hockey-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-080-8",
+   "name": "Tournament Rink in Four Days",
+   "summary": "Prepare a personal plan for an international event with new teammates, different rules and no time to settle in.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Before",
+     "do": [
+      "Read the event's rule differences and rink dimensions",
+      "Learn the staff's system from video",
+      "Plan sleep and light for the time change"
+     ]
+    },
+    {
+     "name": "During",
+     "do": [
+      "Agree on simple calls with your partner in a shared language",
+      "Keep a one-page opponent sheet",
+      "Recover between back-to-back games"
+     ]
+    },
+    {
+     "name": "After",
+     "do": [
+      "Compare your first and last game clips",
+      "Report to your home coach what the international pace exposed",
+      "Choose two skills for the next block"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 80,
+     "can_dos": [
+      "ice-hockey-80-hands-1",
+      "ice-hockey-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-080-10",
+   "name": "Hard Question, Straight Answer",
+   "summary": "Practice media sessions until you can answer a painful question honestly without harming a teammate.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "List the five hardest questions after a loss, a trade or an injury",
+      "Learn what medical and team information you may not share"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Answer on camera with a media officer playing reporter",
+      "Take one breath, answer in three sentences and stop",
+      "Cut the clichés"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Check for blame, evasions and private details",
+      "Do a real session",
+      "Ask the media officer and one teammate how it came across"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 80,
+     "can_dos": [
+      "ice-hockey-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-090-6",
+   "name": "Shift Notes Under Pressure",
+   "summary": "Keep a private log of how you changed your play for score, opponent and fatigue, and test it against video.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Before",
+     "do": [
+      "Write how your team creates chances and which ones it will give up",
+      "Choose two adjustments for this opponent"
+     ]
+    },
+    {
+     "name": "During",
+     "do": [
+      "After each period, note one read that changed and why",
+      "Tell your line or partner in a phrase"
+     ]
+    },
+    {
+     "name": "After",
+     "do": [
+      "Check six shifts on video",
+      "Mark each adjustment as right, late or unneeded",
+      "Discuss the pattern with your coach every two weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 90,
+     "can_dos": [
+      "ice-hockey-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-090-8",
+   "name": "First Road Trip Partner",
+   "summary": "Take a new teammate under your wing from arrival through their first bad month.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Open the door",
+     "do": [
+      "Help with housing, the rink routine, bank and language",
+      "Explain unwritten rules before they break one",
+      "Include their family"
+     ]
+    },
+    {
+     "name": "Stay close",
+     "do": [
+      "Sit with them on two trips",
+      "Talk through one shift on video a week",
+      "Notice when they stop eating with the group"
+     ]
+    },
+    {
+     "name": "Hand on",
+     "do": [
+      "Ask them what veterans get wrong",
+      "Take one custom to the captains to change",
+      "Have them welcome the next arrival"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 90,
+     "can_dos": [
+      "ice-hockey-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-090-11",
+   "name": "Film Room With the Coaches",
+   "summary": "Take your league's playing knowledge to a coaching conference or academy and have it challenged.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose one question, such as how your team denies slot passes",
+      "Get permission to use clips",
+      "Make a claim that could be proved wrong"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Show successes and failures in equal number",
+      "Explain player reads instead of diagrams alone",
+      "Ask youth coaches what wouldn't transfer"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Rewrite one teaching point",
+      "Test it in practice with your staff",
+      "Send the organizers a short correction or extension"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 90,
+     "can_dos": [
+      "ice-hockey-90-head-1",
+      "ice-hockey-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-100-6",
+   "name": "What the Tracking Never Saw",
+   "summary": "Write an original study of one part of the game, using tracking, video and a player's eye against each other.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Choose one question, such as what off-puck movement does before a slot chance",
+      "Define it so two people would tag it alike"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Tag at least fifty sequences",
+      "Have a second expert tag ten without seeing yours",
+      "Compare with the tracking or expected-goals output"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Show where the model is right, where it is blind and what you can't conclude",
+      "Present it to coaches and analysts",
+      "Answer their challenges in the final version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 100,
+     "can_dos": [
+      "ice-hockey-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-100-9",
+   "name": "Make the Case for Player Safety",
+   "summary": "Bring one evidence-based player safety proposal to a rules or players' committee and stay with it until it is answered.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the case",
+     "do": [
+      "Choose one issue, such as head contact, neck protection or return after concussion",
+      "Read the best studies",
+      "Interview medical staff and players who disagree"
+     ]
+    },
+    {
+     "name": "Propose",
+     "do": [
+      "Write the exact rule or practice change, its cost and how it would be measured",
+      "Admit the uncertainty",
+      "Line up support across teams"
+     ]
+    },
+    {
+     "name": "Stand up",
+     "do": [
+      "Present it formally",
+      "Answer objections in public with respect",
+      "Report back to players on the decision and the next step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 100,
+     "can_dos": [
+      "ice-hockey-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-100-10",
+   "name": "Two Heirs to the Role",
+   "summary": "Mentor two younger elite players over two seasons until they solve problems you would have solved for them.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Watch them play before giving advice",
+      "Agree on aims with them and their coaches",
+      "Keep family and club roles clear"
+     ]
+    },
+    {
+     "name": "Mentor",
+     "do": [
+      "Ask for their read before you share yours",
+      "Go over one clip and one life matter each month",
+      "Let them see how you handle a mistake"
+     ]
+    },
+    {
+     "name": "Let go",
+     "do": [
+      "Have each teach a session to younger players",
+      "Ask what advice of yours was out of date",
+      "End with their own written plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 100,
+     "can_dos": [
+      "ice-hockey-100-hands-2",
+      "ice-hockey-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-020-11",
+   "name": "Offside or Good Frames",
+   "summary": "You rule on 12 blue line plays from stopped video or drawings and learn what the skates and the puck each have to do.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find the offside and icing rules your league uses, with a parent",
+      "Write what must cross the line first and what counts as control"
+     ]
+    },
+    {
+     "name": "Freeze",
+     "do": [
+      "Pause 12 zone entries just as the puck reaches the line",
+      "Mark each attacker's two skates as over, on or outside"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Call good, offside or delayed",
+      "Check with the linesperson and the rule words"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Draw the one that fooled you from above",
+      "Explain to someone why the rule stops players waiting by the net"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 20,
+     "can_dos": [
+      "ice-hockey-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-020-12",
+   "name": "Carry In or Dump In",
+   "summary": "You track every zone entry for one team and find out which way of crossing the blue line leads to shots.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "From public seating or a recording choose one period",
+      "Make columns for carried, passed and dumped, and for what happened in the next ten seconds"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Mark each entry with the number of defenders waiting",
+      "Note whether the carrier's head was up at the line"
+     ]
+    },
+    {
+     "name": "Work out",
+     "do": [
+      "Find shots for every ten entries of each kind",
+      "Say why the easy chances may make carrying look better than it is"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Draw one entry where keeping it was right and one where it was wrong",
+      "Ask your coach which cue your line should read first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 20,
+     "can_dos": [
+      "ice-hockey-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-020-13",
+   "name": "Two Minutes in the Box",
+   "summary": "You practice a two-minute reset so a penalty costs your team two minutes and not your whole game.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Write the six commonest minor penalties and what the player could have done instead, such as move the feet instead of hooking",
+      "Circle the one you do most"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Fill a two-minute timer with breathe out slowly, name what I did, watch how they set up and know where I go when the door opens",
+      "Leave out arguing"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Use it at home after a lost game or a call you disagree with",
+      "Do it eight times and note when your shoulders dropped"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Explain your plan to the coach",
+      "Ask them to tell you after a game whether they saw it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 20,
+     "can_dos": [
+      "ice-hockey-20-heart-1",
+      "ice-hockey-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-030-12",
+   "name": "Breakout Against Five Pressures",
+   "summary": "You draw one breakout five times, each against a different forecheck, and mark the pass that is truly open.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Get your team's breakout and names, such as up, over, wheel, reverse and rim",
+      "Draw where all five skaters start"
+     ]
+    },
+    {
+     "name": "Press",
+     "do": [
+      "Draw one hard forechecker, two in deep, one taking the wall, a team sitting back and a late change",
+      "Leave your players the same"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Mark first look, second look and the pass that would be picked off",
+      "Write the word the goaltender or partner should call"
+     ]
+    },
+    {
+     "name": "Quiz",
+     "do": [
+      "Shuffle the drawings and answer each in three seconds from your own position",
+      "Have the coach change one and ask you again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 30,
+     "can_dos": [
+      "ice-hockey-30-head-1",
+      "ice-hockey-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-030-13",
+   "name": "Home Plate Shot Count",
+   "summary": "You chart a game's shot attempts and tell your team how many truly came from the ice in front of the net.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Mark the home plate shape from the posts out to the faceoff dots and the top of the circles",
+      "Ask your coach whether they draw it differently"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "From a recording mark each attempt as on net, missed or blocked",
+      "Add a circle for a screen and an arrow if the puck crossed the middle just before"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find your team's share from inside and the opponent's",
+      "See what the point shots did that got through low"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give the coach three numbers and one clip time",
+      "Suggest one habit to practice and say how small your sample is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 30,
+     "can_dos": [
+      "ice-hockey-30-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-030-14",
+   "name": "After the Giveaway",
+   "summary": "You build the habit of saying something useful to a teammate within ten seconds of their worst mistake.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Notice",
+     "do": [
+      "Watch a recorded bench or remember your own",
+      "List what people say and do after a goal against, including eye-rolling and silence"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Choose six short lines that are true, such as next one, I have your back side or tough bounce, same play again",
+      "Drop any that is a lesson in disguise"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Try one a day in school, at home or in another sport for three weeks",
+      "Note what the person did next"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Get a teammate to tell you which one helped and which one annoyed",
+      "Share your best two with the captain or coach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 30,
+     "can_dos": [
+      "ice-hockey-30-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-080-12",
+   "name": "When Good Chances Miss",
+   "summary": "You test an expected goals model against five games of film and write down what it cannot know.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Ask the analytics staff or read a public model's notes on shot distance, angle, type and what came before",
+      "Write which facts are missing, such as screens or passes in some models"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Watch 40 chances without the numbers and give each your own percent",
+      "Then reveal the model's"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Study the ten widest gaps and sort them into your bias, model blind spot or pure chance",
+      "Add up expected and real goals and say why five games prove little"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Give a coach two sentences for the next opponent",
+      "State the number, the sample and what the film adds"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 80,
+     "can_dos": [
+      "ice-hockey-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-080-13",
+   "name": "Six Time Zones, One Game",
+   "summary": "You write a travel and recovery plan for an overseas tournament that the coaches and medical staff could adopt.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Lay out",
+     "do": [
+      "Mark flights, clock change, practice slots, first game and media duties on both home and local time",
+      "Note which direction the travel goes, since eastward is usually harder"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Ask the staff for light, sleep, meal and caffeine timing before, during and after the flight",
+      "Place the hard skate only where they agree"
+     ]
+    },
+    {
+     "name": "Fit people",
+     "do": [
+      "Add a poor sleeper, a player with asthma medicine and one returning from injury",
+      "Check medicines and paperwork with the team doctor"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Choose three simple morning checks and what each changes",
+      "Have the performance staff cut the plan until players would truly follow it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 80,
+     "can_dos": [
+      "ice-hockey-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-080-14",
+   "name": "Twenty Letters From Children",
+   "summary": "You answer 20 young fans by hand, through the club, with something more useful than an autograph.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Have the community staff pass on letters with addresses removed",
+      "Group them into questions, sadness, dreams and jokes"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Write three or four lines that prove you read it, with one true story of failing or learning",
+      "Leave out promises, private contact and advice on injury or diet"
+     ]
+    },
+    {
+     "name": "Take care",
+     "do": [
+      "Give any letter that hints at harm to the club's safeguarding lead at once",
+      "Let the club mail every reply to a parent or school"
+     ]
+    },
+    {
+     "name": "Go further",
+     "do": [
+      "Turn the commonest question into a one-page answer for the club to share",
+      "Ask a youth coach whether a ten-year-old could use it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 80,
+     "can_dos": [
+      "ice-hockey-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-090-12",
+   "name": "Leading by One, Playing Scared",
+   "summary": "You study how your team changes when it leads and find the shift where protecting a lead turns into giving chances away.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "With the staff take shot attempts and entries by score for 20 games",
+      "Write your guess before you look"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set tied play against leading by one, in the second and third periods",
+      "Adjust for opponent and shift length where the data allow"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Pull 12 clips where the first retreat happens",
+      "Name the decision, such as an early dump, a deep third forward or a slow change"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Write what your own line does differently at one up with eight minutes left",
+      "Take it to the coaches and record what they accept, reject and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 90,
+     "can_dos": [
+      "ice-hockey-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-090-13",
+   "name": "The Players' Half Hour",
+   "summary": "You run a short players-only meeting each month that settles small troubles before they become a losing streak.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Collect one worry from a rookie, a regular and an injured player beforehand",
+      "Remove names and choose no more than two topics"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Open with a fact, let the quietest speak early and stop any trial of an absent teammate",
+      "End with one action, one owner and a date"
+     ]
+    },
+    {
+     "name": "Carry up",
+     "do": [
+      "Take what staff must hear to the coach the same day",
+      "Send safety, doping or abuse concerns through the required channel and never keep them in the room"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Ask a different teammate each time what you should have shut down sooner",
+      "After four meetings compare actions promised with actions done"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 90,
+     "can_dos": [
+      "ice-hockey-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-090-14",
+   "name": "One-Timer Clinic on Paper",
+   "summary": "You write a clinic session on the one-timer that explains the cause of each result, so elite players leave able to correct themselves.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Break down",
+     "do": [
+      "Use recorded slow motion to set out pass speed, foot position, hip and shoulder timing, contact point and follow-through",
+      "Mark what you believe and what you can show"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "For six misses, such as high and wide or heeled off the blade, write the likely cause and the first thing to change",
+      "Note where stick lie or length may be to blame"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Build three steps from still puck to moving pass to a choice under pressure",
+      "Give goaltenders and passers something to learn too"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Teach it seated to two coaches with clips only",
+      "Cut the cue they misheard and have a skills coach challenge your weakest cause"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 90,
+     "can_dos": [
+      "ice-hockey-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-100-13",
+   "name": "Watch the Coach, Not the Puck",
+   "summary": "You review three recorded practices with a younger elite coach or player-coach and judge the teaching apart from the talent on the ice.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Let them name one question about their coaching",
+      "Choose recordings the program permits and a sheet for talk time, waiting time, feedback type and player decisions"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Mark ten minutes separately, then compare",
+      "Look for whether players could explain the reason and not only do the drill"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Ask three questions before giving one view",
+      "Settle on a single change that can be seen on the next recording"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Review again and show what moved",
+      "Have a lead from the advanced coaching program assess your mentoring and name what you should do less"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 100,
+     "can_dos": [
+      "ice-hockey-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ice-hockey-100-14",
+   "name": "Chapter for the Next Generation",
+   "summary": "You write the chapter on your position that you wish had existed, and test whether a stranger can play smarter from it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Outline",
+     "do": [
+      "Choose eight decisions that separate very good from the best",
+      "Begin each with what you see and end with what you do"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Add clips or diagrams with one time it failed",
+      "Mark what is your taste, what the data support and what depends on your body"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Give two sections to a junior, a college player and a coach from another system",
+      "Ask each to solve three new situations and rewrite where they went astray"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Offer it to your governing body's coaching education staff for review",
+      "Put your name to the corrections as well as to the advice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ice-hockey",
+     "rung": 100,
+     "can_dos": [
+      "ice-hockey-100-hands-2",
+      "ice-hockey-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

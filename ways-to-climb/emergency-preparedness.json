@@ -1,0 +1,611 @@
+{
+ "ladder": "emergency-preparedness",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-emergency-preparedness-home-safety-basics-4",
+   "name": "Leave It and Go",
+   "summary": "The learner practices leaving favorite things behind and going straight out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set and go",
+     "do": [
+      "A grown-up walks out with you every time",
+      "Start while playing with something you love",
+      "Drop it, walk out and wait at the meeting place"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Try from another room",
+      "Explain why nobody goes back in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-preparedness",
+     "rung": "home-safety-basics",
+     "can_dos": [
+      "emergency-preparedness-1-heart-1",
+      "emergency-preparedness-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-preparedness-home-safety-basics-1",
+   "name": "Emergency or Can Wait Cards",
+   "summary": "A learner makes a deck of picture cards showing things that go wrong at home, sorts them into real emergencies and problems that can wait for an adult, and adds cards for the emergencies most likely where the family lives. At the end there is a card game the whole family can play.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the difference",
+     "do": [
+      "Ask an adult to tell you about three real emergencies and three problems that can wait",
+      "Say in your own words what makes something an emergency: someone could get badly hurt, or something is on fire or flooding",
+      "Ask which emergencies are most likely where you live, such as storms, floods, earthquakes or power cuts"
+     ]
+    },
+    {
+     "name": "Make the deck",
+     "do": [
+      "Draw at least twelve cards, one thing that goes wrong on each, like smoke in the kitchen or a lost shoe",
+      "Make three or more cards for the emergencies most likely where you live",
+      "Make two header cards: Emergency and Can Wait for an Adult"
+     ]
+    },
+    {
+     "name": "Run the game",
+     "do": [
+      "Deal the cards and have each player sort theirs under a header",
+      "Explain why each card goes where it does when someone gets one wrong",
+      "Finish by naming, without the cards, the emergencies most likely where you live"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-preparedness",
+     "rung": "home-safety-basics",
+     "can_dos": [
+      "emergency-preparedness-1-head-1"
+     ]
+    },
+    {
+     "ladder": "emergency-management",
+     "rung": 5,
+     "can_dos": [
+      "emergency-management-05-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-preparedness-home-safety-basics-2",
+   "name": "Know It by Heart",
+   "summary": "A learner learns their full address and a parent's phone number by heart, practices an emergency call on a phone that is switched off, and proves in a surprise drill that they go straight to the meeting place and stay there. At the end they pass a three-part check in front of the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the words that bring help",
+     "do": [
+      "Practice saying your full address every day until you can say it without a hint",
+      "Practice a parent's phone number every day until you can say it without a hint",
+      "Say both from memory to an adult on three different days"
+     ]
+    },
+    {
+     "name": "Rehearse the call",
+     "do": [
+      "Ask a parent to give you a phone that is switched off, so no real call can go out",
+      "Act out a call while an adult plays the call-taker and asks what happened, where, and who needs help",
+      "Stay on the pretend line until the call-taker tells you to hang up",
+      "Do it again with a different pretend emergency"
+     ]
+    },
+    {
+     "name": "Pass the surprise drill",
+     "do": [
+      "When a parent calls a drill without warning, put down whatever you are holding and leave it behind",
+      "Walk straight to the family's outside meeting place with a parent beside you",
+      "Stay there until an adult says the drill is over, then say your address and the phone number one more time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-preparedness",
+     "rung": "home-safety-basics",
+     "can_dos": [
+      "emergency-preparedness-1-hands-2",
+      "emergency-preparedness-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "emergency-management",
+     "rung": 0,
+     "can_dos": [
+      "emergency-management-00-head-2",
+      "emergency-management-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "law-enforcement",
+     "rung": 5,
+     "can_dos": [
+      "law-enforcement-05-head-2",
+      "law-enforcement-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-preparedness-kits-and-supplies-1",
+   "name": "Pack My Own Go-Bag",
+   "summary": "A learner writes a go-bag list with an adult, gathers and packs their own bag against it, and then gives the family a tour of the bag saying what each thing is for. At the end there is a packed, labeled go-bag with its checklist inside.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the list",
+     "do": [
+      "Read a go-bag list from a library book or a public safety leaflet with an adult",
+      "Write your own list: water, snacks that keep, a light, warm clothes, a copy of the family phone numbers, and one comfort item",
+      "Next to each item, write a few words about why it is there"
+     ]
+    },
+    {
+     "name": "Pack and check",
+     "do": [
+      "Gather the items from around the house and tick each one off the list",
+      "Pack the bag so the light and the water are easy to reach",
+      "Put the list and a name label inside, and pick up the bag to make sure you can carry it"
+     ]
+    },
+    {
+     "name": "Give the bag tour",
+     "do": [
+      "Unpack the bag in front of the family and say what each item is for",
+      "Explain why a household keeps supplies ready for several days without power or shops",
+      "Name three things a car kit should add that your go-bag does not have"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-preparedness",
+     "rung": "kits-and-supplies",
+     "can_dos": [
+      "emergency-preparedness-2-hands-1",
+      "emergency-preparedness-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-preparedness-kits-and-supplies-2",
+   "name": "The Lights-Out Evening",
+   "summary": "The family spends one evening at home with the lights, screens and taps off limits, living only from the emergency kit. The learner runs the kit, keeps a list of what worked and what was missing, and ends with a fixed list and a reason for every item.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready before dark",
+     "do": [
+      "Check the home kit against its written list and tell an adult what is missing",
+      "Test every flashlight and the battery or hand-crank radio",
+      "Agree the rules with the family: flashlights only and no candles, kit food and kit water only"
+     ]
+    },
+    {
+     "name": "Run the evening from the kit",
+     "do": [
+      "Hand out the lights and serve a supper from kit food that needs no cooking",
+      "Tune the radio and find a station with news or weather",
+      "Write down every time someone wishes the kit had something it does not"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Fix the list",
+     "do": [
+      "Add the missing things to the written kit list",
+      "Tell the family why the kit holds water, food, light, a radio, medicines and copies of important papers",
+      "Put back or replace everything that was used, so the kit is full again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-preparedness",
+     "rung": "kits-and-supplies",
+     "can_dos": [
+      "emergency-preparedness-2-head-1",
+      "emergency-preparedness-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "emergency-management",
+     "rung": 10,
+     "can_dos": [
+      "emergency-management-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-preparedness-kits-and-supplies-4",
+   "name": "Family Kit Keeper",
+   "summary": "A learner takes on the standing job of Kit Keeper, doing two kit checks on the family's schedule without being reminded, swapping out anything out of date. At the end there is a dated check log on the kit and a job the family trusts them with.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "Agree when checks happen, such as at each change of season",
+      "Agree that the job is the learner's to keep once two checks are done without a reminder",
+      "Mark the check days on the family calendar yourself"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Do the first check",
+     "do": [
+      "Check every item in the kit against the written list, leaving any medicines for an adult to handle and check",
+      "Read the dates on the food, water and batteries and set aside anything out of date",
+      "Write a shopping list of replacements and start a check log with the date and what you swapped"
+     ]
+    },
+    {
+     "name": "Do the next check without a reminder",
+     "do": [
+      "Notice the check day on the calendar yourself and do the check",
+      "Swap out anything out of date and put the replacements in",
+      "Show an adult the check log with both dates filled in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-preparedness",
+     "rung": "kits-and-supplies",
+     "can_dos": [
+      "emergency-preparedness-2-heart-1",
+      "emergency-preparedness-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "emergency-management",
+     "rung": 10,
+     "can_dos": [
+      "emergency-management-10-hands-1",
+      "emergency-management-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-preparedness-kits-and-supplies-5",
+   "name": "Kit and Go-Bag Check",
+   "summary": "The learner checks the home kit and their own go-bag against the written list while a parent watches, explains why each kind of supply is there, and suggests what the car kit should add. When the parent is satisfied, the learner is trusted to do the kit check from then on.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Check against the list",
+     "do": [
+      "Take the written list to the home kit and tick each item that is there and in date",
+      "Do the same for your own go-bag",
+      "Mark anything missing or out of date on the list"
+     ]
+    },
+    {
+     "name": "Explain it to a parent",
+     "do": [
+      "Tell a parent why the kit holds water, food, light, a radio, medicines and copies of papers",
+      "Say which items are for a baby, a pet or anyone with special needs in your home, if you have them",
+      "Suggest two or three things the car kit should add, and say why"
+     ]
+    },
+    {
+     "name": "Be trusted with it",
+     "do": [
+      "Do the whole check again with a parent watching, without help",
+      "Agree with the parent that the kit check is now your job, except the medicines, which an adult always handles, and write it into the family plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-preparedness",
+     "rung": "kits-and-supplies",
+     "can_dos": [
+      "emergency-preparedness-2-head-1",
+      "emergency-preparedness-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-preparedness-alerts-and-sheltering-1",
+   "name": "Watch or Warning Chart",
+   "summary": "A learner makes a wall chart for the hazards most likely where the family lives, showing what a watch means, what a warning means, and whether the household shelters in place or leaves for each. At the end the chart hangs beside the home kit.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the two words",
+     "do": [
+      "Ask an adult which weather and other hazards are most likely where you live",
+      "Read from a library book or a public weather service leaflet what a watch means and what a warning means",
+      "Say in your own words: a watch means it could happen, a warning means it is happening or about to"
+     ]
+    },
+    {
+     "name": "Make the chart",
+     "do": [
+      "Draw one row for each local hazard, with a column for watch and a column for warning",
+      "In each box, write what the family does, such as get ready, go to the safe room, or leave",
+      "Mark each warning as shelter in place or leave, and check every row with an adult"
+     ]
+    },
+    {
+     "name": "Explain it to the family",
+     "do": [
+      "Hang the chart next to the home kit",
+      "Walk the family through each row and say why some hazards mean staying in and others mean leaving",
+      "Answer one question from each person without looking at the chart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-preparedness",
+     "rung": "alerts-and-sheltering",
+     "can_dos": [
+      "emergency-preparedness-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-preparedness-alerts-and-sheltering-2",
+   "name": "Every Alert Way Checked",
+   "summary": "Each month for a season, a child checks with an adult that every way an alert can reach the home is working: emergency alerts on the family's phones, the weather radio, a broadcast radio and any local alert sign-up. At the end there is a check log and a card naming each alert way.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Name the ways alerts arrive",
+     "do": [
+      "List every way an official alert can reach your home: phone alerts, a weather radio, broadcast radio and television, sirens and local official accounts",
+      "Explain to an adult why a household uses more than one way, such as when the power or phone network is down",
+      "Make a card with each way and put it with the kit"
+     ]
+    },
+    {
+     "name": "Do the first check",
+     "do": [
+      "With an adult, turn on the weather radio and check that it works and is set for your area",
+      "Ask an adult to show you that emergency alerts are switched on in the family's phones",
+      "Find which local station carries emergency news and write it on the card"
+     ]
+    },
+    {
+     "name": "Keep checking every month",
+     "do": [
+      "On the first weekend of each month, run the same checks with an adult, without being reminded",
+      "Ask an adult to change any weak batteries",
+      "Write the date and what you found in the check log, and show it at the end of the season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-preparedness",
+     "rung": "alerts-and-sheltering",
+     "can_dos": [
+      "emergency-preparedness-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "emergency-management",
+     "rung": 15,
+     "can_dos": [
+      "emergency-management-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-preparedness-alerts-and-sheltering-5",
+   "name": "Check Before You Share",
+   "summary": "A learner becomes the family's checker for frightening disaster posts and messages. With an adult, they look for the same news from an official source before anyone passes it on, and they make a card that tells relatives where to check. At the end a grandparent or relative has the card and knows how to use it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the difference",
+     "do": [
+      "Ask an adult which official sources give alerts where you live, such as the weather service, local emergency officials and official alerts on phones",
+      "Talk about why a scary post spreads faster than a true one",
+      "Agree that you never pass on a frightening post before checking with an adult"
+     ]
+    },
+    {
+     "name": "Check with an adult",
+     "do": [
+      "When you see or hear a frightening disaster story, take it to an adult before sharing it",
+      "Look together for the same news from an official source",
+      "Write down whether it was true, partly true or a rumor"
+     ]
+    },
+    {
+     "name": "Help a relative",
+     "do": [
+      "Make a card listing where the family checks official news",
+      "Give it to a grandparent or relative and show them how to use it",
+      "Tell them the rule: check first, share second"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-preparedness",
+     "rung": "alerts-and-sheltering",
+     "can_dos": [
+      "emergency-preparedness-3-heart-1"
+     ]
+    },
+    {
+     "ladder": "emergency-management",
+     "rung": 15,
+     "can_dos": [
+      "emergency-management-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-preparedness-alerts-and-sheltering-6",
+   "name": "Weekly Test on the Weather Radio",
+   "summary": "Listen for the weather radio's routine weekly test for a month and keep a log that shows it would wake the house.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "With an adult, look up your county's SAME code on the National Weather Service list",
+      "Enter it",
+      "Put in fresh backup batteries"
+     ]
+    },
+    {
+     "name": "Find the test",
+     "do": [
+      "Look up which day and hour your local transmitter sends its required weekly test",
+      "Write it on the log"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Note date, time, tone or light and signal strength each week",
+      "Unplug the radio with the adult once to see the batteries take over"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "If a test is missed, move the antenna or the radio and log the change",
+      "Tell the family where it sits and why it beats a silenced phone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-preparedness",
+     "rung": "alerts-and-sheltering",
+     "can_dos": [
+      "emergency-preparedness-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-preparedness-alerts-and-sheltering-7",
+   "name": "Tornado Here, Flood There",
+   "summary": "Lead your family by voice to the right place for each local hazard and time how long everyone takes with the kit.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Ask an adult which hazards your area really gets",
+      "Pick a room for each, such as an inside room on the lowest floor for a tornado",
+      "Walk the way first"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Call out \"warning, tornado, go\"",
+      "Bring the kit, shoes and a flashlight",
+      "Have people crouch low and cover their heads and necks"
+     ]
+    },
+    {
+     "name": "Switch",
+     "do": [
+      "Call a flood instead and point out the route to higher ground",
+      "Say why the tornado spot would be wrong",
+      "Never walk toward real water"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Count heads and minutes",
+      "Move whatever blocked the way",
+      "Run it again another day after dark with lights on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-preparedness",
+     "rung": "alerts-and-sheltering",
+     "can_dos": [
+      "emergency-preparedness-3-hands-2",
+      "emergency-preparedness-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-preparedness-alerts-and-sheltering-8",
+   "name": "Map of the Three Shutoffs",
+   "summary": "Draw a home map that shows an adult exactly where water, power and gas are turned off, without touching any of them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Tour",
+     "do": [
+      "Walk with an adult to the main water valve, electrical panel and gas meter",
+      "Keep your hands behind your back",
+      "Ask what each one stops"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Sketch the floor plan with north marked",
+      "Put a blue, yellow and red mark at the right spots",
+      "Write the landmark beside each"
+     ]
+    },
+    {
+     "name": "Add the rules",
+     "do": [
+      "Write who may use each",
+      "Put on the map that an adult or the gas company shuts off gas and that the gas company turns it back on"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give the map to a trusted adult your parent picks who does not know the house",
+      "Let them find all three with you silent",
+      "Fix what confused them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-preparedness",
+     "rung": "alerts-and-sheltering",
+     "can_dos": [
+      "emergency-preparedness-3-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,891 @@
+{
+ "ladder": "chinese-characters",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-chinese-characters-first-characters-5",
+   "name": "Two Characters, One Word",
+   "summary": "The learner combines known characters into words and makes a picture for each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Match",
+     "do": [
+      "Lay out ten characters",
+      "Find pairs that make words"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Copy each in the right stroke order",
+      "Add tone marks"
+     ]
+    },
+    {
+     "name": "Quiz",
+     "do": [
+      "Cover the pictures",
+      "Read and explain each word"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "first-characters",
+     "can_dos": [
+      "chinese-characters-2-hands-3",
+      "chinese-characters-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-strokes-and-components-1",
+   "name": "Brush a Wall Scroll",
+   "summary": "The learner practices seven simple characters in a grid until the stroke order and balance are right, then brushes them onto a long paper scroll to hang at home.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the characters",
+     "do": [
+      "Look up the stroke order of 人, 大, 十, 口, 木, 日 and 小 in a beginner's character book or stroke-order dictionary",
+      "Write each one five times in a practice grid with a pencil",
+      "Circle the best one of each and say why it looks balanced"
+     ]
+    },
+    {
+     "name": "Practice with a brush",
+     "do": [
+      "Practice each character with a brush and water or ink on scrap paper",
+      "Fix any character that leans or squashes before moving on"
+     ]
+    },
+    {
+     "name": "Brush the scroll",
+     "do": [
+      "Brush all seven characters down a long strip of paper, each in its own square",
+      "Hang the scroll and write each character again for a parent, saying the strokes in order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "strokes-and-components",
+     "can_dos": [
+      "chinese-characters-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-strokes-and-components-2",
+   "name": "Stroke Hunt Weekend",
+   "summary": "The family spends a weekend hunting for Chinese characters on food packets, takeout menus and labels around the house and on a shopping trip, and the learner names and points out each basic stroke type in what they find.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the strokes",
+     "do": [
+      "Draw each basic stroke on a card: horizontal, vertical, left-falling, right-falling, dot, rising, hook and turn",
+      "Write the stroke's name under each one"
+     ]
+    },
+    {
+     "name": "Run the hunt",
+     "do": [
+      "Collect or copy at least ten characters from packets, menus or labels, with a parent beside you on any trip to the shops",
+      "Point to each stroke in a character and name it out loud, keeping a count of the stroke types you have found",
+      "Find at least one character that uses a hook or a turn"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the stroke chart",
+     "do": [
+      "Stick your best finds on a chart under the stroke types they show",
+      "Point to every stroke type in one found character for a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "strokes-and-components",
+     "can_dos": [
+      "chinese-characters-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-strokes-and-components-3",
+   "name": "Crack the Stroke Order Rules",
+   "summary": "The learner learns the main stroke-order rules one at a time, makes an example card for each, and then explains every rule to a parent using a character they choose.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the rules",
+     "do": [
+      "Learn top before bottom, left before right, and horizontal before the crossing vertical",
+      "Learn left-falling before right-falling, outside frame before inside with the closing stroke last, and middle before the two sides"
+     ]
+    },
+    {
+     "name": "Make the rule cards",
+     "do": [
+      "Make one card per rule with an example character, numbering each stroke in color",
+      "Check every example against a stroke-order dictionary"
+     ]
+    },
+    {
+     "name": "Explain them all",
+     "do": [
+      "Have a parent pick a new simple character and guess its stroke order using the rules",
+      "Explain each rule to a parent with its example card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "strokes-and-components",
+     "can_dos": [
+      "chinese-characters-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-strokes-and-components-4",
+   "name": "Component Detective Trip",
+   "summary": "The family visits a grocery, restaurant or street with Chinese signs, and the learner sketches characters and circles the components hidden inside them, then guesses what each component suggests.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the components",
+     "do": [
+      "Learn what 亻, 氵, 口, 木, 女 and 扌 usually suggest: person, water, mouth, tree, woman, hand",
+      "Make a small field card with all six"
+     ]
+    },
+    {
+     "name": "On the trip",
+     "do": [
+      "Visit a grocery, restaurant or street with Chinese signs with your family",
+      "Sketch at least eight characters that contain one of your components",
+      "Circle the component in each sketch"
+     ]
+    },
+    {
+     "name": "Make your guide",
+     "do": [
+      "Look up the meaning of each sketched character",
+      "Show a parent each one, point to the component and say how it fits the meaning, or doesn't"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "strokes-and-components",
+     "can_dos": [
+      "chinese-characters-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-strokes-and-components-5",
+   "name": "Check Before You Write",
+   "summary": "For a season the learner keeps one rule for every new character: check its stroke order first, then practice, and rewrite any character written out of order. A practice notebook shows the record.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the rule",
+     "do": [
+      "Pick your checker: a stroke-order dictionary, a beginner's character book or a stroke-order animation",
+      "Set up a grid notebook with a check box next to each new character"
+     ]
+    },
+    {
+     "name": "Keep it up",
+     "do": [
+      "Check each new character before you practice it and tick the box",
+      "Ask a parent to watch you write a few times a week and point out any stroke out of order",
+      "Rewrite every character you wrote out of order and mark it"
+     ]
+    },
+    {
+     "name": "Show the notebook",
+     "do": [
+      "Show a parent or teacher the notebook and the characters you fixed",
+      "Write five characters from the notebook in front of them with correct stroke order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "strokes-and-components",
+     "can_dos": [
+      "chinese-characters-1-heart-1",
+      "chinese-characters-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-first-characters-1",
+   "name": "Write the Family Dinner Menu",
+   "summary": "The learner writes a dinner menu in characters for one family meal, using number, food and family words they know, and the family orders from it out loud.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the menu",
+     "do": [
+      "List the food, number and family characters you already know",
+      "Write a menu card with dishes, how many of each and who it is for, adding pinyin with tone marks in small letters",
+      "Add two-character words such as 米饭 or 你好 where they fit"
+     ]
+    },
+    {
+     "name": "Dinner from the menu",
+     "do": [
+      "Each person orders by pointing and reading a line aloud",
+      "The learner reads back each order and says what it means"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Dictation round",
+     "do": [
+      "A parent reads ten menu words aloud in a new order",
+      "Write each one in characters with pinyin and tone marks, in correct stroke order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "first-characters",
+     "can_dos": [
+      "chinese-characters-2-hands-2",
+      "chinese-characters-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-first-characters-2",
+   "name": "A Month of Flashcards",
+   "summary": "The learner keeps a flashcard box going for a month, adding new characters only when the old ones are steady, and keeps a record chart to show at the end.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the box",
+     "do": [
+      "Make paper flashcards with the character on the front and pinyin and meaning on the back",
+      "Set up a box with three sections: new, getting there, steady",
+      "Make a record chart for the month"
+     ]
+    },
+    {
+     "name": "Keep it going",
+     "do": [
+      "Review the cards most days and move each one forward or back",
+      "Add new characters only when most of the getting-there cards are steady",
+      "Mark each day on the record chart"
+     ]
+    },
+    {
+     "name": "Show the record",
+     "do": [
+      "Show a parent the chart and how many cards are steady",
+      "Read ten steady cards aloud with the right tones, shuffled, without looking at the back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "first-characters",
+     "can_dos": [
+      "chinese-characters-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-first-characters-3",
+   "name": "Same Sound Matching Game",
+   "summary": "The learner makes a card game that shows how one pinyin syllable can belong to many different characters, and teaches the family to play it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the sounds",
+     "do": [
+      "Use a learner's dictionary to find three or four syllables, such as shi or ma, that belong to several characters",
+      "Write down each character with its tone mark and meaning"
+     ]
+    },
+    {
+     "name": "Make the game",
+     "do": [
+      "Make pinyin cards and character cards with meanings on the back",
+      "Write simple rules for matching a pinyin card to every character that fits it"
+     ]
+    },
+    {
+     "name": "Play and explain",
+     "do": [
+      "Teach the family the game and play a round",
+      "Explain that a character is usually one syllable with a meaning, and why pinyin alone can't tell you which character is meant"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "first-characters",
+     "can_dos": [
+      "chinese-characters-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-first-characters-4",
+   "name": "Teach the Numbers",
+   "summary": "The learner teaches the characters for one to ten and a few family words to younger children, a cousin or a classmate group, using big cards they read aloud with the right tones.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the cards",
+     "do": [
+      "Make big cards for 一 to 十 and words like 妈妈, 爸爸 and 老师, with no pinyin on the front",
+      "Read all the cards aloud to a parent, shuffled, with the right tones"
+     ]
+    },
+    {
+     "name": "Plan the lesson",
+     "do": [
+      "Ask a teacher, club leader or relative to give you a short slot with younger children, with that adult in the room the whole time",
+      "Plan a fifteen-minute lesson with a reading game at the end"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Teach the lesson, reading each card with the right tone",
+      "Read the cards in a shuffled order and have the younger children hold up the right number of fingers",
+      "Say what each two-character word means"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "first-characters",
+     "can_dos": [
+      "chinese-characters-2-hands-1",
+      "chinese-characters-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-how-characters-are-built-1",
+   "name": "Four Ways to Build Characters",
+   "summary": "The learner makes a big wall chart of the four main ways characters are built, with real examples of each, and shows that meaning-plus-sound characters far outnumber the rest.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the four kinds",
+     "do": [
+      "Draw 日 and 山 next to the pictures they came from",
+      "Write 上 and 下 and show how a mark above or below a line points to the idea",
+      "Draw 休 as a person resting by a tree and say how two meanings combine"
+     ]
+    },
+    {
+     "name": "Find the sound compounds",
+     "do": [
+      "Split 妈, 吗, 清 and 晴 into a meaning part and a sound part",
+      "Write each part's meaning and sound next to it in a learner's dictionary"
+     ]
+    },
+    {
+     "name": "Count and explain",
+     "do": [
+      "Take one page of a beginner reader and sort twenty characters into the four kinds, checking each in a dictionary",
+      "Show the chart to a parent or teacher and explain why meaning-plus-sound is by far the most common kind"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "how-characters-are-built",
+     "can_dos": [
+      "chinese-characters-3-head-1",
+      "chinese-characters-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-how-characters-are-built-2",
+   "name": "Character Family Notebook",
+   "summary": "For a season the learner keeps a notebook of character families that share a part, such as 青 in 清, 晴, 请 and 情, and adds each new character to its family as it turns up in lessons or reading.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start the notebook",
+     "do": [
+      "Give each family a page headed by its shared part, starting with 青, 马 and 也",
+      "Write every member you already know with its sound and meaning"
+     ]
+    },
+    {
+     "name": "Keep it growing",
+     "do": [
+      "Each week add every new character from lessons or reading to its family page, or start a new page",
+      "Before checking a new family member, write your guess at its meaning and sound from its parts",
+      "Tick the guesses that were right and note what fooled you"
+     ]
+    },
+    {
+     "name": "Show the families",
+     "do": [
+      "Show a parent or teacher the notebook and the families that grew most",
+      "Read one family page aloud and explain how the shared part helps with sound or meaning"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "how-characters-are-built",
+     "can_dos": [
+      "chinese-characters-3-heart-1",
+      "chinese-characters-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-how-characters-are-built-3",
+   "name": "Look It Up Without the Sound",
+   "summary": "The learner learns to find a character they can't pronounce, by radical and stroke count in a paper dictionary and by drawing it in a handwriting search, and then shows a teacher or parent they can do it on new characters.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the radical index",
+     "do": [
+      "Find the radical chart at the front of a paper learner's dictionary",
+      "Count the strokes of the rest of the character and use the index to find it",
+      "Look up three characters you already know this way to check your method"
+     ]
+    },
+    {
+     "name": "Try handwriting search",
+     "do": [
+      "With a parent's okay, open a free dictionary tool that has a draw-the-character box",
+      "Draw three characters in correct stroke order and pick the right one from the list"
+     ]
+    },
+    {
+     "name": "Show it on new characters",
+     "do": [
+      "Have a teacher or parent pick five characters you have never seen",
+      "Find each one, by radical in the paper dictionary or by drawing it, and read out its sound and meaning"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "how-characters-are-built",
+     "can_dos": [
+      "chinese-characters-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-how-characters-are-built-4",
+   "name": "Two Scripts Sign Hunt",
+   "summary": "The family goes looking for Chinese writing at a grocery, a restaurant, a street with Chinese signs or a library's Chinese shelf, and the learner sorts what they find into simplified and traditional forms.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the pairs",
+     "do": [
+      "Make a pair card for 门 and 門, 马 and 馬, 学 and 學, 说 and 說",
+      "Find out where each script is mainly used: simplified in mainland China and Singapore, traditional in Taiwan, Hong Kong and Macau"
+     ]
+    },
+    {
+     "name": "Go on the hunt",
+     "do": [
+      "Walk to a grocery, restaurant, street or library shelf with Chinese writing, with a parent beside you",
+      "Copy or photograph at least ten characters, keeping people's faces out of any photo",
+      "Mark each one simplified, traditional or the same in both"
+     ]
+    },
+    {
+     "name": "Explain the two scripts",
+     "do": [
+      "Make a two-column chart of your finds with each pair side by side",
+      "Explain to your family why both scripts exist and guess where a sign you found was written for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "how-characters-are-built",
+     "can_dos": [
+      "chinese-characters-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-how-characters-are-built-5",
+   "name": "Guess the Character Game",
+   "summary": "The learner makes a card game where players guess a new character's meaning and sound from its parts, and runs it for a Chinese class or a younger learner in the family, with the teacher or a parent in the room.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the game",
+     "do": [
+      "Choose twelve meaning-plus-sound characters with parts beginners know, such as 妈, 吗, 清 and 晴",
+      "Make cards with the character on the front and the meaning part, sound part and answer on the back"
+     ]
+    },
+    {
+     "name": "Test it at home",
+     "do": [
+      "Play a round with your family and fix any card that was too hard or too easy",
+      "Write the rule: guess, flip, then check in a dictionary"
+     ]
+    },
+    {
+     "name": "Run it for learners",
+     "do": [
+      "Ask a Chinese teacher or a parent for a short slot with a class or a younger family learner, with that adult in the room the whole time",
+      "Run the game and explain each answer by pointing to the meaning part and the sound part"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "how-characters-are-built",
+     "can_dos": [
+      "chinese-characters-3-hands-1",
+      "chinese-characters-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-strokes-and-components-6",
+   "name": "Eight Strokes Inside Forever",
+   "summary": "Practice 永, the character for \"forever\" that calligraphers use to teach eight basic strokes, until each stroke has the right shape and order.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Watch a stroke-order animation",
+      "Number the strokes in a large printed copy",
+      "Find dot, horizontal, vertical, hook, rising and falling strokes"
+     ]
+    },
+    {
+     "name": "Trace then copy",
+     "do": [
+      "Use a grid with a center cross",
+      "Write it ten times a day",
+      "Pause at the hook instead of curling it"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Circle your best each day",
+      "Check that the middle stands straight and the right side ends in a firm press"
+     ]
+    },
+    {
+     "name": "Transfer",
+     "do": [
+      "Find the same strokes in 木, 小 and 水",
+      "Write each in order with no model",
+      "Have a teacher or fluent reader name one stroke to improve"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "strokes-and-components",
+     "can_dos": [
+      "chinese-characters-1-head-1",
+      "chinese-characters-1-hands-1",
+      "chinese-characters-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-reading-and-typing-chinese-6",
+   "name": "The Lion Poet's Keyboard",
+   "summary": "Use the famous poem in which every syllable is shi to explain why a pinyin keyboard must ask you to choose.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Meet it",
+     "do": [
+      "Listen to a recording of Zhao Yuanren's \"Lion-Eating Poet in the Stone Den\"",
+      "Look at the text in characters and then in pinyin"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Type shi and scroll",
+      "Write ten characters it offers with tone and meaning",
+      "Note that adding the next syllable shrinks the list"
+     ]
+    },
+    {
+     "name": "Test the ear",
+     "do": [
+      "Speak a short sentence into voice typing",
+      "Try it with sound-alikes",
+      "Circle any wrong character"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Make a one-page guide with one keyboard example and one camera example, such as 未 read as 末",
+      "Have someone who reads no Chinese explain it back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "reading-and-typing-chinese",
+     "can_dos": [
+      "chinese-characters-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-reading-and-typing-chinese-7",
+   "name": "Circle Three and Keep Reading",
+   "summary": "Read one page of a graded reader a day with a limit of three dictionary look-ups, and retell what it says.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the page",
+     "do": [
+      "Choose your script and a level where you know about nine characters in ten",
+      "Read once with no pen"
+     ]
+    },
+    {
+     "name": "Guess",
+     "do": [
+      "Underline unknown characters",
+      "Use the component and the sentence to write a guess",
+      "Read on"
+     ]
+    },
+    {
+     "name": "Spend three",
+     "do": [
+      "Look up only those that block the story",
+      "Compare with your guess",
+      "Do not write pinyin over the text"
+     ]
+    },
+    {
+     "name": "Retell",
+     "do": [
+      "Say what happened in Chinese or English",
+      "Have someone check with a translation or teacher",
+      "Track how many guesses were right each week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "reading-and-typing-chinese",
+     "can_dos": [
+      "chinese-characters-4-heart-2",
+      "chinese-characters-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-reading-and-typing-chinese-8",
+   "name": "Zai, De and Ta Under Pressure",
+   "summary": "Type twenty dictated sentences full of sound-alikes and explain every character you chose.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Write a rule and an example for 在 and 再, 的, 得 and 地, 他, 她 and 它, 做 and 作",
+      "Note which pairs you mix up most"
+     ]
+    },
+    {
+     "name": "Type",
+     "do": [
+      "Have a teacher, speaker or recording read twenty sentences",
+      "Type whole phrases, not single syllables",
+      "Do not accept the first choice without looking"
+     ]
+    },
+    {
+     "name": "Proof",
+     "do": [
+      "Read the screen aloud slowly",
+      "Fix what you find before anyone helps",
+      "Mark each fix with its rule"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Let the teacher point to any five",
+      "Say why the other character would be wrong",
+      "Aim for nineteen right and drill the pair that beat you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "reading-and-typing-chinese",
+     "can_dos": [
+      "chinese-characters-4-hands-2",
+      "chinese-characters-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-reading-and-typing-chinese-9",
+   "name": "Proofread the Camera's Menu",
+   "summary": "Take a camera translation app to a Chinese menu or sign with a parent and catch what it reads wrong.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go",
+     "do": [
+      "Choose a restaurant, market or library shelf",
+      "Ask before you photograph",
+      "Take one straight photo and one at an angle in low light"
+     ]
+    },
+    {
+     "name": "Read first",
+     "do": [
+      "Write what you can read by eye",
+      "Mark dish, price, cooking method and unknown characters"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check the app's characters before its translation",
+      "Look for swapped look-alikes such as 日 and 曰, 己 and 已, or characters it split in two"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Write the right character beside each error and why",
+      "Ask the staff or a teacher about one dish name that means more than its words",
+      "Keep the marked page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "reading-and-typing-chinese",
+     "can_dos": [
+      "chinese-characters-4-heart-1",
+      "chinese-characters-4-hands-1",
+      "chinese-characters-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chinese-characters-reading-and-typing-chinese-10",
+   "name": "Labels for the Classroom Shelf",
+   "summary": "Make a set of correct Chinese labels and one short welcome note for a class, family or community space that asked for them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Find out from the person in charge what needs labels, simplified or traditional, and who will read them",
+      "Get the word list in writing"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Write ten labels by hand first without pinyin",
+      "Add a welcome note of three sentences",
+      "Look up measure words where a label counts things"
+     ]
+    },
+    {
+     "name": "Type",
+     "do": [
+      "Enter them with a pinyin keyboard",
+      "Check font, script and sound-alikes",
+      "Compare the print with your handwriting stroke by stroke"
+     ]
+    },
+    {
+     "name": "Approve",
+     "do": [
+      "Have a fluent reader proof them",
+      "Correct every one yourself",
+      "Put them up with help and watch whether a reader finds things by them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chinese-characters",
+     "rung": "reading-and-typing-chinese",
+     "can_dos": [
+      "chinese-characters-4-hands-2",
+      "chinese-characters-4-hands-3",
+      "chinese-characters-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

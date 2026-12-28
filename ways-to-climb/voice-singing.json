@@ -1,0 +1,2006 @@
+{
+ "ladder": "voice-singing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-voice-singing-000-1",
+   "name": "Animal Voice Slides",
+   "summary": "The learner explores high and low by sliding the voice like a siren, an owl and a sleepy bear.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Slide",
+     "do": [
+      "Go from your lowest hum to your highest hoot",
+      "Come back down"
+     ]
+    },
+    {
+     "name": "Copy animals",
+     "do": [
+      "Choose five and match how high each one is",
+      "Keep it gentle, never shouted"
+     ]
+    },
+    {
+     "name": "Play a guessing game",
+     "do": [
+      "Slide up or down while someone's eyes are closed",
+      "Ask which way it went"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-000-2",
+   "name": "Lullaby for a Stuffed Animal",
+   "summary": "The learner learns a short lullaby and sings it softly at bedtime for a week.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn it",
+     "do": [
+      "Listen to someone in the family sing it",
+      "Join in on the last word of each line"
+     ]
+    },
+    {
+     "name": "Sing it soft",
+     "do": [
+      "Use a voice that wouldn't wake a baby",
+      "Rock to the beat"
+     ]
+    },
+    {
+     "name": "Make it yours",
+     "do": [
+      "Change one word to fit your toy",
+      "Sing it each night"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-000-3",
+   "name": "Family Song Collection",
+   "summary": "The learner asks relatives what songs they grew up with and makes a little book of titles and pictures.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Ask three relatives for a song from when they were small",
+      "Have them sing a bit"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make one page for each song",
+      "Write who gave it to you"
+     ]
+    },
+    {
+     "name": "Sing",
+     "do": [
+      "Learn one of them",
+      "Sing it back to the person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-000-4",
+   "name": "Hear a Choir Breathe Together",
+   "summary": "The family hears a live choir or singing group, and the learner watches for the moment everyone breathes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose one",
+     "do": [
+      "Look for a school or community concert",
+      "Sit near the front"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Count how many rows there are",
+      "See how the leader shows start and stop"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Breathe and start a song together at home",
+      "Let the learner be the leader"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "choir-singing",
+     "rung": "singing-together",
+     "can_dos": [
+      "choir-singing-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-000-5",
+   "name": "Sing While We Work",
+   "summary": "The learner chooses a song for a family chore and leads it to make the work lighter.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick the chore",
+     "do": [
+      "Choose one that takes a few minutes",
+      "Match the song to its speed"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Sing the first line",
+      "Let others answer with the second"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "End the song when the job's done",
+      "Pick tomorrow's song"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-010-1",
+   "name": "Match My Note",
+   "summary": "The learner practices matching single notes until the voice lands on them without sliding around.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen first",
+     "do": [
+      "Hear the note and hum it in your head",
+      "Then sing it softly"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Cup a hand behind your ear",
+      "Move until the two sounds melt together"
+     ]
+    },
+    {
+     "name": "Mix them up",
+     "do": [
+      "Match ten notes in any order",
+      "Count how many you hit first time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-010-2",
+   "name": "Sing It Alone, Start to Finish",
+   "summary": "The learner learns one song well enough to sing it alone in tune with no help.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick one that isn't too high or low",
+      "Learn the words as a poem"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Sing each line after a recording",
+      "Then sing without it"
+     ]
+    },
+    {
+     "name": "Sing it",
+     "do": [
+      "Get your first note and begin",
+      "Finish even if you mix up a word"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "singing-basics",
+     "rung": "range-diction-and-a-first-song",
+     "can_dos": [
+      "singing-basics-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-020-1",
+   "name": "Two-Part Round",
+   "summary": "The learner learns a round and holds their own part while others sing something different.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn it together",
+     "do": [
+      "Sing the whole song as one group",
+      "Add a movement for each line"
+     ]
+    },
+    {
+     "name": "Split",
+     "do": [
+      "Start the second group one line later",
+      "Plug one ear if you need to"
+     ]
+    },
+    {
+     "name": "Grow it",
+     "do": [
+      "Try three groups",
+      "Record it to hear the harmony"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "choir-singing",
+     "rung": "holding-a-part",
+     "can_dos": [
+      "choir-singing-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-020-2",
+   "name": "Solfa Stairs",
+   "summary": "The learner learns the names and hand signs for the steps of the scale and uses them to read short tunes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the stairs",
+     "do": [
+      "Sing up and down with the hand signs",
+      "Go slower at the top"
+     ]
+    },
+    {
+     "name": "Skip steps",
+     "do": [
+      "Point to any two and sing them",
+      "Fix the jumps that miss"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Sing a four-measure tune from the page",
+      "Check it on an instrument"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-020-3",
+   "name": "Warm Up Like a Singer",
+   "summary": "The learner builds a short warm-up that wakes up breath, face and voice before singing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Choose one stretch, one breath, one hum and one slide",
+      "Write the order"
+     ]
+    },
+    {
+     "name": "Do it daily",
+     "do": [
+      "Keep it to five minutes",
+      "Drink water and never push"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Sing a line before and after",
+      "Say what feels easier"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-020-4",
+   "name": "Sing for the Neighbors Next Door",
+   "summary": "The learner prepares two songs and sings them for neighbors who've said they'd enjoy a visit, with a parent there.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Set a time with the neighbor",
+      "Ask if they have a favorite song"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Learn that one and one of yours",
+      "Practice looking at people"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Sing both",
+      "Ask them about music they grew up with"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-020-5",
+   "name": "Sing From the Page",
+   "summary": "The learner reads a short, unfamiliar melody and sings it with correct rhythm and pitch.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Find the home note",
+      "Clap the rhythm"
+     ]
+    },
+    {
+     "name": "Sing through",
+     "do": [
+      "Use step names or a plain \"la\"",
+      "Keep going to the end"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Play the tune afterward",
+      "Circle what to fix and try again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "singing-basics",
+     "rung": "reading-and-sight-singing",
+     "can_dos": [
+      "singing-basics-3-head-2",
+      "singing-basics-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-030-2",
+   "name": "Hold the Harmony",
+   "summary": "The learner learns to sing a simple harmony line steadily against the tune.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn it alone",
+     "do": [
+      "Sing the harmony until it feels like its own song",
+      "Record it"
+     ]
+    },
+    {
+     "name": "Put them together",
+     "do": [
+      "Sing against a recording of the tune",
+      "Then with a real person"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Trade parts mid-song",
+      "Do it without stopping"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "choir-singing",
+     "rung": "holding-a-part",
+     "can_dos": [
+      "choir-singing-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-030-3",
+   "name": "Join a Choir for a Season",
+   "summary": "The learner joins a school or community choir and commits through its next concert.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find one",
+     "do": [
+      "Visit a rehearsal",
+      "Check the schedule fits the family"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Learn your part between practices",
+      "Stand beside someone steady at first"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Sing the concert",
+      "Tell the director one thing you learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "choir-singing",
+     "rung": "singing-together",
+     "can_dos": [
+      "choir-singing-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "choir-singing",
+     "rung": "holding-a-part",
+     "can_dos": [
+      "choir-singing-3-heart-1"
+     ]
+    },
+    {
+     "ladder": "choir-singing",
+     "rung": "concert-ready",
+     "can_dos": [
+      "choir-singing-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-030-4",
+   "name": "Birthday Song by Request",
+   "summary": "The learner takes orders from relatives for a sung birthday greeting and delivers each one with care.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Take orders",
+     "do": [
+      "Ask for the name, date and a favorite song",
+      "Agree with a parent on any pay"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Practice the song with the name in it",
+      "Do a sound check"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Sing it in person or on a call",
+      "Ask how it went"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-040-1",
+   "name": "Bridge the Break",
+   "summary": "The student works gently on moving between lower and higher voice so the change is smooth.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find it",
+     "do": [
+      "Slide slowly and mark where the voice flips",
+      "Do it lightly"
+     ]
+    },
+    {
+     "name": "Smooth it",
+     "do": [
+      "Practice five-note patterns across it",
+      "Stop if it's scratchy"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Sing a song that crosses it",
+      "Ask a teacher if the seam shows"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-040-2",
+   "name": "Song in Another Language",
+   "summary": "The student learns a song in a language they don't speak, with true pronunciation and real understanding.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Know the words",
+     "do": [
+      "Translate each line",
+      "Ask a speaker to record it slowly"
+     ]
+    },
+    {
+     "name": "Learn the sounds",
+     "do": [
+      "Speak it in rhythm",
+      "Then add the tune"
+     ]
+    },
+    {
+     "name": "Sing it",
+     "do": [
+      "Perform with a one-sentence introduction",
+      "Let the speaker hear it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-040-3",
+   "name": "Small Group, No Conductor",
+   "summary": "Four to eight singers learn a piece on their own and keep each other in tune.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set parts",
+     "do": [
+      "Check everyone's range",
+      "Learn each part separately"
+     ]
+    },
+    {
+     "name": "Tune it",
+     "do": [
+      "Hold the last chord until it locks",
+      "Stand in a circle to listen"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Sing without a leader",
+      "Use breath to begin"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-040-4",
+   "name": "Sing-Along Host",
+   "summary": "The student leads a sing-along at a library, care home or community event with staff there.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose songs",
+     "do": [
+      "Pick ones most people know",
+      "Prepare large-print words"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Practice giving the starting note",
+      "Plan one with movements"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "Teach the chorus first",
+      "Thank everyone by name when you can"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-040-5",
+   "name": "Voice Lesson Report",
+   "summary": "The student sings two contrasting songs for a voice teacher and turns the advice into a month's plan.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose one slow, one quick",
+      "Bring clean copies"
+     ]
+    },
+    {
+     "name": "Sing",
+     "do": [
+      "Do both without stopping",
+      "Ask about breath first"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write three goals",
+      "Show progress at the next lesson"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "voice-singing",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-050-1",
+   "name": "Four Song Set",
+   "summary": "The student builds a set of four songs in a chosen style and performs it with a live player.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Order them for contrast",
+      "Find the best key for each"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Mark breaths and cues",
+      "Practice what you'll say between songs"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Sing the set",
+      "Watch the video and note one habit to lose"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-050-2",
+   "name": "Healthy Voice Diary",
+   "summary": "The student tracks sleep, water, talking and singing for a season and learns what keeps the voice clear.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Choose five things to note",
+      "Rate your voice each morning"
+     ]
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Write one line a day",
+      "Rest the voice when it's hoarse and tell a parent if it lasts"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Find two patterns",
+      "Write your own care rules"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-050-3",
+   "name": "Coach a Children's Choir Section",
+   "summary": "The student helps a children's choir director by leading one part and warm-ups.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Join",
+     "do": [
+      "Follow the group's helper rules",
+      "Learn the music in every part"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Teach one line by echo",
+      "Keep hands and faces lively"
+     ]
+    },
+    {
+     "name": "Support",
+     "do": [
+      "Sit beside the shy singers",
+      "Tell the director what they've mastered"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-050-5",
+   "name": "Festival or Studio Adjudication",
+   "summary": "The student performs two memorized songs for an adjudicator and responds to the comments.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Research the writers",
+      "Memorize a month ahead"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Announce the titles clearly",
+      "Sing both"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Choose two comments",
+      "Perform again for your teacher with the changes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-060-1",
+   "name": "Audition Songbook",
+   "summary": "The student prepares a varied set of songs or arias that meets the rules of degree auditions.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Compare",
+     "do": [
+      "List languages, styles and lengths schools want",
+      "Choose with a teacher"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Translate every word",
+      "Practice with a pianist weekly"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Make a prescreen video",
+      "Check sound, light and framing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-060-2",
+   "name": "Languages for Singers",
+   "summary": "The student studies the sounds of two singing languages daily until text comes easily.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the symbols",
+     "do": [
+      "Study the sound alphabet singers use",
+      "Mark one song"
+     ]
+    },
+    {
+     "name": "Practice daily",
+     "do": [
+      "Speak a verse aloud",
+      "Fix one vowel at a time"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Read an unseen verse to a coach or speaker",
+      "Correct it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-060-4",
+   "name": "Meet the Voice Faculty",
+   "summary": "The student visits a voice program, watches a lesson or masterclass and asks about vocal health and stage chances.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Ask for a trial lesson",
+      "Plan the trip"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Notice how the teacher speaks to students",
+      "Ask when first-years get to perform"
+     ]
+    },
+    {
+     "name": "Weigh it",
+     "do": [
+      "Write how your voice felt after",
+      "Compare with other schools"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-060-5",
+   "name": "Benefit Song Recital",
+   "summary": "The student performs a recital for a community cause and shares the stage with other singers.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose the cause and hall with an adult",
+      "Invite two guests"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Print translations",
+      "Rehearse the group number"
+     ]
+    },
+    {
+     "name": "Sing",
+     "do": [
+      "Welcome the audience",
+      "Report the result to all who gave"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "voice-singing",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-070-1",
+   "name": "Associate Recital in Three Languages",
+   "summary": "The student presents a diploma program in at least three languages with program notes and translations.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Check the syllabus",
+      "Balance voice load across the hour"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Coach each language with a specialist",
+      "Write singable notes"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Give a public trial",
+      "Adjust the order to protect the voice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-070-2",
+   "name": "Text First Practice",
+   "summary": "The student learns a song cycle by starting each day with the poem, not the notes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Speak it",
+     "do": [
+      "Read the poem aloud three ways",
+      "Underline what matters"
+     ]
+    },
+    {
+     "name": "Sing it",
+     "do": [
+      "Add the tune while keeping the meaning",
+      "Mark fresh ideas"
+     ]
+    },
+    {
+     "name": "Share it",
+     "do": [
+      "Speak and then sing one song for a listener",
+      "Ask which line stayed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-070-5",
+   "name": "Recorded Critique With a Coach",
+   "summary": "The student sings a contrasting pair for a vocal coach and rerecords with the corrections.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Record a baseline",
+      "Write your own critique"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Work on text and line",
+      "Try suggestions on the spot"
+     ]
+    },
+    {
+     "name": "Rerecord",
+     "do": [
+      "Do it within a week",
+      "Compare the three versions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-080-1",
+   "name": "Bachelor's Recital for Voice",
+   "summary": "The singer gives a full recital with song groups, an aria and one ensemble work.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Choose a thread through the groups",
+      "Book pianist and partners"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Memorize early",
+      "Practice the hour in one go"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Sing it",
+      "Review diction from the back-row recording"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "voice-singing",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-080-3",
+   "name": "Role Study Routine",
+   "summary": "The singer prepares a full role on a schedule that protects the voice.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map it",
+     "do": [
+      "Count heavy scenes",
+      "Plan which days to mark lightly"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Work text, rhythm, pitch, then memory",
+      "Coach weekly"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Sing an act through",
+      "Note where energy fell"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-080-4",
+   "name": "Song Program for Newcomers",
+   "summary": "The singer performs a friendly program for people who have never been to a recital.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan with a host",
+     "do": [
+      "Pick a welcoming place",
+      "Keep it under forty minutes"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose songs with clear stories",
+      "Write short spoken links"
+     ]
+    },
+    {
+     "name": "Sing",
+     "do": [
+      "Invite questions between songs",
+      "Learn which one moved them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-080-5",
+   "name": "Senior Jury in Voice",
+   "summary": "The singer performs for voice faculty and discusses technique, language and style.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ready a list of works studied",
+      "Review each poem's meaning"
+     ]
+    },
+    {
+     "name": "Sing",
+     "do": [
+      "Offer your first piece",
+      "Respond to requests"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Name your next technical goal",
+      "Agree a summer plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-090-1",
+   "name": "Song Cycle Research Recital",
+   "summary": "The singer studies one poet or composer in depth and performs a program that shares the findings.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Read letters, drafts or early editions",
+      "Make one clear claim"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Choose songs that show it",
+      "Write translations"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Sing with short spoken links",
+      "Publish the notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-090-2",
+   "name": "New Songs Workshop",
+   "summary": "The singer works with student composers to test, improve and perform new songs.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Meet",
+     "do": [
+      "Explain your voice's range and comfort",
+      "Read poems together"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Sing drafts",
+      "Suggest fixes for words and breath"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Give the songs a first hearing",
+      "Give each composer a recording"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-090-3",
+   "name": "Teach Voice Under Supervision",
+   "summary": "The singer teaches a small group of students while a senior teacher observes and advises.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Assess",
+     "do": [
+      "Hear each voice",
+      "Set gentle goals"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Choose songs that fit the voice today",
+      "Send concerns about pain to a doctor"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Discuss recordings with your supervisor",
+      "Change one method"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-090-4",
+   "name": "Language Coach Sign-Off",
+   "summary": "The singer performs a set in four languages for language coaches and corrects until each approves.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Mark sounds and stresses",
+      "Speak it at speed"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Sing for each coach",
+      "Note vowel fixes"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Repeat a week later",
+      "Keep the marked scores"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-090-5",
+   "name": "Concerts at a Shelter or Center",
+   "summary": "The singer gives a set of small, respectful concerts planned with a center's staff.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ask staff what helps and what to avoid",
+      "Follow their rules on photos and names"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose songs of comfort and fun",
+      "Keep it flexible"
+     ]
+    },
+    {
+     "name": "Sing",
+     "do": [
+      "Take requests",
+      "Let people come and go"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-100-1",
+   "name": "Recital Tour With a Pianist",
+   "summary": "The singer and pianist prepare one program and take it to several towns.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Set a route that rests the voice",
+      "Share costs and fees in writing"
+     ]
+    },
+    {
+     "name": "Tour",
+     "do": [
+      "Check each hall's sound",
+      "Adapt to its piano"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare audiences",
+      "Choose what to repeat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-100-2",
+   "name": "Voice Studio Year",
+   "summary": "The singer runs a voice studio with healthy technique, clear goals and outside check-ups.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Write policies and a safe-contact rule",
+      "Keep a list of voice doctors"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Match songs to each voice and age",
+      "Record progress each term"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Invite a colleague to observe",
+      "Act on one note"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-100-3",
+   "name": "Album of One Story",
+   "summary": "The singer records an album that tells one story from first song to last.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Shape it",
+     "do": [
+      "Choose the arc",
+      "Clear rights to words and music"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Pick a room that suits the voice",
+      "Keep long takes"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Write translations and notes",
+      "Sing it through live once"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-100-4",
+   "name": "Community Opera or Song Festival",
+   "summary": "The singer helps organize a festival where new and trained singers share the stage.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Find partners and a safe plan for young singers",
+      "Set a budget"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Mentor first-timers",
+      "Match each with a coach"
+     ]
+    },
+    {
+     "name": "Hold it",
+     "do": [
+      "Host the festival",
+      "Choose one local singer to sponsor onward"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-100-5",
+   "name": "Senior Colleague Audit",
+   "summary": "The singer asks a respected colleague to hear a full program and give a frank assessment.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask the right person",
+     "do": [
+      "Choose someone who will be honest",
+      "Send your goals"
+     ]
+    },
+    {
+     "name": "Sing",
+     "do": [
+      "Perform everything in order",
+      "Don't explain slips"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Write a three-month plan",
+      "Sing for them again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-010-3",
+   "name": "Three Song Family Show",
+   "summary": "The learner chooses three easy songs, one quiet, one funny and one with movements, and puts on a short show.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick songs you can sing without straining",
+      "Decide the order"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Practice the first note of each",
+      "Add movements to one"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Announce each song",
+      "Teach the audience the chorus of the last one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-010-4",
+   "name": "Try a Choir Practice",
+   "summary": "The learner visits one practice of a beginners' choir and sings along where it's easy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Ask the leader if visitors may join in",
+      "Get there early to meet someone"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Sing",
+     "do": [
+      "Copy the person beside you",
+      "Watch the leader's hands"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Say what felt good and what felt strange",
+      "Choose whether to go back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "choir-singing",
+     "rung": "singing-together",
+     "can_dos": [
+      "choir-singing-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-020-6",
+   "name": "End in the Key You Started",
+   "summary": "Learn to sing a whole folk song without accompaniment and finish on the same key note you began with.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Check first",
+     "do": [
+      "Play the starting key note once",
+      "Sing verse one alone",
+      "Play the note again and write sharp, flat or true"
+     ]
+    },
+    {
+     "name": "Find the leak",
+     "do": [
+      "Sing over a held drone on the key note",
+      "Notice which phrase sours, often a falling line or a repeated note",
+      "Slow that phrase down"
+     ]
+    },
+    {
+     "name": "Build up",
+     "do": [
+      "Go from one verse to three",
+      "Take full breaths before the long phrases",
+      "Keep the last verse as bright as the first"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Sing three verses for your teacher with no drone",
+      "Finish within a quarter tone on a tuner in three tries out of four"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-040-6",
+   "name": "Swell and Fade on Five Notes",
+   "summary": "Practice the messa di voce, one breath growing from soft to full and back, on five pitches until pitch and vowel stay put.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn it",
+     "do": [
+      "Have your teacher show the swell on a comfortable middle note",
+      "Match it for six counts",
+      "Stop at any scratch, squeeze or pain"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Choose five pitches with one near your break",
+      "Record each on an open vowel",
+      "Mark where the pitch rises with loudness or sags on the fade"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Do five careful tries a day after warming up",
+      "Lengthen by one count only when the fade stays clear of breathiness"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Put one swell on a held note in a real song",
+      "Have your teacher compare the first and last recordings"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-060-6",
+   "name": "Recitative at the Speed of Speech",
+   "summary": "Prepare a recitative and the aria that follows it so the first sounds spoken and the second sounds sung.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With your teacher, pick a pair at your level, such as \"Thy hand, Belinda\" and Dido's lament or a Handel pair",
+      "Translate or paraphrase every word"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Act the recitative as plain speech and record it",
+      "Mark stressed syllables, commas and the thought that starts each phrase"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Sing it with those timings and not equal eighth notes",
+      "Add appoggiaturas where the style asks",
+      "Tell the pianist where the chords wait for you"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Sing the pair for a listener who has no text",
+      "Ask them to retell the story, and rework any line they missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-080-6",
+   "name": "Da Capo, Dressed Twice",
+   "summary": "Write and perform your own ornaments for the repeat of a Handel da capo aria in good Baroque style.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Chart the A and B sections by text, key and mood",
+      "Listen to four recorded versions and write out one ornament you admire from each"
+     ]
+    },
+    {
+     "name": "Compose",
+     "do": [
+      "Keep the tune plain the first time",
+      "Add passing tones, trills and one short cadenza in the return",
+      "Keep every new note inside the harmony"
+     ]
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Test each idea at performance tempo on the real vowel",
+      "Drop any that steals breath from the next phrase"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Perform it for your teacher and a harpsichordist or pianist",
+      "Explain how three ornaments serve a word and not only the voice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-voice-singing-090-6",
+   "name": "Gretchen Across Ten Recordings",
+   "summary": "Trace how singers have shaped one art song over a century, then make your own recording with choices you can defend.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Take ten recordings of Schubert's \"Gretchen am Spinnrade\", or a standard of equal weight in your style",
+      "Note year, singer, key and pianist"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Log the opening tempo, the longest pause and the slides between notes",
+      "Mark breath points",
+      "Graph tempo against year"
+     ]
+    },
+    {
+     "name": "Interpret",
+     "do": [
+      "Write what changed and what may explain it, such as recording limits, fashion or edition",
+      "Keep facts apart from guesses"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Record your own version",
+      "Write a two-page program essay on it",
+      "Have a panel question both"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "voice-singing",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

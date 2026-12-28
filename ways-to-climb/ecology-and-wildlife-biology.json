@@ -1,0 +1,135 @@
+{
+ "ladder": "ecology-and-wildlife-biology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-ecology-and-wildlife-biology-000-1",
+   "name": "Morning Animal Hunt",
+   "summary": "In one morning the learner and a grown-up hunt the yard, street or a nearby green space for wild animals in four places: up a tree, on the ground, in the air and near water such as a puddle, bird bath or water dish. It ends with a hand-drawn hunt map showing each animal found and where it lives.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready to hunt",
+     "do": [
+      "Fold a paper into four boxes and label them tree, ground, sky and water",
+      "Guess one animal you might find in each box and draw a small picture of it",
+      "Say the hunt rule out loud: we look, we do not touch"
+     ]
+    },
+    {
+     "name": "Hunt and wash up",
+     "do": [
+      "Walk slowly holding your grown-up's hand and look in each of the four places, keeping away from ponds, streams and roads",
+      "Each time you spot an animal, say its name and where it is, like a squirrel on a branch",
+      "Wash your hands with soap as soon as you come inside, before any snack"
+     ]
+    },
+    {
+     "name": "Make the hunt map",
+     "do": [
+      "Draw every animal you found in the box for the place it lives",
+      "Circle any guesses that were right",
+      "Show the map to someone at home and tell them where each animal lives"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ecology-and-wildlife-biology",
+     "rung": 0,
+     "can_dos": [
+      "ecology-and-wildlife-biology-00-head-1",
+      "ecology-and-wildlife-biology-00-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ecology-and-wildlife-biology-000-2",
+   "name": "Window Watch Club",
+   "summary": "For two weeks the learner spends three quiet minutes a day at the same window or doorstep watching for a bird, squirrel or insect. Each day they draw or tell one thing the animal did, and the pages become a small watch book.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the watch spot",
+     "do": [
+      "Choose a window or doorstep where you can see a tree, bush or patch of ground",
+      "Staple a few sheets of paper into a watch book and put it by the spot with a pencil",
+      "Pick a time each day, like after breakfast"
+     ]
+    },
+    {
+     "name": "Watch every day",
+     "do": [
+      "Sit still and quiet for three minutes while a grown-up keeps time",
+      "Pick one animal and keep your eyes on it the whole time",
+      "Draw it or tell a grown-up one thing it did, and they write your words under the drawing"
+     ]
+    },
+    {
+     "name": "Share the watch book",
+     "do": [
+      "Look back through the book and pick the most surprising thing an animal did",
+      "Act it out for your family and let them guess the animal",
+      "Tell what you did to keep the animal from running away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ecology-and-wildlife-biology",
+     "rung": 0,
+     "can_dos": [
+      "ecology-and-wildlife-biology-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ecology-and-wildlife-biology-015-4",
+   "name": "Frog Year Fold-Out",
+   "summary": "Make a fold-out of a frog's year that matches each life stage to the place it needs and the season you would see or hear it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read about one frog that lives near you with a grown-up",
+      "Put egg, tadpole, froglet and frog pictures in order"
+     ]
+    },
+    {
+     "name": "Place",
+     "do": [
+      "Draw what each stage needs, such as still water, plants to nibble, a wet edge or leaf litter",
+      "Ask what happens if one is missing"
+     ]
+    },
+    {
+     "name": "Turn the year",
+     "do": [
+      "Add spring calling, summer growing and winter resting on flaps",
+      "Move a paper frog to the right place for each"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Cover one flap and have your family guess",
+      "Explain why no one sees the frog in the cold months even though it did not vanish"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ecology-and-wildlife-biology",
+     "rung": 15,
+     "can_dos": [
+      "ecology-and-wildlife-biology-15-head-1",
+      "ecology-and-wildlife-biology-15-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

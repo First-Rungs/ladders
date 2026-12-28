@@ -1,0 +1,2752 @@
+{
+ "ladder": "game-development",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-game-development-000-4",
+   "name": "Good Winner, Good Loser",
+   "summary": "The learner practices ending games well, whichever way they go.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and play",
+     "do": [
+      "Agree on kind things to say",
+      "Finish five short games by the rules"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Say which ending was hardest",
+      "Thank everyone who played"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 0,
+     "can_dos": [
+      "game-development-00-heart-1",
+      "game-development-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-000-5",
+   "name": "How Do You Win",
+   "summary": "The learner explains the goal and rules of three games without reading them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and explain",
+     "do": [
+      "Pick a card, board and outdoor game",
+      "Tell how to start, take a turn and win"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone play from your words",
+      "Fix what confused them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 0,
+     "can_dos": [
+      "game-development-00-head-1"
+     ]
+    },
+    {
+     "ladder": "board-game-strategy",
+     "rung": "learning-and-teaching-rules",
+     "can_dos": [
+      "board-game-strategy-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-005-5",
+   "name": "Fun or Fair Vote",
+   "summary": "The designer tests three rule changes and really listens to the players.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Change and ask",
+     "do": [
+      "Try one new rule at a time",
+      "Get each player's vote for fun and fair"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Keep one",
+      "Explain what you'd do for the person who disagreed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 5,
+     "can_dos": [
+      "game-development-05-heart-1",
+      "game-development-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-010-5",
+   "name": "Rules a Stranger Can Follow",
+   "summary": "The maker writes rules so clearly that nobody needs to ask.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write and watch",
+     "do": [
+      "Use goal, setup, turn and ending",
+      "Let new players read and play while you stay quiet"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Rewrite each confusing spot",
+      "Test again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 10,
+     "can_dos": [
+      "game-development-10-hands-2",
+      "game-development-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-015-5",
+   "name": "Two Boring Weeks",
+   "summary": "The designer keeps working on one idea after the first excitement fades.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start and keep",
+     "do": [
+      "Write the vision in three lines",
+      "Do one small design job each day"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Find the day you nearly quit",
+      "Say what got you going again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 15,
+     "can_dos": [
+      "game-development-15-heart-1",
+      "game-development-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-000-1",
+   "name": "Teach Us Your Favorite Game",
+   "summary": "The learner picks a board, card or outdoor game they love and teaches it to the family: the goal, the main rules and how a player wins. Then everyone plays a full game, start to finish, by those rules.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready to teach",
+     "do": [
+      "Choose a game you know well",
+      "Practice saying the goal, the three most important rules and how someone wins",
+      "Set out everything the game needs"
+     ]
+    },
+    {
+     "name": "Teach and play",
+     "do": [
+      "Explain the game to your family before anyone starts",
+      "Play a full game with them by the rules, from start to finish",
+      "Answer one rules question someone asks during the game"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 0,
+     "can_dos": [
+      "game-development-00-head-1",
+      "game-development-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "board-game-strategy",
+     "rung": "learning-and-teaching-rules",
+     "can_dos": [
+      "board-game-strategy-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-000-2",
+   "name": "Park Games Picnic",
+   "summary": "The family packs a picnic and a bag of outdoor games, like a ball, a frisbee and chalk for hopscotch, and heads to a nearby park. The learner plays each game by its rules and practices winning and losing well, ending by naming a good-sport moment.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pack and plan",
+     "do": [
+      "Choose three outdoor games and pack what they need",
+      "Agree the good-sport rules with your family, like saying 'good game' win or lose",
+      "Pick a play spot away from the road with your grown-up, and agree water breaks"
+     ]
+    },
+    {
+     "name": "Play at the park",
+     "do": [
+      "Play each game by its rules until it ends",
+      "When you win, say something kind to the other players",
+      "When you lose, say 'good game' and keep playing the next one"
+     ]
+    },
+    {
+     "name": "Name a good-sport moment",
+     "do": [
+      "Tell your family one time you won or lost well today",
+      "Pick the game you want to bring next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 0,
+     "can_dos": [
+      "game-development-00-heart-1",
+      "game-development-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-005-1",
+   "name": "House Rules Lab",
+   "summary": "Over one weekend, the learner takes a familiar family game and tests three different one-rule changes. For each, they write a prediction, play it, compare what happened, and ask the other players whether it was more fun or less fair.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the changes",
+     "do": [
+      "Choose a game your family knows well",
+      "Write three different one-rule changes to try",
+      "For each change, write how you think play will change"
+     ]
+    },
+    {
+     "name": "Play and compare",
+     "do": [
+      "Play the game with each change, one at a time",
+      "After each game, write what really happened next to your prediction"
+     ]
+    },
+    {
+     "name": "Ask the players",
+     "do": [
+      "Ask each player whether each change made the game more fun or less fair",
+      "Listen to every answer without arguing, then pick the best change",
+      "Show your lab sheet to a grown-up and explain which prediction was most wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 5,
+     "can_dos": [
+      "game-development-05-hands-1",
+      "game-development-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-005-2",
+   "name": "Game Anatomy Cards",
+   "summary": "The learner makes a card for each of four games the family owns, naming its goal, rules, resources and theme. They finish by laying two cards side by side and explaining how the games are alike and different.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the four parts",
+     "do": [
+      "Learn what a game's goal, rules, resources and theme mean, with a grown-up's help",
+      "Find each of the four in one game you know"
+     ]
+    },
+    {
+     "name": "Make the cards",
+     "do": [
+      "Pick four games, including at least one card game and one board or outdoor game",
+      "Make a card for each with the goal, three rules, the resources and the theme",
+      "Draw a small picture of each game on its card"
+     ]
+    },
+    {
+     "name": "Compare two games",
+     "do": [
+      "Put two cards side by side and circle what is the same",
+      "Explain to a grown-up two ways the games differ and which you prefer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 5,
+     "can_dos": [
+      "game-development-05-head-1"
+     ]
+    },
+    {
+     "ladder": "game-design-basics",
+     "rung": "play-like-a-designer",
+     "can_dos": [
+      "game-design-basics-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-005-3",
+   "name": "Fair Game for Little Ones",
+   "summary": "The learner changes one rule of a family game so a younger sibling or cousin can play on fair terms, predicts how it will change things, and plays it with them. Afterwards they ask the younger player and the others whether it felt fair and fun.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Spot the problem",
+     "do": [
+      "Keep a grown-up nearby",
+      "Watch a younger child play a game and notice what makes it too hard for them",
+      "Change one rule to make it fairer, like a head start or an extra turn",
+      "Write what you predict will happen",
+      "If the younger child is under 3, put away dice and small pieces before you play"
+     ]
+    },
+    {
+     "name": "Play and ask",
+     "do": [
+      "Play the game with the new rule and the younger child",
+      "Compare what happened with your prediction",
+      "Ask the younger child and the others if the new rule made it more fun or less fair, and listen"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 5,
+     "can_dos": [
+      "game-development-05-hands-1",
+      "game-development-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-005-4",
+   "name": "Playground Game Remix",
+   "summary": "At a park or playground, the learner takes a game like tag, hopscotch or catch and remixes one rule, predicts what will happen, then plays it with friends or siblings. They come home with a remix sheet showing the prediction, the result and what the players said.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Remix a rule",
+     "do": [
+      "Choose a playground game everyone knows",
+      "Invent one new rule, like 'tag only counts on the shoulder'",
+      "Write your prediction of how the game will change"
+     ]
+    },
+    {
+     "name": "Play it out",
+     "do": [
+      "With a grown-up watching and away from any road, play the normal game once, then the remix",
+      "Ask the players whether the remix was more fun or less fair, and listen"
+     ]
+    },
+    {
+     "name": "Report what changed",
+     "do": [
+      "Fill in a remix sheet: the rule, your prediction and what really happened",
+      "Explain your sheet to a grown-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 5,
+     "can_dos": [
+      "game-development-05-hands-1",
+      "game-development-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-010-1",
+   "name": "Backyard Treasure Hunt Game",
+   "summary": "The learner designs an outdoor treasure hunt game with a goal, rules, challenges along the way and a clear way to win. They write the rules on one card, and friends or family play it from start to finish using only that card.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the game",
+     "do": [
+      "Write the four things your game needs: a goal, rules, a challenge and a way to win",
+      "Choose five hiding spots in the yard or a nearby park and plan a clue or task for each",
+      "Walk the hiding spots with a grown-up and swap any near water, a road or tools"
+     ]
+    },
+    {
+     "name": "Write the rules card",
+     "do": [
+      "Write the rules on one card so a friend could play without you explaining",
+      "Ask a grown-up to read it and point out anything unclear, then fix it"
+     ]
+    },
+    {
+     "name": "Run the hunt",
+     "do": [
+      "Hand players the rules card and let them play from start to finish",
+      "Explain afterwards why your hunt counts as a game and not just a walk"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 10,
+     "can_dos": [
+      "game-development-10-head-1",
+      "game-development-10-hands-1",
+      "game-development-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-010-2",
+   "name": "My First Block-Code Game",
+   "summary": "The learner sketches a simple catch or chase game on paper, then builds it in a free block-coding tool using pictures and sounds they made themselves. Someone else plays it start to finish, and a credits screen names who made every picture and sound.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sketch on paper",
+     "do": [
+      "Draw your game on paper: the player, what they chase or catch, and how you win or lose",
+      "Decide with a parent that the game stays on the family device unless they agree to share it"
+     ]
+    },
+    {
+     "name": "Make the art and sounds",
+     "do": [
+      "Draw your own characters, or use only pictures the tool says you may use",
+      "Record or make your own sound effects",
+      "Write down where every picture and sound came from"
+     ]
+    },
+    {
+     "name": "Build the game",
+     "do": [
+      "Build the game in a free block-coding tool, step by step from your sketch",
+      "Add a credits screen naming who made each picture and sound",
+      "Check that nothing in your game flashes fast, so it is comfortable for every player"
+     ]
+    },
+    {
+     "name": "Hand it to a player",
+     "do": [
+      "Let a family member play it from start to finish without help",
+      "Show them your credits screen and explain why you used only your own or allowed art"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 10,
+     "can_dos": [
+      "game-development-10-hands-1",
+      "game-development-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "coding-basics",
+     "rung": "blocks-that-respond",
+     "can_dos": [
+      "coding-basics-2-hands-1",
+      "coding-basics-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-010-3",
+   "name": "Card Game Gift for Cousins",
+   "summary": "The learner makes a simple card game as a gift for younger cousins or neighbors' children, with hand-drawn cards and a short rules sheet. They hand it over and watch the younger children follow the rules to play a full game.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the game",
+     "do": [
+      "Choose a simple idea a younger child could learn, like matching or racing to a number",
+      "Draw the cards on blank index cards"
+     ]
+    },
+    {
+     "name": "Write the rules sheet",
+     "do": [
+      "Write the rules in short, simple steps with a picture for each",
+      "Ask someone at home to follow the sheet without you talking, and fix what confuses them"
+     ]
+    },
+    {
+     "name": "Give it and watch",
+     "do": [
+      "Give the game to the younger children with the rules sheet",
+      "Watch them play a full game and note one rule they found hard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 10,
+     "can_dos": [
+      "game-development-10-hands-2",
+      "game-development-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-010-4",
+   "name": "Roll and Race Board Game",
+   "summary": "The learner draws a race-to-the-finish board game with a dice roll, a few special squares and pieces they made themselves, and writes a rules card. A friend or relative plays it start to finish from the card, and the box lid credits who drew what.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the game",
+     "do": [
+      "Sketch a track from start to finish with five special squares",
+      "Draw the board and make pieces from paper or buttons"
+     ]
+    },
+    {
+     "name": "Write the rules card",
+     "do": [
+      "Write how to start, how to move, what each special square does and how to win",
+      "Write on the box lid or back of the board who drew every picture"
+     ]
+    },
+    {
+     "name": "Watch it played",
+     "do": [
+      "Hand a friend or relative the rules card and stay quiet while they play a full game",
+      "Fix one rule they found confusing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 10,
+     "can_dos": [
+      "game-development-10-hands-1",
+      "game-development-10-hands-2",
+      "game-development-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-000-3",
+   "name": "Weekly Family Game Night",
+   "summary": "Once a week for four weeks the learner picks a board, card or outdoor game, tells the family the goal and how a player wins, and plays it through to the end. Over the weeks the learner practices playing by the rules and being a good winner and a good loser.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up game night",
+     "do": [
+      "Agree one night a week with the family for game night",
+      "Make a list of board, card and outdoor games you have or can borrow from the library"
+     ]
+    },
+    {
+     "name": "Lead the game each week",
+     "do": [
+      "Pick the week's game and go over its rules with a grown-up",
+      "Before play starts, tell everyone the goal and how a player wins",
+      "If the family picks a screen game, stop when the family's agreed time is up"
+     ]
+    },
+    {
+     "name": "Play it to the end",
+     "do": [
+      "Play the game by its rules from start to finish, even when you are behind",
+      "Say good game to every player, whether you won or lost"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After four weeks, explain the rules of your favorite game to a grown-up",
+      "Tell the grown-up about a time you lost and what you did next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 0,
+     "can_dos": [
+      "game-development-00-head-1",
+      "game-development-00-hands-1",
+      "game-development-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "board-game-strategy",
+     "rung": "learning-and-teaching-rules",
+     "can_dos": [
+      "board-game-strategy-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-010-6",
+   "name": "Every Beep Is Mine",
+   "summary": "Make a small catching game in a block-coding tool in which every picture and sound was drawn or recorded by you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Draw a catcher, a good thing and a bad thing on paper",
+      "Record a pop, a boo and a cheer with your mouth or kitchen spoons",
+      "Have a grown-up bring them into the tool"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make the catcher move",
+      "Make the good thing fall and add one when caught",
+      "End the game at ten catches or three misses"
+     ]
+    },
+    {
+     "name": "Tell the rules",
+     "do": [
+      "Draw the goal, the moves and how you lose as three pictures on the start screen",
+      "Watch someone play without your help"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "Put your name and helpers on an end screen",
+      "Point to each picture and sound and say who made it",
+      "Change anything you did not make"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 10,
+     "can_dos": [
+      "game-development-10-head-1",
+      "game-development-10-hands-1",
+      "game-development-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-015-6",
+   "name": "One Rule Changes Tic-Tac-Toe",
+   "summary": "Take a game everyone can draw or win too easily and change one rule at a time until it stays tense to the end.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the flaw",
+     "do": [
+      "Play tic-tac-toe ten times with someone good",
+      "Write how many ended in a draw and when the choices stopped mattering"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Write six new rules, such as \"you may slide a piece instead of adding one\" or \"three in a row loses\"",
+      "Test each alone for five games"
+     ]
+    },
+    {
+     "name": "Read it",
+     "do": [
+      "For each version note challenge, balance, pace, feedback and reward in a few words",
+      "Count wins by the first player",
+      "Cross out rules that only make it longer"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Write the best version in your notebook with its reason",
+      "Have someone play it and tell you when they first had a hard choice",
+      "Say what you would test next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 15,
+     "can_dos": [
+      "game-development-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-025-6",
+   "name": "Teach Without a Text Box",
+   "summary": "Build the first three levels of a digital game so that players learn one new move in each without reading instructions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose one move, such as a double jump",
+      "Draw level one to try it with no danger, level two to need it, level three to mix it with an old move"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Put the first use where the player must notice it",
+      "Give a sound and picture when it works",
+      "Add a start screen and an end screen"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Say nothing to three players",
+      "Mark where they stop, die or guess",
+      "Count tries for each obstacle"
+     ]
+    },
+    {
+     "name": "Smooth",
+     "do": [
+      "If a jump takes more than about five tries early on, move it, shrink it or save the player closer",
+      "Draw the difficulty as a line and explain each bump"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 25,
+     "can_dos": [
+      "game-development-25-head-1",
+      "game-development-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-025-7",
+   "name": "Six Bugs on the Board",
+   "summary": "Run a real bug list for your game and close six reports from players with proof that each one is gone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Give testers a card with what I did, what I expected, what happened and how often",
+      "Number every report",
+      "Do not argue"
+     ]
+    },
+    {
+     "name": "Reproduce",
+     "do": [
+      "Follow the steps until the bug happens twice",
+      "Write the smallest set of steps",
+      "Rank by whether it stops play, spoils it or only looks odd"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change one thing at a time",
+      "Test the same steps and the level next door",
+      "Write what caused it and mark it fixed, cannot repeat or by design"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Have the player who found it try again",
+      "Keep old bugs on a check sheet",
+      "Run the sheet before you share the next version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 25,
+     "can_dos": [
+      "game-development-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-025-8",
+   "name": "Red Is Not the Only Clue",
+   "summary": "Make your game playable by someone who cannot see its colors, hear its sounds or press its buttons fast.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Check",
+     "do": [
+      "Play it with a grayscale filter, with the sound off and with one hand",
+      "Write each moment you were lost"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Add shape or pattern to every color clue",
+      "Put a picture with every important sound",
+      "Make text large and high in contrast"
+     ]
+    },
+    {
+     "name": "Offer",
+     "do": [
+      "Add slower speed, extra lives and remappable keys if your tool allows",
+      "Name them without shame, such as \"more time\"",
+      "Remove flashing, and never go over three flashes in a second"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask an older relative or a friend who plays differently to try",
+      "Watch what they switch on",
+      "Put an accessibility note on the start screen that tells the truth"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 25,
+     "can_dos": [
+      "game-development-25-heart-1",
+      "game-development-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-025-9",
+   "name": "Two Level Difficulty Graph",
+   "summary": "Measure a game you did not make and one you did, and use the graph to explain why players leave.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Choose a game you own with short levels",
+      "Record tries, time and new ideas for its first ten levels",
+      "Have a second player do the same"
+     ]
+    },
+    {
+     "name": "Plot",
+     "do": [
+      "Draw difficulty for both players on one graph",
+      "Mark where a rest, a new move or a spike comes",
+      "Note where each player wanted to quit"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Do the same with your own levels",
+      "Find a spot that is hard because it is unclear rather than hard because it asks for skill"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show someone where boredom and frustration lie on your graph",
+      "Change one of your levels",
+      "Prove with three new tries that the bump moved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 25,
+     "can_dos": [
+      "game-development-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-025-10",
+   "name": "Sound Off, Sound On",
+   "summary": "Give one small game a full set of sounds and find out how much of its feel lives in them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write every action that needs an answer, such as jump, land, hurt, pickup, menu and win",
+      "Decide which matters most"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Record household noises and trim off the silence at the front",
+      "Make good things rise in pitch and bad things fall",
+      "Keep music quieter than the warning sounds"
+     ]
+    },
+    {
+     "name": "Fit",
+     "do": [
+      "Play each within an instant of its action",
+      "Stop ten pickups at once from becoming a roar",
+      "Add volume sliders for music and effects"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have two people play with sound and two without",
+      "Ask each how the jump felt",
+      "Check that nobody needs sound to win",
+      "Credit whatever you did not record"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 25,
+     "can_dos": [
+      "game-development-25-hands-1",
+      "game-development-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-025-11",
+   "name": "Library Level Workshop",
+   "summary": "Lead a one-hour workshop where younger children design a level on grid paper and see it running in your game.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With the librarian or teacher in the room, plan for no more than eight children",
+      "Make a paper key for wall, coin, enemy, start and goal",
+      "Make sure your game loads a grid quickly"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Show one level that is impossible and one that is dull",
+      "Ask how to fix each",
+      "Let pairs draw and trace the path with a finger"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Enter two or three designs while they watch",
+      "Let each designer see another person play",
+      "Ask what surprised them"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Give every child a finished paper map",
+      "Keep names and photos out of the game",
+      "Write which instruction confused them and mend it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 25,
+     "can_dos": [
+      "game-development-25-head-1",
+      "game-development-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-050-6",
+   "name": "Sources, Sinks, Spreadsheet",
+   "summary": "Take apart a published game's economy or progression and rebuild it as a spreadsheet that predicts what players will do.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Play and log",
+     "do": [
+      "Choose a game you own",
+      "Record every ten minutes what you earned, spent and wanted for five hours in all",
+      "Note where you stopped caring about money"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Draw sources, sinks, stores and converters",
+      "Put the numbers in a sheet",
+      "Fit a curve to cost and power by level"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Say where a player should farm, save or get stuck",
+      "Go back to the game and test one prediction",
+      "Explain the miss"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give a mentor four pages with one graph, how each system pushes behavior and one change you would test",
+      "Separate what you measured from what you guess"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 50,
+     "can_dos": [
+      "game-development-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-050-7",
+   "name": "Would You Ship This Asset",
+   "summary": "Judge a stack of AI-made code, art and audio the way a cautious lead would and sign only what could go in a game.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "With permission for any tool, produce or gather six pieces, two of each kind",
+      "Keep prompts, tool terms and dates",
+      "Mix in two made by people without saying which"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run the code with empty, huge and wrong inputs and time it",
+      "Check art for scale, seams and style",
+      "Listen to audio for loops and borrowed tunes"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Search for close matches",
+      "Read what the license lets you sell",
+      "Note what must be disclosed where the game would be sold"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write use, rework or reject with the reason",
+      "Have a mentor challenge two",
+      "Price the rework against making it yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 50,
+     "can_dos": [
+      "game-development-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-050-8",
+   "name": "Five Players, Five Questions",
+   "summary": "Run a proper playtest with five known players, set questions and a coding sheet, and change the game by what they do.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write what decision the test will serve",
+      "Set tasks and five neutral questions",
+      "Tell players, and a parent for any minor, what you record and that they may stop"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Have a known adult present if you are a minor",
+      "Give everyone the same start",
+      "Log time, deaths, retries and first use of the key move",
+      "Help only after two minutes stuck"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Code notes into problems",
+      "Count how many of five met each",
+      "Rank by harm, not by how loudly it was said"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Fix the top two",
+      "Test again with fresh players",
+      "Show before and after numbers and admit how little five people can prove"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 50,
+     "can_dos": [
+      "game-development-50-hands-2",
+      "game-development-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-050-9",
+   "name": "Dark Pattern Hunt",
+   "summary": "Find the tricks that pressure players in games you know and write a fair alternative to each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hunt",
+     "do": [
+      "With a parent, look at menus, shops, timers and messages in three games without spending anything",
+      "Screenshot streaks, fake countdowns, pretend currency and hard-to-find exits"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "For each write what it exploits, such as fear of missing out or lost streaks",
+      "Say who is hurt most",
+      "Mark any that is honest and useful"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Sketch a version that respects time and money, such as a pause-anywhere save or a price in real currency",
+      "Say what the business loses"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show a class, club or parents' group five pairs without mocking players",
+      "Ask them to sort a sixth",
+      "Adopt three rules for your own games in writing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 50,
+     "can_dos": [
+      "game-development-50-heart-1",
+      "game-development-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-050-10",
+   "name": "Portfolio in Ninety Seconds",
+   "summary": "Cut several finished games into a portfolio that shows one specialty to a tired reviewer in a minute and a half.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Name the specialty, design, programming, art or audio",
+      "Keep three to five finished pieces with at least one from a game engine",
+      "Drop anything unfinished"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "For each give a short clip, your exact part, team size, tools and time",
+      "Add proof fit for the specialty, such as code with tests, level sketches or a wireframe"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell one problem, two options tried and the result",
+      "Admit what you would fix",
+      "Credit teammates and any AI help"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give a teacher or developer ninety seconds in silence",
+      "Ask what you do and what they remember",
+      "Reorder until both answers match",
+      "Let a parent approve anything put online if you are a minor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 50,
+     "can_dos": [
+      "game-development-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-050-11",
+   "name": "Studio Tour With a Notebook",
+   "summary": "Visit a game studio, college game lab or student showcase with a parent or teacher and measure your work against what is made there.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Let the adult book it",
+      "Learn what may not be photographed",
+      "Bring a build that runs offline and eight questions"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "What does a beginner do in week one, how is work reviewed and what makes you stop reading a portfolio",
+      "Ask a tester or producer as well as an artist"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Write what their best student or junior work has that yours lacks",
+      "Choose one gap for the next month"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Make one small finished piece to close it",
+      "Thank the hosts through the adult",
+      "Have a teacher compare old and new"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 50,
+     "can_dos": [
+      "game-development-50-hands-1",
+      "game-development-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-060-6",
+   "name": "Green Build by Five",
+   "summary": "Keep a multi-discipline team's game buildable every working day for a season with source control, a tracker and automatic builds.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set rules",
+     "do": [
+      "Agree on branches, naming, large-file locking and who may merge",
+      "Write what must pass, such as starts, loads the first level and quits"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Make a build daily",
+      "Post version, changes and known faults",
+      "When it breaks, fix or back out within the hour before adding more"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Count red days and their cause",
+      "Time from change to playable",
+      "Ask artists and designers where the tools make them wait"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Remove the most common cause each month",
+      "Train one person in each discipline to diagnose a failure",
+      "Show the trend to the producer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 60,
+     "can_dos": [
+      "game-development-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-060-7",
+   "name": "Vertical Slice Autopsy",
+   "summary": "Follow one released game from concept to release through public evidence and mark what each discipline was doing in each stage.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Use talks, postmortems, art books, patch notes and credits",
+      "Date each source",
+      "Separate what developers said then from what they said later"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Lay concept, preproduction, production, testing and release across the page",
+      "Put design, art, code, audio, production and quality assurance down the side"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Mark the vertical slice, content lock and code freeze",
+      "Show one cut feature and what it freed",
+      "Say what proves the team was ready to leave preproduction"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set your present project on the same chart",
+      "Have a producer correct it",
+      "Name one gate you passed too early"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 60,
+     "can_dos": [
+      "game-development-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-060-8",
+   "name": "Progression System With a Paper Trail",
+   "summary": "Design and build a progression or combat system with an engineer and an artist, and tune it from playtest data.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Specify",
+     "do": [
+      "Write the player promise, rules, data, edge cases and what is out",
+      "Review it with the people who will build it",
+      "Put values in a data file designers can edit"
+     ]
+    },
+    {
+     "name": "Prototype",
+     "do": [
+      "Simulate 1,000 runs or fights before final art",
+      "Look at time to win, dominant choices and runaway leads",
+      "Kill one feature"
+     ]
+    },
+    {
+     "name": "Tune",
+     "do": [
+      "Log anonymous test events the players agreed to",
+      "Compare them with the target curve",
+      "Change one lever at a time and note why"
+     ]
+    },
+    {
+     "name": "Hand off",
+     "do": [
+      "Update the document to match the game",
+      "Have another designer add a new item without your help",
+      "Fix whatever they could not find"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 60,
+     "can_dos": [
+      "game-development-60-hands-2",
+      "game-development-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-060-9",
+   "name": "Critique Without Casualties",
+   "summary": "Run a weekly work-in-progress critique for a mixed team until people bring rougher work and leave with clearer next steps.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Have the maker say the goal, the stage and the one question",
+      "Ban solutions for the first five minutes",
+      "Begin with what the work is doing"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Turn \"I don't like it\" into \"I looked at the lamp before the enemy\"",
+      "Make sure quiet disciplines speak",
+      "Stop talk about a stage already settled"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Let the maker choose what to act on",
+      "Write no more than three actions",
+      "Send taste disputes to a test"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Ask makers weekly whether it helped",
+      "Track how early work is shown",
+      "Hand the chair to someone else by the fourth session and take critique yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 60,
+     "can_dos": [
+      "game-development-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-060-10",
+   "name": "Bug Triage Chair",
+   "summary": "Chair bug triage for a team close to release and defend every fix, defer and won't-fix to the producer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Set severity and priority as separate scales with examples",
+      "Require steps, build number and how often",
+      "Merge duplicates"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Hold thirty minutes with design, code, art and testing",
+      "Weigh harm to players against the risk of the fix",
+      "Assign one owner"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Close only when someone other than the fixer checks it in a named build",
+      "Reopen without blame",
+      "Watch for the same area returning"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Chart new against fixed",
+      "Tell the producer whether the count will fall in time",
+      "Let them pick any deferred bug and explain what players will see"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 60,
+     "can_dos": [
+      "game-development-60-hands-1",
+      "game-development-60-head-1",
+      "game-development-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-060-11",
+   "name": "Museum Exhibit Game Team",
+   "summary": "Make a playable exhibit with a museum, library or science center and tune it on its floor to the way visitors behave.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Visit",
+     "do": [
+      "Walk the space with staff",
+      "Note noise, light, group size and how long people stay",
+      "Agree on rules for observing visitors without recording them"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Make a game that is clear in ten seconds, ends in three minutes and resets by itself",
+      "Plan for wheelchair reach, two languages and shared play"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Put a cardboard or gray-box version on the floor with staff present",
+      "Log time to first action and where people walk away",
+      "Change it the same day"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Hand over the build, spares, cleaning and restart sheet",
+      "Train staff",
+      "Return in a month to compare play with the target"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 60,
+     "can_dos": [
+      "game-development-60-hands-1",
+      "game-development-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-070-6",
+   "name": "Sixteen Milliseconds",
+   "summary": "Bring a slow scene to a steady sixty frames a second on the real target device and prove it with captures.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Budget",
+     "do": [
+      "Divide 16.7 milliseconds among game code, physics, animation, rendering and a reserve",
+      "Set memory and loading limits",
+      "Choose the worst scene, not the prettiest"
+     ]
+    },
+    {
+     "name": "Capture",
+     "do": [
+      "Profile a release-like build on the device after it is warm",
+      "Find whether processor or graphics is the limit",
+      "Look at the slowest one percent, not the average"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change the largest cost first, such as draw calls, overdraw or garbage collection",
+      "Recapture after each change",
+      "Undo any that did not pay"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Play ten minutes with frame times logged",
+      "Compare images before and after",
+      "Have an engineer rerun it and get the same result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 70,
+     "can_dos": [
+      "game-development-70-hands-2",
+      "game-development-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-070-7",
+   "name": "Feature Owner to Launch",
+   "summary": "Own one substantial feature of a published game from design to the week after release.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write the player problem, success measure, scope, platforms and what will be cut first",
+      "Get design, code, art, audio and testing to agree"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Ship a thin version into the main build early",
+      "Keep it behind a switch",
+      "Review data, saving, translation and failure when offline"
+     ]
+    },
+    {
+     "name": "Ready",
+     "do": [
+      "Test old saves, slow devices and every input",
+      "Write support notes and a way to turn it off",
+      "Pass the release checklist"
+     ]
+    },
+    {
+     "name": "Launch",
+     "do": [
+      "Watch crashes and use against the measure",
+      "Fix the worst harm first",
+      "Write what you predicted, what happened and what you will remove"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 70,
+     "can_dos": [
+      "game-development-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-070-9",
+   "name": "Captions at Full Speed",
+   "summary": "Lead an accessibility pass on a shipping game with disabled players paid as experts and fix what stops play.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "List barriers by vision, hearing, movement and thinking",
+      "Pick the first hour of play and the hardest mode",
+      "Hire testers fairly with the producer's approval"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Let them use their own setup",
+      "Record where play stops, not how kind they are",
+      "Check caption size, speaker names, remapping, hold or toggle, contrast and flashing"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Solve blockers before comforts",
+      "Make settings reachable before the first cutscene",
+      "Test that a patch does not reset them"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Publish a plain list of what works and what does not",
+      "Have the testers approve its wording",
+      "Put regression checks into every build"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 70,
+     "can_dos": [
+      "game-development-70-heart-1",
+      "game-development-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-070-10",
+   "name": "Smallest Machine First",
+   "summary": "Design one level that stays itself on the weakest supported device, with its limits written before the art begins.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Know",
+     "do": [
+      "Read the maker's documents for memory, storage speed, input, heat and safe screen area",
+      "Measure the present game on that device"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Plan sight lines, streaming doors, enemy count and texture sizes within a written budget",
+      "Choose what scales down and what may never change because play depends on it"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make a gray box",
+      "Measure before art",
+      "Compare thumb, controller and keyboard times on the same obstacle"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Run lowest and highest settings side by side",
+      "Have a player complete both",
+      "Show that no enemy, path or clue vanished on the weak one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 70,
+     "can_dos": [
+      "game-development-70-head-1",
+      "game-development-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-070-11",
+   "name": "Day One Patch Drill",
+   "summary": "Rehearse the bad launch four times with your team until a broken release can be spotted, judged and rolled back without panic.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Set crash, sign-in and purchase alarms with numbers",
+      "Name who decides, who tells players and who may stop a sale",
+      "Keep contacts and rights current"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Once a week run a different failure on a test copy, such as lost saves or a leaked setting",
+      "Time detection, decision and recovery"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Write the player notice in plain words with what broke, who is affected and when you will write again",
+      "Never promise a cause too soon"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Hold a blameless review",
+      "Fix the slowest step",
+      "End with a rested rotation so nobody is on call every night"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 70,
+     "can_dos": [
+      "game-development-70-hands-1",
+      "game-development-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-080-6",
+   "name": "Pillars With Teeth",
+   "summary": "Write the direction and working standards for your discipline on a game so that a new hire can reject a wrong idea without asking you.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Play the game with the director",
+      "Write three pillars as choices, such as \"readable before realistic\"",
+      "Collect examples that pass and fail"
+     ]
+    },
+    {
+     "name": "Standardize",
+     "do": [
+      "Set the few rules the team needs, such as naming, budgets, review steps and quality bars",
+      "Show one annotated example of each"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give five borderline pieces to people who did not write it",
+      "Count how often they agree",
+      "Rewrite the pillar that split them"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Use it in every review for a month",
+      "Remove rules nobody needed",
+      "Have another discipline's lead say where it blocks theirs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 80,
+     "can_dos": [
+      "game-development-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-080-7",
+   "name": "Unblock Board at Nine",
+   "summary": "Lead a group of developers through a major update by planning, reviewing and clearing whatever stops them.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Agree on player outcome, capacity and dependencies",
+      "Keep a fifth of time for the unknown",
+      "Let the person doing the work estimate it"
+     ]
+    },
+    {
+     "name": "Clear",
+     "do": [
+      "Ask daily who is waiting and for what",
+      "Solve or escalate within a day",
+      "Shield focus hours from meetings"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Look at work early and in the game",
+      "Give the reason with every change",
+      "Share review so you are not the gate"
+     ]
+    },
+    {
+     "name": "Ship",
+     "do": [
+      "Set feature, content and code locks",
+      "Make cuts yourself and say why",
+      "After release credit names and show which plan assumptions failed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 80,
+     "can_dos": [
+      "game-development-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-080-8",
+   "name": "Machine Draft, Human Gate",
+   "summary": "Set where AI tools may enter your discipline's pipeline and prove by trial that the gates catch bad output.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Draw every step from request to final file",
+      "Mark repeated work, craft choices and legal risk",
+      "Ask the people doing it what they would and would not hand over"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Compare tool-assisted and usual work on ten matched tasks",
+      "Count total time with checking and repair",
+      "Judge quality blind"
+     ]
+    },
+    {
+     "name": "Gate",
+     "do": [
+      "Require source record, license check, technical test and a named human approver",
+      "Ban confidential or personal data from tools without permission",
+      "Decide where only people work"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Slip in wrong scale, copied style and unsafe code",
+      "Count what gets through",
+      "Publish the rule, credits policy and date for another look"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 80,
+     "can_dos": [
+      "game-development-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-080-9",
+   "name": "Overtime Ledger",
+   "summary": "Track planned and hidden overtime on your team for a season and use it to change scope, dates or staffing before people break.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Tell the team what will be counted and that it will never rank individuals",
+      "Include weekend messages and skipped leave",
+      "Check labor rules with human resources"
+     ]
+    },
+    {
+     "name": "See",
+     "do": [
+      "Chart hours beside bugs and rework",
+      "Ask in private what each person is not saying",
+      "Look for one hero holding up a system"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Bring leadership three options with costs, cut, move or hire",
+      "Refuse \"just this once\" without an end date and recovery time"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Report whether hours fell and what was dropped",
+      "Show the promise you failed to keep",
+      "Have the team score whether the schedule was honest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 80,
+     "can_dos": [
+      "game-development-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-080-10",
+   "name": "Shadow Lead Rotation",
+   "summary": "Give two developers in your discipline a real turn at leading and leave the team able to run a sprint without you.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Ask who wants it and what worries them",
+      "Include someone usually overlooked",
+      "Name decisions they own and the few you keep"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Let them watch a planning meeting, a hard review and a cut",
+      "Explain what you did not say aloud and why"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Give each two weeks in charge with your backing announced",
+      "Coach in private",
+      "Let a harmless mistake stand"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Have the team give both, and you, written feedback",
+      "Change one permanent duty",
+      "Record who can now cover each job"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 80,
+     "can_dos": [
+      "game-development-80-hands-1",
+      "game-development-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-080-11",
+   "name": "Other Side of the Wall Week",
+   "summary": "Spend a week inside a discipline you depend on and rewrite one handoff that has been costing both sides.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Join",
+     "do": [
+      "Arrange it with its lead",
+      "Sit with the people who receive your team's files",
+      "Do their entry task under guidance"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Follow three assets, builds or designs from your team to the game",
+      "Time every wait, conversion and question",
+      "Note what they quietly repair"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Agree on a new handoff with example, required data and one contact",
+      "Test it on the next three items"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare waits and returns before and after",
+      "Teach your own team what you had wrong",
+      "Keep or drop the change on the numbers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 80,
+     "can_dos": [
+      "game-development-80-head-1",
+      "game-development-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-090-6",
+   "name": "Mechanic Others Can Steal",
+   "summary": "Develop an original mechanic, tool or method to the point where another team can use it well without calling you.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Isolate",
+     "do": [
+      "Build a toy with the idea alone",
+      "Search earlier games and papers for relatives",
+      "Write what is new and what only looks new"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "State why it works in terms of choice, feedback, timing or workflow",
+      "Find the conditions that kill it",
+      "Make a failure example on purpose"
+     ]
+    },
+    {
+     "name": "Package",
+     "do": [
+      "Release a small sample, parameters, guide and license, or teach it under your employer's rules",
+      "Remove what depends on your habits"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have two teams adapt it",
+      "Watch silently",
+      "Compare their use with your theory",
+      "Publish what they improved with their names"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 90,
+     "can_dos": [
+      "game-development-90-head-1",
+      "game-development-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-090-7",
+   "name": "Vision Held by Forty Hands",
+   "summary": "Direct a game from concept to release and keep its promise recognizable in every discipline's work.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "State",
+     "do": [
+      "Write the player's experience in one sentence and what the game will never do",
+      "Make a prototype that proves it, not a trailer that sells it"
+     ]
+    },
+    {
+     "name": "Steer",
+     "do": [
+      "Play the whole build weekly with a rotating group",
+      "Give intent and leave method to leads",
+      "Settle conflicts by the promise",
+      "Record changes of mind"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "At each gate compare time, cost and proof of fun",
+      "Remove a loved feature that weakens the whole",
+      "Explain it to those who made it"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Judge the game against the first sentence with new players",
+      "Accept responsibility for the gap",
+      "Write a postmortem that names decisions and credits people"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 90,
+     "can_dos": [
+      "game-development-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-090-8",
+   "name": "Talk With the Failed Build",
+   "summary": "Give a talk or write an article that teaches one hard-won technique through the version that did not work.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Narrow",
+     "do": [
+      "Promise one thing the listener can do on Monday",
+      "Get permission for footage and numbers",
+      "Find who has taught it before and cite them"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Play the failed build first",
+      "Let the audience diagnose it",
+      "Reveal the change, the evidence and the cost"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Give it to someone outside your discipline and someone better at it than you",
+      "Cut the career story",
+      "Caption clips and avoid flashing"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Offer the slides and a small exercise",
+      "Ask three listeners after a month what they tried",
+      "Correct the published version where it misled them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 90,
+     "can_dos": [
+      "game-development-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-090-9",
+   "name": "First Credit Circle",
+   "summary": "Mentor two junior developers from their first task to a line in a shipped game's credits.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Ask what each wants to be known for",
+      "Find a small feature with real players at the end",
+      "Agree on hours, feedback and what is private"
+     ]
+    },
+    {
+     "name": "Guide",
+     "do": [
+      "Review reasoning before results",
+      "Pair on the first bug and watch the second",
+      "Share a mistake of yours with its cost"
+     ]
+    },
+    {
+     "name": "Open doors",
+     "do": [
+      "Let them present in the main review",
+      "Stop others from taking the idea",
+      "Make sure pay, title and credit are correct"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Have each write a case study of the shipped work",
+      "Ask what help came too soon or too late",
+      "Let them mentor the next newcomer for a day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 90,
+     "can_dos": [
+      "game-development-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-090-10",
+   "name": "Direction by Subtraction",
+   "summary": "Take a playable game that has lost its focus and restore it by removing things, with proof that players understand it better.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "See",
+     "do": [
+      "Play without notes, then with the team",
+      "Ask each lead what the game is about",
+      "Compare answers",
+      "Find features that argue with each other"
+     ]
+    },
+    {
+     "name": "Remove",
+     "do": [
+      "Switch off three systems in turn",
+      "Keep saves and levels working",
+      "Write what each loss breaks and what it frees"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have fresh players describe the game in a sentence after thirty minutes",
+      "Compare full and cut versions",
+      "Look at confusion and wish to go on"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present the cut to its makers before leadership",
+      "Keep one thing you were wrong about",
+      "Show a fellow director how the new build serves the stated vision"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 90,
+     "can_dos": [
+      "game-development-90-hands-1",
+      "game-development-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-090-11",
+   "name": "Playtest Far From the Studio",
+   "summary": "Take a game in development to players in a place or culture your team does not share and let it change the direction.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Partner",
+     "do": [
+      "Work with a local library, school or community group that hosts and pays or credits its members",
+      "Learn consent, language and data rules",
+      "Plan with a local facilitator"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Ask first how people there play",
+      "Have them explain symbols, humor, characters and controls in their own words",
+      "Look for what they politely avoid saying"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Separate translation faults from design faults",
+      "Alter one mechanic or story choice, not only the text",
+      "Check it with the same hosts"
+     ]
+    },
+    {
+     "name": "Bring back",
+     "do": [
+      "Teach the team what your design had assumed",
+      "Credit the partners",
+      "Set who will be in the room for the next test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 90,
+     "can_dos": [
+      "game-development-90-head-1",
+      "game-development-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-100-6",
+   "name": "Systems, Story, Sound as One",
+   "summary": "Defend an original game before designers and critics by showing that its rules, story, art and sound make the same argument.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Claim",
+     "do": [
+      "Write what the game says or lets players feel that no earlier one does",
+      "For four key moments show what each part contributes"
+     ]
+    },
+    {
+     "name": "Place",
+     "do": [
+      "Relate it to at least five works across analog and digital play",
+      "Include ancestors you dislike",
+      "Use play theory such as Huizinga or Caillois only where it explains something"
+     ]
+    },
+    {
+     "name": "Doubt",
+     "do": [
+      "Find where the rules contradict the story",
+      "Watch players who miss the meaning",
+      "Fix it or defend the gap as a choice"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Let the panel play before you speak",
+      "Answer from the build",
+      "Revise the written defense and publish it with the version it describes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 100,
+     "can_dos": [
+      "game-development-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-100-7",
+   "name": "Original Game, Whole Team",
+   "summary": "Lead a complete original game from first concept to a release that players and peers judge on its own merits.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Found",
+     "do": [
+      "Gather a cross-discipline team with shared ownership terms and honest money",
+      "Prove the idea with strangers to the project before growing"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Set gates with real stop decisions",
+      "Give leads authority over their craft",
+      "Keep a reserve of time and cash that marketing cannot spend"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Meet technical, legal, accessibility and rating duties",
+      "Tell players exactly what they buy",
+      "Plan support and an ending for online parts"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Collect player use, critic response and peer jury comments",
+      "Compare them with goals set before launch",
+      "Publish a postmortem with the numbers you may share"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 100,
+     "can_dos": [
+      "game-development-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-100-8",
+   "name": "Blind Tasting Room",
+   "summary": "Judge parts of a game made by people and by AI tools without knowing which, and turn the results into a written standard of quality and originality.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Assemble",
+     "do": [
+      "Collect thirty pieces of code, writing, art, animation and audio with sources sealed",
+      "Include strong and weak work from both",
+      "Clear the rights"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Have three senior people score fit with the vision, craft, originality and hidden cost",
+      "Write reasons before scores are shared"
+     ]
+    },
+    {
+     "name": "Open",
+     "do": [
+      "Reveal the sources",
+      "Study where you were fooled and where bias showed",
+      "Trace close matches to earlier works"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Set a standard that judges the work and also requires honest sourcing, consent and credit",
+      "Test it on a fresh set",
+      "Explain a rejection to its maker"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 100,
+     "can_dos": [
+      "game-development-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-100-9",
+   "name": "Fair Money Charter",
+   "summary": "Write the rules that keep a game's money, time and data honest and win agreement from the people paid to push the other way.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "List every place the game asks for money, time, attention or data",
+      "Look at the heaviest spenders and youngest players with privacy protected",
+      "Ask who regrets it"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Set real-currency prices, spending limits, clear odds or no chance purchases, easy exits and an end to false urgency",
+      "Name what income you give up"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have finance build the forecast without tricks",
+      "Hire a critic of the industry to attack the charter",
+      "Close the loopholes"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Put it in contracts, design review and public notes",
+      "Name who may stop a release",
+      "Report one breach and what you did about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 100,
+     "can_dos": [
+      "game-development-100-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-100-10",
+   "name": "Heirs, Not Assistants",
+   "summary": "Develop two leaders until each heads a discipline or a game of their own with authority you no longer hold.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Agree on the role they want, the judgment it needs and which of your duties must go to them",
+      "Seek people outside your usual circle"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give each a real budget, a people decision and a public choice",
+      "Ask questions first",
+      "Say in advance what would make you step in"
+     ]
+    },
+    {
+     "name": "Vouch",
+     "do": [
+      "Introduce them where decisions are made",
+      "Put your own reputation behind them in writing",
+      "Let them hire someone you would not"
+     ]
+    },
+    {
+     "name": "Leave",
+     "do": [
+      "Move out of the approval chain",
+      "Ask their teams, not only them, how it goes",
+      "Learn from one thing they do better and tell others"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 100,
+     "can_dos": [
+      "game-development-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-development-100-11",
+   "name": "Lost Games Seminar",
+   "summary": "Lead a seminar at an archive or college on games left out of the usual history and make one of them playable or fully described again.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "Work with the archivist to find overlooked analog or digital games by region, maker or audience",
+      "Check dates and claims from original sources",
+      "Settle rights before copying"
+     ]
+    },
+    {
+     "name": "Restore",
+     "do": [
+      "Document rules, hardware, art and how people played",
+      "Interview makers or players who agree",
+      "Mark every reconstruction as yours"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have students play, analyze systems and argue where the work belongs",
+      "Question why it was forgotten",
+      "Give the strongest objection room"
+     ]
+    },
+    {
+     "name": "Leave",
+     "do": [
+      "Deposit files, rules and sources with the archive",
+      "Have an outside historian check them",
+      "Let one student present the finding as coauthor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-development",
+     "rung": 100,
+     "can_dos": [
+      "game-development-100-head-1",
+      "game-development-100-head-2",
+      "game-development-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

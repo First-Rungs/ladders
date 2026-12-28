@@ -1,0 +1,500 @@
+{
+ "ladder": "sandbox-world-building",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-sandbox-world-building-planned-builds-5",
+   "name": "Save and Stop",
+   "summary": "The builder splits a big build into parts that fit an agreed time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan and build",
+     "do": [
+      "Draw three parts with a parent-set limit",
+      "Finish one",
+      "Save before the timer"
+     ]
+    },
+    {
+     "name": "Next",
+     "do": [
+      "Leave a note for tomorrow",
+      "Stop without one more thing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sandbox-world-building",
+     "rung": "planned-builds",
+     "can_dos": [
+      "sandbox-world-building-1-heart-1",
+      "sandbox-world-building-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sandbox-world-building-planned-builds-1",
+   "name": "Graph Paper House Build",
+   "summary": "The learner plans a house with at least three rooms on graph paper, one square for one block, with a materials list, and only then builds it in a block-building game. At the end the sketch and the finished build sit side by side and match.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan it on paper",
+     "do": [
+      "Draw the house from above on graph paper, one square for one block, with at least three rooms and the doors marked",
+      "Draw the front of the house and write how many blocks tall the walls and roof are",
+      "List the materials for walls, floor and roof and say why you chose each"
+     ]
+    },
+    {
+     "name": "Build to the plan",
+     "do": [
+      "Agree with a parent how long each building session lasts, and set a timer",
+      "Mark out the outline on flat ground by counting blocks from your sketch",
+      "Build the walls, rooms and roof, checking the sketch after each part",
+      "Save your work and stop when the timer goes"
+     ]
+    },
+    {
+     "name": "Compare build and sketch",
+     "do": [
+      "Give a family member the sketch and walk them through the build, room by room",
+      "Count one wall together to check it matches the plan",
+      "Explain how you decided the size, shape and materials before you placed a block, and one thing you changed while building"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sandbox-world-building",
+     "rung": "planned-builds",
+     "can_dos": [
+      "sandbox-world-building-1-head-1",
+      "sandbox-world-building-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sandbox-world-building-planned-builds-2",
+   "name": "Beat the Clock Bridge",
+   "summary": "The learner gets three timed building sessions in one weekend to finish a bridge that is the same on both sides. The challenge is as much about the clock as the bridge: every session ends with a save and a stop when the timer goes, without being asked twice.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Agree the clock and the plan",
+     "do": [
+      "Agree with a parent three building sessions and how long each one lasts, and write them on a card",
+      "On paper, sketch a bridge across a river or valley and draw a line down the middle",
+      "Count how many blocks wide the gap is, so you know where the middle block goes"
+     ]
+    },
+    {
+     "name": "Build in three sessions",
+     "do": [
+      "Start the timer yourself at the start of each session",
+      "Build from the middle out, placing each piece on one side and then its twin on the other",
+      "When the timer goes, save your work and stop, even in the middle of a row",
+      "Write on the card what you will do first next session"
+     ]
+    },
+    {
+     "name": "Show the bridge and the card",
+     "do": [
+      "Show a parent the finished bridge from the front and count both sides to prove they match",
+      "Show the card and say honestly whether you stopped on time in all three sessions",
+      "Say what helped you stop when you did not want to"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sandbox-world-building",
+     "rung": "planned-builds",
+     "can_dos": [
+      "sandbox-world-building-1-heart-1",
+      "sandbox-world-building-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sandbox-world-building-planned-builds-4",
+   "name": "Even Build Training",
+   "summary": "The learner works through three building drills that keep big builds even: a mirror wall for symmetry, a counted floor for grids, and a stepped pyramid for layers. Then they use all three in one large build of their own choosing.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Symmetry and grid drills",
+     "do": [
+      "On graph paper, fold a sheet in half and draw a wall pattern that is the same on both sides of the fold",
+      "Build that wall in the game from a center line outwards, one piece left and its twin right",
+      "Build a floor exactly 15 by 15 blocks with a marker block every fifth block, so you can count it at a glance"
+     ]
+    },
+    {
+     "name": "Layer drill",
+     "do": [
+      "Build a stepped pyramid on your counted floor, finishing each whole layer before starting the next",
+      "Make each layer one block smaller on every side than the one below",
+      "Fly or climb above it and check from the top that every side is even, then fix any that is not"
+     ]
+    },
+    {
+     "name": "Big build with all three",
+     "do": [
+      "Plan a large build, such as a castle gate or a stadium, and mark its center line and grid on paper",
+      "Build it using the center line, the marker blocks and whole layers",
+      "Show it to a family member and point out where you used symmetry, a grid count and layers to keep it even"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sandbox-world-building",
+     "rung": "planned-builds",
+     "can_dos": [
+      "sandbox-world-building-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sandbox-world-building-working-machines-1",
+   "name": "Two Lever Vault Door",
+   "summary": "The learner builds a treasure vault in a block-building game with a door that opens only when two levers are both on. They draw the wiring on paper first, build it, and can explain which part does the AND.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw it, then start simple",
+     "do": [
+      "On paper, draw two levers, the in-game wire and the door, and write what should happen for each of the four lever positions",
+      "In the game, wire one lever to a door and check it opens and closes",
+      "Say how the lever, wire and door are like a switch, a wire and a lamp in a real circuit"
+     ]
+    },
+    {
+     "name": "Build the two-lever lock",
+     "do": [
+      "Add the second lever and build the logic so the door needs both levers on",
+      "Test all four lever positions and tick each one against your paper table",
+      "Build the vault walls around it and hide the wiring so it still works"
+     ]
+    },
+    {
+     "name": "Demonstrate the vault",
+     "do": [
+      "Let a family member try the levers and see that one lever alone does not open the door",
+      "Open up the wiring and show which part makes it an AND",
+      "Say how you would change it so either lever opens the door"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sandbox-world-building",
+     "rung": "working-machines",
+     "can_dos": [
+      "sandbox-world-building-2-hands-1",
+      "sandbox-world-building-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sandbox-world-building-working-machines-2",
+   "name": "AND OR NOT Showroom",
+   "summary": "The learner learns the three basic logic gates one at a time, first by acting them out with family members as switches, then by building each one in the game with levers and a lamp. The finished showroom has three labeled gates and a paper truth table for each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Act out the gates",
+     "do": [
+      "Find out from a library book or a beginner guide what AND, OR and NOT each do",
+      "Play it with two family members as switches, arms up for on, while you are the lamp and stand up only when the rule says so",
+      "Write a truth table on paper for each gate, with every on and off combination"
+     ]
+    },
+    {
+     "name": "Build the three gates",
+     "do": [
+      "In the game, build an AND gate with two levers and a lamp, then an OR gate beside it",
+      "Build a NOT gate with one lever, so the lamp is on when the lever is off",
+      "Test every row of each truth table and put a sign on each gate with its name"
+     ]
+    },
+    {
+     "name": "Give the showroom tour",
+     "do": [
+      "Walk a family member through the showroom and let them flip the levers",
+      "Before each flip, predict out loud from your truth table whether the lamp will light",
+      "Explain how a lever, a wire and a lamp in the game work like a real electric circuit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sandbox-world-building",
+     "rung": "working-machines",
+     "can_dos": [
+      "sandbox-world-building-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sandbox-world-building-working-machines-3",
+   "name": "Three Fault Fix Up",
+   "summary": "A copy of one of the learner's working machines gets three hidden faults, and the learner has one weekend to find them all by testing one part at a time. They keep a fault log on paper showing what they tested, what they found and how they fixed it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the broken copy",
+     "do": [
+      "Pick a machine of yours that works, such as a two-lever door or a lamp circuit, and make a copy of it or of the world",
+      "Ask a sibling, friend or parent who plays to hide three faults in the copy, such as a missing wire, a wrong block or a flipped part",
+      "If no one else plays, break three things in the copy yourself, write nothing down, and leave it a few days until you have forgotten where"
+     ]
+    },
+    {
+     "name": "Hunt one part at a time",
+     "do": [
+      "Draw the machine as a chain of parts on paper, from the first switch to the last lamp or door",
+      "Test the first part on its own with a spare lamp, then the next, and tick each part that works",
+      "Fix only one thing at a time, test again, and write each fault and fix in your log"
+     ]
+    },
+    {
+     "name": "Show the fix and the log",
+     "do": [
+      "Run the repaired machine for the person who hid the faults",
+      "Read out your log and show where each fault was",
+      "Explain why testing one part at a time beats changing lots of things at once"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sandbox-world-building",
+     "rung": "working-machines",
+     "can_dos": [
+      "sandbox-world-building-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sandbox-world-building-planned-builds-6",
+   "name": "Count Blocks Before the First",
+   "summary": "Work out the full material list for a small stone hall on paper, build it, and see how close your count was.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Make a floor plan and one side view on squared paper",
+      "Choose wall height, door, windows and roof",
+      "Let one square be one block"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Work out walls as length times height and take away openings",
+      "Count corners only once",
+      "Change totals into stacks of 64 and leftovers"
+     ]
+    },
+    {
+     "name": "Build and compare",
+     "do": [
+      "Gather exactly that much",
+      "Build within the time your parent agreed",
+      "Write what ran out or was left and which sum caused it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sandbox-world-building",
+     "rung": "planned-builds",
+     "can_dos": [
+      "sandbox-world-building-1-head-1",
+      "sandbox-world-building-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sandbox-world-building-planned-builds-7",
+   "name": "Round Tower From Squares",
+   "summary": "Draw a circle in blocks on squared paper, build it into a round tower and keep it true for twenty layers.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plot",
+     "do": [
+      "Draw a 15-wide circle on squared paper",
+      "Fill the squares the line covers",
+      "Check that one quarter matches the other three"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Mark the center block and four outer points first",
+      "Copy one quarter and mirror it",
+      "Put in a contrast layer every five up"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Fly or climb above and look for a flat side",
+      "Count across both ways",
+      "Fix the odd block, save, and stop at your agreed time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sandbox-world-building",
+     "rung": "planned-builds",
+     "can_dos": [
+      "sandbox-world-building-1-hands-2",
+      "sandbox-world-building-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sandbox-world-building-working-machines-6",
+   "name": "Lamp That Remembers",
+   "summary": "Build a memory circuit in which one button turns a lamp on, another turns it off, and it stays that way after you let go.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Think",
+     "do": [
+      "Draw two NOT gates that each switch the other off",
+      "Write what happens when set is pressed, then reset",
+      "Guess what pressing both does"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Use your game's own inverter and wire",
+      "Put labels on set, reset and output",
+      "Keep the two loops from touching"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Press each ten times",
+      "Leave the area and come back",
+      "Write a table of inputs and lamp, and explain where in a house such a circuit would help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sandbox-world-building",
+     "rung": "working-machines",
+     "can_dos": [
+      "sandbox-world-building-2-hands-1",
+      "sandbox-world-building-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sandbox-world-building-working-machines-7",
+   "name": "Two Lever Adding Machine",
+   "summary": "Build a half adder that adds two one-digit binary numbers and shows the answer on a sum lamp and a carry lamp.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the table",
+     "do": [
+      "List all four lever settings",
+      "Write sum and carry for each",
+      "Name which lamp is AND and which is XOR"
+     ]
+    },
+    {
+     "name": "Build in parts",
+     "do": [
+      "Make the carry first and test it",
+      "Make the sum from AND, OR and NOT",
+      "Join them only after each passes alone"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run all four rows",
+      "Plant one fault and time how long finding it takes",
+      "Explain to a parent why one plus one lights the left lamp"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sandbox-world-building",
+     "rung": "working-machines",
+     "can_dos": [
+      "sandbox-world-building-2-head-1",
+      "sandbox-world-building-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sandbox-world-building-working-machines-8",
+   "name": "Build Guide a Friend Can Follow",
+   "summary": "Write a layer-by-layer guide to one of your machines and prove it works by having a friend or family member build it with no help from you.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "List the parts with counts",
+      "Draw each layer from above with one symbol for each block",
+      "Mark which way direction blocks face"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Sit on your hands while they build",
+      "Write each place they stop or guess",
+      "Let them test it before you speak"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change the drawing, not your friend",
+      "Add what each part does and one common fault",
+      "Hand the new guide to a second builder"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sandbox-world-building",
+     "rung": "working-machines",
+     "can_dos": [
+      "sandbox-world-building-2-heart-1",
+      "sandbox-world-building-2-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

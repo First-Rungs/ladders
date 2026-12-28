@@ -1,0 +1,168 @@
+{
+ "ladder": "community-organizing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-community-organizing-how-local-decisions-are-made-1",
+   "name": "Who Decides This",
+   "summary": "The learner picks one ordinary local thing, such as a crosswalk, a park rule or library opening hours, finds out who decides it, when they meet and how residents can take part, and draws it as a decision map.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick and ask",
+     "do": [
+      "Pick one local thing you have wondered about, such as a crosswalk, a park rule or library hours",
+      "Guess who decides it and write your guess down",
+      "With a grown-up, find the real answer in the town board's or library's own published information, or by asking at its front desk"
+     ]
+    },
+    {
+     "name": "Trace the steps",
+     "do": [
+      "Find out which body decides, when and where it meets and whether the public can attend",
+      "Find out the ways a resident can take part, such as speaking at a meeting, writing a comment or joining an advisory group",
+      "Note roughly how long a decision like this takes"
+     ]
+    },
+    {
+     "name": "Draw the decision map",
+     "do": [
+      "Draw a map with arrows from a resident's idea to the final decision",
+      "Mark each point where residents can have a say",
+      "Explain the map to your family and say how your first guess compared"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "community-organizing",
+     "rung": "how-local-decisions-are-made",
+     "can_dos": [
+      "community-organizing-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-community-organizing-how-local-decisions-are-made-2",
+   "name": "Both Sides, Fairly Told",
+   "summary": "The learner picks an ordinary local question people disagree about, listens to two people the family knows who see it differently, and writes up each view so well that each person says yes, that is what I think.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick the question",
+     "do": [
+      "Choose a small local question with more than one sensible side, such as whether a park should have a fenced dog area",
+      "Write down what you think now, then put it away"
+     ]
+    },
+    {
+     "name": "Listen to two views",
+     "do": [
+      "With a parent there, ask two people your family knows well who disagree to explain their view",
+      "Ask why it matters to them and what they worry about",
+      "Listen without arguing and say back what you heard"
+     ]
+    },
+    {
+     "name": "Tell it fairly",
+     "do": [
+      "Write a short paragraph for each view using reasons that person would agree with",
+      "Read each paragraph to the person it belongs to and fix it until they say it is fair",
+      "Tell a mentor one thing you understand now that you did not before"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "community-organizing",
+     "rung": "how-local-decisions-are-made",
+     "can_dos": [
+      "community-organizing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-community-organizing-how-local-decisions-are-made-3",
+   "name": "Weekend Letter Workshop",
+   "summary": "Over one weekend the learner chooses a shared local concern, gathers two facts, and writes a short, respectful letter or public comment to the person or body that decides, which a parent helps send.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and check",
+     "do": [
+      "Pick a concern that affects more people than just you, such as a broken swing or a dark footpath",
+      "Find out who decides about it and where letters or comments go",
+      "Gather two facts, such as how long it has been a problem and who it affects"
+     ]
+    },
+    {
+     "name": "Draft it",
+     "do": [
+      "Write a greeting, who you are, the concern, the two facts and one clear, polite request",
+      "Keep it to one page and thank the reader",
+      "Read it aloud to your family and take out anything rude, blaming or untrue"
+     ]
+    },
+    {
+     "name": "Send and share",
+     "do": [
+      "With a parent, decide what contact details to include and send the letter or comment",
+      "Keep a copy and show it to a mentor",
+      "Note the day you sent it and any reply that comes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "community-organizing",
+     "rung": "how-local-decisions-are-made",
+     "can_dos": [
+      "community-organizing-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-community-organizing-how-local-decisions-are-made-5",
+   "name": "Follow One Decision Weekly",
+   "summary": "Each week for a season the learner follows one ordinary local decision through published agendas, minutes and local news, and keeps a short log that describes each side fairly. It ends with the full story of one decision, told so that people on both sides would agree it is fair.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Pick it",
+     "do": [
+      "Choose one ordinary local decision in progress, such as a new crosswalk, park hours or a library change",
+      "Find where its agendas, minutes or notices are published"
+     ]
+    },
+    {
+     "name": "Each week",
+     "do": [
+      "Spend a short time each week checking for news on it",
+      "Log what changed, who decided and when the next step is",
+      "Write each side's view in words that side would agree with"
+     ]
+    },
+    {
+     "name": "Tell the story",
+     "do": [
+      "At the end of the season, tell your family or a mentor the full story in five minutes",
+      "Show how you kept the sides fair and what you would ask the decision-makers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "community-organizing",
+     "rung": "how-local-decisions-are-made",
+     "can_dos": [
+      "community-organizing-1-head-1",
+      "community-organizing-1-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

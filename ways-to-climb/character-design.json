@@ -1,0 +1,410 @@
+{
+ "ladder": "character-design",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-character-design-shapes-and-silhouettes-4",
+   "name": "Faces Anyone Can Read",
+   "summary": "The learner studies what eyebrows, eyes and mouths do in a happy face and a sad face, then practices drawing both on one character until three different people read them right. A clean pair of faces is the proof.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study and simplify",
+     "do": [
+      "Make a happy face and a sad face in a mirror and notice what your eyebrows, eyes and mouth do",
+      "Draw each face on a plain circle using as few lines as you can",
+      "Draw them again with the eyebrows and mouth pushed further, and say which pair is easier to read"
+     ]
+    },
+    {
+     "name": "Test and prove",
+     "do": [
+      "Draw your own character's face looking happy and looking sad",
+      "Show them without saying anything to three people, one at a time, and ask which is which",
+      "Fix any face that someone got wrong, then explain to a grown-up how a cartoon simplifies and exaggerates a face"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "character-design",
+     "rung": "shapes-and-silhouettes",
+     "can_dos": [
+      "character-design-1-hands-2",
+      "character-design-1-head-1"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 0,
+     "can_dos": [
+      "comics-and-cartooning-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 15,
+     "can_dos": [
+      "comics-and-cartooning-15-head-1"
+     ]
+    },
+    {
+     "ladder": "manga-drawing",
+     "rung": "faces-and-expressions",
+     "can_dos": [
+      "manga-drawing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-character-design-turnaround-costume-and-color-2",
+   "name": "Profile That Shows",
+   "summary": "The learner writes a short profile of their original character, naming what the character wants, one fear and one habit, then shows a mentor or art teacher the parts of the design that show each trait. When every trait is visible in the design, the mentor signs it off.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the profile",
+     "do": [
+      "Write three lines: what your character wants, one thing it fears and one habit",
+      "Write one more line on how it moves or talks"
+     ]
+    },
+    {
+     "name": "Find the traits in the design",
+     "do": [
+      "Point to the shape, costume, prop or color that shows each trait",
+      "Redraw any part where a trait does not show yet"
+     ]
+    },
+    {
+     "name": "Show a mentor",
+     "do": [
+      "Show the profile and the drawing to a mentor or art teacher without reading the profile out",
+      "Ask them to guess the want, fear and habit from the drawing, then compare with your profile"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "character-design",
+     "rung": "turnaround-costume-and-color",
+     "can_dos": [
+      "character-design-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-character-design-turnaround-costume-and-color-3",
+   "name": "Limited Palette Weeks",
+   "summary": "For three weeks the learner tries a new costume and a limited color palette of four or five colors on their character each week, paints labeled swatches, and checks a black-and-white copy to see whether the main shapes still stand apart. At the end there is a palette page with the chosen costume and swatches.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Try a palette each week",
+     "do": [
+      "Sketch a costume that fits your character's profile",
+      "Choose four or five colors and paint or color labeled swatches",
+      "Color the character in that palette"
+     ]
+    },
+    {
+     "name": "Check in black and white",
+     "do": [
+      "Make a black-and-white copy on a copier or a family device",
+      "Check whether the head, body and costume still stand apart, and darken or lighten a color if they blur"
+     ]
+    },
+    {
+     "name": "Choose the final palette",
+     "do": [
+      "Pick the strongest week and explain why",
+      "Make a palette page with the costume, the swatches and their names"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "character-design",
+     "rung": "turnaround-costume-and-color",
+     "can_dos": [
+      "character-design-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-character-design-shapes-and-silhouettes-6",
+   "name": "Round Twin, Square Twin, Sharp Twin",
+   "summary": "You draw the same baker three times from different basic shapes and find out how readers judge each one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Keep it fair",
+     "do": [
+      "Give all three the same hat, apron and pose",
+      "Draw them the same height"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Make one from circles, one from squares and one from triangles",
+      "Carry the shape into hands, hair and shoes"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Show each for five seconds and have five people give one word",
+      "Write the words under each baker"
+     ]
+    },
+    {
+     "name": "Conclude",
+     "do": [
+      "Say which words repeated and what was simplified or exaggerated",
+      "Redraw one so that its shape works against the expected feeling"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "character-design",
+     "rung": "shapes-and-silhouettes",
+     "can_dos": [
+      "character-design-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-character-design-shapes-and-silhouettes-7",
+   "name": "Shadow Line-Up",
+   "summary": "You put five solid black characters in a row and see if others can name each one without a single inside line.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Make five characters from two or three shapes each",
+      "Give each one a shape that sticks out, such as ears, a bag or a tail"
+     ]
+    },
+    {
+     "name": "Fill",
+     "do": [
+      "Trace each outline and fill it in solid black",
+      "Check for arms lost in front of the body and move them out"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone match the shadows to a list of names",
+      "Shrink the page to a stamp and test again"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change the pose or one large shape on any that failed",
+      "Show the before and after and say what the shadow gained"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "character-design",
+     "rung": "shapes-and-silhouettes",
+     "can_dos": [
+      "character-design-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-character-design-shapes-and-silhouettes-8",
+   "name": "Brows and Mouth Only",
+   "summary": "You change just two parts of your character's face each day until anyone can tell happy from sad.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make a blank",
+     "do": [
+      "Draw your character's head large with eyes and nose",
+      "Copy it eight times and leave out eyebrows and mouth"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Make each feeling in a mirror",
+      "Notice which end of your eyebrows goes up"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Fill in happy and sad with only eyebrows and mouth",
+      "Try a tiny happy and a huge sad"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Mix the faces and have someone sort them into two piles",
+      "Redraw any face that landed in the wrong pile"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "character-design",
+     "rung": "shapes-and-silhouettes",
+     "can_dos": [
+      "character-design-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-character-design-shapes-and-silhouettes-9",
+   "name": "Teapot Creature Thumbnails",
+   "summary": "You turn one household object into a character by drawing twelve tiny versions before choosing one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick",
+     "do": [
+      "Set a teapot, whisk or stapler in front of you",
+      "Name its two or three main shapes"
+     ]
+    },
+    {
+     "name": "Thumbnail",
+     "do": [
+      "Draw twelve versions no taller than your thumb in twenty minutes",
+      "Change the size of one part each time, such as a giant spout or tiny feet"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Mark three that read fastest and combine the best parts",
+      "Fill the finalist in black to check it"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw it large",
+      "Tell someone why it beat the other two, pointing to shape and not just \"I like it\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "character-design",
+     "rung": "shapes-and-silhouettes",
+     "can_dos": [
+      "character-design-1-heart-1",
+      "character-design-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-character-design-turnaround-costume-and-color-6",
+   "name": "Level Lines Turnaround",
+   "summary": "You draw your character from four sides on shared guidelines so nothing grows, shrinks or slides as they turn.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Rule the lines",
+     "do": [
+      "Draw light lines for top of head, eyes, chin, shoulders, waist, knees and feet across the whole page",
+      "Finish the front view first"
+     ]
+    },
+    {
+     "name": "Turn",
+     "do": [
+      "Draw the side view next, then three-quarter, then back",
+      "Carry each part across on its line and think of the head as a ball and the body as a can"
+     ]
+    },
+    {
+     "name": "Track details",
+     "do": [
+      "Put a dot on a pocket, stripe or braid and move it around the form",
+      "Ask which parts disappear from behind"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Lay a ruler across all four views",
+      "Fix any part more than an eighth of an inch off and have a mentor find one more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "character-design",
+     "rung": "turnaround-costume-and-color",
+     "can_dos": [
+      "character-design-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-character-design-turnaround-costume-and-color-7",
+   "name": "Four Panel Drift Check",
+   "summary": "You draw a four-panel strip of your character moving and catch every detail that changes by accident.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write one small event with four actions, such as reach, slip, spin and sit",
+      "Choose a high view, low view, close-up and full figure"
+     ]
+    },
+    {
+     "name": "Draw beside the sheet",
+     "do": [
+      "Pencil the pose as a line and simple shapes first",
+      "Look back at the turnaround before each costume detail"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "List ten features, such as stripe count, nose length and which side the bag hangs",
+      "Check each in every panel"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Correct the drifted ones and draw a second strip next week",
+      "Compare how many slipped each time and show a mentor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "character-design",
+     "rung": "turnaround-costume-and-color",
+     "can_dos": [
+      "character-design-3-hands-3",
+      "character-design-3-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

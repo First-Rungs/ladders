@@ -1,0 +1,258 @@
+{
+ "ladder": "student-government",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-student-government-class-voice-and-fair-rules-5",
+   "name": "Class Job for a Month",
+   "summary": "The learner volunteers for a class job the teacher or the class sets up, such as tidying the library corner or handing out supplies, and does it every time for a month. It ends with the learner telling the teacher what the job was for and asking how they did.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Take the job",
+     "do": [
+      "Ask your teacher for a class job and say back what it is and why the class needs it",
+      "Find out who is in charge of the job and what 'done' looks like"
+     ]
+    },
+    {
+     "name": "Do it for a month",
+     "do": [
+      "Do the job every time without being reminded",
+      "Do it the way you were asked, even on dull days"
+     ]
+    },
+    {
+     "name": "Ask how it went",
+     "do": [
+      "Ask your teacher what went well and what to change",
+      "Tell your family which school decisions belong to the class, the teacher and the principal, using your job as an example"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "student-government",
+     "rung": "class-voice-and-fair-rules",
+     "can_dos": [
+      "student-government-1-hands-2",
+      "student-government-1-head-1"
+     ]
+    },
+    {
+     "ladder": "management",
+     "rung": 0,
+     "can_dos": [
+      "management-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-student-government-serving-on-the-council-1",
+   "name": "Meeting Rules Pocket Card",
+   "summary": "Using a short library guide to meeting rules, the learner makes a pocket card showing how a meeting runs: agenda, motion and second, discussion, vote and minutes. It ends with the learner walking the family through a five-minute practice meeting using the card and showing it to the adviser.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read a short guide",
+     "do": [
+      "Borrow a short guide to meeting rules from the library or ask the adviser for one",
+      "Write the order of a meeting in your own words"
+     ]
+    },
+    {
+     "name": "Make the card",
+     "do": [
+      "Make a pocket card: agenda, motion, second, discussion, vote, minutes",
+      "Add the words a member says to make a motion and to second it"
+     ]
+    },
+    {
+     "name": "Try it and show it",
+     "do": [
+      "Run a five-minute family meeting on one small question using the card",
+      "Write the minutes in three lines",
+      "Show the card and minutes to the student government's adult adviser"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "student-government",
+     "rung": "serving-on-the-council",
+     "can_dos": [
+      "student-government-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-student-government-serving-on-the-council-2",
+   "name": "Carry a Classmate's Idea",
+   "summary": "The learner asks classmates for ideas or concerns, picks one, writes it up as a clear agenda item or motion with the classmate, brings it to the student government meeting, and reports the result back. It ends with the classmate hearing what happened and why.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect an idea",
+     "do": [
+      "Ask classmates at school what they would like student government to take up",
+      "Choose one idea and check with the classmate that you have it right"
+     ]
+    },
+    {
+     "name": "Write it up",
+     "do": [
+      "Write it as one clear agenda item or motion",
+      "Ask the adviser how to get it on the agenda"
+     ]
+    },
+    {
+     "name": "Bring it and report",
+     "do": [
+      "Present it at the meeting in the classmate's words",
+      "Tell the classmate the result and the reasons the same week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "student-government",
+     "rung": "serving-on-the-council",
+     "can_dos": [
+      "student-government-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-student-government-serving-on-the-council-3",
+   "name": "Run the Paper Ballot",
+   "summary": "With the adviser's okay the learner runs a real class or club vote with paper ballots: makes the ballots, sets up a private place to mark them, and counts them with a second person watching. It ends with the result announced and the ballots handed to the adviser.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Agree the question, the choices and the rules with the adviser",
+      "Make one paper ballot per voter and a box with a slot"
+     ]
+    },
+    {
+     "name": "Hold the vote",
+     "do": [
+      "Set up a spot where each voter marks their ballot unseen",
+      "Give one ballot to each voter and no more"
+     ]
+    },
+    {
+     "name": "Count it fairly",
+     "do": [
+      "Count the ballots aloud with a second person watching",
+      "Write the result, announce it, and hand the ballots to the adviser"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "student-government",
+     "rung": "serving-on-the-council",
+     "can_dos": [
+      "student-government-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "civics-and-government",
+     "rung": 15,
+     "can_dos": [
+      "civics-and-government-15-hands-1"
+     ]
+    },
+    {
+     "ladder": "running-a-meeting",
+     "rung": "motions-and-votes",
+     "can_dos": [
+      "running-a-meeting-4-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-student-government-serving-on-the-council-4",
+   "name": "I'll Do It Log",
+   "summary": "For a term the learner takes one job at each student government meeting, such as making signs or booking a room, finishes it on time without being chased, and tells the group when it is done. It ends with a log of every job and when it was finished, shown to the adviser.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Take a job",
+     "do": [
+      "At each meeting, volunteer for one job and say when it will be done",
+      "Write the job and the day in a log"
+     ]
+    },
+    {
+     "name": "Finish it",
+     "do": [
+      "Finish the job before the day without anyone reminding you",
+      "Tell the group or the adviser it is done"
+     ]
+    },
+    {
+     "name": "Review the term",
+     "do": [
+      "Count how many jobs you finished on time",
+      "Show the log to the adviser and ask what to take on next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "student-government",
+     "rung": "serving-on-the-council",
+     "can_dos": [
+      "student-government-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-student-government-serving-on-the-council-5",
+   "name": "Both Sides Fair Report",
+   "summary": "The learner picks a school question students disagree on, asks students on both sides at school why they think what they do, and writes each side in words that side would accept. It ends with each side reading its paragraph and agreeing it is fair, and the report given to the student government.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hear both sides",
+     "do": [
+      "Pick a school question students disagree on, kept to school matters",
+      "At school, ask two students on each side why they think what they do"
+     ]
+    },
+    {
+     "name": "Write it fairly",
+     "do": [
+      "Write one paragraph for each side in words that side would use",
+      "Leave out your own view"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Ask one student from each side to read their paragraph and fix anything unfair",
+      "Give the report to the student government, including students who did not vote for you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "student-government",
+     "rung": "serving-on-the-council",
+     "can_dos": [
+      "student-government-3-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,442 @@
+{
+ "ladder": "negotiation",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-negotiation-wants-and-reasons-4",
+   "name": "Pause Button Practice",
+   "summary": "The learner practices taking a break when a talk gets heated.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and practice",
+     "do": [
+      "Agree on a word and how long to pause",
+      "Act out two arguments",
+      "Use it early"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Come back at the agreed time",
+      "Say one thing you now understand"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "negotiation",
+     "rung": "wants-and-reasons",
+     "can_dos": [
+      "negotiation-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-negotiation-wants-and-reasons-5",
+   "name": "Better Questions Jar",
+   "summary": "The learner collects questions that uncover why someone wants something.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write and try",
+     "do": [
+      "Make ten that can't be answered yes or no",
+      "Use one each day"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Mark which taught you most",
+      "Use it to solve one small problem"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "negotiation",
+     "rung": "wants-and-reasons",
+     "can_dos": [
+      "negotiation-1-head-2",
+      "negotiation-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-negotiation-wants-and-reasons-1",
+   "name": "The Living Room Comic",
+   "summary": "The learner draws a comic about two siblings who both want the living room for the evening, showing what each one asks for and the hidden reason why. It ends with a finished comic the learner uses to explain asks and reasons to someone at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Asks and reasons",
+     "do": [
+      "Think of three times at home when two people wanted the same thing",
+      "For each one, write what each person asked for and a guess at why they wanted it",
+      "Ask one of those people whether your guess about their reason was right"
+     ]
+    },
+    {
+     "name": "Draw the comic",
+     "do": [
+      "Plan six boxes: the argument, each sibling's ask, each sibling's real reason, and the ending",
+      "Draw the comic with a thought bubble showing each reason",
+      "Make the ending a deal that fits both reasons, not just one ask"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Show the comic to a family member and point to each ask and each reason",
+      "Say in your own words how an ask is different from a reason",
+      "Give one new example from your own week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "negotiation",
+     "rung": "wants-and-reasons",
+     "can_dos": [
+      "negotiation-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-negotiation-wants-and-reasons-2",
+   "name": "Three Say-It-Back Interviews",
+   "summary": "The learner writes a pocket card of open questions, then interviews three people about something they see differently, listening without cutting in and saying back what they heard. It ends with a short say-back done in front of a parent, checked by the person who was interviewed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Question card",
+     "do": [
+      "Write five open questions that find out why, such as what matters most to you about this",
+      "Cross out any question that can be answered with just yes or no",
+      "Tell a parent why asking comes before offering an idea"
+     ]
+    },
+    {
+     "name": "Three interviews",
+     "do": [
+      "Ask three people at home or nearby about something you see differently, like bedtimes or the best way to spend a free day",
+      "Listen to the end without cutting in, then say back what you heard and how they seem to feel",
+      "Ask each one whether you got it right and fix what you missed"
+     ]
+    },
+    {
+     "name": "Say-back check",
+     "do": [
+      "Do one more interview with a parent watching",
+      "Say the other person's side back and ask if it is right",
+      "Tell the parent which question from your card worked best and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "negotiation",
+     "rung": "wants-and-reasons",
+     "can_dos": [
+      "negotiation-1-head-2",
+      "negotiation-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-negotiation-wants-and-reasons-3",
+   "name": "The Chore Swap Deal",
+   "summary": "The learner works out a deal with a family member about chores or sharing a room by asking about reasons first, agrees a pause signal for when talk gets hot, and tries the deal for two weeks. It ends with a written deal and a short talk about which reasons shaped it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Pick one real matter with a family member, such as who does which chores or how to share a room",
+      "Agree on a pause signal either of you can use, and how long a break lasts",
+      "Write down your own reasons before the talk"
+     ]
+    },
+    {
+     "name": "Make the deal",
+     "do": [
+      "Ask the other person what matters most to them and listen to the end",
+      "If voices rise, use the pause signal, breathe slowly, and come back to the talk",
+      "Agree a deal that fits the main reasons on both sides, write it down and both sign it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Try it and look back",
+     "do": [
+      "Keep the deal for two weeks and tick each day it was kept",
+      "Tell a parent which reasons, yours and theirs, shaped the deal",
+      "Say one time you stayed calm or took a break, and what helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "negotiation",
+     "rung": "wants-and-reasons",
+     "can_dos": [
+      "negotiation-1-hands-2",
+      "negotiation-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-negotiation-options-and-fair-standards-1",
+   "name": "Fair Standards Scavenger Hunt",
+   "summary": "The learner hunts at home and on ordinary family trips for fair standards, the things both sides of a disagreement can check, such as price lists, posted rules, calendars and turn lists. It ends with a collection of at least eight finds and an explanation of how one of them could settle a real argument.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Home hunt",
+     "do": [
+      "With a parent, talk about what makes something a fair standard: both sides can check it",
+      "Find four at home, such as a calendar, a timer, a chore chart or the rules inside a game box",
+      "Draw or photograph each one and note what argument it could settle"
+     ]
+    },
+    {
+     "name": "Community hunt",
+     "do": [
+      "On a trip the family is already making to a shop, library or playground, with a parent beside you, find four more, such as a price list, a posted rule or a queue",
+      "For each one, say who the two sides could be",
+      "Add them to your collection"
+     ]
+    },
+    {
+     "name": "Show and explain",
+     "do": [
+      "Lay out your eight finds for a family member",
+      "Explain why pointing to a standard is easier to accept than arguing over who is right",
+      "Pick one real family disagreement and say which standard could help settle it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "negotiation",
+     "rung": "options-and-fair-standards",
+     "can_dos": [
+      "negotiation-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-negotiation-options-and-fair-standards-2",
+   "name": "Help the Group Decide",
+   "summary": "The learner helps a real group of friends, a club or a team make one shared decision, such as which game to play, when to meet or how to split a cost. It ends with a decision the group reached by a fair way the learner proposed, and a note of how it went.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather interests",
+     "do": [
+      "Pick one decision your group really needs to make and tell them you will help",
+      "Ask each person what they want and what matters most to them about it",
+      "Write every answer on one page so no one is left out"
+     ]
+    },
+    {
+     "name": "Propose a fair way",
+     "do": [
+      "Choose a fair way to decide that fits, such as a vote, taking turns, or a coin toss for a tie",
+      "Explain the way to the group before anyone knows who will win",
+      "Run it and say the result out loud"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Ask two people in the group whether the way felt fair and why",
+      "Tell a parent or mentor what each person wanted, the way you chose, and what you would change next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "negotiation",
+     "rung": "options-and-fair-standards",
+     "can_dos": [
+      "negotiation-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-negotiation-options-and-fair-standards-3",
+   "name": "Children Swap Table",
+   "summary": "The learner runs a small swap with friends or cousins, trading books, cards or toys their parents have agreed can go. It ends with a trade log showing which swaps both sides were happy with, at least one polite no, and an explanation of how a trade differs from a gift and a sale.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the swap",
+     "do": [
+      "Agree with your child which of their things may be traded and which may not",
+      "Check with the other families that their children have the same kind of list"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Run the swap",
+     "do": [
+      "Lay out your things and ask each friend what they are hoping to get",
+      "Make at least two trades where you both say you are happy",
+      "Say no clearly and kindly to one trade you do not want, and keep saying it if pushed",
+      "When someone tells you no, say okay and do not ask again"
+     ]
+    },
+    {
+     "name": "The day-after check",
+     "do": [
+      "Ask each trading partner a day or two later whether they are still happy",
+      "Write a trade log: what was swapped, and whether both sides are still glad",
+      "Explain to a parent how a trade differs from a gift and from a sale, and why an unhappy trade often comes undone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "negotiation",
+     "rung": "options-and-fair-standards",
+     "can_dos": [
+      "negotiation-2-head-2",
+      "negotiation-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-negotiation-options-and-fair-standards-4",
+   "name": "Ten Options in an Hour",
+   "summary": "In one timed sitting, the learner and one other person tackle a shared problem by writing ten options on sticky notes before judging any of them, then picking or combining the ones that fit both sides. It ends with a wall of options and one chosen plan the learner can explain.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "The option sprint",
+     "do": [
+      "Pick a shared problem with a sibling or parent, such as one screen and two shows, or one free day and two plans",
+      "Each say the main thing you need, and write both at the top",
+      "Set a timer and write ten options together, with no one saying good or bad until the timer ends"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Choose or combine",
+     "do": [
+      "Mark each option with whose main need it meets",
+      "Choose the option, or join two options, that meets both main needs",
+      "Show the wall to another family member and explain why you waited to judge and why the chosen plan fits both sides"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "negotiation",
+     "rung": "options-and-fair-standards",
+     "can_dos": [
+      "negotiation-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-negotiation-options-and-fair-standards-5",
+   "name": "The Polite No Ladder",
+   "summary": "The learner climbs three practice steps with a parent playing a pushy trader: saying no once, holding the no when pushed, and taking someone else's no well. It ends with a role-play in front of the family and one real no from the learner's own week.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Say it and hold it",
+     "do": [
+      "Write three ways to say no that are clear and kind, with no made-up excuse",
+      "Have a parent offer you a silly deal and say no once",
+      "Have the parent push three more times and keep saying no in a calm voice"
+     ]
+    },
+    {
+     "name": "Take a no",
+     "do": [
+      "Swap roles: offer the parent a deal and hear no",
+      "Answer politely and stop asking",
+      "Talk about how it feels to be pushed after saying no"
+     ]
+    },
+    {
+     "name": "Show it and use it",
+     "do": [
+      "Do both role-plays in front of another family member",
+      "During the week, notice one real time you said no or heard no",
+      "Tell a parent what happened and what you would say next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "negotiation",
+     "rung": "options-and-fair-standards",
+     "can_dos": [
+      "negotiation-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-negotiation-options-and-fair-standards-6",
+   "name": "The Trade That Came Undone",
+   "summary": "Draw a six-panel comic about a trade that one side regrets, then redraw the ending with a fair standard in it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the trade",
+     "do": [
+      "Invent two characters and what each gives",
+      "Make one hide or miss something about the item's worth"
+     ]
+    },
+    {
+     "name": "Show it break",
+     "do": [
+      "Draw the morning after",
+      "Write what the unhappy one says, does and asks for",
+      "Show how the other loses out too"
+     ]
+    },
+    {
+     "name": "Redraw",
+     "do": [
+      "Bring in something both can check, such as a price guide, condition list or trial day",
+      "Let each say what the item is worth to them"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask a reader to say how the scene would differ as a gift or a sale",
+      "Have them point to the panel where the trade went wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "negotiation",
+     "rung": "options-and-fair-standards",
+     "can_dos": [
+      "negotiation-2-head-2",
+      "negotiation-2-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

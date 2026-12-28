@@ -1,0 +1,337 @@
+{
+ "ladder": "cross-country-running",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-cross-country-running-hills-and-pacing-5",
+   "name": "Six Hills Over the Top",
+   "summary": "Once a week run six short repeats of one grassy hill, and keep running for twenty steps past the top on every one.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set it",
+     "do": [
+      "Choose a gentle hill of about 100 big steps, away from traffic, with an adult who stays for the whole run",
+      "Warm up with ten easy minutes",
+      "Mark a cone twenty steps past the top"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Shorten your steps going up and keep your chest tall",
+      "Run through to the cone",
+      "Come down relaxed with quick, light steps and no braking heel"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Time the first and last",
+      "Stop the set if form falls apart or pain begins",
+      "Ask a coach or parent to watch the top on number six"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cross-country-running",
+     "rung": "hills-and-pacing",
+     "can_dos": [
+      "cross-country-running-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cross-country-running-hills-and-pacing-6",
+   "name": "Lap Splits Within Five Seconds",
+   "summary": "Run a measured loop four times at an even pace and bring all four laps within five seconds of each other.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Use a track or a park loop of about a quarter mile",
+      "Have an adult time you and stay near",
+      "Choose an easy pace you can talk at"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Go by feel and do not look at the time",
+      "Guess each lap aloud as you finish",
+      "Read all four only at the end"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Find which lap ran away from you",
+      "Slow the first lap by what you lost on the last",
+      "Repeat on another day until the spread is five seconds or less"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cross-country-running",
+     "rung": "hills-and-pacing",
+     "can_dos": [
+      "cross-country-running-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cross-country-running-hills-and-pacing-7",
+   "name": "Fourteen Day Heat Build",
+   "summary": "Write a two-week plan that lets a runner's body get used to summer heat, with the signs that end a run on the spot.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "List the signs of heat illness, cramps, dizziness, headache and confusion",
+      "Find which means call emergency services and start cooling",
+      "Look up an athletic trainer source on heat acclimatization"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Begin with short, easy runs at a cool hour",
+      "Add minutes before speed",
+      "Put in easy days, water, shade and the reading that cancels a run"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a coach or parent mark any jump that is too big",
+      "Add a line for pain that does not go away and who you tell",
+      "Rehearse explaining to a friend why you are slowing down"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cross-country-running",
+     "rung": "hills-and-pacing",
+     "can_dos": [
+      "cross-country-running-2-head-1",
+      "cross-country-running-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cross-country-running-racing-on-a-plan-6",
+   "name": "Walked Course Race Plan",
+   "summary": "Walk a race course with a coach or parent the day before and write a plan with a job for every half mile.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk",
+     "do": [
+      "Note the width at the first turn, mud, footing, every hill and the last straight",
+      "Choose five landmarks you will truly see while tired",
+      "Pace out where it narrows"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Say where to settle, where to move and how to take each hill",
+      "Give an effort from 1 to 10 at each landmark",
+      "Add one line for a bad start"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Close your eyes and tell the race aloud from gun to chute",
+      "Have the coach ask \"what if you are 60th at the mile?\"",
+      "Cut the plan to five words you can remember"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cross-country-running",
+     "rung": "racing-on-a-plan",
+     "can_dos": [
+      "cross-country-running-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cross-country-running-racing-on-a-plan-7",
+   "name": "Places Gained After Halfway",
+   "summary": "Chart your place at the halfway point and at the finish for every race of a season and find what helps you move up.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask a parent or teammate to count your place at halfway",
+      "Take the finish from the results",
+      "Write your splits beside them"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Graph places gained or lost",
+      "Mark the starts that were too fast",
+      "Mark hills where you passed people"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Compare your best race with your worst",
+      "Write one change to the first half mile and one to the last hill",
+      "Show the coach before the championship"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cross-country-running",
+     "rung": "racing-on-a-plan",
+     "can_dos": [
+      "cross-country-running-4-hands-1",
+      "cross-country-running-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cross-country-running-racing-on-a-plan-9",
+   "name": "Course Tour for New Runners",
+   "summary": "With the coach or another adult along, walk newer runners around your home course and teach them where races are won and lost there.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the stops",
+     "do": [
+      "Pick six, such as the narrow gate, false flat, loose downhill and the point where the finish comes in sight",
+      "Prepare one tip each"
+     ]
+    },
+    {
+     "name": "Tour",
+     "do": [
+      "Jog between stops and let them try the footing",
+      "Ask what they would do before you say",
+      "Show the approved training routes that start nearby"
+     ]
+    },
+    {
+     "name": "Leave something",
+     "do": [
+      "Draw a map with their own words on it",
+      "Run with one of them the next time",
+      "Ask the coach which tip they saw used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cross-country-running",
+     "rung": "racing-on-a-plan",
+     "can_dos": [
+      "cross-country-running-4-heart-1",
+      "cross-country-running-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cross-country-running-racing-on-a-plan-10",
+   "name": "First Four Hundred Rehearsal",
+   "summary": "Rehearse the start of a crowded race with teammates until you can get out fast, settle and still have your breath at the first turn.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set it",
+     "do": [
+      "With the coach, mark a start box and a narrowing at about 400 meters",
+      "Decide each runner's lane to the turn",
+      "Choose the word that means settle"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Go on the gun or clap",
+      "Hold race effort for a count of fifteen",
+      "Relax hands and shoulders at the word"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Time to the turn and one minute after",
+      "Repeat no more than the coach sets",
+      "Pick the version in which you were calmest and write it in the race plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cross-country-running",
+     "rung": "racing-on-a-plan",
+     "can_dos": [
+      "cross-country-running-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cross-country-running-racing-on-a-plan-11",
+   "name": "Championship Moves Up Race",
+   "summary": "Race a league, district or Junior Olympic championship to a written plan and be judged on the plan before the place.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Before",
+     "do": [
+      "Hand the coach your plan and the place you expect at halfway",
+      "Do your full warm-up",
+      "Walk the last half mile once more"
+     ]
+    },
+    {
+     "name": "Race",
+     "do": [
+      "Settle by the first landmark",
+      "Begin passing at the point you named",
+      "Use each runner ahead as the next target up the last hill"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Get the halfway and finish places",
+      "Mark each part of the plan done, late or missed",
+      "Talk it through with the coach and write what you would keep"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cross-country-running",
+     "rung": "racing-on-a-plan",
+     "can_dos": [
+      "cross-country-running-4-hands-1",
+      "cross-country-running-4-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

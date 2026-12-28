@@ -1,0 +1,468 @@
+{
+ "ladder": "fisheries-and-aquaculture",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-fisheries-and-aquaculture-010-1",
+   "name": "Wild or Farmed Label Hunt",
+   "summary": "At a fish counter and a freezer aisle, the learner reads labels to find out which fish and shellfish were caught in the wild and which were raised on a farm, and counts both. At the end the learner explains the difference with one real example of each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and get ready",
+     "do": [
+      "Find out from a library book or a parent what wild-caught and farm-raised mean",
+      "Make a count sheet with two columns",
+      "Guess before you go which column will be longer"
+     ]
+    },
+    {
+     "name": "Hunt the labels",
+     "do": [
+      "Read the labels on at least ten fish or shellfish at a fish counter, freezer or tinned fish shelf",
+      "Put each one in the wild or farmed column, with its name",
+      "Ask the person at the counter about any label that does not say, if they are free"
+     ]
+    },
+    {
+     "name": "Explain with examples",
+     "do": [
+      "Count both columns and compare them with your guess",
+      "Explain to someone at home the difference between a wild fish and a farmed fish",
+      "Give one example of each from your sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fisheries-and-aquaculture",
+     "rung": 10,
+     "can_dos": [
+      "fisheries-and-aquaculture-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fisheries-and-aquaculture-010-2",
+   "name": "Egg to Adult Life Wheel",
+   "summary": "The learner makes a turning paper wheel that shows one fish's life cycle from egg to fry to adult and round again. At the end the learner turns the wheel and describes each stage to someone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose a fish and find its stages",
+     "do": [
+      "Choose one fish, such as a salmon, a trout or a goldfish, and find a library book about it",
+      "Find out where the eggs are laid and what the young fish, called fry, look like",
+      "Find out how long it takes to become an adult that can lay eggs"
+     ]
+    },
+    {
+     "name": "Build the wheel",
+     "do": [
+      "Draw a circle on card and divide it into parts for egg, fry, young fish and adult",
+      "Draw and label each stage in order around the circle",
+      "Ask a parent to cut a window in a second circle and push a paper fastener through both centers so one stage shows at a time"
+     ]
+    },
+    {
+     "name": "Turn and tell",
+     "do": [
+      "Turn the wheel for someone and describe each stage as it appears",
+      "Say what happens after the adult stage to start the cycle again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fisheries-and-aquaculture",
+     "rung": 10,
+     "can_dos": [
+      "fisheries-and-aquaculture-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fisheries-and-aquaculture-010-5",
+   "name": "Wild or Farmed Dinner Check",
+   "summary": "For four weeks, every time the family buys or eats fish or shellfish, the learner reads the label or asks the seller whether it was caught wild or raised on a farm, and where. At the end there is a four-week record and the learner explains the difference with one real example of each.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Find out from a library book or a parent what caught wild and raised on a farm mean",
+      "Make a record page with columns for the food, wild or farmed, and where it came from"
+     ]
+    },
+    {
+     "name": "Check every fish",
+     "do": [
+      "Each time fish or shellfish is bought or served, read the label or ask the seller with a parent beside you",
+      "Write it on the record, putting not known when the label does not say",
+      "Keep going for four weeks"
+     ]
+    },
+    {
+     "name": "Explain with examples",
+     "do": [
+      "Count how many were wild, farmed and not known",
+      "Explain to someone at home the difference between a wild fish and a farmed fish",
+      "Give one real example of each from your record"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fisheries-and-aquaculture",
+     "rung": 10,
+     "can_dos": [
+      "fisheries-and-aquaculture-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fisheries-and-aquaculture-010-6",
+   "name": "Same Fish, Fourteen Days",
+   "summary": "Watch one fish at the same time for two weeks and make a picture log that shows its normal day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a fish you can tell by a mark",
+      "Sit back from the glass for two minutes",
+      "Choose signs for top, middle, bottom, eating and hiding"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Mark the sign and feeding every day",
+      "Add one drawing or word for anything unusual",
+      "Ask an adult to write the water care done"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Look for what it does most often",
+      "Show the day that was different",
+      "Tell the owner one thing you would keep checking"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fisheries-and-aquaculture",
+     "rung": 10,
+     "can_dos": [
+      "fisheries-and-aquaculture-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fisheries-and-aquaculture-100-6",
+   "name": "Defense With the Data Open",
+   "summary": "Complete and defend publishable fisheries or aquaculture research with the data, code and hardest limitation available to the examiners.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Finish",
+     "do": [
+      "Rerun the analysis from raw data on a clean computer",
+      "Ask someone outside the project to rebuild the main figure",
+      "Mark every departure from the plan"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Match each claim to a result",
+      "Compare it with work that disagrees",
+      "State where the finding should not be used"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Teach the method in plain words",
+      "Answer from evidence and admit what is open",
+      "Complete revisions and submit the work to a suitable journal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fisheries-and-aquaculture",
+     "rung": 100,
+     "can_dos": [
+      "fisheries-and-aquaculture-100-head-1",
+      "fisheries-and-aquaculture-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fisheries-and-aquaculture-100-7",
+   "name": "Reviewer Four on a Real Stock",
+   "summary": "Review a full stock assessment and give decision makers a ruling that separates fatal faults from useful improvements.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Rebuild",
+     "do": [
+      "Rerun the base model",
+      "Check catch history, survey index, ages and natural mortality",
+      "Confirm the output comes from the stated input"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare residuals, retrospective pattern, profiles and sensitivities",
+      "Score it against the agency's written terms",
+      "List what no model could learn from these data"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write accept, accept with limits or do not use for advice",
+      "Give each finding evidence and a remedy",
+      "Face the assessment team in an open review"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fisheries-and-aquaculture",
+     "rung": 100,
+     "can_dos": [
+      "fisheries-and-aquaculture-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fisheries-and-aquaculture-100-9",
+   "name": "Professional Evidence Folder",
+   "summary": "Map your education and practice to the current AFS professional certification rules and show the first qualifying experience with proof.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Get the current requirements",
+      "Match every course to fish biology, management, statistics and other listed areas",
+      "Ask about uncertain titles before counting them"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Describe duties by decision, method and result",
+      "Add dates, supervisor and work products",
+      "Separate student help from qualifying professional work"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a certified professional review it as a stranger",
+      "Fill one gap with a course or assignment",
+      "Submit when ready or set a dated plan for the missing experience"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fisheries-and-aquaculture",
+     "rung": 100,
+     "can_dos": [
+      "fisheries-and-aquaculture-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fisheries-and-aquaculture-100-10",
+   "name": "Jobs, Fish, Rights and River",
+   "summary": "Lead a real management choice in which food, jobs, ecosystem and community rights are all visible before the vote or decision.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Name the legal limits and tribal or customary rights first",
+      "Ask affected groups which outcomes must be measured",
+      "Include a no-change choice"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Estimate each result over near and long terms",
+      "Show uncertainty and who gains or loses",
+      "Test the choice in a warm or low-recruitment period"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Recommend one action and the strongest reason against it",
+      "Publish the monitoring trigger",
+      "Return after the first season and tell the groups whether it worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fisheries-and-aquaculture",
+     "rung": 100,
+     "can_dos": [
+      "fisheries-and-aquaculture-100-heart-1",
+      "fisheries-and-aquaculture-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fisheries-and-aquaculture-100-11",
+   "name": "Doors Into the Field Year",
+   "summary": "Mentor three newer staff or students for a year, including someone the field has left out, and hand each a decision that matters.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Advertise the opportunity beyond your usual circle",
+      "Ask what cost, travel or access need blocks each person",
+      "Agree a goal and paid time where work is done"
+     ]
+    },
+    {
+     "name": "Mentor",
+     "do": [
+      "Open meetings, data and professional contacts to them",
+      "Let each lead one analysis, hatchery task or public talk",
+      "Give prompt feedback in private"
+     ]
+    },
+    {
+     "name": "Judge yourself",
+     "do": [
+      "Ask them what barrier you failed to see",
+      "Compare who got credit and field time",
+      "Change one hiring or training rule before the next group starts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fisheries-and-aquaculture",
+     "rung": 100,
+     "can_dos": [
+      "fisheries-and-aquaculture-100-heart-1",
+      "fisheries-and-aquaculture-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fisheries-and-aquaculture-010-8",
+   "name": "Two Salmon, Two Comic Strips",
+   "summary": "Draw the lives of two salmon side by side, one born in a stream and one on a farm, from egg to adult.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the stages",
+     "do": [
+      "Look up egg, alevin, fry, smolt and adult in a library book",
+      "Note where each stage lives"
+     ]
+    },
+    {
+     "name": "Draw the wild strip",
+     "do": [
+      "Use six boxes",
+      "Show gravel, river, sea and the trip home, with the dangers it meets"
+     ]
+    },
+    {
+     "name": "Draw the farm strip",
+     "do": [
+      "Use six matching boxes",
+      "Show egg tray, tank, sea pen, feed and harvest"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put a star where both lives are the same",
+      "Explain to someone what people decide for one fish and nature decides for the other"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fisheries-and-aquaculture",
+     "rung": 10,
+     "can_dos": [
+      "fisheries-and-aquaculture-10-head-1",
+      "fisheries-and-aquaculture-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fisheries-and-aquaculture-100-12",
+   "name": "Does Stocking Work, Weighed",
+   "summary": "Produce a publishable review that combines many stocking studies into one honest estimate of effect.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Register the plan",
+     "do": [
+      "Write the question, search terms, inclusion rules and effect size before reading results",
+      "Have a librarian test the search"
+     ]
+    },
+    {
+     "name": "Extract",
+     "do": [
+      "Have two people pull data from the same studies apart",
+      "Record species, stocking size, controls and years followed"
+     ]
+    },
+    {
+     "name": "Combine",
+     "do": [
+      "Use a random-effects model",
+      "Examine variation, small-study bias and the influence of any one paper"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "State where stocking helped, where it did not and where nobody knows",
+      "Invite an agency critic to review it and release the data with the paper"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fisheries-and-aquaculture",
+     "rung": 100,
+     "can_dos": [
+      "fisheries-and-aquaculture-100-head-1",
+      "fisheries-and-aquaculture-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "ladder": "fishing-and-angling",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-fishing-and-angling-000-3",
+   "name": "Where People Fish Picture",
+   "summary": "The learner makes a big picture showing three places people fish, such as a pond, a river and a pier, with a person fishing in each one. At the end the learner shows the picture and says what fishing is.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find three places",
+     "do": [
+      "Look through a library picture book about fishing or the outdoors together",
+      "The learner finds three different places where someone is fishing or could fish",
+      "Talk about what the people are trying to catch and why"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the picture and tell",
+     "do": [
+      "Draw or paint the three places on one big sheet",
+      "Add a person with a rod in each place",
+      "Show the picture to someone, name the three places and say what fishing is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fishing-and-angling",
+     "rung": 0,
+     "can_dos": [
+      "fishing-and-angling-00-head-1"
+     ]
+    },
+    {
+     "ladder": "fishing",
+     "rung": "meet-the-outfit",
+     "can_dos": [
+      "fishing-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fishing-and-angling-000-7",
+   "name": "Life Jacket Fashion Show",
+   "summary": "Put on your life jacket, get it snug and pass the shoulder lift test, a few times a week until it feels normal.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick the right one",
+     "do": [
+      "Read the label for your child's weight",
+      "Choose a buckle strap between the legs and a head collar for a small child"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Zip and click",
+     "do": [
+      "Help close each buckle",
+      "Wiggle like a fish to see if it moves"
+     ]
+    },
+    {
+     "name": "Do the lift test",
+     "do": [
+      "Stand still while the grown-up lifts the shoulders gently",
+      "Look in a mirror to see that it stays below your chin and ears"
+     ]
+    },
+    {
+     "name": "Say the rule",
+     "do": [
+      "Say \"jacket on, grown-up beside me\"",
+      "Name the pond, dock or boat where you need it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fishing-and-angling",
+     "rung": 0,
+     "can_dos": [
+      "fishing-and-angling-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fishing-and-angling-000-9",
+   "name": "Cork and Clip Fish Pond",
+   "summary": "Build a pretend pond on the rug and catch big paper fish with a stick, a string and a clothespin.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the fish",
+     "do": [
+      "Cut fish as long as a grown-up's hand",
+      "Color them like a sunfish, a trout and a catfish"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Tie the rod",
+     "do": [
+      "Use a short stick and a string no longer than the learner's forearm",
+      "Tie on a clothespin and put the string away after play"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Fish from the bank",
+     "do": [
+      "Stand on a pillow bank and look behind you first",
+      "Let the grown-up pinch a fish in the clip"
+     ]
+    },
+    {
+     "name": "Let it go",
+     "do": [
+      "Put the fish back in the blue blanket",
+      "Say what a real hook would be and who touches it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fishing-and-angling",
+     "rung": 0,
+     "can_dos": [
+      "fishing-and-angling-00-hands-1",
+      "fishing-and-angling-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fishing-and-angling-000-11",
+   "name": "Teddy at the Blue Blanket",
+   "summary": "You make a pretend pond from a blanket and show teddy how to stand beside a grown-up at the edge.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the pond",
+     "do": [
+      "Spread a blue blanket on the floor and put pillow rocks around it",
+      "Lay one long towel beside it for a dock"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Dress teddy",
+     "do": [
+      "Tie a scarf or fold a paper vest around teddy for a life jacket",
+      "Say \"click, snug, ready\""
+     ]
+    },
+    {
+     "name": "Walk to the edge",
+     "do": [
+      "Hold a grown-up's hand and bring teddy to the dock",
+      "Stop when the grown-up stops"
+     ]
+    },
+    {
+     "name": "Tell teddy why",
+     "do": [
+      "Say that water can be deep and feet can slip",
+      "Let teddy try to go alone, and show him how to wait for a hand"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fishing-and-angling",
+     "rung": 0,
+     "can_dos": [
+      "fishing-and-angling-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fishing-and-angling-000-12",
+   "name": "Yarn Ring, Big Swing",
+   "summary": "You learn to stay outside a fisher's swinging space with a ring of yarn and a grown-up who casts with empty hands.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the ring",
+     "do": [
+      "Lay a big yarn circle around a grown-up in an open room",
+      "Have them turn slowly with an arm out to see that it is wide enough"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Wait outside",
+     "do": [
+      "Sit on your own cushion behind the yarn",
+      "Put your hands on your knees while the grown-up pretends to look behind and cast"
+     ]
+    },
+    {
+     "name": "Hear the words",
+     "do": [
+      "Stay put for \"casting\"",
+      "Come close only when the grown-up says \"all clear, come here\""
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Pretend to cast while the grown-up waits outside",
+      "Look behind you first and tell them when they can come in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fishing-and-angling",
+     "rung": 0,
+     "can_dos": [
+      "fishing-and-angling-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fishing-and-angling-000-13",
+   "name": "Couch Angler, One Question",
+   "summary": "You sit near a pretend angler on the couch at home, watch without talking and then ask one good question.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Sit with a cardboard-tube rod, a yarn line and a paper float, with no hook at all",
+      "Let the float bob on a blue pillow"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Sit still while you count ten slow breaths",
+      "Look at the hands, the line and the float"
+     ]
+    },
+    {
+     "name": "Ask one",
+     "do": [
+      "Wait until the angler looks at you",
+      "Ask about one thing you saw, such as \"why did you wait\""
+     ]
+    },
+    {
+     "name": "Point and name",
+     "do": [
+      "Touch the rod, reel, line and float as the grown-up says them",
+      "Show where a hook would go and say \"sharp, not for me\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fishing-and-angling",
+     "rung": 0,
+     "can_dos": [
+      "fishing-and-angling-00-heart-1",
+      "fishing-and-angling-00-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

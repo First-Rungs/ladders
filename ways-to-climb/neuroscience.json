@@ -1,0 +1,1560 @@
+{
+ "ladder": "neuroscience",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-neuroscience-000-1",
+   "name": "Touch Detective Bag",
+   "summary": "The learner sorts objects hidden in a bag using touch alone, eyes closed, and says what gave each one away. They work up three levels, from easy pairs to tricky look-alikes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Fill the bag",
+     "do": [
+      "Put six safe objects in a cloth bag, nothing sharp and nothing small enough to fit in a mouth, such as a spoon, a pine cone, a sock and a ball",
+      "Keep back a second set of look-alikes for the hard level, such as two different spoons or two kinds of brush, and stay beside the learner while they play"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort by touch",
+     "do": [
+      "Close your eyes, reach in and feel one object at a time",
+      "Sort the objects into two piles by touch, such as smooth and bumpy",
+      "Say what each one is before you open your eyes"
+     ]
+    },
+    {
+     "name": "Say what gave it away",
+     "do": [
+      "Try the tricky look-alike set with your eyes closed",
+      "For each object, say what gave it away: its shape, its edges, its weight or how it felt",
+      "Fill the bag for a grown-up and let them have a turn"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 0,
+     "can_dos": [
+      "neuroscience-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-000-2",
+   "name": "Five Senses Walk",
+   "summary": "On a walk in a nearby park or along a quiet street, the learner stops five times to use one sense at a time. Back home they draw a page that pairs each sense with the body part that gathers it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Name the senses",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Name the five senses together: seeing, hearing, smelling, tasting and touching",
+      "Point to the body part that gathers each one",
+      "Pack a snack from home for the tasting stop"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Use each one on the walk",
+     "do": [
+      "Stop and name three things you can see and three things you can hear with your eyes shut",
+      "Find something to smell and something safe to touch, such as bark or grass",
+      "Taste only the snack you brought from home, and say which body part does the tasting"
+     ]
+    },
+    {
+     "name": "Draw the senses page",
+     "do": [
+      "Draw one thing from the walk for each sense",
+      "Draw the eye, ear, nose, tongue or skin beside the thing it noticed",
+      "Show your page to someone and name all five senses and their body parts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 0,
+     "can_dos": [
+      "neuroscience-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-005-2",
+   "name": "Make a Reaction Catch Strip",
+   "summary": "The learner learns the dropped-ruler catch, then makes their own card catch strip marked in colored bands from quick to slow. They use it to measure their own reaction time several times and record every catch.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the ruler drop",
+     "do": [
+      "Ask a helper to hold a ruler so the zero mark hangs between your open finger and thumb",
+      "Catch the ruler when the helper lets go without warning",
+      "Read the number at the top of your thumb"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the strip",
+     "do": [
+      "Cut a strip of stiff card the same length as the ruler",
+      "Copy the centimeter marks onto it",
+      "Color it in bands and name them, such as lightning, quick, steady and sleepy"
+     ]
+    },
+    {
+     "name": "Measure and record",
+     "do": [
+      "Do ten catches with your strip",
+      "Write down the number for every catch, including the misses",
+      "Show your record to a family member and point out your quickest and slowest catch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 5,
+     "can_dos": [
+      "neuroscience-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-005-3",
+   "name": "Honest Catch Notebook",
+   "summary": "Every day for two weeks the learner writes a guess, does five ruler catches and records each one exactly as it happened, good or bad. The finished notebook shows the real numbers, with the disappointing days left in.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the rules",
+     "do": [
+      "Pick the same time and the same helper for each day's catches",
+      "Write your rules in the front of a notebook: five catches, no do-overs, every number written down",
+      "Rule a page for each day with a space for your guess"
+     ]
+    },
+    {
+     "name": "Guess, catch and record daily",
+     "do": [
+      "Write your guess for the day before you start",
+      "Do five ruler catches and write each number straight away",
+      "Write 'miss' when you miss, and do not swap a bad catch for a new one"
+     ]
+    },
+    {
+     "name": "Read the whole notebook",
+     "do": [
+      "Circle your best day and your worst day",
+      "Show the notebook to a parent and point to a result that disappointed you",
+      "Say why a scientist keeps the bad results too"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 5,
+     "can_dos": [
+      "neuroscience-05-heart-1",
+      "neuroscience-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-005-5",
+   "name": "Smell First Market Walk",
+   "summary": "The learner walks a nearby market, bakery street or herb garden as a smell hunter, guessing foods by nose before looking. Back home they taste a fruit the family already eats with the nose pinched and write a short report on how smell changes flavor.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt smells",
+     "do": [
+      "Walk beside your grown-up, and at each stall or plant close your eyes and guess what it is by smell before you look",
+      "Write down five smells and whether you guessed right",
+      "Choose with a parent one fruit your family already eats to take home"
+     ]
+    },
+    {
+     "name": "Test and report",
+     "do": [
+      "Wash the fruit and taste a piece with your nose pinched, then with it open",
+      "Write three sentences on what changed",
+      "Explain to your family why food tastes dull when your nose is blocked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 5,
+     "can_dos": [
+      "neuroscience-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-010-1",
+   "name": "Build a Giant Neuron",
+   "summary": "The learner builds a large model of a neuron from craft materials and labels its dendrites, cell body, axon and axon terminals. They use the model to explain how a signal travels along it to the next cell or a muscle.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study a diagram",
+     "do": [
+      "Find a labeled drawing of a neuron in a library book about the body or the brain",
+      "Copy it into a notebook with its four main parts",
+      "Write one line on what each part does"
+     ]
+    },
+    {
+     "name": "Build and label",
+     "do": [
+      "Build the neuron from craft materials, such as pipe cleaners, yarn, clay or card",
+      "Make it at least as long as your arm",
+      "Add labels for the dendrites, cell body, axon and axon terminals"
+     ]
+    },
+    {
+     "name": "Explain the signal",
+     "do": [
+      "Trace with your finger the way a signal travels through your model",
+      "Explain to a family member how one neuron passes the signal to the next neuron or to a muscle",
+      "Answer one question by pointing to the right part"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 10,
+     "can_dos": [
+      "neuroscience-10-hands-1",
+      "neuroscience-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-010-2",
+   "name": "Human Neuron Signal Relay",
+   "summary": "The learner lines up family or friends as a chain of neurons that passes a hand squeeze from a 'sense' at one end to a 'muscle' at the other. They time the chain, try to speed it up, and explain what the game shows about how nerves carry signals.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the chain",
+     "do": [
+      "Gather four or more people and stand them in a line holding hands",
+      "Give the first person the job of the sense and the last person the job of the muscle, who jumps when the squeeze arrives",
+      "Explain the rule: pass the squeeze on only when you feel it"
+     ]
+    },
+    {
+     "name": "Time the signal",
+     "do": [
+      "Time how long the squeeze takes from the first tap to the jump",
+      "Run it five times and write down each time for the whole chain, with no one's name",
+      "Try it with eyes closed and see whether the time changes"
+     ]
+    },
+    {
+     "name": "Explain what it shows",
+     "do": [
+      "Tell the group which people stood for neurons and what the squeeze stood for",
+      "Explain that real neurons pass signals to one another and on to muscles, far faster than the chain",
+      "Draw the chain as a row of neurons ending at a muscle"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 10,
+     "can_dos": [
+      "neuroscience-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-010-3",
+   "name": "Knee Jerk Reflex Test",
+   "summary": "The learner learns to test the knee-jerk reflex gently on their own knee, then on a family member only if they agree. They finish by showing the test and explaining why the leg kicks without any thinking.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn where and how",
+     "do": [
+      "Read about the knee-jerk reflex in a library book about the body",
+      "Sit on a high, sturdy chair so your lower legs hang loose, and find the soft spot just below your kneecap",
+      "Tap it gently with the side of your hand, never with a tool, until your leg kicks"
+     ]
+    },
+    {
+     "name": "Test with permission",
+     "do": [
+      "Ask a family member whether you may test their reflex, and take no for an answer",
+      "Tap gently and stop at once if they ask you to",
+      "Try it on your own knee again while you pull your hooked hands apart, and note what happens"
+     ]
+    },
+    {
+     "name": "Explain the reflex",
+     "do": [
+      "Draw the path of the signal: knee to spinal cord and straight back to the leg muscle",
+      "Show the test to another family member",
+      "Explain why the kick happens before the brain has time to decide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 10,
+     "can_dos": [
+      "neuroscience-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-010-4",
+   "name": "Sleep and Move Brain Week",
+   "summary": "The learner finds out how sleep and exercise help the brain, then keeps a bedtime routine and a daily burst of movement for a full week. They end with a filled-in tracker and can describe what each habit does for the brain.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out why",
+     "do": [
+      "Read about sleep and the brain and about exercise and the brain in a library book",
+      "Write two ways sleep helps the brain and two ways exercise helps it, and find how many hours of sleep someone your age needs",
+      "Agree a bedtime routine and a bedtime with a parent, and write the steps on a card"
+     ]
+    },
+    {
+     "name": "Keep the week",
+     "do": [
+      "Follow your bedtime routine every night for seven nights",
+      "Be active every day, adding up to an hour of active play or sport across the day, at a level that feels good",
+      "Tick your tracker each morning and note how awake you felt"
+     ]
+    },
+    {
+     "name": "Report what you noticed",
+     "do": [
+      "Show your tracker to your family",
+      "Describe how sleep and exercise each help the brain",
+      "Say which part of the routine you will keep"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 10,
+     "can_dos": [
+      "neuroscience-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-010-5",
+   "name": "Brain Exhibit Day Out",
+   "summary": "With the family, the learner visits a science museum, a hands-on science center or a university's public brain awareness day where models of neurons and nerves are on show. At home they draw what they saw and explain how neurons pass signals to each other and to muscles.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the visit",
+     "do": [
+      "Look up with a parent which nearby museum, science center or university has a free or low-cost brain or body exhibit or open day",
+      "Write three questions you want answered about how nerves carry signals",
+      "Agree a meeting spot inside in case you get separated"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Find the neurons",
+     "do": [
+      "Find a model or picture of a neuron and sketch it with its parts",
+      "Find an exhibit that shows a signal traveling to a muscle, and try it if it is hands-on",
+      "Ask a staff member at the exhibit one of your questions, with your parent beside you"
+     ]
+    },
+    {
+     "name": "Draw and explain",
+     "do": [
+      "Draw a chain of three neurons ending at a muscle",
+      "Explain to your family how one neuron passes the signal to the next and on to the muscle",
+      "Say which exhibit helped you understand it best"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 10,
+     "can_dos": [
+      "neuroscience-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-000-6",
+   "name": "Two Fingers Helmet Check",
+   "summary": "You learn to put a helmet on so it protects your brain and pass your grown-up's fit check before a ride.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Put it on level",
+     "do": [
+      "Set the helmet low on your forehead",
+      "Check that only two fingers fit between your eyebrows and the edge"
+     ]
+    },
+    {
+     "name": "Set the straps",
+     "do": [
+      "Make the side straps form a V under each ear",
+      "Tighten the chin strap until only a finger or two fits beneath"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Shake your head and see that the helmet stays still",
+      "Open your mouth wide and feel it pull down"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Knock softly on the helmet and say \"my brain is in here\"",
+      "Do the whole check yourself on three ride days"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 0,
+     "can_dos": [
+      "neuroscience-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-000-7",
+   "name": "Shake and Match Sound Jars",
+   "summary": "You find pairs of sealed jars that sound the same and say which body part gathered the clue.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the jars",
+     "do": [
+      "Put rice, a sock, two blocks and a bell in pairs of jars you cannot see through",
+      "Tape the lids shut and keep small things away from children under three"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Shake one jar near your ear, not against it",
+      "Shake the others until you find its twin",
+      "Set the pair side by side"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Point to the part of you that heard it",
+      "Say loud, soft, rattly or ringing for each pair"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have your grown-up open the jars",
+      "See whether your ears were right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 0,
+     "can_dos": [
+      "neuroscience-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-000-8",
+   "name": "Sort the Socks by Feel",
+   "summary": "You sort clean laundry into fuzzy, smooth and stretchy piles, first looking and then with your eyes closed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the wash",
+     "do": [
+      "Pick ten soft things with no buttons or strings, such as socks, a towel and a T-shirt",
+      "Name each feeling as you hand it over"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Sort with eyes open",
+     "do": [
+      "Rub it on your hand and cheek",
+      "Put it on the pile that feels the same"
+     ]
+    },
+    {
+     "name": "Try with eyes closed",
+     "do": [
+      "Feel one thing and say what it is",
+      "Tell your grown-up what gave it away, such as a heel or a bumpy edge"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 0,
+     "can_dos": [
+      "neuroscience-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-000-9",
+   "name": "Five Senses Body Drawing",
+   "summary": "You lie down for a body outline, draw in the parts that gather each sense and use it to tell about your day.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Draw around the learner on a big sheet of paper",
+      "Write the five sense words where they are asked for"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Fill it in",
+     "do": [
+      "Draw eyes, ears, nose, tongue and skin in the right places",
+      "Color skin on more than the hands, since it feels all over"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Tell one thing each part noticed today",
+      "Point while your grown-up says \"sour,\" \"loud,\" \"cold,\" \"bright\" and \"smoky\""
+     ]
+    },
+    {
+     "name": "Add the boss",
+     "do": [
+      "Draw a brain in the head",
+      "Draw a line to it from every sense"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 0,
+     "can_dos": [
+      "neuroscience-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-005-6",
+   "name": "Pinched Nose Flavor Test",
+   "summary": "You taste three soft foods with your nose pinched and then open, and chart what your nose adds to flavor.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Check allergies",
+      "Put out spoonfuls of three smooth foods of the same kind, such as apple, pear and banana puree",
+      "Have the learner sit and take tiny spoonfuls"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Taste blind",
+     "do": [
+      "Close your eyes and pinch your nose",
+      "Take a spoonful, say sweet, sour or salty and guess the food",
+      "Let go of your nose and guess again"
+     ]
+    },
+    {
+     "name": "Chart it",
+     "do": [
+      "Draw a pinched nose and an open nose",
+      "Put a mark under each one for every right guess and leave wrong guesses blank"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say what your tongue could tell alone",
+      "Tell why food tastes dull when you have a cold"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 5,
+     "can_dos": [
+      "neuroscience-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-005-7",
+   "name": "Which Hand Catches Quicker",
+   "summary": "You test your left and right hands with a dropped ruler, ten catches each on five days, and report the result even if it surprises you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Guess first",
+     "do": [
+      "Write which hand you think will win",
+      "Hold your open fingers level with zero while a partner drops the ruler with no warning"
+     ]
+    },
+    {
+     "name": "Catch fairly",
+     "do": [
+      "Take turns by hand",
+      "Write the number above your thumb every time",
+      "Count a miss as a miss"
+     ]
+    },
+    {
+     "name": "Work it out",
+     "do": [
+      "Put the ten numbers in order and find the middle",
+      "Compare the hands each day"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show an adult the chart with your first guess on it",
+      "Say which numbers disappointed you and why you kept them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 5,
+     "can_dos": [
+      "neuroscience-05-hands-1",
+      "neuroscience-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-010-6",
+   "name": "Comic of a Stubbed Toe",
+   "summary": "You draw an eight-panel comic that follows the signals from a stubbed toe to the spine, a muscle and the brain in the right order.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the story",
+     "do": [
+      "Give a sensory neuron, a spinal cord neuron and a motor neuron a character each",
+      "Write what each passes to the next"
+     ]
+    },
+    {
+     "name": "Get the order right",
+     "do": [
+      "Show the foot pulling back before the \"ouch\" arrives",
+      "Put the message crossing a tiny gap between two cells"
+     ]
+    },
+    {
+     "name": "Draw it",
+     "do": [
+      "Label dendrites, cell body, axon and axon terminals in one panel",
+      "End with sleep helping the brain keep what it learned"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Have a friend retell it with the words covered",
+      "Fix any panel that sends a signal the wrong way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 10,
+     "can_dos": [
+      "neuroscience-10-head-1",
+      "neuroscience-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-020-6",
+   "name": "Hot Pan to Hand Loop",
+   "summary": "You map one quick withdrawal and one planned movement on a body outline and mark what is central and what is peripheral.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the body",
+     "do": [
+      "Add brain, spinal cord and nerves to one arm",
+      "Use one color for the central nervous system and another for the peripheral"
+     ]
+    },
+    {
+     "name": "Draw the reflex",
+     "do": [
+      "Follow the signal from skin to spinal cord to arm muscle",
+      "Add the slower branch up to the brain"
+     ]
+    },
+    {
+     "name": "Draw the plan",
+     "do": [
+      "Follow a cup you decide to pick up from eyes to cortex to spinal cord to hand and back again",
+      "Add touch correcting the grip"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Cover the labels and talk through both",
+      "Say why the hand moves before you feel the pain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 20,
+     "can_dos": [
+      "neuroscience-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-020-7",
+   "name": "Synapse on a Tabletop",
+   "summary": "You build a working model of a synapse that shows release, docking and clean-up, and use it to explain three different changes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the parts",
+     "do": [
+      "Use paper sacs with counters inside, with a gap of bare table between the two cells",
+      "Cut receptor shapes that only one kind of counter fits"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Send a signal down the axon",
+      "Open the sacs, move counters across and dock them",
+      "Clear the gap by taking them back up or breaking them down"
+     ]
+    },
+    {
+     "name": "Change it",
+     "do": [
+      "Show what happens with fewer receptors, with a blocked receptor and with slow clean-up",
+      "Say what the next cell gets each time"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show it to a teacher",
+      "Say why the neuron's firing is all or nothing but the message across the gap can be larger or smaller"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 20,
+     "can_dos": [
+      "neuroscience-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-020-8",
+   "name": "Light Against Sound Trials",
+   "summary": "You run a fair reaction-time test on yourself comparing a light and a sound, thirty trials each, and report the difference in milliseconds.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Use one timing program with the same button for both",
+      "Mix the order",
+      "Fix seat, distance and volume",
+      "Write your prediction"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Do ten practice trials and leave them out",
+      "Take blocks of ten over three days",
+      "Decide in advance what counts as a false start"
+     ]
+    },
+    {
+     "name": "Work it out",
+     "do": [
+      "Find the median and range for each",
+      "Plot every trial as a dot, not only the averages"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say whether the two clouds of dots overlap",
+      "Give one reason sound often wins and one flaw in your test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 20,
+     "can_dos": [
+      "neuroscience-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-020-9",
+   "name": "Ten Percent Myth on Trial",
+   "summary": "You put three popular brain claims on trial and win or lose each on the strength of the evidence.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take the ten percent claim, left-brained and right-brained people, and one you heard this month",
+      "Write each as a sentence that could be proved wrong"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "Find what brain imaging and injury show about unused areas",
+      "Look for the first source of each claim",
+      "Rank evidence as study, expert summary or somebody's word"
+     ]
+    },
+    {
+     "name": "Hold the trial",
+     "do": [
+      "Argue the myth's best case first",
+      "Answer it with evidence a listener could check",
+      "Let an adult judge"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write true, false or partly true with your reason",
+      "Say what new finding would change your mind"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 20,
+     "can_dos": [
+      "neuroscience-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-020-10",
+   "name": "Nervous System Table for Families",
+   "summary": "You run a table at a school or library event that sends each visitor's \"signal\" through the whole nervous system in two minutes.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan with the adult in charge",
+     "do": [
+      "Keep them at the table",
+      "Choose activities with no touching of strangers and no health questions"
+     ]
+    },
+    {
+     "name": "Build three stops",
+     "do": [
+      "Make a ruler drop, a rope neuron and a sorting board of central and peripheral parts",
+      "Write one question for each"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Let the visitor guess first",
+      "Join the stops into one loop of sense, brain and muscle"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Ask leaving visitors to put four cards in order",
+      "Write which step they mixed up and change that stop"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 20,
+     "can_dos": [
+      "neuroscience-20-head-1",
+      "neuroscience-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-020-11",
+   "name": "Brain Claims at the Museum",
+   "summary": "You go through a science museum or library brain exhibit as a fact checker and come home with five claims graded.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Make a page with claim, evidence given, date and grade",
+      "Learn what a brain picture can and cannot show"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Copy five statements word for word",
+      "Note whether each names a study, a number or nothing"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look up two at home with a parent",
+      "Mark any that are out of date or too strong"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Rewrite the weakest so that it is accurate and still fun to read",
+      "Explain your grades to someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 20,
+     "can_dos": [
+      "neuroscience-20-heart-1",
+      "neuroscience-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-080-6",
+   "name": "Power by Simulation",
+   "summary": "You simulate a planned study thousands of times to choose a sample size and find out what it could and could not detect.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "State the smallest effect worth finding",
+     "do": [
+      "Base it on meaning, not on the largest published result",
+      "Take variation from pilot or public data"
+     ]
+    },
+    {
+     "name": "Simulate",
+     "do": [
+      "Build in animals or people as clusters, dropouts and the exact test you will run",
+      "Check that false positives stay near the chosen rate"
+     ]
+    },
+    {
+     "name": "Compare designs",
+     "do": [
+      "Plot power against subjects and against trials per subject",
+      "Show which one buys more"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Take it to a statistician",
+      "Write what a null result would let you say"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 80,
+     "can_dos": [
+      "neuroscience-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-080-7",
+   "name": "Registered Before the Data",
+   "summary": "You write and register a full analysis plan for a lab's next study and hold the finished analysis to it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write it",
+     "do": [
+      "State hypotheses, main outcome, sample rule, exclusions, masking and the exact model",
+      "Write what result would count against you"
+     ]
+    },
+    {
+     "name": "Attack it",
+     "do": [
+      "Have a colleague find three ways to read it differently",
+      "Close each gap",
+      "Dry-run the code on scrambled data"
+     ]
+    },
+    {
+     "name": "Register",
+     "do": [
+      "Lodge a dated version in a public registry before data are seen",
+      "Note any data that already exist"
+     ]
+    },
+    {
+     "name": "Hold to it",
+     "do": [
+      "At the end, list each departure with its reason",
+      "Keep confirmatory and exploratory results apart in the report"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 80,
+     "can_dos": [
+      "neuroscience-80-hands-1",
+      "neuroscience-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-080-8",
+   "name": "Pipeline Others Will Run",
+   "summary": "You build an analysis pipeline that at least two labmates use without you, with tests that fail loudly when data are wrong.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Scope it",
+     "do": [
+      "Watch how three people process the same kind of data",
+      "Agree on input format, outputs and what stays a human choice"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write small functions, a settings file and logs",
+      "Fix the random seed and record software versions"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Add made-up data with a known answer, a corrupted file and a swapped label",
+      "Run the tests on every change"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Write a 15-minute tutorial",
+      "Count what users trip on",
+      "Publish version two with their fixes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 80,
+     "can_dos": [
+      "neuroscience-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-080-9",
+   "name": "Cell Counter Versus Three Humans",
+   "summary": "You compare a machine-learning cell counter or spike sorter with hand scores from three masked raters and state when it can be trusted.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sample fairly",
+     "do": [
+      "Draw images or recordings from every group, quality level and batch",
+      "Keep them apart from anything used in training"
+     ]
+    },
+    {
+     "name": "Score by hand",
+     "do": [
+      "Write the rule and train the raters",
+      "Measure how well people agree with one another first"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Report precision, recall and bias against the average, not only correlation",
+      "Plot error by group and by density"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Set the uses allowed, the check on each new batch and the error that sends work back to hands",
+      "Have the lab head approve it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 80,
+     "can_dos": [
+      "neuroscience-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-080-10",
+   "name": "Critique Circle Rules",
+   "summary": "You change how your lab meeting gives critique and measure for a term whether people bring rougher work and get more useful comments.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the form",
+     "do": [
+      "Have the presenter name the one decision they need help with",
+      "Take clarifying questions, then strengths, then problems with a suggested test"
+     ]
+    },
+    {
+     "name": "Model it",
+     "do": [
+      "Present your own weakest figure first",
+      "Thank a hard comment and write it down"
+     ]
+    },
+    {
+     "name": "Keep it fair",
+     "do": [
+      "Note who speaks and who is interrupted",
+      "Hold remarks to the work",
+      "Speak privately to anyone who makes it personal"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask each month which comment changed something",
+      "Show the lab how many did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 80,
+     "can_dos": [
+      "neuroscience-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-080-11",
+   "name": "Repeat Someone Else's Result",
+   "summary": "You repeat a published analysis from its shared data, or a small approved study, and give the authors and field a fair account.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a result others build on",
+      "Ask the authors for missing details with courtesy",
+      "Write what will count as success before you start"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Follow their method exactly first",
+      "Then vary one reasonable choice at a time and plot how the effect moves"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare effect sizes and intervals, not just whether both were significant",
+      "Look for your own error before theirs"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Send the authors the report and invite a reply",
+      "Post code, data and result, whichever way it came out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 80,
+     "can_dos": [
+      "neuroscience-80-hands-1",
+      "neuroscience-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-100-6",
+   "name": "Rival Theories, One Test",
+   "summary": "You set two leading theories of one brain function against each other and write the test on which both sides agree they could lose.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a live dispute, such as how working memory is held or what drives forgetting",
+      "Read each side's best and most recent case"
+     ]
+    },
+    {
+     "name": "Weigh by level",
+     "do": [
+      "Lay out molecular, cellular, circuit and behavioral evidence",
+      "Mark where a theory explains everything and so predicts nothing"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Find a measurement where the predictions part",
+      "Write the result that would hurt each theory"
+     ]
+    },
+    {
+     "name": "Submit it",
+     "do": [
+      "Take it to a defender of each",
+      "Revise until both accept the test, then publish it as a review or proposal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 100,
+     "can_dos": [
+      "neuroscience-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-100-7",
+   "name": "Two Methods, One Claim",
+   "summary": "You lead a study to a completed master's thesis or published paper in which two different methods must agree before you make the claim.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Pair them well",
+     "do": [
+      "Choose methods whose errors differ, such as recording with behavior or imaging with a perturbation",
+      "Get every approval before work begins"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Write who decides what, authorship terms and a stop rule",
+      "Hold a monthly look at raw data with masked labels"
+     ]
+    },
+    {
+     "name": "Join them",
+     "do": [
+      "State before the results what agreement and conflict would mean",
+      "Report the conflict if it comes"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Share data and code",
+      "Answer reviewers line by line",
+      "Teach the lab what you would do first next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 100,
+     "can_dos": [
+      "neuroscience-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-100-8",
+   "name": "Rules for AI in Our Lab",
+   "summary": "You write the lab's working policy on automated analysis and AI tools and audit three finished projects against it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List uses",
+     "do": [
+      "Include segmentation, scoring, coding, literature search and writing",
+      "Record version, training data and where private data would go"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Mark allowed, allowed with a check and not allowed",
+      "Bar uploading participant data or unpublished manuscripts without permission"
+     ]
+    },
+    {
+     "name": "Set checks",
+     "do": [
+      "Require hand-scored samples per batch, tests for code and opening every cited paper",
+      "Name who signs"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Rerun a sample from three projects",
+      "Report the errors to the lab and tighten or drop rules from what you find"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 100,
+     "can_dos": [
+      "neuroscience-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-100-9",
+   "name": "Three Researchers to Independence",
+   "summary": "You supervise three newer researchers from their first question to work the lab would put its name on.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Begin with a contract",
+     "do": [
+      "Agree on goals, hours, authorship, meeting habits and how each likes criticism",
+      "Check training and approvals"
+     ]
+    },
+    {
+     "name": "Teach judgment",
+     "do": [
+      "Look at raw data together",
+      "Let them predict before you explain",
+      "Ask for the strongest case against their own result"
+     ]
+    },
+    {
+     "name": "Raise the bar evenly",
+     "do": [
+      "Use one written standard for records, figures and code",
+      "Give praise and faults with the page number"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have an outside colleague examine each one's project without you",
+      "Ask each what you should change as a supervisor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 100,
+     "can_dos": [
+      "neuroscience-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-100-10",
+   "name": "Deadline Integrity Hearing",
+   "summary": "You bring three hard cases on participants, animals and the record before colleagues and commit in writing to what you would do.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write them",
+     "do": [
+      "Take a grant due with one group short, an unexpected harm in an approved study and a coauthor who wants an outlier gone",
+      "Change all names"
+     ]
+    },
+    {
+     "name": "Decide first",
+     "do": [
+      "State your action, who you tell and what it costs",
+      "Cite the protocol, the rule or the registered plan"
+     ]
+    },
+    {
+     "name": "Be questioned",
+     "do": [
+      "Have an ethics or integrity officer lead",
+      "Let the most junior person speak first"
+     ]
+    },
+    {
+     "name": "Make it real",
+     "do": [
+      "Write the lab's rule for each",
+      "Post who may stop a study at any moment and promise in writing that nobody is punished for using it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 100,
+     "can_dos": [
+      "neuroscience-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-neuroscience-100-11",
+   "name": "Quarterly Error Hour",
+   "summary": "You hold an hour each quarter in which the lab reopens its own published or finished work and corrects the record where needed.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Go first",
+     "do": [
+      "Present an error of yours with how it was found",
+      "Say what it changed"
+     ]
+    },
+    {
+     "name": "Draw at random",
+     "do": [
+      "Pick one finished figure",
+      "Have someone who was not involved rebuild it from raw data"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Decide whether it needs a note, a correction or a retraction",
+      "Write to coauthors and the journal the same week"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Record errors by kind, not by person",
+      "Show which new check removed the commonest one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "neuroscience",
+     "rung": 100,
+     "can_dos": [
+      "neuroscience-100-heart-1",
+      "neuroscience-100-hands-3"
+     ]
+    }
+   ]
+  }
+ ]
+}

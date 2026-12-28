@@ -1,0 +1,329 @@
+{
+ "ladder": "meal-planning",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-meal-planning-plans-a-meal-1",
+   "name": "Food Group Sorting Mat",
+   "summary": "The learner makes a sorting mat with five spaces, fruits, vegetables, grains, protein foods and dairy, and a set of picture cards of the foods their own household eats. They use it to sort three real family meals and say which group each one is missing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the mat and cards",
+     "do": [
+      "Draw five big spaces on a sheet of card and label them fruits, vegetables, grains, protein foods and dairy",
+      "Look in the kitchen with a grown-up and list twenty foods your household usually has",
+      "Draw or cut out a picture card for each food"
+     ]
+    },
+    {
+     "name": "Practice sorting",
+     "do": [
+      "Sort all twenty cards onto the mat",
+      "Ask a grown-up about any food you are unsure of, such as beans, eggs or nuts",
+      "Pull out the cards for last night's dinner and see which spaces stay empty"
+     ]
+    },
+    {
+     "name": "Sort three real meals",
+     "do": [
+      "At three meals this week, lay out the cards for what is on the table",
+      "Tell the family which food groups are in the meal and which one is missing",
+      "Suggest one food the household already has that would fill the gap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meal-planning",
+     "rung": "plans-a-meal",
+     "can_dos": [
+      "meal-planning-1-head-1"
+     ]
+    },
+    {
+     "ladder": "food-and-nutrition",
+     "rung": "knows-the-food-groups",
+     "can_dos": [
+      "food-and-nutrition-1-head-1"
+     ]
+    },
+    {
+     "ladder": "nutrition",
+     "rung": 0,
+     "can_dos": [
+      "nutrition-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meal-planning-plans-a-meal-3",
+   "name": "Weekend Lunch Planner Job",
+   "summary": "The learner takes on the standing job of planning their own weekend lunch. For four weekends they ask the cook, plan a lunch with three food groups, check the kitchen and hand over a short list of what is missing; after four weekends the cook decides whether the job is theirs to keep.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the job",
+     "do": [
+      "Ask the household cook if you can plan your own lunch each weekend for four weeks",
+      "Agree the rules together: at least three food groups, and only foods the household has or usually buys",
+      "Make a planner page with a box for the meal, the food groups and the missing list"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Plan the first two lunches",
+     "do": [
+      "Early in the week, ask the cook before you plan, then write your lunch on the planner page",
+      "Open the refrigerator and cupboards and tick off each food your lunch needs",
+      "Write a short list of what is missing and give it to the cook before the shopping is done"
+     ]
+    },
+    {
+     "name": "Plan the last two lunches",
+     "do": [
+      "Plan two more lunches that are different from the first two",
+      "When the cook says an ingredient is not available, pick a swap and change the page",
+      "Check the kitchen and hand over the missing list each time without being reminded"
+     ]
+    },
+    {
+     "name": "Be trusted with the job",
+     "do": [
+      "Show the cook your four planner pages",
+      "Point out the three food groups in each lunch",
+      "Ask the cook whether you can keep the job, and agree how it carries on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meal-planning",
+     "rung": "plans-a-meal",
+     "can_dos": [
+      "meal-planning-1-hands-1",
+      "meal-planning-1-hands-2",
+      "meal-planning-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meal-planning-plans-a-meal-4",
+   "name": "Shop the List Challenge",
+   "summary": "In one day the learner plans a dinner plate for themselves, checks the kitchen, writes the missing list and carries that list on the household's shopping trip. They find each item with a parent and handle at least one swap when the shop does not have what they wanted.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan and check",
+     "do": [
+      "Ask the household cook which dinner this week you can plan your own plate for",
+      "Write down what your plate needs, one food on each line",
+      "Check the refrigerator and the cupboards and cross off everything that is already there",
+      "Copy what is left onto a short shopping list"
+     ]
+    },
+    {
+     "name": "Shop the list",
+     "do": [
+      "Carry your list on the shopping trip and stay with your parent",
+      "Find each item and tick it off",
+      "If an item is not there, or the cook says no, choose something else from the same food group"
+     ]
+    },
+    {
+     "name": "Close the loop",
+     "do": [
+      "At home, put your items away where they belong",
+      "Show the cook your ticked list next to your plan",
+      "Say what you had to change and how the new plan still works"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meal-planning",
+     "rung": "plans-a-meal",
+     "can_dos": [
+      "meal-planning-1-hands-2",
+      "meal-planning-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meal-planning-plans-a-day-2",
+   "name": "Ice Pack Lunch Bag Test",
+   "summary": "The learner runs a fair test with two lunch bags, one with an ice pack and one without, each holding a sealed cup of cold water, and takes the temperature every hour until lunchtime. The result is a chart and a short explanation of why a lunch with meat, dairy or eggs has to stay cold.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the test",
+     "do": [
+      "Fill two matching cups with water from the refrigerator and seal them",
+      "Put one cup in a lunch bag with an ice pack and the other in a matching bag without one",
+      "Take the starting temperature of each cup with a kitchen thermometer and write it down"
+     ]
+    },
+    {
+     "name": "Measure the morning",
+     "do": [
+      "Leave both bags where a school bag would sit",
+      "Take the temperature of each cup every hour for four hours",
+      "Draw a chart with one line for each bag"
+     ]
+    },
+    {
+     "name": "Explain what you found",
+     "do": [
+      "Ask a parent or read in a library book about food safety why germs grow faster in warm food",
+      "Show the family your chart and say how the ice pack changed the result",
+      "Explain which lunch foods need to stay cold and two ways to keep them cold until they are eaten"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meal-planning",
+     "rung": "plans-a-day",
+     "can_dos": [
+      "meal-planning-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meal-planning-plans-a-day-4",
+   "name": "My Whole Day Menu",
+   "summary": "The learner plans everything they will eat for one full day, breakfast, lunch, dinner and snacks, follows the plan, and the next day gives an honest review. They then plan a second, better day, so the family ends up with two day menus and a list of what changed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan day one",
+     "do": [
+      "Ask the household cook which day you can plan, and what dinner the family is already having",
+      "Write your meals and snacks for the day, and mark the food groups in each",
+      "Check that every food group shows up at least once and that most foods are whole foods",
+      "Check the kitchen and tell the cook what is missing"
+     ]
+    },
+    {
+     "name": "Follow it and review it",
+     "do": [
+      "Follow your plan for the whole day and tick each meal and snack as you eat it",
+      "Note anything you skipped, swapped or added, and when you were hungry",
+      "The next day, tell a parent honestly what worked and what you would change"
+     ]
+    },
+    {
+     "name": "Plan a better day two",
+     "do": [
+      "Write a second day menu that fixes what did not work",
+      "Follow it and review it the same way",
+      "Show both menus to the family and point out what you changed and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meal-planning",
+     "rung": "plans-a-day",
+     "can_dos": [
+      "meal-planning-2-hands-1",
+      "meal-planning-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meal-planning-plans-a-meal-5",
+   "name": "My Breakfast Plan Week",
+   "summary": "For one week the learner plans their own breakfast each evening for the next morning, with at least three food groups, from foods the household has. They ask the household cook first, check the kitchen, and take a swap in good spirit when something has run out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the plan",
+     "do": [
+      "Ask the household cook if you may plan your own breakfasts for a week, and which foods are free to use",
+      "Make a page with a box for each morning"
+     ]
+    },
+    {
+     "name": "Plan each evening",
+     "do": [
+      "Each evening, write tomorrow's breakfast with at least three food groups",
+      "Check the fridge and cupboards that everything is there",
+      "If something has run out, pick a swap from the same food group and tell the cook"
+     ]
+    },
+    {
+     "name": "Look back on the week",
+     "do": [
+      "Show the cook your seven boxes",
+      "Name the food groups in your favorite breakfast and say which swap worked best"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meal-planning",
+     "rung": "plans-a-meal",
+     "can_dos": [
+      "meal-planning-1-hands-1",
+      "meal-planning-1-heart-1",
+      "meal-planning-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-meal-planning-plans-a-day-6",
+   "name": "A Swap Beside Every Meal",
+   "summary": "Plan a full day of eating in which every meal and snack has a ready swap for someone who cannot have milk, egg, wheat, peanuts or sesame.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write breakfast, lunch, dinner and two snacks",
+      "Include vegetables or fruit three or more times, a whole grain and a protein",
+      "Choose foods you truly eat"
+     ]
+    },
+    {
+     "name": "Check labels",
+     "do": [
+      "Read the ingredients list and \"Contains\" line for each packaged food",
+      "Mark allergens beside it"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Write a swap that keeps the food's job, such as beans for egg as protein",
+      "Check that the swap does not bring in a different allergen"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Hand the sheet to an adult and have them name one allergen",
+      "Read the whole day back without it",
+      "Note any swap you would not enjoy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "meal-planning",
+     "rung": "plans-a-day",
+     "can_dos": [
+      "meal-planning-2-hands-1",
+      "meal-planning-2-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

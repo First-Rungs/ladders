@@ -1,0 +1,574 @@
+{
+ "ladder": "book-reviewing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-book-reviewing-tell-about-a-book-1",
+   "name": "The Fridge Review Wall",
+   "summary": "For a season, every book the learner finishes gets a review card on the fridge or a wall: title, author, a few sentences, a star rating and one reason. At the end the wall shows a season of reading in the learner's own reviews.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Make the review cards",
+     "do": [
+      "Design a card with spaces for title, author, a few sentences, stars, and one reason",
+      "Make a stack of blank cards and pick a spot on the fridge or a wall"
+     ]
+    },
+    {
+     "name": "Review every book",
+     "do": [
+      "Fill in a card within a day of finishing each book",
+      "Give every star rating one reason that comes from the book",
+      "Post each card on the wall"
+     ]
+    },
+    {
+     "name": "Show the season's wall",
+     "do": [
+      "At the end of the season, read your three best cards aloud to the family",
+      "Pick your top book of the season and say why it got the most stars"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-reviewing",
+     "rung": "tell-about-a-book",
+     "can_dos": [
+      "book-reviewing-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-reviewing-tell-about-a-book-2",
+   "name": "No-Spoiler Pitch Night",
+   "summary": "A fast family game night where everyone pitches a book they finished in one or two sentences, and the others call out if the pitch gave away the ending. By the end the learner can sum up a book clearly without spoiling it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Spot the spoilers",
+     "do": [
+      "Talk with the family about what a spoiler is and why it ruins a book for a new reader",
+      "Look at the back covers of three books and notice how they tell you about the story without the ending"
+     ]
+    },
+    {
+     "name": "Write your pitches",
+     "do": [
+      "Write a one or two sentence pitch for three books you have finished",
+      "Cross out anything that gives away the ending or a big surprise"
+     ]
+    },
+    {
+     "name": "Play the buzzer game",
+     "do": [
+      "Read each pitch aloud while the family listens for spoilers",
+      "Fix any pitch that gets buzzed",
+      "Give one clean pitch from memory for a book nobody else in the room has read"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-reviewing",
+     "rung": "tell-about-a-book",
+     "can_dos": [
+      "book-reviewing-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-reviewing-tell-about-a-book-3",
+   "name": "Shelf Cards for the Library",
+   "summary": "With the librarian's say-so, the learner writes short review cards for favorite books in the children's section of the local library or a neighborhood book-sharing box. At the end real readers find the learner's spoiler-free reviews tucked beside the books.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask and plan",
+     "do": [
+      "Ask the librarian, or whoever looks after a nearby book-sharing box, whether you may leave review cards",
+      "Pick five books you have read and liked that are on those shelves"
+     ]
+    },
+    {
+     "name": "Write the cards",
+     "do": [
+      "For each book, write the title, the author, and a sentence or two about it with no spoilers",
+      "Add a star rating and one reason for it",
+      "Have a family member read each card and check it gives nothing away"
+     ]
+    },
+    {
+     "name": "Place the cards",
+     "do": [
+      "Go with a parent to hand the cards to the librarian or tuck them in the box the way you agreed",
+      "Go back a week later to see which books were borrowed or taken"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-reviewing",
+     "rung": "tell-about-a-book",
+     "can_dos": [
+      "book-reviewing-1-hands-1",
+      "book-reviewing-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-reviewing-tell-about-a-book-4",
+   "name": "Book Postcards to Faraway Family",
+   "summary": "The learner makes postcards about books they loved and sends them to grandparents, cousins or family friends, each one ending with a question about what that person is reading. At the end there are cards in the mail and replies to read.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the postcards",
+     "do": [
+      "Cut card into postcard shapes and draw a scene from a book you loved on the front of each",
+      "Choose three or four people you would like to send one to"
+     ]
+    },
+    {
+     "name": "Write and send",
+     "do": [
+      "On the back, tell the person what the book is about without giving away the ending and why you loved it",
+      "End each card by asking what they are reading right now",
+      "Address and post the cards with a parent's help"
+     ]
+    },
+    {
+     "name": "Talk about the replies",
+     "do": [
+      "When a reply comes, or on a call or visit, ask the person one more question about their book",
+      "Tell your family about one book someone recommended back to you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-reviewing",
+     "rung": "tell-about-a-book",
+     "can_dos": [
+      "book-reviewing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-reviewing-reviews-with-reasons-1",
+   "name": "Take a Review Apart",
+   "summary": "The learner collects real book reviews from newspapers, magazines or book jackets, colors in their parts, and then writes a one-page review of their own that has every part and backs its rating with an example from the book.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect and label",
+     "do": [
+      "Find three printed book reviews in a newspaper, magazine or library copy",
+      "With five colors, mark the hook, the no-spoiler summary, the opinion, the evidence, and who would like it",
+      "Note which review was most convincing and which part made it so"
+     ]
+    },
+    {
+     "name": "Draft your own",
+     "do": [
+      "Choose a book you finished recently and plan all five parts",
+      "Find one example from the book, a quote or a scene with its page, that backs your rating",
+      "Write a one-page draft"
+     ]
+    },
+    {
+     "name": "Revise and share",
+     "do": [
+      "Color-mark your own draft and fix any missing part",
+      "Read the finished review to a family member and point out each of the five parts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-reviewing",
+     "rung": "reviews-with-reasons",
+     "can_dos": [
+      "book-reviewing-2-head-1",
+      "book-reviewing-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-reviewing-reviews-with-reasons-2",
+   "name": "Three Kinds Review Booklet",
+   "summary": "The learner reads and reviews a novel, a graphic novel and a true book, judging each by what it sets out to do, and binds the three reviews into a small booklet. At the end the booklet sits on the family shelf for anyone choosing what to read next.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick and read",
+     "do": [
+      "Choose a novel, a graphic novel and a true book from the library",
+      "Before reading each one, write one line on what you think it is trying to do, like thrill, teach or tell a true life"
+     ]
+    },
+    {
+     "name": "Review the first two",
+     "do": [
+      "Review the novel, judging it on what a novel sets out to do",
+      "Review the graphic novel, including how the pictures do some of the storytelling"
+     ]
+    },
+    {
+     "name": "Finish the booklet",
+     "do": [
+      "Review the true book, judging whether it taught you clearly and fairly",
+      "Fold and staple the three reviews into a booklet with a cover",
+      "Explain to a family member why each book was judged by a different yardstick"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-reviewing",
+     "rung": "reviews-with-reasons",
+     "can_dos": [
+      "book-reviewing-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-reviewing-reviews-with-reasons-3",
+   "name": "Split Verdict Weekend",
+   "summary": "Two family members who disagree about a book they both read each write a review, then swap and state the other person's view fairly before saying where they differ. At the end there is a two-sided review that both people agree describes their views honestly.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the split",
+     "do": [
+      "Find a book that two of you have read and rated differently",
+      "Each write a short paragraph with your rating and your main reason"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "State the other side",
+     "do": [
+      "Read the other person's paragraph and say their view back in your own words",
+      "Keep going until they agree you got it right",
+      "Name one thing they liked or disliked that you can see a reason for"
+     ]
+    },
+    {
+     "name": "Write the split verdict",
+     "do": [
+      "Write a review that gives the other view fairly first, then says where and why you differ",
+      "Read it to the other person and fix anything they say is unfair to their view"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-reviewing",
+     "rung": "reviews-with-reasons",
+     "can_dos": [
+      "book-reviewing-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-reviewing-reviews-with-reasons-4",
+   "name": "Reviews Inside Donated Books",
+   "summary": "The family gathers good books they have outgrown to donate, and the learner writes a one-page review with evidence to tuck inside each one so the next reader knows what they are getting. At the end a box of reviewed books goes to a book drive, a waiting room shelf or a neighborhood book-sharing box.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather the books",
+     "do": [
+      "Pick at least four books in good shape that you have read and are ready to give away",
+      "Find out where you can donate them nearby and what they accept"
+     ]
+    },
+    {
+     "name": "Write the reviews",
+     "do": [
+      "Reread a key part of each book to find one example that backs your rating",
+      "Write a one-page review for each with a hook, no-spoiler summary, opinion, evidence, and who would like it"
+     ]
+    },
+    {
+     "name": "Deliver the box",
+     "do": [
+      "Have a family member read one review and say whether the evidence convinced them",
+      "Tuck each review inside its book and deliver the box with a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-reviewing",
+     "rung": "reviews-with-reasons",
+     "can_dos": [
+      "book-reviewing-2-hands-1",
+      "book-reviewing-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-reviewing-tell-about-a-book-5",
+   "name": "Weekly Book Swap Call",
+   "summary": "For a few weeks the learner has a short weekly call or visit with a grandparent, aunt, uncle or other relative, telling them about a book they loved without giving away the ending and asking what the relative is reading. At the end the learner has a list of books swapped both ways.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the calls",
+     "do": [
+      "Pick a relative who likes to read and agree a short call or visit each week",
+      "Keep a two-column list by the phone: my books and their books"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Tell and ask each week",
+     "do": [
+      "Tell them about a book you loved in a sentence or two without giving away the ending",
+      "Ask what they are reading now and what it is about",
+      "Write both books on the list"
+     ]
+    },
+    {
+     "name": "Share the swap list",
+     "do": [
+      "After four calls, read the whole list to the family",
+      "Pick one book from the relative's side to try, and tell them when you start it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-reviewing",
+     "rung": "tell-about-a-book",
+     "can_dos": [
+      "book-reviewing-1-heart-1",
+      "book-reviewing-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-reviewing-reading-like-a-critic-1",
+   "name": "The Choice That Changed Everything",
+   "summary": "The learner picks a novel where a character makes a key choice, finds the moment in the book that explains why they made it, and builds a review around that choice. The finished review shows the choice, the evidence and what it means for whether others should read the book.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the key choice",
+     "do": [
+      "Pick a novel you finished and name the choice that changed the story most",
+      "Mark the page where the choice happens"
+     ]
+    },
+    {
+     "name": "Trace why they made it",
+     "do": [
+      "Find two earlier moments that show why the character chose as they did",
+      "Write how each moment explains the choice, with page numbers"
+     ]
+    },
+    {
+     "name": "Build the review",
+     "do": [
+      "Write a review that uses the choice to show what makes the book work or fall short, without spoiling the ending",
+      "Read it to a family member who has not read the book and ask whether they now understand the character"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-reviewing",
+     "rung": "reading-like-a-critic",
+     "can_dos": [
+      "book-reviewing-3-head-1"
+     ]
+    },
+    {
+     "ladder": "book-reviewing",
+     "rung": "reviews-with-reasons",
+     "can_dos": [
+      "book-reviewing-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "literature",
+     "rung": 20,
+     "can_dos": [
+      "literature-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-reviewing-reading-like-a-critic-2",
+   "name": "Three Hundred Page Climb",
+   "summary": "The learner picks a book of three hundred pages or more, sets a daily reading pace and keeps a short log until the end, then reviews the whole book. At the end there is a finished long book, a reading log and a full review that says whether the length was earned.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose and pace",
+     "do": [
+      "Choose a book of at least three hundred pages that you want to read",
+      "Divide the pages by the days you want to take and write your daily pace on a bookmark"
+     ]
+    },
+    {
+     "name": "Log the climb",
+     "do": [
+      "Read every day and log the pages and one line about what happened",
+      "When the book drags, note where, and keep going",
+      "Mark three moments to use in your review"
+     ]
+    },
+    {
+     "name": "Review the whole book",
+     "do": [
+      "Write a review that covers the whole book, using your three marked moments",
+      "Say whether the book earned its length and why",
+      "Show the log and the review to a family member"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-reviewing",
+     "rung": "reading-like-a-critic",
+     "can_dos": [
+      "book-reviewing-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-reviewing-reading-like-a-critic-3",
+   "name": "Ask a Book a Question",
+   "summary": "The learner writes down a real question they want answered, goes with a parent to the library to find a nonfiction book that should answer it, reads it and reviews how well it did. At the end there is a review that says what they learned and what the book left unanswered.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write your question",
+     "do": [
+      "Write a question you truly want answered, such as how bridges stay up or why cats purr",
+      "Write what you already think the answer is"
+     ]
+    },
+    {
+     "name": "Hunt at the library",
+     "do": [
+      "Go with a parent to the library and ask a librarian to help find nonfiction on your topic",
+      "Use the contents page and index to pick the book most likely to answer you"
+     ]
+    },
+    {
+     "name": "Review how well it answered",
+     "do": [
+      "Read the parts that matter and note the answer and where you found it",
+      "Write a review saying what you learned, what the book left out and who else it would help",
+      "Tell the family your answer and how sure you are of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-reviewing",
+     "rung": "reading-like-a-critic",
+     "can_dos": [
+      "book-reviewing-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-reviewing-reading-like-a-critic-4",
+   "name": "Book Matchmaker for a Friend",
+   "summary": "The learner interviews a friend or cousin about what they love to read, picks a book that suits them, lends or borrows it for them, and checks in until they finish. At the end the friend has finished a book chosen just for them and tells the learner what they thought.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Interview the reader",
+     "do": [
+      "Ask a friend or cousin about three books they loved and one they gave up on, and why",
+      "Write what kind of book seems to suit them"
+     ]
+    },
+    {
+     "name": "Make the match",
+     "do": [
+      "Choose a book you have read that fits what they told you",
+      "Write them a short no-spoiler note on why you picked it for them",
+      "Lend it or help them borrow it"
+     ]
+    },
+    {
+     "name": "Hear the verdict",
+     "do": [
+      "Check in once a week without pushing",
+      "When they finish, ask what they thought and whether your match was right",
+      "Write what you learned about matching books to readers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-reviewing",
+     "rung": "reading-like-a-critic",
+     "can_dos": [
+      "book-reviewing-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-book-reviewing-reading-like-a-critic-5",
+   "name": "Defend Your Review",
+   "summary": "The learner brings a review of a long book to a mentor, such as a teacher, librarian or a parent who has read the book, and answers their questions about the evidence. The sign-off comes when the mentor agrees the review's claim about a character's choice holds up against the book.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare the evidence",
+     "do": [
+      "Pick your review of a book of three hundred pages or more",
+      "Flag every page the review relies on, including the key choice a character makes"
+     ]
+    },
+    {
+     "name": "Face the questions",
+     "do": [
+      "Give the mentor the review a few days before",
+      "Answer their questions by turning to the page",
+      "Where they find a weak point, rewrite that part"
+     ]
+    },
+    {
+     "name": "Get signed off",
+     "do": [
+      "Read the final review to the mentor",
+      "Ask them to say whether the claim about the character's choice holds up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "book-reviewing",
+     "rung": "reading-like-a-critic",
+     "can_dos": [
+      "book-reviewing-3-head-1",
+      "book-reviewing-3-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1145 @@
+{
+ "ladder": "civil-engineering",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-civil-engineering-000-2",
+   "name": "Build It Then Knock It",
+   "summary": "The learner builds a tower, a wall and a bridge from blocks, cards or boxes from the recycling, then presses on each one or knocks it down on purpose to see where it gives way. At the end they show the family the weak spot they found and build one stronger.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build three things",
+     "do": [
+      "Gather blocks, playing cards or clean boxes and tubes from the recycling",
+      "Build a tall tower, a long wall and a bridge between two books"
+     ]
+    },
+    {
+     "name": "Test them on purpose",
+     "do": [
+      "Press gently on the top of each one, then harder, and watch where it starts to bend or slide",
+      "Roll a ball at the wall and the tower and watch which part falls first",
+      "Tell a grown-up where each one gave way"
+     ]
+    },
+    {
+     "name": "Build it stronger and show it",
+     "do": [
+      "Pick one build and change it to fix the weak spot, like a wider bottom or overlapping blocks",
+      "Show the family the old weak spot and test the new build in front of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 0,
+     "can_dos": [
+      "civil-engineering-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-005-2",
+   "name": "Family Paper Tower Night",
+   "summary": "The family holds a tower night where each team builds two paper columns that differ in one way, like round or square, and stacks books on them until they crush. At the end the learner shows a table of every team's results, including predictions that were wrong.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the challenge",
+     "do": [
+      "Give every team the same sheets of paper and tape",
+      "Each team picks one thing to change between its two columns, like round versus square, or one layer versus two",
+      "Each team writes its prediction on a slip before building"
+     ]
+    },
+    {
+     "name": "Build and crush",
+     "do": [
+      "Build both columns the same height",
+      "Stack books one at a time on a piece of card on top until each column crushes, and count",
+      "Write every count in the learner's results table"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Share the honest results",
+     "do": [
+      "Read out each team's prediction and result, right or wrong",
+      "Pick one wrong prediction, maybe your own, and say what the team would try next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 5,
+     "can_dos": [
+      "civil-engineering-05-hands-1",
+      "civil-engineering-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-005-3",
+   "name": "Rain Garden Spot Finder",
+   "summary": "The learner helps a neighbor, a school garden or the family choose where to plant a rain garden by testing how fast water soaks into the ground at three spots. At the end they hand over a timed results card and a recommendation.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect the soil",
+     "do": [
+      "Keep a grown-up nearby",
+      "With the garden's owner, pick three possible spots, such as sandy, normal garden soil and hard clay",
+      "Scoop a cup of soil from each with a trowel, wearing gloves",
+      "Label each cup with where it came from"
+     ]
+    },
+    {
+     "name": "Run the soak test",
+     "do": [
+      "Poke the same number of small holes in the bottom of three matching cups and fill each to the same line with a soil",
+      "Pour the same amount of water onto each and time how long until it stops dripping through",
+      "Write the times in a table and predict first which will be fastest"
+     ]
+    },
+    {
+     "name": "Make the recommendation",
+     "do": [
+      "Write a results card showing the three times and which ground drains best",
+      "Explain your recommendation to the garden's owner and why the test was fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 5,
+     "can_dos": [
+      "civil-engineering-05-hands-2",
+      "civil-engineering-05-head-1"
+     ]
+    },
+    {
+     "ladder": "bridge-building",
+     "rung": "fair-bridge-tests",
+     "can_dos": [
+      "bridge-building-2-hands-2"
+     ]
+    },
+    {
+     "ladder": "soil-science",
+     "rung": 10,
+     "can_dos": [
+      "soil-science-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-005-4",
+   "name": "My Honest Lab Notebook",
+   "summary": "The learner keeps a real lab notebook through four small strength tests with card, straws and tubes, writing each prediction before testing and the true result after. At the end they show a mentor the notebook, including the wrong predictions and what they tried next.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the notebook",
+     "do": [
+      "Rule each page into four boxes: question, prediction, result, what I learned",
+      "Write the fair-test rule on the cover: change one thing at a time"
+     ]
+    },
+    {
+     "name": "Run four small tests",
+     "do": [
+      "Test a card beam lying flat versus standing on its edge",
+      "Test a wide paper tube versus a narrow one as a column",
+      "Test one straw versus a bundle of three as a beam, and pick one test of your own",
+      "Write each prediction in pen before you test, and never rub it out"
+     ]
+    },
+    {
+     "name": "Learn from a wrong guess",
+     "do": [
+      "Find a test where your prediction was wrong and write why you think it happened",
+      "Run that test once more calmly and record what you see",
+      "Show a mentor the notebook and talk them through the wrong prediction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 5,
+     "can_dos": [
+      "civil-engineering-05-heart-1",
+      "civil-engineering-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-010-5",
+   "name": "Brace a Bean Teepee",
+   "summary": "The learner builds a wobbly square frame of garden canes for climbing beans, then adds diagonal braces to make triangles and measures how much less it wobbles. At the end a neighbor, a school garden or the family has a sturdy plant frame and the learner can explain why the triangles worked.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build and test the square frame",
+     "do": [
+      "Keep a grown-up nearby",
+      "Ask a neighbor, a school garden or the family where a climbing-plant frame would help",
+      "Tie garden canes into a square frame with garden twine, with cane tips capped or taped so no one pokes an eye",
+      "Push the top sideways gently and measure how far it moves with a ruler"
+     ]
+    },
+    {
+     "name": "Add the triangles",
+     "do": [
+      "Tie a diagonal cane across the square to make two triangles",
+      "Push with the same gentle force and measure again",
+      "Write both measurements down"
+     ]
+    },
+    {
+     "name": "Hand it over and explain",
+     "do": [
+      "Set up the frame where the plants will go",
+      "Explain to the owner, with your two measurements, why a triangle keeps its shape and a square does not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 10,
+     "can_dos": [
+      "civil-engineering-10-head-2",
+      "civil-engineering-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-005-5",
+   "name": "Soak Cup Weeks",
+   "summary": "Once a week for four weeks, the learner runs a soak test on three cups of ground, sand, garden soil and clay, and each week changes just one thing, such as packing the soil down or starting with it damp. At the end there is a four-week results table with every prediction, right or wrong, and the learner can say which ground drains best.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the soak station",
+     "do": [
+      "Label three clear cups sand, soil and clay and fill each to the same line from bags a grown-up gives you; no digging",
+      "Get a measuring cup and a timer, and draw a table with columns for your guess and what happened"
+     ]
+    },
+    {
+     "name": "Weeks one and two",
+     "do": [
+      "Week one: guess which cup soaks fastest, pour the same water on each and time until the top is dry of water",
+      "Week two: press each cup's ground down hard, change nothing else, and guess again before you pour",
+      "Wash your hands with soap after each test"
+     ]
+    },
+    {
+     "name": "Weeks three and four",
+     "do": [
+      "Week three: start with damp ground instead of dry, changing nothing else",
+      "Week four: repeat week one exactly to see if you get the same answer",
+      "When a guess was wrong, write it down as it happened and try that week again calmly"
+     ]
+    },
+    {
+     "name": "Show your four weeks",
+     "do": [
+      "Show a grown-up your table and say which ground drains best",
+      "Explain why you changed only one thing each week",
+      "Point to a guess that was wrong and say what it taught you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 5,
+     "can_dos": [
+      "civil-engineering-05-hands-2",
+      "civil-engineering-05-head-1",
+      "civil-engineering-05-heart-1"
+     ]
+    },
+    {
+     "ladder": "bridge-building",
+     "rung": "fair-bridge-tests",
+     "can_dos": [
+      "bridge-building-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-010-6",
+   "name": "Arch With No Glue",
+   "summary": "You build an arch from cut sponge or foam wedges that stands by pushing alone and find what its two feet need.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Shape it",
+     "do": [
+      "Help a grown-up draw a half circle band and mark seven equal wedges",
+      "Have the grown-up cut the sponge or foam"
+     ]
+    },
+    {
+     "name": "Stand it",
+     "do": [
+      "Lay the wedges over a cardboard hump",
+      "Put two heavy books against the end wedges and slide the hump out"
+     ]
+    },
+    {
+     "name": "Push",
+     "do": [
+      "Press gently on the top wedge, the keystone",
+      "Watch which way the ends want to move"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Take one book away and see what happens",
+      "Show with your hands how the load travels down to both ends"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 10,
+     "can_dos": [
+      "civil-engineering-10-head-2",
+      "civil-engineering-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-050-6",
+   "name": "Joints Before Members",
+   "summary": "You solve one small truss by hand each week with the method of joints and check it in a bridge program until signs and sizes match.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Draw a free body and find support reactions first",
+      "Write tension as positive and stick to it"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Begin at a joint with two unknowns",
+      "Look for zero-force members before any algebra"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Cut one section through three members to test an answer",
+      "Model the same truss and compare within two percent"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "After six trusses teach a classmate why the top chord is usually in compression",
+      "Mark the slip you made most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 50,
+     "can_dos": [
+      "civil-engineering-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-050-7",
+   "name": "Sheet C-3 Treasure Hunt",
+   "summary": "You learn to read a civil drawing set by answering twenty questions that each need two sheets to settle.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get a set",
+     "do": [
+      "Use a public bid set for a park, bridge or small road",
+      "Read the index, legend, datum and general notes"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Follow one pipe through plan and profile",
+      "Work out its slope from inverts and length"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Find a spot height, a footing depth, a detail callout and the latest revision",
+      "Write sheet and grid for each"
+     ]
+    },
+    {
+     "name": "Quiz",
+     "do": [
+      "Trade twenty questions with a partner",
+      "Have an engineer mentor add three about things the drawings leave out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 50,
+     "can_dos": [
+      "civil-engineering-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-050-8",
+   "name": "From Program to Bid Number",
+   "summary": "Your team takes a small community building or footbridge from a written program to drawings, quantities and a cost estimate with an engineer mentor.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Program",
+     "do": [
+      "Meet the client with your mentor",
+      "List spaces or loads, site limits and budget"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Compare two schemes on cost, use and structure",
+      "Freeze one and draw plan, section and site"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Take off concrete, steel, wood and earth by unit",
+      "Add waste and compare your unit costs with a current cost guide"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Show the estimate as a range",
+      "Answer the mentors on what would push it to the top"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 50,
+     "can_dos": [
+      "civil-engineering-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-050-9",
+   "name": "Redline Log to Next Tuesday",
+   "summary": "You run your team's design review and bring every comment to the next meeting closed, open or argued.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Send",
+     "do": [
+      "Give the engineer mentor a dated set two days ahead",
+      "Say which decision you need"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Number each comment with sheet, speaker and owner",
+      "Repeat back the one that stung"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Fix, ask or answer with a calculation",
+      "Follow a change into every other sheet"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Bring old and new prints side by side",
+      "Have the mentor initial each closed item and thank them for the hardest one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 50,
+     "can_dos": [
+      "civil-engineering-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-050-10",
+   "name": "Details for Someone Else's Hands",
+   "summary": "You draft a site plan and one structural detail for a school garden shelter so its volunteer builders need no phone call.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Get approval from the school and sizes from its site plan",
+      "Ask the lead builder what drawings usually leave out"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Use one scale per view, with north, datum and dimensions from fixed points",
+      "Name lumber by real and nominal size"
+     ]
+    },
+    {
+     "name": "Detail",
+     "do": [
+      "Draw the post base with fasteners, embedment and water path",
+      "Have an engineer mentor set or check every structural size"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Let a builder talk through the job from the sheet",
+      "Fix each question before the set is released"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 50,
+     "can_dos": [
+      "civil-engineering-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-050-11",
+   "name": "Bridge Office Morning",
+   "summary": "You spend a morning at an engineering office with a parent or teacher and follow one real project from site data to sealed drawings.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Have the adult arrange it and stay",
+      "Read about one public bridge or road the office designed"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Ask to see the survey, soil report, calculations, plans and review marks",
+      "Notice who checks whom"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out which decision changed most and what paper stopped a mistake",
+      "Do not photograph private work"
+     ]
+    },
+    {
+     "name": "Bring back",
+     "do": [
+      "Draw the chain of checks",
+      "Add one missing check to your team's project and tell the mentor why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 50,
+     "can_dos": [
+      "civil-engineering-50-head-2",
+      "civil-engineering-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-090-6",
+   "name": "Benchmark Before You Trust the Mesh",
+   "summary": "You build a model in your specialty and earn the right to use it by matching theory, a benchmark and measured data in that order.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start simple",
+     "do": [
+      "Reproduce a closed-form case such as plate bending, Theis drawdown or uniform flow",
+      "Refine until the answer settles"
+     ]
+    },
+    {
+     "name": "Benchmark",
+     "do": [
+      "Run a published verification problem",
+      "Report error at the quantity that matters, not only the average"
+     ]
+    },
+    {
+     "name": "Validate",
+     "do": [
+      "Hold back part of a real test or field data set",
+      "Calibrate on the rest and predict it"
+     ]
+    },
+    {
+     "name": "Limit",
+     "do": [
+      "State the range where it can be used",
+      "Have a specialist choose a case inside and one outside and see if your warning holds"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 90,
+     "can_dos": [
+      "civil-engineering-90-hands-1",
+      "civil-engineering-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-090-7",
+   "name": "Bridge at the 975-Year Shake",
+   "summary": "You assess one bridge type under several earthquake levels and rank retrofits by risk avoided for their cost.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Hazard",
+     "do": [
+      "Get ground motion from public hazard maps for the site class",
+      "Mark the uncertainty"
+     ]
+    },
+    {
+     "name": "Damage",
+     "do": [
+      "Use published fragility curves for a similar bridge",
+      "Compute the chance of each damage state"
+     ]
+    },
+    {
+     "name": "Loss",
+     "do": [
+      "Add detour, repair time, freight and emergency access",
+      "Say who has no other route"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Compare restrainers, column jackets and replacement",
+      "Show a structural reviewer which assumption flips the order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 90,
+     "can_dos": [
+      "civil-engineering-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-090-8",
+   "name": "Flood Story at the Public Meeting",
+   "summary": "You explain a neighborhood's flood risk to residents and officials and check that people know what the numbers mean.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Get approval from the project lead",
+      "Turn a one percent yearly chance into odds over a 30-year mortgage, about one in four"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Mark water depths on familiar photos",
+      "Put protected, still at risk and unknown on one map"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Let residents correct the drain and flow history",
+      "Say which concerns the model cannot answer yet"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask people to choose what the risk means in their own words",
+      "Publish corrections and questions with dates"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 90,
+     "can_dos": [
+      "civil-engineering-90-heart-1",
+      "civil-engineering-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-090-9",
+   "name": "Second Look at the Smart Answer",
+   "summary": "You review an AI-assisted or commercial software analysis and state what would have to change before you would sign your name to it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Rebuild",
+     "do": [
+      "List inputs, defaults, equations and version",
+      "Repeat the governing case in an independent tool"
+     ]
+    },
+    {
+     "name": "Perturb",
+     "do": [
+      "Move the three weakest inputs through credible ranges",
+      "Look for a jump from a hidden rule or limit"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Trace every citation and equation",
+      "Mark correct, misapplied or invented"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Write accept, limit or reject with reasons",
+      "Defend it to a senior engineer who was given the opposite brief"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 90,
+     "can_dos": [
+      "civil-engineering-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-090-10",
+   "name": "Seminar on One Hard Equation",
+   "summary": "You teach a graduate seminar that derives one governing equation in your specialty and shows where practice stretches it too far.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take the Saint-Venant equations, Biot consolidation, the response spectrum or a car-following law",
+      "Read the original paper"
+     ]
+    },
+    {
+     "name": "Derive",
+     "do": [
+      "Start from balance and name each simplification",
+      "Work one case where the dropped term matters"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have students predict before you solve",
+      "Use a real failure or data set"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give a case that looks standard but is not",
+      "Have a faculty member judge if students caught it for the right reason"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 90,
+     "can_dos": [
+      "civil-engineering-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-090-11",
+   "name": "Specialty Reading With a Red Pen",
+   "summary": "You review a paper a week in your specialty and reproduce one key figure a month until you can spot weak evidence quickly.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Write claim, method, scale and boundary conditions",
+      "Ask what was never measured"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Digitize or download data for one figure",
+      "Match it or explain why not"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Keep a table of coefficients and the ranges they came from",
+      "Mark those used in practice outside that range"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give your research group the three least safe extrapolations",
+      "Have an expert dispute one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 90,
+     "can_dos": [
+      "civil-engineering-90-head-2",
+      "civil-engineering-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-100-6",
+   "name": "Three Bridges on One Table",
+   "summary": "You defend the concept for a major crossing by comparing three real alternatives over a hundred-year life.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Agree with owner and public on criteria before drawing",
+      "Weight safety as a gate, not a score to trade"
+     ]
+    },
+    {
+     "name": "Develop",
+     "do": [
+      "Take each to the same level with foundations, erection method and inspection access",
+      "Price the full life with interest rate shown"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Change flood, traffic, steel cost and closure time",
+      "Find what would reverse the choice"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Face an independent panel",
+      "Publish why the runner-up lost and what risk remains"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 100,
+     "can_dos": [
+      "civil-engineering-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-100-7",
+   "name": "Thesis an Inspector Would Use",
+   "summary": "You complete original master's work that answers a design question from practice and hand engineers a method they can apply.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Collect the problem from field engineers",
+      "Show what codes and papers do not settle"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Build models and check them against published test data with a stated error target",
+      "Keep data open to your committee"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give the method, its range and a worked example",
+      "Include the case it gets wrong"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present to academics and practitioners",
+      "Have an outside engineer use it from the thesis alone and report the trouble"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 100,
+     "can_dos": [
+      "civil-engineering-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-100-8",
+   "name": "Discipline Lead for Ninety Percent",
+   "summary": "You lead a small team from concept to a ninety percent set and specifications with owner, utility and contractor comments resolved.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Organize",
+     "do": [
+      "Set design criteria, checker and calculation plan",
+      "Give every interface an owner and date"
+     ]
+    },
+    {
+     "name": "Coordinate",
+     "do": [
+      "Hold short clash and risk meetings",
+      "Trade structure, utility, traffic and right-of-way conflicts openly"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Bring in a contractor on sequence and access",
+      "Match each spec section to its drawing notes"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Run a check by engineers outside the team",
+      "Log changes and have the engineer in charge decide what must wait"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 100,
+     "can_dos": [
+      "civil-engineering-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-100-9",
+   "name": "Stop the Job Letter",
+   "summary": "You work a public safety conflict to a signed recommendation and defend it to an engineer from the licensing community.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Take the facts",
+     "do": [
+      "Use a closed case such as cracking found during construction",
+      "Separate observed, computed and suspected"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Name the immediate step, who has authority and whom you tell if they refuse",
+      "Write it in one page with no softening"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a mentor argue cost, doubt and loyalty",
+      "Change facts and see when you would lift the stop"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Compare with the actual inquiry",
+      "Adopt one rule for your team on raising danger without permission"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 100,
+     "can_dos": [
+      "civil-engineering-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-100-10",
+   "name": "Two Engineers Toward the Exam",
+   "summary": "You mentor two early-career engineers through design work and licensure until each can defend a project element without you.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Check their state's exam and experience rules",
+      "Match gaps with real assignments"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Let them set the loads and first concept",
+      "Ask questions that send them back to the code and the ground"
+     ]
+    },
+    {
+     "name": "Expose",
+     "do": [
+      "Have them face the client or reviewer while you sit back",
+      "Credit their work in the record"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Give each an unseen problem",
+      "Ask an outside licensed engineer to question them and tell you what to teach next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 100,
+     "can_dos": [
+      "civil-engineering-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-civil-engineering-100-11",
+   "name": "Lessons Kept After the Ribbon",
+   "summary": "You compare finished projects with their design predictions and turn the largest misses into changes other engineers can use.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take five projects with owner consent, including one you led",
+      "Gather cost, delay, movement, flow or upkeep records"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put prediction, range and result side by side",
+      "Ask maintainers what the drawings made hard"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Find errors in model, data, process and luck",
+      "Resist the tidy story"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Revise one design guide or checklist",
+      "Present the evidence to a professional group and track who adopts it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "civil-engineering",
+     "rung": 100,
+     "can_dos": [
+      "civil-engineering-100-head-1",
+      "civil-engineering-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

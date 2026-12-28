@@ -1,0 +1,613 @@
+{
+ "ladder": "fan-fiction",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-fan-fiction-stories-from-stories-1",
+   "name": "Write the Missing Scene",
+   "summary": "A learner picks a moment their favorite story skipped over, such as what happened between two chapters or while the hero was away, and writes it as a short scene. At the end there is a finished one-to-two page story with the original creator named at the top.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the gap and plan",
+     "do": [
+      "Choose a book, film, show or game you love and list three moments the story skipped",
+      "Pick one and write down who is there, where they are and what problem they have",
+      "For each character, write two things they would say and one thing they would never say"
+     ]
+    },
+    {
+     "name": "Write the scene",
+     "do": [
+      "Write the scene with at least four lines of talking between characters",
+      "Add three details that show the place: something seen, something heard and something touched or smelled",
+      "Write an ending where the problem is solved or changed"
+     ]
+    },
+    {
+     "name": "Credit it and hand it over",
+     "do": [
+      "Write the original creator's name at the top and one line saying which characters and world you borrowed",
+      "Read it over and fix any line where a character does not sound like themself",
+      "Give the story to someone who knows the original and ask if the characters sound right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fan-fiction",
+     "rung": "stories-from-stories",
+     "can_dos": [
+      "fan-fiction-1-hands-1",
+      "fan-fiction-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fan-fiction-stories-from-stories-3",
+   "name": "New Story or Copy",
+   "summary": "A learner works out the difference between copying a story and writing a new one with borrowed characters, by doing both on purpose and comparing them. They end by explaining fan fiction to the family with the two pages side by side and a credit note they wrote.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the two pages",
+     "do": [
+      "Copy out one short paragraph from a story you love and label it Copied",
+      "On a second page, write a new paragraph of your own where the same characters do something that never happened in the original",
+      "Underline in one color everything you borrowed and in another color everything you made up"
+     ]
+    },
+    {
+     "name": "Explain it and give credit",
+     "do": [
+      "Write a credit note for your new page: the creator's name and what you borrowed",
+      "Show both pages to the family and explain what fan fiction is",
+      "Explain why the second page is a new story and the first is not, and answer one question"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fan-fiction",
+     "rung": "stories-from-stories",
+     "can_dos": [
+      "fan-fiction-1-head-1",
+      "fan-fiction-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fan-fiction-stories-from-stories-4",
+   "name": "Characters Visit My Town",
+   "summary": "A learner takes a notebook to a real place nearby, such as a park, a market or a library garden, and collects details as if their favorite characters had just arrived there. Back home they write a what-if story set in that place, built from what they saw, heard and smelled.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Scout the place",
+     "do": [
+      "Choose two characters and a nearby place to go with a parent",
+      "At the place, write down ten details: sounds, smells, colors, weather and what people are doing",
+      "Note what each character would notice first and what trouble they could get into here"
+     ]
+    },
+    {
+     "name": "Write the visit",
+     "do": [
+      "Write the story of the characters arriving, with at least five of your real details in it",
+      "Give them a problem that fits the place and have them talk it through in their own voices",
+      "End with the problem solved or changed, and name the original creator at the top"
+     ]
+    },
+    {
+     "name": "Read it on location",
+     "do": [
+      "Go back to the place, or sit somewhere like it, with a family member",
+      "Read the story aloud and point out the real details as they come up",
+      "Ask your listener which detail made the place feel most real"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fan-fiction",
+     "rung": "stories-from-stories",
+     "can_dos": [
+      "fan-fiction-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fan-fiction-making-it-your-own-1",
+   "name": "The Sidekick Speaks",
+   "summary": "A learner retells a well-known scene through the eyes of a minor character who was there but hardly noticed, such as a guard, a pet or a shopkeeper. At the end there is a finished story of two pages or more, with dialogue punctuated correctly and a new paragraph for each speaker.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get inside the minor character",
+     "do": [
+      "Pick a scene from a story you love and list every minor character in it",
+      "Choose one and write what they could see and hear from where they stood, and what they could not know",
+      "Decide what this character wants that the main story never mentions"
+     ]
+    },
+    {
+     "name": "Write the story",
+     "do": [
+      "Write at least two scenes from your character's point of view, using I or staying close to their thoughts",
+      "Put details in each scene that only this character would notice",
+      "Include a conversation of at least six lines"
+     ]
+    },
+    {
+     "name": "Proofread and show it",
+     "do": [
+      "Check that every spoken line has speech marks and its punctuation inside them",
+      "Check that each new speaker starts a new paragraph, and fix any that do not",
+      "Name the original creator at the top and give the story to a reader who can check the dialogue with you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fan-fiction",
+     "rung": "making-it-your-own",
+     "can_dos": [
+      "fan-fiction-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fan-fiction-making-it-your-own-2",
+   "name": "Four Ways to Twist It",
+   "summary": "A learner learns four ways fan writers transform a source, another character's view, an alternate universe, a crossover and an original character, by writing a one-paragraph sample of each from the same story. They end by presenting the four samples and explaining why fan writers share their stories without charge.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn and try the four twists",
+     "do": [
+      "Write a one-line meaning in your own words for point-of-view swap, alternate universe, crossover and original character",
+      "Pick one story and write a paragraph that tells a moment from a different character's view",
+      "Write a paragraph that puts the same characters in a completely different world or time"
+     ]
+    },
+    {
+     "name": "Finish the set",
+     "do": [
+      "Write a paragraph where a character from a second story walks in",
+      "Write a paragraph that adds a character you invented",
+      "Label each of the four paragraphs with its twist and say what you changed and what you kept"
+     ]
+    },
+    {
+     "name": "Present and explain",
+     "do": [
+      "Talk with an adult about who owns a story's characters and why fan writers do not sell stories about them",
+      "Read the four samples to the family and have them guess each twist",
+      "Explain in your own words why fan writers share their stories without charge"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fan-fiction",
+     "rung": "making-it-your-own",
+     "can_dos": [
+      "fan-fiction-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fan-fiction-making-it-your-own-3",
+   "name": "Free Zine for Friends",
+   "summary": "A learner gathers fan stories from siblings, friends or a writing club into a small paper zine and gives the copies away free. Every story is used with its writer's permission and every page carries credit, both to the fan writer and to the original creator.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather the stories",
+     "do": [
+      "Invite three or more people you know to give a short fan story, and add one of your own",
+      "Ask each writer if you may print their story, and how they want their name shown",
+      "If any idea in your own story came from another fan writer, ask them and note the credit"
+     ]
+    },
+    {
+     "name": "Make the zine",
+     "do": [
+      "Lay out the stories on folded pages with each writer's name under their title",
+      "Write a credits page naming the original creator of every world and character used",
+      "Add a line on the cover saying the zine is free and why fan writers do not charge"
+     ]
+    },
+    {
+     "name": "Give it away",
+     "do": [
+      "Make copies with a parent's help and give one to each writer first",
+      "Give the rest to family and friends free",
+      "Show an adult the credits page and explain what each credit is for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fan-fiction",
+     "rung": "making-it-your-own",
+     "can_dos": [
+      "fan-fiction-2-head-1",
+      "fan-fiction-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fan-fiction-making-it-your-own-4",
+   "name": "The Bystander Notebook Trip",
+   "summary": "A learner spends an hour in a busy public place with a parent, noticing how the people at the edges of things, such as the stallholder, the bus driver or the learner on the bench, see what goes on. They use those notes to write a famous scene from a bystander's point of view.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch and listen",
+     "do": [
+      "Go with a parent to a market, a station or a town square and find a place to sit",
+      "Note what three different people at the edges can see from where they are, and what they miss",
+      "Write down ten short things you overhear people say, without their names, to learn how real talk sounds"
+     ]
+    },
+    {
+     "name": "Write the bystander's version",
+     "do": [
+      "Pick a big scene from a story you love and a minor character who was watching it",
+      "Write the scene from their point of view, with details only they would notice",
+      "Give them a conversation with someone else, each speaker in a new paragraph with correct speech marks"
+     ]
+    },
+    {
+     "name": "Test it on a reader",
+     "do": [
+      "Name the original creator at the top of the story",
+      "Give it to someone who knows the original, without telling them who is speaking",
+      "Ask them to guess the narrator and to mark any dialogue that is hard to follow, then fix those lines"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fan-fiction",
+     "rung": "making-it-your-own",
+     "can_dos": [
+      "fan-fiction-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fan-fiction-making-it-your-own-5",
+   "name": "The Rewrite Weekend",
+   "summary": "A learner takes a fan story draft they have already written, gets feedback from two readers, and spends a weekend deciding what to keep and rewriting the part that did not work. At the end there are two versions side by side and a note on what changed and why.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the feedback",
+     "do": [
+      "Give a draft to two readers and ask each for one part that works and one part that confused or bored them",
+      "Listen and write down what they say without defending the story",
+      "Sort the notes into two lists: Keep and Change"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Choose the one part that most needs to change",
+      "Rewrite that part from scratch, not just swapping a few words",
+      "Leave the parts on your Keep list alone",
+      "If a reader's idea ended up in the story, thank them by name in a note at the end"
+     ]
+    },
+    {
+     "name": "Show before and after",
+     "do": [
+      "Put the old part and the new part side by side",
+      "Show them to one of your readers and ask if the new one works better",
+      "Tell an adult what you kept, what you changed, and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fan-fiction",
+     "rung": "making-it-your-own",
+     "can_dos": [
+      "fan-fiction-2-hands-2",
+      "fan-fiction-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fan-fiction-a-complete-story-1",
+   "name": "The Three Chapter Story",
+   "summary": "A learner plans and finishes a fan fiction story of three or more chapters, with trouble that builds to a turning point and a resolution. At the end there is a finished story of a few thousand words with the original creator named at the top.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map the shape",
+     "do": [
+      "Write the story's setup, rising trouble, turning point and resolution on four cards",
+      "Check that the trouble gets worse at least twice before the turning point",
+      "Name the original creator and what you borrowed at the top of your plan"
+     ]
+    },
+    {
+     "name": "Draft the chapters",
+     "do": [
+      "Write the first chapter so the reader knows who wants what and what stands in the way",
+      "Write the middle chapters, each ending with the problem bigger than before",
+      "Write the last chapter so the turning point leads to a resolution"
+     ]
+    },
+    {
+     "name": "Finish and show it",
+     "do": [
+      "Read the whole story through and cut one scene that does not move the trouble along",
+      "Read the turning point and the ending aloud to a mentor or family member",
+      "Point to the setup, rising trouble, turning point and resolution in your story and explain each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fan-fiction",
+     "rung": "a-complete-story",
+     "can_dos": [
+      "fan-fiction-3-hands-1",
+      "fan-fiction-3-head-1"
+     ]
+    },
+    {
+     "ladder": "creative-writing",
+     "rung": 30,
+     "can_dos": [
+      "creative-writing-30-hands-1"
+     ]
+    },
+    {
+     "ladder": "fan-fiction",
+     "rung": "stories-from-stories",
+     "can_dos": [
+      "fan-fiction-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fan-fiction-a-complete-story-2",
+   "name": "Weekly Writing Circle",
+   "summary": "For a few weeks a child meets once a week with a small writing circle of family members or friends at home, or in a class or library club run by a teacher or librarian. Everyone brings a page, and the learner practices saying what works and asking one specific question about each piece.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the circle",
+     "do": [
+      "Invite two to four writers you know to meet once a week at home, or join a class or library writing club with a parent's agreement",
+      "Write the circle's two rules on a card: say one thing that works, then ask one specific question",
+      "Agree how long each person reads, such as one page each"
+     ]
+    },
+    {
+     "name": "Keep the circle going",
+     "do": [
+      "Bring a new page of your fan story every week and read it aloud",
+      "For each other writer, say one thing that works and ask one question like why did she lie here",
+      "Write down the questions others ask about your page without arguing with them"
+     ]
+    },
+    {
+     "name": "Show what feedback did",
+     "do": [
+      "Pick one question from the circle that changed your story and show the before and after",
+      "Tell a mentor which comment helped most and why",
+      "Ask a circle member whether your questions to them were useful"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fan-fiction",
+     "rung": "a-complete-story",
+     "can_dos": [
+      "fan-fiction-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fan-fiction-a-complete-story-3",
+   "name": "Find the Shape Sign-off",
+   "summary": "A learner takes the book, film, show or game they borrow from and finds its story shape: the setup, the rising trouble, the turning point and the resolution. They end by teaching the shape to a mentor with a drawn story mountain and then finding the same shape in their own story.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the four parts",
+     "do": [
+      "Choose one original you know well and list its main events in order",
+      "Mark the setup, each step of rising trouble, the turning point and the resolution",
+      "Say why the turning point is the moment nothing can go back to how it was"
+     ]
+    },
+    {
+     "name": "Draw and teach it",
+     "do": [
+      "Draw a story mountain and write the events up one side and down the other",
+      "Explain the four parts to a mentor using your drawing",
+      "Find the same four parts in a fan story of your own and show the mentor where they are"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fan-fiction",
+     "rung": "a-complete-story",
+     "can_dos": [
+      "fan-fiction-3-head-1"
+     ]
+    },
+    {
+     "ladder": "creative-writing",
+     "rung": 30,
+     "can_dos": [
+      "creative-writing-30-head-1"
+     ]
+    },
+    {
+     "ladder": "screenwriting",
+     "rung": "a-short-script",
+     "can_dos": [
+      "screenwriting-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fan-fiction-a-complete-story-4",
+   "name": "A Serial for a Younger Reader",
+   "summary": "A learner writes a fan story in several short parts for a younger sibling, cousin or a younger class, choosing what fits that reader and adding a short content note when a part is sad or frightening. The parts are read aloud one a night or one a week until the story ends.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the reader",
+     "do": [
+      "Ask the younger reader which characters they love and what scares them",
+      "Ask their parent or teacher what would be too sad or frightening for them",
+      "Plan a story in four or more parts with trouble that builds to a turning point"
+     ]
+    },
+    {
+     "name": "Write with the reader in mind",
+     "do": [
+      "Write each part so it ends with a reason to come back",
+      "Write a one-line content note at the top of any part with sad or frightening moments",
+      "Show the notes to the reader's parent or teacher before reading those parts"
+     ]
+    },
+    {
+     "name": "Read it to the end",
+     "do": [
+      "Read the parts aloud on the days you agreed until the story ends",
+      "Ask the reader what they liked and whether any part was too much",
+      "Tell a mentor one choice you made because of who the reader was"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fan-fiction",
+     "rung": "a-complete-story",
+     "can_dos": [
+      "fan-fiction-3-heart-1",
+      "fan-fiction-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fan-fiction-making-it-your-own-6",
+   "name": "Same Hearts, Different Century",
+   "summary": "Move two known characters into a new time or place and prove by one scene that they are still themselves.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List the core",
+     "do": [
+      "Write three traits and one fear for each that no change of setting could remove",
+      "Give the line in the original that shows it"
+     ]
+    },
+    {
+     "name": "Change the world",
+     "do": [
+      "Choose a new time or job",
+      "Replace each important object or power with something that does the same work there"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Draft a scene of about six hundred words with dialogue and a new paragraph for each speaker",
+      "Let the new place cause the trouble"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Remove the names",
+      "Have a fan of the original guess who they are",
+      "Credit the source at the top and say you charge nothing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fan-fiction",
+     "rung": "making-it-your-own",
+     "can_dos": [
+      "fan-fiction-2-head-1",
+      "fan-fiction-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-fan-fiction-a-complete-story-6",
+   "name": "Trouble Gauge by Chapter",
+   "summary": "Plan and finish a story of three to five thousand words while charting how much trouble the hero is in at the end of each chapter.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Chart the source",
+     "do": [
+      "Draw setup, rising trouble, turn and resolution of one original episode or book",
+      "Mark the page or minute of each"
+     ]
+    },
+    {
+     "name": "Plan yours",
+     "do": [
+      "Give five chapters a goal, an obstacle and a worse problem",
+      "Put the turn in chapter four",
+      "Know the last image"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Write each chapter before fixing the last",
+      "Score trouble from 1 to 10 at its end",
+      "Add pressure where the line goes flat"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Resolve the promise from chapter one",
+      "Add a content note if a part is sad or frightening",
+      "Have a trusted reader draw their own line and compare"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "fan-fiction",
+     "rung": "a-complete-story",
+     "can_dos": [
+      "fan-fiction-3-hands-1",
+      "fan-fiction-3-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

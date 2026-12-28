@@ -1,0 +1,1329 @@
+{
+ "ladder": "funeral-service",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-funeral-service-000-1",
+   "name": "My Remembering Box",
+   "summary": "The learner makes a box of drawings and words to remember a person or pet who died, such as a great-grandparent or a family pet. At the end the box holds at least three things the learner made and the learner shows it to someone they trust.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose and listen",
+     "do": [
+      "Together choose a person or pet who died that the learner would like to remember",
+      "A grown-up tells two or three true, simple stories about them and shows a photo if there is one",
+      "The learner picks a box and decorates the lid",
+      "Go only as far as the learner wants. If it gets too sad, stop, comfort them and come back another day, or not at all"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the memories",
+     "do": [
+      "Draw a picture of the person or pet doing something they liked",
+      "Write or tell a grown-up one thing you remember or one thing you heard about them, and put the words in the box",
+      "Add one more thing you made, such as a drawing of their favorite food or place"
+     ]
+    },
+    {
+     "name": "Share the box",
+     "do": [
+      "Show the box to someone you trust and tell them about each thing in it",
+      "Choose a place to keep the box where you can look at it when you want to"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 0,
+     "can_dos": [
+      "funeral-service-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-000-5",
+   "name": "A Picture for Someone Sad",
+   "summary": "When a relative, friend or neighbor is sad because a person or pet died, the learner draws a picture to help remember the one who died and gives it to them. At the end the picture has been handed over or sent with a few kind words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find out",
+     "do": [
+      "Ask your grown-up who is sad and who or what died",
+      "Ask one thing about the person or pet who died, such as what they liked or what they looked like"
+     ]
+    },
+    {
+     "name": "Make and give the picture",
+     "do": [
+      "Draw a picture of the person or pet, or of something they liked",
+      "With help, write the name of the one who died and your own name on it",
+      "Give or send the picture with your grown-up, and say I am sorry they died or I made this for you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 0,
+     "can_dos": [
+      "funeral-service-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-010-5",
+   "name": "Three Notes Not One",
+   "summary": "Most people get kind notes in the first week after a death and none after that. The learner chooses someone their family knows who lost a family member and writes to them three times over a season: a short condolence note now, and two more later on.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose and plan",
+     "do": [
+      "With a parent, choose someone your family knows who lost a family member in the past year",
+      "Learn the name of the person who died and one true, kind thing about them",
+      "Mark three dates on the calendar: now, in about four weeks and in about ten weeks"
+     ]
+    },
+    {
+     "name": "Write the first note",
+     "do": [
+      "Write a short note by hand: say you are sorry, name the person who died, and share the kind thing or a memory",
+      "Ask a parent to read it, then send or deliver it"
+     ]
+    },
+    {
+     "name": "Write again, twice",
+     "do": [
+      "On the second date, write a few lines to say you are still thinking of them",
+      "On the third date, write once more, and add a drawing, a pressed flower or an offer of help with something small",
+      "Do not expect a reply, and do not ask for one",
+      "Show a parent your third note and tell them what you learned about writing to someone who is grieving"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 10,
+     "can_dos": [
+      "funeral-service-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-020-2",
+   "name": "Four Jobs Field Guide",
+   "summary": "The learner researches four jobs in funeral service, the funeral director, the embalmer, the funeral attendant and the crematory operator, and makes a small illustrated guide to them. At the end the guide has a page for each job and the learner describes all four to the family without reading from it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Use library books on careers and on funeral customs, and a government careers guide, to find out what each of the four jobs involves",
+      "For each job note what the person does, whom they work with, and what training or license the job needs where you live",
+      "Write down two questions you could not answer"
+     ]
+    },
+    {
+     "name": "Write the pages",
+     "do": [
+      "Write a page for each job in plain, respectful words that a younger child could read",
+      "Add a simple drawing or diagram to each page, such as the tools or the workplace",
+      "Add a last page that shows how the four jobs fit together for one family"
+     ]
+    },
+    {
+     "name": "Share it",
+     "do": [
+      "Bind the pages into a booklet",
+      "Describe what each of the four people does to your family without reading from the booklet",
+      "Answer their questions, and say which of the four jobs you think is hardest and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 20,
+     "can_dos": [
+      "funeral-service-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-000-6",
+   "name": "What Stops When Someone Dies",
+   "summary": "Make a small picture book with a parent that explains in true, simple words what \"died\" means.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look closely",
+     "do": [
+      "Feel your own heartbeat and breath",
+      "Find a fallen leaf and a growing one",
+      "Say what is different"
+     ]
+    },
+    {
+     "name": "Make pages",
+     "do": [
+      "Draw a living pet that eats, moves and feels",
+      "Draw that a body that died can't do those things or wake up",
+      "Tell the parent what words to write"
+     ]
+    },
+    {
+     "name": "Read it",
+     "do": [
+      "Read it together at a calm time",
+      "Ask any question, even a strange one",
+      "Add a page if a question had no answer yet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 0,
+     "can_dos": [
+      "funeral-service-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-000-7",
+   "name": "Where My Sad Sits",
+   "summary": "Learn to show a trusted grown-up where a sad, angry or worried feeling about a loss sits in your body.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw me",
+     "do": [
+      "Trace a body outline",
+      "Choose a color for sad, mad, worried and okay",
+      "Color where you feel each one"
+     ]
+    },
+    {
+     "name": "Check in",
+     "do": [
+      "Each evening, point to today's color",
+      "Say one thing that made it bigger or smaller",
+      "Pick a hug, a walk or quiet"
+     ]
+    },
+    {
+     "name": "Know who",
+     "do": [
+      "Name two grown-ups you can tell at home and one at school",
+      "Practice saying \"I miss them and I need you\"",
+      "Show the pictures to one of them and tell what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 0,
+     "can_dos": [
+      "funeral-service-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-000-8",
+   "name": "Songs That Person Loved",
+   "summary": "Put together a short remembering evening with songs, sayings and drawings for someone your family misses, or for a pet.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Ask three relatives for a song, a saying and a funny story",
+      "Draw one thing the person or pet always did"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Play one song at a time",
+      "Let each person tell a story or just hold a photo",
+      "It's fine to laugh and to leave the room"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Write or have a parent write the stories on the backs of the drawings",
+      "Choose where they'll live",
+      "Tell someone which story you want to hear again next year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 0,
+     "can_dos": [
+      "funeral-service-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-010-6",
+   "name": "Two Farewells Side by Side",
+   "summary": "Compare how two faiths or cultures say goodbye to the dead and explain the reason behind each custom.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick two, such as a Jewish burial and shiva, an Irish wake, a Hindu cremation or Day of the Dead",
+      "Use a library book and one source written from inside each tradition"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write what happens first, who cares for the body, what people wear, eat and say, and how long mourning lasts",
+      "Note where families differ"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "With a parent, ask someone from one tradition what you got wrong",
+      "Explain one custom and its meaning without calling it strange",
+      "Correct your page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 10,
+     "can_dos": [
+      "funeral-service-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-010-7",
+   "name": "Practice Going Through the Line",
+   "summary": "Rehearse a visitation at home until you know where to stand, what to say and what to do if you feel overwhelmed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the order",
+     "do": [
+      "Set out a guest book, a photo and three chairs",
+      "Walk in, sign, greet and sit",
+      "Learn that you may choose not to look at a body"
+     ]
+    },
+    {
+     "name": "Practice words",
+     "do": [
+      "Say \"I'm sorry about your grandma\" and one true thing you remember",
+      "Leave out \"at least\" and \"I know how you feel\"",
+      "Turn a phone off before the door"
+     ]
+    },
+    {
+     "name": "Be ready",
+     "do": [
+      "Agree on a hand signal with a parent for going outside",
+      "Have two relatives play a crying person and a chatty one",
+      "Have them say what felt kind"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 10,
+     "can_dos": [
+      "funeral-service-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-010-8",
+   "name": "The Card Nobody Sends in a Year",
+   "summary": "Write to someone on the first birthday or anniversary after a death, when most other cards have stopped coming.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Mark it",
+     "do": [
+      "With a parent, put the date on the calendar when someone you know has a loss",
+      "Add their birthday too",
+      "Choose a plain card"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use the name of the person who died",
+      "Tell one exact memory",
+      "Offer one thing you can really do, such as walking the dog"
+     ]
+    },
+    {
+     "name": "Send",
+     "do": [
+      "Have a parent check the tone and address",
+      "Mail it so it arrives a day or two before",
+      "Don't ask for an answer, and mark next year's date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 10,
+     "can_dos": [
+      "funeral-service-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-010-9",
+   "name": "Seat Near the Back",
+   "summary": "Go to a funeral, memorial or public remembrance with a parent and follow the family's customs from arrival to goodbye.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Find out what to wear, whether to cover your head, when people stand and whether flowers are welcome",
+      "Learn who greets the family first"
+     ]
+    },
+    {
+     "name": "Take part",
+     "do": [
+      "Arrive early",
+      "Copy what the family's side does",
+      "Stay quiet when a prayer isn't yours",
+      "Keep the phone away"
+     ]
+    },
+    {
+     "name": "Think after",
+     "do": [
+      "Name one custom that surprised you and find out what it means",
+      "Tell the parent one moment when quiet helped more than words",
+      "Write the family a short thank-you if they invited you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 10,
+     "can_dos": [
+      "funeral-service-10-heart-1",
+      "funeral-service-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-020-6",
+   "name": "Twelve Questions for a Director",
+   "summary": "Interview a funeral director with your parent beside you and turn the notes into a one-page account of a real workday.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write twelve open questions about nights on call, paperwork, hard conversations and what people get wrong",
+      "Put the gentlest first",
+      "Send them ahead through your parent"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "Ask if you may take notes",
+      "Follow one answer deeper instead of racing down the list",
+      "Don't ask for names or details of any family"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Lay out the day by the clock",
+      "Use two exact quotes",
+      "Send the page back for correction and thank them with a handwritten note"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 20,
+     "can_dos": [
+      "funeral-service-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-020-7",
+   "name": "From First Call to Graveside",
+   "summary": "Draw a timeline of everything that happens between a death and a burial or cremation, and who does each part.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Lay it out",
+     "do": [
+      "Place first call, transfer into care, arrangement meeting, permits, preparation, visitation, service and burial or cremation in order",
+      "Color each by who does it"
+     ]
+    },
+    {
+     "name": "Add the roles",
+     "do": [
+      "Write what the director, embalmer, attendant and crematory operator each decide",
+      "Show which steps need a signature and which a family can skip or do itself"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Compare it with a trade book or your state board's consumer page",
+      "Ask a parent which step they'd never heard of",
+      "Fix the step you had in the wrong hands"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 20,
+     "can_dos": [
+      "funeral-service-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-020-8",
+   "name": "Ears First With a Grieving Friend",
+   "summary": "Practice listening to someone who is grieving without fixing, comparing or changing the subject.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Spot the fixes",
+     "do": [
+      "Write things people say to make sadness stop, such as \"be strong\"",
+      "Swap each for a listening line like \"tell me about him\""
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "With a parent, take turns telling a small loss for three minutes",
+      "The listener may only nod, repeat and ask one open question",
+      "Notice how hard quiet is"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Sit with a friend who has had a loss",
+      "Let them choose to talk or play",
+      "Tell a trusted adult the same day if they talk about hurting themselves, being hurt or wanting to die, and call emergency services with that adult if there's danger now"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 20,
+     "can_dos": [
+      "funeral-service-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-020-9",
+   "name": "Front Rooms of a Funeral Home",
+   "summary": "Tour the public rooms of a funeral home with a parent and work out what each space lets a family do.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Have the parent book a quiet hour",
+      "Ask the director to show only public rooms",
+      "Dress neatly"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Sketch entrance, arrangement room, chapel, visitation room and quiet corner",
+      "Note light, chairs, tissues and ways to step outside",
+      "Ask who sets up each and when"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say which job works in each room",
+      "Ask why some doors stay closed and respect the answer",
+      "Show the director your sketch with one kindness you noticed in the design"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 20,
+     "can_dos": [
+      "funeral-service-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-020-10",
+   "name": "After the Casseroles Stop",
+   "summary": "Help your family stay beside a grieving household through the quiet weeks after a funeral.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan with a parent",
+     "do": [
+      "Choose one small job for each second week, such as leaves, trash cans or a school pickup by the adults",
+      "Ask the family what they'd actually like"
+     ]
+    },
+    {
+     "name": "Do it",
+     "do": [
+      "Turn up when you said",
+      "Let them talk about the person or about nothing",
+      "Don't fill silences or give advice"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Write what helped and what didn't",
+      "Keep their private news private",
+      "Tell your parent if someone seems unable to eat, sleep or cope, and review the plan together after two months"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 20,
+     "can_dos": [
+      "funeral-service-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-070-6",
+   "name": "Teach the Rule in Forty Minutes",
+   "summary": "Train your firm's staff on state licensing rules and the Funeral Rule with cases that catch real mistakes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Pull the current rule, state board rules and recent enforcement examples",
+      "Choose six moments, such as a phone price request or a family bringing its own casket",
+      "Write the right words for each"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Let staff answer first",
+      "Act out each case",
+      "Make clear which tasks need a license and which need only training"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give a ten-question check a week later",
+      "Listen to three real calls or conferences",
+      "Retrain on the question most people missed and file the record"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 70,
+     "can_dos": [
+      "funeral-service-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-070-7",
+   "name": "Funeral With Two Faiths",
+   "summary": "Arrange and direct one service for a family with two faiths or a military honor, so each part is right and nobody is left standing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Find out what each side can't go without",
+      "Call both clergy or the honors coordinator yourself",
+      "Learn what must happen before sunset, on which day or by whom"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write one order of service with timing, seating, music and who hands over the flag or earth",
+      "Settle conflicts with the family before the day",
+      "Give a clear price for each choice"
+     ]
+    },
+    {
+     "name": "Direct",
+     "do": [
+      "Brief every helper in five minutes",
+      "Stay where you can see family and door",
+      "Move the program without looking at a watch"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Call within the week",
+      "Ask both sides what was missed",
+      "Write a note in the firm's guide for next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 70,
+     "can_dos": [
+      "funeral-service-70-hands-1",
+      "funeral-service-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-070-8",
+   "name": "Call My Own Firm",
+   "summary": "Find out how honestly and clearly your firm answers price questions by having callers test it for three weeks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Script",
+     "do": [
+      "Write six ordinary callers, such as a person asking only for direct cremation",
+      "Decide what a full, unpressured answer includes",
+      "Tell staff that test calls will come"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Have trusted people call at different hours",
+      "Score whether the price came when asked, was correct and had no push",
+      "Time how long they waited"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Share scores without shaming anyone",
+      "Rewrite the unclear answer",
+      "Test again and show the owner the difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 70,
+     "can_dos": [
+      "funeral-service-70-heart-1",
+      "funeral-service-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-070-10",
+   "name": "Lowest Price Said First",
+   "summary": "Redesign how you present choices so every family hears the simplest and least costly ones as plainly as the rest.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look back",
+     "do": [
+      "Review twenty itemized statements with names covered",
+      "Mark who was told about direct burial, direct cremation, alternative containers and using their own casket"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Write a one-page guide in plain words",
+      "Put choices in order of cost with no \"basic\" or \"cheap\" labels",
+      "Mark what law doesn't require, such as embalming in most cases"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Use it with ten families",
+      "Ask each a month later whether they felt steered",
+      "Show a colleague the changes in choices and complaints"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 70,
+     "can_dos": [
+      "funeral-service-70-heart-1",
+      "funeral-service-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-070-11",
+   "name": "Homeward Across State Lines",
+   "summary": "Bring a person home from another state or country for burial with every permit, carrier and family step in order.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List the laws at both ends",
+      "Call the receiving director or consulate",
+      "Find what the carrier requires for container, embalming and paperwork"
+     ]
+    },
+    {
+     "name": "Arrange",
+     "do": [
+      "Get certified copies, transit permit and translations",
+      "Plan identification at each handover",
+      "Tell the family what might cause delay and what it costs in writing"
+     ]
+    },
+    {
+     "name": "Complete",
+     "do": [
+      "Track the journey",
+      "Meet the arrival",
+      "Check identity and condition before the family comes",
+      "Build a checklist from the case and have another director use it to find gaps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 70,
+     "can_dos": [
+      "funeral-service-70-hands-1",
+      "funeral-service-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-080-6",
+   "name": "Break-Even Service Count",
+   "summary": "Work out how many families a year your funeral home must serve to pay its way without raising pressure on anyone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort costs",
+     "do": [
+      "Split a year's accounts into fixed costs and costs per case",
+      "Include night calls, vehicles and unpaid balances",
+      "Separate cremation from burial"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Divide fixed costs by average contribution per case",
+      "Test ten percent fewer calls and more simple cremations",
+      "See which price is below its own cost"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Change one price or one cost and explain it in the price list",
+      "Check the new list against the Funeral Rule",
+      "Have the accountant challenge the assumptions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 80,
+     "can_dos": [
+      "funeral-service-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-080-8",
+   "name": "Every Pre-Need Dollar Found",
+   "summary": "Match every active pre-need contract to its trust or insurance balance and get an outsider to confirm that it all agrees.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Pull contracts, trust statements and policies",
+      "Match name, date, amount paid and what was guaranteed",
+      "Flag any without a funding record"
+     ]
+    },
+    {
+     "name": "Reconcile",
+     "do": [
+      "Explain each difference to the cent",
+      "Check state deposit time limits, reports and cancellation rights",
+      "Correct and notify where the law requires it"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have an accountant pick fifteen at random",
+      "Phone two contract holders with a clear summary",
+      "Write who checks this each quarter so no one person controls it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 80,
+     "can_dos": [
+      "funeral-service-80-head-1",
+      "funeral-service-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-080-10",
+   "name": "Pull Ten Files Blind",
+   "summary": "Trade file audits with another firm's manager so each home is checked by fresh eyes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Sign confidentiality terms",
+      "Decide on ten random closed cases each",
+      "Build one checklist from state rules, the Funeral Rule and your own policy"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Look for authorizations signed by the right person, itemized statements, identification steps, dates and belongings",
+      "Visit the rooms where each step happens"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Rank findings by harm to a family, not by ease of fixing",
+      "Correct the worst within a week",
+      "Train on one pattern and audit it again next quarter"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 80,
+     "can_dos": [
+      "funeral-service-80-hands-1",
+      "funeral-service-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-080-11",
+   "name": "Would You Come Back",
+   "summary": "Ask families, after some time has passed, whether they'd return, and use their words to change how your home works.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask gently",
+     "do": [
+      "Choose a waiting time with your staff",
+      "Send five short questions with a stamped envelope or a call by someone they liked",
+      "Make refusing easy"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Group answers by moment, such as first call, prices or pickup of ashes",
+      "Read the unhappy ones aloud in private",
+      "Thank staff by name for exact praise"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Phone every family with a problem",
+      "Fix two causes in one season",
+      "Compare the next set of answers and post the results for staff"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 80,
+     "can_dos": [
+      "funeral-service-80-hands-1",
+      "funeral-service-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-090-7",
+   "name": "Regional Capacity Map",
+   "summary": "Find out how many deaths your region could care for with dignity in one week, and where the plan would run out.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Count",
+     "do": [
+      "Ask firms, hospitals, crematories and the medical examiner for cold storage, staff, vehicles and daily limits",
+      "Record normal use so you know what's spare"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run a slow flu surge, a flood with roads cut and a sudden event",
+      "Find the first limit reached in each",
+      "Add faith needs such as quick burial"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Write mutual aid terms for staff, storage, tracking and pay",
+      "Have the emergency manager challenge the numbers",
+      "Set a yearly update"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 90,
+     "can_dos": [
+      "funeral-service-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-090-9",
+   "name": "Green Burial Pilot",
+   "summary": "Run a trial of green burial with a willing cemetery and find out what must change in your care, contracts and advice.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set terms",
+     "do": [
+      "Agree with the cemetery on grave depth, container, markers, vehicle access and long-term care",
+      "Check law and faith needs",
+      "Write what \"green\" will and won't mean"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Train staff on care without embalming, using cooling and shrouds",
+      "Test carrying boards and lowering straps with a weighted form and the cemetery crew"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Serve the first families with a named director",
+      "Ask about weather, touch and time at the grave",
+      "Publish real costs and problems, then decide whether to continue"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 90,
+     "can_dos": [
+      "funeral-service-90-hands-2",
+      "funeral-service-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-090-10",
+   "name": "Speak for the Unclaimed",
+   "summary": "Speak in public for people in your area who die with nobody to bury them, and win one lasting change in how they're treated.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find out",
+     "do": [
+      "Ask the medical examiner, hospital and county what happens now",
+      "Count cases without naming anyone",
+      "Learn who tried to find family and for how long"
+     ]
+    },
+    {
+     "name": "Propose",
+     "do": [
+      "Write one request, such as a yearly service, a named marker or a search standard",
+      "Show the cost",
+      "Bring clergy, veterans' groups and cemeteries together"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Give a five-minute statement at a public meeting",
+      "Use no private stories",
+      "Answer the hardest question about money",
+      "Follow up until there is a written policy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 90,
+     "can_dos": [
+      "funeral-service-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-090-11",
+   "name": "One Standard, Four Locations",
+   "summary": "Bring identification, custody and price disclosure to the same standard in every branch, and prove it with unannounced checks.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set it",
+     "do": [
+      "Compare how each branch tags, logs and releases a person",
+      "Choose the strictest workable step for each",
+      "Write it on two pages with staff from every site"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Run practice cases at each branch, including two people with the same last name",
+      "Have branches teach each other",
+      "Record who is cleared for which task"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Visit without notice",
+      "Follow one person's record from first call to release",
+      "Score branches the same way and fix the system where all of them fail"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give owners and the regional emergency planner the results",
+      "Show that staff from one branch could work a disaster shift in another"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 90,
+     "can_dos": [
+      "funeral-service-90-hands-1",
+      "funeral-service-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-100-6",
+   "name": "The Costly Honest Choice",
+   "summary": "Take one practice that earns your organization money but serves families poorly, and lead its removal.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Name it",
+     "do": [
+      "Look at packages, commissions, urgent-sounding wording and add-on fees",
+      "Ask new staff what made them uneasy",
+      "Choose one and write whom it harms"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Set out the law, professional ethics, grief research and yearly income lost",
+      "Hear the best argument for keeping it",
+      "Write your decision and reasons in one page"
+     ]
+    },
+    {
+     "name": "Do it",
+     "do": [
+      "Change pay or pricing so staff don't suffer for honesty",
+      "Tell families and staff plainly",
+      "Report the financial result a year later without softening it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 100,
+     "can_dos": [
+      "funeral-service-100-heart-1",
+      "funeral-service-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-100-7",
+   "name": "Rebuild a Failing Course",
+   "summary": "Lead a mortuary science faculty in rebuilding the course with the weakest results until graduates do well on boards and in apprenticeship.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the cause",
+     "do": [
+      "Compare board scores by subject, lab hours, dropouts and employers' comments",
+      "Sit in the class",
+      "Talk to those who left"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Rewrite outcomes to match the board outline and accreditor's standards",
+      "Add cases on grief, law and new methods",
+      "Train instructors to give feedback in the lab"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Follow two groups through exams and first jobs",
+      "Publish pass, completion and employment rates together",
+      "Have an outside reviewer visit and act on the harshest finding"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 100,
+     "can_dos": [
+      "funeral-service-100-hands-1",
+      "funeral-service-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-funeral-service-100-9",
+   "name": "Grief Findings Into Practice",
+   "summary": "Turn sound grief research into one change across your organization, test it, and share what happened with the profession.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Choose a real question, such as whether contact three months after a death helps",
+      "Read reviews and original studies",
+      "Ask a grief researcher or counselor what is still disputed"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Design a small voluntary trial",
+      "Protect private data and get ethics advice",
+      "Decide before you begin what result would count as no help"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Report numbers and families' comments, including failures",
+      "Submit it to a journal, conference or state association",
+      "Keep, change or drop the practice by what you found"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "funeral-service",
+     "rung": 100,
+     "can_dos": [
+      "funeral-service-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

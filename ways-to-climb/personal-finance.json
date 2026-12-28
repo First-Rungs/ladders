@@ -1,0 +1,1728 @@
+{
+ "ladder": "personal-finance",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-personal-finance-000-5",
+   "name": "Pay and Say Thanks",
+   "summary": "The learner hands over money for one small real thing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick it with an adult",
+      "Look at the price"
+     ]
+    },
+    {
+     "name": "Pay and tell",
+     "do": [
+      "Give the money, wait for change and say thanks",
+      "Say what you traded and what you got"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 0,
+     "can_dos": [
+      "personal-finance-00-hands-1",
+      "personal-finance-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-020-1",
+   "name": "Three-Part Pay Plan",
+   "summary": "The learner splits every bit of income into spending, saving and giving.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose and split",
+     "do": [
+      "Set the parts with a parent",
+      "Do it the same day money comes"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "After a month, say which part was hardest",
+      "Adjust the plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 20,
+     "can_dos": [
+      "personal-finance-20-hands-1",
+      "personal-finance-20-head-1"
+     ]
+    },
+    {
+     "ladder": "budgeting",
+     "rung": "saves-toward-a-goal",
+     "can_dos": [
+      "budgeting-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "money-basics",
+     "rung": "plans-banks-and-gives",
+     "can_dos": [
+      "money-basics-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-020-2",
+   "name": "Which One Is Worth It",
+   "summary": "The learner compares two products on price and quality before choosing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List and compare",
+     "do": [
+      "Decide what matters most",
+      "Check size, reviews, materials and price with an adult"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Explain your pick",
+      "Say when the other would be smarter"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 20,
+     "can_dos": [
+      "personal-finance-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-020-3",
+   "name": "Every Dollar Diary",
+   "summary": "The learner records every dollar in and out for several weeks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set and write",
+     "do": [
+      "Make columns for date, what, in and out",
+      "Fill it in the same day"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Count your real money weekly",
+      "Find any missing amount"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 20,
+     "can_dos": [
+      "personal-finance-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-020-4",
+   "name": "Give Something That Matters",
+   "summary": "The learner gives time or money to a cause and checks first that it's real.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose and check",
+     "do": [
+      "Say why it matters to you",
+      "Look into it with a parent",
+      "Share no private details"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Do it",
+      "Find out what it helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 20,
+     "can_dos": [
+      "personal-finance-20-heart-1",
+      "personal-finance-20-heart-2"
+     ]
+    },
+    {
+     "ladder": "money-basics",
+     "rung": "plans-banks-and-gives",
+     "can_dos": [
+      "money-basics-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-000-2",
+   "name": "My First Real Purchase",
+   "summary": "With a grown-up beside them, a child buys one small thing the family needs at a real shop, hands over the money and takes the item and change, and tells the story at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready at home",
+     "do": [
+      "Pick one small thing the family needs, like bread or a piece of fruit",
+      "Practice what to say: \"I'd like this, please\" and \"thank you\"",
+      "Agree with your grown-up what to do if you lose sight of each other"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Buy it yourself",
+     "do": [
+      "Walk to the shop beside your grown-up, holding hands in the parking lot",
+      "At the counter, with your grown-up beside you, hand the money to the seller and take the item and the change"
+     ]
+    },
+    {
+     "name": "Tell the story",
+     "do": [
+      "At home, tell someone what you bought and what you gave for it",
+      "Say why you had to give money to get it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 0,
+     "can_dos": [
+      "personal-finance-00-head-1",
+      "personal-finance-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-000-3",
+   "name": "The Waiting Timer",
+   "summary": "For two weeks a child practices waiting a short, set time for something they want, using a sand timer they decorated, and stretches the wait a little every few days.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make a waiting timer",
+     "do": [
+      "Decorate a sand timer or kitchen timer as your waiting timer",
+      "Agree with a grown-up on a short wait to start, like five minutes"
+     ]
+    },
+    {
+     "name": "Practice waiting every day",
+     "do": [
+      "Each day, when you want a treat or a toy, wait until the timer runs out first",
+      "Every few days, try a longer wait, like until after lunch"
+     ]
+    },
+    {
+     "name": "Show your waiting",
+     "do": [
+      "Wait for a set time for something you really want, while a grown-up watches",
+      "Tell the grown-up what helped you wait"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 0,
+     "can_dos": [
+      "personal-finance-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-010-1",
+   "name": "Needs and Wants Showdown",
+   "summary": "In one weekend a child gathers pictures of twenty things, sorts them into needs and wants with the family, defends the tricky ones, and makes a two-sided poster.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather the pictures",
+     "do": [
+      "Draw twenty things, or ask a grown-up to cut pictures from old store flyers for you",
+      "Include food, clothes, toys, snacks and things for the home"
+     ]
+    },
+    {
+     "name": "Sort and defend",
+     "do": [
+      "Sort each picture into a needs pile or a wants pile",
+      "Say why each one belongs where you put it, and listen when someone disagrees"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the needs and wants poster",
+     "do": [
+      "Glue the pictures onto a poster with a needs side and a wants side",
+      "Explain the trickiest one to a grown-up and why you put it where you did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 10,
+     "can_dos": [
+      "personal-finance-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-010-2",
+   "name": "Price Tag Detective",
+   "summary": "A learner counts the money in their jar, takes it to a shop with a grown-up, checks price tags to see what they could afford, and decides whether to buy or keep saving.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Count your money",
+     "do": [
+      "Count the money in your jar before the trip",
+      "Write the total on a card to carry, and keep the money in a closed envelope"
+     ]
+    },
+    {
+     "name": "Read the price tags",
+     "do": [
+      "At a shop with a grown-up beside you, find five things you would like and read each price tag",
+      "For each one, say whether your money is enough"
+     ]
+    },
+    {
+     "name": "Choose and explain",
+     "do": [
+      "Decide whether to buy one thing or keep saving for something you want more",
+      "Tell the grown-up why you chose, and if you buy, count out the money yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 10,
+     "can_dos": [
+      "personal-finance-10-head-2",
+      "personal-finance-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "money-basics",
+     "rung": "counts-and-makes-change",
+     "can_dos": [
+      "money-basics-2-head-1",
+      "money-basics-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-010-3",
+   "name": "Spend or Save Board Game",
+   "summary": "A learner designs a board game where players are tempted to spend coins along the path but need enough to buy the thing they are saving for at the end, then plays it with the family and explains why skipping temptations works.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Design the board",
+     "do": [
+      "Draw a path of twenty squares on a big sheet of card",
+      "Write a spending temptation on some squares, like \"Buy a snack for two coins?\", and a way to earn coins on others"
+     ]
+    },
+    {
+     "name": "Set the goal",
+     "do": [
+      "Pick a thing to save for at the end of the path that costs a set number of coins",
+      "Make paper coin tokens for each player"
+     ]
+    },
+    {
+     "name": "Play and explain",
+     "do": [
+      "Play the game with the family, counting coins each turn to check if you have enough for the goal",
+      "Explain to the players why skipping a temptation helped you reach the goal"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 10,
+     "can_dos": [
+      "personal-finance-10-heart-1",
+      "personal-finance-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-030-5",
+   "name": "Forecast Then Actual Month",
+   "summary": "Run one full month on a written budget with a forecast column and an actual column, then use the gaps to write a better second month.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Forecast",
+     "do": [
+      "List every dollar you expect in, from allowance, chores or gifts",
+      "Split it among saving, giving, needs and wants until nothing is left unassigned",
+      "Write each amount in a \"planned\" column"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write down every purchase the same day in the \"actual\" column",
+      "Note any ad, video or friend that made you want something and wait two days before buying it"
+     ]
+    },
+    {
+     "name": "Compare and replan",
+     "do": [
+      "Subtract actual from planned on each line",
+      "Circle the largest gap and write its cause",
+      "Change at least two lines in next month's plan and show a parent why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 30,
+     "can_dos": [
+      "personal-finance-30-hands-1",
+      "personal-finance-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-040-5",
+   "name": "Smallest Payment Trap Graph",
+   "summary": "Chart what one credit card balance costs at the smallest payment and at two larger ones, and explain why the first line takes so long to reach zero.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the case",
+     "do": [
+      "Choose a sample balance and a yearly rate from a real card's published terms",
+      "Find how that card works out its minimum payment, often a small percent with a dollar floor"
+     ]
+    },
+    {
+     "name": "Run three payoffs",
+     "do": [
+      "Enter the minimum, a fixed payment and double that fixed payment in a card payoff calculator",
+      "Record months to zero and total interest for each",
+      "Graph the balance over time on one page"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Check the first month's interest by hand as balance times yearly rate divided by twelve",
+      "Show a parent how much of the first minimum payment was interest and how much was debt"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 40,
+     "can_dos": [
+      "personal-finance-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-040-6",
+   "name": "Three Statements to the Cent",
+   "summary": "Match your own money record to three account statements in a row and end each month with a difference of zero or a named reason.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Tick and tie",
+     "do": [
+      "Put a mark beside every item that appears in both your record and the statement",
+      "List what is only in yours, such as a card payment still pending",
+      "List what is only in theirs, such as a fee or interest"
+     ]
+    },
+    {
+     "name": "Close the gap",
+     "do": [
+      "Start from the statement balance, add deposits not yet shown and subtract payments not yet cleared",
+      "Fix your record for fees and slips",
+      "Keep going until both balances agree to the cent"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Write the bank a short question about any item neither you nor a parent can explain",
+      "File each month's matched page for a parent to check"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 40,
+     "can_dos": [
+      "personal-finance-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-040-7",
+   "name": "Doorstep Price Detective",
+   "summary": "Take over the research for one thing you have been saving toward, and buy it only after its full delivered cost beats two rivals on paper.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "State the goal",
+     "do": [
+      "Write what you want, why it matters to you and the date you could pay in full",
+      "Decide whether that date calls for plain savings or something longer"
+     ]
+    },
+    {
+     "name": "Price three sellers",
+     "do": [
+      "List item price, tax, shipping and fees for each",
+      "Work out the unit price or the cost per expected year of use",
+      "Read ten reviews from the middle ratings, not only the best and worst"
+     ]
+    },
+    {
+     "name": "Read the return policy",
+     "do": [
+      "Find the number of days, who pays return shipping and any restocking fee",
+      "Write down what would make you send it back"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Show a parent the sheet before paying",
+      "Keep the receipt with it and compare the final charge with your figure"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 40,
+     "can_dos": [
+      "personal-finance-40-hands-2",
+      "personal-finance-40-heart-1",
+      "personal-finance-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-050-5",
+   "name": "Two Training Paths Priced",
+   "summary": "Build a side-by-side cost sheet for two real training paths after high school, including what a loan would cost by its last payment.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect net prices",
+     "do": [
+      "Take tuition, fees, housing and books for one college and one trade or community program from their own published figures",
+      "Run each college's net price calculator with a parent"
+     ]
+    },
+    {
+     "name": "Fill the gap",
+     "do": [
+      "Subtract savings, grants and expected work pay in that order",
+      "List two scholarships with their deadlines and what each asks for",
+      "Put only what remains in the loan column"
+     ]
+    },
+    {
+     "name": "Cost the loan",
+     "do": [
+      "Use the current federal rate and a ten-year repayment to find the monthly payment and the total repaid",
+      "Compare that payment with a starting wage in the field",
+      "Present both paths to your family with the one you favor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 50,
+     "can_dos": [
+      "personal-finance-50-head-2",
+      "personal-finance-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-050-6",
+   "name": "Phishing Drill and Account Lockdown",
+   "summary": "Harden your own money accounts, then run a sorting drill that teaches your family to catch a scam message before clicking.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Lock down",
+     "do": [
+      "Give each money account its own long password kept in a password manager",
+      "Turn on two-step sign-in and store the backup codes offline",
+      "Switch on alerts for every charge"
+     ]
+    },
+    {
+     "name": "Build the drill",
+     "do": [
+      "Write ten sample messages on paper, half honest and half fake, with no working links",
+      "Put in a mismatched sender address, a rush to act, a request for a code and a payment by gift card"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Have each person sort the ten and name the clue",
+      "Practice hanging up and calling the number printed on the card",
+      "Write out where to report a scam, starting with the bank and the Federal Trade Commission"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 50,
+     "can_dos": [
+      "personal-finance-50-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-050-7",
+   "name": "My Money Story Interview",
+   "summary": "Trace one of your money habits back to where it began and test a small change to it for two weeks.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Interview",
+     "do": [
+      "Ask two older relatives what money was like when they were your age and what their family never said aloud about it",
+      "Ask what they do today because of it"
+     ]
+    },
+    {
+     "name": "Read yourself",
+     "do": [
+      "Go through your last thirty purchases and mark how you felt at each one",
+      "Name one pattern, such as spending after a bad day or refusing to spend at all",
+      "Match it to something you saw or heard growing up"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Write one rule for the habit, such as a day's wait or a set amount for fun",
+      "Follow it for two weeks",
+      "Tell a parent what was harder than you expected"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 50,
+     "can_dos": [
+      "personal-finance-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-060-6",
+   "name": "Three Bureau Credit File Audit",
+   "summary": "Pull your own credit report from all three nationwide bureaus, check every line, and prepare a dispute for anything wrong.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pull",
+     "do": [
+      "Request the free reports through the official federally authorized site",
+      "Save each one",
+      "Note that the reports themselves usually leave out the score"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Check every account's owner, balance, limit, open date and payment history",
+      "Compare the three files line by line",
+      "Work out your card balances as a percent of your limits"
+     ]
+    },
+    {
+     "name": "Dispute",
+     "do": [
+      "Write to the bureau and the lender about each error, with copies of proof",
+      "Log the date sent, since the bureau generally has 30 days to investigate",
+      "If you find no error, draft a practice dispute on a sample report"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Rank what is helping and hurting your file, from payment history down",
+      "Show someone experienced the one change that would help most this year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 60,
+     "can_dos": [
+      "personal-finance-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-060-9",
+   "name": "Emergency Fund Stress Test",
+   "summary": "Size a cash reserve to your own household's risks, start filling it by automatic transfer, and test it against a job loss on paper.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the core number",
+     "do": [
+      "Total only what must be paid if income stopped, such as rent, utilities, basic food, insurance and minimum debt payments",
+      "Leave out everything you would cancel"
+     ]
+    },
+    {
+     "name": "Choose the months",
+     "do": [
+      "Weigh how steady your income is, how many people earn, your health costs and your insurance deductibles",
+      "Pick a target and write the reasons in three sentences"
+     ]
+    },
+    {
+     "name": "Fill it",
+     "do": [
+      "Open a separate insured savings account",
+      "Set a transfer for payday",
+      "Set a first milestone equal to your largest deductible"
+     ]
+    },
+    {
+     "name": "Stress it",
+     "do": [
+      "Run a four-month layoff with one car repair on paper",
+      "Record the week the money would run out",
+      "Adjust the target and explain it to someone who shares the bills"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 60,
+     "can_dos": [
+      "personal-finance-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-060-10",
+   "name": "Lease Clause Review Sign-off",
+   "summary": "Mark up a full lease or loan agreement and satisfy an experienced reviewer that you know what you would owe and when.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark it up",
+     "do": [
+      "Highlight every cost in one color, every penalty in another and every duty in a third",
+      "Find the clauses on early ending, renewal, late fees, repairs, entry and deposit return, or the rate, term and prepayment rule on a loan"
+     ]
+    },
+    {
+     "name": "Total it",
+     "do": [
+      "Add everything due before move-in or closing",
+      "Work out the cost of leaving three months early",
+      "Check any deposit or late fee clause against your state's own tenant or lending guide"
+     ]
+    },
+    {
+     "name": "Question it",
+     "do": [
+      "Write each unclear point as a question to the landlord or lender",
+      "Ask that any promise made aloud be added in writing"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Explain five clauses the reviewer picks",
+      "Say which one you would try to change before signing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 60,
+     "can_dos": [
+      "personal-finance-60-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-060-11",
+   "name": "Shared Costs Table Talk",
+   "summary": "Lead a calm money meeting with the people you live with and leave with a written agreement on who pays what and when.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "List every shared bill with its average and due date",
+      "Draft three ways to split it, such as equal shares, shares by income and shares by room or use",
+      "Send the list a day ahead"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Let each person say what worries them about money before any numbers",
+      "Run each split with real figures",
+      "Agree what happens when someone is short one month"
+     ]
+    },
+    {
+     "name": "Write and test",
+     "do": [
+      "Record names, amounts, due dates and how proof of payment is shared",
+      "Try it for one full month",
+      "Meet again for fifteen minutes and fix the line that caused friction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 60,
+     "can_dos": [
+      "personal-finance-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-070-7",
+   "name": "Marginal Bracket Decision Lab",
+   "summary": "Run three money decisions through this year's tax rules by hand and show how each one changes the tax a household owes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the base case",
+     "do": [
+      "Take a sample or your own household's income and filing status",
+      "Subtract the standard deduction",
+      "Tax each slice at its own bracket from the current official tables",
+      "Work out marginal and average rates"
+     ]
+    },
+    {
+     "name": "Test decisions",
+     "do": [
+      "Add a side job including self-employment tax",
+      "Add a pretax retirement contribution",
+      "Swap a deduction for a credit of the same size",
+      "Recompute after each"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write why a raise into a higher bracket does not tax all of the income more",
+      "Check one result with tax software",
+      "Walk another adult through your three answers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 70,
+     "can_dos": [
+      "personal-finance-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-070-8",
+   "name": "Five Year Household Plan Book",
+   "summary": "Write a five-year plan for your household that turns goals into dated, funded lines and sets a yearly review.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start with where you stand",
+     "do": [
+      "Write a net-worth statement and a yearly cash-flow statement from real records",
+      "Agree with your household on no more than five goals and rank them by what you value"
+     ]
+    },
+    {
+     "name": "Cost and schedule",
+     "do": [
+      "Price each goal in future dollars with a stated inflation rate",
+      "Work out the monthly saving each needs",
+      "Add them up and cut or delay goals until the total fits your surplus"
+     ]
+    },
+    {
+     "name": "Stress and review",
+     "do": [
+      "Rerun the plan with one income lost for six months",
+      "Write what gives way first",
+      "Set a yearly review date with a one-page checklist and complete the first review with everyone affected present"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 70,
+     "can_dos": [
+      "personal-finance-70-hands-1",
+      "personal-finance-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-070-9",
+   "name": "Volunteer Tax Site Season",
+   "summary": "Earn the volunteer tax preparer certification and prepare basic returns at a community tax site through a filing season.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Certify",
+     "do": [
+      "Study the program's current training guide",
+      "Pass the ethics test and at least the basic return test",
+      "Learn which returns are out of scope for your certification"
+     ]
+    },
+    {
+     "name": "Prepare under review",
+     "do": [
+      "Work from the intake sheet and interview, never from guesses",
+      "Confirm identity, filing status and dependents before entering income",
+      "Hand every return to a second certified reviewer"
+     ]
+    },
+    {
+     "name": "Learn from corrections",
+     "do": [
+      "Keep a log of reviewer corrections with no taxpayer details in it",
+      "Look up the rule behind each one",
+      "Aim for a run of ten returns with no correction and have your site coordinator confirm it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 70,
+     "can_dos": [
+      "personal-finance-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-070-10",
+   "name": "App Forecast Versus Ledger",
+   "summary": "Audit a budgeting app or AI tool against your real records for eight weeks and measure how often it is wrong.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the test",
+     "do": [
+      "Export the tool's categories and month-end forecast each week",
+      "Keep your own statements as the truth",
+      "Share no account numbers with a general chatbot"
+     ]
+    },
+    {
+     "name": "Score it",
+     "do": [
+      "Count miscategorized items, duplicated transfers and refunds shown as income",
+      "Divide errors by total entries for an error rate",
+      "Compare forecast balance with actual balance in dollars"
+     ]
+    },
+    {
+     "name": "Correct and rule",
+     "do": [
+      "Fix rules that repeat the same error",
+      "Test one piece of its advice against your plan",
+      "Write which jobs you will let the tool do alone and which you will always check, with the figures behind each choice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 70,
+     "can_dos": [
+      "personal-finance-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-070-11",
+   "name": "Sales Pitch Seminar Field Notes",
+   "summary": "Attend a free sales seminar on an investment, a timeshare or an insurance product, sign nothing, and test its claims afterward against the documents.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write your own goals and the sentence you will use to decline",
+      "Leave payment cards at home",
+      "Go with another adult"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Note each pressure move, such as a deadline, a free meal, scarcity or testimonials",
+      "Ask for the total yearly cost, how you would get out and how the presenter is paid",
+      "Take the written disclosures home"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look the presenter up in the public broker, adviser or insurance license database",
+      "Find the fees and surrender or resale terms in the documents",
+      "Write one page comparing the pitch with your plan and share it with someone who was tempted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 70,
+     "can_dos": [
+      "personal-finance-70-heart-1",
+      "personal-finance-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-080-6",
+   "name": "Coverage Gap Map",
+   "summary": "Review one consenting household's insurance policies and produce a one-page map of gaps, overlaps and questions for a licensed agent.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect declarations pages",
+     "do": [
+      "Get health, disability, life, property and liability policies, including coverage through work",
+      "Record limits, deductibles, exclusions and beneficiaries for each"
+     ]
+    },
+    {
+     "name": "Test with events",
+     "do": [
+      "Walk through a house fire, a six-month illness, an early death and a lawsuit after a car crash",
+      "Write what each policy pays and what the family pays",
+      "Check liability limits against net worth"
+     ]
+    },
+    {
+     "name": "Map it",
+     "do": [
+      "Mark overlaps such as duplicate accident cover and gaps such as flood or long-term disability",
+      "Phrase each finding as a question for a licensed agent",
+      "Walk the household through the map without recommending a product"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 80,
+     "can_dos": [
+      "personal-finance-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-080-7",
+   "name": "Debt Collector Rights Clinic",
+   "summary": "Prepare and give a short clinic for adults on what debt collectors and credit bureaus may and may not do, with letters they can adapt.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the law",
+     "do": [
+      "Read the federal summaries of the Fair Debt Collection Practices Act and Fair Credit Reporting Act",
+      "Note the 30-day window to dispute a debt after the validation notice, the limits on calling hours and the right to dispute report errors",
+      "Look up your state's added rules"
+     ]
+    },
+    {
+     "name": "Build the kit",
+     "do": [
+      "Make a one-page chart of violation, right and where to complain",
+      "Draft sample letters to dispute a debt and to ask a collector to stop contact",
+      "Warn that a court summons always needs an answer and a legal aid referral"
+     ]
+    },
+    {
+     "name": "Give it",
+     "do": [
+      "Teach it through a library or community group",
+      "Run three case cards and have people name the right that applies",
+      "Check that each person can say where to complain, then fix the slide that confused them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 80,
+     "can_dos": [
+      "personal-finance-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-080-8",
+   "name": "Shoebox to Statements Interview",
+   "summary": "Interview a volunteer household about its money and turn the papers it hands you into a cash-flow statement and a net-worth statement.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree the ground rules",
+     "do": [
+      "Put in writing what you will see, how you will store it and when you will return or destroy it",
+      "Explain that you are helping to organize, not giving licensed advice"
+     ]
+    },
+    {
+     "name": "Interview",
+     "do": [
+      "Open with what they want from this rather than with debts",
+      "Use open questions and pause after hard answers",
+      "Ask about irregular income, yearly bills and money lent or owed to family"
+     ]
+    },
+    {
+     "name": "Build and confirm",
+     "do": [
+      "Sort three months of statements into fixed, variable and occasional costs",
+      "List assets at today's value and every debt with its rate",
+      "Check that yearly surplus roughly matches the change in savings and explain any gap"
+     ]
+    },
+    {
+     "name": "Hand back",
+     "do": [
+      "Present both statements in plain words",
+      "Ask what stands out to them before you say what stands out to you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 80,
+     "can_dos": [
+      "personal-finance-80-hands-1",
+      "personal-finance-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-080-9",
+   "name": "Snowball Avalanche or Consolidate",
+   "summary": "Work beside someone with several debts to compare three payoff routes, let them choose one, and follow it for three months.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "List the debts",
+     "do": [
+      "Record balance, rate, minimum and due date from actual statements",
+      "Flag anything past due, in court or secured by a home or car for a nonprofit credit counselor or legal aid"
+     ]
+    },
+    {
+     "name": "Compare routes",
+     "do": [
+      "Run smallest balance first, highest rate first and one consolidation offer with its fee and term included",
+      "Show months to finish and total interest for each on one page"
+     ]
+    },
+    {
+     "name": "Let them choose",
+     "do": [
+      "Ask which plan they would keep on a bad week",
+      "Write their choice in their own words",
+      "Set up automatic minimums on every debt"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Meet monthly for twenty minutes",
+      "Chart the balance",
+      "When a payment slips, ask what happened and redraw the plan together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 80,
+     "can_dos": [
+      "personal-finance-80-hands-2",
+      "personal-finance-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-080-10",
+   "name": "Robo Portfolio Second Opinion",
+   "summary": "Critique an automated adviser's proposal for a sample household and defend your findings before a credentialed planner.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Run it",
+     "do": [
+      "Enter a detailed sample household into an automated planning tool",
+      "Save the questions it asked, the mix it proposed and every assumption it states"
+     ]
+    },
+    {
+     "name": "Find what it missed",
+     "do": [
+      "Check high-rate debt, emergency cash, workplace match, taxes on selling old holdings and money needed within five years",
+      "Add the advisory fee to the fund expense ratios and compute the yearly dollar cost"
+     ]
+    },
+    {
+     "name": "Change one answer",
+     "do": [
+      "Alter the risk score by one step and record how the mix moves",
+      "Say whether the household's real ability to take a loss supports it"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present what you would keep, change and ask",
+      "Have the planner challenge one figure and answer from the tool's own disclosures"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 80,
+     "can_dos": [
+      "personal-finance-80-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-090-6",
+   "name": "Fiduciary or Sales Standard Brief",
+   "summary": "Write a two-page plain brief that tells a household which duty each kind of money professional owes it and how to find out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study the duties",
+     "do": [
+      "Compare the duty of care and duty of loyalty under the Investment Advisers Act with Regulation Best Interest for brokers",
+      "Add the standard for insurance agents in your state",
+      "Note when giving personalized investment advice for pay requires registration"
+     ]
+    },
+    {
+     "name": "Trace the pay",
+     "do": [
+      "Read one firm's Form CRS and one adviser's Form ADV Part 2A brochure",
+      "Mark commissions, asset-based fees, revenue sharing and dual registration",
+      "Write how each could tilt advice"
+     ]
+    },
+    {
+     "name": "Test the brief",
+     "do": [
+      "Add six questions a client should ask at a first meeting",
+      "Have a credentialed counselor correct it",
+      "Give it to two adults and see whether each can classify three sample professionals"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 90,
+     "can_dos": [
+      "personal-finance-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-090-9",
+   "name": "Money Workshop Pretest to Posttest",
+   "summary": "Design and teach a 90-minute personal finance workshop twice, using performance evidence from the first group to rebuild the second.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Design backward",
+     "do": [
+      "Write one outcome people can perform, such as finding the true cost of an installment offer",
+      "Build a five-item task that tests it",
+      "Cut any slide that does not serve it"
+     ]
+    },
+    {
+     "name": "Teach the first group",
+     "do": [
+      "Give the task cold at the start",
+      "Model one example, solve one together and have pairs solve one alone",
+      "Give a fresh version at the end"
+     ]
+    },
+    {
+     "name": "Study the results",
+     "do": [
+      "Chart correct answers by item before and after",
+      "Find the item with the smallest gain",
+      "Replace that segment with a worked case and more practice"
+     ]
+    },
+    {
+     "name": "Teach again",
+     "do": [
+      "Compare the two groups' gains",
+      "Check with three people a month later whether they used it",
+      "Give the plan and data to a teaching mentor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 90,
+     "can_dos": [
+      "personal-finance-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-090-10",
+   "name": "Referral Boundary Role Plays",
+   "summary": "Handle eight counseling scenarios with a supervisor playing the client and refer at the right moment to the right professional.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Map the limits",
+     "do": [
+      "List what you may do as a counselor and what belongs to an attorney, enrolled agent or CPA, registered adviser, licensed insurance agent or crisis service",
+      "Build a vetted local list with fees and languages"
+     ]
+    },
+    {
+     "name": "Play the cases",
+     "do": [
+      "Include a wage garnishment notice, back taxes with unfiled returns, a request to pick a fund, an inherited house and a client who hints at abuse at home",
+      "Name the limit out loud without leaving the person stranded"
+     ]
+    },
+    {
+     "name": "Close the loop",
+     "do": [
+      "Practice asking permission, making the introduction and checking back within a week",
+      "Have the supervisor mark any answer that drifted into legal, tax or investment advice",
+      "Replay those until none do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 90,
+     "can_dos": [
+      "personal-finance-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-090-11",
+   "name": "Counselor Chair Shadow Day",
+   "summary": "Shadow a credentialed financial counselor for a day with clients' consent and study how disclosure, listening and referral work in a live session.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Sign the confidentiality form",
+      "Read the profession's code of ethics",
+      "Make an observation sheet for open questions, silences, options offered and referrals"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Sit out of the client's line of sight",
+      "Note the exact words used to explain fees, limits and conflicts",
+      "Count how long the client talks compared with the counselor"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Ask why one option was left out and why one referral was made",
+      "Describe one moment you would have handled differently",
+      "Rewrite your own opening disclosure and have the counselor mark it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 90,
+     "can_dos": [
+      "personal-finance-90-head-1",
+      "personal-finance-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-100-6",
+   "name": "Comprehensive Plan Capstone Defense",
+   "summary": "Build a full financial plan for one household across every planning area and defend it before a CFP professional or a registered program's faculty.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Discover",
+     "do": [
+      "Define the scope in writing",
+      "Gather statements, policies, tax returns and estate documents",
+      "Rank goals with the household and record their assumptions beside yours"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Work through cash flow, risk, investments, tax, retirement, education and estate",
+      "State inflation, return and longevity assumptions with sources",
+      "Run a base case and two bad cases"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Give at least two options for each major issue with cost and trade-off",
+      "Put recommendations in order with an owner and date for each",
+      "Set review triggers such as a birth, move or job change"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present in under an hour without jargon",
+      "Answer challenges on any number from your working papers",
+      "Revise until the reviewer accepts it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 100,
+     "can_dos": [
+      "personal-finance-100-hands-1",
+      "personal-finance-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-100-7",
+   "name": "One Change Ripple Map",
+   "summary": "Trace one large life change through all seven planning areas and publish the map as a teaching case.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose the shock",
+     "do": [
+      "Pick one change for a sample household, such as a parent leaving paid work to give care or a stock grant vesting",
+      "Write the plan as it stood before"
+     ]
+    },
+    {
+     "name": "Trace it",
+     "do": [
+      "Follow first effects on cash flow and insurance, then second effects on tax bracket, retirement credits, college aid and beneficiaries",
+      "Quantify at least six links",
+      "Mark two that pull in opposite directions"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Hand a planner the case without the map and compare what each of you caught",
+      "Add the missed links",
+      "Write three discussion questions and an answer key for a class"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 100,
+     "can_dos": [
+      "personal-finance-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-100-8",
+   "name": "Estate Document Gap Review",
+   "summary": "Help one consenting family list its estate documents, beneficiaries and unanswered questions, and take that list with them to an estate attorney.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "List wills, trusts, financial and health care powers of attorney, guardians named for minors, account titles and every beneficiary form",
+      "Record dates and where the originals are kept"
+     ]
+    },
+    {
+     "name": "Find conflicts",
+     "do": [
+      "Compare beneficiary forms with the will, since the form usually controls that account",
+      "Look for a former spouse, a minor named outright, no backup name or an unfunded trust"
+     ]
+    },
+    {
+     "name": "Know when to stop",
+     "do": [
+      "Mark minor children, a blended family, a business, property in two states or a relative with disabilities as attorney matters",
+      "Draft no legal documents yourself",
+      "Write the questions in the family's own words"
+     ]
+    },
+    {
+     "name": "Follow through",
+     "do": [
+      "Attend the meeting if invited",
+      "Track each change until the institution confirms it in writing",
+      "Give the family a one-page index"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 100,
+     "can_dos": [
+      "personal-finance-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-100-9",
+   "name": "AI Planning Tool Rulebook",
+   "summary": "Write and test the rules for how AI tools may be used in a planning practice, down to who signs off on what.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the boundaries",
+     "do": [
+      "List allowed uses such as meeting summaries and scenario drafts",
+      "List barred uses such as final suitability judgments",
+      "Require client consent and a check of where client data goes"
+     ]
+    },
+    {
+     "name": "Probe it",
+     "do": [
+      "Give the tool twelve planning questions with known answers, including a changed contribution limit, a state tax trap and a client with conflicting goals",
+      "Log wrong facts, invented sources and overconfident advice"
+     ]
+    },
+    {
+     "name": "Write the controls",
+     "do": [
+      "Require current-law checks against the primary source, a hand recomputation of one key figure and a named human reviewer",
+      "Define when the planner's judgment overrides the output"
+     ]
+    },
+    {
+     "name": "Trial it",
+     "do": [
+      "Use the rulebook on three past cases with identities removed",
+      "Count errors caught at each control",
+      "Have a compliance reviewer or senior planner approve the final version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 100,
+     "can_dos": [
+      "personal-finance-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-100-10",
+   "name": "Conflicted Pay Client Dialogues",
+   "summary": "Show a senior planner that you can state your own conflict of interest in plain words and still recommend what serves the client.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the cases",
+     "do": [
+      "Build four where pay points the wrong way, such as rolling over a low-cost workplace plan into a fee account, paying off a mortgage from managed assets, an in-house fund and a referral fee",
+      "Compute your pay under each choice"
+     ]
+    },
+    {
+     "name": "Speak them",
+     "do": [
+      "Tell the client the dollar difference to you before the recommendation",
+      "Offer the choice that pays you less with equal care",
+      "Invite an outside opinion"
+     ]
+    },
+    {
+     "name": "Be judged",
+     "do": [
+      "Have the planner play a trusting client and then a suspicious one",
+      "Replay until the client can repeat the conflict accurately",
+      "Write the disclosure and the file note you would keep for one case"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 100,
+     "can_dos": [
+      "personal-finance-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-personal-finance-100-11",
+   "name": "Learner to Helper Mentorship Year",
+   "summary": "Mentor one adult for a year until that person runs a steady household budget and starts guiding someone else.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Assess and agree",
+     "do": [
+      "Have them show you their last three months rather than describe them",
+      "Choose three skills to own by year's end",
+      "Agree on monthly meetings and privacy"
+     ]
+    },
+    {
+     "name": "Fade your help",
+     "do": [
+      "Do the first monthly close together, watch the second and only read the third",
+      "Ask \"what would you check next\" before correcting",
+      "Keep a log of what no longer needs you"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Observe them help a relative with one bounded task, such as listing debts",
+      "Coach afterward on listening and limits",
+      "Confirm six closed months, a funded reserve and one person they have helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "personal-finance",
+     "rung": 100,
+     "can_dos": [
+      "personal-finance-100-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

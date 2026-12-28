@@ -1,0 +1,141 @@
+{
+ "ladder": "catapults-and-trebuchets",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-catapults-and-trebuchets-levers-that-throw-2",
+   "name": "Ruler Seesaw Balance Lab",
+   "summary": "The learner builds a ruler-and-pencil seesaw and balances a heavy object against a light one by moving the pivot. At the end there is a balance chart showing where the pivot had to go for each pair, and the learner can explain why.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the seesaw",
+     "do": [
+      "Tape a round pencil to the table as the pivot and lay a ruler across it",
+      "Balance two equal coins at each end and note where the pivot sits"
+     ]
+    },
+    {
+     "name": "Balance heavy against light",
+     "do": [
+      "Put a stack of five coins at one end and one coin at the other",
+      "Slide the ruler over the pencil until it balances and write down the two arm lengths",
+      "Try two more pairs, such as an eraser and a paper clip, and add them to a chart"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Show a grown-up one balance and say which side the pivot moved toward and why",
+      "Tap the short end gently and watch how far the long end moves, then explain what that means for a throwing arm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "catapults-and-trebuchets",
+     "rung": "levers-that-throw",
+     "can_dos": [
+      "catapults-and-trebuchets-2-hands-1",
+      "catapults-and-trebuchets-2-head-2"
+     ]
+    },
+    {
+     "ladder": "simple-machines",
+     "rung": "levers-and-balance",
+     "can_dos": [
+      "simple-machines-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-catapults-and-trebuchets-levers-that-throw-6",
+   "name": "Three-to-One Arm Race",
+   "summary": "Build a throwing arm whose pivot can move and show how a short, strong push becomes a long, fast throw.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Have an adult drill a paint stick at the halfway, one-third and one-fourth points",
+      "Mount it on a dowel axle",
+      "Add a cup to the long end"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Press the short end down exactly two inches each time",
+      "Measure how far the cup rises at each hole",
+      "Write the ratio"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Predict which hole throws a paper ball farthest and then test",
+      "Say what you paid in push for that extra distance",
+      "Have someone feel both ends and agree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "catapults-and-trebuchets",
+     "rung": "levers-that-throw",
+     "can_dos": [
+      "catapults-and-trebuchets-2-head-2",
+      "catapults-and-trebuchets-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-catapults-and-trebuchets-levers-that-throw-8",
+   "name": "Parts Tray Quartermaster",
+   "summary": "You run the parts tray for a group building levers and pulleys, so every piece is signed out, shared and back in its place at the end.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Outline the tray",
+     "do": [
+      "Trace each ruler, spool, pulley, cord and spring scale on card",
+      "Label which simple machine each part belongs to"
+     ]
+    },
+    {
+     "name": "Open the counter",
+     "do": [
+      "Write who has what and when it is due",
+      "When two builders want the one movable pulley, set a five-minute turn"
+     ]
+    },
+    {
+     "name": "Close the count",
+     "do": [
+      "Match every part to its outline",
+      "Track down what is missing before anyone leaves"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show the leader an outline sheet with no empty shapes",
+      "Name one part to double up next time because it caused a wait"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "catapults-and-trebuchets",
+     "rung": "levers-that-throw",
+     "can_dos": [
+      "catapults-and-trebuchets-2-head-1",
+      "catapults-and-trebuchets-2-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

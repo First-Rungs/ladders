@@ -1,0 +1,2000 @@
+{
+ "ladder": "reading",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-reading-055-5",
+   "name": "Convince Me Otherwise",
+   "summary": "The reader argues a view of a book, then lets a better reading change it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Claim and listen",
+     "do": [
+      "Compare two works",
+      "Say which does something better",
+      "Hear a different reading with page evidence"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Write what you now see",
+      "Name the line that moved you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 55,
+     "can_dos": [
+      "reading-55-heart-2",
+      "reading-55-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-060-5",
+   "name": "One Poet, Whole Book",
+   "summary": "The reader finishes a full book of modern poems and finds how they speak to each other.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read and mark",
+     "do": [
+      "Take two poems a day",
+      "Read one aloud",
+      "Note returning images and changes"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick three that hold the book together",
+      "Explain them to someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 60,
+     "can_dos": [
+      "reading-60-hands-2",
+      "reading-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-000-1",
+   "name": "Make Your Own Picture Book",
+   "summary": "With an adult's help, the learner makes a small picture book from family photos or their own drawings, one picture per page, with a few words an adult writes underneath. It ends with a sturdy homemade book the learner holds the right way up, turns front to back, and 'reads' by saying what is happening on each page.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the craft table",
+     "do": [
+      "Clear a table and put out only the glue stick, card and pictures",
+      "Keep pens, pen caps, the hole punch and spare yarn out of the learner's reach",
+      "Sit beside the learner the whole time the craft things are out"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Choose the pictures",
+     "do": [
+      "Pick six photos or draw six pictures of things you did this week",
+      "Put them in order: what happened first, next and last"
+     ]
+    },
+    {
+     "name": "Make the book",
+     "do": [
+      "Glue one picture onto each page of thick card",
+      "Tell an adult what is happening in each picture so they can write it underneath",
+      "Hold the pages still while an adult punches the holes, then help tie them with yarn"
+     ]
+    },
+    {
+     "name": "Read it to the family",
+     "do": [
+      "Hold your book the right way up and open it at the front cover",
+      "Turn each page in order and point to each picture",
+      "Say what is happening on every page to someone in the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 0,
+     "can_dos": [
+      "reading-00-hands-1",
+      "reading-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-000-2",
+   "name": "Rhyme Time for Grandparents",
+   "summary": "The learner and an adult pick a short rhyming picture book and share it on weekly visits or video calls with a grandparent, an older neighbor or a younger cousin, playing a rhyme game after each reading. It ends with a few shared story times and the learner finishing rhymes and making up new ones in front of their listener.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up story time",
+     "do": [
+      "Ask a grandparent, older neighbor or younger cousin if they would like a weekly story time",
+      "Pick a day and time that suits them"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Play the rhyme game",
+     "do": [
+      "Listen to the rhyming book with an adult and sit through to the end",
+      "When the adult stops before a rhyming word, say the word that comes next",
+      "Say whether two words like cat and hat, or cat and dog, rhyme"
+     ]
+    },
+    {
+     "name": "Share story time",
+     "do": [
+      "Sit with an adult and your listener while the book is read, on three different visits",
+      "Point to a picture and tell your listener what is happening",
+      "Play the rhyme game with your listener and make up one new rhyming word each time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 0,
+     "can_dos": [
+      "reading-00-head-2",
+      "reading-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "creative-writing",
+     "rung": 0,
+     "can_dos": [
+      "creative-writing-00-hands-2"
+     ]
+    },
+    {
+     "ladder": "literature",
+     "rung": 0,
+     "can_dos": [
+      "literature-00-hands-1",
+      "literature-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-010-1",
+   "name": "Puppet Show Story Retell",
+   "summary": "After hearing a favorite story read aloud, the learner makes paper-bag or stick puppets of its characters and retells the story as a puppet show for the family. It ends with a live show that covers who was in the story, what happened and how it ended.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hear and choose",
+     "do": [
+      "Listen to an adult read three picture books and pick the one you want to retell",
+      "Ask about any new word in the story and say what it means"
+     ]
+    },
+    {
+     "name": "Make the puppets",
+     "do": [
+      "Draw each main character on card and color them",
+      "Cut each one out with small child scissors while an adult sits beside you",
+      "Tape each one to a stick or paper bag",
+      "Turn a box on its side to make a stage"
+     ]
+    },
+    {
+     "name": "Put on the show",
+     "do": [
+      "Practice the beginning, middle and end once with an adult",
+      "Retell the whole story with your puppets for the family, from who is in it to how it ends",
+      "Use at least one new word from the book in your show"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 10,
+     "can_dos": [
+      "reading-10-head-1",
+      "reading-10-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-020-1",
+   "name": "My Own Library Card",
+   "summary": "The learner gets their own library card, learns their way around the children's section and chooses their own books on regular visits. It ends with the learner reading one chosen book aloud at home and telling why they picked it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get the card",
+     "do": [
+      "Go to the library with an adult and ask the desk for your own card",
+      "Find the picture books, early readers and first chapter books"
+     ]
+    },
+    {
+     "name": "Choose your books",
+     "do": [
+      "Open a book and read a page to check whether it is just right, not too hard",
+      "Pick three books yourself and check them out on your card",
+      "Keep a list of every book you pick over three visits"
+     ]
+    },
+    {
+     "name": "Read and tell",
+     "do": [
+      "Read one of your books aloud to an adult, sounding out words you don't know",
+      "Tell them why you picked it from the shelf"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 20,
+     "can_dos": [
+      "reading-20-heart-1",
+      "reading-20-hands-1"
+     ]
+    },
+    {
+     "ladder": "read-aloud",
+     "rung": "reading-together",
+     "can_dos": [
+      "read-aloud-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-020-3",
+   "name": "Finish Your First Chapter Book",
+   "summary": "The family makes a pact to finish a first chapter book together, a chapter a day, read to the learner or by the learner. It ends with a finished book, a chapter chart with every box colored in, and a short book talk where the learner says what it was about and names a favorite part.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Choose a first chapter book with an adult",
+      "Count the chapters and draw a chart with a box for each one",
+      "Pick a daily reading time and write it on the chart"
+     ]
+    },
+    {
+     "name": "Read every day",
+     "do": [
+      "Read or listen to one chapter each day, reading aloud yourself where you can",
+      "Color in a box on the chart after each chapter",
+      "After each chapter, say one thing that happened"
+     ]
+    },
+    {
+     "name": "Give a book talk",
+     "do": [
+      "Say what the whole book was about in one or two sentences",
+      "Name your favorite part and read it aloud or show the picture",
+      "Give the talk to someone who has not read the book"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 20,
+     "can_dos": [
+      "reading-20-hands-2",
+      "reading-20-head-2"
+     ]
+    },
+    {
+     "ladder": "read-aloud",
+     "rung": "reading-together",
+     "can_dos": [
+      "read-aloud-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-020-4",
+   "name": "Word Detective Notebook",
+   "summary": "While reading simple books, the learner hunts for new words, uses the sentence around each one as a clue to guess its meaning, and checks the guess with an adult. It ends with a handmade detective notebook of solved words and a word wall on the fridge.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the notebook",
+     "do": [
+      "Fold and staple paper into a small notebook and draw a magnifying glass on the cover",
+      "Make three columns on each page: the word, your guess and the real meaning"
+     ]
+    },
+    {
+     "name": "Solve the words",
+     "do": [
+      "Read a simple book and write down each word you don't know",
+      "Read the sentence around the word and write your best guess at its meaning",
+      "Check each guess with an adult or a children's dictionary and mark it solved"
+     ]
+    },
+    {
+     "name": "Show the case file",
+     "do": [
+      "Put your ten best solved words on cards on the fridge",
+      "Show an adult a sentence from a new book and explain how the clues told you what a word means",
+      "Answer who, what and where questions about that book"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 20,
+     "can_dos": [
+      "reading-20-head-3",
+      "reading-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-000-3",
+   "name": "Library Story Time Together",
+   "summary": "The learner goes with an adult to a free story time for little ones at the library, then brings home a book from the session to hear again. It ends with the learner sitting through the book at home, pointing at pictures to say what is happening, and asking for another.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Go to story time",
+     "do": [
+      "Go with an adult to a library story time for little ones, three times over a few weeks",
+      "Sit with your adult and listen to the whole story",
+      "Join in the songs and rhymes if you want to"
+     ]
+    },
+    {
+     "name": "Read it again at home",
+     "do": [
+      "Pick one book from the library to take home after each story time",
+      "Listen to it again at home on your adult's lap",
+      "Point at a picture and tell your adult what is happening in it, then ask for another book"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 0,
+     "can_dos": [
+      "reading-00-heart-1",
+      "reading-00-head-1"
+     ]
+    },
+    {
+     "ladder": "creative-writing",
+     "rung": 0,
+     "can_dos": [
+      "creative-writing-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-050-6",
+   "name": "Unreliable Narrator Evidence File",
+   "summary": "Build the case that the teller of one short story cannot be trusted, using only the teller's own words.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Read a story such as The Tell-Tale Heart or a chapter of Huckleberry Finn",
+      "Name the point of view and who the teller is talking to"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Copy eight lines where the teller explains too much, contradicts an earlier line or misses what the reader can see",
+      "Note the page of each"
+     ]
+    },
+    {
+     "name": "Rank them",
+     "do": [
+      "Sort from hint to proof",
+      "Label any line that works by irony and say what the reader knows that the teller does not"
+     ]
+    },
+    {
+     "name": "Rest your case",
+     "do": [
+      "Present it to a parent or friend acting for the narrator",
+      "Answer their best objection from the text"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 50,
+     "can_dos": [
+      "reading-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-050-7",
+   "name": "Shared Inquiry Night",
+   "summary": "Lead a forty-minute conversation about one story using questions you truly cannot answer yourself.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the story twice",
+      "Mark each place where you asked why",
+      "Choose one opening question with at least two answers the text could support"
+     ]
+    },
+    {
+     "name": "Write follow-ups",
+     "do": [
+      "Prepare where do you see that, and what would change your mind",
+      "Leave your own opinion off the page"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Let silence last ten seconds",
+      "Bring in the person who has not spoken",
+      "Send every claim back to a page"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Say what the group thinks the author was after and by what means",
+      "Name one reading you did not have when you came in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 50,
+     "can_dos": [
+      "reading-50-head-1",
+      "reading-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-050-8",
+   "name": "Six Shelves in a Season",
+   "summary": "Finish six books of six different kinds in one season, including a classic and one from another country or century.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose by shelf",
+     "do": [
+      "Pick a classic, a translated novel, a play, a biography, a book of essays or science and a book of poems",
+      "Read the first ten pages before you commit"
+     ]
+    },
+    {
+     "name": "Keep pace",
+     "do": [
+      "Work out pages per day for each",
+      "Allow yourself to drop one and replace it from the same shelf"
+     ]
+    },
+    {
+     "name": "Write one card each",
+     "do": [
+      "Say what this kind of book can do that the others cannot, with one example from it",
+      "Quote the sentence you would read aloud to a friend"
+     ]
+    },
+    {
+     "name": "Defend the set",
+     "do": [
+      "Tell a librarian or teacher which kind you would now read more of and why",
+      "Ask them for the next title"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 50,
+     "can_dos": [
+      "reading-50-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-050-9",
+   "name": "Because the Text Says So",
+   "summary": "Write a five-paragraph essay on one book whose claim a sensible reader could deny.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the claim",
+     "do": [
+      "Finish the sentence, most readers think this, but the book shows that",
+      "Throw it out if nobody would argue"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "Copy ten short quotations with page numbers",
+      "Keep the five that need explaining"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Set each quotation inside your own sentence",
+      "Spend two sentences on its exact words for every one you quote"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Underline your claim and each paragraph's first sentence",
+      "Have a teacher say whether those lines alone make the argument"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 50,
+     "can_dos": [
+      "reading-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-050-10",
+   "name": "The Door Nobody Opened",
+   "summary": "Read a story with an unsettled ending aloud with your family and argue fairly for the ending you do not believe.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read it",
+     "do": [
+      "Choose a story such as The Lady, or the Tiger",
+      "Stop at the end and write your answers without talking"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Swap sides",
+     "do": [
+      "Argue for three minutes for the ending you did not choose",
+      "Rest it on two quotations"
+     ]
+    },
+    {
+     "name": "Listen well",
+     "do": [
+      "Repeat the other side's best point until they say yes, that is it",
+      "Write what it gets right"
+     ]
+    },
+    {
+     "name": "Settle on evidence",
+     "do": [
+      "List what the author left out and what a chosen symbol does",
+      "Say whether your answer moved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 50,
+     "can_dos": [
+      "reading-50-heart-1",
+      "reading-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-055-6",
+   "name": "Sonnet Under the Lamp",
+   "summary": "Mark up one sonnet by meter, image and turn until you can explain how its form makes its meaning.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Scan it",
+     "do": [
+      "Copy a sonnet such as Shakespeare's number 73",
+      "Mark the stresses",
+      "Circle each foot that breaks the iambic pattern"
+     ]
+    },
+    {
+     "name": "Follow the pictures",
+     "do": [
+      "Trace the image in each quatrain",
+      "Say what grows smaller or nearer from one to the next"
+     ]
+    },
+    {
+     "name": "Find the turn",
+     "do": [
+      "Name the line where the thought shifts",
+      "Say what the couplet adds or troubles"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Explain in 400 words how one broken foot, one image and the turn work together",
+      "Have a teacher ask why about any word you skipped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 55,
+     "can_dos": [
+      "reading-55-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-055-7",
+   "name": "Great Expectations by Installment",
+   "summary": "Read a long Victorian novel in the parts its first readers got and record what waiting does to a story.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the parts",
+     "do": [
+      "Look up how the novel was first divided in print",
+      "Mark each break in your copy"
+     ]
+    },
+    {
+     "name": "Read on schedule",
+     "do": [
+      "Take three parts a week",
+      "Write one prediction and one question before you go on"
+     ]
+    },
+    {
+     "name": "Study the hooks",
+     "do": [
+      "Compare the last page of six parts",
+      "Name the method, such as an arrival, a threat or a withheld name"
+     ]
+    },
+    {
+     "name": "Take stock",
+     "do": [
+      "Finish the book",
+      "Tell a reading partner which characters earned your trust, what the novel values and where you disagree with it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 55,
+     "can_dos": [
+      "reading-55-hands-1",
+      "reading-55-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-055-8",
+   "name": "Timed Essay and Slow Rewrite",
+   "summary": "Write a forty-minute essay comparing two works, then rewrite it after a stronger reader shows you what you missed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the match",
+     "do": [
+      "Choose two works that try the same thing, such as Frankenstein and Dr Jekyll and Mr Hyde",
+      "Decide which handles it better"
+     ]
+    },
+    {
+     "name": "Sit it",
+     "do": [
+      "Draw a question from a teacher",
+      "Plan for five minutes",
+      "Write for thirty",
+      "Check for five"
+     ]
+    },
+    {
+     "name": "Take the correction",
+     "do": [
+      "Ask the reader for one passage that weakens your thesis",
+      "Write what you had not seen"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Change the thesis, not only the sentences",
+      "Hand in both versions with the line where your mind changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 55,
+     "can_dos": [
+      "reading-55-hands-2",
+      "reading-55-head-2",
+      "reading-55-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-060-6",
+   "name": "Cold Poem on Wednesdays",
+   "summary": "Write a full analysis of an unfamiliar poem in forty minutes, once a week, and watch where your reading gets stuck.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the pull",
+     "do": [
+      "Have someone choose a poem you have never seen with the poet's name removed",
+      "Keep it folded until the clock starts"
+     ]
+    },
+    {
+     "name": "Read three times",
+     "do": [
+      "Once for the situation, once for the shifts and once for the sound",
+      "Write a claim about what the poem does, not only its subject"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Build each paragraph on a movement in the poem",
+      "Quote phrases of five words or fewer",
+      "Leave three minutes to check"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Use a published advanced-course scoring guide",
+      "Have a teacher score the last one and compare it with your own mark"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 60,
+     "can_dos": [
+      "reading-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-060-7",
+   "name": "Argue With Achebe or Another Critic",
+   "summary": "Take on a published critic's view of a whole novel and write an essay that agrees, disagrees or does both with reasons.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pair them",
+     "do": [
+      "Read a novel and one major essay about it, such as Heart of Darkness and Chinua Achebe's essay on its racism",
+      "Finish the novel before you open the essay"
+     ]
+    },
+    {
+     "name": "State it fairly",
+     "do": [
+      "Write the critic's claim, evidence and assumption in one paragraph the critic would accept",
+      "Quote the one sentence it all depends on"
+     ]
+    },
+    {
+     "name": "Return to the novel",
+     "do": [
+      "Find two passages that support the critic and two that resist",
+      "Read them in full, not as quotations"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Place your own claim in the first paragraph",
+      "Answer the critic by page",
+      "Let a teacher check that your voice is louder than the summary"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 60,
+     "can_dos": [
+      "reading-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-060-8",
+   "name": "The Book Nobody Assigned",
+   "summary": "Choose one demanding book for yourself, finish it and give a frank account of what it was worth.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose at a library or bookstore",
+     "do": [
+      "Weigh three, such as Middlemarch, Invisible Man or Crime and Punishment",
+      "Read a page from the middle of each"
+     ]
+    },
+    {
+     "name": "Set terms",
+     "do": [
+      "Decide your pages per week",
+      "Allow a guide only after you finish each part"
+     ]
+    },
+    {
+     "name": "Note the walls",
+     "do": [
+      "Write the page where you wanted to quit",
+      "Say what carried you through"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Talk for ten minutes to someone who has read it",
+      "Say what you would cut, what you will keep and who should not bother"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 60,
+     "can_dos": [
+      "reading-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-060-9",
+   "name": "Voices of a Whole Book Aloud",
+   "summary": "Read a complete book of modern poems and stage a spoken half hour from it for listeners who do not read poetry.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read whole",
+     "do": [
+      "Choose one book, such as Spoon River Anthology",
+      "Go front to back",
+      "Note why each poem follows the last"
+     ]
+    },
+    {
+     "name": "Select eight",
+     "do": [
+      "Build an order with a rise and a rest",
+      "Include one you do not understand yet"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Follow the line breaks without stopping dead at each",
+      "Mark breath, speed and one word to lean on"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Give one sentence of help before each poem at a library or community room with an adult host",
+      "Ask listeners which line stayed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 60,
+     "can_dos": [
+      "reading-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-070-6",
+   "name": "Movement Map With a Misfit",
+   "summary": "Place six works of one literary movement on a map of shared traits and prove that one of them breaks the pattern.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a movement such as Romanticism, modernism or the Harlem Renaissance",
+      "Read six short works or long excerpts"
+     ]
+    },
+    {
+     "name": "Define from the inside",
+     "do": [
+      "Use a manifesto, preface or essay from the time",
+      "List five traits and mark where each work shows them"
+     ]
+    },
+    {
+     "name": "Find the misfit",
+     "do": [
+      "Show by passage where one work turns against the movement",
+      "Ask what its writer wanted instead"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Argue in four pages what the label helps you see and what it hides",
+      "Have a teacher name a work that would test it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 70,
+     "can_dos": [
+      "reading-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-070-7",
+   "name": "One Story Through Two Lenses",
+   "summary": "Read one story by two critical approaches and show what each brings out that the other cannot.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the tools",
+     "do": [
+      "Read a short introduction to two approaches, such as feminist and new historicist criticism",
+      "Write the first question each would ask"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Read The Yellow Wallpaper or another short work twice, once for each",
+      "Mark different passages in two colors"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Choose one passage both care about",
+      "Write a paragraph from each side"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Say what each has to ignore",
+      "Discuss with a teacher which reading you would keep if you had only one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 70,
+     "can_dos": [
+      "reading-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-070-8",
+   "name": "Ranked Sources for a Seminar",
+   "summary": "Find and rank twelve scholarly articles on one work so that a class or teacher can start its research from your list.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "Use a library's literature database",
+      "Combine the title with a theme and a date range",
+      "Follow the notes of the best article back to older ones"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Check that each was reviewed by other scholars, what evidence it uses and who later cites it",
+      "Drop any whose claim you cannot state"
+     ]
+    },
+    {
+     "name": "Annotate",
+     "do": [
+      "Write claim, method and limit in three sentences each",
+      "Rank by use for this question, not by fame"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Build three of them into a two-page argument with full citations",
+      "Have a librarian check the form of every entry"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 70,
+     "can_dos": [
+      "reading-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-070-9",
+   "name": "Study Guide on Trial",
+   "summary": "Check one chapter of a study guide or an AI summary line by line against the book and give classmates the corrections.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Break it up",
+     "do": [
+      "Number every claim in the summary",
+      "Mark it as plot, quotation or interpretation"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Find the page for each",
+      "Label it right, wrong, invented or thin",
+      "Look up every quotation letter by letter"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Rewrite the two thinnest interpretations with evidence",
+      "Note what no summary could give, such as tone"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Give the class a one-page list with page numbers",
+      "Have the teacher test three of your verdicts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 70,
+     "can_dos": [
+      "reading-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-070-11",
+   "name": "First Printing Reading Room Visit",
+   "summary": "Visit a library's special collections and learn what the first printed form of a work tells you about its time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Find a library that shows its rare books to the public",
+      "Request one first edition or magazine printing, with a parent along if you are a minor",
+      "Learn the handling rules"
+     ]
+    },
+    {
+     "name": "Look before reading",
+     "do": [
+      "Note size, paper, price, pictures and what was printed or advertised beside it",
+      "Guess who could afford it before you ask"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check one page against your modern copy",
+      "List every change of word, spelling and layout"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write how a first reader would have met it",
+      "Tell a librarian which part of its movement or period shows on the page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 70,
+     "can_dos": [
+      "reading-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-080-6",
+   "name": "Map of a Literary Quarrel",
+   "summary": "Chart how scholars disagree about one major work and rule on which side the text better supports.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick a real quarrel",
+     "do": [
+      "Choose one, such as whether the ghosts in The Turn of the Screw are real",
+      "Gather six articles across at least forty years"
+     ]
+    },
+    {
+     "name": "Chart it",
+     "do": [
+      "Give each critic a claim, best passage and unstated belief",
+      "Draw who answers whom"
+     ]
+    },
+    {
+     "name": "Return to the text",
+     "do": [
+      "Read the three passages everyone fights over",
+      "List what each side leaves out"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write a four-page judgment",
+      "State the strongest fact against it and ask a teacher to argue the losing side"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 80,
+     "can_dos": [
+      "reading-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-080-7",
+   "name": "Theory Essay in Plain Words",
+   "summary": "Explain one major essay in literary theory to a reader who has never studied it, including where its argument is weakest.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take an essay such as The Intentional Fallacy or The Death of the Author",
+      "Number its steps in the margin"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Write each step in one sentence with no term of art",
+      "Give one example from a book most people know"
+     ]
+    },
+    {
+     "name": "Press on it",
+     "do": [
+      "Find the step that is asserted and not argued",
+      "Build a counterexample"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give your two pages to someone outside literature",
+      "Have them explain it back, then correct your page and not the person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 80,
+     "can_dos": [
+      "reading-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-080-8",
+   "name": "Quarto and Folio Side by Side",
+   "summary": "Compare one speech in two early printings of a Shakespeare play and explain how the differences change the scene.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the pages",
+     "do": [
+      "Find facsimiles of the First Folio and an early quarto of the same play, such as Hamlet or King Lear",
+      "Choose one speech of about thirty lines"
+     ]
+    },
+    {
+     "name": "Collate",
+     "do": [
+      "List every difference in words, punctuation, speaker and lines missing",
+      "Mark which are likely printer's slips"
+     ]
+    },
+    {
+     "name": "Read a modern edition",
+     "do": [
+      "Use its textual notes to see what the editor chose",
+      "Read the introduction for the reason"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Edit the speech yourself with five notes",
+      "Read both versions aloud to a listener and explain one change that alters the character"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 80,
+     "can_dos": [
+      "reading-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-080-9",
+   "name": "Original Claim at Full Length",
+   "summary": "Write a research essay of at least twenty pages with a claim no critic you have found has made.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the gap",
+     "do": [
+      "Read until the same names keep returning",
+      "Write what they all agree on and what none of them asks"
+     ]
+    },
+    {
+     "name": "Outline by objection",
+     "do": [
+      "List the four critics who would disagree",
+      "Give each a place in the argument"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Spend no more than a fifth of the essay on what others said",
+      "Tie each section to a passage you read closely"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Check every quotation against the source",
+      "Have a professor or advanced teacher name the weakest section and rewrite it from the start"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 80,
+     "can_dos": [
+      "reading-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-080-10",
+   "name": "Reply From the Other Side",
+   "summary": "Defend a research essay before readers who speak for the critics you opposed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Assign the parts",
+     "do": [
+      "Give three readers one critic each, with that critic's main article",
+      "Ask them to be fair and stubborn"
+     ]
+    },
+    {
+     "name": "State your case",
+     "do": [
+      "Speak for ten minutes with a one-page handout of passages",
+      "End on the claim you expect them to attack"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Repeat each objection first",
+      "Grant what is right",
+      "Say plainly where you part ways and why"
+     ]
+    },
+    {
+     "name": "Mark the change",
+     "do": [
+      "Revise two pages within a week",
+      "Send them to the reader who pressed hardest and ask if the reply is now fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 80,
+     "can_dos": [
+      "reading-80-hands-1",
+      "reading-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-080-11",
+   "name": "Debts in the Margin",
+   "summary": "Audit your own essays for three weeks and trace every idea to its owner, including those you had forgotten were borrowed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Color the draft",
+     "do": [
+      "Mark ideas as mine, theirs or common knowledge",
+      "Treat a doubtful one as theirs until checked"
+     ]
+    },
+    {
+     "name": "Go back to notes",
+     "do": [
+      "Look for phrases that match a source too closely",
+      "Quote or rewrite from a closed book"
+     ]
+    },
+    {
+     "name": "Repair the signals",
+     "do": [
+      "Name the critic in the sentence, not only in a note",
+      "Say as she argues or against his view so the reader knows who is speaking"
+     ]
+    },
+    {
+     "name": "Pass the check",
+     "do": [
+      "Have a teacher pick five sentences and ask where each came from",
+      "Answer with source and page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 80,
+     "can_dos": [
+      "reading-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-090-6",
+   "name": "A Century of Reading One Author",
+   "summary": "Trace how critics have read one major author over at least a hundred years and explain what drove each change.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Sample evenly",
+     "do": [
+      "Collect reviews from first publication, then one leading study from each generation",
+      "Use collections of critical heritage and bibliographies"
+     ]
+    },
+    {
+     "name": "Mark the turns",
+     "do": [
+      "Note which works rose or fell, which words of praise vanished and which questions became possible",
+      "Date each to within ten years"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tie each turn to a cause, such as a new edition, a war, a wider university or a new theory",
+      "Test each cause against a counterexample"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Produce a twenty-page reception history",
+      "Have a specialist name the generation you treated unfairly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 90,
+     "can_dos": [
+      "reading-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-090-7",
+   "name": "Translation Exam Drill",
+   "summary": "Prepare to pass a graduate reading exam by translating a page of criticism from a second language every other day.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Get the rules",
+     "do": [
+      "Learn the exam's length, time and dictionary policy",
+      "Collect three past passages"
+     ]
+    },
+    {
+     "name": "Work in layers",
+     "do": [
+      "Find the verbs and the structure of each long sentence",
+      "Then translate",
+      "Look up only what the sense depends on"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check against a published translation or a trained reader",
+      "Keep a list of false friends and missed negatives"
+     ]
+    },
+    {
+     "name": "Sit it",
+     "do": [
+      "Do a fresh page under time",
+      "Have a qualified reader mark meaning errors and fix the kind that recurs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 90,
+     "can_dos": [
+      "reading-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-090-8",
+   "name": "Twenty Minute Conference Paper",
+   "summary": "Present a paper to scholars at a conference or department colloquium and answer their questions on the spot.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Propose",
+     "do": [
+      "Answer a call for papers in 250 words with a claim, a text and what is at stake",
+      "Have a colleague outside your field say what they expect to hear"
+     ]
+    },
+    {
+     "name": "Cut for the ear",
+     "do": [
+      "Write no more than ten double-spaced pages",
+      "Put the passage on a handout",
+      "Use sentences you can say in one breath"
+     ]
+    },
+    {
+     "name": "Rehearse questions",
+     "do": [
+      "Have colleagues ask the hostile, the wandering and the one you fear",
+      "Practice answering in under a minute"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Stop on time",
+      "Write every question down that night",
+      "Send an answer to one you could not settle in the room"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 90,
+     "can_dos": [
+      "reading-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-090-9",
+   "name": "Class That Finds Its Own Reading",
+   "summary": "Teach one work to new readers over three class meetings so that they reach a reading you did not hand them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Hide your thesis",
+     "do": [
+      "Write it down and seal it",
+      "Plan questions that do not lead there"
+     ]
+    },
+    {
+     "name": "Teach by passage",
+     "do": [
+      "Give small groups one paragraph each",
+      "Ask what is odd here before what does it mean"
+     ]
+    },
+    {
+     "name": "Hold back",
+     "do": [
+      "Count how often you answer your own question",
+      "Write student claims on the board in their words"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have each student write a claim with evidence",
+      "Show a colleague how many differ from yours and what your questions made possible"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 90,
+     "can_dos": [
+      "reading-90-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-090-10",
+   "name": "Report on a Colleague's Draft",
+   "summary": "Write a full reader's report on a fellow scholar's article that makes the argument stronger and stays theirs.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read twice",
+     "do": [
+      "Read once without a pen",
+      "Then summarize the argument in five sentences and ask the writer if it is right"
+     ]
+    },
+    {
+     "name": "Find the center",
+     "do": [
+      "Name the one change that would help most",
+      "Support it with page numbers",
+      "Leave small points to a list"
+     ]
+    },
+    {
+     "name": "Be exact",
+     "do": [
+      "Point to three sources they need and say why",
+      "Praise the precise sentence that works"
+     ]
+    },
+    {
+     "name": "Follow through",
+     "do": [
+      "Read the revision",
+      "Ask which comment was of no use and learn from it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 90,
+     "can_dos": [
+      "reading-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-090-11",
+   "name": "A Critic Not Yet in English",
+   "summary": "Translate a short piece of criticism that English readers cannot yet read and share it with the scholars who need it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Find an untranslated review or essay that matters to one author",
+      "Learn who holds the rights and ask permission if they are not free"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Translate three pages",
+      "Keep key terms in brackets where no English word fits"
+     ]
+    },
+    {
+     "name": "Have it checked",
+     "do": [
+      "Work through it with a scholar who reads the language natively",
+      "Settle each doubt by context, not by smoothness"
+     ]
+    },
+    {
+     "name": "Introduce it",
+     "do": [
+      "Write one page on who the critic was and what the piece changes",
+      "Offer both to a journal, class or author society"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 90,
+     "can_dos": [
+      "reading-90-hands-1",
+      "reading-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-100-6",
+   "name": "Field List on One Wall",
+   "summary": "Build a reading list that maps a whole field and defend why each item is there.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draw the borders",
+     "do": [
+      "Set period, languages and genres",
+      "Write what you leave out and who would object"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Name about sixty primary works and thirty of criticism",
+      "Include works that were once central and works lately recovered"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Pin them to a wall by date",
+      "Draw lines of influence, answer and quarrel",
+      "Remove any item with no line"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Give each a one-sentence reason",
+      "Have two specialists each strike three and add three, then decide what stays"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 100,
+     "can_dos": [
+      "reading-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-100-7",
+   "name": "Closed Book Field Exam",
+   "summary": "Prepare for and pass a closed-book exam across a field list, placing each work and joining it to the others.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Condense",
+     "do": [
+      "Write one card for each work with date, form, key passage, critical debate and two neighbors on the list",
+      "Redo any card you filled from a summary"
+     ]
+    },
+    {
+     "name": "Practice joins",
+     "do": [
+      "Draw three cards at random every day",
+      "Write a paragraph that connects them by more than theme"
+     ]
+    },
+    {
+     "name": "Write under time",
+     "do": [
+      "Answer an old exam question each week in the official hours",
+      "Cut any plot summary"
+     ]
+    },
+    {
+     "name": "Sit it",
+     "do": [
+      "Face two examiners in writing and aloud",
+      "Note each work you could name but not discuss and return to it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 100,
+     "can_dos": [
+      "reading-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-100-8",
+   "name": "Prospectus for a New Study",
+   "summary": "Survey the open questions in your field and write a prospectus for the one a new study could truly answer.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "List ten questions from recent reviews, conference programs and the last chapters of good books",
+      "Note who raised each and when"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask of each what evidence would settle it, whether that evidence exists and who is already at work on it",
+      "Drop any that only taste could decide"
+     ]
+    },
+    {
+     "name": "Choose and frame",
+     "do": [
+      "Write the question, claim to be tested, sources and chapters in eight pages",
+      "Include what would prove you wrong"
+     ]
+    },
+    {
+     "name": "Face readers",
+     "do": [
+      "Have a committee or two senior scholars attack scope and method",
+      "Return a revised plan with dates"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 100,
+     "can_dos": [
+      "reading-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-100-9",
+   "name": "Article Length Contribution",
+   "summary": "Write a thesis or article that adds to knowledge of a work or author, and defend it before a committee or editors.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Anchor it",
+     "do": [
+      "Ground the claim in evidence others have not used, such as a manuscript, a periodical or a passage nobody explains",
+      "Check that no recent study has reached it first"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write the section you fear first",
+      "Keep a file of what each chapter must prove"
+     ]
+    },
+    {
+     "name": "Submit to judgment",
+     "do": [
+      "Send it to a journal or a committee",
+      "Answer each comment in a table, with changes or reasons"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Say in two minutes what we now know that we did not",
+      "Correct the final text and place the data or transcriptions where others can use them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 100,
+     "can_dos": [
+      "reading-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-100-10",
+   "name": "File of Contrary Evidence",
+   "summary": "Keep a running file of everything that cuts against your current argument and give it a visible place in the finished work.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Open it",
+     "do": [
+      "Write the finding that would embarrass your claim",
+      "Look for it on purpose one hour a week"
+     ]
+    },
+    {
+     "name": "Record without excuse",
+     "do": [
+      "Copy the passage in full with its source",
+      "Add no answer for a week"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Sort into fatal, limiting and answerable",
+      "Change the claim for the first two"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Write a section that a hostile reader would call fair",
+      "Have a colleague compare it with the file and name what you left out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 100,
+     "can_dos": [
+      "reading-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-reading-100-11",
+   "name": "Hard Book Six Evenings",
+   "summary": "Lead a public course that brings a famously difficult book to readers outside the university.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose and cut",
+     "do": [
+      "Take a book such as Ulysses, Paradise Lost or The Sound and the Fury",
+      "Pick six sections that reward a first reading"
+     ]
+    },
+    {
+     "name": "Prepare one page a week",
+     "do": [
+      "Give what to look for, what may be skipped and one passage to read aloud",
+      "Use no term you have not explained"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Begin with what readers noticed",
+      "Let confusion be useful",
+      "Read aloud every evening"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Count how many go on to finish the book",
+      "Ask what nearly drove them off and rewrite that evening"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "reading",
+     "rung": 100,
+     "can_dos": [
+      "reading-100-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

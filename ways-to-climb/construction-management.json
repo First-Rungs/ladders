@@ -1,0 +1,1132 @@
+{
+ "ladder": "construction-management",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-construction-management-000-5",
+   "name": "Site Watch from the Sidewalk",
+   "summary": "The learner watches a building site from outside the fence and names the jobs.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Stay on the public side with an adult",
+      "Read the signs"
+     ]
+    },
+    {
+     "name": "Name",
+     "do": [
+      "Find three workers or machines",
+      "Say what each does"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Show why the fence is there",
+      "Add something you'd build"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 0,
+     "can_dos": [
+      "construction-management-00-head-1",
+      "construction-management-00-head-2"
+     ]
+    },
+    {
+     "ladder": "general-construction",
+     "rung": 0,
+     "can_dos": [
+      "general-construction-00-head-1",
+      "general-construction-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-005-5",
+   "name": "What Comes First",
+   "summary": "The builder puts the steps of a small make in order and tests the plan.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Put each step on a card",
+      "Add parts and tools"
+     ]
+    },
+    {
+     "name": "Shuffle",
+     "do": [
+      "Ask someone to order them",
+      "Talk about differences"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Follow the final order",
+      "Mark any step that had to move"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 5,
+     "can_dos": [
+      "construction-management-05-head-1",
+      "construction-management-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-000-2",
+   "name": "Cardboard Box Cabin",
+   "summary": "The learner builds a small cabin from cardboard boxes and tape that stands up on its own, then explains what is holding it up. At the end there is a cabin big enough for a toy or two, and a child who can point to its walls and supports.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather and cut",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Collect clean boxes and cardboard from the recycling",
+      "Do any cutting of doors and windows yourself, away from the learner, on a firm surface, cutting away from your body and retracting the blade after each cut"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Build the cabin",
+     "do": [
+      "Stand up four walls and tape the corners together",
+      "Add a roof and see if the cabin still stands",
+      "If it sags or falls, add a fold, a box inside as a post, or more tape, and try again"
+     ]
+    },
+    {
+     "name": "Explain what holds it up",
+     "do": [
+      "Show the family the cabin standing on its own",
+      "Point to the parts that hold it up, like the walls, the corners and any posts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 0,
+     "can_dos": [
+      "construction-management-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-000-6",
+   "name": "Fence Around the Block Site",
+   "summary": "Build a toy work site on the rug, put a fence and signs around it, and decide who gets to go in.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Lay out large blocks, toy trucks and people too big to swallow",
+      "Ask \"What could bump someone here?\""
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Put a block fence all the way round",
+      "Make one gate",
+      "Draw a sign with a hand that means stop"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Walk the toy people up to the fence",
+      "Let in the ones with a hat and wave the others back",
+      "Tell why visitors stay outside even when the digger looks fun"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 0,
+     "can_dos": [
+      "construction-management-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-000-7",
+   "name": "Handle First, Then Go",
+   "summary": "Be the tool helper for a grown-up fixing something small, passing each tool only when you hear its name and \"go.\"",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Lay out a tape measure, a level, a pencil and a short screwdriver",
+      "Keep blades, drills and small screws out of reach",
+      "Name each tool together"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Wait with hands on your knees",
+      "Pick up the tool that was asked for",
+      "Pass it handle first and freeze if you hear stop"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Sweep up with a small brush",
+      "Put each tool back where it lives",
+      "Show another grown-up which tool measures and which one checks for level"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 0,
+     "can_dos": [
+      "construction-management-00-hands-2",
+      "construction-management-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-000-8",
+   "name": "Stick Bridge for a Toy Car",
+   "summary": "Build a bridge from sticks and stones that holds a toy car for a slow count of ten.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Find thick and thin sticks with a grown-up",
+      "Put the ones that bend in one pile and the stiff ones in another",
+      "Choose two flat stones for the ends"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Set the stones a hand apart",
+      "Lay stiff sticks across, then thin ones the other way",
+      "Push gently on the middle to see what moves"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Park the car and count to ten",
+      "Move the stones wider and try again",
+      "Say what holds the car up and what you changed when it fell"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 0,
+     "can_dos": [
+      "construction-management-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-005-6",
+   "name": "Parts Tray Before the Hammer",
+   "summary": "Get everything ready for a small planter or stool kit, then stick with it until the last nail is in.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a kit with pre-drilled wood",
+      "Check for splinters",
+      "Hold the nail or use a nail holder so small fingers stay clear"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Ready",
+     "do": [
+      "Match each part to the picture list and put a check by it",
+      "Set the pieces in the order you need them",
+      "Put on safety glasses and closed shoes"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Do one step, then look at the picture again",
+      "Take a break when it gets hard and come back",
+      "Tap the nail with small taps"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Wiggle it to see if it is tight",
+      "Show which step was hardest and how you got past it",
+      "Put every tool back in the tray"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 5,
+     "can_dos": [
+      "construction-management-05-hands-2",
+      "construction-management-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-050-7",
+   "name": "Paper Trail for a Buried Pipe",
+   "summary": "Write the full set of documents that follows when a crew hits an unmarked pipe on a made-up job.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Study sample forms for a submittal, a request for information and a change order",
+      "Note who sends each, who answers and how long they have"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Draft the question with location, drawing number and photo caption",
+      "Answer it as the engineer",
+      "Price the change with labor, material, time and markup"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone act as an owner who says \"Nobody told me\"",
+      "Prove each date from the paper",
+      "Find the document you wish you had"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Explain to your mentor what happens to cost and time when each paper is missing",
+      "Say what the contract controls that a text message does not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 50,
+     "can_dos": [
+      "construction-management-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-050-8",
+   "name": "Slip One Task, Move the Finish",
+   "summary": "Calculate the critical path of a fifteen-task building schedule by hand and predict what each delay does.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Take a garage or small house",
+      "List tasks, days and links",
+      "Include curing and inspection waits"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Do the forward pass for early dates and the backward pass for late ones",
+      "Find float",
+      "Mark tasks with zero float"
+     ]
+    },
+    {
+     "name": "Slip",
+     "do": [
+      "Add three days to a task with float and one without",
+      "Predict before you recalculate",
+      "Find when a second path becomes critical"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Check it in scheduling software",
+      "Explain any difference",
+      "Tell your mentor where you would spend overtime and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 50,
+     "can_dos": [
+      "construction-management-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-050-10",
+   "name": "Twenty Days From the Sidewalk",
+   "summary": "Keep a professional daily log for twenty workdays on a class project, your own build or a site seen from a public place.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Make one page with weather, crews, work, deliveries, visitors, problems and photos",
+      "Choose the same time each day",
+      "Pick a public viewpoint well back from gates and trucks if you are watching a site"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use facts and amounts, not opinions",
+      "Say what stopped work and for how long",
+      "Mark guesses as guesses"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Photograph work, not faces",
+      "Write a day off as \"no work\" and never leave a gap",
+      "Do not rewrite yesterday, add a dated correction"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have your mentor pick a day and ask what the wind was and who was there",
+      "Answer only from the log",
+      "Use it to explain one delay"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 50,
+     "can_dos": [
+      "construction-management-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-050-12",
+   "name": "First to Listen at the Meeting",
+   "summary": "Sit in on two public building committee meetings and practice the habits that make a new hire trusted.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read the agenda and last minutes",
+      "Dress as the staff do",
+      "Arrive ten minutes early with a parent if you are under 18"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Write each decision, who owns it and by when",
+      "Note who asked the best question",
+      "Keep your phone away"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Thank the chair and ask one short question afterward",
+      "Offer to do one small follow-up only if you can keep it"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare your action list with the official minutes",
+      "Send any promised item on time",
+      "Tell your mentor what a late or unprepared person cost the room"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 50,
+     "can_dos": [
+      "construction-management-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-080-6",
+   "name": "Who Pays When It Rains",
+   "summary": "Turn a real construction contract into a two-page risk map that tells the team what to do and by which day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Mark payment, changes, delay, site conditions, indemnity, insurance, termination and disputes",
+      "Write who carries each risk",
+      "List every notice deadline"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set the prime contract beside one subcontract",
+      "Find risks you hold that did not pass down",
+      "Find promises you cannot keep"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "List the clauses that need the company's lawyer",
+      "Go to that meeting with facts and a proposed change"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Test the superintendent with six events, such as rock underground or a late owner decision",
+      "See if the map gives the right action",
+      "Correct it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 80,
+     "can_dos": [
+      "construction-management-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-080-7",
+   "name": "Schedule Versus Tuesday's Weather",
+   "summary": "Challenge a software-made or scheduler-made plan against crews, space and season and return a schedule the foremen will sign.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test",
+     "do": [
+      "Check logic ties, constraints, float and calendars",
+      "Compare production rates with your last three jobs",
+      "Look for two trades in one room"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Take it to each foreman and ask what crew size it assumes",
+      "Check cranes, cure times, inspections and cold or wet weather days"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Rebuild the unreal parts",
+      "Show the finish before and after",
+      "Do not hide lost time by squeezing the last trades"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have the foremen sign their dates",
+      "Track the first month's planned against real",
+      "Tell the scheduler or tool owner which rule to change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 80,
+     "can_dos": [
+      "construction-management-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-080-10",
+   "name": "Bad News by Noon",
+   "summary": "Prepare and deliver one hard message to an owner before they hear it elsewhere, and keep the next promise you make.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Check",
+     "do": [
+      "Separate facts, causes still unknown and guesses",
+      "Put a range on cost and time",
+      "Ask who else already knows"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write the first sentence so it holds the news",
+      "Bring two recovery choices and what each costs",
+      "Decide what you will own without excuse"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Call or meet, then confirm in writing the same day",
+      "Let the owner be angry",
+      "Answer \"I don't know, and I will by Thursday\" when that is true"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Keep that day",
+      "Update until it is closed",
+      "Ask the owner later if they would rather have heard anything sooner, and show your mentor the thread"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 80,
+     "can_dos": [
+      "construction-management-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-080-11",
+   "name": "Neighbor at the Fence Plan",
+   "summary": "Run a construction site so the people who live beside it know what is coming and get an answer when it hurts them.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Meet",
+     "do": [
+      "Walk the block with the superintendent before work starts",
+      "Ask about night workers, deliveries, wheelchairs, schools and shops",
+      "List noise, dust, parking and path limits"
+     ]
+    },
+    {
+     "name": "Promise",
+     "do": [
+      "Post a two-week notice of loud work and closures",
+      "Keep a clear accessible walkway",
+      "Give one staffed contact number and an answer time"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Log each complaint with cause and fix",
+      "Go and look in person",
+      "Change the work plan when the same one returns"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Count complaints and days to close each month",
+      "Ask neighbors at the end to rate it",
+      "Give the next project your notice and log"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 80,
+     "can_dos": [
+      "construction-management-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-090-6",
+   "name": "Three Ways to Deliver One Building",
+   "summary": "Advise an owner on delivery and contract type with a memo that says what each choice will cost them in control and risk.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Ask the owner what they fear most among cost, date, quality and disputes",
+      "Find what their own law lets them buy",
+      "Judge how ready the design and staff are"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Set design-bid-build, design-build and construction management at risk against price certainty, speed, changes and who owns design errors",
+      "Test lump sum and guaranteed maximum price"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Choose one and give the strongest case against it",
+      "List what the owner must do well for it to work"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Present to the owner or a panel of peers",
+      "Revise after questions",
+      "Revisit the memo at closeout and mark where it was wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 90,
+     "can_dos": [
+      "construction-management-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-090-7",
+   "name": "Price the Risk Before the Dirt",
+   "summary": "Build a priced risk register for a project before it starts and set the contingency from it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Run a session with estimating, field, design and a past critic",
+      "Walk the site",
+      "Write each risk as cause, event and effect"
+     ]
+    },
+    {
+     "name": "Price",
+     "do": [
+      "Give each a chance and a low, likely and high cost and delay",
+      "Model the total",
+      "Choose the confidence level and say why"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Decide to avoid, shift, reduce or hold each",
+      "Name an owner, a trigger and a plan if it happens",
+      "Put real money and dates in the budget and schedule"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Review monthly and release contingency as risks close",
+      "Compare with what truly happened",
+      "Publish which risk nobody saw"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 90,
+     "can_dos": [
+      "construction-management-90-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-090-8",
+   "name": "Monday Crew and Crane Board",
+   "summary": "Lead a weekly meeting that moves people and equipment across several projects by need, not by who shouts loudest.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Show",
+     "do": [
+      "Put each job's next six weeks of crews, cranes, lifts and leaders on one board",
+      "Use the same measure of health for all",
+      "Mark clashes in red"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Ask what each delay costs the whole firm",
+      "Move the resource and name what the losing job gets",
+      "Write the decision in view"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Check on Thursday that the move happened",
+      "Visit the job that lost",
+      "Hold back a small reserve"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Chart idle equipment, late starts and overtime over a season",
+      "Have project managers rate the fairness",
+      "Let a deputy lead it well without you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 90,
+     "can_dos": [
+      "construction-management-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-090-9",
+   "name": "Settle Before the Courthouse",
+   "summary": "Resolve a real claim or dispute by negotiation with records strong enough that both sides can see the likely result.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Assemble daily logs, notices, schedules, costs and photos in date order",
+      "Test your own weak points first",
+      "Get counsel to confirm deadlines and privilege"
+     ]
+    },
+    {
+     "name": "Value",
+     "do": [
+      "Work out entitlement before dollars",
+      "Compare the as-planned and as-built schedule",
+      "Set your walk-away figure and the cost of not settling"
+     ]
+    },
+    {
+     "name": "Negotiate",
+     "do": [
+      "Meet the person who can decide",
+      "Agree on facts before opinions",
+      "Trade things of different worth to each side"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Get a signed release drafted by counsel",
+      "Compare the result with your first value",
+      "Change the form or habit that let the dispute grow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 90,
+     "can_dos": [
+      "construction-management-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-090-10",
+   "name": "Give the Next Boss the Job",
+   "summary": "Grow one project engineer or superintendent into a manager and speak for their promotion with evidence.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Agree on the three gaps between their work and the next role",
+      "Ask what they want, not only what you need"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Hand over a real budget, owner meeting or phase",
+      "Say what decisions are theirs",
+      "Check at set points without redoing it"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Ask what they saw and what they would do",
+      "Let them recover from a small error",
+      "Give hard feedback within the day and in private"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Gather results and views from trades and owner",
+      "Make the case to the firm's leaders",
+      "Have them start growing someone in turn"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 90,
+     "can_dos": [
+      "construction-management-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-100-6",
+   "name": "Plan for the Lean Year",
+   "summary": "Write a firm's or building program's strategy and prove on paper that it survives a year with a third less work.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Review ten years of jobs by type, size, client and margin",
+      "Find where money was truly made",
+      "Ask lenders and the surety what limits they set and why"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Name the work you will chase and the work you will refuse",
+      "Set markup, bonding room, cash reserve and staff limits"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Cut revenue by a third and delay the largest payment by ninety days",
+      "Show month-by-month cash",
+      "Decide in advance what you would cut last"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Put it before a board, banker or peer firm that will push back",
+      "Revise",
+      "Set the three signals that would trigger each step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 100,
+     "can_dos": [
+      "construction-management-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-100-8",
+   "name": "Capital Program, One Scoreboard",
+   "summary": "Lead a program of many projects for a full cycle and answer in public for its safety, quality and money.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Agree on what the program is for",
+      "Rank projects by need",
+      "Write the gates each must pass from planning to occupancy"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Hold one monthly review with the same few measures for all",
+      "Put your best people on the hardest risks",
+      "Stop a project that has lost its reason"
+     ]
+    },
+    {
+     "name": "Open",
+     "do": [
+      "Publish cost, date and injury results, good and bad",
+      "Hear from users of finished buildings",
+      "Pay contractors on time"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have an independent auditor test the numbers",
+      "Act on each finding",
+      "Leave a successor and records that do not need you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 100,
+     "can_dos": [
+      "construction-management-100-hands-1",
+      "construction-management-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-100-10",
+   "name": "The Job We Turned Down",
+   "summary": "Refuse work, a shortcut or a payment that would break a law, code or promise, and teach your firm how the choice was made.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Name",
+     "do": [
+      "Write what was asked and what rule or promise it breaks",
+      "Get counsel's or the engineer's view",
+      "List who would be hurt and who would profit"
+     ]
+    },
+    {
+     "name": "Refuse",
+     "do": [
+      "Say no in writing and in person",
+      "Offer a lawful way if there is one",
+      "Protect the employee who raised it"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell the team what it cost and why it was worth it",
+      "Invite the hardest questions",
+      "Report it where the law requires"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Add the case to new-hire training",
+      "Set a call-first rule for the next gray area",
+      "Have a trusted outsider ask three employees what they would do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 100,
+     "can_dos": [
+      "construction-management-100-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-construction-management-100-11",
+   "name": "Builders Who Build Builders",
+   "summary": "Start a lasting path that brings new people into construction and turns them into leaders of their own projects.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Partner",
+     "do": [
+      "Work with apprenticeships, colleges and community groups",
+      "Ask who leaves the trade and why",
+      "Fix one cause in your own firm first"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Map steps from first paid week to running a job, with a mentor, pay step and proof at each",
+      "Open it to people from every trade and background"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Put experienced superintendents in as teachers and pay their time",
+      "Track who stays, who moves up and who gets hurt"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show after several years how many lead projects",
+      "Have graduates redesign the program",
+      "Share the plan with firms you compete against"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "construction-management",
+     "rung": 100,
+     "can_dos": [
+      "construction-management-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

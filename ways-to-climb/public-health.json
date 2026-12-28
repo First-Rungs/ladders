@@ -1,0 +1,246 @@
+{
+ "ladder": "public-health",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-public-health-000-1",
+   "name": "Pretend germs on our hands",
+   "summary": "A parent dabs a little flour on one person's hand to stand in for germs, the family shakes hands and touches a few things, and the learner follows where the pretend germs went. At the end the learner draws a picture showing how germs pass on hands, in coughs and in food.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Spread the pretend germs",
+     "do": [
+      "Watch a parent put a little flour on one person's hand",
+      "Have everyone shake hands, then touch a cup, a door handle and a toy",
+      "Hunt for every place the flour ended up and count them"
+     ]
+    },
+    {
+     "name": "Wash it away",
+     "do": [
+      "Try rinsing with water only and look at what is left",
+      "Wash again with soap and look again"
+     ]
+    },
+    {
+     "name": "Draw how germs travel",
+     "do": [
+      "Draw three pictures: germs on hands, germs in a cough or sneeze, germs on food",
+      "Tell the family what each picture shows and one way to stop it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-health",
+     "rung": 0,
+     "can_dos": [
+      "public-health-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-health-000-3",
+   "name": "Catch it in the elbow",
+   "summary": "The learner practices coughing or sneezing into a tissue or the bend of the elbow, putting the tissue straight in the bin and washing their hands, then shows a parent over a week that they do it for real. From then on the parent trusts them with it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Practice",
+     "do": [
+      "Do five pretend sneezes into a tissue and five into the bend of your elbow",
+      "Put each tissue straight in the bin and wash your hands after",
+      "Put a box of tissues and a bin where you can reach them"
+     ]
+    },
+    {
+     "name": "Show it for real",
+     "do": [
+      "For a week, catch every real cough or sneeze in a tissue or your elbow",
+      "Let a parent see you do it and agree that it is now your habit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-health",
+     "rung": 0,
+     "can_dos": [
+      "public-health-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-health-000-4",
+   "name": "My own sick-day cup",
+   "summary": "The learner decorates a label for their own cup and spoon to use only when they are ill, and makes an 'I feel ill' card they can hand to a parent or teacher. At the end both are ready in the kitchen for the next time someone is unwell.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the cup and card",
+     "do": [
+      "Draw a label with your name or picture and stick it on a cup, and mark a spoon the same way",
+      "Draw an I feel ill card with a sad face and a place to point to where it hurts"
+     ]
+    },
+    {
+     "name": "Practice using them",
+     "do": [
+      "Act out with a parent: you feel ill, hand over the card and say how you feel",
+      "Show where the sick-day cup and spoon live, and say why you keep them to yourself while ill"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-health",
+     "rung": 0,
+     "can_dos": [
+      "public-health-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-health-000-5",
+   "name": "A sink poster for grandparents",
+   "summary": "The learner makes a picture poster of the five handwashing steps and gives it to someone else, such as grandparents or a younger cousin's family, to hang by their sink. They show the family how to use it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the poster",
+     "do": [
+      "Draw five pictures: wet, soap, scrub, rinse, dry",
+      "Add a note to hum the birthday song twice while scrubbing"
+     ]
+    },
+    {
+     "name": "Give it and show it",
+     "do": [
+      "Give the poster to a family you know and ask where they would like it",
+      "Wash your hands in front of them following the poster, step by step",
+      "Tell them why washing before eating matters: germs pass on hands"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-health",
+     "rung": 0,
+     "can_dos": [
+      "public-health-00-hands-1",
+      "public-health-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-health-010-1",
+   "name": "Teach a little one to wash",
+   "summary": "The learner helps a younger brother, sister or cousin make their own picture chart of the handwashing steps, teaches them to use it, and checks their washing once a day for a week. At the end the younger child can wash well and has a chart they made.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the chart together",
+     "do": [
+      "Ask the younger child's parent if you may teach them",
+      "Help the younger child draw their own picture for each step: wet, soap, scrub, rinse, dry",
+      "Hang the chart by the sink at their height"
+     ]
+    },
+    {
+     "name": "Teach and check",
+     "do": [
+      "Show the steps slowly, then watch them do it, humming the birthday song twice together",
+      "Check their washing once a day for a week and mark it on the chart",
+      "At the end of the week, tell their parent what they can now do on their own"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-health",
+     "rung": 10,
+     "can_dos": [
+      "public-health-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-health-010-3",
+   "name": "Who keeps our town well",
+   "summary": "The learner reads their area's yearly drinking water quality report with a parent, finds out who runs the water supply, and learns how vaccines and safe food also protect a whole town. At the end there is a one-page explainer of three things that keep the town well and who looks after one of them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the water report",
+     "do": [
+      "With a parent, get your water supplier's yearly drinking water quality report by asking the supplier for it",
+      "Find who runs the water supply and one thing they test the water for"
+     ]
+    },
+    {
+     "name": "Learn about food and vaccines",
+     "do": [
+      "Find out from a library book or a parent how safe food rules keep many people from getting ill",
+      "Find out how vaccines teach the body to fight a germ, and why many people being vaccinated also protects people who cannot be"
+     ]
+    },
+    {
+     "name": "Make the explainer",
+     "do": [
+      "Make one page with three boxes: clean water, safe food, vaccines, and how each protects the whole town",
+      "Name who in your area looks after the water and explain the page to the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-health",
+     "rung": 10,
+     "can_dos": [
+      "public-health-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-public-health-010-4",
+   "name": "Catching or not catching",
+   "summary": "The learner sorts illness cards into ones that spread from person to person, such as a cold, and ones that do not, such as a broken arm or an allergy, and explains each to a parent or mentor. They also show they will ask before telling anyone about someone else's illness, and are trusted with that from then on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make and sort the cards",
+     "do": [
+      "Make ten cards, each naming an illness or injury, with help from a library book",
+      "Sort them into spreads from person to person and does not spread",
+      "Write on the back of each spreading card how it travels"
+     ]
+    },
+    {
+     "name": "Explain it and agree the rule",
+     "do": [
+      "Explain your sort to a parent or mentor, with one example from each pile",
+      "Say what you would do if a friend asked about a family member's illness or medicines: ask that person first",
+      "Agree with the parent that you will keep this rule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "public-health",
+     "rung": 10,
+     "can_dos": [
+      "public-health-10-head-1",
+      "public-health-10-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}
