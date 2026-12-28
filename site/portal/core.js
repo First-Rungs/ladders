@@ -21,9 +21,13 @@ export const facetChip = (f) => `<span class="kchip">${icon(`facet-${f}`)}${h((F
 export const KIND = { 'can-do': 'Can-do', way: 'Way to climb', credential: 'Credential', routine: 'Routine' };
 
 // ---------- what this browser keeps ----------
+// Families have no role in First Rungs: they use an app that has built it in. On a preview, this value means that the
+// sample family app (family.js) is open instead of the mentor app.
+export const OUTSIDE = 'family';
 const blank = () => ({ role: '', session: null, profile: null, records: [], proposals: [], verified: {}, looked: {}, signals: [], check: { name: '', work: [] }, family: null });
 export let st = blank();
 try { st = { ...blank(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { /* nothing saved, or saving is blocked */ }
+if (st.role === 'parent') st.role = OUTSIDE; // saved by an earlier preview
 export const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch { flash('This browser is not saving your answers. Private browsing can cause this.'); } };
 export function forget() { st = blank(); try { localStorage.removeItem(KEY); } catch { /* nothing to clear */ } }
 
@@ -60,7 +64,7 @@ export const PEOPLE = {
   lead: { name: 'The Lead Maintainer' },
 };
 export const MAINTAINERS = DEMO ? Object.fromEntries(Object.entries(PEOPLE).flatMap(([id, p]) => (p.maintains || []).map((l) => [l, id]))) : {};
-export const ROLES = { parent: 'Parent', mentor: 'Mentor', maintainer: 'Maintainer', lead: 'Lead' };
+export const ROLES = { mentor: 'Mentor', maintainer: 'Maintainer', lead: 'Lead' };
 export const nameOf = (id) => PEOPLE[id]?.name || 'A reviewer';
 export const verifiedIn = (id) => [...(PEOPLE[id]?.verified || []), ...(st.verified[id] || [])];
 // The level of one person on one ladder. A field also covers the skill ladders that count toward it.

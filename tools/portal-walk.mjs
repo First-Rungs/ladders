@@ -1,4 +1,4 @@
-// Walks the mentor app (docs/PORTAL.md) in a browser as a parent, a mentor, a maintainer and the Lead, on a built site, with the real
+// Walks the mentor app (docs/PORTAL.md) in a browser as a mentor, a maintainer and the Lead, with a sample family app at the other end of a check, on a built site, with the real
 // api/portal.js behind it in demo mode. Used by tools/a11y.mjs to audit every screen. Run by itself, it saves a
 // phone-size screenshot of each screen: node site/build.mjs && node tools/portal-walk.mjs <folder>
 // Needs playwright (see tools/a11y.mjs). Apache-2.0.
@@ -15,8 +15,8 @@ export async function portalApi(req, res) {
   await handler({ method: req.method, headers: req.headers, body: Buffer.concat(chunks).toString('utf8') }, out);
 }
 
-// Goes through the whole loop as four made-up people; `onScreen(name)` runs on each screen. Fails if a step does not work.
-//   1 a parent asks for a check · 2 the mentor checks and signs · 3 the parent accepts · 4 the mentor suggests changes to all
+// Goes through the whole loop as three made-up people, plus a parent in the sample family app; `onScreen(name)` runs on each screen. Fails if a step does not work.
+//   1 a parent asks for a check in the family's app · 2 the mentor checks and signs · 3 the parent accepts it there · 4 the mentor suggests changes to all
 //   four kinds of card · 5 the maintainer accepts, edits, declines and passes on · 6 the Lead verifies a reviewer, which lets
 //   a change to a hazardous card through · 7 the change is merged (pretend) and the mentor hears about it.
 export async function walkPortal(pg, base, onScreen) {
@@ -24,12 +24,14 @@ export async function walkPortal(pg, base, onScreen) {
   const press = (name, exact = false) => pg.getByRole('button', { name, exact }).first().click();
   const follow = (name) => pg.locator('#portal').getByRole('link', { name }).first().click();
   const role = async (name) => { await pg.locator('#who').getByRole('button', { name, exact: true }).click(); };
+  const outside = async () => { await pg.getByText('Not part of First Rungs').waitFor(); if (await pg.locator('.phead').isVisible()) throw new Error('the sample family app shows the First Rungs header'); };
   const tab = (name) => pg.locator('#tabs').getByRole('link', { name }).click();
   await pg.goto(`${base}/portal/`, { waitUntil: 'load' });
   await heading(/Try the mentor app/); await onScreen('welcome');
 
-  // 1 the parent
-  await press(/^Parent/); await heading(/Juniper's climb/); await onScreen('parent-home');
+  // 1 the parent, in the family's own app. Parent is not a First Rungs role, and the sample app never carries its header.
+  if (await pg.locator('.jobs').getByText('Parent').count()) throw new Error('Parent is offered as a role');
+  await press('Open the sample family app'); await outside(); await heading(/Juniper's climb/); await onScreen('parent-home');
   await pg.getByLabel('Alpine Skiing').selectOption('10'); await pg.getByText('You may check rungs up to 30 yourself').waitFor();
   await press(/I saw this/); await pg.getByText('Yes, checked by you').waitFor(); await onScreen('parent-own-check');
   await pg.getByLabel('Alpine Skiing').selectOption('40'); await pg.getByText('Above rung 30').waitFor();
@@ -58,9 +60,9 @@ export async function walkPortal(pg, base, onScreen) {
   await press(/^Sign/); await heading(/Signed/); await onScreen('check-signed');
 
   // 3 the result returns
-  await follow("Send it to the family's app"); await heading(/checked Juniper/); await pg.getByText('The signature is valid').waitFor(); await onScreen('parent-result');
+  await follow("Send it to the family's app"); await heading(/checked Juniper/); await pg.getByText('The signature is valid').waitFor(); await outside(); await onScreen('parent-result');
   await press('Accept', true); await pg.getByText(/Yes, checked by Dana/).first().waitFor(); await onScreen('parent-accepted');
-  await role('Mentor'); await heading(/Hello, Dana/); await onScreen('home');
+  await press('Back to the mentor app'); await heading(/Hello, Dana/); await pg.locator('.phead').waitFor(); await onScreen('home');
   await tab('Check'); await heading(/^Check$/); await onScreen('check-list');
   await follow(/Juniper/); await heading(/Did it arrive/);
 

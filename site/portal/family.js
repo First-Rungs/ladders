@@ -1,22 +1,22 @@
 // A STAND-IN for a family's own app, in previews only: production never gets this file (site/build.mjs). It lets one
-// person try a whole check on one phone with a made-up learner. It does what docs/MENTOR-CHECKS.md asks of a parent app:
+// person try a whole check on one phone with a made-up learner. A family has no role in First Rungs, so while this is open
+// portal.js replaces the First Rungs header with a banner that says whose app it stands in for. It does what docs/MENTOR-CHECKS.md asks of a parent app:
 // makes and signs the request, verifies the result, and stores it only when the parent accepts. Apache-2.0.
 import * as P from './protocol.js';
 import * as R from './rules.js';
 import { keyFor } from './check.js';
-import { st, save, h, icon, view, go, flash, share, copy, plural, facetChip, gateBox, ladderDoc, entryOf, select, rungOptions, day } from './core.js';
+import { OUTSIDE, st, save, h, icon, view, go, flash, share, copy, plural, facetChip, gateBox, ladderDoc, entryOf, select, rungOptions, day } from './core.js';
 
 const LADDER = 'skiing-field', APP = { id: 'org.example.family-app', name: 'Sample Family App' };
 const fam = () => (st.family ||= { learner: { learner_id: P.uuid(), nickname: 'Juniper' }, rung: '40', requests: [], parent_checks: [], mentor_records: [], mentors: [], inbox: [] });
 const returnLink = () => `${location.origin}/portal/`;
 const requestLink = (req) => `${location.origin}/portal/#r=${P.packRequest(req)}`;
-const STAND_IN = '<p class="pnote"><b>A stand-in for a family app.</b> First Rungs does not run this part. The learner is made up.</p>';
 const openTo = (doc) => fam().requests.filter((e) => e.status === 'open' && e.request.ladder.id === doc.ladder.id);
 
 export async function parentHome() {
   const f = fam(), doc = await ladderDoc(LADDER), prog = P.progress(f, doc), r = doc.rungs.find((x) => R.rungKey(doc.ladder, x) === f.rung) || doc.rungs[0];
   const own = P.parentMayCheckRung(doc, r), open = openTo(doc);
-  view(`${STAND_IN}<h1>${h(f.learner.nickname)}'s climb</h1>
+  view(`<h1>${h(f.learner.nickname)}'s climb</h1>
 ${f.inbox.length ? `<ul class="plist">${f.inbox.map((rec) => `<li><a class="rowlink new" href="#/family/result/${h(rec.record_id)}"><span><b>A check came back from ${h(rec.mentor.display_name)}</b><small>Look at it, then accept it</small></span>${icon('chevron-right')}</a></li>`).join('')}</ul>` : ''}
 <label for="fr" class="lab">${h(doc.ladder.name)}</label>${select('fr', 'family-rung', rungOptions(doc), f.rung)}
 <p class="hint">${own ? 'You may check rungs up to 30 yourself, or ask a mentor.' : 'Above rung 30, an adult other than the parent checks.'}</p>
@@ -37,7 +37,7 @@ export async function makeRequest() {
 export function askView(id) {
   const e = fam().requests.find((x) => x.request.request_id === id); if (!e) return go('#/');
   const url = requestLink(e.request);
-  view(`${STAND_IN}<h1>Send this link to a mentor</h1><p class="lede">You choose who checks. Send it to an adult you trust who knows the field, the way you usually reach them.</p>
+  view(`<h1>Send this link to a mentor</h1><p class="lede">You choose who checks. Send it to an adult you trust who knows the field, the way you usually reach them.</p>
 <p><a class="btn primary wide" href="${h(url)}">Open it as the mentor</a></p>
 <p class="acts2"><button class="btn secondary sm" type="button" data-act="share-req" data-id="${h(id)}">Share the link</button><button class="btn secondary sm" type="button" data-act="copy-req" data-id="${h(id)}">Copy the link</button></p>
 <h2>What the mentor sees</h2><ul class="plain"><li>The nickname ${h(e.request.kid_nickname)}</li><li>The ${plural(e.request.can_do_ids.length, 'can-do')} on this rung</li><li>Nothing else</li></ul><p><a href="#/">Back to ${h(e.request.kid_nickname)}'s climb</a></p>`);
@@ -45,8 +45,8 @@ export function askView(id) {
 
 // ---------- a result comes back ----------
 export async function receive(payload) {
-  st.role = 'parent';
-  let rec; try { rec = await P.unpackRecord(payload); if (!P.validRecord(rec)) throw new Error('shape'); } catch { history.replaceState(history.state, '', '#/'); return view(`${STAND_IN}<h1>This result could not be read</h1><p>Ask the mentor to send it again.</p><p><a class="btn secondary" href="#/">Back</a></p>`); }
+  st.role = OUTSIDE;
+  let rec; try { rec = await P.unpackRecord(payload); if (!P.validRecord(rec)) throw new Error('shape'); } catch { history.replaceState(history.state, '', '#/'); return view(`<h1>This result could not be read</h1><p>Ask the mentor to send it again.</p><p><a class="btn secondary" href="#/">Back</a></p>`); }
   const f = fam();
   if (!f.inbox.some((x) => x.record_id === rec.record_id) && !f.mentor_records.some((x) => x.record_id === rec.record_id)) f.inbox.push(rec);
   save(); go(`#/family/result/${rec.record_id}`);
@@ -54,10 +54,10 @@ export async function receive(payload) {
 const verify = (rec, doc) => P.verifyRecord(rec, fam().requests, { ladder: doc, revokedKeys: fam().mentors.filter((m) => m.status === 'revoked').map((m) => m.public_key) });
 export async function resultView(id) {
   const f = fam(), rec = f.inbox.find((x) => x.record_id === id);
-  if (!rec) return view(`${STAND_IN}<h1>Already in ${h(f.learner.nickname)}'s record</h1><p><a class="btn primary" href="#/">See the climb</a></p>`);
+  if (!rec) return view(`<h1>Already in ${h(f.learner.nickname)}'s record</h1><p><a class="btn primary" href="#/">See the climb</a></p>`);
   const doc = await ladderDoc(rec.ladder.id), v = await verify(rec, doc), known = f.mentors.some((m) => P.sameKey(m.public_key, rec.mentor.public_key));
   const text = (cid) => P.rungOf(doc, cid)?.can_dos.find((c) => c.id === cid)?.text || cid, gates = rec.results.filter((r) => r.safety_gate).length;
-  view(`${STAND_IN}<p class="eyebrow">For the parent</p><h1>${h(rec.mentor.display_name)} checked ${h(rec.kid_nickname)}</h1>
+  view(`<p class="eyebrow">For the parent</p><h1>${h(rec.mentor.display_name)} checked ${h(rec.kid_nickname)}</h1>
 ${v.ok ? `<ul class="ticks"><li>${icon('mentor-check')}The signature is valid</li><li>${icon('mentor-check')}It answers the request you sent</li>${gates ? `<li>${icon('mentor-check')}${gates === 1 ? 'The Safety Gate was' : `${gates} Safety Gates were`} confirmed</li>` : ''}</ul>${known ? '' : `<p class="hint">This is the first check from ${h(rec.mentor.display_name)}. Accept it only if this is the adult you asked.</p>`}`
     : `<div class="pnote"><p><b>This cannot be accepted.</b></p>${v.problems.map((x) => `<p>${h(x)}</p>`).join('')}</div>`}
 <ul class="plist">${rec.results.map((r) => `<li class="revcard"><p class="ans ${r.result}"><b>${r.result === 'yes' ? 'Yes' : 'Not yet'}</b></p><p>${h(text(r.can_do_id))}</p>${r.note ? `<blockquote>${h(r.note)}</blockquote>` : ''}</li>`).join('')}</ul>

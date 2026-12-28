@@ -41,10 +41,16 @@ body.portal main{padding:var(--space-4) 0 calc(var(--size-touch) + var(--space-1
 .portal .tabs a{position:relative;flex:1;max-width:var(--size-grid-card);display:flex;flex-direction:column;align-items:center;gap:var(--space-0-5);padding:var(--space-2) var(--space-1);min-height:var(--size-touch);font-size:var(--font-size-2xs);font-weight:var(--font-weight-bold);color:var(--text-muted);text-decoration:none}
 .portal .tabs a[aria-current=page]{color:var(--link)}
 .portal .flash{position:fixed;left:var(--space-4);right:var(--space-4);top:var(--space-1);z-index:var(--z-menu);padding:var(--space-3) var(--space-4);border-radius:var(--card-radius);background:var(--text);color:var(--bg)}
+/* Preview only: the sample family app, which must never look like part of First Rungs. */
+.outside .phead{display:none}
+.outside .who{position:sticky;top:0;z-index:var(--z-menu);background:var(--text);color:var(--bg);border-color:var(--text);padding:var(--space-3) 0}
+.outside .who .oname{font-size:var(--font-size-xl);font-weight:var(--font-weight-bold)}.outside .who p{font-size:var(--font-size-sm)}
+.outside .who .linkbtn{color:inherit;min-height:var(--size-touch);font-weight:var(--font-weight-bold)}
+.outside .flash{background:var(--card-bg);color:var(--text);border:var(--border-thick) solid var(--accent)}
 /* Preview only: the switch between made-up people. */
 .who{background:var(--draft-bg);color:var(--draft-text);border-bottom:var(--border-hairline) solid var(--draft-border);padding:var(--space-2) 0}
 .who[hidden]{display:none}.who p{margin:0 0 var(--space-1);font-size:var(--font-size-2xs)}
-.roles{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-1)}
+.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-1)}
 .roles button,.kinds button{font:inherit;font-size:var(--font-size-sm);font-weight:var(--font-weight-bold);min-height:var(--size-touch);padding:var(--space-1);border:var(--border-hairline) solid var(--input-border);border-radius:var(--button-radius);background:var(--card-bg);color:var(--text);cursor:pointer}
 .roles button[aria-pressed=true],.kinds button[aria-pressed=true]{background:var(--button-primary-bg);color:var(--button-primary-text);border-color:var(--button-primary-bg)}
 .kinds{display:flex;flex-wrap:wrap;gap:var(--space-1);margin:0 0 var(--space-3)}.kinds button{padding:var(--space-1) var(--space-2-5)}

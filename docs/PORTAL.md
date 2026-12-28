@@ -4,6 +4,8 @@
 
 It builds on the earlier proposal `docs/REVIEW-APP.md` (pull request 1012, not merged) and replaces it where the two differ. Like that proposal, it adds no new role: [MAINTAINERS.md](MAINTAINERS.md) and [GOVERNANCE.md](../GOVERNANCE.md) already hold the ones it needs.
 
+**Who it is for.** Mentors, Ladder Maintainers and the Lead Maintainer. Parents have no role in it. A family uses an app that has built in First Rungs, and everything about a learner is kept there. A preview includes a "Sample Family App" that stands in for such an app, so that a whole check can be tried. It has its own banner, never the First Rungs header, and production never gets its code.
+
 ## Two jobs, one home screen
 
 1. **Check.** A parent sends a mentor a link from the family's own app. The mentor answers "Yes" or "Not yet" to one can-do at a time, signs, and sends the result back with one tap. It uses the protocol in [MENTOR-CHECKS.md](MENTOR-CHECKS.md).

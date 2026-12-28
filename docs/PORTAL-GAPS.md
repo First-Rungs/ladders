@@ -5,7 +5,7 @@ One row for each part of [PORTAL.md](PORTAL.md). **Yes** means built, tested and
 | # | Part | Built? | Where | What is missing |
 |---|---|---|---|---|
 | A | Home screen with two jobs | **Yes** | `site/portal/portal.js` | Not opened on a real phone |
-| B | Check | **Yes** | `site/portal/check.js`, protocol in `site/app/protocol.js` | Real checks wait for a separate decision. The family's app in the preview is a stand-in, `site/portal/family.js` |
+| B | Check | **Yes** | `site/portal/check.js`, protocol in `site/app/protocol.js` | Real checks wait for a separate decision. The Sample Family App in the preview stands in for an app that has built in First Rungs, `site/portal/family.js` |
 | 1 | Who | **Yes** | Rules `site/portal/rules.js`, levels `api/_portal.js` | Nobody is verified yet |
 | 2 | Getting in | **Part** | `api/_portal-people.js` | No email has been sent. A signed-in person cannot change their profile yet |
 | 3 | The four cards | **Yes** for can-dos, credentials and ways to climb. **Preview only** for routines | `site/portal/core.js`, the public drafts in `ways-to-climb/`, 8 marked sample routines in `site/portal/samples.json` | A hazard level and safety lines in the public files, without which no way to climb can be signed off. First Rungs has no routines yet |

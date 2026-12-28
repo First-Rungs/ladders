@@ -43,7 +43,7 @@ export async function checkHome() {
     return `<li><a class="rowlink" href="${h(at(w.req.request_id, w.sent && w.record ? '/done' : to))}"><span><b>${h(w.req.kid_nickname)}, ${h(e?.name || w.req.ladder.id)}</b><small>${w.sent ? 'Sent. Forget it when it has arrived' : say} · open until ${h(day(w.req.expires_at))}</small></span>${icon('chevron-right')}</a></li>`;
   }));
   view(`<h1>Check</h1>${rows.length ? `<ul class="plist">${rows.join('')}</ul>` : '<p class="lede">No checks are waiting. When a parent asks you, they send you a link. Open it on this phone and it appears here.</p>'}
-${DEMO ? '<p><button class="btn primary wide" type="button" data-act="sample-request">Open a sample request</button></p><p class="hint">A made-up parent asks you to check a made-up learner called Juniper.</p>' : ''}
+${DEMO ? '<p><button class="btn primary wide" type="button" data-act="sample-request">Open a sample request</button></p><p class="hint">A made-up parent asks you to check a made-up learner called Juniper. To see the parent\'s side, <button class="linkbtn" type="button" data-act="role" data-role="family">open the sample family app</button>.</p>' : ''}
 <details class="own"><summary>Paste a link instead</summary><form class="pform" data-form="paste"><label for="rq">The parent's link</label><input id="rq" name="rq" type="url" required autocomplete="off"><p class="perr" id="err" role="alert"></p><p><button class="btn secondary" type="submit">Open it</button></p></form></details>
 <h2>How it works</h2><ul class="plain"><li>The parent chooses you, and chooses what you see.</li><li>Your answers go to the family's own app. First Rungs keeps nothing about the learner.</li><li>When a check has arrived, one tap makes this phone forget it.</li></ul>`);
 }

@@ -1,9 +1,9 @@
 // The mentor app (docs/PORTAL.md): one home screen with two jobs, CHECK (check.js) and IMPROVE (improve.js). On a preview
-// it also shows a stand-in family app (family.js) and the maintainers' screens (decide.js), with made-up people and a
-// switch between them. This file is the home screen, the switch and the router. Apache-2.0.
+// it also shows the maintainers' screens (decide.js), with made-up people and a switch between them, and a sample family
+// app (family.js) that stands in for the other end of a check. This file is the home screen, the switch and the router. Apache-2.0.
 import * as C from './check.js';
 import * as I from './improve.js';
-import { DEMO, st, save, app, h, icon, plural, view, go, OFFLINE, ROLES, PEOPLE, fields, reload, quiet, number } from './core.js';
+import { DEMO, st, save, app, h, icon, plural, view, go, OFFLINE, ROLES, OUTSIDE, PEOPLE, fields, reload, quiet, number } from './core.js';
 
 const F = DEMO ? await import('./family.js') : null, D = DEMO ? await import('./decide.js') : null;
 const nav = document.getElementById('tabs'), who = document.getElementById('who');
@@ -12,8 +12,10 @@ const DANA = { name: PEOPLE.dana.name, expertise: 'Twelve seasons teaching on sn
 // ---------- the switch between made-up people, and the tabs ----------
 function chrome(hash) {
   if (DEMO) {
+    const outside = st.role === OUTSIDE; document.body.classList.toggle('outside', outside);
     who.hidden = !st.role;
-    who.innerHTML = `<div class="wrap"><p id="who-l">Preview with made-up people. You are:</p><div class="roles" role="group" aria-labelledby="who-l">${Object.entries(ROLES).map(([k, label]) => `<button type="button" data-act="role" data-role="${k}" aria-pressed="${st.role === k}">${label}</button>`).join('')}</div></div>`;
+    who.innerHTML = outside ? `<div class="wrap"><p class="oname">Sample Family App</p><p>Not part of First Rungs. It stands in for any app that has built in First Rungs. The learner is made up.</p><button class="linkbtn" type="button" data-act="role" data-role="mentor">Back to the mentor app</button></div>`
+      : `<div class="wrap"><p id="who-l">Preview with made-up people. You are:</p><div class="roles" role="group" aria-labelledby="who-l">${Object.entries(ROLES).map(([k, label]) => `<button type="button" data-act="role" data-role="${k}" aria-pressed="${st.role === k}">${label}</button>`).join('')}</div></div>`;
   }
   const mentor = !DEMO || st.role === 'mentor'; nav.hidden = !mentor; if (!mentor) return;
   const n = I.news().length, at = hash.startsWith('#/check') ? '#/check' : hash.startsWith('#/improve') || hash === '#/fields' || hash === '#/about' ? '#/improve' : hash;
@@ -24,7 +26,8 @@ function chrome(hash) {
 // ---------- home ----------
 function welcome() {
   view(`<p class="eyebrow">Preview</p><h1>Try the mentor app</h1><p class="lede">Pick who you are. You can switch at any time, and everyone here is made up.</p>
-<div class="jobs">${[['mentor', 'mentor-check', 'Mentor', 'Dana teaches skiing. Check a learner, or improve the ladder.'], ['maintainer', 'evidence', 'Maintainer', 'Robin looks after the Alpine Skiing ladder and decides on suggestions.'], ['lead', 'star', 'Lead', 'You verify reviewers, and decide for fields that have no maintainer yet.'], ['parent', 'facet-heart', 'Parent', "A stand-in for a family's own app. Ask a mentor for a check."]].map(([r, ic, t, s]) => `<button class="job" type="button" data-act="role" data-role="${r}">${icon(ic)}<span><b>${t}</b><small>${s}</small></span></button>`).join('')}</div>
+<div class="jobs">${[['mentor', 'mentor-check', 'Mentor', 'Dana teaches skiing. Check a learner, or improve the ladder.'], ['maintainer', 'evidence', 'Maintainer', 'Robin looks after the Alpine Skiing ladder and decides on suggestions.'], ['lead', 'star', 'Lead', 'You verify reviewers, and decide for fields that have no maintainer yet.']].map(([r, ic, t, s]) => `<button class="job" type="button" data-act="role" data-role="${r}">${icon(ic)}<span><b>${t}</b><small>${s}</small></span></button>`).join('')}</div>
+<h2>Where a check starts</h2><p>Parents do not use this app. They ask for a check in their family's own app. This sample one stands in for it.</p><p><button class="btn secondary wide" type="button" data-act="role" data-role="${OUTSIDE}">Open the sample family app</button></p>
 <p class="hint">Nothing here is published, emailed or sent to GitHub.</p>`);
 }
 async function home() {
@@ -48,7 +51,7 @@ async function render() {
     const [, a = '', b = '', c = '', d = ''] = hash.split('/').map(decodeURIComponent);
     chrome(hash);
     if (DEMO && !st.role) return welcome();
-    if (DEMO && st.role === 'parent') return a === 'family' && b === 'ask' ? F.askView(c) : a === 'family' && b === 'result' ? await F.resultView(c) : await F.parentHome();
+    if (DEMO && st.role === OUTSIDE) return a === 'family' && b === 'ask' ? F.askView(c) : a === 'family' && b === 'result' ? await F.resultView(c) : await F.parentHome();
     if (DEMO && ['maintainer', 'lead'].includes(st.role)) {
       if (a === 's') return await D.suggestion(b);
       if (a === 'ready') return await D.readyView(b);
