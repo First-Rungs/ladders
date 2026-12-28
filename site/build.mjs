@@ -27,7 +27,7 @@ import { rankConnectors, reviewerRecords } from '../tools/connectors.mjs';
 import { refreshRequestCounts, loadRequestCounts, requestsFor, formatRequests, REQUEST_JS } from '../tools/request-counts.mjs';
 import { buildRungIndex, RUNG_HITS_HTML, RUNG_SEARCH_JS } from './rung-search.mjs';
 import { buildLadderIndex, fillResults, uniqueWords } from './ladder-search.mjs';
-import { loadWays, waysByRung, waysFor, waysSection } from './ways-to-climb.mjs';
+import { loadWays, waysByRung, waysFor, waysSection, waysReview } from './ways-to-climb.mjs';
 import { refreshAdoptCounts, loadAdoptCounts, adoptTotal, adoptersLine } from '../tools/adopt-counts.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -1020,6 +1020,9 @@ ${l.size === 'field' ? rungTrack(l, r.rung) : stepTrack(l, r)}
 ${buildsOn.length ? `<p class="rel">${ui('prerequisites', 20)}<span><b>Builds on</b> ${buildsOn.join(' · ')}</span></p>` : ''}${leadsTo.length ? `<p class="rel">${ui('next', 20)}<span><b>Leads to</b> ${leadsTo.join(' · ')}</span></p>` : ''}</nav>`;
 };
 const climbWays = waysByRung(loadWays(root));
+const waysOn = (l, r) => ((r.safety || []).length ? [] : waysFor(climbWays, l.id, r.key));
+// The review form asks about each activity once, at the ladder's first rung that lists it.
+const waysAskedAt = (l, r) => { const id = waysOn(l, r)[0]?.id; return id ? l.rungsData.find((x) => waysOn(l, x).some((w) => w.id === id)).key : r.key; };
 const canDosSection = (r, l) => {
   const cds = r.can_dos || [];
   const gates = new Map(gatesOf(r).map((s) => [s.can_do, s.why]));
@@ -1182,7 +1185,7 @@ ${tableWrap(`<table class="stdtable"><tr><th scope="col">Standard or exam</th><t
     write(`ladders/${l.id}/${r.key}`, page({ title: `${l.name}: ${r.title}`, desc: summaryOf(r), ld: [rungLd(l, r, { summary: summaryOf(r), canDos: isRef ? [] : (r.can_dos || []).map((c) => c.text).filter(Boolean) }), ladderCrumbs(l, r.title)], crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 ${rungHead(l, r)}${isFirstJob(l, r.rung) ? `<p class="firstjob">${ui('first-job', 20)}<span><b>First job.</b> ${esc(firstJobText(l))} <a href="/glossary/#first-job">About first jobs</a></span></p>` : ''}${l.size === 'skill' && countsTowardText(l) ? `<p class="skillof">${ui('next', 20)}<span>${esc(l.name)} counts toward ${countsTowardText(l, { links: true })}</span></p>` : ''}<p class="lede">${esc(lede)}</p>
 ${nav}
-${refTable}${canDos}${tell}${extra}${safety}${credentials}${waysSection((r.safety || []).length ? [] : waysFor(climbWays, l.id, r.key), { esc, accordion, plural })}${ways}
+${refTable}${canDos}${tell}${extra}${safety}${credentials}${waysSection(waysOn(l, r), { esc, accordion, plural, reviewUrl: `/ladders/${l.id}/review/#ways-${waysAskedAt(l, r)}` })}${ways}
 <p class="helpline">${ui('contribute', 20)}<span>Something wrong? <a href="/contribute/suggest/?ladder=${l.id}&amp;rung=${encodeURIComponent(l.size === 'skill' ? r.title : String(r.rung))}">Suggest a change</a> · <a href="/ladders/${l.id}/review/">Review this ladder</a></span></p>
 <p class="vh" id="copy-status" role="status" aria-live="polite"></p>
 <script>${RUNG_JS}</script>` }));
@@ -1238,6 +1241,7 @@ const REVIEW_JS = `
   function save(){try{var o={};new FormData(f).forEach(function(v,k){if(k!=='website')o[k]=v});o.credit=f.elements.credit.checked?'1':'';localStorage.setItem(key,JSON.stringify(o))}catch(e){}}
   try{var saved=JSON.parse(localStorage.getItem(key)||'null');if(saved){Object.keys(saved).forEach(function(k){var els=f.querySelectorAll('[name="'+k+'"]');els.forEach(function(el){if(el.type==='radio'){el.checked=(el.value===saved[k])}else if(el.type==='checkbox'){el.checked=!!saved[k]}else{el.value=saved[k]}})})}}catch(e){}
   f.addEventListener('input',save);f.addEventListener('change',save);
+  var d=location.hash&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}
   var warned='';
   f.addEventListener('submit',function(ev){
     ev.preventDefault();
@@ -1256,7 +1260,8 @@ const REVIEW_JS = `
     var rungs=[].map.call(f.querySelectorAll('.rv-rung'),function(r){
       var k=r.dataset.key;
       return {label:r.dataset.label,title:r.dataset.title,pitch:fd.get('pitch-'+k)||'',missing:fd.get('missing-'+k)||'',
-        canDos:[].map.call(r.querySelectorAll('.rv-cd'),function(c){var id=c.dataset.id;return {id:id,text:c.dataset.text,verdict:fd.get('v-'+id)||'',note:fd.get('n-'+id)||''}})};
+        canDos:[].map.call(r.querySelectorAll('.rv-cd'),function(c){var id=c.dataset.id;return {id:id,text:c.dataset.text,verdict:fd.get('v-'+id)||'',note:fd.get('n-'+id)||''}}),
+        ways:[].map.call(r.querySelectorAll('.rv-way'),function(c){var id=c.dataset.id;return {id:id,name:c.dataset.text,verdict:fd.get('w-'+id)||'',note:fd.get('wn-'+id)||''}}).filter(function(w){return w.verdict||w.note})};
     });
     var body={ladder:f.dataset.ladder,ladderName:f.dataset.name,name:fd.get('name')||'',expertise:fd.get('expertise')||'',email:fd.get('email')||'',referredBy:fd.get('referredBy')||'',
       credit:!!fd.get('credit'),overall:fd.get('overall')||'',website:fd.get('website')||'',elapsedSeconds:Math.round((Date.now()-t0)/1000),rungs:rungs};
@@ -1271,6 +1276,7 @@ const REVIEW_JS = `
 })();`;
 for (const l of ladders) {
   const rs = l.rungsData;
+  const asked = new Set(); // activities already on this form
   const rungHtml = rs.map((r) => {
     const label = l.size === 'skill' ? `Rung ${r.order}` : `Rung ${r.rung}`;
     return `<fieldset class="rv-rung" data-key="${esc(r.key)}" data-label="${esc(label)}" data-title="${esc(r.title)}">
@@ -1280,7 +1286,8 @@ ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-t
 <textarea name="n-${esc(c.id)}" placeholder="Suggested wording, or why (optional)" rows="2"></textarea></div>`).join('')}
 <p class="hint mt-s"><strong>Is this rung pitched right?</strong></p>
 <div class="rv-opts">${[['easy', 'Too easy for its place'], ['right', 'About right'], ['hard', 'Too hard for its place']].map(([v, t]) => `<label><input type="radio" name="pitch-${esc(r.key)}" value="${v}">${t}</label>`).join('')}</div>
-<textarea name="missing-${esc(r.key)}" placeholder="Anything missing at this rung? (optional)" rows="2"></textarea></fieldset>`;
+<textarea name="missing-${esc(r.key)}" placeholder="Anything missing at this rung? (optional)" rows="2"></textarea>
+${waysReview(waysOn(l, r), r.key, asked, { esc, plural })}</fieldset>`;
   }).join('');
   write(`ladders/${l.id}/review`, page({ ld: [ladderCrumbs(l, 'Review')], title: `Review ${l.name}`, desc: `Review the ${l.name} ladder, rung by rung.`, crumbs: `${HOME} / <a href="/ladders/">Ladders</a> / <a href="/ladders/${l.id}/">${esc(l.name)}</a>`, body: `
 <h1>Review ${esc(l.name)}</h1>
@@ -1292,7 +1299,7 @@ ${(r.can_dos || []).map((c) => `<div class="rv-cd" data-id="${esc(c.id)}" data-t
 <label class="f" for="rv-ref">Who referred you? <span class="hint opt">(optional)</span></label><p class="hint">The name of the person who asked you to review. Kept private with your contact details; shown beside your credit only if both of you agree to be named.</p><input id="rv-ref" type="text" name="referredBy" maxlength="120" autocomplete="off">
 <label class="check"><input type="checkbox" name="credit" value="1" checked> Credit me by name on this ladder</label>
 <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-<h2>The rungs</h2>${rungHtml}
+<h2>The rungs</h2>${asked.size ? `<p class="hint">Some rungs also list ways to climb: activities that practice the rung. Open that line to review them too. You can review only the activities and leave the can-dos blank.</p>` : ''}${rungHtml}
 <h2>Overall</h2><textarea name="overall" placeholder="Anything else: rungs missing between these, better sources, safety, how the whole ladder reads. (optional)" rows="4"></textarea>
 <p class="hint privacy">${PRIVACY_LINE} ${CREDIT_LINE}</p>
 <p><button class="send" type="submit">Send my review</button></p><div id="rv-msg" role="status"></div></form>
