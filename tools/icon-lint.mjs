@@ -7,7 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIR = path.join(ROOT, 'icons');
@@ -47,7 +47,9 @@ if (isMain) {
   const add = (n, p) => problems.set(n, [...(problems.get(n) || []), p]);
   for (const n of names) for (const p of styleProblems(n, fs.readFileSync(path.join(DIR, `${n}.svg`), 'utf8'))) add(n, p);
 
-  const { chromium } = createRequire(path.join(ROOT, 'package.json'))('playwright');
+  // PLAYWRIGHT_MODULE=<path to playwright/index.mjs> uses a copy installed elsewhere, as the other Playwright tools do.
+  const mod = process.env.PLAYWRIGHT_MODULE ? await import(pathToFileURL(process.env.PLAYWRIGHT_MODULE).href) : createRequire(path.join(ROOT, 'package.json'))('playwright');
+  const { chromium } = mod.default?.chromium ? mod.default : mod;
   const browser = await chromium.launch();
   const page = await browser.newPage();
   await page.setContent('<canvas id="c" width="480" height="480"></canvas>');

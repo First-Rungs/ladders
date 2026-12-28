@@ -1,7 +1,7 @@
 // tools/track-labels.mjs: finding a page's track, grouping tracks by layout, and spotting crowded labels.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { trackOf, layoutKey, crowded, MIN_GAP } from '../tools/track-labels.mjs';
+import { trackOf, layoutKey, crowded, trackProblems, MIN_GAP } from '../tools/track-labels.mjs';
 
 const ol = (href) => `<ol style="--fill:45%"><li class="on" style="--at:45%"><a href="${href}" aria-label="Rung 45"></a><span aria-hidden="true">45</span></li></ol>`;
 
@@ -28,4 +28,15 @@ test('labels closer than the minimum gap, or off the screen, are reported', () =
   assert.equal(crowded([box('a', 0, 10), box('b', 10 + MIN_GAP, 30)], 320).length, 0);
   assert.match(crowded([box('100', 310, 325)], 320)[0], /runs off the screen/);
   assert.match(crowded([box('First job', -3, 40)], 320)[0], /runs off the screen/);
+});
+
+test('a track with a current rung must show its number; too few numbers means a selector broke', () => {
+  const box = (text, left, right) => ({ text, left, right });
+  const nums = [box('0', 10, 20), box('45', 140, 155), box('100', 290, 310)];
+  const ok = { numbers: nums, jobs: [], current: [box('45', 140, 155)] };
+  assert.deepEqual(trackProblems(ok, 320, true), []);
+  assert.match(trackProblems({ ...ok, current: [] }, 320, true)[0], /current rung's number is not visible/);
+  assert.deepEqual(trackProblems({ ...ok, current: [] }, 320, false), []);
+  assert.match(trackProblems({ numbers: [nums[0]], jobs: [], current: [] }, 320, false)[0], /only 1 rung numbers visible/);
+  assert.equal(trackProblems({ ...ok, jobs: [box('First job', 300, 340)] }, 320, true).length, 1);
 });
