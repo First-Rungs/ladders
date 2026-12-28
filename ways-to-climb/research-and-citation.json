@@ -1,0 +1,600 @@
+{
+ "ladder": "research-and-citation",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-research-and-citation-ask-and-find-1",
+   "name": "The Three Source Shelf",
+   "summary": "The learner takes a topic they love, squeezes it down to one question, and finds three different sources that help answer it. The result is a small display with the question, the search words and a card for each source.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Shrink the topic to a question",
+     "do": [
+      "Keep a grown-up nearby",
+      "Pick a topic you care about, such as wolves, volcanoes or how bridges stay up",
+      "Write five questions about it and circle the one a book or an expert could really answer",
+      "Underline the important words in your question and add two other words that mean the same thing"
+     ]
+    },
+    {
+     "name": "Find three different sources",
+     "do": [
+      "Use your search words to find a book, an encyclopedia entry and one more source of your choice",
+      "Make sure at least one source is not a website",
+      "Check that each one really helps answer your question, and swap out any that do not"
+     ]
+    },
+    {
+     "name": "Build the source shelf",
+     "do": [
+      "Make a card for each source with its title, who made it and one thing it told you",
+      "Set the cards on a shelf or a poster under your question and your search words",
+      "Show the family how you got from the big topic to the question, and from the question to each source"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "research-and-citation",
+     "rung": "ask-and-find",
+     "can_dos": [
+      "research-and-citation-1-head-1",
+      "research-and-citation-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-research-and-citation-ask-and-find-2",
+   "name": "Four Doors Search Test",
+   "summary": "In one weekend the learner takes the same question through four doors: a library catalog, an encyclopedia, a search engine and a database. The learner finishes with a door guide showing what each door is good for and can say which to open first for a new question.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the four doors",
+     "do": [
+      "Find out what a library catalog, an encyclopedia, a search engine and a database each hold",
+      "Ask a parent or a librarian how to reach a database your library card unlocks",
+      "Write one question you really want answered and three search words for it"
+     ]
+    },
+    {
+     "name": "Take the question through each door",
+     "do": [
+      "Search all four with the same words, with a parent nearby for the search engine",
+      "Write down the best thing each one found and how long it took",
+      "When a search finds nothing useful, change the words and try once more before giving up"
+     ]
+    },
+    {
+     "name": "Fill in the door guide",
+     "do": [
+      "Make a door guide that says what each door is best for and where it is weak",
+      "Let the family give you three new questions, and say which door you would open first for each and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "research-and-citation",
+     "rung": "ask-and-find",
+     "can_dos": [
+      "research-and-citation-1-head-2",
+      "research-and-citation-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-research-and-citation-judge-the-source-1",
+   "name": "Trace It Back Weekend",
+   "summary": "In one weekend the learner takes a quote, a number and a picture that people pass around, and follows each one back toward where it first came from. The learner ends with three trail maps, each ending at the original source or at an honest 'cannot be traced'.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect three shared things",
+     "do": [
+      "Collect one famous quote, one statistic and one striking picture from posters, family chats or things people have told you",
+      "Write down where you first saw each one",
+      "Guess before you start which ones will turn out to be real"
+     ]
+    },
+    {
+     "name": "Follow each trail",
+     "do": [
+      "With a parent nearby, search for the exact words of the quote and look for the speech, book or interview it came from",
+      "For the statistic, find who counted it, when, and what exactly they counted",
+      "For the picture, use a reverse image search to look for where it first appeared"
+     ]
+    },
+    {
+     "name": "Present the trail maps",
+     "do": [
+      "Draw a trail map for each one showing every step back you could take",
+      "Mark each trail 'traced to the original' or 'cannot be traced', and never guess the ending",
+      "Show the family the maps and say how your first guesses held up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "research-and-citation",
+     "rung": "judge-the-source",
+     "can_dos": [
+      "research-and-citation-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-research-and-citation-judge-the-source-2",
+   "name": "Eyewitness or Retelling",
+   "summary": "The family visits a local museum, archive or library display about one piece of local history, and the learner sorts what they find into things made at the time and things written about it later. The learner brings home a two-column chart and can say what each kind of source is good for.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Keep a grown-up nearby",
+      "Pick one piece of local history to follow, such as a flood, a bridge being built or the first school in town",
+      "Learn the two words: a primary source was made at the time by someone who was there, and a secondary source was made later by someone studying it",
+      "Sort three things at home for practice, such as an old family photo, a diary page and a history book"
+     ]
+    },
+    {
+     "name": "Hunt and sort on site",
+     "do": [
+      "At the museum, archive or library, find at least six sources about your piece of history",
+      "Write each one in the primary column or the secondary column",
+      "For two of them, write who made it, why, when and how they knew"
+     ]
+    },
+    {
+     "name": "Explain what each is good for",
+     "do": [
+      "Pick the primary source you trust most and the one you trust least, and say why",
+      "Tell the family one thing only a primary source could show you and one thing the secondary sources explained better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "research-and-citation",
+     "rung": "judge-the-source",
+     "can_dos": [
+      "research-and-citation-2-head-1",
+      "research-and-citation-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-research-and-citation-judge-the-source-3",
+   "name": "Supper Table Claim Check",
+   "summary": "Once a week the learner brings one claim seen online to the supper table, already checked by leaving the page to see what trustworthy sources say about it and about the site. Over the weeks the learner fills a claim log, including one claim they wanted to be true and had to set aside.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn to leave the page",
+     "do": [
+      "With a parent, pick one surprising claim from a website",
+      "Open a new search and find out who runs that site and what others say about it",
+      "Look for what two sources you already trust, such as an encyclopedia or a well-known news service, say about the claim"
+     ]
+    },
+    {
+     "name": "Check a claim a week",
+     "do": [
+      "Each week, pick one claim and check it away from the page where you found it",
+      "Write in a log who made the claim, why they might have made it, when, and how they could know",
+      "Give your verdict at supper: holds up, does not hold up, or cannot tell yet"
+     ]
+    },
+    {
+     "name": "Check one you hope is true",
+     "do": [
+      "Pick a claim you really want to be true and check it just as hard as the others",
+      "If its source turns out to be weak, cross it out in the log and say so out loud",
+      "After four weeks, show a mentor the log and walk through your best check"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "research-and-citation",
+     "rung": "judge-the-source",
+     "can_dos": [
+      "research-and-citation-2-hands-1",
+      "research-and-citation-2-heart-1",
+      "research-and-citation-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-research-and-citation-judge-the-source-4",
+   "name": "Fact Check for the Family",
+   "summary": "When a relative passes along a striking claim, quote or picture, the learner traces it back toward where it came from and what trustworthy sources say about it. The relative gets a short, kind reply saying what holds up, what does not, and what cannot be traced.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect the claims",
+     "do": [
+      "Ask relatives to pass you any claim, quote or picture they are not sure about",
+      "Before checking, write whether you hope it is true"
+     ]
+    },
+    {
+     "name": "Trace and check",
+     "do": [
+      "With a parent nearby, search for where it first appeared and who made it",
+      "Leave the page and see what two trustworthy sources say about the claim and about the site",
+      "Set aside any source that agrees with you but turns out to be weak, and say why"
+     ]
+    },
+    {
+     "name": "Reply kindly",
+     "do": [
+      "Write a short reply: holds up, does not hold up, or cannot be traced, with your sources",
+      "Show a parent the reply before it is sent, and send it from the family's own account"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "research-and-citation",
+     "rung": "judge-the-source",
+     "can_dos": [
+      "research-and-citation-2-hands-2",
+      "research-and-citation-2-hands-1",
+      "research-and-citation-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-research-and-citation-notes-and-credit-1",
+   "name": "Spot the Copy Booklet",
+   "summary": "The learner takes one paragraph from a library book and writes it four ways: copied without credit, badly paraphrased, well paraphrased with credit, and quoted with credit. The finished booklet explains why only the last two are honest.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick and read",
+     "do": [
+      "Choose a paragraph from a library book on a topic you like",
+      "Read it twice, then close the book and say what it means"
+     ]
+    },
+    {
+     "name": "Write it four ways",
+     "do": [
+      "Copy it word for word with no credit, and label it plagiarism",
+      "Change a few words but keep its shape, and label it still plagiarism",
+      "Write it fully in your own words with credit, and write a short quote with quotation marks and credit"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Make the four versions into a booklet with a line on each saying why it is or is not honest",
+      "Explain to the family what plagiarism is and why it is wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "research-and-citation",
+     "rung": "notes-and-credit",
+     "can_dos": [
+      "research-and-citation-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-research-and-citation-notes-and-credit-2",
+   "name": "Own Words Note Cards",
+   "summary": "A few times a week the learner reads a short section of a library book, closes it, and writes notes in their own words on cards, marking any exact words as a quotation with the page. Over the weeks a card box builds up where every note can be traced to its page.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the box",
+     "do": [
+      "Get a stack of cards and a box, and pick a library book for a question you care about",
+      "Write the book's details once on a source card and give it a number"
+     ]
+    },
+    {
+     "name": "Read, close, write",
+     "do": [
+      "Read a short section, close the book, and write the main idea in your own words",
+      "Put quotation marks around any exact words you keep",
+      "Write the source number and page on every card"
+     ]
+    },
+    {
+     "name": "Test the box",
+     "do": [
+      "After a few weeks, let a parent pick three cards",
+      "Find the page each one came from in under a minute"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "research-and-citation",
+     "rung": "notes-and-credit",
+     "can_dos": [
+      "research-and-citation-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-research-and-citation-notes-and-credit-3",
+   "name": "Four Kinds of Citation",
+   "summary": "The learner writes a one-page piece that draws on a book, an article, a web page and an interview with a family member, and cites all four in one recognized style, in the text and in a list of sources. The family member agrees to be named before the piece is shown to anyone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather the sources",
+     "do": [
+      "Find a book and an article in the library, and a web page with a parent nearby",
+      "Ask a family member if you may interview them and name them in your work"
+     ]
+    },
+    {
+     "name": "Pick a style and cite",
+     "do": [
+      "Choose MLA, APA or Chicago style, using a library guide to it",
+      "Write the piece with an in-text citation wherever you use a source",
+      "Make a list of sources with all four in that style"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Ask a parent or teacher to compare your citations with the style guide",
+      "Fix anything that does not match"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "research-and-citation",
+     "rung": "notes-and-credit",
+     "can_dos": [
+      "research-and-citation-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "writing",
+     "rung": 60,
+     "can_dos": [
+      "writing-60-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-research-and-citation-notes-and-credit-4",
+   "name": "Find Every Source Again",
+   "summary": "The learner keeps every source for a piece of work in a careful list or a free reference manager a parent sets up, and adds a credits note for every person and AI tool that helped. A mentor then picks sources at random and the learner finds each one again.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Keep the list",
+     "do": [
+      "Choose a careful paper list or a free reference manager that a parent sets up, with no personal details",
+      "Add every source as you use it, with enough detail to find it again"
+     ]
+    },
+    {
+     "name": "Credit the help",
+     "do": [
+      "Write a credits note naming every person who helped and what they did",
+      "If an AI tool was used, with a parent's set-up, say which tool and what it was used for"
+     ]
+    },
+    {
+     "name": "Pass the test",
+     "do": [
+      "Let a mentor pick five sources from your list",
+      "Find each one again and show the part you used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "research-and-citation",
+     "rung": "notes-and-credit",
+     "can_dos": [
+      "research-and-citation-3-hands-3",
+      "research-and-citation-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-research-and-citation-notes-and-credit-5",
+   "name": "Credits for the Family Book",
+   "summary": "The learner writes the credits page for a family booklet, slideshow or memory book: every photo, recipe, story, song and source, and every person who helped. The family ends up with a project where everyone who shaped it is named.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find out who made what",
+     "do": [
+      "List every photo, story, recipe and song in the family project",
+      "Ask relatives who made or told each one, and whether they want to be named"
+     ]
+    },
+    {
+     "name": "Write the credits",
+     "do": [
+      "Write a credit for each item and each helper",
+      "Cite any book or other source in the same style each time"
+     ]
+    },
+    {
+     "name": "Present them",
+     "do": [
+      "Read the credits page aloud when the family looks at the project",
+      "Add anyone who was missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "research-and-citation",
+     "rung": "notes-and-credit",
+     "can_dos": [
+      "research-and-citation-3-heart-1",
+      "research-and-citation-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-research-and-citation-a-research-project-5",
+   "name": "Reference List Reality Check",
+   "summary": "Test twenty references from a draft or AI-made list and prove which exist, which support the sentence and which must go.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "Find author, title, journal or publisher, year and page in a library database or official source",
+      "Distrust a DOI that leads elsewhere"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Open the cited pages",
+      "Copy the sentence that supports or fails the claim",
+      "Mark exists, wrong detail, irrelevant or invented"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Replace each bad source with one you have read",
+      "Change the claim when the evidence is weaker"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Let a mentor choose five",
+      "Put the source page on the table in under two minutes each and show the exact support"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "research-and-citation",
+     "rung": "a-research-project",
+     "can_dos": [
+      "research-and-citation-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-research-and-citation-a-research-project-6",
+   "name": "Boolean Search in Three Rounds",
+   "summary": "Turn one broad question into a database search that gives fewer, better and still fair results.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write the question",
+      "List two or three concepts with synonyms, older words and opposing terms",
+      "Add subject headings from the database"
+     ]
+    },
+    {
+     "name": "Search",
+     "do": [
+      "Use quotation marks, AND, OR and one careful NOT",
+      "Log filters, dates, number found and three relevant titles"
+     ]
+    },
+    {
+     "name": "Refine",
+     "do": [
+      "Read abstracts",
+      "Add the words good papers use",
+      "Check which important view your filters removed"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Repeat in a general search engine",
+      "Show a librarian one source each found alone and explain which search another person could repeat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "research-and-citation",
+     "rung": "a-research-project",
+     "can_dos": [
+      "research-and-citation-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-research-and-citation-a-research-project-7",
+   "name": "Two Primary Sources That Disagree",
+   "summary": "Complete a small project around two original records that do not agree and write what can and cannot be settled.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Question",
+     "do": [
+      "Choose a question narrow enough for five to eight pages or ten minutes",
+      "Find two primary sources and three independent secondary ones"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Log purpose, maker, date, audience and gaps",
+      "Quote sparingly",
+      "Write a three-line annotation for reliability and use"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Put agreement, conflict and silence in separate columns",
+      "Include the best evidence against your first answer"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Write or speak the result with full citations",
+      "Answer a mentor's questions about the conflict and state what new source could settle it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "research-and-citation",
+     "rung": "a-research-project",
+     "can_dos": [
+      "research-and-citation-4-hands-1",
+      "research-and-citation-4-hands-2",
+      "research-and-citation-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

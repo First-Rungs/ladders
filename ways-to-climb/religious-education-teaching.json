@@ -1,0 +1,263 @@
+{
+ "ladder": "religious-education-teaching",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-religious-education-teaching-teacher-trainer-6",
+   "name": "New Teacher Course, Built on Practice",
+   "summary": "Design and lead a new-teacher course in which trainees teach at least three times before they meet a class.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Set four outcomes on planning, management, inclusion and youth protection",
+      "Give over half the hours to rehearsal",
+      "Write an observation form that matches the outcomes"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Model a ten-minute lesson and have trainees dissect it",
+      "Run microteaching with peers",
+      "Make each trainee reteach the same slice after feedback"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Observe every graduate within six weeks",
+      "Compare what they do with the course outcomes",
+      "Revise the module that did not carry over and file next year's plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "religious-education-teaching",
+     "rung": "teacher-trainer",
+     "can_dos": [
+      "religious-education-teaching-5-hands-1",
+      "religious-education-teaching-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-religious-education-teaching-teacher-trainer-8",
+   "name": "Did the Training Change Anything",
+   "summary": "Evaluate your training at four levels, from whether teachers liked it to whether learners gained, and publish what you find to your leaders.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write one measure each for reaction, learning, classroom behavior and learner results",
+      "Collect a baseline before training",
+      "Keep names out of the data"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Test trainees before and after",
+      "Use the same observation form at six weeks and six months",
+      "Gather student exit slips from their classes"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show where the effect faded",
+      "Say what your small numbers cannot prove",
+      "Recommend one part to drop and one to double"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "religious-education-teaching",
+     "rung": "teacher-trainer",
+     "can_dos": [
+      "religious-education-teaching-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-religious-education-teaching-teacher-trainer-9",
+   "name": "AI Lesson Help Ground Rules",
+   "summary": "Write and test the rules your volunteer teachers will follow when they use AI to prepare lessons.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Probe",
+     "do": [
+      "Ask an AI tool for a lesson on a passage your tradition reads in its own way",
+      "Mark wrong quotations, borrowed doctrine and made-up sources",
+      "Bring the result to your clergy or board"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Allow uses such as reading-level changes and activity ideas",
+      "Require checking every citation in the text itself",
+      "Bar children's names, photos, work and family details"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Give teachers one flawed AI lesson to correct",
+      "See whether they catch every planted error",
+      "Revise the rules and get your leaders' approval"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "religious-education-teaching",
+     "rung": "teacher-trainer",
+     "can_dos": [
+      "religious-education-teaching-5-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-religious-education-teaching-teacher-trainer-11",
+   "name": "Regional Teaching Exchange",
+   "summary": "Convene volunteer teachers from several communities for a day where each one demonstrates a lesson and leaves with a stronger one.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Convene",
+     "do": [
+      "Invite programs that differ in size and background",
+      "Ask each teacher to bring a ten-minute lesson and one real problem",
+      "Recruit two trained observers"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Group them in fours for teach, feedback, reteach",
+      "Hold feedback to one strength and one change with evidence",
+      "Include a station on adapting for a disability"
+     ]
+    },
+    {
+     "name": "Pass it on",
+     "do": [
+      "Collect the improved lessons with authors credited",
+      "Ask everyone at two months what they still use",
+      "Train two attendees to lead the next one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "religious-education-teaching",
+     "rung": "teacher-trainer",
+     "can_dos": [
+      "religious-education-teaching-5-hands-1",
+      "religious-education-teaching-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-religious-education-teaching-teacher-trainer-12",
+   "name": "Feedback Sentence Clinic",
+   "summary": "You rewrite 20 weak observation comments until each one would change what a teacher does next week.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Write comments such as great energy, be more engaging, and you lost them",
+      "Mark which name something the teacher actually did"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Use what I saw, what it did for the learners and one thing to try",
+      "Keep each under 40 words and to a single change"
+     ]
+    },
+    {
+     "name": "Say them",
+     "do": [
+      "Do five a day aloud with a colleague who answers as a proud, a tearful and a silent teacher",
+      "Adjust the tone and not the truth"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have two experienced teachers say what they would do after reading each",
+      "Rewrite any where their answers differ"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "religious-education-teaching",
+     "rung": "teacher-trainer",
+     "can_dos": [
+      "religious-education-teaching-5-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-religious-education-teaching-teacher-trainer-13",
+   "name": "Case Bank of Hard Minutes",
+   "summary": "You write 12 short classroom cases that let new teachers argue about hard moments before they meet one.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Cover a refused activity, a cruel joke about another faith, a child who says something worrying about home, a shut-out newcomer, a parent at the door and a teacher who shames",
+      "Invent every detail"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Stop each story at the moment of choice, in under 150 words",
+      "Add three questions and what the program's policy requires, with reporting steps in full"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Run four with a group of volunteers",
+      "Notice which one everybody agreed on too fast and add the fact that makes it hard"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Have the coordinator and a youth protection trainer check the policy answers",
+      "Add a leader's note on correcting a remark that belittles any learner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "religious-education-teaching",
+     "rung": "teacher-trainer",
+     "can_dos": [
+      "religious-education-teaching-5-hands-1",
+      "religious-education-teaching-5-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

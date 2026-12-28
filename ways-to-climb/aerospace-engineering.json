@@ -1,0 +1,566 @@
+{
+ "ladder": "aerospace-engineering",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-aerospace-engineering-000-3",
+   "name": "Four Flying Things",
+   "summary": "The learner tells an airplane, helicopter, rocket and satellite apart.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look and match",
+     "do": [
+      "Find a picture of each",
+      "Point to what makes it different",
+      "Say one job for each"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Act one out",
+      "Let others guess"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aerospace-engineering",
+     "rung": 0,
+     "can_dos": [
+      "aerospace-engineering-00-head-2",
+      "aerospace-engineering-00-head-1"
+     ]
+    },
+    {
+     "ladder": "paper-airplanes",
+     "rung": "first-folds",
+     "can_dos": [
+      "paper-airplanes-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aerospace-engineering-000-4",
+   "name": "Clear the Launch Zone",
+   "summary": "The learner practices safe throwing before every flight.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Choose an open place",
+      "Mark where people stand"
+     ]
+    },
+    {
+     "name": "Call",
+     "do": [
+      "Look around and say \"Clear\"",
+      "Throw a paper or soft foam glider gently, away from people"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Fly ten times",
+      "Fetch only when nobody is throwing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aerospace-engineering",
+     "rung": 0,
+     "can_dos": [
+      "aerospace-engineering-00-heart-1",
+      "aerospace-engineering-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aerospace-engineering-000-1",
+   "name": "Fold and Fly Your First Plane",
+   "summary": "The learner folds a simple paper airplane by copying a grown-up or a picture, names its nose, wings and tail, and flies it gently in a clear space. It ends with a decorated plane and the learner showing the family how air holds it up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Fold the plane",
+     "do": [
+      "Fold a simple dart plane one step at a time, copying a grown-up or a picture",
+      "Decorate it and give it a name",
+      "Point to the nose, the wings and the tail and say each name"
+     ]
+    },
+    {
+     "name": "Fly it safely",
+     "do": [
+      "Find a clear space with a grown-up, such as a hallway or a yard, where nobody is in the way",
+      "Throw the plane gently forward, never toward anyone's face, and fetch it each time",
+      "Fly it ten times and see which throw goes farthest"
+     ]
+    },
+    {
+     "name": "Show how it flies",
+     "do": [
+      "Wave a sheet of paper and feel the air push on it",
+      "Fly your plane for the family and tell them that moving air under the wings holds it up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aerospace-engineering",
+     "rung": 0,
+     "can_dos": [
+      "aerospace-engineering-00-hands-1",
+      "aerospace-engineering-00-head-1",
+      "aerospace-engineering-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "paper-airplanes",
+     "rung": "first-folds",
+     "can_dos": [
+      "paper-airplanes-1-head-1",
+      "paper-airplanes-1-hands-1",
+      "paper-airplanes-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "rc-aviation",
+     "rung": 0,
+     "can_dos": [
+      "rc-aviation-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aerospace-engineering-005-1",
+   "name": "Paper Plane Fair Test Lab",
+   "summary": "In one afternoon the learner runs a fair test on one paper plane: fly it several times, change one thing such as a paper clip on the nose, fly it again and record every distance in a table. It ends with a results table and the learner explaining what changed and why the test was fair.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the test",
+     "do": [
+      "Fold one plane and mark a throwing line in a clear space where nobody can be hit",
+      "Draw a table with columns for the try number, what you changed and the distance",
+      "Write the one thing you will change and the things you will keep the same, like the same thrower and the same throw"
+     ]
+    },
+    {
+     "name": "Fly and record",
+     "do": [
+      "Fly the plane five times as it is and measure each distance in steps or with a tape measure",
+      "Add one paper clip to the nose and fly it five more times, recording each distance",
+      "If it dives or loops, write what happened and what you will try next instead of giving up"
+     ]
+    },
+    {
+     "name": "Explain the result",
+     "do": [
+      "Work out which version flew farther most of the time",
+      "Explain to the family what a fair test is and why you changed only one thing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aerospace-engineering",
+     "rung": 5,
+     "can_dos": [
+      "aerospace-engineering-05-head-1",
+      "aerospace-engineering-05-hands-1",
+      "aerospace-engineering-05-heart-1"
+     ]
+    },
+    {
+     "ladder": "paper-airplanes",
+     "rung": "fair-tests-and-flight-logs",
+     "can_dos": [
+      "paper-airplanes-4-head-1",
+      "paper-airplanes-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aerospace-engineering-005-4",
+   "name": "Paper Plane Hangar Weeks",
+   "summary": "For three weeks the learner keeps a hangar of paper planes and flies one design twice a week, changing one thing each session and recording the distances. It ends with a hangar log showing every change, every dive or loop, and what the learner tried next.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Open the hangar",
+     "do": [
+      "Fold three planes of one design and give each a number",
+      "Make a log page with columns for the date, the change, and each distance"
+     ]
+    },
+    {
+     "name": "Fly twice a week",
+     "do": [
+      "Each session, fly the plane five times in a clear space where nobody can be hit and write each distance",
+      "Change one thing only, such as a wing fold or a paper clip, and fly five more times",
+      "When it dives or loops, write what happened and what you will try next"
+     ]
+    },
+    {
+     "name": "Show the log",
+     "do": [
+      "Circle the change that helped most and the one that made it worse",
+      "Explain to a grown-up how you kept each test fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aerospace-engineering",
+     "rung": 5,
+     "can_dos": [
+      "aerospace-engineering-05-hands-1",
+      "aerospace-engineering-05-heart-1",
+      "aerospace-engineering-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aerospace-engineering-005-5",
+   "name": "Balloon Rocket Breath Test",
+   "summary": "Race one balloon along a string with small, middle and big breaths and mark how far each one goes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Thread string through a straw and tie it level between two chairs",
+      "Tape a clothespinned balloon under the straw",
+      "Blow the balloon up yourself for children under 8 and pick up any broken pieces at once"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Fly",
+     "do": [
+      "Use small, then middle, then big",
+      "Let go from the same knot each time",
+      "Put a sticker where it stops"
+     ]
+    },
+    {
+     "name": "Fair",
+     "do": [
+      "Do each size three times",
+      "Keep the same balloon, straw and string"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Point which way the air rushes out and which way the balloon goes",
+      "Say the one thing you changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aerospace-engineering",
+     "rung": 5,
+     "can_dos": [
+      "aerospace-engineering-05-hands-2",
+      "aerospace-engineering-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aerospace-engineering-005-6",
+   "name": "Straw Rocket Fin Swap",
+   "summary": "Make one paper rocket that slides on a straw, then change only its fins until it lands on a floor target.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make",
+     "do": [
+      "Wrap paper around a straw and tape it shut",
+      "Fold one end down",
+      "Tape on two paper fins"
+     ]
+    },
+    {
+     "name": "Fly",
+     "do": [
+      "Aim at a towel on the floor and never at a face",
+      "Puff once",
+      "Draw a dot where it lands"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Try no fins, two fins and three fins",
+      "Keep the body and the starting line the same",
+      "Do three puffs for each"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Pick the fins that came closest",
+      "Tell what pushed the rocket and what you would change next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aerospace-engineering",
+     "rung": 5,
+     "can_dos": [
+      "aerospace-engineering-05-head-1",
+      "aerospace-engineering-05-hands-2",
+      "aerospace-engineering-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aerospace-engineering-090-6",
+   "name": "Three Grids and an Honest Error",
+   "summary": "Verify and validate a computational airfoil or wing case and publish the error the pretty color plot leaves out.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Verify",
+     "do": [
+      "Conserve mass",
+      "Check iterative error",
+      "Use three systematically refined grids",
+      "Estimate order and grid convergence index where valid"
+     ]
+    },
+    {
+     "name": "Vary",
+     "do": [
+      "Test wall spacing, turbulence model, far boundary and transition assumption",
+      "Do not tune until the lift happens to match"
+     ]
+    },
+    {
+     "name": "Validate",
+     "do": [
+      "Compare forces and pressure with a trusted experiment, including its uncertainty and wall effects",
+      "Plot the difference beside both error bars"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Tell an independent analyst where the model may be used and where separation makes it unfit",
+      "Give the angle or speed where your trust ends"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aerospace-engineering",
+     "rung": 90,
+     "can_dos": [
+      "aerospace-engineering-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aerospace-engineering-090-7",
+   "name": "Flutter Mode Paper Hunt",
+   "summary": "Work one aeroelastic flutter case at graduate depth from structural modes to a boundary with uncertainty.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Reduce",
+     "do": [
+      "Use published mass, stiffness and mode data",
+      "Choose reduced-order aerodynamics",
+      "Reproduce still-air frequencies first"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Plot frequency and damping against speed",
+      "Follow modes by shape so a crossing is not misnamed"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Change mass, stiffness and structural damping within limits",
+      "Compare another method or published wind tunnel point"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain energy transfer and compressibility limits to a specialist",
+      "Name the first real test needed without asking to fly near it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aerospace-engineering",
+     "rung": 90,
+     "can_dos": [
+      "aerospace-engineering-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aerospace-engineering-090-9",
+   "name": "Blind Six-Degree Simulation Check",
+   "summary": "Check another engineer's six-degree-of-freedom simulation without being told its known answer.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Reproduce",
+     "do": [
+      "Run torque-free rotation, point-mass fall and a trimmed case",
+      "Check axes, sign, inertia and quaternion length"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Use an independent solver and public flight data",
+      "Keep model, input and integration errors apart"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Change time step, atmosphere and actuator limits",
+      "Hunt for energy added when no force is present"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Release inputs, versions, plots and unresolved gaps",
+      "Let the author answer",
+      "Have both agree on allowed uses"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aerospace-engineering",
+     "rung": 90,
+     "can_dos": [
+      "aerospace-engineering-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aerospace-engineering-090-10",
+   "name": "Fracture Surface Second Opinion",
+   "summary": "Review a published aerospace structural failure and separate what the broken surface proves from what the story suggests.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use a full accident investigation report",
+      "Study load path, material, inspection and fracture photographs",
+      "Cover the probable cause first"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Look for beach marks, overload, corrosion and rubbing after failure",
+      "Use a metallurgist or specialist text for each sign"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Estimate stress and inspection interval with stated crack assumptions",
+      "Run high and low cases"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Present evidence, likely cause and doubt to engineers",
+      "Let a materials specialist correct one overreach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aerospace-engineering",
+     "rung": 90,
+     "can_dos": [
+      "aerospace-engineering-90-head-1",
+      "aerospace-engineering-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-aerospace-engineering-090-11",
+   "name": "Stop the AI Design Review",
+   "summary": "Review one tool-made design a week and make clear accept, repair or reject calls from physics and test data.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Rotate through nozzle contour, composite laminate, controller and satellite radiator cases",
+      "Get requirements and hidden test data"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Check conservation, units, limits, fabrication and conditions outside training data",
+      "Build a simple bound first"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write what may be used, what is not proved and the evidence that would change the call",
+      "Do not give a vague risk color"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Open the hidden result after your call",
+      "Have another specialist audit misses and false alarms",
+      "Change your review method once"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "aerospace-engineering",
+     "rung": 90,
+     "can_dos": [
+      "aerospace-engineering-90-heart-1",
+      "aerospace-engineering-90-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2240 @@
+{
+ "ladder": "industrial-design",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-industrial-design-005-5",
+   "name": "Why Does It Do That",
+   "summary": "The designer finds the real cause behind an annoying product.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and watch",
+     "do": [
+      "Pick one safe thing that jams, spills or slips",
+      "See three people use it",
+      "Draw the exact moment"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Ask why five times",
+      "Test your answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 5,
+     "can_dos": [
+      "industrial-design-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-010-4",
+   "name": "Try It in the Real Place",
+   "summary": "The designer tests a rough model where it would really be used.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build and try",
+     "do": [
+      "Use card, tape or clay at full size",
+      "With a grown-up beside you, hold, reach and move it in place, away from heat, water, traffic and running machines"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Mark what felt wrong",
+      "Build it again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 10,
+     "can_dos": [
+      "industrial-design-10-hands-2",
+      "industrial-design-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-010-5",
+   "name": "Clean Slate Maker",
+   "summary": "The designer resets the space after every model session.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort and reset",
+     "do": [
+      "Keep useful scraps by material",
+      "Put safe tools away and leave anything sharp or hot to a grown-up",
+      "Wipe the table"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Label what each scrap is good for",
+      "Use only scraps next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 10,
+     "can_dos": [
+      "industrial-design-10-heart-1",
+      "industrial-design-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-000-2",
+   "name": "Draw What You See",
+   "summary": "The learner practices drawing everyday objects from life, looking at the real thing on the table, until the main parts are easy to recognize. It ends with a guessing game where the family names each object from the learner's drawing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look closely",
+     "do": [
+      "Put a cup, a spoon and a shoe on the table one at a time",
+      "Turn each one around and point to its main parts before you draw"
+     ]
+    },
+    {
+     "name": "Draw from life",
+     "do": [
+      "Draw each object while looking at it, not from memory",
+      "Draw five more everyday objects over the week, like a flashlight, a backpack or a jug"
+     ]
+    },
+    {
+     "name": "Play the guessing game",
+     "do": [
+      "Show the family your drawings one by one without saying what they are",
+      "For any they could not guess, add the missing part and try again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 0,
+     "can_dos": [
+      "industrial-design-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-000-4",
+   "name": "Make It Easier for Grandpa",
+   "summary": "The learner watches a grandparent or older relative use things around their home and notices what is easy and what is hard for them. With a grown-up, the learner adds one simple helper, like a big bright label or a rubber band grip on a jar lid.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch and ask",
+     "do": [
+      "Visit a grandparent or older relative and watch them make a drink or find something",
+      "Ask them what is easy to use at home and what is tricky",
+      "Before you start, a grown-up checks that medicines and bags are up and away, out of sight and reach"
+     ]
+    },
+    {
+     "name": "Add a helper",
+     "do": [
+      "Pick one thing that is hard for them and say what makes it hard",
+      "With a grown-up, add a simple helper like a big label, a bright colored band or a grip band"
+     ]
+    },
+    {
+     "name": "Check it works",
+     "do": [
+      "Watch them use it again and ask if it is easier",
+      "Tell your family what was hard for them and how your helper changed it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 0,
+     "can_dos": [
+      "industrial-design-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-005-1",
+   "name": "Six Sketch Sprint",
+   "summary": "In one afternoon the learner picks a product at home that annoys them, works out what causes the problem, and races to sketch at least six different ways to fix it, labeling what each one changes. The family votes for the boldest idea.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find the cause",
+     "do": [
+      "Pick a product you use that bugs you, like a lunch box that leaks or a bag that tips over",
+      "Use it and watch closely to find what causes the problem",
+      "Write the problem and its cause in one sentence"
+     ]
+    },
+    {
+     "name": "Sketch the fixes",
+     "do": [
+      "Set a timer and sketch at least six different fixes, each on its own square",
+      "Label each sketch with an arrow showing what it changes"
+     ]
+    },
+    {
+     "name": "Pitch them",
+     "do": [
+      "Lay the sketches out and explain the cause and each fix to the family",
+      "Let them vote for the most useful and the boldest idea"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 5,
+     "can_dos": [
+      "industrial-design-05-hands-1",
+      "industrial-design-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-005-2",
+   "name": "Listen to the User",
+   "summary": "The learner picks a product a family member uses every day, asks them what bothers them about it, and listens without interrupting. The learner writes down the person's own words and works out what causes each complaint.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the questions",
+     "do": [
+      "Pick a family member and a product they use every day, like a vacuum, a work bag or a kettle",
+      "Write three open questions, like 'What bothers you about it?' and 'Show me how you use it'"
+     ]
+    },
+    {
+     "name": "Ask and listen",
+     "do": [
+      "Ask your questions and let them show you how they use it",
+      "Listen without interrupting and write down their exact words",
+      "Say back what you heard and ask if you got it right"
+     ]
+    },
+    {
+     "name": "Find the causes",
+     "do": [
+      "For each complaint, look at the product and work out what causes it",
+      "Explain the complaints and causes to the person and ask if you missed anything"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 5,
+     "can_dos": [
+      "industrial-design-05-heart-1",
+      "industrial-design-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-005-3",
+   "name": "Annoyance Walk",
+   "summary": "The family takes a walk around the neighborhood, a playground or a bus stop, and the learner spots things that are awkward to use, like a stiff gate latch or a bin lid that is hard to lift. The learner picks one and draws a diagram explaining what causes the problem.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Spot the awkward things",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Walk a route with your family with a notebook and pencil",
+      "Note every object you see people struggle with or that you find awkward",
+      "Try out the ones that are safe to touch"
+     ]
+    },
+    {
+     "name": "Pick one and study it",
+     "do": [
+      "Choose the problem you think bothers the most people",
+      "Draw it and mark the part that causes the trouble"
+     ]
+    },
+    {
+     "name": "Explain the cause",
+     "do": [
+      "Write a short note under the drawing: what goes wrong and why",
+      "Explain it to your family on the walk home or at dinner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 5,
+     "can_dos": [
+      "industrial-design-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-005-4",
+   "name": "Problem Spotter Journal",
+   "summary": "For a few weeks the learner writes down one product problem a day and its cause in a small journal. At the end the learner picks the best problem and fills a page with three or more labeled improvement sketches.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the journal",
+     "do": [
+      "Make a small journal with a page for each day",
+      "Put two headings on each page: the problem and what causes it"
+     ]
+    },
+    {
+     "name": "Log every day",
+     "do": [
+      "Each day, write one product that did not work well for you or someone else",
+      "Write what you think causes the problem"
+     ]
+    },
+    {
+     "name": "Sketch the best one",
+     "do": [
+      "Read back through and pick the problem you most want to solve",
+      "Sketch at least three different fixes and label what each changes",
+      "Show a parent the journal and your sketches and explain your pick"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 5,
+     "can_dos": [
+      "industrial-design-05-head-1",
+      "industrial-design-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-010-1",
+   "name": "Model Material Showdown",
+   "summary": "In one afternoon the learner models the same idea, such as a phone stand or a toothbrush holder, three times in paper, clay and cardboard, to test its size, shape or how it moves. The learner explains which material suited which test, and the bench is left clean.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the showdown",
+     "do": [
+      "Pick a simple idea and write what you want each model to test: size, shape or movement",
+      "Lay out paper, clay, cardboard, scissors, tape and glue on a covered table"
+     ]
+    },
+    {
+     "name": "Model it three ways",
+     "do": [
+      "Make a quick model in each material, cutting away from your hand",
+      "Try each one and note what it showed well and what it could not show"
+     ]
+    },
+    {
+     "name": "Explain and clean up",
+     "do": [
+      "Tell a grown-up what a model is for and which material suited each test",
+      "Put every tool away, bin the scraps and wipe the table"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 10,
+     "can_dos": [
+      "industrial-design-10-head-1",
+      "industrial-design-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-010-2",
+   "name": "Desk Helper for a Sibling",
+   "summary": "The learner builds a cardboard model of a desk caddy, shoe rack or hook board for a sibling or grandparent, then tries it in place where it will be used. The learner changes the design because of what the try-out showed and hands over the improved version.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the need",
+     "do": [
+      "Ask a sibling or grandparent what clutter or mess bothers them",
+      "Measure the space where your helper will go"
+     ]
+    },
+    {
+     "name": "Build the rough model",
+     "do": [
+      "Build it from cardboard, tape and glue, cutting with scissors away from your hand",
+      "Clean up the workspace and put tools away when you finish"
+     ]
+    },
+    {
+     "name": "Try it and change it",
+     "do": [
+      "Put the model in place and watch the person use it for a day",
+      "Write down what did not work and change the model to fix it",
+      "Hand over the new version and explain what you changed and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 10,
+     "can_dos": [
+      "industrial-design-10-hands-1",
+      "industrial-design-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-010-3",
+   "name": "A Model Every Week",
+   "summary": "For four weeks the learner makes one quick model a week from modeling clay, folded paper or old boxes torn to size, for something at home that could work better, such as a cup holder or a hook. Each model is tried in place, the idea is changed because of what the try showed, and the table is cleared every time.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the habit",
+     "do": [
+      "Choose one day each week as model day and write it on the family calendar",
+      "Make a model log page with space for the idea, the material, what the model tested and what you changed",
+      "Gather modeling clay, scrap paper and old boxes in one tub"
+     ]
+    },
+    {
+     "name": "Model and try, week by week",
+     "do": [
+      "Each week, pick something at home that could work better and say what the model will test: size, shape or how it moves",
+      "Choose the material that suits that test and make the model in one sitting",
+      "Try it in the hand or in the place it would go, and write what you would change"
+     ]
+    },
+    {
+     "name": "Clear up and look back",
+     "do": [
+      "After every model day, put the tub away and wipe the table without being asked",
+      "After four weeks, show a grown-up your log and the four models",
+      "Explain which material suited which test best and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 10,
+     "can_dos": [
+      "industrial-design-10-head-1",
+      "industrial-design-10-hands-2",
+      "industrial-design-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-000-6",
+   "name": "Four Kinds of Lids",
+   "summary": "Open and close four household lids every day for a week and find out how each one tells a hand what to do.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set out",
+     "do": [
+      "Choose a screw jar, a flip-top bottle, a snap box and a push-on tin, all empty and clean",
+      "Put them on a tray at your child's height"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Try them",
+     "do": [
+      "Open and close each lid with two hands",
+      "Try again with one hand",
+      "Show which way each lid wants to be pushed, pulled or turned"
+     ]
+    },
+    {
+     "name": "Sort them",
+     "do": [
+      "Line the lids up from easiest to hardest",
+      "Point to the ridge, tab or lip that helps your fingers"
+     ]
+    },
+    {
+     "name": "Tell the reason",
+     "do": [
+      "Say what each lid is for, such as keeping crackers crisp",
+      "Tell who at home would struggle with the hardest one and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 0,
+     "can_dos": [
+      "industrial-design-00-head-1",
+      "industrial-design-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-000-7",
+   "name": "The Mitten Kitchen Test",
+   "summary": "Wear thick mittens to use six everyday things and learn which shapes still work when hands are stiff or slow.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Put out a spoon, a zipper pouch, a cup with a handle, a cup without one, a light switch and a big button",
+      "Guess which will be hardest"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Put on the mittens and use each thing",
+      "Say easy, tricky or no way",
+      "Let a grown-up have a turn too"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Pick the worst one and show the part your mitten could not hold",
+      "Name a person whose hands might feel like that every day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 0,
+     "can_dos": [
+      "industrial-design-00-head-1",
+      "industrial-design-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-000-8",
+   "name": "Handle Hunt Downtown",
+   "summary": "Walk past shops and public buildings and find ten handles, plates and bars that show a hand whether to push or pull.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the walk",
+     "do": [
+      "Choose a street with a library, a bank and a few shops",
+      "Walk beside your child and hold doors when they are busy"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Look at each door before you touch it and guess push or pull",
+      "Try it and see if the shape told you the truth",
+      "Count the ones that fooled you"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Act out a flat push plate and a grab bar with your own hands",
+      "Tell which door was best for someone carrying a bag"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 0,
+     "can_dos": [
+      "industrial-design-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-000-9",
+   "name": "Teapot From Three Seats",
+   "summary": "Draw one teapot or watering can from life three times, each from a new seat, until someone can name every part.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look first",
+     "do": [
+      "Set the object on a plain table by a window",
+      "Trace its outside edge in the air with one finger",
+      "Name the spout, handle, lid and base"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Spend five minutes at each seat without picking up an eraser",
+      "Draw the big body first and the handle and spout after",
+      "Make the gap inside the handle its true shape"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Hand your drawings to someone who has not seen the object",
+      "Ask them to point to each part",
+      "Fix the one part they could not find"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 0,
+     "can_dos": [
+      "industrial-design-00-hands-1",
+      "industrial-design-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-005-6",
+   "name": "Before and After Pitch",
+   "summary": "Pitch one improvement to a household product to the person who uses it most, and earn their yes, no or not yet.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the cause",
+     "do": [
+      "Watch them use the product twice, such as a dripping soap pump",
+      "Ask what bothers them and write their exact words",
+      "Draw an arrow to the part that causes it"
+     ]
+    },
+    {
+     "name": "Sketch",
+     "do": [
+      "Draw three different fixes, one that changes shape, one that changes material and one that removes a part",
+      "Label what each change does"
+     ]
+    },
+    {
+     "name": "Pitch",
+     "do": [
+      "Put the before drawing beside your best after drawing",
+      "Explain cause, change and result in one minute",
+      "Write down their answer and the reason they gave"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 5,
+     "can_dos": [
+      "industrial-design-05-head-1",
+      "industrial-design-05-hands-1",
+      "industrial-design-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-025-6",
+   "name": "Glass Box Unfolded",
+   "summary": "Draw the front, top and right side of a stapler or toy truck in correct third-angle projection and prove the views line up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Box it",
+     "do": [
+      "Imagine the object inside a glass box",
+      "Sketch the front view first",
+      "Choose the front that shows the most shape"
+     ]
+    },
+    {
+     "name": "Project",
+     "do": [
+      "Place the top view straight above the front and the right side view to its right",
+      "Carry edges across with light lines",
+      "Draw hidden edges as dashes"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Check that width matches in front and top, height in front and side and depth in top and side",
+      "Have someone pick the object out of three similar ones from your views alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 25,
+     "can_dos": [
+      "industrial-design-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-025-7",
+   "name": "Thirty Boxes in Perspective",
+   "summary": "Draw thirty shaded boxes in two-point perspective over three weeks and turn the last five into real products.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Draw a horizon line and two vanishing points near the page edges",
+      "Keep every upright edge vertical",
+      "Draw lines through the form, not just the outside"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Draw two boxes a day",
+      "Choose one light direction and give each box a light, a middle and a dark side",
+      "Extend the edges in red to see where they miss"
+     ]
+    },
+    {
+     "name": "Transform",
+     "do": [
+      "Turn five boxes into a toaster, a speaker or a lunch box by rounding corners and cutting parts away",
+      "Keep the center lines showing"
+     ]
+    },
+    {
+     "name": "Get critique",
+     "do": [
+      "Lay out box 1 and box 30 together",
+      "Ask someone who draws what still leans or bulges",
+      "Redraw one from their notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 25,
+     "can_dos": [
+      "industrial-design-25-hands-1",
+      "industrial-design-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-025-9",
+   "name": "Marker Rendering Relay",
+   "summary": "Render one curved product in three materials, shiny, matte and clear, so a viewer can name each material without a label.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Put a chrome spoon, a matte plastic bottle and a clear cup under one lamp",
+      "Note how sharp the edge of each highlight is and where the dark reflection sits"
+     ]
+    },
+    {
+     "name": "Render",
+     "do": [
+      "Make three copies of one line drawing",
+      "Use hard, high-contrast bands for shiny, slow blends for matte and see-through back edges for clear",
+      "Add a cast shadow to each"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask three people to name the materials",
+      "Rework the one they missed",
+      "Write what you changed in the highlight"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 25,
+     "can_dos": [
+      "industrial-design-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-025-10",
+   "name": "Assembly Sheet for a Neighbor",
+   "summary": "Draw a no-words instruction sheet with an exploded view that lets a family friend put together a real household item.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose with them",
+     "do": [
+      "Pick an item a family friend finds confusing, such as a tent, drying rack or toy",
+      "Stay with your child when they test it together"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Explode",
+     "do": [
+      "Draw the parts spaced apart along one axis in the order they join",
+      "Number each part",
+      "Enlarge the one joint people get wrong in a circle"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Watch your friend follow the sheet without help",
+      "Mark where they stop or turn a part over",
+      "Redraw that step and leave them the clean copy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 25,
+     "can_dos": [
+      "industrial-design-25-head-1",
+      "industrial-design-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-040-6",
+   "name": "Ashby Chart Material Hunt",
+   "summary": "Choose the material for a water bottle, stool or lamp by plotting real properties on an Ashby chart and defending the trade.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the function",
+     "do": [
+      "Write what the part must do, what is fixed and what you want least of, such as weight",
+      "Name the property that matters most"
+     ]
+    },
+    {
+     "name": "Plot",
+     "do": [
+      "Collect density, stiffness, strength and cost figures for eight materials from a data book or supplier sheets",
+      "Plot two properties against each other",
+      "Circle the group that meets your limit"
+     ]
+    },
+    {
+     "name": "Weigh the rest",
+     "do": [
+      "Add feel, finish, food contact and end of life for the last three",
+      "Hold real samples in your hand",
+      "Write one paragraph on what your choice gives up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 40,
+     "can_dos": [
+      "industrial-design-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-040-7",
+   "name": "Small Hand, Large Hand",
+   "summary": "Size a handle or grip from published body measurements and prove it with family members from the smallest hand to the largest.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the data",
+     "do": [
+      "Look up hand breadth, grip circumference and reach in an anthropometric table",
+      "Note the 5th and 95th percentile values and the group that was measured"
+     ]
+    },
+    {
+     "name": "Mock up",
+     "do": [
+      "Build up soft foam, cardboard or modeling clay in three sizes",
+      "Round every edge a palm presses on",
+      "Mark each with its diameter"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Measure the hands of at least five relatives and friends",
+      "Have each rank the three grips by comfort and control",
+      "Watch the wrist and note any bend"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Choose one size, an adjustable size or two sizes",
+      "Explain who is still left out and what you would offer them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 40,
+     "can_dos": [
+      "industrial-design-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-040-8",
+   "name": "Studio Critique Night",
+   "summary": "Host a monthly critique for a season where work goes on the wall, the maker listens first and every comment points to the brief.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the form",
+     "do": [
+      "Post the brief beside the work",
+      "Give viewers three minutes of silence to look",
+      "Use \"I notice\", \"I wonder\" and \"what if\" to open comments"
+     ]
+    },
+    {
+     "name": "Critique",
+     "do": [
+      "Let each person speak to one need in the brief",
+      "Keep the maker silent until all have spoken",
+      "Write every comment on a note, including the ones that sting"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Sort the notes into change, test and set aside with a reason",
+      "Make two changes before the next session",
+      "Open that session by showing what the last one improved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 40,
+     "can_dos": [
+      "industrial-design-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-040-9",
+   "name": "Stool From Research to Board",
+   "summary": "Take a step stool or reading light from user research to a scale model and a presentation board that explains itself without you.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Watch three known users do the task",
+      "Photograph hands, feet and posture with permission",
+      "Write a brief with measurable needs"
+     ]
+    },
+    {
+     "name": "Develop",
+     "do": [
+      "Draw twenty thumbnails and take three to rough card models",
+      "Test the strongest at full size in cardboard without standing on it",
+      "Make a clean 1 to 5 scale model with school scissors, card and glue"
+     ]
+    },
+    {
+     "name": "Lay out the board",
+     "do": [
+      "Lead with one large hero image",
+      "Show need, process, materials and dimensions in reading order",
+      "Keep captions under twenty words"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Pin it up and leave the room",
+      "Ask two viewers to tell you who it is for and why it is that shape",
+      "Fix whatever they could not say"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 40,
+     "can_dos": [
+      "industrial-design-40-hands-1",
+      "industrial-design-40-head-1",
+      "industrial-design-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-040-10",
+   "name": "Pick Apart a Museum Chair",
+   "summary": "Visit a design collection or furniture showroom and write a professional teardown of one chair's materials, posture and joints.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Choose a chair whose use is clear, such as a bentwood, molded plywood or cantilever steel design",
+      "Sketch it from two sides",
+      "Note every material and joint you can see"
+     ]
+    },
+    {
+     "name": "Measure or estimate",
+     "do": [
+      "Where sitting is allowed, record seat height, depth and back angle",
+      "Compare them with published seating guidance and with a tall and a short companion"
+     ]
+    },
+    {
+     "name": "Write it up",
+     "do": [
+      "Explain what each material does that another could not",
+      "Name one maintenance or repair problem",
+      "Give a mentor your page and answer two questions on it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 40,
+     "can_dos": [
+      "industrial-design-40-head-1",
+      "industrial-design-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-050-6",
+   "name": "Read the Parting Line",
+   "summary": "Collect ten finished products and identify how every visible part was made from the marks the process left behind.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Use ten things from home with no power attached, such as a bottle, a toy, a baking pan and a hinge",
+      "Keep them whole",
+      "Take close photographs in raking light"
+     ]
+    },
+    {
+     "name": "Read the marks",
+     "do": [
+      "Look for parting lines, ejector pin circles, gate scars, bend radii, casting texture and spot welds",
+      "Name injection molding, blow molding, die casting, stamping or extrusion for each"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw how the tool must open for three parts",
+      "Point to a feature that made the tool simpler or dearer",
+      "Have a mentor challenge two of your answers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 50,
+     "can_dos": [
+      "industrial-design-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-050-7",
+   "name": "Portfolio Ten-Second Test",
+   "summary": "Cut a design portfolio to four strong projects and test whether a stranger to the work can read each one in ten seconds.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Edit",
+     "do": [
+      "Choose four projects that show research, sketching, models, CAD and a refined prototype between them",
+      "Drop the weakest",
+      "Open with the second best and close with the best"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Give each project one sentence of problem, one hero image and pages that show a decision, not just a result",
+      "Credit partners and say what you did"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Show each opening spread to three people for ten seconds",
+      "Ask what it is, who it is for and what you did",
+      "Rework any page that fails"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Talk through one project in five minutes to a working designer or teacher your family has arranged",
+      "Write down the questions you could not answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 50,
+     "can_dos": [
+      "industrial-design-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-050-8",
+   "name": "CMF Board for One Kettle",
+   "summary": "Build a color, material and finish board that gives one plain product two characters for two sets of users.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write three words for each user group and one thing they do with the product every day",
+      "List the parts that hands, heat or cleaning will wear"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Gather real swatches of plastic, metal, fabric and paint chips",
+      "Note texture and gloss level, not only color",
+      "View them together in daylight and lamplight"
+     ]
+    },
+    {
+     "name": "Compose",
+     "do": [
+      "Set main, secondary and accent in clear proportion on each board",
+      "Specify each with a standard color reference and finish",
+      "Say which finish will show scratches first"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask two people from each group to match boards to words",
+      "Revise the swatch that confused them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 50,
+     "can_dos": [
+      "industrial-design-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-050-9",
+   "name": "Judge the Machine's Renderings",
+   "summary": "Review ten product images made with an AI tool the way a design lead would and rescue the one idea worth developing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prompt from a brief",
+     "do": [
+      "Write the user's needs first",
+      "Make or gather ten images for one product",
+      "Keep the prompt and date with each image"
+     ]
+    },
+    {
+     "name": "Mark them up",
+     "do": [
+      "Circle parts that could not be molded, assembled, cleaned or held",
+      "Flag any that closely copy a known product",
+      "Score fit with each need from 0 to 3"
+     ]
+    },
+    {
+     "name": "Develop one",
+     "do": [
+      "Redraw the best idea by hand with real wall thickness, joints and scale",
+      "List what the image got wrong",
+      "Explain why you kept it and dropped the other nine"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 50,
+     "can_dos": [
+      "industrial-design-50-head-2",
+      "industrial-design-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-060-6",
+   "name": "Boothroyd Dewhurst Part Count",
+   "summary": "Cut the part count of a real assembly by asking the three Boothroyd Dewhurst questions of every piece and defend the new design to an engineer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Take a purchased product or your team's CAD assembly",
+      "Record every part, fastener and the seconds needed to handle and insert it"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Ask of each part whether it must move, must be a different material or must come apart for assembly",
+      "Mark any part with three no answers as a candidate to combine"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Combine or remove candidates and recalculate the theoretical minimum and assembly time",
+      "Note what each merger does to the mold and to repair"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Take it to a manufacturing engineer",
+      "Log which changes they accept and the reason for each refusal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 60,
+     "can_dos": [
+      "industrial-design-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-060-7",
+   "name": "Triangulate Three Methods",
+   "summary": "Study one product with interviews, field observation and a usability test, then write only the requirements that the evidence supports.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write one research question",
+      "Choose participants with consent forms and an agreed way to store recordings",
+      "Prepare tasks that do not hint at the answer"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Hold five interviews, watch three people in their own setting with a colleague present and test five users on set tasks",
+      "Record completion, time and errors"
+     ]
+    },
+    {
+     "name": "Triangulate",
+     "do": [
+      "Build an affinity map from raw quotes and actions",
+      "Mark findings that two or more methods support",
+      "Flag where what people said and did disagree"
+     ]
+    },
+    {
+     "name": "Specify",
+     "do": [
+      "Write each finding as a testable requirement with a source and a number",
+      "Have an engineer confirm how each could be verified"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 60,
+     "can_dos": [
+      "industrial-design-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-060-9",
+   "name": "Hold the Line Review",
+   "summary": "Defend one user need through a cost or schedule review with evidence, a costed alternative and a decision written down.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a requirement at risk",
+      "Bring the test clip, error rate or quote behind it",
+      "Price at least one other way to save the same money"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "State what users lose if the need is cut and how many are affected",
+      "Offer the alternative",
+      "Ask who will accept the risk by name"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write the decision, reason and follow-up measure in the design log",
+      "Ask a colleague whether you argued from users or from taste",
+      "Keep what they say for the next review"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 60,
+     "can_dos": [
+      "industrial-design-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-060-11",
+   "name": "Design Log Kept Live",
+   "summary": "Keep a decision log through a season of joint design work so that every change can be traced from user need to released drawing.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Link each requirement to its source, its drawing feature and its test",
+      "Number decisions",
+      "Name who can approve a change"
+     ]
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Write each trade-off the day it is made with the options rejected",
+      "Attach sketches, test data and revision letters",
+      "Clear open items at a weekly review with engineering"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Pick five features at random and trace each back to a user need",
+      "Find any feature with no need behind it",
+      "Propose its removal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 60,
+     "can_dos": [
+      "industrial-design-60-hands-2",
+      "industrial-design-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-070-7",
+   "name": "T1 Sample Verdict",
+   "summary": "Inspect the first shots from a new mold against the drawing and send the toolmaker a correction list they can act on without a call.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Inspect",
+     "do": [
+      "Review sealed samples in the design office under controlled light",
+      "Measure the critical dimensions and check them against the inspection report",
+      "Log sink, flash, knit lines and short shots with photographs"
+     ]
+    },
+    {
+     "name": "Assemble",
+     "do": [
+      "Build five units from the samples",
+      "Feel gaps, snap force and texture against your master sample",
+      "Separate tooling faults from process settings and design errors"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write each issue with location, limit and requested action",
+      "Rank them by effect on users",
+      "Mark the sample approved, approved with changes or rejected and sign it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 70,
+     "can_dos": [
+      "industrial-design-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-070-9",
+   "name": "Check the Simulation by Hand",
+   "summary": "Challenge an AI-made concept and its stress simulation with hand calculation, supplier limits and one physical test.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Question the input",
+     "do": [
+      "List the loads, supports, material data and mesh behind the result",
+      "Replace any default value with one from a data sheet"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Estimate the peak stress or deflection with a beam formula",
+      "Explain any gap of more than a fifth",
+      "Refine the mesh and see whether the peak settles or keeps climbing"
+     ]
+    },
+    {
+     "name": "Check reality",
+     "do": [
+      "Ask the lab for a static load test on a sample",
+      "Compare draft, wall and tool access with the molder's limits",
+      "Write what the tool may and may not be trusted to decide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 70,
+     "can_dos": [
+      "industrial-design-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-070-10",
+   "name": "The Recall File Study",
+   "summary": "Trace a real product recall from first complaint to corrective action and brief your team on the moment design could have stopped it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Visit a law or engineering library or use the regulator's public recall records",
+      "Choose a case in your product category",
+      "Build a dated line of complaints, decisions and injuries"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Mark who knew what and when",
+      "Name the design, warning or process cause",
+      "Check it against your own product's risk file"
+     ]
+    },
+    {
+     "name": "Brief",
+     "do": [
+      "Present the case in ten minutes",
+      "Agree on the words and route anyone on the team can use to stop a release",
+      "Add one new control to your current project"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 70,
+     "can_dos": [
+      "industrial-design-70-heart-1",
+      "industrial-design-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-080-6",
+   "name": "One Language, Three Objects",
+   "summary": "Write a two-page design language and prove it by applying it to three products with different sizes and jobs.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the grammar",
+     "do": [
+      "Study the shared users and core tasks",
+      "Fix a small set of rules for radii, proportion, seams, controls and light",
+      "Write why each rule helps a user"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Design three siblings, such as a small, a medium and a wall unit",
+      "Allow one rule to bend and explain the reason",
+      "Line them up in gray models without a logo"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Mix them with three rivals and ask people to pick the family",
+      "Ask users to move from one product to another without instructions",
+      "Cut any rule nobody could see or feel"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 80,
+     "can_dos": [
+      "industrial-design-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-080-7",
+   "name": "Monday Pin-Up Lead",
+   "summary": "Run a weekly design review for a season that ends every time with named decisions and visible progress in the team's work.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Ask each designer to state the question they want answered",
+      "Post the brief and last week's decisions",
+      "Limit each item to fifteen minutes"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Speak last",
+      "Ask for evidence before opinion",
+      "Sketch over the work only with the designer's agreement"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Write decision, owner and date for each item",
+      "Ask the team each month what the review costs them",
+      "Compare the first and last week's work with a senior peer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 80,
+     "can_dos": [
+      "industrial-design-80-hands-1",
+      "industrial-design-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-080-9",
+   "name": "Spare Parts Before Launch",
+   "summary": "Design the repair plan for a product family so that the parts most likely to fail are shared, sold and replaceable with common tools.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "Use returns data and test failures to rank likely faults",
+      "Name the three parts that will end a product's life"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Share those parts across the family",
+      "Put them within a few steps of the outside with reusable fasteners",
+      "Set how long spares will be stocked with the service team"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Ask a repair technician to swap each part using only your guide and time it",
+      "Revise the guide and the joint that slowed them",
+      "Publish the part numbers with the product"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 80,
+     "can_dos": [
+      "industrial-design-80-hands-2",
+      "industrial-design-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-080-10",
+   "name": "Credit Where It Was Drawn",
+   "summary": "Present a team project so that every junior designer's contribution is named, and have each of them confirm the record.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Go through sketches, models and tests",
+      "List who originated, developed and solved each main feature",
+      "Ask each person to correct the list"
+     ]
+    },
+    {
+     "name": "Share the floor",
+     "do": [
+      "Coach one junior designer to present the part they led",
+      "Hand their questions to them in the room",
+      "Sit beside them, not in front"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Put names in the case study, award entry and patent disclosure as counsel advises",
+      "Ask each designer what they want to lead next",
+      "Write that into the next project plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 80,
+     "can_dos": [
+      "industrial-design-80-heart-1",
+      "industrial-design-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-080-11",
+   "name": "Student Critique Visits",
+   "summary": "Give a season of regular studio critiques to a school or college design class and help each student connect their work to a user's need.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Agree on dates, the brief and visitor rules with the teacher",
+      "Work only in class with the teacher present",
+      "Read the students' briefs before you arrive"
+     ]
+    },
+    {
+     "name": "Critique",
+     "do": [
+      "Ask what decision the student is stuck on",
+      "Name one strength, one unanswered need and one next test",
+      "Draw on tracing paper, never on their original"
+     ]
+    },
+    {
+     "name": "Follow through",
+     "do": [
+      "Open the next visit with what each student tried",
+      "Show an early failure of your own",
+      "Ask the teacher which comments led to better work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 80,
+     "can_dos": [
+      "industrial-design-80-heart-1",
+      "industrial-design-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-090-6",
+   "name": "Three Problems, One Bet",
+   "summary": "Compare three product problems for a client and recommend one, including a clear reason to leave the other two alone.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Size them",
+     "do": [
+      "Write each problem as who, doing what, how often and at what cost",
+      "Back each with first-hand research and one independent source"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Score need, reach, feasibility, harm avoided and business value",
+      "Show the score with and without your weakest assumption",
+      "Name what evidence would change your mind"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Present a one-page case and a small test with a stop point",
+      "Record the client's challenge and decision",
+      "Return after the test to say whether you were right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 90,
+     "can_dos": [
+      "industrial-design-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-090-7",
+   "name": "Method Card Others Can Run",
+   "summary": "Turn a way of working you invented into a tested method that three designers can run without you.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Extract",
+     "do": [
+      "Write the situation it suits, the inputs, steps, time and output",
+      "Name the older methods it builds on",
+      "Say when it should not be used"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give it to three designers on three different projects",
+      "Stay out of the room",
+      "Collect their outputs and the places they improvised"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Rewrite the step that failed most",
+      "Add one good and one poor example",
+      "Publish it with the results and an invitation to change it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 90,
+     "can_dos": [
+      "industrial-design-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-090-8",
+   "name": "Enter the Juried Review",
+   "summary": "Prepare a product entry for a juried design review with proof behind every sentence and learn from the jury's judgment.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Read the criteria and past citations",
+      "Pick the product that meets them, not the one you love",
+      "Confirm the client's consent and the full team credit"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Attach user results, production facts and life-cycle data to each claim",
+      "Cut any word such as \"revolutionary\"",
+      "Have an outside designer mark what they do not believe"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Submit",
+      "Compare the result and any comments with your own scoring",
+      "Share with your team what a stronger product, not a stronger entry, would have needed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 90,
+     "can_dos": [
+      "industrial-design-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-090-9",
+   "name": "Papanek Reading Seminar",
+   "summary": "Lead designers through Victor Papanek, Henry Dreyfuss and Raymond Loewy over a season and test each argument on a current project.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Select",
+     "do": [
+      "Assign short passages from Design for the Real World, Designing for People and Never Leave Well Enough Alone",
+      "Write one question per session that has no easy answer"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Open with the strongest case for the author",
+      "Ask each designer to apply the argument to work on their desk",
+      "Note where the text has aged badly"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Have each member write one page on a decision they changed",
+      "Edit the pages together",
+      "Give the set to the next group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 90,
+     "can_dos": [
+      "industrial-design-90-hands-2",
+      "industrial-design-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-090-10",
+   "name": "Conference Talk With a Failure",
+   "summary": "Give a public talk built around a product decision that went wrong and leave the audience with a check they can use the next day.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Get permission to share the facts",
+      "State the belief, the evidence you missed and the result",
+      "Use real drawings and numbers"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Give it to two designers and one person outside design",
+      "Cut a third",
+      "Replace every bullet slide with an object, image or chart"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Hold the last ten minutes for questions",
+      "Hand out the one-page check",
+      "Follow up later with five listeners and record who used it and how"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 90,
+     "can_dos": [
+      "industrial-design-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-090-11",
+   "name": "Lead Designer in a Year",
+   "summary": "Mentor one designer from supported tasks to leading a project of their own, with less of your hand in the work each month.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Ask what they want to lead",
+      "Map their evidence in research, form, engineering and client work",
+      "Choose two gaps and a project that needs both"
+     ]
+    },
+    {
+     "name": "Critique",
+     "do": [
+      "Meet every two weeks over real work",
+      "Ask three questions before giving one opinion",
+      "Keep a shared list of the calls they now make alone"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": [
+      "Let them run the client review while you take notes",
+      "Hold a debrief within a day",
+      "Ask the client and team whether they would follow this person again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 90,
+     "can_dos": [
+      "industrial-design-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-100-6",
+   "name": "Defend a Design Position",
+   "summary": "Write, draw and defend an original design position before a panel that is free to take it apart.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "State one claim about how products should change and the inquiry behind it",
+      "Review the strongest published case against it",
+      "Define what would prove you wrong"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Support it with a 3,000-word essay, one original project and a visual argument that reads without the text",
+      "Mark which evidence is yours"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Face a panel of a designer, an engineer and a user advocate",
+      "Answer each objection on the record",
+      "Publish the revised position with what you conceded"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 100,
+     "can_dos": [
+      "industrial-design-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-100-7",
+   "name": "Left Out by the Average",
+   "summary": "Lead an original product with people whom current products exclude, and give them authority over what counts as finished.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Share the brief",
+     "do": [
+      "Work through an established disability or community group",
+      "Pay co-designers for their time",
+      "Let them name the problem and the acceptance tests"
+     ]
+    },
+    {
+     "name": "Develop",
+     "do": [
+      "Prototype in short rounds in the places they will use it",
+      "Test against the seven principles of universal design and the group's own checks",
+      "Record what they veto"
+     ]
+    },
+    {
+     "name": "Bring it out",
+     "do": [
+      "Settle price, repair and supply before launch with the production team",
+      "Credit co-designers by name if they wish",
+      "Measure use after six months, including who stopped and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 100,
+     "can_dos": [
+      "industrial-design-100-heart-1",
+      "industrial-design-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-100-8",
+   "name": "Proposal Tribunal",
+   "summary": "Judge a season of design proposals from people and AI tools with one rubric and prove your judgments are consistent.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build the rubric",
+     "do": [
+      "Define need, feasibility, life-cycle impact and originality at three levels with a real example of each",
+      "Strip names and sources before you score"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Write the reason before the number",
+      "Search for prior art on any score of high originality",
+      "Ask an engineer and a user to challenge two verdicts each month"
+     ]
+    },
+    {
+     "name": "Calibrate",
+     "do": [
+      "Rescore ten old proposals blind",
+      "Explain every change of more than one level",
+      "Compare how you treated human and machine work and publish the revised rubric"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 100,
+     "can_dos": [
+      "industrial-design-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-100-9",
+   "name": "Research to Production Lead",
+   "summary": "Lead an interdisciplinary team from open research to a product in steady production, with one gate review for each irreversible decision.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Assemble",
+     "do": [
+      "Name leads for research, engineering, supply, service and compliance",
+      "Write what each can stop",
+      "Agree on the user outcome before any form exists"
+     ]
+    },
+    {
+     "name": "Gate",
+     "do": [
+      "Hold reviews at concept, design freeze, tooling and release",
+      "Ask for evidence of need, cost, test results and repair",
+      "Kill or restart work that fails"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Track yield, returns, complaints and the user outcome for the first production season",
+      "Publish what the team promised beside what happened",
+      "Hand the product to an owner with its open risks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 100,
+     "can_dos": [
+      "industrial-design-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-100-10",
+   "name": "Long Shadow Audit",
+   "summary": "Follow a product you designed to its homes, repairers and waste stream years later and report the effects you did not intend.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Follow it",
+     "do": [
+      "Visit willing owners, a repair shop and a recycler's office with a colleague",
+      "Ask what failed, what lasted and where it goes",
+      "Photograph wear with permission"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Set the original claims beside the found facts",
+      "Count both benefit and harm, including to workers and neighbors",
+      "Estimate the units still in use"
+     ]
+    },
+    {
+     "name": "Answer for it",
+     "do": [
+      "Write what you would now refuse, change or keep",
+      "Propose one remedy for products already sold",
+      "Present the report to the people who commissioned the work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 100,
+     "can_dos": [
+      "industrial-design-100-heart-1",
+      "industrial-design-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-design-100-11",
+   "name": "School of Leads",
+   "summary": "Build a mentoring line in which designers you developed now lead projects and are developing leads themselves.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List the designers you have mentored and the decisions each now owns",
+      "Ask them privately what helped and what held them back",
+      "Look for who was never offered a lead"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Give three people full charge of a brief, budget and critique",
+      "Act as adviser only when asked",
+      "Have each choose someone to mentor"
+     ]
+    },
+    {
+     "name": "Check the second generation",
+     "do": [
+      "Watch one of them run a critique",
+      "Interview the person they mentor with their agreement",
+      "Write the shared practices down and let the group own the document"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-design",
+     "rung": 100,
+     "can_dos": [
+      "industrial-design-100-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

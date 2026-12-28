@@ -1,0 +1,735 @@
+{
+ "ladder": "sketching",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-sketching-seeing-shapes-1",
+   "name": "One Pencil, Twenty Lines",
+   "summary": "The learner finds out how many different lines one ordinary pencil can make by changing how hard they press and how they hold it. They end with a labeled line sampler sheet to keep in the front of a sketchbook.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Press and grip experiments",
+     "do": [
+      "Fill half a page with lines that go from as light as you can to as dark as you can, using the same pencil",
+      "Hold the pencil near the tip, then far back, then on its side, and see how the line changes each time",
+      "Draw straight, curved and zigzag lines, each one thick and then thin"
+     ]
+    },
+    {
+     "name": "Build the sampler",
+     "do": [
+      "Rule a clean sheet into boxes and put your best example of each kind of line in its own box",
+      "Write under each box what you did with your hand to make it, like 'pressed hard' or 'held far back'"
+     ]
+    },
+    {
+     "name": "Lines to order",
+     "do": [
+      "Show your sampler to someone at home and explain three of the boxes",
+      "Ask them to call out five kinds of line, such as 'light and curved', and draw each one on the spot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "seeing-shapes",
+     "can_dos": [
+      "sketching-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sketching-seeing-shapes-2",
+   "name": "Five Objects, Five Days",
+   "summary": "On five different days the learner sketches one simple real object while looking at it, such as a cup, a shoe or a leaf, starting each time with light main shapes. They end with five dated sketches and can show the shapes they started from.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn to block in",
+     "do": [
+      "Put a cup on the table and say out loud which simple shapes it is made of, such as an oval on top and a box for the body",
+      "Draw those shapes very lightly first, then draw the real edges over them",
+      "Count how many times you look up at the cup in one minute and try to beat that number"
+     ]
+    },
+    {
+     "name": "One object a day",
+     "do": [
+      "Choose five simple objects from home or outdoors and sketch one each day while looking at it",
+      "Start every sketch with light main shapes and leave them showing",
+      "Write the date and the name of the object on each sketch"
+     ]
+    },
+    {
+     "name": "Sketch one with someone watching",
+     "do": [
+      "Lay out all five sketches in order and pick the one where the shapes match the object best",
+      "Sketch a new object while a grown-up watches, blocking in the main shapes lightly first",
+      "Point to the light shapes you started with and say what each one stood for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "seeing-shapes",
+     "can_dos": [
+      "sketching-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 15,
+     "can_dos": [
+      "drawing-and-painting-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sketching-seeing-shapes-3",
+   "name": "The Quiet Sketch Outing",
+   "summary": "The family takes pencils and paper to a nearby outdoor spot and everyone sketches small things they find there, in silence, for a set time. Each person ends by choosing one sketch to show and saying why they picked it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pack and plan",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Pack a pencil, a few sheets of paper and something hard to lean on for each person",
+      "Agree with your family how long the quiet time will be, and choose a length you can really manage",
+      "Pick a nearby outdoor spot with things to draw, such as a garden, a trail or a playground bench"
+     ]
+    },
+    {
+     "name": "Sketch in quiet",
+     "do": [
+      "Each find one small thing to sketch, such as a leaf, a stone, a pine cone or a fence post",
+      "Start the timer and sketch without talking, asking for help or looking at anyone else's page",
+      "If you finish early, start another sketch of the same thing from a different side"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Choose one and say why",
+     "do": [
+      "When the timer ends, look through your own sketches before you look at anyone else's",
+      "Choose one to show and give one reason you chose it",
+      "Listen to each other person's choice and reason without comparing whose is better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "seeing-shapes",
+     "can_dos": [
+      "sketching-1-heart-1",
+      "sketching-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sketching-seeing-shapes-4",
+   "name": "Ten Quiet Minutes Pact",
+   "summary": "For a few weeks the family keeps a short sketching time a few evenings a week, when everyone draws something in the room without talking. Each week every person pins up one sketch they chose, and by the end there is a family wall of picks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the pact",
+     "do": [
+      "Choose which evenings you will sketch and how many minutes the quiet time lasts",
+      "Agree on the rules: no talking, no asking for help, no looking at other pages until the timer ends",
+      "Put a cup of pencils and a stack of paper where everyone can reach them"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep the sessions",
+     "do": [
+      "Be the one who sets the timer and says when quiet time starts",
+      "Sketch one thing you can see in the room each session",
+      "After each session, write the date and what you drew on the back of your sketch"
+     ]
+    },
+    {
+     "name": "Weekly pick and wall walk",
+     "do": [
+      "At the end of each week, choose one of your sketches and pin it up",
+      "Tell the family why you chose that one",
+      "On the last evening, walk the wall together and say which of your own picks you would keep"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "seeing-shapes",
+     "can_dos": [
+      "sketching-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sketching-seeing-shapes-5",
+   "name": "Four Words Sketch Hunt",
+   "summary": "In one afternoon the family races to find and sketch things that show the four sketching words: line, shape, texture and value. Each child ends with a page of four small sketches and points to where each word shows up in their own drawing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the four words",
+     "do": [
+      "With a grown-up, find something at home that shows each word: line, shape, texture, and value (light and dark)",
+      "Fold a sheet into four boxes and write one word at the top of each"
+     ]
+    },
+    {
+     "name": "Hunt and sketch",
+     "do": [
+      "Search the house and yard for one object that is a good example of each word, such as rough bark for texture",
+      "Sketch each object in its box while looking at it, starting with light main shapes",
+      "For the value box, shade the dark side of the object darker than the light side"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Point and explain",
+     "do": [
+      "Show your page and point to a line, a shape, a texture and a light and dark part in your own sketches",
+      "Say in your own words what each of the four words means"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "seeing-shapes",
+     "can_dos": [
+      "sketching-1-head-1",
+      "sketching-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 15,
+     "can_dos": [
+      "drawing-and-painting-15-head-1",
+      "drawing-and-painting-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sketching-contour-and-gesture-1",
+   "name": "Eyes on the Edge",
+   "summary": "The learner practices slow contour drawing, where the eyes stay on the subject and the pencil creeps along its edges. After a week or two they have contour drawings of their hand, a plant and a shoe, with one reworked beside the first try.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Try a slow contour",
+     "do": [
+      "Rest your free hand on the table and draw its outline as slowly as a snail, moving your eyes along the edge at the same speed as the pencil",
+      "Try one drawing without looking at the paper at all, just to feel what watching the subject is like",
+      "Do a second drawing where you peek at the paper only when you need to find your place"
+     ]
+    },
+    {
+     "name": "Hand, plant and shoe",
+     "do": [
+      "On three different days, make a slow contour drawing of your hand, a plant and a shoe",
+      "Follow the inside edges too, such as knuckle creases, leaf veins and laces",
+      "Give each drawing at least ten minutes"
+     ]
+    },
+    {
+     "name": "Rework and show",
+     "do": [
+      "Pick the drawing that looks most wrong and draw the same subject again beside it",
+      "Write one line under the new one saying what you changed",
+      "Make one more contour drawing while a grown-up watches where your eyes go"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "contour-and-gesture",
+     "can_dos": [
+      "sketching-2-hands-1",
+      "sketching-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sketching-contour-and-gesture-3",
+   "name": "Measure With Your Pencil",
+   "summary": "The learner learns to measure by sighting along a pencil held at arm's length, then uses it to fix a sketch that came out the wrong shape. They end with a before-and-after sheet: the first sketch, the measurements they took, and the corrected sketch.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn to sight",
+     "do": [
+      "Hold a pencil straight up at arm's length, close one eye, and line the tip up with the top of a chair across the room",
+      "Slide your thumb down to mark the bottom of the chair seat, then see how many of that length fit across the chair",
+      "Keep your arm fully straight every time, and find out what goes wrong when you bend it"
+     ]
+    },
+    {
+     "name": "Sketch first, measure second",
+     "do": [
+      "Sketch a jug, a chair or a seated person who has agreed to sit, without measuring anything",
+      "Now sight the height against the width of the real thing and write the result down, such as 'twice as tall as wide'",
+      "Check the same measurement on your sketch and circle where it is off"
+     ]
+    },
+    {
+     "name": "Correct and explain",
+     "do": [
+      "Draw the subject again beside the first sketch, using your measurements to set the main sizes first",
+      "Show both sketches to someone and say what you changed and why",
+      "Show them how to sight along a pencil themselves"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "contour-and-gesture",
+     "can_dos": [
+      "sketching-2-hands-3",
+      "sketching-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sketching-contour-and-gesture-4",
+   "name": "Sketching Where People Move",
+   "summary": "The learner takes a small sketchbook to a nearby place where people and animals are moving, such as a playground, a sports field or a pond with ducks, and fills pages with fast gesture sketches. They come home with at least twenty poses caught from life.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the outing",
+     "do": [
+      "Choose a nearby public place where people or animals move about, and go with a grown-up",
+      "Agree on the manners: sketch far-off people only as quick figures, never stare, and ask before sketching anyone up close",
+      "Pack a small sketchbook and a pencil or pen that needs no sharpening"
+     ]
+    },
+    {
+     "name": "Sketch from a distance",
+     "do": [
+      "Sit where you are out of the way and catch each moving figure in a few lines in under a minute",
+      "When your subject moves, leave that sketch and start the next one beside it",
+      "Fill at least two pages, with people, dogs or birds"
+     ]
+    },
+    {
+     "name": "Ask, sketch and share",
+     "do": [
+      "Ask someone you know there if you may sketch them up close for one minute, and if they say no, thank them and move on",
+      "Back home, show your pages and point to the three sketches that best catch a movement",
+      "Say what you would do differently next time you sketch on location"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "contour-and-gesture",
+     "can_dos": [
+      "sketching-2-hands-2",
+      "sketching-2-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sketching-light-and-tone-1",
+   "name": "Lamp and Egg Study",
+   "summary": "The learner lights an egg, a ball or a mug from one side with a lamp in a dim room, finds the highlight, the shadow side and the cast shadow, and shades it so it looks solid. Then they move the lamp and shade it again, ending with two sketches side by side that show how the shadows moved.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up one light",
+     "do": [
+      "Put a white egg, ball or mug on a table and light it from one side with a lamp, with other lights off",
+      "Find and point to the brightest spot, the darker side and the shadow on the table"
+     ]
+    },
+    {
+     "name": "Shade it solid",
+     "do": [
+      "Draw the shape lightly, then shade the shadow side and the cast shadow, leaving the highlight white",
+      "Make the shadow on the table darkest right under the object",
+      "Squint at the object and the sketch and darken any part that looks too light"
+     ]
+    },
+    {
+     "name": "Move the light",
+     "do": [
+      "Move the lamp to the other side and draw the object again",
+      "Put the two sketches side by side and explain to someone how each part moved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "light-and-tone",
+     "can_dos": [
+      "sketching-3-head-1",
+      "sketching-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "watercolor",
+     "rung": "light-and-form",
+     "can_dos": [
+      "watercolor-3-head-1",
+      "watercolor-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "pixel-art",
+     "rung": "light-and-shading",
+     "can_dos": [
+      "pixel-art-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sketching-light-and-tone-2",
+   "name": "Value Ladders Every Day",
+   "summary": "For a few weeks the learner starts each sketching session with a value scale from white to black in five even steps, alternating hatching, cross-hatching and smooth shading, and looks again the next day at what improved. At the end there is a page of the best scales and a note on what changed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the ways",
+     "do": [
+      "Rule a strip of five boxes and fill it from white to black with smooth shading",
+      "Do the same with hatching, then with cross-hatching",
+      "Hold the strip at arm's length and check each step looks evenly darker than the last"
+     ]
+    },
+    {
+     "name": "Warm up daily",
+     "do": [
+      "Start each session on most days with one five-step scale, changing the method each time",
+      "The next day, look at yesterday's scale and write one thing that works and one step to fix"
+     ]
+    },
+    {
+     "name": "Show the best",
+     "do": [
+      "Cut out your best scale in each method and stick them on one page",
+      "Explain to someone which method suits which kind of drawing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "light-and-tone",
+     "can_dos": [
+      "sketching-3-hands-1",
+      "sketching-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sketching-light-and-tone-3",
+   "name": "One Point Hallway",
+   "summary": "The learner learns one-point perspective by sketching a box, then a hallway or a room corner at home, with a horizon line and one vanishing point. At the end there are three sketches with the horizon line and vanishing point marked.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the lines",
+     "do": [
+      "Sit at one end of a hallway and hold a pencil level at eye height to find the horizon line",
+      "Notice how the edges of the floor and ceiling seem to meet at one point on that line"
+     ]
+    },
+    {
+     "name": "Box, then room",
+     "do": [
+      "Draw a horizon line and a dot, then draw a box whose side edges run to the dot",
+      "Sketch the hallway or a room corner with its floor, ceiling and door edges running to one point",
+      "Add one object, such as a door or a rug, using the same point"
+     ]
+    },
+    {
+     "name": "Mark and explain",
+     "do": [
+      "Draw over the horizon line and vanishing point in color on each sketch",
+      "Explain to someone why things that are farther away look smaller"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "light-and-tone",
+     "can_dos": [
+      "sketching-3-hands-3"
+     ]
+    },
+    {
+     "ladder": "technical-sketching",
+     "rung": "sketching-in-3d",
+     "can_dos": [
+      "technical-sketching-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sketching-light-and-tone-4",
+   "name": "Sketch a Straight Street",
+   "summary": "With an adult, the learner finds a safe seat looking down a straight path, a quiet street or a row of buildings, and sketches it in one-point perspective, with the shadows of the afternoon. At the end there is an on-location sketch with the horizon line, vanishing point and cast shadows.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick the spot",
+     "do": [
+      "With an adult, choose a bench, wall or step well away from traffic, with a long, straight view",
+      "Pack a pencil, an eraser, a hard board, a hat and water"
+     ]
+    },
+    {
+     "name": "Sketch it",
+     "do": [
+      "Find the horizon line at your eye height and mark the vanishing point",
+      "Draw the edges of the path, curbs, rooftops or fences running to that point",
+      "Shade the side of each building away from the sun and the shadows on the ground"
+     ]
+    },
+    {
+     "name": "Share it",
+     "do": [
+      "At home, show the sketch and point out the horizon line, the vanishing point and one cast shadow",
+      "Say what you would change if you went back at a different time of day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "light-and-tone",
+     "can_dos": [
+      "sketching-3-hands-3",
+      "sketching-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "technical-sketching",
+     "rung": "sketching-in-3d",
+     "can_dos": [
+      "technical-sketching-2-hands-1",
+      "technical-sketching-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sketching-light-and-tone-5",
+   "name": "Tint and Shade Postcards",
+   "summary": "The learner sketches fruit, flowers or a teapot in colored pencil, using light pressure or a layer of white for tints and a darker color or black for shades, and turns the best into postcards for relatives or a neighbor who would enjoy one. At the end at least four cards have been sent or handed over.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test the colors",
+     "do": [
+      "Choose three colored pencils and make each one lighter with soft pressure and then with a layer of white",
+      "Make each one darker with a darker color or black on top",
+      "Label the swatches 'tint' and 'shade'"
+     ]
+    },
+    {
+     "name": "Sketch in color",
+     "do": [
+      "Sketch fruit, flowers or a teapot from life on card cut to postcard size",
+      "Use a tint on the lit side and a shade on the shadow side of each one"
+     ]
+    },
+    {
+     "name": "Send them",
+     "do": [
+      "Choose who would enjoy a card and write a short note on the back",
+      "Post or hand over at least four cards, with a parent's help for addresses"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "light-and-tone",
+     "can_dos": [
+      "sketching-3-hands-4"
+     ]
+    },
+    {
+     "ladder": "drawing-and-painting",
+     "rung": 15,
+     "can_dos": [
+      "drawing-and-painting-15-hands-1",
+      "drawing-and-painting-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sketching-light-and-tone-6",
+   "name": "Shaded Object Sign-off",
+   "summary": "The learner shades a simple object lit from one side, looks again the next day to name one thing that works and one to improve, tries the improvement in a fresh sketch, and shows both to an art teacher or another adult who sketches. At the end that adult agrees the learner can make objects look solid with light and tone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Shade and wait",
+     "do": [
+      "Shade an object lit by a lamp, with a highlight, a shadow side and a cast shadow",
+      "Put it away until the next day"
+     ]
+    },
+    {
+     "name": "Look again and fix",
+     "do": [
+      "Write one thing that works and one thing to improve under the sketch",
+      "Draw the same object again and try the improvement"
+     ]
+    },
+    {
+     "name": "Show the adult",
+     "do": [
+      "Show both sketches to an art teacher or a family member or neighbor who sketches",
+      "Explain what you changed and ask whether the new one looks more solid"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "light-and-tone",
+     "can_dos": [
+      "sketching-3-heart-1",
+      "sketching-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "pixel-art",
+     "rung": "light-and-shading",
+     "can_dos": [
+      "pixel-art-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sketching-contour-and-gesture-6",
+   "name": "Seven Heads on a Pencil",
+   "summary": "Learn to catch proportion fast by measuring one seated or standing family member with a pencil after each gesture sketch.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Get a yes from the person",
+      "Let them sit comfortably",
+      "Accept a no and draw a shoe instead"
+     ]
+    },
+    {
+     "name": "Catch",
+     "do": [
+      "Draw the line of action in ten seconds",
+      "Add head, ribs and hips in the next thirty",
+      "Do six poses"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Lock your elbow and close one eye",
+      "Mark the head's height on the pencil with a thumb",
+      "Count how many fit down the figure"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Draw a second figure beside the first using that count",
+      "Write which part you always make too big",
+      "Compare day one with day ten"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "contour-and-gesture",
+     "can_dos": [
+      "sketching-2-hands-3",
+      "sketching-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-sketching-contour-and-gesture-7",
+   "name": "Blind Hand, Honest Line",
+   "summary": "Make a wall of slow contour drawings of your own hand and learn to see the difference between a blind line and a guided one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw blind",
+     "do": [
+      "Put the pencil through a paper plate so you cannot see the page",
+      "Follow each edge at an ant's pace for three minutes",
+      "Do not lift"
+     ]
+    },
+    {
+     "name": "Draw guided",
+     "do": [
+      "Repeat with one glance at the page for every ten at the hand",
+      "Include wrinkles, nails and where one finger passes behind another"
+     ]
+    },
+    {
+     "name": "Contrast",
+     "do": [
+      "Make a twenty-second gesture of the same pose",
+      "Write what each kind catches and misses"
+     ]
+    },
+    {
+     "name": "Rework",
+     "do": [
+      "Choose the strangest one",
+      "Draw again beside it without erasing",
+      "Tell a mentor what you changed and what you liked in the wrong one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "sketching",
+     "rung": "contour-and-gesture",
+     "can_dos": [
+      "sketching-2-hands-1",
+      "sketching-2-head-1",
+      "sketching-2-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

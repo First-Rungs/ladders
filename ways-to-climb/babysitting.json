@@ -1,0 +1,129 @@
+{
+ "ladder": "babysitting",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-babysitting-sibling-helper-5",
+   "name": "Knee-High Hazard Hunt",
+   "summary": "Search your home from a toddler's height and make a list of dangers with the fix for each one.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Crawl",
+     "do": [
+      "Go room by room on hands and knees",
+      "Look for cords, outlets, hot drink edges, stairs, water buckets and tiny things under the couch"
+     ]
+    },
+    {
+     "name": "Test small parts",
+     "do": [
+      "Drop loose items into a cardboard toilet-paper tube",
+      "Anything that fits inside can choke a little one",
+      "Put those out of reach"
+     ]
+    },
+    {
+     "name": "Fix with a parent",
+     "do": [
+      "Write what you'd do about each danger",
+      "Let the parent handle medicines, cleaners and outlets",
+      "Check the list again in two weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "babysitting",
+     "rung": "sibling-helper",
+     "can_dos": [
+      "babysitting-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-babysitting-sibling-helper-6",
+   "name": "Twenty Minutes in the Next Room",
+   "summary": "Keep a younger sibling happily busy next door while a parent is home, starting with five minutes and building to twenty.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Agree on the room, the end time and what the parent wants to know",
+      "Clear small and breakable things",
+      "Pick a book, a game and a parent-chosen snack to eat sitting down"
+     ]
+    },
+    {
+     "name": "Stay with them",
+     "do": [
+      "Sit where you can see their hands and face",
+      "Switch the activity when they start throwing or wandering",
+      "Call the parent for climbing, a bump or crying that won't settle"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Say what they ate and did",
+      "Tell the parent what went wrong first",
+      "Add a few minutes next time only when both of you agree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "babysitting",
+     "rung": "sibling-helper",
+     "can_dos": [
+      "babysitting-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-babysitting-sibling-helper-7",
+   "name": "Fetch, Buckle, Tidy Helper",
+   "summary": "Own three daily jobs for a younger sibling and do them the way your parent showed you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Watch the parent do each job once",
+      "Learn how the high chair straps click across hips and shoulders",
+      "Practice with a doll or empty chair"
+     ]
+    },
+    {
+     "name": "Do",
+     "do": [
+      "Bring the diaper, wipes and clean clothes before a change",
+      "Buckle while a parent stands by and checks",
+      "Clear the floor of toys before naps"
+     ]
+    },
+    {
+     "name": "Own up",
+     "do": [
+      "Tell a parent at once if a strap wasn't closed or something spilled",
+      "Use a soft voice when your sibling fusses",
+      "Ask at the end of the week which job needs no checking"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "babysitting",
+     "rung": "sibling-helper",
+     "can_dos": [
+      "babysitting-1-hands-2",
+      "babysitting-1-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,844 @@
+{
+ "ladder": "industrial-engineering",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-industrial-engineering-000-1",
+   "name": "A home for every shoe",
+   "summary": "The learner picks one messy spot, such as the shoe pile, the bookshelf or the art box, gives every item a set place and marks each place with a picture label. At the end the spot has labeled homes the whole family can use.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick the spot and sort it",
+     "do": [
+      "Choose the one spot where things get lost most often",
+      "Take everything out and sort it into piles of things that belong together",
+      "Set aside anything broken or that belongs somewhere else"
+     ]
+    },
+    {
+     "name": "Give each thing a home",
+     "do": [
+      "Choose a shelf, box or hook for each pile",
+      "Draw or cut out a picture label for each home and stick it on",
+      "Put everything back in its labeled home"
+     ]
+    },
+    {
+     "name": "Run the find-it race",
+     "do": [
+      "Ask a family member to name three things from the spot",
+      "Fetch each one and put it back in its home while they watch",
+      "Show them the labels and say how they tell you where things go"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 0,
+     "can_dos": [
+      "industrial-engineering-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-000-2",
+   "name": "Pack the bag in order",
+   "summary": "For two weeks the learner packs their own school or day bag from a picture step card they made, saying each step out loud. At the end they can say the steps of the job in order without the card.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the step card",
+     "do": [
+      "Say out loud everything that goes in the bag and in what order",
+      "Draw one picture for each step on a card, numbered in order",
+      "Decide where the card and the bag will live each night"
+     ]
+    },
+    {
+     "name": "Pack from the card each day",
+     "do": [
+      "Pack the bag from the card every evening for a week",
+      "Put a mark on the card for any step you forgot and fix it the next day"
+     ]
+    },
+    {
+     "name": "Pack it without the card",
+     "do": [
+      "Turn the card over and pack the bag while saying each step out loud",
+      "Let a parent check the bag against the card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 0,
+     "can_dos": [
+      "industrial-engineering-00-head-1",
+      "industrial-engineering-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-000-3",
+   "name": "Make one job easier",
+   "summary": "The learner watches a family member, such as a grandparent or a younger sibling, do a job that looks slow or awkward, and suggests one change that helps them. At the end that person has an easier way to do the job, if they want it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Watch and notice",
+     "do": [
+      "Ask a family member if you can watch them do one everyday job",
+      "Say which part looks slow, tiring or awkward"
+     ]
+    },
+    {
+     "name": "Suggest one change",
+     "do": [
+      "Think of one thing that might make that part easier, such as moving a basket closer",
+      "Tell the person your idea and ask if they want to try it",
+      "Help set the change up if they say yes"
+     ]
+    },
+    {
+     "name": "Ask how it went",
+     "do": [
+      "A few days later, ask the person if the change made the job easier",
+      "Tell a parent what you changed and what the person said"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 0,
+     "can_dos": [
+      "industrial-engineering-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-000-4",
+   "name": "Trusted with my own corner",
+   "summary": "After keeping one corner of the home in order for two weeks, the learner shows a parent that everything is back in its place and talks them through the steps of one tidy-up job. From then on the learner is trusted to look after that corner.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Keep the corner for two weeks",
+     "do": [
+      "Choose one corner, such as your shelf, toy box or shoe spot",
+      "Put things back in their places at the end of each day"
+     ]
+    },
+    {
+     "name": "Show it to a parent",
+     "do": [
+      "Tidy the corner while saying each step out loud, in order",
+      "Ask the parent to name any three things and fetch each one quickly",
+      "Agree with the parent that the corner is now yours to look after"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 0,
+     "can_dos": [
+      "industrial-engineering-00-head-1",
+      "industrial-engineering-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-000-5",
+   "name": "How the library finds things",
+   "summary": "The family visits a public library to see how every book has a set place and a label so anyone can find it fast, and how returned books get back to their spots. Back home, the learner copies one library idea to make something easier to find.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready to go",
+     "do": [
+      "Say your name and a grown-up's name and phone number until you know them by heart",
+      "On arrival, point out the front desk and the doors with your grown-up, and agree that if you get lost you tell a worker at the desk"
+     ]
+    },
+    {
+     "name": "Spot the set places",
+     "do": [
+      "Walk the shelves with your grown-up and find the labels on shelf ends and book spines",
+      "If a librarian has a moment, ask how returned books get back to the right spot",
+      "Find one book using only its label, then put it back in the same place or on the return cart"
+     ]
+    },
+    {
+     "name": "Bring one idea home",
+     "do": [
+      "Tell your grown-up one thing at home that is slow to find and how the library would fix it",
+      "Add a label or a set place to your own shelf or box, copying the library idea",
+      "Show a family member how fast they can find something now"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 0,
+     "can_dos": [
+      "industrial-engineering-00-hands-1",
+      "industrial-engineering-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-010-2",
+   "name": "Stopwatch the morning routine",
+   "summary": "For two weeks the learner times their own getting-ready routine every morning and writes each time in a log. After the first week they change one thing, such as laying out clothes the night before, and see whether the second week is faster.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Time week one",
+     "do": [
+      "Decide where the routine starts and ends, such as out of bed to shoes on",
+      "Time it with a stopwatch every morning for five days and write each time down",
+      "Circle the fastest and the slowest morning and write what was different"
+     ]
+    },
+    {
+     "name": "Change one thing",
+     "do": [
+      "Pick one change, such as gathering clothes, bag and shoes the night before",
+      "Keep everything else the same and time five more mornings"
+     ]
+    },
+    {
+     "name": "Show the two weeks",
+     "do": [
+      "Put the two weeks of times side by side on one page",
+      "Show a parent and say whether the change helped, and how you can tell"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 10,
+     "can_dos": [
+      "industrial-engineering-10-hands-1",
+      "industrial-engineering-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-010-3",
+   "name": "Take over the laundry put-away",
+   "summary": "The learner takes over putting away the clean laundry for a few weeks, but first asks the person who usually does it how they like it done. The learner times the job, suggests one better way, and keeps it only if that person agrees it works.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the job from its owner",
+     "do": [
+      "Ask the person who usually puts the laundry away to show you how they do it and why",
+      "Write down the steps and anything that matters to them, such as how towels are folded",
+      "Agree with them and a parent how long you will do the job and, if it is paid, what it is worth"
+     ]
+    },
+    {
+     "name": "Do it and time it",
+     "do": [
+      "Do the job their way three times and time each one",
+      "Note which step takes longest"
+     ]
+    },
+    {
+     "name": "Propose one change",
+     "do": [
+      "Suggest one change to the slow step, such as sorting by room before folding",
+      "Try it three times and time it",
+      "Show the person both sets of times and keep the change only if it works for them too"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 10,
+     "can_dos": [
+      "industrial-engineering-10-heart-1",
+      "industrial-engineering-10-hands-1"
+     ]
+    },
+    {
+     "ladder": "personal-and-household-services",
+     "rung": 0,
+     "can_dos": [
+      "personal-and-household-services-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "personal-and-household-services",
+     "rung": 5,
+     "can_dos": [
+      "personal-and-household-services-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-010-4",
+   "name": "Watch a busy counter work",
+   "summary": "The family sits as customers at a busy café, bakery or sandwich counter and, once the staff have said it is all right, the learner quietly counts the steps a worker takes to make one order. Back home the learner draws the counter and marks which steps added to the order and which were only walking or waiting.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch and count",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Buy something small and sit where you can see the counter without getting in anyone's way",
+      "Ask the person at the counter or the manager if it is all right to watch and count steps for a home project, and find somewhere else if they say no",
+      "Pick one order and count each step the worker takes: walking, reaching, making, waiting",
+      "Count three more orders the same way, without names or photos of anyone"
+     ]
+    },
+    {
+     "name": "Map it at home",
+     "do": [
+      "Draw the counter from above and mark where the worker walked",
+      "Color the steps that made the order one color and walking or waiting another",
+      "Explain to the family which steps added nothing and what you would move closer, without blaming the worker"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 10,
+     "can_dos": [
+      "industrial-engineering-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-010-5",
+   "name": "Show a faster way",
+   "summary": "The learner picks a household job, times it three times, makes one change agreed with the person who usually does it, and times it three more. Then they show a parent or mentor the log and are trusted to improve that job from then on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Time the old way",
+     "do": [
+      "Choose a job such as setting the table or feeding a pet",
+      "Time it three times and write each time down"
+     ]
+    },
+    {
+     "name": "Agree and try one change",
+     "do": [
+      "Ask the person who usually does the job if they are happy for you to try one change",
+      "Make the change and time the job three more times"
+     ]
+    },
+    {
+     "name": "Show the log",
+     "do": [
+      "Show a parent or mentor the six times, the fastest and the slowest",
+      "Explain whether the change helped and what the usual doer thought of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 10,
+     "can_dos": [
+      "industrial-engineering-10-hands-1",
+      "industrial-engineering-10-hands-2",
+      "industrial-engineering-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-020-1",
+   "name": "Flowchart the library loan",
+   "summary": "The learner draws a flowchart of a process they know well, such as borrowing a library book or going through the school lunch line, using different shapes for steps, decisions and waiting. At the end a family member can follow the chart from start to finish.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List the steps",
+     "do": [
+      "Keep a grown-up nearby",
+      "Next time you borrow a book or go through a line, notice every step, choice and wait",
+      "Write them in order on sticky notes, one per note"
+     ]
+    },
+    {
+     "name": "Draw the chart",
+     "do": [
+      "Use a box for each step, a diamond for each yes-or-no choice and a different shape for waiting",
+      "Join them with arrows and add a key that says what each shape means",
+      "Check every diamond has a yes arrow and a no arrow"
+     ]
+    },
+    {
+     "name": "Test the chart",
+     "do": [
+      "Ask a family member to follow the chart out loud without your help",
+      "Fix any place where they got stuck, then show the finished chart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 20,
+     "can_dos": [
+      "industrial-engineering-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-020-2",
+   "name": "Clock the line for the organizer",
+   "summary": "With the organizer's permission, the learner records how long people wait in a real line at a school or community event, without any names, and gives the organizer a bar chart of the waits. The chart describes where the line slowed without blaming anyone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get permission and plan",
+     "do": [
+      "With a parent, ask the event's organizer if you may time the line and what they would like to know",
+      "Make a time sheet with columns for joined the line and reached the front, and no space for names",
+      "Plan where to stand so you are out of the way"
+     ]
+    },
+    {
+     "name": "Record the waits",
+     "do": [
+      "Time whoever joins the line next, noting only the two times, never names or photos",
+      "Record at least twenty waits across the event"
+     ]
+    },
+    {
+     "name": "Chart it and hand it over",
+     "do": [
+      "Group the waits into bands, such as under two minutes and two to five minutes, and draw a bar chart",
+      "Write two sentences on when the line was slowest, describing the process and not the people working it",
+      "Give the chart and sentences to the organizer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 20,
+     "can_dos": [
+      "industrial-engineering-20-hands-1",
+      "industrial-engineering-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-020-3",
+   "name": "Most-used nearest desk",
+   "summary": "The learner counts which things on their desk, shelf or drawer they reach for most over a few days, rearranges so the most-used are nearest, labels each place, and keeps it that way for weeks. At the end they show it is still in order.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Count what you use",
+     "do": [
+      "Keep a sheet by your desk and make a mark each time you reach for something, for three days",
+      "Rank the things from most used to least used"
+     ]
+    },
+    {
+     "name": "Rearrange and label",
+     "do": [
+      "Put the most-used things within arm's reach and the rarely used ones further away",
+      "Label every place so anything can go straight back",
+      "Take a photo or make a sketch of the new layout"
+     ]
+    },
+    {
+     "name": "Show it a week later",
+     "do": [
+      "Put things back in their labeled places every day for at least a week",
+      "Show a parent the desk next to the first photo or sketch and say what you would still change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 20,
+     "can_dos": [
+      "industrial-engineering-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-020-4",
+   "name": "Watch a line grow",
+   "summary": "The family visits a busy public place with a line, such as a post office or a café, and the learner counts how many people arrive and how many are served in each five minutes, without names or photos. Back home the learner plays a dice game that shows why a line grows when people arrive faster than they are served.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Count at the line",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Sit somewhere public where you can see the line and are not in the way",
+      "Ask a worker or the manager if it is all right to sit and count, and go somewhere else if they say no",
+      "For each five minutes, count how many people joined and how many were served, with no names or photos",
+      "Do this for at least half an hour"
+     ]
+    },
+    {
+     "name": "Play the line game",
+     "do": [
+      "At home, roll a die each turn for how many people arrive and serve a fixed number each turn, using coins as people",
+      "Play twice: once where serving keeps up, once where it does not, and count the line each turn"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Show the family your real counts and your game counts",
+      "Explain with an everyday example why a line grows when people arrive faster than they are served"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 20,
+     "can_dos": [
+      "industrial-engineering-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-000-6",
+   "name": "Set the Table Picture Strip",
+   "summary": "Make a strip of drawings that shows how to set your family's table in order, then see if someone can follow it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Say it",
+     "do": [
+      "Tell your grown-up what goes on the table first, next and last",
+      "Do one place setting with a plate, cup, spoon and napkin while you say each step"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make one picture for each step on its own card",
+      "Tape the cards in a row by the table",
+      "Put a picture where each thing lives in the cupboard"
+     ]
+    },
+    {
+     "name": "Try it",
+     "do": [
+      "Let a grown-up follow the cards exactly and do nothing extra",
+      "Laugh about any missing step and add it",
+      "Put everything back in its place after the meal"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 0,
+     "can_dos": [
+      "industrial-engineering-00-head-1",
+      "industrial-engineering-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-010-6",
+   "name": "String Map of the Kitchen",
+   "summary": "Trace every trip someone makes while putting groceries away with string on a floor plan, then move one thing and cut the walking.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and draw",
+     "do": [
+      "Ask the person who usually does the job if you can watch",
+      "Draw the kitchen from above",
+      "Mark the bags, fridge, pantry and bin"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Follow each trip on the plan with string held by tape",
+      "Count the trips and measure the string",
+      "Circle trips made with empty hands"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Move one thing, such as the bags to the counter between fridge and pantry",
+      "Trace a second trip",
+      "Compare the string lengths"
+     ]
+    },
+    {
+     "name": "Decide together",
+     "do": [
+      "Show the usual person both maps",
+      "Keep the change only if they like it",
+      "Write down what they told you that the map could not show"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 10,
+     "can_dos": [
+      "industrial-engineering-10-head-1",
+      "industrial-engineering-10-hands-2",
+      "industrial-engineering-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-010-7",
+   "name": "Lunch Packing Motion Study",
+   "summary": "Film your own lunch packing, count every reach, search and wait as Frank and Lillian Gilbreth did, and design a smoother way.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Record",
+     "do": [
+      "Film only your hands while you pack a lunch that needs no sharp knife",
+      "Time five normal tries",
+      "Write every time, including the messy one"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Play the film slowly and make a mark for each search, reach, grasp, walk and wait",
+      "Circle the motions that add nothing to the lunch"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Set out containers in the order you use them, within easy reach",
+      "Time five more tries",
+      "Compare the middle time and the spread from fastest to slowest"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask whether lunch is still packed right and packing feels easier",
+      "Keep the better layout for a week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 10,
+     "can_dos": [
+      "industrial-engineering-10-hands-1",
+      "industrial-engineering-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-030-6",
+   "name": "Takt Time Plane Factory",
+   "summary": "Run a paper plane factory to a customer order and match each station's work to the takt time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Divide 300 seconds of work by an order of 20 planes to get a takt time of 15 seconds",
+      "Split folding, marking, checking and packing among stations",
+      "Assign a timekeeper"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Make planes for one round",
+      "Time each station five times",
+      "Count finished planes, unfinished planes and rejects"
+     ]
+    },
+    {
+     "name": "Rebalance",
+     "do": [
+      "Draw a bar for each station against the takt line",
+      "Move a fold or mark from the tallest bar to the shortest",
+      "Run again"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Name the bottleneck before and after",
+      "Show output, work in process and rejects for both rounds"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 30,
+     "can_dos": [
+      "industrial-engineering-30-head-1",
+      "industrial-engineering-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-030-7",
+   "name": "Batch of Ten, Batch of One",
+   "summary": "Flip and pass twenty large paper disks in big and small batches and discover why the first customer waits so long.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the line",
+     "do": [
+      "Cut twenty disks",
+      "Seat four people who each flip every disk before passing it",
+      "Give one timer to the first disk and one to the last"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Pass batches of ten, then five, then one",
+      "Write the first-piece time, total time and most disks waiting between people"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Plot batch size against first-piece time",
+      "Say which measure changed most and why each person's own work time did not",
+      "Name one real job where batching might still make sense"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 30,
+     "can_dos": [
+      "industrial-engineering-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-030-9",
+   "name": "Precedence Diagram Puzzle",
+   "summary": "Balance a ten-task pen or card assembly on paper first and then prove the balance with people.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write each task, its middle time from five tries and the tasks that must come before it",
+      "Draw circles and arrows in that order"
+     ]
+    },
+    {
+     "name": "Assign",
+     "do": [
+      "Set the cycle time from the order",
+      "Fill stations without breaking an arrow",
+      "Calculate balance efficiency as total task time divided by stations times cycle time"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Run the line for fifteen pieces",
+      "Compare the real bottleneck with the predicted one",
+      "Explain what your averages hid and change one assignment"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 30,
+     "can_dos": [
+      "industrial-engineering-30-head-1",
+      "industrial-engineering-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-industrial-engineering-030-10",
+   "name": "Rotating Line Leader",
+   "summary": "Run four rounds of a model line with a new leader each time and use one idea from a different teammate in every round.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the rules",
+     "do": [
+      "Write the job of leader, worker, timer and checker",
+      "Agree that the leader asks before changing a station"
+     ]
+    },
+    {
+     "name": "Rotate",
+     "do": [
+      "Play one round a week",
+      "Hold a five-minute huddle where each person gives one idea",
+      "Choose one and write who gave it"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Graph output and rejects by round",
+      "Tell which idea helped and which did not",
+      "Have each person name one thing they learned while following someone else's lead"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "industrial-engineering",
+     "rung": 30,
+     "can_dos": [
+      "industrial-engineering-30-heart-1",
+      "industrial-engineering-30-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

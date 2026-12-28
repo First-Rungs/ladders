@@ -1,0 +1,277 @@
+{
+ "ladder": "futsal",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-futsal-kick-ins-fouls-and-the-flying-goalkeeper-6",
+   "name": "Team Foul Count Scorer",
+   "summary": "Keep the team foul count for both sides at several games and warn your bench when the next one changes everything.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read which fouls count, the limit in each half and the kick given past it",
+      "Find the spot it may be taken from"
+     ]
+    },
+    {
+     "name": "Keep score",
+     "do": [
+      "Mark each foul with its minute as the referee signals",
+      "Reset the count at half time"
+     ]
+    },
+    {
+     "name": "Warn",
+     "do": [
+      "Tell the coach when your team is one foul from the limit",
+      "Note how the defending changes"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare totals with the official table",
+      "Explain one goal or near miss that came from the count"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "futsal",
+     "rung": "kick-ins-fouls-and-the-flying-goalkeeper",
+     "can_dos": [
+      "futsal-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-futsal-kick-ins-fouls-and-the-flying-goalkeeper-12",
+   "name": "Four Seconds Is Plenty",
+   "summary": "You learn how long the four-second count on a kick-in really is by making choices at a table against a silent hand count.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Feel the time",
+     "do": [
+      "Close your eyes and raise a hand at four seconds",
+      "Do ten tries and note how early you panic"
+     ]
+    },
+    {
+     "name": "Draw the scenes",
+     "do": [
+      "Make twelve cards with a kick-in spot, three teammates and four defenders",
+      "Put the best pass on the back"
+     ]
+    },
+    {
+     "name": "Beat the count",
+     "do": [
+      "Have a partner turn a card and show the seconds on their fingers",
+      "Point to the pass and say pass by three"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Find your league's own time limit and what happens if it runs out",
+      "Tell your coach the picture you still read too slowly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "futsal",
+     "rung": "kick-ins-fouls-and-the-flying-goalkeeper",
+     "can_dos": [
+      "futsal-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-futsal-kick-ins-fouls-and-the-flying-goalkeeper-13",
+   "name": "Sixth Foul Dice League",
+   "summary": "You invent a dice game that shows how team fouls pile up in a half and why the sixth one changes how everybody defends.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the law",
+     "do": [
+      "Find in the Futsal Laws which fouls add up and what the other team gets from the sixth",
+      "Note that the count starts again at half-time"
+     ]
+    },
+    {
+     "name": "Build the game",
+     "do": [
+      "Let each turn offer a risky tackle or a patient stand-off",
+      "Set the dice so tackles win the ball more often but foul more"
+     ]
+    },
+    {
+     "name": "Play twenty halves",
+     "do": [
+      "Record fouls, ball wins and free shots without a wall",
+      "Compare a wild team with a careful one"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show the minute at which you stopped tackling and why",
+      "Change one number to match your league's limit if it differs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "futsal",
+     "rung": "kick-ins-fouls-and-the-flying-goalkeeper",
+     "can_dos": [
+      "futsal-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-futsal-kick-ins-fouls-and-the-flying-goalkeeper-14",
+   "name": "Power Play Minute Log",
+   "summary": "You study ten recorded matches in which a team used a flying goalkeeper and work out whether it paid.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the moments",
+     "do": [
+      "Note the score and the clock when the fifth attacker comes on",
+      "Stop the log when they leave"
+     ]
+    },
+    {
+     "name": "Record the result",
+     "do": [
+      "Write goals for, goals into the empty net and shots",
+      "Count passes before each clear chance"
+     ]
+    },
+    {
+     "name": "Study the shape",
+     "do": [
+      "Draw where the extra player stands and which defender is pulled out",
+      "Mark the pass that was stolen when it failed"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Say at what score and time you would try it",
+      "Admit how small your sample is when you show the coach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "futsal",
+     "rung": "kick-ins-fouls-and-the-flying-goalkeeper",
+     "can_dos": [
+      "futsal-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-futsal-kick-ins-fouls-and-the-flying-goalkeeper-15",
+   "name": "Four in a Line Flip Frames",
+   "summary": "You draw a flip book that shows the 4-0 shape breaking a high press, one step per page.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the shape",
+     "do": [
+      "Ask your coach or a coaching book how four players in a line pass and run",
+      "Draw the court on thirty small cards"
+     ]
+    },
+    {
+     "name": "Plan three beats",
+     "do": [
+      "Show the pass, the cut behind the defender and the line refilling",
+      "Move each player only a little per card"
+     ]
+    },
+    {
+     "name": "Draw and flip",
+     "do": [
+      "Trace the card beneath so nobody jumps",
+      "Color the runner so the eye can follow"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Show a teammate and have them name who filled the space",
+      "Make a second ending where nobody fills it and the ball is lost"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "futsal",
+     "rung": "kick-ins-fouls-and-the-flying-goalkeeper",
+     "can_dos": [
+      "futsal-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-futsal-kick-ins-fouls-and-the-flying-goalkeeper-16",
+   "name": "Stand-Up Defender Chalk Talk",
+   "summary": "You prepare a five-minute whiteboard talk for newer teammates on defending late in a half with the team one foul from trouble.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather clips",
+     "do": [
+      "Choose three recorded defenses, two patient and one reckless",
+      "Stop each just before the challenge"
+     ]
+    },
+    {
+     "name": "Draw the advice",
+     "do": [
+      "Show the side-on stance, the angle that sends the attacker to the sideline and the helper behind",
+      "Keep words to one line per picture"
+     ]
+    },
+    {
+     "name": "Practice it",
+     "do": [
+      "Give the talk to a parent and take a hard question",
+      "Trim it to five minutes"
+     ]
+    },
+    {
+     "name": "Deliver it",
+     "do": [
+      "Ask the coach for a slot before or after practice, off the court",
+      "Have one listener explain it back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "futsal",
+     "rung": "kick-ins-fouls-and-the-flying-goalkeeper",
+     "can_dos": [
+      "futsal-4-heart-1",
+      "futsal-4-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

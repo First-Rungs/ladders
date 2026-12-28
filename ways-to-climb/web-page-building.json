@@ -1,0 +1,641 @@
+{
+ "ladder": "web-page-building",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-web-page-building-inside-a-web-page-1",
+   "name": "Web Page Part Safari",
+   "summary": "The learner goes hunting through three web pages a parent has chosen, looking for headings, text, pictures, links and buttons the way a birdwatcher looks for birds. They end with a printed or hand-drawn page where every part is circled, named and explained.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the safari",
+     "do": [
+      "Choose three child-friendly pages to explore, such as a library, a museum and a weather page",
+      "Print one of the pages, or have paper ready for the learner to draw it",
+      "Sit beside the learner for the whole hunt"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Go hunting",
+     "do": [
+      "Make a count card with five rows: heading, text, picture, link, button",
+      "On each page, point to one of each and say its name out loud",
+      "Find out how you can tell a link from plain text, and a button from a picture",
+      "Count how many of each you find on the page with the most going on"
+     ]
+    },
+    {
+     "name": "Label a page",
+     "do": [
+      "On the printed or drawn page, circle each part in its own color",
+      "Write next to each circle what the part is for, such as the heading tells you what the page is about",
+      "Show your labeled page to someone at home and explain all five parts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-page-building",
+     "rung": "inside-a-web-page",
+     "can_dos": [
+      "web-page-building-1-head-1"
+     ]
+    },
+    {
+     "ladder": "web-development",
+     "rung": 0,
+     "can_dos": [
+      "web-development-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-page-building-inside-a-web-page-2",
+   "name": "Paper Website on the Wall",
+   "summary": "With no screen at all, the learner builds a website out of paper: a start page and three more pages taped to a wall, with string running from each link to the page it opens. Then they take a visitor on a tour, following the strings out and finding the way back to the start.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the pages",
+     "do": [
+      "Pick a topic you know lots about, such as a pet, a game you invented or a favorite animal",
+      "Draw a start page with a big heading, a few lines of text, a picture and three links",
+      "Draw three more pages, each with its own heading and a button that says back to start",
+      "Leave your name, your address and photos of yourself off every page"
+     ]
+    },
+    {
+     "name": "String the links",
+     "do": [
+      "Tape the start page in the middle of a wall or door and the other pages around it",
+      "Tape a piece of string from each link to the page it opens",
+      "Write a made-up address on a strip above each page, like the address bar in a browser"
+     ]
+    },
+    {
+     "name": "Give the tour",
+     "do": [
+      "Have a visitor pick a link, then follow the string with your finger to the new page",
+      "Show two ways to return to the start page: the back button and the address strip",
+      "Point to the heading, text, picture, link and button on one page and say what each is for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-page-building",
+     "rung": "inside-a-web-page",
+     "can_dos": [
+      "web-page-building-1-head-1",
+      "web-page-building-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "web-development",
+     "rung": 0,
+     "can_dos": [
+      "web-development-00-head-1",
+      "web-development-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-page-building-inside-a-web-page-4",
+   "name": "The Ask First Pact",
+   "summary": "The learner and the family write a short pact for going online: ask a trusted adult before a new site, ask before putting anything online, and keep name, address and photo out of what you make. The learner makes the pact card, keeps it by the screen and keeps to it for a few weeks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Talk it through",
+     "do": [
+      "Talk about who can see things once they are online and how hard they are to take back",
+      "Decide together who the learner's trusted adults are for online questions",
+      "Agree how the learner asks, and that asking never gets them in trouble"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the pact card",
+     "do": [
+      "Write the three promises in your own words on a card and decorate it",
+      "Add a row of empty boxes to tick each time you ask first",
+      "Put the card next to the screen you use"
+     ]
+    },
+    {
+     "name": "Keep the pact",
+     "do": [
+      "For a few weeks, ask a trusted adult before every new site and tick a box each time",
+      "Look over one thing you made and check that your name, address and photo are not in it",
+      "Show the card to the family and tell them about one time you stopped and asked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-page-building",
+     "rung": "inside-a-web-page",
+     "can_dos": [
+      "web-page-building-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "web-development",
+     "rung": 0,
+     "can_dos": [
+      "web-development-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-page-building-inside-a-web-page-5",
+   "name": "Find Your Way Home",
+   "summary": "In one afternoon the learner becomes the family's guide on one big, child-friendly site a parent has chosen: five links deep and back again by three different routes. They draw a trail map of the clicks and then set a find-it challenge for someone else in the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the course",
+     "do": [
+      "Choose one large child-friendly site with many pages, such as a library or museum site",
+      "Open its start page and agree that today's exploring stays on this one site",
+      "Stay beside the learner while they explore"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Out and back",
+     "do": [
+      "Follow five links, one after another, and draw each step on a trail map",
+      "Get back to the start page using only the back button, counting the clicks",
+      "Go out again, then get home by clicking the site's own home link or logo",
+      "Go out once more, then get home by typing or fixing the address in the address bar with a parent's help"
+     ]
+    },
+    {
+     "name": "Challenge the family",
+     "do": [
+      "Pick a page deep in the site and write a clue for it",
+      "Have a family member try to find it while you coach them without touching the mouse",
+      "Show them your trail map and the three ways home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-page-building",
+     "rung": "inside-a-web-page",
+     "can_dos": [
+      "web-page-building-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "web-development",
+     "rung": 0,
+     "can_dos": [
+      "web-development-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-page-building-first-html-page-1",
+   "name": "Be the Browser",
+   "summary": "The learner learns the five everyday tags by playing the browser: one person writes tags on paper and the other draws the page those tags describe. They finish by typing a five-line page, opening it, and explaining to a parent what the browser read on each line.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Meet the tags",
+     "do": [
+      "From a library book or a free beginner lesson about HTML, find the tags for a heading, a paragraph, a list, a link and an image",
+      "Make a card for each tag: the tag on the front, what it tells the browser on the back",
+      "Note which tags come in pairs with an opening and a closing tag"
+     ]
+    },
+    {
+     "name": "Play the browser",
+     "do": [
+      "Write a short page in tags on paper and hand it to a partner to draw as a page",
+      "Swap: your partner writes plain words with tags, and you draw what a browser would show",
+      "Leave out a closing tag on purpose and work out together what would go wrong"
+     ]
+    },
+    {
+     "name": "Type it for real",
+     "do": [
+      "Type a five-line page in a plain text editor using each of your five tags once",
+      "Save it, open it in the browser and fix anything that does not show properly",
+      "Explain to a parent, line by line, what the browser learned from each tag"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-page-building",
+     "rung": "first-html-page",
+     "can_dos": [
+      "web-page-building-2-head-1"
+     ]
+    },
+    {
+     "ladder": "web-development",
+     "rung": 10,
+     "can_dos": [
+      "web-development-10-head-1",
+      "web-development-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-page-building-first-html-page-2",
+   "name": "A Page About My Thing",
+   "summary": "The learner writes a whole web page by hand in HTML about something they know well, with headings, paragraphs, a list, a picture they made and a link that works. The page lives on the family computer, opens in the browser, and is not put online.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan on paper",
+     "do": [
+      "Pick your thing: a hobby, a collection, a pet or a place you like to go",
+      "Sketch the page: a main heading, two smaller headings, some paragraphs, a list, a picture and a link",
+      "Write the tag you will use next to each part of the sketch"
+     ]
+    },
+    {
+     "name": "Write the page",
+     "do": [
+      "Type the headings and paragraphs in a plain text editor and save the file",
+      "Open it in the browser, then go back and add the list",
+      "Reload after every change and fix what looks wrong before moving on"
+     ]
+    },
+    {
+     "name": "Image and link",
+     "do": [
+      "Make your own image, a drawing or a photo you took that has no people in it, and save it beside your page",
+      "Add the image with alt text and a line under it that says who made it",
+      "Ask a parent to agree on a site to link to, then add the link"
+     ]
+    },
+    {
+     "name": "Test and show",
+     "do": [
+      "Check that every heading, the list, the image and the link all work in the browser",
+      "Show the page to someone at home, then show them the HTML and point to the tag behind each part"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-page-building",
+     "rung": "first-html-page",
+     "can_dos": [
+      "web-page-building-2-hands-1",
+      "web-page-building-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "web-development",
+     "rung": 10,
+     "can_dos": [
+      "web-development-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-page-building-first-html-page-3",
+   "name": "A Page for Someone",
+   "summary": "The learner builds a useful one-page guide in HTML for someone they know, such as a relative's favorite recipes or a neighbor's plant-watering steps, with pictures and alt text good enough that the page makes sense with eyes closed. They hand it over as a file and a printout.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the need",
+     "do": [
+      "With a parent, ask a relative or a neighbor your family knows what short guide would help them",
+      "Write down the steps or items exactly as they tell you",
+      "Take or draw three pictures for the guide, with their permission and with no people in them"
+     ]
+    },
+    {
+     "name": "Build the guide",
+     "do": [
+      "Write the page in HTML with a heading, a short paragraph, the steps as a list and the three pictures",
+      "Write alt text for each picture that says what it shows and why it is on the page",
+      "Add a line that credits who made the pictures"
+     ]
+    },
+    {
+     "name": "Test and deliver",
+     "do": [
+      "Have a helper close their eyes while you read the page aloud, reading the alt text where each picture is",
+      "Rewrite any alt text that left your helper guessing",
+      "Show the page to the person it is for, give them a printout, and ask what they would change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-page-building",
+     "rung": "first-html-page",
+     "can_dos": [
+      "web-page-building-2-hands-2",
+      "web-page-building-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "web-development",
+     "rung": 10,
+     "can_dos": [
+      "web-development-10-hands-1",
+      "web-development-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-page-building-first-html-page-4",
+   "name": "Photo Walk Gallery Page",
+   "summary": "The learner goes on a photo walk outdoors to collect their own pictures, then finds one more picture that its maker allows others to use. All of them go on a gallery page written in HTML, each with alt text and a credit.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "The photo walk",
+     "do": [
+      "Pick a theme for your walk, such as doors, leaves, shadows or things that are red",
+      "Walk a nearby route with a parent and take at least fifteen photos with a borrowed camera or phone",
+      "Keep people's faces, house numbers and car plates out of your shots"
+     ]
+    },
+    {
+     "name": "Choose and check",
+     "do": [
+      "Choose your best five photos and give each file a short, clear name",
+      "With a parent, find one picture made by someone else that is marked as free to reuse",
+      "Write down who made it and what its maker asks you to do when you use it",
+      "Explain to a parent why you cannot use just any picture you find"
+     ]
+    },
+    {
+     "name": "Build the gallery",
+     "do": [
+      "Write a gallery page in HTML with a heading and all six images",
+      "Give every image alt text that says what it shows",
+      "Add a credits list at the bottom: photo by me for yours, and the maker's name for the other",
+      "Show the page to the family and point out each credit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-page-building",
+     "rung": "first-html-page",
+     "can_dos": [
+      "web-page-building-2-heart-1",
+      "web-page-building-2-hands-2"
+     ]
+    },
+    {
+     "ladder": "web-development",
+     "rung": 10,
+     "can_dos": [
+      "web-development-10-hands-1",
+      "web-development-10-heart-1",
+      "web-development-10-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-page-building-style-with-css-1",
+   "name": "Restyle My Own Page",
+   "summary": "The learner adds a stylesheet to a page they wrote earlier and changes its colors, fonts and spacing, keeping a saved copy of each version. When a change makes the page harder to read, they undo it and can say why.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Pick a page you wrote by hand and save a copy called before",
+      "Make an empty stylesheet file and link it to your page",
+      "Open the page in the browser beside your editor"
+     ]
+    },
+    {
+     "name": "Style it",
+     "do": [
+      "Write a rule that changes the color of every heading",
+      "Change the font of the paragraphs and the space between them",
+      "Reload after every change and look at what happened"
+     ]
+    },
+    {
+     "name": "Undo and explain",
+     "do": [
+      "Find one change that made the page harder to read and undo it",
+      "Save the finished version beside the before copy",
+      "Show both to someone at home and explain which rule did what"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-page-building",
+     "rung": "style-with-css",
+     "can_dos": [
+      "web-page-building-3-hands-1",
+      "web-page-building-3-head-1"
+     ]
+    },
+    {
+     "ladder": "web-development",
+     "rung": 10,
+     "can_dos": [
+      "web-development-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-page-building-style-with-css-2",
+   "name": "Rule Picker Challenge",
+   "summary": "The learner shows a mentor or parent how a CSS rule picks out the parts it styles: one rule for every paragraph, one for a named group of parts, and one for a single part. The mentor gives a challenge, the learner writes the rule, and the mentor says it is done.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the pickers",
+     "do": [
+      "From a library book or a free beginner lesson, find how a rule picks every tag of one kind, a class, and one part with an id",
+      "Write each kind on a card with an example rule",
+      "Make a test page with several headings, paragraphs and a list"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Turn every paragraph blue with one rule",
+      "Give two paragraphs a class and make only those bold",
+      "Give one heading an id and give only that heading a border"
+     ]
+    },
+    {
+     "name": "The challenge",
+     "do": [
+      "Ask a mentor or parent to name three parts of your test page to restyle",
+      "Write a rule for each and show the result",
+      "Explain to them, rule by rule, how the browser knew which parts to change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-page-building",
+     "rung": "style-with-css",
+     "can_dos": [
+      "web-page-building-3-head-1"
+     ]
+    },
+    {
+     "ladder": "web-development",
+     "rung": 10,
+     "can_dos": [
+      "web-development-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-page-building-style-with-css-3",
+   "name": "Big Text Reader Check",
+   "summary": "The learner asks a relative who finds small or faint text hard to read to try their styled page, then checks the color contrast and makes the text twice as big in the browser. They fix what the reader struggled with and show them the new version.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find a reader",
+     "do": [
+      "Ask a grandparent or another relative who uses glasses or big text to read your page",
+      "Ask them to read it out loud and say where they slowed down",
+      "Write down every part they found hard"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "With a parent, use a free color contrast checker to test your text and background colors",
+      "Zoom the page to twice its size and see whether anything overlaps or gets cut off",
+      "Write which colors passed and which did not"
+     ]
+    },
+    {
+     "name": "Fix and show",
+     "do": [
+      "Change the colors, sizes or spacing that caused trouble",
+      "Show the reader the new version and ask whether it is easier",
+      "Keep a note of what you changed and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-page-building",
+     "rung": "style-with-css",
+     "can_dos": [
+      "web-page-building-3-hands-2",
+      "web-page-building-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-page-building-style-with-css-4",
+   "name": "One Style a Day",
+   "summary": "For two weeks the learner tries one small CSS change a day on a practice page, such as a new font, a border or more space between lines, and writes one line about what it did. At the end they pick their three best rules and use them on a real page.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Make a practice page with a heading, paragraphs, a list and a picture you made",
+      "Link an empty stylesheet to it",
+      "Agree with a parent a short time each day, then screens off"
+     ]
+    },
+    {
+     "name": "One a day",
+     "do": [
+      "Each day, try one new rule for color, font or spacing",
+      "If a change makes the page harder to read, undo it",
+      "Write one line in a notebook: the rule, and what it did"
+     ]
+    },
+    {
+     "name": "Use the best",
+     "do": [
+      "Pick your three favorite rules from the notebook",
+      "Use them on a real page you made",
+      "Show the notebook and the page to someone at home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-page-building",
+     "rung": "style-with-css",
+     "can_dos": [
+      "web-page-building-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "web-development",
+     "rung": 10,
+     "can_dos": [
+      "web-development-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-web-page-building-style-with-css-5",
+   "name": "Readable Signs Walk",
+   "summary": "On a walk through a shopping street or a library with a parent, the learner hunts for signs that are easy and hard to read and notes why: color, size, spacing. Back home they rebuild one good and one bad sign as styled boxes on a page and test both.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk and look",
+     "do": [
+      "Walk with a parent through a library, a station or a shopping street",
+      "Find three signs that are easy to read from far away and three that are hard",
+      "Photograph the signs only, with no people's faces in the shot"
+     ]
+    },
+    {
+     "name": "Work out why",
+     "do": [
+      "For each sign, write the colors, how big the letters are and how much space is around them",
+      "Say which made the most difference"
+     ]
+    },
+    {
+     "name": "Rebuild and test",
+     "do": [
+      "Make a page with one easy sign and one hard sign rebuilt as styled boxes",
+      "Check the colors of both with a free contrast checker, with a parent",
+      "Fix the hard one, and show the family the before and after"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "web-page-building",
+     "rung": "style-with-css",
+     "can_dos": [
+      "web-page-building-3-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

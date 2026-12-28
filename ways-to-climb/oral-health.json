@@ -1,0 +1,538 @@
+{
+ "ladder": "oral-health",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-oral-health-food-drink-and-teeth-2",
+   "name": "The How-Often Detective",
+   "summary": "The learner writes down everything they eat and drink for four days, with the time, then counts how many separate times sugar or acid reached their teeth each day. At the end there is a marked-up record, one habit the learner has chosen to change, and proof they tried it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Keep the record",
+     "do": [
+      "Make a pocket record with a line for what, how much and what time",
+      "Write down every food and drink for four days, including sips and nibbles",
+      "Include one day that is not a school day"
+     ]
+    },
+    {
+     "name": "Count the sugar and acid times",
+     "do": [
+      "Mark each sugary item in one color and each acidic item, such as fizzy drinks and fruit juice, in another",
+      "Count how many separate times in each day your teeth met sugar or acid",
+      "Find the longest stretch where you were sipping or grazing"
+     ]
+    },
+    {
+     "name": "Change one habit",
+     "do": [
+      "Pick one habit to change, such as having the sweet drink with a meal and not sipping it all afternoon",
+      "Keep the record three more days with the change",
+      "Show both records to a grown-up and explain why how often matters as much as how much"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-health",
+     "rung": "food-drink-and-teeth",
+     "can_dos": [
+      "oral-health-2-hands-1",
+      "oral-health-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-oral-health-food-drink-and-teeth-3",
+   "name": "Water Bottle Season",
+   "summary": "For one sport or activity season the learner makes water their drink between meals and at practice, and keeps their own count. At the end there is a season count and the learner has explained the choice to a friend in a friendly way.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Write your pact: water between meals and at sport, most of the time",
+      "Pick a refillable bottle you already own and decide where it lives so you never forget it",
+      "Decide which sweet drinks you still have and when, such as with a meal"
+     ]
+    },
+    {
+     "name": "Carry the bottle",
+     "do": [
+      "Fill your own bottle before every practice, game or outing without being told",
+      "Mark a count each day: water between meals, or not",
+      "Wash the bottle yourself at least twice a week"
+     ]
+    },
+    {
+     "name": "Explain it to a friend",
+     "do": [
+      "Practice a short, friendly answer to why you drink water at sport, with no telling anyone else what to do",
+      "Give that answer to a friend or teammate when it comes up, or when you offer to share the water stop",
+      "Show the family your season count and say what you will keep doing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-health",
+     "rung": "food-drink-and-teeth",
+     "can_dos": [
+      "oral-health-2-heart-1",
+      "oral-health-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-oral-health-food-drink-and-teeth-4",
+   "name": "The Drink Shelf Survey",
+   "summary": "On a family shopping trip, a child surveys one shelf of drinks and one of snacks, sorting what is sugary, what is acidic and what is neither, and works out why sipping or grazing on them all day matters. At the end there is a survey sheet and a short, friendly explanation for a friend.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan and survey",
+     "do": [
+      "Make a sheet with three columns: sugary, acidic, neither",
+      "On a family shopping trip, read the labels on ten drinks and five snacks and sort each into a column"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Explain to the family why one sweet drink sipped all afternoon is worse for teeth than the same drink with a meal",
+      "Pick the drink you would choose between meals and at sport, and say why",
+      "Practice saying it to a friend in two sentences, with no telling them what to do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-health",
+     "rung": "food-drink-and-teeth",
+     "can_dos": [
+      "oral-health-2-head-2",
+      "oral-health-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-oral-health-ready-for-a-dental-visit-1",
+   "name": "Who Does What at a Checkup",
+   "summary": "A learner makes a small illustrated booklet that walks through a routine dental checkup step by step, from the health questions to the cleaning, the examination and the advice at the end, naming who on the dental team does each part. At the end the booklet is checked by the dental team or a parent.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out",
+     "do": [
+      "Read a library book about going to the dentist, or ask a parent about their checkups",
+      "List the steps: health questions, cleaning, examination, sometimes X-ray pictures, and advice at the end",
+      "List the people: receptionist, dental assistant, hygienist and dentist"
+     ]
+    },
+    {
+     "name": "Make the booklet",
+     "do": [
+      "Draw one page for each step, with who does it and what they use",
+      "Add a page of words you might hear and what they mean"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Take the booklet to your next checkup and ask the dental team whether anything is wrong or missing",
+      "Fix it and read it to a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-health",
+     "rung": "ready-for-a-dental-visit",
+     "can_dos": [
+      "oral-health-3-head-1"
+     ]
+    },
+    {
+     "ladder": "dentistry",
+     "rung": 15,
+     "can_dos": [
+      "dentistry-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-oral-health-ready-for-a-dental-visit-3",
+   "name": "My Own Question at the Chair",
+   "summary": "Before their next dental visit, a child writes down one question and one worry, agrees a pause signal with the dental team, and asks the question themselves during the visit. At the end there is a card with the question and the answer written on it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Write one question you want answered and one thing that worries you about the visit",
+      "Practice asking it out loud to a parent",
+      "Practice the signal for a pause: raise your hand"
+     ]
+    },
+    {
+     "name": "At the visit",
+     "do": [
+      "Tell the dental team at the start that you will raise your hand if you need a pause",
+      "Ask your question yourself, and tell them your worry",
+      "Stay as still and calm as you can, and raise your hand if you need to"
+     ]
+    },
+    {
+     "name": "Afterwards",
+     "do": [
+      "Write the answer on your card before you leave",
+      "Tell a parent what helped you stay calm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-health",
+     "rung": "ready-for-a-dental-visit",
+     "can_dos": [
+      "oral-health-3-hands-1",
+      "oral-health-3-heart-1"
+     ]
+    },
+    {
+     "ladder": "dentistry",
+     "rung": 15,
+     "can_dos": [
+      "dentistry-15-hands-1",
+      "dentistry-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-oral-health-ready-for-a-dental-visit-4",
+   "name": "Calm Breathing Before Visits",
+   "summary": "For the weeks before a dental visit, a child practices a short calm-breathing routine and the raise-a-hand pause signal every day, so both are ready in the chair. At the end the learner uses them at the real visit and says how it went.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the routine",
+     "do": [
+      "Learn a slow breathing count with a parent: breathe in for four, out for six",
+      "Lie back on a sofa with your mouth open for a minute and practice raising a hand to pause"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Do the routine once a day for the weeks before your visit",
+      "Mark each day you practiced on a calendar"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Use the breathing and the hand signal at your real visit",
+      "Tell a parent afterwards which part helped most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-health",
+     "rung": "ready-for-a-dental-visit",
+     "can_dos": [
+      "oral-health-3-heart-1"
+     ]
+    },
+    {
+     "ladder": "dentistry",
+     "rung": 15,
+     "can_dos": [
+      "dentistry-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-oral-health-food-drink-and-teeth-6",
+   "name": "Four Eggs, Four Drinks",
+   "summary": "Soak eggshells in four drinks and use what happens to explain what acid does to enamel and where the comparison breaks down.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "With a grown-up, put a boiled egg in each of four labeled cups with water, milk, a cola and orange juice",
+      "Keep them cold and never eat them"
+     ]
+    },
+    {
+     "name": "Look each day",
+     "do": [
+      "Rub each shell gently and write color, softness and pitting for five days",
+      "Wash hands after touching them"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Soak one more egg five minutes a day and another all day in the same drink",
+      "See which changes more and link it to sipping"
+     ]
+    },
+    {
+     "name": "Tell the truth about it",
+     "do": [
+      "Say how a shell is like enamel and how it is not, since spit helps repair teeth",
+      "Ask your dental team to check your explanation"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-health",
+     "rung": "food-drink-and-teeth",
+     "can_dos": [
+      "oral-health-2-head-1",
+      "oral-health-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-oral-health-teaching-oral-health-6",
+   "name": "Two-Minute Brushing Coach",
+   "summary": "Coach a younger child or relative through five brushing sessions, with their grown-up there, and measure whether they improve.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the plan",
+     "do": [
+      "Stay in the room at every session",
+      "Set the amount of fluoride toothpaste for their age as a dentist advises and do the final brush for a small child"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "See the start",
+     "do": [
+      "Ask the dental team or grown-up about plaque-disclosing tablets",
+      "Draw where color stays, or note which corners the brush skips"
+     ]
+    },
+    {
+     "name": "Teach one thing a time",
+     "do": [
+      "Tilt the bristles toward the gum, make small circles and split the mouth into four parts of thirty seconds",
+      "Let their hand do the work"
+     ]
+    },
+    {
+     "name": "Measure again",
+     "do": [
+      "Repeat the drawing at the last session",
+      "Praise what changed and leave one tip for the grown-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-health",
+     "rung": "teaching-oral-health",
+     "can_dos": [
+      "oral-health-5-hands-1",
+      "oral-health-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-oral-health-teaching-oral-health-7",
+   "name": "Fluoride and Sealant Map",
+   "summary": "Draw where fluoride and sealants do their work on a tooth, and find out who decides on each where you live.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the tooth",
+     "do": [
+      "Show acid pulling minerals from enamel and fluoride helping put them back",
+      "Show a sealant filling the grooves of a back tooth"
+     ]
+    },
+    {
+     "name": "Find the facts",
+     "do": [
+      "Look up your water system's fluoride level in its public report and the level the health agency recommends",
+      "Note if you use a well"
+     ]
+    },
+    {
+     "name": "Find who decides",
+     "do": [
+      "Write who chooses for toothpaste, tap water, varnish and sealants",
+      "Include the dentist, the parent and the voters or water board"
+     ]
+    },
+    {
+     "name": "Explain it fairly",
+     "do": [
+      "Describe one question people raise about each and what a health agency answers",
+      "Have a dental professional check the page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-health",
+     "rung": "teaching-oral-health",
+     "can_dos": [
+      "oral-health-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-oral-health-teaching-oral-health-8",
+   "name": "Ad or Advice Sorting Table",
+   "summary": "Sort twelve claims about teeth into advice, advertisement or no source and explain the clues to a mentor.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Gather claims on whitening, charcoal paste, oil pulling, \"clinically tested\" labels and brushing",
+      "Keep the wording exact"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Ask who wrote it, what they sell, what study they name and when",
+      "Look for the same claim at a dental association or public health agency"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Place each and write the clue that decided it",
+      "Make a fourth pile for claims that are partly true"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Let the mentor hand you one new claim",
+      "Show how you would check it in five minutes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-health",
+     "rung": "teaching-oral-health",
+     "can_dos": [
+      "oral-health-5-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-oral-health-teaching-oral-health-9",
+   "name": "No-Shame Tooth Talk",
+   "summary": "Give a five-minute talk or demonstration to a class or club on one oral health topic, with sources named and nobody embarrassed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose one point",
+     "do": [
+      "Ask the adult in charge what would help the group",
+      "Pick something people can do tonight with what they have"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Make one large model or poster and put two sources on it",
+      "Replace words such as \"bad teeth\" and \"junk food\" with facts"
+     ]
+    },
+    {
+     "name": "Think about the room",
+     "do": [
+      "Assume some cannot see a dentist or have braces, gaps or pain",
+      "Include how a school nurse or clinic can help"
+     ]
+    },
+    {
+     "name": "Give it",
+     "do": [
+      "End with one thing for people to show each other",
+      "Collect one question on paper from each and answer them later with the adult"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-health",
+     "rung": "teaching-oral-health",
+     "can_dos": [
+      "oral-health-5-hands-2",
+      "oral-health-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-oral-health-teaching-oral-health-10",
+   "name": "Clinic Day Behind the Desk",
+   "summary": "Visit a dental office or public health clinic with a parent and learn how professionals teach people without scolding.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "With a parent, ask for a short talk with a hygienist or educator when no patient is present",
+      "Send five questions first"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out how they decide on sealants and varnish",
+      "Ask what they say to someone afraid and which leaflet they trust"
+     ]
+    },
+    {
+     "name": "Watch a demonstration",
+     "do": [
+      "Have them teach you brushing on a model",
+      "Note the words, the order and how they check you understood"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Rewrite your own lesson with two of their methods",
+      "Send it back with a thank-you and ask for one correction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "oral-health",
+     "rung": "teaching-oral-health",
+     "can_dos": [
+      "oral-health-5-head-1",
+      "oral-health-5-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "ladder": "statistics-basics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-statistics-basics-typical-and-spread-5",
+   "name": "Keep the Weird One",
+   "summary": "The learner decides honestly what to do with a value that looks wrong.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure and find",
+     "do": [
+      "Collect twenty readings of something small",
+      "Mark any far-off value",
+      "Look for the cause"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show results with and without it",
+      "Say which you trust"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics-basics",
+     "rung": "typical-and-spread",
+     "can_dos": [
+      "statistics-basics-2-heart-1",
+      "statistics-basics-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-basics-typical-and-spread-1",
+   "name": "Ruler Drop Dot Plot",
+   "summary": "The learner measures their own reaction with a dropped ruler: a helper lets go, the learner pinches it, and the catch mark is the measurement. After twenty careful catches they make a large dot plot and describe its center, spread and shape.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure carefully",
+     "do": [
+      "Decide how every drop will be the same: same hand, same starting gap between finger and thumb, ruler's zero at your fingers",
+      "Have a helper drop the ruler with no warning and read the mark where you caught it",
+      "Record twenty catches in a table, in order, including any you think were flukes"
+     ]
+    },
+    {
+     "name": "Draw the dot plot",
+     "do": [
+      "Draw a number line that covers your smallest and largest catch",
+      "Put one dot above the line for every catch, stacking dots that are the same",
+      "Add a title and label the line with what was measured and its unit"
+     ]
+    },
+    {
+     "name": "Describe what you see",
+     "do": [
+      "Mark where the middle of your dots is and how far they stretch from smallest to largest",
+      "Say whether the dots pile up in one place, spread evenly or have stragglers on one side",
+      "Show the plot to someone and explain why twenty catches by the same person did not all give the same number"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics-basics",
+     "rung": "typical-and-spread",
+     "can_dos": [
+      "statistics-basics-2-hands-1",
+      "statistics-basics-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-basics-typical-and-spread-2",
+   "name": "Two Windowsill Seedling Trial",
+   "summary": "The learner grows the same seeds in two spots, measures every seedling's height on the same day each week and compares the two groups with box plots. The report includes every plant, even the ones that never came up or spoiled the pattern the learner hoped for.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plant and predict",
+     "do": [
+      "Plant twelve fast-growing seeds, such as beans, in each of two trays and number every seed's spot",
+      "Put the trays in two different places, such as a sunny sill and a shady one, and keep everything else the same",
+      "Write down which group you hope will grow taller"
+     ]
+    },
+    {
+     "name": "Measure every week",
+     "do": [
+      "On the same day each week, measure every seedling from the soil to its tip and record it in a table",
+      "Write a zero for any seed that has not come up; do not leave it out",
+      "Water both trays the same amount each time"
+     ]
+    },
+    {
+     "name": "Draw the box plots",
+     "do": [
+      "Put each group's final heights in order and find the median, the smallest, the largest and the middle half",
+      "Draw the two box plots one above the other on the same number line",
+      "Write one sentence about each group's center and one about its spread"
+     ]
+    },
+    {
+     "name": "Report honestly",
+     "do": [
+      "Compare what happened with what you hoped for",
+      "Point out to your family any plants that did not fit the pattern and say why you kept them in",
+      "Explain, using your two box plots, how two groups can have a similar middle and still be different"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics-basics",
+     "rung": "typical-and-spread",
+     "can_dos": [
+      "statistics-basics-2-hands-1",
+      "statistics-basics-2-heart-1",
+      "statistics-basics-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-basics-chance-and-samples-6",
+   "name": "Skyline of Two Dice",
+   "summary": "Predict the shape made by two hundred rolls of two dice, then build it square by square and compare.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "List all 36 pairs in a grid",
+      "Write the chance of each sum as a fraction",
+      "Mark 7 as most likely and 2 and 12 as unlikely"
+     ]
+    },
+    {
+     "name": "Roll",
+     "do": [
+      "Roll two dice 200 times with a helper",
+      "Color one graph square for every sum"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Draw the predicted height over each column, such as about 33 sevens in 200",
+      "Note the biggest miss"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Check the graph after 20 and after 200",
+      "Say why the early one looked lumpier",
+      "Have someone name a sum and tell them impossible, unlikely or likely"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics-basics",
+     "rung": "chance-and-samples",
+     "can_dos": [
+      "statistics-basics-3-head-1",
+      "statistics-basics-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-basics-chance-and-samples-7",
+   "name": "Beads in a Sock Census",
+   "summary": "Estimate the colors hidden in a sock by drawing samples of different sizes until you can show why bigger is steadier.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Fill",
+     "do": [
+      "Have someone secretly put 100 same-size beads of three colors in a sock",
+      "Ask them to seal the true counts"
+     ]
+    },
+    {
+     "name": "Sample",
+     "do": [
+      "Shake and draw 5 without looking",
+      "Record the fraction of red and put them back",
+      "Repeat ten times over a few days"
+     ]
+    },
+    {
+     "name": "Go bigger",
+     "do": [
+      "Do the same with 20",
+      "Mark every estimate on two number lines, one under the other"
+     ]
+    },
+    {
+     "name": "Reveal",
+     "do": [
+      "Open the count",
+      "Compare how far each line spread",
+      "Then draw only from the top without shaking and explain how that sample can mislead"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics-basics",
+     "rung": "chance-and-samples",
+     "can_dos": [
+      "statistics-basics-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-basics-chance-and-samples-8",
+   "name": "Two Polls, One Question",
+   "summary": "Ask the same harmless question of a handy group and a fairly picked group, and show how who you ask changes the answer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Use family, relatives or a club with the leader's okay",
+      "Choose a question such as favorite season",
+      "Predict both answers"
+     ]
+    },
+    {
+     "name": "Poll one",
+     "do": [
+      "Ask the first eight people you like to sit with",
+      "Mark their answers without names"
+     ]
+    },
+    {
+     "name": "Poll two",
+     "do": [
+      "Put everyone in the group on numbered slips",
+      "Draw eight from a bowl",
+      "Ask exactly the same words"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Graph both",
+      "Say who the first poll left out",
+      "Write one headline that would be false and one that is fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics-basics",
+     "rung": "chance-and-samples",
+     "can_dos": [
+      "statistics-basics-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-statistics-basics-chance-and-samples-9",
+   "name": "Lucky Streak on Trial",
+   "summary": "Judge six \"that can't be luck\" claims by running the chance yourself before you say yes or no.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Write claims such as \"this coin gave four heads in a row\" or \"my lucky shirt won three games\"",
+      "Write your gut verdict on each first"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Flip a coin 100 times and write the whole string",
+      "Circle the longest run",
+      "Repeat with a helper's string they made up from their head"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Notice that real strings have longer runs",
+      "Mark each claim could be chance, looks unusual or need more trials"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain two verdicts to a parent",
+      "Use \"might be\" and name how many more trials you would want",
+      "Change one verdict if their question is good"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "statistics-basics",
+     "rung": "chance-and-samples",
+     "can_dos": [
+      "statistics-basics-3-heart-1",
+      "statistics-basics-3-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

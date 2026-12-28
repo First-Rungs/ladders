@@ -1,0 +1,1240 @@
+{
+ "ladder": "forensic-science",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-forensic-science-010-5",
+   "name": "What Changed in the Room",
+   "summary": "The observer records a scene so well that they can spot one change.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Record and change",
+     "do": [
+      "Write date, place and details",
+      "Sketch it",
+      "Move one thing while they wait outside"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Use only the notebook",
+      "Name what the notes missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 10,
+     "can_dos": [
+      "forensic-science-10-hands-2",
+      "forensic-science-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-005-2",
+   "name": "Saw It or Guessed It",
+   "summary": "The learner learns to tell what they can see from what they are guessing, and practices with real little scenes around the home. At the end there is a set of see-and-guess cards and the learner explains the difference with examples of their own.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the difference",
+     "do": [
+      "Look at an empty glass with a grown-up and say what you see: the glass is empty",
+      "Say a guess about it: someone drank the juice. Then think of two other ways it could be empty",
+      "Sort ten sentences a grown-up says into see or guess with a thumbs up or down"
+     ]
+    },
+    {
+     "name": "Make your own cards",
+     "do": [
+      "Find five little scenes at home, such as muddy boots by the door or a light left on",
+      "For each, write one card that says what you see and one card that says a guess",
+      "For one scene, find out what really happened and check your guess"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Mix your cards and ask a family member to sort them",
+      "Explain to them in your own words how seeing is different from guessing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 5,
+     "can_dos": [
+      "forensic-science-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-005-3",
+   "name": "Shoe Print Sorting Wall",
+   "summary": "The learner makes crayon rubbings of the soles of the family's shoes and sorts them into groups by what the patterns share. At the end the sorted prints hang on a wall with a label for each group.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the prints",
+     "do": [
+      "Ask each person if you may borrow one shoe",
+      "Wipe the sole, lay paper over it and rub with the side of a crayon",
+      "Make rubbings of at least eight different shoes"
+     ]
+    },
+    {
+     "name": "Sort and show",
+     "do": [
+      "Look for what the patterns share, such as lines, circles, zigzags or dots",
+      "Sort the prints into groups and give each group a name",
+      "Hang the groups on a wall or door with their labels",
+      "Tell someone what each group shares, then sort the same prints a second way, such as by size"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 5,
+     "can_dos": [
+      "forensic-science-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-005-4",
+   "name": "Two Tellers One Story",
+   "summary": "Once a week for a few weeks, two family members each tell the learner about the same event without hearing each other. The learner lists what matched and what did not, and at the end explains how two honest people can remember the same thing differently.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the game",
+     "do": [
+      "Pick one night a week for the game",
+      "Each week choose an event two people were both at, such as a walk, a meal or a game",
+      "Agree the two tellers will not talk about it beforehand"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Listen to both",
+     "do": [
+      "Listen to the first teller alone and draw or note three things they said",
+      "Listen to the second teller alone and do the same",
+      "Put the two side by side and circle what matched and what was different"
+     ]
+    },
+    {
+     "name": "Explain what you found",
+     "do": [
+      "After three weeks, tell the family the biggest difference you heard",
+      "Say why both people may be telling the truth as they remember it",
+      "Tell about one time you remembered something differently from someone else"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 5,
+     "can_dos": [
+      "forensic-science-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-010-1",
+   "name": "Pencil and Tape Print Card",
+   "summary": "The learner takes their own ten fingerprints with soft pencil and clear tape and builds a labeled card. At the end every finger is labeled and its pattern is named as a loop, a whorl or an arch.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the patterns",
+     "do": [
+      "Find pictures of loops, whorls and arches in a library book about fingerprints",
+      "Draw each pattern and write one way to spot it",
+      "Point to each type on five pictures a parent shows you"
+     ]
+    },
+    {
+     "name": "Take your prints",
+     "do": [
+      "Scribble a dark patch with a soft pencil and rub one fingertip on it",
+      "Press clear tape on the fingertip, peel it off and stick it on white card",
+      "Repeat until the ridges are clear, then do all ten fingers"
+     ]
+    },
+    {
+     "name": "Label and name",
+     "do": [
+      "Label each print with the hand and the finger",
+      "Look at each one with a hand lens and write its pattern type under it",
+      "Show the card to a parent and point out one loop, whorl or arch and how you know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 10,
+     "can_dos": [
+      "forensic-science-10-hands-1",
+      "forensic-science-10-head-2"
+     ]
+    },
+    {
+     "ladder": "fingerprinting",
+     "rung": "fingertip-patterns",
+     "can_dos": [
+      "fingerprinting-1-head-1",
+      "fingerprinting-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-010-2",
+   "name": "The Observation Notebook",
+   "summary": "For a few weeks the learner keeps an observation notebook, making two entries a week. At the end there is a notebook where every entry has the date, the place, what was seen and a labeled sketch.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the notebook",
+     "do": [
+      "Choose a notebook and write the four parts inside the cover: date, place, what I saw, labeled sketch",
+      "Make a first entry about something in your room, writing only what you see and no guesses",
+      "Ask a parent to check that all four parts are there"
+     ]
+    },
+    {
+     "name": "Keep it going",
+     "do": [
+      "Make two entries each week for four weeks",
+      "Use different places: home, outdoors and somewhere in your community with a parent along",
+      "In each sketch, add labels with lines to at least three things"
+     ]
+    },
+    {
+     "name": "Show your work",
+     "do": [
+      "Go back and check every entry for the four parts",
+      "Choose your three best entries",
+      "Show them to someone and let them ask what you saw"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 10,
+     "can_dos": [
+      "forensic-science-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-000-6",
+   "name": "Who Walked Through the Sand Tray",
+   "summary": "Press toy feet, wheels and paws into damp sand and work out which toy left each trail.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Fill a tray with damp play sand and choose four toys too big to swallow",
+      "Stay beside the tray"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Make a trail",
+     "do": [
+      "Walk one toy across and look at the mark it leaves",
+      "Smooth the sand with your hand and try another"
+     ]
+    },
+    {
+     "name": "Guess",
+     "do": [
+      "Hide your eyes while someone makes a trail",
+      "Put the toy's foot beside the mark and say who walked there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 0,
+     "can_dos": [
+      "forensic-science-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-000-7",
+   "name": "My Fingertip Up Close",
+   "summary": "Look at your own fingertip through a hand lens and draw the lines you find.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Hold the lens near your finger under a room lamp and move it until the lines look sharp",
+      "Keep the lens out of sunshine"
+     ]
+    },
+    {
+     "name": "Find the shape",
+     "do": [
+      "Follow one line with your eyes",
+      "Decide whether it makes an arch, a loop or a round swirl"
+     ]
+    },
+    {
+     "name": "Draw it big",
+     "do": [
+      "Fill a whole page with the lines of one finger",
+      "Look at a different finger and say one thing that changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 0,
+     "can_dos": [
+      "forensic-science-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-000-8",
+   "name": "Breakfast Plate Clues",
+   "summary": "Look at a plate after breakfast each morning and say what was eaten from the crumbs and smears left behind.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick the plate",
+     "do": [
+      "Choose one with no sharp knife and no food anyone is allergic to",
+      "Put it on the table in good light"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Point to a crumb, a smear or a peel",
+      "Say its color and whether it is wet, dry, big or tiny"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say what food left it and ask the eater whether you were right",
+      "Help wipe the plate clean"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 0,
+     "can_dos": [
+      "forensic-science-00-head-1",
+      "forensic-science-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-000-9",
+   "name": "Tabletop Word Camera",
+   "summary": "Describe five objects so clearly that someone facing away can set out the same tabletop.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set out",
+     "do": [
+      "Put five safe objects on a tray, some touching and some far apart",
+      "Keep a second matching set for the builder"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Be the camera",
+     "do": [
+      "Say each thing's color, shape and size",
+      "Use words such as left of, under, beside and near the edge"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Turn around and compare the two trays",
+      "Find one place where a better word would have helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 0,
+     "can_dos": [
+      "forensic-science-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-000-10",
+   "name": "Hands Behind Your Back Practice",
+   "summary": "Practice what to do when you find something strange, using pretend finds around the house.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Hide a pretend find",
+     "do": [
+      "Put a clean mitten, a closed box or an odd toy where it does not belong",
+      "Never use anything truly sharp or dirty"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Stop and tell",
+     "do": [
+      "Put your hands behind your back",
+      "Point to it from where you stand and call a grown-up"
+     ]
+    },
+    {
+     "name": "Practice worry words",
+     "do": [
+      "Say something scared me and I need you",
+      "Name two grown-ups you can tell, even if someone asks you to keep it secret"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 0,
+     "can_dos": [
+      "forensic-science-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-005-6",
+   "name": "Three Changes on the Shelf",
+   "summary": "Train your scene memory by finding three secret changes on the same shelf each evening for two weeks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look in order",
+     "do": [
+      "Scan from left to right, top to bottom",
+      "Whisper the name and place of each object for one minute"
+     ]
+    },
+    {
+     "name": "Make a change",
+     "do": [
+      "Let someone move one thing, turn one and swap one while you look away",
+      "Start with eight objects and add one when it gets easy"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Find them",
+     "do": [
+      "Point out each change without touching",
+      "Draw a star for every night you found all three"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 5,
+     "can_dos": [
+      "forensic-science-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-005-7",
+   "name": "Leaf Edge Line-Up",
+   "summary": "Collect fallen leaves in a park and group them the way an examiner groups prints, by features you can point to.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect with an adult",
+     "do": [
+      "Pick up fifteen fallen leaves in an open spot the adult has checked for thorns and poison ivy",
+      "Wash your hands after"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Group them by edge, then mix them and sort by number of points",
+      "Say the name of each group out loud"
+     ]
+    },
+    {
+     "name": "Choose the closest pair",
+     "do": [
+      "Put two leaves of the same kind side by side",
+      "Find one tear, spot or hole that belongs to only one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 5,
+     "can_dos": [
+      "forensic-science-05-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-005-8",
+   "name": "Mystery Room for Grandma",
+   "summary": "Set up a changed-room game for a relative and check whether each clue is something they saw or something they guessed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose a room corner with an adult",
+      "Draw where everything starts and pick three changes that hurt nothing"
+     ]
+    },
+    {
+     "name": "Run the game",
+     "do": [
+      "Give your relative one minute to look, then make the changes while they wait outside",
+      "Listen without giving hints"
+     ]
+    },
+    {
+     "name": "Sort their words",
+     "do": [
+      "Put a finger up when they say what they saw and make a question mark when they guess",
+      "Ask which clue led to the guess"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 5,
+     "can_dos": [
+      "forensic-science-05-head-1",
+      "forensic-science-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-015-6",
+   "name": "Scratch on the Sole",
+   "summary": "Compare chalk or washable-paint prints from similar shoes and find the one mark that belongs to a single sole.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make prints",
+     "do": [
+      "Borrow four shoes with permission and use washable paint on paper with an adult",
+      "Label the backs with a secret letter"
+     ]
+    },
+    {
+     "name": "List class features",
+     "do": [
+      "Record size, tread shape and brand pattern",
+      "Circle the prints those features cannot tell apart"
+     ]
+    },
+    {
+     "name": "Find the individual mark",
+     "do": [
+      "Look for a cut, stone hole or worn edge",
+      "Check that it shows in two separate prints from the same shoe"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Match a mystery print and write \"consistent with\"",
+      "Add what would make you stop short of saying more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 15,
+     "can_dos": [
+      "forensic-science-15-head-1",
+      "forensic-science-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-015-7",
+   "name": "Rebuild It From My Sketch",
+   "summary": "Sketch a mock desk scene so well that another person can put all eight items back within two centimeters.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Draw the desk from above with a north arrow",
+      "Measure each item to two fixed corners, not to another item that could move"
+     ]
+    },
+    {
+     "name": "Number",
+     "do": [
+      "Make a key with item number, size and which way it points",
+      "Write that the sketch is not to scale if it is not"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Clear the desk and let someone rebuild it from paper alone",
+      "Stay silent while they work"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Measure how far each item is from its true place",
+      "Correct the one measurement that caused the largest error"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 15,
+     "can_dos": [
+      "forensic-science-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-015-9",
+   "name": "Overview Middle Close-Up File",
+   "summary": "Make a three-distance photo file of damage to a family object that would help its owner explain it to a repair shop.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the job",
+     "do": [
+      "Ask an adult for a scratched chair, torn bag or dented box",
+      "Do not move it before the first photo"
+     ]
+    },
+    {
+     "name": "Shoot three distances",
+     "do": [
+      "Show the whole object in its place, then the damaged area, then the mark itself",
+      "Keep the camera square to the surface"
+     ]
+    },
+    {
+     "name": "Add scale",
+     "do": [
+      "Take the close-up once without a ruler and once with one lying flat beside the mark",
+      "Check that every millimeter line is sharp"
+     ]
+    },
+    {
+     "name": "Label",
+     "do": [
+      "Write number, distance and direction",
+      "Describe the mark without claiming to know who caused it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 15,
+     "can_dos": [
+      "forensic-science-15-hands-3",
+      "forensic-science-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-020-6",
+   "name": "Second Examiner Blind Check",
+   "summary": "Compare a mystery print with six consented print cards, then have a second examiner check it without knowing your answer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get consent",
+     "do": [
+      "Explain the activity to each person and agree when the cards go back",
+      "Use letters instead of names"
+     ]
+    },
+    {
+     "name": "Analyze first",
+     "do": [
+      "Name the mystery print's pattern type before you see the cards",
+      "Mark at least eight ridge endings, bifurcations or dots on an enlargement"
+     ]
+    },
+    {
+     "name": "Compare and evaluate",
+     "do": [
+      "Look for the same details in the same places and directions",
+      "Write match, no match or not enough detail with your reasons"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Give the unmarked set to a second person and compare conclusions",
+      "Return or shred every print when you finish"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 20,
+     "can_dos": [
+      "forensic-science-20-head-2",
+      "forensic-science-20-hands-3",
+      "forensic-science-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-060-6",
+   "name": "Gatekeeper Argument Binder",
+   "summary": "Prepare arguments for and against admitting one forensic method under US rules for expert testimony.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read the rules",
+     "do": [
+      "Compare Frye's general acceptance, the Daubert factors and the current Federal Rule of Evidence 702",
+      "Note which your state follows"
+     ]
+    },
+    {
+     "name": "Build the record",
+     "do": [
+      "Find published testing, error rates and standards",
+      "Look for proof that the method was applied reliably in this case"
+     ]
+    },
+    {
+     "name": "Argue both",
+     "do": [
+      "Write one page for admission and one against it",
+      "Ask for a limit on testimony where that fits better than total exclusion"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Argue before a law teacher or moot-court coach",
+      "Name the fact most likely to change the ruling"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 60,
+     "can_dos": [
+      "forensic-science-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-060-8",
+   "name": "Science Under Six Tests",
+   "summary": "Trace six forensic tests back to the exact chemistry, biology and statistics ideas that make them work.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose six",
+     "do": [
+      "Include chromatography, infrared spectroscopy and immunoassay",
+      "Add DNA amplification, refractive index and a likelihood ratio"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw the interaction, cycle or equation behind each",
+      "Solve one number problem for every test"
+     ]
+    },
+    {
+     "name": "Find the edge",
+     "do": [
+      "Name what makes a false result or no result possible",
+      "Link it to concentration, contamination, sampling or assumptions"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Answer questions from a course instructor using a blank board",
+      "Mark any idea you can recite but cannot use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 60,
+     "can_dos": [
+      "forensic-science-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-060-9",
+   "name": "Checked Spreadsheet Calibration",
+   "summary": "Build a calibration-curve workbook for a teaching lab and prove its answers against hand calculations.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree with the user",
+     "do": [
+      "Identify units, dilution factor, replicate rule and reporting range",
+      "Use supplied nonhazardous course data"
+     ]
+    },
+    {
+     "name": "Work it once by hand",
+     "do": [
+      "Calculate slope, intercept, residuals and one unknown",
+      "Keep at least one check point out of the fit"
+     ]
+    },
+    {
+     "name": "Build and break",
+     "do": [
+      "Compare the workbook and any AI-written formula with the hand value",
+      "Enter blanks, text and an out-of-range signal"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Lock formulas, log versions and write warnings",
+      "Have another student find the same unknown before anyone uses it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 60,
+     "can_dos": [
+      "forensic-science-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-060-10",
+   "name": "Unclear Procedure Question Log",
+   "summary": "Read one laboratory procedure closely each week and practice raising questions through the supervisor instead of changing a step.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Mark purpose, critical timing and acceptance rule",
+      "Circle any phrase two people could follow differently"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Write the page, problem, possible effect and question",
+      "Include a suggested change only after stating that you have not made it"
+     ]
+    },
+    {
+     "name": "Resolve",
+     "do": [
+      "Record who answered and the approved version",
+      "Share only the parts allowed by the lab"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have your instructor choose three entries",
+      "Explain what could have failed if you had guessed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 60,
+     "can_dos": [
+      "forensic-science-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-060-11",
+   "name": "Forensic Study Table Host",
+   "summary": "Host a weekly study table where newer students solve chemistry, biology and statistics through forensic cases.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose one course topic and one honest case for each session",
+      "Check numbers and answers with an instructor"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Ask students to predict before calculating",
+      "Make each show units and the assumption that could undo the answer"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Solve one statistical problem by hand and one by spreadsheet",
+      "Find why any two answers differ"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Use a two-question exit check",
+      "Revisit the idea most people missed and report the change to the instructor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 60,
+     "can_dos": [
+      "forensic-science-60-head-1",
+      "forensic-science-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-100-6",
+   "name": "Public Forensic Thesis Defense",
+   "summary": "Finish and publicly defend an original forensic thesis or capstone written to the standard of a research paper.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "State the claim",
+     "do": [
+      "Show the open question and what your work adds",
+      "Say where it does not apply"
+     ]
+    },
+    {
+     "name": "Complete approved work",
+     "do": [
+      "Preserve raw data, controls and changes",
+      "Have trained staff oversee any laboratory part under the institution's plans"
+     ]
+    },
+    {
+     "name": "Test the claim",
+     "do": [
+      "Invite a skeptical statistician and practitioner to attack it",
+      "Repeat the analysis with one reasonable alternative"
+     ]
+    },
+    {
+     "name": "Defend and submit",
+     "do": [
+      "Answer the faculty committee in public",
+      "Send the revised paper with methods, limits and permitted data"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 100,
+     "can_dos": [
+      "forensic-science-100-hands-1",
+      "forensic-science-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-100-7",
+   "name": "Acceptance Rules for an AI Examiner",
+   "summary": "Set the tests and stop rules that decide whether an AI tool may assist with one narrow forensic task.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define the job",
+     "do": [
+      "Name input, population, output and human decision",
+      "Ban uses outside the tested conditions"
+     ]
+    },
+    {
+     "name": "Build a hidden test",
+     "do": [
+      "Include poor quality, rare types, near nonmatches and altered inputs",
+      "Keep whole sources out of the training set"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Report false positives, missed matches, calibration and results by relevant group",
+      "Compare trained people alone with people using the tool"
+     ]
+    },
+    {
+     "name": "Govern",
+     "do": [
+      "Write version locks, review, drift checks and a stop limit",
+      "Have independent specialists try to break the acceptance rule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 100,
+     "can_dos": [
+      "forensic-science-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-100-8",
+   "name": "Testimony Audit Across Cases",
+   "summary": "Audit a year of a laboratory's reports and transcripts for clear findings, fair weight and honest limits.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the measure",
+     "do": [
+      "Use the lab's approved wording, professional code and current discipline standards",
+      "Have two reviewers practice on the same five files"
+     ]
+    },
+    {
+     "name": "Sample fairly",
+     "do": [
+      "Choose files by a random rule across examiners",
+      "Protect sealed and personal information"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare each spoken claim with raw report language",
+      "Mark missing limits, stronger words and a reversed likelihood ratio"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Send a possible serious error through legal and quality channels at once",
+      "Teach from anonymous patterns and repeat the audit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 100,
+     "can_dos": [
+      "forensic-science-100-heart-1",
+      "forensic-science-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-100-9",
+   "name": "Position Paper on a Disputed Method",
+   "summary": "Write a public review of one disputed forensic method that a court, lab and critic could each use.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Search openly",
+     "do": [
+      "Publish databases, dates and inclusion rules",
+      "Read black-box, white-box and field studies separately"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Compare known truth, difficulty, dropouts, inconclusive answers and conflict of interest",
+      "Rebuild one error-rate estimate"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "State what the evidence supports now, what must stop and what research is needed",
+      "Include the strongest opposing case"
+     ]
+    },
+    {
+     "name": "Consult",
+     "do": [
+      "Get comments from an examiner, statistician and defense and prosecution lawyers",
+      "Publish answers to the main objections"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 100,
+     "can_dos": [
+      "forensic-science-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-100-10",
+   "name": "Expert Report Second Chair",
+   "summary": "Mentor a newly qualified examiner through mock reports and testimony until an outside panel trusts their judgment.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the start",
+     "do": [
+      "Compare their draft with raw data",
+      "Choose one goal in reasoning, one in writing and one in speech"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Ask what alternative they considered and what would change their view",
+      "Leave corrections for them to write"
+     ]
+    },
+    {
+     "name": "Add pressure",
+     "do": [
+      "Hold a mock hearing with a faulty question and a study they have not seen",
+      "Have the lawyer press them to overstate"
+     ]
+    },
+    {
+     "name": "Hand on",
+     "do": [
+      "Invite an outside examiner and lawyer to judge three performances",
+      "Let the new examiner tell you which guidance helped least"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 100,
+     "can_dos": [
+      "forensic-science-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-forensic-science-100-11",
+   "name": "Interlaboratory Challenge Coordinator",
+   "summary": "Coordinate a blind comparison among volunteer laboratories to learn where one discipline's answers disagree.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design with experts",
+     "do": [
+      "Choose documented samples or images and conditions close to real work",
+      "Prove they are stable and alike enough before shipping"
+     ]
+    },
+    {
+     "name": "Protect the blind",
+     "do": [
+      "Use codes, custody records and one date for results",
+      "Let trained labs handle samples under their own approved methods"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Compare conclusions, reporting words and measurement uncertainty",
+      "Separate a lab effect from a hard sample"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Give each lab its private result and publish combined findings",
+      "Propose one standard or training change supported by the data"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "forensic-science",
+     "rung": 100,
+     "can_dos": [
+      "forensic-science-100-hands-2",
+      "forensic-science-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

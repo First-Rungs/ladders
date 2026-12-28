@@ -1,0 +1,1140 @@
+{
+ "ladder": "tennis-strokes",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-tennis-strokes-forehand-and-ready-position-1",
+   "name": "Spot the Ready Position",
+   "summary": "The learner goes to watch real tennis up close, at a public court, a school match or an older group's practice, and counts how often players get back to the ready position and turn their shoulders early. Back home they show the family what they saw with a racket in hand.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go and watch",
+     "do": [
+      "With a grown-up, find tennis you can watch for free nearby and sit where you can see one player clearly",
+      "Watch one player for ten points and make a count mark each time they get back to the ready position between shots",
+      "Watch ten forehands and notice whether the shoulders turn before the ball arrives or after"
+     ]
+    },
+    {
+     "name": "Show what you saw",
+     "do": [
+      "At home, stand in the ready position with a racket and ask a grown-up or your coach to check it",
+      "Show the forehand grip your coach or a library book about beginner tennis teaches",
+      "Tell the family why players turn their shoulders before the ball gets to them, using what you watched"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "forehand-and-ready-position",
+     "can_dos": [
+      "tennis-strokes-1-head-1"
+     ]
+    },
+    {
+     "ladder": "tennis",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-forehand-and-ready-position-2",
+   "name": "Five in a Row",
+   "summary": "A grown-up or older child gently feeds slow balls and the learner hits forehands over the net and into the court, working up to five in a row. A simple page of counts shows how many in a row the learner managed in each session.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get set up",
+     "do": [
+      "Find a public court you are happy to use and a racket short enough for your child to swing easily",
+      "Bring slower youth balls if your child is young, and agree to feed by hand from a few steps away"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Hit and count",
+     "do": [
+      "Start each ball from the ready position and hit a forehand from a gentle underhand feed",
+      "Count out loud every ball that goes over the net and lands in the court, and start again at zero after a miss",
+      "Do three sessions and write down the most you hit in a row in each one"
+     ]
+    },
+    {
+     "name": "Show five in a row",
+     "do": [
+      "Invite someone to watch a session",
+      "Hit fed forehands until you make five in a row over the net and into the court",
+      "Help pick up every ball before you leave the court"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "forehand-and-ready-position",
+     "can_dos": [
+      "tennis-strokes-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-forehand-and-ready-position-3",
+   "name": "Build a Driveway Mini Court",
+   "summary": "The learner builds a small tennis court at home with a low string net and chalk or tape lines, sized for a foam ball. They open it by hitting fed forehands over their own net and showing a visitor the ready position.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the court",
+     "do": [
+      "With a grown-up, choose a flat space away from cars and windows, such as a driveway, a yard or a quiet hall",
+      "Tie a string or a light rope between two chairs at about your hip height to make the net",
+      "Mark the court edges on both sides with chalk, tape or rope"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Ask a partner to toss a foam ball underhand from the other side, and hit forehands back over the net",
+      "Move the lines or the net if the court is too easy or too hard",
+      "Make a small sign with the court's name and its one rule: pick up the balls together"
+     ]
+    },
+    {
+     "name": "Open the court",
+     "do": [
+      "Invite a family member or neighbor to the opening",
+      "Show them the ready position and the forehand grip before the first ball",
+      "Hit several fed forehands in a row over your net and inside your lines"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "forehand-and-ready-position",
+     "can_dos": [
+      "tennis-strokes-1-hands-1",
+      "tennis-strokes-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-forehand-and-ready-position-5",
+   "name": "First Lessons Season",
+   "summary": "The learner joins a beginner group tennis program for one season and promises to go to every session. By the last week they can show the ready position, hit fed forehands over the net several times in a row, and be a good member of the group.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the program",
+     "do": [
+      "Find a beginner group program nearby that suits your child's age and uses slower balls and smaller courts for young players",
+      "Sort out a racket of the right length, court shoes and a water bottle"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Keep the season promise",
+     "do": [
+      "Write your promise to go to every session and stick it where you will see it",
+      "Pack your own bag before each lesson: racket, water, hat",
+      "After each lesson, tell a grown-up one thing the coach taught and one player you cheered for"
+     ]
+    },
+    {
+     "name": "Hold the family show day",
+     "do": [
+      "Take your family to a court in the last week of the season",
+      "Show the ready position and the forehand grip, and say why you turn your shoulders early",
+      "Hit fed forehands over the net and into the court several times in a row while they watch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "forehand-and-ready-position",
+     "can_dos": [
+      "tennis-strokes-1-hands-1",
+      "tennis-strokes-1-head-1",
+      "tennis-strokes-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-backhand-and-first-rallies-1",
+   "name": "The Backhand Notebook",
+   "summary": "Over a few sessions the learner hits backhands from fed balls and keeps a tiny notebook with two lines per session: how many went over the net, and one thing to try next time. They finish by hitting backhands over the net for someone and reading out the note that helped most.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the notebook",
+     "do": [
+      "Ask your coach whether a one-handed or two-handed backhand suits you for now, and how to hold the racket for it",
+      "Make a notebook page for each session with two lines: OVER THE NET and NEXT TIME I WILL TRY",
+      "Ask a grown-up or partner to feed you gentle balls to your backhand side at a court"
+     ]
+    },
+    {
+     "name": "Hit and write for four sessions",
+     "do": [
+      "Hit twenty fed backhands each session and count how many go over the net",
+      "After an easy miss, take a breath and get ready for the next ball without stopping the drill",
+      "Before leaving the court, write your count and one thing to try next time"
+     ]
+    },
+    {
+     "name": "Show the backhand",
+     "do": [
+      "Hit fed backhands over the net in front of your coach or a family member",
+      "Read out the one note from your notebook that helped most",
+      "Say what you will try next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "backhand-and-first-rallies",
+     "can_dos": [
+      "tennis-strokes-2-hands-1",
+      "tennis-strokes-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-backhand-and-first-rallies-2",
+   "name": "Chalk the Footwork Court",
+   "summary": "The learner chalks a home base and two landing zones on the ground to make a which-side game: a partner tosses a soft ball left or right, and the learner moves their feet, calls forehand or backhand, then swings. The chalk court and its rule card stay up for anyone to play.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the game",
+     "do": [
+      "With a grown-up, pick a flat space away from cars and windows",
+      "Chalk a home base to stand on and a zone on each side where the ball will bounce",
+      "Write a rule card: feet move first, call the stroke, then swing, then back to home base"
+     ]
+    },
+    {
+     "name": "Play it",
+     "do": [
+      "Ask a partner to toss a foam or slower youth ball underhand to either zone without saying which",
+      "Move your feet to the ball first, call forehand or backhand out loud, then hit it gently back",
+      "Play ten tosses and count how many times you called the right stroke and got your feet there in time"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Teach the game to a family member and toss for them",
+      "Explain when a player uses a forehand and when a backhand",
+      "Explain why the feet have to move before the racket does"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "backhand-and-first-rallies",
+     "can_dos": [
+      "tennis-strokes-2-head-1",
+      "tennis-strokes-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-backhand-and-first-rallies-4",
+   "name": "Help a Brand-New Player",
+   "summary": "The learner gives three short helper sessions to someone who has never played, a younger sibling, a cousin, a neighbor or a grandparent. They toss gentle balls to each side, explain forehand or backhand and feet first, and cheer the beginner through the misses.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the sessions",
+     "do": [
+      "Ask someone who has never played whether they would like three short tries at tennis with you",
+      "With a grown-up, choose a court or flat space and gather a spare racket and soft or slower balls",
+      "Write a plan for each fifteen-minute session with one thing to explain and one game to play"
+     ]
+    },
+    {
+     "name": "Run three sessions",
+     "do": [
+      "Toss gentle underhand balls to one side, then the other, and tell your beginner which stroke fits each side",
+      "Show them how to move their feet to the ball before they swing",
+      "When they miss, tell them one small thing to try next and one thing they did well"
+     ]
+    },
+    {
+     "name": "Hand over the tip card",
+     "do": [
+      "Make a tip card for your beginner with two tips: when to use each stroke, and feet before racket",
+      "Explain both tips to a grown-up who watched a session, in your own words",
+      "Say what teaching someone else showed you about your own misses"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "backhand-and-first-rallies",
+     "can_dos": [
+      "tennis-strokes-2-head-1",
+      "tennis-strokes-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-backhand-and-first-rallies-5",
+   "name": "Family Rally Day",
+   "summary": "The learner organizes one afternoon at a court where family and friends pair up and each pair tries for its longest friendly rally, with a backhand-only round thrown in. A sheet the learner made shows every pair's best count at the end.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the day",
+     "do": [
+      "With a parent, choose a public court and a time, and invite at least three other people",
+      "Plan three rounds: longest rally, longest rally with a new partner, and a backhand round from fed balls",
+      "Make a count sheet with a row for each pair, and gather enough rackets, balls and water"
+     ]
+    },
+    {
+     "name": "Run the rounds",
+     "do": [
+      "Explain the one rule: hit it so your partner can hit it back",
+      "Play every round yourself and count your rallies out loud with your partner",
+      "In the backhand round, hit backhands over the net from balls your partner feeds"
+     ]
+    },
+    {
+     "name": "Read out the counts",
+     "do": [
+      "Write every pair's best rally on the count sheet",
+      "Read the counts out and ask each pair what helped them keep the ball going",
+      "Show a grown-up your own best rally count and say how many shots were backhands"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "backhand-and-first-rallies",
+     "can_dos": [
+      "tennis-strokes-2-hands-2",
+      "tennis-strokes-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-serve-and-return-1",
+   "name": "Steady Toss Weeks",
+   "summary": "For three weeks the learner practices the serve toss at home most days and serves on a court twice a week, with rest days built in. A practice page shows the toss getting steadier and more serves landing in the right box from both sides.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the toss",
+     "do": [
+      "Ask your coach to show you the toss and the serve motion and to watch your first tries",
+      "Put a hoop or a ring of rope on the ground just in front of your front foot as a toss target",
+      "Write a practice page with a row for each day and two days off from tennis each week"
+     ]
+    },
+    {
+     "name": "Toss and serve",
+     "do": [
+      "Most days, do twenty tosses without a racket and count how many land in the hoop",
+      "Twice a week at a court, serve ten balls from the right side and ten from the left, and count how many land in the right box",
+      "Stop for the day if your shoulder or elbow hurts, and tell a grown-up"
+     ]
+    },
+    {
+     "name": "Show the serve",
+     "do": [
+      "Ask your coach or a grown-up to watch a serving session",
+      "Serve overhand from both sides with a steady toss, and count the serves that land in the right box",
+      "Show your practice page and say what made your toss steadier"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "serve-and-return",
+     "can_dos": [
+      "tennis-strokes-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-serve-and-return-2",
+   "name": "Where the Serve Lands",
+   "summary": "The learner reads the serving rules in a library book about tennis or the rules of tennis, then draws a court map showing where the server stands and where the serve must land for singles and doubles, from both sides. They finish by walking a family member through it on a real court or a chalked one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read and map",
+     "do": [
+      "Find the serving rules in a library book about tennis or a printed copy of the rules of tennis",
+      "Draw a court from above with the baseline, the center mark, the service boxes and the singles and doubles sidelines",
+      "Mark where the server stands and which box the serve must land in, from the right side and from the left"
+     ]
+    },
+    {
+     "name": "Walk it through",
+     "do": [
+      "With a grown-up, go to an empty court or chalk the lines on a driveway away from cars",
+      "Stand where a server stands for the first point, then the second, and point to the right box each time",
+      "Show where the server may stand in doubles and which lines count for a serve"
+     ]
+    },
+    {
+     "name": "Quiz the family",
+     "do": [
+      "Ask a family member to stand anywhere behind the baseline and say whether it is a fair place to serve from",
+      "Explain where the serve must land and why the score decides which side you serve from",
+      "Fix your map if any question caught you out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "serve-and-return",
+     "can_dos": [
+      "tennis-strokes-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-serve-and-return-3",
+   "name": "Honest Calls Practice Set",
+   "summary": "The learner plays a practice set with a coach or an experienced player watching, serving from both sides, returning serve and calling their own faults and lines out loud. The watcher signs off that the learner serves, returns and calls lines honestly in a set.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Ask your coach how players call their own lines: call a ball out only when you clearly see space between the ball and the line",
+      "Play a few practice games where you call your own faults on serve before anyone else does"
+     ]
+    },
+    {
+     "name": "Play the watched set",
+     "do": [
+      "Ask your coach or an experienced player to watch you play a practice set against a partner",
+      "Serve overhand into the right box from both sides, and call your own foot faults and faults out loud",
+      "Return your partner's serves back into the court, and call the lines on your side honestly, even on a big point"
+     ]
+    },
+    {
+     "name": "Talk it through",
+     "do": [
+      "Ask the watcher which of your calls were right and whether any were too quick",
+      "Tell them about the hardest call you made and why you made it",
+      "Ask them whether they will trust you to call your own lines in practice from now on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "serve-and-return",
+     "can_dos": [
+      "tennis-strokes-3-heart-1",
+      "tennis-strokes-3-hands-1",
+      "tennis-strokes-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-serve-and-return-4",
+   "name": "Be the Returner",
+   "summary": "The learner offers to be the returner for a family member, a friend or a teammate who wants to practice their serve. Over several sessions the server gets real returns to aim at, and the learner learns to get a medium-paced serve back into the court.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Offer and set up",
+     "do": [
+      "Ask a family member, a friend or a teammate who is working on their serve if they would like a returner",
+      "Agree a court and a time a parent is happy with, and bring water and enough balls"
+     ]
+    },
+    {
+     "name": "Return the serves",
+     "do": [
+      "Stand behind the baseline in the ready position and turn your shoulders as soon as you see where the serve is going",
+      "Use a short swing to send each serve back into the court, aiming deep and down the middle",
+      "Count how many of every ten serves you get back in"
+     ]
+    },
+    {
+     "name": "Help and show",
+     "do": [
+      "Tell the server which of their serves were hardest to return and why",
+      "Return a set of ten medium-paced serves while a grown-up watches",
+      "Explain why a return needs a shorter swing than a groundstroke"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "serve-and-return",
+     "can_dos": [
+      "tennis-strokes-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-forehand-and-ready-position-6",
+   "name": "Ball Crew Captain",
+   "summary": "You lead the ball pickup at your lesson so the court is clear and everyone gets more turns.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the job",
+     "do": [
+      "Carry balls on your racket strings or in a hopper",
+      "Roll loose balls to the fence, never across someone's court"
+     ]
+    },
+    {
+     "name": "Start the crew",
+     "do": [
+      "Give each player a corner when the coach says \"pick up\"",
+      "Race the clock together, not each other"
+     ]
+    },
+    {
+     "name": "Cheer from the line",
+     "do": [
+      "Wait behind the coach's line with your racket still",
+      "Say something real, such as \"good turn\" or \"nice ready feet\""
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Count how fast the court clears at three lessons",
+      "Ask the coach if any ball was left where someone could step on it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "forehand-and-ready-position",
+     "can_dos": [
+      "tennis-strokes-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-backhand-and-first-rallies-6",
+   "name": "Next Ball Words",
+   "summary": "You swap grumbling after a miss for one useful cue and see what it does to your rally count.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Catch yourself",
+     "do": [
+      "Rally with a partner for ten minutes",
+      "Have them note what you say or do after each miss"
+     ]
+    },
+    {
+     "name": "Choose three cues",
+     "do": [
+      "Pick short ones such as \"turn early,\" \"low to high\" or \"small steps\"",
+      "Tie each to a common miss, such as late, into the net or reaching"
+     ]
+    },
+    {
+     "name": "Use them",
+     "do": [
+      "After a miss, bounce the ball twice, say one cue and feed again",
+      "Keep your racket off the ground and your face calm"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Play three more sessions and record the longest rally in each",
+      "Tell your coach which cue fixed which miss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "backhand-and-first-rallies",
+     "can_dos": [
+      "tennis-strokes-2-heart-1",
+      "tennis-strokes-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-serve-and-return-6",
+   "name": "Serve Percentage Chart",
+   "summary": "You serve in sets of ten to each box and use the numbers to choose what to practice next.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draw the chart",
+     "do": [
+      "Make rows for the deuce and ad sides",
+      "Add columns for in, net, long and wide"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Warm up your shoulder, then hit ten to each side from the correct place behind the baseline",
+      "Write where each miss went"
+     ]
+    },
+    {
+     "name": "Read it",
+     "do": [
+      "Link net misses to a low toss or dropped head and long misses to a toss behind you",
+      "Work on one cause for the next session"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Hit at least six of ten into each box at three sessions",
+      "Show your coach the chart and stop early if your shoulder or elbow hurts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "serve-and-return",
+     "can_dos": [
+      "tennis-strokes-3-hands-1",
+      "tennis-strokes-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-volley-and-overhead-6",
+   "name": "Back to the Fence Volleys",
+   "summary": "You take the swing out of your volley by practicing where a big backswing would hit the fence.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Stand one racket length in front of the back fence in a ready position",
+      "Hold the racket with the grip your coach teaches for volleys"
+     ]
+    },
+    {
+     "name": "Punch",
+     "do": [
+      "Have a partner toss soft balls to each side",
+      "Step across, meet the ball in front and stop the racket right after contact"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Count any time the racket touches the fence",
+      "Get ten on each side with no touch"
+     ]
+    },
+    {
+     "name": "Move to the net",
+     "do": [
+      "Take twenty fed balls from about two steps inside the service line",
+      "Land seven of ten past the opposite service line and show your coach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "volley-and-overhead",
+     "can_dos": [
+      "tennis-strokes-4-hands-1",
+      "tennis-strokes-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-volley-and-overhead-7",
+   "name": "Point, Turn and Overhead",
+   "summary": "You groove the footwork and contact for an overhead by catching the lob before you ever hit it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Turn",
+     "do": [
+      "As the ball goes up, turn sideways, lift the racket and point at the ball with your free hand",
+      "Never run straight backward"
+     ]
+    },
+    {
+     "name": "Catch",
+     "do": [
+      "Have a partner toss short lobs and catch each above your hitting shoulder with the free hand",
+      "Use small side steps to get under it"
+     ]
+    },
+    {
+     "name": "Hit",
+     "do": [
+      "Let the first ten bounce, then take them from the air",
+      "Aim deep down the middle at medium speed"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Clear away loose balls and land six of ten in the court",
+      "Let your coach check that contact was in front of your head"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "volley-and-overhead",
+     "can_dos": [
+      "tennis-strokes-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-volley-and-overhead-8",
+   "name": "Mine, Yours, Middle",
+   "summary": "You and a doubles partner build a simple talking system and use it until no ball goes down the middle untouched.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Decide who usually takes the middle ball, such as the player with the forehand there or the one closer to the net",
+      "Choose three words such as \"mine,\" \"yours\" and \"switch\""
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Have a feeder send ten balls between you",
+      "Call before the bounce or before the hit, every time"
+     ]
+    },
+    {
+     "name": "Move together",
+     "do": [
+      "Keep about the same gap as if a rope joined you",
+      "Shift to the side where the ball goes"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Play eight points and mark calls made, silent balls and clashes",
+      "Repeat until there are no silent balls and thank your partner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "volley-and-overhead",
+     "can_dos": [
+      "tennis-strokes-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-volley-and-overhead-9",
+   "name": "When Do They Come In",
+   "summary": "You watch a live doubles match and chart what kind of ball brings players to the net and what happens next.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the chart",
+     "do": [
+      "Draw a court and list short ball, deep approach, serve and lob",
+      "Add boxes for point won or lost"
+     ]
+    },
+    {
+     "name": "Watch two sets",
+     "do": [
+      "Mark where each player crossed the service line and from which shot",
+      "Note where their feet were when the other side hit"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Work out how often coming in behind a deep ball won compared with a weak one",
+      "Watch volleys and note the length of the backswing"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell your coach two times to come in and one time to stay back",
+      "Try all three in your next practice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "volley-and-overhead",
+     "can_dos": [
+      "tennis-strokes-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-volley-and-overhead-10",
+   "name": "Net Clinic for Two Beginners",
+   "summary": "You teach two newer players a short volley lesson with a coach nearby and leave them blocking the ball instead of swinging.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose soft balls and one cue, such as \"catch it on the strings\"",
+      "Set players across the net on one side with feeds going one way"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Catch a tossed ball with your hand, then block one with the racket",
+      "Ask what the two have in common"
+     ]
+    },
+    {
+     "name": "Feed",
+     "do": [
+      "Give each player ten gentle balls to the forehand and ten to the backhand",
+      "Correct only the backswing on the first round"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "See if each can block six of ten over",
+      "Have the coach tell you one thing your feeds or words should change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "volley-and-overhead",
+     "can_dos": [
+      "tennis-strokes-4-head-1",
+      "tennis-strokes-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-strokes-in-match-play-6",
+   "name": "Shot Map of One Set",
+   "summary": "You chart where you hit the ball in one set and explain the reason behind the shots that ended points.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Print a court diagram and choose marks for crosscourt, down the line, deep and short",
+      "Ask a friend to chart while you play"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Record the last two shots of each point and who won it",
+      "Write the score at the start of each game"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Pick five points and say what the ball, your position and the opponent gave you",
+      "Mark shots with no reason as \"habit\""
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Find your most costly habit shot",
+      "Tell your coach what you will hit instead from that spot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "strokes-in-match-play",
+     "can_dos": [
+      "tennis-strokes-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-strokes-in-match-play-7",
+   "name": "Crosscourt Until It Is Short",
+   "summary": "You practice one pattern, crosscourt until a short ball and then down the line, until it shows up in real points.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Know why",
+     "do": [
+      "Measure the net at the center strap and near the post",
+      "Compare the crosscourt diagonal with the sideline length and say which gives more room"
+     ]
+    },
+    {
+     "name": "Rally",
+     "do": [
+      "Hit crosscourt with a partner until one ball lands inside the service line",
+      "Only then change direction"
+     ]
+    },
+    {
+     "name": "Score it",
+     "do": [
+      "Play to eleven where a down-the-line shot off a deep ball loses the point",
+      "Switch to the backhand side for the next game"
+     ]
+    },
+    {
+     "name": "Transfer",
+     "do": [
+      "Play a set and have someone count smart and rushed changes of direction",
+      "Aim for twice as many smart ones"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "strokes-in-match-play",
+     "can_dos": [
+      "tennis-strokes-5-head-1",
+      "tennis-strokes-5-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-strokes-in-match-play-8",
+   "name": "First Full Set, Score Out Loud",
+   "summary": "You play a complete set against someone new in a junior or club match and call the score before every serve.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Know the rules",
+     "do": [
+      "Review games, deuce, side changes and the tiebreak your event uses",
+      "Learn that a set needs a two-game lead unless a tiebreak decides it"
+     ]
+    },
+    {
+     "name": "Start well",
+     "do": [
+      "Go with a parent or coach, meet your opponent and share the warm-up fairly",
+      "Agree how to settle a lost score"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Call the server's score first every point",
+      "Drink at changeovers and stop if you feel dizzy or hurt"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Shake hands and name something your opponent did well",
+      "Write the score and the one stroke you avoided, then show your coach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "strokes-in-match-play",
+     "can_dos": [
+      "tennis-strokes-5-hands-1",
+      "tennis-strokes-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-strokes-in-match-play-9",
+   "name": "Close Call Calm",
+   "summary": "You train a routine for doubtful line calls so that no single point spoils the next three.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the code",
+     "do": [
+      "Read the players' rules for matches without officials",
+      "Note that a ball touching any line is in and that a doubtful ball is good for your opponent"
+     ]
+    },
+    {
+     "name": "Build the routine",
+     "do": [
+      "Turn away, take one slow breath, fix your strings and say the score",
+      "Use it after every point for a practice set"
+     ]
+    },
+    {
+     "name": "Add trouble",
+     "do": [
+      "Have a partner make three wrong calls at a time you do not know",
+      "Ask \"Are you sure?\" once and play on"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Count points won out of the three after each bad call",
+      "Ask your partner to rate your face and voice until both stay level"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "strokes-in-match-play",
+     "can_dos": [
+      "tennis-strokes-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-strokes-in-match-play-10",
+   "name": "Every Stroke on the Checklist",
+   "summary": "You play a set for your coach in which each stroke must appear on purpose at least once.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write forehand, backhand, serve, return, volley, overhead and slice or lob if you have it",
+      "Beside each, write the ball that calls for it"
+     ]
+    },
+    {
+     "name": "Plan entries",
+     "do": [
+      "Choose two ways to reach the net and one way to draw a lob",
+      "Decide which second serve you trust"
+     ]
+    },
+    {
+     "name": "Play the set",
+     "do": [
+      "Keep your own score aloud",
+      "Have the coach tick each stroke and mark on purpose or by accident"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Explain three choices from memory",
+      "Practice the missing stroke for a week and play one more set"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "strokes-in-match-play",
+     "can_dos": [
+      "tennis-strokes-5-hands-1",
+      "tennis-strokes-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-tennis-strokes-strokes-in-match-play-11",
+   "name": "Scorekeeper for a Junior Match",
+   "summary": "You keep score and court order for a younger player's match so the two of them can just play.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up with the event leader",
+     "do": [
+      "Learn the format, such as short sets or no-ad scoring",
+      "Bring score cards, a pencil and spare balls"
+     ]
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Announce the score after each point, server first",
+      "Track serving order, side changes and tiebreak turns"
+     ]
+    },
+    {
+     "name": "Stay neutral",
+     "do": [
+      "Let players make their own line calls unless the leader says otherwise",
+      "Repeat the last score both agree on when they are lost"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Have both players confirm the final score",
+      "Prompt a handshake, thank each one for something you saw and hand in the card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "tennis-strokes",
+     "rung": "strokes-in-match-play",
+     "can_dos": [
+      "tennis-strokes-5-hands-1",
+      "tennis-strokes-5-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

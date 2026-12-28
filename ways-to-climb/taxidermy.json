@@ -1,0 +1,1607 @@
+{
+ "ladder": "taxidermy",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-taxidermy-000-5",
+   "name": "Leave It Wild Signs",
+   "summary": "The learner makes picture signs that teach other children to leave feathers, nests and wild animals alone and tell an adult, and shares them where younger children will see them. Three signs go up, and the learner has explained the rule to at least three people.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the reasons",
+     "do": [
+      "Ask an adult why we leave a nest, a feather and a wild animal where they are",
+      "Say back two reasons in your own words"
+     ]
+    },
+    {
+     "name": "Draw three signs",
+     "do": [
+      "Draw one sign each for a feather, a nest and a wild animal",
+      "Add the three steps in pictures: look, leave it, tell an adult",
+      "Have an adult help you write the words in big letters"
+     ]
+    },
+    {
+     "name": "Share and teach",
+     "do": [
+      "With an adult, ask permission to put the signs up at home, in a classroom or on a community notice board",
+      "Explain the rule to three people using your signs",
+      "Answer the question: what do you do if you find a nest on the ground"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 0,
+     "can_dos": [
+      "taxidermy-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-010-4",
+   "name": "Wildlife Law Quiz Night",
+   "summary": "In one weekend the learner writes and hosts a family quiz of real-life cases about wildlife and the law, such as the feather on the path or the empty nest after a storm. The family ends the night with every case talked through and a child who can give the reason behind each answer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Research and write",
+     "do": [
+      "Read why laws protecting wild birds were first made, in a library book or on the wildlife agency's own pages with an adult",
+      "Write eight case questions, each with a keep it, leave it or ask first answer",
+      "Write one sentence of reason for every answer and note where you found it"
+     ]
+    },
+    {
+     "name": "Host the quiz",
+     "do": [
+      "Run the quiz for your family and let everyone say their answer before you give yours",
+      "After each question, give the answer and the reason in your own words",
+      "Finish by telling everyone who to ask about wildlife you are unsure of"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 10,
+     "can_dos": [
+      "taxidermy-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-020-1",
+   "name": "Clay Form From Reference",
+   "summary": "The learner sculpts the body form of one animal in air-dry clay, working from reference photos and their own skeleton sketch the way a taxidermist plans a form. The finished form stands on a base with its reference sheet beside it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the reference sheet",
+     "do": [
+      "Choose one animal and collect photos of it from the side, front, back and above",
+      "Draw a side view at the size you will sculpt and mark the length of the body, legs, neck and head",
+      "Sketch the skeleton inside the drawing so you know where the joints bend"
+     ]
+    },
+    {
+     "name": "Rough out the form",
+     "do": [
+      "Crumple and tape a foil core for the body, neck and legs to the lengths on your drawing",
+      "Cover the core with air-dry clay and block in the big masses: ribcage, hips and shoulders",
+      "Hold the form up to your side drawing and correct anything too long or too short"
+     ]
+    },
+    {
+     "name": "Refine and present",
+     "do": [
+      "Model the main muscle groups and the shape of the head, leaving off fur and feather detail",
+      "Check the form from the front and from above against your photos and fix what is lopsided",
+      "Set the dry form on a base and show someone three places where you matched the reference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 20,
+     "can_dos": [
+      "taxidermy-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-020-4",
+   "name": "Honest Eyes Rework Weekend",
+   "summary": "In one weekend the learner sculpts a quick clay animal head from reference, asks three people for honest feedback against the photos, and reworks it. The learner ends with before and after photos and a list of what changed and why.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sculpt the first version",
+     "do": [
+      "Choose an animal and gather front and side photos of its head",
+      "Sculpt the head in clay in one sitting and photograph it from the front and the side"
+     ]
+    },
+    {
+     "name": "Collect honest feedback",
+     "do": [
+      "Ask three people to compare your piece with the photos and name one thing that looks off",
+      "Write down every comment without arguing",
+      "Circle the two comments that would improve the piece most"
+     ]
+    },
+    {
+     "name": "Rework and show",
+     "do": [
+      "Rework the piece to fix the two circled problems, even if it means cutting clay away",
+      "Photograph it again from the same two views",
+      "Show the before and after photos and explain what you changed because of the feedback"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 20,
+     "can_dos": [
+      "taxidermy-20-heart-1",
+      "taxidermy-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-000-6",
+   "name": "Diorama Detective Pages",
+   "summary": "Visit a museum with animal dioramas and come home with a page for each of four animals and where it lives.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Stand in front of one scene with a grown-up",
+      "Name the animal",
+      "Say if its home is snow, forest, grass or water"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Point to something it might eat, a place it might hide and its feet",
+      "Keep your hands off the glass"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Draw the animal and one thing from its home",
+      "Tell a grown-up a word to write on the page",
+      "Say what the painted wall behind it shows"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 0,
+     "can_dos": [
+      "taxidermy-00-head-1",
+      "taxidermy-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-000-7",
+   "name": "Fox With Four Right Legs",
+   "summary": "Draw a fox from a photograph by starting with three big shapes and checking where every leg joins the body.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look first",
+     "do": [
+      "Touch the photo where the head, chest and hips are",
+      "Count the legs you can see",
+      "Notice how the tail is as long as the body looks"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Draw an egg for the chest and one for the hips",
+      "Add a circle for the head",
+      "Join them with a back line"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Hold the photo beside your drawing",
+      "Ask if the legs start in the right place",
+      "Draw one part again and add the ears, feet and tail"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 0,
+     "can_dos": [
+      "taxidermy-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-000-8",
+   "name": "Stand Like a Heron",
+   "summary": "Copy the way a different animal stands each day and find out how its neck, legs and back work.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick",
+     "do": [
+      "Choose a big clear picture, such as a heron, bear, frog or deer",
+      "Say where that animal lives"
+     ]
+    },
+    {
+     "name": "Pose",
+     "do": [
+      "Stand the way it stands while a grown-up holds the picture beside you",
+      "Change your neck, feet or back until you match"
+     ]
+    },
+    {
+     "name": "Freeze",
+     "do": [
+      "Hold still while someone counts to five",
+      "Let your family guess the animal",
+      "Draw or point to the part that was hardest to copy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 0,
+     "can_dos": [
+      "taxidermy-00-hands-1",
+      "taxidermy-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-000-9",
+   "name": "Shoebox Home for a Bear",
+   "summary": "Make a small diorama that gives a toy animal the right home, with a sky behind and ground in front.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick one big toy animal",
+      "Find its real home in a book with a grown-up",
+      "Say two things that grow there"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Paint the back of a shoebox as the far-away part",
+      "Glue crumpled paper hills or trees in the middle",
+      "Put the ground in front"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Stand the animal where you can see its face",
+      "Move it if its feet float",
+      "Draw the animal from a book picture for the lid",
+      "Tell a visitor who lives here and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 0,
+     "can_dos": [
+      "taxidermy-00-head-1",
+      "taxidermy-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-000-10",
+   "name": "Feather Stays, Picture Goes",
+   "summary": "Take a walk to look for signs of wild animals and bring home drawings, not feathers, nests or bones.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Promise",
+     "do": [
+      "Say the rule before you go, \"look, leave it, tell a grown-up\"",
+      "Carry paper and a fat crayon"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Look for a track, a feather, a nest or a chewed leaf",
+      "Stop two big steps away",
+      "Call your grown-up and keep your hands behind your back"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Draw what you saw and where it was",
+      "Say which animal may need it or have left it",
+      "Wave goodbye and leave it there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 0,
+     "can_dos": [
+      "taxidermy-00-heart-1",
+      "taxidermy-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-010-6",
+   "name": "Where the Deer's Elbow Hides",
+   "summary": "Draw a deer's skeleton inside its outline and find the elbow, wrist, knee and heel that fool most people.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Put thin paper over a large side-view photo of a deer",
+      "Trace the outline",
+      "Mark every place where the leg bends"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "With a skeleton diagram beside you, draw the shoulder blade, upper leg, elbow and wrist in front",
+      "Then the hip, knee and heel behind",
+      "Notice that the joint halfway up the back leg is the heel"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Bend your own arm and leg to copy each joint",
+      "Label deer and human parts in the same color",
+      "Show someone why a deer's leg does not \"bend backward\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 10,
+     "can_dos": [
+      "taxidermy-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-010-7",
+   "name": "Muscles Under the Museum Mount",
+   "summary": "Sketch one mounted animal at a museum from three sides and mark the muscles that make its surface rise and dip.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Copy a simple muscle chart of the animal's group",
+      "Learn the big cheek muscle, the neck, the shoulder and the thigh"
+     ]
+    },
+    {
+     "name": "Draw at the case",
+     "do": [
+      "Spend ten minutes each on the side, the front and the three-quarter view",
+      "Use light lines for bone and shading for muscle",
+      "Never touch the mount"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "At home, lay the chart beside the sketches",
+      "Mark one place the preparator showed well",
+      "With a parent beside you, ask a museum educator how the museum was allowed to have it and write the answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 10,
+     "can_dos": [
+      "taxidermy-10-hands-1",
+      "taxidermy-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-010-8",
+   "name": "Photo Instead of Pocket",
+   "summary": "Keep a found-outdoors log for three weeks in which everything wild stays put until a rule says you may take it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Make columns for photo or sketch, place, what it might be, the rule and who said so",
+      "Put the number of the state wildlife agency on the first page with a parent"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "When you find a feather, nest, shell, antler or bone, stop and draw it",
+      "Write its size beside a coin or boot",
+      "Leave it there"
+     ]
+    },
+    {
+     "name": "Look it up",
+     "do": [
+      "Use the Migratory Bird Treaty Act list for feathers and nests",
+      "Use the state's rules and the park's rules for the rest",
+      "Ask a parent to call when two rules disagree"
+     ]
+    },
+    {
+     "name": "Sum up",
+     "do": [
+      "Count how many finds were yes, no and ask first",
+      "Tell your family which one surprised you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 10,
+     "can_dos": [
+      "taxidermy-10-heart-1",
+      "taxidermy-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-010-9",
+   "name": "Bird Arm, Bat Arm, Your Arm",
+   "summary": "Make a poster of the same arm bones in a bird, a bat, a mole or whale, and you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the pattern",
+     "do": [
+      "Learn one upper bone, two lower bones, then wrist and fingers",
+      "Find each in four reference drawings"
+     ]
+    },
+    {
+     "name": "Draw to match",
+     "do": [
+      "Make all four the same total length on the page",
+      "Color each bone the same color every time",
+      "Show which fingers a bird has lost or joined"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write what each limb is built to do and the bone that changed most",
+      "Point out where a bird's flight feathers attach",
+      "Check the poster against a museum or library source"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 10,
+     "can_dos": [
+      "taxidermy-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-020-6",
+   "name": "Paint a Trout, Belly First",
+   "summary": "Paint a bought blank fish cast in thin layers until it looks wet, spotted and alive from three feet away.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Collect five clear photos of one species in good light",
+      "Mark the belly, side and back colors and which way the spots run",
+      "Test each mix on scrap plastic"
+     ]
+    },
+    {
+     "name": "Paint",
+     "do": [
+      "With a parent's help, open a window",
+      "Brush a pale belly, then blend up the side with water-based paint in thin coats",
+      "Add pearl before the spots so they sit under the shine"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Tip each scale row lightly",
+      "Paint the gill, eye ring and inside of the mouth",
+      "Add clear water-based gloss last"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Put the cast beside the photo across the room and then close",
+      "Fix the one place that looks like paint",
+      "Explain what a painted cast does that a dried skin cannot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 20,
+     "can_dos": [
+      "taxidermy-20-hands-1",
+      "taxidermy-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-020-7",
+   "name": "Ten Measures Before Clay",
+   "summary": "Sculpt a half-size animal head from a list of ten measurements and prove each one with calipers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the numbers",
+     "do": [
+      "Use a published reference sheet for a deer, fox or coyote",
+      "Write lengths such as nose to eye corner, eye to ear and width between the eyes",
+      "Divide each by two"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Twist a wire and foil core",
+      "Block the skull in clay first",
+      "Add cheek, jaw and brow over it"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Check all ten with calipers",
+      "Mark each that is off by more than two millimeters",
+      "Move the clay, not the number"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Turn the head upside down and in a mirror to see if it leans",
+      "Ask a mentor to point to the weakest plane",
+      "Correct it and photograph both versions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 20,
+     "can_dos": [
+      "taxidermy-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-020-8",
+   "name": "See-Through Mount for a Classroom",
+   "summary": "Build a teaching model that opens up to show a class what is under a mount, from form to finish.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Draw the layers for a mammal mount and for a fish replica side by side",
+      "Label form, glue, skin or cast, eyes, ear liner and paint"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Carve a head from soft foam with a parent",
+      "Cover half in fake fur and leave half bare",
+      "Set large craft eyes in clay lids",
+      "Add a flap over the ear"
+     ]
+    },
+    {
+     "name": "Label",
+     "do": [
+      "Write a card for each layer that says what it is made of and what goes wrong if it is skipped",
+      "Number the cards in the order a maker works"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Lend it to a teacher or nature center",
+      "Show a group in five minutes",
+      "Add an answer to the question they asked most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 20,
+     "can_dos": [
+      "taxidermy-20-head-1",
+      "taxidermy-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-020-9",
+   "name": "Same Ear, Three Fridays",
+   "summary": "Sculpt one animal ear three times in three weeks, each time changing only what an honest critic told you.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "First ear",
+     "do": [
+      "Work from a photo in clay for one hour",
+      "Keep the thin edge, the deep bowl and the fold at the base",
+      "Stop when the hour ends"
+     ]
+    },
+    {
+     "name": "Critique",
+     "do": [
+      "Ask a sculptor, art teacher or taxidermist for one strength and two faults",
+      "Write them down without defending yourself",
+      "Photograph the ear beside the reference"
+     ]
+    },
+    {
+     "name": "Second and third",
+     "do": [
+      "Start again rather than patching",
+      "Aim at the two faults",
+      "Ask the same person to judge blind which ear is newest"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Line up all three",
+      "Write what changed and which advice helped",
+      "Finish the best one with paint"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 20,
+     "can_dos": [
+      "taxidermy-20-heart-1",
+      "taxidermy-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-060-6",
+   "name": "Waterfowl Tag Audit",
+   "summary": "Check every migratory bird record in your studio for a season's intake against the federal and state rules.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get the rule",
+     "do": [
+      "Read the current federal regulations on tagging migratory game birds and on taxidermy permits",
+      "Write a checklist with the section beside each line"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "For each bird, find the hunter's address and signature, the number and species, and the date killed",
+      "Match the count to the intake log"
+     ]
+    },
+    {
+     "name": "Fix lawfully",
+     "do": [
+      "Call the hunter for what is missing",
+      "Never fill in a signature or guess a date",
+      "Set aside any bird you may not hold and call the agency"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Put the missing item in bold on the intake form",
+      "Repeat weekly for the rest of the intake season",
+      "File the permit's renewal date and report date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 60,
+     "can_dos": [
+      "taxidermy-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-060-7",
+   "name": "The Friend With the Hawk",
+   "summary": "Rehearse turning down four unlawful jobs in a way that keeps the friend and protects the license.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the scenes",
+     "do": [
+      "Have a colleague bring a road-killed hawk, an owl feather fan, an untagged deer head and \"just a songbird for my child\"",
+      "Look up the rule for each before you speak"
+     ]
+    },
+    {
+     "name": "Say no",
+     "do": [
+      "Give the answer in the first sentence",
+      "Name the law plainly",
+      "Do not take the animal in, even overnight"
+     ]
+    },
+    {
+     "name": "Offer the next step",
+     "do": [
+      "Say who at the agency to call",
+      "Suggest a lawful replica or a carved bird",
+      "Write the date and what was asked"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have a licensed taxidermist listen for any maybe",
+      "Repeat the scene where you wavered",
+      "Post a short sign that answers it before the door opens"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 60,
+     "can_dos": [
+      "taxidermy-60-heart-1",
+      "taxidermy-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-060-8",
+   "name": "Trophy Across a State Line",
+   "summary": "Build a shipping and receiving file for one customer's lawful trophy that must cross a state line or a border.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace the law",
+     "do": [
+      "Write how the Lacey Act ties a state violation to interstate movement",
+      "Read the carcass rules of the state it leaves, those it passes through and the one it enters"
+     ]
+    },
+    {
+     "name": "List the papers",
+     "do": [
+      "Include the license, tag, any export or import permit, and the species' protected status",
+      "Note which office issues each and how long it takes"
+     ]
+    },
+    {
+     "name": "Pack on paper",
+     "do": [
+      "Choose the clean skin, skull plate or finished mount the rules allow",
+      "Write the outside label the law asks for",
+      "Set what happens if the box is held"
+     ]
+    },
+    {
+     "name": "Confirm",
+     "do": [
+      "Have the agency answer your two open questions in writing",
+      "Go over the file with the customer",
+      "Keep it as long as the record rule says"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 60,
+     "can_dos": [
+      "taxidermy-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-070-6",
+   "name": "Score Sheet Backward",
+   "summary": "Plan a competition piece from the judge's sheet back to the first sketch, with the points deciding where your hours go.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the rules",
+     "do": [
+      "Get the current sheet and division rules for one show",
+      "Write the points for anatomy, eyes, ears, finish, seams and habitat",
+      "Note how a fault in one category can cap the piece"
+     ]
+    },
+    {
+     "name": "Study winners",
+     "do": [
+      "Compare three published high-scoring mounts with three that missed",
+      "Write what the judge could see from two feet with a light"
+     ]
+    },
+    {
+     "name": "Plan the hours",
+     "do": [
+      "Give time to the heaviest lines and to your own weakest one",
+      "Choose a pose that shows what you do well",
+      "List every reference photo still missing"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Take the plan to a past judge or medalist",
+      "Ask what would lose points first",
+      "Change the pose or the calendar"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 70,
+     "can_dos": [
+      "taxidermy-70-head-1",
+      "taxidermy-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-070-7",
+   "name": "Six Minutes at Each Mount",
+   "summary": "Attend a state show, score eight mounts before the results go up, and learn where your eye and the judges' part ways.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ask the show if visitors may study after judging",
+      "Carry a blank sheet for each and a small light if it is allowed",
+      "Choose one division"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Give six minutes to each",
+      "Start with the whole animal, then eyes, ears, nose, feet and seams",
+      "Write a reason for every point you take"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check your scores with the posted ribbons",
+      "Go to the seminar or critique",
+      "Find one thing the judge saw that you walked past"
+     ]
+    },
+    {
+     "name": "Pass it on",
+     "do": [
+      "Share your notes with a first-time entrant, strengths first",
+      "Write the drill that would train the thing you missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 70,
+     "can_dos": [
+      "taxidermy-70-head-1",
+      "taxidermy-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-070-8",
+   "name": "What a Deer Head Really Costs",
+   "summary": "Work out the true cost of one common mount in your studio and use it to set a season's schedule and price list.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Time it",
+     "do": [
+      "Log every minute for five similar jobs, with intake, calls, cleanup and pickup",
+      "Do not leave out redone work"
+     ]
+    },
+    {
+     "name": "Cost it",
+     "do": [
+      "Add form, eyes, tanning, supplies, insurance, rent, license fees and your own wage",
+      "Give each job its share of the overhead"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Compare the cost with your price",
+      "Find the job that loses money",
+      "Set the number you can finish in a month without breaking a promised date"
+     ]
+    },
+    {
+     "name": "Check the books",
+     "do": [
+      "Have a bookkeeper match three jobs from deposit to final payment",
+      "Correct the ledger to the cent",
+      "Post the new list and wait times"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 70,
+     "can_dos": [
+      "taxidermy-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-080-6",
+   "name": "Three Species, One Second Each",
+   "summary": "Fill a notebook with fast gesture studies of three species until you can say what the animal will do next.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Watch",
+     "do": [
+      "Use long wildlife films or a zoo's public paths, ten minutes a day",
+      "Draw each pose in thirty seconds",
+      "Mark weight, spine and where the eyes point"
+     ]
+    },
+    {
+     "name": "Name the cause",
+     "do": [
+      "Write beside each pose what set it off, such as a sound, a rival or a slope",
+      "Note ears, tail, feathers and lips in that mood"
+     ]
+    },
+    {
+     "name": "Check the bones",
+     "do": [
+      "Take one drawing a week and lay the skeleton inside",
+      "Find any joint that could not do that"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick one pose for each species",
+      "Give it to a biologist or a skilled hunter or birder without a title",
+      "Keep only those they read as you meant"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 80,
+     "can_dos": [
+      "taxidermy-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-080-7",
+   "name": "Feather Groups in Flight",
+   "summary": "Make a full-size wing chart for one bird that a mounter could use to place every feather group in three wing positions.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Use museum study photos and published wing plates for one lawful species",
+      "Count its primaries and secondaries from the reference, not from habit"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Plot the wing folded, half open and at full stretch",
+      "Show primaries, secondaries, tertials, coverts and alula and which edge lies on top"
+     ]
+    },
+    {
+     "name": "Test the motion",
+     "do": [
+      "Cut paper feathers and pin them on a jointed card wing",
+      "Open and close it",
+      "Fix any group that crosses the wrong way"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Compare it with flight photos from below and above",
+      "Have a bird specialist mark errors",
+      "Add notes on where a relaxed wing drops behind the side feathers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 80,
+     "can_dos": [
+      "taxidermy-80-head-1",
+      "taxidermy-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-080-8",
+   "name": "Flashlight on My Own Work",
+   "summary": "Judge three of your finished mounts in the dark with one light and write a report as hard as any head judge's.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Let the pieces rest a week out of sight",
+      "Print the master division sheet",
+      "Collect your reference but keep it covered until you have scored"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Move the light low across eyes, lids, nose and seams",
+      "Check left against right with calipers",
+      "Look under the feathers or fur at each base"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write fault, likely cause and stage where it began",
+      "Separate anatomy from finish",
+      "Give the score you would defend in public"
+     ]
+    },
+    {
+     "name": "Trade",
+     "do": [
+      "Swap one piece's report with another master-level maker who scores it blind",
+      "Talk over the widest gap",
+      "Choose the single habit you will change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 80,
+     "can_dos": [
+      "taxidermy-80-hands-1",
+      "taxidermy-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-080-9",
+   "name": "The Method I Used to Hide",
+   "summary": "Give a seminar that teaches your best technique completely, with the failures left in, and see others make it work.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a method you are known for, such as an eye set or a fin repair",
+      "Write each step with material, timing and the sign that says go on"
+     ]
+    },
+    {
+     "name": "Show the failures",
+     "do": [
+      "Bring four samples that went wrong",
+      "Explain what each looked like an hour before",
+      "Credit whoever taught you"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Use clay heads or bare forms so that everyone works dry",
+      "Walk the room",
+      "Have each person set one and explain why it looks alive or not"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Send the full handout to anyone who asks",
+      "Collect three photos of their later work",
+      "Correct the step that most of them misread"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 80,
+     "can_dos": [
+      "taxidermy-80-heart-1",
+      "taxidermy-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-090-6",
+   "name": "Treat It as Arsenic Until Proven",
+   "summary": "Write a hazard plan for a collection of old mounts from its records alone, before anyone lifts a case lid.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sort by record",
+     "do": [
+      "List each mount's date, maker and past treatments from the files",
+      "Mark those from the years when arsenic soaps and mercury salts were common",
+      "Mark later pesticide use too"
+     ]
+    },
+    {
+     "name": "Set the rule",
+     "do": [
+      "Write that an unknown old mount is treated as contaminated",
+      "Name who may handle it, the gloves, clothing and filter mask the safety officer requires, and where it may go"
+     ]
+    },
+    {
+     "name": "Plan the test",
+     "do": [
+      "Compare spot tests with X-ray fluorescence",
+      "Say what a surface reading can miss",
+      "Leave the testing to trained staff"
+     ]
+    },
+    {
+     "name": "Get it approved",
+     "do": [
+      "Take it to the conservator and safety officer",
+      "Design the label for case, shelf and database",
+      "Train the education staff on why old mounts are not for touching"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 90,
+     "can_dos": [
+      "taxidermy-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-090-7",
+   "name": "Label Study of an Old Lion",
+   "summary": "Write a condition report on one historic mount from high-resolution photographs and archives, and recommend the least treatment that will hold it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Look in order",
+     "do": [
+      "Work from the whole to the base",
+      "Map splits, fading, losses, insect damage, old fill and shifting seams on an outline"
+     ]
+    },
+    {
+     "name": "Find the history",
+     "do": [
+      "Read the accession file, letters and old gallery photos",
+      "Note the maker, former poses and repairs",
+      "Decide what is original"
+     ]
+    },
+    {
+     "name": "Name the causes",
+     "do": [
+      "Tie each kind of damage to light, dry air, insects, handling or a flaw in the build",
+      "Separate active from old"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Offer do nothing, stabilize and restore, with risk and what could be undone",
+      "Have a conservator challenge your choice",
+      "File the report with the photo record"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 90,
+     "can_dos": [
+      "taxidermy-90-head-1",
+      "taxidermy-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-090-9",
+   "name": "Scan It or Sculpt It",
+   "summary": "Make the same small animal form by hand carving and by 3D scan and print, and decide what each is fit for in a museum.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the test",
+     "do": [
+      "Choose a cast or bare form the museum may use",
+      "Fix ten landmarks and a surface area to compare",
+      "Write the hours and materials for both"
+     ]
+    },
+    {
+     "name": "Make both",
+     "do": [
+      "Scan, clean the mesh and note every place the software filled a gap",
+      "Sculpt the other from measurements and reference",
+      "Print a section at full size"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Measure the landmarks",
+      "Look at skin folds, tension and weight",
+      "Have two preparators judge blind which looks alive"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write where scanning wins, such as mirrored parts and records, and where the hand must choose",
+      "Add how long the print material is expected to last and what is not known"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 90,
+     "can_dos": [
+      "taxidermy-90-hands-2",
+      "taxidermy-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-090-10",
+   "name": "Light Plan for a Diorama",
+   "summary": "Design the light, case and label for one natural history diorama so that the scene looks like dawn and the fur still has color in fifty years.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read the scene",
+     "do": [
+      "Find the painted sun and shadows",
+      "Map where real light must come from",
+      "Note the case size, tie-in line and sight lines for a child and a wheelchair user"
+     ]
+    },
+    {
+     "name": "Set limits",
+     "do": [
+      "Look up the museum's exposure standard for fur and feathers",
+      "Many use about 50 lux",
+      "Plan the yearly light hours and remove ultraviolet"
+     ]
+    },
+    {
+     "name": "Mock up",
+     "do": [
+      "Test dimmed lamps on a cardboard model with fur scraps",
+      "Meter the light at the animal's back, not the floor",
+      "Hide every fixture"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give curator, conservator and electrician one drawing each",
+      "Settle the clash between drama and dose",
+      "Write the inspection schedule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 90,
+     "can_dos": [
+      "taxidermy-90-hands-1",
+      "taxidermy-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-100-6",
+   "name": "Hall Plan From Bone to Barrier",
+   "summary": "Lead the design of a major habitat hall in which comparative anatomy, materials and conservation are settled before the first form is made.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the argument",
+     "do": [
+      "Choose the story and the species with a curator",
+      "List existing mounts to reuse",
+      "Reject any specimen without clean papers"
+     ]
+    },
+    {
+     "name": "Plan each animal",
+     "do": [
+      "Draw a skeleton under each pose",
+      "Compare gait and joint limits across the related species",
+      "Choose form, adhesive, eyes and paint with a reason and a known weakness"
+     ]
+    },
+    {
+     "name": "Plan the life of the hall",
+     "do": [
+      "Set light, humidity, pest and cleaning limits",
+      "Design how each mount can be reached and removed",
+      "Budget the tenth year as well as the first"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Take it to a biologist, a conservator, an exhibit builder and a visitor with low vision",
+      "Record each disagreement and how it was settled",
+      "Get the final sign-off"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 100,
+     "can_dos": [
+      "taxidermy-100-head-1",
+      "taxidermy-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-100-7",
+   "name": "Repair, Remake or Retire",
+   "summary": "Chair a decision on ten failing mounts and give each one a defended future.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Assemble",
+     "do": [
+      "Gather condition reports, rarity, permits, contamination records, teaching use and history for each",
+      "Bring in curator, conservator and educator"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Weigh what is lost by treatment and by waiting",
+      "Ask if the piece is a scientific specimen, an artwork or a teaching aid",
+      "Set aside any that carry legal doubt"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write repair, remake, store or retire with a reason",
+      "Name what will not be tried yet and why",
+      "Follow the museum's rule for removal from the collection"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Share the method and two hard cases with peers",
+      "Include one decision that split the group",
+      "Look at all ten again after a year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 100,
+     "can_dos": [
+      "taxidermy-100-head-1",
+      "taxidermy-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-100-8",
+   "name": "Master Critique, Clay Only",
+   "summary": "Teach a two-day master class in which experienced taxidermists rebuild one pose in clay and learn to criticize to the bone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Select",
+     "do": [
+      "Ask each person for a finished piece they doubt",
+      "Choose five that fail for different reasons, such as balance, spine, eye, mood or evidence"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Have the group name the first wrong decision, not the last wrong detail",
+      "Test each claim on a skeleton drawing or film of the animal"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Give each person three hours to correct the pose at small scale in clay",
+      "Rotate every hour so that others must explain the fault"
+     ]
+    },
+    {
+     "name": "Certify the eye",
+     "do": [
+      "End with a new photo set and private written critiques",
+      "Compare them with yours",
+      "Tell each person what they are now ready to teach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 100,
+     "can_dos": [
+      "taxidermy-100-hands-2",
+      "taxidermy-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-taxidermy-100-9",
+   "name": "Law and Origin Audit",
+   "summary": "Open your studio's or department's whole specimen record to an outside reviewer and correct everything that cannot be proved.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Scope",
+     "do": [
+      "List state licenses, federal permits, tribal or foreign permissions, loans and gifts",
+      "Pull a random fifty records and all the rare species"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Follow each from the animal's origin to today's shelf",
+      "Check names against current scientific ones",
+      "Mark missing, conflicting and suspicious"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Report what the law requires to the right agency",
+      "Hold doubtful pieces from sale, loan or display",
+      "Write to former owners where a letter could settle it"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Change the intake rule that let the gaps in",
+      "Teach the staff with your own errors as examples",
+      "Have the reviewer draw twenty more and sign the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "taxidermy",
+     "rung": 100,
+     "can_dos": [
+      "taxidermy-100-heart-1",
+      "taxidermy-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

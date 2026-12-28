@@ -1,0 +1,39 @@
+{
+ "ladder": "online-video-making",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-online-video-making-steady-clear-clips-3",
+   "name": "Delete Means Delete",
+   "summary": "The maker practices asking first and removing a clip when someone changes their mind.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and film",
+     "do": [
+      "Explain what you're filming and who will see it",
+      "Record someone who said yes",
+      "Show them"
+     ]
+    },
+    {
+     "name": "Remove",
+     "do": [
+      "Practice deleting it everywhere",
+      "Confirm it's gone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "online-video-making",
+     "rung": "steady-clear-clips",
+     "can_dos": [
+      "online-video-making-1-heart-1",
+      "online-video-making-1-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

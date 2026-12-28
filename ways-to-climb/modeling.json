@@ -1,0 +1,531 @@
+{
+ "ladder": "modeling",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-modeling-walk-and-pose-1",
+   "name": "Hallway Runway Walk",
+   "summary": "The learner tapes a straight runway on the floor at home and practices walking it, turning and walking back until it is smooth. It ends with a walk shown to the family in two outfits.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Lay the runway",
+     "do": [
+      "Stick a straight line of tape along a hallway or across a room, with a cross where you turn",
+      "Clear away anything you could trip on",
+      "Pick a song with a steady beat to walk to"
+     ]
+    },
+    {
+     "name": "Practice the walk",
+     "do": [
+      "Walk the line at an even pace with your head up and your eyes on a spot on the far wall",
+      "Let your arms hang loose and swing a little",
+      "At the cross, pause, turn smoothly and walk back at the same pace",
+      "Practice for a few minutes a day for a week"
+     ]
+    },
+    {
+     "name": "Show the walk",
+     "do": [
+      "Walk the line, turn and walk back for your family, once in each of two outfits",
+      "Ask a watcher to say whether your pace stayed even and your head stayed up",
+      "Say which part got easier with practice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "modeling",
+     "rung": "walk-and-pose",
+     "can_dos": [
+      "modeling-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-modeling-walk-and-pose-2",
+   "name": "Three Pose Photo Day",
+   "summary": "The learner plans three different poses, holds each one while a family member or friend takes the photos, and makes a three-photo strip for the family album.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the poses",
+     "do": [
+      "Choose an outfit you feel good in and a plain wall or a spot outdoors",
+      "Plan three poses, one facing front, one in a three-quarter turn and one with movement such as a step or a spin",
+      "Practice each in a mirror and hold it still for a slow count of five"
+     ]
+    },
+    {
+     "name": "Do the shoot",
+     "do": [
+      "Ask a family member or friend to take the photos",
+      "Hold each pose steady while they take three shots",
+      "Look at the shots together and pick the best of each pose"
+     ]
+    },
+    {
+     "name": "Make the strip",
+     "do": [
+      "Print or arrange the three best photos side by side as one strip",
+      "Keep the photos in the family album, with nothing posted online",
+      "Show the strip to someone and tell them what you did with your feet, shoulders and eyes in each pose"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "modeling",
+     "rung": "walk-and-pose",
+     "can_dos": [
+      "modeling-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-modeling-walk-and-pose-3",
+   "name": "Same Outfit Three Ways",
+   "summary": "A one-weekend experiment where the learner walks the same outfit across the room six ways, changing only posture, eyes or pace, while the family writes down how each walk comes across. It ends with the learner explaining what changed and why.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the test",
+     "do": [
+      "Pick one outfit and write three pairs to test, slouched or tall, eyes down or eyes up, and rushing or steady",
+      "Make a score sheet where watchers write one word for how each walk comes across"
+     ]
+    },
+    {
+     "name": "Run the test",
+     "do": [
+      "Walk across the room six times in the same outfit, changing only one thing each time",
+      "Have at least two family members write their word after every walk",
+      "Swap places and watch a family member try the same six walks"
+     ]
+    },
+    {
+     "name": "Report what you found",
+     "do": [
+      "Read the words and circle the ones that came up most",
+      "Explain to your family how posture, where the eyes look and pace each changed how the outfit and the person came across",
+      "Say which one change made the biggest difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "modeling",
+     "rung": "walk-and-pose",
+     "can_dos": [
+      "modeling-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-modeling-walk-and-pose-4",
+   "name": "More Than Looks List",
+   "summary": "For four weeks the family keeps a shared list of things each person likes about themselves that have nothing to do with looks. It ends with the learner standing tall and saying their three favorites out loud.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the list",
+     "do": [
+      "Each family member writes one thing they like about themselves that has nothing to do with how they look",
+      "Agree that for four weeks nobody at home comments on anyone's body, size or weight",
+      "Put a notebook or jar where everyone can add to it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep it going",
+     "do": [
+      "Each week add one new thing you like about yourself, such as being patient, funny or good at fixing things",
+      "Next to each one, write a time that week when it showed",
+      "Add one thing you noticed about someone else in the family that is not about looks"
+     ]
+    },
+    {
+     "name": "Say it out loud",
+     "do": [
+      "Choose your three favorites from your list",
+      "Stand tall and say all three to your family, each with its example",
+      "Listen while each family member says theirs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "modeling",
+     "rung": "walk-and-pose",
+     "can_dos": [
+      "modeling-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-modeling-walk-and-pose-5",
+   "name": "Watch How Performers Walk",
+   "summary": "The family goes to a school or community show, such as a fashion show, dance recital or parade, and the learner watches how the people in it stand, look and move. Back home the learner copies two of the walks and explains what each one says.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick and plan",
+     "do": [
+      "Choose a school or community show to watch together, such as a fashion show, a dance recital or a parade",
+      "Make a small note card with three headings, posture, eyes and pace"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch closely",
+     "do": [
+      "Pick three performers and note how each one stands, where they look and how fast they move",
+      "Notice how what they do changes what you think of their outfit or their part",
+      "Write only about how people move, never about anyone's body"
+     ]
+    },
+    {
+     "name": "Try and explain",
+     "do": [
+      "At home, copy two of the walks you saw across the room",
+      "Explain to your family what each performer did with posture, eyes and pace and how it came across",
+      "Choose the one you would use to show off a favorite outfit and say why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "modeling",
+     "rung": "walk-and-pose",
+     "can_dos": [
+      "modeling-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-modeling-walk-and-pose-6",
+   "name": "One Walk at Three Tempos",
+   "summary": "Film the same straight walk to slow, medium and quick music and show how pace changes what a coat seems to say.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark",
+     "do": [
+      "Tape a line across a clear room",
+      "Put a small mark at eye height on the far wall"
+     ]
+    },
+    {
+     "name": "Walk",
+     "do": [
+      "Use music near 60, 90 and 120 beats a minute",
+      "Keep the head level, arms loose and steps even through the turn"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Watch without sound",
+      "Have two relatives write one word for the outfit in each version"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Match one tempo to a raincoat and one to party clothes",
+      "Walk again and explain both choices"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "modeling",
+     "rung": "walk-and-pose",
+     "can_dos": [
+      "modeling-1-head-1",
+      "modeling-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-modeling-know-the-business-6",
+   "name": "Where the Day Rate Goes",
+   "summary": "Follow a sample booking fee from client to bank account and show what the model really keeps.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Define day rate, usage, agency commission, client service fee, expenses and advance",
+      "Use a trade or labor source"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Apply a sample commission and invented expenses to three bookings",
+      "Keep tax as its own line"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Change one booking from one year of web use to worldwide advertising",
+      "Explain why usage is priced separately"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Draw who hires, books, bills and pays",
+      "Let a parent find any missing deduction"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "modeling",
+     "rung": "know-the-business",
+     "can_dos": [
+      "modeling-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-modeling-know-the-business-7",
+   "name": "Contract Under Six Highlighters",
+   "summary": "Mark up a sample modeling contract with a parent until you can find every promise, payment and way out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Get a blank sample from a model's advocacy group or lawyer's guide",
+      "Make clear that nobody is signing it"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Use separate colors for services, length, exclusivity, money, image rights and ending",
+      "Circle automatic renewal"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Write a plain question beside every unclear clause",
+      "List which ones need an entertainment or contract lawyer"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell your parent what happens in three cases, including late payment and quitting early",
+      "Point to the clause for each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "modeling",
+     "rung": "know-the-business",
+     "can_dos": [
+      "modeling-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-modeling-know-the-business-8",
+   "name": "Young Performer Rule File",
+   "summary": "Assemble a one-page guide to your state's rules for minors who model, with an official source beside each line.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "Use the state labor department",
+      "Find permit, allowed hours, night work, rest and school rules by age"
+     ]
+    },
+    {
+     "name": "Separate",
+     "do": [
+      "Check whether modeling is treated like acting",
+      "Look up trust accounts such as those in Coogan laws"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Add one other state where a shoot might happen",
+      "Mark rules that change when crossing the border"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Have a parent call or write the agency about one unclear line",
+      "Date the finished guide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "modeling",
+     "rung": "know-the-business",
+     "can_dos": [
+      "modeling-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-modeling-know-the-business-9",
+   "name": "No Is a Complete Direction",
+   "summary": "Rehearse refusing unsafe work until you can stop, leave and report without explaining yourself.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Prepare lines for a changed outfit, a request to lose weight, a closed-door meeting and unpaid extra hours",
+      "Cut every \"sorry\" and \"maybe\""
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Have a parent press politely, then crossly",
+      "Repeat the same answer and walk to your adult"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "List",
+     "do": [
+      "Write whom to tell for danger, body pressure, harassment and wage trouble",
+      "Include a doctor and an official labor contact"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Do four new cases over two weeks",
+      "Have your parent confirm that you never apologized for saying no"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "modeling",
+     "rung": "know-the-business",
+     "can_dos": [
+      "modeling-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-modeling-know-the-business-10",
+   "name": "Real Agency Evidence Check",
+   "summary": "Create an evidence checklist that helps another family check an agency before replying to it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read consumer protection advice on modeling scams",
+      "Separate how a real agency earns commission from selling classes or photos"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Include business registration, licensing where required, named clients, fees, contract and exact email domain",
+      "Say where to check each one"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Score three invented offers with a parent",
+      "Make one look polished but demand money today"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Give the sheet to a performing arts teacher or another family",
+      "Revise wording they found unclear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "modeling",
+     "rung": "know-the-business",
+     "can_dos": [
+      "modeling-4-head-1",
+      "modeling-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-modeling-know-the-business-11",
+   "name": "A Booker's Working Day",
+   "summary": "Interview a booker, agent or experienced model with your parent and turn the talk into a truthful timeline of one job.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ask your parent to find and verify the person",
+      "Write questions about castings, options, confirmation, call sheets and payment"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Talk by call or in a public office with your parent present",
+      "Ask what beginners misunderstand"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Draw the job from client request to paid invoice",
+      "Mark where a model can still say no"
+     ]
+    },
+    {
+     "name": "Confirm",
+     "do": [
+      "Let the person correct facts",
+      "Leave out private names and rates"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "modeling",
+     "rung": "know-the-business",
+     "can_dos": [
+      "modeling-4-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

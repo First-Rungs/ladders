@@ -1,0 +1,417 @@
+{
+ "ladder": "video-editing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-video-editing-footage-and-story-3",
+   "name": "Spot the Jumping Cup",
+   "summary": "The editor makes a continuity mistake on purpose and then fixes it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Film and test",
+     "do": [
+      "Move one prop between two shots",
+      "See if a viewer notices"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Film it again so everything matches",
+      "Write three things to check before filming"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "video-editing",
+     "rung": "footage-and-story",
+     "can_dos": [
+      "video-editing-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-video-editing-footage-and-story-4",
+   "name": "Six Boxes First",
+   "summary": "The filmmaker draws a story before picking up the camera.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw and film",
+     "do": [
+      "Plan six pictures with a beginning, middle and end",
+      "Follow the plan",
+      "Note what had to change"
+     ]
+    },
+    {
+     "name": "Cut",
+     "do": [
+      "Leave out one shot",
+      "Say whether the story is still clear"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "video-editing",
+     "rung": "footage-and-story",
+     "can_dos": [
+      "video-editing-2-hands-1",
+      "video-editing-2-hands-2"
+     ]
+    },
+    {
+     "ladder": "filmmaking",
+     "rung": 20,
+     "can_dos": [
+      "filmmaking-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-video-editing-footage-and-story-5",
+   "name": "Find That Clip Fast",
+   "summary": "Two editors sort footage so either one can find any shot.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Name and test",
+     "do": [
+      "Agree on simple folders and clip names",
+      "Have your partner find three shots in a minute"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Make a second copy on another drive",
+      "Check that it opens"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "video-editing",
+     "rung": "footage-and-story",
+     "can_dos": [
+      "video-editing-2-hands-3",
+      "video-editing-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-video-editing-footage-and-story-1",
+   "name": "Swap Seats Film Sprint",
+   "summary": "Two children make a one-minute film in a single day, swapping jobs at set times so each takes a turn at the camera, in front of it and at the editing controls. They work from a shot list in which something changes on purpose, check the cut for continuity slips, and screen it that evening.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan it together",
+     "do": [
+      "Agree with your partner on a tiny story in which something changes on purpose, such as a snack that vanishes or a tower that gets built",
+      "Sketch a storyboard or write a shot list of six to eight shots",
+      "Write a swap plan: who films, who acts and who edits for each half, so the jobs come out even"
+     ]
+    },
+    {
+     "name": "Film and swap",
+     "do": [
+      "Film the first half of the shot list, then swap jobs as planned and film the rest",
+      "Before each new shot, check that props, hands and where people stand match the shot before",
+      "Settle any disagreement by letting the person whose turn it is make the call"
+     ]
+    },
+    {
+     "name": "Cut, check and screen",
+     "do": [
+      "Cut the shots together in the planned order, swapping seats at the editing controls halfway through",
+      "Watch the cut together and point out any spot where something does not match from one shot to the next",
+      "Screen the film for family and explain one mismatch you caught and what continuity means",
+      "Show your swap plan and say whether the jobs and decisions really came out fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "video-editing",
+     "rung": "footage-and-story",
+     "can_dos": [
+      "video-editing-2-hands-1",
+      "video-editing-2-heart-1",
+      "video-editing-2-head-1"
+     ]
+    },
+    {
+     "ladder": "filmmaking",
+     "rung": 20,
+     "can_dos": [
+      "filmmaking-20-hands-1",
+      "filmmaking-20-hands-3",
+      "filmmaking-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-video-editing-cuts-and-pacing-1",
+   "name": "Spot the Cut Field Guide",
+   "summary": "The learner watches a few scenes from films the family owns or borrows from the library and hunts for a match cut, a cutaway, a jump cut, a J cut and an L cut. They make a field guide with the moment of each and one line on what it does for the viewer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the five cuts",
+     "do": [
+      "Find out what a match cut, a cutaway, a jump cut, a J cut and an L cut are from a library book about film editing",
+      "Draw a tiny sketch of each, showing what happens to the picture and to the sound"
+     ]
+    },
+    {
+     "name": "Hunt them",
+     "do": [
+      "Watch three scenes from films your family chose, with the sound on",
+      "Write down the exact moment of each kind of cut you find",
+      "Watch each moment twice and say what it does: hides a jump, links two ideas, or leads you into the next shot"
+     ]
+    },
+    {
+     "name": "Make and teach the guide",
+     "do": [
+      "Make a field guide page for each cut with the moment you found and what it does",
+      "Show a family member one example of each and see if they can spot the next one themselves"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "video-editing",
+     "rung": "cuts-and-pacing",
+     "can_dos": [
+      "video-editing-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-video-editing-cuts-and-pacing-2",
+   "name": "Kitchen Table Conversation Cut",
+   "summary": "The learner films two family members having a short scripted chat at the kitchen table, one camera angle on each, and cuts it with J and L cuts so a voice starts before or carries on after the picture changes. The result is a one-minute scene that flows like a real conversation.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write and film",
+     "do": [
+      "Write a twelve-line chat for two family members who have agreed to be in it",
+      "Film the whole chat once from behind each person's shoulder, so you have both sides",
+      "Record in a quiet room so every word is clear"
+     ]
+    },
+    {
+     "name": "Cut it",
+     "do": [
+      "Cut a plain version first, changing picture every time the speaker changes",
+      "Now add at least two J cuts, where the next voice starts before the picture changes, and two L cuts, where a voice carries on over the other person's face"
+     ]
+    },
+    {
+     "name": "Screen it",
+     "do": [
+      "Play the plain cut and the J and L cut back to back for the family",
+      "Point to each J and L cut and say how it changed the feel"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "video-editing",
+     "rung": "cuts-and-pacing",
+     "can_dos": [
+      "video-editing-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-video-editing-cuts-and-pacing-3",
+   "name": "Fast Cut, Slow Cut",
+   "summary": "The learner cuts the same short action scene twice, once slow and once fast, with a cutaway covering a mistake and one match cut joining two shots. They show both to a mentor or teacher, who signs off when the learner can explain how shot length changed the feel.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Film the scene",
+     "do": [
+      "Film a short action at home, such as building a sandwich or a card tower, in several angles",
+      "Film extra cutaways, such as a face watching or hands close up, and two shots that share a shape or movement"
+     ]
+    },
+    {
+     "name": "Cut it twice",
+     "do": [
+      "Make a slow cut with long shots and a fast cut with short ones from the same footage",
+      "In each, cover one mistake with a cutaway and join two shots with a match cut"
+     ]
+    },
+    {
+     "name": "Get signed off",
+     "do": [
+      "Show both cuts to a teacher or mentor",
+      "Explain how the shot lengths changed the feel and point to your cutaway and match cut"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "video-editing",
+     "rung": "cuts-and-pacing",
+     "can_dos": [
+      "video-editing-3-hands-3",
+      "video-editing-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-video-editing-cuts-and-pacing-6",
+   "name": "Match Cut Scavenger Shoot",
+   "summary": "Plan, film and join two shots so that a shape, a movement or a sound carries the eye across the cut.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find pairs",
+     "do": [
+      "List five pairs around home, such as a clock face and a plate or a door slam and a clap",
+      "Pick one of each kind"
+     ]
+    },
+    {
+     "name": "Film them",
+     "do": [
+      "Keep the shape the same size and in the same part of the frame",
+      "Overlap the movement by a second in both shots"
+     ]
+    },
+    {
+     "name": "Cut it",
+     "do": [
+      "Lay the second shot half see-through over the first to line them up",
+      "Trim until the movement never stops or repeats"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Show it once at full speed",
+      "Ask what joined the shots, then shift the cut by two frames and compare"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "video-editing",
+     "rung": "cuts-and-pacing",
+     "can_dos": [
+      "video-editing-3-hands-2",
+      "video-editing-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-video-editing-cuts-and-pacing-7",
+   "name": "Interview With the Ums Removed",
+   "summary": "Cut a four-minute interview with someone you know down to ninety seconds and hide every join.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get material",
+     "do": [
+      "With permission, film the talk plus eight cutaways of hands, objects and the room",
+      "Record a minute of room sound"
+     ]
+    },
+    {
+     "name": "Cut for sense",
+     "do": [
+      "Read a transcript and mark the best answers",
+      "Remove repeats and false starts without changing what was meant"
+     ]
+    },
+    {
+     "name": "Hide the joins",
+     "do": [
+      "Cover each jump with a cutaway of at least two seconds",
+      "Let the voice run under it as an L cut or start early as a J cut"
+     ]
+    },
+    {
+     "name": "Check with them",
+     "do": [
+      "Show the speaker the cut and ask if it is fair",
+      "Fix any sentence that now says something else"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "video-editing",
+     "rung": "cuts-and-pacing",
+     "can_dos": [
+      "video-editing-3-hands-2",
+      "video-editing-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-video-editing-cuts-and-pacing-8",
+   "name": "Timecode Notes for a Friend",
+   "summary": "Give another editor notes so exact that they can act on every one without asking what you meant.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Watch twice",
+     "do": [
+      "See it once with no pausing and write what you felt",
+      "On the second pass, write the timecode of each moment"
+     ]
+    },
+    {
+     "name": "Name it",
+     "do": [
+      "Call each cut by its type",
+      "Say what it did to you before suggesting anything"
+     ]
+    },
+    {
+     "name": "Choose two",
+     "do": [
+      "Give one thing that works and one that could be clearer, each with its timecode",
+      "Hold back your own idea for the scene"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Watch their new version",
+      "Tell them whether the moment changed for you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "video-editing",
+     "rung": "cuts-and-pacing",
+     "can_dos": [
+      "video-editing-3-heart-1",
+      "video-editing-3-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

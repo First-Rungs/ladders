@@ -1,0 +1,574 @@
+{
+ "ladder": "game-design-basics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-game-design-basics-change-the-rules-1",
+   "name": "One Rule Lab",
+   "summary": "The learner runs three small experiments on a card or board game the family knows well: write a prediction, play it the normal way, play it with one rule changed, and compare. The lab book at the end shows three predictions and how close each one came.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the lab book",
+     "do": [
+      "Choose a game everyone at home knows well and list its main rules",
+      "Pick three rules you could change one at a time, such as hand size, turn order or how you win",
+      "For each one, write what you think players will do differently and how they will feel"
+     ]
+    },
+    {
+     "name": "Play both ways",
+     "do": [
+      "Play one round the usual way and note how long it took and what players did",
+      "Play again with only one rule changed and note the same things",
+      "Repeat on other days for your second and third rule"
+     ]
+    },
+    {
+     "name": "Score your predictions",
+     "do": [
+      "Next to each prediction, write what really happened",
+      "Mark each one right, partly right or wrong, and say what surprised you",
+      "Show the lab book to a grown-up and explain the change that made the biggest difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-design-basics",
+     "rung": "change-the-rules",
+     "can_dos": [
+      "game-design-basics-2-head-1",
+      "game-design-basics-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-design-basics-change-the-rules-2",
+   "name": "Yard Game Remix Afternoon",
+   "summary": "The learner gathers family or friends outdoors for an afternoon of a running game everyone knows, such as tag or hide and seek, played first the usual way and then with one rule changed. The players say how each change felt, and the learner keeps the changes the group liked and drops the rest.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan three changes",
+     "do": [
+      "Pick an outdoor game everyone knows and a grassy open space away from roads, with an adult there to watch",
+      "Think of three single rule changes, such as two chasers, a smaller area or a safe base",
+      "Write your guess for what each change will do to the game"
+     ]
+    },
+    {
+     "name": "Play the original and the remixes",
+     "do": [
+      "Play one round with the usual rules first",
+      "Explain one change clearly, play a round with it, then go back before trying the next",
+      "After each round, notice who was running, who was waiting and who was laughing"
+     ]
+    },
+    {
+     "name": "Ask the players and decide",
+     "do": [
+      "Ask every player how each change felt, with thumbs up, sideways or down",
+      "Listen without arguing when someone says they like the original better",
+      "Tell the group which changes are staying and which are dropped, and say how your guesses turned out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-design-basics",
+     "rung": "change-the-rules",
+     "can_dos": [
+      "game-design-basics-2-hands-1",
+      "game-design-basics-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-design-basics-change-the-rules-3",
+   "name": "The Rule Card Test",
+   "summary": "The learner writes a new rule for a familiar game on a card, hands it to someone who has never seen it, and watches silently to see if they play it the way it was meant. The card is rewritten until two new players read it and both apply it the same way.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the first draft",
+     "do": [
+      "Choose one new rule for a game you know, and write it on a card in three sentences or fewer",
+      "Say when the rule applies, what the player must do, and what happens next",
+      "Add a tiny example or a drawing"
+     ]
+    },
+    {
+     "name": "Silent test and rewrite",
+     "do": [
+      "Give the card to someone who has not heard the rule and say nothing while they play with it",
+      "Write down every place they did something you did not mean",
+      "Rewrite the card to fix each of those places"
+     ]
+    },
+    {
+     "name": "Two readers, same play",
+     "do": [
+      "Give the new card to two different people, one at a time, without explaining",
+      "Check that both of them apply the rule the same way",
+      "Keep the first card and the final card side by side and show a grown-up what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-design-basics",
+     "rung": "change-the-rules",
+     "can_dos": [
+      "game-design-basics-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-design-basics-change-the-rules-4",
+   "name": "House Rules Season",
+   "summary": "For a season of family game nights the learner proposes one rule change each time, says what it should do, and the family tries it and votes. A House Rules book records every proposal, the vote, and whether it stayed, including the ones that lost.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start the House Rules book",
+     "do": [
+      "Agree on a regular game night and how voting will work",
+      "Set up a notebook with columns for the game, the change, the prediction, the vote and what was decided"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Propose, play and vote",
+     "do": [
+      "Before each game night, choose one rule change and write what you think it will do",
+      "Play the game with the change, then ask each player how it felt",
+      "Hold the vote and write the result, even when your change loses"
+     ]
+    },
+    {
+     "name": "Read the book back",
+     "do": [
+      "After at least six game nights, count how many changes stayed and how many went",
+      "Tell the family about one change you loved that they voted out, and why you think they did",
+      "Pick the best house rule of the season and explain what it does to the game"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-design-basics",
+     "rung": "change-the-rules",
+     "can_dos": [
+      "game-design-basics-2-heart-1",
+      "game-design-basics-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-design-basics-change-the-rules-5",
+   "name": "A Fair Game for Little Ones",
+   "summary": "The learner changes one rule of a game so that a much younger child, or someone new to games, can play alongside everyone else and still have a real chance. The new rule is written on a card, tried out, and left in the game box for next time.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Spot who gets left out",
+     "do": [
+      "Pick a game your family plays where a younger or newer player usually loses or gives up",
+      "Watch one game and write down the moment it stops being fun for them"
+     ]
+    },
+    {
+     "name": "Design one helping rule",
+     "do": [
+      "Think of one rule change that would help, such as a head start, an extra card or a second try",
+      "Write what you think it will do for the new player and for everyone else",
+      "Write the rule on a card clearly enough that a babysitter could use it"
+     ]
+    },
+    {
+     "name": "Try it and leave it in the box",
+     "do": [
+      "Play the game with the helping rule and the player it was made for",
+      "Ask every player, including the older ones, whether it felt fair",
+      "Change the rule if they ask, or drop it if they liked the old way, then put the final card in the game box"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-design-basics",
+     "rung": "change-the-rules",
+     "can_dos": [
+      "game-design-basics-2-head-1",
+      "game-design-basics-2-hands-2",
+      "game-design-basics-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-design-basics-design-notebook-1",
+   "name": "Start the Design Notebook",
+   "summary": "The learner starts a design notebook for an original game: a one-sentence vision, why someone would want to play it, draft rules, a list of resources and sketches of every piece. At the end the notebook holds everything someone else would need to understand the idea.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Vision and players",
+     "do": [
+      "Write the game's vision in one sentence: what it feels like to play",
+      "Write who it is for and three reasons they would want to play it",
+      "Write how a player wins and how the game ends"
+     ]
+    },
+    {
+     "name": "Draft rules and resources",
+     "do": [
+      "Write the draft rules as a numbered list",
+      "List every resource players collect, spend or use up, such as cards, coins, time or turns",
+      "Mark any rule you are unsure about with a question mark"
+     ]
+    },
+    {
+     "name": "Sketch the pieces",
+     "do": [
+      "Sketch every piece: board, cards, tokens, dice or play area",
+      "Label each sketch with what it does in the game",
+      "Show the notebook to a grown-up and explain the game from it without playing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-design-basics",
+     "rung": "design-notebook",
+     "can_dos": [
+      "game-design-basics-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "game-development",
+     "rung": 15,
+     "can_dos": [
+      "game-development-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-design-basics-design-notebook-2",
+   "name": "Every Rule Earns Its Place",
+   "summary": "The learner goes through their draft rules one by one with a mentor or parent and explains how each one serves the game's vision, cutting or changing any rule that does not. Once they can do it for every rule, they are trusted to judge new rules against the vision on their own.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Link each rule",
+     "do": [
+      "Copy the vision to the top of a fresh page",
+      "Next to each draft rule, write how it helps players feel what the vision says",
+      "Circle any rule you cannot link to the vision"
+     ]
+    },
+    {
+     "name": "Cut or change",
+     "do": [
+      "For each circled rule, decide whether to cut it, change it or change the vision",
+      "Write the new rule list and note what you cut and why"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Walk a mentor or parent through every rule and its link to the vision",
+      "Answer why the game would be worse without two rules they pick",
+      "Agree that from now on you test every new rule against the vision before adding it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-design-basics",
+     "rung": "design-notebook",
+     "can_dos": [
+      "game-design-basics-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-design-basics-design-notebook-4",
+   "name": "Three Sessions a Week",
+   "summary": "For a few weeks the learner works on the same design three times a week for twenty minutes, even after the first idea stops feeling exciting, and logs what they did each time. At the end the notebook has grown and the learner can say what kept them going.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the sessions",
+     "do": [
+      "Choose three short sessions a week and mark them on the family calendar",
+      "Make a list of small jobs for dull days, such as tidying a rule or sketching one card"
+     ]
+    },
+    {
+     "name": "Keep showing up",
+     "do": [
+      "Work for twenty minutes each session, even when the idea feels stale",
+      "On a dull day, pick a small job from the list",
+      "Write one line in the log after each session: what you did and how it felt"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After a few weeks, compare the notebook now with the first page",
+      "Tell a parent about one session you nearly skipped and what you did instead"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-design-basics",
+     "rung": "design-notebook",
+     "can_dos": [
+      "game-design-basics-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-design-basics-play-like-a-designer-1",
+   "name": "Four Games Taken Apart",
+   "summary": "In one game day the learner plays four different kinds of game, a board game, a card game, a sport or yard game and a video game, and fills in a card for each naming its goal, rules, resources and theme. The four cards go side by side on a wall chart that shows how the games are alike and different.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick and prepare",
+     "do": [
+      "Choose one board game, one card game, one sport or yard game and one video game the family already has",
+      "Make four cards with the headings goal, rules, resources and theme",
+      "Ask a grown-up to explain any heading you are not sure about, using a game you both know"
+     ]
+    },
+    {
+     "name": "Play and fill the cards",
+     "do": [
+      "Play each game for about twenty minutes with someone",
+      "Right after each game, write how you win, the three most important rules, and what players collect, spend or use up",
+      "Write what the game pretends to be about, or write no theme if it has none"
+     ]
+    },
+    {
+     "name": "Chart and present",
+     "do": [
+      "Put the four cards in a row on a big sheet of paper",
+      "Draw lines between things that are the same in two games and circle one thing only one game has",
+      "Present the chart to the family and answer which two games are most alike and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-design-basics",
+     "rung": "play-like-a-designer",
+     "can_dos": [
+      "game-design-basics-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-design-basics-play-like-a-designer-2",
+   "name": "The Moment Log",
+   "summary": "The learner plays one favorite game three times with a notebook open, marking each moment that felt exciting, unfair or slow, and then tracks down which rule caused it. It ends with a one-page report on why the game works, written in a designer's words.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn five design words",
+     "do": [
+      "Write the words challenge, balance, pace, chance and reward at the front of a notebook",
+      "Next to each word, write an example from a game you know well",
+      "Explain each word to a grown-up without reading from the page"
+     ]
+    },
+    {
+     "name": "Play and mark moments",
+     "do": [
+      "Play the same game three times on different days",
+      "Each time something feels exciting, unfair or slow, make a quick mark and write three words about it",
+      "Ask the other players after each game which moment they remember most"
+     ]
+    },
+    {
+     "name": "Trace each moment to a rule",
+     "do": [
+      "Pick your six strongest moments and find in the rulebook the rule that caused each one",
+      "Label each moment with one of your five design words"
+     ]
+    },
+    {
+     "name": "Write the one-page report",
+     "do": [
+      "Write one page on what this game does well and where it drags, using at least three design words",
+      "Read it to someone who played with you and ask if they agree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-design-basics",
+     "rung": "play-like-a-designer",
+     "can_dos": [
+      "game-design-basics-1-hands-1",
+      "game-design-basics-1-head-2"
+     ]
+    },
+    {
+     "ladder": "game-development",
+     "rung": 15,
+     "can_dos": [
+      "game-development-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-design-basics-play-like-a-designer-4",
+   "name": "Game Picks for Everyone",
+   "summary": "The learner becomes the family's game matchmaker, finding out what five people of different ages enjoy and writing each a recommendation card that explains the pick in design words. The cards are handed over and at least two of the picks get played.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Interview five people",
+     "do": [
+      "Choose five people of different ages, such as a grandparent, a little cousin, a parent and two friends",
+      "Ask each one what games they like, what bores them and how long they like a game to last",
+      "Write down their answers without arguing with any of them"
+     ]
+    },
+    {
+     "name": "Match a game to each",
+     "do": [
+      "List the games your family and friends own or can borrow from a library",
+      "Pick one game for each person and say which of their answers it fits"
+     ]
+    },
+    {
+     "name": "Write and deliver the pick cards",
+     "do": [
+      "Write a card for each person: the game, why it suits them, and one design word such as pace or chance that explains it",
+      "Hand over the cards and play at least two of the picks with the people you chose them for",
+      "Ask afterwards whether the pick was right, and write what you would change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-design-basics",
+     "rung": "play-like-a-designer",
+     "can_dos": [
+      "game-design-basics-1-heart-1",
+      "game-design-basics-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-design-basics-design-notebook-5",
+   "name": "Mechanic Yes, Mascot No",
+   "summary": "Turn a game idea that leans on someone else's characters into an original one and explain every swap in a notebook spread.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Take apart",
+     "do": [
+      "List a favorite game's mechanics, such as set collection or worker placement, beside its names, art, story and rulebook words",
+      "Color the two kinds differently"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "With a parent, read an official copyright page about games",
+      "Note that ideas and methods of play are treated differently from written rules, art and names"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Replace every borrowed name, character and picture",
+      "Change at least two mechanics so the choices feel different"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have someone who knows the old game look for leftovers",
+      "Fix each",
+      "Write what you were inspired by and what is yours"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-design-basics",
+     "rung": "design-notebook",
+     "can_dos": [
+      "game-design-basics-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-game-design-basics-design-notebook-6",
+   "name": "Vision in Twenty Words",
+   "summary": "Write a one-sentence vision for your game and use it to accept, change or cut ten draft rules.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "State it",
+     "do": [
+      "Write who plays, what they feel and what they do most, in twenty words",
+      "Have a friend say what they expect from it"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Put each draft rule on a slip",
+      "Sort into serves it, fights it or does nothing",
+      "Cut one you love"
+     ]
+    },
+    {
+     "name": "List",
+     "do": [
+      "Write pieces, cost, player count and minutes",
+      "Sketch the board from above with sizes"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "When the idea goes dull, write what bored you",
+      "Set a fifteen-minute task for the next session",
+      "Show a mentor what you kept after a week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "game-design-basics",
+     "rung": "design-notebook",
+     "can_dos": [
+      "game-design-basics-3-hands-1",
+      "game-design-basics-3-hands-2",
+      "game-design-basics-3-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

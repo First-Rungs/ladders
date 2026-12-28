@@ -1,0 +1,252 @@
+{
+ "ladder": "service-club-leadership",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-service-club-leadership-club-president-6",
+   "name": "Forty-Five Minute Agenda Test",
+   "summary": "Chair a term of club meetings that reach every decision and end within five minutes of the plan.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Put the needed decision and minutes beside each item",
+      "Place the hardest item before the midpoint",
+      "Send reports to read ahead"
+     ]
+    },
+    {
+     "name": "Chair",
+     "do": [
+      "Open on time",
+      "Confirm quorum",
+      "Use motion, second, debate and vote",
+      "Stop a report that turns into a new debate"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare planned with real minutes",
+      "Ask the secretary which decision was unclear",
+      "Have the adviser score three meetings on fairness and time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "service-club-leadership",
+     "rung": "club-president",
+     "can_dos": [
+      "service-club-leadership-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-service-club-leadership-club-president-7",
+   "name": "Three Goals on One Page",
+   "summary": "Lead the officer team in setting three measurable year goals and publish an honest result at the end.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Review last year's members, service hours and project results",
+      "Choose three goals with a number, owner and date",
+      "Get the club's vote"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Check one leading sign each month, such as visitors who return",
+      "Move people or money when a goal falls behind"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show target and result beside each other",
+      "Explain one miss without blame",
+      "Have the next officer team choose what to keep"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "service-club-leadership",
+     "rung": "club-president",
+     "can_dos": [
+      "service-club-leadership-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-service-club-leadership-club-president-8",
+   "name": "Second Visit Member Plan",
+   "summary": "Find where new members drop out and change the first month so more of them come back.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Count visitors, second visits, joiners and first project served from attendance records",
+      "Use totals and no private notes"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Interview three current members and, through the adviser, two who left",
+      "List what felt confusing, dull or closed"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Assign a welcoming member, a job by the second visit and a project within a month",
+      "Compare returns next term",
+      "Report the rate and what may explain it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "service-club-leadership",
+     "rung": "club-president",
+     "can_dos": [
+      "service-club-leadership-4-hands-3",
+      "service-club-leadership-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-service-club-leadership-club-president-9",
+   "name": "Minority View Heard First",
+   "summary": "Lead a divided club discussion to a decision most can support while the losing side says it was heard.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Talk with members on each side",
+      "Write the shared goal and the true point of difference",
+      "Ask the adviser to observe"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Invite the smaller side to speak first",
+      "Restate each view until its speaker agrees",
+      "Offer a trial, amendment or time limit before voting"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Record the result and reasons",
+      "Ask two members who disagreed if they were treated fairly",
+      "Have the adviser name any point where you argued from the chair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "service-club-leadership",
+     "rung": "club-president",
+     "can_dos": [
+      "service-club-leadership-4-heart-1",
+      "service-club-leadership-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-service-club-leadership-club-president-10",
+   "name": "Officer Shadow Season",
+   "summary": "Prepare at least two possible successors for each key office through real, supervised practice before elections.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Open",
+     "do": [
+      "Describe every office's hours and duties",
+      "Invite members who have not led",
+      "Make clear that shadowing promises no election result"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Let shadows draft minutes, plan an agenda or balance sample accounts with the officer",
+      "Give one note each time"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a shadow run part of a meeting while you sit with members",
+      "Ask the officer team what is still missing",
+      "Hand candidates the same duty guide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "service-club-leadership",
+     "rung": "club-president",
+     "can_dos": [
+      "service-club-leadership-4-hands-3",
+      "service-club-leadership-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-service-club-leadership-club-president-11",
+   "name": "Sponsor Relationship Year Call",
+   "summary": "Prepare and lead the club's yearly review with its sponsoring organization and leave with written expectations.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read the charter, bylaws, sponsor duties, insurance limits and reporting dates",
+      "List what the club gave and received last year"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "With the adult adviser present, share results and two needs",
+      "Ask what the sponsor values and what it cannot support",
+      "Settle who approves projects"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Send a one-page summary through the adviser",
+      "Correct it from the sponsor's reply",
+      "Bring any changed duty to the club for action"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "service-club-leadership",
+     "rung": "club-president",
+     "can_dos": [
+      "service-club-leadership-4-head-1",
+      "service-club-leadership-4-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

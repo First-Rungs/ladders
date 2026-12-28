@@ -1,0 +1,2390 @@
+{
+ "ladder": "economics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-economics-000-5",
+   "name": "Fair Trade Stickers",
+   "summary": "The learner makes swaps that both people feel happy with.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Offer and agree",
+     "do": [
+      "Show what you'd trade",
+      "Listen to what they want",
+      "Both say yes before anything moves"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask later if it still feels fair",
+      "Stay kind when the answer is no"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 0,
+     "can_dos": [
+      "economics-00-hands-1",
+      "economics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-005-5",
+   "name": "What Did It Cost Me Diary",
+   "summary": "The learner writes what they gave up each time they made a choice.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and write",
+     "do": [
+      "Notice three choices a day",
+      "Name the next best thing you didn't pick"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Find one you'd change",
+      "Say why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 5,
+     "can_dos": [
+      "economics-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-010-3",
+   "name": "Same Thing, Two Prices",
+   "summary": "The learner finds one item at two prices and works out why.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt and guess",
+     "do": [
+      "Compare the same size and kind with an adult",
+      "Think about place, brand, service and timing"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Say which you'd buy",
+      "Name when the higher price could be worth it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 10,
+     "can_dos": [
+      "economics-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-010-4",
+   "name": "Where the Dollar Goes",
+   "summary": "The learner shows how the price of one thing pays many people.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and ask",
+     "do": [
+      "Pick something a local business sells",
+      "Learn with a parent what the business pays for"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Split a paper bill into parts",
+      "Explain why money beats swapping here"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 10,
+     "can_dos": [
+      "economics-10-head-2",
+      "economics-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-030-5",
+   "name": "Savers to Builders Map",
+   "summary": "The learner maps how savings can end up building something.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw and trace",
+     "do": [
+      "Link savers, banks, bonds, shares and a business",
+      "Follow one path both ways"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say why a company might sell shares",
+      "Name one risk for the saver"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 30,
+     "can_dos": [
+      "economics-30-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-060-4",
+   "name": "What This Data Can't Say",
+   "summary": "The student writes the honest limits section for a data study.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and list",
+     "do": [
+      "Use your own regression or a published one",
+      "Name missing factors, reverse causes and sample problems"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask a classmate for another explanation",
+      "Revise the claim"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 60,
+     "can_dos": [
+      "economics-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-060-5",
+   "name": "Firm's Choice Workbook",
+   "summary": "The student solves a set of choice problems and explains each answer in plain words.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Solve and graph",
+     "do": [
+      "Work five problems by hand",
+      "Check the conditions",
+      "Show two of them"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell what the answer means for a real choice",
+      "Redo every miss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 60,
+     "can_dos": [
+      "economics-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-000-1",
+   "name": "Family Swap Shop Afternoon",
+   "summary": "The family sets up a swap shop for one afternoon where everyone brings toys, books or games they are ready to pass on. The learner makes at least two fair swaps, asking and agreeing before anything changes hands.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready to swap",
+     "do": [
+      "Pick three things of your own you are happy to give away for something else",
+      "Set them out on a blanket or table with a drawn sign that says swap shop"
+     ]
+    },
+    {
+     "name": "Make the swaps",
+     "do": [
+      "Ask someone, would you swap your thing for my thing",
+      "Wait until both of you say yes before you hand anything over",
+      "If they say no, say okay and try a different swap"
+     ]
+    },
+    {
+     "name": "Tell the swap story",
+     "do": [
+      "Show your family what you swapped and what you got",
+      "Say how you both agreed and why you think the swap was fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 0,
+     "can_dos": [
+      "economics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-000-3",
+   "name": "This or That Cards",
+   "summary": "The learner makes a deck of picture cards, each with two things they would love, and plays a choosing game with the family where you may only pick one. They practice saying not both and staying calm, and keep the deck for car rides and waiting rooms.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the deck",
+     "do": [
+      "Get ten blank cards, such as index cards or cardboard a grown-up has cut to size",
+      "On each card, draw two things you would really like, such as swings or slide, or ice cream or popcorn"
+     ]
+    },
+    {
+     "name": "Practice the calm words",
+     "do": [
+      "Learn to say, I pick this one, and that is okay, not both",
+      "Take three slow breaths when a choice feels hard"
+     ]
+    },
+    {
+     "name": "Play and teach",
+     "do": [
+      "Play the deck with your family, each person picking one side of every card",
+      "When it is your turn, choose one and say the calm words without grabbing for both",
+      "Teach the game to someone new and explain why you can only pick one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 0,
+     "can_dos": [
+      "economics-00-heart-1",
+      "economics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-000-4",
+   "name": "Shopping Helper, One Choice",
+   "summary": "The learner helps with a family food shop as a real job, finding and carrying things from the list, and is given one family choice: which of two fruits or foods the family buys this time. They pick one calmly and say why, without asking for both.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Pick a shop trip the learner can help on and two foods of about the same size the family is happy to buy",
+      "Agree with the learner before you go that they will choose one, not both"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Help with the shop",
+     "do": [
+      "Find three things from the list with a grown-up and put them in the basket",
+      "Carry or push something you can manage safely, and hold a grown-up's hand in the car park"
+     ]
+    },
+    {
+     "name": "Make the one choice",
+     "do": [
+      "Look at the two foods and pick one",
+      "Say, I choose this one, not both",
+      "At home, tell your family what you might choose next time and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 0,
+     "can_dos": [
+      "economics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-005-1",
+   "name": "Ten Token Family Fair",
+   "summary": "The learner sets up a family fair at home with game stalls that cost tokens to play, then everyone gets only ten tokens, not enough for everything. Each player plans how to spend them and the learner explains what they gave up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the fair",
+     "do": [
+      "Set up four or five stalls, such as a beanbag toss, a puppet show, a drawing booth and a story corner",
+      "Give each stall a token price so that everything together costs about twenty tokens",
+      "Cut out ten paper tokens for each player"
+     ]
+    },
+    {
+     "name": "Run the fair",
+     "do": [
+      "Each player looks at all the stalls and plans before spending",
+      "Play until all tokens are spent"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Tell what it cost",
+     "do": [
+      "Say which stalls you chose and which one you most wanted but could not afford",
+      "Explain that the stall you gave up was the real cost of your choice",
+      "Ask each player the same question and write down their answers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 5,
+     "can_dos": [
+      "economics-05-hands-1",
+      "economics-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-005-3",
+   "name": "Fair Share Server",
+   "summary": "For two weeks the learner is in charge of sharing out something limited at family snacks or dessert, like a plate of fruit or a bag of crackers. Each time they choose a way to split it and say why it is fair.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the job",
+     "do": [
+      "Agree with your family which snack you will share out each day",
+      "Learn the classic rule: one person splits, the other picks first"
+     ]
+    },
+    {
+     "name": "Share every day",
+     "do": [
+      "Split the snack by counting or sharing out pieces, without a knife, so everyone gets a fair share",
+      "Say out loud why you split it that way, like equal pieces, or more for someone who missed lunch",
+      "Try at least three different fair rules across the two weeks"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "Tell your family which rule felt fairest and why",
+      "Ask each person if they agreed and listen to their answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 5,
+     "can_dos": [
+      "economics-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-005-4",
+   "name": "The Road Not Taken Comic",
+   "summary": "The learner picks a real choice they made this month and draws a two-path comic: one path shows what they chose, the other shows the next-best thing they gave up. The comic ends with a panel naming that next-best thing as the cost.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick the choice",
+     "do": [
+      "Think of a real choice you made, like spending saved money or picking one club over another",
+      "List everything you could have done instead and circle the one you wanted most after your pick"
+     ]
+    },
+    {
+     "name": "Draw the comic",
+     "do": [
+      "Draw three panels for the path you took",
+      "Draw three panels for the circled path you gave up",
+      "Add a last panel that says what the choice cost you"
+     ]
+    },
+    {
+     "name": "Share it",
+     "do": [
+      "Read your comic aloud to your family",
+      "Explain why the cost is the next-best thing and not everything else you could have done"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 5,
+     "can_dos": [
+      "economics-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-010-1",
+   "name": "Barter Island Board Game",
+   "summary": "The learner designs a board game set on an island where players must swap goods directly, then adds a shell money rule halfway through. The family plays both versions and the learner explains why money made trading easier.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design the game",
+     "do": [
+      "Draw an island board with four spaces that each make one good, like fish, wood, fruit and cloth",
+      "Write goal cards that make each player need goods they do not produce",
+      "Write the swap-only rule: you can only get a good by trading a good for it"
+     ]
+    },
+    {
+     "name": "Play swap-only",
+     "do": [
+      "Play one round with swaps only and keep every trade you agree, even if you regret it",
+      "Child notes each time a trade failed because the other player did not want what you had"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Add money and explain",
+     "do": [
+      "Add shells as money that every player accepts and play again",
+      "Count how many trades happened in each round",
+      "Explain to your family, with one failed swap as the example, why money made trading easier"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 10,
+     "can_dos": [
+      "economics-10-head-1",
+      "economics-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-010-2",
+   "name": "Sibling Chore Trade Pact",
+   "summary": "The learner strikes a written chore trade with a sibling, friend or parent for a few weeks, such as setting the table on Monday in return for help with the recycling on Thursday. They keep their side every time, even on the days they wish they had not agreed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write the trade",
+     "do": [
+      "Agree a chore swap with your partner that you both think is fair, using chores you already do safely, like setting the table or sorting recycling",
+      "Write it down with the days and both names, and both sign it"
+     ]
+    },
+    {
+     "name": "Keep your side",
+     "do": [
+      "Do your side on every agreed day and tick it off on the sheet",
+      "On a day you do not want to, do it anyway and write one line about how that felt"
+     ]
+    },
+    {
+     "name": "Settle and review",
+     "do": [
+      "At the end, check the sheet together to see that both sides were kept",
+      "Explain how a job someone pays for works the same way: work given in return for something agreed",
+      "Decide together whether to renew, change or end the deal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 10,
+     "can_dos": [
+      "economics-10-heart-1",
+      "economics-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-000-6",
+   "name": "Red Cup or Blue Cup",
+   "summary": "Pick one of two things at the same moment every day until choosing one and leaving the other feels ordinary.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Offer",
+     "do": [
+      "Hold up two real choices you can live with, such as two cups or two bedtime books",
+      "Ask \"which one?\" and wait"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Point to one or say its name",
+      "Wave goodbye to the other"
+     ]
+    },
+    {
+     "name": "Stay with it",
+     "do": [
+      "Use the one you picked until the end",
+      "Hear your grown-up say \"not both, maybe that one tomorrow\""
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "At supper, say what you chose",
+      "Say what you left"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 0,
+     "can_dos": [
+      "economics-00-head-1",
+      "economics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-000-7",
+   "name": "Picnic Basket Is Full",
+   "summary": "Pack a small picnic basket that cannot hold everything on the blanket, and eat what you chose.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Lay out",
+     "do": [
+      "Put ten safe picnic things on a blanket, such as a ball, a book, a big blanket and fruit",
+      "Pick a basket that fits about five"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Pack",
+     "do": [
+      "Try things in until the lid closes",
+      "Take one out each time it will not shut"
+     ]
+    },
+    {
+     "name": "Say it",
+     "do": [
+      "Finish the sentence \"I wanted this and this, but there was only room for this\"",
+      "Point to what stayed behind"
+     ]
+    },
+    {
+     "name": "Go",
+     "do": [
+      "Carry the basket outside",
+      "Use only what is inside",
+      "Talk about what each person would choose next time"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 0,
+     "can_dos": [
+      "economics-00-head-1",
+      "economics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-005-6",
+   "name": "One Blanket Free Afternoon",
+   "summary": "Choose one of three afternoons for the whole family, and draw what the choice cost even though no money was used.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Offer three",
+     "do": [
+      "Put pictures of a park, a fort and a baking afternoon on the floor",
+      "Agree there is time for only one"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Have each person put their first and second picks in order",
+      "Choose together",
+      "Share the couch, turns or snacks evenly and say why that split is fair"
+     ]
+    },
+    {
+     "name": "Draw the cost",
+     "do": [
+      "Draw your own second pick in a cloud above the thing you did",
+      "Explain that this next-best thing is the cost, not everything you missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 5,
+     "can_dos": [
+      "economics-05-head-1",
+      "economics-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-015-6",
+   "name": "Pencil Resource Map",
+   "summary": "Trace one wooden pencil or loaf of bread back to nature, workers and machines on a wall map.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take it apart",
+     "do": [
+      "List every material you can see",
+      "Look up where wood, graphite, rubber or wheat comes from"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Use green cards for natural resources, blue for people's work and red for tools, machines and buildings",
+      "Lay them in the order they are needed"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "String each card to the next step",
+      "Count how many jobs it took before you ever touched it"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Have someone remove one card, such as the sawmill",
+      "Explain which steps stop and what might replace it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 15,
+     "can_dos": [
+      "economics-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-015-7",
+   "name": "Bookmark Line Against Solo",
+   "summary": "Run a production game that measures whether splitting the work really makes more good bookmarks.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "Choose five steps, such as fold, cut, punch, thread and draw",
+      "Agree on a sample that counts as good"
+     ]
+    },
+    {
+     "name": "Round one",
+     "do": [
+      "Have each person make whole bookmarks alone for eight minutes",
+      "Count only the good ones per person"
+     ]
+    },
+    {
+     "name": "Round two",
+     "do": [
+      "Put one person on each step for eight minutes",
+      "Count again",
+      "Mark where bookmarks piled up"
+     ]
+    },
+    {
+     "name": "Fix the jam",
+     "do": [
+      "Move a helper to the slow step",
+      "Run round three",
+      "Chart all three rounds and explain the change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 15,
+     "can_dos": [
+      "economics-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-015-8",
+   "name": "Dullest Job in the Factory",
+   "summary": "Keep the dullest step in a family or class production line for three weeks and get better at it instead of trading it away.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Take the job",
+     "do": [
+      "Choose a real repeated task, such as folding laundry squares or stuffing newsletters",
+      "Learn the exact finish wanted"
+     ]
+    },
+    {
+     "name": "Work your step",
+     "do": [
+      "Count finished pieces and rejects each time",
+      "Stay until the line stops, not until you are bored"
+     ]
+    },
+    {
+     "name": "Improve one thing",
+     "do": [
+      "Move a pile closer or change your hand order",
+      "See if the count rises with no more rejects"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show the line what goes wrong further on when your step is sloppy",
+      "Teach your best trick to whoever takes over"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 15,
+     "can_dos": [
+      "economics-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-015-9",
+   "name": "Main Street Goods and Services Walk",
+   "summary": "Walk a shopping street with a grown-up and sort twenty workplaces by whether they make goods, sell goods or do services.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk",
+     "do": [
+      "Stop at each door",
+      "Say what a customer leaves with: a thing, a job done or both"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Mark G, S or both on your list",
+      "Argue the hard ones, such as a restaurant or a shoe repair shop"
+     ]
+    },
+    {
+     "name": "Flip it",
+     "do": [
+      "Choose three workers",
+      "Name something they produce at work and something they consume at lunch"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Draw the street with your marks",
+      "Quiz someone at home on three hard ones"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 15,
+     "can_dos": [
+      "economics-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-015-10",
+   "name": "Resource Report for a Kitchen Baker",
+   "summary": "Act as resource manager for a family baking day and give the baker a sheet of everything the batch truly used.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List before",
+     "do": [
+      "Write flour, water, eggs and fruit",
+      "Add workers and minutes",
+      "Add bowls, oven and kitchen"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Mark each resource as it is used, from the table while a grown-up handles the oven",
+      "Notice which are used up and which are there tomorrow"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Write how many pieces were made and what ran short",
+      "Say which one extra resource would have made more"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Explain to the baker who produced and who consumed",
+      "Keep the sheet for the next batch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 15,
+     "can_dos": [
+      "economics-15-head-2",
+      "economics-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-020-6",
+   "name": "Strawberry Price Season Chart",
+   "summary": "Record the price of one fresh food every week for a season and explain the bends in the line.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a crop with a harvest season",
+      "Fix the same shop, size and quality",
+      "Write down the price per pound"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Visit or check the shelf tag with a parent on the same day each week",
+      "Note sales, empty shelves and weather news"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Label weeks across and price up",
+      "Start the scale honestly",
+      "Mark the season's start and end"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say which bends came from more to sell and which from more people wanting it",
+      "Say what you cannot tell"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 20,
+     "can_dos": [
+      "economics-20-hands-1",
+      "economics-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-020-7",
+   "name": "Made-Where Label Map",
+   "summary": "Find where thirty things in your home were made or grown and work out why they came from there.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt",
+     "do": [
+      "Read labels on clothes, food, tools and toys",
+      "Write item, country and what it is made of"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Place a dot for each",
+      "Count the countries",
+      "Circle anything made close to home"
+     ]
+    },
+    {
+     "name": "Reason",
+     "do": [
+      "Choose five and suggest why there, such as climate, a natural resource, skills or special factories",
+      "Look up one to see if you were right"
+     ]
+    },
+    {
+     "name": "Turn it round",
+     "do": [
+      "Find something your own region sends away",
+      "Draw the arrow and say what comes back for it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 20,
+     "can_dos": [
+      "economics-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-020-8",
+   "name": "Lemonade Shortage Auction",
+   "summary": "Run three quick family auctions with paper cups of lemonade and watch scarcity move the price.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Give each person ten paper tokens",
+      "Say each token left over is worth one vote on the evening's game, so nobody spends without thinking"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Run three rounds",
+     "do": [
+      "Sell eight cups, then three, then three again after a salty snack",
+      "Write every winning bid"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Line up the three average prices",
+      "Say whether supply or demand changed each time"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Guess the price if ten cups appear",
+      "Run it and check"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 20,
+     "can_dos": [
+      "economics-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-020-9",
+   "name": "Is or Should Sorting Desk",
+   "summary": "Sort thirty statements into \"what is\" and \"what should be\" until a mentor cannot catch you out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Copy lines from news headlines and ads",
+      "Add some of your own, such as \"rents rose last year\" and \"rents are too high\""
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Ask \"could we check this with evidence?\"",
+      "Put false but checkable statements on the \"is\" side too"
+     ]
+    },
+    {
+     "name": "Split the mixed ones",
+     "do": [
+      "Cut a sentence such as \"bus fares unfairly rose\" into its fact and its judgment",
+      "Read both halves back to check nothing was lost"
+     ]
+    },
+    {
+     "name": "Sign-off",
+     "do": [
+      "Take ten new ones from your mentor",
+      "Give a reason for each",
+      "Get nine right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 20,
+     "can_dos": [
+      "economics-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-020-10",
+   "name": "Farm Stand Price Interview",
+   "summary": "Go with a parent to a market and ask three sellers how they decide a price and when they change it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write four questions about cost, bad weather, busy days and leftovers at closing time",
+      "Practice them on a parent"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Go when it is quiet",
+      "Stay with your parent",
+      "Write answers in the seller's own words"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Note one price at opening and near closing",
+      "Count how much was left"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Match each answer to supply or demand",
+      "Find one reason that fits neither, such as loyalty or habit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 20,
+     "can_dos": [
+      "economics-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-025-6",
+   "name": "Reward, Cost and Side Effect",
+   "summary": "Test one small reward and one small cost at home for two weeks and look for effects nobody planned.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Agree with a parent on two behaviors, such as lights left on or shoes by the door",
+      "Count each for four days before changing anything"
+     ]
+    },
+    {
+     "name": "Add incentives",
+     "do": [
+      "Give one behavior a benefit, such as choosing the music, and the other a cost, such as one extra dish to dry",
+      "Tell everyone the rule before it starts"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Keep the same count each day",
+      "Write any trick or side effect, such as hiding shoes"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Explain which incentive changed what people did",
+      "Say whether it might last when it stops"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 25,
+     "can_dos": [
+      "economics-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-025-8",
+   "name": "Double Auction Record Keeper",
+   "summary": "Be the official recorder of a classroom or club trading game and draw the chart that shows prices closing in.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Have an adult deal buyer cards with a top price and seller cards with a lowest price",
+      "Draw a table with round, trade number and price"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write each trade as it is called",
+      "Do not tell anyone the hidden numbers"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Plot every trade in order",
+      "Mark each round's highest and lowest price"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show the gap shrinking",
+      "Compare the last round with where the card values cross"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 25,
+     "can_dos": [
+      "economics-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-025-9",
+   "name": "Honest Mistake Rulebook",
+   "summary": "Write a fair rulebook for a market game, including how to own up to an error that helped you, and test it with younger players.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Cover how to call an offer, when a trade is final and who settles a dispute",
+      "Keep it to one page"
+     ]
+    },
+    {
+     "name": "Add the honesty rule",
+     "do": [
+      "Say how a player reports extra tokens or a price written wrong",
+      "Decide how the fix is made without shaming anyone"
+     ]
+    },
+    {
+     "name": "Play-test",
+     "do": [
+      "Teach three younger children with a grown-up there",
+      "Plant one error in your own favor and correct it out loud"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Change any rule that needed explaining twice",
+      "Leave the book with the game"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 25,
+     "can_dos": [
+      "economics-25-heart-1",
+      "economics-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-030-6",
+   "name": "Shifted Curve News File",
+   "summary": "Turn eight news stories into supply and demand graphs and call the direction of price and quantity before you read the ending.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Choose stories about real goods, such as a frost, a new fashion or a cheaper way of making something",
+      "Cover the part that gives the price"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Label axes and the crossing point",
+      "Shift one curve only",
+      "Mark the new price and quantity"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Uncover the story",
+      "Explain any miss, such as two curves moving at once"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Use one graph to show the difference between a shift and a move along the curve",
+      "Let your listener draw the next one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 30,
+     "can_dos": [
+      "economics-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-030-7",
+   "name": "Three Numbers Behind the News",
+   "summary": "Find the latest output, inflation and unemployment figures on official sites and explain what each leaves out.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Go to the national statistics agencies, not a news page",
+      "Write figure, period and release date for each"
+     ]
+    },
+    {
+     "name": "Say it plainly",
+     "do": [
+      "Explain real against nominal output, the basket behind inflation and who counts as unemployed",
+      "Use no word you could not define"
+     ]
+    },
+    {
+     "name": "Find the gap",
+     "do": [
+      "Name one thing each misses, such as unpaid care, your own family's basket or people who stopped looking",
+      "Find a second figure that helps fill the gap"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Take five questions from a parent, such as \"if inflation falls, do prices fall?\"",
+      "Answer without notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 30,
+     "can_dos": [
+      "economics-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-030-8",
+   "name": "Club Budget Trade-Off Table",
+   "summary": "Lay out a real club or class spending decision so members can see what every option gives up.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Get the budget and three proposals",
+      "Price each one fully, including upkeep, time and storage"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Make a row for benefits, who gains and risks",
+      "Name the next-best use of the same money for each"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Cut the budget by a fifth",
+      "See which option still stands"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Explain the table without giving your vote",
+      "Answer questions",
+      "Record the decision and what was given up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 30,
+     "can_dos": [
+      "economics-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-030-9",
+   "name": "Fare Rise From Every Seat",
+   "summary": "Write the strongest honest case for four people in a bus fare debate before you allow yourself an opinion.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose voices",
+     "do": [
+      "Take a daily rider, the transit manager, a taxpayer who drives and a driver's union",
+      "Find one real source for each"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Write six sentences for each that they would sign",
+      "Use supply, demand, cost and who pays"
+     ]
+    },
+    {
+     "name": "Check fairness",
+     "do": [
+      "Ask someone from each side of the question which case sounds mocked",
+      "Rewrite it"
+     ]
+    },
+    {
+     "name": "Then judge",
+     "do": [
+      "Separate the facts all four share from the values they weigh differently",
+      "Add your view last, in two sentences"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 30,
+     "can_dos": [
+      "economics-30-heart-1",
+      "economics-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-030-10",
+   "name": "Household Inflation Basket",
+   "summary": "Build your family's own price index and compare it with the official one for a season.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose the basket",
+     "do": [
+      "With a parent, list fifteen things you buy often",
+      "Weight each by its share of spending, keeping amounts private"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Take the same prices once a month",
+      "Set the first month at 100"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Multiply each price change by its weight",
+      "Add them up",
+      "Chart your index beside the published one"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say which item drove the gap",
+      "Decide whether substitution, such as buying another brand, hides part of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 30,
+     "can_dos": [
+      "economics-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-040-5",
+   "name": "Midpoint Elasticity Lab",
+   "summary": "Measure how buyers respond to a price change with real or published sales figures and advise whether revenue would rise.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get data",
+     "do": [
+      "Use a school shop's past records with permission, or a published table of prices and quantities",
+      "Plot them before you calculate"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Use the midpoint formula",
+      "Label each good elastic or inelastic",
+      "Check total revenue before and after each change"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Compare a good with close substitutes to one with none",
+      "Compare a week with a year"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Write a half-page to a seller of each",
+      "Say what else changed at the same time that could spoil your estimate"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 40,
+     "can_dos": [
+      "economics-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-040-6",
+   "name": "Fix the Creek Three Ways",
+   "summary": "Compare a rule, a tax and a tradable permit for one pollution case and show where each could go wrong.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the numbers",
+     "do": [
+      "Give three made-up factories different clean-up costs per ton",
+      "Set the total cut needed"
+     ]
+    },
+    {
+     "name": "Work each",
+     "do": [
+      "Find who cuts and the total cost under an equal rule, a tax and trading",
+      "Show which one reaches the cut at least cost"
+     ]
+    },
+    {
+     "name": "Check the government side",
+     "do": [
+      "Add one failure, such as poor monitoring, lobbying or a tax set too low",
+      "Rework the numbers with it in"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Recommend one for the case",
+      "State what fact would change your mind"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 40,
+     "can_dos": [
+      "economics-40-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-040-7",
+   "name": "Two Bakers Comparative Advantage",
+   "summary": "Work a trade example where one person is better at everything, and prove both still gain.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Let Ana bake 6 loaves or 3 pies an hour and Ben 2 loaves or 2 pies",
+      "Find what each gives up for one pie"
+     ]
+    },
+    {
+     "name": "Trade",
+     "do": [
+      "Have Ben, whose pie costs 1 loaf, make pies and Ana, whose pie costs 2, make loaves",
+      "Swap at one and a half loaves a pie"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show each one's loaves and pies with eight hours, before and after",
+      "Check nobody ends with less"
+     ]
+    },
+    {
+     "name": "Stretch",
+     "do": [
+      "Find a price at which one refuses",
+      "Redo it with two countries and name who inside a country could lose"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 40,
+     "can_dos": [
+      "economics-40-head-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-040-8",
+   "name": "Recession Shading Workbook",
+   "summary": "Chart decades of inflation and unemployment from an official source, shade the recessions and explain three of them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Download",
+     "do": [
+      "Take the full series and its notes",
+      "Write the units, seasonal adjustment and release date"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Plot both on one time axis",
+      "Shade recessions by the official dating committee's dates, not by eye"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Choose three recessions with different causes",
+      "Write what moved first, what lagged and what policy did"
+     ]
+    },
+    {
+     "name": "Question",
+     "do": [
+      "Find a stretch where inflation and unemployment rose together",
+      "Explain why a simple trade-off fails there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 40,
+     "can_dos": [
+      "economics-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-040-9",
+   "name": "Explain Only Podcast Season",
+   "summary": "Record six five-minute explanations of hot economic topics in which no listener can tell how you would vote.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "List topics such as minimum wage, tariffs and rent control",
+      "Find a survey of economists for each if one exists"
+     ]
+    },
+    {
+     "name": "Script",
+     "do": [
+      "State the question, what most economists agree on and where they split",
+      "Give the evidence each side leans on"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Play each to two people who disagree",
+      "Ask them to guess your view",
+      "Rewrite any line that gave it away"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Listen to the first and last again",
+      "List the loaded words you stopped using",
+      "Keep the recordings in the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 40,
+     "can_dos": [
+      "economics-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-060-6",
+   "name": "Two Firms, One Price War",
+   "summary": "Model a price war between two shops as a game, find its equilibrium and test it with real players.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Write a payoff table for \"hold\" and \"cut\"",
+      "Underline each best response",
+      "Mark the Nash equilibrium"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Have pairs choose secretly once, then for ten rounds",
+      "Do not reveal when the last round is"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Count cooperation in one-shot and repeated play",
+      "Explain what the shadow of the future does"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Rewrite the payoffs for two countries on tariffs or two fishing boats",
+      "Say what a treaty or rule would change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 60,
+     "can_dos": [
+      "economics-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-060-7",
+   "name": "Lagrange at the Lunch Counter",
+   "summary": "Solve a consumer's choice by calculus, then explain every symbol to someone who has never taken it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Solve",
+     "do": [
+      "Maximize x to the one-half times y to the one-half with income 60 and prices 3 and 2",
+      "Reach x of 10 and y of 15"
+     ]
+    },
+    {
+     "name": "Read it",
+     "do": [
+      "Check that the last unit of money buys equal satisfaction in both goods",
+      "Say what the multiplier means"
+     ]
+    },
+    {
+     "name": "Shock it",
+     "do": [
+      "Raise the price of x to 4",
+      "Split the change into substitution and income effects"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell the story in one paragraph with no symbols",
+      "Have a non-economist predict the next price change from it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 60,
+     "can_dos": [
+      "economics-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-060-8",
+   "name": "Schooling and Pay Regression",
+   "summary": "Run one simple regression on public data and write a paragraph that refuses to claim more than it shows.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose two variables, such as schooling and earnings by area",
+      "Read how each was measured",
+      "Plot before you fit"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Record slope, standard error, confidence interval and R-squared",
+      "Put the slope in a sentence with units"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "List three other explanations, one of them reverse cause",
+      "Drop the most extreme point and rerun"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Say what the data cannot show",
+      "Describe the comparison that would come closer to cause"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 60,
+     "can_dos": [
+      "economics-60-hands-1",
+      "economics-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-060-9",
+   "name": "Residuals Before Coffee",
+   "summary": "Take one small public data set each week for a month and read its residuals before you read its slope.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Fit",
+     "do": [
+      "Run a line",
+      "Save the leftovers",
+      "Plot them against the fitted values and against time"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Look for a curve, a widening fan, clusters and one point that drags the line",
+      "Name what each does to the slope or its standard error"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Try a log, a group variable or robust standard errors",
+      "Keep both versions and say why"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "At the end, line up four write-ups",
+      "Mark the caution you repeated and the one you forgot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 60,
+     "can_dos": [
+      "economics-60-hands-1",
+      "economics-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-070-6",
+   "name": "Growth Model Against Forty Countries",
+   "summary": "Take the Solow growth model to country data and show where it holds, bends and breaks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Derive",
+     "do": [
+      "Find the steady state from savings, population growth and depreciation",
+      "Do it by hand before you simulate"
+     ]
+    },
+    {
+     "name": "Simulate",
+     "do": [
+      "Raise the savings rate",
+      "Plot the jump in growth that fades",
+      "Separate the level from the growth rate"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Use an international data set for forty countries",
+      "Compare predicted with actual income per worker",
+      "Find what productivity must explain"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give two pages on conditional convergence with the outliers named",
+      "Give your best account of one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 70,
+     "can_dos": [
+      "economics-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-070-7",
+   "name": "Four Routes to Cause",
+   "summary": "Defend or sink the identification in four published studies: a trial, a difference-in-differences, an instrument and a natural experiment.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read for the assumption",
+     "do": [
+      "Write each paper's key belief in one sentence, such as parallel trends or the instrument touching the outcome one way only",
+      "Mark the page where it is defended"
+     ]
+    },
+    {
+     "name": "Attack",
+     "do": [
+      "Look for attrition, anticipation, weak first stages and spillovers",
+      "Check whether the authors tested them"
+     ]
+    },
+    {
+     "name": "Restate",
+     "do": [
+      "Say exactly whose effect is estimated, such as people moved by the instrument",
+      "Name a group it says nothing about"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a faculty member pick one",
+      "Give the strongest criticism and the author's best reply"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 70,
+     "can_dos": [
+      "economics-70-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-070-8",
+   "name": "Thesis Data Diary",
+   "summary": "Write your thesis with a dated diary of every choice, so that a null result is as presentable as a striking one.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Commit",
+     "do": [
+      "Write the question, sample, main outcome and preferred specification before you look at results",
+      "Have your adviser date it"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Record each dropped observation, new control and failed idea with the reason",
+      "Never delete an entry"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Put the first specification in the main table",
+      "Show the ones that disagree beside it"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present to faculty",
+      "Use the diary to answer \"how many regressions did you run?\""
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 70,
+     "can_dos": [
+      "economics-70-hands-1",
+      "economics-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-070-9",
+   "name": "AI Data Clean With Traps",
+   "summary": "Direct an AI coding tool to clean a messy public data set that you have first loaded with known faults.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Copy the raw file and lock it",
+      "Plant ten faults, such as a missing code of 99, doubled rows and pounds mixed with kilograms"
+     ]
+    },
+    {
+     "name": "Direct",
+     "do": [
+      "Write the task as rules with expected row counts",
+      "Ask for a script, not a finished file"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Recompute five totals by hand",
+      "Compare counts at every merge",
+      "See which traps got through"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Hand your supervisor the script and a list of silent changes",
+      "Write the rule you will use next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 70,
+     "can_dos": [
+      "economics-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-070-10",
+   "name": "Exchange Rate Policy Brief Night",
+   "summary": "Teach a public evening on why a currency moves and what that does to jobs, prices and debts in two countries.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a past episode, such as a peg that broke",
+      "Collect rates, reserves, interest and trade figures"
+     ]
+    },
+    {
+     "name": "Model",
+     "do": [
+      "Use the idea that a country cannot keep a fixed rate, free capital flows and its own monetary policy at once",
+      "Show which one your country gave up"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Run it through three people: an exporter, a traveler and a firm that owes foreign debt",
+      "Ask the room who gains and who loses"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Give a four-question card at the end",
+      "Find the point most people missed",
+      "Rewrite that part"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 70,
+     "can_dos": [
+      "economics-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-070-11",
+   "name": "When the Hypothesis Loses",
+   "summary": "Present an undergraduate finding that failed to support your hypothesis at a student conference, with nothing hidden.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find it honestly",
+     "do": [
+      "Choose your own null",
+      "Give the confidence interval and say which effects it rules out"
+     ]
+    },
+    {
+     "name": "Check power",
+     "do": [
+      "Work out the smallest effect your sample could have found",
+      "Say if \"no effect\" or \"no idea\" is the fair reading"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Put the hypothesis and the miss on the first slide",
+      "Cut every hint of \"nearly significant\""
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Answer questions",
+      "Ask a listener to state your result",
+      "Post the slides with the code"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 70,
+     "can_dos": [
+      "economics-70-heart-1",
+      "economics-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-080-8",
+   "name": "One Page for the Mayor",
+   "summary": "Cut a forty-page public study to one page that a busy decision-maker can use in three minutes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Dig",
+     "do": [
+      "Find the one finding that bears on the decision",
+      "Write its size and uncertainty in plain units"
+     ]
+    },
+    {
+     "name": "Lay it out",
+     "do": [
+      "Put the finding first",
+      "Give three options with cost, effect and who carries the risk",
+      "Put method in one line"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Hand it to someone outside economics for three minutes",
+      "Take it away",
+      "Ask what they would decide and why"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Rewrite what they misread",
+      "Have the analyst who wrote the study confirm nothing is overstated"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 80,
+     "can_dos": [
+      "economics-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-080-9",
+   "name": "Unwelcome Number Rehearsal",
+   "summary": "Practice telling a client that their favorite project does not pay, until you can do it calmly and leave the evidence unbent.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Take a finished analysis with a negative result",
+      "Write the first sentence with the number in it"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a colleague press three ways: charm, anger and \"can you just change the assumption?\"",
+      "Pause two breaths before each answer"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Offer to show any assumption's effect in public",
+      "Refuse to hide one",
+      "Say what evidence would change the result"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "List every phrase where you softened the finding",
+      "Do it again",
+      "Get a senior analyst's sign-off"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 80,
+     "can_dos": [
+      "economics-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-080-10",
+   "name": "Shadow Price Reading Circle",
+   "summary": "Lead colleagues through four ways of pricing things no market sells, using studies that disagree.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take one study each of travel cost, house prices, stated preference and wage-risk trade-offs",
+      "Send the data tables ahead with the paper"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "At each meeting, rebuild one number from the paper",
+      "Find the assumption that moves it most"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Ask whose willingness to pay counts when incomes differ",
+      "Work an example with distribution weights"
+     ]
+    },
+    {
+     "name": "Leave behind",
+     "do": [
+      "Write a two-page guide on which method to trust for which question",
+      "Have the group correct it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 80,
+     "can_dos": [
+      "economics-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-economics-080-11",
+   "name": "Sector Dashboard With an Owner",
+   "summary": "Build a small dashboard on one sector for a real team, with a definition and an owner for every number.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Find out which decisions it must serve",
+      "Refuse any chart that serves none"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Choose six indicators",
+      "Note source, lag, revisions and seasonal adjustment beside each",
+      "Mark which lead and which follow"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Rebuild two years of history",
+      "See whether it would have warned of the last turn"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Train the owner",
+      "Write what each number cannot say",
+      "Set a date to retire charts nobody used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "economics",
+     "rung": 80,
+     "can_dos": [
+      "economics-80-hands-1",
+      "economics-80-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

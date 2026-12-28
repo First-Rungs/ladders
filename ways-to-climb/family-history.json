@@ -1,0 +1,685 @@
+{
+ "ladder": "family-history",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-family-history-000-1",
+   "name": "Who Is in Grandma's Photos",
+   "summary": "The learner sits with a grandparent and a box or album of family photos and points out every relative they know. The grandparent names the rest, and a grown-up writes the names on a separate card kept with each photo, never on the photo itself.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Open the album together",
+     "do": [
+      "Wash and dry your hands before you touch the photos",
+      "Let your grandparent turn the pages or hand you each photo",
+      "Point to every person you know and say their name"
+     ]
+    },
+    {
+     "name": "Learn new faces",
+     "do": [
+      "Ask who the people you do not know are",
+      "Pick three new people and repeat their names out loud",
+      "Watch the grown-up write the names on a card that sits next to the photo"
+     ]
+    },
+    {
+     "name": "Name them all again",
+     "do": [
+      "A few days later, look at the same photos with a parent",
+      "Point to each relative and name them, including your three new ones"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 0,
+     "can_dos": [
+      "family-history-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-history-000-2",
+   "name": "Where We Grew Up Map",
+   "summary": "The learner learns the names of their parents and grandparents and where each one grew up, then draws a map with a little picture of each person in their place. They can tell the whole map from memory at the end.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask the questions",
+     "do": [
+      "Ask each parent their full name and where they grew up",
+      "Ask, by visit or phone, each grandparent the same question, or ask a parent if they are no longer living"
+     ]
+    },
+    {
+     "name": "Draw the map",
+     "do": [
+      "Find each place on a paper map or globe with a grown-up",
+      "Draw a big simple map and put a picture of each person where they grew up",
+      "Draw your own home on the map too"
+     ]
+    },
+    {
+     "name": "Tell it from memory",
+     "do": [
+      "Turn the map over and name each parent and grandparent and where they grew up",
+      "Show the map to a grandparent and tell them what you learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 0,
+     "can_dos": [
+      "family-history-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-history-000-3",
+   "name": "Family Story Night",
+   "summary": "Once a week for a few weeks an older relative, in person or on the phone, tells the learner one family story, and the learner listens all the way to the end. Afterwards the learner draws the story, and the drawings become a little book.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get ready to listen",
+     "do": [
+      "Pick a story night each week with a parent and an older relative",
+      "Practice listening to a parent's short story without talking until the end"
+     ]
+    },
+    {
+     "name": "Listen to the end each week",
+     "do": [
+      "Sit still and listen to the whole story",
+      "Save your questions until the story is finished, then ask one",
+      "Say thank you for the story"
+     ]
+    },
+    {
+     "name": "Make the story book",
+     "do": [
+      "Draw a picture of each story the next day",
+      "Staple the pictures into a book with a grown-up",
+      "Show the book to the storyteller and tell them which story you liked best"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 0,
+     "can_dos": [
+      "family-history-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-history-000-4",
+   "name": "Visit Where They Grew Up",
+   "summary": "The family goes to see a place where a parent or grandparent grew up, such as the street, the old school or the town square, and the relative tells a story about it right there. If the place is too far away, the family looks through photos of it instead and the relative tells the story at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the place",
+     "do": [
+      "Ask a parent or grandparent where they grew up",
+      "Choose one spot there that has a story, like their old house or school"
+     ]
+    },
+    {
+     "name": "Go and hear the story",
+     "do": [
+      "Stand at the spot with your relative",
+      "Listen to their story about it all the way through",
+      "Ask one question when they finish"
+     ]
+    },
+    {
+     "name": "Draw and tell",
+     "do": [
+      "Draw the place and the person who grew up there",
+      "Tell another family member whose place it was and where it is"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 0,
+     "can_dos": [
+      "family-history-00-head-1",
+      "family-history-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-history-000-5",
+   "name": "Make a Family Memory Game",
+   "summary": "In one afternoon the learner and family make a matching game from paper copies of relatives' photos, with a name card for each face. They play until the learner can match every face to its name.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the cards",
+     "do": [
+      "A parent prints or copies photos of parents, grandparents and other relatives so no original is cut",
+      "The learner glues each copy onto a card",
+      "The learner helps write or trace a name card for each person"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play and learn",
+     "do": [
+      "Play matching: turn over a face and find the right name",
+      "Say one thing about each person when you match them, like where they grew up"
+     ]
+    },
+    {
+     "name": "Match them all without help",
+     "do": [
+      "Match every face to its name with no hints",
+      "Teach the game to a visiting relative"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 0,
+     "can_dos": [
+      "family-history-00-hands-1",
+      "family-history-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-history-010-1",
+   "name": "Family Tree on the Wall",
+   "summary": "The learner draws a large pedigree chart back to their grandparents on a big sheet of paper, filling in names, birth places and years from what the family already knows. They hang it up and explain ancestor, descendant and family tree using it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the words",
+     "do": [
+      "Look up ancestor, descendant and family tree with a parent",
+      "Say who your ancestors are and who could be your descendants one day"
+     ]
+    },
+    {
+     "name": "Gather what the family knows",
+     "do": [
+      "Make a list for you, your parents and your four grandparents",
+      "Ask relatives for each person's full name, where they were born and the year",
+      "Put a question mark where nobody knows for sure"
+     ]
+    },
+    {
+     "name": "Draw and explain the chart",
+     "do": [
+      "Draw the pedigree chart with you on one side and branches back to your grandparents",
+      "Hang it up and walk a relative through it, using the words ancestor and descendant"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 10,
+     "can_dos": [
+      "family-history-10-hands-2",
+      "family-history-10-head-1"
+     ]
+    },
+    {
+     "ladder": "building-a-family-tree",
+     "rung": "first-chart",
+     "can_dos": [
+      "building-a-family-tree-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-history-010-2",
+   "name": "Borrow One Photo Right",
+   "summary": "The learner asks a relative to lend one old family photo, hears its story, has a copy made with a parent, and returns the original just as it was. The family keeps the copy with a card saying who told the story.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask to borrow",
+     "do": [
+      "Ask a relative if you may borrow one old photo, and say why",
+      "Agree when you will bring it back",
+      "Carry it home flat in an envelope or folder"
+     ]
+    },
+    {
+     "name": "Copy and return",
+     "do": [
+      "Make a copy with a parent using a scanner or a camera, with no tape or clips on the photo",
+      "Return the original on time, as you found it, and thank your relative"
+     ]
+    },
+    {
+     "name": "Pass it on with credit",
+     "do": [
+      "Write the story behind the photo on a card, starting with whose telling it is, like Uncle tells it this way",
+      "Show the copy to another family member and tell the story, naming who told it to you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 10,
+     "can_dos": [
+      "family-history-10-heart-2",
+      "family-history-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-history-010-3",
+   "name": "Three Questions Visit",
+   "summary": "The learner writes three good questions for one relative, goes to visit them with a parent as their guide, and records the answers in a notebook or on a voice recorder. They finish with a written-up page of answers and a thank-you note.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write three questions",
+     "do": [
+      "Pick one relative to visit",
+      "Write three questions that need more than a yes or no, like what was your home like when you were my age",
+      "Practice asking them with your parent"
+     ]
+    },
+    {
+     "name": "Visit and ask",
+     "do": [
+      "Ask your relative if you may record or write down their answers",
+      "Ask your three questions, with your parent beside you to help",
+      "Record or write the answers as they talk"
+     ]
+    },
+    {
+     "name": "Write it up and thank them",
+     "do": [
+      "Write a page of their answers with their name and the date at the top",
+      "Send or give a thank-you note with a copy of the page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 10,
+     "can_dos": [
+      "family-history-10-hands-1",
+      "family-history-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "oral-history",
+     "rung": "first-questions",
+     "can_dos": [
+      "oral-history-1-head-1",
+      "oral-history-1-hands-1",
+      "oral-history-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-history-020-1",
+   "name": "Library Records Detective",
+   "summary": "The learner takes one question about a relative to the library's local history section and, with a librarian's help, finds an old newspaper notice, directory listing or similar record. They read it, say in their own words what it claims, and compare it with what the family remembers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick the question",
+     "do": [
+      "Choose a relative who lived in your area and one thing to find out, like when they married",
+      "Write down what the family says the answer is"
+     ]
+    },
+    {
+     "name": "Find and read the record",
+     "do": [
+      "Visit the library with a parent and ask the librarian how to search old newspapers or directories",
+      "Find one record about your relative and copy out the important lines",
+      "Write in your own words what the record claims"
+     ]
+    },
+    {
+     "name": "Compare with memory",
+     "do": [
+      "Put the record and the family memory side by side and mark where they agree and differ",
+      "Explain to a parent why a record can be wrong, like a misspelled name or a wrong age, using what you found"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 20,
+     "can_dos": [
+      "family-history-20-hands-1",
+      "family-history-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-history-020-2",
+   "name": "A Life on One Line",
+   "summary": "The learner gathers the dates and events of one relative's life and lays them out on a long paper timeline. Then they turn the timeline into a short story, written or told aloud, that the family keeps.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather the events",
+     "do": [
+      "Pick one relative, living or not",
+      "Collect at least ten events from family members and papers: birth, school, jobs, moves, marriage",
+      "Note where each event came from"
+     ]
+    },
+    {
+     "name": "Build the timeline",
+     "do": [
+      "Tape sheets of paper into a long strip and mark the years",
+      "Write each event in its place with a small drawing",
+      "Add one big world event beside it so you can see what was happening around them"
+     ]
+    },
+    {
+     "name": "Tell the story",
+     "do": [
+      "Write or plan a story of one page that walks through their life in order",
+      "Read or tell it to the family with the timeline on the wall"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 20,
+     "can_dos": [
+      "family-history-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-history-020-3",
+   "name": "Tell It the Way You Heard",
+   "summary": "The learner records a relative telling a family story, retells it themselves a week later, then compares the two to find anything they added or changed. They keep practicing until their retelling matches the teller's.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Record the teller",
+     "do": [
+      "Ask a relative if you may record them telling one family story",
+      "Record the story from start to finish without interrupting"
+     ]
+    },
+    {
+     "name": "Retell and compare",
+     "do": [
+      "A week later, record yourself telling the same story without listening first",
+      "Play both recordings and list every part you added, dropped or changed",
+      "Talk with a parent about why stories grow when they are passed on"
+     ]
+    },
+    {
+     "name": "Retell it true",
+     "do": [
+      "Practice until your version keeps every part and adds nothing",
+      "Tell it to the family, starting with whose story it is and how they tell it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 20,
+     "can_dos": [
+      "family-history-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-history-010-4",
+   "name": "Teach the Family Words",
+   "summary": "The learner lays family photos out in rows by generation and uses them to explain ancestor, descendant and family tree to a parent, naming whose story goes with each face. Once they can do it without help, they are the one who explains it when a younger cousin asks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort by generation",
+     "do": [
+      "Lay out copies of family photos in rows: grandparents, parents, you and your cousins",
+      "Point to one ancestor and one descendant in the rows"
+     ]
+    },
+    {
+     "name": "Learn the words",
+     "do": [
+      "Say in your own words what an ancestor, a descendant and a family tree are",
+      "Ask a parent which relative told each story you know, and write it on a card under that photo"
+     ]
+    },
+    {
+     "name": "Show you can explain it",
+     "do": [
+      "Explain the rows to a parent without looking at notes",
+      "Tell one family story and start with whose telling it is, like Grandpa tells it this way",
+      "Thank the relative who first told you that story"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 10,
+     "can_dos": [
+      "family-history-10-head-1",
+      "family-history-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-history-050-5",
+   "name": "Weigh the Informant",
+   "summary": "Judge every fact on one death certificate by who supplied it and how they could have known.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read the form",
+     "do": [
+      "Find the informant, the doctor and the registrar",
+      "Mark which facts each one gave"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Label each fact firsthand or secondhand",
+      "Note the days between the event and the record"
+     ]
+    },
+    {
+     "name": "Test two",
+     "do": [
+      "Find the birth date and the mother's maiden name in records made closer to the time",
+      "Write how far each disagrees"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Write a sentence for the tree that states the best-supported birth date and why",
+      "Have a genealogy librarian or mentor challenge it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 50,
+     "can_dos": [
+      "family-history-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-history-050-6",
+   "name": "Copy a Will Letter for Letter",
+   "summary": "Transcribe a handwritten will exactly as written, then pull out every person, place, date and relationship.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Print it large",
+      "Make an alphabet from words you are sure of",
+      "Learn the long s and common abbreviations such as decd"
+     ]
+    },
+    {
+     "name": "Transcribe",
+     "do": [
+      "Keep line breaks, spelling and crossings-out",
+      "Put doubtful words in square brackets with a question mark"
+     ]
+    },
+    {
+     "name": "Abstract",
+     "do": [
+      "List the testator, heirs, witnesses, executor and property",
+      "Write the relationship only as the will states it"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have another person read your copy aloud against the image",
+      "Correct every difference and cite the volume and page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 50,
+     "can_dos": [
+      "family-history-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-history-050-7",
+   "name": "Past the Index in Ten Searches",
+   "summary": "Hunt for one record that the index cannot find and log ten planned searches, including the empty ones.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write one question, what is known and which record should answer it",
+      "Name where that record is held"
+     ]
+    },
+    {
+     "name": "Bend the name",
+     "do": [
+      "List ten spellings and misread letters, such as a capital S taken for an L",
+      "Search by first name, age and place with no surname"
+     ]
+    },
+    {
+     "name": "Browse",
+     "do": [
+      "Read the images page by page for the right district",
+      "Try nearby years and the known neighbors"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Write date, collection, exact search and result each time",
+      "Finish with the record or a paragraph on why it is likely missing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 50,
+     "can_dos": [
+      "family-history-50-hands-2",
+      "family-history-50-hands-3",
+      "family-history-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-history-050-8",
+   "name": "Prune a Wrong Branch",
+   "summary": "Audit one branch of your own tree, remove what the evidence does not support and tell the family why.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick the branch",
+     "do": [
+      "Choose the one you would be saddest to lose",
+      "List the source for each parent link"
+     ]
+    },
+    {
+     "name": "Test the links",
+     "do": [
+      "Check ages, places and dates for the impossible, such as a mother who was nine years old",
+      "Look for two people merged into one"
+     ]
+    },
+    {
+     "name": "Undo",
+     "do": [
+      "Detach what has no evidence",
+      "Keep a note of what was there and why it went"
+     ]
+    },
+    {
+     "name": "Tell them",
+     "do": [
+      "Explain the change to the relatives who were told the old story",
+      "Show the records first and let a mentor check the new version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-history",
+     "rung": 50,
+     "can_dos": [
+      "family-history-50-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

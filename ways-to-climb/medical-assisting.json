@@ -1,0 +1,2078 @@
+{
+ "ladder": "medical-assisting",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-medical-assisting-000-5",
+   "name": "Tell a Grown-Up Fast",
+   "summary": "The learner practices telling an adult clearly when someone is hurt or unwell.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and practice",
+     "do": [
+      "Say who, what and where",
+      "Use a toy with a pretend bump"
+     ]
+    },
+    {
+     "name": "Do",
+     "do": [
+      "Run through three small stories",
+      "Wash hands when you finish"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 0,
+     "can_dos": [
+      "medical-assisting-00-heart-1",
+      "medical-assisting-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-010-5",
+   "name": "Calm Voice Helper",
+   "summary": "The learner practices being calm and kind with someone pretending to be hurt.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and practice",
+     "do": [
+      "Say hello, ask permission and get an adult",
+      "Help with a pretend cut or a thermometer reading"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out what words helped",
+      "Say when you'd call an adult at once"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 10,
+     "can_dos": [
+      "medical-assisting-10-heart-1",
+      "medical-assisting-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-000-1",
+   "name": "Sink Step Poster",
+   "summary": "A learner learns the steps of a proper hand wash and draws them as a picture poster that goes up beside the sink. The family uses the learner's poster from then on.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the steps",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Wash hands together: wet, soap, rub palms, backs, between fingers and thumbs, rinse, dry",
+      "Pick a short song to hum so the rubbing lasts long enough",
+      "Practice until you can do every step without help"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Draw one picture for each step, in order",
+      "Add three small pictures of when to wash: before eating, after the toilet, after coughing",
+      "Help hang the poster by the sink where you can see it"
+     ]
+    },
+    {
+     "name": "Teach the family",
+     "do": [
+      "Show someone in the family a full hand wash, pointing to each picture",
+      "Tell them the three times you always wash"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 0,
+     "can_dos": [
+      "medical-assisting-00-hands-1",
+      "medical-assisting-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-000-2",
+   "name": "Pretend Germ Wash-Off",
+   "summary": "In one afternoon the family rubs a little cooking oil and a kitchen spice on their hands as pretend germs and tests what gets them off. The learner finds out for themselves that only a full wash with soap leaves no specks.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Put on the pretend germs",
+     "do": [
+      "Rub a few drops of cooking oil and a pinch of a mild ground spice over everyone's hands",
+      "Look at where the specks hide: between fingers, round the nails, on the thumbs"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Test the washes",
+     "do": [
+      "Rinse with water only and look at what is left",
+      "Do a quick soap wash and look again",
+      "Do the full wash with soap, rubbing every part, and dry your hands"
+     ]
+    },
+    {
+     "name": "Show what worked",
+     "do": [
+      "Hold up your clean hands for a grown-up to check for specks",
+      "Show the wash that worked best, start to finish"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 0,
+     "can_dos": [
+      "medical-assisting-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-000-3",
+   "name": "Wash Time Week",
+   "summary": "For a week the learner is the family's wash-time caller: before every meal, after the toilet and after a cough or sneeze, they say it is time and wash. A simple chart by the sink lets the learner see which wash times they remember and which slip.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the week",
+     "do": [
+      "Talk about the three wash times: before eating, after the toilet, after coughing or sneezing",
+      "Make a chart with a row for each day and a picture for each wash time"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Be the wash-time caller",
+     "do": [
+      "Say 'wash time' before each meal and wash your own hands with soap",
+      "Wash after the toilet, and after a cough or sneeze into your elbow",
+      "Draw a small mark on the chart after each wash"
+     ]
+    },
+    {
+     "name": "Look back at the week",
+     "do": [
+      "Look at the chart with a grown-up and find the wash time that was hardest to remember",
+      "Tell them the three times to wash without looking at the chart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 0,
+     "can_dos": [
+      "medical-assisting-00-head-1",
+      "medical-assisting-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "public-health",
+     "rung": 0,
+     "can_dos": [
+      "public-health-00-hands-1",
+      "public-health-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-000-4",
+   "name": "Find My Helpers",
+   "summary": "A learner visits the places where they spend their days and finds out which grown-up to tell there if they or someone else is hurt or feels unwell. They practice the words and come home with a picture map of their helpers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the telling rule",
+     "do": [
+      "Talk about the rule: if you or anyone else is hurt or feels unwell, you tell a grown-up straight away",
+      "Practice the words: who is hurt, where they are, and what you saw"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Visit and find the helpers",
+     "do": [
+      "Go with a parent to three places you spend time, such as home, where you play and where you learn, holding the parent's hand near roads",
+      "At each place, point to the grown-up you would tell",
+      "Play the telling game with a toy that has a pretend hurt, and tell the right grown-up"
+     ]
+    },
+    {
+     "name": "Make the helper map",
+     "do": [
+      "Draw each place and the grown-up you would tell there",
+      "Show the map to your family and say the telling words out loud"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 0,
+     "can_dos": [
+      "medical-assisting-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-010-1",
+   "name": "My Normal Temperature Chart",
+   "summary": "A learner learns to use the family's home thermometer and takes their own temperature at the same time each day for a week while they are well. They finish with a chart of the readings and can take and read a temperature in front of someone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the thermometer",
+     "do": [
+      "Check with an adult that the thermometer is digital, never an old glass one with silvery liquid inside",
+      "Read the thermometer's instructions with an adult and find out where it measures and when it is finished",
+      "Wash your hands and clean the thermometer the way the instructions say",
+      "Take one practice reading on yourself and read the number and its unit out loud"
+     ]
+    },
+    {
+     "name": "Keep the week's chart",
+     "do": [
+      "Take your own temperature at the same time each day for seven days, not within half an hour of a hot or cold drink",
+      "Write each reading on a chart and join the points with a line",
+      "Tell an adult each number; the adult decides what any reading means"
+     ]
+    },
+    {
+     "name": "Show a reading",
+     "do": [
+      "Take and read your temperature in front of a mentor, from hand washing to cleaning the thermometer",
+      "Show your chart and say how much your readings moved over the week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 10,
+     "can_dos": [
+      "medical-assisting-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-010-2",
+   "name": "Pretend Cut Practice Afternoon",
+   "summary": "In one afternoon the learner practices being a helper for a pretend small cut drawn with a washable pen on a doll and on their own arm. While a family member plays a worried friend sitting beside them, the learner washes their hands, cleans and covers the pretend cut and speaks calmly and kindly the whole time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the steps",
+     "do": [
+      "An adult shows the steps on a pretend cut: wash your hands, rinse the cut with clean water, pat dry, cover with a plaster",
+      "Agree the rule for real life: tell an adult first, and the adult decides what happens next",
+      "Set out clean water, a clean cloth and plasters on a tray"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Practice on pretend cuts",
+     "do": [
+      "Draw a small pretend cut on a doll or soft toy and one on your own arm with a washable pen",
+      "Wash your hands, then clean and cover each pretend cut step by step",
+      "Do it three times while a family member plays a worried friend, and say something calm and kind to them each time"
+     ]
+    },
+    {
+     "name": "Show the routine",
+     "do": [
+      "Do the whole routine on the doll in front of a mentor while a family member acts upset",
+      "Say what you would do first if someone was really hurt: stay calm and tell an adult"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 10,
+     "can_dos": [
+      "medical-assisting-10-hands-2",
+      "medical-assisting-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-020-1",
+   "name": "Medical Word Detective",
+   "summary": "A learner learns the common building blocks of medical words, such as the parts that mean heart, skin, inflammation or the study of something. They make a deck of word-part cards and use it to crack terms they have never seen.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn how the words are built",
+     "do": [
+      "Find a list of common medical prefixes, roots and suffixes in a library book about health careers",
+      "Take apart five words you already know, such as the name of a kind of doctor, into their parts"
+     ]
+    },
+    {
+     "name": "Make the deck",
+     "do": [
+      "Write thirty word parts on cards, with the meaning on the back",
+      "Sort the cards into prefixes, roots and suffixes",
+      "Drill the deck until you know at least twenty-five by heart"
+     ]
+    },
+    {
+     "name": "Crack new terms",
+     "do": [
+      "Collect ten medical words you do not know from a health leaflet or a science book",
+      "Work out what each one means from its parts, then check in a dictionary",
+      "Have a mentor give you five mystery words and explain out loud how you worked each one out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 20,
+     "can_dos": [
+      "medical-assisting-20-head-1"
+     ]
+    },
+    {
+     "ladder": "health-administration",
+     "rung": 25,
+     "can_dos": [
+      "health-administration-25-head-1"
+     ]
+    },
+    {
+     "ladder": "latin-roots",
+     "rung": "word-parts",
+     "can_dos": [
+      "latin-roots-1-head-1",
+      "latin-roots-1-hands-1",
+      "latin-roots-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-010-3",
+   "name": "Four Systems Body Tour",
+   "summary": "The learner lies on a big sheet of paper while a family member traces round them, then draws in the heart and blood, the lungs, the digestive system and the bones and muscles. They give a mentor a guided tour of their own body map, saying what each system does.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the four systems",
+     "do": [
+      "Read a library book about the body with a grown-up",
+      "For each of the four systems, write one job it does for you every day"
+     ]
+    },
+    {
+     "name": "Make the body map",
+     "do": [
+      "Lie on a big sheet of paper while a family member traces round you",
+      "Draw and label the heart and blood, lungs, digestion, and bones and muscles"
+     ]
+    },
+    {
+     "name": "Give the tour",
+     "do": [
+      "Point to each system and tell a mentor what it does",
+      "Answer two questions from the mentor about how two systems work together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 10,
+     "can_dos": [
+      "medical-assisting-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-010-4",
+   "name": "Family First Aid Kit Check",
+   "summary": "The learner checks the family's first aid kit against a list, finds what is missing or out of date, and repacks and labels it once a parent has replaced the items. They finish by showing which items they would use to clean and cover a small cut, on a doll.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Check the kit",
+     "do": [
+      "With a parent beside you, let the parent take out any medicines first and keep them",
+      "Check each other item: is the packet whole, dry and in date",
+      "Make a list of anything missing, damaged or out of date"
+     ]
+    },
+    {
+     "name": "Repack it",
+     "do": [
+      "Give the list to a parent to replace the items",
+      "Pack the kit so plasters, gauze and wipes are easy to find, and label the lid",
+      "Write the date you checked it inside the lid"
+     ]
+    },
+    {
+     "name": "Show the cut supplies",
+     "do": [
+      "Show a mentor which items you would use for a small cut",
+      "Wash your hands and clean and cover a pretend cut on a doll using the kit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 10,
+     "can_dos": [
+      "medical-assisting-10-hands-2"
+     ]
+    },
+    {
+     "ladder": "health-administration",
+     "rung": 5,
+     "can_dos": [
+      "health-administration-05-head-1",
+      "health-administration-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-020-4",
+   "name": "Keep It in the Family",
+   "summary": "For a few weeks the learner practices keeping the family's health news private. The family agrees what is private, the learner practices a polite way to say it is not theirs to share, and they check in each week on how it went.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the rules",
+     "do": [
+      "Talk about what health news in the family is private and who may know it",
+      "Agree that each person decides who hears about their own health"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Practice the words",
+     "do": [
+      "Make up a polite answer for when someone asks, such as 'That's not mine to share'",
+      "Act out three times a friend or relative asks, with a family member playing them"
+     ]
+    },
+    {
+     "name": "Keep it and look back",
+     "do": [
+      "Keep the family's private health news private for four weeks",
+      "Each week, tell a parent about any time it was hard, without repeating the news to anyone else",
+      "At the end, explain to a mentor why health information belongs to the person it is about"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 20,
+     "can_dos": [
+      "medical-assisting-20-heart-1"
+     ]
+    },
+    {
+     "ladder": "health-administration",
+     "rung": 0,
+     "can_dos": [
+      "health-administration-00-heart-1"
+     ]
+    },
+    {
+     "ladder": "physician-assistant",
+     "rung": 25,
+     "can_dos": [
+      "physician-assistant-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-000-6",
+   "name": "Twenty Second Sudsy Song",
+   "summary": "You wash your hands with the same six steps and a song that lasts twenty seconds, at three times each day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the sink",
+     "do": [
+      "Put a steady stool, soap and towel in reach",
+      "Test that the water is lukewarm and stay beside your child"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Wash",
+     "do": [
+      "Wet, get soap and rub palms, backs, between fingers and thumbs",
+      "Sing \"Happy Birthday\" twice before rinsing"
+     ]
+    },
+    {
+     "name": "Say when",
+     "do": [
+      "Point to pictures of food, a toilet and a cough",
+      "Wash after or before the right ones for two weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 0,
+     "can_dos": [
+      "medical-assisting-00-hands-1",
+      "medical-assisting-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-020-6",
+   "name": "Doctor Visit Medicine List",
+   "summary": "You help a family member make a one-page list for a doctor's visit and keep every detail private.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Get the person's permission",
+      "Sit together and let them choose what to share",
+      "Read labels without opening any medicine"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Copy each medicine's name, strength, how it is taken and why, including vitamins",
+      "Add allergies with what happened, plus the top three questions"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have the person or an adult compare every line with the containers",
+      "Date the page and circle anything that does not match for the pharmacist"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Give them the only copy",
+      "Take any practice draft to the shredder and tell no one what was on it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 20,
+     "can_dos": [
+      "medical-assisting-20-hands-2",
+      "medical-assisting-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-020-7",
+   "name": "Prefix Root Suffix Dominoes",
+   "summary": "You make forty domino halves from prefixes, roots and suffixes and build terms a health worker would recognize.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose parts",
+     "do": [
+      "Include tachy-, brady-, hyper-, hypo-, cardi/o, derm/o, gastr/o, -itis, -ectomy, -ology and -emia",
+      "Check each in a medical dictionary"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write part on one side and meaning on another",
+      "Add a combining vowel where it belongs",
+      "Throw out made-up words"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Work out ten new terms before looking them up",
+      "Explain the difference between hypertension and hypotension"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have someone give twelve unseen terms",
+      "Get ten right and correct the other two on a new card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 20,
+     "can_dos": [
+      "medical-assisting-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-020-8",
+   "name": "Two Minute CPR Skill Check",
+   "summary": "You pass a CPR course's manikin skills check and show that your compressions stay at course standard for two minutes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Take a recognized first aid and CPR course",
+      "Practice checking the scene, calling for help and using the trainer AED"
+     ]
+    },
+    {
+     "name": "Train on a manikin",
+     "do": [
+      "Follow the course's depth and rate of 100 to 120 a minute",
+      "Let the chest rise fully and keep pauses short"
+     ]
+    },
+    {
+     "name": "Use the numbers",
+     "do": [
+      "Have the instructor or feedback manikin find your weakest measure",
+      "Repeat until the second minute matches the first"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Complete the course check without a prompt",
+      "File your certificate and put the renewal date where you will see it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 20,
+     "can_dos": [
+      "medical-assisting-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-020-9",
+   "name": "Private or Share Case Cards",
+   "summary": "You sort fifteen family health situations into keep private, ask the person or tell an adult now.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write cases",
+     "do": [
+      "Include a cousin's new inhaler, a photo from a hospital bed, a neighbor asking about a diagnosis and a friend in danger",
+      "Use made-up names"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Choose for each",
+      "Say who owns the information and why danger changes what you do"
+     ]
+    },
+    {
+     "name": "Practice words",
+     "do": [
+      "Try \"that's theirs to tell\"",
+      "Try \"I need to get help\" for an emergency"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have a parent add three hard cases",
+      "Keep one real family confidence for two weeks without hinting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 20,
+     "can_dos": [
+      "medical-assisting-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-060-6",
+   "name": "Waived Test Control Chart",
+   "summary": "You chart one waived test's controls for twenty days and decide when patient testing must stop.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Know the test",
+     "do": [
+      "Use the current package insert",
+      "Record lot, expiration, storage, reading time and acceptable control range"
+     ]
+    },
+    {
+     "name": "Run controls",
+     "do": [
+      "Have trained staff follow every step on the schedule",
+      "Plot results in order without hiding failures"
+     ]
+    },
+    {
+     "name": "Investigate",
+     "do": [
+      "For a failed run, stop patient results",
+      "Check time, temperature, sample, device and technique before using the maker's troubleshooting"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Show the laboratory lead a normal, shifted and failed pattern",
+      "Explain what happens to patient tests between the last good and bad controls"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 60,
+     "can_dos": [
+      "medical-assisting-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-060-7",
+   "name": "Artifact on the Twelve Lead",
+   "summary": "You acquire six clean mock or consenting-adult EKG traces and correct placement or movement faults before a clinician reads them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Use a quiet room and private chaperone choice",
+      "Prepare skin as the maker directs",
+      "Find each chest lead by intercostal space, not a guess"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Record a clean trace",
+      "Then use sample traces with swapped arm leads, tremor, loose electrode and wandering baseline"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Name what the lead pattern shows and correct the cause",
+      "Do not label a rhythm outside your role"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Have a trained reviewer accept three traces and identify any repeat needed",
+      "Explain who gets an abnormal result at once"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 60,
+     "can_dos": [
+      "medical-assisting-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-060-8",
+   "name": "Teach Back Inhaler Station",
+   "summary": "You use a placebo inhaler to teach a patient volunteer the steps and prove they can do them without your prompts.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read the device instructions",
+      "Check shaking, priming, breath timing, spacer use and counter for that exact model"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Ask what the person already does",
+      "Show two or three steps and let them practice",
+      "Avoid asking only \"do you understand?\""
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Hide the instructions",
+      "Have them show and explain when to call for help",
+      "Correct one step without taking the device"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Repeat in two weeks",
+      "Compare missed steps and change the picture sheet with a clinician"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 60,
+     "can_dos": [
+      "medical-assisting-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-060-9",
+   "name": "Minor Procedure Tray Check",
+   "summary": "You lay out one mock procedure tray and earn sign-off to prepare the room without touching a real patient.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use the clinician's preference card and facility aseptic rules",
+      "List equipment, expiration, implants or specimen labels, and equipment closed to your role"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Check package, sterility indicator and patient side in the right order",
+      "Separate clean, sterile and dirty paths"
+     ]
+    },
+    {
+     "name": "Interrupt",
+     "do": [
+      "Have someone hand you an expired item, touch a sterile edge and change the site",
+      "Stop and replace or verify"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Defend every item and count to the supervising clinician",
+      "Take down the field and return unused stock by policy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 60,
+     "can_dos": [
+      "medical-assisting-60-hands-1",
+      "medical-assisting-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-060-10",
+   "name": "New Assistant Preceptor Journal",
+   "summary": "You precept one new medical assistant from observation to independent allowed tasks with written evidence at every step.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the plan",
+     "do": [
+      "Match state scope and employer role",
+      "Choose skills, practice number and who gives final approval"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show one patient-facing step in context",
+      "Ask for explanation and practice",
+      "Keep the patient informed that a learner is present"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Separate comfort from skill",
+      "Record exact error and corrected attempt",
+      "Take the task back when accuracy is at risk"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Let the credentialed supervisor test a new case",
+      "Release only passed tasks and give a plan for the rest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 60,
+     "can_dos": [
+      "medical-assisting-60-heart-1",
+      "medical-assisting-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-060-11",
+   "name": "Point of Care Mismatch Rounds",
+   "summary": "You review one result a week that does not fit the person and choose the next check without inventing an explanation.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set cases",
+     "do": [
+      "Use de-identified examples of low glucose without symptoms, a cold sample, expired test strips and mislabeled urine",
+      "Include one true urgent result"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "State patient, specimen, control and test method checks in order",
+      "Write when to repeat, send to the lab or tell the clinician now"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Let staff decide before the lab lead reveals the cause",
+      "Compare time to notification"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Track one wrong assumption",
+      "Change the form or prompt and test it on four cases"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 60,
+     "can_dos": [
+      "medical-assisting-60-head-1",
+      "medical-assisting-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-070-6",
+   "name": "Vaccine Cold Chain Mock Audit",
+   "summary": "You audit a clinic's vaccine storage from receipt to use and correct one place where the temperature record could mislead.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use the storage-and-handling guide, manufacturer labels and state program rules",
+      "List refrigerator and freezer ranges, alarms and emergency contacts"
+     ]
+    },
+    {
+     "name": "Inspect",
+     "do": [
+      "Check data logger date, calibration, daily minimum and maximum readings, spacing, expiration and separate vaccine storage",
+      "Do not use questionable stock"
+     ]
+    },
+    {
+     "name": "Work an alarm",
+     "do": [
+      "Trace a door left open through quarantine, record, manufacturer call and final decision",
+      "Never guess by touch"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show the vaccine coordinator pass, urgent and repair items",
+      "Repeat the log test after the change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 70,
+     "can_dos": [
+      "medical-assisting-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-070-7",
+   "name": "Clinic Flow Bottleneck Map",
+   "summary": "You lead a clinic's support team through a trial that cuts waiting without removing time for care.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Time arrival, rooming, clinician, tests and checkout for thirty visits",
+      "Mark accessibility, language and late starts"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Separate average time from the few long waits",
+      "Ask staff what keeps the patient from moving on"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Test one step, such as preparing forms before arrival",
+      "Keep staffing and clinical decisions with their owners"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare median, longest wait and patient comments",
+      "Stop the change if safety, access or staff overtime worsens"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 70,
+     "can_dos": [
+      "medical-assisting-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-070-8",
+   "name": "AI Note Verification Sheet",
+   "summary": "You set a clinic rule for reviewing AI-made visit notes and prove that staff catch planted facts that never happened.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Name who may use it, patient notice, recordings, storage and final author",
+      "Block sensitive visits when policy requires"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Plant wrong side, omitted allergy, changed medicine and invented exam in ten fictional notes",
+      "Have staff compare them with source"
+     ]
+    },
+    {
+     "name": "Set checks",
+     "do": [
+      "Require clinician review before signing and direct confirmation of critical facts",
+      "Put the tool aside when it fails"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Count misses by kind",
+      "Tighten the check that failed and repeat with two unseen notes until no critical error gets through"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 70,
+     "can_dos": [
+      "medical-assisting-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-070-9",
+   "name": "Quiet Hour Safety Huddle",
+   "summary": "You run a ten-minute team huddle where every worker can stop a risky task without fear of blame.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Collect one near miss, equipment problem and staffing change without names",
+      "Ask the quietest role to choose the topic"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "State the event, what blocked it and one action",
+      "Invite medical assistants, clinicians, reception and cleaning staff to add facts"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Assign owner and deadline",
+      "Test the stop phrase in a planted case"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Review five huddles for completed actions, equal speaking and repeat risks",
+      "Let another team member lead the next one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 70,
+     "can_dos": [
+      "medical-assisting-70-heart-1",
+      "medical-assisting-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-070-10",
+   "name": "Clinic Schedule Overload Trial",
+   "summary": "You build two weeks of schedules that match appointment needs, staff skills, breaks and emergency gaps.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Get visit types, room times, clinician hours, translator needs, certifications and leave",
+      "Do not treat every visit as equal"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Spread long visits and equipment",
+      "Protect breaks",
+      "Mark which work has no legal substitute"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Remove one assistant, add a sick patient and close a room",
+      "Show what moves first and who approves it"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Watch overtime, waits and missed breaks after trial",
+      "Have the team change one rule together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 70,
+     "can_dos": [
+      "medical-assisting-70-hands-1",
+      "medical-assisting-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-070-11",
+   "name": "Patient Safety Speak-Up Practice",
+   "summary": "You practice speaking to a manager, clinician and coworker when a patient could be harmed by rushing on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Use a wrong label, skipped hand cleaning, unclear allergy, unsafe lift and a delayed urgent call",
+      "Mark immediate and later risks"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Name concern, proposed next step and why it matters",
+      "Say \"stop\" for immediate danger",
+      "Repeat to the next level if ignored"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Practice receiving a stop without anger",
+      "Thank the person before asking for facts"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Have the clinic director play a senior person who resists",
+      "Check that the patient is protected and the event is recorded"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 70,
+     "can_dos": [
+      "medical-assisting-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-080-6",
+   "name": "Medication Reconciliation PDSA",
+   "summary": "You improve the match between a clinic's medicine lists and what patients really take, using four small test cycles.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Define a full reconciliation",
+      "Sample thirty charts and check list, source, date and unresolved conflict with a clinician"
+     ]
+    },
+    {
+     "name": "Predict",
+     "do": [
+      "Map why lists fail",
+      "Choose one change, such as a reminder to bring containers",
+      "Write what you expect before each test"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Plot the weekly percent complete and the minutes added",
+      "Look for patients the change leaves out"
+     ]
+    },
+    {
+     "name": "Hold the gain",
+     "do": [
+      "Adopt, adapt or drop with the clinical lead",
+      "Audit again eight weeks after attention fades"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 80,
+     "can_dos": [
+      "medical-assisting-80-head-1",
+      "medical-assisting-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-080-7",
+   "name": "Skills Lab Station Rebuild",
+   "summary": "You rebuild one weak skills-lab station so students spend most of it practicing and leave with a score two instructors agree on.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find the weakness",
+     "do": [
+      "Compare certification content with student checkoff failures",
+      "Pick a skill such as aseptic setup or manual blood pressure"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write a critical-step checklist",
+      "Plant realistic faults such as a leaking cuff",
+      "Give three students each a role that keeps hands busy"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have two instructors score the same recorded student",
+      "Rewrite steps where they disagree"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare first-attempt pass rate and minutes of hands-on time with the last group",
+      "Hand the setup card to another instructor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 80,
+     "can_dos": [
+      "medical-assisting-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-080-8",
+   "name": "Certification Outline Course Map",
+   "summary": "You map a medical assisting course to the certifying exam outline and accreditation competencies and close every hole you find.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Lay it out",
+     "do": [
+      "Put each outcome beside its lesson, lab, assessment and hours",
+      "Use the current outline and accreditor's list"
+     ]
+    },
+    {
+     "name": "Find holes",
+     "do": [
+      "Mark outcomes taught but never tested, tested but never taught, and repeated for habit",
+      "Bring in exam results by domain"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Move hours to the two weakest domains",
+      "Write an assessment for each gap and get faculty approval"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "After one group finishes, compare domain scores and withdrawals",
+      "Show the advisory board what did not improve"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 80,
+     "can_dos": [
+      "medical-assisting-80-hands-2",
+      "medical-assisting-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-080-9",
+   "name": "Patient Adviser Redesign Meeting",
+   "summary": "You bring patients and frontline staff into one clinic change and publish how their views altered it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Invite widely",
+     "do": [
+      "Recruit people who miss visits, use interpreters or rely on others for rides as well as regulars",
+      "Offer pay, travel help and a choice of times"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Show the actual steps of the visit",
+      "Ask where they felt lost or rushed",
+      "Let staff speak without their supervisor present"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Rank changes by harm and effort with the group",
+      "Say openly which are off the table and why"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "Post what was heard, done and refused",
+      "Ask the same people in two months whether the visit feels different"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 80,
+     "can_dos": [
+      "medical-assisting-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-080-10",
+   "name": "Fishbone to Fix Teaching Rounds",
+   "summary": "You lead a short improvement round every two weeks in which staff take one clinic measure from chart to cause to test.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose a measure",
+     "do": [
+      "Use no-show rate, controlled blood pressure, rejected specimens or refill time",
+      "Define numerator, denominator and source"
+     ]
+    },
+    {
+     "name": "Teach one tool each time",
+     "do": [
+      "Use a run chart, process map, fishbone, five whys or Pareto chart on the clinic's own data",
+      "Have staff draw it by hand before anyone opens software"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Leave with one test, owner and date",
+      "Open the next round with the result, even when nothing moved"
+     ]
+    },
+    {
+     "name": "Show growth",
+     "do": [
+      "Let a medical assistant lead the sixth round alone",
+      "Have a quality lead score the logic from cause to test"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 80,
+     "can_dos": [
+      "medical-assisting-80-head-1",
+      "medical-assisting-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-080-11",
+   "name": "Clinical Operations Budget Defense",
+   "summary": "You build and defend a year's operating plan for one clinic's support services in front of its director.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Project visits by type",
+      "Turn them into support staff hours, supplies, training and equipment service",
+      "State every assumption"
+     ]
+    },
+    {
+     "name": "Tie to care",
+     "do": [
+      "Put wait time, rejected specimens, staff turnover and overdue screenings beside the spending",
+      "Mark which lines move which measure"
+     ]
+    },
+    {
+     "name": "Stress it",
+     "do": [
+      "Cut the budget by five percent",
+      "Show what you would drop first and what must never be cut"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Answer the director's questions with source figures",
+      "Return after a quarter with variances over five percent explained"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 80,
+     "can_dos": [
+      "medical-assisting-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-090-7",
+   "name": "Across Clinics Specimen Error Review",
+   "summary": "You compare rejected and mislabeled specimens at several clinics and lead the leads to one shared fix.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make it comparable",
+     "do": [
+      "Set one definition",
+      "Report errors per thousand specimens, not raw counts",
+      "Check whether a site with zero is underreporting"
+     ]
+    },
+    {
+     "name": "Look on site",
+     "do": [
+      "Watch the labeling step at the best and worst sites",
+      "Note printer distance, interruptions and batch labeling"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Have clinic leads choose one shared step and write how they will watch it",
+      "Leave local layout to them"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Plot monthly rates for two quarters",
+      "Visit any site that slides back and learn why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 90,
+     "can_dos": [
+      "medical-assisting-90-hands-1",
+      "medical-assisting-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-090-8",
+   "name": "Lead to Manager Stretch Year",
+   "summary": "You take one lead medical assistant through a year of planned assignments that show whether they can manage a clinic team.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Assess honestly",
+     "do": [
+      "Review their hiring, scheduling, budget, conflict and quality experience together",
+      "Pick the two biggest gaps"
+     ]
+    },
+    {
+     "name": "Assign",
+     "do": [
+      "Give a real budget line, a hiring panel and an improvement project",
+      "Set what they decide alone and when they call you"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Meet every two weeks",
+      "Ask what they expected, what happened and what they would repeat before you comment"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Have two other managers review the evidence",
+      "Offer the role, more time or a specialist path, and explain the choice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 90,
+     "can_dos": [
+      "medical-assisting-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-090-9",
+   "name": "Hard First Year Manager Calls",
+   "summary": "You mentor a new clinic manager with a standing weekly call and move from giving answers to asking questions as the year passes.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Open well",
+     "do": [
+      "Agree on confidentiality and its limits",
+      "Write down the three things that worry the manager most"
+     ]
+    },
+    {
+     "name": "Work real problems",
+     "do": [
+      "Take one staff conflict, one clinician disagreement and one number that is off",
+      "Rehearse the hardest sentence aloud"
+     ]
+    },
+    {
+     "name": "Watch for strain",
+     "do": [
+      "Ask about hours, sleep and days off",
+      "Step in on workload before it becomes a resignation"
+     ]
+    },
+    {
+     "name": "Close the year",
+     "do": [
+      "Return to the first three worries",
+      "Have the manager say what they now handle alone and whom they will help next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 90,
+     "can_dos": [
+      "medical-assisting-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-090-10",
+   "name": "Site Visit Day With Clinic Leads",
+   "summary": "You take your clinic leads to observe a different clinic for a day and come home with one practice each lead will try.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Choose a clinic known for one strength, such as same-day access",
+      "Settle privacy forms, badges and where visitors stand"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Give each lead one thing to follow, such as a morning huddle, supply room or phone queue",
+      "Time it and ask what failed before it worked"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Have each lead teach the others in five minutes",
+      "Drop ideas that depend on staff or space you do not have"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Run each practice for four weeks",
+      "Report results to the host clinic with thanks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 90,
+     "can_dos": [
+      "medical-assisting-90-hands-1",
+      "medical-assisting-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-090-11",
+   "name": "Float Pool Readiness Sign-Off",
+   "summary": "You set up a float pool of medical assistants who can work in any of your clinics and prove each one is ready before being sent.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "List site differences in equipment, record templates, emergency drug location and allowed tasks",
+      "Reduce the ones with no purpose"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Give each floater a half-day orientation and a one-page site card",
+      "Check competencies on the devices that site uses"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Have the receiving lead watch a morning",
+      "Release by site, not for all sites at once"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare shifts filled, errors and floater turnover after one quarter",
+      "Defend keeping or changing the pool to the director"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 90,
+     "can_dos": [
+      "medical-assisting-90-hands-1",
+      "medical-assisting-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-100-6",
+   "name": "Team Model for a Rural Clinic",
+   "summary": "You design a care-team model for a group of small clinics, with roles, ratios, training and proof that it works for patients.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start from need",
+     "do": [
+      "Use panel size, risk, travel time and unfilled jobs",
+      "Interview patients and assistants before drawing roles"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Assign previsit planning, screening, health coaching, refills by protocol and follow-up calls",
+      "Check every task against state scope"
+     ]
+    },
+    {
+     "name": "Cost it",
+     "do": [
+      "Model expanded assistant roles, such as two or more per clinician, against visits, payment and turnover",
+      "Show the break-even point and who carries the risk"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Pilot at one site beside a comparison site",
+      "Report quality, access, staff strain and cost before asking others to adopt it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 100,
+     "can_dos": [
+      "medical-assisting-100-hands-1",
+      "medical-assisting-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-100-7",
+   "name": "Care Team Evidence Synthesis",
+   "summary": "You review research on expanded medical assistant roles and turn it into a recommendation for a setting the studies missed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Define role, comparison, outcomes and setting",
+      "Register or write the protocol before searching two databases"
+     ]
+    },
+    {
+     "name": "Appraise",
+     "do": [
+      "Rate bias in before-and-after studies",
+      "Note training hours, staffing and who paid",
+      "Separate process gains from patient outcomes"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Say which conditions your setting shares and which it lacks",
+      "Grade each recommendation by certainty"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Present to a health services researcher and a working assistant",
+      "Publish or share the review with its search strategy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 100,
+     "can_dos": [
+      "medical-assisting-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-100-8",
+   "name": "Educator Microteaching Studio",
+   "summary": "You train new medical assisting educators through recorded ten-minute lessons, feedback and reteaching until their students can do the skill.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the cycle",
+     "do": [
+      "Have each educator teach one psychomotor skill to real learners",
+      "Record with consent"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Use one lens at a time, such as silent demonstration, cognitive load, questioning or error correction",
+      "Let the educator speak first"
+     ]
+    },
+    {
+     "name": "Reteach",
+     "do": [
+      "Give the same lesson to new learners within a week",
+      "Compare learner performance and not how smooth the talk was"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Observe a full lab run by each educator",
+      "Have two graduates coach the next group"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 100,
+     "can_dos": [
+      "medical-assisting-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-100-9",
+   "name": "Assessor Agreement Workshop",
+   "summary": "You teach educators to score a student's clinical skills the same way and prove their agreement with data.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Make six videos of one skill with planted errors, including a pleasant student who misses a critical step",
+      "Agree on the true score with a second expert"
+     ]
+    },
+    {
+     "name": "Score blind",
+     "do": [
+      "Have educators rate alone",
+      "Calculate percent agreement and Cohen's kappa",
+      "Show the spread without names"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Work through halo, leniency and first-impression errors",
+      "Rewrite any item that needs mind reading"
+     ]
+    },
+    {
+     "name": "Retest",
+     "do": [
+      "Score four new videos a month later",
+      "Sign off assessors who meet the agreed kappa and retrain the rest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 100,
+     "can_dos": [
+      "medical-assisting-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-100-10",
+   "name": "AI in the Exam Room Dignity Standard",
+   "summary": "You write and trial a standard for AI scribes, triage and reminders that protects the patient's voice, consent and safety.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen first",
+     "do": [
+      "Ask patients, including those with accents, low hearing or past harm, what they would want to refuse",
+      "Sort their answers into consent, accuracy and attention"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Require plain notice, easy refusal, named human review and a way to correct the record",
+      "Set error limits by consequence"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Measure wrong facts, missed urgency and time facing the patient across groups",
+      "Record what assistants do with time saved"
+     ]
+    },
+    {
+     "name": "Govern",
+     "do": [
+      "Give an oversight group power to pause a tool",
+      "Publish incidents, changes and unanswered questions each year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 100,
+     "can_dos": [
+      "medical-assisting-100-heart-1",
+      "medical-assisting-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-medical-assisting-100-11",
+   "name": "Open Curriculum for Free Clinics",
+   "summary": "You build a care-team training package that free or low-resource clinics can run without you and follow what happens.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Partner",
+     "do": [
+      "Let two clinics name the patient need and the hours they can spare",
+      "Agree on supplies they already own"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write facilitator notes, cases, checklists and a train-the-trainer day",
+      "Test the reading level and translate with bilingual clinicians"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Coach one local educator at each clinic through a full round",
+      "Step out of the second round"
+     ]
+    },
+    {
+     "name": "Evaluate",
+     "do": [
+      "Compare competence, patient follow-up and staff retention at six months",
+      "Release the revised package with its failures described"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "medical-assisting",
+     "rung": 100,
+     "can_dos": [
+      "medical-assisting-100-hands-1",
+      "medical-assisting-100-hands-2",
+      "medical-assisting-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

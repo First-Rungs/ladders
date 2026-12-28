@@ -1,0 +1,75 @@
+{
+ "ladder": "cheer-jumps-and-motions",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-cheer-jumps-and-motions-motions-and-a-first-chant-2",
+   "name": "Motion Flash Card Deck",
+   "summary": "The learner makes a deck of cards, one for each cheer motion, with a stick-figure drawing on the front and the sharpness tips on the back. The family then plays call-and-hit with the deck, and the learner judges every motion.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the deck",
+     "do": [
+      "Keep a grown-up nearby",
+      "List at least six motions you know from practice",
+      "Draw a stick figure doing each motion on its own card and write the name underneath",
+      "On the back, write what makes that motion sharp, such as arms straight, fists firm, wrists in line"
+     ]
+    },
+    {
+     "name": "Play call-and-hit",
+     "do": [
+      "Shuffle the deck, flip a card, call the motion and have your family hit it",
+      "Show the right motion yourself and give each player one tip from the back of the card",
+      "Swap over: someone flips the cards and you hit all of them, naming each one as you hold it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cheer-jumps-and-motions",
+     "rung": "motions-and-a-first-chant",
+     "can_dos": [
+      "cheer-jumps-and-motions-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cheer-jumps-and-motions-motions-and-a-first-chant-5",
+   "name": "Sideline Scouting Trip",
+   "summary": "The learner goes to a local game to watch an older cheer squad work the sideline, counting every motion they can name and noticing how the squad uses its voices. A scouting report comes home with the learner's findings and one thing to copy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Scout the squad",
+     "do": [
+      "Make a count sheet with the motions you know down the side",
+      "Go with your family to a school or community game that has a cheer squad",
+      "Count each motion you spot and note which ones looked sharpest and why",
+      "Listen to how they are loud without screaming and watch when they drink water"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "If you get the chance, ask a cheerleader or coach with a parent beside you how they look after their voice",
+      "Show your family the three motions you saw most and say what made them sharp",
+      "Explain how to cheer loudly without hurting your voice and what to do if you stay hoarse"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cheer-jumps-and-motions",
+     "rung": "motions-and-a-first-chant",
+     "can_dos": [
+      "cheer-jumps-and-motions-1-head-1",
+      "cheer-jumps-and-motions-1-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

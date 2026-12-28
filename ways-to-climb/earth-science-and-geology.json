@@ -1,0 +1,454 @@
+{
+ "ladder": "earth-science-and-geology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-earth-science-and-geology-005-1",
+   "name": "Fast Earth, Slow Earth Rope",
+   "summary": "The family hangs a long rope across a room, and the learner clips picture cards of Earth events along it from the fastest, like an earthquake, to the slowest, like a river cutting a canyon.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the cards",
+     "do": [
+      "With a library book about the Earth, draw cards for an earthquake, a landslide, a volcano erupting, a beach wearing away and a river cutting a canyon",
+      "On each card, write a guess: seconds, days, years or a very, very long time"
+     ]
+    },
+    {
+     "name": "Build the rope",
+     "do": [
+      "String a rope or line across the room, with 'fast' at one end and 'slow' at the other",
+      "The learner pegs each card in place and the family checks the book together"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Give the tour",
+     "do": [
+      "Walk a grown-up along the rope and say which events are fast and which take a very long time",
+      "Say which surprised you most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "earth-science-and-geology",
+     "rung": 5,
+     "can_dos": [
+      "earth-science-and-geology-05-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-earth-science-and-geology-005-2",
+   "name": "Our Family Hazard Drill",
+   "summary": "The family practices the drill for its main local hazard, like an earthquake, flood or storm, once a month for a season, and by the end the learner can lead the drill.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the drill",
+     "do": [
+      "Find out with a grown-up which natural hazard matters most where you live",
+      "Learn the drill for it, such as drop, cover and hold on for an earthquake",
+      "Find the family's meeting spot and draw a map of the way there"
+     ]
+    },
+    {
+     "name": "Practice and lead",
+     "do": [
+      "Do the drill with the family once a month, staying with the group until a grown-up says it is over",
+      "For the last drill, call it out and lead the family through every step while a grown-up checks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "earth-science-and-geology",
+     "rung": 5,
+     "can_dos": [
+      "earth-science-and-geology-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-earth-science-and-geology-025-6",
+   "name": "Earth's Past in 4.6 Meters",
+   "summary": "Roll out a paper timeline on which one millimeter is a million years and place the big events exactly where they fall.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the scale",
+     "do": [
+      "Cut 4.6 meters of paper tape",
+      "Mark one end today and the other Earth's beginning",
+      "Check that one meter equals a billion years"
+     ]
+    },
+    {
+     "name": "Mark the divisions",
+     "do": [
+      "Look up the current geologic time scale",
+      "Draw the start of the Paleozoic, Mesozoic and Cenozoic eras",
+      "Shade the long Precambrian stretch before them"
+     ]
+    },
+    {
+     "name": "Add the events",
+     "do": [
+      "Measure in the oldest known rocks, the first big rise of animal life and the end of the large dinosaurs at 66 millimeters from today",
+      "Draw all of written history and see that it is too thin to show"
+     ]
+    },
+    {
+     "name": "Walk it",
+     "do": [
+      "Guide your family from the oldest end to today",
+      "Ask each person to guess where people begin before you show them"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "earth-science-and-geology",
+     "rung": 25,
+     "can_dos": [
+      "earth-science-and-geology-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-earth-science-and-geology-025-7",
+   "name": "Thirty Days of Quakes",
+   "summary": "Plot a month of earthquakes from the USGS map and show how their depths reveal where one plate slides under another.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the filter",
+     "do": [
+      "Open the USGS earthquake map with an adult",
+      "Choose magnitude 4.5 and above for the world",
+      "Write down the filter so that every day is counted the same way"
+     ]
+    },
+    {
+     "name": "Plot daily",
+     "do": [
+      "Put each quake on a paper world map",
+      "Use one color for shallower than 70 kilometers, one for 70 to 300 and one for deeper"
+     ]
+    },
+    {
+     "name": "Find the pattern",
+     "do": [
+      "Trace a plate boundary map over yours",
+      "Mark where the deep quakes line up",
+      "Compare a mid-ocean ridge with a deep trench"
+     ]
+    },
+    {
+     "name": "Report it",
+     "do": [
+      "Tell a teacher what share of your quakes sit on or near a boundary",
+      "Point out two that do not and say what else might explain them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "earth-science-and-geology",
+     "rung": 25,
+     "can_dos": [
+      "earth-science-and-geology-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-earth-science-and-geology-025-8",
+   "name": "Number Cubes Losing Atoms",
+   "summary": "Roll a hundred number cubes as if they were radioactive atoms and use your own decay curve to date a mystery sample.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Decay them",
+     "do": [
+      "Roll all the cubes and take out every one that lands on 1",
+      "Count the survivors",
+      "Repeat for at least twelve rolls"
+     ]
+    },
+    {
+     "name": "Graph it",
+     "do": [
+      "Plot the survivors against the roll number",
+      "Draw a smooth curve",
+      "Find how many rolls it takes to go from 100 to 50 and then from 50 to 25"
+     ]
+    },
+    {
+     "name": "Date a mystery",
+     "do": [
+      "Have a partner decay the set in secret and show you only the survivors and the removed cubes",
+      "Read the number of rolls from your graph"
+     ]
+    },
+    {
+     "name": "Explain the match",
+     "do": [
+      "Say why nobody can tell which cube goes next but the whole group is predictable",
+      "Compare your half-life with the expected 3.8 rolls"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "earth-science-and-geology",
+     "rung": 25,
+     "can_dos": [
+      "earth-science-and-geology-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-earth-science-and-geology-025-9",
+   "name": "Put Gondwana Back Together",
+   "summary": "Rejoin the southern continents using coastlines, fossils and rock belts, then test the fit against the age of the seafloor.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Cut the pieces",
+     "do": [
+      "Trace South America, Africa, Antarctica, India and Australia at the edge of the continental shelf and not at the beach",
+      "Label each one"
+     ]
+    },
+    {
+     "name": "Add evidence",
+     "do": [
+      "Draw where fossils of Mesosaurus, Lystrosaurus and Glossopteris are found",
+      "Add old mountain belts and glacier scratches",
+      "Fit the pieces so the patterns join"
+     ]
+    },
+    {
+     "name": "Check the ocean",
+     "do": [
+      "Look at a map of seafloor age",
+      "Find the youngest rock along the Mid-Atlantic Ridge and the oldest beside the continents",
+      "Explain what that says about opening"
+     ]
+    },
+    {
+     "name": "Answer a doubter",
+     "do": [
+      "Have someone argue that the matching coasts are luck",
+      "Reply with three separate kinds of evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "earth-science-and-geology",
+     "rung": 25,
+     "can_dos": [
+      "earth-science-and-geology-25-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-earth-science-and-geology-025-10",
+   "name": "Quake Prediction on Trial",
+   "summary": "Put one viral claim about a coming earthquake or a healing crystal on trial and write a verdict your family can use.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pin it down",
+     "do": [
+      "Write the claim's exact words with a parent",
+      "List the place, date and size it promises",
+      "Note what is missing, since a real prediction needs all three"
+     ]
+    },
+    {
+     "name": "Call witnesses",
+     "do": [
+      "Find what the U.S. Geological Survey or a museum says on the topic",
+      "Learn the difference between a prediction and a forecast",
+      "Copy the sentence that matters and its source"
+     ]
+    },
+    {
+     "name": "Test the trick",
+     "do": [
+      "Count how many magnitude 5 quakes the world had last month",
+      "Decide whether the claim could come true by chance"
+     ]
+    },
+    {
+     "name": "Give the verdict",
+     "do": [
+      "Write holds up, does not hold up or cannot tell, with two reasons",
+      "Read it to your family and take their hardest question"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "earth-science-and-geology",
+     "rung": 25,
+     "can_dos": [
+      "earth-science-and-geology-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-earth-science-and-geology-080-6",
+   "name": "Weak Spots of the FG",
+   "summary": "Prepare for the Fundamentals of Geology exam by finding and closing the gaps in your degree, not by rereading your favorite course.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Get the current exam content outline",
+      "Take a timed practice set",
+      "Score yourself by domain and list the three lowest"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Spend two weeks on each weak domain",
+      "Solve problems such as effective stress, flow nets, true thickness and seismic refraction by hand"
+     ]
+    },
+    {
+     "name": "Mix it",
+     "do": [
+      "Do weekly timed sets that jump between fields",
+      "Write one line on why each wrong answer tempted you"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Take a full-length timed practice exam",
+      "Have a professor pose one unfamiliar site problem that needs three domains",
+      "Solve it aloud"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "earth-science-and-geology",
+     "rung": 80,
+     "can_dos": [
+      "earth-science-and-geology-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-earth-science-and-geology-080-8",
+   "name": "A Day at a PG's Desk",
+   "summary": "Spend a day in the office of a licensed professional geologist and trace one finished report from question to signature.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Read your state's licensing law and code of conduct",
+      "Find what work needs a license and what a complaint can lead to",
+      "Send five questions ahead, and bring a parent if you are under 18"
+     ]
+    },
+    {
+     "name": "Follow a report",
+     "do": [
+      "Ask to see a public or cleared file on groundwater, a foundation or a landslide",
+      "Trace the client's question, data, limits and recommendation"
+     ]
+    },
+    {
+     "name": "Ask about pressure",
+     "do": [
+      "Learn how the geologist handles a client who wants a softer conclusion",
+      "Ask what the seal means and when they refuse to use it"
+     ]
+    },
+    {
+     "name": "Map your route",
+     "do": [
+      "List the degree credits, exams and supervised years your state requires",
+      "Ask the geologist to correct your plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "earth-science-and-geology",
+     "rung": 80,
+     "can_dos": [
+      "earth-science-and-geology-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-earth-science-and-geology-080-11",
+   "name": "Thesis to Meeting Talk",
+   "summary": "Finish a senior thesis with field, lab or computed data and defend it in a timed talk at a professional meeting.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Lock the question",
+     "do": [
+      "Write the claim, the test and the result that would prove you wrong",
+      "Get your adviser's agreement before collecting more"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Report the precision and accuracy of every measurement",
+      "Keep the outliers with a reason",
+      "Make the one figure on which the whole argument rests"
+     ]
+    },
+    {
+     "name": "Write and revise",
+     "do": [
+      "Draft the results before the introduction",
+      "Send it to a reader outside your subfield",
+      "Answer every margin note in writing"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give a talk of about twelve minutes with time for questions",
+      "Rehearse with a hostile audience",
+      "File the thesis, data and code with the department"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "earth-science-and-geology",
+     "rung": 80,
+     "can_dos": [
+      "earth-science-and-geology-80-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1503 @@
+{
+ "ladder": "education-administration",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-education-administration-000-1",
+   "name": "Show Us Your School",
+   "summary": "The learner gives the family a guided tour of their school, preschool or regular program, pointing out where each grown-up works and the spots that make up the daily routine. It ends with the learner drawing a tour map with the people on it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange the visit",
+     "do": [
+      "Ask the school or program when families may walk through, such as at pickup or an open day",
+      "Agree with the learner which stops the tour will have"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Give the tour",
+     "do": [
+      "Show where you hang your coat, where you line up and where you tidy away",
+      "Show where the teacher, the office staff and the principal or director work",
+      "Say one thing each of those grown-ups does"
+     ]
+    },
+    {
+     "name": "Draw the tour map",
+     "do": [
+      "Draw the rooms you showed and put a little person in each one for who works there",
+      "Tell a grandparent or friend about the map, naming each grown-up and their job"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 0,
+     "can_dos": [
+      "education-administration-00-head-1",
+      "education-administration-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-000-2",
+   "name": "Two Weeks, No Reminders",
+   "summary": "The learner draws a picture checklist of their class or program routine, from arriving to cleaning up, and works through it every day for two weeks without being reminded. Each day they tick the steps they managed on their own, so the chart shows how the routine is going.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the routine",
+     "do": [
+      "Tell a grown-up each step of your class or program routine, like arrive, hang up coat, wash hands, find your seat",
+      "Draw one picture for each step on a strip of paper"
+     ]
+    },
+    {
+     "name": "Follow it every day",
+     "do": [
+      "Look at your strip before you go in each day",
+      "Do every step on your own without a reminder",
+      "At pickup, tell your grown-up which steps you did and tick them on your chart"
+     ]
+    },
+    {
+     "name": "Show the chart",
+     "do": [
+      "Show your full chart to your teacher or leader",
+      "Say which step was hardest to remember and how you remembered it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 0,
+     "can_dos": [
+      "education-administration-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-000-3",
+   "name": "Rule Detective Afternoon",
+   "summary": "In one afternoon the learner names a class or home rule they do not like, then plays rule detective with toy figures to act out what would happen without it. They finish by telling the family why the rule might be there and agreeing to keep it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick the rule",
+     "do": [
+      "Name a rule at school or your program that you do not like, such as walking in the hall",
+      "Say how it feels to follow it"
+     ]
+    },
+    {
+     "name": "Act it out",
+     "do": [
+      "Use toy figures to act out the class with the rule",
+      "Act it out again with no rule and watch what goes wrong"
+     ]
+    },
+    {
+     "name": "Tell the reason",
+     "do": [
+      "Tell your family why you think the rule is there",
+      "Say how you will follow it next time even when you do not like it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 0,
+     "can_dos": [
+      "education-administration-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-000-4",
+   "name": "Thank the School Helpers",
+   "summary": "The learner makes thank-you cards for three grown-ups who help run their school or program, such as the office staff, the caretaker and the principal or director. Each card says one thing that person does, and the learner hands them over with a grown-up.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out what they do",
+     "do": [
+      "Name three grown-ups at your school or program who are not your teacher",
+      "Ask your teacher or grown-up one thing each of them does"
+     ]
+    },
+    {
+     "name": "Make the cards",
+     "do": [
+      "Draw each person doing their job",
+      "Have a grown-up help write, thank you for, and the job you named"
+     ]
+    },
+    {
+     "name": "Hand them over",
+     "do": [
+      "Give each card yourself, with a grown-up beside you",
+      "At home, tell your family who each person is and what they do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 0,
+     "can_dos": [
+      "education-administration-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-000-5",
+   "name": "Play School in a Box",
+   "summary": "The learner builds a small pretend school in a box with toy or paper figures for the teacher, the principal or director, the office staff and the class. They then run a pretend school day for the family where each figure does its job and the class follows a rule.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the school",
+     "do": [
+      "Use a box to make a classroom, an office and a hallway",
+      "Make figures for the teacher, the principal or director, the office staff and some children"
+     ]
+    },
+    {
+     "name": "Give out the jobs",
+     "do": [
+      "Decide one job for each grown-up figure, like answering the phone or keeping everyone safe",
+      "Pick one class rule for the pretend school"
+     ]
+    },
+    {
+     "name": "Run the pretend day",
+     "do": [
+      "Act out a school day for your family, from arriving to going home",
+      "Show one figure who does not like the rule and have the teacher explain why it is there",
+      "Answer your family's questions about who does what"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 0,
+     "can_dos": [
+      "education-administration-00-head-1",
+      "education-administration-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-005-1",
+   "name": "Own a Class Job",
+   "summary": "The learner takes on one job in their class, club or team, such as handing out papers, setting out cones or caring for the class plants, and does it every time it is due for four weeks. A tracker they keep shows every time, and the leader signs it at the end.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Take the job",
+     "do": [
+      "Ask your teacher, coach or club leader for a job you can do every time",
+      "Find out exactly what the job involves and when it is due"
+     ]
+    },
+    {
+     "name": "Do it every time",
+     "do": [
+      "Make a four-week tracker with a box for every time the job is due",
+      "Do the job and tick the box each time",
+      "If you will miss a day, ask someone to cover and tell the leader"
+     ]
+    },
+    {
+     "name": "Get it signed",
+     "do": [
+      "Show the full tracker to your leader and ask them to sign it",
+      "Ask for one thing you could do better if you keep the job"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 5,
+     "can_dos": [
+      "education-administration-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-005-2",
+   "name": "Family Job Wheel",
+   "summary": "The learner builds a spinning job wheel that shares out household jobs and turns it each week. After a test week where one job is deliberately skipped, the learner explains why groups share jobs and what goes wrong when one is missed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the wheel",
+     "do": [
+      "List the jobs that keep the home running and pick one for each person",
+      "Make two card circles, jobs on one and names on the other, joined with a split pin"
+     ]
+    },
+    {
+     "name": "Run the wheel",
+     "do": [
+      "Turn the wheel each week and everyone does their job",
+      "Agree one small job to skip for a day, like emptying the recycling",
+      "Child notes what went wrong because of the skipped job"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Explain to the family why a group shares out jobs instead of one person doing them all",
+      "Use the skipped job to explain what happens when a job is missed",
+      "Compare it with one shared job in your class, club or team"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 5,
+     "can_dos": [
+      "education-administration-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-005-3",
+   "name": "Fix-It Report Walk",
+   "summary": "With a grown-up, the learner walks around their school grounds, club building or a local playground looking for things that are broken or unsafe. They write a clear report of what they found and hand it to the adult in charge.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Do the walk",
+     "do": [
+      "Make a list of what to look for: broken equipment, sharp edges, trip hazards, things missing",
+      "Walk the place with a grown-up and note each problem and where it is, without touching anything broken"
+     ]
+    },
+    {
+     "name": "Write and hand in the report",
+     "do": [
+      "Write a short report: what, where and why it could hurt someone",
+      "Find out who is in charge of fixing things there and hand the report to them with your grown-up",
+      "Check back in two weeks and show your grown-up which problems were fixed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 5,
+     "can_dos": [
+      "education-administration-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-005-4",
+   "name": "Speak Up Practice Night",
+   "summary": "In one evening the family acts out ten short school scenes, from a broken swing to a child being left out of a game, and the learner practices telling an adult about each one. They finish with a pocket card of the words they will use.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the scenes",
+     "do": [
+      "Write ten short scenes on cards: some broken, some unsafe, some unfair",
+      "For each, write which adult at school you would tell"
+     ]
+    },
+    {
+     "name": "Act them out",
+     "do": [
+      "A family member plays the teacher while the learner tells them about each scene",
+      "Swap roles for two scenes so the learner hears what a good report sounds like"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the pocket card",
+     "do": [
+      "Write the three things to say: what happened, where, and who is affected",
+      "Show your family the card and act out one scene with no help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 5,
+     "can_dos": [
+      "education-administration-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-005-5",
+   "name": "Who Does What at the Event",
+   "summary": "The learner goes to a community event, library program or school fair and spots every job the volunteers and staff have shared out, from the welcome table to the clean-up crew. They ask one helper what would happen if their job were missed and make a jobs poster of the event.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Spot the jobs",
+     "do": [
+      "At the event, list every job you can see people doing",
+      "Note any job nobody seemed to be doing and what went wrong because of it"
+     ]
+    },
+    {
+     "name": "Ask a helper",
+     "do": [
+      "With your grown-up, ask one helper what their job is and what would happen if nobody did it",
+      "Thank them and write down their answer"
+     ]
+    },
+    {
+     "name": "Make the jobs poster",
+     "do": [
+      "Draw the event with each job labeled",
+      "Explain to your family why the jobs were shared out and what a missed job would have caused"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 5,
+     "can_dos": [
+      "education-administration-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-010-1",
+   "name": "Behind the School Bell",
+   "summary": "The learner finds out how their school day is built by asking a teacher, an office staff member or, for homeschoolers, the parent who plans it: why lessons, breaks and lunch fall where they do, and who decides. They turn the answers into a labeled day diagram.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map your own day",
+     "do": [
+      "Write out your school day minute by minute, with classes, breaks, lunch and bells",
+      "Mark anything that puzzles you, like why lunch is so early"
+     ]
+    },
+    {
+     "name": "Ask who decides",
+     "do": [
+      "Write five questions about how the timetable is set and who decides it",
+      "Ask a teacher, an office staff member or the parent who plans your day, with permission first"
+     ]
+    },
+    {
+     "name": "Draw the day diagram",
+     "do": [
+      "Draw the day as a timeline and label each part with why it is there",
+      "Add who decides the timetable and what rules they must follow",
+      "Explain the diagram to your family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 10,
+     "can_dos": [
+      "education-administration-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-010-4",
+   "name": "Club Calendar Keeper",
+   "summary": "For a season the learner keeps the weekly schedule for a family activity or a small club, such as a sibling sports practice rota or a neighborhood reading club, on a calendar everyone can see. They update it every week and handle every change.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build the calendar",
+     "do": [
+      "Collect every date, time and place for the activity",
+      "Put them on a wall calendar or a shared board where the whole group can see"
+     ]
+    },
+    {
+     "name": "Keep it current",
+     "do": [
+      "Check for changes every week and update the calendar the same day",
+      "Tell everyone about any change in person or by a note",
+      "Plan the next week's schedule before each week starts"
+     ]
+    },
+    {
+     "name": "Review the season",
+     "do": [
+      "Count how many sessions ran on time and how many changes you handled",
+      "Ask the group what worked and show them your plan for next season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 10,
+     "can_dos": [
+      "education-administration-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-000-6",
+   "name": "Who Do We Ask at School",
+   "summary": "Play a picture game each day that matches a school problem to the person who can help.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make",
+     "do": [
+      "Draw or photograph the teacher, the office helper, the principal or director and the person who cleans, with their okay",
+      "Write each name on the back"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Listen to a problem, such as a lost coat, a spill or a sore knee",
+      "Point to the person who helps",
+      "Say their name and one thing they do"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Greet one of them by name at drop-off with your grown-up",
+      "Tell your family who is in charge of the whole place"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 0,
+     "can_dos": [
+      "education-administration-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-005-6",
+   "name": "If I'm Away Job Card",
+   "summary": "Draw a card that teaches a helper how to do your class or club job on a day you are sick.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Think",
+     "do": [
+      "Tell a grown-up what would go wrong if nobody did your job",
+      "Ask the teacher who could fill in"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Show the job in three or four pictures",
+      "Put the most important step in a big box",
+      "Show where the things are kept"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Hand the card to someone and say nothing while they try",
+      "Fix the picture that puzzled them",
+      "Do your own job every time it is due for the next three weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 5,
+     "can_dos": [
+      "education-administration-05-head-1",
+      "education-administration-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-010-6",
+   "name": "Three Clubs, One Room",
+   "summary": "Plan a week for three groups that all want the same room and post a calendar everyone can live with.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Find out from each group, real or played by family, how long they need, which days are impossible and what they must set up",
+      "Mark the days the room is already taken"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Draw the week in half-hour boxes",
+      "Place the group with the fewest choices first",
+      "Leave ten minutes between groups to clean up"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Post it where all can see",
+      "Have someone ask for a change and move one block without breaking another",
+      "Keep it right for two weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 10,
+     "can_dos": [
+      "education-administration-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-010-7",
+   "name": "Where the School Dollar Goes",
+   "summary": "Draw a big dollar that shows where a public school's money comes from and what it is spent on.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Go with a parent to your district's budget summary",
+      "Look for state, local and federal shares",
+      "Find the biggest thing it pays for"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Cut one paper dollar into money coming in and another into money going out",
+      "Size the pieces to match",
+      "Write one real example on each, such as a bus driver or a roof"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Explain both dollars to someone in two sentences",
+      "Have them guess the largest piece first",
+      "Ask a school worker which small piece people forget"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 10,
+     "can_dos": [
+      "education-administration-10-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-010-8",
+   "name": "Ten Stops Before Lunch",
+   "summary": "Design and lead a tour that leaves a new student or club member able to find everything alone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Ask two people who were new last year what confused them",
+      "Choose ten stops, such as bathroom, nurse, lunch line and quiet spot",
+      "Have a teacher or leader approve it"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Walk at their speed",
+      "Let them open the doors and lead the last three stops",
+      "Introduce them to one friendly person at lunch"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask them to take you to two places the next day",
+      "Check in again after a week",
+      "Add the stop you forgot"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 10,
+     "can_dos": [
+      "education-administration-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-015-6",
+   "name": "Date, Place, Yes, Money",
+   "summary": "Write a one-page plan for a class event that a teacher could approve without asking a single question.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write the date and a backup, place, who must give permission, helpers, materials and budget",
+      "Put a name or a question mark by each"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look at the school calendar for clashes",
+      "Ask about allergies in food plans and stairs in the space",
+      "Count chairs and time to set up"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give it to your teacher or club leader",
+      "Write down each question they still had",
+      "Fix the page and get it signed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 15,
+     "can_dos": [
+      "education-administration-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-015-7",
+   "name": "Checklist Keeper for the Class",
+   "summary": "Run the event's checklist for three weeks so no job is forgotten and yours are done early.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Turn the plan into jobs with a name and a day",
+      "Work back from the event date",
+      "Put three of your own at the top"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Read it out for one minute at each meeting",
+      "Ask \"Done, stuck or not started?\"",
+      "Mark it where all can see"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Offer help to the person who is stuck instead of doing it for them",
+      "Tell the teacher early about a job in danger"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Finish with every box marked",
+      "Count how many were done by their day",
+      "Tell the teacher what job should have been on the list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 15,
+     "can_dos": [
+      "education-administration-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-015-8",
+   "name": "Envelope and Ledger Budget",
+   "summary": "Keep the money record for a class event with an adult and end with receipts that match to the cent.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Get the total from the adult who holds the money",
+      "Split it into food, supplies and extra",
+      "Write what needs a yes before buying"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write date, item, amount and what is left for every purchase",
+      "Put each receipt in the envelope the same day",
+      "Circle anything without one"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Add the receipts and compare them with the ledger and leftover money",
+      "Hunt down any difference",
+      "Explain one choice you made to stay inside"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have the adult check three lines at random",
+      "Report in two sentences what was spent and what is left"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 15,
+     "can_dos": [
+      "education-administration-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-015-9",
+   "name": "A Job That Fits Each Person",
+   "summary": "Share out event jobs so classmates who are usually left out get work that matters.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Think about who gets asked last, without naming them aloud",
+      "List jobs from quiet to loud, such as design, music, greeting and counting"
+     ]
+    },
+    {
+     "name": "Invite",
+     "do": [
+      "Ask each person what they like and what they would rather skip",
+      "Invite someone directly and mean it",
+      "Pair people who do not know each other"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Make sure no one has only cleanup",
+      "Ask one new helper how it went",
+      "Tell your teacher what you would do so nobody has to wait to be asked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 15,
+     "can_dos": [
+      "education-administration-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-015-10",
+   "name": "Tape Measure Room Visit",
+   "summary": "Visit the event space with a leader and come back with a map that shows whether your plan will really fit.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go",
+     "do": [
+      "Get permission and go with the teacher or club leader",
+      "Measure the open floor",
+      "Count outlets, tables, chairs and doors"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Draw it on squared paper",
+      "Place the food, line and activity",
+      "Keep doors and paths clear and wide enough for a wheelchair"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Walk the path of a guest from door to exit",
+      "Find where a line would block people",
+      "Move one thing"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show the map to the leader",
+      "Name one part of the plan you had to change and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 15,
+     "can_dos": [
+      "education-administration-15-head-1",
+      "education-administration-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-015-11",
+   "name": "Plan Against Real Life",
+   "summary": "Put your event plan beside what happened and teach the next class what the plan missed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask five people what they liked and what they waited for",
+      "Get the final spending",
+      "Write the real start and finish times"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Make three columns for planned, happened and why",
+      "Circle the two biggest gaps",
+      "Keep names out of the problems"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Tell the teacher three things to keep and two to change",
+      "Give the next group the plan, the ledger and your notes in one folder"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 15,
+     "can_dos": [
+      "education-administration-15-hands-1",
+      "education-administration-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-020-6",
+   "name": "What the Bylaws Let Us Do",
+   "summary": "Turn your student government's or club's rules into a chart of what it decides, what it may ask for and what it cannot touch.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Get the bylaws or ask the adviser how it works",
+      "Find how members are chosen, how long they serve and how a vote passes"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Put twenty wishes, such as a dance theme, later lunch, a new teacher or a recycling drive, into decide, recommend or not ours",
+      "Write who does decide"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have the adviser correct your chart",
+      "Answer \"Why don't you just change it?\" for one item",
+      "Post it where students vote"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 20,
+     "can_dos": [
+      "education-administration-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-020-7",
+   "name": "Fifteen Voices Before the Vote",
+   "summary": "Talk with fifteen students from different corners of school before a decision and report what they really said.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose people beyond your friends, such as new students, quiet ones, athletes and bus riders",
+      "Write two open questions",
+      "Ask the adviser if it is okay"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Write their words, not yours",
+      "Do not argue",
+      "Ask \"What would make it work for you?\""
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Count views and keep the rare ones",
+      "Leave names out",
+      "Mark the view you disagree with most"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Read your summary to three of them",
+      "Ask if they hear themselves in it",
+      "Change what was unfair and take it to the meeting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 20,
+     "can_dos": [
+      "education-administration-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-020-8",
+   "name": "One Full Term in the Seat",
+   "summary": "Serve a whole term as a member of your student government or club board and keep every duty of the role.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Learn the meeting dates and the people you speak for",
+      "Ask last term's member what they wish they had done",
+      "Choose one goal you can finish"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Read the agenda before each meeting",
+      "Attend all or send word ahead",
+      "Take one job each time and finish it"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Tell the students you represent what was decided within two days",
+      "Bring back what they ask"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show attendance, jobs done and the result of your goal",
+      "Ask the adviser and two students how well they were served"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 20,
+     "can_dos": [
+      "education-administration-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-020-9",
+   "name": "Lead Item Four on the Agenda",
+   "summary": "Bring one item to a meeting, take questions on it and leave with a decision written down.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write the problem, your proposal, cost and who does the work on half a page",
+      "Ask two people to try to poke holes in it",
+      "Get it on the agenda"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Speak for two minutes",
+      "Call on people who have not spoken",
+      "Repeat a question before you answer",
+      "Say \"I'll find out\" when you do not know"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "State the motion in one sentence",
+      "Count the vote",
+      "Write what was decided, who does it and by when"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Read the record back to the group",
+      "Have the adviser say whether it matches",
+      "Do the first follow-up within a week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 20,
+     "can_dos": [
+      "education-administration-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-020-10",
+   "name": "Report Back in Two Days",
+   "summary": "Send a short report to the students you represent after each meeting for a term, and get them to answer.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Put what was decided first, then what it means for them and what is next",
+      "Keep it to six lines",
+      "Skip anything said in private"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Have the adviser approve how it goes out",
+      "Read it aloud to those who will not see a poster",
+      "Ask one real question each time"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Count replies",
+      "Try a new place or time when nobody answers",
+      "Bring one reply to the next meeting"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show the first and last reports",
+      "Ask a student outside the group to say what was decided from your words alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 20,
+     "can_dos": [
+      "education-administration-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-020-11",
+   "name": "Speak for the Other Side",
+   "summary": "Present a view you do not share so fairly that the people who hold it say you got it right.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a real question, such as phones at lunch or how to spend dance money",
+      "Find two people who disagree with you"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Ask what they fear would happen and what they value",
+      "Write their best reason, not the easiest one to beat"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Say it in one minute with no jokes, sighs or \"but\"",
+      "Have them correct you until they agree"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give it at a meeting along with other views",
+      "Keep your own opinion apart and label it",
+      "Ask them afterward if they felt heard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 20,
+     "can_dos": [
+      "education-administration-20-heart-1",
+      "education-administration-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-080-6",
+   "name": "A Year Toward One Shared Goal",
+   "summary": "Lead a grade-level, department or program team through a year of meetings that ends in a result all of them own.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Study last year's evidence together",
+      "Choose one goal with a number and a date",
+      "Write how the team will decide and what it will stop doing"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Keep a steady cycle of evidence, one change to try and what happened",
+      "Rotate who leads",
+      "Guard time from announcements"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Visit members' work by invitation",
+      "Check progress every six weeks",
+      "Drop what is not working even if you proposed it"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show the result by student group",
+      "Have the team rate trust and usefulness",
+      "Give credit by name to your supervisor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 80,
+     "can_dos": [
+      "education-administration-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-080-7",
+   "name": "Feedback Somebody Can Use Monday",
+   "summary": "Practice observing and writing feedback until colleagues can act on it the next working day.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read your institution's evaluation rubric and find where coaching ends and formal rating begins",
+      "List what makes feedback useful, such as specific, timely and tied to a goal"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Script what was said and done with no judgment for fifteen minutes",
+      "Choose the one change that would matter most"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Open with evidence",
+      "Ask what they noticed",
+      "Agree on a single step and when you will look again"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Ask ten colleagues what they did because of it",
+      "Have an experienced evaluator score three of your notes",
+      "Rewrite the vaguest one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 80,
+     "can_dos": [
+      "education-administration-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-080-8",
+   "name": "First Year of the Master's",
+   "summary": "Choose a graduate program with care and complete its first year with work that serves your own institution.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Check accreditation, state approval for the license you want, internship support, completion rate and full cost",
+      "Talk with two graduates",
+      "Write why you turned one down"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Aim assignments at real problems you may lawfully use",
+      "Keep student and staff details out of papers",
+      "Block weekly hours with your family's agreement"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show the transcript",
+      "Present one project to your supervisor and say what the institution should do with it",
+      "Plan the internship year with a likely mentor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 80,
+     "can_dos": [
+      "education-administration-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-080-9",
+   "name": "Protocol for Hard Data Talks",
+   "summary": "Write a meeting protocol that keeps a team on evidence and out of blame, and test it with three teams.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Give timed steps for what we expected, what we see, what might explain it and what we try",
+      "Ban causes the team cannot affect until the end",
+      "Decide who holds the clock"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Make a practice set with invented students",
+      "Include one trap, such as a tiny group with a big swing"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run it with three teams",
+      "Note when talk slides to excuses or names",
+      "Shorten the step that drags"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare the actions each team chose before and after",
+      "Publish the protocol with a facilitator's page",
+      "Have someone else lead it from the page alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 80,
+     "can_dos": [
+      "education-administration-80-hands-1",
+      "education-administration-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-080-10",
+   "name": "The Private Conversation First",
+   "summary": "Prepare and hold a hard conversation about a policy or a colleague's practice with the right person and in the right order.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Decide",
+     "do": [
+      "Write what you saw, when and who it affects",
+      "Separate dislike from harm",
+      "Check whether law or policy requires a report at once instead of a talk"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Practice with a mentor and no names",
+      "Open with the fact and a question",
+      "Plan for tears, anger and \"Who else said that?\""
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Meet in private",
+      "Listen for what you did not know",
+      "Agree on a next step and a date"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Follow up on the day",
+      "Take it to the next person only if needed and say so openly",
+      "Have your mentor judge whether you were fair, clear and discreet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 80,
+     "can_dos": [
+      "education-administration-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-education-administration-080-11",
+   "name": "Open Door Lesson Exchange",
+   "summary": "Start a voluntary exchange where colleagues visit each other's work to learn, with no rating attached.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Agree with leaders in writing that nothing seen goes into an evaluation",
+      "Have hosts name the question they want help with",
+      "Plan cover so nobody loses a break"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Keep it to twenty minutes",
+      "Describe before you suggest",
+      "End with what the visitor will borrow"
+     ]
+    },
+    {
+     "name": "Grow",
+     "do": [
+      "Host the first visit yourself on a lesson or meeting that still has problems",
+      "Match people across subjects or offices",
+      "Keep a count of visits, not of faults"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Ask after a season what changed in practice",
+      "Report themes with no names",
+      "Hand the schedule to two colleagues who want to run it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "education-administration",
+     "rung": 80,
+     "can_dos": [
+      "education-administration-80-head-1",
+      "education-administration-80-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "ladder": "drone-safety-test",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-drone-safety-test-recreational-rules-2",
+   "name": "May We Fly Here",
+   "summary": "The learner checks maps to decide if a place allows flying.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick five places",
+      "Guess yes or no"
+     ]
+    },
+    {
+     "name": "Check and explain",
+     "do": [
+      "Use an official airspace tool with a parent",
+      "Look for park rules",
+      "Say why each is allowed, limited or closed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-safety-test",
+     "rung": "recreational-rules",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-safety-test-recreational-rules-4",
+   "name": "Teach the Rules to Family",
+   "summary": "The learner explains recreational drone rules using real situations.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write five situations",
+      "Look up each answer"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Ask what your family would do",
+      "Explain the rule"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Make a family no-fly list",
+      "Post it with the drone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-safety-test",
+     "rung": "recreational-rules",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-safety-test-recreational-rules-5",
+   "name": "Good Neighbor Drone Plan",
+   "summary": "The learner makes a plan that respects neighbors' safety and privacy.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and write",
+     "do": [
+      "Do this with a parent",
+      "Talk with two neighbors about what bothers them",
+      "Set times, places and camera rules"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Tell them the plan",
+      "Change it if there's a problem"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-safety-test",
+     "rung": "recreational-rules",
+     "can_dos": []
+    },
+    {
+     "ladder": "drone-operations",
+     "rung": 0,
+     "can_dos": [
+      "drone-operations-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-safety-test-trust-certificate-2",
+   "name": "Rules in Your Own Words",
+   "summary": "The learner reviews the test topics until they can explain them without notes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List and explain",
+     "do": [
+      "Write each topic on a card",
+      "Say why the rule matters",
+      "Check the lesson"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Practice missed cards after two days",
+      "Remove a card once you're sure of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-safety-test",
+     "rung": "trust-certificate",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-drone-safety-test-trust-certificate-4",
+   "name": "Help a Friend Learn",
+   "summary": "The learner helps another new flyer understand the safety test without giving answers.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and teach",
+     "do": [
+      "Find out what confuses them",
+      "Use drawings or examples",
+      "Let them explain back"
+     ]
+    },
+    {
+     "name": "Point",
+     "do": [
+      "Show them the official test",
+      "Remind them to include a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "drone-safety-test",
+     "rung": "trust-certificate",
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,706 @@
+{
+ "ladder": "board-game-strategy",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-board-game-strategy-learning-and-teaching-rules-1",
+   "name": "Rulebook Cold Start",
+   "summary": "The learner picks an old board game they have never played, such as checkers, a mancala game or Go on a small board, and learns it from the written rules alone. By the end of the weekend they have played a full game and can explain the whole thing in two minutes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the game and read the rules",
+     "do": [
+      "Borrow the game from a library, a friend or a relative, or make the board from cardboard and use buttons or stones for pieces",
+      "Read the rules from start to finish before touching a piece, with a grown-up reading alongside if you need it",
+      "Write four headings and fill them in: the goal, what you may do on a turn, how the game ends, how the winner is decided"
+     ]
+    },
+    {
+     "name": "Play a full game",
+     "do": [
+      "Play one complete game against a family member with the rules open on the table",
+      "Each time a question comes up, stop and look it up, and do not guess",
+      "Keep a list of the rules you had to look up and what the answer was"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Explain it in two minutes",
+     "do": [
+      "Play a second game using the rules only when you are truly stuck",
+      "Explain the game to someone who was not there: the goal, a turn, how it ends and who wins",
+      "Show your look-it-up list and say which rule surprised you most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "learning-and-teaching-rules",
+     "can_dos": [
+      "board-game-strategy-1-hands-1",
+      "board-game-strategy-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-game-strategy-learning-and-teaching-rules-2",
+   "name": "Three Kinds Game Hunt",
+   "summary": "The learner goes looking at game shelves at home and, with a parent, at a library or community room game shelf, and sorts every game they find into three kinds: nothing hidden and no chance, dice or shuffled cards, and hidden information. They finish with a sorted chart and one game of each kind that they have played.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort the shelf at home",
+     "do": [
+      "Make a chart with three columns: no chance and nothing hidden, dice or shuffled cards, hidden information",
+      "Take each game at home, ask whether luck decides anything and whether players hide anything, and write it in a column",
+      "Put a star by any game that fits two columns and say why"
+     ]
+    },
+    {
+     "name": "Hunt on other shelves",
+     "do": [
+      "Go with a parent to two more game shelves, such as a library's game shelf and a community room or school game club",
+      "Add at least six new games to the chart by reading the box or asking someone who plays",
+      "Play one short game from whichever column you have played least"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show the chart",
+     "do": [
+      "Circle one game in each column that you have played yourself",
+      "Explain the three kinds to a family member using your circled games",
+      "Sort two games they name on the spot and give your reason"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "learning-and-teaching-rules",
+     "can_dos": [
+      "board-game-strategy-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-game-strategy-chance-and-expected-value-1",
+   "name": "Two Dice Truth Table",
+   "summary": "The learner builds a big poster table of every way two six-sided dice can land, colors in each total and writes its chance as a fraction. The finished poster hangs by the games shelf and the learner can explain why seven comes up most.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List every roll",
+     "do": [
+      "Use two dice of different colors so you can tell a 2 and 5 from a 5 and 2",
+      "Draw a grid with one die along the top and the other down the side",
+      "Write the total in every box and count how many boxes there are"
+     ]
+    },
+    {
+     "name": "Color and count",
+     "do": [
+      "Give each total from 2 to 12 its own color and color every box",
+      "Count the boxes for each total and write the chance as a fraction of all the boxes",
+      "Check that your fractions add up to one whole"
+     ]
+    },
+    {
+     "name": "Explain the seven",
+     "do": [
+      "Hang the poster and point out the line of sevens to a family member",
+      "Explain why seven is the most likely total and why 2 and 12 are the rarest",
+      "Answer two questions from them using the table, such as the chance of rolling 10 or more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "chance-and-expected-value",
+     "can_dos": [
+      "board-game-strategy-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-game-strategy-chance-and-expected-value-2",
+   "name": "The Big Roll-Off",
+   "summary": "The family rolls two dice 360 times in one sitting while the learner runs the count, then the learner compares what happened with what the fractions said should happen. At the end there is a count chart with predicted and real counts side by side, and a verdict on the differences.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Predict the counts",
+     "do": [
+      "Write the chance of each total from 2 to 12 as a fraction out of 36",
+      "Work out how many times each total should come up in 360 rolls",
+      "Draw a count chart with a row for each total and columns for predicted and real"
+     ]
+    },
+    {
+     "name": "Roll and count together",
+     "do": [
+      "Give each family member a pair of dice and a share of the 360 rolls",
+      "Call for each roll to be read out and mark it on the chart",
+      "Stop after the first 36 rolls and notice how lumpy the chart looks so far"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Give the verdict",
+     "do": [
+      "Count the counts and write the real number beside each predicted number",
+      "Find the total that was furthest from its prediction",
+      "Tell the family whether that gap could just be chance, and what you would expect if you all rolled another 360"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "chance-and-expected-value",
+     "can_dos": [
+      "board-game-strategy-2-hands-3",
+      "board-game-strategy-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-game-strategy-chance-and-expected-value-3",
+   "name": "Count the Draw Pile",
+   "summary": "The learner trains in three steps to keep track of the cards still unseen in a draw pile, using an ordinary deck of playing cards and a simple draw-and-discard game. At the end they can say, before a draw, how likely the card they want is, while a real game is going on.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Count with the cards face up",
+     "do": [
+      "Take one suit out of a deck, shuffle it, and turn cards over one at a time",
+      "After each card, say how many are left in the pile and how many of those are higher than 8",
+      "Say the chance that the next card is higher than 8 as a fraction, then turn it over"
+     ]
+    },
+    {
+     "name": "Track one kind of card in a game",
+     "do": [
+      "Play a simple draw-and-discard card game with a family member, just for fun with nothing at stake",
+      "Pick one kind of card to track, such as aces, and count each one you see played or discarded",
+      "At three moments in the game, say how many are still unseen and how many cards are left in the draw pile"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Pass the table test",
+     "do": [
+      "Play three more games and, before your draw, say the card you want and its chance as a fraction",
+      "Ask the other player to check your count against the pile at the end of one game",
+      "Show them one moment where the count changed what you chose to do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "chance-and-expected-value",
+     "can_dos": [
+      "board-game-strategy-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-game-strategy-chance-and-expected-value-4",
+   "name": "Safe Move or Risky Move",
+   "summary": "The learner and one family member agree to play a dice game such as backgammon once a week for six weeks, just for fun. In each game the learner stops at one big choice, lists the rolls that would punish the risky move, chooses with reasons and writes it in a decision journal.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the weekly pact",
+     "do": [
+      "Pick a dice game where pieces can be left safe or at risk, and learn its rules together",
+      "Set one game time a week and agree that you play for fun, never for money or other stakes",
+      "Start a decision journal with a page for each week"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Stop at one big choice each game",
+     "do": [
+      "Once a game, call a pause when you see a safe move and a risky move",
+      "List every roll of two dice that would punish the risky move and count them out of 36",
+      "Choose, and write the move, the count and your reason in the journal before the next roll"
+     ]
+    },
+    {
+     "name": "Review the six choices",
+     "do": [
+      "After each game, add one line on what happened next",
+      "At the end, mark each choice as a good decision or a poor one from what you knew then, not from how the dice fell",
+      "Walk your partner through one good decision that turned out badly and one poor decision that got lucky, if you have them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "chance-and-expected-value",
+     "can_dos": [
+      "board-game-strategy-2-hands-2",
+      "board-game-strategy-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-game-strategy-chance-and-expected-value-5",
+   "name": "Teach the Odds Night",
+   "summary": "The learner prepares three small dice or card choices, works out the expected value of each, and runs a short games night at home that teaches the idea to friends, cousins or younger children whose parents have agreed. At the end the guests have seen with their own rolls why the better choice wins out over many tries.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Work out three choices",
+     "do": [
+      "Invent three choices with two or three outcomes each, such as take 3 for sure or roll one die and get 8 only on a 5 or 6",
+      "Work out the average result of each option over many tries and write the sums on a card",
+      "Check one of them by trying each option 30 times and averaging the results"
+     ]
+    },
+    {
+     "name": "Build the demo",
+     "do": [
+      "Make a score sheet where guests add up the result of the sure option and the roll option",
+      "Practice explaining expected value in two sentences to a family member",
+      "With a parent, invite a few guests through their parents, and say plainly that the game is just for fun with nothing at stake"
+     ]
+    },
+    {
+     "name": "Run the night",
+     "do": [
+      "Run the night at home with a parent in the room",
+      "Let each guest pick an option and play it twenty times while a partner plays the other",
+      "Add up both score sheets and compare them with your worked-out averages",
+      "Ask one guest who lost with the better option whether their choice was still the right one, and explain why it was"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "chance-and-expected-value",
+     "can_dos": [
+      "board-game-strategy-2-head-2",
+      "board-game-strategy-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-game-strategy-learning-and-teaching-rules-3",
+   "name": "Teach Someone New to Play",
+   "summary": "The learner picks a traditional game they know well, such as checkers or a mancala game, and teaches it to a relative or family friend who has never played. At the end the new player has finished a teaching game and can say why each of their moves was allowed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the teaching order",
+     "do": [
+      "Write the goal of the game in one sentence",
+      "Write what a player may do on a turn in three short steps",
+      "Write how the game ends and who wins"
+     ]
+    },
+    {
+     "name": "Lead the teaching game",
+     "do": [
+      "Ask a relative or family friend who has never played to learn it from you",
+      "Give the goal first, then a turn, then how it ends, before any pieces move",
+      "Play a slow teaching game, letting them make their own moves"
+     ]
+    },
+    {
+     "name": "Hear the new player explain",
+     "do": [
+      "After a few of their moves, ask them why that move was allowed",
+      "Fix any rule they have wrong by pointing back to your three steps",
+      "Finish the game and ask what part of your teaching helped most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "learning-and-teaching-rules",
+     "can_dos": [
+      "board-game-strategy-1-hands-2",
+      "board-game-strategy-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-game-strategy-learning-and-teaching-rules-4",
+   "name": "Play On After Bad Start",
+   "summary": "For four weeks the family keeps a weekly game night where the rules are agreed before the first move and every game is played to the end. The learner keeps a game-night log and, by the end, can show games they lost well, won well and kept fighting in after falling behind.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the house rules",
+     "do": [
+      "Pick a game night each week for four weeks",
+      "Before the first move each night, agree the rules out loud, including any house rules",
+      "Agree that every game is played to the end, with a handshake after"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play every game to the end",
+     "do": [
+      "Play at least one full game each week",
+      "When you fall behind, say one thing you could still try, and keep trying it",
+      "Shake hands and say one good thing about the other player's game, win or lose"
+     ]
+    },
+    {
+     "name": "Look back at four weeks",
+     "do": [
+      "Keep a log line for each game: who won, and how you played when it went badly",
+      "Pick one game you lost but played well and tell the family why you are proud of it",
+      "Ask the family to name one moment you kept going when it was hard"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "learning-and-teaching-rules",
+     "can_dos": [
+      "board-game-strategy-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-game-strategy-chance-and-expected-value-6",
+   "name": "Right Choice, Rotten Roll",
+   "summary": "Keep a log that scores each dice or card decision by its expected value before luck shows how it turned out.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the log",
+     "do": [
+      "Make columns for choices, chance and value of each, decision and outcome",
+      "Cover the outcome column until the end"
+     ]
+    },
+    {
+     "name": "Work one out",
+     "do": [
+      "For a risky roll, multiply each result by its chance and add",
+      "Compare it with the certain gain"
+     ]
+    },
+    {
+     "name": "Play for fun only",
+     "do": [
+      "Log two decisions a game for ten games",
+      "Mark each as good or bad before the dice land"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Count good choices that lost and bad ones that won",
+      "Explain to someone why you would make a losing choice again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "chance-and-expected-value",
+     "can_dos": [
+      "board-game-strategy-2-heart-1",
+      "board-game-strategy-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-game-strategy-analyzing-a-game-6",
+   "name": "Multiples of Four Trap",
+   "summary": "Solve the take-away game with 21 counters and hand over a proof that the right player can never lose.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Work from the end",
+     "do": [
+      "Take one to three counters a turn, with the last counter winning",
+      "Mark each pile from 0 to 12 as win or loss for the player to move"
+     ]
+    },
+    {
+     "name": "Find the pattern",
+     "do": [
+      "Write the losing piles in a row",
+      "Say what the winner does after any reply"
+     ]
+    },
+    {
+     "name": "Change the rule",
+     "do": [
+      "Allow one to four, then make the last counter lose",
+      "Predict the new losing piles before you check"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Play a doubter from any pile they choose and let them pick who starts",
+      "Explain why somebody always has a winning way"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "analyzing-a-game",
+     "can_dos": [
+      "board-game-strategy-4-head-2",
+      "board-game-strategy-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-game-strategy-analyzing-a-game-7",
+   "name": "Last Four Squares Tree",
+   "summary": "Draw the complete game tree for the end of a small board game and find the best move by working backwards.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the position",
+     "do": [
+      "Take a three-in-a-row game with four empty squares",
+      "Draw every move, reply and ending below it"
+     ]
+    },
+    {
+     "name": "Label the ends",
+     "do": [
+      "Write win, loss or draw for the first player",
+      "Carry labels up, taking the best for whoever is moving"
+     ]
+    },
+    {
+     "name": "Check it",
+     "do": [
+      "Play each branch on a real board",
+      "Find two branches that are the same position turned round and join them"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Have a mentor choose a reply you did not expect",
+      "Answer from the tree without hesitating"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "analyzing-a-game",
+     "can_dos": [
+      "board-game-strategy-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-game-strategy-analyzing-a-game-8",
+   "name": "Does Going First Pay",
+   "summary": "Measure the first-player edge in a game you own and test one rule change that might shrink it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan it",
+     "do": [
+      "Choose a short game and say how many plays you need",
+      "Swap who starts so skill does not hide the answer"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Log at least forty games or write a simulation for thousands",
+      "Count wins for first, wins for second and draws"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare the count with an even split by flipping a coin the same number of times on five tries",
+      "Say if your result stands out"
+     ]
+    },
+    {
+     "name": "Change one rule",
+     "do": [
+      "Try a smaller first turn or bonus points for second, as komi does in Go",
+      "Run it again and report both tables"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "analyzing-a-game",
+     "can_dos": [
+      "board-game-strategy-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-game-strategy-analyzing-a-game-9",
+   "name": "Turn Nine Under Glass",
+   "summary": "Write one full decision report a week from your own games, using the same five headings every time.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Catch it live",
+     "do": [
+      "Photograph or note the position when you feel unsure",
+      "Write the options you saw before you play on"
+     ]
+    },
+    {
+     "name": "Fill the headings",
+     "do": [
+      "Give position, options, chances or tree, choice and review",
+      "Include the option you rejected fastest"
+     ]
+    },
+    {
+     "name": "Get it attacked",
+     "do": [
+      "Send it to someone who plays and ask for the exact move where the reasoning breaks",
+      "Correct it with a dated note"
+     ]
+    },
+    {
+     "name": "Read back",
+     "do": [
+      "After eight reports, name the error that comes up most",
+      "Write one question to ask yourself at the table"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "analyzing-a-game",
+     "can_dos": [
+      "board-game-strategy-4-hands-1",
+      "board-game-strategy-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-game-strategy-analyzing-a-game-10",
+   "name": "Arguing With the Engine",
+   "summary": "Take one move where a computer tool disagrees with you and explain its idea in words a club player would accept.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose the game",
+     "do": [
+      "Load one of your own chess, draughts, Go or backgammon games after it is finished",
+      "Mark your view of the turning point first"
+     ]
+    },
+    {
+     "name": "Find the clash",
+     "do": [
+      "Pick one move with a clear gap in score",
+      "Play the tool's line out and try your best replies against it"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Say what it wins, such as time, safety, space or fewer bad rolls",
+      "Use no numbers in the explanation"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Adopt its move or keep yours for a human reason",
+      "Have a stronger player question you on it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "analyzing-a-game",
+     "can_dos": [
+      "board-game-strategy-4-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-game-strategy-analyzing-a-game-11",
+   "name": "Solved Position Night",
+   "summary": "Host an evening where guests try to break your analysis of one position before they are shown the answer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose one position you have fully worked out",
+      "Print it with who is to move and nothing else"
+     ]
+    },
+    {
+     "name": "Let them try",
+     "do": [
+      "Give pairs ten minutes to find the best move and write why",
+      "Collect the answers"
+     ]
+    },
+    {
+     "name": "Defend it",
+     "do": [
+      "Show your tree or line and invite holes",
+      "Offer the board to anyone who thinks a reply was missed"
+     ]
+    },
+    {
+     "name": "Put it right",
+     "do": [
+      "Correct the analysis on the spot if someone finds a break",
+      "Send guests the final page with the finder's name on it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-game-strategy",
+     "rung": "analyzing-a-game",
+     "can_dos": [
+      "board-game-strategy-4-heart-1",
+      "board-game-strategy-4-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

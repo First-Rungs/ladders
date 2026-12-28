@@ -1,0 +1,1002 @@
+{
+ "ladder": "mentoring",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-mentoring-010-4",
+   "name": "Little Words, Big Help",
+   "summary": "The helper explains one known thing in words a younger child understands.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and explain",
+     "do": [
+      "Pick one small skill",
+      "Use short words, an object and a turn for them"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Have them show you back",
+      "Change the part that confused them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 10,
+     "can_dos": [
+      "mentoring-10-head-1",
+      "mentoring-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-000-1",
+   "name": "Learn It From an Elder",
+   "summary": "The learner asks a grandparent or older relative to teach them one thing they are good at, like a card game, a paper fold, a knot or a song, and tries it while the elder watches. It ends with the learner doing the skill on their own and thanking the elder with a note.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask to learn",
+     "do": [
+      "Ask an older relative what they are good at that they could teach you",
+      "Pick one thing and ask, 'Will you show me how?'"
+     ]
+    },
+    {
+     "name": "Learn while they watch",
+     "do": [
+      "Watch them do it once all the way through",
+      "Try it yourself while they watch and listen to their tips",
+      "Try it again until you can do it without help"
+     ]
+    },
+    {
+     "name": "Show it and thank them",
+     "do": [
+      "Do the skill for your family and say who taught you",
+      "Write or draw a thank-you note to the elder saying the best tip they gave you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 0,
+     "can_dos": [
+      "mentoring-00-hands-1",
+      "mentoring-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-000-2",
+   "name": "Family Teach-Me Afternoon",
+   "summary": "In one afternoon, each older person in the family runs a short table-top mini-lesson, like a card shuffle, a paper fold or a simple drawing trick, and the learner tries every skill while the teacher watches. At the end the learner makes a 'Who Taught Me' card naming each teacher and what they learned.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the lessons",
+     "do": [
+      "Ask two or three older family members or older siblings to each plan a fifteen-minute table-top lesson with no heat or blades",
+      "Set out what each lesson needs on the table"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Learn in rounds",
+     "do": [
+      "For each lesson, ask the teacher to show you first",
+      "Try it while they watch, then try once more",
+      "Pick the lesson you liked best and do it one extra time"
+     ]
+    },
+    {
+     "name": "Make the Who Taught Me card",
+     "do": [
+      "Write or draw each teacher's name and the thing they taught you",
+      "Read the card to the family and show one skill you learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 0,
+     "can_dos": [
+      "mentoring-00-hands-1",
+      "mentoring-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-000-4",
+   "name": "The Advice I Tried",
+   "summary": "For a few weeks, whenever the learner is stuck on something, they ask a trusted older person for one piece of advice, listen all the way through, try it and thank them. A small notebook keeps each piece of advice and what happened when they tried it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask and listen",
+     "do": [
+      "When you're stuck on homework, a game or a friend problem, ask a trusted older person what they'd do",
+      "Listen to the end without interrupting",
+      "Write their advice in your notebook"
+     ]
+    },
+    {
+     "name": "Try it and report",
+     "do": [
+      "Try the advice within a few days",
+      "Write down what happened when you tried it",
+      "Tell the person how it went and thank them"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After a few weeks, read your notebook to a parent",
+      "Say which advice helped most and who gave it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 0,
+     "can_dos": [
+      "mentoring-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-000-5",
+   "name": "Thank Your Teachers Cards",
+   "summary": "The learner makes a list of the older people who have taught them something, like a coach, an older cousin, a librarian or a neighbor, and makes each one a card saying what they learned. The learner hands over or posts each card themselves.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List your teachers",
+     "do": [
+      "Name at least four older people who have taught you something",
+      "Next to each name, write or say the thing they taught you"
+     ]
+    },
+    {
+     "name": "Make the cards",
+     "do": [
+      "Make one card for each person with a drawing of the thing they taught you",
+      "Write a line saying what you learned and how you use it now"
+     ]
+    },
+    {
+     "name": "Deliver them",
+     "do": [
+      "Hand over each card the next time you see the person, with a parent beside you, or post it with a parent",
+      "Tell your family who got a card and what they taught you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 0,
+     "can_dos": [
+      "mentoring-00-head-1",
+      "mentoring-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-010-1",
+   "name": "Teach Shoe Tying",
+   "summary": "The learner teaches a younger sibling, cousin or neighbor child to tie their shoes, or another small real skill like zipping a coat, over several short practice sessions with the younger child's parent there. It ends with the younger child doing it alone while the teacher cheers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the steps",
+     "do": [
+      "Tie your own shoe slowly and count the steps",
+      "Give each step a simple name a little child will remember, like 'bunny ears'"
+     ]
+    },
+    {
+     "name": "Teach and stay patient",
+     "do": [
+      "Show one step, then let them try it, before moving on",
+      "When they get it wrong, say what they did well and show the step again",
+      "Keep each practice short, about ten minutes, with the younger child's parent in the room, and stop before they get upset"
+     ]
+    },
+    {
+     "name": "The solo tie",
+     "do": [
+      "Watch them tie a shoe from start to finish without help",
+      "Praise how hard they worked, and tell a parent which step was hardest to teach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 10,
+     "can_dos": [
+      "mentoring-10-hands-1",
+      "mentoring-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "coaching",
+     "rung": 5,
+     "can_dos": [
+      "coaching-05-head-1",
+      "coaching-05-hands-1",
+      "coaching-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-010-2",
+   "name": "My How-To Picture Book",
+   "summary": "The learner picks something they know well, like feeding the cat, a card trick or planting a seed, and makes a short how-to picture book with words a five-year-old can follow. They test it by reading it with a younger child and fixing any page that confuses them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write it simply",
+     "do": [
+      "Choose one thing you know really well",
+      "Write the steps using short words and no more than one idea per sentence",
+      "Swap any hard word for an easier one"
+     ]
+    },
+    {
+     "name": "Make the book",
+     "do": [
+      "Put one step and one picture on each page",
+      "Add a cover with a title and your name"
+     ]
+    },
+    {
+     "name": "Test it with a younger child",
+     "do": [
+      "Read the book with a younger sibling, cousin or neighbor child, with their parent there",
+      "Notice any page where they look confused and ask what they think it means",
+      "Fix those pages and read it again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 10,
+     "can_dos": [
+      "mentoring-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-010-3",
+   "name": "Coach the Little Children Game",
+   "summary": "At a family gathering or a street get-together where the younger children's own parents are watching, the learner teaches a group of younger children a backyard game, like tag variations, hopscotch or a ball game, step by step, in a yard or garden away from traffic. The little ones end up playing it on their own, and the learner writes the rules on a card to leave with them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready to coach",
+     "do": [
+      "Choose a game you know well that has simple rules",
+      "Plan how to show it in three or four short steps, in a space away from cars, and check the little children's parents are there to watch"
+     ]
+    },
+    {
+     "name": "Coach the game",
+     "do": [
+      "Show one rule at a time and let the little children try it",
+      "When someone gets it wrong, show them again and cheer their try",
+      "Step back once they're playing and only help when asked"
+     ]
+    },
+    {
+     "name": "Leave the rules",
+     "do": [
+      "Make a rules card with pictures for the little children to keep",
+      "Tell a parent which child struggled and how you helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 10,
+     "can_dos": [
+      "mentoring-10-hands-1",
+      "mentoring-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-000-6",
+   "name": "Watch My Hands, Then Yours",
+   "summary": "Learn one small job from an older person in your family by watching their hands first and then doing it while they watch you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick",
+     "do": [
+      "Choose a job with no heat or blades, such as folding a washcloth or watering a plant",
+      "Ask the older person to do it slowly without talking",
+      "Sit so your child sees from the same side"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Copy",
+     "do": [
+      "Say \"show me, please\"",
+      "Watch the whole job",
+      "Do it with your own hands while they stay close"
+     ]
+    },
+    {
+     "name": "Again",
+     "do": [
+      "Do it together on five different days",
+      "Let them show you one part again",
+      "Say thank you for the part they helped with"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 0,
+     "can_dos": [
+      "mentoring-00-hands-1",
+      "mentoring-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-000-7",
+   "name": "What Did You Get Wrong First",
+   "summary": "Ask three older people about something they are good at now and what went wrong when they were learning it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Choose family members or friends you both know",
+      "Go along or sit in on the call",
+      "Write down answers for a child who does not write yet"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Say \"Who taught you?\" and \"What did you get wrong at first?\"",
+      "Wait while they think",
+      "Ask them to show the mistake if it is a funny one"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Draw each person with the thing they learned",
+      "Tell the family what all three did after a mistake",
+      "Thank each one for the advice you will use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 0,
+     "can_dos": [
+      "mentoring-00-head-1",
+      "mentoring-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-090-6",
+   "name": "Would It Have Happened Anyway",
+   "summary": "Design an evaluation of a mentoring program that can tell change caused by the program from change that would have come with time.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Question",
+     "do": [
+      "Choose one main outcome and two others",
+      "State how large a change matters",
+      "Write the logic before the measures"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Compare a waiting list, matched group and before-and-after plan",
+      "Explain what each can prove",
+      "Settle consent, privacy and how to include those who leave"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Use a tested scale such as one for relationship quality",
+      "Add meetings and match length",
+      "Estimate how many people you need"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have an independent evaluator and an ethics reviewer challenge it",
+      "Write the analysis plan before data come in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 90,
+     "can_dos": [
+      "mentoring-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-090-7",
+   "name": "Read It Like a Rival",
+   "summary": "Critique one published mentoring evaluation a week for six weeks and predict which findings will hold up.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Start with methods and tables",
+      "Write who was counted at the start and at the end",
+      "Find outcomes promised but not reported"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Check comparison group, attrition, dosage, number of tests and who paid",
+      "Tell a true small effect from a loud headline",
+      "Note what the authors did well"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Put the finding in one honest sentence",
+      "State what new study would change your mind",
+      "Send none of it as insult"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Lead a journal club on your best",
+      "Have a researcher correct your statistics",
+      "Sort all six by how much weight a program should give them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 90,
+     "can_dos": [
+      "mentoring-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-090-8",
+   "name": "The Case You Would Rather Hide",
+   "summary": "Lead a regular reflective practice group in which mentors and staff bring the hard cases they usually keep quiet about.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Agree on privacy, no real names, turns and the limit where a safety concern leaves the room and is reported",
+      "Bring your own hard case first"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Have one person tell it",
+      "Ask what they felt, assumed and did",
+      "Hold back advice until the group has asked questions"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "End with one thing to try",
+      "Open the next session with what happened",
+      "Watch for people who carry too much"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Collect anonymous comments each term",
+      "Show three practices that changed",
+      "Have an outside supervisor observe you leading"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 90,
+     "can_dos": [
+      "mentoring-90-hands-1",
+      "mentoring-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-090-9",
+   "name": "One Change in Ninety Days",
+   "summary": "Use a program's own records to find one weak point, change it, and see whether the change helped or only felt good.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Chart early endings, wait time and missed check-ins by month",
+      "Ask staff and families why",
+      "Choose one that you can move"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Write a prediction",
+      "Try it with a small group first",
+      "Keep everything else steady"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Compare with the earlier months and with those who did not get it",
+      "Look for who was left out",
+      "Keep, adapt or drop it"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Give the team a chart with the change date marked",
+      "Report the result even if flat",
+      "Check again after another season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 90,
+     "can_dos": [
+      "mentoring-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-090-10",
+   "name": "High Bar, Open Door",
+   "summary": "Bring one mentor who falls short back to the program's standard, or part ways fairly, and leave them with their dignity.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Collect dates and facts",
+      "Check whether training, workload or your own silence is part of it",
+      "See how you treated others in the same place"
+     ]
+    },
+    {
+     "name": "Say",
+     "do": [
+      "Meet in person",
+      "Name the standard and the gap",
+      "Ask what gets in the way and set a dated plan"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Give the promised help",
+      "Recognize real change",
+      "Act on the date without surprise if nothing moved"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have another leader read the record for fairness",
+      "Ask the mentor what they would tell a friend about it",
+      "Fix one thing in the system"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 90,
+     "can_dos": [
+      "mentoring-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-090-11",
+   "name": "Show the Community the Whole Result",
+   "summary": "Report a program's evaluation to the families, mentors and funders who took part, with the disappointing findings in full view.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose five findings, two of them unwelcome",
+      "Remove anything that could identify a person",
+      "Translate and draw them simply"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Ask what people think explains them",
+      "Let families speak before funders",
+      "Write each explanation as a question to test"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Choose one action together",
+      "Name who does it and when",
+      "Say what you will stop doing"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Publish the full numbers and method",
+      "Return after the date with what happened",
+      "Have an evaluator confirm that the short version is true to the long"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 90,
+     "can_dos": [
+      "mentoring-90-head-1",
+      "mentoring-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-100-6",
+   "name": "Across Classroom, Ward and Workshop",
+   "summary": "Write a research synthesis comparing youth, peer and workplace mentoring and turn it into the design principles of a trainer's course.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "Set your question and rules for including studies",
+      "Keep a search record",
+      "Add work from outside your own country and field"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Separate what mentoring is called from what mentors do",
+      "Compare outcomes, power, length and structure",
+      "Mark where theory runs ahead of evidence"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Write eight principles, each with its strength of evidence and its limits",
+      "Show one training activity for each",
+      "Cut any you only like"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Submit it for review by a scholar and a program leader",
+      "Answer them in writing",
+      "Publish the revised version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 100,
+     "can_dos": [
+      "mentoring-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-100-7",
+   "name": "Where a Human Must Decide",
+   "summary": "Write and test an AI policy for a mentoring program that protects mentees and keeps judgment with people.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Collect every use staff and mentors already make, including unapproved ones",
+      "Write what data enter each and who can see it",
+      "Ask young people what they would hate"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Allow low-risk help such as scheduling and general prompts",
+      "Bar names and case notes from unapproved tools",
+      "Keep matching decisions, safety concerns and closure with a named person"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run invented cases in which a tool misses distress, invents a fact or shows bias",
+      "See who catches it",
+      "Write the correction step"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Get privacy and youth protection leads to approve it",
+      "Train every mentor",
+      "Review misuse and exceptions twice a year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 100,
+     "can_dos": [
+      "mentoring-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-100-8",
+   "name": "Train the Trainer, Then Watch",
+   "summary": "Design and lead a course for mentor trainers, and certify only those you have seen train others well.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Name the five things a trainer must do, such as run a boundary scene and handle a disclosure",
+      "Build practice for each",
+      "Make scoring samples"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Model a session, stop and expose your choices",
+      "Have each person teach by the second morning",
+      "Coach between tries"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Observe each with real adult volunteers and staff on hand",
+      "Score with a second judge",
+      "Offer another try where it falls short"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare what their volunteers can do after a season",
+      "Report who was not certified and why in general terms",
+      "Rebuild the weakest part"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 100,
+     "can_dos": [
+      "mentoring-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-100-9",
+   "name": "A Body of Practice, Examined",
+   "summary": "Prepare a master-level portfolio of mentoring and submit it to a professional body or a panel of masters outside your circle.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Read the body's current criteria for hours, supervision, ethics and evidence",
+      "List your record",
+      "Begin early on what is missing"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Select cases across years with permission and identities removed",
+      "Include one failure and one ending",
+      "Explain choices with theory and with doubt"
+     ]
+    },
+    {
+     "name": "Hear",
+     "do": [
+      "Ask three former mentees and a supervisor for frank statements",
+      "Do not edit them",
+      "Reflect on where they disagree with you"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Sit the assessment or panel",
+      "Publish the result to those who supported you",
+      "Make a learning plan from the comments"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 100,
+     "can_dos": [
+      "mentoring-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-100-10",
+   "name": "The Second Generation",
+   "summary": "Mentor four mentors or program leaders for several years and judge yourself by how well their own mentees are mentored.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take people unlike you as well as like you",
+      "Agree on aims, honesty and an end",
+      "Find each a second voice who will disagree with you"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Ask about their mentees before their careers",
+      "Look at real practice",
+      "Let them watch you be supervised"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Pass on invitations and platforms",
+      "Stop answering questions they can answer",
+      "Let them change what you taught"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Ask each year for evidence from the people they mentor",
+      "Map what traveled and what was lost",
+      "Close each relationship with care"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 100,
+     "can_dos": [
+      "mentoring-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-mentoring-100-11",
+   "name": "A Residency in Another Field",
+   "summary": "Spend a season training mentors in a setting that is new to you and let its practitioners rebuild your course.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Shadow with permission in a hospital, trade program, college or workplace",
+      "Learn its risks, ranks and language",
+      "Ask what mentoring failed there and why"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Design with two local leaders",
+      "Keep only what fits",
+      "Give them the right to refuse any exercise"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Teach side by side",
+      "Hand over the front halfway through",
+      "Collect what participants do in the next month"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Compare their practice with a baseline",
+      "Leave materials they own and can alter",
+      "Write what your field should learn from theirs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "mentoring",
+     "rung": 100,
+     "can_dos": [
+      "mentoring-100-head-1",
+      "mentoring-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

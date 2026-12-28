@@ -1,0 +1,254 @@
+{
+ "ladder": "esports",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-esports-healthy-player-5",
+   "name": "Stop at the Bell",
+   "summary": "The player ends on time every session and notices what makes it hard.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree and stop",
+     "do": [
+      "Set the stop time and a five-minute warning",
+      "Save, stand up and stretch"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Mark easy or hard each day",
+      "Change one thing that helps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "esports",
+     "rung": "healthy-player",
+     "can_dos": [
+      "esports-1-heart-1",
+      "esports-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-esports-healthy-player-1",
+   "name": "Two Week Play Log",
+   "summary": "The learner tracks their gaming, activity and sleep on a paper chart for two weeks, then agrees a one-week schedule with a parent and keeps it. At the end they look back on the week with the parent and help set the next one.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Track two weeks",
+     "do": [
+      "Draw a paper chart with a row for each day and columns for gaming time, active time and sleep",
+      "Fill in the chart every evening for fourteen days, as it really was",
+      "Add up each column at the end of each week"
+     ]
+    },
+    {
+     "name": "Agree a balanced week",
+     "do": [
+      "Show the chart to a parent and say what surprised you",
+      "Agree together a one-week schedule with play times, active times and a bedtime",
+      "Agree when you will sit down together at the end of the week to look back and set the next one"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep the week",
+     "do": [
+      "Follow the schedule for seven days and mark each day on the chart",
+      "Stop playing at the agreed time each day without arguing",
+      "Show a parent the finished week and say which day was hardest and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "esports",
+     "rung": "healthy-player",
+     "can_dos": [
+      "esports-1-hands-1",
+      "esports-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-esports-healthy-player-2",
+   "name": "Rating Label Detective",
+   "summary": "The learner goes to a library or shop shelf of games, reads the content rating and descriptors on real boxes, and brings notes home to talk over with a parent. It ends with a short list of games sorted by whether they fit the family's rules.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the labels",
+     "do": [
+      "Find the content rating on the box or store page of a game you already own",
+      "Find the descriptors, the short words that say why it got that rating",
+      "Ask a parent what your family's rules are about game content"
+     ]
+    },
+    {
+     "name": "Read real boxes",
+     "do": [
+      "Go with an adult to a library or shop that has games on a shelf",
+      "Pick five games, including two you would like to play",
+      "Write down each game's rating and descriptors in a notebook"
+     ]
+    },
+    {
+     "name": "Talk it over and sort",
+     "do": [
+      "Show a parent your notes and say what each rating and descriptor means",
+      "Sort the five games together into fits our rules, does not fit, and ask again later",
+      "Check the rating of the next game you ask for before you ask"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "esports",
+     "rung": "healthy-player",
+     "can_dos": [
+      "esports-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-esports-healthy-player-3",
+   "name": "Build a Break Kit",
+   "summary": "The learner makes a break kit to keep beside where they play: a deck of stretch cards, an eye-rest reminder and a simple timer plan. They use it for a week and explain why long sessions push out sleep and movement.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out what bodies need",
+     "do": [
+      "Look up in a library book or with a parent how much sleep and daily activity someone your age needs",
+      "Work out how many hours are left in a school day after sleep, school, meals and being active",
+      "Write one sentence on how a long play session can crowd out sleep or movement"
+     ]
+    },
+    {
+     "name": "Make the kit",
+     "do": [
+      "Make eight stretch cards for hands, wrists, neck, back and legs, with a drawing on each",
+      "Make an eye-rest card that reminds you to look at something far away for a short while",
+      "Choose a kitchen timer or sand timer and decide how often your breaks will be"
+     ]
+    },
+    {
+     "name": "Use it and teach it",
+     "do": [
+      "Use the kit in every play session for a week, taking each break when the timer goes",
+      "Stop at the agreed end time each session without arguing",
+      "Teach a family member three of your stretches and explain what each break is for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "esports",
+     "rung": "healthy-player",
+     "can_dos": [
+      "esports-1-heart-1",
+      "esports-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-esports-healthy-player-4",
+   "name": "Lights Out Sign-off",
+   "summary": "The learner finds out how much sleep and activity someone their age needs, helps write the gaming and bedtime part of the family media plan, and keeps it for two weeks, ending play on time and keeping screens away before bed. A parent then signs off that the learner sets their own end-of-play time inside the plan.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the numbers",
+     "do": [
+      "With a parent, look up how much sleep public health guidance says someone your age needs each night",
+      "Look up how many minutes of moving and active play a day are recommended for children your age",
+      "Work out what time play must end on a school night to fit both"
+     ]
+    },
+    {
+     "name": "Write the plan together",
+     "do": [
+      "Sit down with a parent and write the gaming and bedtime part of the family media plan",
+      "Agree the screen-free times, such as meals and the hour before bed, and where devices sleep at night",
+      "Agree how the learner will stop mid-match if the time comes"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep it and show it",
+     "do": [
+      "For two weeks, end play at the agreed time without arguing and keep the screen-free times",
+      "Write each evening what time you stopped and how you slept",
+      "Show a parent the notes and explain how play can crowd out sleep and movement, then agree the sign-off"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "esports",
+     "rung": "healthy-player",
+     "can_dos": [
+      "esports-1-head-1",
+      "esports-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-esports-healthy-player-6",
+   "name": "Ruler Drop Morning Graph",
+   "summary": "Test your reaction with a falling ruler for fourteen mornings and graph it against how long you slept.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Find the recommended sleep and daily activity for your age from a pediatric or public health source",
+      "Write both on the graph"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a helper drop a ruler between your fingers ten times each morning",
+      "Write the middle distance"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Add bedtime, wake time and last hour of play",
+      "Keep your normal bedtime and never lose sleep on purpose"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Compare short and long nights",
+      "Tell a parent what two weeks can and cannot prove"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "esports",
+     "rung": "healthy-player",
+     "can_dos": [
+      "esports-1-head-1",
+      "esports-1-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

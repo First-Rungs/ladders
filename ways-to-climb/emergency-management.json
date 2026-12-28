@@ -1,0 +1,1573 @@
+{
+ "ladder": "emergency-management",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-emergency-management-000-5",
+   "name": "Stop, Listen, Walk",
+   "summary": "The learner practices moving calmly when an alarm sounds.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and practice",
+     "do": [
+      "Hear the alarm",
+      "Know the place to go",
+      "Stop, listen and walk with a grown-up three times"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Hold a friend's hand in a drill",
+      "Say how you feel after"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 0,
+     "can_dos": [
+      "emergency-management-00-hands-1",
+      "emergency-management-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-005-4",
+   "name": "Far-Away Contact Card",
+   "summary": "The family chooses someone out of the area everyone can call.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and make",
+     "do": [
+      "Ask that person with a parent",
+      "Write a card for each bag",
+      "Add both meeting places"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have everyone call or message once",
+      "Fix any wrong number"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 5,
+     "can_dos": [
+      "emergency-management-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-005-5",
+   "name": "Worry Talk After the News",
+   "summary": "The learner talks through a scary story or drill and finds one useful thing to do.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Say and learn",
+     "do": [
+      "Tell an adult what worries you",
+      "Find out if it could happen here",
+      "See who helps"
+     ]
+    },
+    {
+     "name": "Do",
+     "do": [
+      "Add one thing to the family plan",
+      "Do something calming together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 5,
+     "can_dos": [
+      "emergency-management-05-heart-1",
+      "emergency-management-05-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-000-1",
+   "name": "My Address and Number Card",
+   "summary": "The learner makes a bright card with their home address, a parent or caregiver's phone number and the emergency number for where they live, and learns all three by heart with a tune or a clapping rhythm. The activity ends when they can say them with the card turned over.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the card",
+     "do": [
+      "With a grown-up, write or trace your home address on a card and draw your front door beside it",
+      "Add your parent or caregiver's phone number in big numbers",
+      "Add the emergency number for where you live and draw a phone next to it",
+      "Choose a home for the card that the family agrees on, such as the fridge door"
+     ]
+    },
+    {
+     "name": "Learn it by heart",
+     "do": [
+      "Sing or clap your address every day for a week",
+      "Learn the phone number in small chunks, one chunk a day",
+      "Practice saying the emergency number and what it is for: real emergencies only"
+     ]
+    },
+    {
+     "name": "Say it from memory",
+     "do": [
+      "Turn the card over and say your address to a grown-up",
+      "Say the phone number and the emergency number",
+      "Do it again on a different day to show it has stuck"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 0,
+     "can_dos": [
+      "emergency-management-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-000-2",
+   "name": "Big Problem Little Problem",
+   "summary": "In one afternoon the family makes a deck of picture cards, some showing emergencies such as smoke or a person who will not wake up, and some showing everyday problems such as spilled milk. The learner sorts them into two hoops and says which adult they would tell first.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the deck",
+     "do": [
+      "Draw six everyday problems on cards, such as spilled milk, a lost shoe or a broken toy",
+      "Draw six emergencies, such as smoke in a room, water coming under a door, a big storm or someone who will not wake up",
+      "Talk calmly about each as you draw it and say that grown-ups have plans for these"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Sort the cards",
+     "do": [
+      "Lay out two hoops or two towels: big problem and little problem",
+      "Put each card in the right one and say why",
+      "For each big problem, say which grown-up you would tell first at home and at school or daycare"
+     ]
+    },
+    {
+     "name": "Play the game",
+     "do": [
+      "Have a grown-up call out new ones and run to the right hoop",
+      "Make up one big problem and one little problem of your own",
+      "Tell a grown-up if any card made you feel worried"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 0,
+     "can_dos": [
+      "emergency-management-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-000-3",
+   "name": "Drill of the Week",
+   "summary": "For four weeks the family runs one short practice drill a week at home, with fire and storm drills taking turns. Each time the learner stops, listens, walks to the right place and stays with the group, and by the last week they can do all four steps without a reminder.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the four steps",
+     "do": [
+      "Choose a drill sound, such as a bell or a clap pattern, and tell the learner it is a practice",
+      "Act out the four steps slowly: stop, listen, walk and stay with the group",
+      "Show the right place for a fire drill, outside, and for a storm drill, the inside safe spot",
+      "Say that drills are always practice, and that a worried child can watch the first one from beside a grown-up and join in when ready"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "A drill each week",
+     "do": [
+      "When you hear the drill sound, stop what you are doing, even a game",
+      "Listen to the grown-up in charge and walk, not run, to the right place",
+      "Stay with the group until the grown-up says the drill is over"
+     ]
+    },
+    {
+     "name": "Show all four steps",
+     "do": [
+      "In the last drill, do all four steps with no reminders",
+      "Tell the family what the four steps are",
+      "Say what your teacher asks you to do in a drill at school or daycare, if you have had one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 0,
+     "can_dos": [
+      "emergency-management-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-000-4",
+   "name": "Calm Helper in a Drill",
+   "summary": "The learner learns two calming tools and the words to help a scared friend, practices on a soft toy, then uses them in a gentle family practice drill where someone pretends to be frightened. The activity ends when they have stayed calm, listened and helped, and can say what helped.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the calm tools",
+     "do": [
+      "Practice a slow breath: smell a pretend flower, then blow a pretend feather",
+      "Learn the helper words: hold my hand, we are walking together, the grown-up knows the way",
+      "Help a soft toy that is scared of the drill sound, using your breath and your words"
+     ]
+    },
+    {
+     "name": "Help in a drill",
+     "do": [
+      "In a family practice drill, take one slow breath when the sound starts; if you feel too worried, you can hold a grown-up's hand and just watch",
+      "Listen to the grown-up in charge and do what they say",
+      "Offer your hand and your helper words to the person pretending to be scared"
+     ]
+    },
+    {
+     "name": "Say what helped",
+     "do": [
+      "Tell the family what you did that helped",
+      "Say what you would do if you felt scared yourself: breathe and tell a grown-up",
+      "Draw the calm breath on a card and keep it near the family's drill sound for next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 0,
+     "can_dos": [
+      "emergency-management-00-heart-1",
+      "emergency-management-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-005-1",
+   "name": "Meeting Place Map",
+   "summary": "The learner draws a map of home and the neighborhood that shows the family's two meeting places and names the out-of-area contact, then walks the family to the outside meeting place from two different rooms. The map goes up on the wall.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find out the plan",
+     "do": [
+      "Agree the meeting place just outside the home and walk there together",
+      "Agree the second meeting place away from the neighborhood and visit or pass it",
+      "Tell the learner who the family's out-of-area contact is and why one is chosen from far away"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Draw the map",
+     "do": [
+      "Draw your home with each room and mark the way out of each one",
+      "Draw the outside meeting place with a star and the far meeting place with two stars",
+      "Write or draw the out-of-area contact in a corner of the map"
+     ]
+    },
+    {
+     "name": "Walk it and explain",
+     "do": [
+      "Lead the family from your bedroom to the outside meeting place",
+      "Do it again from a different room",
+      "Hang the map and tell a grown-up both meeting places and who the family will call"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 5,
+     "can_dos": [
+      "emergency-management-05-head-1",
+      "emergency-management-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-005-2",
+   "name": "Our Weather Our Plan Cards",
+   "summary": "The learner finds out which kinds of emergency are most likely where the family lives and makes a card for each, with a picture and one thing to do. Along the way they practice telling an adult when a drill or a news story leaves them worried.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find out",
+     "do": [
+      "Ask a parent and one older relative or neighbor which emergencies have happened where you live",
+      "Look in a library book about weather or disasters for the ones they named",
+      "Pick the three or four most likely, such as storms, floods, wildfire, earthquakes or extreme heat"
+     ]
+    },
+    {
+     "name": "Make the cards",
+     "do": [
+      "Make one card for each with its name and a picture",
+      "With a parent, write one thing your family does for each",
+      "Quiz yourself until you can say the one thing for every card"
+     ]
+    },
+    {
+     "name": "Talk about it",
+     "do": [
+      "Tell a parent which card worries you most and listen to what the family's plan is",
+      "Agree a worry signal or sentence you can use after a drill or a scary news story",
+      "Show the cards to the family and say the one thing to do for each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 5,
+     "can_dos": [
+      "emergency-management-05-head-2",
+      "emergency-management-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-010-1",
+   "name": "Kit Check Afternoon",
+   "summary": "In one afternoon the learner helps unpack the family emergency kit, or start one, and checks every item against a list. Food, water and batteries that are out of date get swapped, and the learner ends up with a ticked list and a shopping note for what is missing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the list",
+     "do": [
+      "Find a household emergency kit list from your local emergency office or a library book, and print or copy it",
+      "Read down the list together and say what each item is for",
+      "Agree that an adult handles the medicines and the important papers"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Unpack and check",
+     "do": [
+      "Lay everything from the kit on the floor and tick each item on the list",
+      "Read the date on each food and water item and each pack of batteries",
+      "Test each flashlight and the radio",
+      "Sort into three piles: good, out of date and missing"
+     ]
+    },
+    {
+     "name": "Swap, repack and report",
+     "do": [
+      "Swap the out-of-date food, water and batteries for fresh ones with an adult",
+      "Write a shopping note for anything missing",
+      "Repack the kit and tell the family what was swapped and why a home keeps several days of supplies"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 10,
+     "can_dos": [
+      "emergency-management-10-hands-1",
+      "emergency-management-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-010-3",
+   "name": "Monthly Flashlight Check",
+   "summary": "The learner takes on one preparedness job, checking every flashlight in the home on a set day each month, and does it for a whole season without being reminded. After three checks on time, the monthly check is the learner's job in the family's preparedness plan.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up the job",
+     "do": [
+      "Find every flashlight and lantern in the home and list where each one lives",
+      "Pick a check day each month and mark it on the family calendar yourself",
+      "Agree with a parent that reminders do not count"
+     ]
+    },
+    {
+     "name": "Three monthly checks",
+     "do": [
+      "On each check day, switch every light on and off and put it back in its place",
+      "Tell an adult about any that are dim or dead so the batteries can be changed together",
+      "Tick the list and write the date"
+     ]
+    },
+    {
+     "name": "Keep the job",
+     "do": [
+      "Show the family your three dated checks",
+      "With the lights low, show that you can find the nearest flashlight from any room",
+      "Agree with the family that the monthly check stays your job"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 10,
+     "can_dos": [
+      "emergency-management-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-010-4",
+   "name": "Lights Out Evening",
+   "summary": "The family spends one evening at home as if the power were out and the shops were shut, using only what is in the emergency kit and the cupboards. The learner keeps a list of what worked and what was missing, and explains why a household keeps each kind of supply.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan it",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Pick an evening and agree the rules: no mains lights, no screens, no shops and no tap for drinking water",
+      "Agree that light comes from flashlights and lanterns only, with no candles",
+      "Guess which supplies you will reach for first"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Live it",
+     "do": [
+      "Help make a cold meal from the kit or the cupboard and pour the water from stored bottles",
+      "Find something to do by flashlight and listen for news on a battery or wind-up radio",
+      "Write down every time someone wants something the kit does not have"
+     ]
+    },
+    {
+     "name": "Explain the kit",
+     "do": [
+      "The next day, read out your list of what worked and what was missing",
+      "Explain why a home keeps water, food, light, a radio, medicine, copies of papers and supplies for pets and babies",
+      "Add the missing things to the family's kit list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 10,
+     "can_dos": [
+      "emergency-management-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-005-3",
+   "name": "A Drill a Month",
+   "summary": "Once a month for a season, the learner runs a short family drill for one of the emergencies most likely where you live, such as a fire, an earthquake or a bad storm, and then talks it over. At the end there is a drill log with one page per emergency: what to do, where to go, and how it went.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose the drills",
+     "do": [
+      "With a parent, list the two or three emergencies most likely where you live",
+      "Write one thing to do for each on its own log page",
+      "Agree with a parent which day each month is drill day"
+     ]
+    },
+    {
+     "name": "Run the drills",
+     "do": [
+      "Fire drill: walk from your bedroom out of the house to the outside meeting place, with a parent walking beside you",
+      "Earthquake drill, if quakes happen where you live: drop to your hands and knees, cover your head and neck, and hold on to sturdy furniture",
+      "Storm or other drill: walk to the spot the family chose for it and wait there until a parent says the drill is over"
+     ]
+    },
+    {
+     "name": "Talk it over",
+     "do": [
+      "After each drill, write in the log how long it took and what went wrong",
+      "Tell a parent if a drill or a news story left you worried, and talk about it",
+      "Show the finished log to a parent and walk them through one drill from memory"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 5,
+     "can_dos": [
+      "emergency-management-05-head-2",
+      "emergency-management-05-hands-1",
+      "emergency-management-05-heart-1"
+     ]
+    },
+    {
+     "ladder": "emergency-preparedness",
+     "rung": "home-safety-basics",
+     "can_dos": [
+      "emergency-preparedness-1-head-1",
+      "emergency-preparedness-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-015-6",
+   "name": "Lowest Floor, Inside Wall Drill",
+   "summary": "Practice reaching the family's tornado or other local shelter spot from every room until all arrive in under two minutes.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Find the safest spot for your main hazard with an adult, such as a small inside room on the lowest floor away from windows",
+      "Clear the path",
+      "Put shoes and a flashlight there"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Walk to it from bedroom, kitchen and bathroom",
+      "Crouch down and cover your head and neck",
+      "Try once with the lights low and a grown-up beside you"
+     ]
+    },
+    {
+     "name": "Time",
+     "do": [
+      "Call \"warning\" and start the clock",
+      "Count every person and pet you plan to bring",
+      "Fix whatever slowed the slowest person and try again next week"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 15,
+     "can_dos": [
+      "emergency-management-15-hands-1",
+      "emergency-management-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-015-7",
+   "name": "Watch, Warning, What Now",
+   "summary": "Make a two-sided alert board that tells your family exactly what to do for five local watches and warnings.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "With an adult, look up five alerts used for your local hazards",
+      "Copy the official meaning in short words",
+      "Mark which say be ready and which say act now"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Put the alert on one side and the first action on the other",
+      "Add shelter in place or evacuate when an official says so",
+      "Use a symbol as well as a color"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone read real sample alerts from the weather service",
+      "Choose the card and act out the first step",
+      "Correct any card that made a person wait during a warning"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 15,
+     "can_dos": [
+      "emergency-management-15-head-1",
+      "emergency-management-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-015-8",
+   "name": "Siren, Radio, Phone, Who",
+   "summary": "Interview your household about how each person would hear an alert at night, in the yard or with the power out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "List where each person sleeps, works and plays",
+      "Ask what would reach them there",
+      "Remember a person who is deaf or hard of hearing may need a shaking or flashing alarm"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Draw at least two alert ways for each place",
+      "Mark which ones need power, cell service or being outdoors",
+      "Show who wakes a small child"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Ask an adult to turn on or add the missing alert",
+      "Test a radio's weekly test or a phone's test setting",
+      "Show the family the one gap that is now closed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 15,
+     "can_dos": [
+      "emergency-management-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-025-6",
+   "name": "Six Desks for a Snowstorm",
+   "summary": "Turn an Incident Command System chart into a working plan for one invented winter storm.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Place incident commander, operations, planning, logistics and finance or administration",
+      "Add safety, public information and liaison jobs",
+      "Mark who reports to whom"
+     ]
+    },
+    {
+     "name": "Assign",
+     "do": [
+      "Sort twenty task cards such as buses, shelter food, road closures and costs",
+      "Keep each supervisor near five people, the usual guide, and say when a job might need fewer or more",
+      "Combine jobs when the event is still small"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have an adult add a power failure",
+      "Expand only the section that needs it",
+      "Explain in plain words why the chart grew"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 25,
+     "can_dos": [
+      "emergency-management-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-025-7",
+   "name": "Whose Job Is It First",
+   "summary": "Trace one local disaster from the household to state and federal help and label who does what.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Choose a past flood, storm or fire with public reports",
+      "List actions by families, neighbors, police, fire, medical crews, emergency managers and volunteer groups",
+      "Note what each could not do alone"
+     ]
+    },
+    {
+     "name": "Order",
+     "do": [
+      "Put first hour, first day and first month on a line",
+      "Show when the local government asked the state for help",
+      "Separate a request from the arrival of help"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Write one common myth, such as \"the federal government runs every disaster\"",
+      "Correct it with a source",
+      "Have an adult quiz you on six jobs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 25,
+     "can_dos": [
+      "emergency-management-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-025-8",
+   "name": "Tabletop on a Rising River",
+   "summary": "Lead a household tabletop on a rising river or long outage and turn its worst surprise into a plan change.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose goals such as finding contacts and deciding when to leave",
+      "Write four new facts to give at set times",
+      "Say \"this is only an exercise\""
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Ask what each person knows, does and needs",
+      "Stay quiet long enough for them to answer",
+      "Include a relative who cannot get home"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "List three things that worked and three gaps",
+      "Assign one repair to a named person with a date",
+      "Rerun the same step two weeks later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 25,
+     "can_dos": [
+      "emergency-management-25-hands-2",
+      "emergency-management-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-025-9",
+   "name": "Stay Out, Still Useful",
+   "summary": "Teach a family or class what to do instead of rushing to a disaster scene.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Find a responder's explanation of how sightseers block roads and add patients",
+      "List dangers such as downed wires and moving water",
+      "Mark what trained people are asked to do"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Draw three urges, \"go look,\" \"bring random clothes\" and \"share the video\"",
+      "Put a useful choice beside each",
+      "Include asking an adult and waiting for an official request"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Give the talk with a named adult present",
+      "Act out one no-thank-you to a friend",
+      "Check that every listener can say who decides when volunteers may come"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 25,
+     "can_dos": [
+      "emergency-management-25-heart-1",
+      "emergency-management-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-070-6",
+   "name": "Mitigation Pays, but Which One",
+   "summary": "Prepare a mitigation funding brief that compares three projects with one hazard mitigation plan.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Match",
+     "do": [
+      "Find each project in the current plan or explain how it would be added",
+      "List eligible applicant, cost share, timing and maintenance",
+      "Check current federal and state program notices"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Estimate avoided losses, who benefits and who bears disruption",
+      "Test the result with a lower hazard or higher cost",
+      "Include one action such as code or land use with no construction"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Have finance, engineering and the program office correct assumptions",
+      "Choose a project and a backup",
+      "Put the evidence and application dates in a two-page decision memo"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 70,
+     "can_dos": [
+      "emergency-management-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-070-7",
+   "name": "Evacuation Plan Through Approval",
+   "summary": "Own an evacuation or institutional emergency plan from first evidence to formal approval and training.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Write scope, authority, planning team and hazard facts",
+      "Estimate people, vehicles, support needs and clearance time",
+      "Publish assumptions that change the result"
+     ]
+    },
+    {
+     "name": "Resolve",
+     "do": [
+      "Compare draft actions with transport, schools, care facilities, police and neighboring areas",
+      "Test an early and a late decision",
+      "Settle conflicts through named authority"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Complete review and approval",
+      "Train users with role checklists",
+      "Run a check three weeks later and correct actions people cannot find"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 70,
+     "can_dos": [
+      "emergency-management-70-hands-1",
+      "emergency-management-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-070-8",
+   "name": "Exercise From Objective to Closed Fix",
+   "summary": "Design and evaluate a tabletop or operations center exercise to HSEEP practice and track its fixes until proof shows they work.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Choose two or three objectives with core capabilities",
+      "Write scenario, expected action, controller and evaluator guides",
+      "Add safety, stop and \"exercise only\" messages"
+     ]
+    },
+    {
+     "name": "Evaluate",
+     "do": [
+      "Train observers to record what happened before giving a view",
+      "Compare actions with the plan and not a hoped-for ending",
+      "Separate root cause from symptom"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Write the after-action report and improvement plan with owner and date",
+      "Collect evidence for every completed fix",
+      "Retest one important fix before marking it closed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 70,
+     "can_dos": [
+      "emergency-management-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-070-9",
+   "name": "Situation Report in Forty Lines",
+   "summary": "Write timed situation reports from incoming exercise facts until leaders can make the right next decision from one page.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Mark confirmed facts, estimates, needs, actions and forecasts",
+      "Put time and source beside every number",
+      "Refuse to mix people sheltered with beds available"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Lead with change and consequence",
+      "Use maps only when they answer a place question",
+      "State what is unknown and the next update time"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Ask a section chief to choose objectives from the page",
+      "Revise if they need to hunt for impact, need or limit",
+      "Complete three rapidly changing reports with no unmarked guess"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 70,
+     "can_dos": [
+      "emergency-management-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-070-10",
+   "name": "Incident Action Plan at Noon",
+   "summary": "Prepare a complete incident action plan for the next operational period and pass a simulated planning meeting.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Assemble",
+     "do": [
+      "Turn incident objectives into tactics and work assignments",
+      "Add organization, communications, medical, safety and resource information",
+      "Make names, places and quantities agree"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Check whether every assignment supports an objective and has people to do it",
+      "Remove work outside the period",
+      "Ask safety and logistics for changes"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Brief the plan in ten minutes",
+      "Let the incident commander reject one part",
+      "Reissue an approved version that field teams can read without the meeting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 70,
+     "can_dos": [
+      "emergency-management-70-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-070-11",
+   "name": "The Risk We Will Not Hide",
+   "summary": "Tell leaders and the public plainly where an emergency plan stops and what choice remains.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Choose a tested limit, such as buses available, warning time or shelter access",
+      "Write its cause, affected people and evidence",
+      "Clear any sensitive security detail"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Make a one-minute leader brief and a one-page public answer",
+      "Say what residents may need to do for themselves",
+      "Avoid \"fully prepared\""
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask people with different needs what they think will happen",
+      "Correct a false promise",
+      "Publish the answer, fix date and next review through authorized staff"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 70,
+     "can_dos": [
+      "emergency-management-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-080-7",
+   "name": "Recovery Table Before the Disaster",
+   "summary": "Build a standing recovery partnership with groups most often left out and agree what each promise would require.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Meet tenants, small businesses, disability groups, tribal or local leaders and trusted volunteers",
+      "Ask who was missed in the last recovery",
+      "Cover interpretation and access"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Assign housing, debris, cash help, health, records and long-term recovery leads",
+      "Write agreements for information, meeting space and staff time",
+      "Keep consent and privacy limits"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Hold a three-hour tabletop",
+      "Compare the first promises with what resources can support",
+      "Let partners rate progress at six months and post the unfinished list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 80,
+     "can_dos": [
+      "emergency-management-80-heart-1",
+      "emergency-management-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-080-8",
+   "name": "Recovery Budget Beyond Month One",
+   "summary": "Lead a recovery funding plan that joins immediate costs, long-term repairs and the staff needed to finish them.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "List eligible costs, insurance, grants, donations and local match",
+      "Tag each project with damage, authority and record requirement",
+      "Show the cost of delayed cash flow"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Rank projects by life safety, essential service, equity and future risk",
+      "Add engineering and grant-management time",
+      "Compare repair with stronger rebuilding"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Test one item from damage photo to invoice",
+      "Close documentation gaps",
+      "Have finance and program partners accept the first-year and three-year totals"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 80,
+     "can_dos": [
+      "emergency-management-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-080-9",
+   "name": "Section Brief Under Changing Facts",
+   "summary": "Train a section leader to give a two-minute decision brief as an emergency grows and facts conflict.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Rehearse",
+     "do": [
+      "Use impact, objective, resource gap, choice and deadline",
+      "Separate a recommendation from a command decision",
+      "Practice from one page"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Change a road status, staffing count and forecast",
+      "Have partners disagree about need",
+      "Stop the briefing when a number has no source or time"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Get a leader to repeat the choice and consequence",
+      "Compare the brief with the event log",
+      "Complete four briefings with the decision clear and no hidden uncertainty"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 80,
+     "can_dos": [
+      "emergency-management-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-080-10",
+   "name": "Damage Map False Alarm Audit",
+   "summary": "Audit an AI damage map or public-message draft before it reaches an emergency decision.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Test",
+     "do": [
+      "Use past or invented events with known results",
+      "Include poor phone data, clouds and languages used by residents",
+      "Compare with field, call and official reports"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Record false alarms, missed damage and unsafe instructions by neighborhood",
+      "Find when the tool looks sure but is wrong",
+      "Time the human correction"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Set allowed uses, reviewer, source labels and stop conditions",
+      "Keep warning release with authorized officials",
+      "Demonstrate one override before the program approves use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 80,
+     "can_dos": [
+      "emergency-management-80-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-090-6",
+   "name": "One Research Finding, One Policy",
+   "summary": "Turn a body of disaster research into a policy change and measure whether it changes practice.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Review",
+     "do": [
+      "Ask a narrow question, such as why some people do not evacuate or who recovers housing slowly",
+      "Compare study methods, places and people",
+      "Look for findings that disagree"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Write mechanism, policy and possible harm",
+      "Include people affected in the design",
+      "Choose a small test before a program-wide rule"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare actions with the earlier process",
+      "Report who gained and who did not",
+      "Adopt, revise or end the change with evidence before leadership"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 90,
+     "can_dos": [
+      "emergency-management-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-090-7",
+   "name": "Delegation Book for Acting Director",
+   "summary": "Build and test the authority packet an acting emergency manager would use on the first morning.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "List legal delegation, activation limits, spending, warnings, staffing, media and partner contacts",
+      "Mark what cannot be delegated",
+      "Add continuity and access backups"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Solve a resignation, cyber outage and storm in one day",
+      "Use only the packet",
+      "Call an attorney or executive when the paper requires it"
+     ]
+    },
+    {
+     "name": "Approve",
+     "do": [
+      "Record the time and source of each decision",
+      "Fix two authority conflicts",
+      "Get the current director and legal office to sign the corrected packet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 90,
+     "can_dos": [
+      "emergency-management-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-090-9",
+   "name": "Coach the Next Planner",
+   "summary": "Coach a new planner through one owned decision from first question to after-action review.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Agree outcome, authority, deadline and what help the planner wants",
+      "Give the background and not the answer",
+      "Name how both of you will raise concerns"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Ask for two choices with evidence",
+      "Review the logic before the wording",
+      "Let the planner brief the leader and receive credit"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Compare the decision with the result without blame",
+      "Take responsibility for one direction you gave poorly",
+      "Write what the planner can do alone next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 90,
+     "can_dos": [
+      "emergency-management-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-090-10",
+   "name": "Two Jurisdictions, One Afternoon",
+   "summary": "Observe another emergency management program and return with one tested practice worth adapting.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Arrange an official visit and confidentiality terms",
+      "Compare size, law, hazard and staffing",
+      "Choose one process with a result you can check"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Follow a plan, exercise or recovery case from decision to record",
+      "Ask frontline staff and partners about its weak point",
+      "Collect policies that may be shared"
+     ]
+    },
+    {
+     "name": "Adapt",
+     "do": [
+      "List what depends on local authority or money",
+      "Test a small version at a tabletop in your program",
+      "Report the evidence and credit the other team"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 90,
+     "can_dos": [
+      "emergency-management-90-hands-1",
+      "emergency-management-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-100-6",
+   "name": "Continuity After the First Week",
+   "summary": "Design a continuity plan that keeps an emergency program's essential work going through thirty days without its main office.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Rank",
+     "do": [
+      "Name essential functions, the longest acceptable interruption and legal duties",
+      "Map people, records, buildings, communications and suppliers",
+      "Mark a single point of failure for each"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Assign trained successors, alternate places and manual methods",
+      "Protect rest, pay and family needs",
+      "Include return to normal and backlog work"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Remove the building, network and first leader on paper",
+      "Have outside assessors follow a function to proof",
+      "Fund the gap that would stop public alerts or shelter first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 100,
+     "can_dos": [
+      "emergency-management-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-100-7",
+   "name": "Major Activation Decision Review",
+   "summary": "Reconstruct a completed major activation and defend how leadership choices shaped response and recovery.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Assemble",
+     "do": [
+      "Put forecasts, warnings, objectives, resources, partner requests and public impact on one time line",
+      "Use the information known at each hour",
+      "Preserve disagreement between sources"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Examine three decisions under uncertainty",
+      "Compare options, trust and unequal effects",
+      "Interview public, private and volunteer partners through authorized channels"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Present findings to leaders and affected groups",
+      "Accept where the program caused harm",
+      "Put funded actions and public progress dates beside every recommendation"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 100,
+     "can_dos": [
+      "emergency-management-100-hands-1",
+      "emergency-management-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-100-9",
+   "name": "The Human Behind the Alert",
+   "summary": "Write and adopt rules for testing AI and other new tools before they affect forecasts, damage estimates or warnings.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Name the decision, worst error, data source, privacy limit and affected groups",
+      "Require authorized officials to issue public alerts",
+      "Give a person power to reject or stop each use"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Run past events, missing data and local languages",
+      "Compare performance by neighborhood and time",
+      "Inspect errors with field staff and residents"
+     ]
+    },
+    {
+     "name": "Govern",
+     "do": [
+      "Publish approval, change and incident rules",
+      "Retest after an update",
+      "Show leaders a real failed case and who corrected it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 100,
+     "can_dos": [
+      "emergency-management-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-emergency-management-100-10",
+   "name": "Thesis That Leaves the Library",
+   "summary": "Complete a master's capstone that changes emergency management practice beyond one program and withstands expert defense.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Investigate",
+     "do": [
+      "Choose a tested gap with practitioners and affected residents",
+      "Use methods and ethics approval that fit the question",
+      "Preregister a trial when one is used"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Show what is new, uncertain and transferable",
+      "Answer a skeptical academic and an operating manager",
+      "Revise the claim where cases differ"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Give another jurisdiction a usable plan, tool or training guide with costs",
+      "Help it run a small test",
+      "Publish results, failures and permission to adapt the work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "emergency-management",
+     "rung": 100,
+     "can_dos": [
+      "emergency-management-100-head-1",
+      "emergency-management-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

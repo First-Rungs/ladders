@@ -1,0 +1,776 @@
+{
+ "ladder": "board-service",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-board-service-committee-chair-1",
+   "name": "Write the Committee's Charge",
+   "summary": "For a committee in a club or student government they belong to, or a family committee such as the holiday planning committee, the learner writes its charge: its purpose, what it may decide on its own and what it must bring to the full group. The group adopts the charge and the learner explains it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the rules",
+     "do": [
+      "Read the group's rules or bylaws for anything about committees",
+      "List the decisions the committee makes now and who really makes them"
+     ]
+    },
+    {
+     "name": "Draft the charge",
+     "do": [
+      "Write the committee's purpose in one sentence",
+      "List what it may decide on its own and what it must bring to the full group"
+     ]
+    },
+    {
+     "name": "Adopt and explain",
+     "do": [
+      "Bring the charge to the full group to adopt",
+      "Explain to a parent or adviser one decision the committee may make alone and one it must bring back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "committee-chair",
+     "can_dos": [
+      "board-service-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-committee-chair-3",
+   "name": "Every Voice Round",
+   "summary": "The learner chairs a family or friends' committee meeting on a real decision using ways that draw out every voice: a quiet minute to write ideas, a round where everyone speaks once before anyone speaks twice, and credit named out loud. A parent watches and signs off when every person has been heard.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the moves",
+     "do": [
+      "Learn three ways to draw out quiet members: silent writing, a speaking round, asking by name kindly",
+      "Choose a real decision for the meeting"
+     ]
+    },
+    {
+     "name": "Chair the meeting",
+     "do": [
+      "Open with silent writing, then a round where everyone speaks once",
+      "Ask the quietest person for their view before the vote",
+      "Close by naming what each person added"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Watch the whole meeting and note whether every person was heard",
+      "Sign off or name one thing to try again"
+     ],
+     "who": "parent"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "committee-chair",
+     "can_dos": [
+      "board-service-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-committee-chair-5",
+   "name": "Watch a Committee at Work",
+   "summary": "With a parent, the learner attends a public committee meeting of a school board, library board or town board, such as its finance committee. They note what the committee decides on its own and what it sends to the full board, and compare it with the committee's written charge.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "With a parent, find a committee meeting that is open to the public",
+      "Find the committee's written charge or the rule that set it up"
+     ]
+    },
+    {
+     "name": "Attend",
+     "do": [
+      "Sit with your parent and list every item",
+      "Mark which items the committee decided and which it sent to the full board"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Compare your list with the charge",
+      "Explain to your parent any item where the committee went past its charge or sent back something it could have decided"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "committee-chair",
+     "can_dos": [
+      "board-service-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-committee-chair-6",
+   "name": "Committee Year on One Grid",
+   "summary": "Lay out a full year of a standing committee so that every item in its charge has a month, an owner and a paper due.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pull the duties",
+     "do": [
+      "Take each verb in the charge, such as reviews, recommends or approves",
+      "Mark what must go to the full board"
+     ]
+    },
+    {
+     "name": "Place them",
+     "do": [
+      "Work backward from budget adoption, audit and annual meeting",
+      "Leave one meeting nearly empty for surprises"
+     ]
+    },
+    {
+     "name": "Set the papers",
+     "do": [
+      "Name who writes each and send dates a week ahead",
+      "Add a standing item for what the board sent back"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Walk the committee and board chair through it",
+      "Fix clashes",
+      "Review it at mid-year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "committee-chair",
+     "can_dos": [
+      "board-service-3-hands-1",
+      "board-service-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-committee-chair-7",
+   "name": "Recommendation in Five Parts",
+   "summary": "Take one real question through your committee and bring the board a written recommendation it can act on in one meeting.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Write the decision, the deadline and three real options, one of them \"do nothing\"",
+      "Have the board chair confirm it is the right question"
+     ]
+    },
+    {
+     "name": "Work it",
+     "do": [
+      "Give two quiet members the first word",
+      "Get facts from staff",
+      "Record who doubted what"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put recommendation, reason, cost, risk and exact motion on two pages",
+      "Include the minority view and credit those who did the work"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Move it at the board",
+      "Answer questions",
+      "Report back to the committee on what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "committee-chair",
+     "can_dos": [
+      "board-service-3-hands-1",
+      "board-service-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-board-chair-6",
+   "name": "Who Governs, Who Manages Chart",
+   "summary": "Draw the line between board and chief executive for twenty real decisions and get both sides to sign it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Use decisions such as hiring staff, a new site, a press statement, a budget overrun and a complaint about the executive",
+      "Word each so it could happen this year"
+     ]
+    },
+    {
+     "name": "Sort alone, then together",
+     "do": [
+      "Have chair and executive each mark board, executive or both",
+      "Talk only about the ones that differ"
+     ]
+    },
+    {
+     "name": "Place the work",
+     "do": [
+      "Tag each board item fiduciary, strategic or generative",
+      "See which kind your agendas starve"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Take the chart to the board",
+      "Add it to orientation",
+      "Test it on the next surprise"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "board-chair",
+     "can_dos": [
+      "board-service-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-board-chair-7",
+   "name": "Consent Agenda Clock",
+   "summary": "Chair a year of meetings with a timed agenda and measure whether the board spends its hours on decisions that matter.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Set the agenda with the chief executive",
+      "Move routine items to a consent list",
+      "Write a purpose beside each item: inform, discuss or decide"
+     ]
+    },
+    {
+     "name": "Chair",
+     "do": [
+      "State the motion before debate",
+      "Let each person speak once before anyone speaks twice",
+      "Restate it before the vote"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Log minutes on past reports against future choices",
+      "Note who never spoke"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Share the log each quarter",
+      "Cut or move one item",
+      "Ask a member to rate your chairing in private"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "board-chair",
+     "can_dos": [
+      "board-service-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-board-chair-8",
+   "name": "Motion, Amendment, Point of Order",
+   "summary": "Pass a practice hour in the chair while colleagues throw parliamentary trouble at you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Learn the parts of a motion, amendment, tabling and calling the vote in the rules your bylaws name",
+      "Make a one-page ranking"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Run a mock debate with a hostile amendment and a point of order",
+      "Lose the quorum halfway",
+      "End one vote in a tie"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Say each ruling and its reason in one sentence",
+      "Accept an appeal calmly"
+     ]
+    },
+    {
+     "name": "Sign-off",
+     "do": [
+      "Have an experienced chair or parliamentarian mark errors",
+      "Repeat the motions you got out of order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "board-chair",
+     "can_dos": [
+      "board-service-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-board-chair-9",
+   "name": "Executive Review Done Properly",
+   "summary": "Lead a chief executive's annual evaluation from agreed goals to a documented pay decision.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Confirm the goals agreed at the start of the year",
+      "Choose what evidence and whose views will count"
+     ]
+    },
+    {
+     "name": "Gather",
+     "do": [
+      "Collect the executive's self-review, board ratings and staff input through a neutral route",
+      "Look for patterns, not gossip"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Give two strengths and one priority with examples",
+      "Hear their view of the board",
+      "Write next year's goals together"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Have members with no conflict approve pay using comparable data",
+      "Record it in the minutes at the time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "board-chair",
+     "can_dos": [
+      "board-service-4-hands-1",
+      "board-service-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-board-chair-10",
+   "name": "Skills Gap Board Recruiting",
+   "summary": "Fill two board seats from a map of what the organization will need in three years, not from who the members know.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List skills, lived experience and terms ending",
+      "Mark gaps against the strategic plan"
+     ]
+    },
+    {
+     "name": "Search",
+     "do": [
+      "Write an honest role with hours, giving policy and duties",
+      "Look beyond members' friends",
+      "Set the same questions for everyone"
+     ]
+    },
+    {
+     "name": "Vet",
+     "do": [
+      "Check conflicts and references",
+      "Let candidates sit in on a public session and question the chief executive"
+     ]
+    },
+    {
+     "name": "Orient",
+     "do": [
+      "Plan the first ninety days with a mentor, a finance session and a first committee task",
+      "Ask at the end what was missing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "board-chair",
+     "can_dos": [
+      "board-service-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-board-chair-11",
+   "name": "Crisis Seat and Handover",
+   "summary": "Prepare the board to hold together through a crisis and through your own last day as chair.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draft the crisis page",
+     "do": [
+      "Name who speaks and who calls counsel and the insurer",
+      "Set how the board meets within a day"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Run a one-hour paper exercise on a missing-funds report",
+      "Stop anyone deciding before the facts",
+      "Agree on one public line"
+     ]
+    },
+    {
+     "name": "Prepare the successor",
+     "do": [
+      "Give your vice chair two meetings to lead",
+      "Hand over the calendar, open issues and private lessons"
+     ]
+    },
+    {
+     "name": "Step down",
+     "do": [
+      "End on the date",
+      "Tell members to call the new chair",
+      "Decline to steer from the back row"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "board-chair",
+     "can_dos": [
+      "board-service-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-governance-trainer-6",
+   "name": "What Board Studies Really Show",
+   "summary": "Write a four-page review of the research on effective boards that separates evidence from trainer folklore.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Read BoardSource's board studies and five peer-reviewed papers",
+      "Note sample, response rate and who did the rating"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "List claims you teach",
+      "Mark each supported, mixed or only repeated",
+      "Watch for self-ratings used as proof of results"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Explain why a good board and a healthy organization may go together without one causing the other",
+      "Describe the study that could tell them apart"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Strike or reword three slides in your own training",
+      "Show the change to a fellow trainer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "governance-trainer",
+     "can_dos": [
+      "board-service-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-governance-trainer-7",
+   "name": "Confidential Papers and AI Policy",
+   "summary": "Write the board policy for AI tools and prove its checking rule on a real public packet.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "List board tasks as open, internal or confidential",
+      "Bar personnel, legal, donor and executive session matters from any tool"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a tool summarize a public packet",
+      "Compare line by line with the original",
+      "Log a missed condition, wrong figure or softened risk"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Name who may use what and how output is checked against the original papers",
+      "Name who answers for each set of minutes or draft"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Run a half-hour session with your logged errors",
+      "Get the policy adopted with a review date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "governance-trainer",
+     "can_dos": [
+      "board-service-5-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-governance-trainer-8",
+   "name": "Self-Assessment to Three Changes",
+   "summary": "Guide a board through a self-assessment and stay until three changes can be seen in its minutes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Settle why they want it, who sees answers and what is off limits",
+      "Choose a tested instrument"
+     ]
+    },
+    {
+     "name": "Survey",
+     "do": [
+      "Collect replies without names",
+      "Show spread, not only averages",
+      "Find where the chair and newest members differ most"
+     ]
+    },
+    {
+     "name": "Facilitate",
+     "do": [
+      "Let the board name the causes before you do",
+      "Choose three changes with an owner and a date"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Read the minutes after six months",
+      "Tell them plainly which change happened and which was only announced"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "governance-trainer",
+     "can_dos": [
+      "board-service-5-hands-1",
+      "board-service-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-governance-trainer-9",
+   "name": "First-Year Chair Companion",
+   "summary": "Mentor a new board chair through twelve months, from first agenda to first evaluation of the chief executive.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Read bylaws, minutes and budget",
+      "Ask what they fear and what they promised",
+      "Agree on confidentiality"
+     ]
+    },
+    {
+     "name": "Meet monthly",
+     "do": [
+      "Preview the next agenda",
+      "Ask who has not been heard",
+      "Rehearse one hard sentence"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Observe two meetings with the board's consent",
+      "Give one strength and one habit with times"
+     ]
+    },
+    {
+     "name": "Let go",
+     "do": [
+      "Have them run the self-review alone",
+      "Reduce to calls on request",
+      "Note what you will teach the next chair differently"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "governance-trainer",
+     "can_dos": [
+      "board-service-5-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-governance-trainer-10",
+   "name": "Orientation That Ends in a Vote",
+   "summary": "Design a half-day board orientation in which new members do the work instead of hearing about it, and have a master trainer judge it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Write three outcomes",
+      "Use the organization's own budget, bylaws and a disguised past dilemma"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have them find the reserve, spot a conflict and pass a motion",
+      "Keep your talking under a third of the time"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Test with two cases before and after",
+      "Call members after their third meeting to see what stuck"
+     ]
+    },
+    {
+     "name": "Be judged",
+     "do": [
+      "Invite an experienced trainer to observe",
+      "Fix the weakest exercise",
+      "Run it for a second organization"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "governance-trainer",
+     "can_dos": [
+      "board-service-5-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-board-service-governance-trainer-11",
+   "name": "Token Seat Audit",
+   "summary": "Study whether a board's youngest and newest members have real influence and help the board correct what you find.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Count",
+     "do": [
+      "With consent, log who speaks, whose ideas become motions, and who is interrupted across three meetings",
+      "List who holds which committee seats"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Interview those members privately, with a parent's consent and a second adult for any minor",
+      "Ask what they stopped trying to say"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Report patterns, not names",
+      "Include one fix the chair can make tomorrow, such as calling on them before the longest-serving member"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Coach the chair on one tokenizing remark",
+      "Repeat the count after two more meetings",
+      "Publish the difference to the board"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "board-service",
+     "rung": "governance-trainer",
+     "can_dos": [
+      "board-service-5-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

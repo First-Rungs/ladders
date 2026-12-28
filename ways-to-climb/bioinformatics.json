@@ -1,0 +1,2787 @@
+{
+ "ladder": "bioinformatics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-bioinformatics-000-1",
+   "name": "Hidden Pattern Bead Bracelets",
+   "summary": "The learner makes bead bracelets that hide a repeated color pattern among random beads, then swaps with family members who have to find where the pattern starts and stops.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the bracelets",
+     "do": [
+      "Set out a small tray of beads at the table with a parent, away from any baby or toddler",
+      "Pick a short pattern, like red, blue, blue, and string it two or three times in a row",
+      "Add random beads before and after so the pattern is hidden",
+      "Make one bracelet for each family member to solve"
+     ]
+    },
+    {
+     "name": "Swap and search",
+     "do": [
+      "Solve a bracelet someone else made by finding their repeated pattern",
+      "Put a clothes peg on the first bead and the last bead of the repeat",
+      "Explain to a parent how you knew where it started and stopped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 0,
+     "can_dos": [
+      "bioinformatics-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "beading",
+     "rung": "beads-patterns-and-a-stretch-bracelet",
+     "can_dos": [
+      "beading-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-000-2",
+   "name": "Seeds Know What to Grow",
+   "summary": "The learner plants two kinds of seeds side by side and watches for a few weeks as each grows into the same kind of plant as its parent, learning that every living thing carries instructions called DNA passed down from its parents.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plant and guess",
+     "do": [
+      "Plant two different kinds of fast seeds, like beans and peas, in labeled cups, with a parent beside you handing out the seeds",
+      "Draw what you think each will grow into",
+      "Water them and put them in a sunny spot"
+     ]
+    },
+    {
+     "name": "Watch them grow",
+     "do": [
+      "Draw each plant once a week",
+      "Look at a picture of each grown-up plant and compare"
+     ]
+    },
+    {
+     "name": "Explain the instructions",
+     "do": [
+      "With a parent, read a simple library book about how living things grow from their parents",
+      "Tell the family in your own words: every living thing carries instructions called DNA from its parents that help decide how it grows"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 0,
+     "can_dos": [
+      "bioinformatics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-000-3",
+   "name": "Ask Before You Share",
+   "summary": "The learner learns that photos and private facts about other people belong to them too, practices asking before sharing, and shows it as the family photographer at an outing by asking before every photo is shared; from then on they are trusted to take and share family photos that way.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn and practice",
+     "do": [
+      "Let your parent do the sending, and only to people your family knows.",
+      "Talk with a parent about a time someone shared something about you that you did not want shared",
+      "Practice asking, can I send this photo to a grandparent, in three pretend situations",
+      "Learn what to do if the answer is no: keep it private"
+     ]
+    },
+    {
+     "name": "Be the family photographer",
+     "do": [
+      "Take photos at a family outing with a parent's device",
+      "Before any photo is shown or sent to anyone, ask each person in it",
+      "Tell a parent which photos got a yes and which stayed private"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 0,
+     "can_dos": [
+      "bioinformatics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-005-1",
+   "name": "Build a Bead Double Helix",
+   "summary": "The learner builds a twisting ladder model of a short stretch of DNA from pipe cleaners and four colors of beads, with a color key, so every A sits across from a T and every C across from a G.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan and build",
+     "do": [
+      "Choose a color for each letter, A, C, G and T, and make a key card",
+      "Write a short DNA sequence of ten letters and its matching strand",
+      "Thread pipe cleaners as the two sides and short rungs of paired beads between them",
+      "Count the beads out into a tray and put the rest away, out of reach of any baby or toddler"
+     ]
+    },
+    {
+     "name": "Twist and explain",
+     "do": [
+      "Twist the ladder gently into a spiral",
+      "Show a parent each rung and say which letters pair: A with T, C with G",
+      "Explain why DNA only needs four letters to write its code"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 5,
+     "can_dos": [
+      "bioinformatics-05-hands-2",
+      "bioinformatics-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-005-2",
+   "name": "Matching Strand Relay",
+   "summary": "In one evening family members write short DNA sequences on cards and the learner races to write each matching strand by hand and count every letter, checking each against the pairing rule before handing it in.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Race to match",
+     "do": [
+      "Have family members each write three cards with a DNA sequence of twelve letters",
+      "Write the matching strand under each one",
+      "Count how many A, C, G and T each sequence holds and write the totals"
+     ]
+    },
+    {
+     "name": "Check and fix",
+     "do": [
+      "Go letter by letter checking A with T and C with G before handing in each card",
+      "Fix any mistake you find yourself and circle it",
+      "Show a parent one card you fixed and explain the mistake"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 5,
+     "can_dos": [
+      "bioinformatics-05-hands-1",
+      "bioinformatics-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-005-3",
+   "name": "Giant Floor DNA Lesson",
+   "summary": "The learner lays out a giant paper DNA ladder on the floor and uses it to teach a younger sibling, cousin or friend that DNA is written in four letters and that A pairs with T and C with G.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build and plan",
+     "do": [
+      "Tape two long paper strips on the floor as the sides of the ladder",
+      "Make big letter cards for A, C, G and T, several of each",
+      "Plan three things you will say and one game to play"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Teach a younger child the four letters and the pairing rule",
+      "Let them place cards on one side while you check the other",
+      "Ask them to tell you the rule back and show a parent they got it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 5,
+     "can_dos": [
+      "bioinformatics-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-005-4",
+   "name": "Strand a Day",
+   "summary": "For two weeks a parent leaves a short DNA sequence on the fridge each morning and the learner writes its matching strand and the letter counts, building a booklet of solved strands that get longer each week.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Solve every day",
+     "do": [
+      "Each day, copy the fridge sequence into your booklet",
+      "Write the matching strand underneath by hand",
+      "Count each letter and write the totals in a small table"
+     ]
+    },
+    {
+     "name": "Show the booklet",
+     "do": [
+      "In the second week, solve sequences of twenty letters or more",
+      "Solve a fresh sequence in front of a parent and talk through your method"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 5,
+     "can_dos": [
+      "bioinformatics-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-005-5",
+   "name": "Become the Strand Proofreader",
+   "summary": "A parent writes sequence pairs with hidden mistakes in the pairing, and the learner gets signed off as the family's strand proofreader by finding and fixing every mistake using only the pairing rule, with no answer key.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the pairs ready",
+     "do": [
+      "Write ten pairs of DNA strands, some with one or two pairing mistakes",
+      "Keep the answer list hidden until the learner is finished"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Proofread",
+     "do": [
+      "Check every pair letter by letter with your finger: A with T, C with G",
+      "Circle each mistake and write the right letter above it",
+      "Re-check your own fixes before handing them in"
+     ]
+    },
+    {
+     "name": "Get signed off",
+     "do": [
+      "Compare with the answer list together with a parent",
+      "Explain any mistake you missed and why, then solve a new set with none missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 5,
+     "can_dos": [
+      "bioinformatics-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-010-1",
+   "name": "Build a GC Counter Spreadsheet",
+   "summary": "The learner builds a spreadsheet that takes a DNA sequence, counts each letter and reports the share that is G or C, then checks it against their own hand count and explains any difference.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hand count first",
+     "do": [
+      "On paper, count each letter in a DNA sequence of thirty letters",
+      "Work out what share of the letters are G or C, as a fraction and a percent"
+     ]
+    },
+    {
+     "name": "Build the counter",
+     "do": [
+      "In a free spreadsheet, put one letter in each cell down a column",
+      "Add formulas that count each letter and work out the G plus C share",
+      "Test it on a short sequence you can check in your head"
+     ]
+    },
+    {
+     "name": "Compare and explain",
+     "do": [
+      "Run your thirty-letter sequence and compare with your hand count",
+      "If they disagree, find the reason, like a typo or a miscount, and write it down",
+      "Show a parent the working counter and the reason for any difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 10,
+     "can_dos": [
+      "bioinformatics-10-hands-1",
+      "bioinformatics-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-010-5",
+   "name": "Hand Versus Computer Mismatch Log",
+   "summary": "Once a week for a few weeks a parent gives the learner a sequence with a hidden trap, like a lowercase letter, a space or an N, and the learner counts by hand and by computer, then writes in a mismatch log why the answers disagreed.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Weekly check",
+     "do": [
+      "Count each week's sequence by hand and with your counter",
+      "Write both answers in the log, even when they disagree",
+      "Hunt for the reason and write it down instead of changing either answer to match"
+     ]
+    },
+    {
+     "name": "Share the log",
+     "do": [
+      "After four weeks, read the log to a parent and name the trickiest trap",
+      "Explain one change you made to your counter or your counting because of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 10,
+     "can_dos": [
+      "bioinformatics-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-000-6",
+   "name": "Baby Animal Parent Match",
+   "summary": "Match pictures of baby animals to their parents and say why a duckling grows into a duck and never a cat.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make big cards",
+     "do": [
+      "Print or draw five baby animals and their five parents on palm-size cards",
+      "Pick ones that look alike, such as a foal and a horse"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Lay each baby beside its parent",
+      "Point to one thing that is the same, like the ears or the stripes"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say that every living thing carries instructions from its parents called DNA",
+      "Find one thing in your own family that was passed on, such as curly hair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 0,
+     "can_dos": [
+      "bioinformatics-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-000-7",
+   "name": "Clap the Repeating Letters",
+   "summary": "Hunt for a repeated chunk in a new strip of colored letters each day and mark where it begins and ends.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the strip",
+     "do": [
+      "Use only A, C, G and T, each in its own color",
+      "Hide one chunk three times in a row, such as ACG ACG ACG"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Clap and say the letters slowly",
+      "Put a finger where the chunk starts",
+      "Put another where it stops"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Draw a loop around each repeat",
+      "Count the loops",
+      "Make a strip for your grown-up to solve"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 0,
+     "can_dos": [
+      "bioinformatics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-000-8",
+   "name": "Puppet Wants to Share a Photo",
+   "summary": "Put on a puppet show in which one puppet learns to ask before sharing someone's photo or secret.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose two puppets",
+      "Decide what the first one wants to share, such as a silly bath photo",
+      "Practice the words is it okay with you"
+     ]
+    },
+    {
+     "name": "Perform",
+     "do": [
+      "Play it once where the puppet forgets to ask and the friend feels sad",
+      "Play it again where the puppet asks and the friend says no"
+     ]
+    },
+    {
+     "name": "Try it for real",
+     "do": [
+      "Ask someone in the room before you show their picture",
+      "Listen to the answer",
+      "Put the picture away if they say no"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 0,
+     "can_dos": [
+      "bioinformatics-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-005-6",
+   "name": "First Thirty Letters of Insulin",
+   "summary": "Copy the start of a real human gene, write its matching strand and prove every pair and count is right.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Copy",
+     "do": [
+      "Write ATGGCCCTGTGGATGCGCCTCCTGCCCCTG on squared paper, one letter per box",
+      "Number every tenth box",
+      "Read it back aloud against the page"
+     ]
+    },
+    {
+     "name": "Pair",
+     "do": [
+      "Write T under A, A under T, G under C and C under G",
+      "Count all four letters on the top strand",
+      "See that they add to 30"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Check that the A count on top equals the T count below",
+      "Circle and fix any pair that breaks the rule",
+      "Tell someone what insulin does in the body"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 5,
+     "can_dos": [
+      "bioinformatics-05-hands-1",
+      "bioinformatics-05-heart-1",
+      "bioinformatics-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-010-6",
+   "name": "Codon Wheel Mystery Protein",
+   "summary": "Translate the first thirty letters of the human insulin gene into ten amino acids with a codon chart.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Split",
+     "do": [
+      "Write ATGGCCCTGTGGATGCGCCTCCTGCCCCTG",
+      "Draw a bar after every third letter",
+      "Swap T for U if your chart uses RNA letters"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Find each group on the chart",
+      "Write the full name and the one-letter code",
+      "Check that the first is methionine, the usual start"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Change one letter and translate again",
+      "Say whether the protein changed",
+      "String ten labeled paper beads to show the chain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 10,
+     "can_dos": [
+      "bioinformatics-10-hands-2",
+      "bioinformatics-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-010-7",
+   "name": "Letter Counter in Blocks",
+   "summary": "Build a block-based program that counts A, C, G and T in any DNA string and reports the G and C share.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan on paper",
+     "do": [
+      "List five counters, one for each letter and one for the total",
+      "Draw a loop that looks at one letter at a time"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Join blocks that step through the string",
+      "Add one to the right counter",
+      "Divide the G plus C count by the total and multiply by 100"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Try GGCC, which must give 100, and AATT, which must give 0",
+      "Try a string with a lowercase letter or an N",
+      "Decide what your program should do with it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 10,
+     "can_dos": [
+      "bioinformatics-10-hands-1",
+      "bioinformatics-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-010-8",
+   "name": "Slipped Reading Frame Game",
+   "summary": "Teach friends how a gene is read in threes with a sentence that falls apart when one letter goes missing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Make sentences of three-letter words, such as THE CAT ATE THE FAT RAT",
+      "Put each letter on its own card in a row"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Have friends read in groups of three",
+      "Secretly remove one letter near the start and close the gap",
+      "Read again in threes"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Compare removing one letter with removing three",
+      "Do the same on a strip of codons",
+      "Ask a friend to tell you why the frame matters"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 10,
+     "can_dos": [
+      "bioinformatics-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-010-9",
+   "name": "Two Counters One Gene Check",
+   "summary": "Show a grown-up a hand count and a computer count of the same 60 letters and explain any difference out loud.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Count by hand",
+     "do": [
+      "Use a 60-letter piece of a public gene from a book or lesson",
+      "Count letters row by row",
+      "Find the G and C share to one decimal"
+     ]
+    },
+    {
+     "name": "Count by computer",
+     "do": [
+      "Run your sheet or block program on the same letters",
+      "Paste the text without spaces or line breaks"
+     ]
+    },
+    {
+     "name": "Settle it",
+     "do": [
+      "Put both results side by side",
+      "Hunt the exact row where they split",
+      "Ask your grown-up to plant one error and find that too"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 10,
+     "can_dos": [
+      "bioinformatics-10-hands-1",
+      "bioinformatics-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-015-6",
+   "name": "Five Mystery Sequences Lineup",
+   "summary": "Identify the organism and gene behind five unlabeled sequences with nucleotide BLAST and rank how sure you are of each.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the set",
+     "do": [
+      "Ask a teacher or parent to copy five short sequences from public records and keep the answers",
+      "Make one of them bacterial and one a plant"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Search",
+     "do": [
+      "Run each against the nucleotide database",
+      "Record the top hit's percent identity, query coverage and E-value"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Name the organism and gene",
+      "Notice when several species tie",
+      "Rank your five answers from surest to shakiest and then open the key"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 15,
+     "can_dos": [
+      "bioinformatics-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-015-7",
+   "name": "Hemoglobin Four Chain Tour",
+   "summary": "Turn hemoglobin in three dimensions from Protein Data Bank entry 4HHB and lead someone through its chains and binding site.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Open",
+     "do": [
+      "Load 4HHB in the viewer",
+      "Color by chain",
+      "Count the four chains and sort them into two alpha and two beta"
+     ]
+    },
+    {
+     "name": "Find the pocket",
+     "do": [
+      "Show the heme groups as sticks",
+      "Locate the iron",
+      "Find the histidine that reaches toward it"
+     ]
+    },
+    {
+     "name": "Tour",
+     "do": [
+      "Guide a friend from the whole shape to one iron atom",
+      "Point out where oxygen would sit",
+      "Answer why four pockets help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 15,
+     "can_dos": [
+      "bioinformatics-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-015-8",
+   "name": "Accession Passport Book",
+   "summary": "Give every sequence and structure you open for three weeks a passport entry that lets anyone find the same record.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the page",
+     "do": [
+      "Make columns for database, accession with version number, organism, and date opened",
+      "Leave a wide space for what you used it for"
+     ]
+    },
+    {
+     "name": "Fill it",
+     "do": [
+      "Log each record when you open it",
+      "Note whether it is a curated reference or a submitted entry",
+      "Copy the accession, never retype it"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Hand three entries to someone else",
+      "Ask them to reach the same record",
+      "Repair any entry that failed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 15,
+     "can_dos": [
+      "bioinformatics-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-015-9",
+   "name": "From Record Back to Lab Bench",
+   "summary": "Trace one database entry back to the people who made it and ask a working scientist why they share data that way.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Choose a record",
+      "Read its organism, submitters, paper and methods",
+      "Draw the path from living thing to database"
+     ]
+    },
+    {
+     "name": "Arrange a visit",
+     "do": [
+      "Ask a college, museum or public lab for a short visit or call",
+      "Come along",
+      "Agree on the questions beforehand"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Find out what they must submit before a paper is published",
+      "Ask what goes wrong in old records",
+      "Write down how sharing helped them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 15,
+     "can_dos": [
+      "bioinformatics-15-head-1",
+      "bioinformatics-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-015-10",
+   "name": "Sequence Fetching Desk",
+   "summary": "Find and package the sequences a teacher or club needs for a lesson, with a source line on every one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Take the order",
+     "do": [
+      "Ask which gene, which species and how long",
+      "Repeat the order back before you search"
+     ]
+    },
+    {
+     "name": "Fetch",
+     "do": [
+      "Choose reference records where they exist",
+      "Save them in one FASTA file with a clear header",
+      "Run BLAST on each to confirm it is what the label says"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Hand over the file with a table of databases and accessions",
+      "Note any substitute you made",
+      "Replace what the teacher rejects"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 15,
+     "can_dos": [
+      "bioinformatics-15-hands-1",
+      "bioinformatics-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-015-11",
+   "name": "Match Score Defense",
+   "summary": "Explain three BLAST results to a mentor and say which one is strong, which is weak and which only looks good.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Save one long near-perfect hit, one short perfect hit and one distant match",
+      "Print each alignment"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Tell what the E-value says about chance matches",
+      "Show why coverage matters beside identity",
+      "Say how database size changes the E-value"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Let the mentor hand you a new result",
+      "Name the likely gene or say it cannot be told",
+      "Point to the numbers that decided it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 15,
+     "can_dos": [
+      "bioinformatics-15-hands-1",
+      "bioinformatics-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-020-6",
+   "name": "Sickle Cell One Letter Lesson",
+   "summary": "Teach a short lesson on how one changed letter in the beta-globin gene swaps one amino acid, and what other single changes would do.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write the codon GAG for glutamic acid and GTG for valine",
+      "Make GAA for a silent change and TAG for an early stop",
+      "Draw a short protein chain for each"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Let listeners translate each codon",
+      "Sort the three into silent, missense and nonsense",
+      "Explain how sticky hemoglobin bends a red cell"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask which change would shorten the protein most",
+      "Speak of people with the condition with respect",
+      "Correct one part that confused your listeners"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 20,
+     "can_dos": [
+      "bioinformatics-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-020-7",
+   "name": "Reverse Complement Daily Rewrite",
+   "summary": "Write a reverse-complement function from a blank file four times a week until it is short, right and passes your own tests.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "First version",
+     "do": [
+      "Write it with a loop and a dictionary",
+      "Check that AACG gives CGTT",
+      "Check that running it twice returns the original"
+     ]
+    },
+    {
+     "name": "Rewrite",
+     "do": [
+      "Start blank each time",
+      "Try string translation, slicing and a comprehension",
+      "Keep a test for empty text, lowercase and N"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Time two versions on a million letters",
+      "Keep the clearest one",
+      "Note which bug kept coming back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 20,
+     "can_dos": [
+      "bioinformatics-20-hands-1",
+      "bioinformatics-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-020-8",
+   "name": "FASTA Reader That Survives Mess",
+   "summary": "Write a FASTA reader that handles many records, wrapped lines and blank lines without losing a letter.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read one",
+     "do": [
+      "Open the file in code",
+      "Treat lines starting with a greater-than sign as headers",
+      "Join the lines that follow"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Make files with three records, a blank line, lowercase letters and no final newline",
+      "Watch which ones fail"
+     ]
+    },
+    {
+     "name": "Fix and prove",
+     "do": [
+      "Return a dictionary of name to sequence",
+      "Compare your record count and lengths with a trusted tool",
+      "Save the test files beside the code"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 20,
+     "can_dos": [
+      "bioinformatics-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-020-9",
+   "name": "Translate to the First Stop",
+   "summary": "Show a mentor a program that reads a gene from a file and translates it to protein, matching the public record exactly.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Load a coding sequence",
+      "Step through it in threes",
+      "Look each codon up in a table",
+      "End at TAA, TAG or TGA"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Download the matching protein record",
+      "Assert that the two strings are equal",
+      "Find out why if the length is off by one"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Let the mentor delete one letter from the file",
+      "Predict what the output will do before you run it",
+      "Explain each function in a sentence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 20,
+     "can_dos": [
+      "bioinformatics-20-hands-1",
+      "bioinformatics-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-020-10",
+   "name": "Bug Autopsy Notebook",
+   "summary": "Keep a notebook for three weeks of every bug that took more than ten minutes, with how you cornered it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Record",
+     "do": [
+      "Copy the error message",
+      "Write what you expected and what happened",
+      "Make the smallest input that still fails"
+     ]
+    },
+    {
+     "name": "Corner it",
+     "do": [
+      "Print one value at a time",
+      "Test one function alone",
+      "Explain the code line by line to a toy or a patient person"
+     ]
+    },
+    {
+     "name": "Ask well",
+     "do": [
+      "Write a question with the goal, the small example, the full error and what you tried",
+      "Send it to a mentor",
+      "Add the cause to your list of usual suspects"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 20,
+     "can_dos": [
+      "bioinformatics-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-020-11",
+   "name": "Biology Class Sequence Helper",
+   "summary": "Write a small command that does one sequence chore for a biology teacher and keep it running for the whole unit.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Find out which chore eats class time, such as making complements or checking student translations",
+      "Get two examples of input and output"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Read a FASTA file",
+      "Print base counts, reverse complement and protein",
+      "Give a helpful message when a letter is not A, C, G or T"
+     ]
+    },
+    {
+     "name": "Support",
+     "do": [
+      "Watch the teacher use it without helping",
+      "Fix the first thing that tripped them",
+      "Add a half-page guide with one worked example"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 20,
+     "can_dos": [
+      "bioinformatics-20-hands-1",
+      "bioinformatics-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-025-6",
+   "name": "Cytochrome Tree of Ten Animals",
+   "summary": "Align the cytochrome b protein from ten animals with an online tool and build a tree you can defend.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Pick mammals, a bird, a reptile, a frog and a fish",
+      "Save each record's accession",
+      "Trim nothing until you have looked at it"
+     ]
+    },
+    {
+     "name": "Align and build",
+     "do": [
+      "Run a multiple alignment",
+      "Scroll for columns that never change",
+      "Build a neighbor-joining or maximum likelihood tree with the fish as the outgroup"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Read the bootstrap values",
+      "Circle one branch that agrees with known relationships and one that is weak",
+      "Write why a single gene can mislead"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 25,
+     "can_dos": [
+      "bioinformatics-25-hands-1",
+      "bioinformatics-25-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-025-7",
+   "name": "Two Alignments Scored by Hand",
+   "summary": "Score two rival alignments of the same short sequences on paper and explain why the better one wins.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the rules",
+     "do": [
+      "Use plus 1 for a match, minus 1 for a mismatch and minus 2 for a gap",
+      "Choose two sequences of about 12 letters that differ in length"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Line them up two ways",
+      "Mark every column",
+      "Add the totals"
+     ]
+    },
+    {
+     "name": "Change the rules",
+     "do": [
+      "Make the gap cost minus 1 and score again",
+      "See whether the winner flips",
+      "Explain in words what a gap might mean in evolution"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 25,
+     "can_dos": [
+      "bioinformatics-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-025-8",
+   "name": "Whales Beside Hippos Sign-Off",
+   "summary": "Build a small mammal tree and convince a mentor you can tell a sound branch from a suspicious one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Align one gene from a whale, a hippo, a cow, a pig, a horse and a bat",
+      "Root it with an opossum"
+     ]
+    },
+    {
+     "name": "Research",
+     "do": [
+      "Read what fossils and large DNA studies say about whales and hippos",
+      "Mark where your tree agrees"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain any branch that disagrees",
+      "Try a second gene",
+      "Let the mentor swap two labels and find the swap from the tree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 25,
+     "can_dos": [
+      "bioinformatics-25-hands-2",
+      "bioinformatics-25-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-025-9",
+   "name": "Zoo Walk Through the Tree",
+   "summary": "Predict a tree of eight zoo or museum animals from their bodies, then compare it with one built from their genes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Before you go",
+     "do": [
+      "Choose eight animals that are really there",
+      "Pick a gene with a record for each or a close relative"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Sketch feet, teeth, skin and young",
+      "Draw your best tree from bodies alone while you are there",
+      "Note two animals that look alike but may not be kin"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Build the gene tree at home",
+      "Mark every place the two trees differ",
+      "Name one case of look-alike traits that evolved separately"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 25,
+     "can_dos": [
+      "bioinformatics-25-hands-2",
+      "bioinformatics-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-025-10",
+   "name": "Methods Line Under Every Figure",
+   "summary": "Put a complete source line under every alignment and tree you make for three weeks, until writing it is automatic.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the model",
+     "do": [
+      "Include database, accessions, tool, version, settings and date",
+      "Read the tool's own page for the paper it asks users to cite"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Write the line before you admire the figure",
+      "Keep the settings screen saved",
+      "Add it to old figures too"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Have someone rebuild one figure from the line alone",
+      "Add whatever they had to ask for",
+      "Do it again with a different figure"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 25,
+     "can_dos": [
+      "bioinformatics-25-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-025-11",
+   "name": "Tree Reading Workshop for Beginners",
+   "summary": "Run a hands-on session that cures the most common mistakes people make when reading a family tree of species.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Bend one tree from wire or straws",
+      "Plan to spin its branches",
+      "Write three wrong statements people often make"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show that order along the tips means little",
+      "Trace two species to their shared ancestor",
+      "Have pairs say which of three species are closest kin"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give a new tree with one trap, such as saying humans came from living chimpanzees",
+      "Count correct answers",
+      "Repeat the part most people missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 25,
+     "can_dos": [
+      "bioinformatics-25-hands-2",
+      "bioinformatics-25-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-030-6",
+   "name": "Trim the Tails for Three Weeks",
+   "summary": "Clean one public Sanger barcode read at a time, twelve in all, and watch how trimming changes the identification.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read the trace",
+     "do": [
+      "Find the messy first bases and the fading tail",
+      "Note where the quality score falls below 20, one error in a hundred"
+     ]
+    },
+    {
+     "name": "Trim and search",
+     "do": [
+      "Cut both ends at a rule you wrote down",
+      "Search raw and trimmed versions",
+      "Log identity, coverage and top species"
+     ]
+    },
+    {
+     "name": "Settle your rule",
+     "do": [
+      "Compare the 12 pairs",
+      "Choose the cutoff that keeps the most length with no false calls",
+      "Explain why Q30 means one error in a thousand"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 30,
+     "can_dos": [
+      "bioinformatics-30-hands-1",
+      "bioinformatics-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-030-7",
+   "name": "Schoolyard Leaf Barcode Day",
+   "summary": "Collect leaves with a class or club, have a teaching lab sequence a plant barcode and compare the DNA name with the field guide name.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Find a teacher or science center that runs plant barcoding",
+      "Get permission to collect",
+      "Bring a list of plants never to touch"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Take one clean leaf from each of six plants",
+      "Photograph the whole plant",
+      "Label each envelope with a code, place and date"
+     ]
+    },
+    {
+     "name": "Identify",
+     "do": [
+      "Name each plant with a key first",
+      "Check and trim the returned rbcL or matK read",
+      "Search it and report genus or species only as far as it supports"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "List agreements, conflicts and failed samples",
+      "Say which label you now doubt and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 30,
+     "can_dos": [
+      "bioinformatics-30-hands-1",
+      "bioinformatics-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-030-8",
+   "name": "Terminal Treasure Folder",
+   "summary": "Build a command-line obstacle course for sequence files, solve it without a mouse and save the solution as a script.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Make nested folders with several FASTA files and one odd one out",
+      "Write clues that need listing, moving, searching and counting"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Use pwd, ls, cd, grep and wc",
+      "Count headers across all files",
+      "Send the results to a text file with a redirect"
+     ]
+    },
+    {
+     "name": "Keep it",
+     "do": [
+      "Put the commands in a script",
+      "Commit it with a message that says why",
+      "Delete the output and make it again in one command"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 30,
+     "can_dos": [
+      "bioinformatics-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-030-9",
+   "name": "Cannot Tell From This Read",
+   "summary": "Judge eight barcode reads for a mentor, some of them hopeless, and say plainly when the data cannot name the species.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the set",
+     "do": [
+      "Ask the mentor for good reads, a short one, a mixed trace with double peaks and a close-species tie",
+      "Keep the key sealed"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Check quality, length and the gap between the best and next species",
+      "Write species, genus only or no call"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Give the reason for each no call",
+      "Say what new data would settle it",
+      "Count any guess you made as an error and redo that read"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 30,
+     "can_dos": [
+      "bioinformatics-30-heart-1",
+      "bioinformatics-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-030-10",
+   "name": "Barcode Checker for a Club",
+   "summary": "Write and maintain a versioned script that turns a club's folder of barcode reads into one clean identification table.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Ask which columns the club needs",
+      "Include sample code, trimmed length, average quality, best match, identity and certainty"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Run the trimming and search tools from one script",
+      "Save the log",
+      "Commit each working change with a clear message"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Have a member run it on a fresh computer from your readme",
+      "Fix what broke",
+      "Tag the version they used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 30,
+     "can_dos": [
+      "bioinformatics-30-hands-2",
+      "bioinformatics-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-030-11",
+   "name": "Four Colored Peaks Explained",
+   "summary": "Teach a small group to read a sequencing trace and understand how a DNA barcode names a species.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Print one clean trace and one messy one large",
+      "Make a mini library of five short barcodes that differ at a few places"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Let the group call bases from the peaks",
+      "Have them match the result to the library",
+      "Show why two peaks in one spot leave doubt"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Give a read that sits between two species",
+      "Ask what they would report",
+      "Praise the pair that says it is not certain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 30,
+     "can_dos": [
+      "bioinformatics-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-040-6",
+   "name": "Bacterial Reads to Browser",
+   "summary": "Take a small public bacterial data set from raw reads to a sorted alignment you can explore in a genome browser.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Check",
+     "do": [
+      "Follow a training tutorial",
+      "Download the FASTQ files and compare checksums",
+      "Read the quality report for falling scores and leftover adapters"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Index the reference",
+      "Map with a short-read aligner",
+      "Sort and index the BAM",
+      "Record the percent mapped and average depth"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Open the reference and reads together",
+      "Find one real difference and one sequencing error",
+      "Explain how the stacked reads tell them apart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 40,
+     "can_dos": [
+      "bioinformatics-40-hands-1",
+      "bioinformatics-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-040-7",
+   "name": "Version Line Lab Notebook",
+   "summary": "Keep a computing notebook through a whole workflow so exact that the output can be made again from nothing.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Write the question, folder layout and data accessions",
+      "Export the software environment with versions"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Paste each command with its settings",
+      "Write why you chose any setting that is not the default",
+      "Note file sizes and read counts after each step"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Delete everything but the raw data and notebook",
+      "Make the final table again",
+      "Compare checksums or counts and repair the gap"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 40,
+     "can_dos": [
+      "bioinformatics-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-040-8",
+   "name": "Four File Formats Clinic",
+   "summary": "Teach learners to open FASTQ, FASTA, SAM and VCF files and say what each line means.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Cut ten-line samples from public nonhuman data",
+      "Annotate one FASTQ record, one SAM line with its flag and CIGAR, and one VCF row"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Have pairs order the files along the workflow",
+      "Decode one quality character together",
+      "Find a variant in the VCF and then in the reads"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Hand out four unlabeled snippets",
+      "Ask which is which and why",
+      "Redo the format that fooled the most people"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 40,
+     "can_dos": [
+      "bioinformatics-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-040-9",
+   "name": "Stranger Can Rerun It Trial",
+   "summary": "Give your workflow to someone who was not there and pass only if they reach the same result without asking you anything.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pack",
+     "do": [
+      "Include the scripts, environment file, accessions, expected outputs and data citations",
+      "Remove paths that exist only on your computer"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Let them start from an empty folder",
+      "Stay silent",
+      "Write down every pause and error"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Repair each cause, not each symptom",
+      "Have them run it again",
+      "Show the mentor both results side by side"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 40,
+     "can_dos": [
+      "bioinformatics-40-hands-2",
+      "bioinformatics-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-040-10",
+   "name": "Data Terms and Citation Desk",
+   "summary": "Check the terms, consent and citation for every data set a class or club plans to use and give each a clear go or stop.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Ask for the planned list",
+      "Open each source record",
+      "Find the license, the study paper and any limit on use"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Pass only open data",
+      "Stop anything human that lacks open consent",
+      "Write the reason and a replacement"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Give the group a table with ready-to-paste citations and accessions",
+      "Check their final slides against it",
+      "Correct missing credits"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 40,
+     "can_dos": [
+      "bioinformatics-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-040-11",
+   "name": "Field Guide to Strange Pileups",
+   "summary": "Collect eight sights from a genome browser and write a field guide that names what causes each.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Hunt",
+     "do": [
+      "Use your own mapped nonhuman data",
+      "Look for a true variant, a lone error, a gap, a deletion, a repeat with uncertain mapping and an uneven strand"
+     ]
+    },
+    {
+     "name": "Capture",
+     "do": [
+      "Save each view with its position and depth",
+      "Add the mapping quality",
+      "Write your guess before checking"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Name the likely cause and one way to test it",
+      "Have a mentor rename any you got wrong",
+      "Use the guide to judge two new sites"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 40,
+     "can_dos": [
+      "bioinformatics-40-hands-1",
+      "bioinformatics-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-060-6",
+   "name": "The Match a Fast Search Missed",
+   "summary": "Code a small Smith-Waterman aligner and find a real distant match that a word-based search passes over.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Code",
+     "do": [
+      "Fill the scoring matrix with match, mismatch and gap costs",
+      "Keep the traceback",
+      "Check a tiny case against one you solved by hand"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Search a set of distant relatives with your aligner and with BLAST at two word sizes",
+      "Time both"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show one pair missed for lack of a seed word",
+      "Graph time against sequence length",
+      "Say when the shortcut is worth its risk"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 60,
+     "can_dos": [
+      "bioinformatics-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-060-7",
+   "name": "Confidence Colors Sign-Off",
+   "summary": "Judge three predicted protein structures for a mentor and mark what to trust, what to doubt and what needs a lab test.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Pick",
+     "do": [
+      "Choose one well-ordered protein, one with long floppy parts and one with two domains",
+      "Open the per-residue confidence and the predicted aligned error plot"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Treat scores above 90 as very high and below 50 as likely disordered or unknown",
+      "Decide whether the angle between domains can be trusted"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Compare one with an experimental structure if it exists",
+      "Name a claim, such as a drug pocket, that needs an experiment and say which kind"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 60,
+     "can_dos": [
+      "bioinformatics-60-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-060-8",
+   "name": "Pipeline That Reruns Only What Changed",
+   "summary": "Turn a four-step analysis into a Snakemake or Nextflow pipeline and prove that it redoes only the affected steps.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Map files and steps as a graph",
+      "Name outputs by sample",
+      "Move every setting into one configuration file"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write one rule or process per step with its own environment",
+      "Do a dry run",
+      "Run three samples at once"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Touch one input and count which jobs rerun",
+      "Change one setting and repeat",
+      "Stop it halfway and resume without damage"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 60,
+     "can_dos": [
+      "bioinformatics-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-060-9",
+   "name": "Annotation Query for a Lab List",
+   "summary": "Answer a researcher's or teacher's list of 100 proteins by querying UniProt or Ensembl from code and joining the results to their table.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Ask which species, identifiers and facts they need",
+      "Get ten examples whose answers they already know"
+     ]
+    },
+    {
+     "name": "Query",
+     "do": [
+      "Request records in batches with polite pauses",
+      "Save the raw replies and release number",
+      "Map old identifiers to current ones"
+     ]
+    },
+    {
+     "name": "Join",
+     "do": [
+      "Keep rows that found nothing or matched twice",
+      "Compare the ten known answers",
+      "Hand over the table, the code and a list of unresolved names"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 60,
+     "can_dos": [
+      "bioinformatics-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-060-10",
+   "name": "Two Reviewers Per Change",
+   "summary": "Work on a shared computational project for a season where nothing merges until a teammate has read and run it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the terms",
+     "do": [
+      "Agree on branch names, tests and a one-day reply",
+      "Keep changes small enough to read in 20 minutes"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Run the code first",
+      "Ask questions before giving orders",
+      "Separate must-fix from taste",
+      "Thank people for good catches"
+     ]
+    },
+    {
+     "name": "Receive",
+     "do": [
+      "Answer every comment without defending yourself",
+      "Keep a list of what others caught",
+      "Show a mentor one review that changed your mind"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 60,
+     "can_dos": [
+      "bioinformatics-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-060-11",
+   "name": "Whiteboard Alignment Lesson",
+   "summary": "Teach a team or club to fill a dynamic-programming grid by hand and understand why the best path is guaranteed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose two sequences of five or six letters with one clear gap",
+      "Work the full grid yourself",
+      "Plan where people get lost"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Fill the first row and column together",
+      "Have pairs fill the rest and trace back",
+      "Let them compare every path they thought was better"
+     ]
+    },
+    {
+     "name": "Extend",
+     "do": [
+      "Change the gap cost and see the path move",
+      "Ask what must change for a local alignment",
+      "Collect one exit answer from each person"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 60,
+     "can_dos": [
+      "bioinformatics-60-head-1",
+      "bioinformatics-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-070-6",
+   "name": "Run Report Triage for a Lab",
+   "summary": "Run a community pipeline on a real project's samples and tell the lab which ones to keep, repeat or drop.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Finish the lab's training and get your account",
+      "Pin the pipeline version",
+      "Test it on the small bundled data set"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Submit through the cluster scheduler with sensible memory and time",
+      "Follow failed jobs to their logs",
+      "Collect the combined quality report"
+     ]
+    },
+    {
+     "name": "Triage",
+     "do": [
+      "Judge depth, duplication, mapping rate, contamination and sample swaps",
+      "Give a reason for every drop",
+      "Have the lab lead confirm before anything is excluded"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 70,
+     "can_dos": [
+      "bioinformatics-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-070-7",
+   "name": "Batch Effect Unmasking",
+   "summary": "Find a batch effect in a public multi-batch data set and show when it can be corrected and when it cannot.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Plot principal components colored by condition, date, site and operator",
+      "Measure how much variation follows batch"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Put batch in the model",
+      "Compare gene lists with and without it",
+      "Check that known positives survive"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Rearrange the design so batch and condition line up perfectly",
+      "Show that no method can rescue it",
+      "Write the layout that would have prevented it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 70,
+     "can_dos": [
+      "bioinformatics-70-hands-1",
+      "bioinformatics-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-070-8",
+   "name": "Repository Submission With Full Metadata",
+   "summary": "Prepare a finished data set for public release and stay with it until the archive accepts it and a stranger understands it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Describe",
+     "do": [
+      "Fill in the required sample fields with standard terms",
+      "Define every column",
+      "Link raw files, processed files and protocols"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Compute checksums",
+      "Match file names to samples",
+      "Confirm in writing that consent and lab rules allow release, and remove human reads where they do not belong"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Answer the curators' questions",
+      "Ask an outsider to reconstruct the design from the record alone",
+      "Fix what they could not work out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 70,
+     "can_dos": [
+      "bioinformatics-70-hands-2",
+      "bioinformatics-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-070-9",
+   "name": "Replicates Before Reads Advice",
+   "summary": "Advise on the design of a sequencing experiment and defend your numbers for replicates, controls and depth.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Get the effect size that matters, expected variability and budget",
+      "Find the true experimental unit so repeats of one sample are not counted twice"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Use pilot or public data for a power estimate",
+      "Work out coverage as read count times read length over genome size",
+      "Compare more replicates with deeper reads"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Draw the layout with samples spread across batches",
+      "Give the lead a first choice and a cheaper one",
+      "Say what each could miss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 70,
+     "can_dos": [
+      "bioinformatics-70-hands-3",
+      "bioinformatics-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-070-10",
+   "name": "Three Machines, Three Error Styles",
+   "summary": "Teach a lab group how short-read, long-read and single-cell data are made and how each can fool them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Get one small open example of each",
+      "Measure read length, error type, duplicate rate and missing values from the data"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Link each flaw to the chemistry or physics behind it",
+      "Show a repeat that short reads cannot span",
+      "Show a zero in single-cell data that may not be a true zero"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Give the group three questions to match to a technology",
+      "Discuss a mixed plan",
+      "Leave them a one-page chooser"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 70,
+     "can_dos": [
+      "bioinformatics-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-080-6",
+   "name": "Tool Released to Real Users",
+   "summary": "Build a tested sequence analysis tool that three researchers outside your group can install and use without your help.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Scope",
+     "do": [
+      "Watch two researchers do the chore by hand",
+      "Write the one job it will do",
+      "Define input, output and failure messages"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write unit tests with tiny known answers",
+      "Run them automatically on each change",
+      "Package it with pinned dependencies and an open license"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Write a ten-minute quick start",
+      "Watch new users in silence",
+      "Fix the top three stumbles, tag the version and archive it with a citable identifier"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 80,
+     "can_dos": [
+      "bioinformatics-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-080-7",
+   "name": "Question to Publishable Figures",
+   "summary": "Carry one researcher's analysis from a vague question to figures and a methods section they can publish.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Turn the question into a contrast and a decision rule",
+      "Settle authorship, deadlines and what counts as done",
+      "Put it in writing"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Lock the plan",
+      "Report quality problems within days",
+      "Keep exploratory findings in a separate section"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Hand over vector figures, tables, code and methods with versions",
+      "Walk the researcher through the weakest point",
+      "Answer reviewer questions with new checks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 80,
+     "can_dos": [
+      "bioinformatics-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-080-8",
+   "name": "One-on-One Analysis Coaching",
+   "summary": "Teach one researcher to run their own differential expression or database analysis until they can do a new one alone.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start with their data question",
+     "do": [
+      "Find out what they already do",
+      "Choose three skills and leave out the rest",
+      "Make a small practice set with a known answer"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Let them type",
+      "Ask them to predict each output",
+      "Plant an error such as swapped group labels and wait"
+     ]
+    },
+    {
+     "name": "Let go",
+     "do": [
+      "Watch them analyze fresh data without prompting",
+      "Check two decisions they made",
+      "Leave them a checklist they wrote"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 80,
+     "can_dos": [
+      "bioinformatics-80-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-080-9",
+   "name": "Unfamiliar Data Type in Ten Days",
+   "summary": "Learn a data type you have never used and explain it to a mentor from molecule to statistics.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Choose one such as chromatin accessibility, ribosome profiling or mass spectrometry proteomics",
+      "Read a review, a protocol and a software paper"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Draw what each signal physically counts",
+      "Reproduce one figure from open data",
+      "Find which assumption of your usual method breaks"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain noise, normalization and a proper control",
+      "Design a small study",
+      "Name two claims the data type cannot support"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 80,
+     "can_dos": [
+      "bioinformatics-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-080-11",
+   "name": "Weekly Open Help Hour",
+   "summary": "Run an analysis help hour for a season at a lab, library or college and turn repeated questions into lasting answers.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Post what you will and will not do",
+      "Ask people to bring the question, not only the error",
+      "Accept no private human data"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Find the scientific goal first",
+      "Have the person drive the keyboard",
+      "Refer out what is beyond you"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Sort questions each month",
+      "Write a short tested recipe for the top three",
+      "Check whether the same questions keep coming back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 80,
+     "can_dos": [
+      "bioinformatics-80-hands-3",
+      "bioinformatics-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-090-6",
+   "name": "Locked Analysis Plan",
+   "summary": "Write and time-stamp a full analysis plan for a study whose data do not exist yet.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the target",
+     "do": [
+      "Define the primary outcome, comparison, unit of analysis and smallest effect that matters",
+      "Justify the sample size by simulation"
+     ]
+    },
+    {
+     "name": "Specify",
+     "do": [
+      "Write normalization, model, covariates, outlier rules and multiple-testing control",
+      "List planned sensitivity checks"
+     ]
+    },
+    {
+     "name": "Test and lock",
+     "do": [
+      "Run the code on simulated data with and without an effect",
+      "Have a statistician and a biologist mark it up",
+      "Archive it before collection begins"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 90,
+     "can_dos": [
+      "bioinformatics-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-090-7",
+   "name": "Leaky Relatives Demonstration",
+   "summary": "Show other researchers how related sequences split across training and test sets make a poor model look brilliant.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Train a simple classifier on protein families",
+      "Split once at random and once by sequence-identity cluster",
+      "Keep everything else the same"
+     ]
+    },
+    {
+     "name": "Hunt more leaks",
+     "do": [
+      "Test selecting features before splitting, duplicated samples and one batch per class",
+      "Record the score each adds"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Publish the notebook",
+      "Run a session where people find the planted leak",
+      "Give them a checklist for reading model papers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 90,
+     "can_dos": [
+      "bioinformatics-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-090-8",
+   "name": "Fair Benchmark Against Rivals",
+   "summary": "Build or adapt a method and test it against the best existing tools under rules you would accept if yours were the one losing.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the rules",
+     "do": [
+      "Choose shared truth sets and a data set none of the tools trained on",
+      "Fix the metrics",
+      "Tune every tool with equal effort"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Measure accuracy, memory and time in pinned environments",
+      "Report spread across data sets",
+      "Include cases built to hurt your own method"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Invite one rival author to check their tool's settings",
+      "Show where yours loses",
+      "Release code and raw outputs"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 90,
+     "can_dos": [
+      "bioinformatics-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-090-9",
+   "name": "Method Choice Oral Defense",
+   "summary": "Defend the choice of model for a hard biological question before a panel that prefers something else.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Compare a mixed model, a regularized regression and a deep network for the same question",
+      "Write the assumptions each needs"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Simulate related samples and too few cases",
+      "Show calibration as well as ranking",
+      "Estimate how much data the flexible model would need"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain the choice in five minutes",
+      "Answer what would change your mind",
+      "Run one extra check the panel demands and report it whatever it shows"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 90,
+     "can_dos": [
+      "bioinformatics-90-head-1",
+      "bioinformatics-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-bioinformatics-090-11",
+   "name": "Method Rescue for a Stalled Study",
+   "summary": "Adapt a statistical method for a researcher whose data break the standard one, and prove that the change is sound.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Plot residuals, zeros, dependence and batch",
+      "Show exactly which assumption fails",
+      "Try the simplest repair first"
+     ]
+    },
+    {
+     "name": "Adapt",
+     "do": [
+      "Derive or modify the method in writing",
+      "Check false positive rate on permuted labels",
+      "Check power on spiked-in signals"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Apply it once to the real data",
+      "Explain it to the researcher without symbols",
+      "Package the code with the simulations that justify it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "bioinformatics",
+     "rung": 90,
+     "can_dos": [
+      "bioinformatics-90-hands-2",
+      "bioinformatics-90-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

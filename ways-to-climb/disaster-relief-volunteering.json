@@ -1,0 +1,267 @@
+{
+ "ladder": "disaster-relief-volunteering",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-disaster-relief-volunteering-disaster-volunteer-leader-and-trainer-6",
+   "name": "After-Action to Action",
+   "summary": "Take your organization's last three after-action reviews and turn repeated findings into fixes with owners and dates.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Sort every finding into staffing, supply, communication, access or safety",
+      "Mark those that appear twice or more",
+      "Compare with published reviews of a similar event"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Choose numbers you can really get, such as time from call to arrival, no-show rate and volunteers kept after a year",
+      "Pull the baseline"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Write one improvement plan with an owner, a deadline and a test for each",
+      "Run a tabletop on the top one",
+      "Report results to leaders at six months"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "disaster-relief-volunteering",
+     "rung": "disaster-volunteer-leader-and-trainer",
+     "can_dos": [
+      "disaster-relief-volunteering-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-disaster-relief-volunteering-disaster-volunteer-leader-and-trainer-10",
+   "name": "Field Rules for AI Tools",
+   "summary": "Write the field rules for apps and AI tools in relief work and test them in a simulated operation.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Note every tool volunteers already use for translation, forms, maps and messages",
+      "Mark which hold client data and where it goes",
+      "Ask your privacy lead what the law and policy require"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Ban client names, immigration status, health and location from unapproved tools",
+      "Require a second check of translations and damage estimates",
+      "Keep eligibility and safety decisions with trained people"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Feed a tabletop exercise one wrong translation and one false rumor",
+      "See if the rules catch them",
+      "Revise and brief every team lead"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "disaster-relief-volunteering",
+     "rung": "disaster-volunteer-leader-and-trainer",
+     "can_dos": [
+      "disaster-relief-volunteering-5-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-disaster-relief-volunteering-disaster-volunteer-leader-and-trainer-12",
+   "name": "Tabletop Storm With Six Injects",
+   "summary": "You design and run a two-hour discussion exercise that tests whether your team and two partners could open a shelter tonight.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set objectives",
+     "do": [
+      "Write three that can be judged, following the federal HSEEP method, such as deciding within 20 minutes who has the keys",
+      "Invite the emergency manager and a VOAD partner"
+     ]
+    },
+    {
+     "name": "Write injects",
+     "do": [
+      "Prepare six timed messages, including a second shelter request, a power cut and a family with a ventilator user",
+      "Note the action you expect after each"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Read the scenario, hold people to what they truly have today and keep an evaluator writing",
+      "Stop on time and collect what surprised them"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Write an after-action report with strengths, gaps and an improvement plan naming owner and date",
+      "Bring back the oldest open item at the next meeting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "disaster-relief-volunteering",
+     "rung": "disaster-volunteer-leader-and-trainer",
+     "can_dos": [
+      "disaster-relief-volunteering-5-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-disaster-relief-volunteering-disaster-volunteer-leader-and-trainer-13",
+   "name": "Why the Roster Shrinks",
+   "summary": "You dig through three years of volunteer records to learn when people leave and which change would keep them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pull the numbers",
+     "do": [
+      "With permission, remove names and list join date, training done, first assignment and last activity",
+      "Work out how many are still active at 6, 12 and 24 months"
+     ]
+    },
+    {
+     "name": "Look for the cliff",
+     "do": [
+      "Compare people assigned within 60 days with those who waited longer",
+      "Write other reasons the gap could exist before calling it a cause"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Interview five who left, with neutral questions",
+      "Set their answers beside published research on volunteer retention"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Recommend one trial with a measure and an end date",
+      "Present it to the leadership with the limits of your data on the first page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "disaster-relief-volunteering",
+     "rung": "disaster-volunteer-leader-and-trainer",
+     "can_dos": [
+      "disaster-relief-volunteering-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-disaster-relief-volunteering-disaster-volunteer-leader-and-trainer-14",
+   "name": "Shelter Signs in Six Languages",
+   "summary": "You test every sign and form your shelter would use with the people most likely to be shut out by them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map the need",
+     "do": [
+      "Find the most spoken languages in your area in census data",
+      "Add people who are blind, deaf, read little or fear that signing in affects immigration status"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Lay out all the signs and forms and mark any that demand papers the rules do not require",
+      "Check whether each has plain words, large print and a picture"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have trusted community groups review translations rather than a machine alone",
+      "Ask each reviewer what the sign makes them think will happen next"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Replace the worst five and write a one-page rule on interpreters, never using a child to interpret",
+      "Have the organization's leader approve it and recheck in a year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "disaster-relief-volunteering",
+     "rung": "disaster-volunteer-leader-and-trainer",
+     "can_dos": [
+      "disaster-relief-volunteering-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-disaster-relief-volunteering-disaster-volunteer-leader-and-trainer-15",
+   "name": "Lecture Out, Practice In",
+   "summary": "You rebuild the dullest hour of a disaster course so learners do the skill, and prove the change with a before and after check.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Time it",
+     "do": [
+      "Watch a recording or sit in and log minutes of talking, showing and doing",
+      "Name the one skill the hour is meant to give"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Keep the certified content and required points unchanged",
+      "Swap slides for a worked example, a paired tryout and feedback on one thing"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Teach it to three colleagues in a meeting room using made-up cases",
+      "Give the same five-question task before, after and two weeks later"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Show the lead instructor the scores and what you cut",
+      "Get their agreement before it goes near a real class"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "disaster-relief-volunteering",
+     "rung": "disaster-volunteer-leader-and-trainer",
+     "can_dos": [
+      "disaster-relief-volunteering-5-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

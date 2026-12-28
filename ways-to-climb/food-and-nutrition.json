@@ -1,0 +1,81 @@
+{
+ "ladder": "food-and-nutrition",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-food-and-nutrition-knows-the-food-groups-1",
+   "name": "Our Kitchen Food Map",
+   "summary": "The learner explores the family's own fridge and cupboards and makes a big five-part map showing which food group each food belongs to. The finished map goes on the wall and the learner can name the groups from it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt the kitchen",
+     "do": [
+      "Say the five groups out loud: fruits, vegetables, grains, protein foods and dairy",
+      "With an adult, look in the fridge and cupboards and pick at least fifteen foods your family eats",
+      "Sort them into five piles or lists, asking when you are not sure"
+     ]
+    },
+    {
+     "name": "Make and share the map",
+     "do": [
+      "Split a big sheet into five parts and draw or stick at least two foods in each",
+      "Put a star on the foods your family eats most",
+      "Cover the map and name all five groups with two foods for each to a family member"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-nutrition",
+     "rung": "knows-the-food-groups",
+     "can_dos": [
+      "food-and-nutrition-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-food-and-nutrition-knows-the-food-groups-4",
+   "name": "Food Words Dinner Pact",
+   "summary": "For two weeks the family agrees to describe food with taste, smell and texture words instead of good or bad, and the learner practices saying when they are hungry and when they have had enough. The learner keeps a word jar that fills up over the two weeks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start the pact",
+     "do": [
+      "Agree that nobody calls a food, a plate or a person good or bad at the table",
+      "Make a list of describing words such as crunchy, sour, creamy, smoky and chewy",
+      "Set out a jar and paper slips for new words"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep it for two weeks",
+     "do": [
+      "At one meal each day, describe one food by its taste, its smell and its texture",
+      "Tell an adult in words when you feel hungry and when you have had enough",
+      "Add a slip to the jar each time you use a new describing word"
+     ]
+    },
+    {
+     "name": "Share the jar",
+     "do": [
+      "Read the jar slips aloud with the family",
+      "Describe a food someone else likes and you do not, using only describing words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "food-and-nutrition",
+     "rung": "knows-the-food-groups",
+     "can_dos": [
+      "food-and-nutrition-1-heart-1",
+      "food-and-nutrition-1-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

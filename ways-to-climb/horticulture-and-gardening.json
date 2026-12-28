@@ -1,0 +1,716 @@
+{
+ "ladder": "horticulture-and-gardening",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-horticulture-and-gardening-000-5",
+   "name": "Safe Garden Hands",
+   "summary": "The learner learns to ask before tasting and wash after digging.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and practice",
+     "do": [
+      "Walk the garden with an adult",
+      "Hear what's not for eating",
+      "Ask at each berry or leaf"
+     ]
+    },
+    {
+     "name": "Wash",
+     "do": [
+      "Scrub well after",
+      "Teach the rule to someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 0,
+     "can_dos": [
+      "horticulture-and-gardening-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-horticulture-and-gardening-010-5",
+   "name": "Missing One Thing",
+   "summary": "The grower finds out what happens when a plant lacks light or water.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Plant four alike seeds",
+      "Change one thing for each of two"
+     ]
+    },
+    {
+     "name": "Care",
+     "do": [
+      "Check every day",
+      "Draw them weekly"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say what each needed",
+      "Help the weak ones recover"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 10,
+     "can_dos": [
+      "horticulture-and-gardening-10-head-1",
+      "horticulture-and-gardening-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-horticulture-and-gardening-000-3",
+   "name": "Little Plant Waterer",
+   "summary": "The learner learns to check a houseplant with the finger test alongside a grown-up and to water it gently at the soil, not on the leaves. After a few weeks of practice the learner shows a grown-up the whole routine and gets the job of plant waterer.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn to check",
+     "do": [
+      "With a grown-up, push a finger into the soil of a pot and feel if it is dry or damp",
+      "Feel a dry pot and a wet pot so you know the difference"
+     ]
+    },
+    {
+     "name": "Practice gentle watering",
+     "do": [
+      "Use a small watering can and pour slowly onto the soil, not the leaves",
+      "Stop when a little water comes out of the bottom into the tray"
+     ]
+    },
+    {
+     "name": "Do the job",
+     "do": [
+      "For a few weeks, water the plant each time a grown-up says it is dry",
+      "Show a grown-up the finger test and gentle watering from start to finish"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 0,
+     "can_dos": [
+      "horticulture-and-gardening-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-horticulture-and-gardening-000-6",
+   "name": "Bean Down One Finger",
+   "summary": "Plant three big beans one finger deep in a pot and watch for the bent green neck that pushes up first.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Fill a pot that has holes in the bottom with damp potting mix",
+      "Use plain garden beans with no colored coating and stay close, since a bean can choke"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Poke",
+     "do": [
+      "Push one finger in up to the first bend and a bit more",
+      "Make three holes with space between them"
+     ]
+    },
+    {
+     "name": "Plant",
+     "do": [
+      "Drop one bean in each hole",
+      "Push the soil over and pat it softly"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Look every morning with a grown-up",
+      "Show them the first bent stem and point to where the bean went in"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 0,
+     "can_dos": [
+      "horticulture-and-gardening-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-horticulture-and-gardening-000-7",
+   "name": "Roots Behind the Glass",
+   "summary": "Grow a bean against the side of a clear cup so you can point to its root, stem and leaves as each one appears.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Line a clear plastic cup with a wet paper towel",
+      "Keep the beans out of mouths"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Tuck",
+     "do": [
+      "Slide two beans between the cup and the towel, halfway up",
+      "Help pour a little water in the bottom"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Point to the root when it comes, which grows down first",
+      "Find the stem next and the leaves last"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Turn the cup on its side for two days with a grown-up",
+      "Point to which way the root bends now"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 0,
+     "can_dos": [
+      "horticulture-and-gardening-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-horticulture-and-gardening-000-8",
+   "name": "Finger Says Dry",
+   "summary": "Look after one potted plant for as long as it lives with you by asking a grown-up, feeling the soil and watering low.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Touch the top of the soil with a grown-up",
+      "Look for a dark, sticky finger or a clean, dry one"
+     ]
+    },
+    {
+     "name": "Pour",
+     "do": [
+      "Use a small can with a little water in it",
+      "Aim at the soil and not the leaves",
+      "Stop when water peeks out at the bottom"
+     ]
+    },
+    {
+     "name": "After",
+     "do": [
+      "Wash your hands",
+      "Leave the leaves and flowers on the plant and out of your mouth"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Tell the grown-up \"wet, wait\" or \"dry, water\" before they check",
+      "See if your fingers agree"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 0,
+     "can_dos": [
+      "horticulture-and-gardening-00-hands-1",
+      "horticulture-and-gardening-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-horticulture-and-gardening-030-7",
+   "name": "Ten Seeds on a Damp Towel",
+   "summary": "Test old and new seed side by side and use the result to decide how thickly to sow.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Roll ten seeds of each packet in a damp paper towel in a labeled bag",
+      "Keep both at the temperature the packet asks for"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Look on the same day each day",
+      "Count a seed as sprouted when its root shows",
+      "Stop at the number of days on the packet"
+     ]
+    },
+    {
+     "name": "Work out",
+     "do": [
+      "Write how many in ten sprouted",
+      "Test twenty more if the first ten gave under seven"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Say why some may have failed, such as age, cold or dormancy",
+      "Change the number of seeds you will sow and write it on the packet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 30,
+     "can_dos": [
+      "horticulture-and-gardening-30-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-horticulture-and-gardening-030-8",
+   "name": "Seven Days Out the Door",
+   "summary": "Raise a tray of seedlings under light and harden them off so none droop, bleach or stall after transplanting.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Sow in clean trays with drain holes",
+      "Hang the light a few inches above the leaves",
+      "Brush the tops with your hand daily for stocky stems"
+     ]
+    },
+    {
+     "name": "Harden",
+     "do": [
+      "Begin with an hour or two in shade",
+      "Add time, sun and wind each day for seven to ten days",
+      "Bring them in if frost is forecast"
+     ]
+    },
+    {
+     "name": "Transplant",
+     "do": [
+      "Choose a cloudy late afternoon",
+      "Set most plants at the depth they grew before and tomatoes deeper",
+      "Water at once"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Photograph them on day one and day ten",
+      "Count how many show new leaves",
+      "Write what you will change next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 30,
+     "can_dos": [
+      "horticulture-and-gardening-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-horticulture-and-gardening-030-9",
+   "name": "Pest Lineup, No Spray First",
+   "summary": "Scout your garden twice a week for a month and build a field guide to its own pests and diseases with two answers for each.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Scout",
+     "do": [
+      "Check the undersides of ten leaves in the same path each time",
+      "Note holes, spots, webs, eggs and droppings"
+     ]
+    },
+    {
+     "name": "Name",
+     "do": [
+      "Match each to an Extension guide by the plant it is on and the shape of the damage",
+      "Tell helpers such as lady beetle larvae from pests"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Write two ways to manage each, starting with no chemicals, such as handpicking, row cover, spacing or a resistant variety",
+      "Put the one that prevents the trouble first"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Try one answer and count the pest before and after",
+      "Take an adult on your scouting path and let them quiz you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 30,
+     "can_dos": [
+      "horticulture-and-gardening-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-horticulture-and-gardening-030-10",
+   "name": "The Page I Wrote Last Spring",
+   "summary": "Keep a garden journal through one season and write next year's plan with a line from the journal behind every change.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Rule columns for date, weather, what you did and what you saw",
+      "Draw the bed with names and varieties"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Write twice a week even when nothing happens",
+      "Record first and last frost, first flower, first pick and total picked"
+     ]
+    },
+    {
+     "name": "Read back",
+     "do": [
+      "Circle every problem that came twice",
+      "Find the crop that earned its space and the one that did not"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write next year's bed map with five changes",
+      "Note beside each the date in the journal that made you decide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 30,
+     "can_dos": [
+      "horticulture-and-gardening-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-horticulture-and-gardening-030-11",
+   "name": "Something Blooming Every Week",
+   "summary": "Plan and plant for pollinators so your garden has a flower open from early spring until frost.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Check",
+     "do": [
+      "List what already blooms and in which weeks",
+      "Find the gap",
+      "Watch for ten minutes on a warm still day and count kinds of visitors from a step away"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Pick three plants native to your area that fill the gap",
+      "Mix flower shapes, since long and short tongues need different ones"
+     ]
+    },
+    {
+     "name": "Change habits",
+     "do": [
+      "Leave a patch of bare soil and some hollow stems for nesting",
+      "Skip insect sprays on anything in flower"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Count visitors again with the same method",
+      "Show a family member the before and after and the gap you still have"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 30,
+     "can_dos": [
+      "horticulture-and-gardening-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-horticulture-and-gardening-100-6",
+   "name": "The Question Nobody Has Tested",
+   "summary": "Write a study proposal that takes on a real gap in horticulture knowledge and survives review by someone who works in that area.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "Read reviews and the latest studies on one narrow topic",
+      "Chart what was tested, on which crops, soils and climates"
+     ]
+    },
+    {
+     "name": "Find the edge",
+     "do": [
+      "Write what is known, assumed and unknown",
+      "Check with a researcher that the gap is not already being filled"
+     ]
+    },
+    {
+     "name": "Propose",
+     "do": [
+      "Set hypotheses, design, replication from a power estimate, measurements and cost",
+      "Write what each possible result would mean for growers"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Send it to a grower group, station or university",
+      "Answer every review comment in writing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 100,
+     "can_dos": [
+      "horticulture-and-gardening-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-horticulture-and-gardening-100-7",
+   "name": "Two Seasons, Honest Statistics",
+   "summary": "Carry an original trial through at least two seasons or sites and write it up for growers and for a journal.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Register",
+     "do": [
+      "Fix the question, the design, the main measure and the analysis before planting",
+      "Have a statistician look at it"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Randomize and block",
+      "Leave all machine and spray work to the site's trained crew",
+      "Keep raw data untouched in dated files",
+      "Log every plant lost and every departure from plan"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Use the model you declared",
+      "Report effect sizes with intervals",
+      "Show the season that disagreed"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Write a two-page grower version and a full paper",
+      "Have growers restate the finding",
+      "Share the data with both"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 100,
+     "can_dos": [
+      "horticulture-and-gardening-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-horticulture-and-gardening-100-8",
+   "name": "Forecast Versus Field",
+   "summary": "Put a disease forecast, yield model, robotic weeder or AI diagnosis through a season of field evidence and publish when to trust it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write the decision it is meant to improve and the cost of a false alarm and a miss",
+      "Set the score it must beat, such as spraying by the calendar"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Score it against growers' own records of what truly happened on enough fields, dates or plants",
+      "For a robotic weeder, judge crop loss from the plots after its trained operator has finished"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Look for the crop stage, light, soil or region in which it fails",
+      "Ask what data it was built on"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Write use, use with scouting or avoid, with figures",
+      "Present it to growers and let the maker reply"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 100,
+     "can_dos": [
+      "horticulture-and-gardening-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-horticulture-and-gardening-100-10",
+   "name": "Downstream of Our Fence",
+   "summary": "Measure what an operation sends beyond its fence, meet the neighbors it affects and commit to one change that can be checked.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Follow water, soil, spray drift, noise, light and wildlife across the boundary on a map",
+      "Mark what you know and what you guess"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Use a lab for nitrate in drainage and a rain-day photo log for soil loss",
+      "Sample from solid ground and never from fast or deep water"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Invite neighbors and a conservation officer to walk the line",
+      "Write down what they see that you did not"
+     ]
+    },
+    {
+     "name": "Commit",
+     "do": [
+      "Choose one change, such as a buffer strip or a cover crop date",
+      "Publish the measure, the target and the result after a season"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 100,
+     "can_dos": [
+      "horticulture-and-gardening-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-horticulture-and-gardening-100-11",
+   "name": "The Grower After Me",
+   "summary": "Mentor a new grower through full responsibility for one crop and let independent judges decide whether they are ready.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Give them a crop, a budget and the right to be wrong",
+      "Leave all machine and spray work to trained staff",
+      "Write which mistakes you will step in to stop, with anything unsafe first"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Walk the crop together weekly",
+      "Ask what they see, what they expect next and why",
+      "Let small losses teach"
+     ]
+    },
+    {
+     "name": "Widen",
+     "do": [
+      "Send them to two growers who disagree with you",
+      "Have them teach one public session on the crop"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Have two experienced growers assess crop, records and reasoning",
+      "Add what they taught you to your own notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "horticulture-and-gardening",
+     "rung": 100,
+     "can_dos": [
+      "horticulture-and-gardening-100-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,474 @@
+{
+ "ladder": "italian",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-italian-000-1",
+   "name": "Pasta Shape Parade",
+   "summary": "The learner sorts dry pasta shapes, learns what their Italian names mean and makes a picture with them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Put four shapes in groups",
+      "Keep small pieces away from babies"
+     ]
+    },
+    {
+     "name": "Learn names",
+     "do": [
+      "Hear each name said by a speaker or recording",
+      "Find out what it means, such as little ears or butterflies"
+     ]
+    },
+    {
+     "name": "Make art",
+     "do": [
+      "Glue a picture",
+      "Name each shape as you point"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "italian",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-italian-010-1",
+   "name": "Hands That Talk",
+   "summary": "The learner learns five common Italian gestures with their phrases and when it's polite to use them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Copy each gesture with a speaker or video chosen by a parent",
+      "Say the phrase with it"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask which ones are friendly and which to skip",
+      "Practice with a mirror"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Act out a silent scene",
+      "Have the family guess"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "italian",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-italian-020-1",
+   "name": "Menu for Four Courses",
+   "summary": "The learner writes a menu in Italian for a family meal, course by course, and introduces each dish.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the order",
+     "do": [
+      "Find out how a long Italian meal is arranged",
+      "Learn the name of each course"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Choose simple dishes your family can make",
+      "Describe each in one line"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Read the menu aloud",
+      "Ask who wants more in Italian"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "italian",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-italian-030-1",
+   "name": "Opera Plot in Plain Italian",
+   "summary": "The learner learns the story of a famous opera and retells it in simple Italian with drawings.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the story",
+     "do": [
+      "Read a summary",
+      "Choose five key scenes"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Draw each scene",
+      "Write two sentences for each"
+     ]
+    },
+    {
+     "name": "Retell",
+     "do": [
+      "Show the drawings and speak without reading",
+      "Play a short part of the music"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "italian",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-italian-040-1",
+   "name": "Family Recipe From an Italian Speaker",
+   "summary": "The student learns a dish by cooking beside an Italian speaker and writes the recipe in Italian.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Ask a friend or neighbor who cooks",
+      "Go together"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Cook and listen",
+     "do": [
+      "Ask questions in Italian",
+      "Let them handle the hot steps or guide a parent"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Record amounts and tips in Italian",
+      "Send them a clean copy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "italian",
+     "rung": 40,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-italian-050-1",
+   "name": "City Guide in Italian",
+   "summary": "The student writes and delivers a walking tour of their own town in Italian.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose stops",
+     "do": [
+      "Pick five places with a story",
+      "Research dates and names"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Prepare two minutes for each stop",
+      "Learn direction words"
+     ]
+    },
+    {
+     "name": "Guide",
+     "do": [
+      "Lead a speaker or class with a parent or teacher along, using sidewalks and crossings",
+      "Answer their questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "italian",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "italian",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-italian-020-2",
+   "name": "Pala, Palla, Sete, Sette",
+   "summary": "Train short and long Italian consonants by using one held consonant to change the picture.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "With a native recording, compare nono and nonno, pala and palla, sete and sette",
+      "Draw one image for each",
+      "Notice that the vowel is shorter before the long consonant"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Put the tongue in place and wait for the second consonant",
+      "Say three times slowly and then in a short sentence"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Let a partner touch the right picture",
+      "Practice five pairs three times a week",
+      "Record one at the start and one at the end"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have an Italian speaker call eight pictures",
+      "Get seven",
+      "Spell each as you say it",
+      "Tell which pair your first language makes hardest and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "italian",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-italian-070-1",
+   "name": "If We Had Taken the Train",
+   "summary": "Tell a four-scene Italian story of changed choices with real, possible and impossible conditions that never mix by accident.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Take one correct example of se vieni, se venissi and se fossi venuto",
+      "Write whether each is likely, imagined or already impossible"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Draw a missed train and three other choices",
+      "Write a normal condition, two imagined ones and one past regret",
+      "Check the auxiliary and participle"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Give it without the written forms",
+      "Use one common mixed condition where its meaning is needed, such as an old choice with a present result"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a teacher change the time of one scene",
+      "Retell all four",
+      "Repair one place where sound chose a verb that sense did not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "italian",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-italian-080-1",
+   "name": "Canto One, Two Readings",
+   "summary": "Compare two critical readings of the opening of Dante's Inferno and use Italian evidence to decide what each makes the dark wood mean.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use an annotated Italian edition",
+      "Learn the first nine lines",
+      "Mark old forms, rhyme and three words whose meaning changed"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Choose one historical and one moral or psychological reading",
+      "Write what lines each can explain and what it must leave out"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give a seven-minute Italian talk",
+      "Quote no more than six short pieces",
+      "Explain the wood and Virgil's help without turning belief into proof"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Let a teacher argue the reading you rejected",
+      "Use one word from the text to change or defend your claim",
+      "Correct one modern meaning you read into an old word"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "italian",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-italian-090-1",
+   "name": "Lei on Paper, Yes at the Table",
+   "summary": "Settle one difficult Italian work request in an email, a short call and a meeting while keeping rank, warmth and the decision clear.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "With an Italian colleague, use an invented supplier delay or a permission-cleared case",
+      "Ask which titles and local habits apply",
+      "Write facts and choices"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Use Lei, a useful subject and no string of apologies",
+      "Ask for one decision by a date",
+      "Check gentile, egregio and closing by who receives it"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Move to the phone with a one-sentence summary",
+      "At the table, name disagreement before the detail",
+      "Follow the other person's invitation to change to tu"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Send the agreed action the same day",
+      "Have the colleague mark two places where tone or meaning shifted and rewrite only those"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "italian",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-italian-100-1",
+   "name": "Surtitles for One Rossini Scene",
+   "summary": "Write timed English surtitles for a comic Italian opera scene that keep the joke, the action and the singers' next breath.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Get permission or use a public-domain score",
+      "Read the full libretto, score and a filmed production",
+      "List wordplay, repeated text and who must know what"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "Write no more than two short lines at once",
+      "Cut repetition the picture already gives",
+      "Leave a joke unexplained and put its clue where the audience can still see it"
+     ]
+    },
+    {
+     "name": "Time",
+     "do": [
+      "Mark every cue in the score",
+      "Keep a line up long enough for a slow reader",
+      "Hold it back if it would spoil the reveal"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Watch once without sound and once live or on video with permission",
+      "Have six people mark what they missed",
+      "Cut your favorite line if they missed the action because of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "italian",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

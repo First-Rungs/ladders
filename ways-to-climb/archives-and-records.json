@@ -1,0 +1,2080 @@
+{
+ "ladder": "archives-and-records",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-archives-and-records-010-3",
+   "name": "Label It Right",
+   "summary": "The learner writes labels that make sense to someone who wasn't there.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write and test",
+     "do": [
+      "Say what it is, who is in it and when",
+      "Ask someone outside the family what they understand"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Add the missing words",
+      "Label five more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 10,
+     "can_dos": [
+      "archives-and-records-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-010-4",
+   "name": "Borrowed Record Return",
+   "summary": "The learner takes care of a borrowed photo or paper and returns it safely.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and protect",
+     "do": [
+      "Borrow one item",
+      "Agree on a return day",
+      "Keep it flat, dry and away from food"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Give it back on time",
+      "Thank the owner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 10,
+     "can_dos": [
+      "archives-and-records-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-010-5",
+   "name": "Family Papers Sorting Table",
+   "summary": "The learner helps the family put a small pile of papers in order.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and sort",
+     "do": [
+      "Let an adult remove private papers",
+      "Make groups",
+      "Put each one in a folder"
+     ]
+    },
+    {
+     "name": "List",
+     "do": [
+      "Write what each folder holds",
+      "Show everyone where it goes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 10,
+     "can_dos": [
+      "archives-and-records-10-hands-1",
+      "archives-and-records-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-020-5",
+   "name": "Archive Visit",
+   "summary": "The learner visits an archive or library history room to see how originals are kept.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Ask about visiting",
+      "Learn the handling rules"
+     ]
+    },
+    {
+     "name": "Look and use it",
+     "do": [
+      "Compare an original with a copy",
+      "Ask what damages it",
+      "Change one thing about how family items are stored"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 20,
+     "can_dos": [
+      "archives-and-records-20-head-1",
+      "archives-and-records-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-025-4",
+   "name": "Neighbor's Photo Rescue",
+   "summary": "With an adult, the learner scans a few old photos for a neighbor or relative.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask and scan",
+     "do": [
+      "Agree which ones and who may see them",
+      "Handle them by the edges",
+      "Name each file clearly"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Give back every original",
+      "Help make a second copy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 25,
+     "can_dos": [
+      "archives-and-records-25-hands-1",
+      "archives-and-records-25-hands-2",
+      "archives-and-records-25-heart-1"
+     ]
+    },
+    {
+     "ladder": "photo-and-document-preservation",
+     "rung": "scan-and-describe",
+     "can_dos": [
+      "photo-and-document-preservation-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-000-1",
+   "name": "My Keepsake Box",
+   "summary": "The learner decorates a box, chooses the drawings and small keepsakes that matter most to them, and puts them all in it. At the end there is one box with the learner's name on it, and the learner can say what is inside without opening it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the box yours",
+     "do": [
+      "If you are under four, a grown-up gathers with you and leaves out coins, buttons, magnets and anything small enough to fit in your mouth.",
+      "Find a box with a lid that is big enough for your drawings to lie flat",
+      "Decorate the outside and put your name on it",
+      "Choose a dry shelf where the box will live"
+     ]
+    },
+    {
+     "name": "Choose what goes in",
+     "do": [
+      "Gather your drawings and little keepsakes from around your home",
+      "Pick the ones you want to keep for a long time",
+      "Lay them in the box, flat things at the bottom"
+     ]
+    },
+    {
+     "name": "Tell what is inside",
+     "do": [
+      "With the lid on, tell a grown-up what is in your box",
+      "Open it together and see what you remembered",
+      "Put the box back on its shelf yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 0,
+     "can_dos": [
+      "archives-and-records-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-000-2",
+   "name": "Clean Hands Photo Time",
+   "summary": "The learner learns the careful way to look at family photos and papers: ask first, wash and dry hands, sit at a clear table and hold each one by its edges. By the end they can do every step on their own while a grown-up watches.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the careful steps",
+     "do": [
+      "Learn the steps: ask first, wash your hands, dry them well, clear the table of food and drinks",
+      "Practice holding a spare photo or a postcard by its edges with two hands",
+      "Practice putting it down flat without sliding it"
+     ]
+    },
+    {
+     "name": "Look at real family photos",
+     "do": [
+      "Ask a grown-up if you may look at some family photos or papers",
+      "Wash and dry your hands before you sit down",
+      "Look at five photos one at a time, holding each by its edges",
+      "Do this on two more days"
+     ]
+    },
+    {
+     "name": "Show the steps",
+     "do": [
+      "Show another family member all the steps without being reminded",
+      "Tell them why clean, dry hands matter for old photos"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 0,
+     "can_dos": [
+      "archives-and-records-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-000-3",
+   "name": "Why We Keep It Visit",
+   "summary": "The learner visits an older relative, or sits down with a grown-up at home, to see the papers and photos the family has kept for a long time and hear why each one was kept. They come away with a drawing of one of them and can say why it matters.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask to see the kept things",
+     "do": [
+      "With a grown-up beside you, ask an older relative or a grown-up at home to show you three papers or photos they have kept for a long time",
+      "Wash and dry your hands and ask before you touch anything",
+      "Look at where the papers and photos are kept safe",
+      "If a paper smells musty or has fuzzy spots, don't touch it and tell the grown-up"
+     ]
+    },
+    {
+     "name": "Hear why each is kept",
+     "do": [
+      "For each one, ask: why did you keep this?",
+      "Ask who is in the photo or what the paper is for",
+      "Choose the one you like best"
+     ]
+    },
+    {
+     "name": "Draw one and tell why",
+     "do": [
+      "Draw the paper or photo you chose",
+      "Tell someone at home what it is and why the family keeps it",
+      "Name one paper or photo of your own that you think should be kept, and say why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 0,
+     "can_dos": [
+      "archives-and-records-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-000-4",
+   "name": "Keeper of the Week",
+   "summary": "Every week for a month the learner looks through that week's drawings and school papers, picks one to keep for a long time, says why, and puts it in their keeping box. At the end the box holds four chosen keepers and the learner can tell the story of each.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set the weekly time",
+     "do": [
+      "Pick a day each week for keeper time",
+      "Choose a box or a big envelope to be the keeping place",
+      "Make a pile spot where the week's drawings and papers wait"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Choose one keeper each week",
+     "do": [
+      "Spread out the week's drawings and papers",
+      "Pick the one you most want to keep for a long time",
+      "Tell a grown-up why you chose it, and ask them to write the day on the back in pencil",
+      "Put it in the keeping place yourself"
+     ]
+    },
+    {
+     "name": "Tell the four stories",
+     "do": [
+      "After four weeks, say what is in your keeping place before you open it",
+      "Take out each keeper and tell the family why you kept it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 0,
+     "can_dos": [
+      "archives-and-records-00-hands-1",
+      "archives-and-records-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-000-5",
+   "name": "A Picture Worth Keeping",
+   "summary": "The learner makes a drawing or picks a family photo as a gift for an older relative or neighbor to keep, and in return asks to see one picture that person has kept for many years. At the end someone has a new keepsake from the learner, and the learner has seen how carefully an old one is kept.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the gift picture",
+     "do": [
+      "Choose an older relative or neighbor you know who would like a picture to keep",
+      "Draw a picture for them, or choose a family photo with a grown-up",
+      "Tell a grown-up who is in it so they can write it on the back in pencil"
+     ]
+    },
+    {
+     "name": "Give it and see an old one",
+     "do": [
+      "Go with a grown-up from your family to give it",
+      "Give the picture and say who is in it",
+      "Ask if they have a picture they have kept for a very long time",
+      "Ask before you touch it, and hold it by the edges with clean, dry hands"
+     ]
+    },
+    {
+     "name": "Tell about it at home",
+     "do": [
+      "Tell someone at home about the old picture you saw",
+      "Say why you think that person kept it for so long"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 0,
+     "can_dos": [
+      "archives-and-records-00-head-1",
+      "archives-and-records-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-010-1",
+   "name": "Paper Pile Sort-Out",
+   "summary": "In one weekend the learner tackles the pile of their own school papers, artwork, certificates and photos, sorts it into groups and gives each group a labeled folder or envelope and a contents list. At the end the pile is gone and anyone can find a paper from the labels.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather and sort",
+     "do": [
+      "Collect your own loose papers and photos from your room, your bag and the kitchen",
+      "Decide your groups, such as schoolwork, artwork, certificates and photos",
+      "Sort every item into a group, and make a small pile to ask a grown-up about"
+     ]
+    },
+    {
+     "name": "Label and list",
+     "do": [
+      "Put each group into its own folder or envelope",
+      "Write a label on each: what it is, who or what is in it, and when it was made",
+      "Write a list of what is inside each folder and slip it in at the front"
+     ]
+    },
+    {
+     "name": "Pass the find-it test",
+     "do": [
+      "Have a grown-up name three items and find each one using only your labels and lists",
+      "Explain the three things every label should say",
+      "Store the folders together in one dry place"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 10,
+     "can_dos": [
+      "archives-and-records-10-hands-1",
+      "archives-and-records-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-010-2",
+   "name": "Keeper of the Records Folder",
+   "summary": "The learner is trusted with real records, such as a school report, a library card or a signed form, keeps each one safe and hands it back the moment it is asked for. After three surprise checks with nothing lost, the learner runs their own records folder from then on.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose the safe place",
+     "do": [
+      "Pick one safe place for records: flat, dry, and not where food, drinks or pets go",
+      "Make a sign-in sheet with three columns: what it is, the day you got it, the day you gave it back",
+      "Agree with a grown-up which records you will look after"
+     ]
+    },
+    {
+     "name": "Keep and return",
+     "do": [
+      "Each time you are given a record, put it in the safe place the same day and write it on the sheet",
+      "When a grown-up asks for a record by surprise, hand it over within two minutes",
+      "Write the return day on the sheet when a record goes back for good"
+     ]
+    },
+    {
+     "name": "Take over the folder",
+     "do": [
+      "Pass three surprise checks over three weeks with nothing lost, bent or stained",
+      "Show a grown-up your sign-in sheet",
+      "Set up your own records folder and explain how you will keep it from now on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 10,
+     "can_dos": [
+      "archives-and-records-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-020-1",
+   "name": "Family Box Inventory",
+   "summary": "The learner takes one box of family papers or photos and lists every item in the order it lies, with what it is, its date if known, who it belongs to and whether it is an original or a copy. By the end there is a finished inventory kept with the box, and the box is in exactly the order it started in.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up and practice",
+     "do": [
+      "Ask the owner of a box of family papers or photos if you may list what is in it, and have them fetch it for you",
+      "Clear a clean, dry table, wash and dry your hands, use only a pencil, and close the box and tell the owner if anything smells musty or has fuzzy spots",
+      "Rule a sheet with columns: number, what it is, date if known, who it belongs to, original or copy",
+      "List the first ten items, lifting each one out and laying it face down on a second pile so the order is kept"
+     ]
+    },
+    {
+     "name": "Inventory the whole box",
+     "do": [
+      "Work through the rest of the box a sitting at a time, one item per line",
+      "Write not known where you cannot tell a date or an owner, instead of guessing",
+      "Leave folded things, clips and envelopes as they are, and write nothing on any item",
+      "Return everything to the box in its starting order at the end of each sitting"
+     ]
+    },
+    {
+     "name": "Check and file the list",
+     "do": [
+      "Have a grown-up pick five line numbers and find each item from your list",
+      "Show one original and one copy from the box and explain how you told them apart",
+      "Explain why the original is kept even when there is a copy",
+      "Put a copy of the inventory in the box and keep another somewhere else"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 20,
+     "can_dos": [
+      "archives-and-records-20-hands-1",
+      "archives-and-records-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-020-2",
+   "name": "The Harm Hunt",
+   "summary": "In one weekend the learner finds every place the family keeps papers and photos, checks each for the things that harm them, and moves the worst-placed items somewhere safer with an adult. At the end there is a harm report and at least one box or album in a better home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the six harms",
+     "do": [
+      "Find out how light, damp, heat, tape, pins and rubber bands each damage paper and photos",
+      "Make a survey sheet with a row for each storage spot and a column for each harm",
+      "Ask a grown-up to list where the family keeps papers and photos"
+     ]
+    },
+    {
+     "name": "Survey the storage spots",
+     "do": [
+      "Have an adult come with you to any attic, basement or garage spot, and let the adult climb or reach anything high",
+      "Visit each spot and tick the harms you find, such as a sunny shelf, a damp cellar or a spot near a heater",
+      "Look for tape, pins, clips, rubber bands and musty or fuzzy patches without touching or pulling any of them",
+      "Rank the spots from most at risk to least"
+     ]
+    },
+    {
+     "name": "Move the worst with an adult",
+     "do": [
+      "Show an adult your ranking and agree which items to move",
+      "Together, move them to a place that is dark, dry and cool, lifting boxes from underneath",
+      "Leave stuck tape and rusty pins alone and note them for the adult to decide about",
+      "Present your harm report to the family and name all six harms from memory"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 20,
+     "can_dos": [
+      "archives-and-records-20-hands-2"
+     ]
+    },
+    {
+     "ladder": "photo-and-document-preservation",
+     "rung": "handle-and-store",
+     "can_dos": [
+      "photo-and-document-preservation-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-020-3",
+   "name": "Who Told Me Notes",
+   "summary": "The learner takes the unnamed photos and puzzling papers from a family box to relatives who might know them, and writes down what each item is and who said so. At the end there is an identification sheet kept with the box and shared with the wider family, so the knowledge is not lost.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick the mystery items",
+     "do": [
+      "With the owner's permission, choose ten items from a family box that nobody has labeled",
+      "Give each a number on a slip of paper beside it, without writing on the item, and note where it came from in the box",
+      "Write your questions: who is this, where, about when, and how do you know"
+     ]
+    },
+    {
+     "name": "Ask the relatives",
+     "do": [
+      "Sit down with a relative who may know the items, or show them over a video call with a grown-up's help",
+      "For each item, write what they say in their own words",
+      "Write who told you and the day they told you beside every answer",
+      "Ask a second relative about any item the first was unsure of, and record both answers"
+     ]
+    },
+    {
+     "name": "Share the sheet",
+     "do": [
+      "Make a clean identification sheet: item number, what it is, who told you, how sure they were",
+      "Return every item to its place in the box and put the sheet in with them",
+      "Give copies of the sheet to the relatives who helped and ask if they want to add anything"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 20,
+     "can_dos": [
+      "archives-and-records-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-020-4",
+   "name": "Original or Copy Display",
+   "summary": "The learner gathers five pairs of an original and a copy of it, such as a handwritten letter and a photocopy or a printed photo and a phone picture of it, and builds a small display that shows how to tell them apart. At the end there is a display with a card for each pair, and the learner runs a spot-the-original challenge for the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather and study",
+     "do": [
+      "With a grown-up, choose five originals that are safe to handle and make or find a copy of each",
+      "Compare each pair closely: the paper, ink or pencil marks, the back, folds, stamps and signatures",
+      "Write down what the original has that the copy lost"
+     ]
+    },
+    {
+     "name": "Build the display",
+     "do": [
+      "Lay each pair side by side on a table away from sunlight, with nothing glued or taped to the originals",
+      "Write a card for each pair that points out two differences",
+      "Write a title card that explains why originals are kept even when there is a copy"
+     ]
+    },
+    {
+     "name": "Run the challenge",
+     "do": [
+      "Cover the cards and ask family members to pick the original in each pair",
+      "Explain the clues they missed",
+      "Put every original back where it came from when the display is over"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 20,
+     "can_dos": [
+      "archives-and-records-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-000-6",
+   "name": "Papers That Prove I Am Me",
+   "summary": "Meet the special papers your family keeps for you and make a picture card that says why each one stays.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set out",
+     "do": [
+      "Choose three papers or photos your family keeps for a long time, such as a birth certificate, a hospital bracelet and a grandparent's picture",
+      "Lay them on a clean, dry table with no drinks"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Wash and dry your hands",
+      "Say \"Can I touch this one?\"",
+      "Hold it by the edges with two hands while your grown-up tells its story"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make one picture card for each",
+      "Draw what it is and one thing it helps people remember or prove"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Put your three cards in a row",
+      "Tell someone which paper would be hardest to get again and why",
+      "Watch your grown-up put the real ones back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 0,
+     "can_dos": [
+      "archives-and-records-00-head-1",
+      "archives-and-records-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-010-6",
+   "name": "Find It Before the Song Ends",
+   "summary": "Set up five folders for your own papers and prove they work by finding anything in them before one song is over.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Put twenty of your drawings, cards and school papers into up to five groups that make sense to you",
+      "Keep a \"not sure\" pile and empty it last"
+     ]
+    },
+    {
+     "name": "Label",
+     "do": [
+      "Write or have a grown-up write what is inside, who made it and when on each folder",
+      "Draw a small picture sign too"
+     ]
+    },
+    {
+     "name": "List",
+     "do": [
+      "Make a list with one line for each folder and how many papers it holds",
+      "Keep the list on top"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Once a week have someone ask for one paper",
+      "Find it before a song ends and put it back in the same folder",
+      "Change a label if you looked in the wrong place twice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 10,
+     "can_dos": [
+      "archives-and-records-10-hands-1",
+      "archives-and-records-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-020-6",
+   "name": "Three Weeks in the Window",
+   "summary": "Test what light does to paper and ink, then use the result to move one family item to a better spot.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "With an adult, cut six matching strips from newspaper, colored paper and a photocopied photo",
+      "Draw a line on each with marker, pencil and ballpoint",
+      "Cover half of every strip with foil"
+     ]
+    },
+    {
+     "name": "Wait",
+     "do": [
+      "Tape three strips in a sunny window and put three in a closed drawer",
+      "Look once a week and take a picture in the same place each time"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Lift the foil after three weeks",
+      "Rank paper and inks by how much they changed",
+      "Say why you used copies and never originals"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "With the owner and an adult, find one original that hangs or lies in strong light",
+      "Suggest putting a copy there and storing the original in a dark, dry drawer",
+      "Write down where it went"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 20,
+     "can_dos": [
+      "archives-and-records-20-hands-2",
+      "archives-and-records-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-060-6",
+   "name": "Schedule for Nine Record Types",
+   "summary": "Write a retention schedule for a small club or business and prove when each record is kept, destroyed or made permanent.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Interview the owner about nine record types, such as minutes, invoices, contracts, payroll, email and photos",
+      "Note the official copy and who uses it"
+     ]
+    },
+    {
+     "name": "Research",
+     "do": [
+      "With the owner and an adult adviser, find the legal minimum and business need for each",
+      "Cite the rule",
+      "Mark legal holds as a stop on all destruction"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Give trigger, period, final action and person",
+      "Send records with lasting value to an archive",
+      "Avoid \"keep everything just in case\""
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run ten made-up files through it",
+      "Have a records manager or accountant challenge three",
+      "Record approval and never destroy anything during the exercise"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 60,
+     "can_dos": [
+      "archives-and-records-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-060-7",
+   "name": "Fifty Postcards Online",
+   "summary": "Digitize and publish fifty postcards or photographs with image quality, names and rights that stay consistent to the last item.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Permit",
+     "do": [
+      "Get the owner's written permission",
+      "Decide copyright status, privacy and a standard rights statement for each",
+      "Leave out doubtful ones"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Write a scan standard with color target, resolution, bit depth and file type from a published digitization guideline",
+      "Make names such as club_pc_0001_front"
+     ]
+    },
+    {
+     "name": "Describe",
+     "do": [
+      "Use Dublin Core fields with agreed date form and place names",
+      "Have a second person check every tenth record"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Load access copies to a collection a parent or host manages",
+      "Keep masters and checksums elsewhere",
+      "Have someone find five items by place, date and maker"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 60,
+     "can_dos": [
+      "archives-and-records-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-060-8",
+   "name": "DACS Against the Draft",
+   "summary": "Correct a machine-drafted collection description against the records and the content standard until a mentor accepts every claim.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draft",
+     "do": [
+      "Use open or permission-cleared folder notes",
+      "Have an approved tool or partner write a collection-level description",
+      "Keep the first version"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Check title, dates, extent, creator, scope, access and language against DACS",
+      "Underline each claim and find the folder that proves it"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Remove invented relationships, praise words and hidden gaps",
+      "Fix supplied titles and date forms",
+      "Say in a processing note that a tool was used"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Hand over a marked list of errors by type",
+      "Have a mentor pull three folders at random and test your scope note against them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 60,
+     "can_dos": [
+      "archives-and-records-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-060-10",
+   "name": "Inbox to Archive",
+   "summary": "Move one club's email and shared folders from daily clutter to an ordered set the club can hand to its next officers.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Get written permission from the club",
+      "Have an adult adviser control accounts",
+      "Write which messages are private, routine or lasting evidence"
+     ]
+    },
+    {
+     "name": "Clean",
+     "do": [
+      "Separate copies, newsletters and trivial notes",
+      "Keep decisions, contracts and minutes together with their attachments",
+      "Delete nothing without approval against the schedule"
+     ]
+    },
+    {
+     "name": "Transfer",
+     "do": [
+      "Export in an open format with dates, senders and folder names",
+      "Make a manifest and two checked copies",
+      "Restrict personal messages"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Give new officers a one-page map",
+      "Have them find three past decisions",
+      "Correct the filing rule that failed first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 60,
+     "can_dos": [
+      "archives-and-records-60-hands-1",
+      "archives-and-records-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-060-11",
+   "name": "Records Day at the Library",
+   "summary": "Help a public library hold a records day where families learn what to keep, copy or give to an archive.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "With library staff and, if you are a minor, a parent, set stations for sorting, naming files and questions",
+      "Make a rule that original papers stay in their owner's hands"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Write a one-page keep list with legal questions sent to official sources",
+      "Show good and bad scan samples",
+      "Make release forms for any picture shared"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "Greet people, demonstrate three-part file names and explain a deed of gift",
+      "Send mold, film and valuation questions to a professional"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Count plans made, not people through the door",
+      "Ask what was still confusing",
+      "Give the library a corrected handout and station plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 60,
+     "can_dos": [
+      "archives-and-records-60-head-1",
+      "archives-and-records-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-070-6",
+   "name": "Whose History Got a Box",
+   "summary": "Audit an archive's collecting on one community or theme and write an appraisal case for one gap and one refusal.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Survey",
+     "do": [
+      "Use catalog descriptions to list creators, dates and size",
+      "Compare with who lived and worked there",
+      "Note silences without calling people \"voiceless\""
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Read one classic argument on evidential value and one critique of archival neutrality",
+      "State how each would judge the same records"
+     ]
+    },
+    {
+     "name": "Appraise",
+     "do": [
+      "Write reports on two possible gifts with content, uniqueness, use, condition, cost and ethics",
+      "Recommend one and decline one with a better home"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Put both to an archivist and a community member",
+      "Change a reason that hid your own preference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 70,
+     "can_dos": [
+      "archives-and-records-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-070-7",
+   "name": "Floppy to Fixity",
+   "summary": "Bring one born-digital collection into secure storage with its original files, structure and audit trail intact.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Read the deed and archive's workflow",
+      "Photograph media and labels",
+      "Get staff to set the write protection and virus check"
+     ]
+    },
+    {
+     "name": "Capture",
+     "do": [
+      "Copy or image the media as policy requires",
+      "Make checksums at once",
+      "Identify formats",
+      "Record errors rather than forcing a clean result"
+     ]
+    },
+    {
+     "name": "Package",
+     "do": [
+      "Put originals, metadata, manifest and access copies in the structure your archive uses, such as BagIt",
+      "Screen for private data"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Verify after transfer to two storage places",
+      "Restore a random folder",
+      "Have the digital archivist reconstruct your steps from the log alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 70,
+     "can_dos": [
+      "archives-and-records-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-070-8",
+   "name": "Fifty Feet, Two Levels",
+   "summary": "Process a large collection by giving close work only where users and risk call for it, and prove the choice saved time without hiding records.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Survey",
+     "do": [
+      "Sample every series",
+      "Rate use, order, privacy and condition",
+      "Choose collection, series or folder treatment for each and estimate hours per linear foot"
+     ]
+    },
+    {
+     "name": "Trial",
+     "do": [
+      "Process two feet",
+      "Compare time, find rate and missed restrictions",
+      "Adjust the plan before the rest"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Keep weekly feet, hours and decisions",
+      "Do minimal work in stable series",
+      "Send damage to conservation"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Publish the finding aid",
+      "Have a reference colleague answer eight questions with it",
+      "Report the real rate and one series that needed more care than you gave"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 70,
+     "can_dos": [
+      "archives-and-records-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-070-9",
+   "name": "Can I Publish This Letter",
+   "summary": "Answer a month of practice or supervised reference questions on copying, copyright and permission without giving legal advice.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Learn the difference between owning paper and owning copyright",
+      "Get the current U.S. term chart, fair use factors and your archive's form"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Take twelve requests by desk, phone and email",
+      "Find creator, publication status, date and donor terms",
+      "Say known, likely or unknown"
+     ]
+    },
+    {
+     "name": "Reply",
+     "do": [
+      "Give the citation, copy limits, holder clues and next step within the archive's time standard",
+      "Tell users that the final rights judgment is theirs"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Have a senior reference archivist grade accuracy and tone",
+      "Group repeated questions",
+      "Write one answer page the whole desk can use"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 70,
+     "can_dos": [
+      "archives-and-records-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-070-10",
+   "name": "Names They Choose",
+   "summary": "Work with a community represented in the archive to change how one group of records is described and shared.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Approach recognized representatives through your archive",
+      "Agree on pay, time, scope and the right to stop",
+      "Learn relevant community protocols"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Read titles, subject terms and access rules together",
+      "Let representatives mark what harms, misnames or should not be open to all"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Add preferred names and context",
+      "Keep the old term findable in a note where they agree",
+      "Set access or return steps in writing"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Show before and after to the community first",
+      "Let them approve or refuse public credit",
+      "Have the archive adopt one change beyond this collection"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 70,
+     "can_dos": [
+      "archives-and-records-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-080-6",
+   "name": "Same Fonds, Three Theories",
+   "summary": "Appraise and arrange one case collection under three archival theories and defend the approach you would use at work.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Use Jenkinson, Schellenberg and a more recent writer on community or postcustodial archives",
+      "Write what each thinks the archivist may decide"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Make an appraisal and arrangement plan for the same mixed collection under each",
+      "Mark what survives and whose context is lost"
+     ]
+    },
+    {
+     "name": "Extend",
+     "do": [
+      "Follow the choices into description, preservation cost, reference and outreach",
+      "Find one effect the theory does not discuss"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Give a twenty-minute seminar",
+      "Let an experienced archivist change a fact in the case",
+      "State which part of your decision still stands"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 80,
+     "can_dos": [
+      "archives-and-records-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-080-7",
+   "name": "Accession Number to Signed Deed",
+   "summary": "Run one new gift from first offer to controlled accession with no uncertainty about ownership, access or location.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Screen",
+     "do": [
+      "Check collecting policy, creator, history of custody, condition, privacy, size and lasting cost",
+      "Decline kindly if it does not fit"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Draft a deed covering title, copyright, restrictions, disposal, copies and digital files",
+      "Send legal changes to counsel",
+      "Get authorized signatures"
+     ]
+    },
+    {
+     "name": "Receive",
+     "do": [
+      "Count boxes and files against the list",
+      "Isolate possible pests or damage under policy",
+      "Assign number, location, checksum and access state"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Finish the accession record and acknowledgment within the archive's deadline",
+      "Have a colleague answer five control questions without opening a box"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 80,
+     "can_dos": [
+      "archives-and-records-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-080-8",
+   "name": "Class With Three Conflicting Letters",
+   "summary": "Design and teach a primary-source class in which students build an argument from records that do not agree.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Aim",
+     "do": [
+      "Meet the teacher",
+      "Choose one skill, such as testing viewpoint or finding a gap",
+      "Select three sources and one that complicates them"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Check rights, condition, language and painful content",
+      "Transcribe hard handwriting",
+      "Plan supports and handling for every table"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Let students observe before giving the label",
+      "Ask what the maker wanted, what is missing and what record would test the claim"
+     ]
+    },
+    {
+     "name": "Assess",
+     "do": [
+      "Collect one evidence-based paragraph",
+      "Score with the teacher",
+      "Change the source set and leave a lesson another archivist could run"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 80,
+     "can_dos": [
+      "archives-and-records-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-080-9",
+   "name": "Records Nobody Wanted Saved",
+   "summary": "Make a lawful case for preserving inconvenient records and carry it to the people with authority to decide.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Establish",
+     "do": [
+      "Identify record owner, retention rule, public records duty and threat",
+      "Put a hold request through the right office",
+      "Do not remove or leak anything"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Write evidential, legal, community and historical value on one page",
+      "Name privacy harms and offer closure for a set time"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Face counsel, department head and an affected person or rehearse with colleagues playing them",
+      "Separate embarrassment from legal risk"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Get the decision and reason in writing",
+      "Use the appeal route if policy allows",
+      "Have a senior archivist judge whether you stayed within your role"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 80,
+     "can_dos": [
+      "archives-and-records-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-080-10",
+   "name": "Exhibit Built on Absence",
+   "summary": "Open a small exhibit that shows both what records say and whose accounts are missing from them.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Write one question visitors can answer",
+      "Choose twelve items for evidence, not beauty",
+      "Invite community advisers with pay and power to refuse"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Clear rights, loans, privacy, light limits and mounts with conservation staff",
+      "Use facsimiles where display would harm"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Keep main labels under about 75 words",
+      "Name the maker and evidence",
+      "Mark absence without inventing a voice",
+      "Give audio or large-print access"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Watch where visitors stop",
+      "Ask what they now question",
+      "Change one label in the first two weeks",
+      "Archive the exhibit file and results"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 80,
+     "can_dos": [
+      "archives-and-records-80-hands-2",
+      "archives-and-records-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-080-11",
+   "name": "Preservation Survey, Worst First",
+   "summary": "Survey a sample of holdings for preservation risk and turn the result into a ranked three-year plan within a stated budget.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sample",
+     "do": [
+      "Choose shelves by random numbers across formats",
+      "Write a condition scale with pictures",
+      "Have two people score the same twenty boxes"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Record enclosure, damage, format, use and value",
+      "Use existing temperature and humidity logs",
+      "Leave mold and suspect film to trained staff"
+     ]
+    },
+    {
+     "name": "Rank",
+     "do": [
+      "Combine likelihood, loss and importance",
+      "Compare one costly treatment with better boxes or steadier storage for many"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Give three yearly actions, cost and what remains at risk",
+      "Have a conservator question the scoring and the manager choose with you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 80,
+     "can_dos": [
+      "archives-and-records-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-090-7",
+   "name": "Backlog With a Budget",
+   "summary": "Lead a processing or digital team through a year of backlog decisions that users, staff and money can bear.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Count",
+     "do": [
+      "Measure backlog by collection, feet or gigabytes, risk and demand",
+      "Find records that can be opened with a basic description now"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Rank with a visible scoring rule",
+      "Assign people, hours, supplies and stop points",
+      "Protect time for requests and care of staff"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Review monthly output, quality and surprises",
+      "Move money or people when evidence changes",
+      "Stop one project that no longer earns its place"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Report opened records, new uses, cost and error rate",
+      "Let staff question the scoring rule",
+      "Have the director approve next year's choices"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 90,
+     "can_dos": [
+      "archives-and-records-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-090-8",
+   "name": "Policy That Reaches the Desk",
+   "summary": "Write or revise a joined policy on access, copyright and privacy and see it adopted and used by reference staff.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Pull law, donor terms, complaints, community requests and twenty past decisions",
+      "Find contradictory answers"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Define default access, reasons to close, who decides, appeal, takedown, copying and time limits",
+      "Use words a visitor can read"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run ten cases through three staff members",
+      "Mend every split answer",
+      "Have counsel, privacy and affected communities comment"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Bring it to the governing body with costs and dissent",
+      "Train the desk",
+      "Audit thirty decisions after a season and correct policy or practice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 90,
+     "can_dos": [
+      "archives-and-records-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-090-9",
+   "name": "Three New Archivists, One Case Log",
+   "summary": "Mentor new archivists and volunteers through a shared casebook until they can make and explain hard decisions without you.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Ask each person's goal",
+      "Agree on what they can decide, must ask and should teach",
+      "Pair one technical and one ethical case"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Meet monthly around a real de-identified decision",
+      "Let the newest speak first",
+      "Show one of your own mistakes and its cost"
+     ]
+    },
+    {
+     "name": "Stretch",
+     "do": [
+      "Have each lead a survey, policy test or class",
+      "Watch and give evidence, not general praise"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Help them publish or present under their own names",
+      "Have them teach the next group",
+      "Ask what barrier you still control and remove one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 90,
+     "can_dos": [
+      "archives-and-records-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-090-10",
+   "name": "Loss of Power Weekend",
+   "summary": "Lead an emergency tabletop for collections and digital systems and close the gaps that would cost records in the first two days.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "With facilities, technology and safety staff, write a leak plus power-loss scenario",
+      "Put people, permission to enter and utilities before collections"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Assign response, contact, supply, priority and record keeping",
+      "Add a wet box count and failed backup halfway through",
+      "Keep everyone at the table"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Call ten contacts from the printed list",
+      "Check supply counts, salvage priorities and one restore",
+      "Note how long each took"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Rank gaps by loss and ease",
+      "Assign dates",
+      "Have the safety officer approve the changed plan and a deputy lead the next drill"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 90,
+     "can_dos": [
+      "archives-and-records-90-hands-1",
+      "archives-and-records-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-090-11",
+   "name": "Case Study With the Failure Left In",
+   "summary": "Write a professional case study on one archive project in enough detail that another institution could avoid your mistake.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a completed digital, processing or community project with a result still in dispute",
+      "Get permission to share names and data"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Rebuild goals, choices, hours, money, system limits and effects from records",
+      "Ask two people who disagreed with you what is missing"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Explain method, comparison, failed step and conditions for reuse",
+      "Put forms and de-identified figures in an appendix"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Submit it for peer comment or a conference",
+      "Answer three criticisms",
+      "Have another archive test one tool and add its experience"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 90,
+     "can_dos": [
+      "archives-and-records-90-heart-1",
+      "archives-and-records-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-100-6",
+   "name": "Collecting for People Not Yet Born",
+   "summary": "Set an archive's ten-year direction, including what it will stop doing and how its records will outlive its present systems.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Study the holdings, how they are used, community change, legal duties and what other local archives collect",
+      "Hear nonusers and people who mistrust the archive"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Write mandate, collecting scope, shared custody and stopping points",
+      "Name communities and formats you cannot serve well yet"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Test funding loss, building loss, vendor failure and new record types",
+      "Set financial, digital and succession thresholds"
+     ]
+    },
+    {
+     "name": "Commit",
+     "do": [
+      "Bring three real options to the governing body",
+      "Publish the choice, cost and dissent",
+      "Report yearly against evidence rather than activity"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 100,
+     "can_dos": [
+      "archives-and-records-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-100-7",
+   "name": "Keys, Budget and Annual Truth",
+   "summary": "Run an archive or major program for a year and answer to its governing body and public for money, care, access and failure.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Control",
+     "do": [
+      "Reconcile collection locations, risks, staff duties, contracts and restricted funds",
+      "Set four measures that cannot all be improved by rushing"
+     ]
+    },
+    {
+     "name": "Secure",
+     "do": [
+      "Match core work to steady income",
+      "Seek grants only with their future cost included",
+      "Repair one weakness in space or staffing before growing"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Hold regular decisions with minutes, public questions and appeals",
+      "Back staff who refuse improper removal or access"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Publish what was preserved, used, closed, damaged and left undone",
+      "Explain a missed target",
+      "Have an outside archivist and finance reviewer test the account"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 100,
+     "can_dos": [
+      "archives-and-records-100-hands-1",
+      "archives-and-records-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-100-8",
+   "name": "Standard From Edge Cases",
+   "summary": "Contribute a tested change, example or guide to an archival standard where current wording fails real records.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Gather ten cases from several institutions, such as shared creators, changing names or complex digital objects",
+      "Show how present rules fail or are misread"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Follow the standards body's process",
+      "Propose the smallest change with examples, crosswalk and effect on old descriptions",
+      "Invite people affected by the terms"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have cataloging staff at three archives apply it alone",
+      "Measure agreement and time",
+      "Publish the cases that remain hard"
+     ]
+    },
+    {
+     "name": "Contribute",
+     "do": [
+      "Submit it for open comment",
+      "Reply to objections with evidence",
+      "Accept a narrower change and train others to use the final wording"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 100,
+     "can_dos": [
+      "archives-and-records-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-100-9",
+   "name": "Truth Plaque in the Lobby",
+   "summary": "Open the archive's own history to view, including a harmful collecting or access decision and what will now be repaired.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Research",
+     "do": [
+      "Trace acquisition, money, staff voices, complaints and missing records",
+      "Have an independent historian check the account"
+     ]
+    },
+    {
+     "name": "Consult",
+     "do": [
+      "Meet affected people privately before any announcement",
+      "Ask about language, access, return, apology and whether they want to take part"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Put the evidence, uncertainty and responsible decision in the lobby and catalog",
+      "Keep private facts closed",
+      "Provide a way to correct the record"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Fund specific changes in description, custody or access",
+      "Report a year later",
+      "Have the affected group judge what is still only words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 100,
+     "can_dos": [
+      "archives-and-records-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-100-10",
+   "name": "The Archive Without You",
+   "summary": "Prepare a successor and a leadership team until they can run the archive through a hard month while you stay out of the decisions.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List knowledge, passwords by role, donor promises, risks and relationships only you hold",
+      "Move them into controlled records with a second owner"
+     ]
+    },
+    {
+     "name": "Grow",
+     "do": [
+      "Let deputies lead budget, disaster, community and appraisal decisions",
+      "Discuss judgment after, not before",
+      "Support a choice you would not have made"
+     ]
+    },
+    {
+     "name": "Leave",
+     "do": [
+      "Arrange a month in which they lead with full authority and an outside adviser",
+      "Keep a sealed list of what you wanted to change"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Let staff and governing body speak without you",
+      "Compare your list with real harm",
+      "Hand over one power for good and write how the next successor will be found"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 100,
+     "can_dos": [
+      "archives-and-records-100-hands-1",
+      "archives-and-records-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-archives-and-records-100-11",
+   "name": "Teaching the Profession to Doubt",
+   "summary": "Create and teach an advanced course on one contested archival judgment and leave behind cases other instructors can use.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Take a question such as deaccessioning, AI description, shared custody or records of harm",
+      "Gather sources that disagree and real decisions with permission"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write six cases with incomplete facts, a decision deadline and a consequence",
+      "Bring in a records creator and a person described by the records"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Make students state evidence, power, law and uncertainty before a choice",
+      "Change one fact and require a revised decision"
+     ]
+    },
+    {
+     "name": "Leave",
+     "do": [
+      "Assess by reasoning, not agreement",
+      "Publish cases, notes and failures under clear rights",
+      "Have another instructor teach one and report what broke"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "archives-and-records",
+     "rung": 100,
+     "can_dos": [
+      "archives-and-records-100-hands-2",
+      "archives-and-records-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

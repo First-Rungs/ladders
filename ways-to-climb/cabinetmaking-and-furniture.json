@@ -1,0 +1,261 @@
+{
+ "ladder": "cabinetmaking-and-furniture",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-cabinetmaking-and-furniture-100-6",
+   "name": "Red Ink on Four Designs",
+   "summary": "Judge four designs from a client, a designer, software and AI against wood, shop and people, and return each one buildable.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test",
+     "do": [
+      "Check wood movement, short grain, sheet yield, tool access and delivery size",
+      "Estimate hours",
+      "Find what looks easy and is not"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change the least that makes it work",
+      "Draw the detail",
+      "Explain it so the designer still knows the piece as theirs"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Build the riskiest corner full size",
+      "Compare your hours with the finished job",
+      "Share what the AI or software missed with the team"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cabinetmaking-and-furniture",
+     "rung": 100,
+     "can_dos": [
+      "cabinetmaking-and-furniture-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cabinetmaking-and-furniture-100-7",
+   "name": "Lineage of One Joint",
+   "summary": "Follow one form or joint through original pieces and old texts and show where your own work leaves the tradition.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Choose the frame-and-panel, the Windsor chair or the Chinese mitered corner",
+      "Handle or closely examine at least five originals",
+      "Read period sources such as Moxon or Roubo"
+     ]
+    },
+    {
+     "name": "Rebuild",
+     "do": [
+      "Cut a sample with the tools of its time",
+      "Note what the method saves and what it demands",
+      "Find a common story about it that is not true"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Write or lecture with measured drawings",
+      "Name the makers and cultures behind it",
+      "Put your departure beside the source and defend it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cabinetmaking-and-furniture",
+     "rung": 100,
+     "can_dos": [
+      "cabinetmaking-and-furniture-100-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cabinetmaking-and-furniture-100-10",
+   "name": "Cut Rework in Half",
+   "summary": "Lead a shop for a year to lower rework, waste or injuries by a stated amount and open the numbers to an outside maker.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Record rework hours, sheet and lumber yield, on-time delivery and injuries for a quarter",
+      "Rank causes with the crew"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Fix the top cause at its source",
+      "Try one change per month",
+      "Stop any that shifts cost to somebody else"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show at least two quarters of steady gain",
+      "Reconcile job costs with the accounts",
+      "Have the outside maker question the data and the crew"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cabinetmaking-and-furniture",
+     "rung": 100,
+     "can_dos": [
+      "cabinetmaking-and-furniture-100-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cabinetmaking-and-furniture-100-11",
+   "name": "The Shop People Stay In",
+   "summary": "Build habits that keep people, let them speak up about danger and pass the trade on, and measure whether they work.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Hold private talks about pay, dust, noise, pace and respect",
+      "Ask former workers why they left",
+      "Share the themes without names"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Publish pay steps tied to skills",
+      "Give anyone the right to stop a machine",
+      "Pay for learning time and rotate the dull jobs"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Track retention, reported hazards and skills passed on",
+      "Let the crew run one meeting a month",
+      "Name and prepare the person who could replace you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cabinetmaking-and-furniture",
+     "rung": 100,
+     "can_dos": [
+      "cabinetmaking-and-furniture-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cabinetmaking-and-furniture-100-12",
+   "name": "Read the Learner's Reject Pile",
+   "summary": "You judge three learners from their rejects, drawings and notebooks, and write each a training plan another master could follow.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask each learner for five failed parts, three drawings and a page of notes, with their account of what went wrong",
+      "Have a colleague do the same for one of yours"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Tell layout errors from sharpening, sequence or impatience",
+      "Look for the fault that repeats across all five"
+     ]
+    },
+    {
+     "name": "Prescribe",
+     "do": [
+      "Write two exercises, a measurable target and what you will not correct for them",
+      "Set the date you will look again"
+     ]
+    },
+    {
+     "name": "Check yourself",
+     "do": [
+      "Have the other master read the same evidence blind",
+      "Settle where you differ and tell the learner the reasoning, not just the verdict"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cabinetmaking-and-furniture",
+     "rung": 100,
+     "can_dos": [
+      "cabinetmaking-and-furniture-100-hands-2",
+      "cabinetmaking-and-furniture-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-cabinetmaking-and-furniture-100-13",
+   "name": "Publish the Joint That Failed",
+   "summary": "You write an illustrated article on a failure in your own work, with the cause, the history of the joint and the change that cured it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose a true one",
+     "do": [
+      "Pick a piece that came back",
+      "Get the owner's permission and leave out their name"
+     ]
+    },
+    {
+     "name": "Find the cause",
+     "do": [
+      "Photograph the evidence, measure the movement or load and look up how earlier makers handled it",
+      "Say what you believed when you built it"
+     ]
+    },
+    {
+     "name": "Show the cure",
+     "do": [
+      "Draw both versions in section",
+      "Give numbers for hours, cost and how many since have held"
+     ]
+    },
+    {
+     "name": "Put it before peers",
+     "do": [
+      "Send it to a craft journal, guild or teaching shop",
+      "Answer the first serious objection in writing and add it to your apprentices' reading"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "cabinetmaking-and-furniture",
+     "rung": 100,
+     "can_dos": [
+      "cabinetmaking-and-furniture-100-head-2",
+      "cabinetmaking-and-furniture-100-hands-3"
+     ]
+    }
+   ]
+  }
+ ]
+}

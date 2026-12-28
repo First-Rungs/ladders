@@ -1,0 +1,48 @@
+{
+ "ladder": "community-volunteering",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-community-volunteering-helping-beside-a-parent-1",
+   "name": "Three Helping Places Tour",
+   "summary": "The learner and a parent walk or ride to three places nearby that run on volunteers, such as a food bank, a library and an animal shelter, and find out what volunteers do at each. The learner comes home with a hand-drawn map of the three places and can explain what volunteering is.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready to visit",
+     "do": [
+      "Talk with a parent about what volunteering means: giving your time, without pay, to help others or the community",
+      "Together, pick three different kinds of places near you that use volunteers",
+      "Think up one question to ask at each place, such as what volunteers do here"
+     ]
+    },
+    {
+     "name": "Make the visits",
+     "do": [
+      "Visit each place with a parent during its open hours",
+      "Look for signs of volunteers at work, such as a sign-in sheet, a noticeboard or people in volunteer shirts",
+      "Ask your question at the front desk and say thank you for the answer"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Draw the helping map",
+     "do": [
+      "Draw a map with your home and the three places on it",
+      "Beside each place, draw or write one job volunteers do there",
+      "Show the map to someone at home, explain what volunteering is in your own words and name the three kinds of places"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "community-volunteering",
+     "rung": "helping-beside-a-parent",
+     "can_dos": [
+      "community-volunteering-1-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

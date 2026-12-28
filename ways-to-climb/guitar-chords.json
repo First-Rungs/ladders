@@ -1,0 +1,792 @@
+{
+ "ladder": "guitar-chords",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-guitar-chords-open-chords-and-changes-5",
+   "name": "Read the Box, No Video",
+   "summary": "The player turns a chord box into a clean chord without a video.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read and play",
+     "do": [
+      "Say each finger, string and fret aloud",
+      "Pick every string",
+      "Fix the dull one"
+     ]
+    },
+    {
+     "name": "Swap",
+     "do": [
+      "Draw one for someone else to read",
+      "Compare what they play"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "open-chords-and-changes",
+     "can_dos": [
+      "guitar-chords-2-head-1",
+      "guitar-chords-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "guitar",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-holding-and-tuning-1",
+   "name": "Life-Size Guitar Map",
+   "summary": "A learner traces a real guitar onto big paper and turns it into a labeled poster of every part, the six string names and the finger numbers, then proves with a rubber-band box why the hollow body matters.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the map",
+     "do": [
+      "Lay the guitar gently on a big sheet of paper and trace around it",
+      "Draw in and label the headstock, tuning pegs, nut, neck, frets, body, sound hole and bridge",
+      "Draw the six strings and write their names from thickest to thinnest, with a silly sentence to remember them",
+      "Trace your fretting hand beside it and number the fingers the way chord diagrams do"
+     ]
+    },
+    {
+     "name": "Find where the sound starts",
+     "do": [
+      "Pluck one string and watch it blur, then touch it lightly to feel the sound stop",
+      "Stretch a rubber band over an open box and over a flat book and compare how loud each is",
+      "Write one sentence on the poster about what the string does and what the body does"
+     ]
+    },
+    {
+     "name": "Give the poster tour",
+     "do": [
+      "Cover the labels and name every part on the real guitar for a family member",
+      "Say the six string names in order while plucking each one",
+      "Explain how the sound starts and why the guitar is hollow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "holding-and-tuning",
+     "can_dos": [
+      "guitar-chords-1-head-1",
+      "guitar-chords-1-head-2"
+     ]
+    },
+    {
+     "ladder": "ukulele",
+     "rung": "holding-and-tuning",
+     "can_dos": [
+      "ukulele-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-holding-and-tuning-3",
+   "name": "The Ten Minute Pact",
+   "summary": "A learner and a parent agree on a short guitar practice most days for a month, with a rule to rest sore fingertips and to put the guitar away every time. The learner ends with a filled-in practice calendar and a clear, even open strum to show for it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the pact",
+     "do": [
+      "Pick a time of day and a spot for ten minutes of practice and write them on a one-page pact",
+      "Choose where the guitar lives, in its case or on its stand, away from heaters and feet",
+      "Add the sore-finger rule in your own words: sore means stop and rest, not push through"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep it for a month",
+     "do": [
+      "Practice holding the guitar steady with your thumb behind the neck and your fingertips just behind the frets",
+      "Strum all six open strings slowly until every string sounds clear and even",
+      "Mark each practice on a calendar and mark rest days honestly",
+      "Put the guitar back in its home after every practice without being asked"
+     ]
+    },
+    {
+     "name": "Show what the month built",
+     "do": [
+      "Show the calendar and count the days you practiced",
+      "Sit or stand with good posture and strum the open strings clearly for a parent",
+      "Tell a time you stopped because your fingertips were sore and what you did instead"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "holding-and-tuning",
+     "can_dos": [
+      "guitar-chords-1-heart-1",
+      "guitar-chords-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "ukulele",
+     "rung": "holding-and-tuning",
+     "can_dos": [
+      "ukulele-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-holding-and-tuning-4",
+   "name": "First Chord Weekend",
+   "summary": "In one weekend a child learns a first chord, such as E minor or a small simplified chord, gets every string ringing, and strums it four times to a steady count. On the second evening they play it while the family sings or hums along.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get the chord ringing",
+     "do": [
+      "Learn where the fingers go for E minor or a simple small chord from a teacher, a family member who plays or a beginner chord chart",
+      "Pluck each string one at a time and find any that buzz or sound dead",
+      "Fix each one by pressing with the fingertip just behind the fret and arching the finger",
+      "Rest when your fingertips feel sore and come back later"
+     ]
+    },
+    {
+     "name": "Strum it in time",
+     "do": [
+      "Count one, two, three, four out loud at a slow walking speed",
+      "Strum down once on each count, four times, then rest for four counts",
+      "Repeat until you can do it five times in a row with every string ringing"
+     ]
+    },
+    {
+     "name": "Play for the family",
+     "do": [
+      "Sit the family down and tune the guitar in front of them",
+      "Strum your chord four times to a steady count while they clap the beat",
+      "Keep strumming while everyone hums or sings one line over the chord"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "holding-and-tuning",
+     "can_dos": [
+      "guitar-chords-1-hands-3",
+      "guitar-chords-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-holding-and-tuning-5",
+   "name": "Watch a Guitarist Up Close",
+   "summary": "A family outing to hear an acoustic guitar played live and close, at a free community concert, an open music night or a relative's home. The learner watches how the player sits, holds and strums, and copies the posture on their own guitar the same day.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go and watch",
+     "do": [
+      "With a parent, find somewhere nearby to hear an acoustic guitar played live, or ask a relative who plays to show you",
+      "Watch where the player's thumb sits, how the guitar rests on the body and how the strumming arm moves",
+      "Spot and name five parts of their guitar from where you sit",
+      "If the player has a moment, ask how they held the guitar when they first started"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Copy it at home",
+     "do": [
+      "Sit the way the player sat and check in a mirror that the guitar is steady without your hands gripping it",
+      "Put your thumb behind the neck and strum all six open strings with a loose arm",
+      "Show a family member two things you copied from the player and name the guitar parts you spotted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "holding-and-tuning",
+     "can_dos": [
+      "guitar-chords-1-head-1",
+      "guitar-chords-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-open-chords-and-changes-1",
+   "name": "Eight Chord Card Deck",
+   "summary": "A learner draws their own chord box cards for the eight common open chords, with dots, finger numbers, and X and O marks, then uses the deck to learn every chord from memory. It ends with a draw-a-card test in front of a listener.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Draw the deck",
+     "do": [
+      "Keep a grown-up nearby",
+      "Draw an empty chord box and label which lines are strings and which are frets",
+      "Make a card each for E, A, D, G, C, E minor, A minor and D minor with the dots and finger numbers",
+      "Add an X over every string that is not played and an O over every open string",
+      "Explain one finished card to a family member, dot by dot"
+     ]
+    },
+    {
+     "name": "Drill the chords",
+     "do": [
+      "Learn two new chords a week, plucking each string to check that it rings",
+      "Practice missing out the X strings by starting the strum on the right string",
+      "Turn each card face down once you can play its chord without looking"
+     ]
+    },
+    {
+     "name": "Pass the draw-a-card test",
+     "do": [
+      "Have a family member shuffle the deck and call out each chord name without showing you the card",
+      "Play each chord from memory with one slow strum so every string can be heard",
+      "Check any shaky chord against its card and play it again cleanly"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "open-chords-and-changes",
+     "can_dos": [
+      "guitar-chords-2-head-1",
+      "guitar-chords-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "ukulele",
+     "rung": "chords-and-changes",
+     "can_dos": [
+      "ukulele-2-head-1",
+      "ukulele-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-open-chords-and-changes-2",
+   "name": "The Hard Change Project",
+   "summary": "A learner picks the one chord change that always trips them up and works on it on purpose for a month, counting clean changes in a minute each week. They end with a chart that shows the change getting faster and cleaner.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick the change and get a starting count",
+     "do": [
+      "Keep a grown-up nearby",
+      "Try the pairs E minor and G, A and D, and C and G, and choose the one that feels hardest",
+      "Count how many clean changes you can make in one minute and write it down",
+      "Watch your fingers and say which one arrives last"
+     ]
+    },
+    {
+     "name": "Work on it on purpose",
+     "do": [
+      "Spend the first three minutes of each practice going back and forth between the two chords slowly",
+      "Move the slowest finger first, or all the fingers together, and see which works better",
+      "Do the one-minute count once a week and add it to a chart"
+     ]
+    },
+    {
+     "name": "Show the change on the beat",
+     "do": [
+      "Have a family member clap a slow, steady beat",
+      "Strum once on every beat and change chord every four beats without stopping the beat",
+      "Show the chart and say whether the change is faster, cleaner or both compared with the first week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "open-chords-and-changes",
+     "can_dos": [
+      "guitar-chords-2-heart-1",
+      "guitar-chords-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-open-chords-and-changes-3",
+   "name": "Singalong for Someone",
+   "summary": "A learner learns one well-known two or three chord song from memory with steady down strums and takes it to someone who would love a visit, such as a grandparent, an older relative or a younger children's group run by a lead adult. The learner plays while everyone sings.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose and learn the song",
+     "do": [
+      "Ask the person you will visit which simple, well-known songs they like to sing",
+      "Pick one that uses two or three open chords you know and write the chords over the words",
+      "Play it with one down strum per beat until you can get through without the paper"
+     ]
+    },
+    {
+     "name": "Rehearse with singers",
+     "do": [
+      "Play the song while your family sings and keep strumming even if a chord goes wrong",
+      "Find a speed slow enough that every change lands on the beat",
+      "Practice counting everyone in with a clear one, two, three, four"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play the visit",
+     "do": [
+      "Go with a parent, who stays for the whole visit",
+      "Tune up, then count everyone in and play the whole song from memory",
+      "Keep the beat going through every chord change while people sing",
+      "Ask your listener what song they would like next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "open-chords-and-changes",
+     "can_dos": [
+      "guitar-chords-2-hands-3",
+      "guitar-chords-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-open-chords-and-changes-4",
+   "name": "Major or Minor Game Night",
+   "summary": "A learner trains their ear to tell major chords from minor ones, then builds and hosts a family listening game where players guess major or minor, loud or soft, fast or slow and high or low. The learner plays every round and explains each answer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Train your own ear",
+     "do": [
+      "Keep a grown-up nearby",
+      "Sort the eight open chords into a major pile and a minor pile",
+      "Play A then A minor, D then D minor, and E then E minor, and write your own words for how each kind sounds",
+      "Close your eyes while a helper strums one of a pair and guess which, ten times"
+     ]
+    },
+    {
+     "name": "Build and host the game",
+     "do": [
+      "Write ten rounds, each a short strum that players must call major or minor, loud or soft, fast or slow, or high or low",
+      "Play each round behind a chair back or with the players' eyes shut",
+      "Give the right answer after each round and explain how to hear it",
+      "At the end, ask which kind of sound was hardest to hear and play that pair again slowly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "open-chords-and-changes",
+     "can_dos": [
+      "guitar-chords-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-strumming-and-songs-1",
+   "name": "Three Strum Pattern Cards",
+   "summary": "A learner writes three strumming patterns as rhythm slashes with down and up marks, claps and counts each one, then plays all three while changing chords. The cards and a play-through show the patterns work.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read and write the rhythm",
+     "do": [
+      "Keep a grown-up nearby",
+      "Count one and two and three and four out loud and clap quarter notes, eighth notes and rests",
+      "Mark each strum as down on the numbers and up on the ands",
+      "Write three patterns on cards with slashes, rests and down and up marks"
+     ]
+    },
+    {
+     "name": "Strum them in time",
+     "do": [
+      "Keep the strumming hand moving down on every beat and up between, even when it misses the strings",
+      "Play each card for a full minute on one chord at a slow speed",
+      "Play each card while changing between two chords every bar"
+     ]
+    },
+    {
+     "name": "Show the cards",
+     "do": [
+      "Hand a family member a card and clap it while they read along",
+      "Play all three patterns with chord changes without stopping the beat",
+      "Point to one strum in each pattern and say whether it is down or up"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "strumming-and-songs",
+     "can_dos": [
+      "guitar-chords-3-head-1",
+      "guitar-chords-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "bass-guitar",
+     "rung": "fretting-and-changes",
+     "can_dos": [
+      "bass-guitar-2-head-2"
+     ]
+    },
+    {
+     "ladder": "music-reading",
+     "rung": "beat-and-rhythm",
+     "can_dos": [
+      "music-reading-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "ukulele",
+     "rung": "strumming-and-singing",
+     "can_dos": [
+      "ukulele-3-head-1",
+      "ukulele-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-strumming-and-songs-2",
+   "name": "Read a Tab Riff",
+   "summary": "A learner learns to read guitar tab by working out a short, simple riff from a tab sheet, then makes a chart showing how a capo moves every open chord shape up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Crack the tab",
+     "do": [
+      "Draw six lines and label which string each line stands for, thinnest at the top",
+      "Take a short, simple riff from a library guitar book or a teacher and say the string and fret for every number",
+      "Play the riff slowly, one note at a time, until it sounds right"
+     ]
+    },
+    {
+     "name": "Chart the capo",
+     "do": [
+      "Clip a capo on the second fret, play your G shape and work out which chord it now sounds",
+      "Make a chart of what your open shapes become with the capo on frets one to five",
+      "Explain why every shape moves up by the same amount"
+     ]
+    },
+    {
+     "name": "Teach it back",
+     "do": [
+      "Teach a family member to read three tab numbers on the real guitar",
+      "Explain the capo chart and play one shape with and without the capo"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "strumming-and-songs",
+     "can_dos": [
+      "guitar-chords-3-head-2"
+     ]
+    },
+    {
+     "ladder": "guitar",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "guitar",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-strumming-and-songs-5",
+   "name": "Bedtime Songs for Little Ones",
+   "summary": "A learner learns three gentle songs, checks each chord by ear, and plays and sings them at bedtime for a younger sibling or cousin at home. The family ends up with a handwritten songbook of checked chords.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick and check the songs",
+     "do": [
+      "Ask a parent which gentle songs the little ones know",
+      "Find the chords and check each one by ear against a recording or a family member singing",
+      "Write the words with the chords above them in a songbook"
+     ]
+    },
+    {
+     "name": "Play at bedtime",
+     "do": [
+      "Play softly and sing so the little ones can join in",
+      "Keep the strum steady and slow even when they sing off the beat",
+      "Play at bedtime on at least five evenings, with a parent at home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "strumming-and-songs",
+     "can_dos": [
+      "guitar-chords-3-hands-3",
+      "guitar-chords-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-power-and-barre-chords-6",
+   "name": "Root Note Neck Map",
+   "summary": "Map the notes on the two lowest strings through the twelfth fret and use them to name any power or barre chord on sight.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Write the open E and A string notes",
+      "Climb by half steps",
+      "Remember that B to C and E to F have no fret between"
+     ]
+    },
+    {
+     "name": "Place shapes",
+     "do": [
+      "Draw the E-shape barre with its root on string six and the A-shape with its root on string five",
+      "Draw a power chord as root and fifth"
+     ]
+    },
+    {
+     "name": "Name",
+     "do": [
+      "Move each shape to frets one, three, five, eight and ten",
+      "Write the chord",
+      "Explain why a power chord is neither major nor minor"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a mentor point to twelve places",
+      "Name or play each within five seconds"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "power-and-barre-chords",
+     "can_dos": [
+      "guitar-chords-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-power-and-barre-chords-7",
+   "name": "F Barre in Four Slices",
+   "summary": "Build a first-fret F barre chord from a four-string piece to all six strings and get into it from C in time.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Slice",
+     "do": [
+      "Play the small F on the top four strings first",
+      "Then lay the index across all six",
+      "Roll it toward its thumb-side edge and keep it close to the fret"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Pick from string six to one",
+      "Write which one buzzes",
+      "Adjust elbow, wrist or thumb before adding squeeze"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Lift from C to F and land all fingers together",
+      "Count clean changes in a minute, five days a week",
+      "Stop for a day if the hand or wrist hurts"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Play a slow song with C, G, A minor and F",
+      "Have a listener hear every string in the F bars"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "power-and-barre-chords",
+     "can_dos": [
+      "guitar-chords-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-power-and-barre-chords-8",
+   "name": "Mute, Move, Chug",
+   "summary": "Lock a power-chord riff to a backing track with silent strings that stay silent.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hold",
+     "do": [
+      "Play root and fifth",
+      "Let the tip of the index touch the string below it",
+      "Lay the flat of that finger lightly over the thinner strings"
+     ]
+    },
+    {
+     "name": "Palm",
+     "do": [
+      "Rest the edge of the picking hand right at the bridge",
+      "Find the spot where the note is short but still has pitch"
+     ]
+    },
+    {
+     "name": "Move",
+     "do": [
+      "Keep the shape and lighten the grip to slide",
+      "Practice an eight-bar riff on frets three, five and eight",
+      "Start at two-thirds speed"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Solo your part against the track",
+      "Mark late shifts, open-string noise and missing stops",
+      "Play three takes in a row with none"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "power-and-barre-chords",
+     "can_dos": [
+      "guitar-chords-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-power-and-barre-chords-9",
+   "name": "Strum Echo With a Partner",
+   "summary": "Copy short chord phrases from another guitarist by ear until you match both the chords and the strum eight times out of ten.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Agree on a key and five chords, such as G, C, D, E minor and A minor",
+      "Sit so you cannot see the other person's left hand"
+     ]
+    },
+    {
+     "name": "Rhythm first",
+     "do": [
+      "Mute the strings and strum back what you heard",
+      "Count where the accent fell"
+     ]
+    },
+    {
+     "name": "Find chords",
+     "do": [
+      "Hum the lowest note",
+      "Decide major or minor",
+      "Choose the chord that fits",
+      "Notice whether the change came on beat one or early"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have the partner play ten new two-bar phrases, each twice",
+      "Get eight",
+      "Write the two you missed as a chart"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "power-and-barre-chords",
+     "can_dos": [
+      "guitar-chords-4-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-guitar-chords-power-and-barre-chords-10",
+   "name": "String Change Clinic for the Music Room",
+   "summary": "Give a school's or club's tired acoustic guitars fresh strings with a teacher present, and play each one before it goes back.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Inspect",
+     "do": [
+      "With the teacher, note rust, kinks and height of the strings",
+      "Set aside any with a loose bridge or a neck crack",
+      "Confirm nylon or steel, since the two cannot be swapped"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Loosen fully before removing",
+      "Seat each ball end so it catches under the bridge plate",
+      "Wear eye protection",
+      "Wind two or three turns down the post on the correct side"
+     ]
+    },
+    {
+     "name": "Trim and stretch",
+     "do": [
+      "Clip ends close and collect every piece in a cup",
+      "Stretch gently and retune three times"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Play an open and a barre chord on each",
+      "Leave a dated card in the case",
+      "Teach the teacher or a student to do the last one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "guitar-chords",
+     "rung": "power-and-barre-chords",
+     "can_dos": [
+      "guitar-chords-4-hands-4",
+      "guitar-chords-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,971 @@
+{
+ "ladder": "spelling",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-spelling-spelling-by-sound-1",
+   "name": "First Sound Label Hunt",
+   "summary": "The learner goes on a hunt around the home and yard, says the first sound of each thing they find and sticks a letter label on it. At the end at least ten things wear a label the learner chose and wrote.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt indoors",
+     "do": [
+      "Take a pad of sticky notes and a pencil and pick a room to start in",
+      "Touch a thing, say its name slowly and say the sound it starts with",
+      "Write the letter you pick for that sound on a note and stick it on, for five things"
+     ]
+    },
+    {
+     "name": "Hunt outdoors",
+     "do": [
+      "Go outside with a grown-up and find five more things, such as a gate, a tree or mud, looking but not picking or tasting any plant",
+      "Say the first sound of each one before you write anything",
+      "Write the letter and stick or peg the label on"
+     ]
+    },
+    {
+     "name": "Give the label tour",
+     "do": [
+      "Walk someone around all ten labels",
+      "At each one say the word, the sound it starts with and the letter you picked",
+      "Do three new things on the spot that your guest points to"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "spelling-by-sound",
+     "can_dos": [
+      "spelling-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-spelling-by-sound-2",
+   "name": "Shopping List Writer",
+   "summary": "The learner takes on the job of writing the family's shopping list. They write the list themselves, spelling each word as it sounds, and it is the list the family really uses at the shop.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the first list",
+     "do": [
+      "Look in the kitchen with a grown-up and say five to eight things the family needs",
+      "Write each one on its own line, saying the word slowly and writing the sounds you hear",
+      "When you do not know a spelling, write it how it sounds and keep going"
+     ]
+    },
+    {
+     "name": "Shop from your list",
+     "do": [
+      "Take your list to the shop and hand it to your grown-up to read",
+      "Cross off each thing as it goes in the basket",
+      "Circle any word your grown-up could not read and say it for them"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep the job",
+     "do": [
+      "Write the list for the next shop on your own",
+      "Give it to a different family member and see whether they can read every word without asking you",
+      "Keep both lists to show how the second one got easier to read"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "spelling-by-sound",
+     "can_dos": [
+      "spelling-1-hands-2",
+      "spelling-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-spelling-by-sound-3",
+   "name": "Sound It Out Word Cards",
+   "summary": "The learner makes a set of letter cards and a few letter-pair cards, then uses them to build short words sound by sound before writing them. It ends with the learner writing new short words someone says, with the cards put away.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the cards",
+     "do": [
+      "Cut card into small squares and write one letter on each, with extra cards for a, e, i, o and u",
+      "Make three pair cards: sh, ch and th",
+      "Say the sound of each card as you finish it"
+     ]
+    },
+    {
+     "name": "Build and write",
+     "do": [
+      "Have a grown-up say a short word such as cat, ship or frog",
+      "Say each sound in the word and lay down a card for each sound",
+      "Copy your built word onto paper, then do this for ten words over a few days"
+     ]
+    },
+    {
+     "name": "Spell with no cards",
+     "do": [
+      "Put the cards away and write your own name without copying",
+      "Write six short words you have not practiced as a grown-up says them, one sound at a time",
+      "Read your six words back out loud"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "spelling-by-sound",
+     "can_dos": [
+      "spelling-1-hands-1",
+      "spelling-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-spelling-by-sound-4",
+   "name": "A Note a Day",
+   "summary": "Every day for a week the learner writes one sentence of their own on a note and leaves it for someone in the family to find. It ends with seven notes that their readers could read.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start the notes",
+     "do": [
+      "Pick a spot for notes, such as a pillow, a lunch bag or the fridge door",
+      "Think of one thing to tell someone and say the sentence out loud first",
+      "Write it, putting a finger space after each word and spelling hard words the way they sound"
+     ]
+    },
+    {
+     "name": "Keep it going all week",
+     "do": [
+      "Write a new one-sentence note each day to a different person when you can",
+      "Do not stop to ask how to spell a word; write the sounds and carry on",
+      "Ask each reader to write one word back so you know they read it"
+     ]
+    },
+    {
+     "name": "Read the week of notes",
+     "do": [
+      "Collect the seven notes and lay them out in order",
+      "Have each reader read their note out loud without help from you",
+      "Point to the spaces between your words and pick the note you are proudest of"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "spelling-by-sound",
+     "can_dos": [
+      "spelling-1-hands-2",
+      "spelling-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-spelling-by-sound-5",
+   "name": "Thank You Card Round",
+   "summary": "The learner writes three thank-you cards to people who help the family, such as a neighbor, a relative or someone who delivers the mail. Each card has one sentence the learner made up and the learner's own name, written without copying.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and plan",
+     "do": [
+      "With a grown-up, pick three people who help your family",
+      "Say out loud what you want to thank each one for",
+      "Fold three cards and draw a picture on the front of each"
+     ]
+    },
+    {
+     "name": "Write and deliver",
+     "do": [
+      "Write one sentence of your own inside each card, with spaces between the words",
+      "Sign each card with your name without looking at it written anywhere",
+      "Ask a grown-up to read each card back to you, then walk round together to deliver them, holding hands to cross any street"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "spelling-by-sound",
+     "can_dos": [
+      "spelling-1-hands-1",
+      "spelling-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-patterns-and-rules-1",
+   "name": "Spelling Pattern Detective Posters",
+   "summary": "The learner hunts through books at home for words that show four spelling patterns: silent e, vowel teams, letter pairs and doubling before -ing. They make one small poster for each pattern and use the posters to teach the patterns to someone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hunt for the words",
+     "do": [
+      "Find out what silent e does by comparing pairs such as hop and hope",
+      "Search books you can read for six words with vowel teams, such as rain and boat, and six with sh, ch or th",
+      "Find six -ing words and sort them into ones that doubled a letter, such as running, and ones that did not"
+     ]
+    },
+    {
+     "name": "Make the four posters",
+     "do": [
+      "Give each pattern its own poster with the words you found",
+      "Write one sentence on each poster, in your own words, saying what the pattern does",
+      "Check every word on the posters against the book you found it in"
+     ]
+    },
+    {
+     "name": "Teach the patterns",
+     "do": [
+      "Explain each poster to someone in the family",
+      "Have them say four new words, one for each pattern, and spell each one out loud",
+      "Tell them which pattern helped you with each word"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "patterns-and-rules",
+     "can_dos": [
+      "spelling-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-patterns-and-rules-2",
+   "name": "Rule Breaker Word Pact",
+   "summary": "Some very common words, such as said, because and friend, break the patterns and just have to be learned. For three weeks the learner practices three of them a day with look, say, cover, write and check, tracks every word on a chart, and finishes by spelling the whole list from memory.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find your words and set up",
+     "do": [
+      "Have a grown-up read you thirty very common words that break the patterns and write each one",
+      "Check them together and put every word you missed on your list",
+      "Draw a chart with your words down the side and the days across the top"
+     ]
+    },
+    {
+     "name": "Three words a day",
+     "do": [
+      "For each of the day's three words: look at it, say it, cover it, write it, then check it letter by letter",
+      "Mark a tick or a dot on the chart for each word",
+      "Bring a word back the next day until it has three ticks in a row"
+     ]
+    },
+    {
+     "name": "Spell the whole list",
+     "do": [
+      "Have someone read every word on your list in a mixed-up order and write each one from memory",
+      "Check the words yourself against the list",
+      "Show your chart and say which word took longest to stick and what helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "patterns-and-rules",
+     "can_dos": [
+      "spelling-2-heart-1",
+      "spelling-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-patterns-and-rules-3",
+   "name": "Family News Proofread",
+   "summary": "In one weekend the learner writes a one-page family news sheet, proofreads it for spelling in a different color pen, and makes a clean copy for the fridge. Both the marked-up draft and the clean copy are kept.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the draft",
+     "do": [
+      "Ask each person in the family for one bit of news from their week",
+      "Write a short piece for each bit of news without stopping to fix anything",
+      "Leave the draft alone until the next day"
+     ]
+    },
+    {
+     "name": "Proofread and post",
+     "do": [
+      "Read the draft slowly, touching each word with a colored pen, and circle every word that looks wrong",
+      "Fix each circled word using the patterns and the rule-breaker words you have learned",
+      "Write the clean copy, then show a family member the marked-up draft and tell them how you caught three of the mistakes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "patterns-and-rules",
+     "can_dos": [
+      "spelling-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-meaning-and-origins-1",
+   "name": "Sound-Alike Trouble Pairs Booklet",
+   "summary": "The learner collects the sound-alike words that trip people up, such as their, there and they're, and makes a small booklet with a memory hook and a sentence for each. It ends with the learner teaching the booklet to someone in the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect the pairs",
+     "do": [
+      "List twelve sets of words that sound the same but are spelled differently, such as their, there and they're, or to, too and two",
+      "Look each one up in a dictionary and write its meaning in a few words",
+      "Star the four sets you mix up most often"
+     ]
+    },
+    {
+     "name": "Make the booklet",
+     "do": [
+      "Give each set its own page with the meanings and one sentence that uses every word in the set",
+      "Add a memory hook from the spelling, such as here is inside there and where, the place words",
+      "Fold and staple the pages into a booklet"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Teach your four starred sets to someone in the family using the hooks",
+      "Have them write a sentence you say and check which word they picked",
+      "Explain in your own words why English keeps different spellings for words that sound the same"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "meaning-and-origins",
+     "can_dos": [
+      "spelling-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-meaning-and-origins-2",
+   "name": "A Dictionary Word Each Day",
+   "summary": "For four weeks the learner looks up one new word a day in a print dictionary, noting its spelling, how to say it and where it came from. It ends with a notebook of twenty-eight words and a timed look-up in front of a parent.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the entry",
+     "do": [
+      "Borrow or use a print dictionary that gives pronunciations and word histories",
+      "Find where an entry shows the spelling, the way to say it and the word's origin",
+      "Read the dictionary's guide to its pronunciation marks"
+     ]
+    },
+    {
+     "name": "One word a day",
+     "do": [
+      "Each day pick a word you met while reading and look it up",
+      "Write the word, how to say it in the dictionary's marks, and the language it came from",
+      "Keep going for four weeks, catching up on any missed day"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Sort your words by the language they came from and say which language gave you the most",
+      "Have a parent call out three words you have never seen written",
+      "Find each one, spell it out loud and say where it came from"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "meaning-and-origins",
+     "can_dos": [
+      "spelling-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-meaning-and-origins-3",
+   "name": "Catch What the Spell-Checker Misses",
+   "summary": "The learner writes a short piece with sound-alike mistakes hidden in it on purpose, runs a spell-checker over it and records what it catches and what it misses. It ends with a one-page guide on when to trust a spell-checker.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the trap",
+     "do": [
+      "Write a paragraph of eight to ten sentences on paper",
+      "Copy it onto a computer with five real misspellings and five wrong sound-alikes, such as there for their",
+      "Keep a paper list of all ten mistakes and where they are"
+     ]
+    },
+    {
+     "name": "Run the checker",
+     "do": [
+      "Turn on the spell-checker and go through each word it marks",
+      "For every suggestion, decide whether to take it and say why",
+      "Mark on your paper list which of the ten mistakes it caught and which it missed"
+     ]
+    },
+    {
+     "name": "Write the guide",
+     "do": [
+      "Write a one-page guide for your family: what a spell-checker catches, what it misses and how to read a page for the rest",
+      "Swap with a family member, plant mistakes in their writing and see whether they catch them using your guide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "meaning-and-origins",
+     "can_dos": [
+      "spelling-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-meaning-and-origins-4",
+   "name": "Kind Proofreader at Home",
+   "summary": "The learner becomes the family's go-to helper for spelling, looking over a younger brother's or sister's homework or a grown-up's note when asked. They practice pointing out mistakes kindly and explaining the reason, never laughing at a mistake.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree how to help",
+     "do": [
+      "Talk with your family about what kind help sounds like and what mocking sounds like",
+      "Agree that you only check writing when someone asks",
+      "Plan your words, such as this one is tricky, the meaning tells you which there to use"
+     ]
+    },
+    {
+     "name": "Help when asked",
+     "do": [
+      "Help with at least six pieces of writing over a few weeks, at home with the writer beside you",
+      "For each mistake, show the writer where it is and let them fix it",
+      "Explain the reason with a meaning or word-history hook, not just the answer"
+     ]
+    },
+    {
+     "name": "Check how it went",
+     "do": [
+      "Ask two of the people you helped whether your help felt kind and useful",
+      "Write down one thing you will say differently next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "meaning-and-origins",
+     "can_dos": [
+      "spelling-3-heart-1",
+      "spelling-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-meaning-and-origins-5",
+   "name": "Word Family Tree Poster",
+   "summary": "The learner picks a root, such as sign, and builds a family tree of words from it, such as signature, signal and design, showing how the shared meaning keeps a silent or odd letter in the spelling. It ends with a poster and a short talk.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Grow the tree",
+     "do": [
+      "Pick a root with a tricky letter, such as sign, bomb or muscle",
+      "Use a dictionary to find at least eight words in its family, adding prefixes and suffixes",
+      "Check that each word really shares the root's meaning in its word history"
+     ]
+    },
+    {
+     "name": "Make the poster",
+     "do": [
+      "Draw the root as the trunk and each word as a branch",
+      "Color the letters the family shares, such as the g in sign and signature",
+      "Add one sentence on how hearing the g in signature helps you spell sign"
+     ]
+    },
+    {
+     "name": "Give the talk",
+     "do": [
+      "Explain the poster to your family in two minutes",
+      "Ask them to name a word you missed and check it in the dictionary together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "meaning-and-origins",
+     "can_dos": [
+      "spelling-3-head-1",
+      "spelling-3-hands-1"
+     ]
+    },
+    {
+     "ladder": "latin-roots",
+     "rung": "word-parts",
+     "can_dos": [
+      "latin-roots-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-patterns-and-rules-4",
+   "name": "Double, Drop or Just Add",
+   "summary": "Build a three-lane sorting board for adding -ing and -ed, and prove the rule on words you have never spelled before.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Write thirty base words on cards, such as hop, hope, jump, run, bake and rain",
+      "Read each aloud"
+     ]
+    },
+    {
+     "name": "Test each",
+     "do": [
+      "Ask if it ends with silent e",
+      "Then ask if it ends with one short vowel and one consonant",
+      "Drop, double or just add"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Put each in its lane and write the new word on the back",
+      "Look for look-alike pairs, such as hopping and hoping"
+     ]
+    },
+    {
+     "name": "Challenge",
+     "do": [
+      "Have someone hand you five new words",
+      "Say the lane and the reason",
+      "Look up exceptions such as fixing, since x is never doubled"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "patterns-and-rules",
+     "can_dos": [
+      "spelling-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-meaning-and-origins-6",
+   "name": "Why Sign Keeps Its G",
+   "summary": "Explain ten silent letters by finding a relative of each word in which the letter is spoken aloud.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Write sign beside signature",
+      "Say both",
+      "Circle the g you hear in only one"
+     ]
+    },
+    {
+     "name": "Hunt",
+     "do": [
+      "Find partners for bomb, muscle, soften, column, hymn, crumb and three of your own",
+      "Check that each pair truly shares an origin in a dictionary"
+     ]
+    },
+    {
+     "name": "Reject",
+     "do": [
+      "Catch one false friend that only looks related",
+      "Write why the dictionary says no"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Make a folding card for each with the silent word outside and the speaking relative inside",
+      "Have someone spell the silent word after seeing only the relative"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "meaning-and-origins",
+     "can_dos": [
+      "spelling-3-head-1",
+      "spelling-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-spelling-bees-5",
+   "name": "Ask Before You Spell",
+   "summary": "Train yourself to ask the pronouncer four useful questions until it is a calm habit and not a way to stall.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Write definition, part of speech, language of origin and use in a sentence",
+      "Add what each can tell you, such as which homophone is meant"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Take ten words a day",
+      "Say the word back and ask at least two questions",
+      "Spell aloud at one letter a second",
+      "Say it again"
+     ]
+    },
+    {
+     "name": "Use the answers",
+     "do": [
+      "Before spelling, say what the origin or part of speech made you choose, such as -ous for an adjective",
+      "Mark any question that told you nothing"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Do ten new words with a parent",
+      "Start one over without changing any letter already said",
+      "Have them name a question that saved you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "spelling-bees",
+     "can_dos": [
+      "spelling-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-spelling-bees-6",
+   "name": "Kitchen Table Bee, Real Rules",
+   "summary": "Hold a home bee with a pronouncer, a bell and spelling by turns, so the school stage feels familiar.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set the stage",
+     "do": [
+      "Print a list in order of difficulty",
+      "Choose a pronouncer with a dictionary",
+      "Mark a spot to stand",
+      "Read the rules aloud"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Stand up straight",
+      "Say, spell and say",
+      "Ring the bell kindly for a miss",
+      "Give the correct spelling each time"
+     ]
+    },
+    {
+     "name": "Finish properly",
+     "do": [
+      "When two are left, have the last speller also spell one more word to win",
+      "If both miss in a round, both stay in"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Shake hands",
+      "Congratulate one speller on a hard word",
+      "Write your missed word and one breath or habit that helped you stay calm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "spelling-bees",
+     "can_dos": [
+      "spelling-4-hands-2",
+      "spelling-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-spelling-bees-7",
+   "name": "Four Piles of Missed Words",
+   "summary": "Sort your practice misses by cause and study only the cause, then face the same list again before a parent.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Test",
+     "do": [
+      "Take a hundred words from your school list over three days",
+      "Spell in writing",
+      "Keep only the misses"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Make piles for unknown word, wrong vowel in a weak syllable, double letter and wrong language pattern",
+      "Write the correct word large"
+     ]
+    },
+    {
+     "name": "Treat",
+     "do": [
+      "Learn meanings for unknown words",
+      "Use a related word for weak vowels, such as define for definite",
+      "Make a saying for double letters"
+     ]
+    },
+    {
+     "name": "Retest",
+     "do": [
+      "Spell the misses a week later in random order",
+      "Count what is left",
+      "Show a parent the piles and tell them calmly which one still beats you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "spelling-bees",
+     "can_dos": [
+      "spelling-4-hands-1",
+      "spelling-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-language-of-origin-6",
+   "name": "Five Languages on One Wall",
+   "summary": "Build a wall chart of spelling clues from five languages with three proof words and one warning for each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Use Greek, French, German, Italian and Spanish or Latin",
+      "Write the sounds each spells in its own way"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Add words such as chronology, bureau, schnauzer, spaghetti and mosquito",
+      "Write the clue in color",
+      "Check every origin in an unabridged dictionary"
+     ]
+    },
+    {
+     "name": "Warn",
+     "do": [
+      "Add one trap for each, such as an English word with ch that is not Greek",
+      "Note words that passed through two languages"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have someone say a word and its origin only",
+      "Point to the pattern before you spell",
+      "Add patterns for the ones you missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "language-of-origin",
+     "can_dos": [
+      "spelling-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-language-of-origin-7",
+   "name": "Guess First, Dictionary Second",
+   "summary": "Meet ten unknown words a day and reason out each spelling from sound, meaning and origin before you look.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get words",
+     "do": [
+      "Have someone choose from an unabridged dictionary or advanced list",
+      "Ask for pronunciation, definition and origin only"
+     ]
+    },
+    {
+     "name": "Reason",
+     "do": [
+      "Write your spelling",
+      "Underline the letters you are unsure of",
+      "Note the rule you used"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Score letters right, not only words",
+      "Log each error by language",
+      "Read the entry's older forms to see how it got there"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Drill the weakest language every third day",
+      "Chart your weekly score",
+      "Explain two correct guesses of new words to a mentor step by step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "language-of-origin",
+     "can_dos": [
+      "spelling-5-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-language-of-origin-8",
+   "name": "Corner Coach for a New Speller",
+   "summary": "Prepare a younger speller for a first classroom bee in short sessions at school or home with an adult nearby.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Meet",
+     "do": [
+      "With a teacher or parent there, hear them spell twenty words",
+      "Note which patterns they know",
+      "Ask what makes them nervous"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Work ten minutes, twice a week",
+      "Teach one pattern a session",
+      "Let them quiz you and catch your planned mistake"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Practice the walk, the microphone pause and the say-spell-say routine",
+      "Practice missing a word and sitting down well"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Give them a one-page list of their own tricky words",
+      "Ask the adult whether you talked more than they spelled",
+      "Write what you would change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "language-of-origin",
+     "can_dos": [
+      "spelling-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-spelling-language-of-origin-9",
+   "name": "Dress Rehearsal at District Speed",
+   "summary": "Sit a full mock of a district or county round with a written test, a spoken round and an unfamiliar voice as pronouncer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set it up",
+     "do": [
+      "With a parent, get last season's rules",
+      "Use fifty unseen words",
+      "Have someone outside the family pronounce from a dictionary's marks"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Take a timed written round with one repeat for each word",
+      "Hand it in without going back"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Spell ten aloud under the time limit",
+      "Ask every question the rules allow",
+      "Keep your hands still",
+      "Stop when the bell rings"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare written and spoken scores",
+      "Name the round that is weaker",
+      "Plan the last two weeks around it with your mentor"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "spelling",
+     "rung": "language-of-origin",
+     "can_dos": [
+      "spelling-5-hands-2",
+      "spelling-5-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1695 @@
+{
+ "ladder": "chess",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-chess-000-1",
+   "name": "Meet the Pieces",
+   "summary": "The learner learns the name and look of every chess piece and gives each one a voice or character.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort them",
+     "do": [
+      "Put the two sides apart",
+      "Line up all the pieces that match"
+     ]
+    },
+    {
+     "name": "Name them",
+     "do": [
+      "Learn two pieces a day",
+      "Ask which one is tallest and which has a horse's head"
+     ]
+    },
+    {
+     "name": "Make characters",
+     "do": [
+      "Give each a voice",
+      "Act out a short scene on the board"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-000-2",
+   "name": "Pawn Race",
+   "summary": "Two players use only pawns and race to the other side, learning turns, captures and good manners.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put eight pawns on each side",
+      "Learn how they move and capture"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Take turns without rushing",
+      "Say \"good game\" at the end"
+     ]
+    },
+    {
+     "name": "Think",
+     "do": [
+      "Say what helped the winner",
+      "Play again from the other side"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-000-3",
+   "name": "Draw a Giant Board",
+   "summary": "The learner draws a large chessboard with chalk or tape and hops the way pieces move.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw it and hop",
+     "do": [
+      "Mark eight by eight squares",
+      "Color every other one",
+      "Move straight like a rook, then slantwise like a bishop"
+     ]
+    },
+    {
+     "name": "Call moves",
+     "do": [
+      "Have someone name a piece",
+      "Hop its move"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-000-4",
+   "name": "Setup Without Help",
+   "summary": "The learner learns to set up the whole board correctly and shows it from memory.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the clues",
+     "do": [
+      "Put a light square at each player's right hand",
+      "Put the queen on her own color"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Set up one side while watching a picture",
+      "Then the other without it"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Set up the full board alone",
+      "Ask someone to try to find a mistake"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-000-5",
+   "name": "Watch a Real Game",
+   "summary": "The family visits a park, library or club where people play chess, and the learner watches quietly.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find a place",
+     "do": [
+      "Ask a library or club about a casual time",
+      "Check if children are welcome"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Stand still and stay silent during play",
+      "Notice how players touch and move"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Ask someone after their game what they like about it",
+      "Tell the family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-010-1",
+   "name": "One Piece at a Time Games",
+   "summary": "The learner plays small games that each use only a few kinds of pieces, adding one more each day.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Start small",
+     "do": [
+      "Play rooks against pawns",
+      "Talk about which side is easier"
+     ]
+    },
+    {
+     "name": "Add pieces",
+     "do": [
+      "Bring in bishops, then knights",
+      "Practice the knight's jump until it's quick"
+     ]
+    },
+    {
+     "name": "Full board",
+     "do": [
+      "Play one complete game",
+      "Look up any rule you argued about"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-010-2",
+   "name": "Checkmate in One Hunt",
+   "summary": "The learner solves a few checkmate-in-one puzzles daily and learns what a finished game looks like.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the word",
+     "do": [
+      "Show check, checkmate and stalemate on a board",
+      "Say how each differs"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Do five a day by looking at every check",
+      "Move only when sure"
+     ]
+    },
+    {
+     "name": "Make one",
+     "do": [
+      "Invent your own puzzle",
+      "Try it on someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-010-3",
+   "name": "Teach a Grown-Up to Play",
+   "summary": "The learner teaches a parent or grandparent the rules and plays a first full game with them.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan it",
+     "do": [
+      "Decide what to teach first",
+      "Gather a board and a snack"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show one piece at a time",
+      "Let them try before you explain again"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Allow take-backs",
+      "Ask what was confusing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-010-4",
+   "name": "Special Moves Checklist",
+   "summary": "The learner shows castling, promotion and en passant correctly and knows when each is allowed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Set up a small example of each",
+      "Read the rule together"
+     ]
+    },
+    {
+     "name": "Quiz",
+     "do": [
+      "Have someone set up five positions",
+      "Say legal or not"
+     ]
+    },
+    {
+     "name": "Use one",
+     "do": [
+      "Play a game and castle in it",
+      "Say why it was allowed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess-play",
+     "rung": "every-rule",
+     "can_dos": [
+      "chess-play-2-head-1",
+      "chess-play-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-010-5",
+   "name": "Visit a Beginners' Club",
+   "summary": "The learner goes to a school or library chess club and plays two people they've never met.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find it",
+     "do": [
+      "Check the day and level",
+      "Stay for the first visit"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Shake hands before and after",
+      "Ask your partner's name"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Tell one good move you saw",
+      "Decide about going back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-020-1",
+   "name": "Write Down Every Move",
+   "summary": "The learner learns chess notation, records a whole game and replays it from the page.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the grid",
+     "do": [
+      "Name squares by letter and number",
+      "Read five short moves"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write both sides' moves through a full game",
+      "Mark check and captures"
+     ]
+    },
+    {
+     "name": "Replay",
+     "do": [
+      "Set up and play it back",
+      "Fix any move that doesn't fit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-020-3",
+   "name": "Family Chess Ladder",
+   "summary": "The learner sets up a simple ranking at home or in class where players can challenge the one above.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make it",
+     "do": [
+      "Write names in a starting order",
+      "Set fair challenge rules"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Record every result",
+      "Keep games friendly"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Set an end date",
+      "Thank all players and ask what to change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-020-4",
+   "name": "Set Up the School Tournament",
+   "summary": "The learner helps an organizer lay out boards, clocks and pairings for a children's chess event.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Offer",
+     "do": [
+      "Ask how you can help",
+      "Arrive before the players"
+     ]
+    },
+    {
+     "name": "Set up",
+     "do": [
+      "Check every board for a light corner and full pieces",
+      "Post the room rules"
+     ]
+    },
+    {
+     "name": "Pack up",
+     "do": [
+      "Count the pieces",
+      "Thank the arbiter and ask what they do"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-030-1",
+   "name": "Fork, Pin and Skewer Cards",
+   "summary": "The learner learns three basic tactics and spots them daily on homemade puzzle cards.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn and make cards",
+     "do": [
+      "Set up a clear example of each",
+      "Explain why it wins something",
+      "Copy ten positions with the answers on the back"
+     ]
+    },
+    {
+     "name": "Solve daily",
+     "do": [
+      "Do five without moving the pieces",
+      "Add missed ones back to the pile"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess-play",
+     "rung": "first-tactics",
+     "can_dos": [
+      "chess-play-4-head-1",
+      "chess-play-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-030-2",
+   "name": "Opening With Reasons",
+   "summary": "The learner builds a one-page guide to the first six moves they like, with a reason for every move.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose and explain",
+     "do": [
+      "Pick one opening as White and one reply as Black",
+      "Write what each move does for the center, king or pieces"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Play it five times",
+      "Change the page where you got into trouble"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-030-3",
+   "name": "King and Rook Finish",
+   "summary": "The learner masters the king-and-rook checkmate and does it against anyone within a set number of moves.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the box",
+     "do": [
+      "Shrink the space around the lone king",
+      "Bring your own king closer"
+     ]
+    },
+    {
+     "name": "Practice and prove it",
+     "do": [
+      "Do it from five starting points",
+      "Count the moves",
+      "Finish in under twenty-five moves against a strong defender"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-030-4",
+   "name": "Club Night Host",
+   "summary": "The learner helps run a club evening for newer players and makes sure nobody sits alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Ask the leader for a job",
+      "Learn three quick games to offer"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "Greet people",
+      "Pair players of similar strength"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Play someone who lost",
+      "Show them something good they did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-030-5",
+   "name": "Game Review With a Stronger Player",
+   "summary": "The learner takes a recorded loss to a stronger player and finds the real turning point.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write where you think it went wrong",
+      "Mark two questions"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Replay together",
+      "Try the better move"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Write one rule for yourself",
+      "Look for it in the next five games"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-040-1",
+   "name": "Tournament Season Log",
+   "summary": "The student plays several rated events and keeps a log that turns results into study plans.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan and log",
+     "do": [
+      "Choose three events",
+      "Set goals about thinking, not rating",
+      "Record opening, critical moment and time use for each game"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Find the most common error",
+      "Train it for two weeks"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-040-2",
+   "name": "Endgame Dozen",
+   "summary": "The student builds a set of twelve must-know endgames and can play each from either side.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose and learn",
+     "do": [
+      "Include king and pawn, rook and minor piece endings",
+      "Write the key idea in one sentence",
+      "Practice against someone"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Draw three at random weekly",
+      "Replace the ones you know cold"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-040-3",
+   "name": "Think on Their Time",
+   "summary": "The student practices a steady thinking routine during both players' turns.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write it and practice",
+     "do": [
+      "List what to check on your move and on theirs",
+      "Play slow games with the card beside you",
+      "Mark each skipped step"
+     ]
+    },
+    {
+     "name": "Fade the card",
+     "do": [
+      "Play a tournament game without it",
+      "Review whether it held"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-040-4",
+   "name": "Coach a School Team Board",
+   "summary": "The student helps a younger school team prepare for a match under its teacher.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Meet them",
+     "do": [
+      "Watch each child play",
+      "Pick one thing for each"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Run short lessons with real positions",
+      "Let them find the moves"
+     ]
+    },
+    {
+     "name": "Match day",
+     "do": [
+      "Encourage without helping during games",
+      "Review one game with each"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-040-5",
+   "name": "Simul Challenge",
+   "summary": "The student plays in a simultaneous exhibition against a strong player and studies the game afterward.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find one",
+     "do": [
+      "Ask clubs about upcoming events",
+      "Sign up"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Keep notation",
+      "Use your extra thinking time well"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Ask the master about one position",
+      "Annotate the whole game"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-050-1",
+   "name": "Annotate Your Best Five",
+   "summary": "The student writes real comments on five of their own games, saying what they thought and what was true.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose and write first",
+     "do": [
+      "Pick two wins, two losses and a draw",
+      "Add your own thoughts before using a computer"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check with an engine or coach",
+      "Correct your comments honestly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess-tactics",
+     "rung": "tactics-in-games",
+     "can_dos": [
+      "chess-tactics-4-hands-2",
+      "chess-tactics-4-head-1",
+      "chess-tactics-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-050-2",
+   "name": "Pawn Structure Study",
+   "summary": "The student studies one pawn structure at a time and learns the plans that go with it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose four and study",
+     "do": [
+      "Start with ones from your own openings",
+      "Go through three master games each",
+      "Write both sides' plans"
+     ]
+    },
+    {
+     "name": "Play them",
+     "do": [
+      "Aim for each in practice games",
+      "Note which plan you missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-050-3",
+   "name": "Run a Rated Event With a Director",
+   "summary": "The student assists a certified tournament director through a full event.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare and work",
+     "do": [
+      "Read the main rules",
+      "Ask what the director needs",
+      "Post pairings, check clocks and collect results"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Watch how disputes are settled",
+      "Ask about becoming certified"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-050-4",
+   "name": "Free Chess Class at the Library",
+   "summary": "The student teaches a short beginners' course with library staff present.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan and teach",
+     "do": [
+      "Set four lessons that end in a full game",
+      "Use puzzles and partners",
+      "Keep talk short"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Hold a friendly event",
+      "Tell families where to play next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-050-5",
+   "name": "Defend a Worse Position",
+   "summary": "The student takes the bad side of ten positions and shows they can hold or trick their way back.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather and play",
+     "do": [
+      "Ask a coach for positions that are worse but not lost",
+      "Hold each against a strong partner",
+      "Look for active defense"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show three to a coach",
+      "Say what kept you in the game"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-060-1",
+   "name": "Opening File You Trust",
+   "summary": "The student builds a compact opening file from model games, with plans rather than long memory lines.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose and build",
+     "do": [
+      "Pick openings that lead to positions you like",
+      "Save five model games for each",
+      "Write typical plans and traps"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Use it in ten serious games",
+      "Repair weak spots"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-060-2",
+   "name": "Calculation Workout",
+   "summary": "The student trains deep calculation with a few hard positions a day, writing full lines before checking.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Choose positions slightly too hard",
+      "Use a board and clock"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Write your main line and the best replies",
+      "Don't touch pieces"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Mark missed replies",
+      "Retry failures after a week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-060-3",
+   "name": "Mentor a Rising Player",
+   "summary": "The student guides one younger player for a season with their family's agreement.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Set goals together",
+      "Keep meetings where a grown-up is near"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Review their games weekly",
+      "Give small assignments"
+     ]
+    },
+    {
+     "name": "Compete",
+     "do": [
+      "Prepare for one event",
+      "Let them lead the review"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-060-4",
+   "name": "Match of Six Games",
+   "summary": "The student plays a planned six-game match and prepares for one opponent.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree and prepare",
+     "do": [
+      "Set rules, dates and time control",
+      "Study their games fairly",
+      "Choose surprises"
+     ]
+    },
+    {
+     "name": "Play and review",
+     "do": [
+      "Annotate all six together",
+      "Name what decided the match"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess-tactics",
+     "rung": "tactics-in-games",
+     "can_dos": [
+      "chess-tactics-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-060-5",
+   "name": "Strong Open Tournament",
+   "summary": "The student plays in an open event with many stronger players and learns from pairing up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan and play",
+     "do": [
+      "Budget entry, travel and rest",
+      "Choose the section with care",
+      "Focus on the board, not the rating beside it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Watch top boards between rounds",
+      "Copy one habit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 60,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-070-1",
+   "name": "Write a Chess Column",
+   "summary": "The player writes a regular column or newsletter for a club that explains one instructive game at a time.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Decide who reads it",
+      "Choose games they can learn from"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Explain ideas in words before moves",
+      "Check every line"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Ask three readers what lost them",
+      "Adjust the next one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess",
+     "rung": 80,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-070-2",
+   "name": "Tournament Body and Mind Plan",
+   "summary": "The player builds habits of sleep, food, walking and breaks that support long events.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Track and plan",
+     "do": [
+      "Note energy and errors in one event",
+      "Set routines before, during and between rounds"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Follow it at the next event",
+      "Keep what worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-070-3",
+   "name": "Team Captain for a League",
+   "summary": "The player captains a club team, sets lineups and looks after the players.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Build the team",
+     "do": [
+      "Agree on dates and roles",
+      "Find a reserve"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Send match details early",
+      "Support those who lose"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Meet after the season",
+      "Plan for new players"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-070-4",
+   "name": "Paid Lessons With a Plan",
+   "summary": "The player teaches a small number of students for pay with goals, records and family agreement.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set terms and teach",
+     "do": [
+      "Agree on fee, place, safety and goals",
+      "Build each lesson on the student's own games"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Send a monthly note",
+      "Adjust the plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-070-5",
+   "name": "Prepare for One Opponent",
+   "summary": "The player prepares for a known opponent overnight, the way strong tournament players do, and reviews how well it worked.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Look at recent games",
+      "Find habits and dislikes"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Choose a line that suits you as well as troubles them",
+      "Refresh key ideas"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "After the game, compare plan and reality",
+      "Write one lesson"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-090-1",
+   "name": "Theory Contribution",
+   "summary": "The player researches an opening or endgame question and publishes a useful finding.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Find the question and work",
+     "do": [
+      "Look for a line where sources disagree",
+      "Analyze deeply and check with engines and peers"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Write it clearly with sources",
+      "Answer replies"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 90,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-090-2",
+   "name": "Title Norm Season",
+   "summary": "The player plans a season aimed at a title or norm and manages it from start to finish.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Read the rules and plan",
+     "do": [
+      "Check rating, opponents and event requirements",
+      "Choose events with rest and preparation between them",
+      "Budget"
+     ]
+    },
+    {
+     "name": "Play and assess",
+     "do": [
+      "Review with a trainer after each",
+      "Adjust the plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 90,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-090-3",
+   "name": "Simul for a Good Cause",
+   "summary": "The player gives a simultaneous exhibition that raises support for a school chess program.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan and play",
+     "do": [
+      "Agree on boards, money handling and age groups with the organizer",
+      "Keep a steady pace",
+      "Leave each player with one tip"
+     ]
+    },
+    {
+     "name": "Give back",
+     "do": [
+      "Report what was raised",
+      "Send the school three starter lessons"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 90,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-090-4",
+   "name": "Trainer for a Junior Squad",
+   "summary": "The player trains a junior squad under a federation's or club's safety rules.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Assess and train",
+     "do": [
+      "Review games from every player",
+      "Mix tactics, endings and practical play",
+      "Set homework"
+     ]
+    },
+    {
+     "name": "Compete",
+     "do": [
+      "Prepare them for one event",
+      "Review results with parents"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 90,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-090-5",
+   "name": "Daily Training at Master Pace",
+   "summary": "The player keeps a balanced daily schedule of analysis, calculation, endings and play.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design and do",
+     "do": [
+      "Set hours for each",
+      "Plan rest days",
+      "Log quality as well as time"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Compare results each month",
+      "Cut what doesn't help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 90,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-000-6",
+   "name": "Knight's Paper Star Trail",
+   "summary": "Hop a knight around an empty board to land on eight paper stars, one L at a time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the hop",
+     "do": [
+      "Say \"two and turn one\" with a grown-up while you slide the knight",
+      "Look at the color it leaves and the color it lands on"
+     ]
+    },
+    {
+     "name": "Lay the trail",
+     "do": [
+      "Put eight big paper stars on squares",
+      "Hop until every star is picked up",
+      "Count your hops out loud"
+     ]
+    },
+    {
+     "name": "Make it harder",
+     "do": [
+      "Set three pawns as fences and hop right over them",
+      "Ask the grown-up to move the stars to the edges"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "From the middle of the board, touch all eight squares your knight can reach",
+      "From the corner, find the only two"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-070-6",
+   "name": "Lucena, Philidor and Ten Seconds",
+   "summary": "Drill the two basic rook endings until you can win or draw each against best play on a ten-second increment.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Know them",
+     "do": [
+      "Set up Lucena and build the bridge with the rook on the fourth rank",
+      "Set up Philidor and hold the third rank until the pawn steps up"
+     ]
+    },
+    {
+     "name": "Vary",
+     "do": [
+      "Shift the pawn to other files",
+      "Find why a rook pawn changes the Lucena win",
+      "Add the short-side defense"
+     ]
+    },
+    {
+     "name": "Play out",
+     "do": [
+      "Have a partner or tablebase defend ten starts of each kind with only the increment left",
+      "Write the first wrong move in each loss"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Score nine of ten from both sides",
+      "Find one of your own tournament games where this knowledge would have changed the result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-090-6",
+   "name": "Twenty Losses, No Engine",
+   "summary": "Annotate your last twenty tournament losses by hand before any engine sees them and name the weakness they share.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Annotate",
+     "do": [
+      "Write candidate moves and an honest evaluation at each turning point",
+      "Note your clock and what you feared at the time"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Tag the losing moment as calculation, evaluation, opening, endgame technique, time or nerve",
+      "Allow one tag a game"
+     ]
+    },
+    {
+     "name": "Audit",
+     "do": [
+      "Only now run an engine",
+      "Mark every place your note was wrong, and by how much",
+      "Keep the wrong note visible"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Write a three-month plan for the largest tag",
+      "Have a stronger player challenge it using two of the games"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-100-1",
+   "name": "Compose a Sound Endgame Study",
+   "summary": "Compose an original White-to-play endgame study with one solution and submit it for judging.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Study the art",
+     "do": [
+      "Solve thirty studies by masters such as Réti, Troitzky and Kubbel",
+      "Write the idea that surprised you in each"
+     ]
+    },
+    {
+     "name": "Compose",
+     "do": [
+      "Start from a final picture, such as an underpromotion, stalemate trap or domination",
+      "Work backward",
+      "Use as few pieces as the idea allows"
+     ]
+    },
+    {
+     "name": "Prove sound",
+     "do": [
+      "Check for a second solution at every White move with an engine and with tablebases once few enough pieces remain",
+      "Search a study database for earlier versions"
+     ]
+    },
+    {
+     "name": "Send",
+     "do": [
+      "Write the main line and two real tries",
+      "Have a strong player solve it unaided",
+      "Enter it in a composing tourney or a chess magazine's column"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

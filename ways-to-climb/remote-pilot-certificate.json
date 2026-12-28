@@ -1,0 +1,606 @@
+{
+ "ladder": "remote-pilot-certificate",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-remote-pilot-certificate-remote-pilot-knowledge-study-1",
+   "name": "Study Plan for the Pilot Test",
+   "summary": "The learner studies every official test topic on a steady schedule.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "Download the current official guide",
+      "List each topic"
+     ]
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Cover two topics a week",
+      "Explain them aloud"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Mix old and new questions",
+      "Return to weak ones"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "remote-pilot-knowledge-study",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-remote-pilot-certificate-remote-pilot-knowledge-study-3",
+   "name": "Weather Report to Decision",
+   "summary": "The learner turns aviation weather reports into simple go or no-go decisions.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read and decide",
+     "do": [
+      "Decode three reports",
+      "Check the official guide",
+      "Set limits for wind, cloud and visibility"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Look at what the weather did",
+      "Improve your limits"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "remote-pilot-knowledge-study",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-remote-pilot-certificate-remote-pilot-knowledge-study-5",
+   "name": "Study Circle Teacher",
+   "summary": "The learner teaches one topic at a time to others preparing for the test.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a hard topic",
+      "Make a drawing"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Use official sources",
+      "Let others solve examples"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Look up disagreements",
+      "Send a corrected note"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "remote-pilot-knowledge-study",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-remote-pilot-certificate-remote-pilot-knowledge-test-1",
+   "name": "Test Day Plan",
+   "summary": "The learner schedules the official test and arrives ready.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Book",
+     "do": [
+      "Check the age rule first: you must be 16 for the certificate. Then get the needed number and identification",
+      "Choose a date"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Take a full timed practice",
+      "Review lightly the night before"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Take the test",
+      "Study the topics missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "remote-pilot-knowledge-test",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-remote-pilot-certificate-remote-pilot-knowledge-test-2",
+   "name": "Mistake Notebook",
+   "summary": "The learner studies every practice question they miss.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write and find",
+     "do": [
+      "Note why you chose the wrong answer",
+      "Read the official source",
+      "Make a new example"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Try it again after three days",
+      "Remove it when solid"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "remote-pilot-knowledge-test",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-remote-pilot-certificate-remote-pilot-knowledge-test-3",
+   "name": "Explain It Out Loud",
+   "summary": "The learner records short lessons on the hardest test topics.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose and record",
+     "do": [
+      "Pick four weak areas",
+      "Explain each in two minutes without notes"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Find mistakes",
+      "Record a clearer one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "remote-pilot-knowledge-test",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-remote-pilot-certificate-remote-pilot-knowledge-test-4",
+   "name": "Practice Test Partner",
+   "summary": "The learner and a partner quiz each other until both can explain the answers.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trade and check",
+     "do": [
+      "Ask ten mixed questions",
+      "Explain each choice",
+      "Use the official guide to settle doubts"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "List each person's weak topics",
+      "Meet again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "remote-pilot-knowledge-test",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-remote-pilot-certificate-remote-pilot-knowledge-test-5",
+   "name": "Decision Drill",
+   "summary": "The learner works through made-up flight jobs using only what the test covers.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write and decide",
+     "do": [
+      "Make five jobs with weather, place and people",
+      "Say fly, wait or get permission"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show the rule or chart",
+      "Ask a remote pilot to review two"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "remote-pilot-knowledge-test",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-remote-pilot-certificate-remote-pilot-knowledge-study-7",
+   "name": "Traffic Pattern on the Carpet",
+   "summary": "Lay out a small airport on the floor and learn to picture where a crewed plane is from what its pilot says.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Tape down a runway and number both ends by compass heading",
+      "Mark downwind, base, final and the usual pattern height"
+     ]
+    },
+    {
+     "name": "Speak the calls",
+     "do": [
+      "Write six self-announced radio calls from the government's aeronautical handbook",
+      "Move a paper plane as a partner reads each one"
+     ]
+    },
+    {
+     "name": "Add the drone",
+     "do": [
+      "Place a paper drone at three nearby sites",
+      "Say which leg passes closest and what the remote pilot must do, since crewed aircraft have the right of way"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Use a chart to find the airport's common traffic frequency",
+      "Explain to a study partner why you listen in and what you never assume from silence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "remote-pilot-knowledge-study",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-remote-pilot-certificate-certificated-remote-pilot-8",
+   "name": "Five Sites, Five Permissions",
+   "summary": "Work out on paper what permission five different addresses would need before you could accept a job there.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With charts, pick sites in Class G, near a Class C surface area, under a shelf, close to a stadium and beside a national park",
+      "Write the exact spot, not just the town"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Read the facility map height, temporary restrictions and any special airspace",
+      "Keep the date and time of each lookup"
+     ]
+    },
+    {
+     "name": "Separate the rules",
+     "do": [
+      "Write what the airspace authority controls and what a landowner or park controls",
+      "Note which sites need prior authorization and which are a plain no"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Brief an experienced remote pilot on the five",
+      "Change any answer that rested on an app's color and not on the rule"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "certificated-remote-pilot",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-remote-pilot-certificate-certificated-remote-pilot-10",
+   "name": "Camera Plan by Sun and Pixel",
+   "summary": "Produce a complete shot plan for a client's building from maps and sums, with nothing left to decide at the site.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Find out what the client will do with the pictures",
+      "Turn it into a list of views and the smallest detail that must show"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Find ground sample distance from sensor width, focal length, image width and height",
+      "Choose the height that meets the detail and stays inside the limits"
+     ]
+    },
+    {
+     "name": "Place the sun",
+     "do": [
+      "Look up its direction and height for the hour",
+      "Mark shadows, glare, launch spot, observer and people to keep clear of on a map"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Give the client a storyboard and a list of what you will not photograph, such as the neighbors' yard",
+      "Have a pilot check the legal side before any date is set"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "certificated-remote-pilot",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-remote-pilot-certificate-certificated-remote-pilot-11",
+   "name": "What the Neighbors Want to Know",
+   "summary": "Prepare and give a short indoor talk that answers a neighborhood's worries about drones with rules and honest limits.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask ten people what bothers them",
+      "Sort it into noise, privacy, safety and who to call"
+     ]
+    },
+    {
+     "name": "Find the answers",
+     "do": [
+      "Separate federal flight rules from state privacy law and good manners",
+      "Bring the text for any claim you make"
+     ]
+    },
+    {
+     "name": "Show, do not fly",
+     "do": [
+      "Use a powered-off aircraft with its battery out and sample pictures from different heights",
+      "Let people see what can really be made out"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Write down questions you could not answer and reply within a week",
+      "Change your own notice to neighbors to include the two things they asked for most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "certificated-remote-pilot",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-remote-pilot-certificate-advanced-part-107-operations-7",
+   "name": "Dark Adaptation Briefing",
+   "summary": "Teach a flight team, in a lit room, why eyes fail at night and what the rule and the crew must do about it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read the night vision part of the pilot's handbook",
+      "Explain rods, cones, the night blind spot and roughly thirty minutes to adapt"
+     ]
+    },
+    {
+     "name": "Show illusions",
+     "do": [
+      "Use slides or drawings for a drifting single light, a false horizon and lights that hide distance",
+      "Have people say what they would believe"
+     ]
+    },
+    {
+     "name": "Add the rule",
+     "do": [
+      "Cover the training needed and anticollision lighting visible for three statute miles",
+      "Write what the light does not do for the pilot"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Turn it into a one-page night crew briefing",
+      "Have an experienced night pilot test the team with five questions and correct your page"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "advanced-part-107-operations",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-remote-pilot-certificate-advanced-part-107-operations-9",
+   "name": "Waiver Written for a Skeptic",
+   "summary": "Draft a complete waiver application for one operation beyond the ordinary rules, strong enough for a doubting reviewer.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick the need",
+     "do": [
+      "Choose a real purpose, such as looking along a long fence line past visual range",
+      "First show why ordinary rules cannot do it"
+     ]
+    },
+    {
+     "name": "Describe",
+     "do": [
+      "State place, height, aircraft limits, crew, communications and how other aircraft are detected",
+      "Use the agency's own safety questions as headings"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Match each hazard with a control and evidence, such as test data or a manual page",
+      "Add what happens when the control fails"
+     ]
+    },
+    {
+     "name": "Red-team it",
+     "do": [
+      "Have an experienced pilot reject it in writing",
+      "Answer each point and mark that nothing flies until a waiver is granted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "advanced-part-107-operations",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-remote-pilot-certificate-advanced-part-107-operations-10",
+   "name": "Map Error at the Check Points",
+   "summary": "Test the accuracy of a finished drone map against surveyed points and write the sentence a client is allowed to rely on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get the set",
+     "do": [
+      "Use an archived or practice data set with control points and separate check points",
+      "Keep the check points out of processing"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Subtract map from survey for east, north and height",
+      "Compute root mean square error for each"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Plot the errors as arrows",
+      "Look for tilt, doming, one bad target or a mixed-up height datum"
+     ]
+    },
+    {
+     "name": "State it",
+     "do": [
+      "Write the accuracy, method and uses it does not support, such as a property boundary",
+      "Have a licensed surveyor check the words and the datum"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "advanced-part-107-operations",
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-remote-pilot-certificate-advanced-part-107-operations-11",
+   "name": "Lost Link at the Table",
+   "summary": "Run six indoor emergency drills with a flight crew, using cards and a map, until each person's words come without a pause.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the events",
+     "do": [
+      "Include lost control link, frozen video, low-flying helicopter, person walking in, battery warning and an observer who loses sight",
+      "Write what each person would see or hear first"
+     ]
+    },
+    {
+     "name": "Set the board",
+     "do": [
+      "Put a map, paper aircraft, launch point and roles on the table",
+      "Copy the return-to-home settings from the manual"
+     ]
+    },
+    {
+     "name": "Drill",
+     "do": [
+      "Turn a card and speak the exact calls",
+      "Move the paper aircraft as it would truly behave, including a return path through a tower"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Rewrite the call or setting that failed",
+      "Repeat in another order next week and have an outside pilot add an event you did not plan for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "remote-pilot-certificate",
+     "rung": "advanced-part-107-operations",
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

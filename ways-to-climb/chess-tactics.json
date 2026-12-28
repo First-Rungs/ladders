@@ -1,0 +1,856 @@
+{
+ "ladder": "chess-tactics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-chess-tactics-tactical-motifs-1",
+   "name": "Thirty Days of Puzzles",
+   "summary": "The learner solves a few tactics puzzles every day for a month, names the motif after each one, and keeps a miss log that shows which motifs trip them up most.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the habit",
+     "do": [
+      "Pick a puzzle source with mixed puzzles that don't say the motif, such as a library puzzle book",
+      "Make a miss log with columns for date, puzzle, your answer, the motif",
+      "Pick a daily time and a number of puzzles you can keep up"
+     ]
+    },
+    {
+     "name": "Keep it going",
+     "do": [
+      "Solve your puzzles on a real board and write the motif after each answer",
+      "Mark every puzzle you missed and the motif it used",
+      "Check in with your parent once a week on which puzzles taught you most"
+     ]
+    },
+    {
+     "name": "Show the month",
+     "do": [
+      "Count which motifs you missed most and write your top two",
+      "Solve five fresh mixed puzzles in front of a parent or coach and name each motif"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "tactical-motifs",
+     "can_dos": [
+      "chess-tactics-1-heart-1",
+      "chess-tactics-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-tactical-motifs-2",
+   "name": "Write Your Own Puzzle Book",
+   "summary": "The learner composes one example position for each tactical motif from memory, draws them as diagrams with answers on the back, and binds them into a puzzle booklet the family tries to solve.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build the positions",
+     "do": [
+      "List the seven motifs: double attack, discovered attack, discovered check, double check, removing the defender, overloading, deflection",
+      "Set up a position for each one on a board from memory",
+      "Check each one works by playing the best defense against it"
+     ]
+    },
+    {
+     "name": "Make the booklet",
+     "do": [
+      "Draw each position on a blank board diagram",
+      "Write the answer and a one-line note on how it wins material on the back",
+      "Staple or bind the pages with a cover"
+     ]
+    },
+    {
+     "name": "Test it on the family",
+     "do": [
+      "Set up each puzzle for a family member and let them try it",
+      "Explain each motif after they solve it or give up",
+      "Set up any one of the positions again from memory when a parent names a motif"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "tactical-motifs",
+     "can_dos": [
+      "chess-tactics-1-hands-2",
+      "chess-tactics-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-tactical-motifs-3",
+   "name": "Tactics Relay Weekend",
+   "summary": "The family runs a weekend puzzle relay with stations around the house; each station holds a mixed tactic with no hint, and the learner has to solve it and name the motif to unlock the next clue.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the relay",
+     "do": [
+      "A parent picks ten mixed one- and two-move puzzles and hides the motif names",
+      "Set out boards or diagrams at stations around the house",
+      "Write the next station's clue to be given only for a right answer with the motif named"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Run the relay",
+     "do": [
+      "Solve each station and say the motif out loud",
+      "Explain how the move wins material before you get the next clue"
+     ]
+    },
+    {
+     "name": "Final round",
+     "do": [
+      "Solve three more puzzles in front of the family without hints",
+      "Name the motif for each and say which one was hardest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "tactical-motifs",
+     "can_dos": [
+      "chess-tactics-1-hands-1",
+      "chess-tactics-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-tactical-motifs-4",
+   "name": "Teach the Pin Lesson",
+   "summary": "The learner prepares and gives a short lesson on absolute and relative pins to younger players at a school or library chess club, with a demo board and two practice positions.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the lesson",
+     "do": [
+      "Ask the club leader if you can teach a ten-minute lesson to newer players",
+      "Set up one position with a piece pinned to its king and one pinned to a queen",
+      "Write three sentences explaining why one piece cannot move and the other only should not"
+     ]
+    },
+    {
+     "name": "Practice at home",
+     "do": [
+      "Teach the lesson to your family using a board",
+      "Make two practice positions for the younger players to try"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Give the lesson at the club with the leader there",
+      "Help each player with the practice positions",
+      "Answer the question: what happens if a piece pinned to the king moves anyway"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "tactical-motifs",
+     "can_dos": [
+      "chess-tactics-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-tactical-motifs-5",
+   "name": "Tactic Hunt at Chess Night",
+   "summary": "The family goes to a public chess night at a library, cafe or park tables, where the learner plays and watches real games and writes down every tactic they spot, then shows the best finds at home.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Find a public chess night or outdoor tables nearby where a parent can stay close",
+      "Make a tactic hunt sheet with the seven motifs and space for notes"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "On the hunt",
+     "do": [
+      "Play at least two games and ask to watch one more",
+      "Write down the position and motif any time a tactic appears or is missed",
+      "Thank your opponents and shake hands"
+     ]
+    },
+    {
+     "name": "Replay the finds",
+     "do": [
+      "Set up your two best finds on a board at home",
+      "Show a parent the tactic and explain how it wins material"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "tactical-motifs",
+     "can_dos": [
+      "chess-tactics-1-head-1",
+      "chess-tactics-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "chess",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "chess-play",
+     "rung": "first-tactics",
+     "can_dos": [
+      "chess-play-4-head-1"
+     ]
+    },
+    {
+     "ladder": "chess-tactics",
+     "rung": "tactics-in-games",
+     "can_dos": [
+      "chess-tactics-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-checkmate-patterns-1",
+   "name": "Deck of Famous Mates",
+   "summary": "The learner makes a deck of cards, one for each classic mating pattern, with a drawn position on the front and the pieces that make it work on the back, then quizzes the family with it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the patterns",
+     "do": [
+      "Find the back-rank, smothered, Arabian, Anastasia's, Boden's and epaulette mates and the queen-and-bishop mate in a library chess book",
+      "Set each one up on a board and play the final move"
+     ]
+    },
+    {
+     "name": "Make the deck",
+     "do": [
+      "Draw each mate on the front of a card without its name",
+      "Write the name and which pieces make it work on the back",
+      "Add a second, different position for the three you find hardest"
+     ]
+    },
+    {
+     "name": "Quiz night",
+     "do": [
+      "Shuffle the deck and name every pattern from the front alone",
+      "Quiz your family and explain each mate they miss"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "checkmate-patterns",
+     "can_dos": [
+      "chess-tactics-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-checkmate-patterns-2",
+   "name": "Climb to Mate in Three",
+   "summary": "The learner works through sets of mate-in-two puzzles and then mate-in-three, playing every move on a board against a partner who plays every defense, until they can clear a test set.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Mate in two",
+     "do": [
+      "Solve twenty mate-in-two puzzles on a board",
+      "Have a partner play every defense, not just the obvious one",
+      "Write down any puzzle where a defense surprised you"
+     ]
+    },
+    {
+     "name": "Mate in three",
+     "do": [
+      "Solve ten mate-in-three puzzles, listing your candidate first moves before you touch a piece",
+      "Play each one out against a partner's best defense"
+     ]
+    },
+    {
+     "name": "The test set",
+     "do": [
+      "A parent or coach sets up six new puzzles: four mate-in-two and two mate-in-three",
+      "Solve them on the board, playing every forcing move while they defend"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "checkmate-patterns",
+     "can_dos": [
+      "chess-tactics-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "chess-play",
+     "rung": "first-tactics",
+     "can_dos": [
+      "chess-play-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-checkmate-patterns-3",
+   "name": "Guard Your King Season",
+   "summary": "For a season of family or club games, the learner follows one rule before every attack: check the opponent's mating threats first. They keep a log of back-rank scares and escape squares made, and review it with a coach or parent.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Make the rule",
+     "do": [
+      "Write the question you will ask before every attack: what is my opponent threatening against my king",
+      "Make a small card with the question to keep by the board"
+     ]
+    },
+    {
+     "name": "Play the season",
+     "do": [
+      "Play at least ten games at home or at a club, writing down your moves",
+      "Log any game where your back rank was weak and when you made an escape square"
+     ]
+    },
+    {
+     "name": "Review the games",
+     "do": [
+      "Show a parent or coach two games where you stopped a back-rank mate",
+      "Find one moment you started an attack without checking first and say what could have gone wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "checkmate-patterns",
+     "can_dos": [
+      "chess-tactics-2-heart-1",
+      "chess-tactics-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-checkmate-patterns-4",
+   "name": "Checkmate Escape Room",
+   "summary": "The learner builds a home escape room where each lock opens only when a player spots the mating signal in a position and finds the mate, then runs it for the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Design the rooms",
+     "do": [
+      "Pick five positions: a weak back rank, a king with no escape square, a missing defending pawn, and two mate-in-two puzzles",
+      "For each, write the clue the player must say to unlock it, such as the signal they spotted",
+      "Hide the next clue behind each position"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Solve every position yourself and play out every defense",
+      "Fix any puzzle with a second answer"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Run the escape room for the family",
+      "After each room, explain the signal that showed a mate was there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "checkmate-patterns",
+     "can_dos": [
+      "chess-tactics-2-head-2",
+      "chess-tactics-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-checkmate-patterns-5",
+   "name": "Tournament Day, King First",
+   "summary": "The learner enters a local scholastic or club tournament with one job beyond winning: protect their king from mating threats, then reviews every game to find each back-rank moment.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Enter the tournament",
+     "do": [
+      "Find a beginner-friendly scholastic or club tournament nearby",
+      "Practice writing your moves in notation so you can review the games"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play every round",
+     "do": [
+      "Before every attack, check your opponent's mating threats against your king",
+      "Write down every move of every game",
+      "Shake hands win or lose"
+     ]
+    },
+    {
+     "name": "Review the games",
+     "do": [
+      "Find each moment your back rank was weak and when you made an escape square",
+      "Show a coach or parent your best king-safety move of the day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "checkmate-patterns",
+     "can_dos": [
+      "chess-tactics-2-hands-2",
+      "chess-tactics-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-calculation-1",
+   "name": "Hands Off the Pieces",
+   "summary": "For a few weeks the learner sets up one position a day, works out a forcing line of three or more moves for each side without touching the pieces, judges the quiet position at the end, and only then plays it out to check.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the habit",
+     "do": [
+      "Pick a library book of tactics positions and a daily time",
+      "Make a notebook page for each position: candidate moves, your line, the end position, your verdict"
+     ]
+    },
+    {
+     "name": "Calculate every day",
+     "do": [
+      "Set up one position, sit on your hands, and work out a forcing line of at least three moves for each side",
+      "Write the line down and say why the end position is quiet and who stands better",
+      "Only then play it out on the board and mark where your line went wrong"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Calculate a fresh position out loud for a parent or coach, without touching the pieces",
+      "Play it out together to check"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "calculation",
+     "can_dos": [
+      "chess-tactics-3-hands-1",
+      "chess-tactics-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-calculation-2",
+   "name": "Checks, Captures, Threats Sheets",
+   "summary": "The learner makes a candidate-move card and fills ten position sheets, listing every check, capture and threat for both sides before choosing one move to look at deeply.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the card",
+     "do": [
+      "Write a card with the order: checks, captures, threats, for you and then your opponent",
+      "Pick ten positions from a library chess book or your own games"
+     ]
+    },
+    {
+     "name": "Fill the sheets",
+     "do": [
+      "For each position, list every check, capture and threat for both sides before choosing one move",
+      "Circle the move you would look at deeply and say why"
+     ]
+    },
+    {
+     "name": "Test a partner",
+     "do": [
+      "Give a family member or club friend three positions and compare your lists",
+      "Show a coach or parent the card and one finished sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "calculation",
+     "can_dos": [
+      "chess-tactics-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-calculation-3",
+   "name": "Find the Refutation",
+   "summary": "The learner practices finding the opponent's strongest reply to a tempting move, quiet defenses included, then passes a check where a coach or parent sets six new positions and defends every line.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Practice",
+     "do": [
+      "For each move you like, ask what the opponent's best reply is, quiet moves included",
+      "Solve ten positions where the tempting move fails, writing down the refutation"
+     ]
+    },
+    {
+     "name": "The check",
+     "do": [
+      "Ask a coach or parent to set six new positions",
+      "For each, name your move, the opponent's strongest reply, and whether you keep or change your plan",
+      "Play out the lines against the coach's or parent's defense"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "calculation",
+     "can_dos": [
+      "chess-tactics-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-calculation-4",
+   "name": "Blunder-Check Workshop",
+   "summary": "With the club leader there, the learner runs a short session for newer players on the blunder check, using positions from their own games, and hands out a small check card.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan it",
+     "do": [
+      "Ask the club leader if you can run a short blunder-check session for newer players",
+      "Pick three positions from your own games where a move left something undefended"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "With the club leader there, show each position and ask what the move left undefended and what it allowed",
+      "Hand out a small card with the two questions to ask before every move"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Ask two players a week later whether they used the check",
+      "Tell the club leader what you would change next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "calculation",
+     "can_dos": [
+      "chess-tactics-3-heart-1",
+      "chess-tactics-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-calculation-5",
+   "name": "Watch the Post-Mortem",
+   "summary": "At a club night or tournament, the learner watches stronger players go over a finished game out loud, notes one line they calculated and where they stopped, and checks it at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan it",
+     "do": [
+      "Find a club night or tournament where players go over their games after play",
+      "Agree that a parent stays at the venue the whole time"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch and listen",
+     "do": [
+      "Ask politely if you may watch two players go over their game",
+      "Write down one line they calculated and where they said it was finished",
+      "Note one reply one player found that the other missed"
+     ]
+    },
+    {
+     "name": "Bring it home",
+     "do": [
+      "Set up the position at home and check the line yourself",
+      "Explain to a parent why the players stopped calculating where they did"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "calculation",
+     "can_dos": [
+      "chess-tactics-3-head-2",
+      "chess-tactics-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-checkmate-patterns-6",
+   "name": "Mate Museum Labels",
+   "summary": "Make a small exhibition of six named mates on real boards, each with a label that says what every piece is doing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Include a smothered, an Arabian, an Anastasia's and a Boden's mate and two more",
+      "Set each up from memory"
+     ]
+    },
+    {
+     "name": "Remove a piece",
+     "do": [
+      "Take away one piece at a time and see whether the king escapes",
+      "Keep only what the mate needs"
+     ]
+    },
+    {
+     "name": "Write labels",
+     "do": [
+      "Name the attacker, the guards of the escape squares and the defender's own blockers",
+      "Add the warning sign that was there two moves before"
+     ]
+    },
+    {
+     "name": "Open it",
+     "do": [
+      "Have visitors guess the last move before reading",
+      "Ask a stronger player to find a spare piece or a false label"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "checkmate-patterns",
+     "can_dos": [
+      "chess-tactics-2-head-1",
+      "chess-tactics-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-calculation-6",
+   "name": "Say the Line Aloud",
+   "summary": "Calculate three positions aloud for a stronger player, with no hand near the board, and be judged on the replies you considered.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Have a coach choose three positions with forcing lines of at least three moves each side",
+      "Set a ten-minute clock"
+     ]
+    },
+    {
+     "name": "List first",
+     "do": [
+      "Name every check, capture and threat for both sides before following one",
+      "Choose your order and say why"
+     ]
+    },
+    {
+     "name": "Go to the quiet end",
+     "do": [
+      "Give the moves, then describe where each piece now stands and who is better",
+      "Answer the coach's best defense without moving anything"
+     ]
+    },
+    {
+     "name": "Play it out",
+     "do": [
+      "Move the pieces and compare",
+      "Write where your picture first went wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "calculation",
+     "can_dos": [
+      "chess-tactics-3-hands-1",
+      "chess-tactics-3-hands-2",
+      "chess-tactics-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-tactics-in-games-6",
+   "name": "Forty Missed Shots Chart",
+   "summary": "Sort the tactics you missed over a season by motif and train the one that costs you most.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Go through your scoresheets by hand",
+      "Copy each missed fork, pin, skewer, discovery, deflection or mate as a diagram with the line"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Count by motif, by phase and by minutes left on the clock",
+      "Separate what you missed for yourself from what you allowed"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Solve ten puzzles a day for two weeks, half of them your worst motif",
+      "Have someone mix them so you are not told what to look for"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Count again over the next eight slow games",
+      "Show a coach whether the same bar is still the tallest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "tactics-in-games",
+     "can_dos": [
+      "chess-tactics-4-head-2",
+      "chess-tactics-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-tactics-in-games-7",
+   "name": "My Answer Before the Engine's",
+   "summary": "Annotate three lost games by hand and only then let an engine mark your work.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Do it blind",
+     "do": [
+      "Find the critical moments in each loss",
+      "Write your best move and line before any program is opened"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Turn the engine on and list where it disagrees by a clear margin",
+      "Play its line until you see why it works"
+     ]
+    },
+    {
+     "name": "Put it in words",
+     "do": [
+      "Write the idea with no numbers, such as \"the bishop was the only guard of f7\"",
+      "Mark any move you still cannot explain and ask a coach"
+     ]
+    },
+    {
+     "name": "Look inward",
+     "do": [
+      "Note what you were thinking at the worst mistake",
+      "Write one habit to use at the board, where no help is allowed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "tactics-in-games",
+     "can_dos": [
+      "chess-tactics-4-head-1",
+      "chess-tactics-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-chess-tactics-tactics-in-games-8",
+   "name": "Scorekeeper for the Team",
+   "summary": "Build a tactics file for your school or club team from everyone's scoresheets and bring one lesson from it each week.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Ask each teammate for permission and copies",
+      "Replace names with initials in anything shared"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Play and score your own slow game each week",
+      "Add two diagrams from the team with side to move and motif"
+     ]
+    },
+    {
+     "name": "Lead it",
+     "do": [
+      "Set up the week's position and let others find it before you speak",
+      "Have its player say what they saw at the time"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "At the end of the season, show the coach which motifs the team misses",
+      "Suggest a drill for one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "chess-tactics",
+     "rung": "tactics-in-games",
+     "can_dos": [
+      "chess-tactics-4-hands-1",
+      "chess-tactics-4-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

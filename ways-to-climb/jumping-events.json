@@ -1,0 +1,129 @@
+{
+ "ladder": "jumping-events",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-jumping-events-jumping-games-1",
+   "name": "River and Log Jumping Day",
+   "summary": "The family turns a patch of grass into a jumping playground for a day: rope 'rivers' to jump across, rolled-towel 'logs' to hop over, and a landing rule of two feet and bent knees. The learner helps build it, plays every game at their own pace, and finishes by showing their favorite jump and landing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the playground",
+     "do": [
+      "A grown-up picks a flat patch of grass or other soft ground and checks it for stones, holes and sticks",
+      "The learner lays two ropes side by side to make a river, narrow at one end and wide at the other",
+      "The learner sets out low soft logs to jump over, such as rolled towels or cushions"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Landing and stopping",
+     "do": [
+      "Practice landing on both feet with bent knees, quiet like a cat, five times",
+      "Play a freeze game: jump about, and stop still the moment the grown-up calls stop",
+      "Show a hop on one foot, a two-footed jump and a bound from one foot to the other"
+     ]
+    },
+    {
+     "name": "Play and show",
+     "do": [
+      "Jump the river at the narrow end, then try wider and wider places",
+      "Hop or jump over each log, and after a fall or a short jump, ask to try again",
+      "Cheer for someone else's jump, then show the family your favorite jump with a two-foot, bent-knee landing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jumping-events",
+     "rung": "jumping-games",
+     "can_dos": [
+      "jumping-events-1-hands-1",
+      "jumping-events-1-heart-2"
+     ]
+    },
+    {
+     "ladder": "running-and-athletics",
+     "rung": 0,
+     "can_dos": [
+      "running-and-athletics-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-jumping-events-jumping-games-4",
+   "name": "Ready to Jump Routine",
+   "summary": "The learner learns a short get-ready routine to do before any jumping game: shoes checked, water bottle filled, warm-up done, and the four moves shown and named. They also make three 'tell a grown-up' cards for feeling too hot, dizzy or hurt, and practice using them straight away.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Four moves by name",
+     "do": [
+      "Show a grown-up a hop, a two-footed jump, a run and a soft-ball throw",
+      "Say the name of each move as you do it",
+      "Play a calling game where the grown-up names a move and you do it"
+     ]
+    },
+    {
+     "name": "Get-ready routine",
+     "do": [
+      "Before three play sessions, check your shoes fit and are done up, and fill your water bottle",
+      "Do a warm-up game with a grown-up, such as marching, skipping and arm circles",
+      "Tell the grown-up why jumpers warm up, drink water and wear shoes that fit"
+     ]
+    },
+    {
+     "name": "Tell a grown-up",
+     "do": [
+      "Draw three cards: too hot, dizzy, hurt",
+      "Practice the rule with a grown-up: stop straight away, walk over and say which one it is",
+      "Before a real jumping game, do the whole routine and show where you would go to tell a grown-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "jumping-events",
+     "rung": "jumping-games",
+     "can_dos": [
+      "jumping-events-1-head-1",
+      "jumping-events-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "running-and-athletics",
+     "rung": 0,
+     "can_dos": [
+      "running-and-athletics-00-head-1"
+     ]
+    },
+    {
+     "ladder": "running-and-athletics",
+     "rung": 5,
+     "can_dos": [
+      "running-and-athletics-05-head-1",
+      "running-and-athletics-05-head-2"
+     ]
+    },
+    {
+     "ladder": "sprinting-and-relays",
+     "rung": "running-games",
+     "can_dos": [
+      "sprinting-and-relays-1-head-1",
+      "sprinting-and-relays-1-head-2"
+     ]
+    },
+    {
+     "ladder": "throwing-events",
+     "rung": "throwing-games",
+     "can_dos": [
+      "throwing-events-1-head-1",
+      "throwing-events-1-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

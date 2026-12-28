@@ -1,0 +1,342 @@
+{
+ "ladder": "robot-building",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-robot-building-first-kit-robot-1",
+   "name": "Robot Parts Tour Guide",
+   "summary": "The learner learns the name and job of every main part on their kit robot by unplugging one part at a time and seeing what the robot can no longer do. It ends with a guided tour of the robot for the family, like a museum guide.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and name the parts",
+     "do": [
+      "Keep a grown-up nearby",
+      "Use the kit's guide to find the motors, the hub or controller, the battery and every sensor on your robot",
+      "Follow each cable from the hub to the part it connects to",
+      "Guess what each part is for before you test it and write your guesses down"
+     ]
+    },
+    {
+     "name": "Take one away",
+     "do": [
+      "Switch the robot off, unplug one motor the way the guide shows, switch on and run a simple drive program",
+      "Write down what the robot could not do, then plug the motor back in",
+      "Do the same test for a sensor, and say what would happen with no battery or no hub"
+     ]
+    },
+    {
+     "name": "Give the tour",
+     "do": [
+      "Make a small flag or label for each part",
+      "Give the family a tour: point to each part, name it, and say what the robot could not do without it",
+      "Answer one question from the family about how the parts work together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robot-building",
+     "rung": "first-kit-robot",
+     "can_dos": [
+      "robot-building-1-head-1"
+     ]
+    },
+    {
+     "ladder": "robotics",
+     "rung": 10,
+     "can_dos": [
+      "robotics-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robot-building-first-kit-robot-2",
+   "name": "Stop on the X",
+   "summary": "In one weekend the learner writes a block program that drives the robot forward, turns it, and stops it on a tape X on the floor. The learner changes one block at a time between test runs and ends by landing on the X three times in a row.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Mark the course and drive straight",
+     "do": [
+      "Keep a grown-up nearby",
+      "Use tape to mark a start line, a corner and an X on a smooth floor",
+      "Write a block program that drives forward and stops",
+      "Test it, then change only the distance block until the robot stops at the corner"
+     ]
+    },
+    {
+     "name": "Add the turn",
+     "do": [
+      "Add a turn block and a second forward block",
+      "Change one block, run a test, and write down what happened before changing anything else",
+      "Always start the robot from exactly the same place on the start line"
+     ]
+    },
+    {
+     "name": "Land on the X",
+     "do": [
+      "Keep tuning one block at a time until the robot stops on the X",
+      "Run it three times in a row in front of someone and land on the X each time",
+      "Show them your notes and say which block change made the biggest difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robot-building",
+     "rung": "first-kit-robot",
+     "can_dos": [
+      "robot-building-1-hands-2"
+     ]
+    },
+    {
+     "ladder": "robotics",
+     "rung": 0,
+     "can_dos": [
+      "robotics-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "robotics",
+     "rung": 10,
+     "can_dos": [
+      "robotics-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robot-building-first-kit-robot-3",
+   "name": "Robot Pit Crew",
+   "summary": "For a few weeks the learner is the robot's pit crew: a quick check before every run, a fix for anything loose, and the kit sorted away after. The learner ends by running the whole pit check from memory in front of a parent.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write the pit checklist",
+     "do": [
+      "List the checks: wheels spin freely, axles are pushed in, cables are seated, battery has charge (an adult does any charging)",
+      "Add the running rules: fingers, hair and sleeves stay clear of wheels and gears, and hands come off before you press start",
+      "Set up a tray or box with a place for each kind of part"
+     ]
+    },
+    {
+     "name": "Keep the robot running",
+     "do": [
+      "Do the pit check before every session for three weeks",
+      "Spin each wheel by hand, and find and fix anything that rubs or wobbles",
+      "When a part comes loose, work out where it belongs from the instructions and refit it yourself"
+     ]
+    },
+    {
+     "name": "Share, sort and show",
+     "do": [
+      "Take turns at the controls with a brother, sister or friend, using a timer so turns are fair",
+      "Put every part back in its place after each session",
+      "Run the whole pit check from memory for a parent and fix one loose part they have secretly loosened"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robot-building",
+     "rung": "first-kit-robot",
+     "can_dos": [
+      "robot-building-1-hands-1",
+      "robot-building-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robot-building-first-kit-robot-4",
+   "name": "Visit the Robot Builders",
+   "summary": "The family goes to see other people's robots at an open session of a school or community robotics club, a library maker day or a robot demonstration. The learner finds the motors, controller, battery and sensors on a robot they did not build and comes home with a labeled sketch of it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the visit",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Find an open session of a nearby robotics club, a library maker day or a public robot demonstration",
+      "Write three questions to ask a builder, such as 'What does that sensor tell the robot?'"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Spot the parts",
+     "do": [
+      "Pick one robot and find its motors, its controller, its battery and at least one sensor",
+      "Ask a builder your questions and listen to the answers",
+      "If you are offered a turn at the controls, wait for your turn and keep your hands and hair clear of moving parts"
+     ]
+    },
+    {
+     "name": "Sketch and compare",
+     "do": [
+      "Draw the robot you studied and label its motors, controller, battery and sensors",
+      "Put the sketch beside your own kit robot and tell the family two things that are the same and one that is different"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robot-building",
+     "rung": "first-kit-robot",
+     "can_dos": [
+      "robot-building-1-head-1",
+      "robot-building-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "robotics",
+     "rung": 10,
+     "can_dos": [
+      "robotics-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robot-building-sensors-and-simple-programs-1",
+   "name": "Timer Against Sensor",
+   "summary": "In one weekend the learner runs a fair test: the robot drives toward a wall first on a timer, then using a sensor, on different floors and with a fresh and a tired battery. The learner ends with a results chart and can explain why the sensor robot stops in the right place every time.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Test the timed drive",
+     "do": [
+      "Mark a start line facing a wall and write a program that drives forward for a set number of seconds",
+      "Measure how far the robot goes on a hard floor, then on a rug or carpet, three runs each",
+      "Repeat on the hard floor when the battery is nearly flat and write down every distance"
+     ]
+    },
+    {
+     "name": "Test the sensor drive",
+     "do": [
+      "Fit a touch or distance sensor facing forward",
+      "Write a loop that keeps driving and an if-then block that stops the robot when the sensor finds the wall",
+      "Run the same floor and battery tests and measure how far from the wall the robot stops each time"
+     ]
+    },
+    {
+     "name": "Explain the chart",
+     "do": [
+      "Put both sets of results in one chart",
+      "Explain to a mentor why the timed distances changed with the floor and the battery",
+      "Explain how the sensor fixed it, and name one job where a timed drive would still be good enough"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robot-building",
+     "rung": "sensors-and-simple-programs",
+     "can_dos": [
+      "robot-building-2-head-1",
+      "robot-building-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "robotics",
+     "rung": 20,
+     "can_dos": [
+      "robotics-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robot-building-sensors-and-simple-programs-2",
+   "name": "Build a Pusher Bot",
+   "summary": "The learner builds the same robot with two different gear set-ups and tests which one can push a heavy box across the floor. The finished pusher bot uses the gearing the learner chose, and the learner can explain the choice.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "See what gears do",
+     "do": [
+      "Mesh a small gear with a large gear from your kit and turn the small one by hand",
+      "Count how many turns of the small gear it takes to turn the large gear once",
+      "Turn the large gear instead and feel which way round is faster and which is harder to stop with a finger"
+     ]
+    },
+    {
+     "name": "Build and test two gearings",
+     "do": [
+      "Build the drive with a small gear on the motor driving a large gear on the wheel, and time it over a set distance",
+      "Load a box with books and test how heavy a box the robot can push, keeping fingers clear of the gears while it runs",
+      "Swap the gears so large drives small and run both tests again"
+     ]
+    },
+    {
+     "name": "Choose and explain",
+     "do": [
+      "Rebuild the robot with the gearing that pushed the most",
+      "Show it pushing the heavy box in front of a mentor",
+      "Explain why that gearing gives more turning force and less speed, using your turn counts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robot-building",
+     "rung": "sensors-and-simple-programs",
+     "can_dos": [
+      "robot-building-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-robot-building-sensors-and-simple-programs-3",
+   "name": "Two Engineers One Log",
+   "summary": "The learner and a teammate program a robot to react to a signal, such as backing away when a hand comes close, and write every change and test result in one shared log. At the end the learner presents the log and says honestly whose idea solved each problem.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Team up and plan",
+     "do": [
+      "Team up with a brother, sister, friend or parent",
+      "Choose a signal and a reaction, such as 'when something comes near, back up and turn'",
+      "Start a log with four columns: what we changed, whose idea, what we expected, what happened"
+     ]
+    },
+    {
+     "name": "Program and log",
+     "do": [
+      "Write a loop that keeps checking the sensor and an if-then block that makes the robot react",
+      "Make one change at a time and write it in the log before you test it",
+      "Write down the result of every test, including the ones that made things worse"
+     ]
+    },
+    {
+     "name": "Present it honestly",
+     "do": [
+      "Show the robot reacting to the signal five times in a row",
+      "Read the log to a mentor and point out which ideas worked and whose they were",
+      "Name one idea of your own that did not work and what you learned from it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "robot-building",
+     "rung": "sensors-and-simple-programs",
+     "can_dos": [
+      "robot-building-2-heart-1",
+      "robot-building-2-hands-1"
+     ]
+    },
+    {
+     "ladder": "robotics",
+     "rung": 20,
+     "can_dos": [
+      "robotics-20-hands-1",
+      "robotics-20-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

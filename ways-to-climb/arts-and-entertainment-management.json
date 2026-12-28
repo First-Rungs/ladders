@@ -1,0 +1,1951 @@
+{
+ "ladder": "arts-and-entertainment-management",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-arts-and-entertainment-management-000-5",
+   "name": "Sock Puppet Theater Trip",
+   "summary": "The family sees a free story time or puppet show and talks about it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a short show",
+      "Learn how to be a good audience"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Find your seat",
+      "Clap at the end"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Say who was on stage",
+      "Name your favorite part"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 0,
+     "can_dos": [
+      "arts-and-entertainment-management-00-head-1",
+      "arts-and-entertainment-management-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-010-4",
+   "name": "Seats for Everyone",
+   "summary": "The learner plans the seating for a home show so everyone can see.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Count",
+     "do": [
+      "Ask who is coming",
+      "Find enough seats"
+     ]
+    },
+    {
+     "name": "Arrange",
+     "do": [
+      "Sit in each one",
+      "Move it if you can't see"
+     ]
+    },
+    {
+     "name": "Welcome",
+     "do": [
+      "Show guests to a place",
+      "Help put chairs away"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 10,
+     "can_dos": [
+      "arts-and-entertainment-management-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-010-5",
+   "name": "Backstage Job Swap",
+   "summary": "The learner tries several behind-the-scenes jobs during one short home show.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List and try",
+     "do": [
+      "Name four jobs that aren't performing",
+      "Do a different one for each act"
+     ]
+    },
+    {
+     "name": "Thank",
+     "do": [
+      "Tell every helper what their job changed",
+      "Pick the one you'd do again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 10,
+     "can_dos": [
+      "arts-and-entertainment-management-10-head-1",
+      "arts-and-entertainment-management-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-020-5",
+   "name": "Time the Show",
+   "summary": "The learner times each part of a show and fixes the running order.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Guess and time",
+     "do": [
+      "Write how long each act will take",
+      "Run it once",
+      "Include changes between acts"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Move one act",
+      "See if the whole show runs smoother"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 20,
+     "can_dos": [
+      "arts-and-entertainment-management-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-000-1",
+   "name": "My First Real Show",
+   "summary": "The learner goes with a grown-up to a short free show, like a library puppet show, a school concert or music in the park, finds a seat, watches to the end, claps, and afterwards tells the story of it with a drawing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go to the show",
+     "do": [
+      "Choose a short free show with a grown-up",
+      "Find a seat and sit in it until the show ends",
+      "Clap at the end with everyone else"
+     ]
+    },
+    {
+     "name": "Tell about it",
+     "do": [
+      "Draw your favorite moment from the show",
+      "Tell a grown-up what happened and who was on stage"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 0,
+     "can_dos": [
+      "arts-and-entertainment-management-00-hands-1",
+      "arts-and-entertainment-management-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-000-2",
+   "name": "Living Room Audience Practice",
+   "summary": "Family members take turns performing short pieces at home while the learner practices being a great audience, sitting a little longer each time, staying quiet, clapping and saying one kind thing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Short shows",
+     "do": [
+      "Sit and watch a two-minute song or dance by someone in the family",
+      "Stay quiet until it ends, then clap",
+      "Say one kind thing to the performer about what they did"
+     ]
+    },
+    {
+     "name": "Longer shows",
+     "do": [
+      "Watch a five-minute show without talking or getting up",
+      "Watch a ten-minute show the same way",
+      "Say something kind and true to each performer afterwards"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 0,
+     "can_dos": [
+      "arts-and-entertainment-management-00-heart-1",
+      "arts-and-entertainment-management-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-000-3",
+   "name": "Kind Words for Performers",
+   "summary": "The learner makes little cards with kind words and gives them to performers after a recital, school concert or relative's show, so the people on stage hear how much they were enjoyed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the cards",
+     "do": [
+      "Fold and decorate a few small cards",
+      "Find out with a grown-up who is performing at the next show"
+     ]
+    },
+    {
+     "name": "Watch and give",
+     "do": [
+      "Stay quiet while every act performs",
+      "Draw or write one kind thing on a card for a performer",
+      "Hand the card to the performer after the show and say well done"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 0,
+     "can_dos": [
+      "arts-and-entertainment-management-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-000-4",
+   "name": "Shows I Have Seen",
+   "summary": "For a season the learner watches one live performance a month, a street musician, a school assembly or a story time, and keeps a scrapbook page for each one telling what happened and who performed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Watch and tell",
+     "do": [
+      "Watch one live show each month with a grown-up",
+      "Tell a grown-up on the way home what you saw and who was on stage",
+      "Help make a scrapbook page with a drawing and the words you said"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "Turn the pages with your family at the end of the season",
+      "Say which show you liked best and who performed in it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 0,
+     "can_dos": [
+      "arts-and-entertainment-management-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-010-1",
+   "name": "Ticket and Program Crew",
+   "summary": "When a sibling or cousin puts on a show, the learner is the crew: makes the tickets and a simple program, sets out the seats, and takes tickets at the door.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make tickets and program",
+     "do": [
+      "Ask the performers what their acts are called and the order they go in",
+      "Make a ticket for each guest with the show name and time",
+      "Make a folded program listing each act"
+     ]
+    },
+    {
+     "name": "Run the door",
+     "do": [
+      "Set out one seat for each ticket, facing the stage space",
+      "Take tickets at the door and hand each guest a program",
+      "Show guests to a seat and tell the performers when everyone is ready"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 10,
+     "can_dos": [
+      "arts-and-entertainment-management-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-010-2",
+   "name": "Backstage Jobs Hunt",
+   "summary": "The family goes early to a school or community show, and the learner hunts for every job that is not performing, from the ticket table to the lights, then thanks one helper and makes a chart of all the jobs found.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Spot the jobs",
+     "do": [
+      "Arrive early with a grown-up and watch people getting ready",
+      "Write or draw every job you see, like selling tickets, setting chairs, ushering and running lights",
+      "Ask a grown-up to help you name any job you were not sure about"
+     ]
+    },
+    {
+     "name": "Thank and share",
+     "do": [
+      "Thank one helper who was not on stage after the show",
+      "Make a chart of all the jobs behind the show",
+      "Explain the chart to your family and say which job you would like to try"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 10,
+     "can_dos": [
+      "arts-and-entertainment-management-10-head-1",
+      "arts-and-entertainment-management-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-010-3",
+   "name": "Thank the Whole Crew",
+   "summary": "After a school play, club concert or family show, the learner finds out everyone who helped behind the scenes and makes and delivers a thank-you card for each one, not just the performers.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List every helper",
+     "do": [
+      "Ask the grown-up in charge who helped with tickets, seats, costumes, lights and snacks",
+      "Write each helper's job next to their name"
+     ]
+    },
+    {
+     "name": "Make and deliver the cards",
+     "do": [
+      "Make a card for each helper that says what they did",
+      "Hand out the cards with a grown-up or leave them with the person in charge",
+      "Tell your family which helpers you thanked and what each job was"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 10,
+     "can_dos": [
+      "arts-and-entertainment-management-10-heart-1",
+      "arts-and-entertainment-management-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-020-2",
+   "name": "Poster and Program Desk",
+   "summary": "The learner offers to make the poster and printed program for a club or school show, collects every performer's and helper's name, checks each spelling with the person, and delivers a finished set the organizer can use.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect the names",
+     "do": [
+      "Offer to make the poster and program to the grown-up running the show",
+      "Get the full list of performers, crew and helpers",
+      "Check the spelling of every name with the person or the organizer"
+     ]
+    },
+    {
+     "name": "Design the poster",
+     "do": [
+      "Put the show name, time and place where they can be read from across a room",
+      "Ask the organizer to check it before it goes up"
+     ]
+    },
+    {
+     "name": "Make the program",
+     "do": [
+      "List every act in order with every performer named",
+      "Add a credits section for every helper behind the scenes",
+      "Read every name aloud against the list before printing and hand over the finished copy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 20,
+     "can_dos": [
+      "arts-and-entertainment-management-20-hands-1",
+      "arts-and-entertainment-management-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-020-4",
+   "name": "Program Collector",
+   "summary": "Across a few different shows, a concert, a play and a recital, the learner collects the programs, studies how each one orders the acts and credits the crew, and makes their own program template for future shows.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Collect and compare",
+     "do": [
+      "Keep the program from three different kinds of show",
+      "Notice how each one orders the acts and where the break goes",
+      "Check whether each program credits the crew and helpers, not only performers"
+     ]
+    },
+    {
+     "name": "Time a real show",
+     "do": [
+      "At one show, write the time each act starts and ends",
+      "Work out how long each kind of act took on average"
+     ]
+    },
+    {
+     "name": "Make a template",
+     "do": [
+      "Make a program template with a running order, estimated times and a full credits list",
+      "Explain to a grown-up how you would estimate the length of a show from it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 20,
+     "can_dos": [
+      "arts-and-entertainment-management-20-head-1",
+      "arts-and-entertainment-management-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-010-6",
+   "name": "Follow the Fox to Your Seat",
+   "summary": "Mark rows and tickets with matching pictures so every guest at a home show can find a seat without reading.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Match",
+     "do": [
+      "Draw one animal for each row and the same animal on that row's tickets",
+      "Add dots for the seat, one dot on the first chair and two on the next"
+     ]
+    },
+    {
+     "name": "Usher",
+     "do": [
+      "Stand by the door and look at each guest's ticket before you walk",
+      "Point with an open hand and wait until they sit"
+     ]
+    },
+    {
+     "name": "Handle trouble",
+     "do": [
+      "Have two family members arrive holding the same seat",
+      "Find the spare chair you set aside and settle it kindly"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Tell a grown-up how many chairs were filled and empty",
+      "Name two other jobs that had to happen before the show could start"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 10,
+     "can_dos": [
+      "arts-and-entertainment-management-10-hands-1",
+      "arts-and-entertainment-management-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-020-6",
+   "name": "Loud Quiet Loud Running Order",
+   "summary": "Build a running order for eight short acts that keeps an audience awake and leaves time to move the piano.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write each act on a strip with its length, mood, people and props",
+      "Add one line for how long it takes to set and clear"
+     ]
+    },
+    {
+     "name": "Arrange",
+     "do": [
+      "Open strong, put the quietest act away from the noisy lobby return and end with the biggest finish",
+      "Never give one performer two acts in a row"
+     ]
+    },
+    {
+     "name": "Add it up",
+     "do": [
+      "Total the acts, changeovers, welcome and bows",
+      "Put a talker or solo in front of the slowest set change"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Read the order aloud with a clock to an adult",
+      "Explain one swap that saved time and one that helped the mood"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 20,
+     "can_dos": [
+      "arts-and-entertainment-management-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-020-7",
+   "name": "Aisle Two Usher Night",
+   "summary": "Usher one school or club show from doors to last guest under the adult in charge of the house.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the house",
+     "do": [
+      "Walk the aisles with the adult",
+      "Find odd and even seats, both exits, restrooms and where latecomers wait"
+     ]
+    },
+    {
+     "name": "Greet",
+     "do": [
+      "Hand each guest a program right side up and point the way by row",
+      "Ask the adult about anything you cannot answer"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Keep the aisle clear and seat latecomers only at the break the adult chose",
+      "Watch for a guest who needs a hand or a slower walk"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Count leftover programs and report guests served to the adult",
+      "Name one thing that would make the doors open more smoothly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 20,
+     "can_dos": [
+      "arts-and-entertainment-management-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-020-8",
+   "name": "Everyone in the Credits Hunt",
+   "summary": "Collect and prove every name for a show's program, including the helpers nobody sees on stage.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Trace",
+     "do": [
+      "Ask each group leader for their list",
+      "Walk from the front door to backstage asking \"who made this work?\" for costumes, rides, snacks, chairs and cleanup"
+     ]
+    },
+    {
+     "name": "Confirm",
+     "do": [
+      "Have each person check their own printed name and job, accents and all",
+      "Get a parent's yes before listing a young performer's full name"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Put people in fair groups, cast in order of appearance or alphabetical",
+      "Read the proof backward by last name to catch slips"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Give the adult a signed-off proof with no blanks",
+      "Tell them about one helper who would have been missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 20,
+     "can_dos": [
+      "arts-and-entertainment-management-20-heart-1",
+      "arts-and-entertainment-management-20-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-040-6",
+   "name": "License Before Auditions File",
+   "summary": "Put together the rights file for a play or musical as if auditions depended on it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the owner",
+     "do": [
+      "Choose a title and learn which licensing house controls it",
+      "Check whether a school edition, a cut version or a streaming right is separate"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Study a sample license or the house's published terms",
+      "List what royalties are based on, what may not be changed and how credits must be sized"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Explain why an 1890s play may be free to perform while its modern translation is not",
+      "Add who owns a poster image, a sound effect and a recorded backing track"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Walk the teacher through the file",
+      "Answer whether the school may cut a song, film the show or add a night, with the line that says so"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 40,
+     "can_dos": [
+      "arts-and-entertainment-management-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-040-7",
+   "name": "Five Minute Usher Call",
+   "summary": "Write and lead a five-minute usher briefing from the venue's own plan and check that everyone could act on it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Get the seating and emergency plan from the adult in charge",
+      "Walk each exit route and learn who may order an evacuation"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Cover seat map, late seating, guests who need help, exits, meeting place and who to tell",
+      "Put emergency duties first"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Brief the ushers standing in the house and have each point to their nearest two exits",
+      "Keep the talk under five minutes"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Give three quick surprises, such as a sick guest in row F, a blocked door or an alarm",
+      "Have the adult confirm each usher's answer matches the plan"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 40,
+     "can_dos": [
+      "arts-and-entertainment-management-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-040-8",
+   "name": "Relaxed Performance Welcome Pack",
+   "summary": "Prepare one performance that welcomes guests who may need to move, make noise or take a break.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask first",
+     "do": [
+      "Talk with a family or teacher who would use it, with an adult present",
+      "Learn what keeps them from coming now"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Work with the director on softer sound peaks, no strobe, house lights at a glow and doors that stay open",
+      "Mark a quiet room and who staffs it"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make a picture guide to the building and story that names loud, dark or sad moments with their times",
+      "Brief cast and ushers on what they may hear"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Ask three guests or caregivers what helped and what still got in the way",
+      "Give the producer a list to keep for the next show"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 40,
+     "can_dos": [
+      "arts-and-entertainment-management-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-040-9",
+   "name": "Sit in Every Section",
+   "summary": "Test a theater, gym or auditorium from the seats of people who are often forgotten.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Walk the route from parking or bus stop to seat with an adult",
+      "Mark steps, narrow doors, heavy doors, dim signs and restrooms"
+     ]
+    },
+    {
+     "name": "Sit",
+     "do": [
+      "Try the wheelchair space, the companion seat beside it, the back corner and the front row",
+      "Check whether you can see when the row ahead stands"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Read the box office page as if you needed an accessible seat",
+      "Note whether it can be bought at the same time and in the same ways as any other"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Bring the manager five findings with the easiest fix for each",
+      "Follow up in two weeks and record what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 40,
+     "can_dos": [
+      "arts-and-entertainment-management-40-heart-1",
+      "arts-and-entertainment-management-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-040-10",
+   "name": "Running Time and Refunds Book",
+   "summary": "Serve as student house manager for a run of shows and leave behind a nightly report the next manager can use.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Agree duties with the adult producer",
+      "Build a night checklist from one hour before curtain to locked doors"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Count programs, check ushers in and clear the house with the stage manager before the doors open",
+      "Leave cash with the adult"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write house count, curtain up and down times, latecomers, complaints and anything broken",
+      "Keep guests' names out unless the adult asks"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Hand over reports for every performance",
+      "Use them to change one thing before closing night and show whether it worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 40,
+     "can_dos": [
+      "arts-and-entertainment-management-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-040-11",
+   "name": "Break Even by Thursday",
+   "summary": "Keep a student production's budget every week and call the break-even seat count before tickets go on sale.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "List fixed costs such as rights and hall and per-guest costs such as programs",
+      "Have the adult confirm each quote"
+     ]
+    },
+    {
+     "name": "Call it",
+     "do": [
+      "Divide fixed costs by what each ticket brings after its own costs",
+      "Try it at half, two-thirds and full house"
+     ]
+    },
+    {
+     "name": "Update",
+     "do": [
+      "Enter each approved purchase within two days and keep the receipt number",
+      "Tell the adult the day any line passes ninety percent"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present planned and actual figures after closing",
+      "Explain the three biggest differences without blaming anyone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 40,
+     "can_dos": [
+      "arts-and-entertainment-management-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-060-6",
+   "name": "Red Pen on a Performance Contract",
+   "summary": "Mark up a sample performance agreement and explain each risk to an artist and a presenter.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Use a sample agreement from an arts law handbook or volunteer lawyers' group",
+      "Find the clauses on fee, cancellation, recording, merchandise, insurance and disputes"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Write what each clause means in one plain sentence",
+      "Flag anything one-sided, such as all rights in all media forever"
+     ]
+    },
+    {
+     "name": "Add the minor",
+     "do": [
+      "Look up your state's rules for a performer under 18, such as work permits, hours, schooling and money set aside",
+      "Write what must be in place before rehearsal"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have an arts lawyer, manager or teacher test your reading",
+      "List the three questions that need a lawyer and not a manager"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 60,
+     "can_dos": [
+      "arts-and-entertainment-management-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-060-7",
+   "name": "Season Budget in Three Weathers",
+   "summary": "Build a season budget that shows what happens in a good year, a flat year and a bad one.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Base",
+     "do": [
+      "Start from two years of actual results",
+      "Separate restricted gifts from money you may spend freely"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write earned income by production with capacity, average ticket and free tickets shown",
+      "List contributed income as received, pledged or hoped for with a percent chance on each"
+     ]
+    },
+    {
+     "name": "Stress",
+     "do": [
+      "Cut ticket income by a fifth and lose the largest grant",
+      "Mark in order what you would cancel, shrink or protect"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present all three to a treasurer or finance teacher",
+      "Defend one assumption they doubt and change one they are right about"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 60,
+     "can_dos": [
+      "arts-and-entertainment-management-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-060-8",
+   "name": "Month End Variance Habit",
+   "summary": "Compare budget with actual results each month for a season and write three sentences that a board would understand.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Close",
+     "do": [
+      "Reconcile ledger entries to receipts and the ticketing report within ten days",
+      "Move costs paid early or late to the production they belong to"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Sort each gap over five percent as timing, price, volume or mistake",
+      "Phone the person who knows instead of guessing"
+     ]
+    },
+    {
+     "name": "Forecast",
+     "do": [
+      "Update the year-end figure every month",
+      "Keep earlier forecasts beside it"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Bring the season's reports to a mentor",
+      "Show which month you first saw the biggest problem and what was done"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 60,
+     "can_dos": [
+      "arts-and-entertainment-management-60-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-060-9",
+   "name": "A Letter That Reports Back",
+   "summary": "Write a fundraising appeal for a small arts group, then write the thank-you and report its givers should receive.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Case",
+     "do": [
+      "Interview one person the work reached and get written permission for their words",
+      "Choose one need, one result and one amount that pays for something real"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Put the reader's part in the first three sentences",
+      "Keep to one page and include the tax receipt wording the group's treasurer approves"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have five supporters read two openings",
+      "Keep the one that lets them repeat what the gift does"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Draft the thank-you for within two days and the report for six months later",
+      "Check with the director that every promise can be kept"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 60,
+     "can_dos": [
+      "arts-and-entertainment-management-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-060-10",
+   "name": "Audience Advisors With a Vote",
+   "summary": "Give the people an arts group serves real say over one slot in its program.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Invite",
+     "do": [
+      "Ask who lives near the venue and never comes",
+      "Seat eight to ten advisors through partners they already trust and cover rides, meals or childcare"
+     ]
+    },
+    {
+     "name": "Share power",
+     "do": [
+      "Get the director to write down which decision is theirs, its budget and its limits",
+      "Show them past choices and how those were made"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Help them set criteria, hear artists and choose",
+      "Report back what was used and what was not with the reason"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Ask the advisors whether their voice changed the outcome",
+      "Give the director their unedited answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 60,
+     "can_dos": [
+      "arts-and-entertainment-management-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-080-6",
+   "name": "Four Legs of the Stool",
+   "summary": "Compare how four arts groups pay their bills and show what would break each one.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Read public tax returns and annual reports for a theater, museum, festival and small presenter",
+      "Split income into tickets, gifts, public money and sponsorship"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Work out each source's share for five years",
+      "Note one-time gifts, matching rules and strings attached to money"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Test a lost sponsor, a cut in public funding, a scandal around a donor and an empty season",
+      "Estimate months of cash each group has"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Advise one group's leader on the risk they lean on most",
+      "Describe a source they should refuse and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 80,
+     "can_dos": [
+      "arts-and-entertainment-management-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-080-7",
+   "name": "Season on One Wall",
+   "summary": "Program a year for a small venue as a set of choices that belong together and can be paid for.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the frame",
+     "do": [
+      "Write a one-sentence artistic idea, number of nights, budget and who the season is for",
+      "List dates lost to holidays, exams and rival events"
+     ]
+    },
+    {
+     "name": "Balance",
+     "do": [
+      "Put each candidate on a card with fee, technical needs, likely house and risk",
+      "Weigh known names, new work, local artists and family shows"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Offer dates in a sensible touring order and track first holds, second holds and confirmed",
+      "Read each agreement before it is signed"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Defend the full calendar to a board or mentor",
+      "Explain one popular act you left out and one risk you kept"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 80,
+     "can_dos": [
+      "arts-and-entertainment-management-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-080-8",
+   "name": "Year With an Emerging Artist",
+   "summary": "Manage a developing artist's bookings, agreements and money for a year with goals the artist wrote.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Sign a management agreement after both sides get their own legal advice",
+      "Set commission, term, expenses and how it ends"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Keep one calendar, one pipeline of bookings and one ledger",
+      "Send a monthly statement whether or not there was income"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Block time for making work, rest and health",
+      "Compare each offer with the artist's own goals before its fee"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Review the year with the artist and an outside manager",
+      "Check how much of the plan the artist would sign up for again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 80,
+     "can_dos": [
+      "arts-and-entertainment-management-80-hands-1",
+      "arts-and-entertainment-management-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-080-9",
+   "name": "Three Unknowns a Month",
+   "summary": "See three emerging artists live each month for a season and become a booker whose picks can be explained.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Go",
+     "do": [
+      "Choose small rooms, student shows and forms you know least",
+      "Arrive for the opener and stay to the end"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Note craft, presence, what the room did and who the work is for",
+      "Keep taste separate from judgment"
+     ]
+    },
+    {
+     "name": "Talk",
+     "do": [
+      "Ask the venue about draw and conduct, not only applause",
+      "Introduce yourself without promising a date"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present a shortlist of four with a fitting slot, fair fee range and technical needs",
+      "Return a season later and check which picks grew"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 80,
+     "can_dos": [
+      "arts-and-entertainment-management-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-080-10",
+   "name": "Bus Depot Concert Partners",
+   "summary": "Lead a creative placemaking project with two partners outside the arts and let the place shape the art.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Walk the site with residents, a transit, housing or health partner and an artist",
+      "Ask what people want to keep before what they want added"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Write who decides, who pays, who maintains and what permits are needed",
+      "Choose measures the outside partners also care about"
+     ]
+    },
+    {
+     "name": "Make",
+     "do": [
+      "Pay local artists and hold open work sessions",
+      "Adapt the plan when neighbors object"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Report use, voices and maintenance six months after the opening",
+      "Let the partners say whether they would do it again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 80,
+     "can_dos": [
+      "arts-and-entertainment-management-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-080-11",
+   "name": "The Offer You Talk Them Out Of",
+   "summary": "Analyze three tempting offers for an artist and argue against the one that pays most now and costs most later.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Model",
+     "do": [
+      "Chart fee, commission, recoupable costs, rights given up and years tied for each offer",
+      "Compute what is left after five years at low, middle and high success"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Find exclusivity, options, reversion of rights and approval over image",
+      "Ask an entertainment lawyer about any term you cannot restate"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Write the artist a plain letter with your own financial interest stated first",
+      "Give your pick and the best case against it"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present it to a senior manager who argues for the quick fee",
+      "Hold or change your advice for reasons that serve the artist"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 80,
+     "can_dos": [
+      "arts-and-entertainment-management-80-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-090-6",
+   "name": "Three Ways a Nation Pays Artists",
+   "summary": "Write a policy brief comparing how three countries support the arts and what kind of work each system favors.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Compare a tax-incentive system such as the United States, an arm's-length agency such as the United Kingdom's and a culture ministry such as France's",
+      "Use each agency's own latest budget and annual report"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Follow one theater or orchestra's money in each",
+      "Show who decides, on what criteria and for how long"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Look for effects on risk, region, ticket prices and who gets in",
+      "Separate evidence from national habit"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Brief an arts leader in two pages",
+      "Recommend one borrowed idea and explain why it might fail at home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 90,
+     "can_dos": [
+      "arts-and-entertainment-management-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-090-7",
+   "name": "Plan the Staff Can Recite",
+   "summary": "Lead a board and staff through a strategic plan short enough to use and hard enough to say no with.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Interview artists, staff, donors, neighbors and people who left",
+      "Share the uncomfortable findings with everyone at once"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Agree no more than four goals and write what will stop to make room",
+      "Give each a budget, owner and yearly measure"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run last year's five biggest decisions through the draft",
+      "Rewrite any goal that would have allowed all five"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Win a board vote with staff in the room",
+      "After three months ask ten people to state the goals and what was turned down"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 90,
+     "can_dos": [
+      "arts-and-entertainment-management-90-hands-1",
+      "arts-and-entertainment-management-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-090-8",
+   "name": "Quiet Phase Gift Chart",
+   "summary": "Design a major campaign from feasibility talks to public launch and prove the goal is within reach.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Test the case",
+     "do": [
+      "Hold confidential talks with twenty likely supporters or have a consultant do so",
+      "Ask what troubles them about the project"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Build a gift range table with the lead gift near a fifth of the goal and three or four prospects behind each gift",
+      "Count only names someone can really call"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write gift acceptance rules, recognition, staffing and cash flow by year",
+      "Set the share of the goal to be promised before any public announcement"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Ask the board for go, wait or shrink with evidence for each",
+      "Begin with every member's own commitment in place"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 90,
+     "can_dos": [
+      "arts-and-entertainment-management-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-090-9",
+   "name": "Award Letter to Closeout Binder",
+   "summary": "Run a large public or foundation grant so well that an auditor could follow every cost back to the promise it served.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Read the award terms and write a calendar of reports, match, credit lines and approvals",
+      "Train everyone who can spend from it"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Code time, purchases and match as they happen",
+      "Ask the program officer in writing before moving money or changing scope"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Collect results and audience evidence during the work",
+      "Report the part that failed along with what changed"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a finance colleague trace ten costs from report to receipt",
+      "Close with a final report that matches the ledger to the cent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 90,
+     "can_dos": [
+      "arts-and-entertainment-management-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-090-10",
+   "name": "The Season Argument Mediated",
+   "summary": "Lead one real or practice disagreement among board, staff and artists to a decision everyone can describe the same way.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Speak with each side alone and write their case in words they accept",
+      "Tell all of them who has the final decision"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Open with shared facts on money, art and audience",
+      "Have each side state another side's best point before its own"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Name what was chosen, what was given up and when it will be reviewed",
+      "Put it in writing the same day"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Ask one person from each group to retell the decision",
+      "Repair any version that differs and note who still disagrees"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 90,
+     "can_dos": [
+      "arts-and-entertainment-management-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-090-11",
+   "name": "Small Groups Funding Clinic",
+   "summary": "Teach small and volunteer arts groups how funding decisions are made so more of them can compete.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Show where local, state, national and foundation money came from and which places and art forms received it",
+      "Find the gaps"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Explain eligibility, fiscal sponsors, panels, scoring and advocacy limits for charities",
+      "Read real published criteria aloud together"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Give each group thirty minutes on one draft",
+      "Tell those not ready so and give them a next step"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Follow up after a grant cycle on who applied and what stopped the rest",
+      "Send the funder a fair summary of barriers in its process"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 90,
+     "can_dos": [
+      "arts-and-entertainment-management-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-100-6",
+   "name": "Why They Stayed Home Study",
+   "summary": "Research people who do not attend an art form and present findings the profession can test.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Frame",
+     "do": [
+      "Review existing participation surveys and theory on barriers",
+      "Write a question that does not assume nonattenders lack something"
+     ]
+    },
+    {
+     "name": "Collect",
+     "do": [
+      "Combine a representative survey with interviews led by people from the communities studied",
+      "Get ethics approval and pay participants fairly"
+     ]
+    },
+    {
+     "name": "Analyze",
+     "do": [
+      "Separate cost, time, distance, welcome and lack of interest",
+      "Check whether stated reasons match real behavior"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Present at a professional conference with instruments and limits shared",
+      "Record which organizations try the findings and what they learn"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 100,
+     "can_dos": [
+      "arts-and-entertainment-management-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-100-7",
+   "name": "First Season From Evidence",
+   "summary": "Create a new series or audience program and lead it through its first full season with an evaluation that could end it.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Write the need, evidence, activities and expected change as a logic model",
+      "Set budget, staff, partners and a stop point before launch"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Hire and brief the team, contract artists and review figures monthly",
+      "Change only what the design allows and log why"
+     ]
+    },
+    {
+     "name": "Evaluate",
+     "do": [
+      "Have someone outside the program collect attendance, experience and cost per new participant",
+      "Include those who came once and never returned"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Publish an honest report with a decision to grow, change or close",
+      "Present it to funders and artists on the same day"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 100,
+     "can_dos": [
+      "arts-and-entertainment-management-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-100-8",
+   "name": "Portfolio for a Tough Panel",
+   "summary": "Measure your own practice against a published professional standard and defend the evidence before senior peers.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Get the current venue competencies behind IAVM's certification or AAAE's graduate standards",
+      "Copy each area without softening the wording"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Attach work for every area, such as a crisis review, audited budget, contract, accessibility plan and staff evaluation",
+      "Mark any claim that rests on your word alone"
+     ]
+    },
+    {
+     "name": "Fill gaps",
+     "do": [
+      "Pick the two weakest areas and take on supervised work in each",
+      "Replace old samples with new ones"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Face three senior managers for an hour of questions",
+      "Write what they doubted and a plan to answer it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 100,
+     "can_dos": [
+      "arts-and-entertainment-management-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-100-9",
+   "name": "Paid Way Into the Office",
+   "summary": "Build a paid entry path into arts management for people who usually cannot afford to start.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Find the bars",
+     "do": [
+      "Review five years of hires for unpaid work, degree demands and who-you-know referrals",
+      "Ask people who left why"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Create a paid placement with real projects, a mentor who is not the supervisor and a published pay range",
+      "Rewrite the posting around skills"
+     ]
+    },
+    {
+     "name": "Mentor",
+     "do": [
+      "Meet weekly at first and open one door a month",
+      "Let the newcomer correct how the place works"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Track who applied, finished and was hired after two rounds",
+      "Report where the path still narrows and fix one point"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 100,
+     "can_dos": [
+      "arts-and-entertainment-management-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-100-10",
+   "name": "Another House's Program Under Review",
+   "summary": "Lead a peer review of another organization's program and leave it with findings it can use.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Set questions, access, confidentiality and who owns the report",
+      "Declare any tie to the people involved"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Read budgets, audience data and artist agreements",
+      "Interview staff at every level and sit through the work as an ordinary guest"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare evidence with the organization's own goals and a published standard",
+      "Separate a weak idea from weak support"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Give the leader findings in person before writing",
+      "Deliver three strengths, three changes and one question nobody can answer yet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 100,
+     "can_dos": [
+      "arts-and-entertainment-management-100-hands-2",
+      "arts-and-entertainment-management-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-arts-and-entertainment-management-100-11",
+   "name": "Regional Desk for New Managers",
+   "summary": "Host a monthly case table for newer arts managers and turn a season of cases into shared knowledge.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Invite eight newer managers from different sizes and art forms",
+      "Agree that names and figures stay in the room"
+     ]
+    },
+    {
+     "name": "Work cases",
+     "do": [
+      "Have one person bring a live problem with budget and constraints",
+      "Let the others question before anyone advises, and speak last yourself"
+     ]
+    },
+    {
+     "name": "Teach back",
+     "do": [
+      "Assign each member to lead a session",
+      "Add one study or law that bears on the case"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Publish five patterns with identities removed after a season",
+      "Ask members which advice they used and which was wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 100,
+     "can_dos": [
+      "arts-and-entertainment-management-100-heart-1",
+      "arts-and-entertainment-management-100-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

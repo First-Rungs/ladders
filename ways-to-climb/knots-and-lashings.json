@@ -1,0 +1,180 @@
+{
+ "ladder": "knots-and-lashings",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-knots-and-lashings-camp-knots-2",
+   "name": "Backyard Tarp Shelter",
+   "summary": "A learner puts up a tarp shelter in a yard or a nearby green space using a ridgeline and guylines they tie themselves. It is finished when the tarp is still tight an hour later and nobody can trip on a line.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the shelter",
+     "do": [
+      "With an adult beside you throughout, find two sturdy trees or posts the right distance apart, away from where people walk or run, with nothing dead hanging overhead",
+      "Lay out a tarp, a ridgeline, four guylines and four pegs",
+      "Decide which knot goes where before you start"
+     ]
+    },
+    {
+     "name": "Put it up",
+     "do": [
+      "Tie the ridgeline between the trees at about your own head height and hang the tarp over it",
+      "Run a guyline from each corner to a peg and finish each with a taut-line hitch",
+      "Slide the hitches to pull the tarp tight"
+     ]
+    },
+    {
+     "name": "Tighten, tidy and show",
+     "do": [
+      "Come back after an hour and tighten any slack line by sliding its hitch",
+      "Tuck the loose ends or mark each line with a bright rag so nobody trips",
+      "Show an adult how one hitch slides and holds, then sit under your shelter"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knots-and-lashings",
+     "rung": "camp-knots",
+     "can_dos": [
+      "knots-and-lashings-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knots-and-lashings-camp-knots-3",
+   "name": "Two Knots a Week",
+   "summary": "For four weeks a child keeps a length of practice cord in a pocket and works on two new knots each week until they come out right every time. The pact ends with all eight tied in a row from memory.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the pact",
+     "do": [
+      "Choose two practice cords of different thickness, cut to length by an adult, and keep them in a pocket or a drawer, out of reach of any little brother or sister",
+      "Make a chart of the eight knots, two for each week",
+      "Pick a daily five-minute practice time"
+     ]
+    },
+    {
+     "name": "Four weeks of practice",
+     "do": [
+      "Practice the week's two knots every day and tick the chart",
+      "When a knot comes out wrong, untie it and try again instead of forcing it",
+      "Each weekend, tie that week's knots snug, pull them hard by hand, and untie them"
+     ]
+    },
+    {
+     "name": "All eight in a row",
+     "do": [
+      "Tie all eight knots from memory while a family member checks each against a picture",
+      "Retie any that were wrong until they are right",
+      "Say which knot was hardest and what finally made it work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knots-and-lashings",
+     "rung": "camp-knots",
+     "can_dos": [
+      "knots-and-lashings-1-hands-1",
+      "knots-and-lashings-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knots-and-lashings-camp-knots-4",
+   "name": "Teach a Knot Night",
+   "summary": "A learner runs a short knot lesson for younger children, cousins or neighbors, teaching two useful knots by tying alongside each learner. Every learner goes home with their own cord and the one rule about knots and people.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready to teach",
+     "do": [
+      "Choose two knots you can tie without thinking and a real job for each",
+      "Prepare one practice cord for each learner and one for yourself",
+      "Practice teaching a parent without touching their cord",
+      "With a parent, ask each learner's parent first, and hold the lesson at home with your adult in the room"
+     ]
+    },
+    {
+     "name": "Run the lesson",
+     "do": [
+      "Show each knot slowly, then tie beside each learner step by step on your own cord",
+      "Keep your hands off their cords, even when it would be faster",
+      "Explain that a knot that holds a tent line says nothing about holding a person, and that those knots are learned only at climbing with a certified instructor",
+      "Tell every learner the cord rule: a cord never goes around anyone's neck, even in play, and cords are put away from babies and toddlers"
+     ]
+    },
+    {
+     "name": "Check and send home",
+     "do": [
+      "Have every learner tie one knot on their own while you watch",
+      "Give each learner their cord to keep",
+      "Tell a parent afterwards what was hard about teaching without taking over"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knots-and-lashings",
+     "rung": "camp-knots",
+     "can_dos": [
+      "knots-and-lashings-1-heart-1",
+      "knots-and-lashings-1-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-knots-and-lashings-camp-knots-5",
+   "name": "Eight Knots Sign-off",
+   "summary": "A mentor or grown-up calls out the eight camp knots in any order and six camp jobs, and the learner ties each knot, passes a hard hand pull, unties it, and says which knot fits each job and why. Once signed off, the learner is trusted to tie the family's guylines and ridgelines on every campout.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Tie each of the eight knots on spare cord until each comes out right three times running",
+      "Write one camp job beside each knot name on a card, then put the card away"
+     ]
+    },
+    {
+     "name": "Tie in front of the mentor",
+     "do": [
+      "With the mentor at a table or on the ground, tie each knot they name, in any order, without help",
+      "Let the mentor give each knot a firm hand pull, then untie it"
+     ]
+    },
+    {
+     "name": "Match knots to jobs",
+     "do": [
+      "For each of six camp jobs the mentor names, say which knot fits and what the job needs",
+      "Explain why no knot here is ever used to hold a person, and that climbing and rescue knots are learned only from a certified instructor"
+     ]
+    },
+    {
+     "name": "Take on the family's lines",
+     "do": [
+      "On the next campout or backyard night, tie every guyline and ridgeline yourself with an adult in charge",
+      "Walk the site at the end and tuck or mark every loose line so nobody trips"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "knots-and-lashings",
+     "rung": "camp-knots",
+     "can_dos": [
+      "knots-and-lashings-1-hands-1",
+      "knots-and-lashings-1-head-1",
+      "knots-and-lashings-1-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,761 @@
+{
+ "ladder": "family-life",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-family-life-050-5",
+   "name": "Whole Month in Charge",
+   "summary": "The young adult runs the home for a month with nobody telling them what comes next.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan and run",
+     "do": [
+      "List meals, bills, laundry, cleaning and repairs with the household",
+      "Keep a simple calendar",
+      "Respect everyone's customs"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Show what got done and missed",
+      "Keep the best routine"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 50,
+     "can_dos": [
+      "family-life-50-hands-1",
+      "family-life-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-000-1",
+   "name": "Job Spotting Day",
+   "summary": "For one whole day the learner spots every job that keeps the home running, from cooking and washing clothes to shopping and caring for someone, and draws a mark by the right picture on a big chart. At the end the family counts the marks together and the learner names the jobs they found.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the chart",
+     "do": [
+      "Draw a big chart with pictures for cooking, cleaning, washing clothes, shopping and looking after people",
+      "Stick it somewhere everyone can see"
+     ]
+    },
+    {
+     "name": "Spot jobs all day",
+     "do": [
+      "Every time you see someone do a home job, draw a mark by the right picture",
+      "Add a new picture for any job that is not on the chart yet"
+     ]
+    },
+    {
+     "name": "Count and name",
+     "do": [
+      "Count the marks with the family at dinner",
+      "Name five jobs that keep your home running and who did them today"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 0,
+     "can_dos": [
+      "family-life-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-000-3",
+   "name": "The Thank-You Jar",
+   "summary": "The learner decorates a box or plastic jar and fills it with little thank-you notes or drawings for people who did a job for them, like making a meal or washing their clothes. At the end of two weeks the family opens it together and reads the thanks out loud.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the jar",
+     "do": [
+      "Decorate a box or plastic jar and tear a stack of small paper slips",
+      "Put it on the kitchen table"
+     ]
+    },
+    {
+     "name": "Fill it with thanks",
+     "do": [
+      "Each day, draw or write a thank you for someone who did a job for you",
+      "Say thank you out loud to that person too"
+     ]
+    },
+    {
+     "name": "Open it together",
+     "do": [
+      "Open the jar with the family after two weeks",
+      "Read or show each thank you to the person it is for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 0,
+     "can_dos": [
+      "family-life-00-heart-1",
+      "family-life-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-000-5",
+   "name": "Clean Hands on My Own",
+   "summary": "The learner learns to wash with soap and water before eating and after using the toilet, using a song to scrub long enough. At the end they show a grown-up they remember on their own, and from then on they are trusted to wash without being told.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the steps",
+     "do": [
+      "Learn the steps with a grown-up: wet, soap, scrub, rinse, dry",
+      "Pick a short song to sing while you scrub"
+     ]
+    },
+    {
+     "name": "Practice for a week",
+     "do": [
+      "Wash before every meal and after every toilet trip",
+      "Turn on the cold tap first, and ask a grown-up if the water feels too hot"
+     ]
+    },
+    {
+     "name": "Show you can do it",
+     "do": [
+      "Show a grown-up you remember before a meal without being told",
+      "Wash every step while they watch, then keep doing it on your own from now on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 0,
+     "can_dos": [
+      "family-life-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-005-1",
+   "name": "Three-Step Job Cards",
+   "summary": "The learner makes picture cards for three small kitchen and bedroom jobs, each with two or three steps, such as scrape the plate, rinse it, put it by the sink. At the end they follow each card on their own and show a grown-up.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the cards",
+     "do": [
+      "Pick three jobs with a grown-up, such as clearing your plate, putting shoes away and hanging up your towel",
+      "Draw two or three steps for each job on a card"
+     ]
+    },
+    {
+     "name": "Follow the cards",
+     "do": [
+      "Do each job by following its card, every step in order",
+      "Do all three jobs every day for a week",
+      "Show a grown-up each job done with every step"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 5,
+     "can_dos": [
+      "family-life-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-005-4",
+   "name": "Sock Match Party",
+   "summary": "The family dumps a big pile of clean laundry on the bed and turns it into a party: the learner is chief sock matcher and keeps going until every pair is found. At the end the pile is gone and the odd socks have their own box.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Match the socks",
+     "do": [
+      "Find every sock in the pile and match them into pairs",
+      "Roll or fold each pair together"
+     ]
+    },
+    {
+     "name": "Finish the job",
+     "do": [
+      "Keep going until the whole pile is done, helping the others when your socks are finished",
+      "Put the odd socks in a box for next time",
+      "Carry each person's pairs to their room"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 5,
+     "can_dos": [
+      "family-life-05-hands-1",
+      "family-life-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-010-1",
+   "name": "Running My Own Laundry",
+   "summary": "The learner takes over their own clean laundry: sorting dirty clothes by color, folding the clean ones and putting them away. After four weeks of doing it fully, their laundry is theirs to run.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up laundry day",
+     "do": [
+      "Agree with the learner which day of the week is laundry day",
+      "Show them how to sort darks from lights and fold a shirt, trousers and a towel"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Do it every week",
+     "do": [
+      "Sort your dirty clothes by color into the right baskets",
+      "Fold your clean clothes and put them away, finishing the whole basket",
+      "Leave the detergent and any pods to a grown-up"
+     ]
+    },
+    {
+     "name": "Show four full weeks",
+     "do": [
+      "Show a grown-up your drawers after the fourth week",
+      "Agree that your laundry is yours to run from now on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 10,
+     "can_dos": [
+      "family-life-10-hands-2",
+      "family-life-10-heart-1"
+     ]
+    },
+    {
+     "ladder": "personal-and-household-services",
+     "rung": 0,
+     "can_dos": [
+      "personal-and-household-services-00-hands-1",
+      "personal-and-household-services-00-hands-2"
+     ]
+    },
+    {
+     "ladder": "personal-and-household-services",
+     "rung": 5,
+     "can_dos": [
+      "personal-and-household-services-05-hands-1",
+      "personal-and-household-services-05-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-010-2",
+   "name": "Pass the Crumb Inspection",
+   "summary": "The learner learns to wipe a table and sweep a floor properly, then faces a grown-up's crumb inspection with a white cloth and a flashlight. When the table and floor pass three inspections, wiping and sweeping after meals is the learner's job from then on.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the right way",
+     "do": [
+      "Learn to wipe a table edge to edge with a damp cloth and into your hand, not onto the floor",
+      "Learn to sweep corners first and into a dustpan"
+     ]
+    },
+    {
+     "name": "Pass three inspections",
+     "do": [
+      "Wipe the table and sweep the floor after a meal",
+      "Have a grown-up check with a white cloth and a flashlight, and redo any spot they find",
+      "Pass three times and take over the job from then on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 10,
+     "can_dos": [
+      "family-life-10-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-050-6",
+   "name": "Two Leases Side by Side",
+   "summary": "Compare two real homes for one invented household and recommend one with full monthly cost, travel time and lease terms on a page.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write the household's income, ages, work, school, pets and mobility needs",
+      "Set what they cannot give up"
+     ]
+    },
+    {
+     "name": "Cost",
+     "do": [
+      "Add rent or payment, utilities, insurance, transport, deposits and laundry",
+      "Spread one-time costs across a year"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "With a parent, find term, renewal, late fee, repairs, guests, entry and early ending in a sample lease",
+      "Underline anything that needs a housing adviser"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Visit or view both with a parent and check noise, exits, alarms and water pressure",
+      "Explain what would change your choice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 50,
+     "can_dos": [
+      "family-life-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-050-7",
+   "name": "Life Stage Kitchen Interviews",
+   "summary": "Talk with six people you know, from a toddler's caregiver to someone in their eighties, and redraw one home to fit all of them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose six stages with a parent and write what development research says each often needs",
+      "Make questions about sleep, reach, privacy and company"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Interview through family or friends",
+      "Ask what they outgrew and what they gave up too soon, and write only what they agree to share"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Mark where a person did not match the textbook",
+      "Look for needs shared by the youngest and the oldest"
+     ]
+    },
+    {
+     "name": "Redraw",
+     "do": [
+      "Change light, seating, storage, bathroom and quiet space on one floor plan",
+      "Have two of the people test the plan in words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 50,
+     "can_dos": [
+      "family-life-50-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-050-8",
+   "name": "Teach the Fitted Sheet",
+   "summary": "Teach one household skill to a small club or class, with its adult leader present, and prove a week later that they can still do it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a no-heat skill with a clear finish, such as folding a fitted sheet, reading care labels or sewing on a button",
+      "List its five steps"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Make a sample of the usual mistake",
+      "Prepare one hands-on try for every learner within the first ten minutes"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Show it silently, then with words, then let them teach it back",
+      "Correct one step at a time"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Return in a week and ask for the skill without help",
+      "Tell the leader how many could do it and what you would change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 50,
+     "can_dos": [
+      "family-life-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-050-9",
+   "name": "Mend or Replace Verdict",
+   "summary": "Judge five household items for repair or replacement and defend each verdict with age, cost per year and what is wrong.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Inspect",
+     "do": [
+      "With everything unplugged and cold, record maker, age, damage and use",
+      "Read the manual's care page and recall notices"
+     ]
+    },
+    {
+     "name": "Diagnose",
+     "do": [
+      "Do the simple care first, such as cleaning a filter or tightening a handle",
+      "Leave covers and cords closed and leave sharpening to a professional"
+     ]
+    },
+    {
+     "name": "Calculate",
+     "do": [
+      "Get a repair quote and a replacement price",
+      "Divide each by expected years and note energy and waste"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write keep, repair, pass on or replace",
+      "Let a skilled repairer or experienced cook challenge two verdicts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 50,
+     "can_dos": [
+      "family-life-50-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-050-10",
+   "name": "Shared Shelf House Agreement",
+   "summary": "Write a living agreement for people with different foods, faiths, hours and habits, and test it for three weeks in a real shared home.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Let each person name what matters about food, prayer or rest, guests, noise and cleaning without defending it",
+      "Repeat it back correctly"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Write shelves, cookware, quiet times, shared costs and how to raise a problem",
+      "Separate a need from a preference"
+     ]
+    },
+    {
+     "name": "Live it",
+     "do": [
+      "Meet for fifteen minutes each week",
+      "Change one rule when it falls hardest on the same person"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Have everyone mark where they felt respected or not",
+      "Show the first and final versions and what you had wrongly assumed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 50,
+     "can_dos": [
+      "family-life-50-heart-1",
+      "family-life-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-100-6",
+   "name": "Cross-Field Household Answer",
+   "summary": "Answer one real household question by joining research from at least four fields into a framework others can test.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Choose a question no single field can settle, such as how rent, commuting and care hours shape what a family eats",
+      "Write why each field alone gives half an answer"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Search family science, development, nutrition, housing and consumer economics with a written method",
+      "Grade study quality and note conflicts"
+     ]
+    },
+    {
+     "name": "Join",
+     "do": [
+      "Draw a model with causes, limits and feedback",
+      "Show where two fields use one word differently"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Test it on three published case studies",
+      "Have two specialists attack the part outside their own field"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 100,
+     "can_dos": [
+      "family-life-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-100-7",
+   "name": "Randomized or Honest Design",
+   "summary": "Prepare a master's-level program study and defend its design before a graduate committee or senior researcher.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Question",
+     "do": [
+      "Write the intended change, population and smallest effect that would matter to a household",
+      "Review what has already failed"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Choose random assignment, staggered start or matched comparison and state the threats left",
+      "Calculate sample size with a statistician"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Complete research-ethics approval, consent, privacy and stop rules before recruiting",
+      "Budget for participants' time"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Answer which result would make you end the program",
+      "Revise until the committee signs the protocol"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 100,
+     "can_dos": [
+      "family-life-100-hands-1",
+      "family-life-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-100-9",
+   "name": "Family Data AI Charter",
+   "summary": "Set and test binding rules for AI tools in a family program, from what they may see to when a person must decide.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Inventory",
+     "do": [
+      "List every tool, purpose, data field, vendor promise and person affected",
+      "Stop any use nobody can explain"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Ban private family details where they are not needed",
+      "Set human review, error logs, appeal and deletion rules"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run fifty fictional records with known traps in language, disability, culture and family form",
+      "Measure wrong advice by group"
+     ]
+    },
+    {
+     "name": "Adopt",
+     "do": [
+      "Have families, staff, privacy counsel and leadership amend it",
+      "Name one person with power to switch a tool off"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 100,
+     "can_dos": [
+      "family-life-100-hands-2",
+      "family-life-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-100-10",
+   "name": "Dignity at the Funding Table",
+   "summary": "Answer a funder's or agency's request for excess family information with a counteroffer that proves the work without exposing people.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Separate what law or contract requires from what is merely requested",
+      "List the possible harm if each item leaked"
+     ]
+    },
+    {
+     "name": "Offer",
+     "do": [
+      "Design grouped counts, a small audit or an outcome measure in place of names and stories",
+      "Get counsel's view"
+     ]
+    },
+    {
+     "name": "Negotiate",
+     "do": [
+      "Rehearse with a colleague who presses on money",
+      "State the line you will not cross and who approved it"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Write the agreement and tell families what will be shared",
+      "Share a blank version with another program facing the same request"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 100,
+     "can_dos": [
+      "family-life-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-family-life-100-11",
+   "name": "From Deputy to Program Leader",
+   "summary": "Mentor a newer professional until they lead a complete family program, budget and team in their own way.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Have them assess strengths and gaps in teaching, evidence, money, staff and politics",
+      "Agree on three real responsibilities"
+     ]
+    },
+    {
+     "name": "Transfer",
+     "do": [
+      "Hand over one decision at a time with its budget and its critics",
+      "Make your private advice shorter each month"
+     ]
+    },
+    {
+     "name": "Expose",
+     "do": [
+      "Bring them into funder and board meetings to speak, not to take notes",
+      "Review one hard choice afterward"
+     ]
+    },
+    {
+     "name": "Leave",
+     "do": [
+      "Be absent for a planned month",
+      "Have staff and families rate the leadership and let the new leader rewrite the handbook"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "family-life",
+     "rung": 100,
+     "can_dos": [
+      "family-life-100-heart-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

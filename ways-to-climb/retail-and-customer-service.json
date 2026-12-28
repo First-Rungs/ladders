@@ -1,0 +1,2203 @@
+{
+ "ladder": "retail-and-customer-service",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-retail-and-customer-service-010-5",
+   "name": "Kind When It's Sold Out",
+   "summary": "The shopper practices staying polite when the answer is no.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice",
+     "do": [
+      "Act out a store without the thing you want",
+      "Stay friendly the whole time"
+     ]
+    },
+    {
+     "name": "Ask and do",
+     "do": [
+      "Try another question, such as when it might return",
+      "Thank one real worker after asking for help with an adult nearby"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 10,
+     "can_dos": [
+      "retail-and-customer-service-10-heart-1",
+      "retail-and-customer-service-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-000-1",
+   "name": "Coin and Bill Matching Board",
+   "summary": "The learner makes a board showing every coin and bill the family uses, with a crayon rubbing or drawing of each and its value written beside it. It ends with the learner matching real money to the board and naming each piece.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the board",
+     "do": [
+      "With your grown-up, lay out one of each coin and bill and sort them from smallest value to biggest",
+      "Put paper over each coin and rub with a crayon, then draw each bill",
+      "Stick them on a board in order and write the name and value beside each one"
+     ]
+    },
+    {
+     "name": "Match and name",
+     "do": [
+      "Take a handful of mixed money and place each piece on its picture",
+      "Say the name and value of each one as you place it",
+      "Show the board to someone and name every coin and bill without help"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 0,
+     "can_dos": [
+      "retail-and-customer-service-00-head-1"
+     ]
+    },
+    {
+     "ladder": "accounting",
+     "rung": 0,
+     "can_dos": [
+      "accounting-00-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-000-2",
+   "name": "The Errand Line",
+   "summary": "The learner goes with a grown-up on a real errand to a small shop, a bakery or a library desk, waits their turn in the line, and does the greeting and the thanking themselves. It ends with the learner telling the story of the errand at home.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice",
+     "do": [
+      "Practice saying hello and thank you in a clear voice while looking at the person",
+      "Play lining up at home: stand behind the person in front and wait without pushing"
+     ]
+    },
+    {
+     "name": "Run the errand",
+     "do": [
+      "Stand in the line beside your grown-up and move forward only when the person in front moves",
+      "When it is your turn, say hello to the clerk",
+      "Say thank you when you are served",
+      "At home, tell someone where you went, how long you waited and what you said"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 0,
+     "can_dos": [
+      "retail-and-customer-service-00-hands-1",
+      "retail-and-customer-service-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-000-4",
+   "name": "Hello and Thank You Habit",
+   "summary": "For one season the learner greets and thanks every clerk, librarian or counter worker who serves the family. It ends with a habit that no longer needs a reminder, shown on an ordinary errand.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start the habit",
+     "do": [
+      "Agree that the learner says hello and thank you to each person who serves the family",
+      "Agree a quiet reminder signal for the first few weeks"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep it going",
+     "do": [
+      "Say hello when you reach the counter and thank you before you leave",
+      "On the way home, tell your grown-up one thing the person said back",
+      "Notice when the reminder signal is no longer needed and tell your grown-up"
+     ]
+    },
+    {
+     "name": "Show the habit",
+     "do": [
+      "On an errand near the end of the season, greet and thank every person who serves you with no reminder",
+      "Tell the family about one time a clerk smiled or said something back"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 0,
+     "can_dos": [
+      "retail-and-customer-service-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-010-1",
+   "name": "Change Maker Levels",
+   "summary": "The learner learns to work out change by counting up from the price to the amount paid, moving through three levels with real coins at the kitchen table. It ends with the learner working out the change on three real receipts from family shopping and getting all three right.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn to count up",
+     "do": [
+      "Have a grown-up name a small price and hand you a bigger coin or bill",
+      "Count up from the price to the amount paid, laying down coins as you go",
+      "Do ten of these with coins until you get them all right"
+     ]
+    },
+    {
+     "name": "Do it in your head",
+     "do": [
+      "Do ten more without touching the coins, then check each answer with them",
+      "Write down any you missed and do those again until you get them right"
+     ]
+    },
+    {
+     "name": "Check real receipts",
+     "do": [
+      "Take three receipts from family shopping where cash was used",
+      "Cover the change line, work out the change due and then check it",
+      "Explain your method to a grown-up using one of the receipts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 10,
+     "can_dos": [
+      "retail-and-customer-service-10-head-1"
+     ]
+    },
+    {
+     "ladder": "money-basics",
+     "rung": "counts-and-makes-change",
+     "can_dos": [
+      "money-basics-2-hands-1",
+      "money-basics-2-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-010-2",
+   "name": "Run the Family Errand",
+   "summary": "The learner takes on the job of family errand runner. With a short list and cash from a parent, they find the items, pay, count the change at the counter and bring home the receipt, while the parent waits nearby in the shop. After three errands with nothing missing, the family trusts them with the job.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get the errand",
+     "do": [
+      "Take a list of two or three small items and count the cash your parent gives you",
+      "Work out roughly what it should cost and how much change to expect",
+      "Agree where in the shop your parent will wait"
+     ]
+    },
+    {
+     "name": "Shop and pay",
+     "do": [
+      "Find the items, and ask a store worker for help with any you cannot find",
+      "Pay at the counter and count your change before you step away",
+      "Keep the receipt with the change"
+     ]
+    },
+    {
+     "name": "Settle up",
+     "do": [
+      "At home, lay out the items, the receipt and the change",
+      "Show that the cash you started with equals the receipt total plus the change",
+      "After three errands with nothing missing, take over as the family's errand runner"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 10,
+     "can_dos": [
+      "retail-and-customer-service-10-hands-1",
+      "retail-and-customer-service-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-010-3",
+   "name": "Hard to Find Hunt",
+   "summary": "A parent writes a list of five hard-to-find items for one shopping trip, including one the store probably does not stock. The learner's challenge is to track each one down by asking store workers politely, and to stay gracious when the answer is no.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "A parent writes five items the learner will not know the place of, with one the store is unlikely to carry",
+      "The learner practices asking: excuse me, could you help me find this, please",
+      "The learner practices a polite reply for when the store does not have it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hunt and report",
+     "do": [
+      "With your parent close by, find a store worker for each item you cannot find on your own",
+      "Ask clearly, listen to the directions and say thank you",
+      "When an item is not stocked, thank the worker anyway and ask whether there is something similar",
+      "Afterwards, tell your parent which request was hardest and how you kept it polite"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 10,
+     "can_dos": [
+      "retail-and-customer-service-10-hands-2",
+      "retail-and-customer-service-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-010-4",
+   "name": "Receipt Keeper Season",
+   "summary": "For one season the learner pays for their own small purchases with their own cash and keeps a record of every one. Each time they work out the change first, count it at the counter and file the receipt, ending with an envelope of receipts and a notebook that agrees with them.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Make a notebook page with columns for what you bought, the price, what you paid with and the change",
+      "Label an envelope for receipts"
+     ]
+    },
+    {
+     "name": "Pay and record",
+     "do": [
+      "Have a grown-up with you in the shop each time you pay",
+      "Before you pay, work out the change you should get",
+      "Count the change at the counter and speak up politely if it is wrong",
+      "Put the receipt in the envelope and fill in the notebook the same day"
+     ]
+    },
+    {
+     "name": "Check the season",
+     "do": [
+      "At the end of the season, match every notebook line to a receipt",
+      "Add up what you spent",
+      "Show a parent the notebook and tell them about a time the change was wrong, or how you would handle it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 10,
+     "can_dos": [
+      "retail-and-customer-service-10-hands-1",
+      "retail-and-customer-service-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-000-6",
+   "name": "Big Coin Rubbing Shop",
+   "summary": "You make large coin pictures from rubbings, learn each coin's name and worth, and pay for toys with them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Tape down coins",
+     "do": [
+      "Fix a penny, nickel, dime and quarter under paper",
+      "Stay close and count the real coins back into a jar at the end"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Rub",
+     "do": [
+      "Use the side of a crayon until the picture shows",
+      "Say penny, nickel, dime or quarter",
+      "Have the number written underneath"
+     ]
+    },
+    {
+     "name": "Match",
+     "do": [
+      "Notice the dime is small but worth more than a nickel",
+      "Put one, five, ten or twenty-five dots beside each"
+     ]
+    },
+    {
+     "name": "Pay",
+     "do": [
+      "Put a dot card on four toys",
+      "Hand over the coin picture that matches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 0,
+     "can_dos": [
+      "retail-and-customer-service-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-000-7",
+   "name": "Library Desk Turn",
+   "summary": "You wait in a real line at a library desk with your grown-up, greet the person and hand over your book.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Pick a quiet time",
+     "do": [
+      "Choose one book",
+      "Practice \"hello\" and standing behind someone at home",
+      "Hold hands on the way"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Wait",
+     "do": [
+      "Stand on the spot your grown-up shows",
+      "Watch the person in front move, then take one step"
+     ]
+    },
+    {
+     "name": "Your turn",
+     "do": [
+      "Look up and say or wave hello",
+      "Put the book on the desk",
+      "Say \"thank you\""
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Act out the line with toys at home",
+      "Show which toy goes next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 0,
+     "can_dos": [
+      "retail-and-customer-service-00-hands-1",
+      "retail-and-customer-service-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-040-6",
+   "name": "Real Problem Question Funnel",
+   "summary": "You practice eight complaints until you can name the real problem in three questions and have the customer say \"yes, that's it.\"",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the cases",
+     "do": [
+      "Give each a stated complaint and a hidden cause, such as \"it's broken\" when a setting is wrong",
+      "Give only your partner the cause"
+     ]
+    },
+    {
+     "name": "Ask down the funnel",
+     "do": [
+      "Open with \"tell me what happened\"",
+      "Narrow to when and what changed",
+      "Confirm in one sentence before offering anything"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Do not interrupt for the first thirty seconds",
+      "Write their words, not your diagnosis"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Have a partner count leading questions and early fixes",
+      "Repeat with four unseen cases and hit the cause in three questions"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 40,
+     "can_dos": [
+      "retail-and-customer-service-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-040-7",
+   "name": "Contact Notes Next Agent Test",
+   "summary": "You write case notes for ten customer contacts that a stranger can pick up without asking the customer to repeat the story.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the form",
+     "do": [
+      "Use issue, facts, steps tried, promise, owner and next date",
+      "Leave out opinions and full card numbers"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Listen to ten recorded or role-played calls and chats",
+      "Finish each note within a minute of the end"
+     ]
+    },
+    {
+     "name": "Hand it over",
+     "do": [
+      "Give the notes to someone who heard nothing",
+      "Have them say what they would do next"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Count every question they had to ask",
+      "Rewrite until eight of ten need none"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 40,
+     "can_dos": [
+      "retail-and-customer-service-40-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-040-8",
+   "name": "Right Fit Recommendation Trial",
+   "summary": "You help three people choose something they plan to buy and recommend the best fit even when it costs less or is nothing at all.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask need first",
+     "do": [
+      "Learn use, limits, what they own and what annoyed them last time",
+      "Put must-have apart from nice-to-have"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put three choices in a table with total cost, return terms and one drawback each",
+      "Include keeping or repairing what they have"
+     ]
+    },
+    {
+     "name": "Recommend",
+     "do": [
+      "Say which and why in plain words",
+      "Say when waiting or repairing is better"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Ask each two weeks later whether it fits",
+      "Write what question would have made your advice better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 40,
+     "can_dos": [
+      "retail-and-customer-service-40-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-040-9",
+   "name": "Three Channel Same Answer",
+   "summary": "You solve one customer problem by phone, chat and counter scripts and show that all three give the same truthful answer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a late order, a double charge or a warranty question",
+      "Find the policy facts"
+     ]
+    },
+    {
+     "name": "Shape",
+     "do": [
+      "Add spoken check-ins for phone, short lines and links to policy for chat, and eye contact and paper for the counter",
+      "Keep the promise and date word for word the same"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Role-play each",
+      "Compare promise, date, amount and tone",
+      "Remove a chat reply that sounds canned"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Record each in one log with the same resolution code",
+      "Have a team lead find any mismatch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 40,
+     "can_dos": [
+      "retail-and-customer-service-40-hands-1",
+      "retail-and-customer-service-40-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-040-10",
+   "name": "Long Queue Patience Log",
+   "summary": "You track how your voice, posture and accuracy change through long lines or call queues and learn a reset that keeps the last customer as well served as the first.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Note greeting, errors and tone at the first, middle and last hour, or during long volunteer desk shifts",
+      "Find the point where your service starts to slip"
+     ]
+    },
+    {
+     "name": "Reset",
+     "do": [
+      "Try one ten-second habit, such as dropping your shoulders and reading the next name before you speak",
+      "Use it for a week before you judge it"
+     ]
+    },
+    {
+     "name": "Say the wait",
+     "do": [
+      "Thank people for waiting and give a true time",
+      "Let someone with an urgent need go to the right help"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have a coworker score five early and five late contacts without knowing which",
+      "Close the gap and keep the reset that worked"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 40,
+     "can_dos": [
+      "retail-and-customer-service-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-040-11",
+   "name": "Service Desk Shadow Hour",
+   "summary": "You watch an experienced service desk or contact center worker for an hour with permission and map what makes hard contacts end well.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange",
+     "do": [
+      "Get the manager's approval and privacy terms",
+      "Agree where you will sit and what you will not write down"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Mark greeting, first open question, hold, policy no and closing",
+      "Note the moment the customer's voice changed"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Learn which shortcut they never take",
+      "Ask what they wish the system showed"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Practice one phrase and one question",
+      "Have the worker or a mentor hear you use both in a role-play"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 40,
+     "can_dos": [
+      "retail-and-customer-service-40-head-1",
+      "retail-and-customer-service-40-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-050-7",
+   "name": "Refund Scam Case Table",
+   "summary": "You learn to spot ten payment frauds from cases and give the store-approved response without accusing the customer.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build",
+     "do": [
+      "Include gift card pressure, change raising, swapped price tags, a fake payment screenshot, refund without receipt and a caller posing as head office",
+      "Write each as a short scene with real dialogue"
+     ]
+    },
+    {
+     "name": "Mark the signs",
+     "do": [
+      "Write what is seen, what is only a feeling and the next allowed step",
+      "Take out appearance and accent"
+     ]
+    },
+    {
+     "name": "Respond",
+     "do": [
+      "Practice a slow recount, a policy check and calling the manager",
+      "Warn a customer who is being told to buy gift cards"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have loss prevention plant two honest customers among the cases",
+      "Fix any response that would have shamed them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 50,
+     "can_dos": [
+      "retail-and-customer-service-50-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-050-8",
+   "name": "Angry Customer LAST Practice",
+   "summary": "You calm twelve role-played angry customers with listen, apologize, solve and thank, and follow each case until it is settled.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set the limits",
+     "do": [
+      "Know what you may refund, replace or credit",
+      "Know when threats or slurs end the contact and bring the manager"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Lower your volume",
+      "Name the problem before the policy",
+      "Offer two choices you can really give"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Put a date on every promise",
+      "Call back in role even when the news is no"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Have a manager play two unseen cases",
+      "Score heat at start and end, a kept promise and no return insult"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 50,
+     "can_dos": [
+      "retail-and-customer-service-50-hands-1",
+      "retail-and-customer-service-50-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-050-9",
+   "name": "Checklist for the New Cashier",
+   "summary": "You train one new hire on one role and let them go solo only after they pass a check with no help from you.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Watch yourself do the job",
+      "Write steps in order with the reason and the mistake most people make"
+     ]
+    },
+    {
+     "name": "Train",
+     "do": [
+      "Show, let them do it, then have them teach it back",
+      "Move from quiet to busy hours"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give a return, a split payment and a rude customer in one session",
+      "Keep your hands behind your back"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Sign and date each item",
+      "Visit at one week and one month and fix the checklist line that failed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 50,
+     "can_dos": [
+      "retail-and-customer-service-50-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-050-11",
+   "name": "Composure Under Insult Review",
+   "summary": "You show a mentor how you stay respectful with rude customers and what you do afterward so it does not land on the next one.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find triggers",
+     "do": [
+      "Write five remarks that get to you",
+      "Notice the first body sign, such as a tight jaw or quick reply"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose a slow breath and one neutral sentence",
+      "Learn the store's line between rude and abusive"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Role-play three insults while finishing a correct sale",
+      "End one contact properly when it crosses the line"
+     ]
+    },
+    {
+     "name": "Recover",
+     "do": [
+      "Use a two-minute reset and tell a teammate the facts",
+      "Have the mentor watch the next real customer get full courtesy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 50,
+     "can_dos": [
+      "retail-and-customer-service-50-heart-1",
+      "retail-and-customer-service-50-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-060-6",
+   "name": "Shrink Walk and Cause Chart",
+   "summary": "You trace a department's shrink to theft, damage, paperwork and pricing errors and cut the one your shift controls most.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Measure",
+     "do": [
+      "Calculate book stock less counted stock as a percent of sales",
+      "Check receiving, transfers, markdowns and waste before blaming theft"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Cycle-count twenty high-loss items for three weeks",
+      "Record where each gap appears"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Change one shift habit, such as scanning damages the same day",
+      "Watch that it does not make honest customers feel suspected"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Compare the same items after a month",
+      "Show the manager units saved and what remains unexplained"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 60,
+     "can_dos": [
+      "retail-and-customer-service-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-060-7",
+   "name": "Hourly Traffic Assignment Board",
+   "summary": "You lead ten shifts with a board that moves people by the half hour as traffic changes and never loses the breaks.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Forecast",
+     "do": [
+      "Use transactions and door counts by half hour",
+      "Set tasks for quiet blocks and coverage for peaks"
+     ]
+    },
+    {
+     "name": "Assign",
+     "do": [
+      "Give each person a name, zone, task and finish time",
+      "Match new staff with a strong neighbor"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Set a trigger, such as three customers in line, that calls the next register",
+      "Move the task, not the lunch break"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare sales per labor hour, wait and unfinished tasks",
+      "Have the team name one move that came too late"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 60,
+     "can_dos": [
+      "retail-and-customer-service-60-hands-1",
+      "retail-and-customer-service-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-060-8",
+   "name": "Chatbot Handoff Failure Review",
+   "summary": "You read fifty failed chat or self-checkout cases and write the rules for when a person must take over.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Sample",
+     "do": [
+      "Pull abandoned, repeated and angry contacts with names removed",
+      "Include different languages, ages and access needs"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Code each as wrong answer, loop, missing option, machine fault or a need for judgment",
+      "Have a second reviewer code ten"
+     ]
+    },
+    {
+     "name": "Set triggers",
+     "do": [
+      "Send to a person after two failed tries, any mention of harm, fraud, bereavement or an accessibility need",
+      "Pass the history along"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Test fifteen new cases",
+      "Report the wait for a person and the failures that still slip through"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 60,
+     "can_dos": [
+      "retail-and-customer-service-60-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-060-9",
+   "name": "Private Feedback in Five Sentences",
+   "summary": "You give three pieces of honest, private feedback a week and learn from each teammate whether it was clear and fair.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Give situation, behavior, effect, question and next step in five sentences",
+      "Cut \"always,\" \"attitude\" and mind reading"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Choose a private spot within a day",
+      "Ask for their view before the next step",
+      "Give praise with the same detail"
+     ]
+    },
+    {
+     "name": "Follow",
+     "do": [
+      "Notice the next time they do it right and say so",
+      "Drop a point when you had the facts wrong"
+     ]
+    },
+    {
+     "name": "Improve",
+     "do": [
+      "Ask one teammate each week how it landed",
+      "Have your manager observe one talk and compare it with your notes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 60,
+     "can_dos": [
+      "retail-and-customer-service-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-060-10",
+   "name": "Closing Shift Lead Walk",
+   "summary": "You lead a full close for your manager's sign-off, with cash, floor, people and next-day opening all ready.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan back",
+     "do": [
+      "Set the last customer, final count and door time",
+      "Assign zones before the evening peak"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Walk the floor hourly",
+      "Handle one late customer, one absence and one register short without doing everybody's job yourself"
+     ]
+    },
+    {
+     "name": "Secure",
+     "do": [
+      "Count with two people",
+      "Check exits, coolers and alarm steps",
+      "Have staff leave together"
+     ]
+    },
+    {
+     "name": "Sign off",
+     "do": [
+      "Let the opening lead grade what they find",
+      "Fix the two lowest marks and close again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 60,
+     "can_dos": [
+      "retail-and-customer-service-60-hands-1",
+      "retail-and-customer-service-60-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-060-11",
+   "name": "Quiet Shopping Hour Lead",
+   "summary": "You plan and lead a calmer hour for customers who find noise, light and crowds hard, and check that it truly helps.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Meet autistic adults, parents or a disability group",
+      "Learn what matters, such as music, scanner beeps, announcements, lighting and seats"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Give each staff member one change and one phrase",
+      "Tell delivery teams and post the hour outside"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Walk the floor",
+      "Keep one register staffed and unhurried",
+      "Coach a teammate quietly when a habit breaks the calm"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask visitors what still hurt",
+      "Report attendance, sales and staff effort and decide whether to keep it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 60,
+     "can_dos": [
+      "retail-and-customer-service-60-hands-1",
+      "retail-and-customer-service-60-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-070-6",
+   "name": "Four Measures One Tradeoff Map",
+   "summary": "You chart satisfaction, first contact resolution, customer effort and cost for one center and show how pushing one can spoil another.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Define",
+     "do": [
+      "Write each formula and who is left out, such as customers who never answer surveys",
+      "Check how a repeat contact is counted"
+     ]
+    },
+    {
+     "name": "Chart",
+     "do": [
+      "Plot a year by contact type",
+      "Look for lower handle time beside more repeats"
+     ]
+    },
+    {
+     "name": "Trade off",
+     "do": [
+      "Model one choice, such as longer calls or wider refund authority",
+      "Show cost per resolved problem instead of cost per contact"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Recommend a balanced set to the owner or director",
+      "Remove one target that staff can meet by hurting customers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 70,
+     "can_dos": [
+      "retail-and-customer-service-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-070-7",
+   "name": "Repeat Complaint Root Fix",
+   "summary": "You find the largest cause of repeat complaints, fix it where it starts and watch it fall for eight weeks.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Group",
+     "do": [
+      "Read two hundred complaints yourself",
+      "Code by cause and not by department",
+      "Draw a Pareto chart"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Follow the top cause upstream to a product page, supplier, bill or promise",
+      "Ask the people there what they see"
+     ]
+    },
+    {
+     "name": "Fix",
+     "do": [
+      "Change the source with its owner",
+      "Keep a temporary answer ready for staff until it works"
+     ]
+    },
+    {
+     "name": "Verify",
+     "do": [
+      "Track repeats per thousand orders",
+      "Call five past complainers and have finance check the saving"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 70,
+     "can_dos": [
+      "retail-and-customer-service-70-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-070-8",
+   "name": "Fair Schedule Posting Season",
+   "summary": "You post schedules two weeks ahead for a season and hold to fairness rules when sales fall short.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the rules",
+     "do": [
+      "Include availability, rest between close and open, weekend share and local notice law",
+      "Publish how conflicts are settled"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Match forecast to skills",
+      "Count unwanted shifts per person",
+      "Ask before you change anyone's day"
+     ]
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "When hours must drop, share the cut by the stated rule",
+      "Tell each person yourself before the schedule is posted"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Report changes, short-notice calls, turnover and labor percent",
+      "Let staff pick one rule to improve"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 70,
+     "can_dos": [
+      "retail-and-customer-service-70-heart-1",
+      "retail-and-customer-service-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-070-9",
+   "name": "Store Year Operating Book",
+   "summary": "You run a store or service center through a year from one operating book and defend the results to its owner.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Set sales, margin, payroll, shrink, service and training targets by period",
+      "Write the event and hiring calendar"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Review weekly against the same week last year",
+      "Hire to a scorecard",
+      "Act on a variance before the period closes"
+     ]
+    },
+    {
+     "name": "Keep it whole",
+     "do": [
+      "Log complaints, injuries, turnover and audits beside the money",
+      "Show where you spent to protect service"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain three misses and three wins with source records",
+      "Hand next year's first-quarter plan to your deputy"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 70,
+     "can_dos": [
+      "retail-and-customer-service-70-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-070-10",
+   "name": "Hard Week Staff Listening Hour",
+   "summary": "You hold a standing half hour each week for staff to say what makes the work harder and remove one obstacle each time.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Open",
+     "do": [
+      "Choose a paid time and rotate it so every shift can come",
+      "Ask one question, such as \"what did you have to work around?\""
+     ]
+    },
+    {
+     "name": "Hear",
+     "do": [
+      "Write their words",
+      "Do not defend the policy in the meeting",
+      "Allow notes from people who will not speak"
+     ]
+    },
+    {
+     "name": "Remove",
+     "do": [
+      "Finish one small fix within seven days",
+      "Give a reason and date for bigger ones"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Post asked, done and refused",
+      "Compare turnover and absence by quarter and ask staff whether the hour is still worth it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 70,
+     "can_dos": [
+      "retail-and-customer-service-70-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-070-11",
+   "name": "Rival Store Service Exchange",
+   "summary": "You trade a day with a manager from a store in another trade and use what you see to fix one weak spot in yours.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Match",
+     "do": [
+      "Choose a business with a like problem, such as a pharmacy for queues or a library for returns",
+      "Agree on what stays private"
+     ]
+    },
+    {
+     "name": "Observe",
+     "do": [
+      "Time the wait, handoff and close",
+      "Follow one problem from customer to owner",
+      "Ask what they gave up to get it right"
+     ]
+    },
+    {
+     "name": "Host",
+     "do": [
+      "Let the other manager name your blind spot before you explain",
+      "Write it down in their words"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Test one borrowed practice for a month",
+      "Send back the measure and what you changed to make it fit"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 70,
+     "can_dos": [
+      "retail-and-customer-service-70-hands-1",
+      "retail-and-customer-service-70-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-080-6",
+   "name": "Current State Journey Wall",
+   "summary": "You build a journey map from real evidence and find the moment where customers lose most trust.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Choose one customer type and goal",
+      "Use ten interviews, contact records, web data and your own attempt",
+      "Mark assumptions in another color"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Lay out stages, actions, channels, feelings and backstage work",
+      "Put quotes and wait times on each stage"
+     ]
+    },
+    {
+     "name": "Find",
+     "do": [
+      "Score pain by how many and how badly",
+      "Look for gaps between departments that no one owns"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have three customers walk the wall and move cards",
+      "Agree on one owner for the worst moment"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 80,
+     "can_dos": [
+      "retail-and-customer-service-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-080-7",
+   "name": "Returns Journey Across Channels",
+   "summary": "You redesign the return of an online purchase in store, by mail and by chat and show the change in measures and in customers' words.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Baseline",
+     "do": [
+      "Record days to refund, contacts per return, cost and satisfaction by channel",
+      "Return three items yourself"
+     ]
+    },
+    {
+     "name": "Design",
+     "do": [
+      "Draw one service blueprint for all channels",
+      "Remove a step, printed form or repeated question",
+      "Protect the fraud check that works"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Prototype with staff and twenty customers",
+      "Launch at two sites beside two that keep the old way"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Compare measures and comments for eight weeks",
+      "Report who waits longer now and what you will do about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 80,
+     "can_dos": [
+      "retail-and-customer-service-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-080-8",
+   "name": "Struggling Shopper Design Panel",
+   "summary": "You redesign one task with the customers who find it hardest and use their success as the pass mark.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Recruit",
+     "do": [
+      "Pay older customers, people with low vision or limited reading, and people who pay with cash",
+      "Meet where they are comfortable"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Have each do the task, such as claiming a refund or comparing plans",
+      "Stay silent and note help calls and guesses"
+     ]
+    },
+    {
+     "name": "Redesign",
+     "do": [
+      "Change words, steps, seating or payment with them",
+      "Follow WCAG for screens"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Launch only when each group finishes unaided at the agreed rate",
+      "Tell the panel what changed and what did not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 80,
+     "can_dos": [
+      "retail-and-customer-service-80-heart-1",
+      "retail-and-customer-service-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-080-9",
+   "name": "AI Agent Handoff Rulebook",
+   "summary": "You decide which customer requests an AI agent may handle, test it on real cases and defend the handoff rules.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Place requests by harm if wrong, need for judgment and ease of undoing",
+      "Keep fraud, hardship, safety and grief with people"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Run a hundred past cases and thirty live volunteers",
+      "Score truth, tone, false promises and whether it admits not knowing"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Give the signal, time limit and history passed for every handoff",
+      "Tell customers they are talking to a machine"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have service staff and counsel attack the rules",
+      "Set the error rate that switches it off and who does it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 80,
+     "can_dos": [
+      "retail-and-customer-service-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-080-10",
+   "name": "Service Safari Field Day",
+   "summary": "You take a design team through four services in one day as customers and bring back moments worth borrowing or avoiding.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Brief",
+     "do": [
+      "Pick four unlike services, such as a transit pass office, repair shop, hotel desk and museum",
+      "Give each person a goal and a limit, such as cash only or no phone"
+     ]
+    },
+    {
+     "name": "Go",
+     "do": [
+      "Do the real task",
+      "Write time, signs, first words and the point of doubt",
+      "Keep staff and other customers out of photos"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Sort notes into welcome, orient, act, recover and leave",
+      "Name the principle behind each good moment"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Turn two principles into a sketch for your own journey",
+      "Test one with a customer within a week"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 80,
+     "can_dos": [
+      "retail-and-customer-service-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-080-11",
+   "name": "Welcome Call Experiment",
+   "summary": "You run a series of small controlled tests on one step of the customer journey and keep a log that others can trust.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a step such as first contact after purchase",
+      "Write hypothesis, measure, guardrail and sample size before you start"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Assign customers at random",
+      "Change one thing, such as timing or channel",
+      "Do not stop early because it looks good"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Report effect with its interval and opt-outs",
+      "Check that a group with less money or more trouble was not harmed"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Record the losers as fully as the winners",
+      "After four tests, tell the journey owner what to adopt and what to leave alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 80,
+     "can_dos": [
+      "retail-and-customer-service-80-hands-1",
+      "retail-and-customer-service-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-090-7",
+   "name": "Regional Rhythm Through Managers",
+   "summary": "You lead several stores or centers through their managers for a year using one rhythm of visits, reviews and shared fixes.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the rhythm",
+     "do": [
+      "Hold a weekly numbers call, monthly visit and quarterly plan",
+      "State what managers decide without you"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Walk with the manager, customers and newest associate",
+      "Ask what help is needed before you list faults"
+     ]
+    },
+    {
+     "name": "Spread",
+     "do": [
+      "Have the best site on each measure teach the weakest",
+      "Move people or money where the gap is widest"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Show gains across most sites and not one star",
+      "Let managers present the year and count decisions you no longer make"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 90,
+     "can_dos": [
+      "retail-and-customer-service-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-090-8",
+   "name": "Associate to Manager Academy",
+   "summary": "You build and run a nine-month program that turns associates into managers and tracks who gets in, finishes and succeeds.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Open the door",
+     "do": [
+      "Publish criteria",
+      "Invite applications instead of waiting for managers to nominate",
+      "Remove barriers such as unpaid study time"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Rotate through scheduling, cash, hiring, complaints and profit and loss",
+      "Tie each lesson to a task in the person's own store"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Use a live shift, a budget case and a hard conversation",
+      "Have two managers score each one separately before they talk"
+     ]
+    },
+    {
+     "name": "Track",
+     "do": [
+      "Compare promotion, one-year results and retention by group",
+      "Fix the stage where most people drop out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 90,
+     "can_dos": [
+      "retail-and-customer-service-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-090-9",
+   "name": "First Year Store Manager Mentor",
+   "summary": "You mentor one new manager through a hard first year and move from weekly rescue to quarterly questions.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Learn what they were good at before and what they now miss",
+      "Agree on three first-year aims and how to call for help"
+     ]
+    },
+    {
+     "name": "Work the year",
+     "do": [
+      "Prepare together for first firing, first stock count, first holiday peak and first bad audit",
+      "Review each within two days"
+     ]
+    },
+    {
+     "name": "Watch the person",
+     "do": [
+      "Ask about days off and who they can talk to",
+      "Tell your boss when the store, not the manager, is the problem"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Have them write the letter they needed on day one",
+      "Pass it to the next new manager with their permission"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 90,
+     "can_dos": [
+      "retail-and-customer-service-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-090-10",
+   "name": "Cross Site Complaint Learning Day",
+   "summary": "You gather staff from every site for a day in which customers explain real failures and teams leave with one shared fix.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Invite",
+     "do": [
+      "Ask three customers, with consent and payment, to tell what happened",
+      "Prepare them and the staff to listen without defense"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Mix sites at tables",
+      "Map how the failure could happen at each",
+      "Choose causes that cross more than one store"
+     ]
+    },
+    {
+     "name": "Commit",
+     "do": [
+      "Write one change to a standard, with owner, date and check",
+      "Tell the customers what it is"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Audit it at every site in sixty days",
+      "Send the customers and staff the honest result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 90,
+     "can_dos": [
+      "retail-and-customer-service-90-head-1",
+      "retail-and-customer-service-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-090-11",
+   "name": "Unannounced Audit Defense",
+   "summary": "You bring in an auditor from outside your region and defend your sites' standards, scores and follow-up from the evidence.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Open the books",
+     "do": [
+      "Give past audits, action logs, complaints and training records",
+      "Let the auditor choose sites and hours"
+     ]
+    },
+    {
+     "name": "Stay out",
+     "do": [
+      "Let them visit without warning managers",
+      "Collect differences between their scores and yours"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Defend each gap over ten points or accept it",
+      "Look for a site that scores well because it knows when you come"
+     ]
+    },
+    {
+     "name": "Correct",
+     "do": [
+      "Change the audit schedule, one standard and one weak action log",
+      "Have the auditor recheck in a quarter"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 90,
+     "can_dos": [
+      "retail-and-customer-service-90-head-1",
+      "retail-and-customer-service-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-100-6",
+   "name": "Service Theory in a New Trade",
+   "summary": "You use service research to design customer experience for a kind of business it has rarely studied, such as a repair cooperative or home battery service.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Review",
+     "do": [
+      "Read on service-dominant logic, the service-profit chain, waiting psychology, complaint recovery and customer effort",
+      "Note where findings failed to replicate"
+     ]
+    },
+    {
+     "name": "Translate",
+     "do": [
+      "List how the new business differs in risk, frequency, trust and who does the work",
+      "Mark which findings still hold"
+     ]
+    },
+    {
+     "name": "Design and test",
+     "do": [
+      "Write three propositions",
+      "Test each with customers and data over a season"
+     ]
+    },
+    {
+     "name": "Publish",
+     "do": [
+      "Present to a service scholar and the owners",
+      "State which borrowed idea did not survive"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 100,
+     "can_dos": [
+      "retail-and-customer-service-100-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-100-7",
+   "name": "Three Year Experience Strategy",
+   "summary": "You set a mid-size company's customer experience strategy and show after a year whether it earned its place.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Join churn, complaints, margins, staff turnover and fifty customer interviews",
+      "Find the two moments that decide whether people stay"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Write whom you will serve best and what you will stop doing",
+      "Link each investment to a customer outcome and to cash flow"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Get finance, product, stores and technology to sign one roadmap",
+      "Move budget from a project that is not working"
+     ]
+    },
+    {
+     "name": "Account",
+     "do": [
+      "Report retained customers, cost to serve and staff effect against a comparison",
+      "Give the board the misses first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 100,
+     "can_dos": [
+      "retail-and-customer-service-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-100-8",
+   "name": "Experience Leaders Practicum",
+   "summary": "You train a group of service leaders through live work, coaching and a public defense of what they changed.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Set the bar",
+     "do": [
+      "Write what a leader must do in research, design, operations, finance and people",
+      "Take a baseline with an unseen case"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Give a monthly studio on a real journey from a member's company",
+      "Require a frontline shift before any slides"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Watch each lead a hard cross-department meeting",
+      "Give feedback they must use within two weeks"
+     ]
+    },
+    {
+     "name": "Certify",
+     "do": [
+      "Have outside judges question results and side effects",
+      "Return a year later to see what lasted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 100,
+     "can_dos": [
+      "retail-and-customer-service-100-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-100-9",
+   "name": "Honesty Audit of Dark Patterns",
+   "summary": "You audit a company's pages, scripts and contracts for tricks and lead the removal of the ones that make money.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Look",
+     "do": [
+      "Try to cancel, decline, compare and complain as a customer",
+      "Capture hidden fees, forced continuity, false scarcity and shaming words"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Compare with consumer-protection law and plain fairness",
+      "Estimate revenue and complaints tied to each"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Take the most profitable trick to leadership first",
+      "Test the honest version and report the cost truthfully"
+     ]
+    },
+    {
+     "name": "Guard",
+     "do": [
+      "Write a rule and owner for new designs",
+      "Repeat the audit in six months and publish the count found and removed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 100,
+     "can_dos": [
+      "retail-and-customer-service-100-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-100-10",
+   "name": "Automation With Staff Impact Study",
+   "summary": "You study what self-service or AI did to customers and workers at once and use it to reset strategy.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Compare matched sites before and after",
+      "Choose measures for resolution, wait, abandoned contacts, pay, hours, workload and turnover"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Interview workers whose tasks vanished or grew harder and customers who gave up",
+      "Keep them anonymous"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Report who gained and who paid, with intervals",
+      "Price retraining and human cover into the real saving"
+     ]
+    },
+    {
+     "name": "Reset",
+     "do": [
+      "Recommend expand, redesign or withdraw",
+      "Get commitments on retraining and human access, and check them in a year"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 100,
+     "can_dos": [
+      "retail-and-customer-service-100-heart-1",
+      "retail-and-customer-service-100-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-retail-and-customer-service-100-11",
+   "name": "Strategy Defense Before Skeptics",
+   "summary": "You defend a customer experience strategy before a finance chief, a frontline worker, a customer advocate and a researcher.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Put the strategy on six pages with evidence, cost, risks and alternatives you rejected",
+      "Send it a week early"
+     ]
+    },
+    {
+     "name": "Face them",
+     "do": [
+      "Give five minutes, then ninety of questions",
+      "Show the source for any figure asked about"
+     ]
+    },
+    {
+     "name": "Yield or hold",
+     "do": [
+      "Change a claim when the evidence is against it",
+      "Explain why you keep one unpopular choice"
+     ]
+    },
+    {
+     "name": "Revise",
+     "do": [
+      "Issue the new version with a list of changes",
+      "Have each skeptic write what would still make them vote no"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "retail-and-customer-service",
+     "rung": 100,
+     "can_dos": [
+      "retail-and-customer-service-100-head-1",
+      "retail-and-customer-service-100-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

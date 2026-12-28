@@ -1,0 +1,1023 @@
+{
+ "ladder": "hangul",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-hangul-letters-and-sounds-1",
+   "name": "Mouth Shape Letter Cards",
+   "summary": "The learner makes a deck of 24 cards, one for each basic Hangul letter, with a small drawing on each that shows where the shape comes from: the mouth and tongue for consonants, and a dot, a flat line and an upright line for vowels. At the end there is a full deck and a child who can explain why the alphabet looks the way it does.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn how the letters were designed",
+     "do": [
+      "Read a library book or beginner chart that shows how the Hangul letters were designed",
+      "Say the sounds ㄱ, ㄴ, ㅁ, ㅅ and ㅇ slowly and feel where your tongue and lips are",
+      "Write down in your own words what the dot or short stroke, the flat line and the upright line are for in vowels"
+     ]
+    },
+    {
+     "name": "Make the 14 consonant cards",
+     "do": [
+      "Cut 14 cards and write one basic consonant on each, top to bottom and left to right",
+      "On the five cards for ㄱ, ㄴ, ㅁ, ㅅ and ㅇ, draw a small mouth or tongue picture that matches the shape",
+      "On the other cards, mark the extra stroke that was added to one of those five shapes"
+     ]
+    },
+    {
+     "name": "Make the 10 vowel cards",
+     "do": [
+      "Cut 10 cards and write one basic vowel on each",
+      "Color the long line one color and the short stroke another color on every card",
+      "Sort the vowel cards into upright ones and flat ones"
+     ]
+    },
+    {
+     "name": "Explain the deck",
+     "do": [
+      "Show the deck to a family member and explain that Hangul is an alphabet that was built on purpose",
+      "Pick three consonant cards and show with your own mouth where each shape comes from",
+      "Put the deck away and write all 24 letters from memory, then check them against the cards"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "letters-and-sounds",
+     "can_dos": [
+      "hangul-1-head-1",
+      "hangul-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-letters-and-sounds-2",
+   "name": "Two Week Letter Practice",
+   "summary": "The learner practices the 24 basic letters for ten minutes every day for fourteen days and keeps a running list of the letters that still get mixed up. At the end there is a filled-in practice chart and a mix-up list that has shrunk.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the chart",
+     "do": [
+      "Draw a 14-box chart and hang it where you will see it every day",
+      "Pick the same ten minutes each day and tell your family when it is",
+      "Start a page called Letters I Mix Up and leave room to add to it"
+     ]
+    },
+    {
+     "name": "Week one, every day",
+     "do": [
+      "Read the letters aloud each day from a chart or cards, and tick the box",
+      "Add every letter you got wrong to the mix-up list, next to the letter you confused it with",
+      "If you miss a day, write down why and start again the next day"
+     ]
+    },
+    {
+     "name": "Week two, fix the mix-ups",
+     "do": [
+      "Start each day with the letters on the mix-up list",
+      "Say out loud what is different about each pair you confuse, such as ㅏ and ㅓ",
+      "Cross a letter off the list once you get it right three days in a row"
+     ]
+    },
+    {
+     "name": "Show the chart",
+     "do": [
+      "Ask a family member to shuffle 24 letter cards and hold them up one at a time",
+      "Read all 14 consonants and 10 vowels aloud in that shuffled order",
+      "Show your chart and your mix-up list, and say which letters you still need to watch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "letters-and-sounds",
+     "can_dos": [
+      "hangul-1-heart-1",
+      "hangul-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-letters-and-sounds-3",
+   "name": "Hangul Letter Hunt",
+   "summary": "The family goes somewhere real Korean writing shows up, such as a grocery shop that sells Korean food or the world-languages shelf at a library, and the learner hunts for basic letters hiding inside the printed blocks. The learner comes home with a hunt sheet showing every one of the 24 letters found and read aloud.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Get ready to hunt",
+     "do": [
+      "Make a hunt sheet with the 24 basic letters and a box next to each",
+      "With a parent, choose a nearby place where there will be Korean writing on signs, packets or books",
+      "Practice reading the 24 letters aloud once before you leave"
+     ]
+    },
+    {
+     "name": "Hunt for the letters",
+     "do": [
+      "Find each basic letter inside real printed words and tick it off",
+      "Say the sound of each letter quietly as you find it",
+      "Copy down three whole blocks that contain letters you know, to look at later"
+     ]
+    },
+    {
+     "name": "Show what you found",
+     "do": [
+      "At home, point to each letter on your sheet in a mixed-up order and read it aloud to a family member",
+      "Circle the basic letters you can see inside the three blocks you copied",
+      "Say which letters were hardest to spot in print and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "letters-and-sounds",
+     "can_dos": [
+      "hangul-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "korean",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-letters-and-sounds-4",
+   "name": "Write All Twenty-Four",
+   "summary": "The learner learns to write the letters in small groups with the right stroke order, passing a quick check on each group before moving on. It ends with a clean page of all 24 letters written from memory in front of someone.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the stroke rule",
+     "do": [
+      "Find a stroke-order chart for Hangul in a library book or a free beginner worksheet",
+      "Explain the rule out loud: top to bottom, left to right",
+      "Trace each of the 24 letters once, following the numbered strokes"
+     ]
+    },
+    {
+     "name": "Pass the consonants",
+     "do": [
+      "Practice the first seven consonants on squared paper until they look even",
+      "Practice the next seven consonants the same way",
+      "Cover the chart and write all 14 while a family member watches your stroke order"
+     ]
+    },
+    {
+     "name": "Pass the vowels",
+     "do": [
+      "Practice the ten basic vowels, long line first where the chart shows it",
+      "Cover the chart and write all ten while a family member watches",
+      "Read back each vowel you wrote"
+     ]
+    },
+    {
+     "name": "The from-memory page",
+     "do": [
+      "On a blank page with no chart in sight, write all 24 basic letters",
+      "Check your page against the chart and fix any letter that is wrong or missing",
+      "Read the whole page aloud, then read it again in the order a family member points"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "letters-and-sounds",
+     "can_dos": [
+      "hangul-1-hands-2",
+      "hangul-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-letters-and-sounds-5",
+   "name": "Letter Bingo Night",
+   "summary": "In one weekend the learner builds a Hangul letter bingo game and then runs it for the family as the caller, reading every letter aloud. At the end there is a home-made game in a box and a family that knows a little about how Hangul works.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the game",
+     "do": [
+      "Draw four bingo boards, each with a different mix of the 24 basic letters",
+      "Make 24 calling cards, one for each letter",
+      "Collect buttons or dried beans to use as markers, and find a box for the game"
+     ]
+    },
+    {
+     "name": "Practice being the caller",
+     "do": [
+      "Shuffle the calling cards and read the whole pile aloud twice",
+      "Set aside any card you hesitated on and practice it five more times",
+      "Plan a one-minute opening that tells players how consonant and vowel shapes were designed"
+     ]
+    },
+    {
+     "name": "Run the game night",
+     "do": [
+      "Give your one-minute opening about how Hangul was built",
+      "Call at least two full games, reading each letter aloud without help",
+      "Check the first full board by reading back each covered letter"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "letters-and-sounds",
+     "can_dos": [
+      "hangul-1-hands-1",
+      "hangul-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-syllable-blocks-1",
+   "name": "Block Builder Tiles",
+   "summary": "The learner makes a set of letter tiles and square frames, then uses them to build syllable blocks and show the stacking rules. At the end there is a working tile set and a child who can explain where each letter goes in a block.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the tile set",
+     "do": [
+      "Cut card tiles for the basic consonants and vowels, with two or three of the common ones",
+      "Color consonant tiles one color and vowel tiles another",
+      "Draw four empty square frames on card to build blocks inside"
+     ]
+    },
+    {
+     "name": "Build blocks two ways",
+     "do": [
+      "Build five blocks with an upright vowel, placing it to the right of the first consonant",
+      "Build five blocks with a flat vowel, placing it below the first consonant",
+      "Build three blocks that start with a vowel sound, using the silent ㅇ in the first spot"
+     ]
+    },
+    {
+     "name": "Add the bottom consonant",
+     "do": [
+      "Build five blocks that have a final consonant at the bottom",
+      "Copy every block you built onto squared paper so each fills one square",
+      "Read each block aloud as you write it"
+     ]
+    },
+    {
+     "name": "Teach the rules",
+     "do": [
+      "Use the tiles to show a family member the rules for upright vowels, flat vowels, silent ㅇ and final consonants",
+      "Build 나무, 바다 and 우유 with the tiles and explain why each block is shaped the way it is",
+      "Answer one question from your listener by building a new block"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "syllable-blocks",
+     "can_dos": [
+      "hangul-2-head-1",
+      "hangul-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-syllable-blocks-3",
+   "name": "Ten Word Dictation Ladder",
+   "summary": "The learner takes short dictations of simple words, starting with two-letter blocks and working up to words with a final consonant, and passes each level before moving on. It ends with a ten-word dictation written in well-shaped blocks in front of someone.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up the dictation",
+     "do": [
+      "Find a beginner word list with sound recordings, or a relative or neighbor who speaks Korean and will read words aloud at home with a parent in the room",
+      "Sort the words into two piles: blocks with no bottom consonant, and blocks with one",
+      "Agree on a signal for asking to hear a word again when you are unsure"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Level one, open blocks",
+     "do": [
+      "Listen to five words such as 나무 and 바다 and write each in blocks on squared paper",
+      "Ask to hear any word again before you guess",
+      "Check your words against the list and rewrite any that were wrong"
+     ]
+    },
+    {
+     "name": "Level two, bottom consonants",
+     "do": [
+      "Listen to five words that have a final consonant and write each in blocks",
+      "Check that every final consonant sits at the bottom of its block",
+      "Repeat the level on another day until you get four out of five"
+     ]
+    },
+    {
+     "name": "The ten-word dictation",
+     "do": [
+      "Take a ten-word dictation of mixed simple words with someone watching you write",
+      "Read all ten words back from your own Hangul, with no romanized spelling on the page",
+      "Mark it together and say what tripped you up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "syllable-blocks",
+     "can_dos": [
+      "hangul-2-hands-2",
+      "hangul-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-syllable-blocks-4",
+   "name": "Snack Shelf Reading Trip",
+   "summary": "The family visits a place with real Korean print, such as a shop that sells Korean snacks or a library with Korean picture books, and the learner sounds out simple words straight from the Hangul. The learner comes home with a list of ten real words read in the wild.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Warm up",
+     "do": [
+      "Read 나무, 바다 and 우유 aloud, sounding out each block",
+      "With a parent, pick a nearby place where there will be Korean words on packets, signs or books",
+      "Pack a small notebook and a pencil"
+     ]
+    },
+    {
+     "name": "Read in the wild",
+     "do": [
+      "Find ten short words made only of letters you know and copy each into your notebook",
+      "Sound out each word block by block from the Hangul, covering any romanized spelling with your thumb",
+      "Put a star next to any word you are not sure of and ask an adult or a staff member how it is said"
+     ]
+    },
+    {
+     "name": "Read the list at home",
+     "do": [
+      "Read all ten words aloud to a family member from your notebook",
+      "For two of the words, explain how the letters are stacked in each block",
+      "Say which starred words you asked about and what you learned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "syllable-blocks",
+     "can_dos": [
+      "hangul-2-hands-1",
+      "hangul-2-heart-1"
+     ]
+    },
+    {
+     "ladder": "korean",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-syllable-blocks-5",
+   "name": "Cover the Roman Letters",
+   "summary": "For two weeks the learner makes a pact to read Korean words only from the Hangul, covering every romanized spelling with a paper strip and reading three new words a day. It ends with a word jar of about forty slips that the learner can read with no romanized hints.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Write the pact on a card: I read from Hangul, and I ask when I am unsure",
+      "Cut a paper strip to cover romanized spellings in your beginner book or word list",
+      "Find a jar and cut a pile of blank slips"
+     ]
+    },
+    {
+     "name": "Three words a day",
+     "do": [
+      "Each day, sound out three new simple words block by block with the strip in place",
+      "Write each word in Hangul on a slip and drop it in the jar",
+      "Write any word you could not work out on an ask-about list and ask someone or check a recording"
+     ]
+    },
+    {
+     "name": "Empty the jar",
+     "do": [
+      "Tip out the jar and read every slip aloud to a family member",
+      "Put the slips you missed back in and read them again the next day",
+      "Show your ask-about list and tell what you found out for each word"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "syllable-blocks",
+     "can_dos": [
+      "hangul-2-heart-1",
+      "hangul-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-tense-sounds-and-finals-1",
+   "name": "Three Kinds of Consonant Chart",
+   "summary": "The learner makes a wall chart of the plain, aspirated and tense consonant sets, such as ㄱ ㅋ ㄲ and ㅂ ㅍ ㅃ, with a tissue test for each, plus a panel of compound vowels and the seven final sounds. At the end there is a chart on the wall and a child who can explain why it is laid out that way.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hear the three kinds",
+     "do": [
+      "Listen to recordings of 가 카 까, 다 타 따, 바 파 빠, 자 차 짜 and 사 싸",
+      "Hold a tissue in front of your mouth: it flutters most for the aspirated ones and hardly at all for the tense ones",
+      "Write what you notice about each set in your own words"
+     ]
+    },
+    {
+     "name": "Draw the chart",
+     "do": [
+      "Draw one row per set, plain then aspirated then tense",
+      "Add a panel of compound vowels such as ㅐ, ㅔ, ㅘ, ㅝ and ㅢ, showing the two simple vowels inside each",
+      "Add a box with the seven final sounds and three letters that share one of them, such as ㄷ, ㅅ and ㅈ at the bottom of a block"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Hang the chart and walk a family member through each row",
+      "Do the tissue test for them on one set",
+      "Answer why so many different final letters end up with one of only seven sounds"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "tense-sounds-and-finals",
+     "can_dos": [
+      "hangul-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-tense-sounds-and-finals-2",
+   "name": "Ga Ka Kka Ear Training",
+   "summary": "For three weeks the learner does five minutes of listening a day, telling plain, aspirated and tense sounds apart from recordings or a Korean-speaking relative, and asking to hear again instead of guessing. At the end there is a score sheet showing the ear getting sharper and a child who asks when unsure.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Make three cards for each set, such as 가, 카 and 까",
+      "Find beginner recordings of each syllable, or ask a Korean-speaking relative to say them at home",
+      "Agree a signal for asking to hear it again"
+     ]
+    },
+    {
+     "name": "Listen every day",
+     "do": [
+      "Each day, listen to ten syllables in mixed order and hold up the card you hear",
+      "Ask to hear it again whenever you are not sure, and mark how often you asked",
+      "Note which pairs you mix up most"
+     ]
+    },
+    {
+     "name": "Final check",
+     "do": [
+      "Take a twenty-syllable listening check with a family member playing the recordings",
+      "Say which sound you heard for each and ask again when unsure",
+      "Compare your first day's sheet with the last and say what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "tense-sounds-and-finals",
+     "can_dos": [
+      "hangul-3-heart-1"
+     ]
+    },
+    {
+     "ladder": "korean",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-tense-sounds-and-finals-3",
+   "name": "Double Final Dictation",
+   "summary": "The learner works through short dictations of words with tense and aspirated consonants, compound vowels and final consonants, ending with double finals such as in 읽다, 앉다, 닭 and 값. It ends with a twenty-word dictation written cleanly in front of someone.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather the words",
+     "do": [
+      "Make three lists from a beginner book with recordings: tense and aspirated words such as 토끼 and 아빠, compound-vowel words such as 과자 and 의사, and double-final words such as 읽다 and 앉다",
+      "Read each list aloud once from the page",
+      "Agree with a family member who will play or read the words"
+     ]
+    },
+    {
+     "name": "Pass each list",
+     "do": [
+      "Write each list from dictation on squared paper, one block per square",
+      "Check against the book and rewrite any block that is wrong",
+      "Pass a list when you get nine out of ten, then move to the next"
+     ]
+    },
+    {
+     "name": "The final dictation",
+     "do": [
+      "Write twenty mixed words from dictation with someone watching",
+      "Read all twenty back aloud from your own writing",
+      "Point out each double final and say which of its two letters is sounded in that word"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "tense-sounds-and-finals",
+     "can_dos": [
+      "hangul-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-tense-sounds-and-finals-4",
+   "name": "Korean Keyboard Map",
+   "summary": "The learner sets a family phone or computer keyboard to Korean, draws a paper map of where every letter sits, and types a list of thirty words, including tense consonants with the shift key. At the end there is a paper keyboard map and a typed word list the learner can print or show.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Switch the keyboard",
+     "do": [
+      "With a parent, add a Korean keyboard in the device's language settings",
+      "Find the key that switches between languages",
+      "Type your own name's sound in Hangul as a first test"
+     ]
+    },
+    {
+     "name": "Draw the map",
+     "do": [
+      "Draw a paper keyboard and write where each consonant and vowel sits",
+      "Mark which letters need the shift key, such as the tense ㄲ and ㅆ",
+      "Practice ten minutes a day from the paper map, looking at the screen less each day"
+     ]
+    },
+    {
+     "name": "Type and show",
+     "do": [
+      "Type thirty words, including ones with tense consonants, compound vowels and final consonants",
+      "Check each word against your book and fix the typing",
+      "Show the list to a family member and type a word they choose while they watch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "tense-sounds-and-finals",
+     "can_dos": [
+      "hangul-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "korean",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-syllable-blocks-6",
+   "name": "Label the House in Hangul",
+   "summary": "Write six Korean labels in square, balanced blocks and stick them on the things they name.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose words",
+     "do": [
+      "Take 나무, 우유, 모자, 바나나, 구두 and 비누 from a teacher or book with sound",
+      "Hear each before you write it"
+     ]
+    },
+    {
+     "name": "Build the blocks",
+     "do": [
+      "Draw a square for each syllable",
+      "Put an upright vowel to the right and a flat vowel below, with ㅇ standing silent where a vowel begins"
+     ]
+    },
+    {
+     "name": "Write and stick",
+     "do": [
+      "Copy each word from dictation on a card",
+      "Hang it on the thing or its picture"
+     ]
+    },
+    {
+     "name": "Read the tour",
+     "do": [
+      "Walk round and read every label aloud with no roman letters",
+      "Have a helper swap two and catch the mix-up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "syllable-blocks",
+     "can_dos": [
+      "hangul-2-hands-2",
+      "hangul-2-hands-1",
+      "hangul-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-tense-sounds-and-finals-6",
+   "name": "Seven Doors at the Bottom",
+   "summary": "Sort thirty words by the final sound they really end with and show why many letters share seven sounds.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make seven doors",
+     "do": [
+      "Head columns with ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ and ㅇ",
+      "Write one sure word under each"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Place words such as 옷, 꽃, 낮, 부엌, 앞 and 밖 by ear from a dictionary's audio",
+      "Check that 옷, 꽃 and 낮 land behind the same door"
+     ]
+    },
+    {
+     "name": "Try the doubles",
+     "do": [
+      "Add 닭 and 값",
+      "Note which one of the two letters you hear when nothing follows"
+     ]
+    },
+    {
+     "name": "Explain it",
+     "do": [
+      "Say why the spelling keeps the original letter",
+      "Write five of the words from dictation and check the finals"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "tense-sounds-and-finals",
+     "can_dos": [
+      "hangul-3-head-1",
+      "hangul-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-tense-sounds-and-finals-7",
+   "name": "Three Hundred Keys a Day",
+   "summary": "Learn to type Korean on the standard two-set keyboard without looking, using words full of tense sounds and joined vowels.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the halves",
+     "do": [
+      "Find consonants under the left hand and vowels under the right",
+      "Type 가, 까, 과 and 꽈 and watch the block build itself"
+     ]
+    },
+    {
+     "name": "Drill the hard ones",
+     "do": [
+      "Use shift for ㄲ, ㄸ, ㅃ, ㅆ and ㅉ",
+      "Build ㅘ, ㅝ and ㅢ from two keys"
+     ]
+    },
+    {
+     "name": "Type real words",
+     "do": [
+      "Copy ten a day, such as 토끼, 병원, 의사, 읽다 and 앉다",
+      "Count keystrokes and errors in five minutes"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Type eight words as someone reads them",
+      "Have them check finals and tense letters"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "tense-sounds-and-finals",
+     "can_dos": [
+      "hangul-3-hands-2",
+      "hangul-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-reading-and-writing-hangul-6",
+   "name": "Letters That Move Next Door",
+   "summary": "Make a two-line chart that shows how twenty words are spelled and how they are really said.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write both lines",
+     "do": [
+      "Put 한국어 over 한구거 and 감사합니다 over 감사함니다",
+      "Draw an arrow from each final that moves"
+     ]
+    },
+    {
+     "name": "Sort by change",
+     "do": [
+      "Group words such as 음악, 옷이, 국물, 입니다, 신라 and 좋다 into carried over, turned nasal, turned into ㄹ or breathed",
+      "Add your own to each"
+     ]
+    },
+    {
+     "name": "Check with audio",
+     "do": [
+      "Predict each before you play the dictionary's sound",
+      "Mark the ones that fooled you"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Have someone cover the bottom line and test you on ten",
+      "Explain the rule for two in your own words"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "reading-and-writing-hangul",
+     "can_dos": [
+      "hangul-4-head-1",
+      "hangul-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-reading-and-writing-hangul-7",
+   "name": "Menu and Signs Reading Walk",
+   "summary": "Read Hangul in the wild at a Korean restaurant, market or street view with your family and check what you read.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Practice endings you will meet, such as 국, 밥, 면, 탕 and 집",
+      "Agree that nobody opens a translation app until the end"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Say ten signs or dishes aloud at a steady pace",
+      "Write them down in Hangul"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "With a parent there, order or point to one item in Korean and listen to how the speaker says it",
+      "Repeat it once"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Look up all ten with audio",
+      "Mark letters misread, sounds not joined and words new to you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "reading-and-writing-hangul",
+     "can_dos": [
+      "hangul-4-hands-1",
+      "hangul-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-reading-and-writing-hangul-8",
+   "name": "Picture Book in One Breath a Line",
+   "summary": "Prepare a short Korean picture book until you can read it aloud to someone without stopping inside a word.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a book with one or two lines a page and a recording",
+      "Listen once with eyes on the words"
+     ]
+    },
+    {
+     "name": "Mark it",
+     "do": [
+      "Draw a small curve under each final that carries over and a slash where a breath fits",
+      "Circle new words"
+     ]
+    },
+    {
+     "name": "Read daily",
+     "do": [
+      "Record one page a day and compare it with the speaker",
+      "Fix two sounds before moving on"
+     ]
+    },
+    {
+     "name": "Read to someone",
+     "do": [
+      "Read the whole book aloud with pictures showing",
+      "Have them raise a hand at any page that lost its rhythm"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "reading-and-writing-hangul",
+     "can_dos": [
+      "hangul-4-hands-1",
+      "hangul-4-head-1",
+      "hangul-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-reading-and-writing-hangul-9",
+   "name": "Five Sentences for Grandmother",
+   "summary": "Write and send a correctly spaced card of five sentences in Hangul to someone who reads Korean.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the person",
+     "do": [
+      "Pick a relative, teacher or family friend",
+      "Ask a teacher which speech level suits them"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Copy phrases such as 안녕하세요, 잘 지내세요 and 감사합니다 from a book",
+      "Join them into a greeting, news, a question, a thanks and a closing"
+     ]
+    },
+    {
+     "name": "Space it",
+     "do": [
+      "Attach particles such as 은, 는, 을 and 를 to the word before and leave a space between words",
+      "Read it aloud to find gaps you missed"
+     ]
+    },
+    {
+     "name": "Check and send",
+     "do": [
+      "Have a reader mark spacing and spelling",
+      "Write the clean copy by hand and send it with a parent"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "reading-and-writing-hangul",
+     "can_dos": [
+      "hangul-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-reading-and-writing-hangul-10",
+   "name": "Romanization Goes in the Drawer",
+   "summary": "Prove to a teacher that you read from Hangul alone, using a page you have never seen and only audio to correct yourself.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Clear the crutches",
+     "do": [
+      "Cover or delete roman spellings in your notes",
+      "List five they made you say wrongly, such as 어 or 으"
+     ]
+    },
+    {
+     "name": "Practice cold reads",
+     "do": [
+      "Take a new sign, label or short notice daily",
+      "Read, listen, then read again"
+     ]
+    },
+    {
+     "name": "Take the test",
+     "do": [
+      "Read a new page of about eight lines while the teacher marks sound changes and pauses",
+      "Do not stop to translate"
+     ]
+    },
+    {
+     "name": "Fix your own",
+     "do": [
+      "Listen to the audio and name three mistakes before the teacher does",
+      "Read those lines again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "reading-and-writing-hangul",
+     "can_dos": [
+      "hangul-4-heart-1",
+      "hangul-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hangul-reading-and-writing-hangul-11",
+   "name": "Caption the Family Album in Korean",
+   "summary": "Write short Hangul captions for twelve family photos and read them aloud in order as a story.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draft",
+     "do": [
+      "Write one short sentence a photo from patterns your teacher or book gives, such as \"여기는 바다예요\"",
+      "Say who, where or what in each"
+     ]
+    },
+    {
+     "name": "Check the block shapes",
+     "do": [
+      "Look for finals tucked at the bottom and vowels on the correct side",
+      "Rewrite any that lean or drift"
+     ]
+    },
+    {
+     "name": "Check the sentence",
+     "do": [
+      "Have a Korean reader correct particles and spacing",
+      "Keep the marked copy"
+     ]
+    },
+    {
+     "name": "Present it",
+     "do": [
+      "Turn the pages and read with joined sounds",
+      "Have the family match two captions to photos you have moved"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hangul",
+     "rung": "reading-and-writing-hangul",
+     "can_dos": [
+      "hangul-4-hands-2",
+      "hangul-4-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

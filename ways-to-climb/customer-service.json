@@ -1,0 +1,486 @@
+{
+ "ladder": "customer-service",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-customer-service-greets-and-listens-4",
+   "name": "Order Echo Drill",
+   "summary": "The helper repeats requests back until nobody gets the wrong thing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set and serve",
+     "do": [
+      "Make a pretend counter with ten items",
+      "Listen to the end",
+      "Say it back before moving"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Try long orders and grumpy customers",
+      "Use the same kind voice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "customer-service",
+     "rung": "greets-and-listens",
+     "can_dos": [
+      "customer-service-1-hands-2",
+      "customer-service-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-customer-service-greets-and-listens-1",
+   "name": "Pop-Up Family Lending Desk",
+   "summary": "The learner builds a lending desk at home for the family's books, games or puzzles and runs it for an evening. Every family member who comes is greeted at once, listened to until they finish, and has their request said back before the learner fetches it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the desk",
+     "do": [
+      "Choose what your desk lends and set the items out neatly on a table or shelf",
+      "Make a sign with the desk's name and opening time",
+      "Make a simple borrowing sheet with columns for who, what and when it comes back"
+     ]
+    },
+    {
+     "name": "Practice the two skills",
+     "do": [
+      "Write a short, friendly greeting that offers help, and practice it in a mirror with a smile and a clear voice",
+      "Practice looking up from a task the moment a parent walks to the desk",
+      "Practice the say-back: a parent gives a long request, you wait until the end, then repeat it in your own words"
+     ]
+    },
+    {
+     "name": "Open the desk",
+     "do": [
+      "Open at the time on your sign and serve at least four visits from family members",
+      "Greet each one within a moment of their arrival, even if you are busy writing",
+      "Listen to each request to the end, say it back, then fetch the item and fill in the sheet",
+      "Ask each customer how the visit felt and what you could do better next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "customer-service",
+     "rung": "greets-and-listens",
+     "can_dos": [
+      "customer-service-1-hands-1",
+      "customer-service-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-customer-service-greets-and-listens-3",
+   "name": "First Seconds Greeting Scout",
+   "summary": "The learner goes on a family errand run as a greeting scout, watching what happens in the first few seconds at three different counters or desks and how it feels to be the customer. They come back with a scout report and a short talk on what a customer is and why the greeting matters.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready to scout",
+     "do": [
+      "Talk with a parent about what a customer is: anyone you serve, at a stand, a school store, a library desk or a club table",
+      "List three places where you are the customer and three where you could be the one serving",
+      "Make a scout sheet with boxes for: looked up, smiled, spoke clearly, offered help, how I felt"
+     ]
+    },
+    {
+     "name": "Scout three counters",
+     "do": [
+      "Visit three different places with a parent, such as a small shop, a library desk and a market stall",
+      "At each one, quietly notice what happens in the first few seconds after you walk up",
+      "Fill in your scout sheet once you are outside, and never point at or name the person who served you"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Give the scout report",
+     "do": [
+      "Compare your three sheets and pick the visit that felt best and say what made it so",
+      "Explain to the family what a customer is and why the first few seconds change how the whole visit feels",
+      "Show the greeting you would use yourself, using the best things you saw"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "customer-service",
+     "rung": "greets-and-listens",
+     "can_dos": [
+      "customer-service-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-customer-service-handles-a-complaint-calmly-1",
+   "name": "Complaint Role-Play Trials",
+   "summary": "Family members play unhappy customers with real-sounding problems, and the learner handles each one with the five steps: listen to the end, thank them, apologize for the problem, say what can be done, then do it or bring the adult. The trial ends with a parent signing off on three calm handlings in a row.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the steps",
+     "do": [
+      "Write the five steps on a card in your own words",
+      "Explain to a parent why arguing back makes a problem bigger"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Handle four easy pretend complaints, saying the problem back before answering",
+      "Handle two where the right answer is to bring the adult in charge"
+     ]
+    },
+    {
+     "name": "Pass the trial",
+     "do": [
+      "Handle three harder pretend complaints in a row, staying calm and offering only the fix the rule allows",
+      "Ask the family which step you did best and which to work on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "customer-service",
+     "rung": "handles-a-complaint-calmly",
+     "can_dos": [
+      "customer-service-3-head-1",
+      "customer-service-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-customer-service-handles-a-complaint-calmly-2",
+   "name": "Our Fix-It Rule Card",
+   "summary": "With the adult in charge of a real stand, school store or desk, the learner writes the refund, exchange or replacement rule as a one-page card: which cases the learner may settle, and which always go to the adult. The card stays at the counter.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find out the rule",
+     "do": [
+      "Ask the adult in charge what happens when something is broken, wrong or not wanted",
+      "Write down which fixes the learner may give and which only the adult may give, including any money back"
+     ]
+    },
+    {
+     "name": "Make the card",
+     "do": [
+      "Write the rule on one page in plain words, with a column for child can settle and one for adult only",
+      "Have the adult in charge check and sign off the wording"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Have a family member give eight made-up cases and sort each with the card",
+      "Explain the rule to the adult in charge without reading it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "customer-service",
+     "rung": "handles-a-complaint-calmly",
+     "can_dos": [
+      "customer-service-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-customer-service-greets-and-listens-5",
+   "name": "Look Up From the Task",
+   "summary": "Train yourself to leave a half-done job and greet an arriving customer within about five seconds.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Lay out a job such as folding towels or sorting cards at a pretend counter",
+      "Ask a family member to walk in at surprise times"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Stop your hands, look up and say hello with an offer of help",
+      "If you are already serving, give a nod and \"I'll be right with you\"",
+      "Go back to the task without losing your place"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Have the family member count the seconds for ten arrivals",
+      "Reach nine out of ten in time",
+      "Let them say which greeting felt warmest and why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "customer-service",
+     "rung": "greets-and-listens",
+     "can_dos": [
+      "customer-service-1-hands-1",
+      "customer-service-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-customer-service-handles-a-complaint-calmly-6",
+   "name": "Say It Back Before You Fix",
+   "summary": "Practice restating a complaint so well that the customer says \"yes, that's it\" before you offer anything.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Have a family member invent eight problems such as wrong size, melted snack or late order",
+      "Ask them to include one detail that matters"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Listen to the last word",
+      "Say \"so the problem is\" and give the detail back",
+      "Add \"I'm sorry that happened\" and then name the allowed fix"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Count how many times you got a \"yes\" on the first try",
+      "Reach seven of eight",
+      "Explain what happens when you skip straight to the fix"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "customer-service",
+     "rung": "handles-a-complaint-calmly",
+     "can_dos": [
+      "customer-service-3-hands-1",
+      "customer-service-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-customer-service-handles-a-complaint-calmly-7",
+   "name": "Step Back and Get Help",
+   "summary": "Show an adult exactly how you would leave a counter when a customer shouts, threatens, grabs or refuses to go.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "Walk your stand or desk with the adult",
+      "Find the clear path away",
+      "Agree on a code phrase and where the adult will be"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Stop serving, step back and say \"I'll get the manager\" in a level voice",
+      "Leave money and goods behind",
+      "Do not argue or touch anyone"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Respond to five acted cases, two of them only grumpy",
+      "Choose stay or go for each",
+      "Have the adult confirm that you reached them quickly every time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "customer-service",
+     "rung": "handles-a-complaint-calmly",
+     "can_dos": [
+      "customer-service-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-customer-service-handles-a-complaint-calmly-8",
+   "name": "Complaint Pattern Finder",
+   "summary": "Find the cause that keeps producing the same complaint and suggest one fix to the adult in charge.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Log",
+     "do": [
+      "Write each complaint by kind, day and item with no customer names",
+      "Add what was done about it",
+      "Use ten or more, or practice with a made-up set"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Group them and count each group",
+      "Ask \"why\" up to five times about the biggest group",
+      "Check whether the refund rule was used the same way each time"
+     ]
+    },
+    {
+     "name": "Propose",
+     "do": [
+      "Write one change such as a clearer sign or a test before sale",
+      "Show the counts to the adult",
+      "Check two weeks later whether the number fell"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "customer-service",
+     "rung": "handles-a-complaint-calmly",
+     "can_dos": [
+      "customer-service-3-head-1",
+      "customer-service-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-customer-service-handles-a-complaint-calmly-9",
+   "name": "The Rude Customer Debrief",
+   "summary": "Learn to stay courteous through a rude remark and tell an adult the plain facts afterward.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Practice",
+     "do": [
+      "Have a parent speak in an impatient voice, never a cruel one",
+      "Answer the request and skip the insult",
+      "Keep your shoulders low and your voice at the same volume"
+     ]
+    },
+    {
+     "name": "Debrief",
+     "do": [
+      "Say what was asked, what was said and what you did, in that order",
+      "Separate facts from guesses about the person",
+      "Name one thing that bothered you"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Do three rounds on different days",
+      "Let the parent say whether your last customer got the same greeting as the first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "customer-service",
+     "rung": "handles-a-complaint-calmly",
+     "can_dos": [
+      "customer-service-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-customer-service-serves-every-customer-7",
+   "name": "Point and Pick Menu",
+   "summary": "Make a picture board that lets a customer order without speaking, reading English or hearing you.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Put one clear picture for each item, amount and choice",
+      "Add yes, no, more time and thank you",
+      "Write prices as large numerals"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Ask someone who speaks another language in your family or class to correct any words you add",
+      "Test that each picture means only one thing"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Take three silent orders from family members",
+      "Let them point at their own speed",
+      "Change any picture that led to a wrong order"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "customer-service",
+     "rung": "serves-every-customer",
+     "can_dos": [
+      "customer-service-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-customer-service-serves-every-customer-9",
+   "name": "Same Question, Seventh Time",
+   "summary": "Practice answering a slow, confused or repeated question as kindly at the end of a shift as at the start.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Begin",
+     "do": [
+      "Have a family member ask the same question seven times over an evening, sometimes in new words",
+      "Answer the first one and remember your tone"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Change your words after the second time, not your volume",
+      "Use shorter sentences, point or write it down",
+      "Check by asking \"did I explain that clearly?\""
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Have them rate the first and last answers for warmth",
+      "Repeat on another day until the scores match"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "customer-service",
+     "rung": "serves-every-customer",
+     "can_dos": [
+      "customer-service-4-heart-1",
+      "customer-service-4-hands-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

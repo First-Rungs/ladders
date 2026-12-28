@@ -1,0 +1,795 @@
+{
+ "ladder": "keyboarding",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-keyboarding-home-row-1",
+   "name": "Paper Keyboard Home Row Map",
+   "summary": "Away from the screen, the learner draws a full-size paper keyboard, colors the home-row keys by finger and marks the two keys with bumps. It ends with a map on the wall and the learner naming each hand's home keys and what the bumps are for.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the keyboard",
+     "do": [
+      "Look at a real keyboard and draw its three letter rows on a big sheet of paper, one box for each key",
+      "Write the letter in each box",
+      "Close your eyes, feel along the middle row and find the two keys with small bumps"
+     ]
+    },
+    {
+     "name": "Color the home row",
+     "do": [
+      "Color the four home keys for the left hand and the four for the right hand, one color for each finger",
+      "Draw the bumps on the two bump keys and write what they are for",
+      "Trace your hands on paper and color each finger to match its key"
+     ]
+    },
+    {
+     "name": "Teach it back",
+     "do": [
+      "Lay your fingers on the paper keyboard and say each home key's name as you tap it",
+      "With your eyes closed, find the home row on a real keyboard using the bumps",
+      "Explain your map to a family member and stick it up near the computer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "home-row",
+     "can_dos": [
+      "keyboarding-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-home-row-3",
+   "name": "Home Row Under a Cloth",
+   "summary": "The learner practices home-row words for five minutes a day with a cloth over their hands until they can type them, with spaces and Enter, without looking. It ends with a ten-word no-look test in front of a family member.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the keys",
+     "do": [
+      "Keep a grown-up nearby",
+      "Rest your fingers on the home row using the bumps, with your thumbs over the space bar",
+      "Type each home key five times, saying its name, then press Enter with your right little finger",
+      "Type three short home-row words, sad, lad and ask, with a space between each"
+     ]
+    },
+    {
+     "name": "Practice five days",
+     "do": [
+      "Open a blank document or a free beginner typing lesson and drape a light cloth over your hands",
+      "Type home-row words for five minutes, such as dad, fall, glass, flask, salad and hall",
+      "Keep using the right finger for each key, even when looking and pecking would feel faster",
+      "On a paper chart, write how many words you typed each day without peeking"
+     ]
+    },
+    {
+     "name": "Take the no-look test",
+     "do": [
+      "Ask a family member to read out ten home-row words",
+      "Type each one with the cloth on, pressing the space bar or Enter after each",
+      "Check the screen together and circle any word to practice more"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "home-row",
+     "can_dos": [
+      "keyboarding-1-hands-2",
+      "keyboarding-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-home-row-4",
+   "name": "Right Fingers Family Pact",
+   "summary": "The learner and one family member both promise to use the correct home-row fingers for two weeks of short practice, and they watch each other's hands. It ends with a practice chart and the learner typing a line with the right fingers all the way while their partner watches.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Keep a grown-up nearby",
+      "The learner and one family member each agree to five minutes of home-row typing, five days a week, for two weeks",
+      "Write the pact on paper: right fingers every time, no pecking, even when it is slow",
+      "Draw a chart with a row for each day and a column for each person"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Spot each other",
+     "do": [
+      "Do your five minutes while your partner watches your fingers, not the screen",
+      "Each time a wrong finger sneaks in, stop, find the bumps again and retype the word",
+      "Watch your partner's five minutes and kindly call out any pecking",
+      "Mark the chart after each practice with one word on how it went"
+     ]
+    },
+    {
+     "name": "Look back",
+     "do": [
+      "After two weeks, read back the chart and say which day was hardest and why",
+      "Type one line of home-row words while your partner watches for the right fingers all the way",
+      "Tell your family why slow and correct now beats fast pecking later"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "home-row",
+     "can_dos": [
+      "keyboarding-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-home-row-5",
+   "name": "Home Row Coach",
+   "summary": "The learner teaches the home row to someone who pecks at the keys, such as a younger sibling, a friend or a grandparent, using word cards they made by hand. It ends with the learner finding the home row by the bumps and typing three of the learner's cards.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the teaching kit",
+     "do": [
+      "Write ten home-row words on cards, easiest first",
+      "Draw a small picture showing which finger rests on which home key and where the bumps are",
+      "Type all ten cards yourself without looking, to be sure you can show how"
+     ]
+    },
+    {
+     "name": "Run two short lessons",
+     "do": [
+      "Ask someone at home or a friend if you can teach them the home row in two ten-minute lessons",
+      "Show them how to find the home keys by feeling for the bumps",
+      "Have them type the first few cards with the right fingers, and praise slow, correct typing"
+     ]
+    },
+    {
+     "name": "Check what stuck",
+     "do": [
+      "A few days later, ask your learner to find the home row with their eyes closed",
+      "Ask them to type three of your cards",
+      "Name the home keys for each hand to a parent from memory and say what you would explain differently next time"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "home-row",
+     "can_dos": [
+      "keyboarding-1-head-1",
+      "keyboarding-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-all-the-letters-1",
+   "name": "Whole Keyboard Finger Chart",
+   "summary": "The learner works out which finger reaches every letter key and which hand presses Shift for a capital, then makes a color-coded paper chart of the whole keyboard. It ends with the chart on the wall and a finger quiz passed without looking at it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find out the reaches",
+     "do": [
+      "Using a library book on typing or a free beginner typing lesson, find which finger reaches each letter key",
+      "Rest on the home row and reach slowly for each letter to feel which finger does the job",
+      "Find both Shift keys and work out which hand presses Shift when the letter belongs to the other hand"
+     ]
+    },
+    {
+     "name": "Make the chart",
+     "do": [
+      "Draw the three letter rows on paper and color every key by its finger, one color for each of your eight typing fingers",
+      "Mark the two Shift keys and write the rule: the hand that is not typing the letter presses Shift",
+      "Add the period, comma, question mark and apostrophe keys in their finger colors"
+     ]
+    },
+    {
+     "name": "Pass the finger quiz",
+     "do": [
+      "Ask a family member to call out ten letters, and say which finger reaches each without looking at the chart",
+      "For five capital letters, say which hand presses Shift",
+      "Hang the chart where you practice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "all-the-letters",
+     "can_dos": [
+      "keyboarding-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-all-the-letters-2",
+   "name": "Alphabet by Touch Climb",
+   "summary": "Starting from the home row, the learner adds the top-row reaches and then the bottom-row reaches a few keys at a time, always coming back home. It ends with the learner typing the whole alphabet and an every-letter sentence with their hands covered.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Add the top row",
+     "do": [
+      "Keep a grown-up nearby",
+      "Learn the top-row reaches two keys at a time, bringing each finger back to the home row after every reach",
+      "Practice ten minutes a day until the new keys feel as easy as the home keys",
+      "Type ten words that use only home-row and top-row letters without looking"
+     ]
+    },
+    {
+     "name": "Add the bottom row",
+     "do": [
+      "Learn the bottom-row reaches two keys at a time, coming back home after every reach",
+      "Type ten words that mix all three rows without looking",
+      "Circle on paper the letters you still miss and give each an extra minute a day"
+     ]
+    },
+    {
+     "name": "Take the alphabet test",
+     "do": [
+      "With a cloth over your hands, type the alphabet from a to z",
+      "Type a sentence that uses every letter of the alphabet",
+      "Ask a family member to watch that your fingers return to the home row after each reach, then check the screen together"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "all-the-letters",
+     "can_dos": [
+      "keyboarding-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-all-the-letters-3",
+   "name": "Six Week Typing Chart",
+   "summary": "The learner plans their own ten minutes of typing practice, keeps it up most days for six weeks without reminders and measures their own progress once a week. It ends with a hand-drawn graph of their progress that they explain to a parent.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan it yourself",
+     "do": [
+      "Choose a time of day and a place for ten minutes of typing practice",
+      "Draw a six-week paper chart with a box for each day and a line for a weekly measure",
+      "Tell your family the plan and ask them not to remind you"
+     ]
+    },
+    {
+     "name": "Practice most days",
+     "do": [
+      "Practice at least five days each week, by touch, using all the letters",
+      "Fill in the box yourself straight after each practice",
+      "Once a week, type the same short paragraph for two minutes and write down how many words you typed and how many mistakes you made"
+     ]
+    },
+    {
+     "name": "Read your own chart",
+     "do": [
+      "At the end, draw a line graph of your weekly words and mistakes on paper",
+      "Show the chart and graph to a parent and say what changed and which week was hardest",
+      "Decide what you will practice next and write it under the graph"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "all-the-letters",
+     "can_dos": [
+      "keyboarding-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-all-the-letters-4",
+   "name": "Typed Thank You Notes",
+   "summary": "The learner types three short thank-you notes to people who have been kind or helpful, with capitals made by the opposite Shift key and the period, comma, question mark and apostrophe all used correctly. It ends with three proofread notes delivered.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan three notes",
+     "do": [
+      "Choose three people who did something kind or helpful for you or your family",
+      "Jot down by hand what each person did and one question you want to ask them"
+     ]
+    },
+    {
+     "name": "Type them by touch",
+     "do": [
+      "Type each note with a capital at the start of every sentence and every name, using the opposite Shift key",
+      "Put a comma after the greeting, a period at the end of each sentence, a question mark on your question and an apostrophe in a word such as don't or it's",
+      "Keep your eyes on the screen, not on the keys"
+     ]
+    },
+    {
+     "name": "Proofread and deliver",
+     "do": [
+      "Read each note aloud and fix every missing capital or punctuation mark",
+      "Type one sentence with capitals while a parent watches that you use the opposite Shift key",
+      "Print the notes or copy them out, sign them by hand and deliver them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "all-the-letters",
+     "can_dos": [
+      "keyboarding-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-all-the-letters-5",
+   "name": "Family Typing Jobs",
+   "summary": "The learner becomes the family typist, typing five real things the household needs, such as a shopping list, drawer labels or a favorite recipe, all by touch. It ends with a folder of finished jobs, each checked by the person who asked for it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "List the jobs",
+     "do": [
+      "List five small typing jobs the family really needs done",
+      "Agree who each job is for and when they need it",
+      "Agree the standard: typed by touch, with capitals and punctuation right"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Do the jobs",
+     "do": [
+      "Type each job by touch, bringing your fingers back to the home row after every reach",
+      "Use the opposite Shift key for capitals and put periods, commas, question marks and apostrophes where they belong",
+      "Proofread each job against the handwritten original before you hand it over"
+     ]
+    },
+    {
+     "name": "Hand them in",
+     "do": [
+      "Print or show each finished job to the person who asked for it",
+      "Fix anything they find and tick the job off your list",
+      "Type one line in front of a parent with your hands covered"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "all-the-letters",
+     "can_dos": [
+      "keyboarding-2-hands-1",
+      "keyboarding-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-home-row-6",
+   "name": "Measure Your Desk Fit",
+   "summary": "Adjust one keyboard spot to your body and leave a marked setup you can rebuild in one minute.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Check",
+     "do": [
+      "Sit back and have a helper look at feet, wrists and screen from the side",
+      "Draw what they see"
+     ]
+    },
+    {
+     "name": "Adjust",
+     "do": [
+      "Use a firm footrest or cushion where needed",
+      "Bring the keyboard close and the top of the screen near eye level"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Put small tape marks where chair, keyboard and screen belong",
+      "Ask before marking shared furniture"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Move everything away",
+      "Rebuild the setup and hold straight wrists for five minutes of typing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "home-row",
+     "can_dos": [
+      "keyboarding-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-home-row-7",
+   "name": "Sad Lads and Salads Word Hunt",
+   "summary": "Find thirty real words that use only home-row letters and type them without a glance down.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Write A S D F G H J K L",
+      "Hunt words such as flask, salad and dash in a dictionary"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Mark which hand types each letter",
+      "Put words that use only one hand in their own list"
+     ]
+    },
+    {
+     "name": "Type",
+     "do": [
+      "Rest pointer fingers on the bumps",
+      "Type each word three times with the space bar and Enter"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have someone cover your hands for the last ten",
+      "Read the screen and mark which finger missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "home-row",
+     "can_dos": [
+      "keyboarding-1-hands-2",
+      "keyboarding-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-all-the-letters-6",
+   "name": "Opposite Shift Name Parade",
+   "summary": "Type forty names and questions in which every capital uses the Shift key on the other side.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "Write names beginning with each letter",
+      "Label its Shift hand left or right"
+     ]
+    },
+    {
+     "name": "Slow",
+     "do": [
+      "Type ten names while a helper watches only the little fingers",
+      "Restart a name when the same hand does both keys"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write ten questions about the people named",
+      "Use commas, question marks and an apostrophe"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Type the final page without looking down",
+      "Have the helper mark any missed capital or punctuation"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "all-the-letters",
+     "can_dos": [
+      "keyboarding-2-hands-2",
+      "keyboarding-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-compose-and-format-6",
+   "name": "Checker on Trial",
+   "summary": "Test a spelling and grammar checker with twenty sentences and publish what it catches, misses and spoils.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plant",
+     "do": [
+      "Write errors such as form for from, their for there and a missing not",
+      "Add correct names and unusual sentences"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Record each suggestion before accepting it",
+      "Look up doubtful ones in a dictionary or style guide"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Count true catches, misses and false alarms",
+      "Explain the worst advice"
+     ]
+    },
+    {
+     "name": "Advise",
+     "do": [
+      "Write three lines on when a human must reread",
+      "Use them on your next document"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "compose-and-format",
+     "can_dos": [
+      "keyboarding-4-head-1",
+      "keyboarding-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-compose-and-format-7",
+   "name": "One Hour Without the Mouse",
+   "summary": "Finish real editing jobs using only the keyboard and build a shortcut card from what your hands remember.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List",
+     "do": [
+      "Learn copy, cut, paste, undo, save, find and select on your own system",
+      "Write them without looking"
+     ]
+    },
+    {
+     "name": "Edit",
+     "do": [
+      "Move two paragraphs, replace a repeated word and select by word and line",
+      "Set the mouse aside"
+     ]
+    },
+    {
+     "name": "Repeat",
+     "do": [
+      "Do a ten-minute edit on six days",
+      "Add one shortcut only when the last is automatic"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have someone call out eight edits",
+      "Finish them and show the saved result"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "compose-and-format",
+     "can_dos": [
+      "keyboarding-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-compose-and-format-8",
+   "name": "Report Built on Real Headings",
+   "summary": "Make a report whose structure works when opened by someone else, not one that only looks right on your screen.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Draft at least three sections",
+      "Use true title, heading, list and paragraph styles instead of making lines bold by hand"
+     ]
+    },
+    {
+     "name": "Set",
+     "do": [
+      "Add automatic page numbers and page breaks",
+      "Remove blank lines used as spacing"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Change one heading style and watch all of them follow",
+      "Open the navigation list and find every section"
+     ]
+    },
+    {
+     "name": "Export",
+     "do": [
+      "Make a PDF",
+      "Open it on another device and correct any changed page or missing character"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "compose-and-format",
+     "can_dos": [
+      "keyboarding-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-compose-and-format-9",
+   "name": "Letter That Asks for One Thing",
+   "summary": "Prepare a formal letter or email to a real office that gets the reader to the request in the first paragraph.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Choose a real need with a parent, such as a park repair or library request",
+      "Write the one action you want"
+     ]
+    },
+    {
+     "name": "Lay out",
+     "do": [
+      "Use block format with address, date, greeting, body and closing",
+      "Leave out home details the office does not need"
+     ]
+    },
+    {
+     "name": "Proof",
+     "do": [
+      "Check names, dates and tone aloud",
+      "Have a parent read it before anything is sent"
+     ]
+    },
+    {
+     "name": "Send",
+     "do": [
+      "Let the parent send or mail it with you",
+      "Save the final copy and note when to follow up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "compose-and-format",
+     "can_dos": [
+      "keyboarding-4-hands-3",
+      "keyboarding-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-compose-and-format-10",
+   "name": "Names That Find Themselves",
+   "summary": "Rescue a messy family document folder with names and versions that anyone in the house can search.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Choose a pattern such as year-month-day, subject and version",
+      "Use the same word for the same thing"
+     ]
+    },
+    {
+     "name": "Protect",
+     "do": [
+      "Make a backup before changes",
+      "Mark private papers that must not be opened"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Rename",
+     "do": [
+      "Work through twenty approved files",
+      "Keep originals and final PDFs clearly apart"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Ask a relative to find three files in one minute",
+      "Repair any name that misled them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "compose-and-format",
+     "can_dos": [
+      "keyboarding-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-keyboarding-compose-and-format-11",
+   "name": "Clean Proof in Three Passes",
+   "summary": "Hand a mentor a two-page document with no more than one error after three different kinds of proofreading.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Shape",
+     "do": [
+      "Read once only for order, headings and missing facts",
+      "Repair these before fixing commas"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Hear it read aloud or read it slowly yourself",
+      "Mark doubled, missing and wrong words"
+     ]
+    },
+    {
+     "name": "Reverse",
+     "do": [
+      "Read sentence by sentence from the end",
+      "Check every name, number and link to a source"
+     ]
+    },
+    {
+     "name": "Submit",
+     "do": [
+      "Save the final under a new version name",
+      "Let the mentor mark errors and explain how each escaped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "keyboarding",
+     "rung": "compose-and-format",
+     "can_dos": [
+      "keyboarding-4-heart-1",
+      "keyboarding-4-hands-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

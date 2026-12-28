@@ -1,0 +1,730 @@
+{
+ "ladder": "biology",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-biology-020-4",
+   "name": "Beak and Tool Match",
+   "summary": "The learner uses tools as pretend beaks to see which food each can pick up.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Lay out rice, string and small blocks",
+      "Choose tongs, spoon and clothespin, and keep the food out of mouths"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Try each tool for thirty seconds",
+      "Count what it gets"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Match each to a real beak",
+      "Draw one new animal"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 20,
+     "can_dos": [
+      "biology-20-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-020-5",
+   "name": "App Guess Check",
+   "summary": "The learner checks a plant or bug app instead of just trusting it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find and check",
+     "do": [
+      "Go with an adult; don't touch plants or bugs",
+      "Photograph five living things on a trail",
+      "Compare the app's guess with a field guide"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Mark yes, no or not sure",
+      "Leave everything where you found it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 20,
+     "can_dos": [
+      "biology-20-hands-1",
+      "biology-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-030-4",
+   "name": "What Changed, What Stayed",
+   "summary": "The learner fixes three badly planned experiments.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read and fix",
+     "do": [
+      "Have someone write three unfair tests",
+      "Name what changes, what is measured and what stays the same"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Explain why repeats matter",
+      "Run one fixed test that an adult says is safe, with no heat or chemicals"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 30,
+     "can_dos": [
+      "biology-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-030-5",
+   "name": "Leaf Litter Zoo",
+   "summary": "The learner finds who lives in fallen leaves and builds a food web from it.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Look and record",
+     "do": [
+      "Spread a scoop of leaves on a white tray with an adult",
+      "Draw each creature without touching it",
+      "Guess what it eats"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Put everything back",
+      "Draw how energy moves among them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 30,
+     "can_dos": [
+      "biology-30-head-1",
+      "biology-30-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-010-2",
+   "name": "Plant and Pet Needs Check",
+   "summary": "The learner looks after one houseplant for three weeks on a chart they made, then shows a parent how the plant and an animal they know get food, water and air in different ways. From then on the learner is trusted with that plant's care.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Care on schedule",
+     "do": [
+      "Find out how often your houseplant needs water and light and make a chart",
+      "Water and turn the plant on your chart days for three weeks with no reminders"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Draw the plant and an animal you know side by side",
+      "Label how each one gets food, water and air, such as roots and leaves for the plant and a mouth and lungs for the animal"
+     ]
+    },
+    {
+     "name": "Show a parent",
+     "do": [
+      "Explain your drawing and point to one way the plant and the animal get what they need differently",
+      "Show the chart with every day ticked and agree you will keep caring for the plant"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 10,
+     "can_dos": [
+      "biology-10-head-1",
+      "biology-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-010-5",
+   "name": "Bud to Leaf Twig Watch",
+   "summary": "You follow one bud on one branch until it opens and end with a dated page that shows every change.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Pick it",
+     "do": [
+      "Tie a loose yarn loop on a low branch of a yard or potted plant you know",
+      "Draw the bud as big as your thumb"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Look every two or three days",
+      "Draw it beside the same crayon or ruler so its size shows",
+      "Have a grown-up help with the date"
+     ]
+    },
+    {
+     "name": "Notice",
+     "do": [
+      "Point to the scales, the first leaf edge and the new stem",
+      "Say what the leaf gets from sun, air and rain"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Put the drawings in order",
+      "Tell someone which three days changed the most and take the yarn off"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 10,
+     "can_dos": [
+      "biology-10-hands-1",
+      "biology-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-020-6",
+   "name": "Complete or Incomplete",
+   "summary": "You build a two-lane chart that sorts ten insects by whether they pass through a pupa, and explain the difference.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the two paths",
+     "do": [
+      "Trace egg, larva, pupa and adult for a butterfly",
+      "Trace egg, nymph and adult for a grasshopper"
+     ]
+    },
+    {
+     "name": "Research ten",
+     "do": [
+      "Look up beetle, dragonfly, ant, cricket, fly and five more in an insect guide",
+      "Note what the young one eats and what the adult eats"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Place each insect in its lane with a sketch of its young stage",
+      "Mark which ones change food completely"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Compare your insects with a frog's life cycle",
+      "Say one reason that not sharing food with its own young could help a species"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 20,
+     "can_dos": [
+      "biology-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-020-7",
+   "name": "Ten Trees by Leaf Key",
+   "summary": "You name ten trees in your neighborhood using leaf arrangement and a written key, with evidence for each name.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the first fork",
+     "do": [
+      "Sort leaves on the twig as opposite or alternate",
+      "Sort them again as simple or compound"
+     ]
+    },
+    {
+     "name": "Walk it",
+     "do": [
+      "Go with a grown-up along paths where you are allowed",
+      "Pick up only fallen leaves the grown-up has checked are not poison ivy or another plant to avoid"
+     ]
+    },
+    {
+     "name": "Key it out",
+     "do": [
+      "Follow a tree key one choice at a time",
+      "Write the clue that settled each choice, such as lobes, teeth or bark"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Compare each name with a field guide picture and range map",
+      "Mark any you are less than sure of and say what you would need to see"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 20,
+     "can_dos": [
+      "biology-20-hands-1",
+      "biology-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-020-8",
+   "name": "Lens on a Leaf Vein",
+   "summary": "You draw five leaves through a hand lens and find which have veins like a net and which have veins side by side.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hold the lens right",
+     "do": [
+      "Work indoors out of direct sun and keep the lens close to your eye",
+      "Bring the leaf up until it turns sharp"
+     ]
+    },
+    {
+     "name": "Look closely",
+     "do": [
+      "Use leaves a grown-up has said are fine to handle",
+      "Find the main vein, a side vein and the leaf edge"
+     ]
+    },
+    {
+     "name": "Draw big",
+     "do": [
+      "Fill half a page with one square of leaf",
+      "Draw only lines you can really see"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Lay a grass blade beside a tree leaf",
+      "Tell which has veins side by side and which has a net"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 20,
+     "can_dos": [
+      "biology-20-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-030-6",
+   "name": "Pill Bug Choice Chamber",
+   "summary": "You run ten pill bugs through a damp or dry choice six times and graph where they end up.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build it",
+     "do": [
+      "Tape two shallow lidded tubs together with a cardboard tunnel",
+      "Line one with a damp paper towel and one with a dry towel"
+     ]
+    },
+    {
+     "name": "Control it",
+     "do": [
+      "Keep light, warmth and floor the same on both sides",
+      "Swap which side is damp halfway through"
+     ]
+    },
+    {
+     "name": "Run it",
+     "do": [
+      "Have a grown-up lift the log and check under it before you gather ten pill bugs, then start them in the middle",
+      "Count each side at ten minutes and repeat for six trials"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Draw a bar graph of the average count on each side",
+      "Say what you changed, measured and kept the same",
+      "Wash your hands and return the pill bugs under the log where you found them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 30,
+     "can_dos": [
+      "biology-30-hands-1",
+      "biology-30-heart-1",
+      "biology-30-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-030-7",
+   "name": "Slice of Bread Rot Race",
+   "summary": "You test what speeds up decomposers by keeping bread in sealed bags under two conditions and mapping mold through the plastic.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "Choose one thing to change, such as damp or dry",
+      "Write why a decomposer would care"
+     ]
+    },
+    {
+     "name": "Seal it",
+     "do": [
+      "Put equal slices in six zip bags, three for each condition",
+      "Tape them shut and label them never to be opened"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Lay a clear one-centimeter grid over each closed bag every two days",
+      "Count squares with mold and enter the number in a table"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Graph the average of three bags for each condition",
+      "Draw a food web arrow from the bread to the mold and on to soil",
+      "Have a grown-up put the bags in the trash still sealed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 30,
+     "can_dos": [
+      "biology-30-head-1",
+      "biology-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-030-8",
+   "name": "Same Window Bird Count Week",
+   "summary": "You make seven days of standard bird counts from a window or yard and send them to a community science project with a parent.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the rules",
+     "do": [
+      "Read the project's counting instructions with a parent",
+      "Practice telling apart your five most common visitors"
+     ]
+    },
+    {
+     "name": "Count the same way",
+     "do": [
+      "Watch for fifteen minutes at the same time each day",
+      "Record the most birds of one kind seen at once so you never count one twice"
+     ]
+    },
+    {
+     "name": "Clean it",
+     "do": [
+      "Mark unsure sightings as unknown",
+      "Recheck any number that looks odd against your notes"
+     ]
+    },
+    {
+     "name": "Send it",
+     "do": [
+      "Submit under a parent's account with only a general area shown",
+      "Look together at a map of other counts and see where yours fits"
+     ],
+     "who": "parent"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 30,
+     "can_dos": [
+      "biology-30-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-090-6",
+   "name": "Knock Down Your Own Gap",
+   "summary": "You map what is published on one question and end with a hypothesis that one clear result could prove wrong.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "Record databases, search strings and dates",
+      "Follow citations backward and forward from three key papers"
+     ]
+    },
+    {
+     "name": "Map",
+     "do": [
+      "Put each study in a table by organism, method, result and limit",
+      "Circle contradictions as well as empty cells"
+     ]
+    },
+    {
+     "name": "Attack",
+     "do": [
+      "Try to find the paper that already filled your gap",
+      "Ask why nobody did it and whether it matters"
+     ]
+    },
+    {
+     "name": "State",
+     "do": [
+      "Write the hypothesis, a rival and the result that would sink each",
+      "Have a scientist in the field try to blur the difference"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 90,
+     "can_dos": [
+      "biology-90-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-090-8",
+   "name": "Specific Aims on One Page",
+   "summary": "You write a full proposal that starts with a one-page aims statement and survives two rounds of written critique.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Draft aims",
+     "do": [
+      "State gap, hypothesis and two or three aims that stand even if the first fails",
+      "Keep it to one page"
+     ]
+    },
+    {
+     "name": "Build out",
+     "do": [
+      "Add methods, timeline, itemized budget and a risk table with a fallback for each aim",
+      "Match every cost to a method"
+     ]
+    },
+    {
+     "name": "Get critique",
+     "do": [
+      "Ask one specialist and one outsider for written reviews",
+      "Sort comments into design, clarity and disagreement"
+     ]
+    },
+    {
+     "name": "Answer",
+     "do": [
+      "Revise with a point-by-point response letter",
+      "Submit it to a real fellowship or departmental panel"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 90,
+     "can_dos": [
+      "biology-90-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-090-9",
+   "name": "No Sample Before the Stamp",
+   "summary": "You take a research plan through every approval it needs and keep a register that shows no work began early.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Sort",
+     "do": [
+      "List each activity that touches vertebrates, recombinant DNA, microbes, people or wild land",
+      "Match it to the animal care, biosafety, ethics or permit office"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Draft the forms with your adviser as the responsible lead",
+      "Explain sample numbers and humane endpoints in plain words"
+     ]
+    },
+    {
+     "name": "Hold the line",
+     "do": [
+      "Log submission, questions, approval number and expiry",
+      "Show which bench steps stay closed until each date"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Have the compliance office or adviser audit the register",
+      "File an amendment on paper for one realistic change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 90,
+     "can_dos": [
+      "biology-90-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-090-10",
+   "name": "Pipette Until the Scale Agrees",
+   "summary": "You coach a newer student in micropipetting until their gravimetric results meet the maker's stated limits with you out of the room.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Diagnose",
+     "do": [
+      "Watch them pipette water ten times onto an analytical balance",
+      "Convert mass to volume using water's density at room temperature"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Fix one fault at a time, such as plunging to the second stop on the draw, tilting or pulling out fast",
+      "Let them name the fault from the numbers"
+     ]
+    },
+    {
+     "name": "Step back",
+     "do": [
+      "Have them run 20, 200 and 1,000 microliters alone",
+      "Compare mean error and coefficient of variation with the maker's limits"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Ask them to teach the check to someone else",
+      "Give the lab head their data and your notes on what helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 90,
+     "can_dos": [
+      "biology-90-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-biology-090-11",
+   "name": "Mock Study Section Night",
+   "summary": "You run a review panel on real drafts, scoring significance, approach and feasibility, and put your own proposal through it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Recruit four graduate students or faculty",
+      "Send three proposals with a scoring sheet and conflict-of-interest rule"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Write strengths and weaknesses before the meeting",
+      "Score alone so the first voice does not set the number"
+     ]
+    },
+    {
+     "name": "Discuss",
+     "do": [
+      "Have the first reviewer summarize in two minutes",
+      "Stay silent while yours is discussed"
+     ]
+    },
+    {
+     "name": "Act",
+     "do": [
+      "Rescore after discussion and note what moved",
+      "Rewrite your weakest section and send it back to the harshest reviewer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "biology",
+     "rung": 90,
+     "can_dos": [
+      "biology-90-hands-1",
+      "biology-90-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

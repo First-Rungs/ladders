@@ -1,0 +1,1012 @@
+{
+ "ladder": "school-and-parent-group-leadership",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-school-and-parent-group-leadership-student-member-1",
+   "name": "Who Decides at My School",
+   "summary": "The learner finds out who makes which decisions at their school, from the principal to the parent group to the school board, and draws it as a big decision map. At the end the map hangs at home and the learner can walk anyone through it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List the decisions",
+     "do": [
+      "Write ten things that get decided at your school, like the lunch menu, field trips, the school calendar and fundraisers",
+      "Guess who decides each one and mark your guess in pencil"
+     ]
+    },
+    {
+     "name": "Find the real answers",
+     "do": [
+      "Read what the school's parent group says it does on its flyer or newsletter",
+      "Ask a parent you know who is in the parent group what the group decides and what it does not",
+      "Ask a teacher or the front office how students can take part, such as student members or student government"
+     ]
+    },
+    {
+     "name": "Draw and explain the map",
+     "do": [
+      "Draw a decision map with the school board, the principal, the parent group, teachers and students, and arrows to what each decides",
+      "Mark in a bright color every place students can have a say",
+      "Walk a parent group member or a teacher through the map and fix anything they correct"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "student-member",
+     "can_dos": [
+      "school-and-parent-group-leadership-1-head-1"
+     ]
+    },
+    {
+     "ladder": "student-government",
+     "rung": "class-voice-and-fair-rules",
+     "can_dos": [
+      "student-government-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-student-member-2",
+   "name": "Ask Beyond Your Friends",
+   "summary": "Before a parent group or student government meeting, the learner gathers the views of students who are not their friends, using a short no-names survey and a fair plan for who to ask. At the end there is a one-page summary of what students really think, ready to share.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan a fair survey",
+     "do": [
+      "Pick one question the meeting will discuss, like how to spend the fundraiser money",
+      "Write a three-question paper survey that does not ask for names",
+      "Ask a teacher for permission and plan to reach every grade and table, not just your friends"
+     ]
+    },
+    {
+     "name": "Gather the views",
+     "do": [
+      "Hand out the survey at lunch or in classes the teacher agrees to",
+      "Talk with at least five students you do not usually sit with",
+      "Count the answers and keep every comment, even the ones you disagree with"
+     ]
+    },
+    {
+     "name": "Write and share the summary",
+     "do": [
+      "Write a one-page summary with the numbers and three quotes, with no names",
+      "Show it to the teacher or a parent group member and explain how you made sure it was fair"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "student-member",
+     "can_dos": [
+      "school-and-parent-group-leadership-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-committee-chair-3",
+   "name": "Families We Rarely Hear From",
+   "summary": "The learner finds out which families rarely take part in the parent group, for reasons like language, work hours or format, and makes one change with the group, such as a flyer in another language checked by a fluent adult, a second meeting time, or a take-home way to help. At the end the change is in use and the learner has counted whether more families joined in.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Find out who is missing",
+     "do": [
+      "Ask a parent group officer, through your parent, which families rarely come and what might be in the way, with no family named",
+      "List three barriers, like language, meeting time or not knowing anyone"
+     ]
+    },
+    {
+     "name": "Make one change",
+     "do": [
+      "Pick one change the group agrees to try",
+      "Make it, with a fluent adult checking any translation and an officer approving anything sent home"
+     ]
+    },
+    {
+     "name": "Count the result",
+     "do": [
+      "Count how many new families joined in at the next event or meeting",
+      "Show the officers the count and what to try next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "committee-chair",
+     "can_dos": [
+      "school-and-parent-group-leadership-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-student-member-6",
+   "name": "Student Seat for a School Year",
+   "summary": "Hold a student place on a parent group, advisory group or board for a full school year and report back after each meeting.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Apply",
+     "do": [
+      "Read the bylaws or handbook page on student members",
+      "Ask if students vote or only advise",
+      "Get a parent's agreement on the meeting nights"
+     ]
+    },
+    {
+     "name": "Serve",
+     "do": [
+      "Read the agenda and last minutes before you go",
+      "Speak at least once on an item that affects students",
+      "Write down each motion and its result"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Give classmates a two-minute summary after each meeting",
+      "Keep a list of questions they send back",
+      "Have the group's adviser confirm your attendance and one thing you changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "student-member",
+     "can_dos": [
+      "school-and-parent-group-leadership-1-hands-1",
+      "school-and-parent-group-leadership-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-student-member-7",
+   "name": "Three Minutes at the Microphone",
+   "summary": "Go to a public school board meeting with a parent and learn, or use, the rules for public comment.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Help your child find the posted agenda and sign-up deadline",
+      "Check the time limit for speakers",
+      "Agree what private details stay out"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Attend",
+     "do": [
+      "Follow one agenda item from staff report to motion, second and vote",
+      "Mark what was only discussed",
+      "Note how the chair handles public comment"
+     ]
+    },
+    {
+     "name": "Speak or draft",
+     "do": [
+      "Write a comment that states one request, one reason and whose views you gathered",
+      "Read it inside the time limit",
+      "Give it at the meeting or have an adult mentor hear it at home"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "student-member",
+     "can_dos": [
+      "school-and-parent-group-leadership-1-hands-1",
+      "school-and-parent-group-leadership-1-head-1",
+      "school-and-parent-group-leadership-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-student-member-8",
+   "name": "Run One Table at Family Night",
+   "summary": "Take charge of a single table at a parent group event, from the setup list to the notes for next year.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Meet the event chair with a parent",
+      "Write your table's purpose, supplies and hours",
+      "Ask who handles any cash, because you will not do it alone"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Set up thirty minutes early",
+      "Greet each family and explain the activity in one sentence",
+      "Count visitors every half hour"
+     ]
+    },
+    {
+     "name": "Hand over",
+     "do": [
+      "Pack supplies by type and list what ran out",
+      "Write two changes for next year",
+      "Give the page to the chair and ask if they could repeat the table from it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "student-member",
+     "can_dos": [
+      "school-and-parent-group-leadership-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-student-member-9",
+   "name": "Motion Written by Students",
+   "summary": "Take one student concern to the parent group as a proper written motion backed by views from every grade.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Ask the same three neutral questions in every grade",
+      "Include students who disagree with you",
+      "Record numbers and no names"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "Write \"I move that\" followed by one action, who does it and by when",
+      "Add the cost and the strongest objection",
+      "Ask the president whether the group or the school decides it"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Have a voting member make the motion if you cannot",
+      "Answer questions from your numbers",
+      "Tell the students the exact result, even if it failed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "student-member",
+     "can_dos": [
+      "school-and-parent-group-leadership-1-heart-1",
+      "school-and-parent-group-leadership-1-hands-1",
+      "school-and-parent-group-leadership-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-committee-chair-6",
+   "name": "Budget to Actual Event Book",
+   "summary": "Build the financial record for one parent group event that a treasurer can reconcile to the cent.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Write expected income and cost by line",
+      "Get the spending limit approved in the minutes before anyone buys",
+      "List who can sign"
+     ]
+    },
+    {
+     "name": "Record",
+     "do": [
+      "Match each receipt to a request form and budget line",
+      "Have two unrelated adults count and sign every cash box",
+      "Deposit it the way the bylaws say"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Set actual figures beside the budget and explain each gap over ten percent",
+      "List unpaid bills",
+      "Give the treasurer a file that ties to the bank record"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "committee-chair",
+     "can_dos": [
+      "school-and-parent-group-leadership-3-head-1",
+      "school-and-parent-group-leadership-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-committee-chair-7",
+   "name": "Insurance Before the Bounce House",
+   "summary": "Clear one event activity through the insurance, contract and facility rules before the date is announced.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Find the group's liability policy and its excluded activities",
+      "Read the vendor's contract for who carries the risk",
+      "Ask the school who may sign for use of its grounds"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Email the insurer your exact activity and headcount",
+      "Request the vendor's certificate of insurance",
+      "Get the answers in writing"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Approve, change or drop the activity",
+      "Record why in the committee file",
+      "Have the president check every document against your list"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "committee-chair",
+     "can_dos": [
+      "school-and-parent-group-leadership-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-committee-chair-8",
+   "name": "Twelve Months in the Chair",
+   "summary": "Lead one standing committee for a full year with a calendar, shared jobs and a written report at every board meeting.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Meet last year's chair and collect files, vendor names and failures",
+      "Set a one-page goal with a number",
+      "Ask six people for specific jobs, not \"help\""
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Keep an action list with owner and due date",
+      "Report done, next, budget and decisions needed",
+      "Thank and check on each volunteer monthly"
+     ]
+    },
+    {
+     "name": "Hand on",
+     "do": [
+      "Survey helpers and families",
+      "Write what you would stop doing",
+      "Sit with the next chair until they can explain the calendar back to you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "committee-chair",
+     "can_dos": [
+      "school-and-parent-group-leadership-3-hands-1",
+      "school-and-parent-group-leadership-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-committee-chair-9",
+   "name": "Arts Night From Blank Page",
+   "summary": "Plan and run a student arts night with a run sheet detailed enough for a deputy to lead it.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Scope",
+     "do": [
+      "Agree the goal, date and budget with the principal",
+      "Count power, tables, wall space and exits",
+      "Confirm the school's photo permission rule"
+     ]
+    },
+    {
+     "name": "Recruit",
+     "do": [
+      "Divide hanging, welcome, performers and cleanup among leads",
+      "Give each a time and a phone tree",
+      "Walk the room together a week ahead"
+     ]
+    },
+    {
+     "name": "Run and review",
+     "do": [
+      "Let your deputy run one hour from the sheet",
+      "Count families and compare them with the goal",
+      "Hold a twenty-minute review and file the changes"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "committee-chair",
+     "can_dos": [
+      "school-and-parent-group-leadership-3-hands-1",
+      "school-and-parent-group-leadership-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-committee-chair-10",
+   "name": "Three Doors for New Helpers",
+   "summary": "Redesign one committee's volunteer work so that a parent with one hour, no English or a night job can still take part.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "With a school liaison, talk with five parents who never sign up",
+      "Ask about time, language, transport and past welcome",
+      "Write what the group did that got in the way"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Split one big job into take-home, one-hour and evening tasks",
+      "Get a competent person to translate the notice",
+      "Name a greeter for each first-timer"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Compare first-time volunteers before and after",
+      "Call those who came once and ask why",
+      "Report to the board the one barrier you removed and one you did not"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "committee-chair",
+     "can_dos": [
+      "school-and-parent-group-leadership-3-heart-1",
+      "school-and-parent-group-leadership-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-group-president-or-board-member-6",
+   "name": "Bylaws Against Practice Audit",
+   "summary": "Compare what your group or board really does with its bylaws and legal duties, and bring back a dated repair list.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Collect the bylaws, last year's minutes, financial review, state registration and federal annual return",
+      "For a board, collect its policies and notice rules",
+      "Note any missing item"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Check quorum, elections, spending votes and filing dates line by line",
+      "Mark each kept, missed or unclear",
+      "Take legal questions to the group's adviser or board attorney"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Rank gaps by legal risk",
+      "Assign an owner and date",
+      "Have the secretary confirm in the minutes when each one is closed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "group-president-or-board-member",
+     "can_dos": [
+      "school-and-parent-group-leadership-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-group-president-or-board-member-7",
+   "name": "Agenda to Gavel",
+   "summary": "Chair one full public or general meeting so that every item ends in a recorded decision and the end time holds.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Post the agenda within the notice rule",
+      "Give each item a purpose and minutes",
+      "Meet the principal or superintendent so staff facts are ready"
+     ]
+    },
+    {
+     "name": "Chair",
+     "do": [
+      "Confirm quorum",
+      "Restate each motion before debate and before the vote",
+      "Hold every speaker, including friends, to the same time"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Ask an experienced chair to mark lost time and unclear motions",
+      "Correct the draft minutes to actions and not speeches",
+      "Write two changes for the next meeting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "group-president-or-board-member",
+     "can_dos": [
+      "school-and-parent-group-leadership-4-hands-1",
+      "school-and-parent-group-leadership-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-group-president-or-board-member-8",
+   "name": "Governance or Management Sort",
+   "summary": "Sort twenty real requests into board, group, principal or superintendent work and turn the result into a one-page guide.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Write twenty requests without names, such as a grade change, a budget line, a coach complaint and a bus route",
+      "Add the law or policy that applies",
+      "Include three hard ones"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Decide alone and then with a colleague",
+      "Discuss every mismatch",
+      "Ask the superintendent or principal where they draw the line"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Write a polite sentence that sends a complaint to the right desk",
+      "Test the guide on a new member",
+      "Correct any request they send to the wrong place"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "group-president-or-board-member",
+     "can_dos": [
+      "school-and-parent-group-leadership-4-head-1",
+      "school-and-parent-group-leadership-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-group-president-or-board-member-9",
+   "name": "Open the Budget Book",
+   "summary": "Explain the coming school or parent group budget to families in a session where they can question every large line.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Trace each fund to its source and limits",
+      "Separate one-time money from yearly money",
+      "Ask the finance officer or treasurer to correct your reading"
+     ]
+    },
+    {
+     "name": "Present",
+     "do": [
+      "Show the five largest costs in plain words and as cost per student",
+      "Put two real trade-offs side by side",
+      "Arrange interpretation"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Record each question and who will answer it",
+      "Publish the answers by a stated date",
+      "Tell the board which family concern changed or did not change the vote"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "group-president-or-board-member",
+     "can_dos": [
+      "school-and-parent-group-leadership-4-hands-1",
+      "school-and-parent-group-leadership-4-hands-2",
+      "school-and-parent-group-leadership-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-group-president-or-board-member-10",
+   "name": "Evidence Brief for a Children's Need",
+   "summary": "Write and present a one-page brief asking officials for one change that helps children, based on the group's adopted position.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Ground it",
+     "do": [
+      "Find the position or resolution your group has passed",
+      "If there is none, bring one to a vote",
+      "Keep your private opinion out of the draft"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "Use local figures with source and year",
+      "Include the best argument against you",
+      "Protect every student's identity, even in a small number"
+     ]
+    },
+    {
+     "name": "Deliver",
+     "do": [
+      "Ask one named office for one action by a date",
+      "Bring two people affected",
+      "Send a follow-up and report the answer to members word for word"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "group-president-or-board-member",
+     "can_dos": [
+      "school-and-parent-group-leadership-4-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-group-president-or-board-member-11",
+   "name": "Hot Topic Ground Rules",
+   "summary": "Lead a group through one divided public issue with written ground rules, equal time and a decision people can trace.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set rules",
+     "do": [
+      "Agree that speakers address the issue and never a person",
+      "Learn from the attorney what limits public comment law allows",
+      "Publish the rules before the meeting"
+     ]
+    },
+    {
+     "name": "Hold it",
+     "do": [
+      "List every view on one page and ask each side if theirs is fair",
+      "Stop personal attacks the first time, whoever makes them",
+      "Call a short recess when needed"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Tell families how their input was used",
+      "Phone the two people most upset",
+      "Ask one member from each side to say if the process was fair and what to change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "group-president-or-board-member",
+     "can_dos": [
+      "school-and-parent-group-leadership-4-heart-1",
+      "school-and-parent-group-leadership-4-hands-1",
+      "school-and-parent-group-leadership-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-parent-leader-trainer-6",
+   "name": "Research on One Wall",
+   "summary": "Turn the research on family engagement into a poster of claims, each with its evidence and its limits.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Read",
+     "do": [
+      "Study Epstein's six types of involvement and the Dual Capacity-Building Framework",
+      "Find two research reviews",
+      "Note who was studied and how"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Separate a link from a cause",
+      "Mark which findings concern learning at home and which concern event attendance",
+      "Throw out a claim you cannot trace"
+     ]
+    },
+    {
+     "name": "Use",
+     "do": [
+      "Write one practice for each strong claim",
+      "Have a trainer from another group challenge the poster",
+      "Revise until every line has a source"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "parent-leader-trainer",
+     "can_dos": [
+      "school-and-parent-group-leadership-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-parent-leader-trainer-7",
+   "name": "New Officer Boot Day",
+   "summary": "Design and lead a one-day training where new presidents, treasurers and secretaries each practice their hardest real task.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Design",
+     "do": [
+      "Ask past officers what went wrong in their first ninety days",
+      "Write one observable outcome for each role",
+      "Make a false bank statement, a tangled motion and weak minutes to work on"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Teach for no more than fifteen minutes before each practice",
+      "Have treasurers reconcile, presidents chair and secretaries record actions",
+      "Coach at the tables"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Score each person against the outcome",
+      "Give an unfinished-skills list to their mentor",
+      "Call after sixty days and see what they used"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "parent-leader-trainer",
+     "can_dos": [
+      "school-and-parent-group-leadership-5-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-parent-leader-trainer-8",
+   "name": "First Year President Partner",
+   "summary": "Mentor a new parent group president monthly for one year while they make every decision themselves.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Agree",
+     "do": [
+      "Set what is private, how to reach each other and what you will not do for them",
+      "Review the bylaws and calendar",
+      "Choose two growth goals"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Meet before and after their first budget vote and first conflict",
+      "Ask what they see before you advise",
+      "Watch one meeting and give two exact observations"
+     ]
+    },
+    {
+     "name": "Let go",
+     "do": [
+      "Compare their agendas from the start and end",
+      "Have them mentor a chair while you watch",
+      "Ask the president to rate where you helped and where you interfered"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "parent-leader-trainer",
+     "can_dos": [
+      "school-and-parent-group-leadership-5-hands-1",
+      "school-and-parent-group-leadership-5-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-parent-leader-trainer-9",
+   "name": "AI Rules for Parent Groups",
+   "summary": "Write a one-page AI rule for parent groups and test it on the messages officers really send.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List current uses, such as flyers, minutes, translations and sign-up lists",
+      "Mark every place names, photos or student details could enter",
+      "Ask the district what its policy requires"
+     ]
+    },
+    {
+     "name": "Rule",
+     "do": [
+      "Ban family and student data from the tools",
+      "Require a fluent person to check each translation",
+      "Name who approves and corrects a message"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give five officers ten sample requests to sort",
+      "Rewrite any line where they disagree",
+      "Adopt it by vote with a yearly review date"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "parent-leader-trainer",
+     "can_dos": [
+      "school-and-parent-group-leadership-5-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-parent-leader-trainer-10",
+   "name": "Whose Voice Walkthrough",
+   "summary": "Visit a parent group's meeting as an equity observer and coach its leaders through one change they choose.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Observe",
+     "do": [
+      "With the leader's consent, note who is greeted, who speaks, for how long and in what language",
+      "Look at the hour, food, signs and jargon",
+      "Write facts without motives"
+     ]
+    },
+    {
+     "name": "Coach",
+     "do": [
+      "Ask the leaders what they expected to see",
+      "Share the counts",
+      "If a leader treated a family as less welcome, tell them privately what was said, its effect and what must change"
+     ]
+    },
+    {
+     "name": "Return",
+     "do": [
+      "Visit again after the change",
+      "Count the same things",
+      "Ask two families who had been quiet, through an interpreter if needed, whether it felt different"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "parent-leader-trainer",
+     "can_dos": [
+      "school-and-parent-group-leadership-5-heart-1",
+      "school-and-parent-group-leadership-5-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-school-and-parent-group-leadership-parent-leader-trainer-11",
+   "name": "Train the Next Trainers",
+   "summary": "Prepare three experienced parent leaders to run your officer training and observe each until you are no longer needed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Select",
+     "do": [
+      "Look for people who listen and represent different schools and communities",
+      "Have them attend as learners",
+      "Give each a unit to rebuild in their own words"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Run short practice lessons with difficult questions",
+      "Mark clarity, practice time and accuracy",
+      "Correct any legal advice that belongs with a professional"
+     ]
+    },
+    {
+     "name": "Release",
+     "do": [
+      "Co-lead once, then sit at the back",
+      "Compare participant results with yours",
+      "Hand over the materials with a schedule for updating the law and research"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "school-and-parent-group-leadership",
+     "rung": "parent-leader-trainer",
+     "can_dos": [
+      "school-and-parent-group-leadership-5-hands-1",
+      "school-and-parent-group-leadership-5-head-1",
+      "school-and-parent-group-leadership-5-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

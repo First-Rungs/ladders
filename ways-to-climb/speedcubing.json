@@ -1,0 +1,642 @@
+{
+ "ladder": "speedcubing",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-speedcubing-first-solve-1",
+   "name": "Cube Piece Map",
+   "summary": "The learner studies a 3x3 puzzle cube piece by piece and makes a labeled poster of its three kinds of pieces. At the end there is a poster the learner can use to show why the centers decide the color of each face.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Hunt and count the pieces",
+     "do": [
+      "Find a piece that shows one color, a piece that shows two, and a piece that shows three",
+      "Count how many of each kind the cube has and write the three numbers down",
+      "Learn the names: centers, edges and corners"
+     ]
+    },
+    {
+     "name": "Test the centers",
+     "do": [
+      "Turn the cube lots of ways and watch one center and the center on the opposite face",
+      "Write down which color is always opposite which",
+      "Try to move an edge into a corner spot and note what happens"
+     ]
+    },
+    {
+     "name": "Make the poster and explain it",
+     "do": [
+      "Draw one center, one edge and one corner, and label each with its name, how many colors it shows and how many there are",
+      "Add a sentence in your own words saying why the centers fix the color of each face",
+      "Hold a scrambled cube, point to any face and tell someone which color it will be when solved, and how you know"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speedcubing",
+     "rung": "first-solve",
+     "can_dos": [
+      "speedcubing-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speedcubing-first-solve-2",
+   "name": "First Layer Weekend",
+   "summary": "In one weekend the learner goes from a scrambled cube to building the whole first layer, cross and corners, with no guide open. It ends with three first layers in a row solved from memory in front of someone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Build the cross",
+     "do": [
+      "Pick the color you will always start with and find its four edge pieces",
+      "Using a beginner guide, build the cross so each edge also matches the center on its side",
+      "Scramble and build the cross five more times"
+     ]
+    },
+    {
+     "name": "Add the corners",
+     "do": [
+      "Using the guide, put the four corners in so the first layer is finished",
+      "When a corner goes in twisted or the cross breaks, go back to the solved cross and try again",
+      "Make a rule with yourself: no peeling stickers and no popping pieces out"
+     ]
+    },
+    {
+     "name": "Three in a row from memory",
+     "do": [
+      "Close the guide and solve the first layer, peeking only if you are truly stuck",
+      "Keep going until you can do it with no peeks",
+      "Ask someone to scramble the cube three times and solve the first layer each time while they watch, with no guide"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speedcubing",
+     "rung": "first-solve",
+     "can_dos": [
+      "speedcubing-1-hands-2",
+      "speedcubing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speedcubing-first-solve-3",
+   "name": "A Solve a Day",
+   "summary": "For two weeks the learner does one full solve every day with their notes beside them, saying out loud which step they are on. It ends with a filled-in solve chart and a full solve done in front of the family.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write the step list and the chart",
+     "do": [
+      "Write the steps of the layer-by-layer plan in order: cross, first-layer corners, middle-layer edges, then each last-layer step",
+      "Draw a chart with fourteen boxes and a space to write which step was hardest that day",
+      "Pick the time of day for your solve and tell your family"
+     ]
+    },
+    {
+     "name": "Solve every day",
+     "do": [
+      "Scramble the cube, or ask someone to, and solve it all the way using your notes or guide when you need them",
+      "Say the name of each step out loud as you start it",
+      "If a step goes wrong, go back to the last finished stage and redo it, then fill in the day's box"
+     ]
+    },
+    {
+     "name": "Solve for the family",
+     "do": [
+      "Look at your chart and tell someone which step got stuck most often and what you do now when it happens",
+      "Have a family member scramble the cube and solve it start to finish in front of them, notes allowed",
+      "Stop twice when they ask and tell them which step you are on"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speedcubing",
+     "rung": "first-solve",
+     "can_dos": [
+      "speedcubing-1-hands-1",
+      "speedcubing-1-head-2",
+      "speedcubing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speedcubing-first-solve-4",
+   "name": "Scrambled Cube Rescue",
+   "summary": "Lots of homes have a scrambled cube nobody can fix. The learner collects them from relatives, friends and neighbors, solves each one with a beginner method and hands it back solved with a short note.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Offer the rescue",
+     "do": [
+      "Make sure you can solve your own cube start to finish with your notes",
+      "With a parent, ask relatives, friends and neighbors your family knows whether they have a scrambled 3x3 cube you can fix",
+      "Put a name tag on each cube you collect so it goes back to the right person"
+     ]
+    },
+    {
+     "name": "Solve each one",
+     "do": [
+      "Check each cube's centers first, because its colors may sit in different places from yours",
+      "Solve each cube layer by layer, using your notes when you need them",
+      "When an old, stiff cube makes a step go wrong, go back to the last solved stage and never force or take apart someone else's cube"
+     ]
+    },
+    {
+     "name": "Return them solved",
+     "do": [
+      "Write a short note for each owner saying which step was hardest on their cube",
+      "Hand each cube back solved",
+      "Solve at least one of them again while its owner watches"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speedcubing",
+     "rung": "first-solve",
+     "can_dos": [
+      "speedcubing-1-hands-1",
+      "speedcubing-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speedcubing-notation-and-algorithms-1",
+   "name": "Turn Arrow Notation Card",
+   "summary": "The learner makes a pocket card that shows every face turn, R, L, U, D, F and B, with an arrow for the plain turn, the prime turn and the half turn. It ends with the learner doing turns that someone calls out and writing down turns that someone makes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the letters and directions",
+     "do": [
+      "From a beginner cubing guide, learn which face each letter stands for when the cube faces you",
+      "Find out which way a plain turn goes by looking straight at that face, and why R and L seem to go opposite ways",
+      "Learn what the prime mark and the 2 mean"
+     ]
+    },
+    {
+     "name": "Make the card",
+     "do": [
+      "Draw a small cube for each of the six letters with an arrow showing the plain turn",
+      "Add the prime turn and the half turn for each letter",
+      "Check every arrow on a real cube and fix any that are wrong"
+     ]
+    },
+    {
+     "name": "Read and write turns for someone",
+     "do": [
+      "Have someone call out ten turns from your card in a mixed order and do each one on the cube",
+      "Have them make five slow turns while you write each one in notation",
+      "Say out loud which way each of the five turns went as you faced the cube"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speedcubing",
+     "rung": "notation-and-algorithms",
+     "can_dos": [
+      "speedcubing-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speedcubing-notation-and-algorithms-3",
+   "name": "Algorithms by Heart Pact",
+   "summary": "Over a few weeks the learner writes every algorithm of their beginner method in notation, checks each one on the cube and learns them one at a time until none needs looking up. It ends with a whole solve done with the algorithm sheet face down.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write and check the sheet",
+     "do": [
+      "From one written guide a parent agrees is a good one, list every algorithm your beginner method uses, in notation",
+      "Do each one slowly on the cube from the written notation and check it does what the guide says",
+      "Fix any line you copied wrong before you start memorizing"
+     ]
+    },
+    {
+     "name": "Learn one at a time",
+     "do": [
+      "Pick one algorithm and do it ten times a day reading the notation, then ten times with the sheet covered",
+      "Tick it off when you can do it from memory on three separate days",
+      "Move to the next one, and still run the ticked ones once a day"
+     ]
+    },
+    {
+     "name": "Solve with the sheet face down",
+     "do": [
+      "Have someone point to any line on your sheet and do that algorithm from the written notation",
+      "Turn the sheet face down and have them name any step of the method, then do its algorithm from memory",
+      "Solve a scrambled cube start to finish in front of them without looking anything up"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speedcubing",
+     "rung": "notation-and-algorithms",
+     "can_dos": [
+      "speedcubing-2-hands-1",
+      "speedcubing-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speedcubing-notation-and-algorithms-4",
+   "name": "Hands Off Notation Coach",
+   "summary": "The learner teaches a beginner, a sibling, friend, parent or grandparent, to read cube notation over three short sessions, with one rule: the coach never touches the learner's cube. It ends with the learner doing a written sequence on their own.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan the lessons",
+     "do": [
+      "Ask someone who cannot read notation yet whether they would like to learn, and agree three short times",
+      "Plan lesson one on the six letters, lesson two on prime and half turns, and lesson three on reading a whole sequence",
+      "Write five practice sequences of three to five turns, and check each on your own cube first"
+     ]
+    },
+    {
+     "name": "Coach with hands off",
+     "do": [
+      "Show each turn on your own cube while the learner copies on theirs",
+      "When they turn the wrong way, use words or point, and let them fix it themselves",
+      "After each session, write one thing that confused them and how you will explain it better next time"
+     ]
+    },
+    {
+     "name": "Watch them read alone",
+     "do": [
+      "Give the learner a written five-turn sequence they have not seen",
+      "Watch them do it with no help while your hands stay off their cube",
+      "Ask the learner to tell a parent one thing you explained well and one thing that was hard to follow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speedcubing",
+     "rung": "notation-and-algorithms",
+     "can_dos": [
+      "speedcubing-2-heart-1",
+      "speedcubing-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speedcubing-faster-method-3",
+   "name": "Two-Look Last Layer Sheet",
+   "summary": "The learner builds and learns a two-look last layer: one set of algorithms to orient the last layer and one to permute it. At the end there is a checked algorithm sheet and a last layer finished from memory in front of someone.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Write and check the sheet",
+     "do": [
+      "From one trusted written guide, list the algorithms for orienting and then permuting the last layer, with a picture of each case",
+      "Do each one slowly on the cube and fix any line you copied wrong"
+     ]
+    },
+    {
+     "name": "Learn the set",
+     "do": [
+      "Learn one or two algorithms a day, then run the learned ones once a day",
+      "Mark the cases you mix up and practice telling them apart"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "With the sheet face down, finish five last layers someone sets up for you",
+      "Say which look you are on as you go"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speedcubing",
+     "rung": "faster-method",
+     "can_dos": [
+      "speedcubing-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speedcubing-faster-method-4",
+   "name": "Faster Method Check-in",
+   "summary": "A mentor, such as an adult who cubes or a cube club's lead adult, watches the learner do five full solves with the faster method: a planned cross, pairs and a two-look last layer. If every stage is there, the learner is trusted to drop the beginner method for good.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get ready",
+     "do": [
+      "Practice full solves with the faster method until you can finish every stage without going back to the beginner steps",
+      "Ask a mentor to watch five solves"
+     ]
+    },
+    {
+     "name": "Solve and talk it over",
+     "do": [
+      "Do five full solves while the mentor watches, saying the stage you are on",
+      "Ask the mentor which stage looked weakest",
+      "Agree with the mentor which stage you will practice next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speedcubing",
+     "rung": "faster-method",
+     "can_dos": [
+      "speedcubing-3-hands-1",
+      "speedcubing-3-hands-2",
+      "speedcubing-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speedcubing-faster-method-5",
+   "name": "Method Guide for the Club",
+   "summary": "The learner makes a stage-by-stage guide to the faster method for a library or school cube club, with a page on commutators, and walks the club through it with the club's lead adult. At the end the club has a guide its members can use.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the pages",
+     "do": [
+      "Make one page per stage: cross, first two layers in pairs, orienting the last layer, permuting it",
+      "Write what each stage saves compared with the beginner method",
+      "Add a page showing a commutator, with a short example that moves pieces and moves them back so only a few pieces change"
+     ]
+    },
+    {
+     "name": "Test it",
+     "do": [
+      "Ask a family member to follow one page with a cube and fix anything that confused them",
+      "Check every move on the commutator page on a real cube"
+     ]
+    },
+    {
+     "name": "Walk the club through it",
+     "do": [
+      "Ask the club's lead adult for a slot at a session",
+      "Walk the members through the guide and show the commutator on a cube",
+      "Leave the guide with the club"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speedcubing",
+     "rung": "faster-method",
+     "can_dos": [
+      "speedcubing-3-head-1",
+      "speedcubing-3-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speedcubing-first-solve-5",
+   "name": "Six Cubes Frozen Mid-Solve",
+   "summary": "Read six stopped cubes and name what is solved, what comes next and which pieces must stay put.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Stop beginner solves after the cross, first layer, second layer and three last-layer stages",
+      "Photograph six sides of each"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Name centers, edges and corners already solved",
+      "Match every photo to one step without turning the cube"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write the next goal, not an algorithm",
+      "Mark which finished pieces the next moves may disturb briefly"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Have another solver place six new states",
+      "Name at least five stages without looking up the method"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speedcubing",
+     "rung": "first-solve",
+     "can_dos": [
+      "speedcubing-1-head-2",
+      "speedcubing-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speedcubing-notation-and-algorithms-5",
+   "name": "Undo the Secret Sequence",
+   "summary": "Write three hidden turn sequences backward and return a solved cube home without seeing how it was mixed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Let a partner make five turns using R, L, U, D, F and B",
+      "Have them give you only the written notes"
+     ]
+    },
+    {
+     "name": "Reverse",
+     "do": [
+      "Read from last to first",
+      "Change each turn to its opposite but keep half turns the same"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Begin from a solved cube, turn the sequence and then its inverse",
+      "Check all six faces"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Explain why undoing the first turn first fails",
+      "Have the partner give a new sequence for you to invert"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speedcubing",
+     "rung": "notation-and-algorithms",
+     "can_dos": [
+      "speedcubing-2-head-2",
+      "speedcubing-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speedcubing-notation-and-algorithms-6",
+   "name": "How Long Until Home Again",
+   "summary": "Repeat short cube sequences and find how many cycles bring every piece back to its place.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Begin with R U R' U' and make one of your own",
+      "Write each before turning a solved cube"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Repeat the full sequence and check all faces only after the last turn",
+      "Mark each cycle"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find that the first sequence returns after six",
+      "Recheck a surprising count from the start"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Write why some repeats take longer when pieces travel in loops of different lengths",
+      "Have a cuber test your count"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speedcubing",
+     "rung": "notation-and-algorithms",
+     "can_dos": [
+      "speedcubing-2-hands-2",
+      "speedcubing-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speedcubing-faster-method-6",
+   "name": "Cross Before the First Turn",
+   "summary": "Plan the whole bottom cross during inspection and learn to finish it without stopping to look again.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set",
+     "do": [
+      "Use twenty random scrambles",
+      "Allow fifteen seconds to look while holding the cube still"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Name the four edge paths before turning",
+      "Keep the cross color on the bottom and write a pause if one appears"
+     ]
+    },
+    {
+     "name": "Solve",
+     "do": [
+      "Finish only the cross in eight moves or fewer when you can",
+      "Mark any attempt where you stopped to look again"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Compare your first five and last five attempts",
+      "Have a cuber question one inefficient path"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speedcubing",
+     "rung": "faster-method",
+     "can_dos": [
+      "speedcubing-3-hands-1",
+      "speedcubing-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-speedcubing-faster-method-7",
+   "name": "Three Pieces Move, the Rest Return",
+   "summary": "Use a corner commutator to show how a cube can change a small area while the rest comes back.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Read a trusted commutator lesson",
+      "Name the two short actions A and B before joining A B A' B'"
+     ]
+    },
+    {
+     "name": "Mark",
+     "do": [
+      "Put removable paper dots on three pieces",
+      "Turn the sequence slowly from a solved cube"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Draw which pieces leave and which return",
+      "Undo it to prove the path and check every face"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Compare it with a memorized last-layer sequence",
+      "Have a cuber name a piece for you to track"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "speedcubing",
+     "rung": "faster-method",
+     "can_dos": [
+      "speedcubing-3-head-2"
+     ]
+    }
+   ]
+  }
+ ]
+}

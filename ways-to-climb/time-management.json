@@ -1,0 +1,630 @@
+{
+ "ladder": "time-management",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-time-management-daily-routine-2",
+   "name": "Picture Plan Park Trip",
+   "summary": "The learner takes a small picture plan on an outing to a nearby park or playground and uses it to know what comes next, including when it is time to go home. It ends with the learner leaving the fun on the plan's last picture after one warning, and telling the story of the trip from the pictures.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw the plan",
+     "do": [
+      "With a grown-up, pick four things for the trip, such as walk there, play, snack, walk home",
+      "Draw one picture for each on a strip of card, in order",
+      "Agree the signal for 'nearly time': your grown-up will say 'five more minutes' and show you the next picture"
+     ]
+    },
+    {
+     "name": "Follow the pictures",
+     "do": [
+      "Carry the plan yourself and point to the first picture before you leave home",
+      "At each change, check the plan and say what comes next",
+      "When you hear 'five more minutes', choose your last thing to play",
+      "When time is up, point to the next picture and go, even if you wish you could stay"
+     ]
+    },
+    {
+     "name": "Tell it back",
+     "do": [
+      "At home, show the plan to someone who stayed behind and tell the trip in order",
+      "Say which change was hardest and what helped you move on",
+      "Help draw a picture plan for the next outing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "time-management",
+     "rung": "daily-routine",
+     "can_dos": [
+      "time-management-1-hands-1",
+      "time-management-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-time-management-daily-routine-3",
+   "name": "Family Tidy Timer Keeper",
+   "summary": "For a week the learner is the family's timer keeper: each evening they start a five-minute tidy, call the one-minute warning and call 'time'. It ends with a tidier room every night and the learner running the timer for the whole family without help.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn the timer",
+     "do": [
+      "Choose a timer you can work yourself, such as a sand timer or a wind-up kitchen timer",
+      "Start it, watch it and say 'time' the moment it finishes, three times in a row",
+      "Use it for your own teeth brushing tonight, and stop when it finishes"
+     ]
+    },
+    {
+     "name": "Run the tidy",
+     "do": [
+      "After dinner, tell everyone 'tidy time' and start the timer",
+      "Tidy your own things while it runs, and look at the timer to see how much is left",
+      "Call 'one more minute' near the end, then call 'time' when it finishes",
+      "Stop tidying when time is up and go on to the next thing, such as bath or story"
+     ]
+    },
+    {
+     "name": "Keep it for a week",
+     "do": [
+      "Run the family tidy every evening for a week",
+      "On the last night, do the whole job with no reminders while a grown-up watches",
+      "Tell the family how you know when the tidy is finished"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "time-management",
+     "rung": "daily-routine",
+     "can_dos": [
+      "time-management-1-hands-2",
+      "time-management-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-time-management-daily-routine-4",
+   "name": "Bedtime in Order Pact",
+   "summary": "The family agrees one bedtime order and keeps it for three weeks, with the learner saying what comes next each night and using a timer for teeth. It ends with the learner telling a visitor, a relative or a favorite toy the whole bedtime routine in order, and then doing it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Agree the order",
+     "do": [
+      "Decide together the five or six steps of bedtime and the order they go in",
+      "Make up a rhyme, a song or a finger count for the steps so they are easy to say",
+      "Put a timer in the bathroom for teeth brushing and practice starting it"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep it each night",
+     "do": [
+      "Before bedtime starts, say the steps in order with your rhyme or your fingers",
+      "After each step, tell your grown-up what comes next before they tell you",
+      "Start the teeth timer yourself and keep brushing until it finishes",
+      "If a step gets missed, say which one and put it back in its place tomorrow night"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "After three weeks, tell a relative, a visitor or a favorite toy every step of your bedtime in order",
+      "Show them how the teeth timer tells you when you are done",
+      "Lead tonight's bedtime, with your grown-up following you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "time-management",
+     "rung": "daily-routine",
+     "can_dos": [
+      "time-management-1-head-1",
+      "time-management-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-time-management-plan-the-day-1",
+   "name": "Guess It Then Clock It",
+   "summary": "In one weekend the learner guesses how long ten everyday tasks take, then times every one with a stopwatch or kitchen timer. It ends with a chart of guesses against real times and a second round of guesses that land closer.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Guess",
+     "do": [
+      "List ten things you do most days, such as getting dressed, eating breakfast, feeding a pet, a page of homework, a shower, walking to the corner with a grown-up",
+      "Write your guess in minutes next to each one",
+      "Ask someone in the family to write their own guesses and keep them secret"
+     ]
+    },
+    {
+     "name": "Clock it",
+     "do": [
+      "Time each task with a stopwatch or kitchen timer as you really do it, at your normal speed",
+      "Write the real time next to your guess",
+      "Color each one: green if you were within two minutes, red if you were further out"
+     ]
+    },
+    {
+     "name": "Guess again",
+     "do": [
+      "Find the task you got most wrong and say why you think it fooled you",
+      "Pick five new tasks, guess, time them and count how many are green now",
+      "Show the chart to your family and tell them which jobs take longer than they feel"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "time-management",
+     "rung": "plan-the-day",
+     "can_dos": [
+      "time-management-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-time-management-plan-the-day-2",
+   "name": "Build a Launch Pad",
+   "summary": "The learner builds a launch pad by the door, a spot with a hook, a box and a checklist, where tomorrow's bag and clothes wait overnight. It ends with five mornings of leaving with nothing forgotten, and a note of the time each one left.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find the slow spots",
+     "do": [
+      "For two mornings, notice what you had to hunt for or went back for, and write it down",
+      "List everything you need to leave the house on a normal day",
+      "Ask your grown-up what time you need to be out the door"
+     ]
+    },
+    {
+     "name": "Build the launch pad",
+     "do": [
+      "Choose a spot near the door and ask before you use it",
+      "Set up a place for your bag, a place for shoes and a box for small things, using hooks, boxes or baskets you already have",
+      "Write or draw a night-before checklist and stick it up at your eye height"
+     ]
+    },
+    {
+     "name": "Use it for a week",
+     "do": [
+      "Each evening, pack your bag from the checklist and set out tomorrow's clothes",
+      "Each morning, write down the time you walked out the door",
+      "After five mornings, show your grown-up the times and the launch pad",
+      "Change one thing on the launch pad that did not work"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "time-management",
+     "rung": "plan-the-day",
+     "can_dos": [
+      "time-management-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-time-management-plan-the-day-3",
+   "name": "Three Weeks of Lists",
+   "summary": "Every day for three weeks the learner writes a short list for the day and ticks things off as they get done. It ends with a notebook of twenty-one lists and the learner showing what a list that works looks like.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Start the habit",
+     "do": [
+      "Choose a small notebook and a place to keep it where you will see it",
+      "Pick your list time: at breakfast or the evening before",
+      "Write today's list of four to six things, each one small enough to finish",
+      "Tick each one off the moment it is done, not at the end of the day"
+     ]
+    },
+    {
+     "name": "Keep it going",
+     "do": [
+      "Write a list every day for three weeks, weekends too",
+      "At the end of each day, circle anything not done and decide: move it to tomorrow or drop it",
+      "Once a week, count your ticks and your circles with a grown-up"
+     ]
+    },
+    {
+     "name": "Show what works",
+     "do": [
+      "Find your best list day and your worst and say what was different about the lists",
+      "Write three rules for a list that works for you",
+      "Show the notebook to someone and write tomorrow's list in front of them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "time-management",
+     "rung": "plan-the-day",
+     "can_dos": [
+      "time-management-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-time-management-plan-the-day-4",
+   "name": "On Time for the Outing",
+   "summary": "The learner is put in charge of getting the family out the door on time for a day trip to somewhere nearby, such as a relative's home, a library or a park. It ends with the family leaving at the time the learner worked out, with a bag the learner packed the night before.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Work backwards",
+     "do": [
+      "Ask your grown-up where you are going, what time you need to arrive and how long the trip takes",
+      "Guess how long breakfast, getting dressed and loading up will each take",
+      "Count back from the arrival time to find the leave time and the wake-up time, and write them down"
+     ]
+    },
+    {
+     "name": "Get ready the night before",
+     "do": [
+      "Write a packing list for the outing and pack your bag from it",
+      "Set out your clothes and shoes, and put the bag by the door",
+      "Tell everyone the leave time and put it on a note on the door"
+     ]
+    },
+    {
+     "name": "Run the morning and check",
+     "do": [
+      "Get yourself ready from your plan and give the family a ten-minute call before the leave time",
+      "Write down the time you really left and the time you arrived",
+      "On the way home, compare your guesses with what happened and say which step took longer than you thought"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "time-management",
+     "rung": "plan-the-day",
+     "can_dos": [
+      "time-management-2-head-1",
+      "time-management-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-time-management-plan-the-day-5",
+   "name": "Four Colors Day Plan",
+   "summary": "The learner plans five after-school or weekend days so that chores, homework, play and rest each get a place, using one color for each. It ends with five colored day plans, an honest mark for how each day went, and a day where nothing was left out.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "See where a day goes",
+     "do": [
+      "Choose four colors: one each for chores, homework, play and rest",
+      "Draw yesterday as a strip from the end of school to bedtime and color in what you really did",
+      "Say which color was missing or squeezed"
+     ]
+    },
+    {
+     "name": "Plan and live five days",
+     "do": [
+      "Each evening, write tomorrow's list and draw it as a strip with all four colors in it",
+      "Ask a grown-up for any fixed times, such as dinner or a practice, and put those in first",
+      "Tick things off as you do them through the day",
+      "At bedtime, mark each color with a tick if it happened and a cross if it got left out"
+     ]
+    },
+    {
+     "name": "Show a balanced day",
+     "do": [
+      "Lay out your five plans and count the ticks and crosses for each color",
+      "Show a grown-up one day where all four colors happened",
+      "Explain what you moved or shortened to make everything fit, and what you will do when a day goes wrong"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "time-management",
+     "rung": "plan-the-day",
+     "can_dos": [
+      "time-management-2-heart-1",
+      "time-management-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-time-management-plan-the-week-3",
+   "name": "Project Steps With Dates",
+   "summary": "The learner takes a real school project and breaks it into steps, each with its own date, counting back from the due date. It ends with the project handed in on time and the step plan showing what was done when.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Plan the steps",
+     "do": [
+      "Write the project's due date at the bottom of a page",
+      "List every step, such as choose a topic, find sources, make notes, draft, fix, make the final copy",
+      "Give each step its own date, counting back from the due date, with a spare day before the end"
+     ]
+    },
+    {
+     "name": "Work the steps",
+     "do": [
+      "Put the step dates into your planner or on the calendar",
+      "Tick each step when it is done, and write the date you really finished it",
+      "If a step runs late, move the later dates and tell your parent"
+     ]
+    },
+    {
+     "name": "Hand in and look back",
+     "do": [
+      "Hand the project in on time",
+      "Show your parent the plan next to the real dates and say which step took longer than you planned"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "time-management",
+     "rung": "plan-the-week",
+     "can_dos": [
+      "time-management-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "project-management",
+     "rung": 10,
+     "can_dos": [
+      "project-management-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-time-management-own-my-time-5",
+   "name": "Fifteen Minute Truth Log",
+   "summary": "Record one ordinary week in fifteen-minute blocks and use the gaps between plan and truth to redesign the next.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Predict",
+     "do": [
+      "Seal a guess before you start",
+      "Write how many hours you think go to sleep, class or work, screens, travel, chores and friends"
+     ]
+    },
+    {
+     "name": "Log",
+     "do": [
+      "Fill in blocks four times a day and not from memory at night",
+      "Write what really happened, including drifting"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Total each kind",
+      "Divide actual by planned for five regular tasks to find your stretch number"
+     ]
+    },
+    {
+     "name": "Change",
+     "do": [
+      "Apply the stretch number to next week's plan",
+      "Move one fixed block",
+      "Show a mentor what fit and what still overflowed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "time-management",
+     "rung": "own-my-time",
+     "can_dos": [
+      "time-management-4-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-time-management-own-my-time-6",
+   "name": "Bedtime, Breaks and Error Counts",
+   "summary": "Test on yourself how sleep and break length change your focus by counting mistakes on a steady task.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose a measure",
+     "do": [
+      "Use twenty mixed math problems or a page of proofreading of the same difficulty each day",
+      "Record minutes and errors"
+     ]
+    },
+    {
+     "name": "Set conditions",
+     "do": [
+      "Compare a phone in the room and out of the room",
+      "Compare 25 and 50 minutes before a break",
+      "Do not cut sleep on purpose, just log it"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Do each condition three times on different days",
+      "Keep the time of day the same"
+     ]
+    },
+    {
+     "name": "Plan with it",
+     "do": [
+      "Graph errors",
+      "Admit how small the test is",
+      "Place your hardest work in your best hour next week and explain why"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "time-management",
+     "rung": "own-my-time",
+     "can_dos": [
+      "time-management-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-time-management-own-my-time-7",
+   "name": "Exam Countdown in Reverse",
+   "summary": "Plan revision backward from an exam and hold to it for several weeks with spaced returns to every topic.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List topics from the official outline",
+      "Rate each red, amber or green with a five-question test and not a feeling"
+     ]
+    },
+    {
+     "name": "Work back",
+     "do": [
+      "Block the last three days for full past papers",
+      "Give red topics three visits on spreading days, such as one, three and seven days apart",
+      "Leave one empty catch-up block a week"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Start each session by recalling last time's topic on blank paper",
+      "Mark done, moved or skipped",
+      "Never move a block twice"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Sit a timed paper",
+      "Compare scores by topic with week one",
+      "Show a teacher which change in the plan moved them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "time-management",
+     "rung": "own-my-time",
+     "can_dos": [
+      "time-management-4-hands-2",
+      "time-management-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-time-management-own-my-time-8",
+   "name": "The Two Sentence No",
+   "summary": "Practice turning down or renegotiating commitments out loud until you can do it kindly, early and without a made-up excuse.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Load check",
+     "do": [
+      "List every promise due in the next three weeks with real hours left",
+      "Find where the hours run out"
+     ]
+    },
+    {
+     "name": "Script",
+     "do": [
+      "Write one clear no and one \"not until\"",
+      "Write one request to move a deadline with a new date and what you will deliver"
+     ]
+    },
+    {
+     "name": "Rehearse",
+     "do": [
+      "Have a parent push back with guilt, flattery and hurry",
+      "Repeat your line without adding reasons"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "With a real overload, speak to the teacher, coach or friend before the date is close",
+      "Report what was agreed and whether you kept the new one"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "time-management",
+     "rung": "own-my-time",
+     "can_dos": [
+      "time-management-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-time-management-own-my-time-9",
+   "name": "Term on One Wall",
+   "summary": "Put a whole family's term on one wall calendar and clear the collisions while there is still time to move them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Gather exam dates, seasons, shifts, travel and birthdays",
+      "Add the start-by date for each large job and not just its due date"
+     ]
+    },
+    {
+     "name": "Weigh",
+     "do": [
+      "Write hours beside each week",
+      "Circle any over your limit",
+      "Protect bedtimes and one free half day"
+     ]
+    },
+    {
+     "name": "Clear it",
+     "do": [
+      "Sit together for twenty minutes",
+      "Have each person give up, share or move one thing",
+      "Write who will make the call"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Hold",
+     "do": [
+      "Check it each Sunday for four weeks",
+      "Show which collision was found early and which still got through"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "time-management",
+     "rung": "own-my-time",
+     "can_dos": [
+      "time-management-4-hands-2",
+      "time-management-4-hands-1",
+      "time-management-4-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

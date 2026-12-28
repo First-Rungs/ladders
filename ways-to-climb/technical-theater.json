@@ -1,0 +1,312 @@
+{
+ "ladder": "technical-theater",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-technical-theater-000-1",
+   "name": "Shadow Sheet Theater",
+   "summary": "The learner makes a shadow scene on a hung sheet with a flashlight and a few cut-out shapes, and learns that moving the light makes a shadow grow and shrink. It ends with a one-minute shadow scene for the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up the screen",
+     "do": [
+      "Hang a plain sheet across a doorway or between two chairs, low enough that the learner never needs to climb",
+      "Darken the room and put a flashlight and a few card animal shapes behind the sheet",
+      "Check the flashlight's battery cover is closed tight before handing it over"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Grow and shrink",
+     "do": [
+      "Hold a shape still and move the flashlight closer, then further away, and watch what the shadow does",
+      "Make your own hand into a small shadow and then a giant one",
+      "Tell an adult which way to move the light to make a shadow grow"
+     ]
+    },
+    {
+     "name": "Show a shadow scene",
+     "do": [
+      "Choose a tiny story, such as a little animal that meets a big one",
+      "Practice it twice, making one shadow grow and one shrink",
+      "Perform the scene for your family from behind the sheet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-theater",
+     "rung": 0,
+     "can_dos": [
+      "technical-theater-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-theater-000-2",
+   "name": "Story Sound Box",
+   "summary": "The learner fills a box with ordinary things that make story sounds, such as rain, footsteps and a knock, and practices making each one at just the right moment while a story is read aloud. By the end the learner can do the sounds for a whole picture book without being pointed at.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Hunt for sounds",
+     "do": [
+      "Do this with a grown-up beside you",
+      "Find something at home that sounds like rain, such as rice in a tub with its lid taped shut, or fingers on a tray",
+      "Find footsteps, a knock and one more sound of your own",
+      "Put your sound makers in a box and try each with your eyes closed"
+     ]
+    },
+    {
+     "name": "Practice the timing",
+     "do": [
+      "Listen to a short picture book and choose three places that need a sound",
+      "Practice waiting with your hands still until the right words come",
+      "Make each sound once, at its moment, on three different days"
+     ]
+    },
+    {
+     "name": "Do a whole story",
+     "do": [
+      "Lay out your sound makers in the order the story needs them",
+      "Make every sound at the right moment while someone reads the story to a listener"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-theater",
+     "rung": 0,
+     "can_dos": [
+      "technical-theater-00-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-theater-000-3",
+   "name": "First Night at a Show",
+   "summary": "The family goes to a short live show, such as a puppet show, a school play or a library performance, and the learner practices being a quiet audience member who claps at the end. Afterwards the learner draws one light, one sound and one piece of scenery they noticed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Practice at home",
+     "do": [
+      "Find a short live show nearby made for young audiences",
+      "Play audience at home: one person performs for two minutes while the others sit, watch and whisper nothing",
+      "Practice clapping when the performer bows"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Go to the show",
+     "do": [
+      "Sit in your seat with a quiet mouth and still feet while the show is on",
+      "Watch for a light that changes, a sound that is not a voice and something built or painted on the stage",
+      "Clap at the end"
+     ]
+    },
+    {
+     "name": "Tell what you noticed",
+     "do": [
+      "Draw one light, one sound and one piece of scenery from the show",
+      "Tell an adult what each one told you, such as night time, a storm or a forest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-theater",
+     "rung": 0,
+     "can_dos": [
+      "technical-theater-00-heart-1",
+      "technical-theater-00-head-1"
+     ]
+    },
+    {
+     "ladder": "arts-and-entertainment-management",
+     "rung": 0,
+     "can_dos": [
+      "arts-and-entertainment-management-00-head-1",
+      "arts-and-entertainment-management-00-hands-1",
+      "arts-and-entertainment-management-00-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-theater-000-4",
+   "name": "Picture Book Scene Detectives",
+   "summary": "Over a few weeks of bedtime stories the learner becomes a scene detective, pointing to the light, the sounds and the setting in one picture each night and saying what they tell the reader. A detective chart collects one find from each of ten books.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the three clues",
+     "do": [
+      "Look at one picture together and find where the light comes from and whether it is day, night or stormy",
+      "Guess what sounds you would hear in that picture",
+      "Point to the scenery: the things that show where the story is"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Be the detective each night",
+     "do": [
+      "Pick one picture in tonight's book and point to the light, a sound and the scenery",
+      "Say what one of them tells you about the story",
+      "Write the book's name and your find on the detective chart"
+     ]
+    },
+    {
+     "name": "Show a favorite scene",
+     "do": [
+      "Choose your favorite picture from the ten books",
+      "Show it to someone new and tell them what the light, the sounds and the scenery each say"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-theater",
+     "rung": 0,
+     "can_dos": [
+      "technical-theater-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-theater-010-1",
+   "name": "Build a Props Table",
+   "summary": "For a home or class show the learner makes a real props table: paper taped over a table, an outline drawn for every prop and each outline labeled. After the show every prop is back in its outline and the learner can say at a glance what is missing.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "List the props",
+     "do": [
+      "Go through the story or script and list every object someone carries or uses",
+      "Write who uses each prop and when",
+      "Gather the props in one place"
+     ]
+    },
+    {
+     "name": "Make the table",
+     "do": [
+      "Tape paper over a small table near the playing space",
+      "Lay out the props in the order they are needed and draw around each one",
+      "Label every outline with the prop's name"
+     ]
+    },
+    {
+     "name": "Run it for a show",
+     "do": [
+      "Set every prop in its outline before the show and check the table against your list",
+      "Remind performers to return each prop to its outline after use",
+      "After the show, check every outline is full and show an adult the finished table"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-theater",
+     "rung": 10,
+     "can_dos": [
+      "technical-theater-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-theater-010-2",
+   "name": "Lights Up on the Word",
+   "summary": "The learner trains as a light operator with a flashlight or battery lantern and a card to cover it, bringing the light up and down on agreed cue words. The learner finishes by running every light cue for a short story told by someone else, and owning up to any cue that slips.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the light",
+     "do": [
+      "Choose a flashlight or battery lantern and a piece of card to slide across it",
+      "Practice a slow fade up and a slow fade down by sliding the card",
+      "Practice a quick blackout"
+     ]
+    },
+    {
+     "name": "Drill the cues",
+     "do": [
+      "Agree three cue words with a storyteller and write them on a card",
+      "Wait silently with your hand ready and move only when you hear the cue word",
+      "Say so out loud after the scene whenever you were early, late or missed one",
+      "Keep drilling until five cues in one run land on time"
+     ]
+    },
+    {
+     "name": "Run a story",
+     "do": [
+      "Run the light cues for a five-minute story told to an audience in a dim room",
+      "Afterwards tell the storyteller which cues went right and which you would do again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-theater",
+     "rung": 10,
+     "can_dos": [
+      "technical-theater-10-hands-2",
+      "technical-theater-10-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-technical-theater-010-4",
+   "name": "Three Show Season Crew",
+   "summary": "Across a season the family puts on three tiny shows, such as a puppet play, a holiday skit and a story night, and the learner is crew every time rather than a performer. The learner runs the props table for one, the light cues for another and both for the last, and keeps a crew log.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Plan the season",
+     "do": [
+      "Pick three short shows to put on at home and roughly when",
+      "Agree that the learner is crew for all three and start a crew log"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Show one on props",
+     "do": [
+      "Set out the props on a labeled table and check them before the show",
+      "Put every prop back after it is used and write in the log what went well"
+     ]
+    },
+    {
+     "name": "Show two on lights",
+     "do": [
+      "Agree the cue words and bring a flashlight or battery lantern, never a plug-in lamp, up and down on each one",
+      "Wait quietly between cues and write any missed cue in the log"
+     ]
+    },
+    {
+     "name": "Show three on both",
+     "do": [
+      "Run the props table and the light cues for the last show",
+      "Read your crew log to the family and say what you do better now than at the first show"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "technical-theater",
+     "rung": 10,
+     "can_dos": [
+      "technical-theater-10-hands-1",
+      "technical-theater-10-hands-2",
+      "technical-theater-10-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "ladder": "insect-study",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-insect-study-first-insects-1",
+   "name": "Insect or Not Models",
+   "summary": "The learner builds four models from clay or dough and sticks: an insect, a spider, a pill bug and a centipede, each with the right number of body parts, legs and antennae. It ends with the models on a labeled tray and a sorting game where the learner explains what makes only one of them an insect.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the insect rule",
+     "do": [
+      "In a library book about insects, find a clear picture of an ant or a beetle and count its body parts, legs and antennae",
+      "Find pictures of a spider, a pill bug and a centipede and count the same things",
+      "Say the insect rule out loud: three body parts, six legs, two antennae"
+     ]
+    },
+    {
+     "name": "Build the models",
+     "do": [
+      "Build an insect with a head, thorax and abdomen, six legs joined to the thorax and two antennae",
+      "Build a spider with two body parts, eight legs and no antennae",
+      "Build a pill bug and a centipede with their many legs"
+     ]
+    },
+    {
+     "name": "Label and play",
+     "do": [
+      "Set the models on a tray and label the three body parts on the insect",
+      "Ask a family member to pick up any model and ask 'Is this an insect?'",
+      "Answer for each one and point to the parts that prove it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "insect-study",
+     "rung": "first-insects",
+     "can_dos": [
+      "insect-study-1-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

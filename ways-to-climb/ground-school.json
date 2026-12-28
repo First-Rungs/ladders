@@ -1,0 +1,686 @@
+{
+ "ladder": "ground-school",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-ground-school-charts-airspace-and-weather-5",
+   "name": "Is This Report Still Good",
+   "summary": "The student checks the date and time on every chart and weather report first.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn and sort",
+     "do": [
+      "Find where each source shows how current it is",
+      "Judge ten samples as current, old or can't tell"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Decode one current report",
+      "Say I don't know where you don't"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-school",
+     "rung": "charts-airspace-and-weather",
+     "can_dos": [
+      "ground-school-2-heart-1",
+      "ground-school-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-school-how-airplanes-fly-5",
+   "name": "Label the Whole Airplane",
+   "summary": "The student names every main part and says what it moves or holds.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Draw and label",
+     "do": [
+      "Make a large airplane",
+      "Add the wing, body, tail, gear, engine and controls"
+     ]
+    },
+    {
+     "name": "Quiz",
+     "do": [
+      "Point at a control",
+      "Show which way the plane would turn"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-school",
+     "rung": "how-airplanes-fly",
+     "can_dos": [
+      "ground-school-1-head-2"
+     ]
+    },
+    {
+     "ladder": "aerospace-engineering",
+     "rung": 0,
+     "can_dos": [
+      "aerospace-engineering-00-head-1"
+     ]
+    },
+    {
+     "ladder": "rc-aviation",
+     "rung": 0,
+     "can_dos": [
+      "rc-aviation-00-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-school-charts-airspace-and-weather-3",
+   "name": "Airspace in Three Dimensions",
+   "summary": "The learner builds a see-through layered model of the airspace classes over an imaginary region, with flags saying what each class asks of a pilot flying by visual rules. Special use airspace and a temporary flight restriction get their own markers, matched to how the chart shows them.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read the airspace chapter of a library copy of a pilot's ground school handbook",
+      "Find an example of each class of airspace on a sectional chart and copy how its boundary is drawn",
+      "Make a table of what each class asks of a pilot flying by visual rules"
+     ]
+    },
+    {
+     "name": "Design and build",
+     "do": [
+      "Sketch a side view of your region showing the floor and ceiling of each class",
+      "Build the layers from clear plastic lids, card rings or pipe cleaners, stacked to match your sketch",
+      "Color the edge of each layer the way the chart draws that boundary"
+     ]
+    },
+    {
+     "name": "Flag it",
+     "do": [
+      "Add a flag to each layer with its class and what a visual pilot needs to enter it",
+      "Add a marked-off block for special use airspace and one for a temporary flight restriction",
+      "Beside each, draw how it is marked on a chart or announced to pilots"
+     ]
+    },
+    {
+     "name": "Fly through it",
+     "do": [
+      "Move a toy airplane on a stick through the model from one side to the other",
+      "At each boundary, tell a listener what class you are entering and what it asks of you",
+      "Explain why you would steer around the restricted blocks and how a pilot finds out about them"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-school",
+     "rung": "charts-airspace-and-weather",
+     "can_dos": [
+      "ground-school-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-school-charts-airspace-and-weather-4",
+   "name": "Go or No-Go Briefing Night",
+   "summary": "In one evening the learner prepares a pretend preflight weather briefing for an imaginary short flight tomorrow, using only current reports and charts. Nobody flies anywhere: the product is a one-page briefing sheet and a go or no-go call the learner defends to the family.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Choose two nearby airports for a pretend flight in a small airplane",
+      "Pull the current METAR and TAF for both from the official aviation weather service and check their time stamps",
+      "Find the current weather map showing fronts and note any front near your route"
+     ]
+    },
+    {
+     "name": "Work it out",
+     "do": [
+      "Decode each report into plain words on your briefing sheet",
+      "Write what kind of air mass you are under and whether a front is coming",
+      "Say whether clouds, fog, thunderstorms or icing are likely, what is causing them and why each matters to a small airplane",
+      "Mark anything you could not work out as 'I do not know' and note where a pilot would find out"
+     ]
+    },
+    {
+     "name": "Brief it",
+     "do": [
+      "Stand up and give the family a five-minute weather briefing from your sheet",
+      "Give your go or no-go call for the pretend flight and the numbers behind it",
+      "Take questions and answer 'I do not know' where that is the honest answer"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-school",
+     "rung": "charts-airspace-and-weather",
+     "can_dos": [
+      "ground-school-2-head-2",
+      "ground-school-2-hands-1",
+      "ground-school-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-school-planning-a-flight-2",
+   "name": "Hand-Drawn Cross-Country Log",
+   "summary": "The learner plans a pretend short cross-country flight between two airports on a current sectional chart, filling a navigation log by hand with wind-corrected headings, ground speeds, times and fuel. They then compare it with the plan a free flight-planning tool produces and explain any difference.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Draw the route",
+     "do": [
+      "Choose two airports about an hour's flight apart on a current sectional chart",
+      "Draw the course line, pick checkpoints, and measure the true course and each leg's distance"
+     ]
+    },
+    {
+     "name": "Work the wind",
+     "do": [
+      "Take the forecast winds aloft for the day from the official aviation weather service",
+      "Use a paper flight computer or the wind triangle to find the wind correction angle and ground speed for each leg",
+      "Correct for magnetic variation to get each magnetic heading"
+     ]
+    },
+    {
+     "name": "Fill the log",
+     "do": [
+      "Fill a navigation log by hand: headings, ground speeds, leg times and fuel",
+      "Add the reserve fuel the rules require and say where you found that rule"
+     ]
+    },
+    {
+     "name": "Check against the tool",
+     "do": [
+      "Enter the same route in a free flight-planning tool",
+      "Compare its headings, times and fuel with yours",
+      "Explain every difference to a family member or someone who flies, and fix any mistake in your log"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-school",
+     "rung": "planning-a-flight",
+     "can_dos": [
+      "ground-school-3-hands-2"
+     ]
+    },
+    {
+     "ladder": "flight-simulation",
+     "rung": "simulated-cross-country",
+     "can_dos": [
+      "flight-simulation-5-head-1",
+      "flight-simulation-5-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-school-planning-a-flight-4",
+   "name": "Panel Failure Walkthrough",
+   "summary": "The learner builds a cardboard instrument panel for a training airplane and uses it to explain how each instrument works and how each one shows a failure, such as a blocked pitot tube or a failed alternator. They pass by walking a pilot or instructor through the panel, met at a public airport building with a parent.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study the systems",
+     "do": [
+      "Read the instruments and systems chapters of a free official pilot handbook",
+      "Draw how the pitot-static system, the gyroscopic instruments, the engine and the electrical system each work"
+     ]
+    },
+    {
+     "name": "Build the panel",
+     "do": [
+      "Draw or build the six main instruments and the engine and electrical gauges on a card panel",
+      "Make flip cards for each one showing how it reads when it fails"
+     ]
+    },
+    {
+     "name": "Rehearse the failures",
+     "do": [
+      "Have a family member pick a failure card and show it on the panel",
+      "Name the failure, what caused it and what the pilot does next",
+      "Say 'I do not know' where you do not, and look it up"
+     ]
+    },
+    {
+     "name": "Walk a pilot through it",
+     "do": [
+      "With a parent, arrange to meet a pilot or flight instructor in a public airport building",
+      "Explain each instrument and system and three failures on the panel",
+      "Write down the one thing they corrected"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-school",
+     "rung": "planning-a-flight",
+     "can_dos": [
+      "ground-school-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-school-planning-a-flight-7",
+   "name": "Hot, High and Heavy",
+   "summary": "Work the same training airplane out of three runways and find the day on which the honest answer is no.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Load it",
+     "do": [
+      "Use a handbook's sample airplane to add empty weight, people, bags and fuel",
+      "Find the center of gravity and plot it in the envelope at takeoff and at landing"
+     ]
+    },
+    {
+     "name": "Change the air",
+     "do": [
+      "Work out pressure altitude and density altitude for a cool sea-level field, a warm one and a hot mountain strip",
+      "Read takeoff roll and distance over a 50-foot obstacle for each"
+     ]
+    },
+    {
+     "name": "Add margin",
+     "do": [
+      "Apply the handbook's corrections for grass, slope and wind, then your instructor's extra margin",
+      "Round against yourself"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Write go or no-go for each and what you would leave behind to change it",
+      "Have an instructor check one line of interpolation"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-school",
+     "rung": "planning-a-flight",
+     "can_dos": [
+      "ground-school-3-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-school-planning-a-flight-8",
+   "name": "Minimums Written on Sunday",
+   "summary": "Write your personal weather and fitness limits before you see a forecast, then test them on thirty real days from home.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Write them",
+     "do": [
+      "Set ceiling, visibility, wind, crosswind, gusts, daylight and hours of sleep with an instructor",
+      "Sign and date the page"
+     ]
+    },
+    {
+     "name": "Test daily",
+     "do": [
+      "Read the airport's current report and forecast in code",
+      "Mark go or no-go in one minute, with the limit that decided it"
+     ]
+    },
+    {
+     "name": "Watch yourself bend",
+     "do": [
+      "Note each day you wanted to argue",
+      "Write what the pressure was, such as a promise to a passenger"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Count how often each limit stopped you",
+      "Change one only with your instructor and never on the day of a flight"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-school",
+     "rung": "planning-a-flight",
+     "can_dos": [
+      "ground-school-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-school-planning-a-flight-9",
+   "name": "Radio Script, Two Airports",
+   "summary": "Talk your way out of one airport and into another with an instructor playing everyone else on the frequency.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Get the airport diagram and frequencies for a towered and a non-towered field",
+      "Write who you are calling, who you are, where you are and what you want for each call"
+     ]
+    },
+    {
+     "name": "Rehearse the towered one",
+     "do": [
+      "Request taxi, read back the runway and any hold-short instruction word for word, and call ready",
+      "Copy the automated weather in shorthand first"
+     ]
+    },
+    {
+     "name": "Rehearse the non-towered one",
+     "do": [
+      "Say the airport's name at the beginning and end",
+      "Call ten miles out, each leg of the pattern and clear of the runway"
+     ]
+    },
+    {
+     "name": "Take the test",
+     "do": [
+      "Have the instructor add a fast talker, a wrong call sign and an instruction you do not understand",
+      "Say \"say again\" or \"unable\" instead of guessing"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-school",
+     "rung": "planning-a-flight",
+     "can_dos": [
+      "ground-school-3-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-school-knowledge-test-ready-6",
+   "name": "Airspace Staircase in Cardboard",
+   "summary": "Build a scale model of the airspace around one real airport and quiz others on what each layer demands.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Read the chart",
+     "do": [
+      "Choose a busy airport on a current sectional chart",
+      "Copy the floors, ceilings and rings of each class"
+     ]
+    },
+    {
+     "name": "Build it",
+     "do": [
+      "Cut layers from card at one scale across and another up",
+      "Write both scales on the base"
+     ]
+    },
+    {
+     "name": "Label it",
+     "do": [
+      "Put the equipment, radio contact or clearance, visibility and cloud distances for each class by day and by night on flags",
+      "Quote the regulation number"
+     ]
+    },
+    {
+     "name": "Quiz with it",
+     "do": [
+      "Move a paper airplane to ten points and ask what the pilot needs there",
+      "Have an instructor try to catch you out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-school",
+     "rung": "knowledge-test-ready",
+     "can_dos": [
+      "ground-school-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-school-knowledge-test-ready-7",
+   "name": "Whose Turn in the Sky",
+   "summary": "Rule on fifteen right-of-way, document and inspection cases with the regulation open only after you have answered.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Write the cases",
+     "do": [
+      "Include converging, head-on, overtaking and landing aircraft, a glider, a balloon and an aircraft in distress",
+      "Add an overdue inspection and a missing certificate"
+     ]
+    },
+    {
+     "name": "Answer cold",
+     "do": [
+      "Say who gives way or whether the airplane may fly",
+      "Give the reason in one breath"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Find each in the current regulations",
+      "Write the part and section and correct your wording"
+     ]
+    },
+    {
+     "name": "Prove it",
+     "do": [
+      "List from memory what the pilot carries, what the airplane carries and which inspections must be current",
+      "Let an instructor change one fact and ask again"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-school",
+     "rung": "knowledge-test-ready",
+     "can_dos": [
+      "ground-school-4-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-school-knowledge-test-ready-8",
+   "name": "Accident Report Autopsy",
+   "summary": "Take one final accident report and trace the chain of decisions that led to it with a named decision model.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a public investigation report about continuing visual flight into poor weather or running out of fuel",
+      "Read the facts before the probable cause"
+     ]
+    },
+    {
+     "name": "Make the timeline",
+     "do": [
+      "List each moment when another choice was open",
+      "Mark hypoxia, fatigue, stress, disorientation or a hazardous attitude only where evidence supports it"
+     ]
+    },
+    {
+     "name": "Apply the model",
+     "do": [
+      "Walk it through PAVE or DECIDE",
+      "Write what you would have seen on the ramp and what in the air"
+     ]
+    },
+    {
+     "name": "Teach it",
+     "do": [
+      "Present it to an instructor without scorn for the pilot",
+      "End with one personal limit you changed because of it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-school",
+     "rung": "knowledge-test-ready",
+     "can_dos": [
+      "ground-school-4-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-school-knowledge-test-ready-9",
+   "name": "Three Passing Papers in a Row",
+   "summary": "Sit timed full-length practice knowledge tests until three in a row beat your instructor's mark, with every miss explained.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set conditions",
+     "do": [
+      "Use 60 questions, the official time limit, the testing supplement figures and only allowed tools",
+      "Choose a mark above the 70 needed to pass"
+     ]
+    },
+    {
+     "name": "Autopsy each miss",
+     "do": [
+      "Label it as never knew, misread the figure, arithmetic or rushed",
+      "Write why your answer was wrong and not just which was right"
+     ]
+    },
+    {
+     "name": "Restudy",
+     "do": [
+      "Go back to the handbook page, then explain it aloud without the book",
+      "Wait at least two days before the next paper"
+     ]
+    },
+    {
+     "name": "Chart it",
+     "do": [
+      "Graph score and misses by subject",
+      "Bring the instructor the three papers when you ask for the endorsement"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-school",
+     "rung": "knowledge-test-ready",
+     "can_dos": [
+      "ground-school-4-hands-1",
+      "ground-school-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-school-knowledge-test-ready-10",
+   "name": "ACS Code Trace Binder",
+   "summary": "Build a study record that ties every knowledge line of the Private Pilot standard to the page, lesson and date where you learned it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Get the current one",
+     "do": [
+      "Download the Airman Certification Standards in force and note its number and date",
+      "List the knowledge codes area by area"
+     ]
+    },
+    {
+     "name": "Map it",
+     "do": [
+      "Put handbook chapter, regulation or lesson beside each code",
+      "Leave blanks visible in red"
+     ]
+    },
+    {
+     "name": "Grade yourself",
+     "do": [
+      "Mark each as can explain, can recognize or cannot",
+      "Have someone ask you two from the first group"
+     ]
+    },
+    {
+     "name": "Close the gaps",
+     "do": [
+      "Take the five weakest to your instructor",
+      "Show every code dated and the red gone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-school",
+     "rung": "knowledge-test-ready",
+     "can_dos": [
+      "ground-school-4-hands-2",
+      "ground-school-4-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-ground-school-knowledge-test-ready-11",
+   "name": "Weather Night for New Students",
+   "summary": "Teach a small study group to decode an airport weather report and name the rule it does or does not meet.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose six real reports, including one below visual minimums and one with a thunderstorm",
+      "Decode each and check it with an instructor"
+     ]
+    },
+    {
+     "name": "Teach the order",
+     "do": [
+      "Go through station, time, wind, visibility, weather, sky, temperature, dew point and altimeter",
+      "Have pairs decode the next one"
+     ]
+    },
+    {
+     "name": "Join it to rules",
+     "do": [
+      "Ask in which airspace a visual flight could legally depart",
+      "Ask next who would still stay home and why"
+     ]
+    },
+    {
+     "name": "Find your gap",
+     "do": [
+      "Write each question you could not answer",
+      "Bring the answers with sources to the next meeting"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "ground-school",
+     "rung": "knowledge-test-ready",
+     "can_dos": [
+      "ground-school-4-heart-1",
+      "ground-school-4-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

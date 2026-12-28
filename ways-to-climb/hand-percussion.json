@@ -1,0 +1,376 @@
+{
+ "ladder": "hand-percussion",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-hand-percussion-bass-tone-and-slap-1",
+   "name": "Three Sounds Drum Map",
+   "summary": "A learner makes a full-size paper map of their drumhead with three traced hands showing where and how the bass, the open tone and the slap are played, and their own words for how each one sounds. They use it to teach a family member all three strokes.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Make the map",
+     "do": [
+      "Keep a grown-up nearby",
+      "Trace your drumhead on a big sheet of paper and mark the center and the edge",
+      "Trace a flat hand in the center for the bass, a hand with fingers together at the edge for the tone, and a loose cupped hand at the edge for the slap",
+      "Color the part of each traced hand that touches the head",
+      "Play each stroke and write three words beside it for how it sounds"
+     ]
+    },
+    {
+     "name": "Teach from the map",
+     "do": [
+      "Warm up your hands, then show a family member each stroke slowly beside the map",
+      "Explain where on the head and with which part of the hand each stroke is played",
+      "Play the three strokes behind their back in a mixed order and have them point to the right hand on the map"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hand-percussion",
+     "rung": "bass-tone-and-slap",
+     "can_dos": [
+      "hand-percussion-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hand-percussion-bass-tone-and-slap-2",
+   "name": "Bass Tone Slap Ladder",
+   "summary": "A learner climbs five steps, from making each stroke sound different with one hand to playing mixed patterns with alternating hands at a slow and then a medium speed against a steady pulse. Each step is passed only when a listener with their eyes shut can name every stroke.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Three clear sounds from each hand",
+     "do": [
+      "Warm up your hands, then play four basses, four tones and four slaps with your strong hand",
+      "Do the same with your other hand until its strokes sound as clear",
+      "Rest when your hands feel sore, and keep the slap loose instead of hitting harder"
+     ]
+    },
+    {
+     "name": "Patterns against a slow pulse",
+     "do": [
+      "Set a slow, steady pulse with a metronome or a helper's clap",
+      "Play bass bass tone tone slap slap with alternating hands, round and round",
+      "Make up two more short patterns and repeat each for a minute without speeding up"
+     ]
+    },
+    {
+     "name": "Pass the eyes-shut test",
+     "do": [
+      "Play your patterns at the slow pulse, then again at a medium pulse",
+      "Have a listener close their eyes and call out each stroke as bass, tone or slap",
+      "Ask them whether you sped up, and replay any pattern where a stroke was unclear"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hand-percussion",
+     "rung": "bass-tone-and-slap",
+     "can_dos": [
+      "hand-percussion-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hand-percussion-bass-tone-and-slap-3",
+   "name": "Box Grid Rhythm Swap",
+   "summary": "In one weekend a child learns to read and clap rhythms from a box grid, writes a set of their own grid cards with long notes, short notes and rests, and swaps cards with the family to clap and count aloud. The learner's best card becomes a pattern they play on the drum from memory.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read and write the grid",
+     "do": [
+      "Draw a row of eight boxes and learn that each box is one count, filled for a sound and empty for a rest",
+      "Clap three grids a teacher, a library music book or a family member gives you, counting aloud",
+      "Write six cards of your own, using a line across two boxes for a long note"
+     ]
+    },
+    {
+     "name": "Swap and clap",
+     "do": [
+      "Deal the cards out and take turns clapping one while everyone counts aloud",
+      "Check each other's claps against the card and try again where a rest was missed",
+      "Agree together on the card that feels best to move to"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Put it on the drum",
+     "do": [
+      "Write B, T or S in each filled box of the chosen card for bass, tone or slap",
+      "Warm up your hands and practice the pattern, speaking the stroke names as you play",
+      "Turn the card over and play it from memory eight times in a row with a steady beat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hand-percussion",
+     "rung": "bass-tone-and-slap",
+     "can_dos": [
+      "hand-percussion-2-head-2",
+      "hand-percussion-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hand-percussion-bass-tone-and-slap-4",
+   "name": "The Five Minute Drum Pact",
+   "summary": "A learner and a parent agree on a few minutes of drum practice most days for a month, with one agreed reminder, a hand warm-up first and rest when hands are sore. The learner keeps a one-line practice journal and reads from it at a weekly family check-in.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Make the pact",
+     "do": [
+      "Choose a daily time when a few minutes of drumming will not bother anyone",
+      "Agree on one reminder, such as a note on the drum or a parent's single nudge",
+      "Learn a one-minute hand warm-up of shaking, stretching and gentle taps"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Keep it for a month",
+     "do": [
+      "Warm up your hands before every session",
+      "Practice your strokes or a pattern for about five minutes",
+      "Write one line in a journal saying what you practiced, or rest day if your hands were sore"
+     ]
+    },
+    {
+     "name": "Report back",
+     "do": [
+      "At each weekly check-in, read your journal lines aloud and play one thing from that week",
+      "Count up the days practiced at the end of the month",
+      "Say what got better and what you want to practice next"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hand-percussion",
+     "rung": "bass-tone-and-slap",
+     "can_dos": [
+      "hand-percussion-2-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hand-percussion-small-percussion-and-rhythms-1",
+   "name": "Clave Both Ways",
+   "summary": "For a few weeks a child practices son clave on the claves in both directions against a steady pulse, and one basic hand drum part as a teacher shows it, until they can hold it for a full song.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the patterns",
+     "do": [
+      "Learn son clave three-two from a teacher or recording, counting it out loud",
+      "Learn it two-three, and say where the two halves swap",
+      "Learn one basic hand drum part, such as a simple conga tumbao, cajón groove or djembe accompaniment part, as your teacher shows it"
+     ]
+    },
+    {
+     "name": "Practice most days",
+     "do": [
+      "Warm up your hands, then play clave against a metronome or a helper's clap",
+      "Play your drum part with a song, a little longer each day",
+      "Rest when your hands feel sore and note each session"
+     ]
+    },
+    {
+     "name": "Hold it for a song",
+     "do": [
+      "Play clave both ways for a family member",
+      "Hold your drum part all the way through a song"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hand-percussion",
+     "rung": "small-percussion-and-rhythms",
+     "can_dos": [
+      "hand-percussion-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hand-percussion-small-percussion-and-rhythms-4",
+   "name": "Where the Rhythm Comes From",
+   "summary": "A learner listens to musicians of a rhythm's own tradition, at a concert or cultural festival with the family or through library recordings, and makes a card for each rhythm they play naming where it comes from and who they learned it from.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Listen with the family",
+     "do": [
+      "With a parent, find a concert, festival or library recording of musicians from the tradition of a rhythm you play",
+      "Listen all the way through one piece and note one thing you noticed",
+      "At a live show, wear earplugs and stay back from the loudspeakers"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make the cards",
+     "do": [
+      "For each rhythm or instrument you play, write where it comes from, such as the djembe from the Mande peoples of West Africa",
+      "Add the teacher, recording or community you learned it from"
+     ]
+    },
+    {
+     "name": "Share",
+     "do": [
+      "Tell your family about one rhythm and credit its tradition and teacher before you play it",
+      "Ask a family member what they noticed when you played it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hand-percussion",
+     "rung": "small-percussion-and-rhythms",
+     "can_dos": [
+      "hand-percussion-3-head-1",
+      "hand-percussion-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hand-percussion-bass-tone-and-slap-6",
+   "name": "Eyes Closed Stroke Test",
+   "summary": "Play a hidden sequence of bass, tone and slap for a listener who must name every stroke by ear.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare the hands",
+     "do": [
+      "Remove jewelry and warm up your fingers and wrists",
+      "Review with a teacher where each stroke lands and how the hand meets the head",
+      "Keep the first round to five minutes"
+     ]
+    },
+    {
+     "name": "Shape the sounds",
+     "do": [
+      "Play four of each stroke with one hand and then the other",
+      "Record them",
+      "Listen for a ringing tone and a crisp slap that comes from loose fingers, not from hitting harder"
+     ]
+    },
+    {
+     "name": "Take the test",
+     "do": [
+      "Draw twelve stroke cards in random order and play them at 60 beats a minute",
+      "Have the listener write what they hear",
+      "Repeat until at least ten match with either hand, and stop at once if a hand hurts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hand-percussion",
+     "rung": "bass-tone-and-slap",
+     "can_dos": [
+      "hand-percussion-2-head-1",
+      "hand-percussion-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hand-percussion-bass-tone-and-slap-7",
+   "name": "Two Bar Groove From Memory",
+   "summary": "Compose a two-bar groove on a box grid, learn it by heart and hold it for sixteen repeats under a song.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Write",
+     "do": [
+      "Draw two rows of eight boxes",
+      "Place the bass on count one, add two tones and one slap and leave at least four boxes empty",
+      "Mark which hand plays each"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Speak the stroke names while clapping",
+      "Play it at 60 beats a minute",
+      "Cover one bar at a time until the page is gone"
+     ]
+    },
+    {
+     "name": "Hold it",
+     "do": [
+      "Play sixteen repeats with a steady click at 60 and again at 80",
+      "Record it and count any stroke that changed sound",
+      "Rest between takes, then play it under a relative's favorite song"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hand-percussion",
+     "rung": "bass-tone-and-slap",
+     "can_dos": [
+      "hand-percussion-2-hands-2",
+      "hand-percussion-2-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-hand-percussion-small-percussion-and-rhythms-6",
+   "name": "Community Drummer Listening Visit",
+   "summary": "Attend a performance or open class in an Afro-Cuban, Mande or Afro-Peruvian drum tradition with a parent and write a proper credit for one rhythm you hear.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Listen all the way through one recording from the tradition",
+      "Mark when the clave, bell or accompaniment part enters",
+      "Learn the names of the drums you expect to see"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Bring earplugs and sit away from the loudest drum",
+      "Sketch who plays which part",
+      "Ask a musician, with your parent beside you, what the rhythm is called and where they learned it"
+     ]
+    },
+    {
+     "name": "Credit",
+     "do": [
+      "Write the rhythm, people, place, occasion and teacher in one line",
+      "Note anything they said is not for casual use",
+      "Share one thing you noticed without playing it as your own"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "hand-percussion",
+     "rung": "small-percussion-and-rhythms",
+     "can_dos": [
+      "hand-percussion-3-heart-1",
+      "hand-percussion-3-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

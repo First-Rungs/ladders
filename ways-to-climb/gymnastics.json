@@ -1,0 +1,1773 @@
+{
+ "ladder": "gymnastics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-gymnastics-000-1",
+   "name": "Animal Walk Circus",
+   "summary": "The learner learns bear, crab, frog and inchworm walks and puts on a little circus on a clear, soft floor.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Clear the floor",
+     "do": [
+      "Move furniture back",
+      "Check the floor for toys"
+     ]
+    },
+    {
+     "name": "Learn the walks",
+     "do": [
+      "Try each animal slowly",
+      "Name what it makes work, arms or legs"
+     ]
+    },
+    {
+     "name": "Put on the show",
+     "do": [
+      "Line up four animals in a row",
+      "Take a bow"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-000-2",
+   "name": "Statue Balance",
+   "summary": "The learner practices standing still in funny shapes and learns that a tight tummy helps.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find your shapes",
+     "do": [
+      "Stand on one foot, then on tiptoes",
+      "Make up two more"
+     ]
+    },
+    {
+     "name": "Hold them",
+     "do": [
+      "Count how long before you wobble",
+      "Look at one spot on the wall"
+     ]
+    },
+    {
+     "name": "Play the game",
+     "do": [
+      "Freeze when the music stops",
+      "Let the learner be the caller"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-000-3",
+   "name": "Quiet Landing Practice",
+   "summary": "The learner learns to jump and land softly with bent knees on flat ground.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the landing",
+     "do": [
+      "Bend your knees and stick your arms forward",
+      "Land on both feet"
+     ]
+    },
+    {
+     "name": "Listen",
+     "do": [
+      "Jump so softly nobody hears it",
+      "Try jumping forward and sideways"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Do five quiet landings in a row",
+      "Teach the bent knees to someone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 0,
+     "can_dos": []
+    },
+    {
+     "ladder": "hip-hop-dance",
+     "rung": "basics-on-the-count",
+     "can_dos": [
+      "hip-hop-dance-2-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-000-4",
+   "name": "See a Gymnastics Meet",
+   "summary": "The family watches a local meet or practice and the learner finds something to admire in every gymnast.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Find one",
+     "do": [
+      "Ask a gym or school about open events",
+      "Check the running time"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Notice what gymnasts do before they begin",
+      "Spot a brave recovery"
+     ]
+    },
+    {
+     "name": "Tell",
+     "do": [
+      "Act out one shape you saw while standing",
+      "Say who you cheered for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-000-5",
+   "name": "Family Stretch Leader",
+   "summary": "The learner leads a gentle five-minute stretch for the family every evening for a week.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose moves",
+     "do": [
+      "Pick five easy reaches",
+      "Ask a grown-up to check that none hurt"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Count slowly for each one",
+      "Remind everyone to breathe"
+     ]
+    },
+    {
+     "name": "Finish the week",
+     "do": [
+      "Let each person add a move",
+      "Keep the favorites"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-005-1",
+   "name": "First Class Rules Poster",
+   "summary": "The learner learns the gym's safety rules and turns them into a picture poster.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Listen",
+     "do": [
+      "Ask the coach for the most important rules",
+      "Find out why each one matters"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make one picture per rule",
+      "Add the coach's name"
+     ]
+    },
+    {
+     "name": "Teach",
+     "do": [
+      "Explain it to a sibling or friend",
+      "Put it where you pack for class"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 5,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-005-2",
+   "name": "Say It Back to Coach",
+   "summary": "For three weeks the learner practices listening by repeating each instruction before doing it.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Practice at home",
+     "do": [
+      "Follow two-step directions",
+      "Say them back first"
+     ]
+    },
+    {
+     "name": "Use it in class",
+     "do": [
+      "Repeat what the coach asks in your head",
+      "Wait your turn behind the line"
+     ]
+    },
+    {
+     "name": "Check in",
+     "do": [
+      "Ask the coach how your listening is going",
+      "Choose one thing to improve"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 5,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-005-4",
+   "name": "Welcome a New Classmate",
+   "summary": "The learner helps a new classmate know where to go and what to do.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Notice",
+     "do": [
+      "Look for someone new",
+      "Say hello and your name"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Show where shoes and water go",
+      "Explain how lines work"
+     ]
+    },
+    {
+     "name": "Include",
+     "do": [
+      "Stand next to them in warm-up",
+      "Ask how it went"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 5,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-005-5",
+   "name": "Tour the Equipment",
+   "summary": "The learner gets a tour of a gym with a coach and learns what each piece of equipment is for.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Arrange it",
+     "do": [
+      "Ask for a quiet time",
+      "Follow the rule about not climbing without a coach"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Learn the name of each event",
+      "Feel how thick the mats are"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Sketch your favorite",
+      "Label its parts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 5,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-010-1",
+   "name": "Routine on Paper",
+   "summary": "The learner draws a set routine as small stick figures in order and learns it before trying it on the floor.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn the order",
+     "do": [
+      "Say each skill's name",
+      "Draw one figure for each"
+     ]
+    },
+    {
+     "name": "Walk it",
+     "do": [
+      "Mark the pattern with arms and steps only",
+      "Use your drawing when you forget"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Take it to class",
+      "Show the coach which part is hard to remember"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 15,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-010-2",
+   "name": "Strong Shapes at Home",
+   "summary": "The learner practices the basic body shapes a coach has taught, on a soft floor, for a few minutes a day.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn from your coach",
+     "do": [
+      "Ask for three shapes that are safe at home",
+      "Have your form checked"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Hold each and count slowly",
+      "Stop when the shape sags"
+     ]
+    },
+    {
+     "name": "Show progress",
+     "do": [
+      "Show the coach after three weeks",
+      "Ask for one harder version"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 15,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-010-5",
+   "name": "Encouragement Notes",
+   "summary": "The learner writes kind, exact notes to teammates about effort they've seen.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Notice",
+     "do": [
+      "Watch for hard work, not only big skills",
+      "Remember one thing for each person"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Say what you saw",
+      "Add a drawing"
+     ]
+    },
+    {
+     "name": "Give",
+     "do": [
+      "Hand them out before a meet or class",
+      "Thank the coach too"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 10,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 15,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-020-4",
+   "name": "Scorer's Table Helper",
+   "summary": "The learner helps at a home meet by running score slips, moving signs or handing out programs.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Offer",
+     "do": [
+      "Ask the meet organizer for a job",
+      "Learn where you may walk"
+     ]
+    },
+    {
+     "name": "Work",
+     "do": [
+      "Stay out of the way of gymnasts",
+      "Hand slips over quickly"
+     ]
+    },
+    {
+     "name": "Learn",
+     "do": [
+      "Ask a judge one question at the end",
+      "Thank the hosts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 25,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-020-5",
+   "name": "Recovery Habits Pass",
+   "summary": "The learner shows they can handle warm-up, water, snack, sleep and telling an adult about pain.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Ask your coach why each matters",
+      "Make a simple chart"
+     ]
+    },
+    {
+     "name": "Do it",
+     "do": [
+      "Follow it for two weeks",
+      "Tell an adult about any pain the same day"
+     ]
+    },
+    {
+     "name": "Show it",
+     "do": [
+      "Lead your own warm-up for the coach",
+      "Explain when to rest"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 20,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 25,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-030-2",
+   "name": "Mental Run-Throughs",
+   "summary": "The gymnast rehearses routines in the mind each night and checks whether it helps in the gym.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn how",
+     "do": [
+      "Sit quietly and see it from inside your own body",
+      "Include sounds"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Run each routine once at real speed",
+      "Rewind and fix any fall"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Rate focus at practice",
+      "Tell the coach what changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-030-3",
+   "name": "Junior Class Assistant",
+   "summary": "The gymnast helps in a beginner class under a coach, setting up mats and showing shapes.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Join",
+     "do": [
+      "Ask about the gym's helper rules",
+      "Never spot children yourself"
+     ]
+    },
+    {
+     "name": "Help",
+     "do": [
+      "Demonstrate simple shapes",
+      "Keep lines moving on the floor mats, away from the equipment, with the coach beside you"
+     ]
+    },
+    {
+     "name": "Reflect",
+     "do": [
+      "Tell the coach who worked hardest",
+      "Ask how to explain things better"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-030-5",
+   "name": "College or High School Meet Trip",
+   "summary": "The gymnast watches an older team compete and studies how they warm up, support and recover.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go",
+     "do": [
+      "Find a nearby meet",
+      "Arrive for warm-up"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Study",
+     "do": [
+      "Follow one athlete through every event",
+      "Note how the team responds to a fall"
+     ]
+    },
+    {
+     "name": "Bring it back",
+     "do": [
+      "Share two ideas with your team",
+      "Try one at the next meet"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 30,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-050-2",
+   "name": "Prehab Routine",
+   "summary": "The gymnast follows a plan from a sports medicine professional to protect wrists, ankles, back and shoulders.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Get checked",
+     "do": [
+      "See a professional who knows gymnastics",
+      "Tell them every ache"
+     ]
+    },
+    {
+     "name": "Do it",
+     "do": [
+      "Follow the plan on training days",
+      "Log pain honestly"
+     ]
+    },
+    {
+     "name": "Recheck",
+     "do": [
+      "Return on the date set",
+      "Share it with your coach"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-050-3",
+   "name": "Learn to Judge",
+   "summary": "The gymnast learns how routines are scored by practice-judging videos and comparing with real scores.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Read the basic deductions",
+      "Make a pocket sheet"
+     ]
+    },
+    {
+     "name": "Judge",
+     "do": [
+      "Score ten routines",
+      "Compare and find your blind spot"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Score your own video",
+      "Fix the easiest deductions first"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-050-4",
+   "name": "Team Captain Season",
+   "summary": "The gymnast leads the team by example and looks after the mood on hard days.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start",
+     "do": [
+      "Ask coaches and teammates what a captain should do",
+      "Choose two promises"
+     ]
+    },
+    {
+     "name": "Lead",
+     "do": [
+      "Welcome new members",
+      "Speak up if someone is hurt or left out"
+     ]
+    },
+    {
+     "name": "Close",
+     "do": [
+      "Thank each teammate for one thing",
+      "Pass advice to the next captain"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-050-5",
+   "name": "Host a Gym Open House",
+   "summary": "The gymnast helps the gym plan and run an open house for new families.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Offer to the owner",
+      "Agree on hours and any pay"
+     ]
+    },
+    {
+     "name": "Run",
+     "do": [
+      "Greet families and explain programs",
+      "Leave activities to trained coaches"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Count visitors",
+      "Tell the owner what families asked most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 50,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-070-1",
+   "name": "College Path Research",
+   "summary": "The gymnast compares college programs, rules and costs and builds an honest plan with family and coach.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the rules and compare",
+     "do": [
+      "Read the recruiting rules that apply",
+      "Note dates",
+      "List teams by level, study options and care for athletes"
+     ]
+    },
+    {
+     "name": "Prepare",
+     "do": [
+      "Make a skills video with the coach",
+      "Write to programs yourself"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-070-3",
+   "name": "Clinic Speaker for Younger Gymnasts",
+   "summary": "The gymnast talks with younger teams about setbacks, health and school balance.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose two true stories you're comfortable sharing",
+      "Check them with your coach"
+     ]
+    },
+    {
+     "name": "Speak",
+     "do": [
+      "Keep it short",
+      "Answer questions honestly"
+     ]
+    },
+    {
+     "name": "Follow up",
+     "do": [
+      "Leave a list of adults they can go to",
+      "Thank the hosts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-070-4",
+   "name": "Balance Review With Adults",
+   "summary": "The gymnast sits down with family, coach and a health professional to review training, school, food and sleep.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Track a normal two weeks",
+      "Write how you feel"
+     ]
+    },
+    {
+     "name": "Meet",
+     "do": [
+      "Say what's working and what isn't",
+      "Agree on one change"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Meet again in a month",
+      "Keep what helped"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-070-5",
+   "name": "National Level Meet Study",
+   "summary": "The gymnast attends or closely follows a national meet and writes a training lesson from it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Plan and study",
+     "do": [
+      "Choose sessions to watch",
+      "Read the format first",
+      "Track warm-up, order and recovery for two athletes"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Bring one idea to your coach",
+      "Test it for a month"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 70,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-090-2",
+   "name": "Know Your Rights and Reporting",
+   "summary": "The gymnast learns the sport's athlete-safety rules, who to report to and how to help a teammate.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Read and save contacts",
+     "do": [
+      "Study the current safe-sport rules with a parent",
+      "Note what's never allowed",
+      "List three trusted adults and the official reporting route"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Teach a teammate",
+      "Ask your club how it follows the rules"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 90,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-090-3",
+   "name": "Media and Voice Practice",
+   "summary": "The gymnast practices interviews and public posts that are honest, kind and safe.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Write answers to five common questions",
+      "Decide what stays private"
+     ]
+    },
+    {
+     "name": "Practice",
+     "do": [
+      "Record mock interviews",
+      "Cut filler"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Review posts with a parent or adviser",
+      "Set posting rules"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 90,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-090-4",
+   "name": "Give Back to a Home Gym",
+   "summary": "The gymnast returns to a small gym to encourage children and thank early coaches.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan",
+     "do": [
+      "Ask what would help",
+      "Keep the visit about them"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Watch classes and answer questions",
+      "Demonstrate only what the gym approves"
+     ]
+    },
+    {
+     "name": "Thank",
+     "do": [
+      "Write to your first coach",
+      "Say what lasted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 90,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-090-5",
+   "name": "Life After Elite Plan",
+   "summary": "The gymnast explores work and study beyond competing, such as coaching, judging, medicine or business.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Explore",
+     "do": [
+      "A parent arranges and approves each visit",
+      "Interview three former athletes",
+      "List what they'd do earlier"
+     ]
+    },
+    {
+     "name": "Try",
+     "do": [
+      "Shadow one job for a day",
+      "Note what you enjoyed"
+     ]
+    },
+    {
+     "name": "Plan",
+     "do": [
+      "Write next steps for school and work",
+      "Share it with family"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 90,
+     "can_dos": []
+    },
+    {
+     "ladder": "gymnastics",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-000-6",
+   "name": "Shape Freeze Photo Album",
+   "summary": "Make a little album of your body in five gymnastics shapes on the living room rug, and then copy each picture.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Clear a soft rug",
+      "Stay beside your child",
+      "Sit and show each shape first, with no upside-down ones"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Make shapes",
+     "do": [
+      "Stretch long like a pencil",
+      "Make a star",
+      "Sit with legs straight, then open",
+      "Hug knees for a tuck"
+     ]
+    },
+    {
+     "name": "Look",
+     "do": [
+      "Point to each photo with a grown-up",
+      "Say its name",
+      "Copy it and freeze while they count to three"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 0,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-005-6",
+   "name": "Handstand Words, No Handstand",
+   "summary": "Make picture cards for eight coaching words so your body knows what to do the moment a coach says them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Collect",
+     "do": [
+      "Ask your coach for eight words, such as hollow, arch, tight, lunge, point and stick",
+      "Have a parent write them"
+     ]
+    },
+    {
+     "name": "Draw",
+     "do": [
+      "Make a stick figure for each",
+      "Add an arrow to the part that works hardest",
+      "Put a cross on a wrong one"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Lie or stand on a rug and show the card's shape",
+      "Hold hollow with your lower back pressed down for five counts",
+      "Leave out anything upside down"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Let the coach mix up the cards at class",
+      "Show six in a row",
+      "Fix the picture that tricked you"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 5,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-010-6",
+   "name": "Bend, Point, Step, Deduct",
+   "summary": "Learn to spot small faults on a recorded beginner floor routine and explain how a perfect start shrinks to a score.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "With a coach, choose five common faults, such as bent arms, flexed feet, extra steps, legs apart and lost balance",
+      "Get the deduction range for each from the current program rules"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Play a recorded routine three times",
+      "Look at feet only, then knees and arms, then landings",
+      "Mark each fault where it happens"
+     ]
+    },
+    {
+     "name": "Add",
+     "do": [
+      "Total the deductions from the start value",
+      "Compare with the coach's total",
+      "Find the one you disagreed about"
+     ]
+    },
+    {
+     "name": "Use it",
+     "do": [
+      "Choose one fault in your own routine",
+      "Tell the coach what your body must do to lose no points there"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 10,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-015-1",
+   "name": "Four Events, One Season Line",
+   "summary": "Chart your scores by event across a season and find out which small habit is costing the most.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Draw",
+     "do": [
+      "Make one line for each event",
+      "Mark dates along the bottom and scores up the side",
+      "Use the same scale on all"
+     ]
+    },
+    {
+     "name": "Fill",
+     "do": [
+      "After each meet or practice score, add the point and one word from the coach, such as \"knees\" or \"steps\"",
+      "Use one color per event"
+     ]
+    },
+    {
+     "name": "Read",
+     "do": [
+      "Circle the word that appears most",
+      "Compare your best event with your steadiest one",
+      "Leave teammates' names off"
+     ]
+    },
+    {
+     "name": "Decide",
+     "do": [
+      "Show the coach the chart",
+      "Choose together one habit to train on every event",
+      "Write how next month's line should look"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 15,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-020-6",
+   "name": "Vault Run in Numbers",
+   "summary": "Use slow video a coach recorded to count steps and measure rhythm in your vault approach, then bring back one question.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Get the coach's and parent's agreement",
+      "Use clips the coach films in class for this",
+      "Stay off the runway while watching"
+     ]
+    },
+    {
+     "name": "Measure",
+     "do": [
+      "Count steps from start to board",
+      "Note the start mark in feet",
+      "Time the first and last four steps from the video"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Put three of your runs beside each other",
+      "Write which steps get longer or slower near the board",
+      "Compare the board foot placement"
+     ]
+    },
+    {
+     "name": "Ask well",
+     "do": [
+      "Show the coach the table",
+      "Ask one question such as \"do I slow down or stretch?\"",
+      "Let the coach alone decide any change to the run"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 20,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-025-1",
+   "name": "Compulsory Routine, Word by Word",
+   "summary": "Learn the official text and rhythm of one routine well enough to talk a teammate through it with your eyes closed.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get it",
+     "do": [
+      "Ask the coach for the current required text or skill list for your program",
+      "Note which edition it is"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Divide it into short phrases",
+      "Write the counts, direction and hand position",
+      "Underline the parts with a set angle or hold"
+     ]
+    },
+    {
+     "name": "Mark it",
+     "do": [
+      "Walk through on a floor line with no jumps or tumbling",
+      "Say the words aloud",
+      "Match them to the music"
+     ]
+    },
+    {
+     "name": "Prove",
+     "do": [
+      "Recite it to the coach while they point at a stick-figure strip",
+      "Correct each missed hold or turn degree",
+      "Note why your optional teammates' routines have more choice"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 25,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-030-6",
+   "name": "Hip, Wrist and Sleep Dashboard",
+   "summary": "Track soreness, training hours, sleep and food habits for a season so a coach and parent can see trouble building early.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "With a parent, use one minute a day",
+      "Score wrists, back, knees and heels from zero to ten",
+      "Add hours slept and hours trained"
+     ]
+    },
+    {
+     "name": "Set rules",
+     "do": [
+      "With the coach and a clinician, write what number or how many days means tell someone, rest or be seen",
+      "Include any numbness, swelling or pain at night at once"
+     ]
+    },
+    {
+     "name": "Keep",
+     "do": [
+      "Fill it in before practice",
+      "Never lower a number to be allowed to train",
+      "Record growth in height each month and not weight"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Look with the parent every two weeks",
+      "Find the pair of weeks where hours jumped",
+      "Ask the coach what should change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 30,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-040-1",
+   "name": "Back Walkover Physics Board",
+   "summary": "Explain one skill you already own with force, axis and center of mass on a poster that a younger class can read.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Get the coach's approval of the skill and of using an existing video",
+      "Pull six still frames"
+     ]
+    },
+    {
+     "name": "Trace",
+     "do": [
+      "Put a dot at the hips and estimate the center of mass in each frame",
+      "Draw the base of support",
+      "Mark where it leaves the base"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Show how tucking or stretching changes how fast a body turns",
+      "Compare it with a skater pulling in both arms"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Teach it to a teammate and a science teacher",
+      "Have the coach correct any line a young gymnast might try alone"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 40,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-050-6",
+   "name": "Start Value Builder",
+   "summary": "Construct a legal optional routine on paper and prove its start value line by line from the current rules.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Find",
+     "do": [
+      "With the coach, get the current code or program rules for your level",
+      "List allowed values, special requirements and bonus or restricted skills"
+     ]
+    },
+    {
+     "name": "Build",
+     "do": [
+      "Write only skills the coach has cleared you to compete",
+      "Add value letters, connections and required groups",
+      "Keep one safer version ready"
+     ]
+    },
+    {
+     "name": "Break it",
+     "do": [
+      "Remove one skill as if you fell or left it out",
+      "Recalculate",
+      "Find the skill whose loss costs most"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Have a judge or coach challenge three values",
+      "Answer with the rule number",
+      "Let the coach decide what is ever trained"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 50,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-060-1",
+   "name": "Return From Time Off Plan",
+   "summary": "Write a stage-by-stage return plan for a gymnast after a break, with gates set by clinicians and coaches and not by feelings.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Ask a sports physical therapist or athletic trainer, with a parent, how loading returns after illness, travel or injury",
+      "Note who may give clearance"
+     ]
+    },
+    {
+     "name": "Draft",
+     "do": [
+      "List stages from basic shapes and strength to landings, single skills, connections and full routines",
+      "Write pain, swelling, strength and confidence signs for each gate"
+     ]
+    },
+    {
+     "name": "Apply",
+     "do": [
+      "Test it on two invented cases, one a heel injury and one a six-week holiday",
+      "Include medical clearance and what sends the gymnast back a stage"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have the coach and clinician strike anything unsafe",
+      "Keep it as a talking sheet and never as treatment"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 60,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-070-6",
+   "name": "Recruiting Reel Under Three Minutes",
+   "summary": "Edit existing training and meet footage into an honest skills video a college coach could assess quickly.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "With a parent and coach, check the current recruiting contact rules",
+      "Use clips already filmed",
+      "Get permission from anyone else seen"
+     ]
+    },
+    {
+     "name": "Choose",
+     "do": [
+      "Order events by strength",
+      "Show full skills and landings from a steady side angle",
+      "Include dates and level",
+      "Leave out music that hides rhythm"
+     ]
+    },
+    {
+     "name": "Be honest",
+     "do": [
+      "Mark spotted, soft-landing or training skills as such",
+      "Do not splice two attempts into one"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have a coach watch once and write what they could judge",
+      "Cut anything repeated",
+      "Let the parent control contact details and sending"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 70,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-080-1",
+   "name": "Judge's Eye, Three Panels",
+   "summary": "Score fifteen recorded top-level routines and measure how close you come to the official panel, event by event.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Get the current code for the level",
+      "Practice the shorthand symbols for ten common elements",
+      "Hide the official results"
+     ]
+    },
+    {
+     "name": "Score",
+     "do": [
+      "Write difficulty or start value, deductions and total in one viewing",
+      "Use a second viewing only for a separate score"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find your average gap and whether you are always high or low",
+      "List the three faults you miss, such as body angle in a cast or turn completion"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Review five with a certified judge",
+      "Correct your symbols",
+      "Tell your coach which of those same faults a judge would find in your own routine"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 80,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-090-6",
+   "name": "Selection Criteria in Plain Words",
+   "summary": "Turn an official team or camp selection procedure into a two-page athlete guide, with dates, scores, discretion and appeal steps.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Get",
+     "do": [
+      "With a parent if you are a minor, download the current procedure from the governing body",
+      "Write its version and publication date"
+     ]
+    },
+    {
+     "name": "Break down",
+     "do": [
+      "List eligibility, qualifying meets, minimum scores, how ties and injuries are handled",
+      "Mark where a committee has discretion"
+     ]
+    },
+    {
+     "name": "Ask",
+     "do": [
+      "Send unclear points to the listed official through your coach",
+      "Learn the deadline and form of an appeal and who offers athletes independent advice"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have another athlete and parent answer eight questions from your guide",
+      "Correct any answer that would have missed a deadline"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 90,
+     "can_dos": []
+    }
+   ]
+  },
+  {
+   "id": "fr-gymnastics-100-1",
+   "name": "Original Element Dossier",
+   "summary": "Prepare the evidence file for submitting or explaining a new or rarely used element, from its biomechanics to its place in the code.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Search",
+     "do": [
+      "Study the international code's rule for new elements",
+      "Look through element tables and past newsletters for anything the same"
+     ]
+    },
+    {
+     "name": "Describe",
+     "do": [
+      "Write entry, body shape, turn degrees, release, landing and faults",
+      "Draw it in symbols and stills from footage your coaches already hold"
+     ]
+    },
+    {
+     "name": "Argue",
+     "do": [
+      "Compare it with two rated elements",
+      "Propose a value with difficulty and risk reasons",
+      "State plainly what should stop anyone attempting it"
+     ]
+    },
+    {
+     "name": "Review",
+     "do": [
+      "Have your coach, a sports scientist and an international-level judge challenge it",
+      "File it for submission or explain why it should not go forward"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "gymnastics",
+     "rung": 100,
+     "can_dos": []
+    }
+   ]
+  }
+ ]
+}

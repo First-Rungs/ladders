@@ -1,0 +1,195 @@
+{
+ "ladder": "acting-basics",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-acting-basics-voice-and-body-1",
+   "name": "The Back Row Test",
+   "summary": "The learner learns to send a few lines to the far end of a big room without shouting, while a listener at the back writes down every word they catch. It ends with a listener's sheet that has every word right, final consonants included.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn how speech carries",
+     "do": [
+      "Say one line as a shout and then with a big breath from low in your belly, and tell a parent how the two feel different in your throat",
+      "Say a tongue twister slowly and notice what your lips, teeth and tongue each do",
+      "Explain to a parent what the breath does and what the lips, teeth and tongue do"
+     ]
+    },
+    {
+     "name": "Practice the lines",
+     "do": [
+      "Choose four lines from a poem or play, with several words that end in t, d, k or p",
+      "Practice facing the far wall, finishing the last sound of every word",
+      "Stop and rest if your throat feels scratchy, because that means you are pushing instead of projecting"
+     ]
+    },
+    {
+     "name": "Take the test",
+     "do": [
+      "Stand at one end of the biggest room you can use, with a listener at the far end holding paper and pencil",
+      "Speak your lines facing them while they write down exactly what they hear",
+      "Compare their sheet with your lines, fix the words they missed, and repeat until every word is right"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "acting-basics",
+     "rung": "voice-and-body",
+     "can_dos": [
+      "acting-basics-1-hands-2",
+      "acting-basics-1-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-acting-basics-voice-and-body-2",
+   "name": "Warm-Up Leader Week",
+   "summary": "The learner builds a five-minute actor's warm-up of breathing, humming, stretching and tongue twisters, and leads the family through it every evening for a week. It ends with a warm-up card and a last session in which the learner says what each part prepares.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Build the warm-up",
+     "do": [
+      "Choose one breathing exercise, one hum, two gentle stretches and two tongue twisters",
+      "Write them in order on a card, with a few words on what each one gets ready",
+      "Try the whole thing alone and time it to about five minutes"
+     ]
+    },
+    {
+     "name": "Lead it every evening",
+     "do": [
+      "Lead the family through the warm-up at the same time each evening for seven days",
+      "Do every part fully yourself, with no joking and no holding back, even when someone is watching",
+      "On one evening, let someone else lead and join in just as fully as a follower"
+     ]
+    },
+    {
+     "name": "Explain each part",
+     "do": [
+      "On the last evening, say before each part what it prepares",
+      "Ask the family which part helped most and change one thing on your card"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "acting-basics",
+     "rung": "voice-and-body",
+     "can_dos": [
+      "acting-basics-1-hands-1",
+      "acting-basics-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-acting-basics-voice-and-body-3",
+   "name": "Mime Guessing Night",
+   "summary": "In one day the learner prepares six mimes of using everyday objects, such as a heavy suitcase, a full cup and a stuck door, and performs them for the family, who write down what they think each object is. It ends with the family's guess sheets and the missed mimes reworked until they are guessed.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Study and rehearse",
+     "do": [
+      "Pick six everyday objects and use each real one slowly, noticing its weight, its size and where your hands go",
+      "Put the object down and repeat the action with empty hands, keeping the same weight and shape",
+      "Give each mime a clear start, such as picking the object up, and a clear end, such as putting it down"
+     ]
+    },
+    {
+     "name": "Perform and fix",
+     "do": [
+      "Perform all six in silence while each watcher writes down the object",
+      "Count how many watchers named each object and ask what gave it away",
+      "Rework any mime that most people missed and perform it again until they name it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "acting-basics",
+     "rung": "voice-and-body",
+     "can_dos": [
+      "acting-basics-1-hands-4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-acting-basics-voice-and-body-4",
+   "name": "Character Walk Parade",
+   "summary": "The learner goes people-watching with a parent in a busy public place to study how different people walk, stand and use their hands, then builds three characters unlike themselves from what they saw. It ends with a parade at home where the family describes each character from the walk alone.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Go people-watching",
+     "do": [
+      "Sit with a parent on a bench in a park, a market or a station and watch how people move",
+      "Watch from a distance without staring, pointing, following or photographing anyone",
+      "Note for five people how fast they walk, what leads, such as the chin, chest or knees, and what their hands do"
+     ]
+    },
+    {
+     "name": "Build three characters",
+     "do": [
+      "Invent three characters unlike you, such as a very old person, a proud ruler and someone who is lost",
+      "Choose a walk, a way of standing and one gesture for each, using your notes",
+      "Practice each until you can switch between them, playing them with respect and not to mock anyone"
+     ]
+    },
+    {
+     "name": "Parade for the family",
+     "do": [
+      "Walk each character across the room in silence",
+      "Ask the family to describe who they saw, and adjust any character they could not read"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "acting-basics",
+     "rung": "voice-and-body",
+     "can_dos": [
+      "acting-basics-1-hands-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-acting-basics-voice-and-body-5",
+   "name": "Speech Machine Poster",
+   "summary": "The learner runs small experiments on their own voice and turns the results into a poster of the speech machine: breath as the power, and lips, teeth and tongue as the shapers. It ends with the poster on the wall and a two-minute talk on projecting versus shouting.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Run the voice experiments",
+     "do": [
+      "Say a sentence on almost no air and then after a slow full breath, and write what changed",
+      "Say a sentence without letting your lips touch, then with your tongue kept still, and list which sounds went missing",
+      "Whisper a line to someone across the room using very crisp consonants, and ask how much they caught"
+     ]
+    },
+    {
+     "name": "Make the poster and give the talk",
+     "do": [
+      "Draw a head and chest from the side and label the breath, lips, teeth and tongue with the job of each",
+      "Add a box that explains the difference between projecting and shouting",
+      "Give a two-minute talk from the poster to the family and show one experiment live"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "acting-basics",
+     "rung": "voice-and-body",
+     "can_dos": [
+      "acting-basics-1-head-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

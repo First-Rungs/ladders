@@ -1,0 +1,942 @@
+{
+ "ladder": "botany-and-plant-science",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-botany-and-plant-science-010-5",
+   "name": "Flower Parts Up Close",
+   "summary": "The learner takes apart a fallen or garden flower and explains what each part does.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Ask",
+     "do": [
+      "Ask an adult to pick one flower that is safe to touch, and wash hands after",
+      "Look with a hand lens"
+     ]
+    },
+    {
+     "name": "Lay out",
+     "do": [
+      "Tape the parts in order",
+      "Label them"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Say how a seed starts",
+      "Name a visitor that helps"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 10,
+     "can_dos": [
+      "botany-and-plant-science-10-hands-2",
+      "botany-and-plant-science-10-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-080-5",
+   "name": "Rerun My Own Analysis",
+   "summary": "The researcher hands data and code to someone else to see if they get the same result.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Package and hand over",
+     "do": [
+      "Write the steps, versions and file names",
+      "Stay silent while they run it"
+     ]
+    },
+    {
+     "name": "Repair",
+     "do": [
+      "Fix every gap",
+      "Note anything that changed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 80,
+     "can_dos": [
+      "botany-and-plant-science-80-hands-1",
+      "botany-and-plant-science-80-heart-1"
+     ]
+    },
+    {
+     "ladder": "data-science",
+     "rung": 30,
+     "can_dos": [
+      "data-science-30-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-015-5",
+   "name": "Leaf Factory Shutdown",
+   "summary": "The learner covers part of one leaf and sees what happens without light.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Guess and test",
+     "do": [
+      "Say what light does for the leaf",
+      "Predict a change",
+      "Clip foil over part of a leaf for a week"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Compare the two parts",
+      "Draw what goes in and out"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 15,
+     "can_dos": [
+      "botany-and-plant-science-15-head-1",
+      "botany-and-plant-science-15-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-000-2",
+   "name": "Leaf Looking Book",
+   "summary": "Once a week for a season the learner sits with one leaf or flower for a few quiet minutes, then draws it or tells a grown-up what they saw. The pages are kept together as a looking book that shows how much more they notice by the end.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Set the looking time",
+     "do": [
+      "Pick one day each week for looking time and a spot to sit",
+      "Staple some blank pages into a book and put your name on the front"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Look and draw each week",
+     "do": [
+      "Ask a grown-up which leaf or flower you may look at today",
+      "Look at it for a few minutes: its shape, its colors and the lines running through it",
+      "Draw it in your book, or tell a grown-up what you saw so they can write it down",
+      "Do this for at least six weeks"
+     ]
+    },
+    {
+     "name": "Share the book",
+     "do": [
+      "Put your first page next to your last page and say what is different",
+      "Show the book to someone and tell them about your favorite leaf"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 0,
+     "can_dos": [
+      "botany-and-plant-science-00-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-000-4",
+   "name": "Plants on Our Street Gallery",
+   "summary": "The learner makes big pictures of three plants that grow near home, a tree, a grass and a flower, after looking closely at the real ones. The pictures go up as a gallery with the root, stem, leaf and flower marked on each.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Visit three plants",
+     "do": [
+      "Walk outside and choose a tree, a grass and a flower that grow nearby",
+      "Learn the name of each one from a grown-up",
+      "Look closely at each one and say one thing you notice"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Make three pictures",
+     "do": [
+      "Paint or draw each plant on its own big sheet",
+      "Add the part under the ground that you could not see",
+      "With help, stick a dot on the root, stem, leaf and flower of each picture"
+     ]
+    },
+    {
+     "name": "Open the gallery",
+     "do": [
+      "Hang the pictures where the family walks past",
+      "Give a tour: say each plant's name and point to its parts"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 0,
+     "can_dos": [
+      "botany-and-plant-science-00-head-1",
+      "botany-and-plant-science-00-hands-1"
+     ]
+    },
+    {
+     "ladder": "plant-identification",
+     "rung": "first-plants",
+     "can_dos": [
+      "plant-identification-1-head-1",
+      "plant-identification-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-005-2",
+   "name": "Bean Window Diary",
+   "summary": "The learner sprouts a bean or pea against the side of a clear cup with damp paper and draws it every day or two as the root and then the shoot appear. The finished strip of drawings shows the whole sprouting in order.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up the bean window",
+     "do": [
+      "Soak three dried beans or peas in water overnight",
+      "Line a clear cup with damp paper towel and tuck the seeds between the paper and the side",
+      "Stand the cup in a light spot and write the start day on it"
+     ]
+    },
+    {
+     "name": "Watch and draw",
+     "do": [
+      "Keep the paper damp every day",
+      "Draw one seed on at least five different days and number each drawing",
+      "Mark the day the root showed and the day the shoot showed"
+     ]
+    },
+    {
+     "name": "Explain root and shoot",
+     "do": [
+      "Lay the drawings out in order",
+      "Show a grown-up which part came first and which way each part grew",
+      "Say what you think the root and the shoot are each for"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 5,
+     "can_dos": [
+      "botany-and-plant-science-05-hands-1"
+     ]
+    },
+    {
+     "ladder": "crop-farming",
+     "rung": 5,
+     "can_dos": [
+      "crop-farming-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-005-3",
+   "name": "Fallen Leaf Sorting Walk",
+   "summary": "On a walk along a nearby trail or through a park, the learner stays on the path and gathers only leaves that have already fallen. Back home they sort the leaves into groups two different ways and explain how they sorted.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Walk and gather",
+     "do": [
+      "Before setting off, say the rules: stay on the path, pick nothing, take only fallen leaves",
+      "Ask a grown-up before picking up a leaf from a plant you do not know",
+      "Gather about twenty fallen leaves from at least five kinds of plant",
+      "Find one flower with an insect on it and leave it for the insect"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Sort them two ways",
+     "do": [
+      "Spread the leaves on a table and sort them into groups by shape",
+      "Mix them up and sort again by edge: smooth, toothed or lobed",
+      "Wash your hands when the sorting is done"
+     ]
+    },
+    {
+     "name": "Explain the sorting",
+     "do": [
+      "Glue or tape one leaf from each group onto card with a name for the group",
+      "Show the card to someone and explain how you sorted",
+      "Tell them why you stayed on the path and left the flowers"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 5,
+     "can_dos": [
+      "botany-and-plant-science-05-hands-2",
+      "botany-and-plant-science-05-heart-1"
+     ]
+    },
+    {
+     "ladder": "tree-identification",
+     "rung": "first-trees",
+     "can_dos": [
+      "tree-identification-1-hands-1",
+      "tree-identification-1-heart-1"
+     ]
+    },
+    {
+     "ladder": "plant-identification",
+     "rung": "first-plants",
+     "can_dos": [
+      "plant-identification-1-hands-1",
+      "plant-identification-1-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-005-4",
+   "name": "Path Keeper Signs",
+   "summary": "The learner makes friendly signs for a shared garden, a school bed or the family's own yard that ask visitors to stay on the path and leave the flowers for the insects. With the permission of whoever looks after the place, the signs go up and the learner leads a younger child along the path to show how.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Notice and ask",
+     "do": [
+      "Walk the garden and find a spot where plants have been stepped on or flowers picked",
+      "Say which thing a squashed plant has lost: light, water, space or its leaves for making food",
+      "Ask the person who looks after the place if you may put up small signs"
+     ]
+    },
+    {
+     "name": "Make the signs",
+     "do": [
+      "Write two short, kind messages, such as 'Please stay on the path' and 'These flowers feed the bees'",
+      "Draw a picture on each and cover them so rain will not spoil them",
+      "Fix them to sticks or a fence with a grown-up's help"
+     ]
+    },
+    {
+     "name": "Lead a path walk",
+     "do": [
+      "Take a younger child or a family member around the garden on the path",
+      "Show them a flower with a visiting insect and explain why you leave it there",
+      "Check the signs a week later and fix any that fell"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 5,
+     "can_dos": [
+      "botany-and-plant-science-05-heart-1",
+      "botany-and-plant-science-05-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-010-1",
+   "name": "My Tree Journal",
+   "summary": "The learner adopts one tree or plant they can visit every week and keeps a dated journal of it for at least eight weeks. Each entry has a sketch and a measurement, and the last page sums up what changed.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Choose and set up",
+     "do": [
+      "Choose one tree or plant you can reach every week and tie a soft piece of string loosely on the twig you will measure",
+      "Decide what to measure each time: height, the length of one twig, or the number of leaves on it",
+      "Make the first entry with the date, a sketch and your first measurement"
+     ]
+    },
+    {
+     "name": "Visit weekly",
+     "do": [
+      "Visit on the same day each week for at least eight weeks, with a grown-up beside you if it is away from home, and keep your feet on the ground",
+      "Write the date, sketch what you see and take the same measurement every visit",
+      "Note the weather and anything new, such as a bud, a flower or a nibbled leaf"
+     ]
+    },
+    {
+     "name": "Sum up the changes",
+     "do": [
+      "Make a simple chart of your measurements from first week to last",
+      "Write three sentences about what changed",
+      "Show the journal to a mentor and answer their questions about it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 10,
+     "can_dos": [
+      "botany-and-plant-science-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-010-6",
+   "name": "Bean Hook to First Leaves",
+   "summary": "Grow one bean beside a clear cup wall and make a dated picture strip from dry seed to first true leaves.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Choose a dry kitchen bean and keep it away from little ones who might swallow it",
+      "Line a clear cup with a damp paper towel",
+      "Tuck the bean where you can both see it"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Look at the same time each day",
+      "Draw the root, the bent stem and the leaves when they come",
+      "Use a paper strip to show how tall it is"
+     ]
+    },
+    {
+     "name": "Show",
+     "do": [
+      "Put your drawings in order",
+      "Point to the seed halves that fed the baby plant",
+      "Tell your family what must happen before it can make new beans"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 10,
+     "can_dos": [
+      "botany-and-plant-science-10-head-1",
+      "botany-and-plant-science-10-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-015-6",
+   "name": "Fly, Float, Hitch or Pop",
+   "summary": "Sort ten fallen seeds and fruits by how they travel and test three of them.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Gather",
+     "do": [
+      "Collect fallen maple keys, dandelion fluff, burs or dry pods with a grown-up who knows they are not poisonous",
+      "Take only a few where picking up is allowed",
+      "Keep all of them out of mouths"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Drop one from shoulder height and count until it lands",
+      "Float one in a bowl",
+      "Brush one along an old sock"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Make four groups for wind, water, animals and bursting",
+      "Draw the wing, hook, air pocket or pod that helps each one",
+      "Tell where a plant might land if its seed could not travel"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 15,
+     "can_dos": [
+      "botany-and-plant-science-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-015-7",
+   "name": "Bubbles From a Pond Leaf",
+   "summary": "Compare a water plant in a sunny window and in a dark cupboard, and explain the bubbles with a drawing.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Put two equal sprigs of an aquarium plant such as hornwort in clear jars of water",
+      "Stand one in a sunny window and one in a dark cupboard",
+      "Keep the water at the same level in both"
+     ]
+    },
+    {
+     "name": "Watch",
+     "do": [
+      "Wait an hour",
+      "Count bubbles leaving the leaves or cut stem for one minute",
+      "Swap the jars and count again after another hour"
+     ]
+    },
+    {
+     "name": "Explain",
+     "do": [
+      "Draw light, water and carbon dioxide going in",
+      "Draw sugar kept by the plant and oxygen coming out",
+      "Tell an adult why bubbles from warming water could fool you, and put a jar with no plant beside it to check"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 15,
+     "can_dos": [
+      "botany-and-plant-science-15-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-015-8",
+   "name": "Ten Buds Through Two Seasons",
+   "summary": "Follow the same ten buds on one twig and find the date when half of them have opened.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Mark",
+     "do": [
+      "Tie a loose ribbon on a low branch you may use",
+      "Draw ten buds and number them on your page",
+      "Take a photo from the same spot"
+     ]
+    },
+    {
+     "name": "Visit",
+     "do": [
+      "Go with a grown-up to look twice a week, away from roads and water",
+      "Mark each bud closed, green tip, open leaf or flower",
+      "Write the date and weather"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Find the day when five of ten were open",
+      "Return in the next season to record fruit or changing leaves",
+      "Tell which event came first and by how many days"
+     ],
+     "who": "family"
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 15,
+     "can_dos": [
+      "botany-and-plant-science-15-hands-1",
+      "botany-and-plant-science-15-head-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-015-9",
+   "name": "Leaves of Three Lookout",
+   "summary": "Pass a picture test on the harmful-to-touch plants of your area and teach your family how to keep clear.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "With an adult, find which of poison ivy, poison oak, poison sumac and stinging nettle grow near you",
+      "Draw leaf number, stalk, edge and vine or shrub shape",
+      "Add how each looks in fall or without leaves"
+     ]
+    },
+    {
+     "name": "Sort",
+     "do": [
+      "Mix twenty photos of harmful plants and look-alikes such as Virginia creeper or box elder",
+      "Name the clue before you name the plant",
+      "Treat any \"not sure\" as do not touch"
+     ]
+    },
+    {
+     "name": "Pass",
+     "do": [
+      "Get nineteen of twenty right on two days",
+      "Show how you would warn the person behind you",
+      "Explain that clothes and pets can carry poison ivy oil and that a grown-up must be told about any touch"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 15,
+     "can_dos": [
+      "botany-and-plant-science-15-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-015-10",
+   "name": "Beat the Plant App",
+   "summary": "Check a computer's guesses about eight common plants against a picture key and keep score of what fooled it.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Prepare",
+     "do": [
+      "Choose eight photos from a walk with an adult",
+      "Include leaf, whole plant and flower or bark",
+      "Turn off or crop out the exact place"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Write your own picture-key answer first",
+      "Ask an adult to run the photos through an identification tool",
+      "Compare leaf arrangement, edge and flower parts one by one"
+     ]
+    },
+    {
+     "name": "Report",
+     "do": [
+      "Mark agree, disagree or cannot tell",
+      "Retake one weak photo",
+      "Show an adult two plants for which the book gave better evidence and never use either answer to decide what is safe to eat"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 15,
+     "can_dos": [
+      "botany-and-plant-science-15-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-020-6",
+   "name": "Five Families on a Page",
+   "summary": "Make a field-ready key card for five plant families using features you checked on real or photographed flowers.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Use the mint, aster, rose, pea and grass families",
+      "Find two common local species in each",
+      "Draw the flower and leaf arrangement larger than life"
+     ]
+    },
+    {
+     "name": "Compare",
+     "do": [
+      "Mark square stem, many-flowered head, five separate petals, banner-wing-keel flower and jointed grass stem where they fit",
+      "Add one exception or look-alike",
+      "Never use smell or taste as the only clue"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Have an adult show ten covered-name photos",
+      "Sort them to family by two features each",
+      "Fix the card until you place eight of ten correctly"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 20,
+     "can_dos": [
+      "botany-and-plant-science-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-020-7",
+   "name": "Write a Six-Plant Dichotomous Key",
+   "summary": "Write a key to six plants near you that another person can use without asking you a question.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Study",
+     "do": [
+      "Choose six plants an adult confirms are harmless to handle",
+      "Record leaf arrangement, shape, edge and flower or fruit",
+      "Measure three leaves on each"
+     ]
+    },
+    {
+     "name": "Write",
+     "do": [
+      "Make pairs of opposite choices with observable words",
+      "Avoid \"big\" unless you give millimeters",
+      "Put a clear feature before a changeable one such as color"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give the key and unlabeled photos or plants to two people",
+      "Mark the step where either goes wrong",
+      "Rewrite it until both name all six"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 20,
+     "can_dos": [
+      "botany-and-plant-science-20-hands-1",
+      "botany-and-plant-science-20-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-020-9",
+   "name": "The Three-Photo Record",
+   "summary": "Contribute ten plant observations to a community science project with enough evidence for a stranger to check.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Open and control the account within the project's rules",
+      "Hide home and private locations",
+      "Read the photo and location rules together"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Record",
+     "do": [
+      "With an adult beside you, stay on the path and photograph the whole plant, leaf arrangement and flower or fruit without touching or picking",
+      "Include a ruler beside the plant when it helps",
+      "Mark cultivated plants honestly"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Compare every suggested name with a key",
+      "Leave uncertain ones at genus or family",
+      "Review comments with a parent and correct at least one record or add missing evidence"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 20,
+     "can_dos": [
+      "botany-and-plant-science-20-hands-2",
+      "botany-and-plant-science-20-heart-2",
+      "botany-and-plant-science-20-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-080-6",
+   "name": "Gene to Grassland Concept Defense",
+   "summary": "Follow one plant trait from gene to ecosystem and defend the causal links before a mixed plant biology panel.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Pick a well-studied trait such as flowering time, nodulation or drought response",
+      "Gather evidence at gene, tissue, whole-plant and population level",
+      "Mark where data come from a different species"
+     ]
+    },
+    {
+     "name": "Connect",
+     "do": [
+      "Draw each cause with its scale and time",
+      "Test how selection could change the trait",
+      "Show a point where environment reverses its benefit"
+     ]
+    },
+    {
+     "name": "Defend",
+     "do": [
+      "Answer one question from each scale",
+      "Name the weakest link and the study it needs",
+      "Revise the diagram until no correlation is drawn as cause"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 80,
+     "can_dos": [
+      "botany-and-plant-science-80-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-080-7",
+   "name": "Honest Thesis From Seed to Code",
+   "summary": "Complete a senior thesis from existing plant records, images or sequences whose data and code run from raw file to final figure on another computer.",
+   "time": "ongoing",
+   "steps": [
+    {
+     "name": "Commit",
+     "do": [
+      "Write question, design, main outcome and analysis before seeing the full result",
+      "Agree meetings and data ownership with the adviser",
+      "Get written permission to use each dataset"
+     ]
+    },
+    {
+     "name": "Do",
+     "do": [
+      "Keep raw data read-only and log exclusions",
+      "Review code by known values and simulated cases",
+      "Write methods while the work is happening"
+     ]
+    },
+    {
+     "name": "Finish",
+     "do": [
+      "Have another student run the package without your help",
+      "Discuss effects, uncertainty and results that failed",
+      "Submit and orally defend the thesis"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 80,
+     "can_dos": [
+      "botany-and-plant-science-80-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-080-8",
+   "name": "Hazard Plan Read by an Outsider",
+   "summary": "Write a project safety plan and test it with someone who has never seen the site or lab.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Map",
+     "do": [
+      "List tasks, materials, weather, plants, vehicles, people and permits",
+      "Mark who is in charge, who checks in and what stops work",
+      "Add emergency location wording that can be read over a phone"
+     ]
+    },
+    {
+     "name": "Test",
+     "do": [
+      "Give the reader three cases, such as heat illness, a lost pair and a chemical splash",
+      "Time how long they need to find each action",
+      "Remove general phrases such as \"be careful\""
+     ]
+    },
+    {
+     "name": "Approve",
+     "do": [
+      "Have the institution's safety staff and project leader mark gaps",
+      "Obtain signatures from the people covered",
+      "Set a trigger for a new review after any change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 80,
+     "can_dos": [
+      "botany-and-plant-science-80-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-botany-and-plant-science-080-9",
+   "name": "Names, Rights and Shared Credit",
+   "summary": "Make an agreement for using local or Indigenous plant knowledge before collecting plants or recording names.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn",
+     "do": [
+      "Identify landowners and community authorities through your institution",
+      "Study applicable collection and benefit-sharing rules",
+      "Learn what information must not be published"
+     ]
+    },
+    {
+     "name": "Agree",
+     "do": [
+      "Meet with a faculty adviser and representatives chosen by the community",
+      "Write consent, withdrawal, storage, credit and benefits in language all sides approve",
+      "Accept a no without searching for another person to say yes"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Return draft names, quotations and maps for review",
+      "Correct or remove what the agreement requires",
+      "Have the community and institution confirm the final data access"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "botany-and-plant-science",
+     "rung": 80,
+     "can_dos": [
+      "botany-and-plant-science-80-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}

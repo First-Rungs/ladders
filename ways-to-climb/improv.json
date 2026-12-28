@@ -1,0 +1,617 @@
+{
+ "ladder": "improv",
+ "status": "draft",
+ "ways": [
+  {
+   "id": "fr-improv-yes-and-1",
+   "name": "Mystery Object Mime Kit",
+   "summary": "The learner makes a deck of everyday-object cards and learns to mime each one so well that others can guess it, with the same size, shape and weight every time it is picked up. It ends with a guessing show where the family names the objects from the mime alone.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Make the deck",
+     "do": [
+      "Write or draw twelve everyday objects on cards, such as a full bucket, an umbrella, a toothbrush and a heavy suitcase",
+      "Mix light, heavy, tiny and big objects",
+      "Gather the real thing for six of them"
+     ]
+    },
+    {
+     "name": "Study, then mime",
+     "do": [
+      "Pick up each real object and notice how wide your hand opens and how hard your arm works",
+      "Put it down and mime picking it up, keeping your hand the same shape",
+      "Mime putting the object down, walking away and picking it up again from the same place at the same size",
+      "Ask a family member to watch one and tell you whether the object grew, shrank or got lighter"
+     ]
+    },
+    {
+     "name": "The guessing show",
+     "do": [
+      "Draw eight cards and mime each one for your family without speaking",
+      "Count how many they guess",
+      "Redo any they missed, making the weight or shape clearer, until they get it"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "improv",
+     "rung": "yes-and",
+     "can_dos": [
+      "improv-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "theater-acting",
+     "rung": 10,
+     "can_dos": [
+      "theater-acting-10-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-improv-yes-and-2",
+   "name": "One Word Story Nights",
+   "summary": "One evening a week for a season, the family sits in a circle for ten minutes of listening games: passing a clap around and telling a story one word each. It ends with a notebook of the family's best one-word stories and a round where nobody misses a turn or ignores the word before.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Learn the games",
+     "do": [
+      "Pick a weekly evening and a spot where everyone can sit in a circle",
+      "Learn clap passing: turn to the next person, catch their eye and clap at the same moment",
+      "Learn the one-word story: each person adds one word that makes sense after the word before"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play every week",
+     "do": [
+      "Start the circle each week and explain the rules to anyone new",
+      "Keep your eyes on the person passing to you so you never miss your turn",
+      "Add the word the story needs next, even if it is a small one like 'the' or 'and'"
+     ]
+    },
+    {
+     "name": "Keep the story book",
+     "do": [
+      "After each night, write the best story into a notebook, or ask someone to write while you say it",
+      "Mark any place where the story broke because someone ignored the word before"
+     ]
+    },
+    {
+     "name": "The clean round",
+     "do": [
+      "On the last night, pass the clap twice around the circle without a miss",
+      "Tell one story of at least thirty words that makes sense from start to finish",
+      "Read the family's favorite story from the notebook aloud"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "improv",
+     "rung": "yes-and",
+     "can_dos": [
+      "improv-1-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-improv-yes-and-3",
+   "name": "Block or Build Challenge",
+   "summary": "The learner learns to tell an offer that is accepted and added to from one that is blocked, by playing the same tiny scenes both ways with a partner. It ends with a short scene of ten lines with no blocks, played for someone who then hears the learner explain what an offer is.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Learn offer and block",
+     "do": [
+      "With a partner, learn that an offer is anything a player says or does that adds to the scene",
+      "Have your partner say 'Look, a dragon is landing on the roof' and answer first with a block, such as 'No it isn't'",
+      "Answer the same line again with 'Yes, and' plus something new, and talk about which scene could keep going"
+     ]
+    },
+    {
+     "name": "Play it both ways",
+     "do": [
+      "Write six opening offers on slips of paper",
+      "Play each one twice with your partner, once blocking and once accepting and adding",
+      "Swap so your partner answers your offers too"
+     ]
+    },
+    {
+     "name": "Accept the idea you did not want",
+     "do": [
+      "Ask your partner to make offers you would not have chosen",
+      "Add to each one without saying no or changing the subject",
+      "Notice the sneaky blocks, such as 'Yes, but' or ignoring the offer, and try again when you catch one"
+     ]
+    },
+    {
+     "name": "Ten lines clean",
+     "do": [
+      "Play a scene of ten lines with your partner in front of a family member, with every line accepting and adding",
+      "Ask the watcher to call out any block they hear",
+      "Explain to them what an offer is and what 'yes, and' means"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "improv",
+     "rung": "yes-and",
+     "can_dos": [
+      "improv-1-head-1",
+      "improv-1-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-improv-yes-and-5",
+   "name": "Host a Games Hour",
+   "summary": "In one weekend the learner plans and hosts a half-hour of improv games for the family and a few invited friends or neighbors: a clap circle, a one-word story and a mime guessing round. It ends with the games hour itself, run by the learner from a running order they wrote.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Plan the hour",
+     "do": [
+      "Choose a clap-passing game, a one-word story and a mime guessing game",
+      "Write a running order with how long each game lasts",
+      "Invite your players, with a parent's agreement on who and when"
+     ]
+    },
+    {
+     "name": "Rehearse the rules",
+     "do": [
+      "Practice explaining each game in three sentences or fewer",
+      "Run each game once with one family member to find out what confuses people",
+      "Prepare six objects to mime yourself as the example round"
+     ]
+    },
+    {
+     "name": "Host it",
+     "do": [
+      "Explain and start each game, and play in the circle yourself",
+      "Take your turn every time and build on the word or clap that came before",
+      "Finish by asking each player for their favorite moment"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "improv",
+     "rung": "yes-and",
+     "can_dos": [
+      "improv-1-hands-2",
+      "improv-1-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-improv-who-what-where-2",
+   "name": "Suggestion Jar Scene Starts",
+   "summary": "The learner fills a jar with one-word suggestions and, with a partner, practices starting scenes from them so that who, what and where are clear within the first few lines, with the place shown in mime. It ends with five scene starts played for watchers who write down the who, what and where they saw.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Fill the jar",
+     "do": [
+      "Collect forty one-word suggestions from family and friends on slips of paper",
+      "Decorate and label a jar or box to hold them"
+     ]
+    },
+    {
+     "name": "Learn the start",
+     "do": [
+      "With a partner, draw a word and start a scene where the first line names who the other person is to you",
+      "Add what you are doing together in the next line or two",
+      "Show where you are by miming something in the place, such as opening an oven or pulling an oar",
+      "Stop after five lines and check with your partner: did we both know who, what and where?"
+     ]
+    },
+    {
+     "name": "Practice the mime",
+     "do": [
+      "Draw ten words and, for each, mime the place for ten seconds before anyone speaks",
+      "Keep mimed things where you put them, so a table or door does not move"
+     ]
+    },
+    {
+     "name": "Test it on watchers",
+     "do": [
+      "Play five scene starts for two or more watchers, stopping each after about five lines",
+      "Ask the watchers to write down who, what and where after each one",
+      "Count how many of the five they got fully right and replay one they missed"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "improv",
+     "rung": "who-what-where",
+     "can_dos": [
+      "improv-2-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-improv-who-what-where-5",
+   "name": "Weekly Scene Club",
+   "summary": "For a season the learner gathers a small group of family or friends once a week to play short scenes from one-word suggestions, with half the group watching while the others play. It ends with a praise notebook holding a specific note for every player and a final evening of scenes for guests.",
+   "time": "a season",
+   "steps": [
+    {
+     "name": "Start the club",
+     "do": [
+      "Agree a weekly time and place and who is in the club",
+      "Agree the club rules: watchers stay quiet, a parent is home for every session, and touch stays to a simple contact both partners agree first, like a handshake, with no pushes, falls, lifts or play fighting",
+      "Start a praise notebook with a page for each player"
+     ],
+     "who": "family"
+    },
+    {
+     "name": "Play and watch",
+     "do": [
+      "Each week, play at least one two-person scene from a one-word suggestion and make who, what and where clear in the first few lines",
+      "Watch the other players' scenes quietly",
+      "After each scene you watch, say who the characters were, what they were doing and where, and what showed you"
+     ]
+    },
+    {
+     "name": "Keep the praise notebook",
+     "do": [
+      "After every session, write one specific thing a player did that helped a scene",
+      "Read the note to that player the next week",
+      "Make sure every player gets a note before the season ends"
+     ]
+    },
+    {
+     "name": "Final evening",
+     "do": [
+      "Invite a few guests to watch the club play scenes from their suggestions",
+      "Play your clearest scene start of the season",
+      "Show a parent the notebook and read out your favorite note"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "improv",
+     "rung": "who-what-where",
+     "can_dos": [
+      "improv-2-heart-1",
+      "improv-2-hands-1",
+      "improv-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-improv-build-a-scene-1",
+   "name": "Weekly Two Scene Nights",
+   "summary": "Once a week for a few weeks the learner and a partner play two-person scenes from a suggestion, each with a clear beginning, a middle where something goes wrong, and an end that settles it. It ends with a scene of a few minutes played for the family that keeps going through a slip.",
+   "time": "a few weeks",
+   "steps": [
+    {
+     "name": "Learn the shape",
+     "do": [
+      "Draw a scene shape on a card: who, what and where; something changes or goes wrong; it gets settled",
+      "Play one scene with your partner and check it against the card"
+     ]
+    },
+    {
+     "name": "Play weekly",
+     "do": [
+      "Each week, take a suggestion from the family and play two scenes of a few minutes",
+      "After each, name the moment the middle started"
+     ]
+    },
+    {
+     "name": "Turn slips into the scene",
+     "do": [
+      "When you forget a detail or freeze, keep going by making it part of the scene",
+      "Ask your partner to throw in one surprise each week and build the middle from it"
+     ]
+    },
+    {
+     "name": "Play it for the family",
+     "do": [
+      "Play your best scene for the family from a new suggestion",
+      "Ask them to say where the beginning, middle and end were"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "improv",
+     "rung": "build-a-scene",
+     "can_dos": [
+      "improv-3-hands-1",
+      "improv-3-heart-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-improv-build-a-scene-2",
+   "name": "Scene Story Comic",
+   "summary": "After playing or watching a two-person scene, the learner draws it as a six-panel comic showing the beginning, middle and end, with a caption for what each character wanted. It ends with three comics of three different scenes and the learner retelling one aloud from the panels.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Play or watch",
+     "do": [
+      "Play or watch three two-person scenes at home or at a class",
+      "Straight after each, jot down what happened first, what changed and how it ended"
+     ]
+    },
+    {
+     "name": "Draw the comics",
+     "do": [
+      "Draw each scene in six panels: two for the beginning, two for the middle, two for the end",
+      "Under each character, write what they wanted"
+     ]
+    },
+    {
+     "name": "Retell it",
+     "do": [
+      "Retell one scene aloud to someone who did not see it, using only the panels",
+      "Ask them to say what each character wanted"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "improv",
+     "rung": "build-a-scene",
+     "can_dos": [
+      "improv-3-head-1"
+     ]
+    },
+    {
+     "ladder": "comic-making",
+     "rung": "story-in-panels",
+     "can_dos": [
+      "comic-making-1-hands-1"
+     ]
+    },
+    {
+     "ladder": "comics-and-cartooning",
+     "rung": 5,
+     "can_dos": [
+      "comics-and-cartooning-05-hands-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-improv-build-a-scene-3",
+   "name": "Count to Twenty Together",
+   "summary": "The learner learns two group-mind games, a mirror game with no set leader and counting up as a group where nobody may speak at the same time, and plays them with four or more players. It ends with the group counting to twenty without a clash and a leaderless mirror that a watcher cannot read.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Gather and learn",
+     "do": [
+      "Gather four or more family members or friends",
+      "Teach the counting game: stand in a circle, eyes closed or down, and count up one voice at a time; if two speak together, start again",
+      "Teach the mirror game in pairs with no set leader"
+     ]
+    },
+    {
+     "name": "Play until it clicks",
+     "do": [
+      "Play the counting game until the group reaches twenty",
+      "Play the mirror game until neither partner is clearly leading"
+     ]
+    },
+    {
+     "name": "Show a watcher",
+     "do": [
+      "Show a watcher the count to twenty",
+      "Play the mirror and ask the watcher to guess who is leading"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "improv",
+     "rung": "build-a-scene",
+     "can_dos": [
+      "improv-3-hands-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-improv-build-a-scene-4",
+   "name": "Watch a Live Improv Show",
+   "summary": "The family goes to a family-friendly improv show or a school or club improv performance, and the learner watches for scenes where one player made a partner look good. It ends with the learner retelling one two-person scene in order and naming each character's want and the best offer they saw.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Choose the show",
+     "do": [
+      "Pick a family-friendly improv show or a school or club improv performance",
+      "Check it is suitable for your child's age"
+     ],
+     "who": "parent"
+    },
+    {
+     "name": "Watch like a player",
+     "do": [
+      "Pick one two-person scene to follow closely",
+      "Notice when a player gave a clear offer and when a partner took it"
+     ]
+    },
+    {
+     "name": "Retell and name",
+     "do": [
+      "On the way home, retell the scene in order: beginning, middle and end",
+      "Say what each character wanted, and which offer made a partner look good"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "improv",
+     "rung": "build-a-scene",
+     "can_dos": [
+      "improv-3-head-1",
+      "improv-3-heart-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-improv-who-what-where-6",
+   "name": "Five Objects Build the Room",
+   "summary": "Mime your way into a place so clearly that watchers name it after five objects and no words.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Choose",
+     "do": [
+      "Draw a place from a jar, such as submarine, bakery or attic",
+      "Picture where the door, table and window are before you move"
+     ]
+    },
+    {
+     "name": "Mime",
+     "do": [
+      "Touch five objects one at a time",
+      "Show weight, shape and height",
+      "Let go of each on purpose so it does not vanish"
+     ]
+    },
+    {
+     "name": "Share the space",
+     "do": [
+      "Have a partner enter and use two of your objects in the same spots",
+      "Add one line that shows who you are to each other"
+     ]
+    },
+    {
+     "name": "Check",
+     "do": [
+      "Watchers draw a floor plan from what they saw",
+      "Compare it with yours",
+      "Repeat every other day and aim for all five in the right place"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "improv",
+     "rung": "who-what-where",
+     "can_dos": [
+      "improv-2-hands-1",
+      "improv-2-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-improv-build-a-scene-6",
+   "name": "Something Must Change by Minute One",
+   "summary": "Play two-minute scenes with a bell that forces a change, until you make the change happen without the bell.",
+   "time": "a week or two",
+   "steps": [
+    {
+     "name": "Set up",
+     "do": [
+      "Take a suggestion",
+      "Settle who, what and where in three lines each",
+      "Decide silently what your character wants"
+     ]
+    },
+    {
+     "name": "Ring",
+     "do": [
+      "Have a helper ring at one minute",
+      "Reveal, lose, break or confess something at once",
+      "Make it matter to the other person"
+     ]
+    },
+    {
+     "name": "End",
+     "do": [
+      "Settle the want with yes, no or a new bargain",
+      "Stop on that line and freeze",
+      "Do not add a joke after it"
+     ]
+    },
+    {
+     "name": "Retell",
+     "do": [
+      "Say beginning, middle, end and both wants in four sentences",
+      "Play the last three with no bell and have the helper raise a hand when they feel the change"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "improv",
+     "rung": "build-a-scene",
+     "can_dos": [
+      "improv-3-hands-1",
+      "improv-3-head-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr-improv-build-a-scene-7",
+   "name": "Make Your Partner the Hero",
+   "summary": "Play three scenes in which your only job is to set up your partner, and let a watcher count whether you did.",
+   "time": "a weekend",
+   "steps": [
+    {
+     "name": "Learn offers",
+     "do": [
+      "Practice clear gifts such as \"Captain, your leg is on fire\"",
+      "Avoid questions that make them invent everything"
+     ]
+    },
+    {
+     "name": "Play",
+     "do": [
+      "Give a name, a skill or a problem to your partner in the first two lines",
+      "Say yes to what they add and build on it"
+     ]
+    },
+    {
+     "name": "Recover",
+     "do": [
+      "When one of you blanks or slips, treat the slip as true, such as a wrong name becoming a secret identity",
+      "Keep going to the end of the scene"
+     ]
+    },
+    {
+     "name": "Count",
+     "do": [
+      "Have the watcher mark offers given, taken and blocked",
+      "Aim for no blocks in the last scene",
+      "Ask your partner which gift helped most"
+     ]
+    }
+   ],
+   "helps": [
+    {
+     "ladder": "improv",
+     "rung": "build-a-scene",
+     "can_dos": [
+      "improv-3-heart-2",
+      "improv-3-heart-1"
+     ]
+    }
+   ]
+  }
+ ]
+}
